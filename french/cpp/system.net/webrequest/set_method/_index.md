@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_Method(String value)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La méthode HTTP à définir. |
+| valeur | Chaîne | La méthode HTTP à définir. |
 
 ## Voir aussi
 

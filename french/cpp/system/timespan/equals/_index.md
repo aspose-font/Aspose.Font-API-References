@@ -2,7 +2,7 @@
 title: "System::TimeSpan::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "System::TimeSpan::Equals méthode. Détermine si l’intervalle de temps représenté par l’objet actuel est égal à l’intervalle de temps représenté par l’objet spécifié en C++."
+description: "System::TimeSpan::Equals méthode. Détermine si l'intervalle de temps représenté par l'objet actuel est égal à l'intervalle de temps représenté par l'objet spécifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/timespan/equals/
@@ -53,7 +53,6 @@ Vrai si l'objet actuel et l'objet spécifié représentent le même intervalle d
 ## Voir aussi
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::Equals(TimeSpan, TimeSpan) method
@@ -67,7 +66,6 @@ static constexpr bool System::TimeSpan::Equals(TimeSpan a, TimeSpan b)
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

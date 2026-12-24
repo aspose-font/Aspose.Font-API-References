@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Icon méthode"
+title: "Méthode System::Drawing::Imaging::ImageFormat::get_Icon"
 linktitle: "get_Icon"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Icon méthode. Retourne un pointeur partagé vers un objet ImageFormat qui représente le format d'icône Windows en C++."
+description: "Méthode System::Drawing::Imaging::ImageFormat::get_Icon. Retourne un pointeur partagé vers un objet ImageFormat qui représente le format d'icône Windows en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing.imaging/imageformat/get_icon/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::Collection::IndexOf méthode"
-linktitle: "IndexDe"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::ObjectModel::Collection::IndexOf méthode. Recherche un élément dans la collection en C++."
 type: docs
@@ -23,7 +23,7 @@ int System::Collections::ObjectModel::Collection<T>::IndexOf(const T &item) cons
 
 ### ReturnValue
 
-Index de la première occurrence de l'élément spécifié ou -1 si non trouvé.
+[Index](../../../system/index/) of first occurrence of specified item or -1 if not found.
 
 ## Voir aussi
 

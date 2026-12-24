@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_HeaderName méthode"
 linktitle: "get_HeaderName"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoding::get_HeaderName méthode. Obtient le nom d’encodage compatible avec l’en-tête de l’agent de messagerie en C++."
+description: "System::Text::Encoding::get_HeaderName méthode. Obtient le nom d'encodage compatible avec l'en-tête de l'agent de messagerie en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text/encoding/get_headername/

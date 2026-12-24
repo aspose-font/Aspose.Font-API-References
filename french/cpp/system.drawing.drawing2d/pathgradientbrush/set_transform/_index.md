@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_Transform méthode"
 linktitle: "set_Transform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_Transform méthode. Définit un objet Matrix qui spécifie les transformations géométriques pour la brosse représentée par l'objet actuel en C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_Transform méthode. Définit un objet Matrix qui spécifie les transformations géométriques pour le pinceau représenté par l'objet actuel en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.drawing.drawing2d/pathgradientbrush/set_transform/

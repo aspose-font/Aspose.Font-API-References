@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/get_navigatorcomparer/
 ## XPathNavigator::get_NavigatorComparer method
 
 
-Renvoie un [Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) utilisé pour la comparaison d'égalité des objets [XPathNavigator](../).
+Retourne un [Collections::IEqualityComparer](../../../system.collections/iequalitycomparer/) utilisé pour la comparaison d'égalité des objets [XPathNavigator](../).
 
 ```cpp
 static SharedPtr<Collections::Generic::IEqualityComparer<SharedPtr<XPathNavigator>>> System::Xml::XPath::XPathNavigator::get_NavigatorComparer()

@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::DynamicWeakPtr constructeur"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::DynamicWeakPtr::DynamicWeakPtr constructeur. Copie-constructeur du pointeur intelligent en C++."
+description: "System::DynamicWeakPtr::DynamicWeakPtr constructeur. Copie-construit le pointeur intelligent en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/dynamicweakptr/dynamicweakptr/
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | const DynamicWeakPtr_\& | Pointeur intelligent à partir duquel copier les informations du pointee. |
+| ptr | const DynamicWeakPtr_\& | Pointeur intelligent pour copier les informations du pointee depuis. |
 
 ## Voir aussi
 
@@ -39,15 +39,14 @@ template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPt
 
 | Paramètre | Description |
 | --- | --- |
-| Q | Type d'objet pointé par le pointeur source. |
+| Q | Type de l'objet pointé par le pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | Pointeur intelligent à partir duquel copier les informations du pointee. |
+| x | const SmartPtr\<Q\>\& | Pointeur intelligent pour copier les informations du pointee depuis. |
 
 ## Voir aussi
 
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +62,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | const SmartPtr_\& | Pointeur intelligent à partir duquel copier les informations du pointee. |
+| ptr | const SmartPtr_\& | Pointeur intelligent pour copier les informations du pointee depuis. |
 
 ## Voir aussi
 
@@ -103,7 +102,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Pointeur intelligent à partir duquel déplacer les informations du pointee. Devient inutilisable après l'appel. |
+| x | SmartPtr_\&& | Pointeur intelligent pour déplacer les informations du pointee depuis. Devient inutilisable après l'appel. |
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlentity/get_systemid/
 ## XmlEntity::get_SystemId method
 
 
-Renvoie la valeur de l'identifiant système de la déclaration d'entité.
+Renvoie la valeur de l'identifiant système dans la déclaration d'entité.
 
 ```cpp
 String System::Xml::XmlEntity::get_SystemId()
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_SystemId()
 
 ### ReturnValue
 
-L'identifiant système de l'entité. S'il n'y a pas d'identifiant système, **nullptr** est retourné.
+L'identifiant système sur l'entité. S'il n'y a pas d'identifiant système, **nullptr** est retourné.
 
 ## Voir aussi
 

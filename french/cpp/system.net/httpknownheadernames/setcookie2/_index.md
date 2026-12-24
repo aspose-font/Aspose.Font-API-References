@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::SetCookie2 champ"
-linktitle: "DéfinirCookie2"
+linktitle: "SetCookie2"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::SetCookie2 champ. Le nom d'en-tête ''Set-Cookie2'' en C++."
 type: docs

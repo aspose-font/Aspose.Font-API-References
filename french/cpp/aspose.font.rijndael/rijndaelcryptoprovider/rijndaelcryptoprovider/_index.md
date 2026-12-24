@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider constructeur"
+title: "Constructeur Aspose::Font::Rijndael::RijndaelCryptoProvider::RijndaelCryptoProvider"
 linktitle: "RijndaelCryptoProvider"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur RijndaelCryptoProvider de la classe Aspose::Font::Rijndael::RijndaelCryptoProvider en C++."

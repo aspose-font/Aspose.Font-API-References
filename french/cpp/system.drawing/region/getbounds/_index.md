@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::GetBounds méthode"
 linktitle: "GetBounds"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Region::GetBounds méthode. Obtient une structure RectangleF qui représente un rectangle qui délimite cette Region sur la surface de dessin d'un objet Graphics en C++."
+description: "System::Drawing::Region::GetBounds méthode. Obtient une structure RectangleF qui représente un rectangle englobant cette Région sur la surface de dessin d'un objet Graphics en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing/region/getbounds/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/region/getbounds/
 ## Region::GetBounds method
 
 
-Obtient une structure [RectangleF](../../rectanglef/) qui représente un rectangle qui délimite cette [Region](../) sur la surface de dessin d'un objet [Graphics](../../graphics/).
+Obtient une structure [RectangleF](../../rectanglef/) qui représente un rectangle englobant ce [Region](../) sur la surface de dessin d'un objet [Graphics](../../graphics/).
 
 ```cpp
 RectangleF System::Drawing::Region::GetBounds(const SharedPtr<Graphics> &graphics) const
@@ -19,13 +19,12 @@ RectangleF System::Drawing::Region::GetBounds(const SharedPtr<Graphics> &graphic
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| graphics | const SharedPtr\<Graphics\>\& | Le [Graphics](../../graphics/) sur lequel cette [Region](../) est dessinée. |
+| graphics | const SharedPtr\<Graphics\>\& | Le [Graphics](../../graphics/) sur lequel ce [Region](../) est dessiné. |
 
 ## Voir aussi
 
 * Class [RectangleF](../../rectanglef/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

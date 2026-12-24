@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_NoDelay méthode"
 linktitle: "set_NoDelay"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::set_NoDelay méthode. Définit une valeur qui indique si le socket utilise l’algorithme de Nagle en C++."
+description: "System::Net::Sockets::Socket::set_NoDelay méthode. Définit une valeur qui indique si le socket utilise l'algorithme de Nagle en C++."
 type: docs
 weight: 5600
 url: /fr/cpp/system.net.sockets/socket/set_nodelay/

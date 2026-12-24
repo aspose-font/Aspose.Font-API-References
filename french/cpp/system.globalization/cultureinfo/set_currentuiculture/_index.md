@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::set_CurrentUICulture"
+title: "System::Globalization::CultureInfo::set_CurrentUICulture méthode"
 linktitle: "set_CurrentUICulture"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::set_CurrentUICulture. Définit la culture UI du thread actuel en C++."
+description: "System::Globalization::CultureInfo::set_CurrentUICulture méthode. Définit la culture UI du thread actuel en C++."
 type: docs
 weight: 4700
 url: /fr/cpp/system.globalization/cultureinfo/set_currentuiculture/
@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_CurrentUICulture(const Cultu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const CultureInfoPtr\& | Objet de culture. |
+| valeur | const CultureInfoPtr\& | Objet Culture. |
 
 ## Voir aussi
 

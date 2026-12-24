@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::TypeInfo::get_FullName"
+title: "System::TypeInfo::get_FullName méthode"
 linktitle: "get_FullName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TypeInfo::get_FullName. Retourne le nom complet (mais sans le nom de l'assembly) du type représenté par l'objet actuel en C++."
+description: "System::TypeInfo::get_FullName méthode. Retourne le nom complet (mais sans le nom de l'assembly) du type représenté par l'objet actuel en C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /fr/cpp/system/typeinfo/get_fullname/
 ---
 ## TypeInfo::get_FullName method

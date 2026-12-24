@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::FillEllipse méthode"
-linktitle: "RemplirEllipse"
+linktitle: "FillEllipse"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::FillEllipse méthode. Remplit l'intérieur de l'ellipse spécifiée par le rectangle englobant en utilisant le pinceau spécifié en C++."
 type: docs
@@ -22,8 +22,8 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, float
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le remplissage |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle englobant |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle englobant |
-| width | float | La largeur du rectangle englobant |
-| height | float | La hauteur du rectangle englobant |
+| largeur | float | La largeur du rectangle englobant |
+| hauteur | float | La hauteur du rectangle englobant |
 
 ## Voir aussi
 
@@ -47,8 +47,8 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, int x
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le remplissage |
 | x | int | La coordonnée X du coin supérieur gauche du rectangle englobant |
 | y | int | La coordonnée Y du coin supérieur gauche du rectangle englobant |
-| width | int | La largeur du rectangle englobant |
-| height | int | La hauteur du rectangle englobant |
+| largeur | int | La largeur du rectangle englobant |
+| hauteur | int | La hauteur du rectangle englobant |
 
 ## Voir aussi
 

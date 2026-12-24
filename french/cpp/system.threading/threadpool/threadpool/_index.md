@@ -19,6 +19,5 @@ System::Threading::ThreadPool::ThreadPool(const ThreadPool &)=delete
 ## Voir aussi
 
 * Class [ThreadPool](../)
-* Class [ThreadPool](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

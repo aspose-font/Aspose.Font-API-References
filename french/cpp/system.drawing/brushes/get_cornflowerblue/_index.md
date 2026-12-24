@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_CornflowerBlue méthode"
-linktitle: "obtenir_BleuBleuet"
+linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_CornflowerBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF6495ED en C++."
 type: docs

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache méthode"
-linktitle: "obtenir_NoCache"
+linktitle: "get_NoCache"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache méthode. Informations RTTI en C++."
 type: docs
@@ -19,11 +19,11 @@ bool System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache()
 
 ### ReturnValue
 
-La valeur qui détermine si le client acceptera une réponse mise en cache.
+La valeur qui détermine si le client acceptera une réponse en cache.
 ## Remarques
 
 
-Obtient la valeur qui détermine si le client acceptera une réponse mise en cache.
+Obtient la valeur qui détermine si le client acceptera une réponse en cache.
 ## Voir aussi
 
 * Class [CacheControlHeaderValue](../)

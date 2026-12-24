@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SelectMode énum"
+title: "System::Net::Sockets::SelectMode enum"
 linktitle: "SelectMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::SelectMode enum. Spécifie le mode de sondage de l'état du socket en C++."
+description: "Enum System::Net::Sockets::SelectMode. Spécifie le mode de sondage de l'état du socket en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.sockets/selectmode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/selectmode/
 ## SelectMode enum
 
 
-Spécifie le mode de sondage de l'état de la socket.
+Spécifie le mode de sondage de l'état du socket.
 
 ```cpp
 enum class SelectMode
@@ -20,9 +20,9 @@ enum class SelectMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| SelectRead | 0 | Le mode d'état 'read'. |
-| SelectWrite | 1 | Le mode d'état 'write'. |
-| SelectError | 2 | Le mode d'état 'error'. |
+| SelectRead | 0 | Le mode d'état 'lecture'. |
+| SelectWrite | 1 | Le mode d'état 'écriture'. |
+| SelectError | 2 | Le mode d'état 'erreur'. |
 
 ## Voir aussi
 

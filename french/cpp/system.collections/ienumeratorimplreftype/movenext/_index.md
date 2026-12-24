@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumeratorImplRefType::MoveNext méthode"
+title: "Méthode System::Collections::IEnumeratorImplRefType::MoveNext"
 linktitle: "MoveNext"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IEnumeratorImplRefType::MoveNext méthode. Déplace l'énumérateur vers l'élément suivant. Si aucun élément n'avait été référencé auparavant, définit la référence sur le premier élément disponible. Si la fin du conteneur est atteinte, ne fait rien en C++."
+description: "Méthode System::Collections::IEnumeratorImplRefType::MoveNext. Déplace l'énumérateur vers l'élément suivant. Si aucun élément n'avait été référencé auparavant, définit la référence sur le premier élément disponible. Si la fin du conteneur est atteinte, ne fait rien en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections/ienumeratorimplreftype/movenext/

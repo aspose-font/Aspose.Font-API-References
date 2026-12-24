@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::get_MediaType méthode"
-linktitle: "obtenir_MediaType"
+linktitle: "get_MediaType"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_MediaType méthode. Obtient une valeur de l'en-tête de type média en C++."
 type: docs

@@ -1,6 +1,6 @@
 ---
 title: "System::DateTimeOffset::get_Date méthode"
-linktitle: "obtenir_Date"
+linktitle: "get_Date"
 second_title: "Aspose.Font pour C++"
 description: "System::DateTimeOffset::get_Date méthode. Obtient le composant date de l'objet actuel en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/get_date/
 ## DateTimeOffset::get_Date method
 
 
-Obtient la composante date de l'objet actuel.
+Obtient la composante de date de l'objet actuel.
 
 ```cpp
 DateTime System::DateTimeOffset::get_Date() const

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/_keylist/idx_get/
 ## _KeyList::idx_get method
 
 
-Obtient la clé à la position spécifiée.
+Récupère la clé à la position spécifiée.
 
 ```cpp
 virtual TKey System::Collections::Generic::_KeyList<Dict>::idx_get(int index) const override
@@ -19,7 +19,7 @@ virtual TKey System::Collections::Generic::_KeyList<Dict>::idx_get(int index) co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Index pour obtenir la clé. |
+| index | int | [Index](../../../system/index/) pour obtenir la clé. |
 
 ### ReturnValue
 

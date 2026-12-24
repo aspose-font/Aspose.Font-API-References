@@ -2,7 +2,7 @@
 title: "System::Data::DataSet::get_Relations méthode"
 linktitle: "get_Relations"
 second_title: "Aspose.Font pour C++"
-description: "System::Data::DataSet::get_Relations méthode. Obtient les relations entre les tables du jeu de données en C++."
+description: "System::Data::DataSet::get_Relations méthode. Obtient les relations entre les tables de l'ensemble de données en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data/dataset/get_relations/

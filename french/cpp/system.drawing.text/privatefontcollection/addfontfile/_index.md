@@ -2,7 +2,7 @@
 title: "System::Drawing::Text::PrivateFontCollection::AddFontFile méthode"
 linktitle: "AddFontFile"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Text::PrivateFontCollection::AddFontFile method. Ajoute une police depuis le fichier spécifié à la collection en C++."
+description: "System::Drawing::Text::PrivateFontCollection::AddFontFile méthode. Ajoute une police depuis le fichier spécifié à la collection en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.text/privatefontcollection/addfontfile/

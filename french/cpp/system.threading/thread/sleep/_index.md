@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Thread::Sleep méthode"
-linktitle: "Sleep"
+linktitle: "Veille"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Thread::Sleep méthode. Arrête le thread actuel pendant le délai spécifié en C++."
 type: docs

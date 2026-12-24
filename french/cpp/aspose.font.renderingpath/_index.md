@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::RenderingPath"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::RenderingPath en C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /fr/cpp/aspose.font.renderingpath/
 ---
 

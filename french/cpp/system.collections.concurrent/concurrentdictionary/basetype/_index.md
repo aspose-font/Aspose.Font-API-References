@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.concurrent/concurrentdictionary/basetype/
 Type d'implémentation.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::BaseType =  System::Collections::Generic::Dictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::BaseType = System::Collections::Generic::Dictionary<TKey, TValue>
 ```
 
 ## Voir aussi

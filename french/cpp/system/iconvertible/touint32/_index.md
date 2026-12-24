@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToUInt32 méthode"
-linktitle: "VersUInt32"
+title: "Méthode System::IConvertible::ToUInt32"
+linktitle: "ToUInt32"
 second_title: "Aspose.Font pour C++"
-description: "System::IConvertible::ToUInt32 méthode. Convertit la valeur de cette instance en un uint32_teger de 32 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToUInt32. Convertit la valeur de cette instance en un uint32_teger de 32 bits équivalent en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system/iconvertible/touint32/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/touint32/
 ## IConvertible::ToUInt32 method
 
 
-Convertit la valeur de cette instance en un uint32_teger 32 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
+Convertit la valeur de cette instance en un uint32_teger de 32 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
 
 ```cpp
 virtual uint32_t System::IConvertible::ToUInt32(System::SharedPtr<System::IFormatProvider> provider)=0

@@ -24,7 +24,6 @@ bool System::Drawing::Region::IsInfinite(const SharedPtr<Graphics> &g) const
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /fr/cpp/system/uri/equals/
 ## Uri::Equals method
 
 
-Détermine si les URI représentés par les objets actuel et spécifié sont égaux.
+Détermine si les URI représentés par l'objet actuel et l'objet spécifié sont égaux.
 
 ```cpp
 virtual bool System::Uri::Equals(SharedPtr<Object> comparand) override
@@ -23,12 +23,11 @@ virtual bool System::Uri::Equals(SharedPtr<Object> comparand) override
 
 ### ReturnValue
 
-Vrai si les URI sont égaux, sinon - faux
+True si les URI sont égaux, sinon - false
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

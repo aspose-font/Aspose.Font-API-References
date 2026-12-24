@@ -19,12 +19,12 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::TryGetValu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé à rechercher. |
+| key | const TKey\& | Clé à rechercher. |
 | valeur | TValue\& | Référence où stocker la valeur récupérée. |
 
 ### ReturnValue
 
-True si la valeur a été trouvée et récupérée, false sinon.
+Vrai si la valeur a été trouvée et récupérée, faux sinon.
 
 ## Voir aussi
 

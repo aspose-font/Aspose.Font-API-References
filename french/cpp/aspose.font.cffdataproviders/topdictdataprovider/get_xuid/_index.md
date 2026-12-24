@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid méthode"
 linktitle: "get_Xuid"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid. Obtient/definit XUID en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Xuid méthode. Obtient/definit XUID en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_xuid/

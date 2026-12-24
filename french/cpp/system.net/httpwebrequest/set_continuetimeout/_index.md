@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::set_ContinueTimeout méthode"
-linktitle: "définir_DélaiExpirationContinuation"
+linktitle: "set_ContinueTimeout"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::set_ContinueTimeout méthode. Définit un délai d’attente jusqu’à ce que le code d’état 100-Continue soit reçu en C++."
 type: docs

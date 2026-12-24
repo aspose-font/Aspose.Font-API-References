@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlAttribute::InsertBefore méthode"
-linktitle: "InsérerAvant"
+linktitle: "InsertBefore"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::InsertBefore method. Insère le nœud spécifié immédiatement avant le nœud de référence spécifié en C++."
+description: "System::Xml::XmlAttribute::InsertBefore méthode. Insère le nœud spécifié immédiatement avant le nœud de référence spécifié en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.xml/xmlattribute/insertbefore/

@@ -19,7 +19,7 @@ System::IO::DirectoryInfo::DirectoryInfo(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | Un chemin sur lequel créer une instance; le chemin n’a pas besoin de faire référence à une entité existante |
+| chemin | const String\& | Un chemin sur lequel créer une instance ; le chemin n’a pas besoin de faire référence à une entité existante |
 
 ## Voir aussi
 

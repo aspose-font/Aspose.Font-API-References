@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwritersettings/set_encoding/
 ## XmlWriterSettings::set_Encoding method
 
 
-Définit le type d'encodage texte à utiliser.
+Définit le type d'encodage de texte à utiliser.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_Encoding(const SharedPtr<System::Text::Encoding> &value)

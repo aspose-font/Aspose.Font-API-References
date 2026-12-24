@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::Open méthode"
-linktitle: "Ouvrir"
+title: "Méthode System::IO::FileInfo::Open"
+linktitle: "Open"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileInfo::Open méthode. Ouvre le fichier représenté par l'objet actuel dans le mode spécifié pour la lecture et l'écriture sans partage en C++."
+description: "Méthode System::IO::FileInfo::Open. Ouvre le fichier représenté par l'objet actuel dans le mode spécifié pour la lecture et l'écriture sans partage en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.io/fileinfo/open/
@@ -35,7 +35,7 @@ Un objet [FileStream](../../filestream/) associé au fichier représenté par l'
 ## FileInfo::Open(FileMode, FileAccess) method
 
 
-Ouvre le fichier représenté par l'objet actuel dans le mode spécifié, avec le type d'accès spécifié, sans partage.
+Ouvre le fichier représenté par l'objet actuel dans le mode spécifié, avec le type d'accès spécifié et sans partage.
 
 ```cpp
 FileStreamPtr System::IO::FileInfo::Open(FileMode mode, FileAccess access)

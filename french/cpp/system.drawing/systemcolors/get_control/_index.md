@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SystemColors::get_Control méthode"
-linktitle: "obtenir_Control"
+linktitle: "get_Control"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SystemColors::get_Control méthode. Renvoie un objet Color qui représente la couleur de la face d'un élément tridimensionnel en C++."
+description: "System::Drawing::SystemColors::get_Control méthode. Renvoie un objet Color qui représente la couleur de la face d'un élément 3‑D en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing/systemcolors/get_control/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_control/
 ## SystemColors::get_Control method
 
 
-Renvoie un objet [Color](../../color/) qui représente la couleur de la face d'un élément tridimensionnel.
+Renvoie un objet [Color](../../color/) qui représente la couleur de la face d'un élément 3‑D.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Control()

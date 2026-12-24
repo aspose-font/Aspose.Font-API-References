@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap classe"
+title: "classe System::Web::Services::Soap"
 linktitle: "Soap"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap classe. Contient les constantes de chaîne de SOAP en C++."
+description: "classe System::Web::Services::Soap. Contient les constantes de chaîne de SOAP en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services/soap/
@@ -30,14 +30,14 @@ class Soap
 
 | Champ | Description |
 | --- | --- |
-| static [Action](./action/) | La représentation sous forme de chaîne du nom d'attribut 'SOAPAction'. |
+| static [Action](./action/) | La représentation sous forme de chaîne du nom d’attribut 'SOAPAction'. |
 | static [ArrayType](./arraytype/) | La représentation sous forme de chaîne du suffixe '[Array](../../system/array/)'. |
-| static [BasicProfile1_1](./basicprofile1_1/) | L'URI de la revendication de conformité. |
+| static [BasicProfile1_1](./basicprofile1_1/) | L’URI de la revendication de conformité. |
 | static [ClaimPrefix](./claimprefix/) | Le préfixe WS-I. |
-| static [ConformanceClaim](./conformanceclaim/) | La valeur de l'attribut 'xmlns:wsi'. |
+| static [ConformanceClaim](./conformanceclaim/) | La valeur de l’attribut 'xmlns:wsi'. |
 | static [DimeContentType](./dimecontenttype/) | La représentation sous forme de chaîne du type MIME 'application/dime'. |
-| static [Encoding](./encoding/) | La valeur de l'attribut 'xmlns:soapenc'. |
-| static [Namespace](./namespace/) | La valeur de l'attribut 'xmlns:soap'. |
+| static [Encoding](./encoding/) | La valeur de l’attribut 'xmlns:soapenc'. |
+| static [Namespace](./namespace/) | La valeur de l’attribut 'xmlns:soap'. |
 | static [Prefix](./prefix/) | Le préfixe SOAP. |
 | static [SoapContentType](./soapcontenttype/) | La représentation sous forme de chaîne du type de contenu SOAP. |
 | static [XmlNamespace](./xmlnamespace/) | La valeur de l'attribut 'namespace'. |

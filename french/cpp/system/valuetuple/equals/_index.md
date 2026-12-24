@@ -7,18 +7,17 @@ type: docs
 weight: 200
 url: /fr/cpp/system/valuetuple/equals/
 ---
-## ValueTuple::Equals(const ValueTuple\&) method
+## ValueTuple::Equals(const ValueTuple\&) const method
 
 
 
 
 ```cpp
-bool System::ValueTuple<Args>::Equals(const ValueTuple &other)
+bool System::ValueTuple<Args>::Equals(const ValueTuple &other) const
 ```
 
 ## Voir aussi
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -38,7 +37,7 @@ bool System::ValueTuple<Args>::Equals(SharedPtr<Object> obj)
 
 ### ReturnValue
 
-Vrai si l'objet actuel et les objets spécifiés sont identiques, sinon - faux
+Vrai si l'objet actuel et l'objet spécifié sont identiques, sinon - faux
 
 ## Voir aussi
 

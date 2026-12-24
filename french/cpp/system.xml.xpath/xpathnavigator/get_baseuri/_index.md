@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_BaseURI méthode"
+title: "Méthode System::Xml::XPath::XPathNavigator::get_BaseURI"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::get_BaseURI méthode. Lorsqu'elle est remplacée dans une classe dérivée, obtient l'URI de base pour le nœud actuel en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::get_BaseURI. Lorsqu'elle est remplacée dans une classe dérivée, récupère l'URI de base du nœud actuel en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_baseuri/

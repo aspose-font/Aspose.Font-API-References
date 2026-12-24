@@ -2,9 +2,9 @@
 title: "Classe System::Threading::ThreadPool"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::ThreadPool. API de pool de threads permettant d'enfiler des travaux dans la file d'attente pour être traités par un pool de threads de travail. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de ce type, quel que soit le moyen, en C++."
+description: "Classe System::Threading::ThreadPool. API du pool de threads permettant d'enfiler des travaux dans la file d'attente pour être traités par un pool de threads de travail. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de ce type par quelque moyen que ce soit en C++."
 type: docs
-weight: 1300
+weight: 1600
 url: /fr/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -26,8 +26,8 @@ class ThreadPool : public System::Object
 | static [GetMinThreads](./getminthreads/)(int\&, int\&) | Obtient le nombre minimal de threads créés par le pool. |
 | static [JoinAllThreads](./joinallthreads/)() | Joint tous les threads possédés. Attend indéfiniment. |
 | [operator=](./operator=/)(const ThreadPool\&) | Pas de copie. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Place un élément de travail dans la file d'attente qui possède un rappel sans paramètre. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Place un élément de travail dans la file d'attente qui possède un rappel sans paramètre. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Place un élément de travail dans la file d'attente avec un rappel sans paramètre. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Place un élément de travail dans la file d'attente avec un rappel sans paramètre. |
 | static [SetMaxThreads](./setmaxthreads/)(int, int) | Définit le nombre de threads possédés par le pool. |
 | static [SetMinThreads](./setminthreads/)(int, int) | Définit le nombre minimal de threads possédés par le pool. |
 | [ThreadPool](./threadpool/)(const ThreadPool\&) | Pas de copie. |

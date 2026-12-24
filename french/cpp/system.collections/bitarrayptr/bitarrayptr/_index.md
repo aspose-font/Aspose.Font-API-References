@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArrayPtr::BitArrayPtr constructeur"
+title: "Constructeur System::Collections::BitArrayPtr::BitArrayPtr"
 linktitle: "BitArrayPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArrayPtr::BitArrayPtr constructeur. Initialise un pointeur nul en C++."
+description: "Constructeur System::Collections::BitArrayPtr::BitArrayPtr. Initialise le pointeur nul en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/bitarrayptr/bitarrayptr/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/bitarrayptr/bitarrayptr/
 ## BitArrayPtr::BitArrayPtr() constructor
 
 
-Initialise un pointeur nul.
+Initialise le pointeur nul.
 
 ```cpp
 System::Collections::BitArrayPtr::BitArrayPtr()

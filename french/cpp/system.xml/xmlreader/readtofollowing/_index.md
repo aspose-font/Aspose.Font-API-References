@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlReader::ReadToFollowing"
+title: "Méthode System::Xml::XmlReader::ReadToFollowing"
 linktitle: "ReadToFollowing"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlReader::ReadToFollowing. Lit jusqu'à ce qu'un élément avec le nom local spécifié et l'URI d'espace de noms soit trouvé en C++."
+description: "Méthode System::Xml::XmlReader::ReadToFollowing. Lit jusqu'à ce qu'un élément avec le nom local et l'URI d'espace de noms spécifiés soit trouvé en C++."
 type: docs
 weight: 7200
 url: /fr/cpp/system.xml/xmlreader/readtofollowing/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readtofollowing/
 ## XmlReader::ReadToFollowing(String, String) method
 
 
-Lit jusqu'à ce qu'un élément avec le nom local et l'URI d'espace de noms spécifiés soit trouvé.
+Lit jusqu'à ce qu'un élément portant le nom local et l'URI d'espace de noms spécifiés soit trouvé.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 ## XmlReader::ReadToFollowing(String) method
 
 
-Lit jusqu'à ce qu'un élément avec le nom qualifié spécifié soit trouvé.
+Lit jusqu'à ce qu'un élément portant le nom qualifié spécifié soit trouvé.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String name)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'élément. |
+| nom | Chaîne | Le nom qualifié de l'élément. |
 
 ### ReturnValue
 

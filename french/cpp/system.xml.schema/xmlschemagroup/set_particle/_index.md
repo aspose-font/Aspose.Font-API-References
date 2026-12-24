@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::set_Particle méthode"
+title: "System::Xml::Schema::XmlSchemaGroup::set_Particle method"
 linktitle: "set_Particle"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaGroup::set_Particle method. Définit l'une des classes XmlSchemaChoice, XmlSchemaAll ou XmlSchemaSequence en C++."

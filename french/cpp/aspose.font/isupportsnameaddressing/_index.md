@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::ISupportsNameAddressing"
+title: "Aspose::Font::ISupportsNameAddressing classe"
 linktitle: "ISupportsNameAddressing"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::ISupportsNameAddressing. Définit des membres spécifiques aux encodages qui prennent en charge l'adressage par nom de glyphe en C++."
+description: "Aspose::Font::ISupportsNameAddressing classe. Définit les membres qui sont spécifiques aux encodages qui prennent en charge l'adressage des noms de glyphes en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/aspose.font/isupportsnameaddressing/
@@ -20,7 +20,7 @@ class ISupportsNameAddressing : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [GetNameToCharCodeIndex](./getnametocharcodeindex/)() | Retourne l'objet de la table de correspondance nom-code. |
+| virtual [GetNameToCharCodeIndex](./getnametocharcodeindex/)() | Renvoie l'objet de la correspondance nom‑code. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

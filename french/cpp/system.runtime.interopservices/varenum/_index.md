@@ -1,10 +1,10 @@
 ---
-title: "Énumération System::Runtime::InteropServices::VarEnum"
+title: "System::Runtime::InteropServices::VarEnum enum"
 linktitle: "VarEnum"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Runtime::InteropServices::VarEnum. Définit comment les éléments de tableau doivent être marshalled en C++."
+description: "System::Runtime::InteropServices::VarEnum enum. Définit comment les éléments de tableau doivent être marshalled en C++."
 type: docs
-weight: 300
+weight: 600
 url: /fr/cpp/system.runtime.interopservices/varenum/
 ---
 ## VarEnum enum
@@ -26,7 +26,7 @@ enum class VarEnum
 | VT_I4 | 3 | Entier de 4 octets. |
 | VT_R4 | 4 | Nombre à virgule flottante de 4 octets. |
 | VT_R8 | 5 | Nombre à virgule flottante de 8 octets. |
-| VT_CY | 6 | Utiliser les règles monétaires. |
+| VT_CY | 6 | Utiliser les règles de devise. |
 | VT_DATE | 7 | Valeur de date. |
 | VT_BSTR | 8 | Valeur BSTR. |
 | VT_DISPATCH | 9 | Pointeur IDispatch. |
@@ -45,12 +45,12 @@ enum class VarEnum
 | VT_UINT | 23 | Valeur entière non signée. |
 | VT_VOID | 24 | void de style C. |
 | VT_HRESULT | 25 | Valeur compatible HRESULT. |
-| VT_PTR | 26 | Valeur de pointeur. |
+| VT_PTR | 26 | Valeur du pointeur. |
 | VT_SAFEARRAY | 27 | Valeur de tableau sécurisé. |
 | VT_CARRAY | 28 | Tableau de style C. |
 | VT_USERDEFINED | 29 | Type défini par l'utilisateur. |
-| VT_LPSTR | 30 | Chaîne de caractères terminée par nul. |
-| VT_LPWSTR | 31 | Chaîne wchar_ts terminée par nul. |
+| VT_LPSTR | 30 | Chaîne de caractères terminée par un caractère nul. |
+| VT_LPWSTR | 31 | Chaîne de wchar_ts terminée par un caractère nul. |
 | VT_RECORD | 36 | Type défini par l'utilisateur. |
 | VT_FILETIME | 64 | Nom de fichier. |
 | VT_BLOB | 65 | Tableau d'octets préfixé par la longueur. |

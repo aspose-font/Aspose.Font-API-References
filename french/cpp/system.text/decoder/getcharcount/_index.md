@@ -21,7 +21,7 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 | --- | --- | --- |
 | octets | ArrayPtr\<uint8_t\> | Octets à décoder. |
 | index | int | [Buffer](../../../system/buffer/) décalage. |
-| count | int | Nombre d’octets à décoder. |
+| count | int | Nombre d'octets à décoder. |
 
 ### ReturnValue
 
@@ -47,7 +47,7 @@ virtual int System::Text::Decoder::GetCharCount(ArrayPtr<uint8_t> bytes, int ind
 | --- | --- | --- |
 | octets | ArrayPtr\<uint8_t\> | Octets à décoder. |
 | index | int | [Buffer](../../../system/buffer/) décalage. |
-| count | int | Nombre d’octets à décoder. |
+| count | int | Nombre d'octets à décoder. |
 | flush | bool | Si vrai, nettoie l'état interne du décodeur après le calcul. |
 
 ### ReturnValue
@@ -73,7 +73,7 @@ virtual int System::Text::Decoder::GetCharCount(const uint8_t *bytes, int count,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | octets | const uint8_t * | Octets à décoder. |
-| count | int | Nombre d’octets à décoder. |
+| count | int | Nombre d'octets à décoder. |
 | flush | bool | Si vrai, nettoie l'état interne du décodeur après le calcul. |
 
 ### ReturnValue

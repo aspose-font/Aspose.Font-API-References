@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::IFontMetrics::set_TypoAscender"
+title: "Aspose::Font::IFontMetrics::set_TypoAscender méthode"
 linktitle: "set_TypoAscender"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::IFontMetrics::set_TypoAscender. Obtient la valeur de l'ascendant typographique de la Font en unités de police en C++."
+description: "Aspose::Font::IFontMetrics::set_TypoAscender méthode. Obtient la valeur de l'ascenseur typographique de la Font en unités de police en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/aspose.font/ifontmetrics/set_typoascender/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontmetrics/set_typoascender/
 ## IFontMetrics::set_TypoAscender method
 
 
-Obtient la valeur de l'ascendant typographique du [Font](../../font/) en unités de police.
+Obtient la valeur de l'ascenseur typographique de la [Font](../../font/) en unités de police.
 
 ```cpp
 virtual void Aspose::Font::IFontMetrics::set_TypoAscender(double value)=0

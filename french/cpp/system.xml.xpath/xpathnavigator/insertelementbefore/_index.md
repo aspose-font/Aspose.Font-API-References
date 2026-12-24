@@ -19,8 +19,8 @@ virtual void System::Xml::XPath::XPathNavigator::InsertElementBefore(String pref
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | String | Le préfixe d'espace de noms du nouvel élément enfant (le cas échéant). |
-| localName | String | Le nom local du nouvel élément enfant (le cas échéant). |
+| prefix | Chaîne | Le préfixe d'espace de noms du nouvel élément enfant (le cas échéant). |
+| localName | Chaîne | Le nom local du nouvel élément enfant (le cas échéant). |
 | namespaceURI | String | L'URI d'espace de noms du nouvel élément enfant (le cas échéant). [String::Empty](../../../system/string/empty/) et **nullptr** sont équivalents. |
 | value | String | La valeur du nouvel élément enfant. Si [String::Empty](../../../system/string/empty/) ou **nullptr** sont fournis, un élément vide est créé. |
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::Remove méthode"
+title: "Méthode System::Collections::ObjectModel::Collection::Remove"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::ObjectModel::Collection::Remove méthode. Supprime un élément spécifique en C++."
+description: "Méthode System::Collections::ObjectModel::Collection::Remove. Supprime un élément spécifique en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.collections.objectmodel/collection/remove/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.objectmodel/collection/remove/
 ## Collection::Remove method
 
 
-Supprime l'élément spécifié.
+Supprime l'élément spécifique.
 
 ```cpp
 bool System::Collections::ObjectModel::Collection<T>::Remove(const T &item) override

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::KeyValuePair classe"
+title: "Classe System::Collections::Generic::KeyValuePair"
 linktitle: "KeyValuePair"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Collections::Generic::KeyValuePair. Paire de clé et de valeur. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
-weight: 2900
+weight: 3300
 url: /fr/cpp/system.collections.generic/keyvaluepair/
 ---
 ## KeyValuePair class
@@ -23,8 +23,8 @@ template<typename TKey,typename TValue>class KeyValuePair
 | [get_Key](./get_key/)() const | Obtient la clé. |
 | [get_Value](./get_value/)() const | Obtient la valeur. |
 | [GetHashCode](./gethashcode/)() const | Calcule le hachage de la paire clé-valeur en appliquant un XOR aux hachages de la clé et de la valeur. |
-| [IsNull](./isnull/)() const | Retourne toujours false. |
-| [KeyValuePair](./keyvaluepair/)() | Initialiseur de paire clé-valeur nulle. |
+| [IsNull](./isnull/)() const | Renvoie toujours faux. |
+| [KeyValuePair](./keyvaluepair/)() | Initialiseur de paire clé-valeur nul. |
 | [KeyValuePair](./keyvaluepair/)(const TKey\&, const TValue\&) | Constructeur. |
 | [KeyValuePair](./keyvaluepair/)(const std::pair\<OtherK, OtherV\>\&) | Constructeur de conversion de type. |
 | [operator<](./operator_/)(const KeyValuePair\&) const | Correctif pour les classes héritées de [IComparer<KeyValuePair<TKey, TValue>>](../icomparer/), ne compare rien. |

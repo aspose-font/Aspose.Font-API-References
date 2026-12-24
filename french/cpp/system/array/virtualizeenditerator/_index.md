@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeEndIterator méthode"
+title: "Méthode System::Array::virtualizeEndIterator"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::virtualizeEndIterator méthode. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
+description: "Méthode System::Array::virtualizeEndIterator. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /fr/cpp/system/array/virtualizeenditerator/
 ---
 ## Array::virtualizeEndIterator method
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Array<T>::virtualizeEndIte
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

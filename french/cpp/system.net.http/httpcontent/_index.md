@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent classe"
 linktitle: "HttpContent"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpContent classe. Représente le contenu d'une entité HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "System::Net::Http::HttpContent classe. Représente le contenu d'une entité HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http/httpcontent/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/httpcontent/
 ## HttpContent class
 
 
-Représente le contenu d'une entité HTTP. [Object](../../system/object/) de cette classe ne doit être alloué qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
+Représente le contenu d'une entité HTTP. [Object](../../system/object/) de cette classe ne doit être alloué qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class HttpContent : public System::IDisposable
@@ -20,8 +20,8 @@ class HttpContent : public System::IDisposable
 
 | Méthode | Description |
 | --- | --- |
-| [Dispose](./dispose/)() override | Libère l'instance actuelle. Cette méthode libère également le flux renvoyé par 'ReadAsStream' et le tampon mémoire s'il a été créé. |
-| [get_Headers](./get_headers/)() | Renvoie les en-têtes de contenu HTTP. |
+| [Dispose](./dispose/)() override | Libère l'instance actuelle. Cette méthode libère également le flux retourné par 'ReadAsStream' et le tampon mémoire s'il est créé. |
+| [get_Headers](./get_headers/)() | Renvoie les en-têtes du contenu HTTP. |
 | [LoadIntoBuffer](./loadintobuffer/)() | Sérialise le contenu dans un tampon mémoire. |
 | [LoadIntoBuffer](./loadintobuffer/)(int64_t) | Sérialise le contenu dans un tampon mémoire. |
 | [ReadAsByteArray](./readasbytearray/)() | Sérialise le contenu et renvoie un tableau d'octets. |

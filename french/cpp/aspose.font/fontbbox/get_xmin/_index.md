@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::FontBBox::get_XMin"
-linktitle: "Obtient le xMin de FWord pour toutes les boîtes englobantes des glyphes en C++."
+title: "Aspose::Font::FontBBox::get_XMin méthode"
+linktitle: "get_XMin"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::FontBBox::get_XMin. Obtient la valeur XMin en C++."
+description: "Aspose::Font::FontBBox::get_XMin méthode. Obtient la valeur XMin en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font/fontbbox/get_xmin/

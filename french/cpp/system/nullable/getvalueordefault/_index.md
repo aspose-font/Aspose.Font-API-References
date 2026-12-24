@@ -33,11 +33,11 @@ T System::Nullable<T>::GetValueOrDefault(T default_value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| default_value | T | La valeur renvoyée par la méthode si la valeur représentée par l'objet actuel est null |
+| default_value | T | La valeur renvoyée par la méthode si la valeur représentée par l'objet actuel est nulle |
 
 ### ReturnValue
 
-Une copie de la valeur représentée par l'objet actuel si elle n'est pas null, sinon la valeur spécifiée est renvoyée.
+Une copie de la valeur représentée par l'objet actuel si elle n'est pas nulle, sinon la valeur spécifiée est renvoyée
 
 ## Voir aussi
 

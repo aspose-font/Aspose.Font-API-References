@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::String::rend"
+title: "System::String::rend méthode"
 linktitle: "rend"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::rend. Retourne un itérateur inverse vers le caractère précédant le premier (s'il existe) du tampon de chaîne réel en C++."
+description: "System::String::rend méthode. Retourne un itérateur inverse vers le caractère précédant le premier (s’il existe) du tampon de chaîne réel en C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /fr/cpp/system/string/rend/
 ---
 ## String::rend method
@@ -19,7 +19,7 @@ reverse_iterator System::String::rend() const
 
 ### ReturnValue
 
-Itérateur inverse vers l'élément précédant le premier caractère du tampon de chaîne réel (le cas échéant) ou vers l'élément juste avant le tampon alloué.
+Itérateur inverse vers l’élément précédant le premier caractère du tampon de chaîne réel (s’il existe) ou vers l’élément juste avant le tampon alloué.
 
 ## Voir aussi
 

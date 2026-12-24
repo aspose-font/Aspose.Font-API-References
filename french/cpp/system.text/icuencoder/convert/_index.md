@@ -1,6 +1,6 @@
 ---
 title: "System::Text::ICUEncoder::Convert méthode"
-linktitle: "Convert"
+linktitle: "Convertir"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::ICUEncoder::Convert méthode. Convertit les caractères en octets en C++."
 type: docs
@@ -20,7 +20,7 @@ virtual void System::Text::ICUEncoder::Convert(ArrayPtr<char_t> chars, int charI
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | Caractères à encoder. |
-| charIndex | int | Décalage du tampon d'entrée. |
+| charIndex | int | Offset du tampon d'entrée. |
 | charCount | int | Taille du tampon d'entrée. |
 | octets | ArrayPtr\<uint8_t\> | Tampon d'octets de destination. |
 | byteIndex | int | Décalage du tableau de destination. |
@@ -28,7 +28,7 @@ virtual void System::Text::ICUEncoder::Convert(ArrayPtr<char_t> chars, int charI
 | flush | bool | Si vrai, nettoie l'état interne de l'encodeur après le calcul. |
 | charsUsed | int\& | Référence à la variable pour stocker le nombre de caractères lus. |
 | bytesUsed | int\& | Référence à la variable pour stocker le nombre d'octets écrits. |
-| completed | bool\& | Référence à la variable à mettre à vrai si le tampon d'entrée a été épuisé et à faux sinon. |
+| completed | bool\& | Référence à la variable à définir sur vrai si le tampon d'entrée a été épuisé et sur faux sinon. |
 
 ## Voir aussi
 
@@ -55,7 +55,7 @@ virtual void System::Text::ICUEncoder::Convert(const char_t *chars, int charCoun
 | flush | bool | Si vrai, nettoie l'état interne de l'encodeur après le calcul. |
 | charsUsed | int\& | Référence à la variable pour stocker le nombre de caractères lus. |
 | bytesUsed | int\& | Référence à la variable pour stocker le nombre d'octets écrits. |
-| completed | bool\& | Référence à la variable à mettre à vrai si le tampon d'entrée a été épuisé et à faux sinon. |
+| completed | bool\& | Référence à la variable à définir sur vrai si le tampon d'entrée a été épuisé et sur faux sinon. |
 
 ## Voir aussi
 

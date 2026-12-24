@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle méthode"
 linktitle: "set_ParameterStyle"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle méthode. Définit une valeur qui indique si les paramètres sont encapsulés dans un seul élément XML sous l’élément ''Body'' en C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_ParameterStyle méthode. Définit une valeur indiquant si les paramètres sont encapsulés dans un seul élément XML sous l'élément ''Body'' en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_parameterstyle/

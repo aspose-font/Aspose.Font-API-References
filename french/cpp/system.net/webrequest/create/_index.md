@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::WebRequest::Create"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::WebRequest::Create. Crée une nouvelle instance de la classe WebRequest en utilisant l'URI spécifié en C++."
 type: docs
@@ -19,16 +19,15 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requ
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| requestUriString | String | L'URI utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
+| requestUriString | String | L'URI qui est utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)
@@ -45,16 +44,15 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::Sha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | L'URI utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | L'URI qui est utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

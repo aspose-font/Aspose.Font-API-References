@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/ftp/rename/
 ## Rename field
 
 
-La représentation sous forme de chaîne de la méthode 'RENAME' du FTP.
+La représentation sous forme de chaîne de la méthode 'RENAME' de FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::Rename

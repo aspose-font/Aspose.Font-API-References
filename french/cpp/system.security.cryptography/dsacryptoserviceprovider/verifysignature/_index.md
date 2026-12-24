@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature méthode"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature. Vérifie la signature DSA pour les données spécifiées en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature méthode. Vérifie la signature [DSA](../../dsa/) pour les données spécifiées en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/verifysignature/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/verifysignatu
 ## DSACryptoServiceProvider::VerifySignature method
 
 
-Vérifier la signature [DSA](../../dsa/) pour les données spécifiées.
+Vérifie la signature [DSA](../../dsa/) pour les données spécifiées.
 
 ```cpp
 bool System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature(ByteArrayPtr rgb_hash, ByteArrayPtr rgb_signature) override
@@ -24,7 +24,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifySignature(B
 
 ### ReturnValue
 
-true - si **rgb_signature** correspond à la signature [DSA](../../dsa/) calculée sur **rgb_hash**, sinon - false.
+vrai - si **rgb_signature** correspond à la signature [DSA](../../dsa/) calculée sur **rgb_hash**, sinon - faux.
 
 ## Voir aussi
 

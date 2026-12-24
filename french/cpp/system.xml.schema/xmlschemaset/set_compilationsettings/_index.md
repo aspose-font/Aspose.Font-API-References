@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSet::set_CompilationSettings"
+title: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings méthode"
 linktitle: "set_CompilationSettings"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSet::set_CompilationSettings. Définit les XmlSchemaCompilationSettings pour le XmlSchemaSet en C++."
+description: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings méthode. Définit les XmlSchemaCompilationSettings pour le XmlSchemaSet en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml.schema/xmlschemaset/set_compilationsettings/

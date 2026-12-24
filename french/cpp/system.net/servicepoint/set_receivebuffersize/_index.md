@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::set_ReceiveBufferSize méthode"
+title: "Méthode System::Net::ServicePoint::set_ReceiveBufferSize"
 linktitle: "set_ReceiveBufferSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePoint::set_ReceiveBufferSize méthode. Définit la taille du tampon de réception en C++."
+description: "Méthode System::Net::ServicePoint::set_ReceiveBufferSize. Définit la taille du tampon de réception en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.net/servicepoint/set_receivebuffersize/

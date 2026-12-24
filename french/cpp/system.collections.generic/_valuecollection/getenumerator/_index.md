@@ -1,8 +1,8 @@
 ---
-title: "méthode GetEnumerator de System::Collections::Generic::_ValueCollection"
+title: "Méthode System::Collections::Generic::_ValueCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "méthode GetEnumerator de System::Collections::Generic::_ValueCollection. Obtient un énumérateur parcourant les valeurs en C++."
+description: "Méthode System::Collections::Generic::_ValueCollection::GetEnumerator. Obtient l'énumérateur parcourant les valeurs en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/_valuecollection/getenumerator/

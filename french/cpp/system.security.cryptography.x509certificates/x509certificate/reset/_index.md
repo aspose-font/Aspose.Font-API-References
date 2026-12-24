@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Reset méthode"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Reset method. Réinitialise l'état du certificat en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Reset méthode. Réinitialise l'état du certificat en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/reset/

@@ -19,6 +19,5 @@ TimeSpan & System::TimeSpan::operator/=(double divisor)
 ## Voir aussi
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

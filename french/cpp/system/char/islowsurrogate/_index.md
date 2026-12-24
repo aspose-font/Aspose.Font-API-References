@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Char::IsLowSurrogate"
+title: "System::Char::IsLowSurrogate méthode"
 linktitle: "IsLowSurrogate"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Char::IsLowSurrogate. Détermine si le caractère spécifié est un substituant bas en C++."
+description: "System::Char::IsLowSurrogate méthode. Détermine si le caractère spécifié est un substituant bas en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system/char/islowsurrogate/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/char/islowsurrogate/
 ## Char::IsLowSurrogate(char_t) method
 
 
-Détermine si le caractère spécifié est un surrogat bas.
+Détermine si le caractère spécifié est un substituant bas.
 
 ```cpp
 static bool System::Char::IsLowSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsLowSurrogate(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est un substituant bas, sinon - faux
+Vrai si le caractère spécifié est un substituant bas, sinon - false
 
 ## Voir aussi
 
@@ -33,7 +33,7 @@ Vrai si le caractère spécifié est un substituant bas, sinon - faux
 ## Char::IsLowSurrogate(const char_t *, int) method
 
 
-Détermine si le caractère à l'index spécifié dans le tampon de caractères spécifié est un surrogat bas.
+Détermine si le caractère à l'index spécifié dans le tampon de caractères spécifié est un substituant bas.
 
 ```cpp
 static bool System::Char::IsLowSurrogate(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsLowSurrogate(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un substituant bas, sinon - faux
+Vrai si le caractère à l'index spécifié est un substituant bas, sinon - false
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator méthode"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator méthode. Obtient l'implémentation de l'itérateur begin pour le conteneur actuel en C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginIterator méthode. Obtient l'implémentation de l'itérateur de début pour le conteneur actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

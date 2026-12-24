@@ -1,5 +1,5 @@
 ---
-title: "Champ System::Security::Cryptography::Xml::SignedXml::XmlDsigC14NTransformUrl"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigC14NTransformUrl champ"
 linktitle: "XmlDsigC14NTransformUrl"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le champ XmlDsigC14NTransformUrl de la classe System::Security::Cryptography::Xml::SignedXml en C++."

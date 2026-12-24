@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/get_count/
 ## LinkedList::get_Count method
 
 
-Obtient le nombre d’éléments dans la liste.
+Obtient le nombre d'éléments dans la liste.
 
 ```cpp
 int System::Collections::Generic::LinkedList<T>::get_Count() const override

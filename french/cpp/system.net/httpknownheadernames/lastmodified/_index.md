@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::LastModified champ"
-linktitle: "DernièreModification"
+linktitle: "LastModified"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::LastModified champ. Le nom d'en-tête ''Last-Modified'' en C++."
 type: docs

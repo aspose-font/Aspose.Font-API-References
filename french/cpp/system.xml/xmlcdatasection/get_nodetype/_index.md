@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::get_NodeType méthode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlCDataSection::get_NodeType method. Retourne le type du nœud actuel en C++."
+description: "System::Xml::XmlCDataSection::get_NodeType méthode. Renvoie le type du nœud actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlcdatasection/get_nodetype/

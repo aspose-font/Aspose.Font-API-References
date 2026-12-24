@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::Execute méthode"
+title: "Méthode Execute de System::Threading::Tasks::Task"
 linktitle: "Exécuter"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Task::Execute méthode. Exécute la fonction de la tâche en C++."
+description: "Méthode Execute de System::Threading::Tasks::Task. Exécute la fonction de la tâche en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system.threading.tasks/task/execute/
 ---
 ## Task::Execute method

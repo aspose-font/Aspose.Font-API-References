@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel méthode"
-linktitle: "EffacerCanalSortie"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::ClearOutputChannel"
+linktitle: "ClearOutputChannel"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::ClearOutputChannel. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing.imaging/imageattributes/clearoutputchannel/

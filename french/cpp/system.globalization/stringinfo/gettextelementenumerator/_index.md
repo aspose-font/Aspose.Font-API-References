@@ -19,7 +19,7 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) pour parcourir. |
+| str | const String\& | [String](../../../system/string/) à parcourir. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) pour parcourir. |
+| str | const String\& | [String](../../../system/string/) à parcourir. |
 | indice | int | Indice de départ. |
 
 ### ReturnValue

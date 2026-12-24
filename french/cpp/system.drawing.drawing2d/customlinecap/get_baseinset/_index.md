@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/get_baseinset/
 ## CustomLineCap::get_BaseInset method
 
 
-Renvoie la distance entre la ligne et le cap.
+Renvoie la distance entre la ligne et le bouchon.
 
 ```cpp
 float System::Drawing::Drawing2D::CustomLineCap::get_BaseInset() const

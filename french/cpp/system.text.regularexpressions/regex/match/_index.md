@@ -2,7 +2,7 @@
 title: "Méthode System::Text::RegularExpressions::Regex::Match"
 linktitle: "Match"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::RegularExpressions::Regex::Match. Correspond la regex à la chaîne en C++."
+description: "Méthode System::Text::RegularExpressions::Regex::Match. Correspond l'expression régulière à la chaîne en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.text.regularexpressions/regex/match/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/regex/match/
 ## Regex::Match(const String\&) method
 
 
-Correspond l'expression régulière à la chaîne.
+Correspond la regex à la chaîne.
 
 ```cpp
 MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
@@ -19,7 +19,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne cible. |
+| entrée | const String\& | Chaîne cible. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 ## Regex::Match(const String\&, int, int) method
 
 
-Correspond l'expression régulière à la chaîne.
+Correspond la regex à la chaîne.
 
 ```cpp
 MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int startat, int length=0)
@@ -44,7 +44,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne cible. |
+| entrée | const String\& | Chaîne cible. |
 | startat | int | Indice de début. |
 | longueur | int | Nombre de caractères à parcourir (0 pour parcourir toute la chaîne). |
 
@@ -62,7 +62,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int
 ## Regex::Match(const String\&, const String\&, RegexOptions, TimeSpan, int, int) method
 
 
-Correspond la chaîne et le modèle.
+Correspond la chaîne et le motif.
 
 ```cpp
 static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, const String &pattern, RegexOptions options=RegexOptions::None, TimeSpan matchTimeout=InfiniteMatchTimeout, int startat=0, int length=0)
@@ -71,10 +71,10 @@ static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &inp
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
-| motif | const String\& | Modèle Regexp. |
+| entrée | const String\& | Chaîne d'entrée. |
+| motif | const String\& | Motif d’expression régulière. |
 | options | RegexOptions | Options de correspondance. |
-| matchTimeout | TimeSpan | Délai d'attente. |
+| matchTimeout | TimeSpan | Délai d’attente. |
 | startat | int | [Match](../../match/) position de début. |
 | longueur | int | Nombre de caractères à parcourir (0 désactive la limite). |
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_DarkKhaki méthode"
-linktitle: "obtenir_KakiFoncé"
+linktitle: "get_DarkKhaki"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_DarkKhaki méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFBDB76B en C++."
 type: docs

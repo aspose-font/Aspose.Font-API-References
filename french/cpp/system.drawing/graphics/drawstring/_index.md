@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawString méthode"
+title: "System::Drawing::Graphics::DrawString method"
 linktitle: "DrawString"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawString méthode. Dessine la chaîne spécifiée à l'emplacement spécifié en utilisant la police et le pinceau spécifiés en C++."
+description: "System::Drawing::Graphics::DrawString method. Dessine la chaîne spécifiée à l'emplacement spécifié en utilisant la police et le pinceau spécifiés en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.drawing/graphics/drawstring/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne à dessiner |
-| police | const SharedPtr\<Font\>\& | Une police à utiliser |
+| font | const SharedPtr\<Font\>\& | Une police à utiliser |
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le dessin |
 | x | float | La coordonnée X de l'emplacement du coin supérieur gauche de la chaîne dessinée |
 | y | float | La coordonnée Y de l'emplacement du coin supérieur gauche de la chaîne dessinée |
@@ -30,7 +30,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -49,7 +48,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne à dessiner |
-| police | const SharedPtr\<Font\>\& | Une police à utiliser |
+| font | const SharedPtr\<Font\>\& | Une police à utiliser |
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le dessin |
 | topLeft | PointF | Spécifie l'emplacement du coin supérieur gauche de la chaîne dessinée |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | Spécifie le format de la chaîne |
@@ -58,7 +57,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
@@ -78,7 +76,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne à dessiner |
-| police | const SharedPtr\<Font\>\& | Une police à utiliser |
+| font | const SharedPtr\<Font\>\& | Une police à utiliser |
 | brush | const SharedPtr\<Brush\>\& | Un objet [Brush](../../brush/) à utiliser pour le dessin |
 | layoutRectangle | RectangleF | Spécifie un rectangle dans lequel dessiner la chaîne |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | Spécifie le format de la chaîne |
@@ -87,7 +85,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [RectangleF](../../rectanglef/)
 * Class [StringFormat](../../stringformat/)

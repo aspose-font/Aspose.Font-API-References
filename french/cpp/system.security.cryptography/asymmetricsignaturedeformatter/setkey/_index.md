@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsymmetricSignatureDeformatter::SetKey"
+title: "System::Security::Cryptography::AsymmetricSignatureDeformatter::SetKey méthode"
 linktitle: "SetKey"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsymmetricSignatureDeformatter::SetKey. Définit la clé à utiliser avec l'algorithme en C++."
+description: "System::Security::Cryptography::AsymmetricSignatureDeformatter::SetKey méthode. Définit la clé à utiliser avec l'algorithme en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography/asymmetricsignaturedeformatter/setkey/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | System::SharedPtr\<AsymmetricAlgorithm\> | Algorithme asymétrique qui détient une clé à utiliser. |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | Algorithme asymétrique qui possède une clé à utiliser. |
 
 ## Voir aussi
 

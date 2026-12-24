@@ -1,5 +1,5 @@
 ---
-title: "System::IO::StreamWriter::get_BaseStream méthode"
+title: "Méthode System::IO::StreamWriter::get_BaseStream"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::IO::StreamWriter::get_BaseStream. Retourne un pointeur partagé vers un objet qui représente le flux sous-jacent en C++."

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ContentLanguage champ"
-linktitle: "LangueDuContenu"
+linktitle: "ContentLanguage"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ContentLanguage champ. Le nom d'en-tête ''Content-Language'' en C++."
 type: docs

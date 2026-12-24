@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_SlateBlue méthode"
-linktitle: "get_BleuArdoise"
+linktitle: "get_SlateBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_SlateBlue méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF6A5ACD en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::EndReceive méthode"
-linktitle: "TerminerRéception"
+linktitle: "EndReceive"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::EndReceive méthode. Attend jusqu'à ce que l'opération de réception asynchrone spécifiée soit terminée en C++."
+description: "System::Net::Sockets::Socket::EndReceive méthode. Attend que l'opération de réception asynchrone spécifiée se termine en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.net.sockets/socket/endreceive/
@@ -45,7 +45,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | asyncResult | System::SharedPtr\<IAsyncResult\> | Un objet [IAsyncResult](../../../system/iasyncresult/) qui représente une opération de réception asynchrone. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera affecté lorsque l'opération de réception échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération de réception échoue. |
 
 ### ReturnValue
 

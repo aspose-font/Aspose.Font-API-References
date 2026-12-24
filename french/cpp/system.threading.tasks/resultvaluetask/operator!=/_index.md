@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator!=(const ResultValueT
 
 ### ReturnValue
 
-bool true si les instances ne sont pas égales ; sinon, false.
+bool True si les instances ne sont pas égales ; sinon, false.
 
 ## Voir aussi
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

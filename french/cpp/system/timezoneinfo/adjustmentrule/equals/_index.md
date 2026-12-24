@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::TimeZoneInfo::AdjustmentRule::Equals"
+title: "System::TimeZoneInfo::AdjustmentRule::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode Equals de la classe System::TimeZoneInfo::AdjustmentRule en C++."

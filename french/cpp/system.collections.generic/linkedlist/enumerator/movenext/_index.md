@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/linkedlist/enumerator/movenext/
 ## Enumerator::MoveNext method
 
 
-Pointe l'énumérateur vers l'élément suivant (le cas échéant).
+Déplace l'énumérateur vers l'élément suivant (le cas échéant).
 
 ```cpp
 bool System::Collections::Generic::LinkedList<T>::Enumerator::MoveNext() override

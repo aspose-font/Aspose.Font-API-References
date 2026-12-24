@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::ValueIterator constructeur"
+title: "constructeur System::Collections::Generic::ValueIterator::ValueIterator"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ValueIterator::ValueIterator constructeur. Constructeur en C++."
+description: "constructeur System::Collections::Generic::ValueIterator::ValueIterator. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/valueiterator/valueiterator/
@@ -19,8 +19,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| itérateur | const typename Dict::map_t::const_iterator\& | Itérateur à conserver. |
-| fin | const typename Dict::map_t::const_iterator\& | Itérateur à la fin du conteneur. |
+| itérateur | const typename Dict::map_t::const_iterator\& | Itérateur à retenir. |
+| end | const typename Dict::map_t::const_iterator\& | Itérateur vers la fin du conteneur. |
 
 ## Voir aussi
 
@@ -39,8 +39,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| itérateur | typename Dict::map_t::const_iterator\&& | Itérateur à conserver. |
-| fin | typename Dict::map_t::const_iterator\&& | Itérateur à la fin du conteneur. |
+| itérateur | typename Dict::map_t::const_iterator\&& | Itérateur à retenir. |
+| end | typename Dict::map_t::const_iterator\&& | Itérateur vers la fin du conteneur. |
 
 ## Voir aussi
 
@@ -59,11 +59,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| autre | ValueIterator\&& | Iteratro pour déplacer les données depuis. |
+| autre | ValueIterator\&& | Itérateur pour déplacer les données depuis. |
 
 ## Voir aussi
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

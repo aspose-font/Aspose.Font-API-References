@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo::GetUnicodeCategory méthode"
+title: "Méthode System::Globalization::CharUnicodeInfo::GetUnicodeCategory"
 linktitle: "GetUnicodeCategory"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CharUnicodeInfo::GetUnicodeCategory méthode. Obtient la catégorie unicode du caractère en C++."
+description: "Méthode System::Globalization::CharUnicodeInfo::GetUnicodeCategory. Obtient la catégorie Unicode du caractère en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/charunicodeinfo/getunicodecategory/
@@ -23,7 +23,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 ### ReturnValue
 
-Catégorie unicode.
+Catégorie Unicode.
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ Catégorie unicode.
 ## CharUnicodeInfo::GetUnicodeCategory(const String\&, int) method
 
 
-Obtient la catégorie Unicode du caractère à l'index spécifié de la chaîne.
+Obtient la catégorie unicode du caractère à l'index spécifié de la chaîne.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(const String &str, int index)
@@ -44,11 +44,11 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne contenant le caractère Unicode. |
-| indice | int | L'index du caractère unicode. |
+| indice | int | L'index du caractère Unicode. |
 
 ### ReturnValue
 
-Catégorie unicode.
+Catégorie Unicode.
 
 ## Voir aussi
 

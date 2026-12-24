@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Tasks::ValueTask::operator=="
+title: "System::Threading::Tasks::ValueTask::operator== méthode"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::ValueTask::operator==. Opérateur d'égalité pour ValueTask en C++."
+description: "System::Threading::Tasks::ValueTask::operator== méthode. Opérateur d'égalité pour ValueTask en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.threading.tasks/valuetask/operator==/
@@ -23,11 +23,10 @@ bool System::Threading::Tasks::ValueTask::operator==(const ValueTask &other) con
 
 ### ReturnValue
 
-bool true si les deux tâches ont la même tâche sous-jacente ; sinon, false.
+bool True si les deux tâches ont la même tâche sous-jacente ; sinon, false.
 
 ## Voir aussi
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Threading::Tasks::Parallel::ForEach"
+title: "System::Threading::Tasks::Parallel::ForEach méthode"
 linktitle: "ForEach"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Threading::Tasks::Parallel::ForEach. Exécute une opération foreach sur un IEnumerable dans laquelle les itérations peuvent s'exécuter en parallèle en C++."
+description: "System::Threading::Tasks::Parallel::ForEach méthode. Exécute une opération foreach sur un IEnumerable dans laquelle les itérations peuvent s'exécuter en parallèle en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading.tasks/parallel/foreach/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/parallel/foreach/
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) method
 
 
-Exécute une opération foreach sur un IEnumerable dans laquelle les itérations peuvent s'exécuter en parallèle.
+Exécute une opération foreach sur un IEnumerable dont les itérations peuvent s'exécuter en parallèle.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const Action<TSource> &body)
@@ -28,7 +28,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 ### ReturnValue
 
-Une structure [ParallelLoopResult](../../parallelloopresult/) qui contient des informations sur la partie de la boucle qui a été exécutée.
+Une structure [ParallelLoopResult](../../parallelloopresult/) qui contient des informations sur la partie de la boucle qui a été complétée.
 ## Remarques
 
 
@@ -46,7 +46,7 @@ Utilise les [ParallelOptions](../../paralleloptions/) par défaut avec un parall
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) method
 
 
-Exécute une opération foreach sur un IEnumerable dans laquelle les itérations peuvent s'exécuter en parallèle.
+Exécute une opération foreach sur un IEnumerable dont les itérations peuvent s'exécuter en parallèle.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const SharedPtr<ParallelOptions> &parallelOptions, const Action<TSource> &body)
@@ -65,7 +65,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 ### ReturnValue
 
-Une structure [ParallelLoopResult](../../parallelloopresult/) qui contient des informations sur la partie de la boucle qui a été exécutée.
+Une structure [ParallelLoopResult](../../parallelloopresult/) qui contient des informations sur la partie de la boucle qui a été complétée.
 ## Remarques
 
 

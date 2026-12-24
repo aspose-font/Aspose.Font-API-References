@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Web::Services::Soap12::RpcNamespace"
-linktitle: "RpcEspaceDeNoms"
+title: "System::Web::Services::Soap12::RpcNamespace champ"
+linktitle: "RpcNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Web::Services::Soap12::RpcNamespace. La valeur de l'attribut ''xmlns:rpc'' en C++."
+description: "System::Web::Services::Soap12::RpcNamespace champ. La valeur de l'attribut ''xmlns:rpc'' en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.web.services/soap12/rpcnamespace/

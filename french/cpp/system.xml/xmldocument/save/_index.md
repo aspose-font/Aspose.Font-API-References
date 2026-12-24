@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocument::Save"
+title: "System::Xml::XmlDocument::Save méthode"
 linktitle: "Save"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::Save. Enregistre le document XML dans le flux spécifié en C++."
+description: "System::Xml::XmlDocument::Save méthode. Enregistre le document XML dans le flux spécifié en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.xml/xmldocument/save/
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| écrivain | SharedPtr\<IO::TextWriter\> | Le TextWriter vers lequel vous souhaitez enregistrer. |
+| writer | SharedPtr\<IO::TextWriter\> | Le TextWriter dans lequel vous souhaitez enregistrer. |
 
 ## Voir aussi
 
@@ -82,7 +82,7 @@ virtual void System::Xml::XmlDocument::Save(String filename)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | String | L'emplacement du fichier où vous souhaitez enregistrer le document. |
+| filename | Chaîne | L'emplacement du fichier où vous souhaitez enregistrer le document. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_DocumentType méthode"
+title: "System::Xml::XmlDocument::get_DocumentType method"
 linktitle: "get_DocumentType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::get_DocumentType méthode. Retourne le nœud contenant la déclaration DOCTYPE en C++."
+description: "System::Xml::XmlDocument::get_DocumentType method. Retourne le nœud contenant la déclaration DOCTYPE en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml/xmldocument/get_documenttype/

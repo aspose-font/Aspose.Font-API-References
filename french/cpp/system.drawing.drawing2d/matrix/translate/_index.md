@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Translate méthode"
+title: "Méthode System::Drawing::Drawing2D::Matrix::Translate"
 linktitle: "Translate"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::Translate méthode. Applique le vecteur de translation spécifié à la matrice représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::Matrix::Translate. Applique le vecteur de translation spécifié à la matrice représentée par l'objet actuel en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing.drawing2d/matrix/translate/

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Interlocked::Exchange méthode"
+title: "Méthode System::Threading::Interlocked::Exchange"
 linktitle: "Exchange"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Interlocked::Exchange méthode. Échange la valeur d'une variable : stocke la nouvelle valeur et renvoie la valeur que la variable avait immédiatement avant le stockage en C++."
+description: "Méthode System::Threading::Interlocked::Exchange. Échange la valeur d'une variable : stocke la nouvelle valeur et renvoie la valeur que la variable possédait immédiatement avant le stockage. Non implémenté en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading/interlocked/exchange/
@@ -10,10 +10,10 @@ url: /fr/cpp/system.threading/interlocked/exchange/
 ## Interlocked::Exchange(T\&, T) method
 
 
-Échange la valeur sur la variable : stocke la nouvelle valeur et renvoie la valeur que la variable possédait immédiatement avant le stockage.
+Échange la valeur sur la variable : stocke la nouvelle valeur et renvoie la valeur que la variable avait immédiatement avant le stockage. Non implémenté.
 
 ```cpp
-template<typename T> static std::enable_if<IsSupportedInt<T>, T>::type System::Threading::Interlocked::Exchange(T &location1, T value)
+template<typename T> static std::enable_if<!IsSupportedInt<T>, T>::type System::Threading::Interlocked::Exchange(T &location1, T value)
 ```
 
 
@@ -38,10 +38,10 @@ Valeur de la variable juste avant qu'elle ne soit modifiée.
 ## Interlocked::Exchange(T\&, T) method
 
 
-Échange la valeur sur la variable : stocke la nouvelle valeur et renvoie la valeur que la variable possédait immédiatement avant le stockage. Non implémenté.
+Échange la valeur sur la variable : stocke la nouvelle valeur et renvoie la valeur que la variable avait immédiatement avant le stockage.
 
 ```cpp
-template<typename T> static std::enable_if<!IsSupportedInt<T>, T>::type System::Threading::Interlocked::Exchange(T &location1, T value)
+template<typename T> static std::enable_if<IsSupportedInt<T>, T>::type System::Threading::Interlocked::Exchange(T &location1, T value)
 ```
 
 

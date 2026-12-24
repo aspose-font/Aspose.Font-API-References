@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillPath méthode"
-linktitle: "RemplirChemin"
+title: "System::Drawing::Graphics::FillPath method"
+linktitle: "FillPath"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::FillPath méthode. Remplit l'intérieur du chemin spécifié en utilisant le pinceau spécifié en C++."
+description: "System::Drawing::Graphics::FillPath method. Remplit l'intérieur du chemin spécifié en utilisant le pinceau spécifié en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.drawing/graphics/fillpath/

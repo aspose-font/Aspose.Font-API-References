@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::operator= méthode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator= de la classe System::Security::Cryptography::X509Certificates::X509Certificate en C++."
@@ -18,7 +18,6 @@ X509Certificate & System::Security::Cryptography::X509Certificates::X509Certific
 
 ## Voir aussi
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

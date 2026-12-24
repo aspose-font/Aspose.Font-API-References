@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToBoolean méthode"
-linktitle: "VersBooléen"
+title: "Méthode System::IConvertible::ToBoolean"
+linktitle: "ToBoolean"
 second_title: "Aspose.Font pour C++"
-description: "System::IConvertible::ToBoolean méthode. Convertit la valeur de cette instance en une valeur Boolean équivalente en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToBoolean. Convertit la valeur de cette instance en une valeur booléenne équivalente en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/iconvertible/toboolean/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/toboolean/
 ## IConvertible::ToBoolean method
 
 
-Convertit la valeur de cette instance en une valeur [Boolean](../../boolean/) équivalente en utilisant les informations de formatage spécifiques à la culture spécifiées.
+Convertit la valeur de cette instance en une valeur [Boolean](../../boolean/) équivalente en utilisant les informations de formatage spécifiques à la culture indiquées.
 
 ```cpp
 virtual bool System::IConvertible::ToBoolean(System::SharedPtr<System::IFormatProvider> provider)=0

@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::String::StartsWith"
+title: "méthode System::String::StartsWith"
 linktitle: "StartsWith"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::StartsWith. Vérifie si la chaîne commence par la sous-chaîne spécifiée en C++."
+description: "méthode System::String::StartsWith. Vérifie si la chaîne commence par la sous‑chaîne spécifiée en C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /fr/cpp/system/string/startswith/
 ---
 ## String::StartsWith(const String\&) const method
 
 
-Vérifie si la chaîne commence par la sous-chaîne spécifiée.
+Vérifie si la chaîne commence par la sous‑chaîne spécifiée.
 
 ```cpp
 bool System::String::StartsWith(const String &value) const
@@ -23,18 +23,17 @@ bool System::String::StartsWith(const String &value) const
 
 ### ReturnValue
 
-true si la chaîne commence par la sous-chaîne spécifiée, false sinon.
+vrai si la chaîne commence par la sous‑chaîne spécifiée, faux sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::StartsWith(const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) const method
 
 
-Vérifie si la chaîne commence par la sous-chaîne spécifiée.
+Vérifie si la chaîne commence par la sous‑chaîne spécifiée.
 
 ```cpp
 bool System::String::StartsWith(const String &value, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &culture=nullptr) const
@@ -49,11 +48,10 @@ bool System::String::StartsWith(const String &value, bool ignoreCase, const Shar
 
 ### ReturnValue
 
-true si la chaîne commence par la sous-chaîne spécifiée, false sinon.
+vrai si la chaîne commence par la sous‑chaîne spécifiée, faux sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -62,7 +60,7 @@ true si la chaîne commence par la sous-chaîne spécifiée, false sinon.
 ## String::StartsWith(const String\&, System::StringComparison) const method
 
 
-Vérifie si la chaîne commence par la sous-chaîne spécifiée.
+Vérifie si la chaîne commence par la sous‑chaîne spécifiée.
 
 ```cpp
 bool System::String::StartsWith(const String &value, System::StringComparison comparisonType) const
@@ -72,15 +70,14 @@ bool System::String::StartsWith(const String &value, System::StringComparison co
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | Chaîne de recherche. |
-| comparisonType | System::StringComparison | [Comparaison](../../comparison/) mode, voir [System::StringComparison](../../stringcomparison/) pour plus de détails. |
+| comparisonType | System::StringComparison | mode [Comparison](../../comparison/), voir [System::StringComparison](../../stringcomparison/) pour plus de détails. |
 
 ### ReturnValue
 
-true si la chaîne commence par la sous-chaîne spécifiée, false sinon.
+vrai si la chaîne commence par la sous‑chaîne spécifiée, faux sinon.
 
 ## Voir aussi
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

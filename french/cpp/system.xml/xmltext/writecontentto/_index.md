@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlText::WriteContentTo"
+title: "System::Xml::XmlText::WriteContentTo méthode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlText::WriteContentTo. Enregistre tous les enfants du nœud dans le XmlWriter spécifié. Les nœuds XmlText n'ont pas d'enfants, donc cette méthode n'a aucun effet en C++."
+description: "System::Xml::XmlText::WriteContentTo méthode. Enregistre tous les enfants du nœud dans le XmlWriter spécifié. Les nœuds XmlText n'ont pas d'enfants, donc cette méthode n'a aucun effet en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmltext/writecontentto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltext/writecontentto/
 ## XmlText::WriteContentTo method
 
 
-Enregistre tous les enfants du nœud dans le [XmlWriter](../../xmlwriter/). Les nœuds [XmlText](../) n'ont pas d'enfants, donc cette méthode n'a aucun effet.
+Enregistre tous les enfants du nœud dans le [XmlWriter](../../xmlwriter/) spécifié. Les nœuds [XmlText](../) n'ont pas d'enfants, donc cette méthode n'a aucun effet.
 
 ```cpp
 void System::Xml::XmlText::WriteContentTo(const SharedPtr<XmlWriter> &w) override

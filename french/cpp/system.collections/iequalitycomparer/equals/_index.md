@@ -2,7 +2,7 @@
 title: "System::Collections::IEqualityComparer::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IEqualityComparer::Equals méthode. Informations RTTI en C++."
+description: "Méthode System::Collections::IEqualityComparer::Equals. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/iequalitycomparer/equals/
@@ -32,7 +32,6 @@ Vérifie si deux objets sont égaux.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

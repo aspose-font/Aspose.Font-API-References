@@ -1,8 +1,8 @@
 ---
-title: "Méthode CreateFallbackBuffer de System::Text::EncoderReplacementFallback"
+title: "System::Text::EncoderReplacementFallback::CreateFallbackBuffer méthode"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode CreateFallbackBuffer de System::Text::EncoderReplacementFallback. Crée le tampon de repli en C++."
+description: "System::Text::EncoderReplacementFallback::CreateFallbackBuffer méthode. Crée un tampon de secours en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text/encoderreplacementfallback/createfallbackbuffer/

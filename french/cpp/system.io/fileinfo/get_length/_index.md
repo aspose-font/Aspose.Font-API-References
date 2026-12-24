@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::get_Length méthode"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileInfo::get_Length méthode. Retourne la taille du fichier en octets en C++."
+description: "System::IO::FileInfo::get_Length méthode. Renvoie la taille du fichier en octets en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.io/fileinfo/get_length/

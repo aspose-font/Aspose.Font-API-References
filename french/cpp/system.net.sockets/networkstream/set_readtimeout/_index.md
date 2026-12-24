@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::set_ReadTimeout méthode"
+title: "Méthode System::Net::Sockets::NetworkStream::set_ReadTimeout"
 linktitle: "set_ReadTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::set_ReadTimeout méthode. Définit une valeur qui détermine si le flux actuel peut expirer en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::set_ReadTimeout. Définit une valeur qui détermine si le flux actuel peut expirer en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.net.sockets/networkstream/set_readtimeout/

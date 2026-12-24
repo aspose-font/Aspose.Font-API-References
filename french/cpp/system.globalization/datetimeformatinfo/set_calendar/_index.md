@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_Calendar méthode"
-linktitle: "définir_Calendrier"
+linktitle: "set_Calendar"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::set_Calendar méthode. Définit le calendrier associé au formateur en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_Calendar méthode. Définit le calendrier associé au formatteur en C++."
 type: docs
 weight: 4600
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_calendar/

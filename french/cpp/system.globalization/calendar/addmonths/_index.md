@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::AddMonths méthode"
-linktitle: "AjouterMois"
+linktitle: "AddMonths"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::AddMonths méthode. Ajoute des mois au point temporel en C++."
 type: docs

@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/koreancalendar/isleapmonth/
 ## KoreanCalendar::IsLeapMonth(int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -34,7 +34,7 @@ Vrai si le mois spécifié est bissextile, faux sinon.
 ## KoreanCalendar::IsLeapMonth(int, int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 bool System::Globalization::KoreanCalendar::IsLeapMonth(int year, int month, int era) const override

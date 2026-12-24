@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUDecoder::GetCharCount"
+title: "System::Text::ICUDecoder::GetCharCount méthode"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUDecoder::GetCharCount. Obtient le nombre de caractères nécessaires pour décoder un tampon en C++."
+description: "System::Text::ICUDecoder::GetCharCount méthode. Obtient le nombre de caractères nécessaires pour décoder un tampon en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/icudecoder/getcharcount/
@@ -21,7 +21,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 | --- | --- | --- |
 | octets | ArrayPtr\<uint8_t\> | Octets à décoder. |
 | index | int | [Buffer](../../../system/buffer/) décalage. |
-| count | int | Nombre d’octets à décoder. |
+| count | int | Nombre d'octets à décoder. |
 
 ### ReturnValue
 
@@ -47,7 +47,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 | --- | --- | --- |
 | octets | ArrayPtr\<uint8_t\> | Octets à décoder. |
 | index | int | [Buffer](../../../system/buffer/) décalage. |
-| count | int | Nombre d’octets à décoder. |
+| count | int | Nombre d'octets à décoder. |
 | flush | bool | Si vrai, nettoie l'état interne du décodeur après le calcul. |
 
 ### ReturnValue
@@ -73,7 +73,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(const uint8_t *bytes, int cou
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | octets | const uint8_t * | Octets à décoder. |
-| count | int | Nombre d’octets à décoder. |
+| count | int | Nombre d'octets à décoder. |
 | flush | bool | Si vrai, nettoie l'état interne du décodeur après le calcul. |
 
 ### ReturnValue

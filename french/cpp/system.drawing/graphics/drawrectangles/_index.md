@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::DrawRectangles méthode"
+title: "System::Drawing::Graphics::DrawRectangles method"
 linktitle: "DrawRectangles"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::DrawRectangles method. Dessine une série de rectangles en utilisant le stylo spécifié en C++."

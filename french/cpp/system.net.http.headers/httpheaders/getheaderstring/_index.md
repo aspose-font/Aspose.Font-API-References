@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::GetHeaderString méthode"
-linktitle: "ObtenirEnTeteChaine"
+linktitle: "GetHeaderString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetHeaderString méthode. Retourne une représentation sous forme de chaîne des valeurs pour le nom d'en-tête spécifié en C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetHeaderString méthode. Retourne une représentation sous forme de chaîne des valeurs pour le nom d'en‑tête spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http.headers/httpheaders/getheaderstring/
@@ -19,11 +19,11 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
+| headerName | Chaîne | Le nom de l'en-tête. |
 
 ### ReturnValue
 
-Une représentation sous forme de chaîne des valeurs pour le nom d'en-tête spécifié.
+Une représentation sous forme de chaîne des valeurs pour le nom d'en‑tête spécifié.
 
 ## Voir aussi
 
@@ -43,18 +43,17 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
-| exclure | System::SharedPtr\<Object\> | La valeur d'en-tête à exclure. |
+| headerName | Chaîne | Le nom de l'en-tête. |
+| exclure | System::SharedPtr\<Object\> | La valeur d'en‑tête à exclure. |
 
 ### ReturnValue
 
-Une représentation sous forme de chaîne des valeurs pour le nom d'en-tête spécifié.
+Une représentation sous forme de chaîne des valeurs pour le nom d'en‑tête spécifié.
 
 ## Voir aussi
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

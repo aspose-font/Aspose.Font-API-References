@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::Clear méthode"
-linktitle: "Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
 description: "System::Windows::Forms::Control::ControlCollection::Clear méthode. Supprime tous les contrôles de la collection en C++."
 type: docs

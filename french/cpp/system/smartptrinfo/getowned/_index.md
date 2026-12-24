@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::SmartPtrInfo::getOwned"
+title: "System::SmartPtrInfo::getOwned méthode"
 linktitle: "getOwned"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::SmartPtrInfo::getOwned. Obtient le pointeur possédé de l'objet en C++."
+description: "System::SmartPtrInfo::getOwned méthode. Obtient le pointeur propriétaire de l'objet en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/smartptrinfo/getowned/
@@ -19,7 +19,7 @@ Object * System::SmartPtrInfo::getOwned() const
 
 ### ReturnValue
 
-Pointeur brut vers l'objet d'un pointeur intelligent possédé.
+Pointeur brut vers l'objet dont le pointeur intelligent est propriétaire.
 
 ## Voir aussi
 

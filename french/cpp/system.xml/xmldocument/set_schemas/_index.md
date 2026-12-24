@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::set_Schemas méthode"
-linktitle: "définir_Schemas"
+title: "Méthode System::Xml::XmlDocument::set_Schemas"
+linktitle: "set_Schemas"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::set_Schemas méthode. Définit l'objet XmlSchemaSet associé à ce XmlDocument en C++."
+description: "System::Xml::XmlDocument::set_Schemas method. Définit l'objet XmlSchemaSet associé à ce XmlDocument en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.xml/xmldocument/set_schemas/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::SetClip"
+title: "méthode System::Drawing::Graphics::SetClip"
 linktitle: "SetClip"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::SetClip. Définit la région de découpage de la surface de dessin représentée par l'objet Graphics actuel au résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée par un chemin graphique en C++."
+description: "méthode System::Drawing::Graphics::SetClip. Définit la région de découpage de la surface de dessin représentée par l'objet Graphics actuel sur le résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée par un chemin graphique en C++."
 type: docs
 weight: 8600
 url: /fr/cpp/system.drawing/graphics/setclip/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/setclip/
 ## Graphics::SetClip(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) method
 
 
-Définit la région de découpage de la surface de dessin représentée par l'objet [Graphics](../) actuel au résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée par un chemin graphique.
+Définit la région de découpage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée par un chemin graphique.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Drawing2D::GraphicsPath> &path, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -43,7 +43,6 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -51,7 +50,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Graphics::SetClip(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) method
 
 
-Définit la région de découpage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée.
+Définit la région de rognage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de rognage actuelle et la région spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -66,7 +65,6 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -74,7 +72,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 ## Graphics::SetClip(Rectangle, Drawing2D::CombineMode) method
 
 
-Définit la région de découpage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée.
+Définit la région de rognage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de rognage actuelle et la région spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -96,7 +94,7 @@ void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode c
 ## Graphics::SetClip(RectangleF, Drawing2D::CombineMode) method
 
 
-Définit la région de découpage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de découpage actuelle et la région spécifiée.
+Définit la région de rognage de la surface de dessin représentée par l'objet [Graphics](../) actuel sur le résultat de l'opération spécifiée qui combine la région de rognage actuelle et la région spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(RectangleF rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)

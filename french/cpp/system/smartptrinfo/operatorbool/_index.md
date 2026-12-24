@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::SmartPtrInfo::operator bool"
-linktitle: "opérateur bool"
+title: "System::SmartPtrInfo::operator bool méthode"
+linktitle: "operator bool"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::SmartPtrInfo::operator bool. Vérifie si l'objet info pointe vers un pointeur non nul en C++."
+description: "System::SmartPtrInfo::operator bool méthode. Vérifie si l'objet info pointe vers un pointeur non nul en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/smartptrinfo/operatorbool/
@@ -19,7 +19,7 @@ System::SmartPtrInfo::operator bool() const
 
 ### ReturnValue
 
-Vrai si l'objet info pointe vers le pointeur et que ce pointeur n'est pas nul, faux sinon.
+Vrai si l'objet info pointe vers le pointeur et que ce pointeur n'est pas nul, sinon faux.
 
 ## Voir aussi
 

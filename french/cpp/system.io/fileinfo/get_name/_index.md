@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::get_Name méthode"
+title: "Méthode System::IO::FileInfo::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileInfo::get_Name méthode. Retourne le nom du fichier en C++."
+description: "Méthode System::IO::FileInfo::get_Name. Retourne le nom du fichier en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.io/fileinfo/get_name/

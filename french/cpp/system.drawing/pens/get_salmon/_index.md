@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Pens::get_Salmon méthode"
-linktitle: "obtenir_Salmon"
+linktitle: "get_Salmon"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Salmon méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFA8072 en C++."
+description: "System::Drawing::Pens::get_Salmon méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFA8072 en C++."
 type: docs
 weight: 11800
 url: /fr/cpp/system.drawing/pens/get_salmon/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_salmon/
 ## Pens::get_Salmon method
 
 
-Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFA8072.
+Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFA8072.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Salmon()

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue méthode"
-linktitle: "EssayerAnalyserEtAjouterValeur"
+linktitle: "TryParseAndAddValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue méthode. Essaie d'analyser la valeur spécifiée et de l'ajouter aux valeurs d'en-tête en C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue méthode. Tente d'analyser la valeur spécifiée et de l'ajouter aux valeurs de l'en-tête en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net.http.headers/httpheaders/tryparseandaddvalue/
@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue(String name, S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur qui doit être analysée et ajoutée. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur qui doit être analysée et ajoutée. |
 
 ### ReturnValue
 

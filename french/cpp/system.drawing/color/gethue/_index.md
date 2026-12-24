@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::GetHue"
-linktitle: "ObtenirTeinte"
+title: "System::Drawing::Color::GetHue méthode"
+linktitle: "GetHue"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Color::GetHue. Retourne la valeur de teinte Hue-Saturation-Brightness (HSB), en degrés, pour la couleur représentée par l’objet actuel en C++."
+description: "System::Drawing::Color::GetHue méthode. Retourne la valeur de teinte (Hue) de la couleur Saturation-Luminosité (HSB), en degrés, pour la couleur représentée par l'objet actuel en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/color/gethue/

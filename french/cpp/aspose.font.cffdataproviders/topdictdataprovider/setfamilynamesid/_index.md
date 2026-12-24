@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid méthode"
-linktitle: "DéfinirFamilyNameSid"
+linktitle: "SetFamilyNameSid"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid méthode. Met à jour la valeur SID (identifiant de chaîne) pour le champ FamilyName dans les données CFF Top DICT en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfamilynamesid/
 ## TopDictDataProvider::SetFamilyNameSid method
 
 
-Met à jour la valeur SID (identifiant de chaîne) pour le champ FamilyName dans les données CFF Top DICT.
+Met à jour la valeur SID(string identifier) pour le champ FamilyName dans les données CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid(int32_t sid)
@@ -19,7 +19,7 @@ void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid(int32
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| sid | int32_t | Nouvelle valeur SID pour le champ FamilyName (opérateur) |
+| sid | int32_t | Nouvelle valeur SID pour le champ FamilyName(opérateur) |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::Réinitialiser méthode"
+title: "Méthode System::Xml::XmlReaderSettings::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::Reset method. Réinitialise les membres de la classe de paramètres à leurs valeurs par défaut en C++."
+description: "Méthode System::Xml::XmlReaderSettings::Reset. Réinitialise les membres de la classe de paramètres à leurs valeurs par défaut en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml/xmlreadersettings/reset/

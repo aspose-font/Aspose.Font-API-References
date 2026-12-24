@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ToLower method"
-linktitle: "EnMinuscule"
+title: "Méthode System::Char::ToLower"
+linktitle: "ToLower"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::ToLower method. Convertit le caractère spécifié en minuscules en C++."
+description: "Méthode System::Char::ToLower. Convertit le caractère spécifié en minuscules en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system/char/tolower/

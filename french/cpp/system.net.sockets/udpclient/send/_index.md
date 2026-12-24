@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Sockets::UdpClient::Send"
-linktitle: "Envoyer"
+title: "System::Net::Sockets::UdpClient::Send méthode"
+linktitle: "Send"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::UdpClient::Send method. Envoie un datagramme UDP à un hôte distant en C++."
+description: "System::Net::Sockets::UdpClient::Send méthode. Envoie un datagramme UDP à un hôte distant en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.sockets/udpclient/send/
@@ -46,7 +46,7 @@ int32_t System::Net::Sockets::UdpClient::Send(System::ArrayPtr<uint8_t> dgram, i
 | --- | --- | --- |
 | dgram | System::ArrayPtr\<uint8_t\> | Un tableau de type [Byte](../../../system/byte/) à envoyer |
 | octets | int32_t | Le nombre d'octets dans le datagramme. |
-| nom d'hôte | String | Un nom de l'hôte distant. |
+| nom d'hôte | Chaîne | Un nom de l'hôte distant. |
 | port | int32_t | Un numéro de port distant. |
 
 ### ReturnValue

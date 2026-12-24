@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_HasChildNodes méthode"
+title: "Méthode System::Xml::XmlNode::get_HasChildNodes"
 linktitle: "get_HasChildNodes"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::get_HasChildNodes méthode. Retourne une valeur indiquant si ce nœud possède des nœuds enfants en C++."
+description: "Méthode System::Xml::XmlNode::get_HasChildNodes. Retourne une valeur indiquant si ce nœud possède des nœuds enfants en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmlnode/get_haschildnodes/

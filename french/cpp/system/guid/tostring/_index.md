@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::ToString méthode"
+title: "méthode System::Guid::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Guid::ToString. Convertit le GUID représenté par l'objet actuel en sa représentation sous forme de chaîne en C++."
+description: "méthode System::Guid::ToString. Convertit le GUID représenté par l'objet actuel en sa représentation sous forme de chaîne en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system/guid/tostring/

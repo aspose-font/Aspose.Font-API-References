@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::GetOutput méthode"
+title: "Méthode System::Security::Cryptography::Xml::Transform::GetOutput"
 linktitle: "GetOutput"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetOutput de la classe System::Security::Cryptography::Xml::Transform en C++."
@@ -19,7 +19,6 @@ virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOut
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -35,7 +34,6 @@ virtual SharedPtr<Object> System::Security::Cryptography::Xml::Transform::GetOut
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Transform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)

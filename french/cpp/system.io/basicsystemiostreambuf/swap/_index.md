@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::swap méthode"
+title: "méthode System::IO::BasicSystemIOStreamBuf::swap"
 linktitle: "swap"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSystemIOStreamBuf::swap méthode. Appel à swap *this et right, s'ils ne sont pas égaux en C++."
+description: "méthode System::IO::BasicSystemIOStreamBuf::swap. Appel à swap *this et right, s'ils ne sont pas égaux en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.io/basicsystemiostreambuf/swap/
@@ -19,11 +19,10 @@ void System::IO::BasicSystemIOStreamBuf<Elem, Traits>::swap(BasicSystemIOStreamB
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| droite | BasicSystemIOStreamBuf\& | Référence rvalue vers l'objet à échanger |
+| droite | BasicSystemIOStreamBuf\& | Référence rvalue à l'objet à échanger |
 
 ## Voir aussi
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

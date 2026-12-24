@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Beige méthode"
-linktitle: "obtenir_Beige"
+linktitle: "get_Beige"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Beige méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF5F5DC en C++."
 type: docs

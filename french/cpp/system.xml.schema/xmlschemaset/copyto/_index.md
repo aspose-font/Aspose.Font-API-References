@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::Schema::XmlSchemaSet::CopyTo"
+title: "System::Xml::Schema::XmlSchemaSet::CopyTo méthode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::Schema::XmlSchemaSet::CopyTo. Copie tous les objets XmlSchema du XmlSchemaSet vers le tableau fourni, en commençant à l'index indiqué en C++."
+description: "System::Xml::Schema::XmlSchemaSet::CopyTo méthode. Copie tous les objets XmlSchema du XmlSchemaSet vers le tableau fourni, en commençant à l'index indiqué en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemaset/copyto/

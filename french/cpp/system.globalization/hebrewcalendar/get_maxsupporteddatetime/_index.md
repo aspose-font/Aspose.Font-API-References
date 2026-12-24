@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/hebrewcalendar/get_maxsupporteddatetime/
 ## HebrewCalendar::get_MaxSupportedDateTime method
 
 
-Point temporel maximal pris en charge par le calendrier.
+Point maximal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::HebrewCalendar::get_MaxSupportedDateTime() const override

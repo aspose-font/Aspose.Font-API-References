@@ -4,7 +4,7 @@ linktitle: "System::Reflection"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms System::Reflection en C++."
 type: docs
-weight: 5300
+weight: 5800
 url: /fr/cpp/system.reflection/
 ---
 
@@ -14,15 +14,16 @@ url: /fr/cpp/system.reflection/
 
 | Classe | Description |
 | --- | --- |
-| [Assembly](./assembly/) | [Reflection](./) classe décrivant une assembly. Le support est limité car les règles diffèrent fortement entre C# et C++. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument. |
-| [AssemblyName](./assemblyname/) | Définit le nom de l'assembly. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument. |
+| [Assembly](./assembly/) | [Reflection](./) classe décrivant une assembly. Le support est limité car les règles diffèrent considérablement entre C# et C++. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument. |
+| [AssemblyName](./assemblyname/) | Définit le nom de l'assembly. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument. |
 | [AssemblyTypeRegistration](./assemblytyperegistration/) | Singleton pour enregistrer le type dans l'assembly en cours d'exécution. |
-| [AssemblyTypeRegistrationBase](./assemblytyperegistrationbase/) | Type de base pour les singletons afin d'enregistrer le type dans l'assembly en cours d'exécution. |
+| [AssemblyTypeRegistrationBase](./assemblytyperegistrationbase/) | Type de base pour les singletons qui enregistrent le type dans l'assembly en cours d'exécution. |
 | [ConstructorInfo](./constructorinfo/) | Fournit l'accès aux métadonnées du constructeur. |
 | [FieldInfo](./fieldinfo/) | Découvre les attributs d'un champ et fournit l'accès aux métadonnées du champ. |
-| [MemberInfo](./memberinfo/) | Fournit des informations de réflexion sur les membres. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument. |
-| [MethodBase](./methodbase/) | Informations de base sur la méthode. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument. |
+| [MemberInfo](./memberinfo/) | Fournit des informations de réflexion sur les membres. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument. |
+| [MethodBase](./methodbase/) | Informations de base sur la méthode. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument. |
 | [MethodInfo](./methodinfo/) | Représente les informations sur la méthode de classe. |
+| [ParameterInfo](./parameterinfo/) | Découvre les attributs d'un paramètre et fournit l'accès aux métadonnées du paramètre. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument. |
 | [PropertyInfo](./propertyinfo/) | Représente les informations de propriété. |
 ## Enums
 

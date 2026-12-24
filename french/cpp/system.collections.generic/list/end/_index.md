@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::end method"
-linktitle: "fin"
+title: "System::Collections::Generic::List::end méthode"
+linktitle: "end"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::end method. Obtient un itérateur pour un élément inexistant situé derrière la fin de la collection const-qualifiée en C++."
+description: "System::Collections::Generic::List::end méthode. Obtient un itérateur pour un élément inexistant situé derrière la fin de la collection const-qualifiée en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.collections.generic/list/end/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/end/
 ## List::end() const method
 
 
-Obtient un itérateur pour un élément inexistant situé après la fin de la collection const-qualifiée.
+Obtient un itérateur pour un élément inexistant const‑qualifié situé après la fin de la collection.
 
 ```cpp
 const_iterator System::Collections::Generic::List<T>::end() const noexcept

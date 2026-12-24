@@ -10,7 +10,7 @@ url: /fr/cpp/system/boxedvalue/equals/
 ## BoxedValue::Equals method
 
 
-Détermine l'égalité des valeurs encapsulées représentées par les objets actuel et spécifié.
+Détermine l'égalité des valeurs encapsulées représentées par l'objet actuel et l'objet spécifié.
 
 ```cpp
 bool System::BoxedValue<T>::Equals(ptr obj) override

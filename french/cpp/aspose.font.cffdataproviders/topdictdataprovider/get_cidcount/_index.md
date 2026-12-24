@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidCount méthode"
-linktitle: "obtenir_CidCount"
+linktitle: "get_CidCount"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidCount méthode. Obtient/definit CIDCount en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_cidcount/
 ## TopDictDataProvider::get_CidCount method
 
 
-Obtient/Définit CIDCount.
+Obtient/definit CIDCount.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidCount()

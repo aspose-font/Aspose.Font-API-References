@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetFormat méthode"
 linktitle: "GetFormat"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetFormat method. Obtient le nom du format du certificat en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetFormat méthode. Obtient le nom du format du certificat en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getformat/

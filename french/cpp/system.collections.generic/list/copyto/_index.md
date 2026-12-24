@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::CopyTo méthode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::CopyTo méthode. Copie tous les éléments dans les éléments de tableau existants en C++."
+description: "System::Collections::Generic::List::CopyTo méthode. Copie tous les éléments dans les éléments d'un tableau existant en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.collections.generic/list/copyto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/copyto/
 ## List::CopyTo(const System::ArrayPtr\<T\>\&) method
 
 
-Copie tous les éléments dans les éléments existants du tableau.
+Copie tous les éléments dans des éléments de tableau existants.
 
 ```cpp
 void System::Collections::Generic::List<T>::CopyTo(const System::ArrayPtr<T> &array)
@@ -30,7 +30,7 @@ void System::Collections::Generic::List<T>::CopyTo(const System::ArrayPtr<T> &ar
 ## List::CopyTo(int, const System::ArrayPtr\<T\>\&, int, int) method
 
 
-Copie les éléments à partir de l'index spécifié dans les éléments existants du tableau.
+Copie les éléments à partir de l'index spécifié dans des éléments de tableau existants.
 
 ```cpp
 void System::Collections::Generic::List<T>::CopyTo(int index, const System::ArrayPtr<T> &array, int arrayIndex, int count)
@@ -39,7 +39,7 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Un indice basé sur 0 de l'élément dans la liste représentée par l'objet actuel à partir duquel commencer la copie. |
+| indice | int | Un indice basé sur 0 de l'élément dans la liste représentée par l'objet actuel à partir duquel commencer la copie |
 | array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) dans lequel copier les éléments. |
 | arrayIndex | int | Position de départ dans le tableau de destination. |
 | count | int | Nombre d'éléments à copier. |
@@ -53,7 +53,7 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 ## List::CopyTo(System::ArrayPtr\<T\>, int) method
 
 
-Copie les éléments de la liste dans les éléments existants du tableau.
+Copie les éléments de la liste dans des éléments de tableau existants.
 
 ```cpp
 void System::Collections::Generic::List<T>::CopyTo(System::ArrayPtr<T> array, int arrayIndex) override
@@ -62,7 +62,7 @@ void System::Collections::Generic::List<T>::CopyTo(System::ArrayPtr<T> array, in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | System::ArrayPtr\<T\> | Tableau de destination. |
+| array | System::ArrayPtr\<T\> | Tableau de destination. |
 | arrayIndex | int | Indice de départ du tableau de destination. |
 
 ## Voir aussi

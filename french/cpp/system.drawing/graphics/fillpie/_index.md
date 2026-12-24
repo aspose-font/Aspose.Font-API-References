@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillPie méthode"
+title: "System::Drawing::Graphics::FillPie method"
 linktitle: "FillPie"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::FillPie méthode. Remplit le secteur spécifié en utilisant le pinceau spécifié sur la surface représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Graphics::FillPie. Remplit le secteur spécifié en utilisant la brosse spécifiée sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.drawing/graphics/fillpie/
@@ -19,13 +19,13 @@ void System::Drawing::Graphics::FillPie(const SharedPtr<Brush> &brush, float x, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| brosse | const SharedPtr\<Brush\>\& | Un brush à utiliser lors du remplissage du secteur |
+| brosse | const SharedPtr\<Brush\>\& | Une brosse à utiliser lors du remplissage du secteur |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | float | La largeur du rectangle qui définit l'ellipse |
-| height | float | La hauteur du rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| largeur | float | La largeur du rectangle qui définit l'ellipse |
+| hauteur | float | La hauteur du rectangle qui définit l'ellipse |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 
@@ -46,13 +46,13 @@ void System::Drawing::Graphics::FillPie(const SharedPtr<Brush> &brush, int x, in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| brosse | const SharedPtr\<Brush\>\& | Un brush à utiliser lors du remplissage du secteur |
+| brosse | const SharedPtr\<Brush\>\& | Une brosse à utiliser lors du remplissage du secteur |
 | x | int | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | int | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | int | La largeur du rectangle qui définit l'ellipse |
-| height | int | La hauteur du rectangle qui définit l'ellipse |
-| angleDépart | int | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | int | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| largeur | int | La largeur du rectangle qui définit l'ellipse |
+| hauteur | int | La hauteur du rectangle qui définit l'ellipse |
+| startAngle | int | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | int | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 
@@ -73,10 +73,10 @@ void System::Drawing::Graphics::FillPie(const SharedPtr<Brush> &brush, Rectangle
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| brosse | const SharedPtr\<Brush\>\& | Un brush à utiliser lors du remplissage du secteur |
+| brosse | const SharedPtr\<Brush\>\& | Une brosse à utiliser lors du remplissage du secteur |
 | rect | Rectangle | Le rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 

@@ -1,16 +1,16 @@
 ---
-title: "System::ExceptionWrapper classe"
+title: "Classe System::ExceptionWrapper"
 linktitle: "ExceptionWrapper"
 second_title: "Aspose.Font pour C++"
-description: "System::ExceptionWrapper classe. Modèle qui représente un enveloppeur d'exceptions dérivées de la classe Exception en C++."
+description: "Classe System::ExceptionWrapper. Modèle qui représente une enveloppe d'exceptions dérivées de la classe Exception en C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /fr/cpp/system/exceptionwrapper/
 ---
 ## ExceptionWrapper class
 
 
-Modèle qui représente un enveloppeur d'exceptions dérivées de la classe [Exception](../exception/).
+Modèle qui représente une enveloppe d'exceptions dérivées de la classe [Exception](../exception/).
 
 ```cpp
 template<typename T>class ExceptionWrapper
@@ -24,10 +24,10 @@ template<typename T>class ExceptionWrapper
 | [ExceptionWrapper](./exceptionwrapper/)(const ExceptionPtr\&) | Construit une instance de la classe [ExceptionWrapper](./) qui contient le pointeur passé. |
 | [ExceptionWrapper](./exceptionwrapper/)(const ExceptionWrapper\&) | Constructeur de copie. |
 | [ExceptionWrapper](./exceptionwrapper/)(ExceptionWrapper\&&) | Constructeur de déplacement. |
-| explicit [ExceptionWrapper](./exceptionwrapper/)(Args\&&...) | Constructeur qui transmet les paramètres aux constructeurs de la classe [Exception](../exception/) et crée un pointeur intelligent qui détient une nouvelle instance de la classe [Exception](../exception/). |
+| explicit [ExceptionWrapper](./exceptionwrapper/)(Args\&&...) | Constructeur qui transmet les paramètres aux constructeurs de la classe [Exception](../exception/) et crée un pointeur intelligent contenant une nouvelle instance de la classe [Exception](../exception/). |
 | static [operator new](./operatornew/)(std::size_t) |  |
 | static [operator new[]](./operatornew[]/)(std::size_t) |  |
-| [operator SharedPtr< Object >](./operatorsharedptr_object_/)() | Opérateur de conversion implicite vers [SharedPtr<Object>](../sharedptr/) |
+| [operator SharedPtr< Object >](./operatorsharedptr_object_/)() | Opérateur de conversion implicite vers [SharedPtr<Object>](../sharedptr/). |
 | [operator->](./operator-_/)() const | Permet d'accéder aux membres de l'objet [Exception](../exception/). |
 | [operator=](./operator=/)(const ExceptionWrapper\&) | Opérateur d'affectation. |
 | [operator=](./operator=/)(ExceptionWrapper\&&) | Opérateur d'affectation par déplacement. |

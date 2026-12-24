@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/decoderreplacementfallback/decoderreplacementfallback/
 ## DecoderReplacementFallback::DecoderReplacementFallback() constructor
 
 
-Constructeur qui utilise la chaîne de remplacement par défaut "?".
+Constructeur qui utilise la chaîne de remplacement par défaut \"?\".
 
 ```cpp
 System::Text::DecoderReplacementFallback::DecoderReplacementFallback()

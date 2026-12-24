@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Security::SecurityElement::Copy"
-linktitle: "Copy"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Security::SecurityElement::Copy. Clone la balise en C++."
 type: docs
@@ -23,7 +23,6 @@ Copie de la balise.
 
 ## Voir aussi
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

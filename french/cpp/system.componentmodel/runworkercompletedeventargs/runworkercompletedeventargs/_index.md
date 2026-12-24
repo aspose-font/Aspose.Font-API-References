@@ -20,8 +20,8 @@ System::ComponentModel::RunWorkerCompletedEventArgs::RunWorkerCompletedEventArgs
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | résultat | const System::SharedPtr\<System::Object\>\& | Le résultat d'une opération asynchrone. |
-| error | const System::Exception\& | Toute erreur survenue pendant l'opération asynchrone. |
-| canceled | bool | Une valeur indiquant si l'opération asynchrone a été annulée. |
+| erreur | const System::Exception\& | Toute erreur survenue pendant l'opération asynchrone. |
+| annulé | bool | Une valeur indiquant si l'opération asynchrone a été annulée. |
 ## Remarques
 
 

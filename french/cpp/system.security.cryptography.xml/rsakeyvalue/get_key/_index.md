@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::RSAKeyValue::get_Key méthode"
-linktitle: "obtenir_Key"
+linktitle: "get_Key"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_Key de la classe System::Security::Cryptography::Xml::RSAKeyValue en C++."
 type: docs

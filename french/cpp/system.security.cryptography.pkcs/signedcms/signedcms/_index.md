@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::SignedCms::SignedCms constructeur"
+title: "Constructeur System::Security::Cryptography::Pkcs::SignedCms::SignedCms"
 linktitle: "SignedCms"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::Pkcs::SignedCms::SignedCms constructeur. Constructeur en C++."
+description: "Constructeur System::Security::Cryptography::Pkcs::SignedCms::SignedCms. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography.pkcs/signedcms/signedcms/
@@ -19,7 +19,7 @@ System::Security::Cryptography::Pkcs::SignedCms::SignedCms(const SharedPtr<Conte
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| contenu | const SharedPtr\<ContentInfo\>\& | Contenu à signer. |
+| content | const SharedPtr\<ContentInfo\>\& | Contenu à signer. |
 | détaché | bool | Indique si la signature est détachée. |
 
 ## Voir aussi

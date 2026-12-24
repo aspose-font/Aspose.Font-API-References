@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::get_PathData méthode"
-linktitle: "obtenir_DonnéesChemin"
+linktitle: "get_PathData"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::get_PathData méthode. Retourne un objet PathData contenant les points qui composent un chemin représenté par l'objet actuel et leurs types en C++."
 type: docs

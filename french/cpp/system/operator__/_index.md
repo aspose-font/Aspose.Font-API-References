@@ -2,15 +2,15 @@
 title: "méthode System::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::operator<<. Écrit une chaîne dans le flux de sortie en utilisant l'encodage UTF-8 en C++."
+description: "méthode System::operator<<. Émet une chaîne vers le flux de sortie en utilisant l'encodage UTF-8 en C++."
 type: docs
-weight: 29200
+weight: 31200
 url: /fr/cpp/system/operator__/
 ---
 ## System::operator<<(std::ostream\&, const String\&) method
 
 
-Écrit une chaîne dans le flux de sortie en utilisant l'encodage UTF-8.
+Émet une chaîne vers le flux de sortie en utilisant l'encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &os, const String &str)
@@ -19,7 +19,7 @@ std::ostream & System::operator<<(std::ostream &os, const String &str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| os | std::ostream\& | Un objet de flux de sortie (instanciation de **basic_ostream** avec **char**). |
+| os | std::ostream\& | Un objet flux de sortie (instanciation de **basic_ostream** avec **char**). |
 | str | const String\& | Une chaîne à envoyer au flux de sortie. |
 
 ### ReturnValue
@@ -34,7 +34,7 @@ Un flux de sortie auquel la chaîne a été ajoutée.
 ## System::operator<<(std::ostream\&, const Decimal\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
@@ -58,7 +58,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Decimal &decimal)
 ## System::operator<<(std::ostream\&, const Exception\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Exception &exception)
@@ -82,7 +82,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Exception &excepti
 ## System::operator<<(std::ostream\&, const Guid\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
@@ -106,7 +106,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Guid &guid)
 ## System::operator<<(std::ostream\&, const Nullable\<T\>\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const Nullable<T> &value)
@@ -130,7 +130,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const OperatingSystem\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &os)
@@ -154,7 +154,7 @@ std::ostream & System::operator<<(std::ostream &stream, const OperatingSystem &o
 ## System::operator<<(std::ostream\&, const SharedPtr\<T\>\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const SharedPtr<T> &object_ptr)
@@ -178,7 +178,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, const System::Object\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const System::Object &object)
@@ -202,7 +202,7 @@ std::ostream & System::operator<<(std::ostream &stream, const System::Object &ob
 ## System::operator<<(std::ostream\&, const TypeInfo\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_info)
@@ -226,7 +226,7 @@ std::ostream & System::operator<<(std::ostream &stream, const TypeInfo &type_inf
 ## System::operator<<(std::ostream\&, const Version\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, const Version &version)
@@ -250,7 +250,7 @@ std::ostream & System::operator<<(std::ostream &stream, const Version &version)
 ## System::operator<<(std::ostream\&, const WeakPtr\<T\>\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 template<typename T> std::ostream & System::operator<<(std::ostream &stream, const WeakPtr<T> &object_ptr)
@@ -274,7 +274,7 @@ template<typename T> std::ostream & System::operator<<(std::ostream &stream, con
 ## System::operator<<(std::ostream\&, DateTime) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
@@ -298,7 +298,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTime date_time)
 ## System::operator<<(std::ostream\&, DateTimeOffset) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
@@ -322,7 +322,7 @@ std::ostream & System::operator<<(std::ostream &stream, DateTimeOffset value)
 ## System::operator<<(std::ostream\&, TimeSpan) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 std::ostream & System::operator<<(std::ostream &stream, TimeSpan time_span)
@@ -355,7 +355,7 @@ std::wostream & System::operator<<(std::wostream &os, const String &str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| os | std::wostream\& | Un objet de flux de sortie (instanciation de **basic_ostream** avec **wchar_t**). |
+| os | std::wostream\& | Un objet flux de sortie (instanciation de **basic_ostream** avec **wchar_t**). |
 | str | const String\& | Une chaîne à envoyer au flux de sortie. |
 
 ### ReturnValue
@@ -370,7 +370,7 @@ Un flux de sortie auquel la chaîne a été ajoutée.
 ## System::operator<<(std::wostream\&, const Decimal\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal)
@@ -394,7 +394,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Decimal &decimal
 ## System::operator<<(std::wostream\&, const Exception\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Exception &exception)
@@ -418,7 +418,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Exception &excep
 ## System::operator<<(std::wostream\&, const Guid\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
@@ -442,7 +442,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Guid &guid)
 ## System::operator<<(std::wostream\&, const Nullable\<T\>\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const Nullable<T> &value)
@@ -466,7 +466,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const OperatingSystem\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem &os)
@@ -490,7 +490,7 @@ std::wostream & System::operator<<(std::wostream &stream, const OperatingSystem 
 ## System::operator<<(std::wostream\&, const SharedPtr\<T\>\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const SharedPtr<T> &object_ptr)
@@ -514,7 +514,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, const System::Object\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const System::Object &object)
@@ -538,7 +538,7 @@ std::wostream & System::operator<<(std::wostream &stream, const System::Object &
 ## System::operator<<(std::wostream\&, const TypeInfo\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_info)
@@ -562,7 +562,7 @@ std::wostream & System::operator<<(std::wostream &stream, const TypeInfo &type_i
 ## System::operator<<(std::wostream\&, const Version\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, const Version &version)
@@ -586,7 +586,7 @@ std::wostream & System::operator<<(std::wostream &stream, const Version &version
 ## System::operator<<(std::wostream\&, const WeakPtr\<T\>\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 template<typename T> std::wostream & System::operator<<(std::wostream &stream, const WeakPtr<T> &object_ptr)
@@ -610,7 +610,7 @@ template<typename T> std::wostream & System::operator<<(std::wostream &stream, c
 ## System::operator<<(std::wostream\&, DateTime) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
@@ -634,7 +634,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTime date_time)
 ## System::operator<<(std::wostream\&, DateTimeOffset) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
@@ -658,7 +658,7 @@ std::wostream & System::operator<<(std::wostream &stream, DateTimeOffset value)
 ## System::operator<<(std::wostream\&, TimeSpan) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
@@ -680,18 +680,18 @@ std::wostream & System::operator<<(std::wostream &stream, TimeSpan time_span)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-titre: méthode System::operator>>
-titreLien: operator>>
+title: méthode System::operator>>
+linktitle: operator>>
 deuxième_titre: Aspose.Font pour C++
-description: 'Méthode System::operator>>. Obtient une chaîne à partir du flux d'entrée en utilisant l'encodage UTF-8 en C++.'
-type: documentation
-poids: 35200
+description: 'méthode System::operator>>. Obtient une chaîne du flux d'entrée en utilisant l'encodage UTF-8 en C++.'
+type: docs
+poids: 37200
 url: /cpp/system/operator__/
 ---
 ## System::operator>>(std::istream\&, String\&) method
 
 
-Obtient une chaîne à partir du flux d'entrée en utilisant l'encodage UTF-8.
+Obtient une chaîne du flux d'entrée en utilisant l'encodage UTF-8.
 
 ```cpp
 std::istream & System::operator>>(std::istream &in, String &str)
@@ -705,7 +705,7 @@ std::istream & System::operator>>(std::istream &in, String &str)
 
 ### ReturnValue
 
-Un flux d'entrée à partir duquel la chaîne a été extraite.
+Un flux d'entrée dont la chaîne a été extraite.
 
 ## Voir aussi
 
@@ -715,7 +715,7 @@ Un flux d'entrée à partir duquel la chaîne a été extraite.
 ## System::operator>>(std::wistream\&, String\&) method
 
 
-Obtient une chaîne à partir du flux d'entrée.
+Obtient une chaîne du flux d'entrée.
 
 ```cpp
 std::wistream & System::operator>>(std::wistream &in, String &str)
@@ -729,7 +729,7 @@ std::wistream & System::operator>>(std::wistream &in, String &str)
 
 ### ReturnValue
 
-Un flux d'entrée à partir duquel la chaîne a été extraite.
+Un flux d'entrée dont la chaîne a été extraite.
 
 ## Voir aussi
 

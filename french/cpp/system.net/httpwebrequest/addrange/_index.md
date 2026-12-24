@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::AddRange méthode"
-linktitle: "AjouterPlage"
+title: "Méthode System::Net::HttpWebRequest::AddRange"
+linktitle: "AddRange"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebRequest::AddRange méthode. Ajoute l'en-tête ''Range'' à la requête actuelle en C++."
+description: "Méthode System::Net::HttpWebRequest::AddRange. Ajoute l'en-tête ''Range'' à la requête en cours en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/httpwebrequest/addrange/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/httpwebrequest/addrange/
 ## HttpWebRequest::AddRange(int32_t) method
 
 
-Ajoute l'en-tête 'Range' à la requête en cours.
+Ajoute l'en-tête '[Range](../../../system/range/)' à la requête en cours.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
@@ -29,7 +29,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 ## HttpWebRequest::AddRange(System::String, int32_t, int32_t) method
 
 
-Ajoute l'en-tête 'Range' à la requête en cours.
+Ajoute l'en-tête '[Range](../../../system/range/)' à la requête en cours.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier, int32_t from, int32_t to)
@@ -38,7 +38,7 @@ virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| spécificateurDePlage | System::String | L'unité dans laquelle les plages sont spécifiées. |
+| rangeSpecifier | System::String | L'unité dans laquelle les plages sont spécifiées. |
 | de | int32_t | Le début de la plage de requête. |
 | à | int32_t | La fin de la plage de requête. |
 

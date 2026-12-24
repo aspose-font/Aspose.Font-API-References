@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_PaleVioletRed méthode"
-linktitle: "get_RougeVioletPâle"
+linktitle: "get_PaleVioletRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_PaleVioletRed méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDB7093 en C++."
 type: docs

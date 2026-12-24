@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentRange méthode"
-linktitle: "définir_PlageDeContenu"
+linktitle: "set_ContentRange"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentRange méthode. Définit une valeur de l'en-tête ''Content-Range'' en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_contentrange/
 ## HttpContentHeaders::set_ContentRange method
 
 
-Définit une valeur de l'en-tête 'Content-Range'.
+Définit une valeur pour l'en-tête 'Content-Range'.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentRange(System::SharedPtr<ContentRangeHeaderValue> value)

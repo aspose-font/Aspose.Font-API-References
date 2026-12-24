@@ -1,8 +1,8 @@
 ---
-title: "champ System::Net::Cookie::ReservedToName"
+title: "System::Net::Cookie::ReservedToName champ"
 linktitle: "ReservedToName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cookie::ReservedToName champ. Une valeur réservée pour le nom du cookie en C++."
+description: "System::Net::Cookie::ReservedToName champ. Une valeur réservée au nom du cookie en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.net/cookie/reservedtoname/

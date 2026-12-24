@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::operator!= method"
+title: "méthode Aspose::Font::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::operator!= method. Implémentation de l'opérateur d'inégalité en C++."
+description: "méthode Aspose::Font::operator!=. Implémentation de l'opérateur d'inégalité en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/aspose.font/operator!=/

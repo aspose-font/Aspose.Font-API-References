@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::Calendar::AddDays"
-linktitle: "AjouterJours"
+title: "System::Globalization::Calendar::AddDays méthode"
+linktitle: "AddDays"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::Calendar::AddDays. Ajoute des jours au point temporel en C++."
+description: "System::Globalization::Calendar::AddDays méthode. Ajoute des jours au point temporel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.globalization/calendar/adddays/

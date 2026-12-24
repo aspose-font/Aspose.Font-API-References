@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_HotPink méthode"
-linktitle: "obtenir_RoseVif"
+linktitle: "get_HotPink"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_HotPink méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF69B4 en C++."
 type: docs

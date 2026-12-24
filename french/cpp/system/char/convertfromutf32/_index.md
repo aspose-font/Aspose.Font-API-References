@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ConvertFromUtf32 méthode"
+title: "System::Char::ConvertFromUtf32 method"
 linktitle: "ConvertFromUtf32"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::ConvertFromUtf32 méthode. Convertit l'unité de code UTF-32 en une instance de la classe System::String en C++."
+description: "Méthode System::Char::ConvertFromUtf32. Convertit une unité de code UTF-32 en une instance de la classe System::String en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/char/convertfromutf32/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/char/convertfromutf32/
 ## Char::ConvertFromUtf32 method
 
 
-Convertit l'unité de code UTF-32 en une instance de la classe [System::String](../../string/).
+Convertit une unité de code UTF-32 en une instance de la classe [System::String](../../string/).
 
 ```cpp
 static String System::Char::ConvertFromUtf32(uint32_t utf32)

@@ -1,5 +1,5 @@
 ---
-title: "System::Windows::Forms::FlatStyle énumération"
+title: "System::Windows::Forms::FlatStyle enum"
 linktitle: "FlatStyle"
 second_title: "Aspose.Font pour C++"
 description: "System::Windows::Forms::FlatStyle enum. Définit si le contrôle est dessiné plat ou tridimensionnel en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.windows.forms/flatstyle/
 ## FlatStyle enum
 
 
-Définit si le contrôle est dessiné plat ou en trois dimensions.
+Définit si le contrôle est dessiné plat ou tridimensionnel.
 
 ```cpp
 enum class FlatStyle

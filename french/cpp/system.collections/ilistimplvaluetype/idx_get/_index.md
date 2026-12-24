@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::IListImplValueType::idx_get"
+title: "System::Collections::IListImplValueType::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::IListImplValueType::idx_get. Obtient l'élément à l'indice spécifié en C++."
+description: "System::Collections::IListImplValueType::idx_get méthode. Obtient l'élément à l'index spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections/ilistimplvaluetype/idx_get/
@@ -19,7 +19,7 @@ virtual SharedPtr<System::Object> System::Collections::IListImplValueType<T>::id
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | indice de l'élément |
+| indice | int | index de l'élément |
 | factice | int | paramètre factice pour aider à résoudre l'ambiguïté |
 
 ## Voir aussi

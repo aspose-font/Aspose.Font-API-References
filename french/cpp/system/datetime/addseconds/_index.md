@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::AddSeconds méthode"
-linktitle: "AjouterSecondes"
+linktitle: "AddSeconds"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::AddSeconds méthode. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre spécifié de secondes en C++."
+description: "System::DateTime::AddSeconds méthode. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de secondes spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/datetime/addseconds/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/addseconds/
 ## DateTime::AddSeconds method
 
 
-Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre spécifié de secondes.
+Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de secondes spécifié.
 
 ```cpp
 DateTime System::DateTime::AddSeconds(double value) const
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la valeur de da
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

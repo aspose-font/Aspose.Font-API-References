@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator méthode. Fournit le support de l'itération sur la collection de schémas en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaCollection::GetEnumerator. Fournit le support de l'itération sur la collection de schémas en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemacollection/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchema>>> System::Xml::
 
 ### ReturnValue
 
-Un énumérateur pour itérer sur tous les schémas de la collection actuelle.
+Un énumérateur pour parcourir tous les schémas de la collection actuelle.
 
 ## Voir aussi
 

@@ -1,16 +1,16 @@
 ---
-title: "enum System::Text::NormalizationForm"
+title: "Enumération System::Text::NormalizationForm"
 linktitle: "NormalizationForm"
 second_title: "Aspose.Font pour C++"
-description: "enum System::Text::NormalizationForm. Définit comment normaliser une chaîne Unicode en C++."
+description: "Enumération System::Text::NormalizationForm. Définit comment normaliser une chaîne Unicode en C++."
 type: docs
-weight: 2900
+weight: 3200
 url: /fr/cpp/system.text/normalizationform/
 ---
 ## NormalizationForm enum
 
 
-Définit comment normaliser une chaîne Unicode.
+Définit comment normaliser la chaîne [Unicode](../../system.text.unicode/).
 
 ```cpp
 enum class NormalizationForm

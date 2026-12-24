@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Decimal::Add"
-linktitle: "Add"
+title: "System::Decimal::Add méthode"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Decimal::Add. Ajoute deux valeurs Decimal spécifiées en C++."
+description: "System::Decimal::Add méthode. Ajoute deux valeurs Decimal spécifiées en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system/decimal/add/
@@ -28,7 +28,6 @@ La somme de **d1** et **d2**.
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

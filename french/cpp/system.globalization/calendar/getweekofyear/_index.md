@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::Calendar::GetWeekOfYear"
-linktitle: "ObtenirSemaineDeLAnnée"
+title: "System::Globalization::Calendar::GetWeekOfYear méthode"
+linktitle: "GetWeekOfYear"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::Calendar::GetWeekOfYear. Obtient la semaine de l'année pour le point temporel spécifié en C++."
+description: "System::Globalization::Calendar::GetWeekOfYear méthode. Obtient la semaine de l'année pour le point temporel spécifié en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.globalization/calendar/getweekofyear/
@@ -20,8 +20,8 @@ virtual int System::Globalization::Calendar::GetWeekOfYear(DateTime time, Calend
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | temps | DateTime | Temps et date à partir desquels extraire les données. |
-| règle | RègleSemaineCalendrier | Détermine comment déterminer la première semaine de l'année. |
-| premier_jour_de_la_semaine | JourDeLaSemaine | Détermine le premier jour de la semaine. |
+| règle | CalendarWeekRule | Détermine comment déterminer la première semaine de l'année. |
+| first_day_of_week | DayOfWeek | Détermine le premier jour de la semaine. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Listen méthode"
-linktitle: "Listen"
+title: "Méthode System::Net::Sockets::Socket::Listen"
+linktitle: "Écouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::Listen méthode. Modifie l'état du socket en ''listen'' en C++."
+description: "Méthode System::Net::Sockets::Socket::Listen. Modifie l'état du socket en ''listen'' dans C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.net.sockets/socket/listen/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Listen(int32_t backlog)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| file d'attente | int32_t | Le nombre maximal de connexions en attente. |
+| backlog | int32_t | Le nombre maximal de connexions en attente. |
 
 ## Voir aussi
 

@@ -4,7 +4,7 @@ linktitle: "set_Function"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Tasks::Task::set_Function méthode. Définit la fonction interne à exécuter en C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /fr/cpp/system.threading.tasks/task/set_function/
 ---
 ## Task::set_Function method

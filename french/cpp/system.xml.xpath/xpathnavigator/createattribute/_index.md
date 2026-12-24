@@ -19,9 +19,9 @@ virtual void System::Xml::XPath::XPathNavigator::CreateAttribute(String prefix, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | String | Le préfixe d'espace de noms du nouveau nœud d'attribut (le cas échéant). |
+| prefix | Chaîne | Le préfixe d'espace de noms du nouveau nœud d'attribut (le cas échéant). |
 | localName | String | Le nom local du nouveau nœud d'attribut qui ne peut pas être [String::Empty](../../../system/string/empty/) ou **nullptr**. |
-| namespaceURI | String | L'URI d'espace de noms pour le nouveau nœud d'attribut (le cas échéant). |
+| namespaceURI | Chaîne | L'URI d'espace de noms du nouveau nœud d'attribut (le cas échéant). |
 | value | String | La valeur du nouveau nœud d'attribut. Si [String::Empty](../../../system/string/empty/) ou **nullptr** sont fournis, un nœud d'attribut vide est créé. |
 
 ## Voir aussi

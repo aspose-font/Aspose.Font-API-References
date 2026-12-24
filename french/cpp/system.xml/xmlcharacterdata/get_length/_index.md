@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCharacterData::get_Length méthode"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlCharacterData::get_Length méthode. Renvoie la longueur des données, en caractères, en C++."
+description: "System::Xml::XmlCharacterData::get_Length méthode. Retourne la longueur des données, en caractères, en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlcharacterdata/get_length/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlCharacterData::get_Length()
 
 ### ReturnValue
 
-La longueur, en caractères, de la chaîne dans le résultat de [XmlCharacterData::get_Data](../get_data/). La longueur peut être zéro; c’est-à-dire que les nœuds CharacterData peuvent être vides.
+La longueur, en caractères, de la chaîne dans le résultat de [XmlCharacterData::get_Data](../get_data/). La longueur peut être zéro ; c’est‑à‑dire que les nœuds CharacterData peuvent être vides.
 
 ## Voir aussi
 

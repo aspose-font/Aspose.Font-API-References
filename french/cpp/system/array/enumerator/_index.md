@@ -1,16 +1,16 @@
 ---
 title: "Classe System::Array::Enumerator"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Array::Enumerator. Implémente l'interface IEnumerator qui permet l'énumération des éléments d'un objet Array. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Array::Enumerator. Implémente l'interface IEnumerator qui permet l'énumération des éléments d'un objet Array. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 6800
+weight: 7000
 url: /fr/cpp/system/array/enumerator/
 ---
 ## Enumerator class
 
 
-Implémente l'interface IEnumerator qui permet l'énumération des éléments d'un objet [Array](../). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
+Implémente l'interface IEnumerator qui permet l'énumération des éléments d'un objet [Array](../). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant operator new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class Enumerator : public virtual System::Object,

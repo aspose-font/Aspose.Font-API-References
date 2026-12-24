@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::XmlSecureResolver::XmlSecureResolver"
+title: "System::Xml::XmlSecureResolver::XmlSecureResolver constructeur"
 linktitle: "XmlSecureResolver"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::XmlSecureResolver::XmlSecureResolver. Initialise une nouvelle instance de la classe XmlSecureResolver avec le XmlResolver et l'URL fournis en C++."
+description: "System::Xml::XmlSecureResolver::XmlSecureResolver constructeur. Initialise une nouvelle instance de la classe XmlSecureResolver avec le XmlResolver et l'URL fournis en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlsecureresolver/xmlsecureresolver/
@@ -20,7 +20,7 @@ System::Xml::XmlSecureResolver::XmlSecureResolver(const SharedPtr<XmlResolver> &
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | resolver | const SharedPtr\<XmlResolver\>\& | Le résolveur XML qui est encapsulé par le [XmlSecureResolver](../). |
-| urlSécurité | const String\& | Actuellement non utilisé. |
+| securityUrl | const String\& | Actuellement non utilisé. |
 
 ## Voir aussi
 

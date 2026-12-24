@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkTurquoise méthode"
-linktitle: "get_TurquoiseFoncé"
+linktitle: "get_DarkTurquoise"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkTurquoise méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF00CED1 en C++."
 type: docs

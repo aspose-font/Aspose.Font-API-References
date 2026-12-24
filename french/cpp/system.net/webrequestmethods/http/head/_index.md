@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::WebRequestMethods::Http::Head"
-linktitle: "Entête"
+title: "System::Net::WebRequestMethods::Http::Head champ"
+linktitle: "Head"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::WebRequestMethods::Http::Head. La représentation sous forme de chaîne de la méthode ''HEAD'' de HTTP en C++."
+description: "System::Net::WebRequestMethods::Http::Head champ. La représentation sous forme de chaîne de la méthode ''HEAD'' du HTTP en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/webrequestmethods/http/head/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/http/head/
 ## Head field
 
 
-La représentation sous forme de chaîne de la méthode 'HEAD' du HTTP.
+La représentation sous forme de chaîne de la méthode 'HEAD' de HTTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Http::Head

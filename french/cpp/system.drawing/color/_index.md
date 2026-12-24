@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Drawing::Color"
+title: "classe System::Drawing::Color"
 linktitle: "Couleur"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Drawing::Color. Représente une couleur. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
+description: "classe System::Drawing::Color. Représente une couleur. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/color/
@@ -88,7 +88,7 @@ class Color
 | static [get_HotPink](./get_hotpink/)() | Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFFF69B4. |
 | static [get_IndianRed](./get_indianred/)() | Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFCD5C5C. |
 | static [get_Indigo](./get_indigo/)() | Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF4B0082. |
-| [get_IsEmpty](./get_isempty/)() const | Renvoie une valeur qui indique si l'objet actuel est "vide" c.-à-d. ne représente aucune couleur. |
+| [get_IsEmpty](./get_isempty/)() const | Renvoie une valeur qui indique si l'objet actuel est "empty" c.-à-d. ne représente aucune couleur. |
 | [get_IsNamedColor](./get_isnamedcolor/)() const | Renvoie une valeur qui détermine si la structure [Color](./) représente une couleur nommée ou un membre de l'énumération [KnownColor](../knowncolor/). |
 | static [get_Ivory](./get_ivory/)() | Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFFFFFF0. |
 | static [get_Khaki](./get_khaki/)() | Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFF0E68C. |
@@ -180,10 +180,10 @@ class Color
 | [GetHashCode](./gethashcode/)() const | Renvoie le code de hachage de l'objet actuel. |
 | [GetHue](./gethue/)() | Renvoie la valeur de teinte Hue-Saturation-Brightness (HSB), en degrés, pour la couleur représentée par l'objet actuel. |
 | [GetSaturation](./getsaturation/)() | Renvoie la saturation Hue-Saturation-Brightness (HSB) pour la couleur représentée par l'objet actuel. |
-| [IsNull](./isnull/)() const | Retourne toujours false. |
-| [operator!=](./operator!=/)(const std::nullptr_t\&) const | Retourne toujours vrai. |
+| [IsNull](./isnull/)() const | Renvoie toujours faux. |
+| [operator!=](./operator!=/)(const std::nullptr_t\&) const | Renvoie toujours vrai. |
 | [operator!=](./operator!=/)(const Color\&) const | Détermine si les objets [Color](./) actuels et spécifiés représentent des couleurs distinctes. |
-| [operator==](./operator==/)(const std::nullptr_t\&) const | Retourne toujours false. |
+| [operator==](./operator==/)(const std::nullptr_t\&) const | Renvoie toujours faux. |
 | [operator==](./operator==/)(const Color\&) const | Détermine si les objets [Color](./) actuels et spécifiés représentent la même couleur. |
 | [ToArgb](./toargb/)() const | Renvoie une valeur ARGB 32 bits de la couleur représentée par l'objet actuel. |
 | [ToString](./tostring/)() const | Renvoie la représentation sous forme de chaîne de caractères de l'objet actuel. |
@@ -191,7 +191,7 @@ class Color
 
 | Champ | Description |
 | --- | --- |
-| static [Empty](./empty/) | Une "vide" instance de la classe [Color](./) c’est‑à‑dire une instance qui ne représente aucune couleur. |
+| static [Empty](./empty/) | Une instance « vide » de la classe [Color](./), c’est‑à‑dire une instance qui ne représente aucune couleur. |
 ## Voir aussi
 
 * Namespace [System::Drawing](../)

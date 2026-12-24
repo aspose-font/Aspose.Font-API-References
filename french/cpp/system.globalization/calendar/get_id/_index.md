@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::get_ID méthode"
-linktitle: "obtenir_ID"
+linktitle: "get_ID"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::get_ID méthode. Obtient l'identifiant du calendrier en C++."
 type: docs

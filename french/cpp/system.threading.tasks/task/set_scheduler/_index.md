@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::set_Scheduler méthode"
+title: "Méthode set_Scheduler de System::Threading::Tasks::Task"
 linktitle: "set_Scheduler"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Task::set_Scheduler méthode. Définit le planificateur associé à cette tâche en C++."
+description: "Méthode set_Scheduler de System::Threading::Tasks::Task. Définit le planificateur associé à cette tâche en C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /fr/cpp/system.threading.tasks/task/set_scheduler/
 ---
 ## Task::set_Scheduler method

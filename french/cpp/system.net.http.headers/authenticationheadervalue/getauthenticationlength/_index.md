@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::AuthenticationHeaderValue::GetAuthent
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | La chaîne qui doit être analysée. |
+| entrée | Chaîne | La chaîne qui doit être analysée. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 | parsedValue | System::SharedPtr\<Object\>\& | Le paramètre de sortie où une valeur analysée sera assignée. |
 
@@ -31,7 +31,6 @@ La longueur d'une sous-chaîne analysée, sinon 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

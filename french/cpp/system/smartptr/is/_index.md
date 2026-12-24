@@ -2,7 +2,7 @@
 title: "Méthode System::SmartPtr::Is"
 linktitle: "Is"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::SmartPtr::Is. Vérifie si l'objet pointé est d'un type spécifique ou d'un type dérivé. Suit la sémantique ''is'' de C# en C++."
+description: "Méthode System::SmartPtr::Is. Vérifie si l'objet pointé est d'un type spécifique ou d'un de ses types dérivés. Suit la sémantique ''is'' de C# en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system/smartptr/is/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/is/
 ## SmartPtr::Is method
 
 
-Vérifie si l’objet pointé est d’un type spécifique ou d’un de ses sous‑types. Suit la sémantique C# 'is'.
+Vérifie si l’objet pointé est d’un type spécifique ou d’un de ses sous‑types. Suit la sémantique 'is' de C#.
 
 ```cpp
 bool System::SmartPtr<T>::Is(const System::TypeInfo &target) const
@@ -23,7 +23,7 @@ bool System::SmartPtr<T>::Is(const System::TypeInfo &target) const
 
 ### ReturnValue
 
-Vrai si la vérification de type à la C# 'is' est positive, sinon faux.
+Vrai si la vérification de type de style 'is' de C# est positive et faux sinon.
 ## Remarques
 
 

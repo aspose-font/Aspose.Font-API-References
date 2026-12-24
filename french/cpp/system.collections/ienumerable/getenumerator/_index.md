@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerable::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IEnumerable::GetEnumerator méthode. Information RTTI en C++."
+description: "System::Collections::IEnumerable::GetEnumerator méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/ienumerable/getenumerator/

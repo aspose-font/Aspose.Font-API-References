@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::get_Ascender méthode"
-linktitle: "obtenir_Ascender"
+title: "Méthode Aspose::Font::Cff::CffFontMetrics::get_Ascender"
+linktitle: "get_Ascender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Cff::CffFontMetrics::get_Ascender méthode. Obtient la valeur Ascender en C++."
+description: "Méthode Aspose::Font::Cff::CffFontMetrics::get_Ascender. Obtient la valeur Ascender en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.cff/cfffontmetrics/get_ascender/

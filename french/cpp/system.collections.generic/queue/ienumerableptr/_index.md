@@ -1,5 +1,5 @@
 ---
-title: "Typedef System::Collections::Generic::Queue::IEnumerablePtr"
+title: "System::Collections::Generic::Queue::IEnumerablePtr typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::Queue::IEnumerablePtr typedef. Conteneur d'éléments du même type en C++."

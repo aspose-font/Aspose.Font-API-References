@@ -19,11 +19,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_All(std::function<bool(T
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prédicat | std::function\<bool(T)> | Une fonction pour tester chaque élément selon une condition. |
+| predicate | std::function\<bool(T)> | Une fonction pour tester chaque élément selon une condition. |
 
 ### ReturnValue
 
-true si chaque élément de la séquence source passe le test du prédicat spécifié, ou si la séquence est vide; sinon, false.
+true si chaque élément de la séquence source passe le test dans le prédicat spécifié, ou si la séquence est vide ; sinon, false.
 
 ## Voir aussi
 

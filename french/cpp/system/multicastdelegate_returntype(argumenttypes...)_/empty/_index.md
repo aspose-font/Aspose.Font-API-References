@@ -1,6 +1,6 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty méthode"
-linktitle: "empty"
+linktitle: "vide"
 second_title: "Aspose.Font pour C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty méthode. Détermine si la collection de délégués est vide en C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::empty() const
 
 ### ReturnValue
 
-Vrai si la collection de délégués est vide, sinon - false
+Vrai si la collection de délégués est vide, sinon - faux
 
 ## Voir aussi
 

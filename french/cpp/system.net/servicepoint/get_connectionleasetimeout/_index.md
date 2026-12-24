@@ -1,6 +1,6 @@
 ---
 title: "System::Net::ServicePoint::get_ConnectionLeaseTimeout méthode"
-linktitle: "obtenir_ConnectionLeaseTimeout"
+linktitle: "get_ConnectionLeaseTimeout"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::ServicePoint::get_ConnectionLeaseTimeout méthode. Obtient un délai d'expiration en millisecondes après lequel le ServicePoint actif sera fermé en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings méthode"
+title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings method"
 linktitle: "get_CompilationSettings"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::Schema::XmlSchemaSet::get_CompilationSettings. Retourne le XmlSchemaCompilationSettings pour le XmlSchemaSet en C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings method. Renvoie les XmlSchemaCompilationSettings pour le XmlSchemaSet en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemaset/get_compilationsettings/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/get_compilationsettings/
 ## XmlSchemaSet::get_CompilationSettings method
 
 
-Retourne le [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) pour le [XmlSchemaSet](../).
+Renvoie les [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) pour le [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchemaCompilationSettings> System::Xml::Schema::XmlSchemaSet::get_CompilationSettings()

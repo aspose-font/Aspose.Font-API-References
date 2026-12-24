@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::Serialization::XmlSerializerNamespaces::Add"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::Serialization::XmlSerializerNamespaces::Add. Ajoute une paire préfixe et espace de noms à un objet Serialization::XmlSerializerNamespaces en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &pref
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | const String\& | Le préfixe associé à un espace de noms XML. |
+| prefix | const String\& | Le préfixe associé à un espace de noms XML. |
 | ns | const String\& | Un espace de noms XML. |
 
 ## Voir aussi

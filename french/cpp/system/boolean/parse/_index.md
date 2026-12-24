@@ -1,8 +1,8 @@
 ---
-title: "System::Boolean::Parse méthode"
+title: "Méthode System::Boolean::Parse"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "System::Boolean::Parse méthode. Convertit la chaîne spécifiée en une valeur de type bool en C++."
+description: "Méthode System::Boolean::Parse. Convertit la chaîne spécifiée en une valeur de type bool en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/boolean/parse/
@@ -23,7 +23,7 @@ static bool System::Boolean::Parse(const String &value)
 
 ### ReturnValue
 
-La variable bool où le résultat de la conversion est placé ; le résultat est true si la chaîne spécifiée est égale à "True" et false si la chaîne spécifiée est égale à "False".
+La variable bool où le résultat de la conversion est stocké; le résultat est true si la chaîne spécifiée est égale à "True" et false si la chaîne spécifiée est égale à "False".
 
 ## Voir aussi
 

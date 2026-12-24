@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::List::Sort méthode"
-linktitle: "Tri"
+linktitle: "Sort"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::List::Sort méthode. Trie les éléments de la liste en utilisant le comparateur par défaut en C++."
 type: docs

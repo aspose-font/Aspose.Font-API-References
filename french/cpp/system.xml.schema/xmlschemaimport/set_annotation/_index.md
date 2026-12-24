@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaImport::set_Annotation méthode"
 linktitle: "set_Annotation"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaImport::set_Annotation méthode. Définit la valeur d'annotation en C++."
+description: "System::Xml::Schema::XmlSchemaImport::set_Annotation méthode. Définit la valeur de l'annotation en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaimport/set_annotation/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaimport/set_annotation/
 ## XmlSchemaImport::set_Annotation method
 
 
-Définit la valeur **annotation**.
+Définit la valeur de **annotation**.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaImport::set_Annotation(const SharedPtr<XmlSchemaAnnotation> &value)

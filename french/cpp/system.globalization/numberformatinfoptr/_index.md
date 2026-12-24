@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfoPtr définition de type"
-linktitle: "PointeurInfoFormatNombre"
+title: "System::Globalization::NumberFormatInfoPtr typedef"
+linktitle: "NumberFormatInfoPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfoPtr définition de type. Pointeur NumberFormatInfo en C++."
+description: "System::Globalization::NumberFormatInfoPtr typedef. pointeur NumberFormatInfo en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.globalization/numberformatinfoptr/

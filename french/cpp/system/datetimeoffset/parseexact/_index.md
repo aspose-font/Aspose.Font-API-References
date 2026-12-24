@@ -2,7 +2,7 @@
 title: "Méthode System::DateTimeOffset::ParseExact"
 linktitle: "ParseExact"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::ParseExact. Convertit la chaîne spécifiée en objet DateTimeOffset en utilisant les formats, le fournisseur de format et le style de formatage indiqués en C++."
+description: "Méthode System::DateTimeOffset::ParseExact. Convertit la chaîne spécifiée en objet DateTimeOffset en utilisant les formats spécifiés, le fournisseur de format et le style de formatage en C++."
 type: docs
 weight: 5600
 url: /fr/cpp/system/datetimeoffset/parseexact/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/parseexact/
 ## DateTimeOffset::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Convertit la chaîne spécifiée en objet [DateTimeOffset](../) en utilisant les formats, le fournisseur de format et le style de formatage indiqués.
+Convertit la chaîne spécifiée en objet [DateTimeOffset](../) en utilisant les formats spécifiés, le fournisseur de format et le style de formatage.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles)
@@ -30,7 +30,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -42,7 +41,7 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 ## DateTimeOffset::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Convertit la chaîne spécifiée en objet [DateTimeOffset](../) en utilisant le format, le fournisseur de format et le style de formatage indiqués.
+Convertit la chaîne spécifiée en objet [DateTimeOffset](../) en utilisant le format spécifié, le fournisseur de format et le style de formatage.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -62,7 +61,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

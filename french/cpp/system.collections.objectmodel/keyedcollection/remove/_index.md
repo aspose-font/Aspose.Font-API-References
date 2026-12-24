@@ -1,8 +1,8 @@
 ---
-title: "méthode Remove de System::Collections::ObjectModel::KeyedCollection"
+title: "System::Collections::ObjectModel::KeyedCollection::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Remove de System::Collections::ObjectModel::KeyedCollection. Supprime la clé du conteneur en C++."
+description: "System::Collections::ObjectModel::KeyedCollection::Remove méthode. Supprime la clé du conteneur en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.objectmodel/keyedcollection/remove/
@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Remove(TKey
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | TKey | Clé à supprimer. |
+| key | TKey | Clé à supprimer. |
 
 ### ReturnValue
 

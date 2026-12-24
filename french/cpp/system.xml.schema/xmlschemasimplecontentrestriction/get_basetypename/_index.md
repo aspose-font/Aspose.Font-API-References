@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName méthode"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName. Renvoie le nom du type de données intégré ou du type simple dont ce type est dérivé en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName méthode. Renvoie le nom du type de données intégré ou du type simple dont ce type est dérivé en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetypename/

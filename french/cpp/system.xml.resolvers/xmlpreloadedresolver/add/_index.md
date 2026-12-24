@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::Add method"
-linktitle: "Add"
+title: "Méthode System::Xml::Resolvers::XmlPreloadedResolver::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::Add méthode. Ajoute un tableau d'octets au magasin XmlPreloadedResolver et le mappe à une URI. Si le magasin contient déjà un mappage pour la même URI, le mappage existant est remplacé en C++."
+description: "Méthode System::Xml::Resolvers::XmlPreloadedResolver::Add. Ajoute un tableau d'octets au magasin XmlPreloadedResolver et le mappe à une URI. Si le magasin contient déjà une correspondance pour la même URI, la correspondance existante est remplacée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/add/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/add/
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const ArrayPtr\<uint8_t\>\&) method
 
 
-Ajoute un tableau d'octets au magasin [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà un mappage pour la même URI, le mappage existant est remplacé.
+Ajoute un tableau d'octets au magasin du [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà une correspondance pour la même URI, la correspondance existante est remplacée.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const ArrayPtr<uint8_t> &value)
@@ -19,7 +19,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin [XmlPreloadedResolver](../). |
+| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin du [XmlPreloadedResolver](../). |
 | valeur | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets contenant les données qui correspondent à l'URI fournie. |
 
 ## Voir aussi
@@ -33,7 +33,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Ajoute un tableau d'octets au magasin [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà un mappage pour la même URI, le mappage existant est remplacé.
+Ajoute un tableau d'octets au magasin du [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà une correspondance pour la même URI, la correspondance existante est remplacée.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const ArrayPtr<uint8_t> &value, int32_t offset, int32_t count)
@@ -42,10 +42,10 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin [XmlPreloadedResolver](../). |
+| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin du [XmlPreloadedResolver](../). |
 | valeur | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets contenant les données qui correspondent à l'URI fournie. |
 | décalage | int32_t | Le décalage dans le tableau d'octets fourni où les données commencent. |
-| count | int32_t | Le nombre d'octets à lire du tableau d'octets, en commençant au décalage fourni. |
+| count | int32_t | Le nombre d'octets à lire à partir du tableau d'octets, en commençant au décalage fourni. |
 
 ## Voir aussi
 
@@ -58,7 +58,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Ajoute un Stream au magasin [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà un mappage pour la même URI, le mappage existant est remplacé.
+Ajoute un Stream au magasin du [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà une correspondance pour la même URI, la correspondance existante est remplacée.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const SharedPtr<IO::Stream> &value)
@@ -67,7 +67,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin [XmlPreloadedResolver](../). |
+| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin du [XmlPreloadedResolver](../). |
 | valeur | const SharedPtr\<IO::Stream\>\& | Un Stream contenant les données qui correspondent à l'URI fournie. |
 
 ## Voir aussi
@@ -81,7 +81,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 ## XmlPreloadedResolver::Add(const SharedPtr\<Uri\>\&, const String\&) method
 
 
-Ajoute une chaîne avec des données préchargées au magasin [XmlPreloadedResolver](../) et le mappe à une URI. Si le magasin contient déjà un mappage pour la même URI, le mappage existant est remplacé.
+Ajoute une chaîne avec des données préchargées au magasin du [XmlPreloadedResolver](../) et la mappe à une URI. Si le magasin contient déjà une correspondance pour la même URI, la correspondance existante est remplacée.
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri, const String &value)
@@ -90,7 +90,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::Add(const SharedPtr<Uri> &uri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin [XmlPreloadedResolver](../). |
+| uri | const SharedPtr\<Uri\>\& | L'URI des données qui sont ajoutées au magasin du [XmlPreloadedResolver](../). |
 | value | const String\& | Une [String](../../../system/string/) contenant les données qui correspondent à l'URI fournie. |
 
 ## Voir aussi

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 constructeur"
+title: "Constructeur Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16"
 linktitle: "Version16Dot16"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16 constructeur. Constructeur en C++."
@@ -34,7 +34,7 @@ Aspose::Font::TtfCommon::Version16Dot16::Version16Dot16(uint16_t majorNumber, ui
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | majorNumber | uint16_t | Numéro de version majeur |
-| minorNumber | uint16_t | Numéro de version mineure |
+| minorNumber | uint16_t | Numéro de version mineur |
 
 ## Voir aussi
 

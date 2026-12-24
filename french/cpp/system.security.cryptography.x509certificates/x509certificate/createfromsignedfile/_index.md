@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromSignedFile méthode"
-linktitle: "CréerÀPartirDeFichierSigné"
+linktitle: "CreateFromSignedFile"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::CreateFromSignedFile méthode. Crée un certificat à partir du fichier signé spécifié en C++."
 type: docs
@@ -19,7 +19,7 @@ static SharedPtr<X509Certificate> System::Security::Cryptography::X509Certificat
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | const String\& | Nom du fichier de certificat. |
+| filename | const String\& | Nom du fichier du certificat. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Le certificat nouvellement créé.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

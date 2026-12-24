@@ -1,8 +1,8 @@
 ---
 title: "System::DateTime::operator+= méthode"
-linktitle: "opérateur +="
+linktitle: "operator+="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTime::operator+=. Définit l'objet actuel à la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et de l'intervalle de temps spécifié en C++."
+description: "System::DateTime::operator+= méthode. Définit l'objet actuel à la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et de l'intervalle de temps spécifié en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system/datetime/operator+=/
@@ -27,7 +27,6 @@ Une référence à l'objet lui-même
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::get_CipherStrength"
+title: "System::Net::Security::SslStream::get_CipherStrength méthode"
 linktitle: "get_CipherStrength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::get_CipherStrength. Retourne la force de l'algorithme de chiffrement utilisé en C++."
+description: "System::Net::Security::SslStream::get_CipherStrength méthode. Retourne la force de l'algorithme de chiffrement utilisé en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.net.security/sslstream/get_cipherstrength/

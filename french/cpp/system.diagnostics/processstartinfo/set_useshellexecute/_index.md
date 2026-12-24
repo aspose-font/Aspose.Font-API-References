@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_UseShellExecute(bool value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | bool | Si vrai, le shell est utilisé pour exécuter le processus, false sinon. |
+| valeur | bool | Si true, le shell est utilisé pour exécuter le processus, false sinon. |
 
 ## Voir aussi
 

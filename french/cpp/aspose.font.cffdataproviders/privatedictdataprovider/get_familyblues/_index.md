@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_FamilyBlues méthode"
-linktitle: "obtenir_FamilyBlues"
+linktitle: "get_FamilyBlues"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_FamilyBlues méthode. Obtient/définit FamilyBlues en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_familyblue
 ## PrivateDictDataProvider::get_FamilyBlues method
 
 
-Obtient/definit FamilyBlues.
+Obtient/Définit FamilyBlues.
 
 ```cpp
 System::ArrayPtr<int32_t> Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_FamilyBlues()

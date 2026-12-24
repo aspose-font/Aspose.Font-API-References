@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::EndWrite"
+title: "System::Net::Security::SslStream::EndWrite méthode"
 linktitle: "EndWrite"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::EndWrite. Termine une opération d'écriture asynchrone. Attend que l'opération d'écriture asynchrone spécifiée se termine en C++."
+description: "System::Net::Security::SslStream::EndWrite méthode. Termine une opération d'écriture asynchrone. Attend que l'opération d'écriture asynchrone spécifiée se termine en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.security/sslstream/endwrite/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.security/sslstream/endwrite/
 ## SslStream::EndWrite method
 
 
-Termine une opération d'écriture asynchrone. Attend jusqu'à ce que l'opération d'écriture asynchrone spécifiée soit terminée.
+Termine une opération d'écriture asynchrone. Attend que l'opération d'écriture asynchrone spécifiée se termine.
 
 ```cpp
 void System::Net::Security::SslStream::EndWrite(System::SharedPtr<IAsyncResult> asyncResult) override

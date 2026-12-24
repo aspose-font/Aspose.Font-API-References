@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::Calendar constructeur"
-linktitle: "Calendar"
+linktitle: "Calendrier"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::Calendar constructeur. Informations RTTI en C++."
 type: docs
@@ -18,7 +18,6 @@ System::Globalization::Calendar::Calendar(const Calendar &)=delete
 
 ## Voir aussi
 
-* Class [Calendar](../)
 * Class [Calendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

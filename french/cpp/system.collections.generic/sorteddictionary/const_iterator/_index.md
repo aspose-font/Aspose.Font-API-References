@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sorteddictionary/const_iterator/
 ## const_iterator typedef
 
 
-Type d'itérateur const.
+Type d'itérateur constant.
 
 ```cpp
 typedef _BaseType::const_iterator System::Collections::Generic::SortedDictionary< TKey, TValue >::const_iterator

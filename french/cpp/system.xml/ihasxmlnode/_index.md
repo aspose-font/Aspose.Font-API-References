@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IHasXmlNode classe"
+title: "classe System::Xml::IHasXmlNode"
 linktitle: "IHasXmlNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::IHasXmlNode class. Permet à une classe de renvoyer un XmlNode depuis le contexte ou la position actuels en C++."
+description: "classe System::Xml::IHasXmlNode. Permet à une classe de renvoyer un XmlNode depuis le contexte ou la position actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/ihasxmlnode/

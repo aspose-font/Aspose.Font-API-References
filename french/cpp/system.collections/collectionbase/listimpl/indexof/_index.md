@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::CollectionBase::ListImpl::IndexOf méthode"
-linktitle: "IndexDe"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::CollectionBase::ListImpl::IndexOf méthode. Recherche l'élément spécifié et renvoie l'index basé sur zéro de la première occurrence dans l'ensemble de la collection en C++."
+description: "System::Collections::CollectionBase::ListImpl::IndexOf méthode. Recherche l'élément spécifié et renvoie l'index à base zéro de la première occurrence dans l'ensemble de la collection en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections/collectionbase/listimpl/indexof/
@@ -23,7 +23,7 @@ int32_t System::Collections::CollectionBase<T>::ListImpl::IndexOf(const T &value
 
 ### ReturnValue
 
-L'index basé sur zéro de la première occurrence de **value** dans l'ensemble de la collection, si trouvé ; sinon, -1.
+L'index à base zéro de la première occurrence de **value** dans l'ensemble de la collection, si trouvé ; sinon, -1.
 
 ## Voir aussi
 

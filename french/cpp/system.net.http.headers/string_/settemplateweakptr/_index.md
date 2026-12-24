@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::SetT
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| argument | uint32_t | Indice de l'argument de modèle à traiter comme pointeur faible. |
+| argument | uint32_t | [Index](../../../system/index/) de l'argument de modèle à traiter comme pointeur faible. |
 
 ## Voir aussi
 

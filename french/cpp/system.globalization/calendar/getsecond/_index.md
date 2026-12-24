@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::GetSecond méthode"
-linktitle: "ObtenirSeconde"
+linktitle: "GetSecond"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::GetSecond méthode. Obtient les secondes pour le point temporel spécifié en C++."
 type: docs
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetSecond(DateTime time) const
 
 ### ReturnValue
 
-Secondes dans le point temporel fourni.
+Secondes dans le point temporel passé.
 
 ## Voir aussi
 

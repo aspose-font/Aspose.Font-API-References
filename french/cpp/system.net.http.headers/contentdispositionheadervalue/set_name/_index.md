@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_Name(String 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui sera définie. |
+| valeur | Chaîne | La valeur qui sera définie. |
 
 ## Voir aussi
 

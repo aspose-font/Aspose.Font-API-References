@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap12::Prefix champ"
-linktitle: "Prefix"
+linktitle: "Préfixe"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Soap12::Prefix champ. Le préfixe SOAP version 1.2 en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap12/prefix/
 ## Prefix field
 
 
-Le préfixe de la version 1.2 de SOAP.
+Le préfixe SOAP version 1.2.
 
 ```cpp
 static const String System::Web::Services::Soap12::Prefix

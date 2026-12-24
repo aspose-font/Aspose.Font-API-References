@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaInference::get_Occurrence"
+title: "System::Xml::Schema::XmlSchemaInference::get_Occurrence méthode"
 linktitle: "get_Occurrence"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaInference::get_Occurrence. Retourne la valeur XmlSchemaInference::InferenceOption qui affecte les déclarations d'occurrence du schéma déduites du document XML en C++."
+description: "System::Xml::Schema::XmlSchemaInference::get_Occurrence méthode. Retourne la valeur XmlSchemaInference::InferenceOption qui affecte les déclarations d'occurrence du schéma déduites du document XML en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemainference/get_occurrence/

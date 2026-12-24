@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructeur"
+title: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor"
 linktitle: "XmlSchemaSet"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructeur. Initialise une nouvelle instance de la classe XmlSchemaSet en C++."
+description: "System::Xml::Schema::XmlSchemaSet::XmlSchemaSet constructor. Initialise une nouvelle instance de la classe XmlSchemaSet en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaset/xmlschemaset/

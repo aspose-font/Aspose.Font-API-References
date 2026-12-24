@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IKVCollection::IndexOf méthode"
-linktitle: "IndexDe"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IKVCollection::IndexOf méthode. Obtient l'index de l'élément dans le conteneur en C++."
 type: docs
@@ -23,7 +23,7 @@ virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &ite
 
 ### ReturnValue
 
-Index de l'élément dans le conteneur.
+[Index](../../../system/index/) of item in container.
 
 ## Voir aussi
 

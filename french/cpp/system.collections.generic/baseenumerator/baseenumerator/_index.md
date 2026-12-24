@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseEnumerator::BaseEnumerator constructeur"
 linktitle: "BaseEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::Generic::BaseEnumerator::BaseEnumerator. Initialise l'itérateur en C++."
+description: "System::Collections::Generic::BaseEnumerator::BaseEnumerator constructeur. Initialise l'itérateur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/baseenumerator/baseenumerator/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid méthode"
+title: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid method"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid méthode. Décode un Unicode et renvoie l'identifiant du glyphe en C++."
+description: "Aspose::Font::Ttf::TtfEncoding::UnicodeToGid method. Décode un unicode et renvoie l'identifiant du glyphe en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.ttf/ttfencoding/unicodetogid/
@@ -23,7 +23,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::UnicodeToGid(
 
 ### ReturnValue
 
-Identifiant du glyphe lié à l'Unicode fourni.
+Identifiant du glyphe lié au unicode fourni.
 
 ## Voir aussi
 

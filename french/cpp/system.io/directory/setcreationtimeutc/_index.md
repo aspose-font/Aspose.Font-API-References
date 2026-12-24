@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Directory::SetCreationTimeUtc"
+title: "System::IO::Directory::SetCreationTimeUtc méthode"
 linktitle: "SetCreationTimeUtc"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Directory::SetCreationTimeUtc. Définit la date de création de l'entité spécifiée en heure UTC en C++."
+description: "System::IO::Directory::SetCreationTimeUtc méthode. Définit la date de création de l'entité spécifiée en temps UTC en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.io/directory/setcreationtimeutc/

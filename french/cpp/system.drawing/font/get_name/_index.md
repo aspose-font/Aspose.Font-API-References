@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Font::get_Name méthode. Retourne le nom de la police représentée par l'objet actuel en C++."
+description: "System::Drawing::Font::get_Name méthode. Renvoie le nom de la police représentée par l'objet actuel en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.drawing/font/get_name/

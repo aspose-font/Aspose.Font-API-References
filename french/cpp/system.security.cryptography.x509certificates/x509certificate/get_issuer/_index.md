@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer méthode"
-linktitle: "obtenir_Émetteur"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer method"
+linktitle: "get_Issuer"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer méthode. Obtient le nom de l'autorité de certification qui a émis le certificat X.509v3 en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer method. Obtient le nom de l'autorité de certification qui a émis le certificat X.509v3 en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/get_issuer/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/get_i
 ## X509Certificate::get_Issuer method
 
 
-Obtient le nom de l'autorité de certification qui a émis le certificat X-509v3.
+Obtient le nom de l'autorité de certification qui a émis le certificat X.509v3.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer() const

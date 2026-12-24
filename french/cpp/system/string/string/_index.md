@@ -1,6 +1,6 @@
 ---
 title: "Constructeur System::String::String"
-linktitle: "String"
+linktitle: "Chaîne"
 second_title: "Aspose.Font pour C++"
 description: "Constructeur System::String::String. Constructeur par défaut. Crée un objet chaîne considéré comme nul en C++."
 type: docs
@@ -63,7 +63,7 @@ System::String::String(const ArrayPtr<char16_t> &arr)
 ## String::String(const ArrayPtr\<char16_t\>\&, int, int) constructor
 
 
-Convertit une sous-plage d'un tableau de caractères en chaîne. Si les paramètres sont hors des limites du tableau, une chaîne vide est construite.
+Convertit une sous‑plage du tableau de caractères en chaîne. Si les paramètres sont hors des limites du tableau, une chaîne vide est construite.
 
 ```cpp
 System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
@@ -73,8 +73,8 @@ System::String::String(const ArrayPtr<char16_t> &arr, int offset, int len)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | const ArrayPtr\<char16_t\>\& | Tableau de caractères. |
-| décalage | int | Indice de début du sous‑tableau. |
-| len | int | Longueur du sous‑tableau. |
+| décalage | int | Indice de début du sous-tableau. |
+| len | int | Longueur du sous-tableau. |
 
 ## Voir aussi
 
@@ -94,7 +94,7 @@ System::String::String(const char *str, int length)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const char * | Pointeur [String](../) vers les données UTF8, peut être littéral ou tableau. |
+| str | const char * | [String](../) pointeur vers les données UTF8, peut être littéral ou tableau. |
 | longueur | int | Longueur explicite de la chaîne |
 
 ## Voir aussi
@@ -114,7 +114,7 @@ System::String::String(const char16_t *str, int length)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const char16_t * | Pointeur [String](../), peut être littéral ou tableau. |
+| str | const char16_t * | [String](../) pointeur, peut être littéral ou tableau. |
 | longueur | int | Longueur explicite de la chaîne |
 
 ## Voir aussi
@@ -125,7 +125,7 @@ System::String::String(const char16_t *str, int length)
 ## String::String(const char16_t *, int, int) constructor
 
 
-Construit une chaîne à partir d'un pointeur de chaîne de caractères à partir de la position de départ en utilisant la longueur.
+Construit une chaîne à partir d'un pointeur de chaîne de caractères depuis la position de départ en utilisant la longueur.
 
 ```cpp
 System::String::String(const char16_t *str, int start, int length)
@@ -134,9 +134,9 @@ System::String::String(const char16_t *str, int start, int length)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const char16_t * | Pointeur [String](../), peut être littéral ou tableau. |
-| début | int | Position de départ. |
-| length | int | Longueur [String](../). |
+| str | const char16_t * | [String](../) pointeur, peut être littéral ou tableau. |
+| start | int | Position de départ. |
+| length | int | Longueur de [String](../). |
 
 ## Voir aussi
 
@@ -182,6 +182,26 @@ System::String::String(const codeporting_icu::UnicodeString &str)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## String::String(const ReadOnlySpan\<char16_t\>\&) constructor
+
+
+Initialise une nouvelle instance de la classe [System.String](../) avec les caractères Unicode indiqués dans le span en lecture seule spécifié.
+
+```cpp
+System::String::String(const ReadOnlySpan<char16_t> &value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | const ReadOnlySpan\<char16_t\>\& | Un span en lecture seule de caractères Unicode. |
+
+## Voir aussi
+
+* Class [ReadOnlySpan](../../readonlyspan/)
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## String::String(const std::string\&) constructor
 
 
@@ -213,7 +233,7 @@ System::String::String(const std::u16string &str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const std::u16string\& | Chaîne utf16 à convertir en [String](../). |
+| str | const std::u16string\& | Chaîne Utf16 à convertir en [String](../). |
 
 ## Voir aussi
 
@@ -275,13 +295,12 @@ System::String::String(const String &str)
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) constructor
 
 
-Construit une chaîne à partir d'un pointeur de chaîne de caractères. Traite la chaîne pointée comme terminée par null en UTF8, calcule la longueur de la chaîne cible en fonction du caractère null.
+Construit une chaîne à partir d'un pointeur de chaîne de caractères. Considère la chaîne pointée comme terminée par null en UTF‑8, calcule la longueur de la chaîne cible en fonction du caractère null.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char>::value>::type *=nullptr)
@@ -300,7 +319,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) constructor
 
 
-Construit une chaîne à partir d'un pointeur de chaîne de caractères. Traite la chaîne pointée comme terminée par null, calcule la longueur de la chaîne cible en fonction du caractère null.
+Construit une chaîne à partir d'un pointeur de chaîne de caractères. Considère la chaîne pointée comme terminée par null, calcule la longueur de la chaîne cible en fonction du caractère null.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, char16_t>::value>::type *=nullptr)
@@ -319,7 +338,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) constructor
 
 
-Construit une chaîne à partir d'un pointeur de chaîne de caractères larges. Traite la chaîne pointée comme terminée par un caractère nul, calcule la longueur de la chaîne cible en fonction du caractère nul. La conversion depuis wchar_t est chronophage sur certaines plateformes, aucune conversion implicite n'est autorisée.
+Construit une chaîne à partir d'un pointeur de chaîne widecharacter. Considère la chaîne pointée comme terminée par null, calcule la longueur de la chaîne cible en fonction du caractère null. La conversion depuis wchar_t est chronophage sur certaines plateformes, donc aucune conversion implicite n'est autorisée.
 
 ```cpp
 template<typename T> System::String::String(const T &value, typename std::enable_if<IsStringPointer<T, wchar_t>::value>::type *=nullptr)
@@ -361,7 +380,7 @@ template<typename T> System::String::String(const T &value, typename std::enable
 ## String::String(const wchar_t *, int) constructor
 
 
-Construit une chaîne à partir d'un pointeur de chaîne de caractères larges et d'une longueur explicite. La conversion depuis wchar_t est chronophage sur certaines plateformes, aucune conversion implicite n'est autorisée.
+Construit une chaîne à partir d'un pointeur de chaîne widecharacter et d'une longueur explicite. La conversion depuis wchar_t est chronophage sur certaines plateformes, donc aucune conversion implicite n'est autorisée.
 
 ```cpp
 System::String::String(const wchar_t *str, int length)
@@ -370,7 +389,7 @@ System::String::String(const wchar_t *str, int length)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const wchar_t * | Pointeur [String](../), peut être littéral ou tableau. |
+| str | const wchar_t * | [String](../) pointeur, peut être littéral ou tableau. |
 | longueur | int | Longueur explicite de la chaîne |
 
 ## Voir aussi
@@ -381,7 +400,7 @@ System::String::String(const wchar_t *str, int length)
 ## String::String(const wchar_t, int) constructor
 
 
-Constructeur de remplissage. La conversion depuis wchar_t est chronophage sur certaines plateformes, aucune conversion implicite n'est autorisée.
+Constructeur de remplissage. La conversion depuis wchar_t est chronophage sur certaines plateformes, donc aucune conversion implicite n'est autorisée.
 
 ```cpp
 System::String::String(const wchar_t ch, int count=1)
@@ -410,18 +429,17 @@ System::String::String(String &&str) noexcept
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | String\&& | [String](../) dont les données sont déplacées. |
+| str | String\&& | [String](../) pour déplacer les données depuis. |
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) constructor
 
 
-Construit une chaîne à partir d'un littéral de chaîne. Considère le littéral comme une chaîne terminée par null en UTF8, calcule la longueur de la chaîne cible en fonction de la taille du littéral.
+Construit une chaîne à partir d'un littéral de chaîne. Considère le littéral comme une chaîne terminée par null en UTF‑8, calcule la longueur de la chaîne cible en fonction de la taille du littéral.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, char>::value>::type *=nullptr)
@@ -430,7 +448,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | T\& | Pointeur littéral [String](../). |
+| value | T\& | [String](../) pointeur littéral. |
 
 ## Voir aussi
 
@@ -449,7 +467,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | T\& | Pointeur littéral [String](../). |
+| value | T\& | [String](../) pointeur littéral. |
 
 ## Voir aussi
 
@@ -459,7 +477,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 ## String::String(T\&, typename std::enable_if\<IsStringLiteral\<T, wchar_t\>::value\>::type *) constructor
 
 
-Construit une chaîne à partir d'un littéral widestring. Considère le littéral comme une chaîne terminée par null, calcule la longueur de la chaîne cible en fonction de la taille du littéral. La conversion depuis wchar_t est chronophage sur certaines plates‑formes, donc aucune conversion implicite n'est autorisée.
+Construit une chaîne à partir d'un littéral widestring. Considère le littéral comme une chaîne terminée par null, calcule la longueur de la chaîne cible en fonction de la taille du littéral. La conversion depuis wchar_t est chronophage sur certaines plateformes, donc aucune conversion implicite n'est autorisée.
 
 ```cpp
 template<typename T> System::String::String(T &value, typename std::enable_if<IsStringLiteral<T, wchar_t>::value>::type *=nullptr)
@@ -468,7 +486,7 @@ template<typename T> System::String::String(T &value, typename std::enable_if<Is
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | T\& | Pointeur littéral [String](../). |
+| value | T\& | [String](../) pointeur littéral. |
 
 ## Voir aussi
 

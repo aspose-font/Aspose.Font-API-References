@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_Exists méthode"
+title: "Méthode System::IO::FileSystemInfo::get_Exists"
 linktitle: "get_Exists"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileSystemInfo::get_Exists méthode. Détermine si l'entité référencée par le chemin représenté par l'objet actuel existe dans C++."
+description: "Méthode System::IO::FileSystemInfo::get_Exists. Détermine si l'entité référencée par le chemin représenté par l'objet actuel existe dans C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/filesysteminfo/get_exists/

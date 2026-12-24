@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::MoveTo classe"
+title: "Aspose::Font::RenderingPath::MoveTo class"
 linktitle: "MoveTo"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::MoveTo classe. Représente l'opération MoveTo en C++."
+description: "Aspose::Font::RenderingPath::MoveTo class. Représente l'opération MoveTo en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.renderingpath/moveto/
@@ -27,7 +27,7 @@ class MoveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y](./get_y/)() const | Obtient la coordonnée y. |
 | [MoveTo](./moveto/)(double, double) | Initialise un nouvel objet [MoveTo](./). |
 | [Shift](./shift/)(double, double) override | Effectue un décalage selon les coordonnées x et y. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Transforme les coordonnées avec la matrice de transformation. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Transforme les coordonnées avec la matrice de transformation. |
 ## Voir aussi
 
 * Class [IPathSegment](../ipathsegment/)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::SecurityElement::get_Attributes"
+title: "System::Security::SecurityElement::get_Attributes méthode"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::SecurityElement::get_Attributes. Obtient les attributs de la balise en C++."
+description: "System::Security::SecurityElement::get_Attributes méthode. Obtient les attributs de la balise en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security/securityelement/get_attributes/

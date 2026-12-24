@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning méthode"
 linktitle: "get_Warning"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning méthode. Renvoie la valeur de l'en-tête ''Warning'' en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Warning méthode. Renvoie une valeur de l'en-tête ''Warning'' en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_warning/

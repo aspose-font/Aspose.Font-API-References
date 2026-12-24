@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::KeepAlive champ"
-linktitle: "MaintenirEnVie"
+linktitle: "GarderEnVie"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::KeepAlive champ. Le nom d'en-tête ''Keep-Alive'' en C++."
 type: docs

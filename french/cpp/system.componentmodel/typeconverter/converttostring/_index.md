@@ -2,7 +2,7 @@
 title: "Méthode System::ComponentModel::TypeConverter::ConvertToString"
 linktitle: "ConvertToString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::ComponentModel::TypeConverter::ConvertToString. Convertit un objet en chaîne en C++."
+description: "Méthode System::ComponentModel::TypeConverter::ConvertToString. Convertit un objet en chaîne de caractères en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.componentmodel/typeconverter/converttostring/
@@ -19,8 +19,8 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
-| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion d'objets. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
+| culture | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Culture à utiliser lors de la conversion des objets. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) à convertir. |
 
 ### ReturnValue
@@ -49,7 +49,7 @@ System::String System::ComponentModel::TypeConverter::ConvertToString(const Syst
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) information de contexte de conversion. |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) informations de contexte de conversion. |
 | value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) à convertir. |
 
 ### ReturnValue

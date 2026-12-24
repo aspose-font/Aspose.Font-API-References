@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaxpath/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaXPath::Ptr =  SharedPtr<XmlSchemaXPath>
+using System::Xml::Schema::XmlSchemaXPath::Ptr = SharedPtr<XmlSchemaXPath>
 ```
 
 ## Voir aussi

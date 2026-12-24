@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::CharacterRange::CharacterRange constructeur"
-linktitle: "PlageDeCaractères"
+title: "Constructeur System::Drawing::CharacterRange::CharacterRange"
+linktitle: "CharacterRange"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::CharacterRange::CharacterRange constructeur. Crée une nouvelle instance de la classe CharacterRange qui représente une plage vide en C++."
+description: "Constructeur System::Drawing::CharacterRange::CharacterRange. Crée une nouvelle instance de la classe CharacterRange qui représente une plage vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/characterrange/characterrange/
@@ -33,7 +33,7 @@ System::Drawing::CharacterRange::CharacterRange(int32_t first, int32_t length)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| premier | int32_t | La position dans une chaîne du premier caractère de la plage représentée par l'objet actuel |
+| premier | int32_t | La position dans une chaîne du premier caractère de la plage représentée par l'objet actuel. |
 | longueur | int32_t | Le nombre de caractères dans la plage |
 
 ## Voir aussi

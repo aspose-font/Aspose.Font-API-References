@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlprocessinginstruction/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlProcessingInstruction::Ptr =  SharedPtr<XmlProcessingInstruction>
+using System::Xml::XmlProcessingInstruction::Ptr = SharedPtr<XmlProcessingInstruction>
 ```
 
 ## Voir aussi

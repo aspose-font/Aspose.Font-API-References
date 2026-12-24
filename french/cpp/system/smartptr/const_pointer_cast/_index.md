@@ -10,7 +10,7 @@ url: /fr/cpp/system/smartptr/const_pointer_cast/
 ## SmartPtr::const_pointer_cast method
 
 
-Convertit le pointeur en un type différent en utilisant const_cast sur l’objet pointé.
+Convertit le pointeur en un type différent à l’aide de const_cast sur l’objet pointé.
 
 ```cpp
 template<class Y> SmartPtr<Y> System::SmartPtr<T>::const_pointer_cast() const
@@ -27,7 +27,6 @@ Pointeur de type modifié qui est toujours en mode partagé.
 
 ## Voir aussi
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

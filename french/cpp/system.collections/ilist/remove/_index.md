@@ -2,7 +2,7 @@
 title: "System::Collections::IList::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IList::Remove méthode. Supprime la première instance de l'élément spécifié de la liste en C++."
+description: "System::Collections::IList::Remove méthode. Supprime la première occurrence de l'élément spécifié de la liste en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections/ilist/remove/

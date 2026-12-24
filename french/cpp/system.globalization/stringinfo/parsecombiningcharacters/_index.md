@@ -2,7 +2,7 @@
 title: "Méthode System::Globalization::StringInfo::ParseCombiningCharacters"
 linktitle: "ParseCombiningCharacters"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::StringInfo::ParseCombiningCharacters. Obtient les index des caractères de base, des suppléments hauts et des caractères de contrôle en C++."
+description: "Méthode System::Globalization::StringInfo::ParseCombiningCharacters. Obtient les index des caractères de base, des suppléments élevés et des caractères de contrôle en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.globalization/stringinfo/parsecombiningcharacters/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/stringinfo/parsecombiningcharacters/
 ## StringInfo::ParseCombiningCharacters method
 
 
-Obtient les index des caractères de base, des substituts élevés et des caractères de contrôle.
+Obtient les index des caractères de base, des surrogates hautes et des caractères de contrôle.
 
 ```cpp
 static ArrayPtr<int> System::Globalization::StringInfo::ParseCombiningCharacters(const String &str)

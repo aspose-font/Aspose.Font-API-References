@@ -1,16 +1,16 @@
 ---
-title: "System::LockContext class"
+title: "classe System::LockContext"
 linktitle: "LockContext"
 second_title: "Aspose.Font pour C++"
-description: "System::LockContext class. Objet de garde implémentant l'instruction lock() de C# en C++."
+description: "Classe System::LockContext. Objet de garde implémentant l'instruction lock() de C# en C++."
 type: docs
-weight: 4300
+weight: 4700
 url: /fr/cpp/system/lockcontext/
 ---
 ## LockContext class
 
 
-Objet de garde implémentant l'instruction lock() de C#.
+Objet de garde implémentant l'instruction C# lock().
 
 ```cpp
 class LockContext

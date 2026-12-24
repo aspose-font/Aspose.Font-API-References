@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAttribute::XmlSchemaAttribute constructeur"
-linktitle: "AttributXmlSchema"
+linktitle: "XmlSchemaAttribute"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAttribute::XmlSchemaAttribute constructeur. Initialise une nouvelle instance de la classe XmlSchemaAttribute en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Parse de System::EnumValuesBase"
+title: "System::EnumValuesBase::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Parse de System::EnumValuesBase. Retourne un objet qui représente la valeur d'une constante d'énumération du type d'énumération spécifié avec le nom indiqué en C++."
+description: "System::EnumValuesBase::Parse méthode. Retourne un objet qui représente une valeur d'une constante d'énumération du type d'énumération spécifié avec le nom spécifié en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/enumvaluesbase/parse/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/enumvaluesbase/parse/
 ## EnumValuesBase::Parse method
 
 
-Renvoie un objet qui représente la valeur d’une constante d’énumération du type d’énumération spécifié avec le nom indiqué.
+Renvoie un objet qui représente la valeur d'une constante d'énumération du type d'énumération spécifié avec le nom spécifié.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, const String &str, bool ignoreCase)

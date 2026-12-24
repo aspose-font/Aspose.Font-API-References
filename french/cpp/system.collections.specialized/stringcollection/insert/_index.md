@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::Insert(int index, const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice où insérer la chaîne. |
+| index | int | [Index](../../../system/index/) dans lequel insérer la chaîne. |
 | valeur | const System::String\& | Valeur à insérer à la position spécifiée. |
 
 ## Voir aussi

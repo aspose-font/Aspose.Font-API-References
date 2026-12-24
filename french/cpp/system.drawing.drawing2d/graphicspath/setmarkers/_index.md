@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::SetMarkers méthode"
-linktitle: "DéfinirMarqueurs"
+linktitle: "SetMarkers"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::SetMarkers méthode. NON IMPLEMENTÉ en C++."
 type: docs

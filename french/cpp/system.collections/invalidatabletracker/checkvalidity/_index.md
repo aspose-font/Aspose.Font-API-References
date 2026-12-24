@@ -19,7 +19,7 @@ bool System::Collections::InvalidatableTracker::CheckValidity() const
 
 ### ReturnValue
 
-Vrai si l'état de l'objet suivi n'a pas changé, faux sinon.
+True si l'état de l'objet suivi n'a pas changé, false sinon.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontBBox classe"
+title: "Aspose::Font::FontBBox class"
 linktitle: "FontBBox"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::FontBBox classe. Représente la boîte englobante de la police (BBox) en C++."
+description: "Aspose::Font::FontBBox class. Représente la boîte englobante (BBox) de la police en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font/fontbbox/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/fontbbox/
 ## FontBBox class
 
 
-Représente la boîte englobante du [Font](../font/) (BBox).
+Représente la boîte englobante (BBox) du [Font](../font/).
 
 ```cpp
 class FontBBox : public System::Object

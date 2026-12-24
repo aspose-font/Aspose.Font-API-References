@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_Encoding méthode"
+title: "System::Xml::XmlParserContext::set_Encoding method"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlParserContext::set_Encoding méthode. Définit le type d'encodage en C++."
+description: "System::Xml::XmlParserContext::set_Encoding method. Définit le type d'encodage en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml/xmlparsercontext/set_encoding/

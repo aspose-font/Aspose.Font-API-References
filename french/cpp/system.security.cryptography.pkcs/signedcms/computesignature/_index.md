@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature méthode"
+title: "Méthode System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature"
 linktitle: "ComputeSignature"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature méthode. Crée une signature en C++."
+description: "Méthode System::Security::Cryptography::Pkcs::SignedCms::ComputeSignature. Crée une signature en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography.pkcs/signedcms/computesignature/

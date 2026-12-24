@@ -10,7 +10,7 @@ url: /fr/cpp/system/timespan/fromseconds/
 ## TimeSpan::FromSeconds method
 
 
-Retourne un nouvel objet [TimeSpan](../) qui représente l’intervalle spécifié.
+Retourne un nouvel objet [TimeSpan](../) qui représente l'intervalle spécifié.
 
 ```cpp
 static TimeSpan System::TimeSpan::FromSeconds(double value)
@@ -23,11 +23,10 @@ static TimeSpan System::TimeSpan::FromSeconds(double value)
 
 ### ReturnValue
 
-Un nouvel objet [TimeSpan](../) qui représente l’intervalle spécifié.
+Un nouvel objet [TimeSpan](../) qui représente l'intervalle spécifié.
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<KeyInfoClause>>> System::S
 
 ### ReturnValue
 
-Pointeur vers l'objet énumérateur nouvellement créé qui peut être utilisé pour parcourir l'objet interfacé.
+Pointeur vers l'objet énumérateur nouvellement créé qui peut être utilisé pour itérer à travers l'objet interfacé.
 
 ## Voir aussi
 

@@ -19,12 +19,12 @@ static bool System::Threading::ThreadPool::SetMaxThreads(int wt, int cpt)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| wt | int | Nombre maximal de threads de travail. |
+| wt | int | Nombre maximal de threads worker. |
 | cpt | int | Nombre maximal de threads [IO](../../../system.io/). |
 
 ### ReturnValue
 
-Vrai si les paramètres ont été acceptés, faux sinon.
+True si les paramètres ont été acceptés, false sinon.
 
 ## Voir aussi
 

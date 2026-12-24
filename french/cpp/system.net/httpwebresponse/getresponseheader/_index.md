@@ -19,7 +19,7 @@ String System::Net::HttpWebResponse::GetResponseHeader(String headerName)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| headerName | String | Le nom de l'en-tête. |
+| headerName | Chaîne | Le nom de l'en-tête. |
 
 ### ReturnValue
 

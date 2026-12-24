@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_IsDefaultPort méthode"
+title: "méthode System::Uri::get_IsDefaultPort"
 linktitle: "get_IsDefaultPort"
 second_title: "Aspose.Font pour C++"
-description: "System::Uri::get_IsDefaultPort méthode. Détermine si l'URI représenté par l'objet actuel possède le port par défaut pour le schéma de l'URI en C++."
+description: "Méthode System::Uri::get_IsDefaultPort. Détermine si l'URI représenté par l'objet actuel possède le port par défaut pour le schéma de l'URI en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system/uri/get_isdefaultport/

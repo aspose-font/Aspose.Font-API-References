@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::get_shared_count méthode"
+title: "Méthode System::SmartPtr::get_shared_count"
 linktitle: "get_shared_count"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::get_shared_count méthode. Obtient le nombre de pointeurs partagés existant vers l’objet référencé, y compris le courant. Vérifie que le pointeur actuel est en mode partagé en C++."
+description: "Méthode System::SmartPtr::get_shared_count. Obtient le nombre de pointeurs partagés existant vers l'objet référencé, y compris le pointeur actuel. Vérifie que le pointeur actuel est en mode partagé en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system/smartptr/get_shared_count/
@@ -19,7 +19,7 @@ int System::SmartPtr<T>::get_shared_count() const
 
 ### ReturnValue
 
-Nombre de pointeurs partagés existant vers l’objet référencé, le cas échéant. Si le pointeur est nul, renvoie 0.
+Nombre de pointeurs partagés existant vers l'objet référencé, le cas échéant. Si le pointeur est nul, renvoie 0.
 
 ## Voir aussi
 

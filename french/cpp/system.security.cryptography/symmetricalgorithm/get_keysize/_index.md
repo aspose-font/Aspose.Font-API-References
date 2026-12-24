@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize méthode"
+title: "Méthode System::Security::Cryptography::SymmetricAlgorithm::get_KeySize"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_KeySize méthode. Obtient la taille de la clé de l'opération cryptographique en C++."
+description: "Méthode System::Security::Cryptography::SymmetricAlgorithm::get_KeySize. Obtient la taille de la clé de l'opération cryptographique en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.security.cryptography/symmetricalgorithm/get_keysize/

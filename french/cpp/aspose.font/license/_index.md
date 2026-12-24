@@ -1,8 +1,8 @@
 ---
-title: "classe Aspose::Font::License"
+title: "Aspose::Font::License classe"
 linktitle: "License"
 second_title: "Aspose.Font pour C++"
-description: "classe Aspose::Font::License. Fournit des méthodes pour licencier le composant en C++."
+description: "Aspose::Font::License classe. Fournit des méthodes pour licencier le composant en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/aspose.font/license/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/license/
 ## License class
 
 
-Fournit des méthodes pour licencier le composant.
+Fournit des méthodes pour accorder une licence au composant.
 
 ```cpp
 class License : public System::Object
@@ -20,11 +20,11 @@ class License : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [get_Embedded](./get_embedded/)() const | Le numéro [License](./) a été ajouté en tant que ressource incorporée. |
+| [get_Embedded](./get_embedded/)() const | Le numéro de [License](./) a été ajouté en tant que ressource intégrée. |
 | [License](./license/)() | Initialise une nouvelle instance de cette classe. |
-| [set_Embedded](./set_embedded/)(bool) | Le numéro [License](./) a été ajouté en tant que ressource incorporée. |
-| [SetLicense](./setlicense/)(System::String) | Licence le composant. |
-| [SetLicense](./setlicense/)(System::SharedPtr\<System::IO::Stream\>) | Licence le composant. |
+| [set_Embedded](./set_embedded/)(bool) | Le numéro de [License](./) a été ajouté en tant que ressource intégrée. |
+| [SetLicense](./setlicense/)(const System::String\&) | Licence le composant. |
+| [SetLicense](./setlicense/)(const System::SharedPtr\<System::IO::Stream\>\&) | Licence le composant. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

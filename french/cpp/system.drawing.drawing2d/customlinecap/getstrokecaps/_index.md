@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps méthode"
 linktitle: "GetStrokeCaps"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps méthode. Obtient les caps de ligne de début et de fin du cap personnalisé représenté par l'objet actuel en C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps méthode. Récupère les caps de ligne de début et de fin du cap personnalisé représenté par l'objet actuel en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing.drawing2d/customlinecap/getstrokecaps/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/getstrokecaps/
 ## CustomLineCap::GetStrokeCaps method
 
 
-Obtient les caps de ligne de début et de fin du cap personnalisé représenté par l'objet actuel.
+Obtient les bouchons de ligne de début et de fin du bouchon personnalisé représenté par l'objet actuel.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps(LineCap &startCap, LineCap &endCap)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::CustomLineCap::GetStrokeCaps(LineCap &startCap,
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| startCap | LineCap\\& | L'argument de sortie ; contient le cap de départ |
-| endCap | LineCap\\& | L'argument de sortie ; contient le cap de fin |
+| startCap | LineCap\& | L'argument de sortie; contient le cap de départ |
+| endCap | LineCap\& | L'argument de sortie; contient le cap de fin |
 
 ## Voir aussi
 

@@ -20,7 +20,7 @@ enum class NumberStyles : int32_t
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun symbole non numérique. |
+| None | 0 | Aucun symbole non numérique. |
 | AllowLeadingWhite | 1 | Autoriser les espaces blancs en début. |
 | AllowTrailingWhite | 2 | Autoriser les espaces blancs en fin. |
 | AllowLeadingSign | 4 | Autoriser le signe en début. |
@@ -30,11 +30,11 @@ enum class NumberStyles : int32_t
 | AllowDecimalPoint | 32 | Autoriser le point décimal. |
 | AllowThousands | 64 | Autoriser les séparateurs de groupe. |
 | Nombre | n/a | Format de nombre composite par défaut. |
-| AllowExponent | 128 | Autoriser le signe d'exposant. |
-| Flottant | n/a | Format de nombre à virgule flottante par défaut. |
+| AllowExponent | 128 | Autoriser le signe exposant. |
+| Float | n/a | Format de nombre à virgule flottante par défaut. |
 | AllowCurrencySymbol | 256 | Autoriser le symbole monétaire. |
-| Monnaie | n/a | Format de devise par défaut. |
-| Tout | n/a | Autoriser tout spécificateur de format. |
+| Currency | n/a | Format de monnaie par défaut. |
+| Any | n/a | Autoriser tout spécificateur de format. |
 | AllowHexSpecifier | 512 | Autoriser les nombres hexadécimaux. |
 | HexNumber | n/a | Format de nombre hexadécimal par défaut. |
 

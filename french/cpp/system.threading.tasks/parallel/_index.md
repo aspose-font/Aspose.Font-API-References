@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Parallel classe"
-linktitle: "Parallel"
+title: "Classe System::Threading::Tasks::Parallel"
+linktitle: "Parallèle"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Parallel classe. Fournit un support pour les boucles parallèles et les régions en C++."
+description: "Classe System::Threading::Tasks::Parallel. Fournit un support pour les boucles et régions parallèles en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading.tasks/parallel/
@@ -20,8 +20,8 @@ class Parallel
 
 | Méthode | Description |
 | --- | --- |
-| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) | Exécute une opération foreach sur un IEnumerable dans laquelle les itérations peuvent s'exécuter en parallèle. |
-| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) | Exécute une opération foreach sur un IEnumerable dans laquelle les itérations peuvent s'exécuter en parallèle. |
+| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) | Exécute une opération foreach sur un IEnumerable dont les itérations peuvent s'exécuter en parallèle. |
+| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) | Exécute une opération foreach sur un IEnumerable dont les itérations peuvent s'exécuter en parallèle. |
 ## Remarques
 
 

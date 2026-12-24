@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::IXmlLineInfo::HasLineInfo"
+title: "System::Xml::IXmlLineInfo::HasLineInfo méthode"
 linktitle: "HasLineInfo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::IXmlLineInfo::HasLineInfo. Retourne une valeur indiquant si la classe peut renvoyer des informations de ligne en C++."
+description: "System::Xml::IXmlLineInfo::HasLineInfo méthode. Retourne une valeur indiquant si la classe peut retourner des informations de ligne en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/ixmllineinfo/haslineinfo/

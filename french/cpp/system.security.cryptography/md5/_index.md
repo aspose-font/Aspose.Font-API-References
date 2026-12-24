@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::MD5 classe"
+title: "System::Security::Cryptography::MD5 class"
 linktitle: "MD5"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::MD5 classe. Algorithme de hachage MD5. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "System::Security::Cryptography::MD5 class. Algorithme de hachage MD5. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne jamais créer d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.security.cryptography/md5/

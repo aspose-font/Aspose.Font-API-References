@@ -1,8 +1,8 @@
 ---
-title: "Méthode GetDecoder de System::Text::UTF7Encoding"
+title: "System::Text::UTF7Encoding::GetDecoder méthode"
 linktitle: "GetDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Méthode GetDecoder de System::Text::UTF7Encoding. Obtient un décodeur qui transmet les requêtes à cet objet en C++."
+description: "System::Text::UTF7Encoding::GetDecoder méthode. Obtient un décodeur qui transmet les requêtes à cet objet en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.text/utf7encoding/getdecoder/

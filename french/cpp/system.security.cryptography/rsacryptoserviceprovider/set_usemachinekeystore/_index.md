@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore méthode"
 linktitle: "set_UseMachineKeyStore"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore méthode. Définit si la clé persiste dans le magasin de la machine au lieu du magasin de l'utilisateur en C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::set_UseMachineKeyStore méthode. Définit si la clé persiste dans le magasin machine au lieu du magasin utilisateur en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.security.cryptography/rsacryptoserviceprovider/set_usemachinekeystore/
@@ -19,7 +19,7 @@ static void System::Security::Cryptography::RSACryptoServiceProvider::set_UseMac
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | bool | Vrai si la clé doit être persistée dans le magasin de la machine, faux si elle doit être persistée dans le magasin de l'utilisateur. |
+| valeur | bool | Vrai si la clé doit être persistée dans le magasin de la machine, faux si elle doit être persistée dans le magasin de l’utilisateur. |
 
 ## Voir aussi
 

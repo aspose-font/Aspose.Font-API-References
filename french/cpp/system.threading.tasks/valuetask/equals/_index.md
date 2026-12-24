@@ -19,11 +19,11 @@ bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Objec
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | L'objet à comparer avec cette instance. |
+| obj | System::SharedPtr\<System::Object\> | L’objet à comparer avec cette instance. |
 
 ### ReturnValue
 
-bool Vrai si l'objet est un [ValueTask](../) et égal à cette instance ; sinon, false.
+bool True si l’objet est un [ValueTask](../) et égal à cette instance ; sinon, false.
 
 ## Voir aussi
 
@@ -48,11 +48,10 @@ bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
 
 ### ReturnValue
 
-bool Vrai si les instances sont égales ; sinon, false.
+bool True si les instances sont égales ; sinon, false.
 
 ## Voir aussi
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

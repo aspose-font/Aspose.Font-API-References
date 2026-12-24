@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::ViaHeaderValue::GetViaLength"
-linktitle: "ObtenirLongueurVia"
+title: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength méthode"
+linktitle: "GetViaLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::ViaHeaderValue::GetViaLength. Convertit une chaîne passée depuis l’index spécifié en une instance de la classe ViaHeaderValue en C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::GetViaLength méthode. Convertit une chaîne passée depuis l'index spécifié en une instance de la classe ViaHeaderValue en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.http.headers/viaheadervalue/getvialength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/viaheadervalue/getvialength/
 ## ViaHeaderValue::GetViaLength method
 
 
-Convertit une chaîne passée depuis l’index spécifié en une instance de la classe [ViaHeaderValue](../).
+Convertit une chaîne passée depuis l'index spécifié en une instance de la classe [ViaHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::ViaHeaderValue::GetViaLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -19,19 +19,18 @@ static int32_t System::Net::Http::Headers::ViaHeaderValue::GetViaLength(String i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 | parsedValue | System::SharedPtr\<Object\>\& | Une instance où un objet analysé sera assigné. |
 
 ### ReturnValue
 
-Renvoie la longueur d'une sous-chaîne analysée, sinon 0.
+Retourne la longueur d'une sous-chaîne analysée, sinon 0.
 
 ## Voir aussi
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

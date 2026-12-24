@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::InvokeCompletedEventArgs classe"
 linktitle: "InvokeCompletedEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::InvokeCompletedEventArgs classe. Une instance de cette classe est transmise comme argument au délégué InvokeCompletedEventHandler. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la passer aux fonctions en tant qu'argument en C++."
+description: "System::Web::Services::Protocols::InvokeCompletedEventArgs classe. Une instance de cette classe est transmise en argument au délégué InvokeCompletedEventHandler. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en argument en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.web.services.protocols/invokecompletedeventargs/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.protocols/invokecompletedeventargs/
 ## InvokeCompletedEventArgs class
 
 
-Une instance de cette classe est transmise comme argument au délégué InvokeCompletedEventHandler. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la passer aux fonctions en tant qu'argument.
+Une instance de cette classe est transmise en argument au délégué InvokeCompletedEventHandler. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en argument.
 
 ```cpp
 class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEventArgs
@@ -26,7 +26,7 @@ class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEv
 
 | Champ | Description |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé "vide" [EventArgs](../../system/eventargs/) (pointeur nul). |
+| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé « vide » [EventArgs](../../system/eventargs/) (pointeur nul). |
 ## Voir aussi
 
 * Class [AsyncCompletedEventArgs](../../system.componentmodel/asynccompletedeventargs/)

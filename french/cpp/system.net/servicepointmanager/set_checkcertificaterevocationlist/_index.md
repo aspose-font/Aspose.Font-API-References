@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/set_checkcertificaterevocationlist/
 ## ServicePointManager::set_CheckCertificateRevocationList method
 
 
-Définit une valeur indiquant si le certificat doit être vérifié par rapport à la liste de révocation de l’autorité de certification.
+Définit une valeur indiquant si le certificat doit être vérifié par rapport à la liste de révocation de l'autorité de certification.
 
 ```cpp
 static void System::Net::ServicePointManager::set_CheckCertificateRevocationList(bool value)

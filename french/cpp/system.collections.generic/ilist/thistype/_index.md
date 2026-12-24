@@ -4,7 +4,7 @@ linktitle: "ThisType"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IList::ThisType typedef. Ce type en C++."
 type: docs
-weight: 800
+weight: 900
 url: /fr/cpp/system.collections.generic/ilist/thistype/
 ---
 ## ThisType typedef

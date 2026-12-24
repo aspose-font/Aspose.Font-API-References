@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebResponse::HttpWebResponse constructeur"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebResponse::HttpWebResponse constructeur. Crée une nouvelle instance en C++."
+description: "System::Net::HttpWebResponse::HttpWebResponse constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/httpwebresponse/httpwebresponse/

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Web::Services::Protocols::SoapMessage::CollectHeaders"
+title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders méthode"
 linktitle: "CollectHeaders"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Web::Services::Protocols::SoapMessage::CollectHeaders. Définit la collection interne des en-têtes SOAP en C++."
+description: "System::Web::Services::Protocols::SoapMessage::CollectHeaders méthode. Définit la collection interne des en-têtes SOAP en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.web.services.protocols/soapmessage/collectheaders/
@@ -19,14 +19,13 @@ void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::Share
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| target | System::SharedPtr\<Object\> | L’objet à partir duquel récupérer les en-têtes SOAP. |
-| headers | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Une collection d’en-têtes à partir de laquelle la collection interne sera remplie. |
-| direction | SoapHeaderDirection | La direction de l'en-tête SOAP. |
+| target | System::SharedPtr\<Object\> | L'objet à partir duquel obtenir les en-têtes SOAP. |
+| en-têtes | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Une collection d'en-têtes à partir de laquelle la collection interne sera remplie. |
+| direction | SoapHeaderDirection | La direction de l’en-tête SOAP. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapMessage](../)

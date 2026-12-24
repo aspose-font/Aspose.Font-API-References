@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath méthode"
+title: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath method"
 linktitle: "RenderIndependentGlyphPath"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath méthode. Rend le glyphe en utilisant un chemin de glyphe indépendant. La famille de fonctions RenderGlyph() modifie le chemin du glyphe lors du rendu. Cela entraîne la nécessité de recharger ce glyphe à nouveau. Cette fonction utilise une copie du chemin du glyphe et ne modifie pas le chemin original, de sorte que le même glyphe puisse être réutilisé plusieurs fois. Cette version de la fonction est destinée à être utilisée avec un cache de glyphes en C++."
+description: "Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath method. Rend le glyphe en utilisant un chemin de glyphe indépendant. La famille de fonctions RenderGlyph() modifie le chemin du glyphe lors du rendu. Cela entraîne la nécessité de recharger ce glyphe à nouveau. Cette fonction utilise une copie du chemin du glyphe et ne modifie pas le chemin du glyphe original, de sorte que le même glyphe puisse être réutilisé plusieurs fois. Cette version de la fonction est destinée à être utilisée avec le cache de glyphes en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.renderers/iglyphrenderer/renderindependentglyphpath/
@@ -10,19 +10,19 @@ url: /fr/cpp/aspose.font.renderers/iglyphrenderer/renderindependentglyphpath/
 ## IGlyphRenderer::RenderIndependentGlyphPath method
 
 
-Rend le glyphe en utilisant un chemin de glyphe indépendant. La famille de fonctions [RenderGlyph()](../renderglyph/) modifie le chemin du glyphe lors du rendu. Cela entraîne la nécessité de recharger ce glyphe à nouveau. Cette fonction utilise une copie du chemin du glyphe et ne modifie pas le chemin original du glyphe, de sorte que le même glyphe puisse être réutilisé plusieurs fois. Cette version de la fonction est destinée à être utilisée avec un cache de glyphes.
+Rend le glyphe en utilisant un chemin de glyphe indépendant. La famille de fonctions [RenderGlyph()](../renderglyph/) modifie le chemin du glyphe lors du rendu. Cela entraîne la nécessité de recharger ce glyphe à nouveau. Cette fonction utilise une copie du chemin du glyphe et ne modifie pas le chemin du glyphe original, de sorte que le même glyphe puisse être réutilisé plusieurs fois. Cette version de la fonction est destinée à être utilisée avec un cache de glyphes.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<Glyphs::Glyph> glyph, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderIndependentGlyphPath(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<Glyphs::Glyph> &glyph, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| police | System::SharedPtr\<IFont\> | La police qui contient le glyphe. |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Indice de glyphe physique dans la police. Notez que ce n'est pas un Unicode. |
-| glyphe | System::SharedPtr\<Glyphs::Glyph\> | Glyphe à rendre. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrice appliquée aux coordonnées du glyphe. |
+| font | const System::SharedPtr\<IFont\>\& | La police qui contient le glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Indice physique du glyphe dans la police. Notez que ce n'est pas un unicode. |
+| glyphe | const System::SharedPtr\<Glyphs::Glyph\>\& | Glyphe à rendre. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrice appliquée aux coordonnées du glyphe. |
 
 ## Voir aussi
 

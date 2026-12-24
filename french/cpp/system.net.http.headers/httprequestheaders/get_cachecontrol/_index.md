@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl méthode"
+title: "Méthode System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl"
 linktitle: "get_CacheControl"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl méthode. Obtient une valeur de l'en-tête ''Cache-Control'' en C++."
+description: "Méthode System::Net::Http::Headers::HttpRequestHeaders::get_CacheControl. Obtient une valeur de l'en-tête ''Cache-Control'' en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_cachecontrol/

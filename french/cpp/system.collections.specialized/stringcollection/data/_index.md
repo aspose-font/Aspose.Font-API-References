@@ -39,7 +39,7 @@ const std::vector<System::String> & System::Collections::Specialized::StringColl
 
 ### ReturnValue
 
-Référence constante à la structure de données interne.
+Référence const à la structure de données interne.
 
 ## Voir aussi
 

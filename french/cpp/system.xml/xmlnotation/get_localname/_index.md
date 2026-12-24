@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::get_LocalName"
+title: "System::Xml::XmlNotation::get_LocalName méthode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::get_LocalName. Retourne le nom du nœud actuel sans le préfixe d'espace de noms en C++."
+description: "System::Xml::XmlNotation::get_LocalName méthode. Retourne le nom du nœud actuel sans le préfixe d'espace de noms en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlnotation/get_localname/

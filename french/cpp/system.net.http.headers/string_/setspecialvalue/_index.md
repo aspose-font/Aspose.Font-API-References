@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::SetSpecialValue méthode"
-linktitle: "DéfinirValeurSpéciale"
+linktitle: "SetSpecialValue"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode SetSpecialValue de la classe System::Net::Http::Headers::HttpHeaderValueCollection< System::String > en C++."
 type: docs

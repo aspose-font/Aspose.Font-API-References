@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Net::WebRequest::set_Credentials"
+title: "System::Net::WebRequest::set_Credentials méthode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Net::WebRequest::set_Credentials. Définit les informations d'authentification associées à la requête en cours en C++."
+description: "System::Net::WebRequest::set_Credentials méthode. Définit les informations d'authentification associées à la requête actuelle en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.net/webrequest/set_credentials/

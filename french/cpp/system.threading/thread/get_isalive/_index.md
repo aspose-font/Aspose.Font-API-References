@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/thread/get_isalive/
 ## Thread::get_IsAlive method
 
 
-Vérifie si le thread est actif.
+Vérifie si le thread est vivant.
 
 ```cpp
 bool System::Threading::Thread::get_IsAlive()
@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsAlive()
 
 ### ReturnValue
 
-Vrai si le thread s'exécute ou se joint, faux sinon.
+Vrai si le thread s'exécute ou est joint, faux sinon.
 
 ## Voir aussi
 

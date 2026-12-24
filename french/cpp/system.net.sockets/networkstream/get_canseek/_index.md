@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/networkstream/get_canseek/
 ## NetworkStream::get_CanSeek method
 
 
-Détermine si le flux prend en charge le repositionnement.
+Détermine si le flux prend en charge le positionnement.
 
 ```cpp
 bool System::Net::Sockets::NetworkStream::get_CanSeek() const override

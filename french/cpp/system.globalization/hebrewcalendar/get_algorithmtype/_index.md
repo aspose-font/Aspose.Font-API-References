@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::get_AlgorithmType"
+title: "System::Globalization::HebrewCalendar::get_AlgorithmType méthode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::get_AlgorithmType. Obtient le type d'algorithme en C++."
+description: "System::Globalization::HebrewCalendar::get_AlgorithmType méthode. Obtient le type d'algorithme en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/hebrewcalendar/get_algorithmtype/

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::WebRequestMethods::Http::Http"
+title: "System::Net::WebRequestMethods::Http::Http constructeur"
 linktitle: "Http"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::WebRequestMethods::Http::Http. Le constructeur par défaut supprimé en C++."
+description: "System::Net::WebRequestMethods::Http::Http constructeur. Le constructeur par défaut supprimé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/webrequestmethods/http/http/

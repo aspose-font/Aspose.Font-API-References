@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::WWWAuthenticate champ"
-linktitle: "AuthentificationWWW"
+linktitle: "WWWAuthenticate"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::WWWAuthenticate champ. Le nom d'en-tête ''WWW-Authenticate'' en C++."
 type: docs

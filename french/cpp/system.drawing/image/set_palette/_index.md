@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Drawing::Image::set_Palette"
+title: "System::Drawing::Image::set_Palette méthode"
 linktitle: "set_Palette"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Image::set_Palette. Définit la palette de couleurs utilisée par l'image représentée par l'objet actuel en C++."
+description: "System::Drawing::Image::set_Palette méthode. Définit la palette de couleurs utilisée par l'image représentée par l'objet actuel en C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /fr/cpp/system.drawing/image/set_palette/
 ---
 ## Image::set_Palette method

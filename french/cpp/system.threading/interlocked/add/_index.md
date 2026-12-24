@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Interlocked::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Interlocked::Add méthode. Augmente la valeur de façon atomique en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/interlocked/add/
 ## Interlocked::Add(int32_t\&, int32_t) method
 
 
-Augmente la valeur de façon atomique.
+Augmente la valeur de manière atomique.
 
 ```cpp
 static int32_t System::Threading::Interlocked::Add(int32_t &location1, int32_t value)
@@ -34,7 +34,7 @@ Valeur de la variable immédiatement après son incrémentation.
 ## Interlocked::Add(int64_t\&, int64_t) method
 
 
-Augmente la valeur de façon atomique.
+Augmente la valeur de manière atomique.
 
 ```cpp
 static int64_t System::Threading::Interlocked::Add(int64_t &location1, int64_t value)

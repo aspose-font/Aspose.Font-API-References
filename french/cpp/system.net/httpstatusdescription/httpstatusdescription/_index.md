@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpStatusDescription::HttpStatusDescription constructeur"
+title: "Constructeur System::Net::HttpStatusDescription::HttpStatusDescription"
 linktitle: "HttpStatusDescription"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpStatusDescription::HttpStatusDescription constructeur. Le constructeur par défaut supprimé en C++."
+description: "Constructeur System::Net::HttpStatusDescription::HttpStatusDescription. Le constructeur par défaut supprimé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/httpstatusdescription/httpstatusdescription/

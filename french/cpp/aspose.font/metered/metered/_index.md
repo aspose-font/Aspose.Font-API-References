@@ -1,8 +1,8 @@
 ---
-title: "Constructeur Aspose::Font::Metered::Metered"
-linktitle: "Mesuré"
+title: "Aspose::Font::Metered::Metered constructeur"
+linktitle: "Metered"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur Aspose::Font::Metered::Metered. Initialise une nouvelle instance de cette classe en C++."
+description: "Aspose::Font::Metered::Metered constructeur. Initialise une nouvelle instance de cette classe en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/metered/metered/

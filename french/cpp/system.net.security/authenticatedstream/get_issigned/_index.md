@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::AuthenticatedStream::get_IsSigned"
+title: "System::Net::Security::AuthenticatedStream::get_IsSigned méthode"
 linktitle: "get_IsSigned"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::AuthenticatedStream::get_IsSigned. Retourne une valeur qui indique si les données envoyées via ce flux sont signées en C++."
+description: "System::Net::Security::AuthenticatedStream::get_IsSigned méthode. Renvoie une valeur qui indique si les données envoyées via ce flux sont signées en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.security/authenticatedstream/get_issigned/

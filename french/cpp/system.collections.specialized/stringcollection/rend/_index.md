@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/stringcollection/rend/
 ## StringCollection::rend() const method
 
 
-Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère, tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::rend(
 
 ### ReturnValue
 
-Un itérateur pointant vers l'élément théorique précédant le premier élément du conteneur const-qualifié.
+Un itérateur pointant vers l'élément théorique précédant le premier élément du conteneur const‑qualifié.
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ Un itérateur pointant vers l'élément théorique précédant le premier élém
 ## StringCollection::rend() method
 
 
-Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère, tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 reverse_iterator System::Collections::Specialized::StringCollection::rend() noexcept

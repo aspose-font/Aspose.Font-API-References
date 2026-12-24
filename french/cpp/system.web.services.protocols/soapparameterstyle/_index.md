@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapParameterStyle enum"
 linktitle: "SoapParameterStyle"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapParameterStyle enum. Énumère les formats des paramètres dans un message SOAP en C++."
+description: "System::Web::Services::Protocols::SoapParameterStyle enum. Enumère les formats des paramètres dans un message SOAP en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.web.services.protocols/soapparameterstyle/

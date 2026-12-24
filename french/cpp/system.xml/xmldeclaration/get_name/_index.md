@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDeclaration::get_Name"
+title: "System::Xml::XmlDeclaration::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDeclaration::get_Name. Retourne le nom qualifié du nœud en C++."
+description: "System::Xml::XmlDeclaration::get_Name méthode. Retourne le nom qualifié du nœud en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmldeclaration/get_name/

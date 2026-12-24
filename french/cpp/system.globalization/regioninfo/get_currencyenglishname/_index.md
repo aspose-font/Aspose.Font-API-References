@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_CurrencyEnglishName méthode"
 linktitle: "get_CurrencyEnglishName"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::RegionInfo::get_CurrencyEnglishName méthode. Obtient le nom anglais de la devise en C++."
+description: "System::Globalization::RegionInfo::get_CurrencyEnglishName méthode. Obtient le nom anglais de la monnaie en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/regioninfo/get_currencyenglishname/
@@ -19,7 +19,7 @@ virtual String System::Globalization::RegionInfo::get_CurrencyEnglishName() cons
 
 ### ReturnValue
 
-Nom de la devise.
+Nom de la monnaie.
 
 ## Voir aussi
 

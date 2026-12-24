@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::Remove(const SharedPtr<LinkedL
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | const SharedPtr\<LinkedListNode\<T\>\>\& | Nœud à supprimer. |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | Nœud à supprimer. |
 
 ## Voir aussi
 
@@ -31,7 +31,7 @@ void System::Collections::Generic::LinkedList<T>::Remove(const SharedPtr<LinkedL
 ## LinkedList::Remove(const T\&) method
 
 
-Supprime la première occurrence de **element** spécifié de la liste.
+Supprime la première occurrence de l'**element** spécifié de la liste.
 
 ```cpp
 bool System::Collections::Generic::LinkedList<T>::Remove(const T &element) override
@@ -40,7 +40,7 @@ bool System::Collections::Generic::LinkedList<T>::Remove(const T &element) overr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à supprimer. |
+| element | const T\& | Élément à supprimer. |
 
 ### ReturnValue
 

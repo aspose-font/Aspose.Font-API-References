@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Cff::CffFont::get_FontType méthode"
-linktitle: "obtenir_TypeDePolice"
+linktitle: "get_FontType"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Cff::CffFont::get_FontType méthode. Obtient le type de police. Retourne la valeur FontType.CFF en C++."
 type: docs

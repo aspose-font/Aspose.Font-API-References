@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::Compare"
+title: "System::DateTimeOffset::Compare méthode"
 linktitle: "Compare"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::Compare. Compare deux objets DateTimeOffset en C++."
+description: "System::DateTimeOffset::Compare méthode. Compare deux objets DateTimeOffset en C++."
 type: docs
 weight: 4900
 url: /fr/cpp/system/datetimeoffset/compare/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/compare/
 ## DateTimeOffset::Compare method
 
 
-Compare deux objets [DateTimeOffset](../).
+Compare deux [DateTimeOffset](../) objets.
 
 ```cpp
 static int System::DateTimeOffset::Compare(const DateTimeOffset &first, const DateTimeOffset &second)
@@ -28,7 +28,6 @@ static int System::DateTimeOffset::Compare(const DateTimeOffset &first, const Da
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

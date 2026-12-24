@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::Xsl::IXsltContextFunction::get_Maxargs"
 linktitle: "get_Maxargs"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Xsl::IXsltContextFunction::get_Maxargs. Retourne le nombre maximal d'arguments pour la fonction. Cela permet à l'utilisateur de différencier les fonctions surchargées en C++."
+description: "Méthode System::Xml::Xsl::IXsltContextFunction::get_Maxargs. Retourne le nombre maximal d’arguments pour la fonction. Cela permet à l’utilisateur de différencier les fonctions surchargées en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.xsl/ixsltcontextfunction/get_maxargs/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::Xsl::IXsltContextFunction::get_Maxargs()=0
 
 ### ReturnValue
 
-Le nombre maximal d'arguments pour la fonction.
+Le nombre maximal d’arguments pour la fonction.
 
 ## Voir aussi
 

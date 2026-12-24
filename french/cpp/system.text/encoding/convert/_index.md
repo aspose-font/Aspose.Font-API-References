@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoding::Convert"
-linktitle: "Convert"
+title: "System::Text::Encoding::Convert method"
+linktitle: "Convertir"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoding::Convert. Convertit des octets entre deux encodages en C++."
+description: "System::Text::Encoding::Convert method. Convertit les octets entre deux encodages en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.text/encoding/convert/

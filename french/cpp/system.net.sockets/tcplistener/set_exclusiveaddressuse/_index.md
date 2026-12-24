@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/tcplistener/set_exclusiveaddressuse/
 ## TcpListener::set_ExclusiveAddressUse method
 
 
-Définit une valeur qui indique si l'instance actuelle autorise un seul client à utiliser un port.
+Définit une valeur indiquant si l'instance actuelle autorise un seul client à utiliser un port.
 
 ```cpp
 void System::Net::Sockets::TcpListener::set_ExclusiveAddressUse(bool value)

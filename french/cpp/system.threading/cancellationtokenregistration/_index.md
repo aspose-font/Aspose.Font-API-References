@@ -2,9 +2,9 @@
 title: "Classe System::Threading::CancellationTokenRegistration"
 linktitle: "CancellationTokenRegistration"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::CancellationTokenRegistration. Représente un enregistrement pour un rappel de jeton d'annulation en C++."
+description: "Classe System::Threading::CancellationTokenRegistration. Représente un enregistrement pour un rappel de jeton d’annulation en C++."
 type: docs
-weight: 300
+weight: 400
 url: /fr/cpp/system.threading/cancellationtokenregistration/
 ---
 ## CancellationTokenRegistration class
@@ -20,12 +20,12 @@ class CancellationTokenRegistration
 
 | Méthode | Description |
 | --- | --- |
-| [Dispose](./dispose/)() | Libère l'enregistrement et supprime le rappel du [CancellationTokenSource](../cancellationtokensource/) associé. Après l'appel de cette méthode, le rappel enregistré ne sera plus invoqué lorsque le [CancellationTokenSource](../cancellationtokensource/) associé sera annulé. |
+| [Dispose](./dispose/)() | Libère l’enregistrement et supprime le rappel du [CancellationTokenSource](../cancellationtokensource/) associé. Après l’appel de cette méthode, le rappel enregistré ne sera plus invoqué lorsque le [CancellationTokenSource](../cancellationtokensource/) associé sera annulé. |
 ## Remarques
 
 
-Cette classe permet la désinscription d'un rappel d'un jeton d'annulation. Lorsqu'elle est libérée, elle supprime le rappel du [CancellationTokenSource](../cancellationtokensource/) associé.
-Cette classe ne doit pas être créée directement - elle est renvoyée par les méthodes d'enregistrement du [CancellationToken](../cancellationtoken/).
+Cette classe permet la désinscription d'un rappel d'un jeton d'annulation. Lorsqu'elle est éliminée, elle supprime le rappel du [CancellationTokenSource](../cancellationtokensource/) associé.
+Cette classe ne doit pas être créée directement - elle est retournée par les méthodes d'enregistrement de [CancellationToken](../cancellationtoken/).
 
 ## Voir aussi
 

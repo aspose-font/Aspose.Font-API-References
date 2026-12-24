@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate champ"
-linktitle: "AuthentifierProxy"
+linktitle: "ProxyAuthenticate"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ProxyAuthenticate champ. Le nom d'en-tête ''Proxy-Authenticate'' en C++."
 type: docs

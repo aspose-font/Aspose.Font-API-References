@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Crimson méthode"
-linktitle: "get_Cramoisi"
+linktitle: "get_Crimson"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Crimson méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFDC143C en C++."
 type: docs

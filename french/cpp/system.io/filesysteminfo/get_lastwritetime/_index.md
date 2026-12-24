@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::get_LastWriteTime méthode"
+title: "Méthode System::IO::FileSystemInfo::get_LastWriteTime"
 linktitle: "get_LastWriteTime"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileSystemInfo::get_LastWriteTime méthode. Retourne l'heure de dernière écriture de l'entité représentée par l'objet actuel en heure locale dans C++."
+description: "Méthode System::IO::FileSystemInfo::get_LastWriteTime. Retourne l'heure de dernière écriture de l'entité représentée par l'objet actuel en heure locale dans C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.io/filesysteminfo/get_lastwritetime/

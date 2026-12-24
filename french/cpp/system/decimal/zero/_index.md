@@ -1,6 +1,6 @@
 ---
 title: "System::Decimal::Zero champ"
-linktitle: "Zero"
+linktitle: "Zéro"
 second_title: "Aspose.Font pour C++"
 description: "System::Decimal::Zero champ. Représente le nombre 0 en C++."
 type: docs

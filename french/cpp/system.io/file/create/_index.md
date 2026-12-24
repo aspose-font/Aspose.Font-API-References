@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Create méthode"
-linktitle: "Créer"
+title: "méthode System::IO::File::Create"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::Create méthode. Crée un nouveau fichier (ou écrase un existant) et l'ouvre en accès lecture/écriture en utilisant la taille de tampon et les options spécifiées en C++."
+description: "Méthode System::IO::File::Create. Crée un nouveau fichier (ou écrase un existant) et l'ouvre en accès lecture/écriture en utilisant la taille de tampon et les options spécifiées en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.io/file/create/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/create/
 ## File::Create method
 
 
-Crée un nouveau fichier (ou écrase l'existant) et l'ouvre en accès lecture/écriture en utilisant la taille de tampon et les options spécifiées.
+Crée un nouveau fichier (ou écrase l'existant) et l'ouvre en accès lecture‑écriture en utilisant la taille de tampon et les options spécifiées.
 
 ```cpp
 static FileStreamPtr System::IO::File::Create(const String &path, int32_t bufferSize=DefaultBufferSize, FileOptions options=FileOptions::None)

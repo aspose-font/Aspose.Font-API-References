@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt64 méthode"
+title: "Méthode System::Runtime::InteropServices::Marshal::WriteInt64"
 linktitle: "WriteInt64"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt64 méthode. Écrit un long en mémoire en C++."
+description: "Méthode System::Runtime::InteropServices::Marshal::WriteInt64. Écrit un long dans la mémoire en C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /fr/cpp/system.runtime.interopservices/marshal/writeint64/
 ---
 ## Marshal::WriteInt64 method
 
 
-Écrit un long en mémoire.
+Écrit un entier long en mémoire.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, int offset, int64_t value)
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | IntPtr | Tampon mémoire. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tampon. |
 | décalage | int | Décalage vers le tampon mémoire. |
 | valeur | int64_t | à écrire. |
 

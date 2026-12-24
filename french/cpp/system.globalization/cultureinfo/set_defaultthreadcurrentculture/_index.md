@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture."
+title: "Méthode System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture"
 linktitle: "set_DefaultThreadCurrentCulture"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture. Définit la culture par défaut dans le domaine d'application actuel en C++."
@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const CultureInfoPtr\& | Objet de culture. |
+| valeur | const CultureInfoPtr\& | Objet Culture. |
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/stringinfo/substringbytextelements/
 ## StringInfo::SubstringByTextElements(int) const method
 
 
-Obtient la sous-chaîne d'éléments de texte à partir de l'élément de texte spécifié jusqu'au dernier élément de texte.
+Obtient la sous-chaîne des éléments de texte depuis l'élément de texte spécifié jusqu'au dernier élément de texte.
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element) const
@@ -19,7 +19,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| starting_text_element | int | Index d'un élément de texte. |
+| starting_text_element | int | [Index](../../../system/index/) d'un élément de texte. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ Sous-chaîne d'éléments de texte.
 ## StringInfo::SubstringByTextElements(int, int) const method
 
 
-Obtient la sous-chaîne d'éléments de texte à partir de l'élément de texte spécifié jusqu'au nombre spécifié d'éléments de texte.
+Obtient la sous-chaîne des éléments de texte depuis l'élément de texte spécifié jusqu'au nombre spécifié d'éléments de texte.
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element, int length_in_text_elements) const
@@ -43,7 +43,7 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| starting_text_element | int | Index d'un élément de texte. |
+| starting_text_element | int | [Index](../../../system/index/) d'un élément de texte. |
 | length_in_text_elements | int | Nombre d'éléments de texte. |
 
 ### ReturnValue

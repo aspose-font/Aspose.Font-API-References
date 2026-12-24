@@ -1,5 +1,5 @@
 ---
-title: "Champ System::Web::Services::Soap::SoapContentType"
+title: "System::Web::Services::Soap::SoapContentType champ"
 linktitle: "SoapContentType"
 second_title: "Aspose.Font pour C++"
 description: "Champ System::Web::Services::Soap::SoapContentType. La représentation sous forme de chaîne du type de contenu SOAP en C++."

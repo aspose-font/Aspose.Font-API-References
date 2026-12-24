@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::_ValueCollection::idx_get"
+title: "System::Collections::Generic::_ValueCollection::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "méthode idx_get de System::Collections::Generic::_ValueCollection. Implémente la méthode IList. Non pris en charge en C++."
+description: "Méthode System::Collections::Generic::_ValueCollection::idx_get. Implémente la méthode IList. Non pris en charge en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/_valuecollection/idx_get/

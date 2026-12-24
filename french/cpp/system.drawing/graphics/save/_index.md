@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::Save méthode"
+title: "System::Drawing::Graphics::Save method"
 linktitle: "Save"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::Save method. Enregistre l'état actuel de cet objet et renvoie l'état enregistré en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/save/
 ## Graphics::Save method
 
 
-Enregistre l'état actuel de cet objet et renvoie l'état sauvegardé.
+Enregistre l'état actuel de cet objet et renvoie l'état enregistré.
 
 ```cpp
 SharedPtr<Drawing2D::GraphicsState> System::Drawing::Graphics::Save()

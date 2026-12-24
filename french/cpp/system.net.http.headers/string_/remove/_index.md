@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/string_/remove/
 ## String >::Remove method
 
 
-Supprime l’élément de la collection.
+Supprime l''élément de la collection.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Remove(const String &item) override

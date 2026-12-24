@@ -19,7 +19,7 @@ System::BoxedEnum<E, UT>::BoxedEnum(E e)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| e | E | Valeur d'énumération à empaqueter et à représenter par l'instance construite. |
+| e | E | Valeur d'énumération à emballer et à représenter par l'instance construite. |
 
 ## Voir aussi
 

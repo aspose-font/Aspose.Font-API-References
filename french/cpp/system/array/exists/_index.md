@@ -1,16 +1,16 @@
 ---
-title: "System::Array::Exists méthode"
-linktitle: "Exists"
+title: "Méthode System::Array::Exists"
+linktitle: "Existe"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Exists méthode. Détermine si l'objet Array spécifié contient un élément qui satisfait aux exigences du prédicat spécifié en C++."
+description: "Méthode System::Array::Exists. Détermine si l'objet Array spécifié contient un élément qui satisfait les exigences du prédicat spécifié en C++."
 type: docs
-weight: 5000
+weight: 5200
 url: /fr/cpp/system/array/exists/
 ---
 ## Array::Exists method
 
 
-Détermine si l'objet [Array](../) spécifié contient un élément qui satisfait aux exigences du prédicat spécifié.
+Détermine si l'objet [Array](../) spécifié contient un élément qui satisfait les exigences du prédicat spécifié.
 
 ```cpp
 static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> match)
@@ -19,7 +19,7 @@ static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> mat
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| arr | ArrayPtr\<T\> | Le tableau dans lequel chercher l'élément |
+| arr | ArrayPtr\<T\> | Le tableau dans lequel rechercher l'élément |
 | correspondance | std::function\<bool(T)> | Objet fonction qui définit les exigences et vérifie si un élément les satisfait |
 
 ### ReturnValue

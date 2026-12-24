@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= method"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator= method. Assigne la collection de délégués représentée par l'objet spécifié à l'objet actuel. En conséquence, les deux objets pointent vers la même collection de délégués en C++."
+description: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=. Assigne la collection de délégués représentée par l'objet spécifié à l'objet actuel. En conséquence, les deux objets pointent vers la même collection de délégués en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator=/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate\&) method
 
 
-Assigne la collection de délégués représentée par l'objet spécifié à l'objet actuel. En conséquence, les deux objets pointent vers la même collection de délégués.
+Attribue la collection de délégués représentée par l'objet spécifié à l'objet courant. En conséquence, les deux objets pointent vers la même collection de délégués.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator=(const MulticastDelegate &o)
@@ -29,7 +29,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator=(MulticastDelegate\&&) method
 
 
-Opérateur d'affectation de déplacement.
+Opérateur d'affectation par déplacement.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator=(MulticastDelegate &&o) noexcept
@@ -38,7 +38,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| o | MulticastDelegate\&& | Une instance de la classe MulticastDelegate dont il faut déplacer la collection de délégués. |
+| o | MulticastDelegate\&& | Une instance de la classe MulticastDelegate d'où déplacer la collection de délégués. |
 
 ## Voir aussi
 

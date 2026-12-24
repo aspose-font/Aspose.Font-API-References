@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets méthode"
-linktitle: "obtenir_Facets"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets method"
+linktitle: "get_Facets"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets méthode. Retourne une facette XmlSchema en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_Facets method. Renvoie un facet XmlSchema en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_facets/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleTypeRes
 
 ### ReturnValue
 
-L'une des classes de facettes suivantes : [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/).
+Une des classes de facettes suivantes : [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/).
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue constructeur"
+title: "Constructeur StringWithQualityHeaderValue de System::Net::Http::Headers::StringWithQualityHeaderValue"
 linktitle: "StringWithQualityHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeaderValue constructeur. Construit une nouvelle instance en C++."
+description: "Constructeur StringWithQualityHeaderValue de System::Net::Http::Headers::StringWithQualityHeaderValue. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/stringwithqualityheadervalue/stringwithqualityheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur. |
+| valeur | Chaîne | La valeur. |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ System::Net::Http::Headers::StringWithQualityHeaderValue::StringWithQualityHeade
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur. |
+| valeur | Chaîne | La valeur. |
 | qualité | double | La qualité. |
 
 ## Voir aussi

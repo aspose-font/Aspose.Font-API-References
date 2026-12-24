@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::FillPolygon"
+title: "méthode System::Drawing::Graphics::FillPolygon"
 linktitle: "FillPolygon"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::FillPolygon. Remplit l'intérieur du polygone spécifié en utilisant le pinceau spécifié en C++."
+description: "méthode System::Drawing::Graphics::FillPolygon. Remplit l'intérieur du polygone spécifié en utilisant le pinceau spécifié en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.drawing/graphics/fillpolygon/

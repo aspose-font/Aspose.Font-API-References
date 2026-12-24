@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob"
-linktitle: "ExporterCspBlob"
+title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob méthode"
+linktitle: "ExportCspBlob"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob. Exporte un blob contenant les informations de clé en C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob méthode. Exporte le blob contenant les informations de clé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/icspasymmetricalgorithm/exportcspblob/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ICspAsymmetricAlgorithm::Ex
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| include_private_parameters | bool | Vrai pour inclure la clé privée, faux sinon. |
+| include_private_parameters | bool | True pour inclure la clé privée, false sinon. |
 
 ### ReturnValue
 

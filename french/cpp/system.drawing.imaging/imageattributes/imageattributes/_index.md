@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ImageAttributes constructeur"
+title: "Constructeur System::Drawing::Imaging::ImageAttributes::ImageAttributes"
 linktitle: "ImageAttributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::ImageAttributes constructeur. Constructeur par défaut en C++."
+description: "Constructeur System::Drawing::Imaging::ImageAttributes::ImageAttributes. Constructeur par défaut en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/imageattributes/imageattributes/

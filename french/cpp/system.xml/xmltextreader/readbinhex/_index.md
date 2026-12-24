@@ -19,8 +19,8 @@ int32_t System::Xml::XmlTextReader::ReadBinHex(const ArrayPtr<uint8_t> &array, i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const ArrayPtr\<uint8_t\>\& | Le tableau d'octets qui sert de tampon dans lequel les octets binaires décodés sont écrits. |
-| décalage | int32_t | L'index basé sur zéro dans le tableau indiquant où la méthode peut commencer à écrire dans le tampon. |
+| array | const ArrayPtr\<uint8_t\>\& | Le tableau d'octets qui sert de tampon dans lequel les octets binaires décodés sont écrits. |
+| décalage | int32_t | L'index zéro‑basé dans le tableau indiquant où la méthode peut commencer à écrire dans le tampon. |
 | len | int32_t | Le nombre d'octets à écrire dans le tampon. |
 
 ### ReturnValue

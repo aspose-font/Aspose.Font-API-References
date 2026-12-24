@@ -20,7 +20,7 @@ System::Security::Cryptography::CryptoStream::CryptoStream(const SharedPtr<Syste
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | const SharedPtr\<System::IO::Stream\>\& | Flux à envelopper. |
-| transformer | const SharedPtr\<ICryptoTransform\>\& | Fonction de transformation pour traiter les données lors de l'envoi/lecture vers/de le flux. |
+| transformer | const SharedPtr\<ICryptoTransform\>\& | Fonction de transformation pour traiter les données lors de l'envoi/lecture vers/depuis le flux. |
 | mode | CryptoStreamMode | Direction du flux. |
 
 ## Voir aussi

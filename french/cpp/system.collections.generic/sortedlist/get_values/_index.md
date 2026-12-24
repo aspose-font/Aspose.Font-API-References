@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sortedlist/get_values/
 ## SortedList::get_Values method
 
 
-Accède à la collection de valeurs.
+Accède à la collection des valeurs.
 
 ```cpp
 SharedPtr<IList<TValue>> System::Collections::Generic::SortedListHelper<TKey, TValue>::get_Values() const

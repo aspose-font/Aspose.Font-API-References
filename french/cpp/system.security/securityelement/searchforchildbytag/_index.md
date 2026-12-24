@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::SearchForChildByTag méthode"
+title: "Méthode System::Security::SecurityElement::SearchForChildByTag"
 linktitle: "SearchForChildByTag"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecurityElement::SearchForChildByTag méthode. Obtient la balise enfant par son nom en C++."
+description: "Méthode System::Security::SecurityElement::SearchForChildByTag. Obtient la balise enfant par son nom en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.security/securityelement/searchforchildbytag/
@@ -19,15 +19,14 @@ SecurityElement System::Security::SecurityElement::SearchForChildByTag(const Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| étiquette | const String\& | Nom de la balise à rechercher. |
+| balise | const String\& | Nom de balise à rechercher. |
 
 ### ReturnValue
 
-Élément enfant ou null s'il n'est pas trouvé.
+Élément enfant ou null si non trouvé.
 
 ## Voir aussi
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

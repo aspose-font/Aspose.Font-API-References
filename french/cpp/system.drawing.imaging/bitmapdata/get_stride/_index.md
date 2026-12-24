@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/bitmapdata/get_stride/
 ## BitmapData::get_Stride method
 
 
-Renvoie la largeur du pas (stride) de l'image en octets.
+Renvoie la largeur du pas de l'image en octets.
 
 ```cpp
 int System::Drawing::Imaging::BitmapData::get_Stride() const

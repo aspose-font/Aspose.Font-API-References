@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPrepTable classe"
+title: "classe Aspose::Font::TtfTables::TtfPrepTable"
 linktitle: "TtfPrepTable"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfPrepTable class. Représente la table \"prep\" du fichier TTF Font en C++."
+description: "classe Aspose::Font::TtfTables::TtfPrepTable. Représente la table \"prep\" du fichier de police TTF en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/aspose.font.ttftables/ttfpreptable/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfpreptable/
 ## TtfPrepTable class
 
 
-Représente la table "prep" du fichier TTF [Font](../../aspose.font/font/).
+Représente la table "prep" du fichier TTF [Font](../../aspose.font/font/)
 
 ```cpp
 class TtfPrepTable : public Aspose::Font::TtfTables::TtfTableBase

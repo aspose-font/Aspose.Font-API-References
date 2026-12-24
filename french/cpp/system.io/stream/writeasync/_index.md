@@ -20,7 +20,7 @@ TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int32_t 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau contenant les octets à écrire. |
-| décalage | int32_t | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire. |
+| décalage | int32_t | Un indice basé sur zéro de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire. |
 | count | int32_t | Le nombre d'éléments dans la sous-plage à écrire. |
 
 ### ReturnValue
@@ -47,9 +47,9 @@ virtual TaskPtr System::IO::Stream::WriteAsync(const ArrayPtr<uint8_t> &buffer, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau contenant les octets à écrire. |
-| décalage | int32_t | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire. |
+| décalage | int32_t | Un indice basé sur zéro de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire. |
 | count | int32_t | Le nombre d'éléments dans la sous-plage à écrire. |
-| cancellationToken | const Threading::CancellationToken\\& | Le jeton à surveiller pour les demandes d'annulation. |
+| cancellationToken | const Threading::CancellationToken\& | Le jeton à surveiller pour les demandes d'annulation. |
 
 ### ReturnValue
 

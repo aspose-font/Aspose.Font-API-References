@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font/multilanguagestring/containsstring/
 ## MultiLanguageString::ContainsString method
 
 
-Renvoie vrai si la chaîne est présente dans toutes les chaînes de langue.
+Renvoie true si la chaîne est présente dans toutes les chaînes de langues.
 
 ```cpp
-bool Aspose::Font::MultiLanguageString::ContainsString(System::String str)
+bool Aspose::Font::MultiLanguageString::ContainsString(const System::String &str)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | System::String | Chaîne à vérifier. |
+| str | const System::String\& | Chaîne à vérifier. |
 
 ### ReturnValue
 

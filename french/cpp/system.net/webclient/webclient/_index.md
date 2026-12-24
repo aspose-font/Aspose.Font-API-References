@@ -2,7 +2,7 @@
 title: "constructeur System::Net::WebClient::WebClient"
 linktitle: "WebClient"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::WebClient::WebClient. Informations RTTI en C++."
+description: "constructeur System::Net::WebClient::WebClient. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/webclient/webclient/

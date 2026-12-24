@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeBeginIterator méthode"
+title: "Méthode System::Array::virtualizeBeginIterator"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::virtualizeBeginIterator méthode. Obtient l'implémentation de l'itérateur begin pour le conteneur actuel en C++."
+description: "Méthode System::Array::virtualizeBeginIterator. Obtient l'implémentation de l'itérateur begin pour le conteneur actuel en C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /fr/cpp/system/array/virtualizebeginiterator/
 ---
 ## Array::virtualizeBeginIterator method
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Array<T>::virtualizeBeginI
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

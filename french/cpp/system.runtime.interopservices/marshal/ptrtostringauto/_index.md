@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto méthode"
+title: "Méthode System::Runtime::InteropServices::Marshal::PtrToStringAuto"
 linktitle: "PtrToStringAuto"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto méthode. Crée une chaîne gérée String à partir d'une chaîne non gérée terminée par zéro en C++."
+description: "Méthode System::Runtime::InteropServices::Marshal::PtrToStringAuto. Crée une String gérée à partir d’une chaîne non gérée terminée par zéro en C++."
 type: docs
-weight: 600
+weight: 700
 url: /fr/cpp/system.runtime.interopservices/marshal/ptrtostringauto/
 ---
 ## Marshal::PtrToStringAuto(IntPtr) method
 
 
-Crée une [String](../../../system/string/) gérée à partir d'une chaîne non gérée terminée par zéro.
+Crée une [String](../../../system/string/) gérée à partir d’une chaîne non gérée terminée par zéro.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr)
@@ -34,7 +34,7 @@ Une chaîne gérée.
 ## Marshal::PtrToStringAuto(IntPtr, int) method
 
 
-Crée une [String](../../../system/string/) gérée à partir d'une chaîne non gérée.
+Crée une [String](../../../system/string/) gérée à partir d’une chaîne non gérée.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr, int length)

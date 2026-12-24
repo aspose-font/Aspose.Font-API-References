@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation méthode"
-linktitle: "EssayerAjouterSansValidation"
+linktitle: "TryAddWithoutValidation"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation méthode. Essaie d'ajouter une nouvelle paire nom-valeur à la collection actuelle en C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation méthode. Tente d'ajouter une nouvelle paire nom-valeur à la collection actuelle en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net.http.headers/httpheaders/tryaddwithoutvalidation/
@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 
@@ -40,8 +40,8 @@ bool System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation(String nam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeurs | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | Les valeurs d'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeurs | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | Les valeurs d'en‑tête. |
 
 ## Voir aussi
 

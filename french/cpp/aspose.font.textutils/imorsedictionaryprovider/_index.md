@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::IMorseDictionaryProvider classe"
 linktitle: "IMorseDictionaryProvider"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TextUtils::IMorseDictionaryProvider classe. Déclare la fonctionnalité d'obtention des dictionnaires Morse en C++."
+description: "Aspose::Font::TextUtils::IMorseDictionaryProvider classe. Déclare la fonctionnalité d'obtenir des dictionnaires Morse en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.textutils/imorsedictionaryprovider/

@@ -19,11 +19,11 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| requestUriString | String | L'URI utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
+| requestUriString | String | L'URI qui est utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 ## Remarques
 
 
@@ -50,11 +50,11 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | L'URI utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | L'URI qui est utilisé pour créer une nouvelle instance de la classe [WebRequest](../). |
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 ## Remarques
 
 

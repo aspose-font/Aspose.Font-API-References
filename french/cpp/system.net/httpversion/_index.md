@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Net::HttpVersion"
+title: "System::Net::HttpVersion classe"
 linktitle: "HttpVersion"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::HttpVersion. Contient les versions de HTTP en C++."
+description: "System::Net::HttpVersion classe. Contient les versions de HTTP en C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /fr/cpp/system.net/httpversion/
 ---
 ## HttpVersion class
 
 
-Contient les versions de HTTP.
+Contient les versions du protocole HTTP.
 
 ```cpp
 class HttpVersion

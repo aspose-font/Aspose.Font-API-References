@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix01/
 ## ColorMatrix::get_Matrix01 method
 
 
-Renvoie une valeur dans la ligne 0 et la colonne 1.
+Renvoie une valeur à la ligne 0 et à la colonne 1.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix01() const

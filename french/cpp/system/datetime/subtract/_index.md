@@ -29,13 +29,12 @@ Une instance de la classe [TimeSpan](../../timespan/) représentant l'intervalle
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::Subtract(TimeSpan) const method
 
 
-Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui résulte de la soustraction de l'intervalle de temps spécifié de la valeur représentée par l'objet actuel.
+Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est le résultat de la soustraction de l'intervalle de temps spécifié de la valeur représentée par l'objet actuel.
 
 ```cpp
 DateTime System::DateTime::Subtract(TimeSpan duration) const
@@ -48,11 +47,10 @@ DateTime System::DateTime::Subtract(TimeSpan duration) const
 
 ### ReturnValue
 
-Une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui résulte de la soustraction de **duration** de la valeur représentée par l'objet actuel.
+Une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est le résultat de la soustraction de **duration** de la valeur représentée par l'objet actuel.
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

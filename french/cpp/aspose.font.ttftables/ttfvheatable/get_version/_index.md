@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_Version méthode"
 linktitle: "get_Version"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_Version méthode. Obtient le numéro de version de la table d’en-tête verticale en C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_Version méthode. Obtient le numéro de Version de la table d’en-tête verticale en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/aspose.font.ttftables/ttfvheatable/get_version/

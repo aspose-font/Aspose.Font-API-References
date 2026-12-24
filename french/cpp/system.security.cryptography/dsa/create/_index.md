@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::DSA::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSA::Create method. Crée une implémentation DSA par défaut en C++."
+description: "System::Security::Cryptography::DSA::Create méthode. Crée une implémentation d'algorithme DSA par défaut en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.security.cryptography/dsa/create/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/dsa/create/
 ## DSA::Create() method
 
 
-Crée une implémentation [DSA](../) par défaut.
+Crée une implémentation d'algorithme [DSA](../) par défaut.
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::Create()
@@ -25,13 +25,12 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [DSA](../)
-* Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const DSAParameters\&) method
 
 
-Crée une implémentation [DSA](../) par défaut avec les paramètres spécifiés.
+Crée une implémentation d'algorithme [DSA](../) par défaut avec des paramètres spécifiés.
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParameters &parameters)
@@ -40,19 +39,18 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const DSAParam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| parameters | const DSAParameters\& | Les paramètres de l'algorithme [DSA](../). |
+| parameters | const DSAParameters\& | Les paramètres pour l'algorithme [DSA](../). |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DSA::Create(const String\&) method
 
 
-Crée une implémentation [DSA](../) par défaut.
+Crée une implémentation d'algorithme [DSA](../) par défaut.
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &alg_name)
@@ -70,7 +68,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
@@ -78,7 +75,7 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(const String &
 ## DSA::Create(int32_t) method
 
 
-Crée une implémentation [DSA](../) par défaut avec la taille de clé spécifiée.
+Crée une implémentation d'algorithme [DSA](../) par défaut avec une taille de clé spécifiée.
 
 ```cpp
 static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_size_in_bits)
@@ -92,7 +89,6 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::Create(int32_t key_si
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::_KeyCollection::Enumerator classe"
-linktitle: "Énumérateur"
+linktitle: "Enumerator"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::_KeyCollection::Enumerator classe. Énumérateur pour parcourir les clés en C++."
 type: docs

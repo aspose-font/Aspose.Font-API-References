@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlparsercontext/set_baseuri/
 ## XmlParserContext::set_BaseURI method
 
 
-Définit l’URI de base.
+Définit l'URI de base.
 
 ```cpp
 void System::Xml::XmlParserContext::set_BaseURI(const String &value)

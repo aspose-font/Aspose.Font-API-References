@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_MaximumAutomaticRedirections méthode"
-linktitle: "obtenir_RedirectionsAutomatiquesMaximum"
+title: "Méthode System::Net::HttpWebRequest::get_MaximumAutomaticRedirections"
+linktitle: "get_MaximumAutomaticRedirections"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebRequest::get_MaximumAutomaticRedirections méthode. Obtient un nombre maximal de redirections autorisées en C++."
+description: "Méthode System::Net::HttpWebRequest::get_MaximumAutomaticRedirections. Obtient le nombre maximal de redirections autorisées en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.net/httpwebrequest/get_maximumautomaticredirections/

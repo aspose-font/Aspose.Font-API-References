@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanLunisolarCalendarPtr définition de type"
-linktitle: "PointeurCalendrierLunaireTaïwanais"
+title: "System::Globalization::TaiwanLunisolarCalendarPtr typedef"
+linktitle: "TaiwanLunisolarCalendarPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TaiwanLunisolarCalendarPtr définition de type. Type de pointeur TaiwanLunisolarCalendar en C++."
+description: "System::Globalization::TaiwanLunisolarCalendarPtr typedef. Type de pointeur TaiwanLunisolarCalendar en C++."
 type: docs
 weight: 6400
 url: /fr/cpp/system.globalization/taiwanlunisolarcalendarptr/

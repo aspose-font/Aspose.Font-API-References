@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable::GetAwaiter"
+title: "System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable::GetAwaiter méthode"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetAwaiter de la classe System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable en C++."
@@ -13,12 +13,12 @@ url: /fr/cpp/system.runtime.compilerservices/configuredresultvaluetaskawaitable/
 
 
 ```cpp
-Runtime::CompilerServices::ResultTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
+Runtime::CompilerServices::ResultValueTaskAwaiter<T> System::Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T>::GetAwaiter() const
 ```
 
 ## Voir aussi
 
-* Class [ResultTaskAwaiter](../../resulttaskawaiter/)
+* Class [ResultValueTaskAwaiter](../../resultvaluetaskawaiter/)
 * Class [ConfiguredResultValueTaskAwaitable](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

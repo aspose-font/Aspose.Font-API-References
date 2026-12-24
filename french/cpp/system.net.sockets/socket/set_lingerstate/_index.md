@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_LingerState méthode"
 linktitle: "set_LingerState"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::set_LingerState méthode. Définit une valeur qui indique si le socket retardera la fermeture afin d'envoyer toutes les données en attente en C++."
+description: "System::Net::Sockets::Socket::set_LingerState méthode. Définit une valeur qui indique si le socket retardera la fermeture dans le but d'envoyer toutes les données en attente en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/system.net.sockets/socket/set_lingerstate/

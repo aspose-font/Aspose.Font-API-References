@@ -1,5 +1,5 @@
 ---
-title: "constructeur System::ScopedCulture::ScopedCulture"
+title: "System::ScopedCulture::ScopedCulture constructeur"
 linktitle: "ScopedCulture"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur ScopedCulture de la classe System::ScopedCulture en C++."
@@ -18,7 +18,6 @@ System::ScopedCulture::ScopedCulture(const ScopedCulture &)=delete
 
 ## Voir aussi
 
-* Class [ScopedCulture](../)
 * Class [ScopedCulture](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

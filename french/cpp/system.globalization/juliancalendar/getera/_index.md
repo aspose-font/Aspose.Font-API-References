@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::GetEra méthode"
 linktitle: "GetEra"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::JulianCalendar::GetEra méthode. Obtient l'ère pour le point de temps spécifié en C++."
+description: "System::Globalization::JulianCalendar::GetEra méthode. Obtient l'ère pour le point temporel spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.globalization/juliancalendar/getera/

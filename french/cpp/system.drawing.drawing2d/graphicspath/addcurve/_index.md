@@ -42,7 +42,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<Point> &p
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | points | const ArrayPtr\<Point\>\& | Points qui spécifient la courbe |
-| décalage | int | L'index du point dans **points** qui est utilisé comme point de départ de la courbe |
+| décalage | int | L'index du point dans **points** qui est utilisé comme le point de départ de la courbe |
 | number_of_segments | int | Le nombre de segments utilisés pour tracer la courbe |
 | tension | float | Spécifie la quantité de courbure entre les points de contrôle |
 
@@ -88,7 +88,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddCurve(const ArrayPtr<PointF> &
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | points | const ArrayPtr\<PointF\>\& | Points qui spécifient la courbe |
-| décalage | int | L'index du point dans **points** qui est utilisé comme point de départ de la courbe |
+| décalage | int | L'index du point dans **points** qui est utilisé comme le point de départ de la courbe |
 | number_of_segments | int | Le nombre de segments utilisés pour tracer la courbe |
 | tension | float | Spécifie la quantité de courbure entre les points de contrôle |
 

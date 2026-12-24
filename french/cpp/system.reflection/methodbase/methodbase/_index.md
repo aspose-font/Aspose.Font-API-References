@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MethodBase::MethodBase constructeur"
+title: "Constructeur System::Reflection::MethodBase::MethodBase"
 linktitle: "MethodBase"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::MethodBase::MethodBase constructeur. Initialise une nouvelle instance de la classe MethodBase en C++."
+description: "Constructeur System::Reflection::MethodBase::MethodBase. Initialise une nouvelle instance de la classe MethodBase en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.reflection/methodbase/methodbase/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::FontEnvironment::get_CurrentPlatformId"
+title: "Aspose::Font::FontEnvironment::get_CurrentPlatformId méthode"
 linktitle: "get_CurrentPlatformId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::FontEnvironment::get_CurrentPlatformId. Obtient l'identifiant de plateforme actuel en C++."
+description: "Aspose::Font::FontEnvironment::get_CurrentPlatformId méthode. Obtient l'identifiant de la plateforme actuelle en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font/fontenvironment/get_currentplatformid/

@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::HashDictionary classe"
+title: "System::Collections::Generic::HashDictionary class"
 linktitle: "HashDictionary"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::HashDictionary classe. Ébauche pour la classe HashDictionary (non implémentée actuellement). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
+description: "System::Collections::Generic::HashDictionary class. Ébauche de la classe HashDictionary (non implémentée actuellement). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la passer aux fonctions en argument en C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /fr/cpp/system.collections.generic/hashdictionary/
 ---
 ## HashDictionary class
 
 
-Ébauche pour la classe [HashDictionary](./) (non implémentée actuellement). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
+Ébauche de la classe [HashDictionary](./) (non implémentée actuellement). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la passer aux fonctions en argument.
 
 ```cpp
 template<typename T,typename T2>class HashDictionary

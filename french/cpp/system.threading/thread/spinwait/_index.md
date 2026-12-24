@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Thread::SpinWait"
+title: "System::Threading::Thread::SpinWait méthode"
 linktitle: "SpinWait"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Thread::SpinWait. Attend un nombre spécifique d'itérations de boucle en C++."
+description: "System::Threading::Thread::SpinWait method. Attend un nombre spécifique d'itérations de boucle en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.threading/thread/spinwait/

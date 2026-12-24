@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Age champ"
-linktitle: "Âge"
+linktitle: "Age"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Age champ. Le nom d'en-tête ''Age'' en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::WaitHandle::Close"
-linktitle: "Fermer"
+title: "System::Threading::WaitHandle::Close méthode"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::WaitHandle::Close. Libère toute ressource associée à la poignée en C++."
+description: "System::Threading::WaitHandle::Close méthode. Libère toute ressource associée au handle en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading/waithandle/close/

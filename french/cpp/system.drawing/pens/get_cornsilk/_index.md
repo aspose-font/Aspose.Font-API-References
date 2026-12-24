@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_Cornsilk"
-linktitle: "obtenir_SoieDeMais"
+title: "System::Drawing::Pens::get_Cornsilk méthode"
+linktitle: "get_Cornsilk"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_Cornsilk. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF8DC en C++."
+description: "System::Drawing::Pens::get_Cornsilk méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF8DC en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.drawing/pens/get_cornsilk/

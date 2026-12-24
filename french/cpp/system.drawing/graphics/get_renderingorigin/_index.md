@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::get_RenderingOrigin"
+title: "méthode System::Drawing::Graphics::get_RenderingOrigin"
 linktitle: "get_RenderingOrigin"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::get_RenderingOrigin. Retourne un objet Point qui représente l'origine du rendu de l'objet Graphics actuel pour le tramage et les pinceaux à hachures en C++."
+description: "méthode System::Drawing::Graphics::get_RenderingOrigin. Retourne un objet Point qui représente l'origine du rendu de l'objet Graphics actuel pour le tramage et les pinceaux à hachures en C++."
 type: docs
 weight: 5300
 url: /fr/cpp/system.drawing/graphics/get_renderingorigin/

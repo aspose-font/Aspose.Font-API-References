@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Graphics::get_SmoothingMode"
+title: "Méthode System::Drawing::Graphics::get_SmoothingMode"
 linktitle: "get_SmoothingMode"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Graphics::get_SmoothingMode. Retourne une valeur qui indique un mode d'adoucissement utilisé lors du rendu sur la surface représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Graphics::get_SmoothingMode. Retourne une valeur qui indique un mode d'anticrénelage utilisé lors du rendu sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/system.drawing/graphics/get_smoothingmode/

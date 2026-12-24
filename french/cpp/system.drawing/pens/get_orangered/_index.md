@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_OrangeRed méthode"
-linktitle: "get_OrangeRouge"
+title: "méthode System::Drawing::Pens::get_OrangeRed"
+linktitle: "get_OrangeRed"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_OrangeRed méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF4500 en C++."
+description: "Méthode System::Drawing::Pens::get_OrangeRed. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF4500 en C++."
 type: docs
 weight: 10100
 url: /fr/cpp/system.drawing/pens/get_orangered/

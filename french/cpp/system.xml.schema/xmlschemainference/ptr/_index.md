@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemainference/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInference::Ptr =  SharedPtr<XmlSchemaInference>
+using System::Xml::Schema::XmlSchemaInference::Ptr = SharedPtr<XmlSchemaInference>
 ```
 
 ## Voir aussi

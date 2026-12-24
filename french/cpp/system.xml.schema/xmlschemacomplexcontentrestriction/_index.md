@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentRestriction classe"
 linktitle: "XmlSchemaComplexContentRestriction"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction classe. Représente l'élément restriction du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe s'applique aux types complexes avec un modèle de contenu complexe dérivé par restriction. Elle restreint le contenu du type complexe à un sous-ensemble du type complexe hérité en C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction classe. Représente l'élément restriction du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe est destinée aux types complexes avec un modèle de contenu complexe dérivé par restriction. Elle restreint le contenu du type complexe à un sous-ensemble du type complexe hérité en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/
 ## XmlSchemaComplexContentRestriction class
 
 
-Représente l'élément **restriction** du XML [Schema](../) tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe s'applique aux types complexes avec un modèle de contenu complexe dérivé par restriction. Elle restreint le contenu du type complexe à un sous-ensemble du type complexe hérité.
+Représente l'élément **restriction** du XML [Schema](../) tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe est destinée aux types complexes avec un modèle de contenu complexe dérivé par restriction. Elle restreint le contenu du type complexe à un sous-ensemble du type complexe hérité.
 
 ```cpp
 class XmlSchemaComplexContentRestriction : public System::Xml::Schema::XmlSchemaContent
@@ -37,7 +37,7 @@ class XmlSchemaComplexContentRestriction : public System::Xml::Schema::XmlSchema
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

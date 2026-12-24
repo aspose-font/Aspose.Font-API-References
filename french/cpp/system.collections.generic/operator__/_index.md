@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::operator<< méthode"
+title: "Méthode System::Collections::Generic::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::operator<< méthode. Insère des données dans le flux en utilisant l'encodage UTF-8 en C++."
+description: "Méthode System::Collections::Generic::operator<<. Insère des données dans le flux en utilisant l'encodage UTF-8 en C++."
 type: docs
-weight: 5400
+weight: 5900
 url: /fr/cpp/system.collections.generic/operator__/
 ---
 ## System::Collections::Generic::operator<<(std::ostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-Insérez des données dans le flux en utilisant l'encodage UTF-8.
+Insérez des données dans le flux en utilisant l’encodage UTF-8.
 
 ```cpp
 template<typename TKey,typename TValue> std::ostream & System::Collections::Generic::operator<<(std::ostream &stream, const KeyValuePair<TKey, TValue> &pair)
@@ -39,7 +39,7 @@ template<typename TKey,typename TValue> std::ostream & System::Collections::Gene
 ## System::Collections::Generic::operator<<(std::wostream\&, const KeyValuePair\<TKey, TValue\>\&) method
 
 
-Insérez des données dans le flux.
+Insérer des données dans le flux.
 
 ```cpp
 template<typename TKey,typename TValue> std::wostream & System::Collections::Generic::operator<<(std::wostream &stream, const KeyValuePair<TKey, TValue> &pair)

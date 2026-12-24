@@ -7,24 +7,24 @@ type: docs
 weight: 400
 url: /fr/cpp/aspose.font/license/setlicense/
 ---
-## License::SetLicense(System::SharedPtr\<System::IO::Stream\>) method
+## License::SetLicense(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Licence le composant.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Font::License::SetLicense(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | System::SharedPtr\<System::IO::Stream\> | Un flux contenant la licence. |
+| flux | const System::SharedPtr\<System::IO::Stream\>\& | Un flux qui contient la licence. |
 ## Remarques
 
 
 
-Utilisez cette méthode pour charger une licence à partir d'un flux.
+Utilisez cette méthode pour charger une licence depuis un flux.
 
 <javaName>void setLicense(java.io.InputStream stream)</javaName>
 ## Voir aussi
@@ -34,19 +34,19 @@ Utilisez cette méthode pour charger une licence à partir d'un flux.
 * Class [License](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## License::SetLicense(System::String) method
+## License::SetLicense(const System::String\&) method
 
 
 Licence le composant.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::String licenseName)
+void Aspose::Font::License::SetLicense(const System::String &licenseName)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| licenseName | System::String | Peut être un nom de fichier complet ou court<ms> ou le nom d'une ressource intégrée</ms>. Utilisez une chaîne vide pour passer en mode d'évaluation. |
+| licenseName | const System::String\& | Peut être un nom de fichier complet ou court<ms> ou le nom d'une ressource intégrée</ms>. Utilisez une chaîne vide pour passer en mode d'évaluation. |
 ## Remarques
 
 

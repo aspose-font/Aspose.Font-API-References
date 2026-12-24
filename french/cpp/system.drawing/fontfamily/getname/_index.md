@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::FontFamily::GetName"
+title: "System::Drawing::FontFamily::GetName méthode"
 linktitle: "GetName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::FontFamily::GetName. Retourne le nom de la famille de polices représentée par l'objet actuel en C++."
+description: "System::Drawing::FontFamily::GetName méthode. Retourne le nom de la famille de polices représentée par l'objet actuel en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.drawing/fontfamily/getname/

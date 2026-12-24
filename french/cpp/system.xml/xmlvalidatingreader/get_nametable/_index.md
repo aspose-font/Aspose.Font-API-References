@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_NameTable méthode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::get_NameTable méthode. Renvoie le XmlNameTable associé à cette implémentation en C++."
+description: "System::Xml::XmlValidatingReader::get_NameTable méthode. Retourne le XmlNameTable associé à cette implémentation en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml/xmlvalidatingreader/get_nametable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlvalidatingreader/get_nametable/
 ## XmlValidatingReader::get_NameTable method
 
 
-Renvoie le [XmlNameTable](../../xmlnametable/) associé à cette implémentation.
+Retourne le [XmlNameTable](../../xmlnametable/) associé à cette implémentation.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlValidatingReader::get_NameTable() override

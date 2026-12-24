@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructeur"
 linktitle: "ReadOnlyCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructeur. Enveloppe la collection en lecture seule autour d’une collection spécifique en C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructeur. Enveloppe une collection en lecture seule autour d'une collection spécifique en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.objectmodel/readonlycollection/readonlycollection/

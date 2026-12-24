@@ -19,7 +19,7 @@ void System::Xml::XmlElement::set_IsEmpty(bool value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | bool | La valeur à définir. Lors de la définition de cette valeur, si elle est définie sur **true**, les enfants de l'élément sont supprimés et l'élément est sérialisé au format de balise courte. Si elle est définie sur **false**, la valeur est modifiée (indépendamment du fait que l'élément ait ou non du contenu) ; si l'élément est vide, il est sérialisé au format long. |
+| valeur | bool | La valeur à définir. Lors de la définition de cette valeur, si elle est réglée sur **true**, les enfants de l'élément sont supprimés et l'élément est sérialisé au format de balise court. Si elle est réglée sur **false**, la valeur est modifiée (indépendamment du fait que l'élément contienne ou non du contenu) ; si l'élément est vide, il est sérialisé au format long. |
 
 ## Voir aussi
 

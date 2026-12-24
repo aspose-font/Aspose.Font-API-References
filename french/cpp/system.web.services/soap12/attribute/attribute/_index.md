@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Attribute::Attribute constructeur"
-linktitle: "Attribut"
+linktitle: "Attribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap12::Attribute::Attribute constructor. Le constructeur par défaut est supprimé en C++."
+description: "System::Web::Services::Soap12::Attribute::Attribute constructeur. Le constructeur par défaut est supprimé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services/soap12/attribute/attribute/

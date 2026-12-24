@@ -1,10 +1,10 @@
 ---
-title: "System::Exception typedef"
+title: "typedef System::Exception"
 linktitle: "Exception"
 second_title: "Aspose.Font pour C++"
-description: "System::Exception typedef. Alias à utiliser à la place de Details::Exception en C++."
+description: "typedef System::Exception. Alias à utiliser à la place de Details::Exception en C++."
 type: docs
-weight: 11600
+weight: 12800
 url: /fr/cpp/system/exception/
 ---
 ## Exception typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/exception/
 Alias à utiliser à la place de Details::Exception.
 
 ```cpp
-using System::Exception =  ExceptionWrapper<Details_Exception>
+using System::Exception = ExceptionWrapper<Details_Exception>
 ```
 
 ## Voir aussi

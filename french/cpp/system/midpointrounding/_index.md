@@ -1,16 +1,16 @@
 ---
-title: "System::MidpointRounding énumération"
+title: "Énumération System::MidpointRounding"
 linktitle: "MidpointRounding"
 second_title: "Aspose.Font pour C++"
-description: "System::MidpointRounding énumération. Spécifie le comportement des fonctions d'arrondi en C++."
+description: "Énumération System::MidpointRounding. Spécifie le comportement des fonctions d'arrondi en C++."
 type: docs
-weight: 8300
+weight: 9300
 url: /fr/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum
 
 
-Spécifie le comportement des fonctions d'arrondi.
+Spécifie le comportement des fonctions d’arrondi.
 
 ```cpp
 enum class MidpointRounding

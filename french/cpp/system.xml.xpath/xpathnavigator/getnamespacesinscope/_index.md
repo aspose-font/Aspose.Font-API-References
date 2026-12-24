@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope méthode"
+title: "Méthode System::Xml::XPath::XPathNavigator::GetNamespacesInScope"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope méthode. Retourne les espaces de noms en portée du nœud actuel en C++."
+description: "Méthode System::Xml::XPath::XPathNavigator::GetNamespacesInScope. Renvoie les espaces de noms en portée du nœud actuel en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.xml.xpath/xpathnavigator/getnamespacesinscope/
@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XPath:
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Une valeur [XmlNamespaceScope](../../../system.xml/xmlnamespacescope/) spécifiant les espaces de noms à retourner. |
+| scope | XmlNamespaceScope | Une valeur [XmlNamespaceScope](../../../system.xml/xmlnamespacescope/) spécifiant les espaces de noms à renvoyer. |
 
 ### ReturnValue
 
-Une collection IDictionary de noms d'espace de noms indexés par préfixe.
+Une collection IDictionary des noms d'espace de noms indexés par préfixe.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlComment::WriteTo"
+title: "System::Xml::XmlComment::WriteTo méthode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlComment::WriteTo. Enregistre le nœud dans le XmlWriter spécifié en C++."
+description: "System::Xml::XmlComment::WriteTo méthode. Enregistre le nœud dans le XmlWriter spécifié en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmlcomment/writeto/

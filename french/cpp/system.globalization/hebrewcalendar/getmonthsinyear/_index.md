@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::GetMonthsInYear"
+title: "System::Globalization::HebrewCalendar::GetMonthsInYear méthode"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::GetMonthsInYear. Obtient le nombre de mois dans l'année spécifiée en C++."
+description: "System::Globalization::HebrewCalendar::GetMonthsInYear méthode. Obtient le nombre de mois dans l'année spécifiée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.globalization/hebrewcalendar/getmonthsinyear/
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le nombre de mois. |
+| année | int | Année pour laquelle obtenir le nombre de mois. |
 
 ### ReturnValue
 
@@ -42,12 +42,12 @@ int System::Globalization::HebrewCalendar::GetMonthsInYear(int year, int era) co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le nombre de mois. |
+| année | int | Année pour laquelle obtenir le nombre de mois. |
 | ère | int | Ère. |
 
 ### ReturnValue
 
-Nombre de mois dans l'année spécifiée de l'ère spécifiée.
+Nombre de mois dans l'année spécifiée d'une ère spécifiée.
 
 ## Voir aussi
 

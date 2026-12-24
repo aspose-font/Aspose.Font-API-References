@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveTo méthode"
 linktitle: "MoveTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::MoveTo méthode. Lorsqu'il est remplacé dans une classe dérivée, déplace le XPathNavigator à la même position que le XPathNavigator spécifié en C++."
+description: "System::Xml::XPath::XPathNavigator::MoveTo méthode. Lorsqu'elle est remplacée dans une classe dérivée, déplace le XPathNavigator à la même position que le XPathNavigator spécifié en C++."
 type: docs
 weight: 5000
 url: /fr/cpp/system.xml.xpath/xpathnavigator/moveto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/moveto/
 ## XPathNavigator::MoveTo method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, déplace le [XPathNavigator](../) à la même position que le [XPathNavigator](../) spécifié.
+Lorsqu'elle est remplacée dans une classe dérivée, déplace le [XPathNavigator](../) à la même position que le [XPathNavigator](../) spécifié.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveTo(SharedPtr<XPathNavigator> other)=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::LookupPrefix méthode"
+title: "Méthode System::Xml::XmlWriter::LookupPrefix"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriter::LookupPrefix méthode. Lorsqu'elle est remplacée dans une classe dérivée, renvoie le préfixe le plus proche défini dans la portée d'espace de noms actuelle pour l'URI d'espace de noms en C++."
+description: "Méthode System::Xml::XmlWriter::LookupPrefix. Lorsqu’elle est remplacée dans une classe dérivée, renvoie le préfixe le plus proche défini dans la portée du namespace actuel pour l’URI du namespace en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlwriter/lookupprefix/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/lookupprefix/
 ## XmlWriter::LookupPrefix method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, renvoie le préfixe le plus proche défini dans la portée de l'espace de noms actuel pour l'URI de l'espace de noms.
+Lorsqu'elle est remplacée dans une classe dérivée, renvoie le préfixe le plus proche défini dans la portée de l'espace de noms actuel pour l'URI de l'espace de noms.
 
 ```cpp
 virtual String System::Xml::XmlWriter::LookupPrefix(String ns)=0
@@ -19,11 +19,11 @@ virtual String System::Xml::XmlWriter::LookupPrefix(String ns)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ns | String | L'URI d'espace de noms dont vous souhaitez trouver le préfixe. |
+| ns | Chaîne | L'URI d'espace de noms dont vous voulez trouver le préfixe. |
 
 ### ReturnValue
 
-Le préfixe correspondant ou **nullptr** si aucune URI d'espace de noms correspondante n'est trouvée dans la portée actuelle.
+Le préfixe correspondant ou **nullptr** si aucun URI de namespace correspondant n’est trouvé dans la portée actuelle.
 
 ## Voir aussi
 

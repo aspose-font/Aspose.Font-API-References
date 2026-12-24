@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::RenderingPath::ClosePath::Copy méthode"
-linktitle: "Copy"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::RenderingPath::ClosePath::Copy méthode. Crée une copie de l'objet segment en C++."
 type: docs

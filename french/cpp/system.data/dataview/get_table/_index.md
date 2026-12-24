@@ -2,7 +2,7 @@
 title: "System::Data::DataView::get_Table méthode"
 linktitle: "get_Table"
 second_title: "Aspose.Font pour C++"
-description: "System::Data::DataView::get_Table méthode. Obtient la table à laquelle la vue appartient en C++."
+description: "System::Data::DataView::get_Table méthode. Obtient la table à laquelle appartient la vue en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.data/dataview/get_table/

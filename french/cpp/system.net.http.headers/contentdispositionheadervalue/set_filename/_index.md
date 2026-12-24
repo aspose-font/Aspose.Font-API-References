@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName méthode"
+title: "Méthode System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName"
 linktitle: "set_FileName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName method. Définit une valeur qui détermine comment construire un nom de fichier pour stocker la charge utile du message. Elle est utilisée lorsque l'entité est détachée et stockée dans un fichier séparé en C++."
+description: "Méthode System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName. Définit une valeur qui détermine comment construire un nom de fichier pour stocker la charge du message. Elle est utilisée lorsque l'entité est détachée et stockée dans un fichier séparé en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/set_filename/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_FileName(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui sera définie. |
+| valeur | Chaîne | La valeur qui sera définie. |
 
 ## Voir aussi
 

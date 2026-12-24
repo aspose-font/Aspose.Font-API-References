@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::RemoveNamedItem méthode"
+title: "System::Xml::XmlNamedNodeMap::RemoveNamedItem method"
 linktitle: "RemoveNamedItem"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XmlNamedNodeMap::RemoveNamedItem. Supprime un nœud dont les valeurs XmlNode::get_LocalName et XmlNode::get_NamespaceURI correspondent, en C++."
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local du nœud à supprimer. |
-| namespaceURI | String | L'URI d'espace de noms du nœud à supprimer. |
+| localName | Chaîne | Le nom local du nœud à supprimer. |
+| namespaceURI | Chaîne | L'URI d'espace de noms du nœud à supprimer. |
 
 ### ReturnValue
 

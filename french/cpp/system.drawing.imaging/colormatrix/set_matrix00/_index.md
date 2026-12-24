@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix00 méthode"
-linktitle: "définir_Matrix00"
+linktitle: "set_Matrix00"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Imaging::ColorMatrix::set_Matrix00 méthode. Définit une valeur dans la 0ᵉ ligne et la 0ᵉ colonne en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/set_matrix00/
 ## ColorMatrix::set_Matrix00 method
 
 
-Définit une valeur dans la 0e ligne et la 0e colonne.
+Définit une valeur dans la 0ᵉ ligne et la 0ᵉ colonne.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix00(float value)

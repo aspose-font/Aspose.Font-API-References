@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::rbegin méthode"
 linktitle: "rbegin"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedList::rbegin méthode. Obtient un itérateur inverse vers le dernier élément de la collection const-qualifiée (premier en sens inverse) en C++."
+description: "System::Collections::Generic::SortedList::rbegin méthode. Obtient un itérateur inverse vers le dernier élément const‑qualifié de la collection (premier en sens inverse) en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.generic/sortedlist/rbegin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/sortedlist/rbegin/
 ## SortedList::rbegin() const method
 
 
-Obtient un itérateur inverse vers le dernier élément de la collection const (premier en sens inverse).
+Obtient un itérateur inverse vers le dernier élément de la collection const-qualified (premier en sens inverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::r
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers le dernier élément de la map const-qualifiée (premier en sens inverse).
+Un itérateur inverse pointant vers le dernier élément du map const-qualifié (premier en sens inverse).
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rbegin(
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers le dernier élément de la map (premier en sens inverse).
+Un itérateur inverse pointant vers le dernier élément du map (premier en sens inverse).
 
 ## Voir aussi
 

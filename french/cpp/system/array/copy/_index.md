@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Array::Copy"
-linktitle: "Copy"
+title: "Méthode System::Array::Copy"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Array::Copy. Copie le nombre spécifié d'éléments du tableau source vers le tableau de destination en C++."
+description: "Méthode System::Array::Copy. Copie le nombre spécifié d'éléments du tableau source vers le tableau de destination en C++."
 type: docs
-weight: 4900
+weight: 5100
 url: /fr/cpp/system/array/copy/
 ---
 ## Array::Copy(const ArrayPtr\<SrcType\>\&, const ArrayPtr\<DstType\>\&, int64_t) method
@@ -42,14 +42,14 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | Paramètre | Description |
 | --- | --- |
 | SrcType | Type des éléments dans le tableau source |
-| DstType | Type des éléments dans le tableau de destination |
+| DstType | Type d'éléments dans le tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Tableau source |
-| srcIndex | int64_t | Indice dans le tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | const ArrayPtr\<DstType\>\& | Tableau de destination |
-| dstIndex | int64_t | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -71,14 +71,14 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(c
 | Paramètre | Description |
 | --- | --- |
 | SrcType | Type des éléments dans le tableau source |
-| DstType | Type des éléments dans la vue du tableau de destination |
+| DstType | Type d'éléments dans la vue du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Tableau source |
-| srcIndex | int64_t | Indice dans le tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | System::Details::ArrayView\<DstType\> | Vue du tableau de destination |
-| dstIndex | int64_t | Indice dans la vue du tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans la vue du tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -105,9 +105,9 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Tableau source |
-| srcIndex | int64_t | Indice dans le tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | System::Details::StackArray\<DstType, N\>\& | Tableau de destination sur la pile |
-| dstIndex | int64_t | Indice dans le tableau de destination sur la pile où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination sur la pile pour commencer à insérer les éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -178,9 +178,9 @@ template<typename SrcType,typename DstType,std::size_t> static void System::Arra
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\>\& | Vue du tableau source |
-| srcIndex | int64_t | Indice dans la vue du tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans la vue du tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | System::Details::StackArray\<DstType, ND\>\& | Tableau de destination sur la pile |
-| dstIndex | int64_t | Indice dans le tableau de destination sur la pile où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination sur la pile pour commencer à insérer les éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -223,14 +223,14 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | Paramètre | Description |
 | --- | --- |
 | SrcType | Type des éléments dans la vue du tableau source |
-| DstType | Type des éléments dans le tableau de destination |
+| DstType | Type d'éléments dans le tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | Vue du tableau source |
-| srcIndex | int64_t | Indice dans la vue du tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans la vue du tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | const ArrayPtr\<DstType\>\& | Tableau de destination |
-| dstIndex | int64_t | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -252,14 +252,14 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Copy(S
 | Paramètre | Description |
 | --- | --- |
 | SrcType | Type des éléments dans la vue du tableau source |
-| DstType | Type des éléments dans la vue du tableau de destination |
+| DstType | Type d'éléments dans la vue du tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | System::Details::ArrayView\<SrcType\> | Vue du tableau source |
-| srcIndex | int64_t | Indice dans la vue du tableau source désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans la vue du tableau source désignant le début de la plage d'éléments à copier |
 | dstArray | System::Details::ArrayView\<DstType\> | Vue du tableau de destination |
-| dstIndex | int64_t | Indice dans la vue du tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans la vue du tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -323,14 +323,14 @@ template<typename SrcType,std::size_t,typename DstType> static void System::Arra
 | Paramètre | Description |
 | --- | --- |
 | SrcType | Type des éléments dans le tableau source sur la pile |
-| DstType | Type des éléments dans le tableau de destination |
+| DstType | Type d'éléments dans le tableau de destination |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, N\>\& | Tableau source sur la pile |
-| srcIndex | int64_t | Indice dans le tableau source sur la pile désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source sur la pile désignant le début de la plage d'éléments à copier |
 | dstArray | const ArrayPtr\<DstType\>\& | Tableau de destination |
-| dstIndex | int64_t | Indice dans le tableau de destination où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination où commencer l'insertion des éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi
@@ -357,9 +357,9 @@ template<typename SrcType,std::size_t,typename DstType,std::size_t> static void 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | srcArray | System::Details::StackArray\<SrcType, NS\>\& | Tableau source sur la pile |
-| srcIndex | int64_t | Indice dans le tableau source sur la pile désignant le début de la plage d'éléments à copier |
+| srcIndex | int64_t | [Index](../../index/) dans le tableau source sur la pile désignant le début de la plage d'éléments à copier |
 | dstArray | System::Details::StackArray\<DstType, ND\>\& | Tableau de destination sur la pile |
-| dstIndex | int64_t | Indice dans le tableau de destination sur la pile où commencer à insérer les éléments copiés |
+| dstIndex | int64_t | [Index](../../index/) dans le tableau de destination sur la pile pour commencer à insérer les éléments copiés |
 | count | int64_t | Le nombre d'éléments à copier |
 
 ## Voir aussi

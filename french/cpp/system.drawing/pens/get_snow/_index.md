@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Snow méthode"
-linktitle: "obtenir_Snow"
+linktitle: "get_Snow"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Snow méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFAFA en C++."
 type: docs

@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlnodereader/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlNodeReader::Ptr =  SharedPtr<XmlNodeReader>
+using System::Xml::XmlNodeReader::Ptr = SharedPtr<XmlNodeReader>
 ```
 
 ## Voir aussi

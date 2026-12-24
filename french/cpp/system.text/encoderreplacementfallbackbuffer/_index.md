@@ -1,10 +1,10 @@
 ---
-title: "System::Text::EncoderReplacementFallbackBuffer class"
+title: "Classe System::Text::EncoderReplacementFallbackBuffer"
 linktitle: "EncoderReplacementFallbackBuffer"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::EncoderReplacementFallbackBuffer class. Tampon pour remplacer la stratégie de repli d'encodage. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne jamais créer d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Toujours encapsuler cette classe dans un pointeur System::SmartPtr et utiliser ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Text::EncoderReplacementFallbackBuffer. Tampon pour remplacer la stratégie de secours d'encodage. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /fr/cpp/system.text/encoderreplacementfallbackbuffer/
 ---
 ## EncoderReplacementFallbackBuffer class
@@ -24,7 +24,7 @@ class EncoderReplacementFallbackBuffer : public System::Text::EncoderFallbackBuf
 | [Fallback](./fallback/)(char_t, int) override | Gère les échecs d'encodage. |
 | [Fallback](./fallback/)(char_t, char_t, int) override | Gère les échecs d'encodage. |
 | [get_Remaining](./get_remaining/)() const override | Obtient le nombre de caractères restants dans le tampon. |
-| [GetNextChar](./getnextchar/)() override | Obtient le caractère disponible suivant. |
+| [GetNextChar](./getnextchar/)() override | Obtient le caractère suivant disponible. |
 | [MovePrevious](./moveprevious/)() override | Se déplace au caractère précédent. |
 | [Reset](./reset/)() override | Réinitialise le tampon à son état initial (avant l'appel de [Fallback()](./fallback/)). |
 ## Voir aussi

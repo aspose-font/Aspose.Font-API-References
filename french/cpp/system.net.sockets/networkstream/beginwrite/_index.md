@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::BeginWrite méthode"
 linktitle: "BeginWrite"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Sockets::NetworkStream::BeginWrite. Initialise une opération d'écriture asynchrone en C++."
+description: "System::Net::Sockets::NetworkStream::BeginWrite méthode. Initialise une opération d'écriture asynchrone en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.sockets/networkstream/beginwrite/
@@ -21,9 +21,9 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginWrite(
 | --- | --- | --- |
 | tampon | System::ArrayPtr\<uint8_t\> | Un tampon contenant les données à écrire. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à écrire. |
+| size | int32_t | Le nombre d'octets à écrire. |
 | rappel | AsyncCallback | Un rappel à appeler lorsque l'opération se termine. |
-| état | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération d'écriture asynchrone. |
+| state | System::SharedPtr\<Object\> | Données fournies par l'utilisateur utilisées pour identifier de manière unique chaque opération d'écriture asynchrone. |
 
 ### ReturnValue
 
@@ -35,7 +35,6 @@ Un objet [IAsyncResult](../../../system/iasyncresult/) représentant l'opératio
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

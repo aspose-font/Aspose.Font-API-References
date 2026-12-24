@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.resolvers/xmlpreloadedresolver/get_preloadeduris/
 ## XmlPreloadedResolver::get_PreloadedUris method
 
 
-Renvoie une collection d'URI préchargées.
+Renvoie une collection d’URIs préchargées.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerable<SharedPtr<Uri>>> System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris()

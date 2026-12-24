@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::ProductInfoHeaderValue::get_Product"
+title: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Product méthode"
 linktitle: "get_Product"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::ProductInfoHeaderValue::get_Product. Informations RTTI en C++."
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::get_Product méthode. Information RTTI en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http.headers/productinfoheadervalue/get_product/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::ThaiBuddhistCalendar::ToDateTime"
+title: "System::Globalization::ThaiBuddhistCalendar::ToDateTime méthode"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::ThaiBuddhistCalendar::ToDateTime. Construit un objet DateTime à partir des composants en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::ToDateTime méthode. Construit un objet DateTime à partir des composants en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/todatetime/

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::SmartPtr::get"
-linktitle: "get"
+linktitle: "obtenir"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::SmartPtr::get. Obtient l'objet pointé en C++."
 type: docs

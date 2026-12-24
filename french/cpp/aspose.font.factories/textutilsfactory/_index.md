@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::Factories::TextUtilsFactory"
-linktitle: "FabriqueUtilitairesTexte"
+title: "Aspose::Font::Factories::TextUtilsFactory classe"
+linktitle: "TextUtilsFactory"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::Factories::TextUtilsFactory. Fournit des fonctionnalités pour récupérer les créateurs d'objets de service texte en C++."
+description: "Aspose::Font::Factories::TextUtilsFactory classe. Fournit des fonctionnalités pour récupérer les créateurs d'objets de service texte en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.factories/textutilsfactory/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.factories/textutilsfactory/
 ## TextUtilsFactory class
 
 
-Fournit des fonctionnalités permettant de récupérer les créateurs d'objets de service texte.
+Fournit des fonctionnalités pour récupérer les créateurs d'objets de service texte.
 
 ```cpp
 class TextUtilsFactory : public System::Object
@@ -20,7 +20,7 @@ class TextUtilsFactory : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Font\>, System::SharedPtr\<Font\>, FontType) | Obtient une instance de la classe [FontCharactersMerger](../). |
+| [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Font\>\&, const System::SharedPtr\<Font\>\&, FontType) | Obtient l'instance de la classe [FontCharactersMerger](../). |
 | [GetFontMorseDecoder](./getfontmorsedecoder/)() | Obtient l'instance de [IFontMorseDecoder](../). |
 | [GetFontMorseEncoder](./getfontmorseencoder/)() | Obtient l'instance de [IFontMorseEncoder](../). |
 | [GetMorseDecoder](./getmorsedecoder/)() | Obtient l'instance de [IMorseDecoder](../). |

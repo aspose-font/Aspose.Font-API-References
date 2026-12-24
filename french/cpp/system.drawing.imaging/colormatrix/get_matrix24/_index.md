@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix24/
 ## ColorMatrix::get_Matrix24 method
 
 
-Renvoie une valeur dans la 2e ligne et la 4e colonne.
+Renvoie une valeur dans la 2ᵉ ligne et la 4ᵉ colonne.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix24() const

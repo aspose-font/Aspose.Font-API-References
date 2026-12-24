@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Element::Upgrade champ"
-linktitle: "Mise à niveau"
+linktitle: "Upgrade"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap12::Element::Upgrade champ. La représentation sous forme de chaîne du nom d'élément ''Upgrade'' en C++."
+description: "System::Web::Services::Soap12::Element::Upgrade field. La représentation sous forme de chaîne du nom d'élément ''Upgrade'' en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.web.services/soap12/element/upgrade/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap12/element/upgrade/
 ## Upgrade field
 
 
-La représentation sous forme de chaîne du nom d'élément 'Upgrade'.
+La représentation sous forme de chaîne du nom de l'élément 'Upgrade'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::Upgrade

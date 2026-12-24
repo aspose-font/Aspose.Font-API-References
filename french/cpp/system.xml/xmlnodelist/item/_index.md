@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodelist/item/
 ## XmlNodeList::Item method
 
 
-Récupère un nœud à l'index indiqué.
+Récupère un nœud à l'index donné.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::Item(int32_t index)=0
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::Item(int32_t index)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int32_t | L’indice basé sur zéro dans la liste de nœuds. |
+| indice | int32_t | L'index basé sur zéro dans la liste des nœuds. |
 
 ### ReturnValue
 
-Le [XmlNode](../../xmlnode/) avec l'index spécifié dans la collection. Si **index** est supérieur ou égal au nombre de nœuds dans la liste, cela renvoie **nullptr**.
+Le [XmlNode](../../xmlnode/) avec l'index spécifié dans la collection. Si **index** est supérieur ou égal au nombre de nœuds dans la liste, cela retourne **nullptr**.
 
 ## Voir aussi
 

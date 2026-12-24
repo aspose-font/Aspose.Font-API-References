@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::DataRow::get_Table"
+title: "System::Data::DataRow::get_Table method"
 linktitle: "get_Table"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::DataRow::get_Table. Obtient la table à laquelle la ligne appartient en C++."
+description: "System::Data::DataRow::get_Table method. Obtient la table à laquelle appartient la ligne en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data/datarow/get_table/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.data/datarow/get_table/
 ## DataRow::get_Table method
 
 
-Obtient la ligne de tableau à laquelle elle appartient.
+Obtient la table à laquelle la ligne appartient.
 
 ```cpp
 System::SharedPtr<System::Data::DataTable> System::Data::DataRow::get_Table()

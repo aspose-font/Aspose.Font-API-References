@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Reflection::FieldInfo::GetValue"
+title: "System::Reflection::FieldInfo::GetValue méthode"
 linktitle: "GetValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Reflection::FieldInfo::GetValue. Obtient la valeur de la propriété d'un objet spécifique en C++."
+description: "System::Reflection::FieldInfo::GetValue méthode. Obtient la valeur de la propriété à partir d'un objet spécifique en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.reflection/fieldinfo/getvalue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.reflection/fieldinfo/getvalue/
 ## FieldInfo::GetValue method
 
 
-Obtient la valeur de la propriété à partir d'un objet spécifique.
+Obtient la valeur de la propriété d'un objet spécifique.
 
 ```cpp
 System::SharedPtr<System::Object> System::Reflection::FieldInfo::GetValue(const System::SharedPtr<System::Object> &obj)

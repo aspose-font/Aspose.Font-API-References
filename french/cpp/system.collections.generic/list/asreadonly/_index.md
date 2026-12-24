@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::AsReadOnly méthode"
 linktitle: "AsReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::AsReadOnly method. Obtient une référence en lecture seule à cette collection en C++."
+description: "System::Collections::Generic::List::AsReadOnly méthode. Obtient une référence en lecture seule à cette collection en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.generic/list/asreadonly/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUEncoding::GetMaxCharCount"
+title: "System::Text::ICUEncoding::GetMaxCharCount méthode"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUEncoding::GetMaxCharCount. Obtient le nombre maximal de caractères nécessaires pour décoder un nombre spécifié d'octets en C++."
+description: "System::Text::ICUEncoding::GetMaxCharCount méthode. Obtient le nombre maximal de caractères nécessaires pour décoder un nombre spécifié d'octets en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.text/icuencoding/getmaxcharcount/
@@ -19,11 +19,11 @@ int System::Text::ICUEncoding::GetMaxCharCount(int byte_count) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| byte_count | int | Nombre d’octets à décoder. |
+| byte_count | int | Nombre d'octets à décoder. |
 
 ### ReturnValue
 
-Nombre d’octets suffisant pour décoder toute chaîne d’une longueur de caractères donnée.
+Nombre d'octets suffisants pour décoder toute chaîne de longueur de caractères donnée.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_MediumSpringGreen"
-linktitle: "obtenir_MediumSpringGreen"
+title: "System::Drawing::Brushes::get_MediumSpringGreen méthode"
+linktitle: "get_MediumSpringGreen"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_MediumSpringGreen. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF00FA9A en C++."
+description: "System::Drawing::Brushes::get_MediumSpringGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF00FA9A en C++."
 type: docs
 weight: 8800
 url: /fr/cpp/system.drawing/brushes/get_mediumspringgreen/

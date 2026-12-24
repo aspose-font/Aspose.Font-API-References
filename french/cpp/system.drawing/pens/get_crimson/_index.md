@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Crimson méthode"
-linktitle: "get_Cramoisi"
+linktitle: "get_Crimson"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Crimson méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDC143C en C++."
 type: docs

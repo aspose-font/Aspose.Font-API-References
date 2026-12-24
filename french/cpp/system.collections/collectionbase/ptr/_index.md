@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections/collectionbase/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Collections::CollectionBase< T >::Ptr =  SharedPtr<CollectionBase>
+using System::Collections::CollectionBase< T >::Ptr = SharedPtr<CollectionBase>
 ```
 
 ## Voir aussi

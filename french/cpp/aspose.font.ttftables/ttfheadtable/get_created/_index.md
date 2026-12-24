@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_Created méthode"
+title: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_Created"
 linktitle: "get_Created"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_Created méthode. Obtient le longDateTime created date internationale en C++."
+description: "méthode Aspose::Font::TtfTables::TtfHeadTable::get_Created. Obtient longDateTime created date internationale en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_created/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_created/
 ## TtfHeadTable::get_Created method
 
 
-Obtient longDateTime date internationale de création.
+Obtient longDateTime créé, date internationale.
 
 ```cpp
 System::DateTime Aspose::Font::TtfTables::TtfHeadTable::get_Created() const

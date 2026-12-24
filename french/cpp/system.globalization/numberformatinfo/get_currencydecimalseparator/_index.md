@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalSeparator méthode"
 linktitle: "get_CurrencyDecimalSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalSeparator méthode. Obtient le séparateur décimal monétaire en C++."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalSeparator méthode. Obtient le séparateur décimal de la monnaie en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/numberformatinfo/get_currencydecimalseparator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/get_currencydecimalseparator/
 ## NumberFormatInfo::get_CurrencyDecimalSeparator method
 
 
-Obtient le séparateur décimal monétaire.
+Obtient le séparateur décimal de la monnaie.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_CurrencyDecimalSeparator() const
@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_CurrencyDecimalSeparator() c
 
 ### ReturnValue
 
-Séparateur décimal monétaire.
+Séparateur décimal de la monnaie.
 
 ## Voir aussi
 

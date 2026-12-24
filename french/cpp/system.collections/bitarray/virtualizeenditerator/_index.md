@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::virtualizeEndIterator méthode"
+title: "Méthode System::Collections::BitArray::virtualizeEndIterator"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::virtualizeEndIterator méthode. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
+description: "Méthode System::Collections::BitArray::virtualizeEndIterator. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.collections/bitarray/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<bool> * System::Collections::BitArray::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

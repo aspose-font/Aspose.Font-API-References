@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::CreateGraphics méthode"
+title: "méthode System::Windows::Forms::Control::CreateGraphics"
 linktitle: "CreateGraphics"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::Control::CreateGraphics method. Informations RTTI en C++."
+description: "méthode System::Windows::Forms::Control::CreateGraphics. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.windows.forms/control/creategraphics/

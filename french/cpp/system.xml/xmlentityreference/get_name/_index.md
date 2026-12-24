@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_Name méthode"
+title: "Méthode System::Xml::XmlEntityReference::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlEntityReference::get_Name méthode. Retourne le nom du nœud en C++."
+description: "Méthode System::Xml::XmlEntityReference::get_Name. Retourne le nom du nœud en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlentityreference/get_name/

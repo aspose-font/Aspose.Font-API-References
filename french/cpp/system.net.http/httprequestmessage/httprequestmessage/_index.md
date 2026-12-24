@@ -34,7 +34,7 @@ System::Net::Http::HttpRequestMessage::HttpRequestMessage(System::SharedPtr<Http
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | méthode | System::SharedPtr\<HttpMethod\> | La méthode HTTP. |
-| requestUri | String | L'URI de la ressource demandée. |
+| requestUri | Chaîne | L'URI de la ressource demandée. |
 
 ## Voir aussi
 

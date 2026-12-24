@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_BaseItemType méthode"
+title: "méthode System::Xml::Schema::XmlSchemaSimpleTypeList::set_BaseItemType"
 linktitle: "set_BaseItemType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_BaseItemType method. Définit le XmlSchemaSimpleType représentant le type de l'élément simpleType basé sur les valeurs XmlSchemaSimpleTypeList::get_ItemType et XmlSchemaSimpleTypeList::get_ItemTypeName du type simple en C++."
+description: "méthode System::Xml::Schema::XmlSchemaSimpleTypeList::set_BaseItemType. Définit le XmlSchemaSimpleType représentant le type de l’élément simpleType basé sur les valeurs XmlSchemaSimpleTypeList::get_ItemType et XmlSchemaSimpleTypeList::get_ItemTypeName du type simple en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemasimpletypelist/set_baseitemtype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimpletypelist/set_baseitemtype/
 ## XmlSchemaSimpleTypeList::set_BaseItemType method
 
 
-Définit le [XmlSchemaSimpleType](../../xmlschemasimpletype/) représentant le type de l'élément **simpleType** basé sur les valeurs [XmlSchemaSimpleTypeList::get_ItemType](../get_itemtype/) et [XmlSchemaSimpleTypeList::get_ItemTypeName](../get_itemtypename/) du type simple.
+Définit le [XmlSchemaSimpleType](../../xmlschemasimpletype/) représentant le type de l’élément **simpleType** basé sur les valeurs [XmlSchemaSimpleTypeList::get_ItemType](../get_itemtype/) et [XmlSchemaSimpleTypeList::get_ItemTypeName](../get_itemtypename/) du type simple.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeList::set_BaseItemType(const SharedPtr<XmlSchemaSimpleType> &value)

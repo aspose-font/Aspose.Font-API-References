@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::Cookie::PathAttributeName"
+title: "System::Net::Cookie::PathAttributeName champ"
 linktitle: "PathAttributeName"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::Cookie::PathAttributeName. Le nom de l'attribut ''Path'' en C++."
+description: "System::Net::Cookie::PathAttributeName champ. Le nom de l'attribut ''Path'' en C++."
 type: docs
 weight: 5300
 url: /fr/cpp/system.net/cookie/pathattributename/

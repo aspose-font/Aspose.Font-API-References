@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::EndPixelProcessing méthode"
+title: "Méthode System::Drawing::Bitmap::EndPixelProcessing"
 linktitle: "EndPixelProcessing"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Bitmap::EndPixelProcessing méthode. Désactive le mode de traitement des pixels en C++."
+description: "Méthode System::Drawing::Bitmap::EndPixelProcessing. Désactive le mode de traitement des pixels en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/bitmap/endpixelprocessing/
@@ -19,7 +19,7 @@ bool System::Drawing::Bitmap::EndPixelProcessing(bool update_colors=true)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| update_colors | bool | Spécifie si les couleurs doivent être mises à jour. |
+| update_colors | bool | Spécifie s'il faut mettre à jour les couleurs. |
 
 ## Voir aussi
 

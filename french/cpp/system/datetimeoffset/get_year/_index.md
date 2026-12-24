@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetimeoffset/get_year/
 ## DateTimeOffset::get_Year method
 
 
-Obtient la composante année de l'objet actuel.
+Obtient la composante d'année de l'objet actuel.
 
 ```cpp
 int System::DateTimeOffset::get_Year() const

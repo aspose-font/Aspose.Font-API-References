@@ -2,9 +2,9 @@
 title: "typedef System::Array::EnumeratorPtr"
 linktitle: "EnumeratorPtr"
 second_title: "Aspose.Font pour C++"
-description: "typedef System::Array::EnumeratorPtr. Un alias pour le type pointeur partagé pointant vers un objet IEnumerator contenant des éléments de type T en C++."
+description: "System::Array::EnumeratorPtr typedef. Un alias pour le type pointeur partagé pointant vers un objet IEnumerator contenant des éléments de type T en C++."
 type: docs
-weight: 6300
+weight: 6500
 url: /fr/cpp/system/array/enumeratorptr/
 ---
 ## EnumeratorPtr typedef

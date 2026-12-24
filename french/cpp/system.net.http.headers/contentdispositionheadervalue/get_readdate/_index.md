@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::obtenir_ReadDate méthode"
-linktitle: "obtenir_ReadDate"
+title: "Méthode System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate"
+linktitle: "get_ReadDate"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate method. Obtient la date à laquelle le fichier a été lu pour la dernière fois en C++."
+description: "Méthode System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate. Obtient la date à laquelle le fichier a été lu pour la dernière fois en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/get_readdate/

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlDocument::get_Schemas"
-linktitle: "obtenir_Schemas"
+title: "Méthode System::Xml::XmlDocument::get_Schemas"
+linktitle: "get_Schemas"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlDocument::get_Schemas. Retourne l'objet XmlSchemaSet associé à ce XmlDocument en C++."
+description: "Méthode System::Xml::XmlDocument::get_Schemas. Retourne l'objet XmlSchemaSet associé à ce XmlDocument en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.xml/xmldocument/get_schemas/
@@ -19,7 +19,7 @@ SharedPtr<Schema::XmlSchemaSet> System::Xml::XmlDocument::get_Schemas()
 
 ### ReturnValue
 
-Un objet XmlSchemaSet contenant les schémas du langage de définition de schéma XML (XSD) associés à ce [XmlDocument](../) ; sinon, un objet XmlSchemaSet vide.
+Un objet XmlSchemaSet contenant les schémas XML [Schema](../../../system.xml.schema/) Definition Language (XSD) associés à ce [XmlDocument](../) ; sinon, un objet XmlSchemaSet vide.
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ContentEncoding champ"
-linktitle: "EncodageDuContenu"
+linktitle: "ContentEncoding"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ContentEncoding champ. Le nom d'en-tête ''Content-Encoding'' en C++."
 type: docs

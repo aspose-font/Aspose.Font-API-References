@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Xml::XmlStandalone"
+title: "System::Xml::XmlStandalone enum"
 linktitle: "XmlStandalone"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser l'énumération System::Xml::XmlStandalone enum en C++."
+description: "Comment utiliser l'énumération System::Xml::XmlStandalone en C++."
 type: docs
 weight: 6500
 url: /fr/cpp/system.xml/xmlstandalone/

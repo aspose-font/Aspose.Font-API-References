@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse méthode"
+title: "Méthode TryParse de System::Net::Http::Headers::StringWithQualityHeaderValue"
 linktitle: "TryParse"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse méthode. Tente de convertir une chaîne passée en une instance de la classe StringWithQualityHeaderValue en C++."
+description: "Méthode TryParse de System::Net::Http::Headers::StringWithQualityHeaderValue. Tente de convertir une chaîne fournie en une instance de la classe StringWithQualityHeaderValue en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.http.headers/stringwithqualityheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/stringwithqualityheadervalue/tryparse/
 ## StringWithQualityHeaderValue::TryParse method
 
 
-Tente de convertir une chaîne passée en une instance de la classe [StringWithQualityHeaderValue](../).
+Tente de convertir une chaîne fournie en une instance de la classe [StringWithQualityHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse(String input, System::SharedPtr<StringWithQualityHeaderValue> &parsedValue)
@@ -19,7 +19,7 @@ static bool System::Net::Http::Headers::StringWithQualityHeaderValue::TryParse(S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | parsedValue | System::SharedPtr\<StringWithQualityHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ Vrai lorsque l'analyse est réussie, sinon faux.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

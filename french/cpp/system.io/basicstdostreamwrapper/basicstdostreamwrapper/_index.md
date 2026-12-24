@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper constructeur"
+title: "Constructeur System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper"
 linktitle: "BasicSTDOStreamWrapper"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper constructeur. Constructeur de copie. Supprimé en C++."
+description: "Constructeur System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper. Constructeur de copie. Supprimé en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/basicstdostreamwrapper/basicstdostreamwrapper/
@@ -19,7 +19,6 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(const Ba
 ## Voir aussi
 
 * Class [BasicSTDOStreamWrapper](../)
-* Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDOStreamWrapper::BasicSTDOStreamWrapper(std::basic_ostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
@@ -35,7 +34,7 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(std::bas
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | std::basic_ostream\<char_type, traits_type\>\& | La référence au flux |
-| mode | STDIOStreamWrappingMode | Mode d'enveloppement |
+| mode | STDIOStreamWrappingMode | Mode d'enveloppe |
 
 ## Voir aussi
 

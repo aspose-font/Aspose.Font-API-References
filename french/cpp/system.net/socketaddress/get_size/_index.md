@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Net::SocketAddress::get_Size"
+title: "Méthode System::Net::SocketAddress::get_Size"
 linktitle: "get_Size"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::SocketAddress::get_Size. Retourne la taille du tampon sous-jacent en C++."

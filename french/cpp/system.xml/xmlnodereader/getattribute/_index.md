@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::GetAttribute méthode"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::GetAttribute méthode. Retourne la valeur de l'attribut à l'index spécifié en C++."
+description: "System::Xml::XmlNodeReader::GetAttribute méthode. Renvoie la valeur de l'attribut à l'index spécifié en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.xml/xmlnodereader/getattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodereader/getattribute/
 ## XmlNodeReader::GetAttribute(int32_t) method
 
 
-Renvoie la valeur de l'attribut avec l'index spécifié.
+Renvoie la valeur de l'attribut à l'index spécifié.
 
 ```cpp
 String System::Xml::XmlNodeReader::GetAttribute(int32_t attributeIndex) override
@@ -43,7 +43,7 @@ String System::Xml::XmlNodeReader::GetAttribute(String name) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'attribut. |
+| nom | Chaîne | Le nom qualifié de l'attribut. |
 
 ### ReturnValue
 
@@ -67,8 +67,8 @@ String System::Xml::XmlNodeReader::GetAttribute(String name, String namespaceURI
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
+| nom | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 

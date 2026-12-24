@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocumentType::WriteTo"
+title: "System::Xml::XmlDocumentType::WriteTo méthode"
 linktitle: "WriteTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocumentType::WriteTo. Enregistre le nœud dans le XmlWriter spécifié en C++."
+description: "System::Xml::XmlDocumentType::WriteTo méthode. Enregistre le nœud dans le XmlWriter spécifié en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmldocumenttype/writeto/

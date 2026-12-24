@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::Insert méthode"
+title: "méthode System::Collections::Generic::IKVCollection::Insert"
 linktitle: "Insérer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IKVCollection::Insert méthode. Insère l'élément à la position spécifiée en C++."
+description: "méthode System::Collections::Generic::IKVCollection::Insert. Insère l'élément à la position spécifiée en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.generic/ikvcollection/insert/

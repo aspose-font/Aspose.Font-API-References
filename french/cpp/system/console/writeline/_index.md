@@ -2,15 +2,15 @@
 title: "Méthode System::Console::WriteLine"
 linktitle: "WriteLine"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Console::WriteLine. Écrit le séparateur de ligne actuel sur le flux de sortie standard en C++."
+description: "Méthode System::Console::WriteLine. Écrit le séparateur de ligne actuel vers le flux de sortie standard en C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /fr/cpp/system/console/writeline/
 ---
 ## Console::WriteLine() method
 
 
-Affiche le séparateur de ligne actuel vers le flux de sortie standard.
+Affiche le séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine()
@@ -24,7 +24,7 @@ static void System::Console::WriteLine()
 ## Console::WriteLine(bool) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur booléenne suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne de la valeur booléenne suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(bool value)
@@ -43,7 +43,7 @@ static void System::Console::WriteLine(bool value)
 ## Console::WriteLine(char_t) method
 
 
-Affiche la valeur de caractère spécifiée suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la valeur de caractère spécifiée suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(char_t value)
@@ -62,7 +62,7 @@ static void System::Console::WriteLine(char_t value)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&) method
 
 
-Affiche la représentation sous forme de chaîne du tableau de caractères spécifié suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne du tableau de caractères spécifié suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
@@ -82,7 +82,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer)
 ## Console::WriteLine(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-Affiche la représentation sous forme de chaîne de la plage spécifiée du tableau de caractères spécifié suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit la représentation sous forme de chaîne de la plage spécifiée du tableau de caractères spécifié suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index, int count)
@@ -92,7 +92,7 @@ static void System::Console::WriteLine(const ArrayPtr<char_t> &buffer, int index
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau de caractères |
-| indice | int | L'index dans le tableau à partir duquel la plage à afficher commence |
+| indice | int | L'index dans le tableau où commence la plage à afficher |
 | count | int | Le nombre d'éléments dans la plage à afficher |
 
 ## Voir aussi
@@ -118,7 +118,7 @@ static void System::Console::WriteLine(const char *)=delete
 ## Console::WriteLine(const char_t *) method
 
 
-Affiche la chaîne C spécifiée suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit la c‑string spécifiée suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(const char_t *value)
@@ -127,7 +127,7 @@ static void System::Console::WriteLine(const char_t *value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const char_t * | La c-string à afficher |
+| valeur | const char_t * | La chaîne C à afficher |
 
 ## Voir aussi
 
@@ -177,7 +177,7 @@ static void System::Console::WriteLine(const Exception &e)
 ## Console::WriteLine(const SharedPtr\<T\>\&) method
 
 
-Affiche la représentation sous forme de chaîne de l'objet spécifié suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne de l'objet spécifié suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 template<class T> static void System::Console::WriteLine(const SharedPtr<T> &object)
@@ -201,7 +201,7 @@ template<class T> static void System::Console::WriteLine(const SharedPtr<T> &obj
 ## Console::WriteLine(const String\&, Args\&&...) method
 
 
-Affiche la représentation sous forme de chaîne des arguments spécifiés formatés selon le format spécifié suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit la représentation sous forme de chaîne des arguments spécifiés formatés selon le format spécifié suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 template<class...> static void System::Console::WriteLine(const String &format, Args &&... args)
@@ -226,7 +226,7 @@ template<class...> static void System::Console::WriteLine(const String &format, 
 ## Console::WriteLine(const String\&) method
 
 
-Affiche l'objet chaîne spécifié suivi du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit l'objet chaîne spécifié suivi du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(const String &value)
@@ -235,7 +235,7 @@ static void System::Console::WriteLine(const String &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const String\& | L'objet string à afficher |
+| valeur | const String\& | L'objet chaîne à afficher |
 
 ## Voir aussi
 
@@ -246,7 +246,7 @@ static void System::Console::WriteLine(const String &value)
 ## Console::WriteLine(const TypeInfo\&) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur [TypeInfo](../../typeinfo/) suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Produit la représentation sous forme de chaîne de la valeur [TypeInfo](../../typeinfo/) suivie du séparateur de ligne actuel vers le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(const TypeInfo &value)
@@ -266,7 +266,7 @@ static void System::Console::WriteLine(const TypeInfo &value)
 ## Console::WriteLine(double) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur à virgule flottante double précision suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne de la valeur à virgule flottante double précision suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(double value)
@@ -285,7 +285,7 @@ static void System::Console::WriteLine(double value)
 ## Console::WriteLine(float) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur à virgule flottante simple précision suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne de la valeur à virgule flottante simple précision suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(float value)
@@ -304,7 +304,7 @@ static void System::Console::WriteLine(float value)
 ## Console::WriteLine(int32_t) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur entière 32 bits suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Affiche la représentation sous forme de chaîne de la valeur entière 32 bits suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(int32_t value)
@@ -323,7 +323,7 @@ static void System::Console::WriteLine(int32_t value)
 ## Console::WriteLine(int64_t) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur entière 64 bits suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit la représentation sous forme de chaîne de la valeur entière 64 bits suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(int64_t value)
@@ -342,7 +342,7 @@ static void System::Console::WriteLine(int64_t value)
 ## Console::WriteLine(uint32_t) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur entière non signée 32 bits suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit la représentation sous forme de chaîne de la valeur entier non signé 32 bits suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(uint32_t value)
@@ -361,7 +361,7 @@ static void System::Console::WriteLine(uint32_t value)
 ## Console::WriteLine(uint64_t) method
 
 
-Affiche la représentation sous forme de chaîne de la valeur entière non signée 64 bits suivie du séparateur de ligne actuel vers le flux de sortie standard.
+Écrit la représentation sous forme de chaîne de la valeur entier non signé 64 bits suivie du séparateur de ligne actuel sur le flux de sortie standard.
 
 ```cpp
 static void System::Console::WriteLine(uint64_t value)

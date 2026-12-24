@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::IPathSegment::Copy méthode"
-linktitle: "Copy"
+title: "Méthode Copy de Aspose::Font::RenderingPath::IPathSegment"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::IPathSegment::Copy méthode. Crée une copie de l'objet segment en C++."
+description: "Méthode Copy de Aspose::Font::RenderingPath::IPathSegment. Crée une copie de l'objet segment en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.renderingpath/ipathsegment/copy/

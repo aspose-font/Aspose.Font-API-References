@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Object::SharedRefRemovedSafe."
+title: "Méthode System::Object::SharedRefRemovedSafe"
 linktitle: "SharedRefRemovedSafe"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Object::SharedRefRemovedSafe. Décrémente et renvoie le compteur de références partagées. Ne doit pas être appelée directement ; utilisez plutôt les pointeurs intelligents ou ThisProtector en C++."
+description: "Méthode System::Object::SharedRefRemovedSafe. Décrémente et renvoie le compteur de références partagées. Ne doit pas être appelée directement ; utilisez plutôt des pointeurs intelligents ou ThisProtector en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system/object/sharedrefremovedsafe/

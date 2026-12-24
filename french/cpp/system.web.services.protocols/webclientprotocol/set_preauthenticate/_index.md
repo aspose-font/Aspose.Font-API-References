@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate method"
-linktitle: "définir_PreAuthenticate"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate méthode"
+linktitle: "set_PreAuthenticate"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate method. Définit une valeur qui indique si la pré-authentification est activée en C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate méthode. Définit une valeur qui indique si la pré-authentification est activée en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.web.services.protocols/webclientprotocol/set_preauthenticate/

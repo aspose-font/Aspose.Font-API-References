@@ -25,6 +25,5 @@ L'objet [XmlWriterSettings](../) cloné.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriterSettings](../)
-* Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

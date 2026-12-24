@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags méthode"
 linktitle: "get_Flags"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags method. Obtient le champ des indicateurs du tableau de valeurs d'axe en C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags méthode. Obtient le champ des indicateurs de la table de valeurs d'axe en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_flags/

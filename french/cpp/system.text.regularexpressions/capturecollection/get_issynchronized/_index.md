@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::CaptureCollection::get_IsSynchronized() c
 
 ### ReturnValue
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ## Voir aussi
 

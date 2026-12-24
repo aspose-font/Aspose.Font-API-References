@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_MediumAquamarine méthode"
-linktitle: "obtenir_AquamarineMoyen"
+linktitle: "get_MediumAquamarine"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_MediumAquamarine méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF66CDAA en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumAquamarine()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

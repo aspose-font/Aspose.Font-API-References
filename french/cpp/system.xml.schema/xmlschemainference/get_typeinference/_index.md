@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::get_TypeInference méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaInference::get_TypeInference"
 linktitle: "get_TypeInference"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::Schema::XmlSchemaInference::get_TypeInference. Retourne la valeur XmlSchemaInference::InferenceOption qui affecte les types déduits du document XML en C++."

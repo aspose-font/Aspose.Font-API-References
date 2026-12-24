@@ -10,7 +10,7 @@ url: /fr/cpp/system.diagnostics/stopwatch/get_elapsedmilliseconds/
 ## Stopwatch::get_ElapsedMilliseconds method
 
 
-Obtient le temps total écoulé mesuré par l'instance actuelle, en millisecondes.
+Obtient le temps écoulé total mesuré par l'instance actuelle, en millisecondes.
 
 ```cpp
 int64_t System::Diagnostics::Stopwatch::get_ElapsedMilliseconds() const

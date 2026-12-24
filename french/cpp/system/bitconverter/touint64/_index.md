@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToUInt64 method"
+title: "System::BitConverter::ToUInt64 méthode"
 linktitle: "ToUInt64"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::BitConverter::ToUInt64. Convertit huit octets du tableau spécifié à partir de l'index spécifié en une valeur entière non signée de 64 bits en C++."
+description: "System::BitConverter::ToUInt64 méthode. Convertit huit octets du tableau spécifié à partir de l'index spécifié en une valeur entière non signée de 64 bits en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/bitconverter/touint64/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/bitconverter/touint64/
 ## BitConverter::ToUInt64(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Convertit huit octets du tableau spécifié à partir de l'index indiqué en une valeur entière non signée de 64 bits.
+Convertit huit octets du tableau spécifié à partir de l'index indiqué en valeur entière non signée sur 64 bits.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) qui contient les octets à convertir |
-| startIndex | int | Index dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
+| startIndex | int | [Index](../../index/) dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Valeur entière non signée de 64 bits résultant de la conversion
 ## BitConverter::ToUInt64(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Convertit huit octets du tableau spécifié à partir de l'index indiqué en une valeur entière non signée de 64 bits.
+Convertit huit octets du tableau spécifié à partir de l'index indiqué en valeur entière non signée sur 64 bits.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,7 +45,7 @@ static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const System::Details::ArrayView\<uint8_t\>\& | ArrayView qui contient les octets à convertir |
-| startIndex | int | Index dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
+| startIndex | int | [Index](../../index/) dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
 
 ### ReturnValue
 

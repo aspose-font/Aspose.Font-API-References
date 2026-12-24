@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::FromHwnd méthode"
+title: "System::Drawing::Graphics::FromHwnd method"
 linktitle: "FromHwnd"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::FromHwnd method. NON IMPLEMENTÉ en C++."
@@ -20,7 +20,6 @@ static SharedPtr<Graphics> System::Drawing::Graphics::FromHwnd(IntPtr hwnd)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

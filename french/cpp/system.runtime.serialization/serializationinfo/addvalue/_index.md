@@ -1,5 +1,5 @@
 ---
-title: "System::Runtime::Serialization::SerializationInfo::AddValue méthode"
+title: "Méthode System::Runtime::Serialization::SerializationInfo::AddValue"
 linktitle: "AddValue"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Runtime::Serialization::SerializationInfo::AddValue. Insère une valeur booléenne. Non implémenté en C++."

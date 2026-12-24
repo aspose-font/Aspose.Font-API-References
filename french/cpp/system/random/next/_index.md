@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Random::Next"
+title: "System::Random::Next méthode"
 linktitle: "Suivant"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Random::Next. Retourne un nombre aléatoire non négatif inférieur à la valeur maximale int32 en C++."
+description: "System::Random::Next méthode. Retourne un nombre aléatoire non négatif inférieur à la valeur maximale int32 en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/random/next/
@@ -33,7 +33,7 @@ virtual int32_t System::Random::Next(int32_t maxValue)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeurMax | int32_t | Les valeurs générées par la méthode seront inférieures à cette valeur |
+| maxValue | int32_t | Les valeurs générées par la méthode seront inférieures à cette valeur |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ virtual int32_t System::Random::Next(int32_t minValue, int32_t maxValue)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | minValue | int32_t | Les valeurs générées par la méthode seront supérieures à cette valeur |
-| valeurMax | int32_t | Les valeurs générées par la méthode seront inférieures à cette valeur |
+| maxValue | int32_t | Les valeurs générées par la méthode seront inférieures à cette valeur |
 
 ## Voir aussi
 

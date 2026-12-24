@@ -1,8 +1,8 @@
 ---
-title: "System::ReadOnlySpan::to_ReadOnlySpan méthode"
+title: "Méthode System::ReadOnlySpan::to_ReadOnlySpan"
 linktitle: "to_ReadOnlySpan"
 second_title: "Aspose.Font pour C++"
-description: "System::ReadOnlySpan::to_ReadOnlySpan méthode. Convertit un tableau en ReadOnlySpan en C++."
+description: "Méthode System::ReadOnlySpan::to_ReadOnlySpan. Convertit un tableau en ReadOnlySpan en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/readonlyspan/to_readonlyspan/
@@ -19,15 +19,14 @@ static ThisType System::ReadOnlySpan<T>::to_ReadOnlySpan(const typename BaseType
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const typename BaseType::ArrayPtrT\& | Le tableau à convertir. |
+| array | const typename BaseType::ArrayPtrT\& | Le tableau à convertir. |
 
 ### ReturnValue
 
-Un span en lecture seule représentant le tableau.
+Une tranche en lecture seule représentant le tableau.
 
 ## Voir aussi
 
-* Class [ReadOnlySpan](../)
 * Class [ReadOnlySpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

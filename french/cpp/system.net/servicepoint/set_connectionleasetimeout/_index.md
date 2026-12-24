@@ -1,6 +1,6 @@
 ---
 title: "System::Net::ServicePoint::set_ConnectionLeaseTimeout méthode"
-linktitle: "définir_ConnectionLeaseTimeout"
+linktitle: "set_ConnectionLeaseTimeout"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::ServicePoint::set_ConnectionLeaseTimeout méthode. Définit un délai d'attente en millisecondes après lequel le ServicePoint actif sera fermé en C++."
 type: docs

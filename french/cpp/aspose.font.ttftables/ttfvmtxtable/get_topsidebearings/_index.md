@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings méthode"
-linktitle: "obtenir_TopSideBearings"
+title: "Méthode Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings"
+linktitle: "get_TopSideBearings"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings méthode. Obtient les Top Side Bearings. Tableau des Top Side Bearings du glyphe en C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::get_TopSideBearings méthode. Obtient les bordures latérales supérieures. Tableau des bordures latérales supérieures du glyphe en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfvmtxtable/get_topsidebearings/

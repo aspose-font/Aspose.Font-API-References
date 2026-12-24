@@ -19,7 +19,7 @@ bool System::Text::UTF7Encoding::operator==(const UTF7Encoding &other) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const UTF7Encoding\& | [Encoding](../../encoding/) pour comparer les paramètres. |
+| other | const UTF7Encoding\& | [Encoding](../../encoding/) pour comparer les paramètres avec. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vrai si les paramètres correspondent, faux sinon.
 
 ## Voir aussi
 
-* Class [UTF7Encoding](../)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

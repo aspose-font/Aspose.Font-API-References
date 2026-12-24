@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Net::WebRequest::set_ConnectionGroupName"
-linktitle: "définir_NomGroupeConnexion"
+title: "System::Net::WebRequest::set_ConnectionGroupName méthode"
+linktitle: "set_ConnectionGroupName"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Net::WebRequest::set_ConnectionGroupName. Définit le nom du groupe de connexion en C++."
+description: "System::Net::WebRequest::set_ConnectionGroupName méthode. Définit le nom du groupe de connexion en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.net/webrequest/set_connectiongroupname/

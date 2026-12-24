@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi"
+title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi méthode"
 linktitle: "ZeroFreeGlobalAllocAnsi"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi. Libère le pointeur de chaîne non gérée qui a été alloué en utilisant la méthode SecureStringToGlobalAllocAnsi en C++."
+description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi méthode. Libère le pointeur de chaîne non gérée qui a été alloué en utilisant la méthode SecureStringToGlobalAllocAnsi en C++."
 type: docs
-weight: 2100
+weight: 2400
 url: /fr/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocansi/
 ---
 ## Marshal::ZeroFreeGlobalAllocAnsi method
 
 
-Libère le pointeur de chaîne non géré qui a été alloué en utilisant la méthode SecureStringToGlobalAllocAnsi.
+Libère le pointeur de chaîne non géré qui a été alloué à l'aide de la méthode SecureStringToGlobalAllocAnsi.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocAnsi(IntPtr s)

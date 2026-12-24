@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_White méthode"
-linktitle: "obtenir_Blanc"
+linktitle: "get_White"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_White méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFFF en C++."
 type: docs

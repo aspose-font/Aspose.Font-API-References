@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/directory/getlastwritetimeutc/
 ## Directory::GetLastWriteTimeUtc method
 
 
-Renvoie la dernière heure d'écriture de l'entité spécifiée en temps UTC.
+Renvoie la dernière heure d'écriture de l'entité spécifiée en heure UTC.
 
 ```cpp
 static DateTime System::IO::Directory::GetLastWriteTimeUtc(const String &path)
@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetLastWriteTimeUtc(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont la dernière date d'écriture doit être récupérée |
+| chemin | const String\& | L'entité dont la date de dernière écriture doit être récupérée |
 
 ### ReturnValue
 
-Un objet [DateTime](../../../system/datetime/) représentant la dernière date d'écriture de l'entité spécifiée en temps UTC
+Un objet [DateTime](../../../system/datetime/) représentant la date de dernière écriture de l'entité spécifiée en temps UTC
 
 ## Voir aussi
 

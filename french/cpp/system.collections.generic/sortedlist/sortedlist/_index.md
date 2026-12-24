@@ -33,7 +33,7 @@ System::Collections::Generic::SortedList<TKey, TValue>::SortedList(const map_t &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| map | const map_t\& | Map à copier les données depuis. |
+| map | const map_t\& | Map dont les données sont copiées. |
 
 ## Voir aussi
 

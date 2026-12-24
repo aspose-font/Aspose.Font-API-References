@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_MidnightBlue méthode"
-linktitle: "obtenir_MidnightBlue"
+linktitle: "get_MidnightBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_MidnightBlue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF191970 en C++."
 type: docs

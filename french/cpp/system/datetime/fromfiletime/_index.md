@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::FromFileTime méthode"
+title: "Méthode System::DateTime::FromFileTime"
 linktitle: "FromFileTime"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::FromFileTime méthode. Convertit le temps de fichier spécifié en une instance de la classe DateTime représentant la même valeur de date et d'heure que l'heure locale en C++."
+description: "Méthode System::DateTime::FromFileTime. Convertit le temps de fichier spécifié en une instance de la classe DateTime représentant la même valeur de date et d'heure que l'heure locale en C++."
 type: docs
 weight: 5800
 url: /fr/cpp/system/datetime/fromfiletime/
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la même date e
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

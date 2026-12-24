@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::ContinueWith méthode"
+title: "Méthode System::Threading::Tasks::ResultTask::ContinueWith"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ResultTask::ContinueWith méthode. Crée une continuation qui s'exécute lorsque la tâche de résultat se termine en C++."
+description: "Méthode System::Threading::Tasks::ResultTask::ContinueWith. Crée une continuation qui s'exécute lorsque la tâche de résultat se termine en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading.tasks/resulttask/continuewith/
@@ -79,7 +79,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Fonction pour obtenir le résultat de continuation lorsque cette tâche se termine, en recevant cette tâche de résultat |
+| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Fonction pour obtenir le résultat de la continuation lorsque cette tâche se termine, en recevant cette tâche de résultat |
 
 ### ReturnValue
 

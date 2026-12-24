@@ -20,12 +20,12 @@ enum class PixelOffsetMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Invalide | n/a | Valeur invalide. |
+| Invalid | n/a | Valeur invalide. |
 | Default | n/a | Le mode par défaut. |
-| HighSpeed | n/a | Mode basse qualité (haute performance). |
-| HighQuality | n/a | Mode haute qualité (performance moindre). |
-| Aucun | n/a | Pas de décalage de pixel. |
-| Moitié | n/a | Les pixels sont décalés de -0,5 unité à la fois horizontalement et verticalement pour un anti‑aliasing haute performance. |
+| HauteVitesse | n/a | Mode basse qualité (haute performance). |
+| HauteQualité | n/a | Mode haute qualité (performance moindre). |
+| None | n/a | Pas de décalage de pixel. |
+| Half | n/a | Les pixels sont décalés de -0,5 unités à la fois horizontalement et verticalement pour un antialiasing haute performance. |
 
 ## Voir aussi
 

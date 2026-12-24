@@ -20,12 +20,12 @@ enum class FileMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| CreateNew | 1 | Créer un nouveau fichier. Si le fichier existe déjà, une exception est levée. |
-| Créer | 2 | Créer un nouveau fichier. Si le fichier existe déjà, il est écrasé. |
-| Ouvrir | 3 | Ouvrir un fichier existant. Si le fichier n'existe pas, une exception est levée. |
-| OpenOrCreate | 4 | Ouvrir un fichier existant ou en créer un nouveau s'il n'existe pas. |
-| Tronquer | 5 | Ouvrir un fichier existant et le tronquer afin qu'il soit vide. Si le fichier n'existe pas, une exception est levée. |
-| Ajouter | 6 | Ouvrir un fichier existant et se positionner à la fin de celui-ci ou en créer un nouveau s'il n'existe pas. |
+| CreateNew | 1 | Crée un nouveau fichier. Si le fichier existe déjà, une exception est levée. |
+| Create | 2 | Crée un nouveau fichier. Si le fichier existe déjà, il est écrasé. |
+| Open | 3 | Ouvre un fichier existant. Si le fichier n'existe pas, une exception est levée. |
+| OpenOrCreate | 4 | Ouvrez un fichier existant ou créez‑en un nouveau s’il n’existe pas. |
+| Tronquer | 5 | Ouvrez un fichier existant et tronquez‑le afin qu’il soit vide. Si le fichier n’existe pas, une exception est levée. |
+| Ajouter | 6 | Ouvrez un fichier existant et positionnez‑vous à la fin, ou créez‑en un nouveau s’il n’existe pas. |
 
 ## Voir aussi
 

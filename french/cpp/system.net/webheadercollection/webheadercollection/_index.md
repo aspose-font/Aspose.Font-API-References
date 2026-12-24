@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::WebHeaderCollection constructeur"
 linktitle: "WebHeaderCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebHeaderCollection::WebHeaderCollection constructeur. Crée une nouvelle instance en C++."
+description: "System::Net::WebHeaderCollection::WebHeaderCollection constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/webheadercollection/webheadercollection/

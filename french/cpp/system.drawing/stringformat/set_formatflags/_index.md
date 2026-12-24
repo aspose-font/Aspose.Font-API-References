@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::StringFormat::set_FormatFlags"
+title: "System::Drawing::StringFormat::set_FormatFlags méthode"
 linktitle: "set_FormatFlags"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::StringFormat::set_FormatFlags. Définit les indicateurs de format de chaîne en C++."
+description: "System::Drawing::StringFormat::set_FormatFlags méthode. Définit les indicateurs de format de chaîne en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.drawing/stringformat/set_formatflags/

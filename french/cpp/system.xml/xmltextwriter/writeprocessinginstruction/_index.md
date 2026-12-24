@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextwriter/writeprocessinginstruction/
 ## XmlTextWriter::WriteProcessingInstruction method
 
 
-Écrit une instruction de traitement avec un espace entre le nom et le texte comme suit : **<?name text?>**.
+Écrit une instruction de traitement avec un espace entre le nom et le texte comme suit : **<?name text?>**.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String text) override
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de l'instruction de traitement. |
+| nom | Chaîne | Nom de l'instruction de traitement. |
 | text | String | [Text](../../../system.text/) à inclure dans l'instruction de traitement. |
 ## Remarques
 

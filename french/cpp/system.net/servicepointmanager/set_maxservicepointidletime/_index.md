@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_MaxServicePointIdleTime méthode"
 linktitle: "set_MaxServicePointIdleTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime méthode. Définit le temps d'inactivité maximal des instances de la classe ServicePoint en C++."
+description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime méthode. Définit le temps d'inactivité maximal des instances de la classe ServicePoint-class en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
 ## ServicePointManager::set_MaxServicePointIdleTime method
 
 
-Définit le temps d’inactivité maximal des instances de la classe ServicePoint-class.
+Définit le temps d'inactivité maximal des instances de la classe ServicePoint.
 
 ```cpp
 static void System::Net::ServicePointManager::set_MaxServicePointIdleTime(int32_t value)

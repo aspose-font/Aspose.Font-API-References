@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::TypeConverter::TypeConverter constructeur"
+title: "Constructeur System::ComponentModel::TypeConverter::TypeConverter"
 linktitle: "TypeConverter"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::TypeConverter::TypeConverter constructeur. Informations RTTI en C++."
+description: "Constructeur System::ComponentModel::TypeConverter::TypeConverter. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.componentmodel/typeconverter/typeconverter/

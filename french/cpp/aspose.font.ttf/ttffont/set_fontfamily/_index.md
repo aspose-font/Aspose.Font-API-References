@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::set_FontFamily méthode"
-linktitle: "définir_FamilleDePolice"
+linktitle: "set_FontFamily"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Ttf::TtfFont::set_FontFamily méthode. Obtient ou définit la famille de la police en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/ttffont/set_fontfamily/
 ## TtfFont::set_FontFamily method
 
 
-Obtient ou définit la famille du [Font](../../../aspose.font/font/).
+Obtient ou définit la famille de la [Font](../../../aspose.font/font/).
 
 ```cpp
 void Aspose::Font::Ttf::TtfFont::set_FontFamily(System::String value) override

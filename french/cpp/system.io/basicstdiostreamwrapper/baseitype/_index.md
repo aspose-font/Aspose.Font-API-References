@@ -13,7 +13,7 @@ url: /fr/cpp/system.io/basicstdiostreamwrapper/baseitype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseIType =  BasicSTDIStreamWrapper<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::BaseIType = BasicSTDIStreamWrapper<T>
 ```
 
 ## Voir aussi

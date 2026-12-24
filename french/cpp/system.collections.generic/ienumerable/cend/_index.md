@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerable::cend méthode"
+title: "Méthode System::Collections::Generic::IEnumerable::cend"
 linktitle: "cend"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::cend méthode. Obtient l'itérateur pointant juste après le dernier élément qualifié const (le cas échéant) de la collection en C++."
+description: "Méthode System::Collections::Generic::IEnumerable::cend. Obtient un itérateur pointant juste après le dernier élément qualifié const (le cas échéant) de la collection en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.generic/ienumerable/cend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/ienumerable/cend/
 ## IEnumerable::cend method
 
 
-Obtient un itérateur pointant juste après le dernier élément const-qualified (s'il existe) de la collection.
+Obtient l'itérateur pointant juste après le dernier élément const-qualified (le cas échéant) de la collection.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::cend() const
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::cend() const
 
 ### ReturnValue
 
-Un itérateur pointant juste après le dernier élément qualifié const (le cas échéant) de la collection
+Un itérateur pointant juste après le dernier élément const-qualifié (le cas échéant) de la collection
 
 ## Voir aussi
 

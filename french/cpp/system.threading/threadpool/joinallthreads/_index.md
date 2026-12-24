@@ -2,7 +2,7 @@
 title: "Méthode System::Threading::ThreadPool::JoinAllThreads"
 linktitle: "JoinAllThreads"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::ThreadPool::JoinAllThreads méthode. Joint tous les threads possédés. Attend indéfiniment en C++."
+description: "Méthode System::Threading::ThreadPool::JoinAllThreads. Joint tous les threads possédés. Attend indéfiniment en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading/threadpool/joinallthreads/

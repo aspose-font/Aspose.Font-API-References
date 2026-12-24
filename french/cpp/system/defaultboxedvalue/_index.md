@@ -2,9 +2,9 @@
 title: "Classe System::DefaultBoxedValue"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::DefaultBoxedValue. Implémentation de la classe BoxedValue. Permet aux spécialisations de BoxingValue d'être déclarées sans dupliquer le code commun. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::DefaultBoxedValue. Implémentation de la classe BoxedValue. Permet aux spécialisations de BoxingValue d'être déclarées sans dupliquer le code commun. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /fr/cpp/system/defaultboxedvalue/
 ---
 ## DefaultBoxedValue class
@@ -21,12 +21,12 @@ template<class T>class DefaultBoxedValue : public System::Object
 | Méthode | Description |
 | --- | --- |
 | [DefaultBoxedValue](./defaultboxedvalue/)(const T\&) | Construit une nouvelle instance de la classe [DefaultBoxedValue](./) qui représente la valeur spécifiée. |
-| [Equals](./equals/)(ptr) override | Détermine l'égalité des valeurs encapsulées représentées par les objets actuel et spécifié. |
+| [Equals](./equals/)(ptr) override | Détermine l'égalité des valeurs encapsulées représentées par l'objet actuel et l'objet spécifié. |
 | [GetHashCode](./gethashcode/)() const override | Renvoie un code de hachage pour l'objet actuel. |
 | [GetType](./gettype/)() const override | Obtient le type réel de l'objet. |
 | [is](./is/)() const | Détermine si le type de la valeur encapsulée représentée par l'objet actuel est **V**. |
-| [ToString](./tostring/)() const override | Renvoie la représentation sous forme de chaîne de la valeur encapsulée. |
-| [unbox](./unbox/)() const | Déboîte la valeur empaquetée. |
+| [ToString](./tostring/)() const override | Renvoie la représentation sous forme de chaîne de la valeur empaquetée. |
+| [unbox](./unbox/)() const | Dépaquette la valeur empaquetée. |
 ## Voir aussi
 
 * Class [Object](../object/)

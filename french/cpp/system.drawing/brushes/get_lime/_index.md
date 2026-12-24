@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Lime méthode"
+title: "Méthode System::Drawing::Brushes::get_Lime"
 linktitle: "get_Lime"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Lime méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF00FF00 en C++."
+description: "Méthode System::Drawing::Brushes::get_Lime. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF00FF00 en C++."
 type: docs
 weight: 7700
 url: /fr/cpp/system.drawing/brushes/get_lime/

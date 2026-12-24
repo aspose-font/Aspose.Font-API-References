@@ -19,6 +19,5 @@ static Decimal System::Decimal::FromOACurrency(int64_t currency)
 ## Voir aussi
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::WriteValue"
+title: "méthode System::Xml::XmlWriter::WriteValue"
 linktitle: "WriteValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::WriteValue. Écrit une valeur booléenne en C++."
+description: "méthode System::Xml::XmlWriter::WriteValue. Écrit une valeur booléenne en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml/xmlwriter/writevalue/
@@ -194,12 +194,11 @@ virtual void System::Xml::XmlWriter::WriteValue(SharedPtr<Object> value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | SharedPtr\<Object\> | La valeur d'objet à écrire. |
+| valeur | SharedPtr\<Object\> | La valeur de l'objet à écrire. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

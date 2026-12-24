@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_NameTable méthode"
+title: "System::Xml::Schema::XmlSchemaSet::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_NameTable méthode. Retourne le XmlNameTable par défaut utilisé par le XmlSchemaSet lors du chargement de nouveaux schémas du langage de définition XML Schema (XSD) en C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_NameTable method. Renvoie le XmlNameTable par défaut utilisé par le XmlSchemaSet lors du chargement de nouveaux schémas du langage de définition XML Schema (XSD) en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml.schema/xmlschemaset/get_nametable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/get_nametable/
 ## XmlSchemaSet::get_NameTable method
 
 
-Retourne le [XmlNameTable](../../../system.xml/xmlnametable/) par défaut utilisé par le [XmlSchemaSet](../) lors du chargement de nouveaux schémas du langage de définition XML [Schema](../../) (XSD).
+Renvoie le [XmlNameTable](../../../system.xml/xmlnametable/) par défaut utilisé par le [XmlSchemaSet](../) lors du chargement de nouveaux schémas XML [Schema](../../) du langage de définition (XSD).
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaSet::get_NameTable()
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaSet::get_NameTable()
 
 ### ReturnValue
 
-Une table d'objets chaîne atomisés.
+Une table d'objets de chaînes atomisées.
 
 ## Voir aussi
 

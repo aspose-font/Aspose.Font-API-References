@@ -24,7 +24,6 @@ L'objet à travers lequel la collection est synchronisée.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

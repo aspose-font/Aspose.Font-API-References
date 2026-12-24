@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::HijriCalendar::HijriEra champ"
-linktitle: "ÈreHijri"
+linktitle: "HijriEra"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::HijriCalendar::HijriEra champ. Ère hijri actuelle en C++."
+description: "Champ System::Globalization::HijriCalendar::HijriEra. Ère hijri actuelle en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/hijricalendar/hijriera/

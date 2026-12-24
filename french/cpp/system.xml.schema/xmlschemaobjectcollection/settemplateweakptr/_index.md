@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr méthode"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr method"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr méthode. Définit le n''th argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr method. Définit le nᵉ argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml.schema/xmlschemaobjectcollection/settemplateweakptr/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr(uint32_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| argument | uint32_t | Indice de l'argument de modèle à traiter comme pointeur faible. |
+| argument | uint32_t | [Index](../../../system/index/) de l'argument de modèle à traiter comme pointeur faible. |
 
 ## Voir aussi
 

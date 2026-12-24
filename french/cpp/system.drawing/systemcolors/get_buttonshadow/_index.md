@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SystemColors::get_ButtonShadow méthode"
-linktitle: "obtenir_ButtonShadow"
+linktitle: "get_ButtonShadow"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SystemColors::get_ButtonShadow méthode. Retourne un objet Color qui représente la couleur de l'ombre d'un élément tridimensionnel en C++."
+description: "System::Drawing::SystemColors::get_ButtonShadow méthode. Retourne un objet Color qui représente la couleur de l''ombre d''un élément tridimensionnel en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/systemcolors/get_buttonshadow/

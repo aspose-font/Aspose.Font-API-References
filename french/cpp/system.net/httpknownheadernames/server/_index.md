@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Server champ"
-linktitle: "Serveur"
+linktitle: "Server"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Server champ. Le nom d'en-tête ''Server'' en C++."
 type: docs

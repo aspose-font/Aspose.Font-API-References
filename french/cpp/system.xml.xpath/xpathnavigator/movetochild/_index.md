@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToChild(String localName, S
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local du nœud enfant vers lequel se déplacer. |
-| namespaceURI | String | L’URI d’espace de noms du nœud enfant vers lequel se déplacer. |
+| localName | Chaîne | Le nom local du nœud enfant vers lequel se déplacer. |
+| namespaceURI | Chaîne | L’URI d’espace de noms du nœud enfant vers lequel se déplacer. |
 
 ### ReturnValue
 

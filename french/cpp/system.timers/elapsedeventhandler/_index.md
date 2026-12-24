@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::ElapsedEventHandler typedef"
+title: "Typedef System::Timers::ElapsedEventHandler"
 linktitle: "ElapsedEventHandler"
 second_title: "Aspose.Font pour C++"
-description: "System::Timers::ElapsedEventHandler typedef. Type de délégué pour gérer l'événement de minuterie en C++."
+description: "Typedef System::Timers::ElapsedEventHandler. Type de délégué pour gérer l'événement de minuteur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.timers/elapsedeventhandler/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.timers/elapsedeventhandler/
 Type de délégué pour gérer l'événement du minuteur.
 
 ```cpp
-using System::Timers::ElapsedEventHandler =  EventHandler<SharedPtr<ElapsedEventArgs>>
+using System::Timers::ElapsedEventHandler = EventHandler<SharedPtr<ElapsedEventArgs>>
 ```
 
 ## Voir aussi

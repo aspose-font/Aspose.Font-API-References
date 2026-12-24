@@ -1,8 +1,8 @@
 ---
-title: "méthode operator!= de System::Drawing::Rectangle"
+title: "System::Drawing::Rectangle::operator!= méthode"
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Rectangle::operator!= method. Renvoie toujours true en C++."
+description: "System::Drawing::Rectangle::operator!= méthode. Retourne toujours vrai en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing/rectangle/operator!=/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/rectangle/operator!=/
 ## Rectangle::operator!= method
 
 
-Retourne toujours vrai.
+Renvoie toujours vrai.
 
 ```cpp
 bool System::Drawing::Rectangle::operator!=(std::nullptr_t) const

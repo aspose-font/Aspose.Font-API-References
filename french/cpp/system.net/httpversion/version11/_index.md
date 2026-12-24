@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version11 champ"
+title: "Champ System::Net::HttpVersion::Version11"
 linktitle: "Version11"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpVersion::Version11 champ. Représente la version HTTP 1.1 en C++."
+description: "Champ System::Net::HttpVersion::Version11. Représente la version HTTP 1.1 en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/httpversion/version11/

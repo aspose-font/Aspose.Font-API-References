@@ -28,7 +28,6 @@ Renvoie les paramètres de l'instance actuelle.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [NameValueHeaderValue](../../namevalueheadervalue/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

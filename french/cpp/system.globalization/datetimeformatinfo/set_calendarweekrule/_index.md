@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule méthode"
-linktitle: "définir_RègleSemaineCalendrier"
+linktitle: "set_CalendarWeekRule"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule méthode. Définit la règle de semaine du calendrier associée au formateur en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_CalendarWeekRule(CalendarWee
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | RègleSemaineCalendrier | Règle de semaine. |
+| valeur | CalendarWeekRule | Règle de semaine. |
 
 ## Voir aussi
 

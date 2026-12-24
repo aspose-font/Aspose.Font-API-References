@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WaitAny méthode"
-linktitle: "AttendreN'importeLequel"
+title: "Méthode System::Threading::Tasks::WaitAny"
+linktitle: "WaitAny"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::WaitAny méthode. Attend que l'un des objets Task fournis termine son exécution en C++."
+description: "Méthode System::Threading::Tasks::WaitAny. Attend que l'un des objets Task fournis termine son exécution en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.threading.tasks/waitany/
@@ -19,7 +19,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tasks | const ArrayPtr\<TaskPtr\>\& | Un tableau d'instances [Task](../task/) sur lesquelles attendre. |
+| tasks | const ArrayPtr\<TaskPtr\>\& | Un tableau d'instances [Task](../task/) sur lequel attendre. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ int32_t System::Threading::Tasks::WaitAny(const ArrayPtr<TaskPtr> &tasks, const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tasks | const ArrayPtr\<TaskPtr\>\& | Un tableau d'instances [Task](../task/) sur lesquelles attendre. |
+| tasks | const ArrayPtr\<TaskPtr\>\& | Un tableau d'instances [Task](../task/) sur lequel attendre. |
 | cancellationToken | const CancellationToken\& | Un [CancellationToken](../../system.threading/cancellationtoken/) à observer pendant l'attente de la fin des tâches. |
 
 ### ReturnValue

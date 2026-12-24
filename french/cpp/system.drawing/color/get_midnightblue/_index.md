@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_MidnightBlue méthode"
-linktitle: "obtenir_MidnightBlue"
+linktitle: "get_MidnightBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_MidnightBlue méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF191970 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MidnightBlue()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

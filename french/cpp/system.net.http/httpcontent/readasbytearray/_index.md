@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::ReadAsByteArray méthode"
+title: "System::Net::Http::HttpContent::ReadAsByteArray method"
 linktitle: "ReadAsByteArray"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpContent::ReadAsByteArray method. Sérialise le contenu et renvoie un tableau d'octets en C++."
+description: "System::Net::Http::HttpContent::ReadAsByteArray method. Sérialise le contenu et retourne un tableau d’octets en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http/httpcontent/readasbytearray/
@@ -19,7 +19,7 @@ System::ArrayPtr<uint8_t> System::Net::Http::HttpContent::ReadAsByteArray()
 
 ### ReturnValue
 
-Un tableau d'octets qui représente le contenu sérialisé.
+Un tableau d’octets qui représente le contenu sérialisé.
 
 ## Voir aussi
 

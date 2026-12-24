@@ -1,10 +1,10 @@
 ---
-title: "Typedef System::StreamReaderPtr"
+title: "typedef System::StreamReaderPtr"
 linktitle: "StreamReaderPtr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::StreamReaderPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::StreamReader en C++."
+description: "typedef System::StreamReaderPtr. Un alias pour un pointeur intelligent qui pointe vers une instance de la classe System::IO::StreamReader en C++."
 type: docs
-weight: 13000
+weight: 14300
 url: /fr/cpp/system/streamreaderptr/
 ---
 ## StreamReaderPtr typedef

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlParserContext::get_XmlLang"
+title: "System::Xml::XmlParserContext::get_XmlLang méthode"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlParserContext::get_XmlLang. Retourne la portée xml:lang actuelle en C++."
+description: "System::Xml::XmlParserContext::get_XmlLang méthode. Retourne la portée actuelle de xml:lang en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml/xmlparsercontext/get_xmllang/
@@ -19,7 +19,7 @@ String System::Xml::XmlParserContext::get_XmlLang()
 
 ### ReturnValue
 
-La portée **xml:lang** actuelle. S'il n'y a pas de **xml:lang** en portée, [String::Empty](../../../system/string/empty/) est renvoyé.
+La portée actuelle de **xml:lang**. S'il n'y a pas de **xml:lang** en portée, [String::Empty](../../../system/string/empty/) est renvoyé.
 
 ## Voir aussi
 

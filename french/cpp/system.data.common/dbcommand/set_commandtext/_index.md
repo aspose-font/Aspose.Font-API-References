@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbCommand::set_CommandText(String value) cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | Texte de la commande. |
+| valeur | Chaîne | Texte de la commande. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintAction énum"
+title: "enum System::Drawing::Printing::PrintAction"
 linktitle: "PrintAction"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Printing::PrintAction énum. Spécifie un type d'opération d'impression en C++."
+description: "enum System::Drawing::Printing::PrintAction. Spécifie un type d'opération d'impression en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.drawing.printing/printaction/
@@ -20,9 +20,9 @@ enum class PrintAction
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| PrintToFile | 0 | [Impression](../) vers un fichier. |
-| PrintToPreview | 1 | [Impression](../) aperçu. |
-| PrintToPrinter | 2 | [Impression](../) vers une imprimante. |
+| PrintToFile | 0 | [Printing](../) vers un fichier. |
+| PrintToPreview | 1 | [Printing](../) aperçu. |
+| PrintToPrinter | 2 | [Printing](../) vers une imprimante. |
 
 ## Voir aussi
 

@@ -22,14 +22,14 @@ class RectangleF
 | --- | --- |
 | [Contains](./contains/)(float, float) | Détermine si le point spécifié se trouve à l'intérieur du rectangle représenté par l'objet actuel. |
 | [Contains](./contains/)(const PointF\&) | Détermine si le point spécifié se trouve à l'intérieur du rectangle représenté par l'objet actuel. |
-| [Contains](./contains/)(const RectangleF\&) | Détermine si le rectangle spécifié est situé à l'intérieur du rectangle représenté par l'objet actuel. |
+| [Contains](./contains/)(const RectangleF\&) | Détermine si le rectangle spécifié se trouve à l'intérieur du rectangle représenté par l'objet actuel. |
 | [Equals](./equals/)(const RectangleF\&) const | Détermine si les rectangles représentés par l'objet actuel et l'objet spécifié sont identiques. |
-| static [FromLTRB](./fromltrb/)(float, float, float, float) | Construit un nouvel objet [RectangleF](./) qui représente un rectangle avec les emplacements de bord spécifiés. |
+| static [FromLTRB](./fromltrb/)(float, float, float, float) | Construit un nouvel objet [RectangleF](./) qui représente un rectangle avec les positions de bord spécifiées. |
 | [get_Bottom](./get_bottom/)() const | Renvoie la coordonnée y du bord inférieur du rectangle représenté par l'objet actuel. |
 | [get_Height](./get_height/)() const | Renvoie la hauteur du rectangle représenté par l'objet actuel. |
-| [get_IsEmpty](./get_isempty/)() const | Détermine si les coordonnées X et Y du coin supérieur gauche du rectangle représenté par l'objet actuel ainsi que sa largeur et sa hauteur ont des valeurs de 0. |
+| [get_IsEmpty](./get_isempty/)() const | Détermine si les coordonnées X et Y du coin supérieur gauche du rectangle représenté par l'objet actuel ainsi que sa largeur et sa hauteur ont des valeurs égales à 0. |
 | [get_Left](./get_left/)() const | Renvoie la coordonnée X du bord gauche du rectangle représenté par l'objet actuel. |
-| [get_Location](./get_location/)() const | Renvoie une instance de la classe [PointF](../pointf/) qui spécifie l'emplacement du coin supérieur gauche du rectangle représenté par l'objet actuel. |
+| [get_Location](./get_location/)() const | Renvoie une instance de la classe [PointF](../pointf/) qui spécifie la position du coin supérieur gauche du rectangle représenté par l'objet actuel. |
 | [get_Right](./get_right/)() const | Renvoie la coordonnée X du bord droit du rectangle représenté par l'objet actuel. |
 | [get_Size](./get_size/)() const | Renvoie une instance de la classe [SizeF](../sizef/) qui spécifie la largeur et la hauteur du rectangle représenté par l'objet actuel. |
 | [get_Top](./get_top/)() const | Renvoie la coordonnée Y du bord supérieur du rectangle représenté par l'objet actuel. |
@@ -37,19 +37,19 @@ class RectangleF
 | [get_X](./get_x/)() const | Renvoie la coordonnée X du coin supérieur gauche du rectangle représenté par l'objet actuel. |
 | [get_Y](./get_y/)() const | Renvoie la coordonnée Y du coin supérieur gauche du rectangle représenté par l'objet actuel. |
 | [GetHashCode](./gethashcode/)() const | Renvoie un code de hachage de l'objet actuel. |
-| [Inflate](./inflate/)(float, float) | Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens des quantités spécifiées. |
-| [Inflate](./inflate/)(const SizeF\&) | Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens des quantités spécifiées par les valeurs de largeur et de hauteur de l'objet taille spécifié, respectivement. |
-| static [Inflate](./inflate/)(const RectangleF\&, float, float) | Augmente la largeur et la hauteur du rectangle représenté par l'objet spécifié, en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux sens des quantités spécifiées. |
+| [Inflate](./inflate/)(float, float) | Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, tout en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux directions des valeurs spécifiées. |
+| [Inflate](./inflate/)(const SizeF\&) | Augmente la largeur et la hauteur du rectangle représenté par l'objet actuel, tout en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux directions des valeurs de largeur et de hauteur spécifiées par l'objet taille indiqué, respectivement. |
+| static [Inflate](./inflate/)(const RectangleF\&, float, float) | Augmente la largeur et la hauteur du rectangle représenté par l'objet spécifié, tout en conservant la position du centre géométrique du rectangle. La largeur et la hauteur sont augmentées dans les deux directions des valeurs spécifiées. |
 | [Intersect](./intersect/)(const RectangleF\&) | Remplace le rectangle représenté par l'objet actuel par le rectangle résultant de son intersection avec le rectangle représenté par l'objet spécifié. |
 | static [Intersect](./intersect/)(const RectangleF\&, const RectangleF\&) | Renvoie un rectangle qui est le résultat de l'intersection des rectangles spécifiés. |
-| [IntersectsWith](./intersectswith/)(const RectangleF\&) | Détermine si les rectangles représentés par l'objet actuel et les objets spécifiés s'intersectent. |
-| [Offset](./offset/)(const PointF\&) | Décale la position du rectangle représenté par l'objet actuel des quantités spécifiées. |
-| [Offset](./offset/)(float, float) | Décale la position du rectangle représenté par l'objet actuel des quantités spécifiées. |
-| [operator!=](./operator!=/)(std::nullptr_t) const | Retourne toujours vrai. |
-| [operator==](./operator==/)(std::nullptr_t) const | Retourne toujours false. |
-| [RectangleF](./rectanglef/)() | Construit une nouvelle instance de l'objet [RectangleF](./) qui représente un rectangle avec les coordonnées X et Y ainsi que les valeurs de largeur et de hauteur réglées à 0. |
+| [IntersectsWith](./intersectswith/)(const RectangleF\&) | Détermine si les rectangles représentés par les objets actuel et spécifié s'entrecroisent. |
+| [Offset](./offset/)(const PointF\&) | Décale la position du rectangle représenté par l'objet actuel des valeurs spécifiées. |
+| [Offset](./offset/)(float, float) | Décale la position du rectangle représenté par l'objet actuel des valeurs spécifiées. |
+| [operator!=](./operator!=/)(std::nullptr_t) const | Renvoie toujours vrai. |
+| [operator==](./operator==/)(std::nullptr_t) const | Renvoie toujours faux. |
+| [RectangleF](./rectanglef/)() | Construit une nouvelle instance de l'objet [RectangleF](./) qui représente un rectangle avec les coordonnées X et Y ainsi que les valeurs de largeur et de hauteur définies à 0. |
 | [RectangleF](./rectanglef/)(float, float, float, float) | Construit une nouvelle instance de l'objet [RectangleF](./) qui représente un rectangle avec les coordonnées spécifiées de son coin supérieur gauche ainsi que la largeur et la hauteur. |
-| [RectangleF](./rectanglef/)(const PointF\&, const SizeF\&) | Construit une nouvelle instance de l'objet [RectangleF](./) qui représente un rectangle avec les coordonnées de son coin supérieur gauche spécifiées comme une instance de la classe [PointF](../pointf/) et sa largeur et sa hauteur comme une instance de la classe [SizeF](../sizef/). |
+| [RectangleF](./rectanglef/)(const PointF\&, const SizeF\&) | Construit une nouvelle instance de l'objet [RectangleF](./) qui représente un rectangle dont les coordonnées du coin supérieur gauche sont spécifiées comme une instance de la classe [PointF](../pointf/) et dont la largeur et la hauteur sont spécifiées comme une instance de la classe [SizeF](../sizef/). |
 | explicit [RectangleF](./rectanglef/)(const Rectangle\&) | Construit une nouvelle instance de l'objet [RectangleF](./) qui représente le rectangle équivalent à celui spécifié. |
 | [set_Height](./set_height/)(float) | Définit la hauteur du rectangle représenté par l'objet actuel. |
 | [set_Location](./set_location/)(PointF) | Définit la position du coin supérieur gauche du rectangle représenté par l'objet actuel. |
@@ -63,7 +63,7 @@ class RectangleF
 
 | Champ | Description |
 | --- | --- |
-| static [Empty](./empty/) | Un rectangle vide, c’est‑à‑dire un rectangle dont les valeurs de position et de taille sont nulles. |
+| static [Empty](./empty/) | Un rectangle vide, c’est-à-dire un rectangle dont les valeurs de position et de taille sont nulles. |
 ## Voir aussi
 
 * Namespace [System::Drawing](../)

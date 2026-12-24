@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerable<String>> System::Net::Http::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 
 ### ReturnValue
 

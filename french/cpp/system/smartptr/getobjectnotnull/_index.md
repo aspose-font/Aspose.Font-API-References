@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::GetObjectNotNull méthode"
+title: "méthode System::SmartPtr::GetObjectNotNull"
 linktitle: "GetObjectNotNull"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::GetObjectNotNull méthode. Obtient l'objet actuellement référencé (le cas échéant) ou lève une exception en C++."
+description: "méthode System::SmartPtr::GetObjectNotNull. Obtient l'objet actuellement référencé (le cas échéant) ou lève une exception en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system/smartptr/getobjectnotnull/

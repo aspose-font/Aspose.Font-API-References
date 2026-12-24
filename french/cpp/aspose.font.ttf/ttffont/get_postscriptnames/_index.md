@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::get_PostscriptNames méthode"
-linktitle: "obtenir_NomsPostscript"
+linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfFont::get_PostscriptNames méthode. Obtient les noms Postscript de la police en C++."
+description: "Aspose::Font::Ttf::TtfFont::get_PostscriptNames method. Obtient les noms de police Postscript en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/aspose.font.ttf/ttffont/get_postscriptnames/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/ttffont/get_postscriptnames/
 ## TtfFont::get_PostscriptNames method
 
 
-Obtient les noms Postscript du [Font](../../../aspose.font/font/).
+Obtient les noms de la [Police](../../../aspose.font/font/) Postscript.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Ttf::TtfFont::get_PostscriptNames() override

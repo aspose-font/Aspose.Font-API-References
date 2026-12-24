@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF32Encoding::GetHashCode méthode"
+title: "Méthode System::Text::UTF32Encoding::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::UTF32Encoding::GetHashCode méthode. Obtient le code de hachage de l'encodage en C++."
+description: "Méthode System::Text::UTF32Encoding::GetHashCode. Obtient le code de hachage de l'encodage en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text/utf32encoding/gethashcode/

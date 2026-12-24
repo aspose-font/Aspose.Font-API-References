@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNodeReader::get_EOF méthode"
-linktitle: "obtenir_EOF"
+linktitle: "get_EOF"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNodeReader::get_EOF méthode. Retourne une valeur indiquant si le lecteur est positionné à la fin du flux en C++."
 type: docs

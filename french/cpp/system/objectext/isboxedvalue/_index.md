@@ -1,10 +1,10 @@
 ---
-title: "System::ObjectExt::IsBoxedValue method"
+title: "Méthode System::ObjectExt::IsBoxedValue"
 linktitle: "IsBoxedValue"
 second_title: "Aspose.Font pour C++"
-description: "System::ObjectExt::IsBoxedValue method. Vérifie si l'objet est une valeur emballée en C++."
+description: "Méthode System::ObjectExt::IsBoxedValue. Vérifie si l'objet est une valeur encapsulée en C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /fr/cpp/system/objectext/isboxedvalue/
 ---
 ## ObjectExt::IsBoxedValue method
@@ -19,11 +19,11 @@ static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | const SmartPtr\<Object\>\& | [Object](../../object/) pour tester si c'est une valeur emballée. |
+| obj | const SmartPtr\<Object\>\& | [Object](../../object/) pour tester s'il s'agit d'une valeur encapsulée. |
 
 ### ReturnValue
 
-Vrai si **obj** est une valeur emballée, sinon faux.
+Vrai si **obj** est une valeur encapsulée, faux sinon.
 
 ## Voir aussi
 

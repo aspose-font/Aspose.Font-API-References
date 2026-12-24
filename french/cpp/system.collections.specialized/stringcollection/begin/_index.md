@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::begin méthode"
-linktitle: "début"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::StringCollection::begin méthode. Retourne un itérateur vers le premier élément du conteneur const-qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à end() en C++."
+description: "System::Collections::Specialized::StringCollection::begin méthode. Retourne un itérateur vers le premier élément du conteneur const‑qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à end() en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.specialized/stringcollection/begin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/stringcollection/begin/
 ## StringCollection::begin() const method
 
 
-Retourne un itérateur vers le premier élément du conteneur const-qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à [end()](../end/).
+Retourne un itérateur vers le premier élément du conteneur const‑qualifié. Si le conteneur est vide, l'itérateur retourné sera égal à [end()](../end/).
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::begin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::begin() const
 
 ### ReturnValue
 
-Un itérateur pointant vers le premier élément du conteneur const-qualifié.
+Un itérateur pointant vers le premier élément du conteneur const‑qualifié.
 
 ## Voir aussi
 

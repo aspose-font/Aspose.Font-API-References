@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::MoveToId"
+title: "System::Xml::XPath::XPathNavigator::MoveToId méthode"
 linktitle: "MoveToId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::MoveToId. Lorsqu'elle est remplacée dans une classe dérivée, se déplace vers le nœud qui possède un attribut de type ID dont la valeur correspond à la String spécifiée en C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToId méthode. Lorsqu'elle est remplacée dans une classe dérivée, se déplace vers le nœud qui possède un attribut de type ID dont la valeur correspond à la String spécifiée en C++."
 type: docs
 weight: 5800
 url: /fr/cpp/system.xml.xpath/xpathnavigator/movetoid/

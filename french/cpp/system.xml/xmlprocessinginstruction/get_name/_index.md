@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Name méthode"
+title: "Méthode System::Xml::XmlProcessingInstruction::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlProcessingInstruction::get_Name méthode. Retourne le nom qualifié du nœud en C++."
+description: "Méthode System::Xml::XmlProcessingInstruction::get_Name. Retourne le nom qualifié du nœud en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlprocessinginstruction/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Name() override
 
 ### ReturnValue
 
-Pour les nœuds d'instruction de traitement, cette méthode retourne la cible de l'instruction de traitement.
+Pour les nœuds d'instruction de traitement, cette méthode renvoie la cible de l'instruction de traitement.
 
 ## Voir aussi
 

@@ -19,9 +19,9 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom local des nœuds descendants. |
-| namespaceURI | String | L'URI d'espace de noms des nœuds descendants. |
-| matchSelf | bool | **true** pour inclure le nœud de contexte dans la sélection ; sinon, **false**. |
+| nom | Chaîne | Le nom local des nœuds descendants. |
+| namespaceURI | Chaîne | L'URI d'espace de noms des nœuds descendants. |
+| matchSelf | bool | **true** pour inclure le nœud de contexte dans la sélection ; sinon, **false**. |
 
 ### ReturnValue
 
@@ -48,7 +48,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectD
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | type | XPathNodeType | Le [XPathNodeType](../../xpathnodetype/) des nœuds descendants. |
-| matchSelf | bool | **true** pour inclure le nœud de contexte dans la sélection ; sinon, **false**. |
+| matchSelf | bool | **true** pour inclure le nœud de contexte dans la sélection ; sinon, **false**. |
 
 ### ReturnValue
 

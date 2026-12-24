@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::StreamReader constructor"
+title: "System::IO::StreamReader::StreamReader constructeur"
 linktitle: "StreamReader"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamReader::StreamReader constructor. Construit une instance de l'objet StreamReader qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage UTF-8 et un tampon de taille par défaut de 1024 octets en C++."
+description: "System::IO::StreamReader::StreamReader constructeur. Construit une instance de l'objet StreamReader qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage UTF-8 et un tampon de taille par défaut de 1024 octets en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/streamreader/streamreader/
@@ -19,7 +19,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères |
+| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères. |
 
 ## Voir aussi
 
@@ -40,8 +40,8 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, bool det
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères |
-| detectEncodingFromByteOrderMarks | bool | Vrai pour rechercher les marques d'ordre d'octet au début du flux, sinon - faux |
+| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères. |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du flux, sinon - false |
 
 ## Voir aussi
 
@@ -62,8 +62,8 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères |
-| encoding | const EncodingPtr\& | L'encodage à utiliser |
+| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
 
 ## Voir aussi
 
@@ -76,7 +76,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool) constructor
 
 
-Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de taille par défaut de 1024 octets. Un paramètre indique si la détection des marques d'ordre d'octet doit être activée.
+Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de taille par défaut de 1024 octets. Un paramètre indique si la détection du marqueur d'ordre des octets doit être activée.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks)
@@ -85,9 +85,9 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères |
-| encoding | const EncodingPtr\& | L'encodage à utiliser |
-| detectEncodingFromByteOrderMarks | bool | Vrai pour rechercher les marques d'ordre d'octet au début du flux, sinon - faux |
+| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du flux, sinon - false |
 
 ## Voir aussi
 
@@ -100,7 +100,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int) constructor
 
 
-Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de la taille spécifiée. Un paramètre indique si la détection des marques d'ordre d'octet doit être activée.
+Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de la taille spécifiée. Un paramètre indique si la détection du marqueur d'ordre des octets doit être activée.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks, int bufferSize)
@@ -109,10 +109,36 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères |
-| encoding | const EncodingPtr\& | L'encodage à utiliser |
-| detectEncodingFromByteOrderMarks | bool | Vrai pour rechercher les marques d'ordre d'octet au début du flux, sinon - faux |
+| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du flux, sinon - false |
 | bufferSize | int | La taille minimale du tampon en octets |
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Stream](../../stream/)
+* Typedef [EncodingPtr](../../../system/encodingptr/)
+* Class [StreamReader](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int, bool) constructor
+
+
+Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de la taille spécifiée. Un paramètre indique si la détection du marqueur d'ordre des octets doit être activée.
+
+```cpp
+System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks, int bufferSize, bool leaveOpen)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| flux | const SharedPtr\<Stream\>\& | Le flux sous-jacent à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du flux, sinon - false |
+| bufferSize | int | La taille minimale du tampon en octets |
+| leaveOpen | bool | Indique de ne pas fermer le flux lorsque le lecteur est éliminé. |
 
 ## Voir aussi
 
@@ -134,7 +160,7 @@ System::IO::StreamReader::StreamReader(const System::String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères |
+| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères. |
 
 ## Voir aussi
 
@@ -145,7 +171,7 @@ System::IO::StreamReader::StreamReader(const System::String &path)
 ## StreamReader::StreamReader(const System::String\&, bool) constructor
 
 
-Construit une instance de l'objet [StreamReader](../) qui lit les caractères du fichier spécifié en utilisant l'encodage UTF-8 et un tampon de taille par défaut de 4096 octets. Un paramètre indique si la détection des marques d'ordre d'octet doit être activée.
+Construit une instance de l'objet [StreamReader](../) qui lit les caractères du fichier spécifié en utilisant l'encodage UTF-8 et un tampon de taille par défaut de 4096 octets. Un paramètre indique si la détection du marqueur d'ordre des octets doit être activée.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, bool detectEncodingFromByteOrderMarks)
@@ -154,8 +180,8 @@ System::IO::StreamReader::StreamReader(const System::String &path, bool detectEn
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères |
-| detectEncodingFromByteOrderMarks | bool | Vrai pour rechercher les marques d'ordre d'octet au début du fichier, sinon - faux |
+| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères. |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du fichier, sinon - false |
 
 ## Voir aussi
 
@@ -175,8 +201,8 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères |
-| encoding | const EncodingPtr\& | L'encodage à utiliser |
+| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
 
 ## Voir aussi
 
@@ -188,7 +214,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 ## StreamReader::StreamReader(const System::String\&, const EncodingPtr\&, bool) constructor
 
 
-Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de taille par défaut de 4096 octets. Un paramètre indique si la détection des marques d'ordre d'octet doit être activée.
+Construit une instance de l'objet [StreamReader](../) qui lit les caractères du flux sous-jacent spécifié en utilisant l'encodage spécifié et un tampon de taille par défaut de 4096 octets. Un paramètre indique si la détection du marqueur d'ordre des octets doit être activée.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks)
@@ -197,9 +223,9 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères |
-| encoding | const EncodingPtr\& | L'encodage à utiliser |
-| detectEncodingFromByteOrderMarks | bool | Vrai pour rechercher les marques d'ordre d'octet au début du fichier, sinon - faux |
+| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du fichier, sinon - false |
 
 ## Voir aussi
 
@@ -211,7 +237,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 ## StreamReader::StreamReader(const System::String\&, const EncodingPtr\&, bool, int) constructor
 
 
-Construit une instance de l'objet [StreamReader](../) qui lit les caractères du fichier spécifié en utilisant l'encodage spécifié et un tampon de la taille spécifiée. Un paramètre indique si la détection des marques d'ordre d'octet doit être activée.
+Construit une instance de l'objet [StreamReader](../) qui lit les caractères du fichier spécifié en utilisant l'encodage spécifié et un tampon de la taille spécifiée. Un paramètre indique si la détection du marqueur d'ordre des octets doit être activée.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks, int bufferSize)
@@ -220,9 +246,9 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères |
-| encoding | const EncodingPtr\& | L'encodage à utiliser |
-| detectEncodingFromByteOrderMarks | bool | Vrai pour rechercher les marques d'ordre d'octet au début du fichier, sinon - faux |
+| chemin | const System::String\& | Le chemin du fichier à partir duquel lire les caractères. |
+| encoding | const EncodingPtr\& | Le codage à utiliser |
+| detectEncodingFromByteOrderMarks | bool | True pour rechercher les marqueurs d'ordre des octets au début du fichier, sinon - false |
 | bufferSize | int | La taille minimale du tampon en octets |
 
 ## Voir aussi

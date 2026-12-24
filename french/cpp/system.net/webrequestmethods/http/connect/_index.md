@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequestMethods::Http::Connect champ"
-linktitle: "Connect"
+linktitle: "Connecter"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::WebRequestMethods::Http::Connect champ. La représentation sous forme de chaîne de la méthode ''CONNECT'' du HTTP en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/http/connect/
 ## Connect field
 
 
-La représentation sous forme de chaîne de la méthode 'CONNECT' du HTTP.
+La représentation sous forme de chaîne de la méthode 'CONNECT' de HTTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Http::Connect

@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::SignedXml::get_SignedInfo méthode"
-linktitle: "obtenir_InfoSignée"
+linktitle: "get_SignedInfo"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_SignedInfo de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

@@ -1,10 +1,10 @@
 ---
-title: "Espace de noms Aspose::Font::Licensing"
+title: "Aspose::Font::Licensing espace de noms"
 linktitle: "Aspose::Font::Licensing"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::Licensing en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/aspose.font.licensing/
 ---
 

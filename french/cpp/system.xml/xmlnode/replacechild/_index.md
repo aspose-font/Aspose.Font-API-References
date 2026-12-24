@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::ReplaceChild(SharedPtr<XmlNode>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nouvelEnfant | SharedPtr\\<XmlNode\\> | Le nouveau nœud à placer dans la liste des enfants. |
-| oldChild | SharedPtr\\<XmlNode\\> | Le nœud qui est remplacé dans la liste. |
+| newChild | SharedPtr\<XmlNode\> | Le nouveau nœud à placer dans la liste des enfants. |
+| oldChild | SharedPtr\<XmlNode\> | Le nœud qui est remplacé dans la liste. |
 
 ### ReturnValue
 

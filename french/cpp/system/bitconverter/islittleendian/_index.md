@@ -2,7 +2,7 @@
 title: "System::BitConverter::IsLittleEndian champ"
 linktitle: "IsLittleEndian"
 second_title: "Aspose.Font pour C++"
-description: "System::BitConverter::IsLittleEndian champ. Indique l'endianness de l'architecture actuelle. true si l'architecture est little endian, false sinon en C++."
+description: "Champ System::BitConverter::IsLittleEndian. Indique l'endianness de l'architecture actuelle. true si l'architecture est little endian, false sinon en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system/bitconverter/islittleendian/

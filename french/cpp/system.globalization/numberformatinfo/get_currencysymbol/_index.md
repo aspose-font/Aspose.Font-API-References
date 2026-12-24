@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrencySymbol méthode"
+title: "Méthode System::Globalization::NumberFormatInfo::get_CurrencySymbol"
 linktitle: "get_CurrencySymbol"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencySymbol méthode. Obtient le symbole monétaire en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::get_CurrencySymbol. Obtient le symbole monétaire en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.globalization/numberformatinfo/get_currencysymbol/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::Restore méthode"
-linktitle: "Restaurer"
+linktitle: "Restore"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::Restore méthode. Restaure l'état de cet objet à partir de l'état enregistré en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/restore/
 ## Graphics::Restore method
 
 
-Restaure l'état de cet objet à partir de l'état sauvegardé.
+Restaure l'état de cet objet à partir de l'état enregistré.
 
 ```cpp
 void System::Drawing::Graphics::Restore(const SharedPtr<Drawing2D::GraphicsState> &graphicsState)

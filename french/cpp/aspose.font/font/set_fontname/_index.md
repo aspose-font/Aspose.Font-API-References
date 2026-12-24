@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Font::set_FontName"
-linktitle: "définir_NomDePolice"
+title: "Aspose::Font::Font::set_FontName méthode"
+linktitle: "set_FontName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Font::set_FontName. Obtient ou définit le nom de la police en C++."
+description: "Aspose::Font::Font::set_FontName méthode. Obtient ou définit le nom de la police en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/aspose.font/font/set_fontname/

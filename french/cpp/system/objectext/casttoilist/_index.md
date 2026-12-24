@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::ObjectExt::CastToIList"
+title: "System::ObjectExt::CastToIList méthode"
 linktitle: "CastToIList"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode CastToIList de la classe System::ObjectExt en C++."

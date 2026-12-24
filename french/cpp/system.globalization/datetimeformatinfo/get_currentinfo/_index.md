@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/get_currentinfo/
 ## DateTimeFormatInfo::get_CurrentInfo method
 
 
-Obtient le formateur de date et d'heure du thread actuel.
+Obtient le formatteur de date et d'heure du thread actuel.
 
 ```cpp
 static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::get_CurrentInfo()

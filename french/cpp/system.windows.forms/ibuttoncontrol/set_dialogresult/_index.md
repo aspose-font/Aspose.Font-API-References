@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::IButtonControl::set_DialogResult méthode"
+title: "méthode System::Windows::Forms::IButtonControl::set_DialogResult"
 linktitle: "set_DialogResult"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::IButtonControl::set_DialogResult méthode. Définit le résultat de dialogue associé au bouton en C++."
+description: "méthode System::Windows::Forms::IButtonControl::set_DialogResult. Définit le résultat de dialogue associé au bouton en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.windows.forms/ibuttoncontrol/set_dialogresult/

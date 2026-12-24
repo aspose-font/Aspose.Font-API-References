@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::~NetworkStream méthode"
+title: "méthode System::Net::Sockets::NetworkStream::~NetworkStream"
 linktitle: "~NetworkStream"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::~NetworkStream méthode. Détruit l'instance actuelle en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::~NetworkStream. Détruit l'instance actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.sockets/networkstream/~networkstream/

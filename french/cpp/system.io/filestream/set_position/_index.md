@@ -1,6 +1,6 @@
 ---
 title: "System::IO::FileStream::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::FileStream::set_Position méthode. Vide le flux puis définit la position du flux en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::IO::FileStream::set_Position(int64_t value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | int64_t | Le décalage en octets auquel définir la position du flux. |
+| valeur | int64_t | Le décalage en octets à appliquer pour définir la position du flux. |
 
 ## Voir aussi
 

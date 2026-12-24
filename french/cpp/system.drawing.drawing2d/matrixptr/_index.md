@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::MatrixPtr définition de type"
+title: "System::Drawing::Drawing2D::MatrixPtr typedef"
 linktitle: "MatrixPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::MatrixPtr typedef. Un alias pour un pointeur partagé vers une instance de la classe Matrix en C++."

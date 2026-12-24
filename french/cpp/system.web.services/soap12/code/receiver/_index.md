@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap12::Code::Receiver champ"
-linktitle: "Récepteur"
+linktitle: "Receiver"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Soap12::Code::Receiver champ. La représentation sous forme de chaîne du code SOAP version 1.2 ''Receiver'' en C++."
 type: docs

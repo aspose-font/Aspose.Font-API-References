@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::IButtonControl::NotifyDefault méthode"
+title: "méthode System::Windows::Forms::IButtonControl::NotifyDefault"
 linktitle: "NotifyDefault"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::IButtonControl::NotifyDefault méthode. Rend le contrôle par défaut ou non par défaut en C++."
+description: "méthode System::Windows::Forms::IButtonControl::NotifyDefault. Rend le contrôle par défaut ou non par défaut en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.windows.forms/ibuttoncontrol/notifydefault/

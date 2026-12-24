@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding méthode"
+title: "Méthode Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding"
 linktitle: "set_Padding"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding method. Définit le drapeau de remplissage en C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Padding méthode. Définit le drapeau de remplissage en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_padding/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::SystemColors::get_GradientInactiveCaption"
+title: "System::Drawing::SystemColors::get_GradientInactiveCaption méthode"
 linktitle: "get_GradientInactiveCaption"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::SystemColors::get_GradientInactiveCaption. Renvoie un objet Color qui représente la couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre inactive en C++."
+description: "System::Drawing::SystemColors::get_GradientInactiveCaption méthode. Retourne un objet Color qui représente la couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre inactive en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/systemcolors/get_gradientinactivecaption/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_gradientinactivecaption/
 ## SystemColors::get_GradientInactiveCaption method
 
 
-Renvoie un objet [Color](../../color/) qui représente la couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre inactive.
+Retourne un objet [Color](../../color/) qui représente la couleur la plus claire du dégradé de couleur de la barre de titre d'une fenêtre inactive.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_GradientInactiveCaption()

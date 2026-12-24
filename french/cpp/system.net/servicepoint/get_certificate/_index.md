@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePoint::get_Certificate méthode"
-linktitle: "obtenir_Certificate"
+title: "Méthode System::Net::ServicePoint::get_Certificate"
+linktitle: "get_Certificate"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePoint::get_Certificate méthode. Retourne un certificat utilisé par l'instance actuelle en C++."
+description: "Méthode System::Net::ServicePoint::get_Certificate. Retourne un certificat utilisé par l'instance actuelle en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net/servicepoint/get_certificate/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Security::Cryptography::X509Certificates::X509Certific
 
 ### ReturnValue
 
-Un certificat qui est utilisé par l'instance actuelle.
+Un certificat utilisé par l'instance actuelle.
 
 ## Voir aussi
 

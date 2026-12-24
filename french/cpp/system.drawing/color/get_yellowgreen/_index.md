@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::get_YellowGreen"
-linktitle: "get_VertJaune"
+title: "System::Drawing::Color::get_YellowGreen méthode"
+linktitle: "get_YellowGreen"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::get_YellowGreen. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF9ACD32 en C++."
+description: "System::Drawing::Color::get_YellowGreen méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF9ACD32 en C++."
 type: docs
 weight: 16200
 url: /fr/cpp/system.drawing/color/get_yellowgreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_YellowGreen()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

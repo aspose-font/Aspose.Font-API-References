@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size méthode"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size method"
 linktitle: "get_Size"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size méthode. Obtient une taille de fichier approximative en C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size method. Obtient une taille de fichier approximative en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/get_size/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/contentdispositionheadervalue/get_size/
 ## ContentDispositionHeaderValue::get_Size method
 
 
-Obtient une taille de fichier approximative.
+Obtient une taille approximative du fichier.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size()

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::set_ETag méthode"
-linktitle: "définir_ETag"
+title: "Méthode System::Net::Http::Headers::HttpResponseHeaders::set_ETag"
+linktitle: "set_ETag"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_ETag méthode. Définit une valeur de l'en-tête ''ETag'' en C++."
+description: "Méthode System::Net::Http::Headers::HttpResponseHeaders::set_ETag. Définit une valeur de l'en-tête ''ETag'' en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/set_etag/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpresponseheaders/set_etag/
 ## HttpResponseHeaders::set_ETag method
 
 
-Définit la valeur de l’en‑tête 'ETag'.
+Définit la valeur de l’en‑tête « ETag ».
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_ETag(System::SharedPtr<EntityTagHeaderValue> value)

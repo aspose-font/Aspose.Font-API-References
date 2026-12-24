@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathItem::get_Value"
+title: "System::Xml::XPath::XPathItem::get_Value méthode"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathItem::get_Value. Lorsqu'elle est remplacée dans une classe dérivée, récupère la valeur chaîne de caractères de l'élément en C++."
+description: "System::Xml::XPath::XPathItem::get_Value méthode. Lorsqu'elle est remplacée dans une classe dérivée, renvoie la valeur chaîne de caractères de l'élément en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.xpath/xpathitem/get_value/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathitem/get_value/
 ## XPathItem::get_Value method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, obtient la valeur **string** de l'élément.
+Lorsqu'il est remplacé dans une classe dérivée, obtient la valeur **string** de l'élément.
 
 ```cpp
 virtual String System::Xml::XPath::XPathItem::get_Value()=0

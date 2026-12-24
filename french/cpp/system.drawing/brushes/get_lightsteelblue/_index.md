@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_LightSteelBlue méthode"
-linktitle: "obtenir_BleuAcierClair"
+linktitle: "get_LightSteelBlue"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_LightSteelBlue méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFB0C4DE en C++."
+description: "Méthode System::Drawing::Brushes::get_LightSteelBlue. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFB0C4DE en C++."
 type: docs
 weight: 7500
 url: /fr/cpp/system.drawing/brushes/get_lightsteelblue/

@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::get_shared méthode"
+title: "Méthode System::SmartPtr::get_shared"
 linktitle: "get_shared"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::get_shared méthode. Obtient l'objet pointé, mais affirme que le pointeur est en mode partagé en C++."
+description: "Méthode System::SmartPtr::get_shared. Obtient l'objet pointé, mais vérifie que le pointeur est en mode partagé en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system/smartptr/get_shared/

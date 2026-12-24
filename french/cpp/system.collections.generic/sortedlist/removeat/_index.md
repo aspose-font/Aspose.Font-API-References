@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::SortedList::RemoveAt méthode"
-linktitle: "SupprimerÀ"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::SortedList::RemoveAt méthode. Supprime l'élément à la position spécifiée en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::Generic::SortedList<TKey, TValue>::RemoveAt(int index)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Index de l'élément à supprimer. |
+| index | int | [Index](../../../system/index/) pour supprimer l'élément à. |
 
 ## Voir aussi
 

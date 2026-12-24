@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::LinkedList::Clear"
-linktitle: "Clear"
+title: "System::Collections::Generic::LinkedList::Clear méthode"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::LinkedList::Clear. Supprime tous les éléments de la liste en C++."
+description: "System::Collections::Generic::LinkedList::Clear méthode. Supprime tous les éléments de la liste en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.generic/linkedlist/clear/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.resources/resourcemanager/getstring/
 ## ResourceManager::GetString(String) method
 
 
-Obtient la ressource chaîne.
+Obtient la ressource de chaîne.
 
 ```cpp
 virtual String System::Resources::ResourceManager::GetString(String name)
@@ -19,7 +19,7 @@ virtual String System::Resources::ResourceManager::GetString(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la ressource. |
+| nom | Chaîne | Nom de la ressource. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ virtual String System::Resources::ResourceManager::GetString(String name)
 ## ResourceManager::GetString(String, SharedPtr\<System::Globalization::CultureInfo\>) method
 
 
-Obtient la ressource chaîne.
+Obtient la ressource de chaîne.
 
 ```cpp
 virtual String System::Resources::ResourceManager::GetString(String name, SharedPtr<System::Globalization::CultureInfo> culture)
@@ -43,8 +43,8 @@ virtual String System::Resources::ResourceManager::GetString(String name, Shared
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la ressource. |
-| culture | SharedPtr\<System::Globalization::CultureInfo\> | Culture à utiliser lors de la recherche de ressources et du décodage. |
+| nom | Chaîne | Nom de la ressource. |
+| culture | SharedPtr\<System::Globalization::CultureInfo\> | Culture à utiliser lors de la recherche et du décodage des ressources. |
 
 ### ReturnValue
 

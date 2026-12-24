@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage méthode"
-linktitle: "obtenir_LangueContenu"
+linktitle: "get_ContentLanguage"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage method. Obtient une valeur de l'en-tête ''Content-Language'' en C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage méthode. Obtient une valeur de l'en-tête ''Content-Language'' en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.http.headers/httpcontentheaders/get_contentlanguage/

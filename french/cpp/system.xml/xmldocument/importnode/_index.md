@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ImportNode(SharedPtr<XmlNod
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | SharedPtr\\<XmlNode\\> | Le nœud en cours d'importation. |
-| profond | bool | **true** pour effectuer un clonage profond ; sinon, **false**. |
+| node | SharedPtr\<XmlNode\> | Le nœud en cours d'importation. |
+| deep | bool | **true** pour effectuer un clonage profond; sinon, **false**. |
 
 ### ReturnValue
 

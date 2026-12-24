@@ -1,6 +1,6 @@
 ---
 title: "System::Net::CredentialCache::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::CredentialCache::Add méthode. Ajoute les informations d'identification réseau spécifiées au cache en C++."
 type: docs
@@ -19,10 +19,10 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Le nom d'hôte avec lequel les informations d'identification sont associées. |
+| hôte | Chaîne | Le nom d'hôte avec lequel les informations d'identification sont associées. |
 | port | int32_t | Le numéro de port. |
-| authenticationType | String | Le schéma d'authentification. |
-| identifiant | System::SharedPtr\<NetworkCredential\> | Les informations d'identification à ajouter. |
+| authenticationType | Chaîne | Le schéma d'authentification. |
+| credential | System::SharedPtr\<NetworkCredential\> | Les informations d'identification à ajouter. |
 
 ## Voir aussi
 
@@ -45,8 +45,8 @@ void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | Le préfixe d'URI de la ressource avec lequel les informations d'identification sont associées. |
-| authenticationType | String | Le schéma d'authentification. |
-| identifiant | System::SharedPtr\<NetworkCredential\> | Les informations d'identification à ajouter. |
+| authenticationType | Chaîne | Le schéma d'authentification. |
+| credential | System::SharedPtr\<NetworkCredential\> | Les informations d'identification à ajouter. |
 
 ## Voir aussi
 

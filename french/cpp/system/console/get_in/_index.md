@@ -10,7 +10,7 @@ url: /fr/cpp/system/console/get_in/
 ## Console::get_In method
 
 
-Renvoie un pointeur partagé pointant vers l'objet qui représente le flux d'entrée standard.
+Renvoie un pointeur partagé pointant vers l’objet qui représente le flux d’entrée standard.
 
 ```cpp
 static SharedPtr<System::IO::TextReader> & System::Console::get_In()

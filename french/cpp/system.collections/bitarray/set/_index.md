@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Set méthode"
+title: "Méthode System::Collections::BitArray::Set"
 linktitle: "Set"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Set méthode. Définit l'élément BitArray en C++."
+description: "Méthode System::Collections::BitArray::Set. Définit l'élément BitArray en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.collections/bitarray/set/
@@ -19,8 +19,8 @@ void System::Collections::BitArray::Set(int index, bool value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Indice du bit à définir. |
-| value | bool | [Boolean](../../../system/boolean/) représentation de la valeur à définir. |
+| index | int | [Index](../../../system/index/) du bit à définir. |
+| value | bool | Représentation [Boolean](../../../system/boolean/) de la valeur à définir. |
 
 ## Voir aussi
 

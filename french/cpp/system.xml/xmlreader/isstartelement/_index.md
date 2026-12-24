@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlReader::IsStartElement"
+title: "System::Xml::XmlReader::IsStartElement méthode"
 linktitle: "IsStartElement"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::IsStartElement. Appelle XmlReader::MoveToContent et teste si le nœud de contenu actuel est une balise d'ouverture ou une balise d'élément vide en C++."
+description: "System::Xml::XmlReader::IsStartElement méthode. Appelle XmlReader::MoveToContent et teste si le nœud de contenu actuel est une balise d'ouverture ou une balise d'élément vide en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.xml/xmlreader/isstartelement/
@@ -38,8 +38,8 @@ virtual bool System::Xml::XmlReader::IsStartElement(String localname, String ns)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localname | String | La chaîne à comparer avec la valeur **LocalName** de l'élément trouvé. |
-| ns | String | La chaîne à comparer avec la valeur **NamespaceURI** de l'élément trouvé. |
+| localname | Chaîne | La chaîne à comparer avec la valeur **LocalName** de l'élément trouvé. |
+| ns | Chaîne | La chaîne à comparer avec la valeur **NamespaceURI** de l'élément trouvé. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | La chaîne correspond à la valeur **Name** de l'élément trouvé. |
+| nom | Chaîne | La chaîne comparée à la valeur **Name** de l'élément trouvé. |
 
 ### ReturnValue
 

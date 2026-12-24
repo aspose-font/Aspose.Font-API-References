@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Runtime::CompilerServices::TaskAwaiter"
+title: "System::Runtime::CompilerServices::TaskAwaiter classe"
 linktitle: "TaskAwaiter"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la classe System::Runtime::CompilerServices::TaskAwaiter en C++."
 type: docs
-weight: 900
+weight: 1000
 url: /fr/cpp/system.runtime.compilerservices/taskawaiter/
 ---
 ## TaskAwaiter class
@@ -24,6 +24,11 @@ class TaskAwaiter
 | [GetResult](./getresult/)() const |  |
 | [OnCompleted](./oncompleted/)(const Action<>\&) |  |
 | [TaskAwaiter](./taskawaiter/)(const TaskPtr\&) |  |
+## Champs
+
+| Champ | Description |
+| --- | --- |
+| [continueOnCapturedContext](./continueoncapturedcontext/) |  |
 ## Voir aussi
 
 * Namespace [System::Runtime::CompilerServices](../)

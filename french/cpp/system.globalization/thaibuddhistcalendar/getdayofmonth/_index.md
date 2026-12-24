@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth"
+title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth méthode"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth. Obtient le jour du mois pour le point temporel spécifié en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth méthode. Obtient le jour du mois pour le point temporel spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/getdayofmonth/
@@ -23,7 +23,7 @@ int System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth(DateTime time) co
 
 ### ReturnValue
 
-Jour du mois au point temporel fourni.
+Jour du mois dans le point temporel fourni.
 
 ## Voir aussi
 

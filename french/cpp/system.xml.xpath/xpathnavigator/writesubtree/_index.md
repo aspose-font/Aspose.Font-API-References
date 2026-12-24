@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::WriteSubtree"
+title: "System::Xml::XPath::XPathNavigator::WriteSubtree méthode"
 linktitle: "WriteSubtree"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::WriteSubtree. Transmet le nœud actuel et ses nœuds enfants à l'objet XmlWriter spécifié en C++."
+description: "System::Xml::XPath::XPathNavigator::WriteSubtree méthode. Transmet le nœud actuel et ses nœuds enfants à l'objet XmlWriter spécifié en C++."
 type: docs
 weight: 8200
 url: /fr/cpp/system.xml.xpath/xpathnavigator/writesubtree/
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::WriteSubtree(SharedPtr<XmlWrite
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| writer | SharedPtr\<XmlWriter\> | L'objet [XmlWriter](../../../system.xml/xmlwriter/) vers lequel diffuser. |
+| writer | SharedPtr\<XmlWriter\> | L'objet [XmlWriter](../../../system.xml/xmlwriter/) vers lequel transmettre. |
 
 ## Voir aussi
 

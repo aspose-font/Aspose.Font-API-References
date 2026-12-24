@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/set_matrix44/
 ## ColorMatrix::set_Matrix44 method
 
 
-Définit une valeur dans la 4ème ligne et la 4ème colonne.
+Définit une valeur dans la 4ᵉ ligne et la 4ᵉ colonne.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix44(float value)

@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::SignedInfo::set_SignatureMethod méthode"
-linktitle: "définir_SignatureMethod"
+linktitle: "set_SignatureMethod"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_SignatureMethod de la classe System::Security::Cryptography::Xml::SignedInfo en C++."
 type: docs

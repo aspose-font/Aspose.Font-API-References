@@ -10,7 +10,7 @@ url: /fr/cpp/system/uri/getleftpart/
 ## Uri::GetLeftPart method
 
 
-Renvoie la partie spécifiée de l'URI représenté par l'objet actuel.
+Renvoie la portion spécifiée de l'URI représenté par l'objet actuel.
 
 ```cpp
 String System::Uri::GetLeftPart(UriPartial part)

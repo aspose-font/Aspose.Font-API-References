@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::SHA256::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::SHA256::Create méthode. Crée une instance d'algorithme de hachage en C++."
 type: docs
@@ -19,12 +19,11 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create()
 
 ### ReturnValue
 
-Nouvelle instance de hasher créée.
+Nouvelle instance de hachage créée.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,12 +43,11 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create(const St
 
 ### ReturnValue
 
-Nouvelle instance de hasher créée.
+Nouvelle instance de hachage créée.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [String](../../../system/string/)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)

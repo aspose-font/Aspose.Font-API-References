@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::TcpClient::get_Available méthode"
-linktitle: "obtenir_Disponible"
+linktitle: "get_Available"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::get_Available méthode. Retourne le nombre d'octets qui sont reçus et prêts à être lus en C++."
+description: "System::Net::Sockets::TcpClient::get_Available méthode. Retourne le nombre d'octets reçus et prêts à être lus en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.sockets/tcpclient/get_available/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::TcpClient::get_Available()
 
 ### ReturnValue
 
-Le nombre d'octets qui sont reçus et prêts à être lus.
+Le nombre d'octets reçus et prêts à être lus.
 
 ## Voir aussi
 

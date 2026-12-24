@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlNodeReader::ReadContentAsBase64"
+title: "System::Xml::XmlNodeReader::ReadContentAsBase64 méthode"
 linktitle: "ReadContentAsBase64"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlNodeReader::ReadContentAsBase64. Lit le contenu et renvoie les octets binaires décodés en Base64 en C++."
+description: "System::Xml::XmlNodeReader::ReadContentAsBase64 méthode. Lit le contenu et retourne les octets binaires décodés en Base64 en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.xml/xmlnodereader/readcontentasbase64/

@@ -2,7 +2,7 @@
 title: "Constructeur System::Drawing::PointF::PointF"
 linktitle: "PointF"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::PointF::PointF. Crée un nouvel objet PointF et initialise ses valeurs de coordonnées X et Y à 0 en C++."
+description: "Constructeur System::Drawing::PointF::PointF. Construit un nouvel objet PointF et initialise ses valeurs de coordonnées X et Y à 0 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/pointf/pointf/
@@ -33,7 +33,7 @@ System::Drawing::PointF::PointF(const SizeF &size)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| size | const SizeF\& | Un objet [SizeF](../../sizef/) dont les valeurs de largeur et de hauteur sont utilisées pour initialiser les valeurs des coordonnées X et Y de l'objet [PointF](../) en cours de création. |
+| size | const SizeF\& | Un objet [SizeF](../../sizef/) dont les valeurs de largeur et de hauteur sont utilisées pour initialiser les valeurs des coordonnées X et Y de l'objet [PointF](../) en cours de création |
 
 ## Voir aussi
 

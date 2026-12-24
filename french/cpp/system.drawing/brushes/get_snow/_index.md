@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Snow méthode"
-linktitle: "obtenir_Snow"
+linktitle: "get_Snow"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Snow méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFFAFA en C++."
+description: "System::Drawing::Brushes::get_Snow méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFFAFA en C++."
 type: docs
 weight: 12700
 url: /fr/cpp/system.drawing/brushes/get_snow/

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UniqueId méthode"
-linktitle: "définir_UniqueId"
+linktitle: "set_UniqueId"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UniqueId méthode. Obtient/definit UniqueID en C++."
 type: docs

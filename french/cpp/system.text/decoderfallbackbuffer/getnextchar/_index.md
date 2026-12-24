@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallbackBuffer::GetNextChar méthode"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::DecoderFallbackBuffer::GetNextChar méthode. Extrait le caractère suivant dans le tampon de repli en C++."
+description: "System::Text::DecoderFallbackBuffer::GetNextChar method. Extrait le caractère suivant dans le tampon de repli en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text/decoderfallbackbuffer/getnextchar/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/decoderfallbackbuffer/getnextchar/
 ## DecoderFallbackBuffer::GetNextChar method
 
 
-Extrait le caractère suivant dans le tampon de repli.
+Extrait le caractère suivant dans le tampon de secours.
 
 ```cpp
 virtual char_t System::Text::DecoderFallbackBuffer::GetNextChar()=0

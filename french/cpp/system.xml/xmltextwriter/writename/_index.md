@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextwriter/writename/
 ## XmlTextWriter::WriteName method
 
 
-Écrit le nom spécifié, en s'assurant qu'il s'agit d'un nom valide selon la [recommandation XML 1.0 du W3C](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name).
+Écrit le nom spécifié, en s'assurant qu'il s'agit d'un nom valide selon la [W3C XML 1.0 recommendation](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name).
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteName(const String &name) override

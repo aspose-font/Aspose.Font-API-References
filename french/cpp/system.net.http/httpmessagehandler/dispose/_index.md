@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::HttpMessageHandler::Dispose méthode"
+title: "System::Net::Http::HttpMessageHandler::Dispose method"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMessageHandler::Dispose method. Ne fait rien en C++."

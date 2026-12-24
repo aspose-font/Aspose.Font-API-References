@@ -2,9 +2,9 @@
 title: "typedef System::IO::Compression::BrotliStream"
 linktitle: "BrotliStream"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Compression::BrotliStream typedef. Un alias pour Aspose::Brotli::BrotliStream en C++."
+description: "typedef System::IO::Compression::BrotliStream. Un alias pour Aspose::Brotli::BrotliStream en C++."
 type: docs
-weight: 200
+weight: 100
 url: /fr/cpp/system.io.compression/brotlistream/
 ---
 ## BrotliStream typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system.io.compression/brotlistream/
 Un alias pour **Aspose::Brotli::BrotliStream**.
 
 ```cpp
-using System::IO::Compression::BrotliStream =  Aspose::Brotli::BrotliStream
+using System::IO::Compression::BrotliStream = Aspose::Brotli::BrotliStream
 ```
 
 ## Voir aussi

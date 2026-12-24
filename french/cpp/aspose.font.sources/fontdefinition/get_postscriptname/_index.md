@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Sources::FontDefinition::get_PostscriptName"
+title: "Aspose::Font::Sources::FontDefinition::get_PostscriptName méthode"
 linktitle: "get_PostscriptName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Sources::FontDefinition::get_PostscriptName. Obtient le nom Postscript de la police en C++."
+description: "Aspose::Font::Sources::FontDefinition::get_PostscriptName méthode. Obtient le nom PostScript de la police en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.sources/fontdefinition/get_postscriptname/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.sources/fontdefinition/get_postscriptname/
 ## FontDefinition::get_PostscriptName method
 
 
-Obtient le nom Postscript de la [Font](../../../aspose.font/font/).
+Obtient le nom PostScript du [Font](../../../aspose.font/font/).
 
 ```cpp
 virtual System::String Aspose::Font::Sources::FontDefinition::get_PostscriptName()

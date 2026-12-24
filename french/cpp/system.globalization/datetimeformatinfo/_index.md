@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo classe"
+title: "System::Globalization::DateTimeFormatInfo class"
 linktitle: "DateTimeFormatInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo classe. Ensemble de paramètres de formatage de date et d'heure. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Globalization::DateTimeFormatInfo class. Ensemble de paramètres de formatage de date et d'heure. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.globalization/datetimeformatinfo/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/
 ## DateTimeFormatInfo class
 
 
-Ensemble de paramètres de formatage de date et d'heure. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Ensemble de paramètres de formatage de date et d'heure. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class DateTimeFormatInfo : public virtual System::Object,
@@ -24,25 +24,25 @@ class DateTimeFormatInfo : public virtual System::Object,
 | --- | --- |
 | [Clone](./clone/)() override | Clone les informations de format. |
 | [DateTimeFormatInfo](./datetimeformatinfo/)() | Constructeur par défaut, crée des informations de format invariantes. |
-| [get_AbbreviatedDayNames](./get_abbreviateddaynames/)() const | Obtient les noms de jour abrégés. |
-| [get_AbbreviatedMonthGenitiveNames](./get_abbreviatedmonthgenitivenames/)() const | Obtient les noms de mois abrégés au génitif. |
-| [get_AbbreviatedMonthNames](./get_abbreviatedmonthnames/)() const | Obtient les noms de mois abrégés. |
+| [get_AbbreviatedDayNames](./get_abbreviateddaynames/)() const | Obtient les noms abrégés des jours. |
+| [get_AbbreviatedMonthGenitiveNames](./get_abbreviatedmonthgenitivenames/)() const | Obtient les noms abrégés des mois au génitif. |
+| [get_AbbreviatedMonthNames](./get_abbreviatedmonthnames/)() const | Obtient les noms abrégés des mois. |
 | [get_AMDesignator](./get_amdesignator/)() const | Obtient le désignateur AM. |
-| [get_Calendar](./get_calendar/)() const | Obtient le calendrier associé au formateur. |
-| [get_CalendarWeekRule](./get_calendarweekrule/)() const | Obtient la règle de semaine du calendrier associée au formateur. |
-| static [get_CurrentInfo](./get_currentinfo/)() | Obtient le formateur de date et d'heure du thread actuel. |
+| [get_Calendar](./get_calendar/)() const | Obtient le calendrier associé au formatteur. |
+| [get_CalendarWeekRule](./get_calendarweekrule/)() const | Obtient la règle de semaine du calendrier associée au formatteur. |
+| static [get_CurrentInfo](./get_currentinfo/)() | Obtient le formatteur de date et d'heure du thread actuel. |
 | [get_DateSeparator](./get_dateseparator/)() const | Obtient le séparateur de date. |
-| [get_DayNames](./get_daynames/)() const | Obtient les noms de jour. |
+| [get_DayNames](./get_daynames/)() const | Obtient les noms des jours. |
 | [get_FirstDayOfWeek](./get_firstdayofweek/)() const | Obtient le premier jour de la semaine. |
 | [get_FullDateTimePattern](./get_fulldatetimepattern/)() const | Obtient le modèle complet de date et d'heure. |
-| static [get_InvariantInfo](./get_invariantinfo/)() | Obtient le formateur de date et d'heure invariant. |
-| [get_IsReadOnly](./get_isreadonly/)() const | Vérifie si le formateur est en lecture seule. |
+| static [get_InvariantInfo](./get_invariantinfo/)() | Obtient le formatteur de date et d'heure invariant. |
+| [get_IsReadOnly](./get_isreadonly/)() const | Vérifie si le formatteur est en lecture seule. |
 | [get_LongDatePattern](./get_longdatepattern/)() const | Obtient le modèle de date longue. |
 | [get_LongTimePattern](./get_longtimepattern/)() const | Obtient le modèle d'heure longue. |
 | [get_MonthDayPattern](./get_monthdaypattern/)() const | Obtient le modèle jour du mois. |
 | [get_MonthGenitiveNames](./get_monthgenitivenames/)() const | Obtient les noms des mois au génitif. |
 | [get_MonthNames](./get_monthnames/)() const | Obtient les noms des mois. |
-| [get_NativeCalendarName](./get_nativecalendarname/)() const | Obtient le nom du calendrier natif si disponible. |
+| [get_NativeCalendarName](./get_nativecalendarname/)() const | Obtient le nom natif du calendrier si disponible. |
 | [get_PMDesignator](./get_pmdesignator/)() const | Obtient le désignateur PM. |
 | [get_RFC1123Pattern](./get_rfc1123pattern/)() const | Obtient le modèle RFC1123. |
 | [get_ShortDatePattern](./get_shortdatepattern/)() const | Obtient le modèle de date courte. |
@@ -50,8 +50,8 @@ class DateTimeFormatInfo : public virtual System::Object,
 | [get_ShortTimePattern](./get_shorttimepattern/)() const | Obtient le modèle d'heure courte. |
 | [get_SortableDateTimePattern](./get_sortabledatetimepattern/)() const | Obtient le modèle de date et d'heure triable. |
 | [get_TimeSeparator](./get_timeseparator/)() const | Obtient le séparateur d'heure. |
-| [get_UniversalSortableDateTimePattern](./get_universalsortabledatetimepattern/)() const | Obtient le modèle de date et d'heure triable universel. |
-| [get_YearMonthPattern](./get_yearmonthpattern/)() const | Obtient le modèle année et mois. |
+| [get_UniversalSortableDateTimePattern](./get_universalsortabledatetimepattern/)() const | Obtient le modèle de date et d'heure universellement triable. |
+| [get_YearMonthPattern](./get_yearmonthpattern/)() const | Obtient le modèle d'année et de mois. |
 | [GetAbbreviatedDayName](./getabbreviateddayname/)(DayOfWeek) const | Obtient le nom abrégé du jour de la semaine. |
 | [GetAbbreviatedEraName](./getabbreviatederaname/)(int) const | Obtient le nom abrégé de l'ère. |
 | [GetAbbreviatedMonthName](./getabbreviatedmonthname/)(int) const | Obtient le nom abrégé du mois. |
@@ -88,7 +88,7 @@ class DateTimeFormatInfo : public virtual System::Object,
 | [set_ShortestDayNames](./set_shortestdaynames/)(const ArrayPtr\<String\>\&) | Définit les noms de jour les plus courts possibles. |
 | [set_ShortTimePattern](./set_shorttimepattern/)(const String\&) | Définit le modèle d'heure courte. |
 | [set_TimeSeparator](./set_timeseparator/)(const String\&) | Définit le séparateur d'heure. |
-| [set_YearMonthPattern](./set_yearmonthpattern/)(const String\&) | Définit le modèle année et mois. |
+| [set_YearMonthPattern](./set_yearmonthpattern/)(const String\&) | Définit le modèle d'année et de mois. |
 | [SetAllDateTimePatterns](./setalldatetimepatterns/)(const ArrayPtr\<String\>\&, char16_t) | Définit les modèles pour le format spécifié. |
 ## Voir aussi
 

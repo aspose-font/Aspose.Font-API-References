@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Net::WebRequest::set_DefaultWebProxy"
+title: "System::Net::WebRequest::set_DefaultWebProxy méthode"
 linktitle: "set_DefaultWebProxy"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Net::WebRequest::set_DefaultWebProxy. Définit le proxy HTTP global en C++."
+description: "System::Net::WebRequest::set_DefaultWebProxy méthode. Définit le proxy HTTP global en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net/webrequest/set_defaultwebproxy/

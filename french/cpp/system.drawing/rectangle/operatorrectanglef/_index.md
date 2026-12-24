@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Rectangle::operator RectangleF"
+title: "System::Drawing::Rectangle::operator RectangleF méthode"
 linktitle: "opérateur RectangleF"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Rectangle::operator RectangleF. Retourne un objet RectangleF qui représente un rectangle équivalent au rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::Rectangle::operator RectangleF méthode. Retourne un objet RectangleF qui représente un rectangle équivalent au rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing/rectangle/operatorrectanglef/

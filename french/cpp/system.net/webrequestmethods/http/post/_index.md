@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::WebRequestMethods::Http::Post"
+title: "System::Net::WebRequestMethods::Http::Post champ"
 linktitle: "Post"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::WebRequestMethods::Http::Post. La représentation sous forme de chaîne de la méthode ''POST'' de HTTP en C++."
+description: "System::Net::WebRequestMethods::Http::Post champ. La représentation sous forme de chaîne de la méthode ''POST'' du HTTP en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net/webrequestmethods/http/post/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/http/post/
 ## Post field
 
 
-La représentation sous forme de chaîne de la méthode 'POST' du HTTP.
+La représentation sous forme de chaîne de la méthode 'POST' de HTTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Http::Post

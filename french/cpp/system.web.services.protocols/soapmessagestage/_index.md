@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessageStage enum"
 linktitle: "SoapMessageStage"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapMessageStage enum. Énumère les étapes de traitement des messages SOAP en C++."
+description: "System::Web::Services::Protocols::SoapMessageStage enum. Enumère les étapes de traitement des messages SOAP en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.web.services.protocols/soapmessagestage/

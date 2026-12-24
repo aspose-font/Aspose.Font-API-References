@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::XPath::XPathNavigator::Evaluate"
-linktitle: "Évaluer"
+linktitle: "Evaluate"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XPath::XPathNavigator::Evaluate. Évalue le XPathExpression et renvoie le résultat typé en C++."
 type: docs
@@ -28,7 +28,6 @@ Le résultat de l'expression ([Boolean](../../../system/boolean/), nombre, chaî
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ Le résultat de l'expression ([Boolean](../../../system/boolean/), nombre, chaî
 ## XPathNavigator::Evaluate(SharedPtr\<XPathExpression\>, SharedPtr\<XPathNodeIterator\>) method
 
 
-Utilise le contexte fourni pour évaluer le [XPathExpression](../../xpathexpression/), et renvoie le résultat typé.
+Utilise le contexte fourni pour évaluer le [XPathExpression](../../xpathexpression/) et renvoie le résultat typé.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr<XPathExpression> expr, SharedPtr<XPathNodeIterator> context)
@@ -55,7 +54,6 @@ Le résultat de l'expression ([Boolean](../../../system/boolean/), nombre, chaî
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
 * Class [XPathNavigator](../)
@@ -82,7 +80,6 @@ Le résultat de l'expression ([Boolean](../../../system/boolean/), nombre, chaî
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -109,7 +106,6 @@ Le résultat de l'expression ([Boolean](../../../system/boolean/), nombre, chaî
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

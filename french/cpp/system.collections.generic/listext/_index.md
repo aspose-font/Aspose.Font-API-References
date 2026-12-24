@@ -4,13 +4,13 @@ linktitle: "ListExt"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Collections::Generic::ListExt. Classe générique List qui implémente l'interface IListWrapper en C++."
 type: docs
-weight: 3400
+weight: 3800
 url: /fr/cpp/system.collections.generic/listext/
 ---
 ## ListExt class
 
 
-Classe générique [List](../list/) qui implémente l'interface [IListWrapper](../../system.collections/ilistwrapper/)
+classe générique [List](../list/) qui implémente l'interface [IListWrapper](../../system.collections/ilistwrapper/)
 
 ```cpp
 template<typename T>class ListExt : public System::Collections::Generic::List<T>,
@@ -23,8 +23,8 @@ template<typename T>class ListExt : public System::Collections::Generic::List<T>
 | --- | --- |
 | [CreateIListWrapper](./createilistwrapper/)() override | Informations RTTI. |
 | [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Assistant d'implémentation de [IListWrapper](../../system.collections/ilistwrapper/) pour les types de référence. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Assistant d'implémentation de [IListWrapper](../../system.collections/ilistwrapper/) pour les types valeur. |
-| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Assistant d'implémentation de [IListWrapper](../../system.collections/ilistwrapper/) pour les autres types. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Assistant d'implémentation de [IListWrapper](../../system.collections/ilistwrapper/) pour les types de valeur. |
+| [CreateIListWrapperImpl](./createilistwrapperimpl/)() | Assistant d'implémentation de [IListWrapper](../../system.collections/ilistwrapper/) pour d'autres types. |
 ## Typedefs
 
 | Typedef | Description |

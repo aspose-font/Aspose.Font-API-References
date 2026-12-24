@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaParticle::get_MinOccursString"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString méthode"
 linktitle: "get_MinOccursString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaParticle::get_MinOccursString. Retourne le nombre sous forme de chaîne. Le nombre minimum de fois que la particule peut se produire en C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString méthode. Retourne le nombre sous forme de chaîne. Le nombre minimum de fois que la particule peut se produire en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemaparticle/get_minoccursstring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaparticle/get_minoccursstring/
 ## XmlSchemaParticle::get_MinOccursString method
 
 
-Renvoie le nombre sous forme de chaîne. Le nombre minimal de fois que la particule peut se produire.
+Renvoie le nombre sous forme de chaîne de caractères. Le nombre minimal de fois que la particule peut se produire.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaParticle::get_MinOccursString()

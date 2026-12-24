@@ -24,9 +24,9 @@ enum class ColorAdjustType
 | Bitmap | 1 | Définit les informations d'ajustement des couleurs pour les objets [Bitmap](../../system.drawing/bitmap/). |
 | Brush | 2 | Définit les informations d'ajustement des couleurs pour les objets [Brush](../../system.drawing/brush/). |
 | Pen | 3 | Définit les informations d'ajustement des couleurs pour les objets [Pen](../../system.drawing/pen/). |
-| Texte | 4 | Définit les informations d'ajustement des couleurs pour le texte. |
+| Text | 4 | Définit les informations d'ajustement des couleurs pour le texte. |
 | Nombre | 5 | Spécifie le nombre de types spécifiés. |
-| Tout | 6 | Spécifie le nombre de types spécifiés. |
+| Any | 6 | Spécifie le nombre de types spécifiés. |
 
 ## Voir aussi
 

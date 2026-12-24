@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString méthode"
-linktitle: "ObtenirNuméroDeSérieChaîne"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString method"
+linktitle: "GetSerialNumberString"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString méthode. Obtient le numéro de série du certificat sous forme de chaîne hexadécimale en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumberString method. Obtient le numéro de série du certificat sous forme de chaîne hexadécimale en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getserialnumberstring/

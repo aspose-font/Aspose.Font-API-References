@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::DateTimeOffset::operator=="
+title: "System::DateTimeOffset::operator== méthode"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
 description: "System::DateTimeOffset::operator== méthode. Détermine si l'objet actuel et l'objet DateTimeOffset spécifié représentent la même valeur de date et d'heure en C++."
@@ -19,15 +19,14 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) à comparer avec l'objet actuel |
+| other | const DateTimeOffset\& | L'objet [DateTimeOffset](../) avec lequel comparer l'objet actuel |
 
 ### ReturnValue
 
-Vrai si l'objet actuel et l'objet spécifié représentent la même valeur de date et d'heure, sinon - faux
+Vrai si l'objet actuel et l'objet spécifié représentent la même valeur de date et d'heure, sinon - false
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

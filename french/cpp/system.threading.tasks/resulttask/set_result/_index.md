@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/resulttask/set_result/
 ## ResultTask::set_Result method
 
 
-Définit la valeur de résultat pour la tâche.
+Définit la valeur du résultat pour la tâche.
 
 ```cpp
 void System::Threading::Tasks::ResultTask<T>::set_Result(const T &result)

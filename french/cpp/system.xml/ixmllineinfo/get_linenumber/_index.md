@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::IXmlLineInfo::get_LineNumber"
+title: "System::Xml::IXmlLineInfo::get_LineNumber méthode"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::IXmlLineInfo::get_LineNumber. Retourne le numéro de ligne actuel en C++."
+description: "System::Xml::IXmlLineInfo::get_LineNumber méthode. Retourne le numéro de ligne actuel en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/ixmllineinfo/get_linenumber/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::IXmlLineInfo::get_LineNumber()=0
 
 ### ReturnValue
 
-Le numéro de ligne actuel ou 0 si aucune information de ligne n'est disponible (par exemple, [IXmlLineInfo::HasLineInfo](../haslineinfo/) renvoie **false**).
+Le numéro de ligne actuel ou 0 si aucune information de ligne n'est disponible (par exemple, [IXmlLineInfo::HasLineInfo](../haslineinfo/) retourne **false**).
 
 ## Voir aussi
 

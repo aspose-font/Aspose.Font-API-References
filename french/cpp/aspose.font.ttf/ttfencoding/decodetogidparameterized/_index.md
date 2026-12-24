@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized méthode"
+title: "Méthode Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized méthode. La version paramétrée permet d'utiliser une table CMap spécifique (pas Unicode) en C++."
+description: "Méthode Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized. La version paramétrée permet d'utiliser une table CMap spécifique (non Unicode) en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttf/ttfencoding/decodetogidparameterized/
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font.ttf/ttfencoding/decodetogidparameterized/
 ## TtfEncoding::DecodeToGidParameterized method
 
 
-La version paramétrée permet d'utiliser une table CMap spécifique (pas Unicode).
+La version paramétrée permet d'utiliser une table CMap spécifique (pas unicode).
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Implémentation de l'interface [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Implémentation de l'[IEncodingParameters](../../../aspose.font/iencodingparameters/) interface. |
 | charCode | uint32_t | Code de caractère pour obtenir l'identifiant du glyphe. |
 
 ### ReturnValue

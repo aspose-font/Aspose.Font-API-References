@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/delay/
 ## System::Threading::Tasks::Delay(int32_t) method
 
 
-Crée une tâche qui se termine après un délai temporel.
+Crée une tâche qui se termine après un délai.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Delay(int32_t millisecondsDelay)
@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::Delay(int32_t millisecondsDelay)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| millisecondsDelay | int32_t | Le nombre de millisecondes à attendre avant de terminer la tâche renvoyée, ou -1 pour attendre indéfiniment. |
+| millisecondsDelay | int32_t | Le nombre de millisecondes à attendre avant de terminer la tâche retournée, ou -1 pour attendre indéfiniment. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Une tâche qui représente le délai temporel.
 ## System::Threading::Tasks::Delay(int32_t, const CancellationToken\&) method
 
 
-Crée une tâche qui se termine après un délai temporel et qui peut être annulée.
+Crée une tâche qui se termine après un délai et peut être annulée.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Delay(int32_t millisecondsDelay, const CancellationToken &cancellationToken)
@@ -42,7 +42,7 @@ TaskPtr System::Threading::Tasks::Delay(int32_t millisecondsDelay, const Cancell
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| millisecondsDelay | int32_t | Le nombre de millisecondes à attendre avant de terminer la tâche renvoyée, ou -1 pour attendre indéfiniment. |
+| millisecondsDelay | int32_t | Le nombre de millisecondes à attendre avant de terminer la tâche retournée, ou -1 pour attendre indéfiniment. |
 | cancellationToken | const CancellationToken\& | Le jeton d'annulation qui peut être utilisé pour annuler le délai. |
 
 ### ReturnValue

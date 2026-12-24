@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::Cookie::QuotesLiteral"
+title: "System::Net::Cookie::QuotesLiteral champ"
 linktitle: "QuotesLiteral"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::Cookie::QuotesLiteral. Le symbole utilisé pour entourer les parties de l'attribut en C++."
+description: "System::Net::Cookie::QuotesLiteral champ. Le symbole utilisé pour entourer les parties de l'attribut en C++."
 type: docs
 weight: 5600
 url: /fr/cpp/system.net/cookie/quotesliteral/

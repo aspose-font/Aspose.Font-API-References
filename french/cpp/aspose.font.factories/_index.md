@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::Factories espace de noms"
+title: "Espace de noms Aspose::Font::Factories"
 linktitle: "Aspose::Font::Factories"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'espace de noms Aspose::Font::Factories en C++."
 type: docs
-weight: 700
+weight: 800
 url: /fr/cpp/aspose.font.factories/
 ---
 
@@ -14,4 +14,4 @@ url: /fr/cpp/aspose.font.factories/
 
 | Classe | Description |
 | --- | --- |
-| [TextUtilsFactory](./textutilsfactory/) | Fournit des fonctionnalités permettant de récupérer les créateurs d'objets de service texte. |
+| [TextUtilsFactory](./textutilsfactory/) | Fournit des fonctionnalités pour récupérer les créateurs d'objets de service texte. |

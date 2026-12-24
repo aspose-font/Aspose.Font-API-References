@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Graphics::AddMetafileComment"
+title: "Méthode System::Drawing::Graphics::AddMetafileComment"
 linktitle: "AddMetafileComment"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Graphics::AddMetafileComment. NON IMPLEMENTÉE en C++."
+description: "Méthode System::Drawing::Graphics::AddMetafileComment. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/graphics/addmetafilecomment/

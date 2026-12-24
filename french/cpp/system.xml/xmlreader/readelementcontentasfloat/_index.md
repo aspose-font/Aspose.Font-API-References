@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readelementcontentasfloat/
 ## XmlReader::ReadElementContentAsFloat() method
 
 
-Lit l'élément actuel et renvoie le contenu sous forme d'un nombre à virgule flottante simple précision.
+Lit l'élément actuel et renvoie le contenu en tant que nombre à virgule flottante simple précision.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadElementContentAsFloat()
@@ -29,7 +29,7 @@ Le contenu de l'élément sous forme de nombre à virgule flottante simple préc
 ## XmlReader::ReadElementContentAsFloat(String, String) method
 
 
-Vérifie que le nom local et l'URI d'espace de noms spécifiés correspondent à ceux de l'élément actuel, puis lit l'élément actuel et renvoie le contenu sous forme d'un nombre à virgule flottante simple précision.
+Vérifie que le nom local spécifié et l'URI d'espace de noms correspondent à ceux de l'élément actuel, puis lit l'élément actuel et renvoie le contenu en tant que nombre à virgule flottante simple précision.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadElementContentAsFloat(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual float System::Xml::XmlReader::ReadElementContentAsFloat(String localName
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 

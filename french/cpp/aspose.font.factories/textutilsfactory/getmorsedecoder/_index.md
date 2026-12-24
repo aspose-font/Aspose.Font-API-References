@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Factories::TextUtilsFactory::GetMorseDecoder"
-linktitle: "ObtenirDécodeurMorse"
+title: "Aspose::Font::Factories::TextUtilsFactory::GetMorseDecoder méthode"
+linktitle: "GetMorseDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Factories::TextUtilsFactory::GetMorseDecoder. Obtient une instance de IMorseDecoder en C++."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseDecoder méthode. Obtient une instance IMorseDecoder en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.factories/textutilsfactory/getmorsedecoder/

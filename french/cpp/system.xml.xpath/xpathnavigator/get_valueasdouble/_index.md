@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble méthode"
-linktitle: "obtenir_ValeurEnDouble"
+linktitle: "get_ValueAsDouble"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble méthode. Retourne la valeur du nœud actuel en tant que Double en C++."
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble méthode. Renvoie la valeur du nœud actuel sous forme de Double en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_valueasdouble/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xpath/xpathnavigator/get_valueasdouble/
 ## XPathNavigator::get_ValueAsDouble method
 
 
-Retourne la valeur du nœud actuel en tant que [Double](../../../system/double/).
+Renvoie la valeur du nœud actuel sous forme de [Double](../../../system/double/).
 
 ```cpp
 double System::Xml::XPath::XPathNavigator::get_ValueAsDouble() override
@@ -19,7 +19,7 @@ double System::Xml::XPath::XPathNavigator::get_ValueAsDouble() override
 
 ### ReturnValue
 
-La valeur du nœud actuel en tant que [Double](../../../system/double/).
+La valeur du nœud actuel sous forme de [Double](../../../system/double/).
 
 ## Voir aussi
 

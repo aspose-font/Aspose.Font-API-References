@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::GetDayOfWeek"
+title: "System::Globalization::HebrewCalendar::GetDayOfWeek méthode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::GetDayOfWeek. Obtient le jour de la semaine pour le point temporel spécifié en C++."
+description: "System::Globalization::HebrewCalendar::GetDayOfWeek méthode. Obtient le jour de la semaine pour le point temporel spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.globalization/hebrewcalendar/getdayofweek/

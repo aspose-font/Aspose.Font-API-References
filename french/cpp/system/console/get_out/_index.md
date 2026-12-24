@@ -10,7 +10,7 @@ url: /fr/cpp/system/console/get_out/
 ## Console::get_Out method
 
 
-Renvoie un pointeur partagé pointant vers l'objet qui représente le flux de sortie standard.
+Renvoie un pointeur partagé pointant vers l’objet qui représente le flux de sortie standard.
 
 ```cpp
 static SharedPtr<System::IO::TextWriter> & System::Console::get_Out()

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_DarkSalmon"
-linktitle: "obtenir_SaumonSombre"
+title: "System::Drawing::Pens::get_DarkSalmon méthode"
+linktitle: "get_DarkSalmon"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_DarkSalmon. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE9967A en C++."
+description: "System::Drawing::Pens::get_DarkSalmon méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE9967A en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system.drawing/pens/get_darksalmon/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_darksalmon/
 ## Pens::get_DarkSalmon method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE9967A.
+Renvoie un [Pen](../../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE9967A.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkSalmon()

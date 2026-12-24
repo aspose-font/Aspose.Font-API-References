@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaobject/get_parent/
 ## XmlSchemaObject::get_Parent method
 
 
-Renvoie le parent de cet [XmlSchemaObject](../).
+Retourne le parent de ce [XmlSchemaObject](../).
 
 ```cpp
 SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObject::get_Parent()
@@ -19,12 +19,11 @@ SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObject::get_Parent()
 
 ### ReturnValue
 
-Le parent [XmlSchemaObject](../) de cet [XmlSchemaObject](../).
+Le parent [XmlSchemaObject](../) de ce [XmlSchemaObject](../).
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaObject](../)
 * Class [XmlSchemaObject](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

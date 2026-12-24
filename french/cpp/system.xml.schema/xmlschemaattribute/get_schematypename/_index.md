@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName"
 linktitle: "get_SchemaTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName méthode. Retourne le nom du type simple défini dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié) en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName. Retourne le nom du type simple défini dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié) en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml.schema/xmlschemaattribute/get_schematypename/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaattribute/get_schematypename/
 ## XmlSchemaAttribute::get_SchemaTypeName method
 
 
-Renvoie le nom du type simple défini dans ce schéma (ou dans un autre schéma indiqué par l'espace de noms spécifié).
+Renvoie le nom du type simple défini dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié).
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaAttribute::get_SchemaTypeName()

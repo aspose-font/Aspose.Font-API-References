@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Net::Cookie::get_DomainKey"
+title: "System::Net::Cookie::get_DomainKey méthode"
 linktitle: "get_DomainKey"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Net::Cookie::get_DomainKey. Retourne la clé de domaine en C++."
+description: "System::Net::Cookie::get_DomainKey méthode. Retourne la clé de domaine en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net/cookie/get_domainkey/

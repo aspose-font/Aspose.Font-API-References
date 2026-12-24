@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseDictionary<Map>::Remove(const key_t &key)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const key_t\& | Clé à supprimer. |
+| key | const key_t\& | Clé à supprimer. |
 
 ### ReturnValue
 

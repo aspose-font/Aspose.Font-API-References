@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/removeall/
 ## List::RemoveAll method
 
 
-Supprime tous les éléments correspondant à un prédicat spécifique.
+Supprime tous les éléments correspondant au prédicat spécifique.
 
 ```cpp
 int System::Collections::Generic::List<T>::RemoveAll(Predicate<T> match)

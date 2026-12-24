@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IList::RemoveAt méthode"
-linktitle: "SupprimerÀ"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::IList::RemoveAt méthode. Supprime l'élément de la liste à l'index spécifié en C++."
 type: docs

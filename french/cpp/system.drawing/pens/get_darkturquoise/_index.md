@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_DarkTurquoise méthode"
-linktitle: "get_TurquoiseFoncé"
+linktitle: "get_DarkTurquoise"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_DarkTurquoise méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00CED1 en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeWildcard méthode"
 linktitle: "get_AttributeWildcard"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeWildcard méthode. Retourne la valeur post-compilation pour anyAttribute de ce type complexe et de ses types de base en C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_AttributeWildcard méthode. Retourne la valeur post-compilation de anyAttribute pour ce type complexe et ses types de base en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_attributewildcard/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_attributewildcard/
 ## XmlSchemaComplexType::get_AttributeWildcard method
 
 
-Retourne la valeur post-compilation pour **anyAttribute** de ce type complexe et de ses types de base.
+Renvoie la valeur post‑compilation de **anyAttribute** pour ce type complexe et ses types de base.
 
 ```cpp
 SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaComplexType::get_AttributeWildcard()

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Bind méthode"
-linktitle: "Bind"
+title: "Méthode System::Net::Sockets::Socket::Bind"
+linktitle: "Lier"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::Bind méthode. Lie le socket à l'endpoint local spécifié en C++."
+description: "Méthode System::Net::Sockets::Socket::Bind. Lie le socket à l'extrémité locale spécifiée dans C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net.sockets/socket/bind/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Bind(System::SharedPtr<EndPoint> localEP)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localEP | System::SharedPtr\<EndPoint\> | L'endpoint local auquel le socket est lié. |
+| localEP | System::SharedPtr\<EndPoint\> | L'extrémité locale à laquelle le socket est lié. |
 
 ## Voir aussi
 

@@ -33,7 +33,7 @@ System::Reflection::AssemblyName::AssemblyName(const String &name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | nom [Assembly](../../assembly/). |
+| name | const String\& | [Assembly](../../assembly/) nom. |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ System::Reflection::AssemblyName::AssemblyName(const String &name, const Version
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | nom [Assembly](../../assembly/). |
+| name | const String\& | [Assembly](../../assembly/) nom. |
 | version | const Version\& | [Assembly](../../assembly/) version. |
 
 ## Voir aussi

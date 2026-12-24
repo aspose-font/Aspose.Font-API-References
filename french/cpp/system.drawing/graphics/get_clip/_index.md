@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_Clip méthode"
+title: "Méthode System::Drawing::Graphics::get_Clip"
 linktitle: "get_Clip"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::get_Clip méthode. Retourne un objet Region qui représente une région limitant la zone de dessin de la surface de dessin représentée par l'objet Graphics actuel en C++."
+description: "Méthode System::Drawing::Graphics::get_Clip. Retourne un objet Region qui représente une région limitant la zone de dessin de la surface de dessin représentée par l'objet Graphics actuel en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.drawing/graphics/get_clip/
@@ -19,7 +19,6 @@ SharedPtr<Region> System::Drawing::Graphics::get_Clip()
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

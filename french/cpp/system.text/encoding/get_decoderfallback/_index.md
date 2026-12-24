@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::Encoding::get_DecoderFallback"
+title: "System::Text::Encoding::get_DecoderFallback méthode"
 linktitle: "get_DecoderFallback"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::Encoding::get_DecoderFallback. Obtient le repli du décodeur en C++."
+description: "System::Text::Encoding::get_DecoderFallback méthode. Obtient la valeur de repli du décodeur en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/encoding/get_decoderfallback/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoding/get_decoderfallback/
 ## Encoding::get_DecoderFallback method
 
 
-Obtient le repli du décodage.
+Obtient le fallback du décodage.
 
 ```cpp
 DecoderFallbackPtr System::Text::Encoding::get_DecoderFallback() const

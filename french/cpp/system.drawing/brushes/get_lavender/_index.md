@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Brushes::get_Lavender"
-linktitle: "obtenir_Lavender"
+title: "System::Drawing::Brushes::get_Lavender méthode"
+linktitle: "get_Lavender"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Brushes::get_Lavender. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFE6E6FA en C++."
+description: "System::Drawing::Brushes::get_Lavender méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFE6E6FA en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system.drawing/brushes/get_lavender/

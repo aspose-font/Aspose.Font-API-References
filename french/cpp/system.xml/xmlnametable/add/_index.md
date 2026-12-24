@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNameTable::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNameTable::Add méthode. Lorsqu'elle est remplacée dans une classe dérivée, elle atomise la chaîne spécifiée et l'ajoute à l'XmlNameTable en C++."
+description: "System::Xml::XmlNameTable::Add méthode. Lorsqu'elle est remplacée dans une classe dérivée, elle atomise la chaîne spécifiée et l'ajoute à la XmlNameTable en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlnametable/add/
@@ -19,7 +19,7 @@ virtual const String & System::Xml::XmlNameTable::Add(const ArrayPtr<char16_t> &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const ArrayPtr\<char16_t\>\& | Le tableau de caractères contenant le nom à ajouter. |
+| array | const ArrayPtr\<char16_t\>\& | Le tableau de caractères contenant le nom à ajouter. |
 | décalage | int32_t | Indice basé sur zéro dans le tableau spécifiant le premier caractère du nom. |
 | longueur | int32_t | Le nombre de caractères dans le nom. |
 
@@ -46,7 +46,7 @@ virtual const String & System::Xml::XmlNameTable::Add(const String &array)=0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tableau | const String\& | Le nom à ajouter. |
+| array | const String\& | Le nom à ajouter. |
 
 ### ReturnValue
 

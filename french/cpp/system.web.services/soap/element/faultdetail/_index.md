@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/element/faultdetail/
 ## FaultDetail field
 
 
-La représentation sous forme de chaîne du nom de l'élément 'detail'.
+La représentation sous forme de chaîne du nom d'élément 'detail'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::FaultDetail

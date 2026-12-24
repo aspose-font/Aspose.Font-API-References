@@ -23,11 +23,11 @@ enum class TaskStatus
 | Créé | 0 |  |
 | WaitingForActivation | 1 |  |
 | WaitingToRun | 2 |  |
-| En cours | 3 |  |
-| En attente de la fin des enfants | 4 |  |
-| Terminé avec succès | 5 |  |
-| Annulé | 6 |  |
-| En erreur | 7 |  |
+| Running | 3 |  |
+| WaitingForChildrenToComplete | 4 |  |
+| RanToCompletion | 5 |  |
+| Canceled | 6 |  |
+| Faulted | 7 |  |
 
 ## Voir aussi
 

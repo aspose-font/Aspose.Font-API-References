@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice méthode"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice method"
 linktitle: "get_HardwareDevice"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice méthode. Obtient un indicateur indiquant si une clé est une clé matérielle en C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_HardwareDevice method. Obtient un indicateur indiquant si une clé est une clé matérielle en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/cspkeycontainerinfo/get_hardwaredevice/

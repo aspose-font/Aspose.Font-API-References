@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp méthode"
-linktitle: "définir_PersistKeyInCsp"
+linktitle: "set_PersistKeyInCsp"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp méthode. Définit si la clé est persistée dans l'objet CSP en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInC
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | bool | Vrai pour persister la clé, faux sinon. |
+| valeur | bool | Vrai pour persister la clé, sinon faux. |
 
 ## Voir aussi
 

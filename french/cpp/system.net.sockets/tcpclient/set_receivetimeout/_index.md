@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::TcpClient::set_ReceiveTimeout méthode"
-linktitle: "définir_DélaiRéception"
+linktitle: "set_ReceiveTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::set_ReceiveTimeout méthode. Définit une valeur qui indique une durée après laquelle la réception de données expirera en C++."
+description: "System::Net::Sockets::TcpClient::set_ReceiveTimeout méthode. Définit une valeur indiquant une durée après laquelle la réception de données expirera en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.net.sockets/tcpclient/set_receivetimeout/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/tcpclient/set_receivetimeout/
 ## TcpClient::set_ReceiveTimeout method
 
 
-Définit une valeur qui indique une durée après laquelle la réception de données expirera.
+Définit une valeur indiquant une durée après laquelle la réception de données expirera.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_ReceiveTimeout(int32_t value)

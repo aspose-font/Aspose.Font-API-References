@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::LinkedList::get_First"
+title: "System::Collections::Generic::LinkedList::get_First méthode"
 linktitle: "get_First"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::LinkedList::get_First. Obtient un pointeur vers le premier élément de la liste en C++."
+description: "System::Collections::Generic::LinkedList::get_First méthode. Obtient un pointeur vers le premier élément de la liste en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.collections.generic/linkedlist/get_first/

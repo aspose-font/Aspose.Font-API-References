@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::ReplaceChild méthode"
+title: "Méthode System::Xml::XmlAttribute::ReplaceChild"
 linktitle: "ReplaceChild"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::ReplaceChild méthode. Remplace le nœud enfant spécifié par le nouveau nœud enfant spécifié en C++."
+description: "Méthode System::Xml::XmlAttribute::ReplaceChild. Remplace le nœud enfant spécifié par le nouveau nœud enfant spécifié en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.xml/xmlattribute/replacechild/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::ReplaceChild(SharedPtr<XmlNode> ne
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Le nouveau [XmlNode](../../xmlnode/) enfant. |
+| newChild | SharedPtr\<XmlNode\> | Le nouvel enfant [XmlNode](../../xmlnode/). |
 | oldChild | SharedPtr\<XmlNode\> | Le [XmlNode](../../xmlnode/) à remplacer. |
 
 ### ReturnValue

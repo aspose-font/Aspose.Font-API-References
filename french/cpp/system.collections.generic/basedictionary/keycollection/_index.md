@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::KeyCollection typedef"
 linktitle: "KeyCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseDictionary::KeyCollection typedef. Assurez‑vous d'utiliser l'allocateur correct avec le type de stockage sous-jacent en C++."
+description: "System::Collections::Generic::BaseDictionary::KeyCollection typedef. Assurez-vous d'utiliser l'allocateur correct avec le type de stockage sous-jacent en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.collections.generic/basedictionary/keycollection/

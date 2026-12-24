@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
 ## XmlConvert::IsXmlSurrogatePair method
 
 
-Vérifie si la paire de caractères de substitution fournie est un caractère XML valide.
+Vérifie si la paire de caractères de substitution passée en paramètre est un caractère XML valide.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlSurrogatePair(char16_t lowChar, char16_t highChar)

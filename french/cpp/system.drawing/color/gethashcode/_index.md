@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::GetHashCode méthode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Color::GetHashCode méthode. Renvoie le code de hachage de l'objet actuel en C++."
+description: "System::Drawing::Color::GetHashCode méthode. Retourne le code de hachage de l'objet actuel en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.drawing/color/gethashcode/

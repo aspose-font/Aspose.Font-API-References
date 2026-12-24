@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_Timeout méthode"
+title: "Méthode System::Net::WebRequest::set_Timeout"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest::set_Timeout méthode. Définit une durée en millisecondes après laquelle la requête expirera en C++."
+description: "Méthode System::Net::WebRequest::set_Timeout. Définit une durée en millisecondes après laquelle la requête expirera en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.net/webrequest/set_timeout/
@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_Timeout(int32_t timeout)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| délai | int32_t | Un délai d’attente à définir. |
+| délai | int32_t | Un délai d'expiration à définir. |
 
 ## Voir aussi
 

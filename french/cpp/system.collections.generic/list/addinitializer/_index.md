@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::AddInitializer method"
+title: "System::Collections::Generic::List::AddInitializer méthode"
 linktitle: "AddInitializer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::List::AddInitializer. Ajoute des éléments à la liste ; utilisée lors de la traduction des initialiseurs en C++."
+description: "System::Collections::Generic::List::AddInitializer méthode. Ajoute des éléments à la liste ; utilisé lors de la traduction des initialiseurs en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/list/addinitializer/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/list/addinitializer/
 ## List::AddInitializer method
 
 
-Ajoute des éléments à la liste; utilisé lors de la traduction des initialiseurs.
+Ajoute des éléments à la liste ; utilisé lors de la traduction des initialiseurs.
 
 ```cpp
 void System::Collections::Generic::List<T>::AddInitializer(int size, const T *inits)
@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::AddInitializer(int size, const T *in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| taille | int | Nombre d'éléments à insérer. |
-| initialisations | const T * | Éléments à insérer. |
+| size | int | Nombre d'éléments à insérer. |
+| inits | const T * | Éléments à insérer. |
 
 ## Voir aussi
 

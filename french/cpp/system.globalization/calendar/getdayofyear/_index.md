@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::Calendar::GetDayOfYear"
+title: "System::Globalization::Calendar::GetDayOfYear méthode"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::Calendar::GetDayOfYear. Obtient le jour de l'année pour le point temporel spécifié en C++."
+description: "System::Globalization::Calendar::GetDayOfYear méthode. Obtient le jour de l'année pour le point temporel spécifié en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.globalization/calendar/getdayofyear/

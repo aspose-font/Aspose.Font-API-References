@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrintDocument::Print"
-linktitle: "Print"
+title: "System::Drawing::Printing::PrintDocument::Print méthode"
+linktitle: "Imprimer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrintDocument::Print. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Printing::PrintDocument::Print méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.printing/printdocument/print/

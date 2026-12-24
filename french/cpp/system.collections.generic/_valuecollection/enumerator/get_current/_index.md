@@ -1,8 +1,8 @@
 ---
-title: "méthode get_Current de System::Collections::Generic::_ValueCollection::Enumerator"
+title: "System::Collections::Generic::_ValueCollection::Enumerator::get_Current méthode"
 linktitle: "get_Current"
 second_title: "Aspose.Font pour C++"
-description: "méthode get_Current de System::Collections::Generic::_ValueCollection::Enumerator. Obtient la valeur actuelle en C++."
+description: "System::Collections::Generic::_ValueCollection::Enumerator::get_Current méthode. Obtient la valeur actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/_valuecollection/enumerator/get_current/

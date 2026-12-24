@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::~ValueIterator méthode"
+title: "méthode System::Collections::Generic::ValueIterator::~ValueIterator"
 linktitle: "~ValueIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::ValueIterator::~ValueIterator méthode. Destructeur en C++."
+description: "méthode System::Collections::Generic::ValueIterator::~ValueIterator. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.generic/valueiterator/~valueiterator/

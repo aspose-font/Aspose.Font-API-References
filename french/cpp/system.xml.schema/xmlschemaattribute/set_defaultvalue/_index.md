@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue"
 linktitle: "set_DefaultValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue méthode. Définit la valeur par défaut de l'attribut en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaAttribute::set_DefaultValue. Définit la valeur par défaut de l'attribut en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml.schema/xmlschemaattribute/set_defaultvalue/

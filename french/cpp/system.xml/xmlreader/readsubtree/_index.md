@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlReader::ReadSubtree"
+title: "System::Xml::XmlReader::ReadSubtree méthode"
 linktitle: "ReadSubtree"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::ReadSubtree. Retourne une nouvelle instance XmlReader qui peut être utilisée pour lire le nœud actuel et tous ses descendants en C++."
+description: "System::Xml::XmlReader::ReadSubtree méthode. Retourne une nouvelle instance XmlReader qui peut être utilisée pour lire le nœud actuel et tous ses descendants en C++."
 type: docs
 weight: 7000
 url: /fr/cpp/system.xml/xmlreader/readsubtree/

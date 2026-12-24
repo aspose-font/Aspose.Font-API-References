@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::IEnumerator::~IEnumerator méthode"
+title: "Méthode System::Collections::Generic::IEnumerator::~IEnumerator"
 linktitle: "~IEnumerator"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode ~IEnumerator de la classe System::Collections::Generic::IEnumerator en C++."

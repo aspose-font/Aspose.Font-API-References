@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_UtcDateTime méthode"
+title: "Méthode System::DateTimeOffset::get_UtcDateTime"
 linktitle: "get_UtcDateTime"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTimeOffset::get_UtcDateTime method. Obtient la valeur DateTime qui représente la date et l'heure UTC en C++."
+description: "Méthode System::DateTimeOffset::get_UtcDateTime. Obtient la valeur DateTime qui représente la date et l'heure UTC en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system/datetimeoffset/get_utcdatetime/

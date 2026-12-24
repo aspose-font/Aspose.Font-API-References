@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator méthode"
 linktitle: "get_NumberGroupSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator méthode. Obtient le séparateur de groupe de nombres en C++."
+description: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator méthode. Obtient le séparateur de groupe de chiffres en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.globalization/numberformatinfo/get_numbergroupseparator/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlReader::ReadElementContentAsDateTime"
+title: "System::Xml::XmlReader::ReadElementContentAsDateTime method"
 linktitle: "ReadElementContentAsDateTime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::ReadElementContentAsDateTime. Lit l'élément actuel et renvoie le contenu sous forme d'objet DateTime en C++."
+description: "System::Xml::XmlReader::ReadElementContentAsDateTime method. Lit l'élément actuel et renvoie le contenu sous forme d'objet DateTime en C++."
 type: docs
 weight: 5600
 url: /fr/cpp/system.xml/xmlreader/readelementcontentasdatetime/
@@ -39,8 +39,8 @@ virtual DateTime System::Xml::XmlReader::ReadElementContentAsDateTime(String loc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 

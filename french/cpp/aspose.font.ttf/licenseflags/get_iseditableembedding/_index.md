@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding méthode"
-linktitle: "obtenir_EstIncrustationModifiable"
+linktitle: "get_IsEditableEmbedding"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding méthode. Détecte si fsType permet l'intégration Editable en C++."
+description: "Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding method. Détecte si fsType autorise l'incorporement Editable en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttf/licenseflags/get_iseditableembedding/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/licenseflags/get_iseditableembedding/
 ## LicenseFlags::get_IsEditableEmbedding method
 
 
-Détecte si le fsType autorise l’intégration modifiable.
+Détecte si fsType autorise l’intégration Editable.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding()

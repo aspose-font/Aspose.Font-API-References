@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Uri::get_OriginalString"
-linktitle: "obtenir_ChaîneOriginale"
+linktitle: "get_OriginalString"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Uri::get_OriginalString. Retourne la chaîne URI qui a été passée au constructeur lorsque l'objet actuel a été créé en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system/uri/get_originalstring/
 ## Uri::get_OriginalString method
 
 
-Renvoie la chaîne URI qui a été passée au constructeur lorsque l'objet actuel a été créé.
+Renvoie la chaîne URI qui a été passée au constructeur lors de la création de l'objet actuel.
 
 ```cpp
 String System::Uri::get_OriginalString() const

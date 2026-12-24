@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Authentication::SslProtocols énum"
+title: "System::Security::Authentication::SslProtocols enum"
 linktitle: "SslProtocols"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Authentication::SslProtocols énum. Énumère les protocoles cryptographiques en C++."
+description: "System::Security::Authentication::SslProtocols enum. Énumère les protocoles cryptographiques en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.authentication/sslprotocols/
@@ -20,7 +20,7 @@ enum class SslProtocols
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Le système d'exploitation choisit un protocole à utiliser. |
+| None | 0 | Le système d'exploitation choisit un protocole à utiliser. |
 | Ssl2 | 12 | Le protocole SSL 2.0. |
 | Ssl3 | 48 | Le protocole SSL 3.0. |
 | Tls | 192 | Le protocole TLS 1.0. |

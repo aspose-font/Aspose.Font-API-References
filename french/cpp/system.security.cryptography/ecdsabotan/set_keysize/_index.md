@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::ECDsaBotan::set_KeySize"
+title: "System::Security::Cryptography::ECDsaBotan::set_KeySize méthode"
 linktitle: "set_KeySize"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::ECDsaBotan::set_KeySize. Définit la taille de la clé en C++."
+description: "System::Security::Cryptography::ECDsaBotan::set_KeySize méthode. Définit la taille de la clé en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.security.cryptography/ecdsabotan/set_keysize/

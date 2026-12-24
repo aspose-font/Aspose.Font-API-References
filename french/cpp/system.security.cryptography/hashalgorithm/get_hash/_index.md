@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::get_Hash méthode"
+title: "Méthode System::Security::Cryptography::HashAlgorithm::get_Hash"
 linktitle: "get_Hash"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_Hash méthode. Obtient la valeur du code de hachage calculé en C++."
+description: "Méthode System::Security::Cryptography::HashAlgorithm::get_Hash. Obtient la valeur du code de hachage calculé en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/hashalgorithm/get_hash/

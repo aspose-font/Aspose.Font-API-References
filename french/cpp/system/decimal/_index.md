@@ -1,10 +1,10 @@
 ---
-title: "System::Decimal classe"
-linktitle: "Décimal"
+title: "Classe System::Decimal"
+linktitle: "Decimal"
 second_title: "Aspose.Font pour C++"
-description: "System::Decimal classe. Représente un nombre décimal. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
+description: "Classe System::Decimal. Représente un nombre décimal. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /fr/cpp/system/decimal/
 ---
 ## Decimal class
@@ -46,7 +46,7 @@ class Decimal
 | [Equals](./equals/)(const SharedPtr\<Object\>\&) const | Détermine si les valeurs représentées par l'objet actuel et l'objet spécifié sont égales. |
 | static [Equals](./equals/)(const Decimal\&, const Decimal\&) | Détermine si les valeurs représentées par les objets spécifiés sont égales. |
 | static [Floor](./floor/)(const Decimal\&) | Renvoie la plus grande valeur entière inférieure ou égale à la valeur spécifiée. |
-| static [FromOACurrency](./fromoacurrency/)(int64_t) | [Convert](../convert/) la valeur monétaire OLE spécifiée en la valeur [Decimal](./) équivalente. NOT IMPLEMENTED. |
+| static [FromOACurrency](./fromoacurrency/)(int64_t) | [Convert](../convert/) la valeur monétaire OLE spécifiée en la valeur [Decimal](./) équivalente. NON IMPLEMENTÉ. |
 | static [GetBits](./getbits/)(const Decimal\&) | Convertit l'objet [Decimal](./) spécifié en la représentation binaire de la valeur qu'il représente. |
 | static [GetBytes](./getbytes/)(const Decimal\&, const System::ArrayPtr\<uint8_t\>\&) | [Convert](../convert/) la valeur [Decimal](./) spécifiée en un tableau d'octets. |
 | [GetHashCode](./gethashcode/)() const | Renvoie un code de hachage pour l'objet actuel. |
@@ -59,18 +59,18 @@ class Decimal
 | [operator!=](./operator!=/)(const Decimal\&) const | Détermine si les valeurs représentées par l'objet actuel et l'objet spécifié ne sont pas égales. |
 | [operator!=](./operator!=/)(std::nullptr_t) const | Détermine si la valeur représentée par l'objet actuel est différente de 0. |
 | [operator%](./operator%/)(const Decimal\&) const | Renvoie une nouvelle instance de la classe [Decimal](./) qui représente une valeur résultant d'une opération modulo avec les valeurs représentées par l'objet actuel et l'objet spécifié. |
-| [operator%=](./operator%=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur résultant d'une opération modulo avec les valeurs représentées par l'objet actuel et l'objet spécifié. |
+| [operator%=](./operator%=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur qui est le résultat d'une opération modulo avec les valeurs représentées par l'objet actuel et l'objet spécifié. |
 | [operator*](./operator_/)(const Decimal\&) const | Renvoie une nouvelle instance de la classe [Decimal](./) qui représente une valeur résultant de la multiplication des valeurs représentées par l'objet actuel et l'objet spécifié. |
-| [operator*=](./operator_=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur résultant de la multiplication des valeurs représentées par l'objet actuel et l'objet spécifié. |
+| [operator*=](./operator_=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur qui est le résultat de la multiplication des valeurs représentées par l'objet actuel et l'objet spécifié. |
 | [operator+](./operator+/)(const Decimal\&) const | Renvoie une nouvelle instance de la classe [Decimal](./) qui représente une valeur qui est la somme des valeurs représentées par l'objet actuel et l'objet spécifié. |
 | [operator++](./operator++/)() | Incrémente la valeur représentée par l'objet actuel. |
 | [operator+=](./operator+=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur qui est la somme des valeurs représentées par l'objet actuel et l'objet spécifié. |
 | [operator-](./operator-/)(const Decimal\&) const | Renvoie une nouvelle instance de la classe [Decimal](./) qui représente une valeur résultant de la soustraction de la valeur représentée par l'objet spécifié de la valeur représentée par l'objet actuel. |
 | [operator-](./operator-/)() const | Renvoie une nouvelle instance de la classe [Decimal](./) qui représente une valeur résultant de la négation de la valeur représentée par l'objet actuel. |
 | [operator--](./operator--/)() | Décrémente la valeur représentée par l'objet actuel. |
-| [operator-=](./operator-=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur résultant de la soustraction de la valeur représentée par l'objet spécifié de la valeur représentée par l'objet actuel. |
+| [operator-=](./operator-=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur qui est le résultat de la soustraction de la valeur représentée par l'objet spécifié de la valeur représentée par l'objet actuel. |
 | [operator/](./operator//)(const Decimal\&) const | Renvoie une nouvelle instance de la classe [Decimal](./) qui représente une valeur résultant de la division de la valeur représentée par l'objet actuel par la valeur représentée par l'objet spécifié. |
-| [operator/=](./operator/=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur résultant de la division de la valeur représentée par l'objet actuel par la valeur représentée par l'objet spécifié. |
+| [operator/=](./operator/=/)(const Decimal\&) | Attribue à l'objet actuel une nouvelle valeur qui est le résultat de la division de la valeur représentée par l'objet actuel par la valeur représentée par l'objet spécifié. |
 | [operator<](./operator_/)(const Decimal\&) const | Détermine si la valeur représentée par l'objet actuel est inférieure à la valeur représentée par l'objet spécifié. |
 | [operator<=](./operator_=/)(const Decimal\&) const | Détermine si la valeur représentée par l'objet actuel est inférieure ou égale à la valeur représentée par l'objet spécifié. |
 | [operator=](./operator=/)(const Decimal\&) | Attribue la valeur représentée par l'objet spécifié à l'objet actuel. |
@@ -83,18 +83,18 @@ class Decimal
 | static [Parse](./parse/)(const String\&, const SharedPtr\<IFormatProvider\>\&) | Convertit la représentation sous forme de chaîne d'un nombre décimal en une instance équivalente de la classe [Decimal](./) en utilisant le fournisseur de format spécifié. |
 | static [Parse](./parse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) | Convertit la représentation sous forme de chaîne d'un nombre décimal en une instance équivalente de la classe [Decimal](./) en utilisant le style et le fournisseur de format spécifiés. |
 | static [Remainder](./remainder/)(const Decimal\&, const Decimal\&) | Calcule le reste après la division de deux valeurs [Decimal](./). |
-| static [Round](./round/)(const Decimal\&, MidpointRounding) | Arrondit la valeur spécifiée au nombre entier le plus proche. Un paramètre indique le comportement de la fonction si la valeur spécifiée est également proche de deux nombres les plus proches. |
-| static [Round](./round/)(const Decimal\&, int, MidpointRounding) | Arrondit la valeur spécifiée à la valeur la plus proche avec le nombre spécifié de chiffres fractionnels. Un paramètre indique le comportement de la fonction si la valeur spécifiée est également proche de deux valeurs les plus proches. |
+| static [Round](./round/)(const Decimal\&, MidpointRounding) | Arrondit la valeur spécifiée au nombre entier le plus proche. Un paramètre spécifie le comportement de la fonction si la valeur spécifiée est également proche des deux nombres les plus proches. |
+| static [Round](./round/)(const Decimal\&, int, MidpointRounding) | Arrondit la valeur spécifiée à la valeur la plus proche avec le nombre spécifié de chiffres fractionnaires. Un paramètre spécifie le comportement de la fonction si la valeur spécifiée est également proche des deux valeurs les plus proches. |
 | static [Subtract](./subtract/)(const Decimal\&, const Decimal\&) | Soustrait une valeur [Decimal](./) spécifiée d'une autre. |
-| static [ToByte](./tobyte/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 8 bits. |
+| static [ToByte](./tobyte/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 8 bits. |
 | static [ToDouble](./todouble/)(Decimal) | Convertit la valeur [Decimal](./) en nombre à virgule flottante double précision. |
-| static [ToInt16](./toint16/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 16 bits. |
-| static [ToInt32](./toint32/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 32 bits. |
-| static [ToInt64](./toint64/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 64 bits. |
+| static [ToInt16](./toint16/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 16 bits. |
+| static [ToInt32](./toint32/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 32 bits. |
+| static [ToInt64](./toint64/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 64 bits. |
 | static [ToOACurrency](./tooacurrency/)(const Decimal\&) | [Convert](../convert/) la valeur [Decimal](./) spécifiée en la valeur monétaire OLE équivalente. NON IMPLEMENTÉ. |
-| static [ToSByte](./tosbyte/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 8 bits. |
+| static [ToSByte](./tosbyte/)(Decimal) | Convertit la valeur [Decimal](./) en entier signé de 8 bits. |
 | static [ToSingle](./tosingle/)(Decimal) | Convertit la valeur [Decimal](./) en nombre à virgule flottante simple précision. |
-| [ToStdString](./tostdstring/)() const | Renvoie une instance de std::string qui contient la représentation sous forme de chaîne de la valeur représentée par l'objet. |
+| [ToStdString](./tostdstring/)() const | Renvoie une instance de std::string contenant la représentation sous forme de chaîne de la valeur représentée par l'objet. |
 | [ToString](./tostring/)() const | Renvoie la représentation sous forme de chaîne de la valeur représentée par l'objet. |
 | [ToString](./tostring/)(const SharedPtr\<IFormatProvider\>\&) const | Convertit l'objet actuel en chaîne en utilisant les informations de format spécifiques à la culture. |
 | [ToString](./tostring/)(const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
@@ -105,12 +105,12 @@ class Decimal
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, std::nullptr_t) const |  |
 | [ToStringInternal](./tostringinternal/)() const | Renvoie la représentation sous forme de chaîne de la valeur représentée par l'objet. Pour usage interne. |
-| static [ToUInt16](./touint16/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 16 bits. |
-| static [ToUInt32](./touint32/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 32 bits. |
-| static [ToUInt64](./touint64/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 64 bits. |
-| static [Truncate](./truncate/)(const Decimal\&) | Renvoie l'objet [Decimal](./) représentant une valeur dont la partie entière est égale à celle de la valeur représentée par l'objet [Decimal](./) spécifié, tous les chiffres fractionnaires étant supprimés. |
+| static [ToUInt16](./touint16/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 16 bits. |
+| static [ToUInt32](./touint32/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 32 bits. |
+| static [ToUInt64](./touint64/)(Decimal) | Convertit la valeur [Decimal](./) en entier non signé de 64 bits. |
+| static [Truncate](./truncate/)(const Decimal\&) | Renvoie l'objet [Decimal](./) représentant une valeur dont la partie entière est égale à celle de la valeur représentée par l'objet [Decimal](./) spécifié, avec tous les chiffres fractionnaires supprimés. |
 | static [TryParse](./tryparse/)(const String\&, Decimal\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en la valeur [Decimal](./) équivalente. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, Decimal\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en la valeur [Decimal](./) équivalente en utilisant les informations de formatage et le style de nombre fournis. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, Decimal\&) | Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en la valeur [Decimal](./) équivalente en utilisant les informations de formatage et le style numérique fournis. |
 | static [Type](./type/)() | Renvoie une référence à l'objet [TypeInfo](../typeinfo/) représentant les informations de type de la classe [Decimal](./). |
 | [~Decimal](./~decimal/)() | Destructeur. |
 ## Champs

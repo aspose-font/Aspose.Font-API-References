@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds méthode"
-linktitle: "ObtenirTousLesIdsGlyphes"
+linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds méthode. Retourne tous les identifiants de glyphes disponibles dans la police. Non pris en charge pour le type Type1MetricFont en C++."
+description: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds méthode. Retourne tous les identifiants de glyphes, disponibles dans le Font. Non pris en charge pour le type Type1MetricFont en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.type1/type1metricfont/getallglyphids/

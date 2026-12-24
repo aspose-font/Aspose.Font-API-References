@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Resize méthode"
-linktitle: "Redimensionner"
+title: "Méthode System::Array::Resize"
+linktitle: "Resize"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Resize méthode. Modifie la taille du tableau spécifié à la valeur indiquée ou crée un nouveau tableau avec la taille spécifiée en C++."
+description: "Méthode System::Array::Resize. Modifie la taille du tableau spécifié à la valeur indiquée ou crée un nouveau tableau avec la taille spécifiée en C++."
 type: docs
-weight: 5600
+weight: 5800
 url: /fr/cpp/system/array/resize/
 ---
 ## Array::Resize method
@@ -20,7 +20,7 @@ template<typename Type> static void System::Array<T>::Resize(ArrayPtr<Type> &arr
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | ArrayPtr\<Type\>\& | [Array](../) à redimensionner. Si **arr** est un pointeur nul, le nouveau tableau sera créé |
-| new_size | int | La nouvelle taille du tableau, ou la taille du nouveau tableau si **arr** est nul |
+| new_size | int | La nouvelle taille du tableau, ou la taille du nouveau tableau de **arr** est null |
 
 ## Voir aussi
 

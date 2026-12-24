@@ -19,7 +19,7 @@ StreamWriterPtr System::IO::FileInfo::AppendText()
 
 ### ReturnValue
 
-Un pointeur partagé vers un objet [StreamWriter](../../streamwriter/) associé au fichier ouvert.
+Un pointeur partagé vers un objet [StreamWriter](../../streamwriter/) associé au fichier ouvert
 
 ## Voir aussi
 

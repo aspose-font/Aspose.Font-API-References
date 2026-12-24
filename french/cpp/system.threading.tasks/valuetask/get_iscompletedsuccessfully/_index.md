@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Threading::Tasks::ValueTask::get_IsCompletedSuccessfully"
+title: "System::Threading::Tasks::ValueTask::get_IsCompletedSuccessfully méthode"
 linktitle: "get_IsCompletedSuccessfully"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Tasks::ValueTask::get_IsCompletedSuccessfully méthode. Obtient une valeur indiquant si la tâche s'est terminée avec succès en C++."
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsCompletedSuccessfully() const
 
 ### ReturnValue
 
-bool Vrai si la tâche s'est exécutée jusqu'à son terme.
+bool True si la tâche s’est exécutée jusqu’à son achèvement.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName méthode"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName method"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName méthode. Définit le nom du type de base qualifié en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::set_BaseTypeName method. Définit le nom du type de base qualifié en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemasimpletyperestriction/set_basetypename/

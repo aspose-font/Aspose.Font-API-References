@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::SignedXml::get_KeyInfo méthode"
-linktitle: "obtenir_InfoClé"
+linktitle: "get_KeyInfo"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_KeyInfo de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

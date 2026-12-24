@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle méthode"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle method"
 linktitle: "get_ParameterStyle"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle méthode. Obtient une valeur qui indique si les paramètres sont encapsulés dans un seul élément XML sous l'élément ''Body'' en C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle method. Obtient une valeur qui indique si les paramètres sont encapsulés dans un seul élément XML sous l'élément ''Body'' en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_parameterstyle/
@@ -19,7 +19,7 @@ SoapParameterStyle System::Web::Services::Protocols::SoapDocumentMethodAttribute
 
 ### ReturnValue
 
-Une valeur qui indique si les paramètres sont encapsulés dans un seul élément XML sous l'élément 'Body'
+Une valeur qui indique si les paramètres sont encapsulés dans un seul élément XML sous le 'Body'
 
 ## Voir aussi
 

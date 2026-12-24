@@ -1,8 +1,8 @@
 ---
-title: "System::DefaultBoxedValue::DefaultBoxedValue constructeur"
+title: "Constructeur System::DefaultBoxedValue::DefaultBoxedValue"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font pour C++"
-description: "System::DefaultBoxedValue::DefaultBoxedValue constructeur. Construit une nouvelle instance de la classe DefaultBoxedValue qui représente la valeur spécifiée en C++."
+description: "Constructeur System::DefaultBoxedValue::DefaultBoxedValue. Construit une nouvelle instance de la classe DefaultBoxedValue qui représente la valeur spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/defaultboxedvalue/defaultboxedvalue/
@@ -19,7 +19,7 @@ System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | const T\& | La valeur à encapsuler |
+| valeur | const T\& | La valeur à empaqueter |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawPath méthode"
+title: "System::Drawing::Graphics::DrawPath method"
 linktitle: "DrawPath"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawPath méthode. Dessine le chemin spécifié en utilisant le stylo spécifié en C++."
+description: "System::Drawing::Graphics::DrawPath method. Dessine le chemin spécifié en utilisant le stylo spécifié en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.drawing/graphics/drawpath/

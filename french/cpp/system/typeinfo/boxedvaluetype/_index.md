@@ -1,8 +1,8 @@
 ---
-title: "System::TypeInfo::BoxedValueType méthode"
+title: "Méthode System::TypeInfo::BoxedValueType"
 linktitle: "BoxedValueType"
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::BoxedValueType méthode. Fournit une structure TypeInfo unique pour le type BoxedValue afin d'être partagée par plusieurs classes Boxed* en C++."
+description: "Méthode System::TypeInfo::BoxedValueType. Fournit une structure TypeInfo unique pour le type BoxedValue afin d'être partagée par plusieurs classes Boxed* en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/typeinfo/boxedvaluetype/
@@ -19,7 +19,7 @@ template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type destiné à contenir la structure [TypeInfo](../). |
+| T | Type pour contenir la structure [TypeInfo](../). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
 
 ## Voir aussi
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Exceptions::IncorrectFontDataException typedef"
 linktitle: "IncorrectFontDataException"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser le typedef Aspose::Font::Exceptions::IncorrectFontDataException en C++."
+description: "Comment utiliser Aspose::Font::Exceptions::IncorrectFontDataException typedef en C++."
 type: docs
 weight: 800
 url: /fr/cpp/aspose.font.exceptions/incorrectfontdataexception/
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.exceptions/incorrectfontdataexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::IncorrectFontDataException =  System::ExceptionWrapper<Details_IncorrectFontDataException>
+using Aspose::Font::Exceptions::IncorrectFontDataException = System::ExceptionWrapper<Details_IncorrectFontDataException>
 ```
 
 ## Voir aussi

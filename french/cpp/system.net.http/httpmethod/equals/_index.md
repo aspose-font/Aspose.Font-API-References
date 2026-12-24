@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/httpmethod/equals/
 ## HttpMethod::Equals(System::SharedPtr\<HttpMethod\>) method
 
 
-Détermine si l'objet actuel et l'objet spécifié sont égaux.
+Détermine si les objets actuel et spécifié sont égaux.
 
 ```cpp
 bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<HttpMethod> other) override
@@ -29,7 +29,6 @@ Vrai si les objets sont égaux, sinon - faux
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../)
-* Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)
 ## HttpMethod::Equals(System::SharedPtr\<Object\>) method
@@ -44,16 +43,15 @@ bool System::Net::Http::HttpMethod::Equals(System::SharedPtr<Object> obj) overri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) à comparer avec l'actuel. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) pour comparer à l'actuel. |
 
 ### ReturnValue
 
-Vrai si les objets sont considérés égaux et faux sinon.
+Vrai si les objets sont considérés comme égaux et faux sinon.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

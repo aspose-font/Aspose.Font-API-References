@@ -33,7 +33,7 @@ int System::Globalization::KoreanLunisolarCalendar::GetLeapMonth(int year, int e
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

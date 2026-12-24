@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::WriteEndAttribute"
+title: "System::Xml::XmlWriter::WriteEndAttribute méthode"
 linktitle: "WriteEndAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::WriteEndAttribute. Lorsqu'elle est remplacée dans une classe dérivée, elle ferme l'appel précédent à XmlWriter::WriteStartAttribute(String,String) en C++."
+description: "System::Xml::XmlWriter::WriteEndAttribute méthode. Lorsqu'il est remplacé dans une classe dérivée, ferme l'appel précédent à XmlWriter::WriteStartAttribute(String,String) en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml/xmlwriter/writeendattribute/

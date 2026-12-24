@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Drawing::Size::GetHashCode"
+title: "Méthode System::Drawing::Size::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Size::GetHashCode. Retourne un code de hachage pour l'objet actuel en C++."

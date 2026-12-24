@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNode::get_InnerText"
+title: "System::Xml::XmlNode::get_InnerText method"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNode::get_InnerText. Retourne les valeurs concaténées du nœud et de tous ses nœuds enfants en C++."
+description: "System::Xml::XmlNode::get_InnerText method. Retourne les valeurs concaténées du nœud et de tous ses nœuds enfants en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml/xmlnode/get_innertext/

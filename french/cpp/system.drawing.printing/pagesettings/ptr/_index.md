@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Drawing::Printing::PageSettings::ptr"
+title: "System::Drawing::Printing::PageSettings::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font pour C++"
-description: "typedef System::Drawing::Printing::PageSettings::ptr. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "System::Drawing::Printing::PageSettings::ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.printing/pagesettings/ptr/

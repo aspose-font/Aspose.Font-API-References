@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::virtualizeEndIterator"
+title: "System::Collections::ObjectModel::Collection::virtualizeEndIterator méthode"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Collections::ObjectModel::Collection::virtualizeEndIterator. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

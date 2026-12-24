@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::StringComparer::Equals"
+title: "System::StringComparer::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StringComparer::Equals. Vérifie si deux chaînes sont égales en utilisant les paramètres actuels en C++."
+description: "System::StringComparer::Equals méthode. Vérifie si deux chaînes sont égales en utilisant les paramètres actuels en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system/stringcomparer/equals/
@@ -19,8 +19,8 @@ virtual bool System::StringComparer::Equals(String x, String y) const override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | String | Valeur de chaîne LHS. |
-| y | String | Valeur de chaîne RHS. |
+| x | Chaîne | Valeur de chaîne LHS. |
+| y | Chaîne | Valeur de chaîne RHS. |
 
 ### ReturnValue
 

@@ -70,7 +70,7 @@ bool System::Drawing::Graphics::IsVisible(int32_t x, int32_t y, int32_t width, i
 ## Graphics::IsVisible(Point) method
 
 
-Détermine si le point spécifié est contenu dans la région de découpe visible de l'objet [Graphics](../) actuel.
+Détermine si le point spécifié est contenu dans la région de découpage visible de l'objet [Graphics](../) actuel.
 
 ```cpp
 bool System::Drawing::Graphics::IsVisible(Point point)
@@ -83,7 +83,7 @@ bool System::Drawing::Graphics::IsVisible(Point point)
 
 ### ReturnValue
 
-Vrai si **point** est contenu dans la région de découpe visible de l'objet [Graphics](../) actuel, sinon - false
+Vrai si **point** est contenu dans la région de découpage visible de l'objet [Graphics](../) actuel, sinon - false
 
 ## Voir aussi
 

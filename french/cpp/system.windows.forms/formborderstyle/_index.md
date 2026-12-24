@@ -1,5 +1,5 @@
 ---
-title: "System::Windows::Forms::FormBorderStyle énumération"
+title: "System::Windows::Forms::FormBorderStyle enum"
 linktitle: "FormBorderStyle"
 second_title: "Aspose.Font pour C++"
 description: "System::Windows::Forms::FormBorderStyle enum. Définit comment la bordure est dessinée en C++."
@@ -20,13 +20,13 @@ enum class FormBorderStyle
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucune bordure. |
+| None | 0 | Aucune bordure. |
 | FixedSingle | 1 | [Single](../../system/single/) bordure. |
-| Fixe3D | 2 | Bordure de type 3D. |
-| DialogueFixe | 3 | Bordure de style boîte de dialogue. |
-| Redimensionnable | 4 | Bordure redimensionnable. |
-| FenêtreOutilFixe | 5 | Bordure de fenêtre d'outil non redimensionnable. |
-| FenêtreOutilRedimensionnable | 6 | Bordure de fenêtre d'outil redimensionnable. |
+| Fixed3D | 2 | Bordure en 3D. |
+| FixedDialog | 3 | Bordure de style boîte de dialogue. |
+| Sizable | 4 | Bordure redimensionnable. |
+| FixedToolWindow | 5 | Bordure de fenêtre d'outil non redimensionnable. |
+| SizableToolWindow | 6 | Bordure redimensionnable de la fenêtre d'outils. |
 
 ## Voir aussi
 

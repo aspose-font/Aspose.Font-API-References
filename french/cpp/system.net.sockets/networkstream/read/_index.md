@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::NetworkStream::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::NetworkStream::Read méthode. Lit le nombre spécifié d'octets du flux et les écrit dans le tableau d'octets spécifié en C++."
 type: docs
@@ -21,7 +21,7 @@ int32_t System::Net::Sockets::NetworkStream::Read(const ArrayPtr<uint8_t> &buffe
 | --- | --- | --- |
 | tampon | const ArrayPtr\<uint8_t\>\& | Le tableau d'octets où les octets lus seront écrits. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à lire. |
+| size | int32_t | Le nombre d'octets à lire. |
 
 ### ReturnValue
 
@@ -46,8 +46,8 @@ int32_t System::Net::Sockets::NetworkStream::Read(const System::Details::ArrayVi
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const System::Details::ArrayView\<uint8_t\>\& | La vue du tableau d'octets où écrire les octets lus |
-| décalage | int32_t | Une position basée sur 0 dans **buffer** où commencer l'écriture |
-| taille | int32_t | Le nombre d'octets à lire |
+| décalage | int32_t | Une position basée à 0 dans **buffer** où commencer l'écriture |
+| size | int32_t | Le nombre d'octets à lire |
 
 ### ReturnValue
 

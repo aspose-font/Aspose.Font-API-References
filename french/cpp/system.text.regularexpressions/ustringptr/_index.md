@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Text::RegularExpressions::UStringPtr"
+title: "System::Text::RegularExpressions::UStringPtr typedef"
 linktitle: "UStringPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::RegularExpressions::UStringPtr typedef. UnicodeString partagé pour éviter les copies en C++."

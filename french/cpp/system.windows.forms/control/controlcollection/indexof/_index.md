@@ -1,8 +1,8 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::IndexOf méthode"
-linktitle: "IndexDe"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::Control::ControlCollection::IndexOf méthode. Recherche un contrôle dans la collection en C++."
+description: "System::Windows::Forms::Control::ControlCollection::IndexOf méthode. Recherche le contrôle dans la collection en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.windows.forms/control/controlcollection/indexof/

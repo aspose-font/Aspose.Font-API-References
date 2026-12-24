@@ -1,6 +1,6 @@
 ---
 title: "System::Net::ServicePoint::get_BindIPEndPointDelegate méthode"
-linktitle: "obtenir_BindIPEndPointDelegate"
+linktitle: "get_BindIPEndPointDelegate"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::ServicePoint::get_BindIPEndPointDelegate méthode. Informations RTTI en C++."
 type: docs

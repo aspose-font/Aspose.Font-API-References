@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rsa/importparameters/
 ## RSA::ImportParameters method
 
 
-Importe tous les paramètres de la structure de données.
+Importe tous les paramètres depuis la structure de données.
 
 ```cpp
 virtual void System::Security::Cryptography::RSA::ImportParameters(RSAParameters parameters)=0

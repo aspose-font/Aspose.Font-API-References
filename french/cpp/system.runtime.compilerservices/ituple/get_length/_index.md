@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Runtime::CompilerServices::ITuple::get_Length"
+title: "System::Runtime::CompilerServices::ITuple::get_Length méthode"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Runtime::CompilerServices::ITuple::get_Length. Retourne le nombre de positions dans cette structure de données en C++."

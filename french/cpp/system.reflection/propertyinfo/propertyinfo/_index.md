@@ -24,7 +24,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | Méthode d'accès. |
 
 ## Voir aussi
@@ -51,7 +51,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | Méthode d'accès. |
 
 ## Voir aussi
@@ -77,7 +77,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(bool) | Méthode de définition. |
 | get_prop_method | bool(ClassType::*)() const | Méthode d'accès. |
 
@@ -103,7 +103,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(bool) | Méthode de définition. |
 | get_prop_method | bool(ClassType::*)() | Méthode d'accès. |
 
@@ -116,7 +116,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) constructor
 
 
-Construit les informations de propriété int64_t à partir d'une classe avec getter const.
+Construit les informations de propriété int64_t à partir de la classe avec un getter const.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)() const)
@@ -129,7 +129,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(int64_t) | Méthode de définition. |
 | get_prop_method | int64_t(ClassType::*)() const | Méthode d'accès. |
 
@@ -155,7 +155,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(int64_t) | Méthode de définition. |
 | get_prop_method | int64_t(ClassType::*)() | Méthode d'accès. |
 
@@ -181,7 +181,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::Decimal) | Méthode de définition. |
 | get_prop_method | System::Decimal(ClassType::*)() const | Méthode d'accès. |
 
@@ -208,7 +208,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::Decimal) | Méthode de définition. |
 | get_prop_method | System::Decimal(ClassType::*)() | Méthode d'accès. |
 
@@ -236,7 +236,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | Méthode de définition. |
 | get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() const | Méthode d'accès. |
 
@@ -250,7 +250,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)()) constructor
 
 
-Constructeur. Propriété [Nullable](../../../system/nullable/) avec mutateur et accesseur.
+Constructeur. [Nullable](../../../system/nullable/) propriété avec accesseur et mutateur.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)())
@@ -264,7 +264,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | Méthode de définition. |
 | get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() | Méthode d'accès. |
 
@@ -292,7 +292,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | Méthode de définition. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | Méthode d'accès. |
 
@@ -306,7 +306,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-Constructeur. [Object](../../../system/object/) propriété en lecture seule.
+Constructeur. [Object](../../../system/object/) propriété avec uniquement un accesseur.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::SharedPtr<PropertyType>), System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -320,7 +320,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | Méthode de définition. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | Méthode d'accès. |
 
@@ -347,7 +347,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::String) | Méthode de définition. |
 | get_prop_method | System::String(ClassType::*)() const | Méthode d'accès. |
 
@@ -373,7 +373,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Nom de la propriété. |
+| nom | Chaîne | Nom de la propriété. |
 | set_prop_method | void(ClassType::*)(System::String) | Méthode de définition. |
 | get_prop_method | System::String(ClassType::*)() | Méthode d'accès. |
 

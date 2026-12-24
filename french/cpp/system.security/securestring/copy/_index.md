@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Security::SecureString::Copy"
-linktitle: "Copy"
+linktitle: "Copier"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Security::SecureString::Copy. Crée un duplicata de cette chaîne sécurisée en C++."
 type: docs

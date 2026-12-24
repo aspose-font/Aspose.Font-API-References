@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Region::Dispose"
+title: "System::Drawing::Region::Dispose méthode"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Region::Dispose. Libère toutes les ressources du système d'exploitation acquises par l'objet actuel en C++."
+description: "System::Drawing::Region::Dispose méthode. Libère toutes les ressources du système d'exploitation acquises par l'objet actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/region/dispose/

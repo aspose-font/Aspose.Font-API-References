@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_DarkGoldenrod méthode"
-linktitle: "obtenir_ChardonDoréFoncé"
+linktitle: "get_DarkGoldenrod"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_DarkGoldenrod méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFB8860B en C++."
+description: "System::Drawing::Brushes::get_DarkGoldenrod méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFB8860B en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing/brushes/get_darkgoldenrod/

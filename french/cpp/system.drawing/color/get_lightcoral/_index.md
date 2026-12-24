@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_LightCoral méthode"
-linktitle: "obtenir_CorailClair"
+linktitle: "get_LightCoral"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_LightCoral méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFF08080 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightCoral()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

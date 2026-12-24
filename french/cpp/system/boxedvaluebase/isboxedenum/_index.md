@@ -2,7 +2,7 @@
 title: "System::BoxedValueBase::IsBoxedEnum méthode"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font pour C++"
-description: "System::BoxedValueBase::IsBoxedEnum méthode. Détermine si l'objet actuel représente une valeur encapsulée de type enum en C++."
+description: "System::BoxedValueBase::IsBoxedEnum méthode. Détermine si l'objet actuel représente une valeur boxed de type enum en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/boxedvaluebase/isboxedenum/
@@ -19,7 +19,7 @@ virtual bool System::BoxedValueBase::IsBoxedEnum()=0
 
 ### ReturnValue
 
-Vrai si l'objet actuel représente une valeur encapsulée de type enum, sinon - faux
+Vrai si l'objet actuel représente une valeur boxed de type enum, sinon - faux
 
 ## Voir aussi
 

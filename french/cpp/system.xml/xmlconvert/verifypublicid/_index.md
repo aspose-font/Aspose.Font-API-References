@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::VerifyPublicId méthode"
+title: "Méthode System::Xml::XmlConvert::VerifyPublicId"
 linktitle: "VerifyPublicId"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::VerifyPublicId méthode. Retourne l'instance de chaîne fournie si tous les caractères de l'argument chaîne sont des caractères d'identifiant public valides en C++."
+description: "Méthode System::Xml::XmlConvert::VerifyPublicId. Retourne l'instance de string transmise si tous les caractères de l'argument string sont des caractères d'identifiant public valides en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.xml/xmlconvert/verifypublicid/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlconvert/verifypublicid/
 ## XmlConvert::VerifyPublicId method
 
 
-Renvoie l'instance de chaîne transmise si tous les caractères du paramètre chaîne sont des caractères d'identifiant public valides.
+Renvoie l'instance de chaîne fournie si tous les caractères de l'argument chaîne sont des caractères d'identifiant public valides.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyPublicId(const String &publicId)

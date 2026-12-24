@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Clone méthode"
+title: "Méthode System::Drawing::Drawing2D::Matrix::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::Matrix::Clone méthode. Crée une copie de l'objet actuel en C++."
+description: "Méthode System::Drawing::Drawing2D::Matrix::Clone. Crée une copie de l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.drawing2d/matrix/clone/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/matrix/clone/
 ## Matrix::Clone method
 
 
-Crée une copie de l'objet actuel.
+Crée une copie de l’objet actuel.
 
 ```cpp
 SharedPtr<Matrix> System::Drawing::Drawing2D::Matrix::Clone() const
@@ -24,7 +24,6 @@ Un objet [Matrix](../) qui est une copie exacte de l'objet actuel.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Matrix](../)
 * Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

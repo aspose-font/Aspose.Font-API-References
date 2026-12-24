@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue constructeur"
+title: "Constructeur System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue"
 linktitle: "TransferCodingWithQualityHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue constructeur. Construit une nouvelle instance en C++."
+description: "Constructeur System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/transfercodingwithqualityheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 | qualité | double | La valeur de qualité de l'en-tête 'Accept-Encoding'. |
 
 ## Voir aussi

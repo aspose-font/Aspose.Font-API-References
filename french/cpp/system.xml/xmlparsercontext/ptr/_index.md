@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlparsercontext/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlParserContext::Ptr =  SharedPtr<XmlParserContext>
+using System::Xml::XmlParserContext::Ptr = SharedPtr<XmlParserContext>
 ```
 
 ## Voir aussi

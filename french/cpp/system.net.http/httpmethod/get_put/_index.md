@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::get_Put méthode"
-linktitle: "obtenir_Put"
+linktitle: "get_Put"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMethod::get_Put méthode. Retourne la méthode HTTP ''PUT'' en C++."
 type: docs
@@ -24,7 +24,6 @@ La méthode HTTP 'PUT'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

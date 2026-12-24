@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_MediumOrchid méthode"
-linktitle: "get_OrchidéeMoyenne"
+linktitle: "get_MediumOrchid"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_MediumOrchid méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFBA55D3 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumOrchid()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

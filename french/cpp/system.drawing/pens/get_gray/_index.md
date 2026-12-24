@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Gray méthode"
-linktitle: "get_Gris"
+linktitle: "get_Gray"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Gray méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF808080 en C++."
 type: docs

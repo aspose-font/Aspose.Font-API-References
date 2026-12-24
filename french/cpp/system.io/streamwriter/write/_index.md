@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Write méthode"
-linktitle: "Write"
+title: "Méthode System::IO::StreamWriter::Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamWriter::Write méthode. Écrit le caractère spécifié dans le flux en C++."
+description: "Méthode System::IO::StreamWriter::Write. Écrit le caractère spécifié dans le flux en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.io/streamwriter/write/
@@ -59,8 +59,8 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | tampon | const ArrayPtr\<char_t\>\& | Le tableau contenant les caractères à écrire |
-| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** où commence la sous-plage à écrire |
-| count | int32_t | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
+| indice | int32_t | Un indice basé sur 0 de l'élément dans **buffer** à partir duquel commence la sous-plage à écrire |
+| count | int32_t | Le nombre de caractères dans la sous-plage à écrire ; -1 indique que la sous-plage se termine là où le tableau **buffer** se termine |
 
 ## Voir aussi
 
@@ -80,7 +80,7 @@ void System::IO::StreamWriter::Write(const char_t *buffer) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | const char_t * | La c-string à écrire |
+| tampon | const char_t * | La chaîne C à écrire |
 
 ## Voir aussi
 
@@ -104,7 +104,6 @@ void System::IO::StreamWriter::Write(const SharedPtr<Object> &obj) override
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

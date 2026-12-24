@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_OldLace méthode"
-linktitle: "obtenir_DentelleAncienne"
+linktitle: "get_OldLace"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_OldLace méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFFDF5E6 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_OldLace()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

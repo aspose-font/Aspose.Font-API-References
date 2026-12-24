@@ -2,7 +2,7 @@
 title: "classe System::Net::Sockets::UdpClient"
 linktitle: "UdpClient"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::Sockets::UdpClient. Fournit des services réseau du protocole de datagramme utilisateur (UDP). Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject() function. Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument en C++."
+description: "classe System::Net::Sockets::UdpClient. Fournit les services réseau du protocole User Datagram Protocol (UDP). Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.sockets/udpclient/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/udpclient/
 ## UdpClient class
 
 
-Fournit des services réseau du protocole de datagramme utilisateur (UDP). Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/) function. Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument.
+Fournit les services réseau du protocole User Datagram Protocol (UDP). Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
 
 ```cpp
 class UdpClient : public System::IDisposable
@@ -35,7 +35,7 @@ class UdpClient : public System::IDisposable
 | [UdpClient](./udpclient/)(AddressFamily) | Initialise une nouvelle instance de la classe [UdpClient](./). |
 | [UdpClient](./udpclient/)(int32_t) | Initialise une nouvelle instance de la classe [UdpClient](./). |
 | [UdpClient](./udpclient/)(int32_t, AddressFamily) | Initialise une nouvelle instance de la classe [UdpClient](./). |
-| [UdpClient](./udpclient/)(System::SharedPtr\<IPEndPoint\>) | Initialise une nouvelle instance de la classe [UdpClient](./). param local EP le point d’extrémité local auquel vous liez la connexion UDP. |
+| [UdpClient](./udpclient/)(System::SharedPtr\<IPEndPoint\>) | Initialise une nouvelle instance de la classe [UdpClient](./). param local EP le point de terminaison local auquel vous liez la connexion UDP. |
 | [UdpClient](./udpclient/)(String, int32_t) | Crée une nouvelle instance de la classe [UdpClient](./) et se connecte à l’hôte distant spécifié sur le port spécifié. |
 ## Voir aussi
 

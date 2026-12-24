@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::InsertAfter méthode"
+title: "Méthode System::Xml::XmlNode::InsertAfter"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::InsertAfter méthode. Insère le nœud spécifié immédiatement après le nœud de référence spécifié en C++."
+description: "Méthode System::Xml::XmlNode::InsertAfter. Insère le nœud spécifié immédiatement après le nœud de référence spécifié en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.xml/xmlnode/insertafter/
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertAfter(SharedPtr<XmlNode> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nouvelEnfant | SharedPtr\\<XmlNode\\> | Le nœud à insérer. |
-| réfEnfant | SharedPtr\\<XmlNode\\> | Le nœud de référence. **newChild** est placé après **refChild**. |
+| newChild | SharedPtr\<XmlNode\> | Le nœud à insérer. |
+| refChild | SharedPtr\<XmlNode\> | Le nœud de référence. **newChild** est placé après **refChild**. |
 
 ### ReturnValue
 

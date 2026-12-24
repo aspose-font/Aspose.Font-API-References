@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::get_MatchTimeout méthode"
+title: "Méthode System::Text::RegularExpressions::Regex::get_MatchTimeout"
 linktitle: "get_MatchTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Regex::get_MatchTimeout méthode. Obtient le délai d'expiration de la correspondance en C++."
+description: "Méthode System::Text::RegularExpressions::Regex::get_MatchTimeout. Obtient le délai d’attente de correspondance en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text.regularexpressions/regex/get_matchtimeout/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/regex/get_matchtimeout/
 ## Regex::get_MatchTimeout method
 
 
-Obtient le délai d'attente du matching.
+Obtient le délai d'attente de la correspondance.
 
 ```cpp
 TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()
@@ -19,7 +19,7 @@ TimeSpan System::Text::RegularExpressions::Regex::get_MatchTimeout()
 
 ### ReturnValue
 
-Délai d'expiration de la correspondance défini pour le regex.
+Délai d’attente de correspondance défini pour le regex.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits méthode"
 linktitle: "set_CurrencyDecimalDigits"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits méthode. Définit le nombre de décimales de la monnaie en C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits méthode. Définit le nombre de décimales monétaires en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system.globalization/numberformatinfo/set_currencydecimaldigits/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_currencydecimaldigits/
 ## NumberFormatInfo::set_CurrencyDecimalDigits method
 
 
-Définit le nombre de décimales de la monnaie.
+Définit le nombre de décimales monétaires.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits(int value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits(int valu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | int | Nombre de décimales de la monnaie. |
+| valeur | int | Nombre de décimales monétaires. |
 
 ## Voir aussi
 

@@ -30,7 +30,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName)
 ## XmlWriter::WriteStartAttribute(const String\&, const String\&) method
 
 
-Écrit le début d'un attribut avec le nom local spécifié et l'URI d'espace de noms.
+Écrit le début d'un attribut avec le nom local et l'URI d'espace de noms spécifiés.
 
 ```cpp
 void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const String &ns)
@@ -51,7 +51,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const 
 ## XmlWriter::WriteStartAttribute(const String\&, const String\&, const String\&) method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, écrit le début d'un attribut avec le préfixe spécifié, le nom local et l'URI d'espace de noms.
+Lorsqu'il est remplacé dans une classe dérivée, écrit le début d'un attribut avec le préfixe, le nom local et l'URI d'espace de noms spécifiés.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, const String &localName, const String &ns)=0
@@ -60,7 +60,7 @@ virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | const String\& | Le préfixe d'espace de noms de l'attribut. |
+| prefix | const String\& | Le préfixe d'espace de noms de l'attribut. |
 | localName | const String\& | Le nom local de l'attribut. |
 | ns | const String\& | L'URI d'espace de noms pour l'attribut. |
 

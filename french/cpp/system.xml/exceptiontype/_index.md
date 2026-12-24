@@ -1,5 +1,5 @@
 ---
-title: "enum System::Xml::ExceptionType"
+title: "System::Xml::ExceptionType enum"
 linktitle: "ExceptionType"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser l'énumération System::Xml::ExceptionType en C++."

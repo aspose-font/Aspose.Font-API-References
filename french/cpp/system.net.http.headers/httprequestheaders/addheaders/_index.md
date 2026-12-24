@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httprequestheaders/addheaders/
 ## HttpRequestHeaders::AddHeaders method
 
 
-Concatène l'instance HttpHeaders-class spécifiée avec celle actuelle.
+Concatène l'instance de classe HttpHeaders spécifiée avec celle actuelle.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::AddHeaders(System::SharedPtr<HttpHeaders> sourceHeaders) override
@@ -24,7 +24,6 @@ void System::Net::Http::Headers::HttpRequestHeaders::AddHeaders(System::SharedPt
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpHeaders](../../httpheaders/)
 * Class [HttpRequestHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

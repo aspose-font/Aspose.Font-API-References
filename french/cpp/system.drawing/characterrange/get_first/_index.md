@@ -2,7 +2,7 @@
 title: "System::Drawing::CharacterRange::get_First méthode"
 linktitle: "get_First"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::CharacterRange::get_First. Retourne la position du premier caractère de la plage représentée par l'objet actuel en C++."
+description: "System::Drawing::CharacterRange::get_First méthode. Retourne la position du premier caractère de la plage représentée par l'objet actuel en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing/characterrange/get_first/

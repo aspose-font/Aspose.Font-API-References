@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_ValidationType méthode"
+title: "System::Xml::XmlReaderSettings::set_ValidationType method"
 linktitle: "set_ValidationType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::set_ValidationType méthode. Définit une valeur indiquant si le XmlReader effectuera la validation ou l'affectation de type lors de la lecture en C++."
+description: "System::Xml::XmlReaderSettings::set_ValidationType method. Définit une valeur indiquant si le XmlReader effectuera la validation ou l'affectation de type lors de la lecture en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.xml/xmlreadersettings/set_validationtype/

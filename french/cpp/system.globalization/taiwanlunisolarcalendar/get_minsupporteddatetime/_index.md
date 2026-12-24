@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/taiwanlunisolarcalendar/get_minsupporteddateti
 ## TaiwanLunisolarCalendar::get_MinSupportedDateTime method
 
 
-Point temporel minimal pris en charge par le calendrier.
+Point minimal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::TaiwanLunisolarCalendar::get_MinSupportedDateTime() const override

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Span::Clear"
-linktitle: "Clear"
+title: "System::Span::Clear méthode"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Span::Clear. Efface le contenu du span en définissant tous les éléments à la valeur par défaut en C++."
+description: "System::Span::Clear méthode. Efface le contenu du span en définissant tous les éléments à la valeur par défaut en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/span/clear/

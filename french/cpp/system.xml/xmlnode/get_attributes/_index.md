@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_Attributes méthode"
+title: "Méthode System::Xml::XmlNode::get_Attributes"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::get_Attributes méthode. Renvoie une XmlAttributeCollection contenant les attributs de ce nœud en C++."
+description: "Méthode System::Xml::XmlNode::get_Attributes. Retourne une XmlAttributeCollection contenant les attributs de ce nœud en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlnode/get_attributes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnode/get_attributes/
 ## XmlNode::get_Attributes method
 
 
-Renvoie une [XmlAttributeCollection](../../xmlattributecollection/) contenant les attributs de ce nœud.
+Retourne une [XmlAttributeCollection](../../xmlattributecollection/) contenant les attributs de ce nœud.
 
 ```cpp
 virtual SharedPtr<XmlAttributeCollection> System::Xml::XmlNode::get_Attributes() final
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlAttributeCollection> System::Xml::XmlNode::get_Attributes()
 
 ### ReturnValue
 
-Une [XmlAttributeCollection](../../xmlattributecollection/) contenant les attributs du nœud. Si le nœud est de type [XmlNodeType::Element](../../xmlnodetype/), les attributs du nœud sont renvoyés. Sinon, cette méthode renvoie **nullptr**.
+Une [XmlAttributeCollection](../../xmlattributecollection/) contenant les attributs du nœud. Si le nœud est de type [XmlNodeType::Element](../../xmlnodetype/), les attributs du nœud sont retournés. Sinon, cette méthode retourne **nullptr**.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Sources::FontDefinition::get_FontName"
-linktitle: "obtenir_NomDePolice"
+title: "Aspose::Font::Sources::FontDefinition::get_FontName méthode"
+linktitle: "get_FontName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Sources::FontDefinition::get_FontName. Retourne le nom de la police en C++."
+description: "Aspose::Font::Sources::FontDefinition::get_FontName méthode. Retourne le nom de la police en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.sources/fontdefinition/get_fontname/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.sources/fontdefinition/get_fontname/
 ## FontDefinition::get_FontName method
 
 
-Retourne le nom de la [Font](../../../aspose.font/font/).
+Retourne le nom du [Font](../../../aspose.font/font/).
 
 ```cpp
 virtual System::String Aspose::Font::Sources::FontDefinition::get_FontName()

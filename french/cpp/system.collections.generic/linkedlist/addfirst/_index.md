@@ -40,7 +40,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddFir
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à ajouter. |
+| element | const T\& | Élément à ajouter. |
 
 ### ReturnValue
 

@@ -2,12 +2,35 @@
 title: "System::TypeInfo::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser la méthode Equals de la classe System::TypeInfo en C++."
+description: "System::TypeInfo::Equals méthode. Détermine si le type actuel est égal au type spécifié en C++."
 type: docs
-weight: 800
+weight: 900
 url: /fr/cpp/system/typeinfo/equals/
 ---
-## TypeInfo::Equals method
+## TypeInfo::Equals() const method
+
+
+Détermine si le type actuel est égal au type spécifié.
+
+```cpp
+template<typename TypeToCheck> bool System::TypeInfo::Equals() const
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| TypeToCheck | Le type à comparer avec. |
+
+### ReturnValue
+
+Vrai si le type actuel est égal au type spécifié, sinon faux.
+
+## Voir aussi
+
+* Class [TypeInfo](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## TypeInfo::Equals(const TypeInfo\&) const method
 
 
 
@@ -18,7 +41,6 @@ bool System::TypeInfo::Equals(const TypeInfo &other) const
 
 ## Voir aussi
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

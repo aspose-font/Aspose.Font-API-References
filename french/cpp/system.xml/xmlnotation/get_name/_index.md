@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::get_Name"
+title: "System::Xml::XmlNotation::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::get_Name. Retourne le nom du nœud actuel en C++."
+description: "System::Xml::XmlNotation::get_Name méthode. Retourne le nom du nœud actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlnotation/get_name/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::RegionData::RegionData constructeur"
+title: "Constructeur System::Drawing::Drawing2D::RegionData::RegionData"
 linktitle: "RegionData"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::RegionData::RegionData constructeur. Crée une nouvelle instance de la classe RegionData et l'initialise avec les données spécifiées en C++."
+description: "Constructeur System::Drawing::Drawing2D::RegionData::RegionData. Crée une nouvelle instance de la classe RegionData et l'initialise avec les données spécifiées en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.drawing2d/regiondata/regiondata/
@@ -19,7 +19,7 @@ System::Drawing::Drawing2D::RegionData::RegionData(const ArrayPtr<uint8_t> &data
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| données | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets contenant des données qui définissent une région |
+| données | const ArrayPtr\<uint8_t\>\& | Un tableau d'octets contenant les données qui définissent une région |
 
 ## Voir aussi
 

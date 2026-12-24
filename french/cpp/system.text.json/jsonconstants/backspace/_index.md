@@ -1,0 +1,23 @@
+---
+title: "Champ System::Text::Json::JsonConstants::BackSpace"
+linktitle: "BackSpace"
+second_title: "Aspose.Font pour C++"
+description: "Comment utiliser le champ BackSpace de la classe System::Text::Json::JsonConstants en C++."
+type: docs
+weight: 1400
+url: /fr/cpp/system.text.json/jsonconstants/backspace/
+---
+## BackSpace field
+
+
+
+
+```cpp
+static const uint8_t System::Text::Json::JsonConstants::BackSpace
+```
+
+## Voir aussi
+
+* Class [JsonConstants](../)
+* Namespace [System::Text::Json](../../)
+* Library [Aspose.Font for C++](../../../)

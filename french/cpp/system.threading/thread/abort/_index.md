@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Thread::Abort méthode"
-linktitle: "Abort"
+linktitle: "Abandon"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Thread::Abort méthode. Interrompt le thread. Non implémenté en C++."
 type: docs

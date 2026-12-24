@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::AddPath méthode"
-linktitle: "AjouterChemin"
+linktitle: "AddPath"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::AddPath méthode. Ajoute le chemin spécifié au chemin représenté par l'objet actuel en C++."
 type: docs
@@ -25,7 +25,6 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPath(const SharedPtr<GraphicsP
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GraphicsPath](../)
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

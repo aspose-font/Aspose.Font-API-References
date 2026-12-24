@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsnEncodedData::set_Oid méthode"
 linktitle: "set_Oid"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsnEncodedData::set_Oid. Définit l'identifiant d'objet des données encodées en C++."
+description: "System::Security::Cryptography::AsnEncodedData::set_Oid méthode. Définit l'identifiant d'objet des données encodées en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.security.cryptography/asnencodeddata/set_oid/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::AsnEncodedData::set_Oid(const SharedPtr<Oid
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) objet d'identifiant. |
+| value | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) objet identifiant. |
 
 ## Voir aussi
 

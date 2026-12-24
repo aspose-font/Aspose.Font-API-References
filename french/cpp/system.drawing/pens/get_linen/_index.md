@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Linen méthode"
-linktitle: "obtenir_Lin"
+linktitle: "get_Linen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Linen méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFAF0E6 en C++."
 type: docs

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Collections::Generic::Stack::Clear"
-linktitle: "Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Collections::Generic::Stack::Clear. Supprime tous les éléments de la pile en C++."
 type: docs

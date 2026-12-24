@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTokenizedType énum"
+title: "énumération System::Xml::XmlTokenizedType"
 linktitle: "XmlTokenizedType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTokenizedType énum. Représente le type XML pour la chaîne. Cela permet à la chaîne d'être lue comme un type XML particulier, par exemple un type de section CDATA en C++."
+description: "System::Xml::XmlTokenizedType enum. Représente le type XML pour la chaîne. Cela permet à la chaîne d'être lue comme un type XML particulier, par exemple un type de section CDATA en C++."
 type: docs
 weight: 6600
 url: /fr/cpp/system.xml/xmltokenizedtype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltokenizedtype/
 ## XmlTokenizedType enum
 
 
-Représente le type XML pour la chaîne. Cela permet de lire la chaîne comme un type XML particulier, par exemple un type de section CDATA.
+Représente le type XML pour la chaîne. Cela permet à la chaîne d'être lue comme un type XML particulier, par exemple un type de section CDATA.
 
 ```cpp
 enum class XmlTokenizedType
@@ -20,19 +20,19 @@ enum class XmlTokenizedType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| CDATA | 0 | type CDATA. |
-| ID | 1 | type ID. |
-| IDREF | 2 | type IDREF. |
-| IDREFS | 3 | type IDREFS. |
-| ENTITY | 4 | type ENTITY. |
-| ENTITIES | 5 | type ENTITIES. |
-| NMTOKEN | 6 | type NMTOKEN. |
-| NMTOKENS | 7 | type NMTOKENS. |
-| NOTATION | 8 | type NOTATION. |
-| ENUMERATION | 9 | type ENUMERATION. |
-| QName | 10 | type QName. |
-| NCName | 11 | type NCName. |
-| Aucun | 12 | Aucun type. |
+| CDATA | 0 | CDATA type. |
+| ID | 1 | ID type. |
+| IDREF | 2 | IDREF type. |
+| IDREFS | 3 | IDREFS type. |
+| ENTITY | 4 | ENTITY type. |
+| ENTITIES | 5 | ENTITIES type. |
+| NMTOKEN | 6 | NMTOKEN type. |
+| NMTOKENS | 7 | NMTOKENS type. |
+| NOTATION | 8 | NOTATION type. |
+| ENUMERATION | 9 | ENUMERATION type. |
+| QName | 10 | QName type. |
+| NCName | 11 | NCName type. |
+| None | 12 | Pas de type. |
 
 ## Voir aussi
 

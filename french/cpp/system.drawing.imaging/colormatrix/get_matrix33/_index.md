@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix33 méthode"
-linktitle: "obtenir_Matrix33"
+title: "Méthode System::Drawing::Imaging::ColorMatrix::get_Matrix33"
+linktitle: "get_Matrix33"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix33 méthode. Renvoie une valeur dans la 3ᵉ ligne et la 3ᵉ colonne en C++."
+description: "Méthode System::Drawing::Imaging::ColorMatrix::get_Matrix33. Retourne une valeur dans la 3ᵉ ligne et la 3ᵉ colonne en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix33/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix33/
 ## ColorMatrix::get_Matrix33 method
 
 
-Renvoie une valeur dans la 3e ligne et la 3e colonne.
+Renvoie une valeur dans la 3ᵉ ligne et la 3ᵉ colonne.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix33() const

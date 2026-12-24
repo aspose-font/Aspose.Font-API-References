@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemakeyref/xmlschemakeyref/
 ## XmlSchemaKeyref::XmlSchemaKeyref constructor
 
 
-Initialise une nouvelle instance de la classe [XmlSchemaKeyref](../) .
+Initialise une nouvelle instance de la classe [XmlSchemaKeyref](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaKeyref::XmlSchemaKeyref()

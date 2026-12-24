@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Type1::Type1MetricFont::get_FontName méthode"
-linktitle: "obtenir_NomDePolice"
+linktitle: "get_FontName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Type1::Type1MetricFont::get_FontName méthode. Obtient le nom de la police en C++."
 type: docs

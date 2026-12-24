@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::StringFormat::set_Alignment"
+title: "méthode System::Drawing::StringFormat::set_Alignment"
 linktitle: "set_Alignment"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::StringFormat::set_Alignment. Définit l'alignement horizontal de la chaîne en C++."
+description: "méthode System::Drawing::StringFormat::set_Alignment. Définit l'alignement horizontal de la chaîne en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/stringformat/set_alignment/

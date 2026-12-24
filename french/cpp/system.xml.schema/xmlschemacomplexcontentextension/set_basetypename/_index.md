@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName méthode. Définit le nom du type complexe dont ce type est dérivé par extension en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName. Définit le nom du type complexe dont ce type est dérivé par extension en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_basetypename/

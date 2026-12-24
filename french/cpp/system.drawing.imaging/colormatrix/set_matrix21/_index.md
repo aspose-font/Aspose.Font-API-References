@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/set_matrix21/
 ## ColorMatrix::set_Matrix21 method
 
 
-Définit une valeur dans la 2ème ligne et la 1ère colonne.
+Définit une valeur dans la 2ᵉ ligne et la 1ᵉ colonne.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix21(float value)

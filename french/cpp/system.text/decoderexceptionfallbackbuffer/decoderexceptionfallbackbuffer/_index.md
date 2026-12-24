@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer"
+title: "System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer constructeur"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer. Constructeur en C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::DecoderExceptionFallbackBuffer constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/decoderexceptionfallbackbuffer/decoderexceptionfallbackbuffer/

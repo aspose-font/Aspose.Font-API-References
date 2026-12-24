@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Web::Services::WebServiceBindingAttribute"
+title: "System::Web::Services::WebServiceBindingAttribute classe"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Web::Services::WebServiceBindingAttribute. Utilisée pour déclarer une liaison qui définit une ou plusieurs méthodes du service Web XML. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Web::Services::WebServiceBindingAttribute. Utilisée pour déclarer une liaison qui définit une ou plusieurs méthodes du service Web XML. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu’argument en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services/webservicebindingattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/webservicebindingattribute/
 ## WebServiceBindingAttribute class
 
 
-Utilisée pour déclarer une liaison qui définit une ou plusieurs méthodes du service XML [Web](../../system.web/). Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
+Utilisée pour déclarer une liaison qui définit une ou plusieurs méthodes du service XML [Web](../../system.web/). Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu’argument.
 
 ```cpp
 class WebServiceBindingAttribute : public System::Attribute

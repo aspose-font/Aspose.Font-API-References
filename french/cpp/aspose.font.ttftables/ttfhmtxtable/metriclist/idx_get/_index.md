@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfhmtxtable/metriclist/idx_get/
 ## MetricList::idx_get method
 
 
-Obtient les métriques par index de glyphe.
+Obtient les métriques par indice de glyphe.
 
 ```cpp
 TtfHmtxTable::LongHorMetric Aspose::Font::TtfTables::TtfHmtxTable::MetricList::idx_get(int32_t glyphIndex)
@@ -19,11 +19,11 @@ TtfHmtxTable::LongHorMetric Aspose::Font::TtfTables::TtfHmtxTable::MetricList::i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| glyphIndex | int32_t | Indice de glyphe pour obtenir les métriques. |
+| glyphIndex | int32_t | Indice du glyphe pour lequel obtenir les métriques. |
 
 ### ReturnValue
 
-Enregistrement de métriques.
+Enregistrement des métriques.
 
 ## Voir aussi
 

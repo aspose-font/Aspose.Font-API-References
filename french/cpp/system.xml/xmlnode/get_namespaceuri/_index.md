@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_NamespaceURI()
 
 ### ReturnValue
 
-L'URI d'espace de noms de ce nœud. S'il n'y a pas d'URI d'espace de noms, cette méthode renvoie [String::Empty](../../../system/string/empty/).
+L'URI d'espace de noms de ce nœud. S'il n'y a pas d'URI d'espace de noms, cette méthode retourne [String::Empty](../../../system/string/empty/).
 
 ## Voir aussi
 

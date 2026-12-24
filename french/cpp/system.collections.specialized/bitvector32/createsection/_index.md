@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::CreateSection méthode"
-linktitle: "CréerSection"
+linktitle: "CreateSection"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Specialized::BitVector32::CreateSection méthode. Crée la première section d’une série, avec la valeur maximale spécifiée en C++."
 type: docs
@@ -19,7 +19,7 @@ static BitVector32::Section System::Collections::Specialized::BitVector32::Creat
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeurMax | int16_t | valeur maximale spécifiée. |
+| maxValue | int16_t | valeur maximale spécifiée. |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ static BitVector32::Section System::Collections::Specialized::BitVector32::Creat
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeurMax | int16_t | valeur maximale spécifiée. |
+| maxValue | int16_t | valeur maximale spécifiée. |
 | précédent | BitVector32::Section | série précédente |
 
 ## Voir aussi

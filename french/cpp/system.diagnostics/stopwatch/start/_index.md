@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::Stopwatch::Start méthode"
-linktitle: "Démarrer"
+linktitle: "Start"
 second_title: "Aspose.Font pour C++"
 description: "System::Diagnostics::Stopwatch::Start méthode. Démarre la mesure du temps en C++."
 type: docs

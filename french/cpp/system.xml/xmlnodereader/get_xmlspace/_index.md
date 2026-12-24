@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_XmlSpace méthode"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::get_XmlSpace méthode. Retourne la portée xml:space actuelle en C++."
+description: "System::Xml::XmlNodeReader::get_XmlSpace méthode. Renvoie la portée xml:space actuelle en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.xml/xmlnodereader/get_xmlspace/
@@ -19,7 +19,7 @@ System::Xml::XmlSpace System::Xml::XmlNodeReader::get_XmlSpace() override
 
 ### ReturnValue
 
-Une des valeurs de [XmlSpace](../../xmlspace/). Si aucune portée **xml:space** n'existe, cette valeur est par défaut [XmlSpace::None](../../xmlspace/).
+L'une des valeurs [XmlSpace](../../xmlspace/). Si aucune portée **xml:space** n'existe, cette valeur par défaut est [XmlSpace::None](../../xmlspace/).
 
 ## Voir aussi
 

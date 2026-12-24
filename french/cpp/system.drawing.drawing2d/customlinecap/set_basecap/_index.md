@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/customlinecap/set_basecap/
 ## CustomLineCap::set_BaseCap method
 
 
-Définit la valeur du cap de ligne de base pour ce cap personnalisé.
+Définit la valeur du bouchon de ligne de base pour ce bouchon personnalisé.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::set_BaseCap(LineCap value)

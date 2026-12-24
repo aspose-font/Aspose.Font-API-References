@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlAttributeCollection::Append"
+title: "System::Xml::XmlAttributeCollection::Append méthode"
 linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlAttributeCollection::Append. Insère l'attribut spécifié comme le dernier nœud de la collection en C++."
+description: "System::Xml::XmlAttributeCollection::Append méthode. Insère l'attribut spécifié comme le dernier nœud de la collection en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlattributecollection/append/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlattributecollection/append/
 ## XmlAttributeCollection::Append method
 
 
-Insère l'attribut spécifié comme le dernier nœud de la collection.
+Insère l'attribut spécifié comme dernier nœud de la collection.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Append(const SharedPtr<XmlAttribute> &node)
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Append(const Shared
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | const SharedPtr\<XmlAttribute\>\& | L'attribut à insérer. |
+| node | const SharedPtr\<XmlAttribute\>\& | L'attribut à insérer. |
 
 ### ReturnValue
 

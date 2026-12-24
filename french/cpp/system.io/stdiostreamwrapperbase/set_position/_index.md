@@ -1,6 +1,6 @@
 ---
 title: "System::IO::STDIOStreamWrapperBase::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::STDIOStreamWrapperBase::set_Position méthode. Définit la position du flux en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Threading::Timer::Timer constructeur"
 linktitle: "Timer"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Threading::Timer::Timer. Constructeur en C++."
+description: "System::Threading::Timer::Timer constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/timer/timer/
@@ -19,7 +19,7 @@ System::Threading::Timer::Timer(TimerCallback callback)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rappel | TimerCallback | Fonction à appeler par le minuteur. |
+| rappel | TimerCallback | Fonction appelée par le timer. |
 
 ## Voir aussi
 
@@ -39,10 +39,10 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rappel | TimerCallback | Fonction à appeler par le minuteur. |
-| état | const System::SharedPtr\<System::Object\>\& | Argument de la fonction de rappel. |
-| dueTime | int64_t | [Timeout](../../timeout/) avant la première invocation de la fonction de rappel, en millisecondes ; les valeurs négatives ne programment pas le minuteur après la création afin qu'il puisse être reprogrammé plus tard. |
-| period | int64_t | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel, en millisecondes ; les valeurs non positives signifient que le minuteur ne doit être exécuté qu'une seule fois. |
+| rappel | TimerCallback | Fonction appelée par le timer. |
+| state | const System::SharedPtr\<System::Object\>\& | Argument de la fonction de rappel. |
+| dueTime | int64_t | [Timeout](../../timeout/) avant la première invocation de la fonction de rappel, en millisecondes ; les valeurs négatives n'entraînent pas la planification du timer après la création, ce qui permet de le replanifier plus tard. |
+| period | int64_t | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel, en millisecondes ; les valeurs non positives signifient que le timer ne doit être exécuté qu'une seule fois. |
 
 ## Voir aussi
 
@@ -64,10 +64,10 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| rappel | TimerCallback | Fonction à appeler par le minuteur. |
-| état | const System::SharedPtr\<System::Object\>\& | Argument de la fonction de rappel. |
-| dueTime | System::TimeSpan | [Timeout](../../timeout/) avant la première invocation de la fonction de rappel ; les valeurs négatives ne programment pas le minuteur après la création afin qu'il puisse être reprogrammé plus tard. |
-| period | System::TimeSpan | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel ; les valeurs non positives signifient que le minuteur ne doit être exécuté qu'une seule fois. |
+| rappel | TimerCallback | Fonction appelée par le timer. |
+| state | const System::SharedPtr\<System::Object\>\& | Argument de la fonction de rappel. |
+| dueTime | System::TimeSpan | [Timeout](../../timeout/) avant la première invocation de la fonction de rappel ; les valeurs négatives ne programment pas le minuteur après sa création, il peut donc être reprogrammé plus tard. |
+| period | System::TimeSpan | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel ; les valeurs non positives signifient que le timer ne doit être exécuté qu'une seule fois. |
 
 ## Voir aussi
 

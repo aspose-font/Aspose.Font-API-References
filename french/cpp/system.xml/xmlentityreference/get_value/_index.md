@@ -19,7 +19,7 @@ String System::Xml::XmlEntityReference::get_Value() override
 
 ### ReturnValue
 
-La valeur du nœud. Pour les nœuds [XmlEntityReference](../), cette méthode renvoie **nullptr**.
+La valeur du nœud. Pour les nœuds [XmlEntityReference](../), cette méthode retourne **nullptr**.
 
 ## Voir aussi
 

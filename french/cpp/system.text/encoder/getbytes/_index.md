@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::GetBytes méthode"
+title: "System::Text::Encoder::GetBytes method"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::Encoder::GetBytes méthode. Obtient les octets résultant de l'encodage d'un tampon en C++."
+description: "System::Text::Encoder::GetBytes method. Obtient les octets résultant de l'encodage d'un tampon en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text/encoder/getbytes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.text/encoder/getbytes/
 ## Encoder::GetBytes(ArrayPtr\<char_t\>, int, int, ArrayPtr\<uint8_t\>, int, bool) method
 
 
-Obtenez les octets résultant de l'encodage d'un tampon.
+Obtient les octets résultant de l'encodage d'un tampon.
 
 ```cpp
 virtual int System::Text::Encoder::GetBytes(ArrayPtr<char_t> chars, int charIndex, int charCount, ArrayPtr<uint8_t> bytes, int byteIndex, bool flush)
@@ -28,7 +28,7 @@ virtual int System::Text::Encoder::GetBytes(ArrayPtr<char_t> chars, int charInde
 
 ### ReturnValue
 
-Nombre d'octets écrits.
+Nombre d’octets écrits.
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ Nombre d'octets écrits.
 ## Encoder::GetBytes(const char_t *, int, uint8_t *, int, bool) method
 
 
-Obtenez les octets résultant de l'encodage d'un tampon.
+Obtient les octets résultant de l'encodage d'un tampon.
 
 ```cpp
 virtual int System::Text::Encoder::GetBytes(const char_t *chars, int charCount, uint8_t *bytes, int byteCount, bool flush)
@@ -56,7 +56,7 @@ virtual int System::Text::Encoder::GetBytes(const char_t *chars, int charCount, 
 
 ### ReturnValue
 
-Nombre d'octets écrits.
+Nombre d’octets écrits.
 
 ## Voir aussi
 

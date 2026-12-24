@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaFacet::set_Value"
+title: "System::Xml::Schema::XmlSchemaFacet::set_Value méthode"
 linktitle: "set_Value"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaFacet::set_Value. Définit l'attribut value du facet en C++."
+description: "System::Xml::Schema::XmlSchemaFacet::set_Value méthode. Définit l'attribut value du facet en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemafacet/set_value/

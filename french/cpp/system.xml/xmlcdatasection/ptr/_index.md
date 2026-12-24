@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlcdatasection/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlCDataSection::Ptr =  SharedPtr<XmlCDataSection>
+using System::Xml::XmlCDataSection::Ptr = SharedPtr<XmlCDataSection>
 ```
 
 ## Voir aussi

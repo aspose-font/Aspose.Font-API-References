@@ -1,16 +1,16 @@
 ---
-title: "System::Array::rend method"
+title: "Méthode System::Array::rend"
 linktitle: "rend"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::rend method. Retourne un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini en C++."
+description: "Méthode System::Array::rend. Retourne un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément agit comme un espace réservé, tenter d'y accéder entraîne un comportement indéfini en C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /fr/cpp/system/array/rend/
 ---
 ## Array::rend() const method
 
 
-Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère, tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 const_reverse_iterator System::Array<T>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Array<T>::rend() const noexcept
 
 ### ReturnValue
 
-Un itérateur pointant vers l'élément théorique précédant le premier élément du conteneur const-qualifié.
+Un itérateur pointant vers l'élément théorique précédant le premier élément du conteneur const‑qualifié.
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ Un itérateur pointant vers l'élément théorique précédant le premier élém
 ## Array::rend() method
 
 
-Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère, tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 reverse_iterator System::Array<T>::rend() noexcept

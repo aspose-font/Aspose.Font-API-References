@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Cff::CffFont::set_FontName méthode"
-linktitle: "définir_NomDePolice"
+linktitle: "set_FontName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Cff::CffFont::set_FontName méthode. Définit le nom de la police en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cff/cfffont/set_fontname/
 ## CffFont::set_FontName method
 
 
-Définit le nom de la [Police](../../../aspose.font/font/)
+Définit le nom de la [Font](../../../aspose.font/font/)
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_FontName(System::String value) override

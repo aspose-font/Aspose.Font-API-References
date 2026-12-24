@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaNumericFacet"
+title: "classe System::Xml::Schema::XmlSchemaNumericFacet"
 linktitle: "XmlSchemaNumericFacet"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::Schema::XmlSchemaNumericFacet. Une classe vase pour définir des facettes numériques. Cette classe est la classe de base pour les classes de facettes numériques telles que XmlSchemaMinLengthFacet en C++."
+description: "System::Xml::Schema::XmlSchemaNumericFacet classe. Une classe de base pour définir des facettes numériques. Cette classe est la classe de base pour les classes de facettes numériques telles que XmlSchemaMinLengthFacet en C++."
 type: docs
 weight: 4900
 url: /fr/cpp/system.xml.schema/xmlschemanumericfacet/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemanumericfacet/
 ## XmlSchemaNumericFacet class
 
 
-Une classe vase pour définir des facettes **numérique**. Cette classe est la classe de base pour les classes de facettes numériques telles que [XmlSchemaMinLengthFacet](../xmlschemaminlengthfacet/).
+Une classe de base pour définir des facettes **numériques**. Cette classe est la classe de base pour les classes de facettes numériques telles que [XmlSchemaMinLengthFacet](../xmlschemaminlengthfacet/).
 
 ```cpp
 class XmlSchemaNumericFacet : public System::Xml::Schema::XmlSchemaFacet
@@ -25,7 +25,7 @@ class XmlSchemaNumericFacet : public System::Xml::Schema::XmlSchemaFacet
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

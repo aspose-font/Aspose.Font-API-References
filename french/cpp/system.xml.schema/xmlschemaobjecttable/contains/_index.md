@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaObjectTable::Contains"
+title: "System::Xml::Schema::XmlSchemaObjectTable::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaObjectTable::Contains. Détermine si le nom qualifié spécifié existe dans la collection en C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::Contains method. Détermine si le nom qualifié spécifié existe dans la collection en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaobjecttable/contains/

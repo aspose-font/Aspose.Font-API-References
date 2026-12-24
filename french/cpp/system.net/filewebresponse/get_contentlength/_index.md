@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FileWebResponse::get_ContentLength méthode"
+title: "méthode System::Net::FileWebResponse::get_ContentLength"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::FileWebResponse::get_ContentLength méthode. Informations RTTI en C++."
+description: "méthode System::Net::FileWebResponse::get_ContentLength. Informations RTTI en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/filewebresponse/get_contentlength/
@@ -25,7 +25,7 @@ Le nombre d'octets de la ressource.
 
 Informations RTTI.
 
-Renvoie le nombre d'octets de la ressource.
+Retourne le nombre d'octets de la ressource.
 ## Voir aussi
 
 * Class [FileWebResponse](../)

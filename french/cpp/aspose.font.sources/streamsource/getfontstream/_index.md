@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::GetFontStream méthode"
+title: "Méthode Aspose::Font::Sources::StreamSource::GetFontStream"
 linktitle: "GetFontStream"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::StreamSource::GetFontStream méthode. Retourne le flux de police en C++."
+description: "Méthode Aspose::Font::Sources::StreamSource::GetFontStream. Retourne le flux Font en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.sources/streamsource/getfontstream/

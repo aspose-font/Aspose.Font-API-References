@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::CoordinateSpace énumération"
+title: "System::Drawing::Drawing2D::CoordinateSpace enum"
 linktitle: "CoordinateSpace"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::CoordinateSpace enum. Spécifie comment évaluer les coordonnées en C++."
@@ -20,9 +20,9 @@ enum class CoordinateSpace
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Monde | 0 | Les coordonnées sont dans le contexte de coordonnées du monde. |
+| World | 0 | Les coordonnées sont dans le contexte de coordonnées du monde. |
 | Page | 1 | Les coordonnées sont dans le contexte de coordonnées de la page. |
-| Appareil | 2 | Spécifie que les coordonnées sont dans le contexte de coordonnées de l'appareil. |
+| Appareil | 2 | Spécifie que les coordonnées sont dans le contexte de coordonnées du dispositif. |
 
 ## Voir aussi
 

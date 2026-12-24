@@ -1,16 +1,16 @@
 ---
-title: "System::BuildObject méthode"
+title: "Méthode System::BuildObject"
 linktitle: "BuildObject"
 second_title: "Aspose.Font pour C++"
-description: "System::BuildObject méthode. Créez un objet avec une possession partagée en C++."
+description: "Méthode System::BuildObject. Crée un objet avec une possession partagée en C++."
 type: docs
-weight: 15300
+weight: 16600
 url: /fr/cpp/system/buildobject/
 ---
 ## System::BuildObject method
 
 
-Construisez un objet avec une possession partagée.
+Créez un objet avec une possession partagée.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System::BuildObject(Args &&... args)

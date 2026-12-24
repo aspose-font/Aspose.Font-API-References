@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Xml::Schema::XmlSchemaAnnotation::Ptr"
+title: "System::Xml::Schema::XmlSchemaAnnotation::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Xml::Schema::XmlSchemaAnnotation::Ptr. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemaannotation/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaannotation/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAnnotation::Ptr =  SharedPtr<XmlSchemaAnnotation>
+using System::Xml::Schema::XmlSchemaAnnotation::Ptr = SharedPtr<XmlSchemaAnnotation>
 ```
 
 ## Voir aussi

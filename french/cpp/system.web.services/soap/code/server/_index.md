@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Code::Server champ"
-linktitle: "Serveur"
+linktitle: "Server"
 second_title: "Aspose.Font pour C++"
 description: "System::Web::Services::Soap::Code::Server champ. La représentation sous forme de chaîne du code SOAP ''Server'' en C++."
 type: docs

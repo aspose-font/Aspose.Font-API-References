@@ -1,8 +1,8 @@
 ---
 title: "System::IO::StreamReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StreamReader::Read méthode. Lit un seul caractère du flux en C++."
+description: "System::IO::StreamReader::Read méthode. Lit un caractère unique du flux en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.io/streamreader/read/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/streamreader/read/
 ## StreamReader::Read() method
 
 
-Lit un caractère unique du flux.
+Lit un seul caractère du flux.
 
 ```cpp
 virtual int System::IO::StreamReader::Read() override
@@ -19,7 +19,7 @@ virtual int System::IO::StreamReader::Read() override
 
 ### ReturnValue
 
-Caractère lu encodé en UTF-16 ; si le caractère lu est représenté par deux points de code en UTF-16, alors seul le surragate haut est renvoyé.
+Lire le caractère encodé en UTF-16 ; si le caractère lu est représenté par deux points de code en UTF-16, seul le surrogat haut est renvoyé.
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Caractère lu encodé en UTF-16 ; si le caractère lu est représenté par deux 
 ## StreamReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Lit le nombre spécifié de caractères du flux, les convertit en encodage UTF-16 et écrit les caractères UTF-16 résultants dans le tableau de caractères spécifié en commençant à la position indiquée.
+Lit le nombre spécifié de caractères depuis le flux, les convertit en encodage UTF-16 et écrit les caractères UTF-16 résultants dans le tableau de caractères spécifié en commençant à la position indiquée.
 
 ```cpp
 virtual int System::IO::StreamReader::Read(ArrayPtr<char_t> buffer, int index, int count) override

@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate classe"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate class"
 linktitle: "X509Certificate"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate classe. Certificat X.509 v.3. Les certificats chiffrés ne sont pas pris en charge. Seul le drapeau X509KeyStorageFlags::DefaultKeySet est pris en charge. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate class. Certificat X.509 v.3. Les certificats chiffrés ne sont pas pris en charge. Seul le drapeau X509KeyStorageFlags::DefaultKeySet est pris en charge. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 300
+weight: 600
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/
 ---
 ## X509Certificate class
 
 
-Certificat X.509 v.3. Les certificats chiffrés ne sont pas pris en charge. Seul le drapeau [X509KeyStorageFlags::DefaultKeySet](../x509keystorageflags/) est pris en charge. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
+Certificat X.509 v.3. Les certificats chiffrés ne sont pas pris en charge. Seul le drapeau [X509KeyStorageFlags::DefaultKeySet](../x509keystorageflags/) est pris en charge. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class X509Certificate : public virtual System::Object,
@@ -29,7 +29,7 @@ class X509Certificate : public virtual System::Object,
 | virtual [Export](./export/)(X509ContentType, const SecureStringPtr\&) const | Exporte l'objet actuel vers un tableau d'octets en utilisant le format spécifié. NON IMPLEMENTÉ. |
 | virtual [Export](./export/)(X509ContentType, const String\&) const | Exporte l'objet actuel vers un tableau d'octets en utilisant le format spécifié. NON IMPLEMENTÉ. |
 | [get_Handle](./get_handle/)() const | Obtient un handle vers le contexte de certificat Microsoft Cryptographic API. |
-| [get_Issuer](./get_issuer/)() const | Obtient le nom de l'autorité de certification qui a émis le certificat X-509v3. |
+| [get_Issuer](./get_issuer/)() const | Obtient le nom de l'autorité de certification qui a émis le certificat X.509v3. |
 | [get_Subject](./get_subject/)() const | Obtient le nom distinctif du sujet à partir du certificat. |
 | virtual [GetCertHash](./getcerthash/)() const | Obtient le hachage de l'objet actuel sous forme de tableau d'octets. |
 | virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | Obtient le hachage de l'objet actuel sous forme de tableau d'octets. |
@@ -43,7 +43,7 @@ class X509Certificate : public virtual System::Object,
 | virtual [GetKeyAlgorithm](./getkeyalgorithm/)() const | Obtient les informations de clé du certificat actuel sous forme de chaîne. |
 | virtual [GetKeyAlgorithmParameters](./getkeyalgorithmparameters/)() const | Obtient les informations de clé du certificat actuel sous forme de tableau d'octets. |
 | virtual [GetKeyAlgorithmParametersString](./getkeyalgorithmparametersstring/)() const | Obtient les informations de clé du certificat actuel sous forme de chaîne hexadécimale. |
-| virtual [GetName](./getname/)() const | Obtient le nom du principal auquel le certificat actuel a été émis. |
+| virtual [GetName](./getname/)() const | Obtient le nom du principal auquel le certificat actuel a été délivré. |
 | virtual [GetPublicKey](./getpublickey/)() const | Obtient la clé publique du certificat sous forme de tableau d'octets. |
 | virtual [GetPublicKeyString](./getpublickeystring/)() const | Obtient la clé publique du certificat sous forme de chaîne hexadécimale. |
 | virtual [GetRawCertData](./getrawcertdata/)() const | Obtient les données brutes du certificat sous forme de tableau d'octets. |

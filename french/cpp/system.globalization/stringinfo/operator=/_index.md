@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::StringInfo::operator=."
+title: "Méthode System::Globalization::StringInfo::operator="
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator= de la classe System::Globalization::StringInfo en C++."
@@ -18,7 +18,6 @@ StringInfo & System::Globalization::StringInfo::operator=(const StringInfo &)=de
 
 ## Voir aussi
 
-* Class [StringInfo](../)
 * Class [StringInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

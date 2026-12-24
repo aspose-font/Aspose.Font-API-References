@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::GetType< System::String >"
-linktitle: "ObjectType::ObtenirType< System::String >"
+title: "méthode System::GetType< System::String >"
+linktitle: "ObjectType::GetType< System::String >"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::GetType< System::String >. Implémente la traduction de typeof(). Surcharge pour String en C++."
+description: "méthode System::GetType< System::String >. Implémente la traduction de typeof(). Surcharge pour String en C++."
 type: docs
-weight: 25800
+weight: 27800
 url: /fr/cpp/system/objecttype.gettype_system.string_/
 ---
 ## System::ObjectType::GetType< System::String > method

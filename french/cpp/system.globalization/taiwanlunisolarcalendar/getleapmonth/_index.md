@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth méthode"
+title: "Méthode System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth méthode. Récupère le mois intercalaire pour l'année spécifiée en C++."
+description: "Méthode System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth. Obtient le mois intercalaire pour l'année spécifiée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.globalization/taiwanlunisolarcalendar/getleapmonth/
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ int System::Globalization::TaiwanLunisolarCalendar::GetLeapMonth(int year, int e
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

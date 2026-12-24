@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::set_InnerXml méthode"
+title: "System::Xml::XmlNode::set_InnerXml method"
 linktitle: "set_InnerXml"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::set_InnerXml méthode. Définit le balisage représentant uniquement les nœuds enfants de ce nœud en C++."
+description: "System::Xml::XmlNode::set_InnerXml method. Définit le balisage représentant uniquement les nœuds enfants de ce nœud en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.xml/xmlnode/set_innerxml/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_InnerXml(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

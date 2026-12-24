@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude constructeur"
+title: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude constructor"
 linktitle: "XmlSchemaInclude"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude constructeur. Initialise une nouvelle instance de la classe XmlSchemaInclude en C++."
+description: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude constructor. Initialise une nouvelle instance de la classe XmlSchemaInclude en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemainclude/xmlschemainclude/

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Orchid méthode"
-linktitle: "obtenir_Orchidée"
+linktitle: "get_Orchid"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Orchid méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFDA70D6 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Orchid()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

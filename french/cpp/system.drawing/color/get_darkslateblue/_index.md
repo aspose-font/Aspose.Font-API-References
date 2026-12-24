@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::get_DarkSlateBlue"
-linktitle: "obtenir_BleuArdoiseFoncé"
+title: "System::Drawing::Color::get_DarkSlateBlue méthode"
+linktitle: "get_DarkSlateBlue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::get_DarkSlateBlue. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF483D8B en C++."
+description: "System::Drawing::Color::get_DarkSlateBlue méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF483D8B en C++."
 type: docs
 weight: 5600
 url: /fr/cpp/system.drawing/color/get_darkslateblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSlateBlue()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

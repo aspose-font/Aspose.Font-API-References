@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_Descent méthode"
 linktitle: "get_Descent"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_Descent méthode. Obtient Descent. Distance en FUnits de la ligne centrale à l’ascension de la ligne suivante en C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_Descent méthode. Obtient Descent. Distance en FUnits de la ligne centrale à l'ascension de la ligne suivante en C++."
 type: docs
 weight: 700
 url: /fr/cpp/aspose.font.ttftables/ttfvheatable/get_descent/

@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::ContentRange"
-linktitle: "PlageDeContenu"
+title: "System::Net::HttpKnownHeaderNames::ContentRange champ"
+linktitle: "ContentRange"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::HttpKnownHeaderNames::ContentRange. Le nom d'en-tête ''Content-Range'' en C++."
+description: "System::Net::HttpKnownHeaderNames::ContentRange champ. Le nom d'en-tête ''Content-Range'' en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net/httpknownheadernames/contentrange/

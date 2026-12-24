@@ -20,7 +20,7 @@ void System::Threading::CancellationTokenRegistration::Dispose()
 
 
 
-Il est sûr d'appeler cette méthode plusieurs fois - les appels ultérieurs n'auront aucun effet.
+Il est sûr d'appeler cette méthode plusieurs fois - les appels suivants n'auront aucun effet.
 
 ## Voir aussi
 

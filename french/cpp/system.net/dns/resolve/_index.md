@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::Resolve méthode"
+title: "Méthode System::Net::Dns::Resolve"
 linktitle: "Resolve"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Dns::Resolve méthode. Crée une nouvelle instance de la classe IPHostEntry en utilisant le nom d'hôte spécifié en C++."
+description: "Méthode System::Net::Dns::Resolve. Crée une nouvelle instance de la classe IPHostEntry en utilisant le nom d'hôte spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.net/dns/resolve/
@@ -23,7 +23,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::Resolve(String hostName)
 
 ### ReturnValue
 
-Une instance IPHostEntry-class nouvellement créée.
+Une instance de classe IPHostEntry nouvellement créée.
 
 ## Voir aussi
 

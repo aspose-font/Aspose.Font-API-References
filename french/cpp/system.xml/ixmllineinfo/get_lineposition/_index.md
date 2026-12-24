@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::IXmlLineInfo::get_LinePosition"
+title: "System::Xml::IXmlLineInfo::get_LinePosition méthode"
 linktitle: "get_LinePosition"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::IXmlLineInfo::get_LinePosition. Retourne la position de ligne actuelle en C++."
+description: "System::Xml::IXmlLineInfo::get_LinePosition méthode. Retourne la position de ligne actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/ixmllineinfo/get_lineposition/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::IXmlLineInfo::get_LinePosition()=0
 
 ### ReturnValue
 
-La position de ligne actuelle ou 0 si aucune information de ligne n'est disponible (par exemple, [IXmlLineInfo::HasLineInfo](../haslineinfo/) renvoie **false**).
+La position de ligne actuelle ou 0 si aucune information de ligne n'est disponible (par exemple, [IXmlLineInfo::HasLineInfo](../haslineinfo/) retourne **false**).
 
 ## Voir aussi
 

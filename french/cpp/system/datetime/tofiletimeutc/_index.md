@@ -1,5 +1,5 @@
 ---
-title: "System::DateTime::ToFileTimeUtc méthode"
+title: "Méthode System::DateTime::ToFileTimeUtc"
 linktitle: "ToFileTimeUtc"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::DateTime::ToFileTimeUtc. Convertit la valeur de date et d'heure représentée par l'objet actuel en temps de fichier UTC en C++."

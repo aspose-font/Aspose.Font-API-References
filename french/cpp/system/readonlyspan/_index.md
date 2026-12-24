@@ -4,7 +4,7 @@ linktitle: "ReadOnlySpan"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::ReadOnlySpan. À utiliser dans la classe Span en C++."
 type: docs
-weight: 5300
+weight: 6100
 url: /fr/cpp/system/readonlyspan/
 ---
 ## ReadOnlySpan class
@@ -19,12 +19,14 @@ template<typename T>class ReadOnlySpan : public System::Details::SpanCore<const 
 
 | Paramètre | Description |
 | --- | --- |
-| T | Le type des éléments dans le span. Cette classe fournit une façon sûre de type pour travailler avec des séquences contiguës d'objets en lecture seule. Elle peut être utilisée pour encapsuler des tableaux, des tableaux sur la pile ou des pointeurs bruts tout en maintenant la vérification des limites. Le [ReadOnlySpan](./) ne possède pas la mémoire à laquelle il pointe - il ne s'agit que d'une vue sur la mémoire existante. |
+| T | Le type des éléments dans le span. Cette classe fournit une manière sûre du point de vue du type de travailler avec des séquences contiguës d'objets en lecture seule. Elle peut être utilisée pour encapsuler des tableaux, des tableaux sur la pile ou des pointeurs bruts tout en maintenant la vérification des limites. Le [ReadOnlySpan](./) ne possède pas la mémoire à laquelle il pointe - il s'agit simplement d'une vue sur la mémoire existante. |
 ## Méthodes
 
 | Méthode | Description |
 | --- | --- |
-| [ReadOnlySpan](./readonlyspan/)(const Span\<T\>\&) | Construit un span en lecture seule à partir d'un span régulier. |
+| [ReadOnlySpan](./readonlyspan/)() | Construit un span en lecture seule vide. |
+| [ReadOnlySpan](./readonlyspan/)(const Span\<T\>\&) | Construit un span en lecture seule à partir d'un span ordinaire. |
+| [ReadOnlySpan](./readonlyspan/)(const typename std::enable_if\<std::is_same\<T1, uint8_t\>::value, char\>::type(&)) | Construit un span en lecture seule à partir d'un littéral de chaîne. |
 | static [to_ReadOnlySpan](./to_readonlyspan/)(const typename BaseType::ArrayPtrT\&) | Convertit un tableau en [ReadOnlySpan](./). |
 ## Remarques
 

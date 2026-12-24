@@ -19,7 +19,7 @@ static void System::Threading::ThreadPool::GetMinThreads(int &wt, int &cpt)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| wt | int\& | Référence à la variable pour stocker le nombre minimal de threads de travail disponibles. |
+| wt | int\& | Référence à la variable pour stocker le nombre minimal de threads worker disponibles. |
 | cpt | int\& | Référence à la variable pour stocker le nombre minimal de threads [IO](../../../system.io/) disponibles. |
 
 ## Voir aussi

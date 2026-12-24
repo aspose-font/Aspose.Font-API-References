@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/bufferedstream/get_canseek/
 ## BufferedStream::get_CanSeek method
 
 
-Détermine si le flux prend en charge le repositionnement.
+Détermine si le flux prend en charge le positionnement.
 
 ```cpp
 virtual bool System::IO::BufferedStream::get_CanSeek() const override

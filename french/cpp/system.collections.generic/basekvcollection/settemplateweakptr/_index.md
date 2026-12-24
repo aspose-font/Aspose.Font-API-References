@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseKVCollection::SetTemplateWeakPtr méthode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseKVCollection::SetTemplateWeakPtr méthode. Permet la compilation, mais ne fait rien car cette structure ne possède pas de données en C++."
+description: "Méthode System::Collections::Generic::BaseKVCollection::SetTemplateWeakPtr. Permet la compilation, mais ne fait rien réellement car cette structure ne possède pas de données en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/basekvcollection/settemplateweakptr/

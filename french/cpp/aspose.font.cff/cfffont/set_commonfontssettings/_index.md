@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Cff::CffFont::set_CommonFontsSettings"
+title: "Aspose::Font::Cff::CffFont::set_CommonFontsSettings méthode"
 linktitle: "set_CommonFontsSettings"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Cff::CffFont::set_CommonFontsSettings. Obtient/definit les paramètres communs aux polices CFF. Ces paramètres sont utilisés dans différents scénarios et peuvent être modifiés pour chaque police individuelle en C++."
+description: "Aspose::Font::Cff::CffFont::set_CommonFontsSettings méthode. Obtient/definit les paramètres communs aux polices CFF. Ces paramètres sont utilisés dans différents scénarios et peuvent être modifiés pour chaque police individuelle en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/aspose.font.cff/cfffont/set_commonfontssettings/
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.cff/cfffont/set_commonfontssettings/
 Obtient/definit les paramètres communs aux polices CFF. Ces paramètres sont utilisés dans différents scénarios et peuvent être modifiés pour chaque police individuelle.
 
 ```cpp
-void Aspose::Font::Cff::CffFont::set_CommonFontsSettings(System::SharedPtr<CffFontsSettings> value)
+void Aspose::Font::Cff::CffFont::set_CommonFontsSettings(const System::SharedPtr<CffFontsSettings> &value)
 ```
 
 ## Voir aussi

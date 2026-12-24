@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Collections::Generic::KVPairIterator"
+title: "System::Collections::Generic::KVPairIterator classe"
 linktitle: "KVPairIterator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::KVPairIterator. Itérateur d'adaptation, encapsule std::pair dans un KVPair attendu par Dictionary en C++."
+description: "System::Collections::Generic::KVPairIterator classe. Itérateur d'adaptation, encapsule std::pair dans un KVPair attendu par le Dictionary en C++."
 type: docs
-weight: 3000
+weight: 3400
 url: /fr/cpp/system.collections.generic/kvpairiterator/
 ---
 ## KVPairIterator class
 
 
-Itérateur d'adaptation, encapsule std::pair dans un KVPair attendu par [Dictionary](../dictionary/).
+Itérateur d'adaptation, encapsule std::pair dans un KVPair attendu par le [Dictionary](../dictionary/).
 
 ```cpp
 template<typename KVPair,typename Container>class KVPairIterator

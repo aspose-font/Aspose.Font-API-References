@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::DynamicCast_noexcept"
+title: "méthode System::DynamicCast_noexcept"
 linktitle: "DynamicCast_noexcept"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DynamicCast_noexcept. Anciennes conversions obsolètes. Sera supprimée dans les futures versions en C++."
+description: "méthode System::DynamicCast_noexcept. Anciennes conversions obsolètes. Sera supprimé dans les futures versions en C++."
 type: docs
-weight: 17700
+weight: 19200
 url: /fr/cpp/system/dynamiccast_noexcept/
 ---
 ## System::DynamicCast_noexcept(const TFrom\&) method
 
 
-Anciennes conversions obsolètes. Sera supprimées dans les futures versions.
+Anciennes conversions obsolètes. Sera supprimé dans les futures versions.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::DynamicCast_noexcept(const TFrom &obj) noexcept
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | Type [Exception](../exception/) source. |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type source [Exception](../exception/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -28,12 +28,12 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 ## Remarques
 
 
-Effectue un cast dynamique sur les objets [Exception](../exception/). ## Déprécié
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Effectue un cast dynamique sur les objets [Exception](../exception/). ## Obsolète
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 
@@ -51,8 +51,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -60,10 +60,10 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 
 ## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 
@@ -82,8 +82,8 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | type [Object](../object/). |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type [Object](../object/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -91,10 +91,10 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 
 ## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez AsCast à la place.
+Conservé pour la compatibilité descendante. Utilisez AsCast à la place.
 
 ## Voir aussi
 

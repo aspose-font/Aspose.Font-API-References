@@ -4,13 +4,13 @@ linktitle: "const_pointer_cast"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::const_pointer_cast. Convertit les pointeurs intelligents en utilisant const_cast en C++."
 type: docs
-weight: 16100
+weight: 17500
 url: /fr/cpp/system/const_pointer_cast/
 ---
 ## System::const_pointer_cast method
 
 
-Effectue un cast des pointeurs intelligents en utilisant const_cast.
+Convertit les pointeurs intelligents en utilisant const_cast.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> const &x)
@@ -19,12 +19,12 @@ template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> con
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type d'objet pointé par le pointeur source. |
-| Y | Type d'objet pointé par le pointeur cible. |
+| X | Type de l'objet pointé par le pointeur source. |
+| Y | Type de l'objet pointé par le pointeur cible. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | SmartPtr\\<X\\> const\\& | Pointeur source. |
+| x | SmartPtr\<X\> const\& | Pointeur source. |
 
 ### ReturnValue
 

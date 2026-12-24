@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::get_SchemaInfo méthode"
+title: "Méthode System::Xml::XmlAttribute::get_SchemaInfo"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::get_SchemaInfo méthode. Retourne le post-schema-validation-infoset qui a été attribué à ce nœud à la suite de la validation du schéma en C++."
+description: "Méthode System::Xml::XmlAttribute::get_SchemaInfo. Retourne le post-schema-validation-infoset qui a été attribué à ce nœud à la suite de la validation du schéma en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmlattribute/get_schemainfo/

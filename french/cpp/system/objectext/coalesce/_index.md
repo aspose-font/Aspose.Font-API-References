@@ -29,7 +29,7 @@ template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::
 
 ### ReturnValue
 
-Si la valeur LHS n'est pas null, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
+Si la valeur LHS n'est pas nulle, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
 
 ## Voir aussi
 
@@ -40,7 +40,7 @@ Si la valeur LHS n'est pas null, renvoie LHS, sinon calcule l'expression RHS et 
 ## ObjectExt::Coalesce(T0, T1) method
 
 
-Implémentation de la traduction de l'opérateur '??' pour les types non nullable.
+Implémentation de la traduction de l'opérateur '??' pour les types non nullables.
 
 ```cpp
 template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 value, T1 func)
@@ -59,7 +59,7 @@ template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 val
 
 ### ReturnValue
 
-Si la valeur LHS n'est pas null, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
+Si la valeur LHS n'est pas nulle, renvoie LHS, sinon calcule l'expression RHS et renvoie le résultat.
 
 ## Voir aussi
 

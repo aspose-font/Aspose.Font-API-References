@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearGamma méthode"
-linktitle: "EffacerGamma"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::ClearGamma"
+linktitle: "ClearGamma"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearGamma méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::ClearGamma. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing.imaging/imageattributes/cleargamma/

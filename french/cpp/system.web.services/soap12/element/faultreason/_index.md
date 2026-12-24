@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap12/element/faultreason/
 ## FaultReason field
 
 
-La représentation sous forme de chaîne du nom d'élément 'Reason'.
+La représentation sous forme de chaîne du nom de l'élément 'Reason'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultReason

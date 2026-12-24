@@ -21,7 +21,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -45,7 +45,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | décalage | int32_t | Décalage dans **data**. |
 | count | int32_t | Nombre d'octets à hacher. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -67,7 +67,7 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, 
 | --- | --- | --- |
 | flux | const StreamPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 

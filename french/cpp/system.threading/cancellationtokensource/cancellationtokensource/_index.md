@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtokensource/cancellationtokensource/
 ## CancellationTokenSource::CancellationTokenSource constructor
 
 
-Construit une nouvelle [CancellationTokenSource](../).
+Construit un nouveau [CancellationTokenSource](../).
 
 ```cpp
 System::Threading::CancellationTokenSource::CancellationTokenSource()

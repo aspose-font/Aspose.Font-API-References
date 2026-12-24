@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateDocumentFragment méthode"
+title: "System::Xml::XmlDocument::CreateDocumentFragment method"
 linktitle: "CreateDocumentFragment"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::CreateDocumentFragment méthode. Crée un XmlDocumentFragment en C++."
+description: "System::Xml::XmlDocument::CreateDocumentFragment method. Crée un XmlDocumentFragment en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmldocument/createdocumentfragment/

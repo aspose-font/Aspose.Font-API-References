@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::ServicePoint::get_IdleSince"
-linktitle: "obtenir_IdleSince"
+linktitle: "get_IdleSince"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::ServicePoint::get_IdleSince. Retourne la date et l'heure de la dernière connexion à un hôte en C++."
 type: docs
@@ -19,7 +19,7 @@ DateTime System::Net::ServicePoint::get_IdleSince()
 
 ### ReturnValue
 
-Une date et heure de la dernière connexion à un hôte.
+Une date et l'heure de la dernière connexion à un hôte.
 
 ## Voir aussi
 

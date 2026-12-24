@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::String::CopyTo"
+title: "System::String::CopyTo méthode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::CopyTo. Copie les caractères de la chaîne dans les éléments existants du tableau. Aucun redimensionnement n'est effectué en C++."
+description: "System::String::CopyTo méthode. Copie les caractères de la chaîne dans les éléments existants du tableau. Aucun redimensionnement n'est effectué en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/string/copyto/
@@ -19,9 +19,9 @@ void System::String::CopyTo(int sourceIndex, const ArrayPtr<char_t> &destination
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| sourceIndex | int | Index dans la chaîne à partir duquel commencer la lecture. |
+| sourceIndex | int | Indice dans la chaîne à partir duquel commencer la lecture. |
 | destination | const ArrayPtr\<char_t\>\& | Tableau de destination. |
-| destinationIndex | int | Index dans le tableau à partir duquel commencer l'écriture. |
+| destinationIndex | int | Indice dans le tableau à partir duquel commencer l'écriture. |
 | count | int | Nombre de caractères à copier. |
 
 ## Voir aussi

@@ -25,6 +25,5 @@ Un nouveau socket pour la connexion nouvellement créée.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Socket](../)
-* Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

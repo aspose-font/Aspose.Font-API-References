@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::GetImpl méthode"
 linktitle: "GetImpl"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPEndPoint::GetImpl méthode. Renvoie un pointeur vers l'implémentation en C++."
+description: "System::Net::IPEndPoint::GetImpl méthode. Retourne un pointeur vers l'implémentation en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net/ipendpoint/getimpl/

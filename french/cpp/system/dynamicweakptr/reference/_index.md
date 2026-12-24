@@ -2,7 +2,7 @@
 title: "System::DynamicWeakPtr::Reference classe"
 linktitle: "Reference"
 second_title: "Aspose.Font pour C++"
-description: "System::DynamicWeakPtr::Reference classe. Classe de référence qui garantit que DynamicWeakPtr::Apply est appelé. Utilisée si DynamicWeakPtr est passé comme paramètre de référence SmartPtr à une fonction qui peut lui assigner une valeur en C++."
+description: "System::DynamicWeakPtr::Reference classe. Classe de référence qui garantit que DynamicWeakPtr::Apply est appelée. Utilisée si DynamicWeakPtr est passé comme paramètre de référence SmartPtr à une fonction qui peut lui assigner une valeur en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system/dynamicweakptr/reference/

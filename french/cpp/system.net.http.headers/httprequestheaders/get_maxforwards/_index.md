@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_MaxForwards méthode"
-linktitle: "obtenir_MaxForwards"
+linktitle: "get_MaxForwards"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::get_MaxForwards méthode. Obtient une valeur de l'en-tête ''Max-Forwards'' en C++."
 type: docs

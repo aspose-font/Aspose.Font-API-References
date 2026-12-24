@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::IO::TextWriter::Ptr"
+title: "System::IO::TextWriter::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::IO::TextWriter::Ptr. Un alias pour un pointeur partagé vers cette classe en C++."
+description: "System::IO::TextWriter::Ptr typedef. Un alias pour un pointeur partagé vers cette classe en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.io/textwriter/ptr/

@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add"
 linktitle: "ValidationEventHandler_add"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add. Ajoute un gestionnaire d'événement pour recevoir des informations sur les erreurs de validation de schéma de langage de définition XML Schema (XSD) en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add. Ajoute un gestionnaire d'événements pour recevoir des informations sur les erreurs de validation de schéma du langage de définition XML Schema (XSD) en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.xml.schema/xmlschemaset/validationeventhandler_add/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/validationeventhandler_add/
 ## XmlSchemaSet::ValidationEventHandler_add method
 
 
-Ajoute un gestionnaire d'événement pour recevoir des informations sur les erreurs de validation de schéma de langage de définition XML [Schema](../../) (XSD).
+Ajoute un gestionnaire d'événements pour recevoir des informations sur les erreurs de validation de schéma du langage de définition [Schema](../../) XML (XSD).
 
 ```cpp
 template<class...> void System::Xml::Schema::XmlSchemaSet::ValidationEventHandler_add(Args... value)

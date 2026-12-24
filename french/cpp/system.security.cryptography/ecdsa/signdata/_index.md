@@ -20,7 +20,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Tableau de données d'entrée. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie la signature ECDSA pour les données d'entrée. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne la signature ECDSA pour les données d'entrée. |
 
 ## Voir aussi
 
@@ -43,7 +43,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const ByteA
 | données | const ByteArrayPtr\& | Tableau de données d'entrée. |
 | décalage | int32_t | Décalage dans **data**. |
 | count | int32_t | Nombre d'octets à utiliser comme données d'entrée. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie la signature ECDSA pour les données d'entrée. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne la signature ECDSA pour les données d'entrée. |
 
 ## Voir aussi
 
@@ -64,7 +64,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ECDsa::SignData(const Strea
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | flux | const StreamPtr\& | Flux binaire. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie la signature ECDSA pour les données d'entrée. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. Retourne la signature ECDSA pour les données d'entrée. |
 
 ## Voir aussi
 

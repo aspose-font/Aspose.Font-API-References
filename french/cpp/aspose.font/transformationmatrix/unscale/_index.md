@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/transformationmatrix/unscale/
 ## TransformationMatrix::UnScale method
 
 
-Restaure l'échelle de x1 et y1 et renvoie x et y avant la matrice de transformation.
+Ramène x1 et y1 à l’échelle d’origine et renvoie x et y avant la matrice de transformation.
 
 ```cpp
 void Aspose::Font::TransformationMatrix::UnScale(double x1, double y1, double &x, double &y)

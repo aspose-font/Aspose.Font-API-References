@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::Yield méthode"
+title: "Méthode System::Threading::Thread::Yield"
 linktitle: "Yield"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Thread::Yield méthode. Cède le thread en C++."
+description: "Méthode System::Threading::Thread::Yield. Cède le thread en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.threading/thread/yield/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/thread/yield/
 ## Thread::Yield method
 
 
-Génère un thread.
+Cède le thread.
 
 ```cpp
 static bool System::Threading::Thread::Yield()

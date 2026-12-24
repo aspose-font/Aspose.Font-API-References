@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::CreateNavigator méthode"
+title: "Méthode System::Xml::XmlNode::CreateNavigator"
 linktitle: "CreateNavigator"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::CreateNavigator méthode. Crée un XPathNavigator pour parcourir cet objet en C++."
+description: "Méthode System::Xml::XmlNode::CreateNavigator. Crée un XPathNavigator pour parcourir cet objet en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlnode/createnavigator/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnode/createnavigator/
 ## XmlNode::CreateNavigator method
 
 
-Crée un XPathNavigator pour naviguer dans cet objet.
+Crée un XPathNavigator pour parcourir cet objet.
 
 ```cpp
 SharedPtr<XPath::XPathNavigator> System::Xml::XmlNode::CreateNavigator() override

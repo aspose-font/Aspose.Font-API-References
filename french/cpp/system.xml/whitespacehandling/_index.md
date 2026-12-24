@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::WhitespaceHandling énum"
+title: "System::Xml::WhitespaceHandling enum"
 linktitle: "WhitespaceHandling"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::WhitespaceHandling enum. Spécifie comment les espaces blancs sont gérés en C++."
@@ -20,9 +20,9 @@ enum class WhitespaceHandling
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Tous | 0 | Retourne les nœuds **Whitespace** et **SignificantWhitespace**. C’est la valeur par défaut. |
-| Significatif | 1 | Retourne uniquement les nœuds **SignificantWhitespace**. |
-| Aucun | 2 | Ne retourne aucun nœud **Whitespace** ni **SignificantWhitespace**. |
+| Tous | 0 | Renvoie les nœuds **Whitespace** et **SignificantWhitespace**. C'est la valeur par défaut. |
+| Significatif | 1 | Renvoie uniquement les nœuds **SignificantWhitespace**. |
+| None | 2 | Ne renvoie aucun nœud **Whitespace** et aucun nœud **SignificantWhitespace**. |
 
 ## Voir aussi
 

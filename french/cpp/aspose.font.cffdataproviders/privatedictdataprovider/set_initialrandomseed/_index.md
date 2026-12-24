@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_InitialRandomSeed méthode"
-linktitle: "définir_InitialRandomSeed"
+linktitle: "set_InitialRandomSeed"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_InitialRandomSeed méthode. Obtient/definit initialRandomSeed en C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_InitialRandomSeed méthode. Obtient/Définit initialRandomSeed en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_initialrandomseed/

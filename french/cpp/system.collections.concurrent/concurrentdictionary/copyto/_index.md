@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Concurrent::ConcurrentDictionary::CopyTo"
+title: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Concurrent::ConcurrentDictionary::CopyTo. Copie les éléments du conteneur vers les éléments existants du tableau en C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo method. Copie les éléments du conteneur vers les éléments d'un tableau existant en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.concurrent/concurrentdictionary/copyto/
@@ -20,7 +20,7 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\> | Tableau de destination. |
-| indice | int | Indice dans le tableau de destination. |
+| index | int | [Index](../../../system/index/) dans le tableau de destination. |
 
 ## Voir aussi
 

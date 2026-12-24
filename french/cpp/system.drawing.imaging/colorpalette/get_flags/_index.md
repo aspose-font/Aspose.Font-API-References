@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorPalette::get_Flags méthode"
 linktitle: "get_Flags"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorPalette::get_Flags méthode. Retourne une valeur qui spécifie comment les valeurs de couleur dans le tableau de couleurs doivent être interprétées en C++."
+description: "System::Drawing::Imaging::ColorPalette::get_Flags méthode. Renvoie une valeur qui spécifie comment les valeurs de couleur dans le tableau de couleurs doivent être interprétées en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.imaging/colorpalette/get_flags/

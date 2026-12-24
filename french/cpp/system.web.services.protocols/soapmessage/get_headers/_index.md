@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Web::Services::Protocols::SoapMessage::get_Headers"
+title: "System::Web::Services::Protocols::SoapMessage::get_Headers méthode"
 linktitle: "get_Headers"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Web::Services::Protocols::SoapMessage::get_Headers. Retourne la collection des en-têtes SOAP en C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_Headers méthode. Retourne la collection des en-têtes SOAP en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.web.services.protocols/soapmessage/get_headers/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IList::Insert méthode"
+title: "Méthode System::Collections::IList::Insert"
 linktitle: "Insérer"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IList::Insert méthode. Insère l'élément dans la liste à l'index spécifié en C++."
+description: "Méthode System::Collections::IList::Insert. Insère l'élément dans la liste à l'index spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections/ilist/insert/

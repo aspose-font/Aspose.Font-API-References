@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::IXmlNamespaceResolver"
+title: "classe System::Xml::IXmlNamespaceResolver"
 linktitle: "IXmlNamespaceResolver"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::IXmlNamespaceResolver. Fournit un accès en lecture seule à un ensemble de mappages de préfixes et d’espaces de noms en C++."
+description: "classe System::Xml::IXmlNamespaceResolver. Fournit un accès en lecture seule à un ensemble de mappages préfixe et espace de noms en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/ixmlnamespaceresolver/
@@ -20,9 +20,9 @@ class IXmlNamespaceResolver : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) | Renvoie une collection des mappages préfixe‑espace de noms définis qui sont actuellement en portée. |
-| virtual [LookupNamespace](./lookupnamespace/)(const String\&) | Renvoie l'URI de l'espace de noms mappé au préfixe spécifié. |
-| virtual [LookupPrefix](./lookupprefix/)(const String\&) | Renvoie le préfixe qui est mappé à l'URI de l'espace de noms spécifié. |
+| virtual [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) | Renvoie une collection de mappages préfixe‑espace de noms définis qui sont actuellement en portée. |
+| virtual [LookupNamespace](./lookupnamespace/)(const String\&) | Renvoie l'URI d'espace de noms associé au préfixe spécifié. |
+| virtual [LookupPrefix](./lookupprefix/)(const String\&) | Renvoie le préfixe qui est associé à l'URI d'espace de noms spécifié. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

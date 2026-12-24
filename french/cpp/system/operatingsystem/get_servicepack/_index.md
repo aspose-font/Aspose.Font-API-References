@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::OperatingSystem::get_ServicePack"
+title: "System::OperatingSystem::get_ServicePack méthode"
 linktitle: "get_ServicePack"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::OperatingSystem::get_ServicePack. Retourne le nom du service pack du système d'exploitation représenté par l'objet actuel en C++."
+description: "System::OperatingSystem::get_ServicePack méthode. Retourne le nom du service pack du système d'exploitation représenté par l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/operatingsystem/get_servicepack/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::MoveToFirstAttribute méthode"
+title: "Méthode System::Xml::XmlNodeReader::MoveToFirstAttribute"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::MoveToFirstAttribute méthode. Déplace vers le premier attribut en C++."
+description: "Méthode System::Xml::XmlNodeReader::MoveToFirstAttribute. Se déplace vers le premier attribut en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.xml/xmlnodereader/movetofirstattribute/

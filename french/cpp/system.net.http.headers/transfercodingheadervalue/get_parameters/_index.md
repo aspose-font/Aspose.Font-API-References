@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters méthode"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters. Renvoie les paramètres en C++."
+description: "Méthode System::Net::Http::Headers::TransferCodingHeaderValue::get_Parameters. Retourne les paramètres en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/transfercodingheadervalue/get_parameters/

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SystemColors::get_ButtonHighlight méthode"
-linktitle: "obtenir_ButtonHighlight"
+linktitle: "get_ButtonHighlight"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SystemColors::get_ButtonHighlight méthode. Renvoie un objet Color qui représente la couleur de surbrillance d'un élément tridimensionnel en C++."
+description: "System::Drawing::SystemColors::get_ButtonHighlight méthode. Renvoie un objet Color qui représente la couleur de surbrillance d'un élément 3‑D en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing/systemcolors/get_buttonhighlight/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_buttonhighlight/
 ## SystemColors::get_ButtonHighlight method
 
 
-Renvoie un objet [Color](../../color/) qui représente la couleur de surbrillance d'un élément tridimensionnel.
+Renvoie un objet [Color](../../color/) qui représente la couleur de surbrillance d'un élément 3‑D.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ButtonHighlight()

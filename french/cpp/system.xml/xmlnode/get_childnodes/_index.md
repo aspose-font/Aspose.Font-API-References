@@ -1,6 +1,6 @@
 ---
-title: "System::Xml::XmlNode::get_ChildNodes méthode"
-linktitle: "obtenir_NœudsEnfants"
+title: "méthode System::Xml::XmlNode::get_ChildNodes"
+linktitle: "get_ChildNodes"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::get_ChildNodes méthode. Retourne tous les nœuds enfants du nœud en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlNode::get_ChildNodes()
 
 ### ReturnValue
 
-Un objet qui contient tous les nœuds enfants du nœud. S’il n’y a aucun nœud enfant, cette méthode renvoie une [XmlNodeList](../../xmlnodelist/) vide.
+Un objet qui contient tous les nœuds enfants du nœud. S'il n'y a aucun nœud enfant, cette méthode renvoie une [XmlNodeList](../../xmlnodelist/) vide.
 
 ## Voir aussi
 

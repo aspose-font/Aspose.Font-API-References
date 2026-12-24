@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Threading::SynchronizationContext::SynchronizationContext"
+title: "System::Threading::SynchronizationContext::SynchronizationContext constructeur"
 linktitle: "SynchronizationContext"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Threading::SynchronizationContext::SynchronizationContext. Informations RTTI en C++."
+description: "System::Threading::SynchronizationContext::SynchronizationContext constructeur. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/synchronizationcontext/synchronizationcontext/
@@ -20,7 +20,7 @@ System::Threading::SynchronizationContext::SynchronizationContext()
 
 
 Construit une nouvelle instance de [SynchronizationContext](../).
-Crée un contexte de synchronisation par défaut. Le comportement spécifique dépend de l'implémentation de la plateforme.
+Crée un contexte de synchronisation par défaut. Le comportement spécifique dépend de l’implémentation de la plateforme.
 
 ## Voir aussi
 

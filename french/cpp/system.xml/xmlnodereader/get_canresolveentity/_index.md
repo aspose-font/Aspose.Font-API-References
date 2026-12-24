@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_CanResolveEntity méthode"
+title: "Méthode System::Xml::XmlNodeReader::get_CanResolveEntity"
 linktitle: "get_CanResolveEntity"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::get_CanResolveEntity méthode. Renvoie une valeur indiquant si ce lecteur peut analyser et résoudre les entités en C++."
+description: "Méthode System::Xml::XmlNodeReader::get_CanResolveEntity. Retourne une valeur indiquant si ce lecteur peut analyser et résoudre les entités en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmlnodereader/get_canresolveentity/

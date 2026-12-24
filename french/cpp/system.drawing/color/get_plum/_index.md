@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::get_Plum méthode"
-linktitle: "obtenir_Prune"
+title: "System::Drawing::Color::get_Plum method"
+linktitle: "get_Plum"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Color::get_Plum méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFDDA0DD en C++."
+description: "System::Drawing::Color::get_Plum method. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFDDA0DD en C++."
 type: docs
 weight: 13200
 url: /fr/cpp/system.drawing/color/get_plum/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Plum()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

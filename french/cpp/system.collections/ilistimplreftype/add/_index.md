@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Collections::IListImplRefType::Add"
-linktitle: "Add"
+title: "System::Collections::IListImplRefType::Add méthode"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Collections::IListImplRefType::Add. Ajoute un élément à la fin de la liste en C++."
+description: "System::Collections::IListImplRefType::Add méthode. Ajoute un élément à la fin de la liste en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections/ilistimplreftype/add/

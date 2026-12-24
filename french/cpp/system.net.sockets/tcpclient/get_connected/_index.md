@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::TcpClient::get_Connected méthode"
-linktitle: "obtenir_Connecté"
+linktitle: "get_Connected"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpClient::get_Connected méthode. Retourne une valeur qui indique si le socket est connecté à l'hôte distant en C++."
+description: "System::Net::Sockets::TcpClient::get_Connected méthode. Retourne une valeur indiquant si le socket est connecté à l'hôte distant en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.sockets/tcpclient/get_connected/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/tcpclient/get_connected/
 ## TcpClient::get_Connected method
 
 
-Renvoie une valeur indiquant si le socket est connecté à l'hôte distant.
+Renvoie une valeur qui indique si le socket est connecté à l'hôte distant.
 
 ```cpp
 bool System::Net::Sockets::TcpClient::get_Connected()

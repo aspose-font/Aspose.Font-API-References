@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::Calendar::get_TwoDigitYearMax méthode"
-linktitle: "obtenir_AnnéeDeuxChiffresMax"
+linktitle: "get_TwoDigitYearMax"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::get_TwoDigitYearMax méthode. Obtient la dernière année qui peut être représentée par deux chiffres en C++."
+description: "System::Globalization::Calendar::get_TwoDigitYearMax méthode. Obtient la dernière année qui peut être représentée par un nombre à deux chiffres en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.globalization/calendar/get_twodigityearmax/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/calendar/get_twodigityearmax/
 ## Calendar::get_TwoDigitYearMax method
 
 
-Obtient la dernière année qui peut être représentée par un nombre à 2 chiffres.
+Obtient la dernière année qui peut être représentée par deux chiffres.
 
 ```cpp
 virtual int System::Globalization::Calendar::get_TwoDigitYearMax() const

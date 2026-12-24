@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions méthode"
-linktitle: "ObtenirDéfinitionsPolice"
+linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions méthode. Retourne le tableau de définitions de Font de la source TTC Font en C++."
+description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions méthode. Retourne un tableau de définitions de Font du source TTC Font en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
 ## TtcFontSource::GetFontDefinitions method
 
 
-Retourne le tableau de définitions de [Font](../../../aspose.font/font/) de la source TTC [Font](../../../aspose.font/font/).
+Retourne le tableau de définitions de [Font](../../../aspose.font/font/) du source TTC [Font](../../../aspose.font/font/).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::Ttf::
 
 ### ReturnValue
 
-Toutes les définitions de police provenant de la source TTC [Font](../../../aspose.font/font/).
+Toutes les définitions de font du source TTC [Font](../../../aspose.font/font/).
 
 ## Voir aussi
 

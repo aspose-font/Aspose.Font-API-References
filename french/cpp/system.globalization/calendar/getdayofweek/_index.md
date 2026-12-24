@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::Calendar::GetDayOfWeek"
+title: "System::Globalization::Calendar::GetDayOfWeek méthode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::Calendar::GetDayOfWeek. Obtient le jour de la semaine pour le point temporel spécifié en C++."
+description: "System::Globalization::Calendar::GetDayOfWeek méthode. Obtient le jour de la semaine pour le point temporel spécifié en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.globalization/calendar/getdayofweek/

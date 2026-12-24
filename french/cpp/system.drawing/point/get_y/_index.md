@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::get_Y méthode"
+title: "Méthode System::Drawing::Point::get_Y"
 linktitle: "get_Y"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Point::get_Y méthode. Retourne la valeur de la coordonnée Y représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Point::get_Y. Retourne la valeur de la coordonnée Y représentée par l'objet actuel en C++"
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/point/get_y/

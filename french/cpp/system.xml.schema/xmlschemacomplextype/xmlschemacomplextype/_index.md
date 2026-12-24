@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::XmlSchemaComplexType constructeur"
+title: "Constructeur System::Xml::Schema::XmlSchemaComplexType::XmlSchemaComplexType"
 linktitle: "XmlSchemaComplexType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::XmlSchemaComplexType constructeur. Initialise une nouvelle instance de la classe XmlSchemaComplexType en C++."
+description: "Constructeur System::Xml::Schema::XmlSchemaComplexType::XmlSchemaComplexType. Initialise une nouvelle instance de la classe XmlSchemaComplexType en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemacomplextype/xmlschemacomplextype/

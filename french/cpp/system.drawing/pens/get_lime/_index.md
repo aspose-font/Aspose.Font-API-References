@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_Lime"
+title: "System::Drawing::Pens::get_Lime méthode"
 linktitle: "get_Lime"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_Lime. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF00 en C++."
+description: "System::Drawing::Pens::get_Lime méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF00 en C++."
 type: docs
 weight: 7700
 url: /fr/cpp/system.drawing/pens/get_lime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_lime/
 ## Pens::get_Lime method
 
 
-Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF00.
+Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF00.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Lime()

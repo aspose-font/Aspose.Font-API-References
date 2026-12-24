@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Navy méthode"
-linktitle: "obtenir_Marine"
+linktitle: "get_Navy"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Navy méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF000080 en C++."
+description: "System::Drawing::Brushes::get_Navy méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF000080 en C++."
 type: docs
 weight: 9600
 url: /fr/cpp/system.drawing/brushes/get_navy/

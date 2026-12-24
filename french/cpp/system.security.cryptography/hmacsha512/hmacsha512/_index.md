@@ -33,7 +33,7 @@ System::Security::Cryptography::HMACSHA512::HMACSHA512(const System::ArrayPtr<ui
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const System::ArrayPtr\<uint8_t\>\& | Clé du hachage. |
+| key | const System::ArrayPtr\<uint8_t\>\& | Clé du hachage. |
 
 ## Voir aussi
 

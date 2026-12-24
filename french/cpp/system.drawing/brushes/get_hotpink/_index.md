@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_HotPink méthode"
-linktitle: "obtenir_RoseVif"
+linktitle: "get_HotPink"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_HotPink méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFF69B4 en C++."
 type: docs

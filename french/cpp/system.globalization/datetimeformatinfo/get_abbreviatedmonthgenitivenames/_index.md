@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames méthode"
-linktitle: "obtenir_NomsMoisGénitifsAbrégés"
+linktitle: "get_AbbreviatedMonthGenitiveNames"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames méthode. Obtient les noms abrégés des mois au génitif en C++."
+description: "System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames méthode. Obtient les noms de mois abrégés au génitif en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/datetimeformatinfo/get_abbreviatedmonthgenitivenames/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/get_abbreviatedmonthgenitiv
 ## DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames method
 
 
-Obtient les noms de mois abrégés au génitif.
+Obtient les noms abrégés des mois au génitif.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames() const

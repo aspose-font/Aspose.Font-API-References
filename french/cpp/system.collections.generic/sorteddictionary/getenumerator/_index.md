@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::GetEnumerator method"
+title: "System::Collections::Generic::SortedDictionary::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedDictionary::GetEnumerator method. Obtient un énumérateur pour parcourir le dictionnaire actuel en C++."
+description: "System::Collections::Generic::SortedDictionary::GetEnumerator méthode. Obtient un énumérateur pour parcourir le dictionnaire actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.generic/sorteddictionary/getenumerator/

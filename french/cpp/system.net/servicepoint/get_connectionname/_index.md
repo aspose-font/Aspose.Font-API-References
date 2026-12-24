@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::ServicePoint::get_ConnectionName"
-linktitle: "obtenir_ConnectionName"
+linktitle: "get_ConnectionName"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::ServicePoint::get_ConnectionName. Retourne le nom de la connexion en C++."
 type: docs

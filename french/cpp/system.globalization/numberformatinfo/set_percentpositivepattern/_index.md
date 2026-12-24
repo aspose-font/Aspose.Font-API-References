@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::NumberFormatInfo::set_PercentPositivePattern"
+title: "System::Globalization::NumberFormatInfo::set_PercentPositivePattern méthode"
 linktitle: "set_PercentPositivePattern"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::NumberFormatInfo::set_PercentPositivePattern méthode. Définit le modèle de pourcentage positif en C++."
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentPositivePattern(int val
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | int | Indice du modèle dans le tableau {"n %", "n%", "%n", "% n"}, où "n" est le nombre et "%" est le signe de pourcentage. |
+| value | int | [Index](../../../system/index/) du modèle dans le tableau {"n %", "n%", "%n", "% n"}, où "n" est le nombre et "%" est le signe de pourcentage. |
 
 ## Voir aussi
 

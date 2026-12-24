@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Int32::Parse"
+title: "System::Int32::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode Parse de la classe System::Int32 en C++."
@@ -58,7 +58,7 @@ static int32_t System::Int32::Parse(const ReadOnlySpan<char16_t> &span, std::nul
 ## Int32::Parse(const String\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation textuelle d'un nombre en l'entier signé de 32 bits équivalent.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier signé 32 bits équivalent.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value)
@@ -71,7 +71,7 @@ static int32_t System::Int32::Parse(const String &value)
 
 ### ReturnValue
 
-L'entier signé 32 bits égal au nombre représenté par la chaîne spécifiée.
+L'entier signé de 32 bits égal au nombre représenté par la chaîne spécifiée.
 
 ## Voir aussi
 
@@ -116,7 +116,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<Globali
 ## Int32::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation textuelle d'un nombre en l'entier signé de 32 bits équivalent en utilisant les informations de formatage fournies.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier signé 32 bits équivalent en utilisant les informations de formatage fournies.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -130,7 +130,7 @@ static int32_t System::Int32::Parse(const String &value, const SharedPtr<IFormat
 
 ### ReturnValue
 
-L'entier signé 32 bits égal au nombre représenté par la chaîne spécifiée.
+L'entier signé de 32 bits égal au nombre représenté par la chaîne spécifiée.
 
 ## Voir aussi
 
@@ -179,7 +179,7 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 ## Int32::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation textuelle d'un nombre en l'entier signé de 32 bits équivalent en utilisant les informations de formatage fournies et le style de nombre.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier signé 32 bits équivalent en utilisant les informations de formatage fournies et le style numérique.
 
 ```cpp
 static int32_t System::Int32::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -189,12 +189,12 @@ static int32_t System::Int32::Parse(const String &value, Globalization::NumberSt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | La chaîne à convertir. |
-| styles | Globalization::NumberStyles | Une combinaison bit à bit des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Un pointeur vers un objet qui contient les informations de format de chaîne. |
 
 ### ReturnValue
 
-L'entier signé 32 bits égal au nombre représenté par la chaîne spécifiée.
+L'entier signé de 32 bits égal au nombre représenté par la chaîne spécifiée.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Attribute::GetCustomAttribute method"
+title: "Méthode System::Attribute::GetCustomAttribute"
 linktitle: "GetCustomAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Attribute::GetCustomAttribute method. Renvoie un attribut personnalisé d'un type spécifié appliqué au type spécifié en C++."
+description: "Méthode System::Attribute::GetCustomAttribute. Retourne un attribut personnalisé d'un type spécifié appliqué au type spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/attribute/getcustomattribute/
@@ -19,7 +19,7 @@ static Object::ptr System::Attribute::GetCustomAttribute(const TypeInfo &type, c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| type | const TypeInfo\& | Attribut de type qui est récupéré |
+| type | const TypeInfo\& | Attribut de type récupéré |
 | attributeType | const TypeInfo\& | Type de l'attribut à récupérer |
 
 ### ReturnValue

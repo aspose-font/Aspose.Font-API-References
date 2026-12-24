@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator. Obtient l’énumérateur en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetEnumerator méthode. Obtient l’énumérateur en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/getenumerator/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<T>> System::Net::Http::Heade
 
 ### ReturnValue
 
-Pointeur vers l'objet énumérateur nouvellement créé qui peut être utilisé pour parcourir l'objet interfacé.
+Pointeur vers l'objet énumérateur nouvellement créé qui peut être utilisé pour itérer à travers l'objet interfacé.
 
 ## Voir aussi
 

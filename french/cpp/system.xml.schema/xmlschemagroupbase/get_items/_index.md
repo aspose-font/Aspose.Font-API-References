@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroupBase::get_Items méthode"
+title: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method"
 linktitle: "get_Items"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaGroupBase::get_Items method. Cette collection est utilisée pour ajouter de nouveaux éléments au compositeur en C++."

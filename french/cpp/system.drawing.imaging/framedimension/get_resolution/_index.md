@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Imaging::FrameDimension::get_Resolution"
-linktitle: "obtenir_Résolution"
+title: "System::Drawing::Imaging::FrameDimension::get_Resolution méthode"
+linktitle: "get_Resolution"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::FrameDimension::get_Resolution method. Retourne la dimension de résolution en C++."
+description: "System::Drawing::Imaging::FrameDimension::get_Resolution méthode. Retourne la dimension de résolution en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing.imaging/framedimension/get_resolution/

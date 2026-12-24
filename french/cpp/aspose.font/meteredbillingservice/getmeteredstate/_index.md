@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/meteredbillingservice/getmeteredstate/
 ## MeteredBillingService::GetMeteredState method
 
 
-Obtient l'état de facturation au compteur.
+Obtient l'état facturé au compteur.
 
 ```cpp
 static MeteredState Aspose::Font::MeteredBillingService::GetMeteredState()

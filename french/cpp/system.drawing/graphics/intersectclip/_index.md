@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::IntersectClip méthode"
+title: "méthode System::Drawing::Graphics::IntersectClip"
 linktitle: "IntersectClip"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::IntersectClip méthode. Met à jour la région de découpage de cet objet à l'intersection du découpage actuel et du découpage spécifié en C++."
+description: "méthode System::Drawing::Graphics::IntersectClip. Met à jour la région de découpage de cet objet à l'intersection du découpage actuel et du découpage spécifié en C++."
 type: docs
 weight: 6200
 url: /fr/cpp/system.drawing/graphics/intersectclip/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/intersectclip/
 ## Graphics::IntersectClip(const System::SharedPtr\<Region\>\&) method
 
 
-Met à jour la région de rognage de cet objet à l'intersection du rognage actuel et du rognage spécifié.
+Met à jour la région de découpage de cet objet à l'intersection du découpage actuel et du découpage spécifié.
 
 ```cpp
 void System::Drawing::Graphics::IntersectClip(const System::SharedPtr<Region> &region)
@@ -24,14 +24,13 @@ void System::Drawing::Graphics::IntersectClip(const System::SharedPtr<Region> &r
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Graphics::IntersectClip(System::Drawing::Rectangle) method
 
 
-Met à jour la région de rognage de cet objet à l'intersection du rognage actuel et du rognage spécifié.
+Met à jour la région de découpage de cet objet à l'intersection du découpage actuel et du découpage spécifié.
 
 ```cpp
 void System::Drawing::Graphics::IntersectClip(System::Drawing::Rectangle rect)
@@ -51,7 +50,7 @@ void System::Drawing::Graphics::IntersectClip(System::Drawing::Rectangle rect)
 ## Graphics::IntersectClip(System::Drawing::RectangleF) method
 
 
-Met à jour la région de rognage de cet objet à l'intersection du rognage actuel et du rognage spécifié.
+Met à jour la région de découpage de cet objet à l'intersection du découpage actuel et du découpage spécifié.
 
 ```cpp
 void System::Drawing::Graphics::IntersectClip(System::Drawing::RectangleF rect)

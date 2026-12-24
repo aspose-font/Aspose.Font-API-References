@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDeclaration::get_InnerText"
+title: "System::Xml::XmlDeclaration::get_InnerText méthode"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDeclaration::get_InnerText. Retourne les valeurs concaténées du XmlDeclaration en C++."
+description: "System::Xml::XmlDeclaration::get_InnerText méthode. Retourne les valeurs concaténées du XmlDeclaration en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmldeclaration/get_innertext/
@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_InnerText() override
 
 ### ReturnValue
 
-Les valeurs concaténées du [XmlDeclaration](../) (c’est-à-dire tout ce qui se trouve entre **<?xml** et **?>**).
+Les valeurs concaténées du [XmlDeclaration](../) (c’est‑à‑dire tout ce qui se trouve entre **<?xml** et **?>**).
 
 ## Voir aussi
 

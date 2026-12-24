@@ -1,8 +1,8 @@
 ---
-title: "méthode System::String::get_Length"
+title: "Méthode System::String::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::String::get_Length. Obtient la longueur de la chaîne en C++."
+description: "Méthode System::String::get_Length. Obtient la longueur de la chaîne en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system/string/get_length/

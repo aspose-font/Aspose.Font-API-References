@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Drawing::Drawing2D::ColorBlend::ColorBlend"
+title: "constructeur System::Drawing::Drawing2D::ColorBlend::ColorBlend"
 linktitle: "ColorBlend"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::Drawing2D::ColorBlend::ColorBlend. Crée une nouvelle instance de la classe ColorBlend en C++."
+description: "constructeur System::Drawing::Drawing2D::ColorBlend::ColorBlend. Crée une nouvelle instance de la classe ColorBlend en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.drawing2d/colorblend/colorblend/
@@ -33,7 +33,7 @@ System::Drawing::Drawing2D::ColorBlend::ColorBlend(int count)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| count | int | Le nombre d’éléments dans les tableaux Colors et Positions. |
+| count | int | Le nombre d'éléments dans les tableaux Colors et Positions. |
 
 ## Voir aussi
 

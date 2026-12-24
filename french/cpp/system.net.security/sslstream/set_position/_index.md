@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Security::SslStream::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Security::SslStream::set_Position méthode. Définit la position du flux en C++."
 type: docs

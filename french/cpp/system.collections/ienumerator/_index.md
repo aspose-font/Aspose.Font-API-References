@@ -2,9 +2,9 @@
 title: "System::Collections::IEnumerator classe"
 linktitle: "IEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Collections::IEnumerator. Interface de l'énumérateur qui peut être utilisée pour parcourir certains éléments. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Collections::IEnumerator. Interface de l'énumérateur qui peut être utilisée pour parcourir certains éléments. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 600
+weight: 700
 url: /fr/cpp/system.collections/ienumerator/
 ---
 ## IEnumerator class
@@ -28,7 +28,7 @@ class IEnumerator : public virtual System::IDisposable,
 | virtual [Current](./current/)() const | Obtient l'élément actuel. |
 | virtual [get_Current](./get_current/)() const | Obtient l'élément actuel. |
 | virtual [MoveNext](./movenext/)() | Déplace l'énumérateur vers l'élément suivant. Si aucun élément n'a été référencé auparavant, définit la référence sur le premier élément disponible. Si la fin du conteneur est atteinte, ne fait rien. |
-| virtual [Reset](./reset/)() | Réinitialise l'énumérateur à la position précédant le premier élément. |
+| virtual [Reset](./reset/)() | Réinitialise l'énumérateur à la position avant le premier élément. |
 ## Typedefs
 
 | Typedef | Description |

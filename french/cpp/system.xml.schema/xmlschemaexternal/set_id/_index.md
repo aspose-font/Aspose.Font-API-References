@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaExternal::set_Id"
-linktitle: "définir_Id"
+title: "System::Xml::Schema::XmlSchemaExternal::set_Id méthode"
+linktitle: "set_Id"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaExternal::set_Id. Définit l'identifiant de chaîne en C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_Id méthode. Définit l'identifiant de chaîne en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemaexternal/set_id/

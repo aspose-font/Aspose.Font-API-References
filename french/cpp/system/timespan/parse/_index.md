@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeSpan::Parse"
+title: "System::TimeSpan::Parse méthode"
 linktitle: "Analyser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeSpan::Parse. Convertit une chaîne en un objet TimeSpan équivalent en C++."
+description: "System::TimeSpan::Parse méthode. Convertit une chaîne en un objet TimeSpan équivalent en C++."
 type: docs
 weight: 4200
 url: /fr/cpp/system/timespan/parse/
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Intervalle de temps qui correspond à la chaîne.
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -61,7 +59,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -80,7 +77,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const String\& | Chaîne d'entrée. |
+| entrée | const String\& | Chaîne d'entrée. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Fournisseur de format qui fournit des informations de formatage spécifiques à la culture. |
 
 ### ReturnValue
@@ -89,7 +86,6 @@ Intervalle de temps qui correspond à la chaîne.
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -107,7 +103,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 
 ## Voir aussi
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

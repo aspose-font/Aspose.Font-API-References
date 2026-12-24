@@ -1,8 +1,8 @@
 ---
-title: "System::String::IsNull méthode"
-linktitle: "EstNul"
+title: "méthode System::String::IsNull"
+linktitle: "IsNull"
 second_title: "Aspose.Font pour C++"
-description: "System::String::IsNull méthode. Vérifie si la chaîne est considérée comme nulle. La chaîne est nulle uniquement si elle est construite via le constructeur String(), déplacée, copiée ou assignée à partir d'une chaîne nulle ou si la méthode reset() a été appelée en C++."
+description: "méthode System::String::IsNull. Vérifie si la chaîne est considérée comme nulle. La chaîne est nulle uniquement si elle est construite via le constructeur String(), déplacée, copiée ou assignée à partir d'une chaîne nulle ou si la méthode reset() a été appelée en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system/string/isnull/
@@ -19,7 +19,7 @@ bool System::String::IsNull() const
 
 ### ReturnValue
 
-true si la chaîne est considérée comme nulle, false sinon.
+vrai si la chaîne est considérée comme null, faux sinon.
 
 ## Voir aussi
 

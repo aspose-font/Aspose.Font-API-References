@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::AddMilliseconds méthode"
-linktitle: "AjouterMillisecondes"
+title: "Méthode System::DateTime::AddMilliseconds"
+linktitle: "AddMilliseconds"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::AddMilliseconds méthode. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre spécifié de millisecondes en C++."
+description: "Méthode System::DateTime::AddMilliseconds. Retourne une nouvelle instance de la classe DateTime représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de millisecondes spécifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system/datetime/addmilliseconds/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/addmilliseconds/
 ## DateTime::AddMilliseconds method
 
 
-Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre spécifié de millisecondes.
+Retourne une nouvelle instance de la classe [DateTime](../) représentant la valeur de date et d'heure qui est la somme de la valeur représentée par l'objet actuel et du nombre de millisecondes spécifié.
 
 ```cpp
 DateTime System::DateTime::AddMilliseconds(double value) const
@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [DateTime](../) représentant la valeur de da
 
 ## Voir aussi
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

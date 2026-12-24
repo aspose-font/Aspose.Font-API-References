@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryPtr classe"
+title: "Classe System::Collections::Generic::DictionaryPtr"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::DictionaryPtr classe. Classe de pointeur de dictionnaire avec surcharge d'opérateurs. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "Classe System::Collections::Generic::DictionaryPtr. Classe de pointeur de dictionnaire avec surcharge d'opérateurs. Ce type est un pointeur pour gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.collections.generic/dictionaryptr/
@@ -25,7 +25,7 @@ template<typename T,typename V>class DictionaryPtr : public System::SmartPtr<T0>
 
 | Méthode | Description |
 | --- | --- |
-| [DictionaryPtr](./dictionaryptr/)() | Initialise un pointeur nul. |
+| [DictionaryPtr](./dictionaryptr/)() | Initialise le pointeur nul. |
 | [DictionaryPtr](./dictionaryptr/)(const SharedPtr\<Dictionary\<T, V\>\>\&) | Convertit le type de pointeur. |
 | [operator[]](./operator[]/)(const X\&) const | Opérateur d'accès pour travailler avec la conversion du type de clé. |
 | [operator[]](./operator[]/)(const T\&) const | Opérateur d'accès. |

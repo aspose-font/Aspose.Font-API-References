@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::IEnumerable::begin méthode"
-linktitle: "début"
+linktitle: "begin"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::IEnumerable::begin méthode. Obtient un itérateur pointant vers le premier élément (le cas échéant) de la collection. Cet itérateur ne peut pas être utilisé pour modifier un objet référencé parce que GetEnumerator() renvoie un objet copie de T en C++."
+description: "System::Collections::Generic::IEnumerable::begin méthode. Obtient un itérateur pointant vers le premier élément (le cas échéant) de la collection. Cet itérateur ne peut pas être utilisé pour modifier un objet référencé car GetEnumerator() renvoie un objet-copie de T en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/ienumerable/begin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/ienumerable/begin/
 ## IEnumerable::begin() method
 
 
-Obtient un itérateur pointant vers le premier élément (le cas échéant) de la collection. Cet itérateur ne peut pas être utilisé pour modifier un objet référencé parce que [GetEnumerator()](../getenumerator/) renvoie un objet copie de T.
+Obtient un itérateur pointant vers le premier élément (le cas échéant) de la collection. Cet itérateur ne peut pas être utilisé pour modifier un objet référencé car [GetEnumerator()](../getenumerator/) renvoie un objet-copie de T.
 
 ```cpp
 iterator System::Collections::Generic::IEnumerable<T>::begin()
@@ -30,7 +30,7 @@ Un itérateur pointant vers le premier élément (le cas échéant) de la collec
 ## IEnumerable::begin() const method
 
 
-Obtient un itérateur pointant vers le premier élément (s'il existe) de l'instance const-qualified de la collection.
+Obtient l'itérateur pointant vers le premier élément (le cas échéant) de l'instance const-qualified de la collection.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
@@ -39,7 +39,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::begin() const
 
 ### ReturnValue
 
-Un itérateur pointant vers le premier élément (le cas échéant) de l'instance const-qualified de la collection
+Un itérateur pointant vers le premier élément (le cas échéant) de l'instance const-qualifiée de la collection
 
 ## Voir aussi
 

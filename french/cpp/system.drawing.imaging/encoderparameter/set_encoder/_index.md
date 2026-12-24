@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Imaging::EncoderParameter::set_Encoder"
+title: "System::Drawing::Imaging::EncoderParameter::set_Encoder méthode"
 linktitle: "set_Encoder"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Imaging::EncoderParameter::set_Encoder. Associe l'objet Encoder spécifié à l'objet EncoderParameter actuel en C++."
+description: "System::Drawing::Imaging::EncoderParameter::set_Encoder méthode. Associe l'objet Encoder spécifié à l'objet EncoderParameter actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.imaging/encoderparameter/set_encoder/

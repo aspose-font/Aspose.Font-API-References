@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Diagnostics::Process::GetOutputText"
+title: "méthode System::Diagnostics::Process::GetOutputText"
 linktitle: "GetOutputText"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Diagnostics::Process::GetOutputText. Obtient le texte de sortie du processus en C++."
+description: "méthode System::Diagnostics::Process::GetOutputText. Obtient le texte de sortie du processus en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.diagnostics/process/getoutputtext/

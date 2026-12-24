@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsSurrogate méthode"
+title: "Méthode System::Char::IsSurrogate"
 linktitle: "IsSurrogate"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::IsSurrogate méthode. Détermine si le caractère spécifié est une unité de code substitut UTF-16 en C++."
+description: "Méthode System::Char::IsSurrogate. Détermine si le caractère spécifié est une unité de code surrogate UTF-16 en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system/char/issurrogate/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/char/issurrogate/
 ## Char::IsSurrogate(char_t) method
 
 
-Détermine si le caractère spécifié est une unité de code surrogat UTF-16.
+Détermine si le caractère spécifié est une unité de code substituant UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsSurrogate(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est une unité de code substitut UTF-16, sinon - false
+Vrai si le caractère spécifié est une unité de code surrogate UTF-16, sinon - faux
 
 ## Voir aussi
 
@@ -33,7 +33,7 @@ Vrai si le caractère spécifié est une unité de code substitut UTF-16, sinon 
 ## Char::IsSurrogate(const String\&, int) method
 
 
-Détermine si le caractère à l'index spécifié dans la chaîne spécifiée est une unité de code surrogat UTF-16.
+Détermine si le caractère à l'index spécifié dans la chaîne spécifiée est une unité de code substituant UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogate(const String &s, int index)
@@ -47,7 +47,7 @@ static bool System::Char::IsSurrogate(const String &s, int index)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est une unité de code de substitution UTF-16, sinon - false
+Vrai si le caractère à l'index spécifié est une unité de code surrogate UTF-16, sinon - faux
 
 ## Voir aussi
 

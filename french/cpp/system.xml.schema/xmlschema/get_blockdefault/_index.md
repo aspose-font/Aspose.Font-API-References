@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_BlockDefault méthode"
 linktitle: "get_BlockDefault"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchema::get_BlockDefault. Retourne l'attribut blockDefault qui définit la valeur par défaut de l'attribut block sur les types d'éléments et complexes dans le targetNamespace du schéma en C++."
+description: "System::Xml::Schema::XmlSchema::get_BlockDefault méthode. Retourne l'attribut blockDefault qui définit la valeur par défaut de l'attribut block sur les éléments et les types complexes dans le targetNamespace du schéma en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschema/get_blockdefault/

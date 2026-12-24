@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::OpenText method"
+title: "System::IO::File::OpenText méthode"
 linktitle: "OpenText"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::OpenText method. Ouvre le fichier existant spécifié pour lire du texte en utilisant l'encodage UTF-8 sans partage en C++."
+description: "System::IO::File::OpenText méthode. Ouvre le fichier existant spécifié pour lire du texte en utilisant le codage UTF-8 sans partage en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.io/file/opentext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/file/opentext/
 ## File::OpenText method
 
 
-Ouvre le fichier existant spécifié pour lire du texte en utilisant l'encodage UTF-8 sans partage.
+Ouvre le fichier existant spécifié pour lire du texte en utilisant le codage UTF-8, sans partage.
 
 ```cpp
 static StreamReaderPtr System::IO::File::OpenText(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -20,11 +20,11 @@ static StreamReaderPtr System::IO::File::OpenText(const String &path, const Enco
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à ouvrir |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ### ReturnValue
 
-Un pointeur partagé vers un objet [StreamWriter](../../streamwriter/) associé au fichier ouvert.
+Un pointeur partagé vers un objet [StreamWriter](../../streamwriter/) associé au fichier ouvert
 
 ## Voir aussi
 

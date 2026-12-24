@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Collections::Generic::KeyValuePair::GetHashCode"
+title: "Méthode System::Collections::Generic::KeyValuePair::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Collections::Generic::KeyValuePair::GetHashCode. Calcule le hachage de la paire clé‑valeur en xorant les hachages de la clé et de la valeur en C++."
+description: "Méthode System::Collections::Generic::KeyValuePair::GetHashCode. Calcule le hachage de la paire clé-valeur en xorant les hachages de la clé et de la valeur en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.generic/keyvaluepair/gethashcode/

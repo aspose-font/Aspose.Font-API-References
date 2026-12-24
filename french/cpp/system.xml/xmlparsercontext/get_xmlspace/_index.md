@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_XmlSpace méthode"
+title: "Méthode System::Xml::XmlParserContext::get_XmlSpace"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlParserContext::get_XmlSpace méthode. Retourne la portée xml:space actuelle en C++."
+description: "Méthode System::Xml::XmlParserContext::get_XmlSpace. Retourne la portée xml:space actuelle en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmlparsercontext/get_xmlspace/

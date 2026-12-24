@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_NodeType méthode"
+title: "Méthode System::Xml::XmlTextReader::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextReader::get_NodeType méthode. Retourne le type du nœud actuel en C++."
+description: "Méthode System::Xml::XmlTextReader::get_NodeType. Retourne le type du nœud actuel en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.xml/xmltextreader/get_nodetype/

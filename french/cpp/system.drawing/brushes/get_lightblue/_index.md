@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightBlue méthode"
-linktitle: "obtenir_BleuClair"
+linktitle: "get_LightBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFADD8E6 en C++."
 type: docs

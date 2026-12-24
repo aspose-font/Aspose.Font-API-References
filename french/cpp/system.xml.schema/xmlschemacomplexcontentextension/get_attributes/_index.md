@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes méthode. Retourne la collection d'attributs pour le contenu complexe. Contient les éléments XmlSchemaAttribute et XmlSchemaAttributeGroupRef en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaComplexContentExtension::get_Attributes. Retourne la collection d'attributs pour le contenu complexe. Contient les éléments XmlSchemaAttribute et XmlSchemaAttributeGroupRef en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentextension/get_attributes/

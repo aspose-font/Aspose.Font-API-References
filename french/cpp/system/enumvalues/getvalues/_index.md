@@ -10,7 +10,7 @@ url: /fr/cpp/system/enumvalues/getvalues/
 ## EnumValues::GetValues method
 
 
-Renvoie un tableau contenant toutes les valeurs de l’énumération **E**.
+Renvoie un tableau contenant toutes les valeurs de l'énumération **E**.
 
 ```cpp
 virtual ArrayPtr<int64_t> System::EnumValues<E, Guard>::GetValues() const override

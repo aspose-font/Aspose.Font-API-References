@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Timer::Change méthode"
-linktitle: "Modification"
+linktitle: "Modifier"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Timer::Change méthode. Reprogramme ou annule le minuteur en C++."
+description: "System::Threading::Timer::Change méthode. Replanifie ou annule le timer en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.threading/timer/change/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/timer/change/
 ## Timer::Change(int64_t, int64_t) method
 
 
-Replanifie ou annule la minuterie.
+Re-planifie ou annule le minuteur.
 
 ```cpp
 bool System::Threading::Timer::Change(int64_t dueTime, int64_t period)
@@ -19,8 +19,8 @@ bool System::Threading::Timer::Change(int64_t dueTime, int64_t period)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dueTime | int64_t | [Timeout](../../timeout/) avant la prochaine invocation de la fonction de rappel, en millisecondes ; les valeurs négatives annulent le minuteur même s'il était programmé. |
-| period | int64_t | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel, en millisecondes ; les valeurs non positives signifient que le minuteur ne doit être exécuté qu'une seule fois. |
+| dueTime | int64_t | [Timeout](../../timeout/) avant la prochaine invocation de la fonction de rappel, en millisecondes ; les valeurs négatives annulent le timer même s'il était planifié. |
+| period | int64_t | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel, en millisecondes ; les valeurs non positives signifient que le timer ne doit être exécuté qu'une seule fois. |
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ bool System::Threading::Timer::Change(int64_t dueTime, int64_t period)
 ## Timer::Change(System::TimeSpan, System::TimeSpan) method
 
 
-Replanifie ou annule la minuterie.
+Re-planifie ou annule le minuteur.
 
 ```cpp
 bool System::Threading::Timer::Change(System::TimeSpan dueTime, System::TimeSpan period)
@@ -39,8 +39,8 @@ bool System::Threading::Timer::Change(System::TimeSpan dueTime, System::TimeSpan
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| dueTime | System::TimeSpan | [Timeout](../../timeout/) avant la prochaine invocation de la fonction de rappel ; les valeurs négatives annulent le minuteur même s'il était programmé. |
-| period | System::TimeSpan | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel ; les valeurs non positives signifient que le minuteur ne doit être exécuté qu'une seule fois. |
+| dueTime | System::TimeSpan | [Timeout](../../timeout/) avant la prochaine invocation de la fonction de rappel ; les valeurs négatives annulent le timer même s'il était planifié. |
+| period | System::TimeSpan | [Timeout](../../timeout/) entre les invocations consécutives de la fonction de rappel ; les valeurs non positives signifient que le timer ne doit être exécuté qu'une seule fois. |
 
 ## Voir aussi
 

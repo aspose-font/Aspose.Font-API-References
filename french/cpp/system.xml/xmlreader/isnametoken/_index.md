@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::IsNameToken méthode"
 linktitle: "IsNameToken"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReader::IsNameToken méthode. Retourne une valeur indiquant si l'argument de chaîne est ou non un jeton de nom XML valide en C++."
+description: "System::Xml::XmlReader::IsNameToken méthode. Retourne une valeur indiquant si l'argument chaîne est ou non un jeton de nom XML valide en C++."
 type: docs
 weight: 7900
 url: /fr/cpp/system.xml/xmlreader/isnametoken/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/isnametoken/
 ## XmlReader::IsNameToken method
 
 
-Renvoie une valeur indiquant si l'argument de chaîne est ou non un jeton de nom XML valide.
+Renvoie une valeur indiquant si l'argument chaîne est ou non un jeton de nom XML valide.
 
 ```cpp
 static bool System::Xml::XmlReader::IsNameToken(const String &str)

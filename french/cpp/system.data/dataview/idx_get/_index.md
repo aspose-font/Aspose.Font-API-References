@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataRowView> System::Data::DataView::idx_get(con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| recordIndex | const int32_t | Indice de la vue de ligne. |
+| recordIndex | const int32_t | Index de la vue de ligne. |
 
 ### ReturnValue
 

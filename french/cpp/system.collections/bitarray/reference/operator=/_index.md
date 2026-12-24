@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::BitArray::Reference::operator="
+title: "System::Collections::BitArray::Reference::operator= méthode"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::BitArray::Reference::operator=. Définit la valeur du bit référencé en C++."
+description: "System::Collections::BitArray::Reference::operator= méthode. Définit la valeur du bit référencé en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections/bitarray/reference/operator=/
@@ -28,7 +28,6 @@ Cette référence.
 ## Voir aussi
 
 * Class [Reference](../)
-* Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)
 * Library [Aspose.Font for C++](../../../../)
@@ -52,7 +51,6 @@ Cette référence.
 
 ## Voir aussi
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

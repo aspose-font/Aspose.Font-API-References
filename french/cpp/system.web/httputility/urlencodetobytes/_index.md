@@ -2,7 +2,7 @@
 title: "Méthode System::Web::HttpUtility::UrlEncodeToBytes"
 linktitle: "UrlEncodeToBytes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Web::HttpUtility::UrlEncodeToBytes. Encode le fragment URI en C++."
+description: "Méthode System::Web::HttpUtility::UrlEncodeToBytes. Encode le fragment d'URI en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.web/httputility/urlencodetobytes/
@@ -19,11 +19,11 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment URI à encoder. |
+| str | const String\& | Fragment d'URI à encoder. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 
@@ -44,12 +44,12 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment URI à encoder. |
+| str | const String\& | Fragment d'URI à encoder. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Encodage à utiliser. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 
@@ -72,11 +72,11 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI à encoder. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI à encoder. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 
@@ -96,13 +96,13 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment URI à encoder. |
-| décalage | int32_t | Décalage dans le tableau d'octets fourni. |
-| count | int32_t | Nombre d'octets à lire. |
+| octets | const System::ArrayPtr\<uint8_t\>\& | Fragment d'URI à encoder. |
+| décalage | int32_t | Décalage dans le tableau d'octets donné. |
+| count | int32_t | Nombre d'octets à lire depuis. |
 
 ### ReturnValue
 
-Fragment URI encodé.
+Fragment d'URI encodé.
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "Classe Aspose::Font::Interfaces::IFontGlyphFiller"
+title: "Aspose::Font::Interfaces::IFontGlyphFiller classe"
 linktitle: "IFontGlyphFiller"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la classe Aspose::Font::Interfaces::IFontGlyphFiller en C++."
@@ -20,9 +20,9 @@ class IFontGlyphFiller : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [AddGlyph](./addglyph/)(System::SharedPtr\<Glyphs::Glyph\>) |  |
-| virtual [EncodeGlyph](./encodeglyph/)(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t) |  |
-| virtual [EncodeGlyph](./encodeglyph/)(System::SharedPtr\<Glyphs::GlyphId\>, uint32_t, System::String) |  |
+| virtual [AddGlyph](./addglyph/)(const System::SharedPtr\<Glyphs::Glyph\>\&) |  |
+| virtual [EncodeGlyph](./encodeglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t) |  |
+| virtual [EncodeGlyph](./encodeglyph/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, uint32_t, const System::String\&) |  |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

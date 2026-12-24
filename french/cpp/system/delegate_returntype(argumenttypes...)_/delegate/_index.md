@@ -1,8 +1,8 @@
 ---
-title: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate méthode"
-linktitle: "Délégué"
+title: "Méthode System::Delegate< ReturnType(ArgumentTypes...)>::Delegate"
+linktitle: "Delegate"
 second_title: "Aspose.Font pour C++"
-description: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate méthode. Constructeur par défaut. Construit l'objet délégué qui ne pointe vers rien en C++."
+description: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate method. Constructeur par défaut. Construit l'objet délégué qui ne pointe vers rien en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
@@ -47,7 +47,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| o | Delegate\&& | L'objet Delegate dont il faut déplacer l'entité pointée |
+| o | Delegate\&& | L'objet Delegate dont l'entité pointée doit être déplacée |
 
 ## Voir aussi
 
@@ -70,7 +70,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| functor_tag | int | Une valeur entière factice ; cet argument est utilisé pour résoudre l'ambiguïté |
+| functor_tag | int | Une valeur entière factice ; cet argument est utilisé pour résoudre l'ambiguïté |
 | functor | T\& | Un objet fonction vers lequel le délégué nouvellement construit pointera |
 
 ## Voir aussi
@@ -81,7 +81,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(long, T\&&) method
 
 
-Constructeur en déplacement. Construit un delegate à partir de l'objet fonction spécifié.
+Constructeur de déplacement. Construit un delegate à partir de l'objet fonction spécifié.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long functor_tag, T &&functor)
@@ -94,8 +94,8 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| functor_tag | long | Une valeur entière factice ; cet argument est utilisé pour résoudre l'ambiguïté |
-| functor | T\\&& | Un objet fonction vers lequel le délégué nouvellement construit pointera |
+| functor_tag | long | Une valeur entière factice ; cet argument est utilisé pour résoudre l'ambiguïté |
+| functor | T\&& | Un objet fonction vers lequel le délégué nouvellement construit pointera |
 
 ## Voir aussi
 
@@ -145,7 +145,7 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | membre | MemberType MemberClass::* | Un pointeur vers la méthode non statique que le délégué nouvellement créé pointera |
-| obj | const SharedPtr\<ClassType\>\& | Un pointeur fragmenté vers une méthode membre d'objet qui sera pointé par le délégué nouvellement créé |
+| obj | const SharedPtr\<ClassType\>\& | Un pointeur shard vers une méthode membre d'objet qui sera pointée par le délégué nouvellement créé |
 
 ## Voir aussi
 
@@ -170,7 +170,7 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| f | std::function\<R(Args...)> | Un objet fonction qui sera pointé par le nouvel objet délégué |
+| f | std::function\<R(Args...)> | Un objet fonction qui sera pointé par le nouvel objet délégué créé |
 
 ## Voir aussi
 
@@ -193,7 +193,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fonction | T | Pointeur vers une \"bind expression\" - un pointeur de fonction généré par std::bind() - qui sera pointé par l'instance Delegate nouvellement créée |
+| fonction | T | Pointeur vers une \"expression bind\" - un pointeur fonction généré par std::bind() - qui sera pointé par l'instance Delegate nouvellement créée |
 
 ## Voir aussi
 
@@ -216,7 +216,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fonction | T | Pointeur vers une fonction ou une méthode statique qui sera pointé par l'instance Delegate nouvellement créée |
+| fonction | T | Pointeur vers une fonction ou une méthode statique qui sera pointé par l'instance de Delegate nouvellement créée |
 
 ## Voir aussi
 

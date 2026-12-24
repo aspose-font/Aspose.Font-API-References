@@ -1,8 +1,8 @@
 ---
-title: "méthode Aspose::Font::Utils::CompressionUtils::EncodeByBrotli"
+title: "Aspose::Font::Utils::CompressionUtils::EncodeByBrotli méthode"
 linktitle: "EncodeByBrotli"
 second_title: "Aspose.Font pour C++"
-description: "méthode Aspose::Font::Utils::CompressionUtils::EncodeByBrotli. Compresse le tableau d'octets fourni en utilisant l'algorithme Brotli en C++."
+description: "Aspose::Font::Utils::CompressionUtils::EncodeByBrotli méthode. Compresse le tableau d'octets fourni en utilisant l'algorithme Brotli en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.utils/compressionutils/encodebybrotli/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.utils/compressionutils/encodebybrotli/
 Compresse le tableau d'octets fourni en utilisant l'algorithme **Brotli**.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(System::ArrayPtr<uint8_t> buff)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::EncodeByBrotli(const System::ArrayPtr<uint8_t> &buff)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buff | System::ArrayPtr\<uint8_t\> | Le tampon d'entrée à compresser. |
+| buff | const System::ArrayPtr\<uint8_t\>\& | Le tampon d'entrée à compresser. |
 
 ### ReturnValue
 

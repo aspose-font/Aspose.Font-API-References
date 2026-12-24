@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Red méthode"
-linktitle: "obtenir_Rouge"
+linktitle: "get_Red"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Red méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFF0000 en C++."
 type: docs

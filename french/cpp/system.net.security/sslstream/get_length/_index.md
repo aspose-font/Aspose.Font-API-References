@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::get_Length"
+title: "System::Net::Security::SslStream::get_Length méthode"
 linktitle: "get_Length"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::get_Length. Retourne la longueur du flux en octets en C++."
+description: "System::Net::Security::SslStream::get_Length méthode. Retourne la longueur du flux en octets en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.net.security/sslstream/get_length/

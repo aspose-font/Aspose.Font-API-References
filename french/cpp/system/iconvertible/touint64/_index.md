@@ -2,7 +2,7 @@
 title: "Méthode System::IConvertible::ToUInt64"
 linktitle: "ToUInt64"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IConvertible::ToUInt64. Convertit la valeur de cette instance en un uint32_teger 64 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées en C++."
+description: "Méthode System::IConvertible::ToUInt64. Convertit la valeur de cette instance en un uint32_teger 64 bits équivalent en utilisant les informations de formatage spécifiques à la culture indiquées en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system/iconvertible/touint64/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/iconvertible/touint64/
 ## IConvertible::ToUInt64 method
 
 
-Convertit la valeur de cette instance en un uint32_teger 64 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
+Convertit la valeur de cette instance en un uint32_teger de 64 bits équivalent en utilisant les informations de formatage spécifiques à la culture spécifiées.
 
 ```cpp
 virtual uint64_t System::IConvertible::ToUInt64(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual uint64_t System::IConvertible::ToUInt64(System::SharedPtr<System::IForma
 
 ### ReturnValue
 
-Une valeur entière non signée 64 bits équivalente à la valeur de cette instance.
+Une valeur d'entier non signé 64 bits équivalente à la valeur de cette instance.
 
 ## Voir aussi
 

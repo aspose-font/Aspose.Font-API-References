@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::_ValueCollection::virtualizeEndIterator"
+title: "System::Collections::Generic::_ValueCollection::virtualizeEndIterator méthode"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::_ValueCollection::virtualizeEndIterator. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
+description: "System::Collections::Generic::_ValueCollection::virtualizeEndIterator méthode. Obtient l'implémentation de l'itérateur de fin pour le conteneur actuel en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.generic/_valuecollection/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<TValue> * System::Collections::Generic:
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

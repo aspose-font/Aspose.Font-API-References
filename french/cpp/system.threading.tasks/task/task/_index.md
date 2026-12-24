@@ -1,8 +1,8 @@
 ---
-title: "constructeur System::Threading::Tasks::Task::Task"
-linktitle: "Tâche"
+title: "System::Threading::Tasks::Task::Task constructeur"
+linktitle: "Task"
 second_title: "Aspose.Font pour C++"
-description: "constructeur System::Threading::Tasks::Task::Task. Constructeur interne pour créer des tâches non initialisées en C++."
+description: "System::Threading::Tasks::Task::Task constructeur. Constructeur interne pour créer des tâches non initialisées en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading.tasks/task/task/
@@ -24,7 +24,7 @@ System::Threading::Tasks::Task::Task()
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) constructor
 
 
-Construit un [Task](../) avec une action d'état et un objet d'état.
+Construit un [Task](../) avec une action avec état et un objet d'état.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state)
@@ -34,20 +34,19 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | action | const Action\<SharedPtr\<Object\>\>\& | L'action à exécuter (accepte l'objet d'état) |
-| état | const SharedPtr\<Object\>\& | Objet d'état défini par l'utilisateur passé à l'action |
+| state | const SharedPtr\<Object\>\& | Objet d'état défini par l'utilisateur transmis à l'action |
 
 ## Voir aussi
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&, const CancellationToken\&) constructor
 
 
-Construit un [Task](../) avec une action d'état, un état et un jeton d'annulation.
+Construit un [Task](../) avec une action avec état, un état et un jeton d'annulation.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state, const CancellationToken &cancellationToken)
@@ -57,14 +56,13 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | action | const Action\<SharedPtr\<Object\>\>\& | L'action à exécuter (accepte l'objet d'état) |
-| état | const SharedPtr\<Object\>\& | Objet d'état défini par l'utilisateur passé à l'action |
+| state | const SharedPtr\<Object\>\& | Objet d'état défini par l'utilisateur transmis à l'action |
 | cancellationToken | const CancellationToken\& | Jeton pour surveiller les demandes d'annulation |
 
 ## Voir aussi
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)

@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::ColorTranslator::ToHtml"
 linktitle: "ToHtml"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::ColorTranslator::ToHtml. Convertit l'objet Color spécifié en la représentation chaîne de la couleur HTML équivalente en C++."
+description: "Méthode System::Drawing::ColorTranslator::ToHtml. Convertit l'objet Color spécifié en la représentation sous forme de chaîne de la couleur HTML équivalente en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing/colortranslator/tohtml/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/colortranslator/tohtml/
 ## ColorTranslator::ToHtml method
 
 
-Convertit l'objet [Color](../../color/) spécifié en la représentation chaîne de la couleur HTML équivalente.
+Convertit l'objet [Color](../../color/) spécifié en la représentation sous forme de chaîne de la couleur HTML équivalente.
 
 ```cpp
 static String System::Drawing::ColorTranslator::ToHtml(const Color &color)

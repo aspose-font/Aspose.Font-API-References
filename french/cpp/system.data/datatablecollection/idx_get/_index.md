@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::DataTableCollection::idx_get"
+title: "System::Data::DataTableCollection::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::DataTableCollection::idx_get. Informations RTTI en C++."
+description: "System::Data::DataTableCollection::idx_get méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data/datatablecollection/idx_get/

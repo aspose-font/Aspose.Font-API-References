@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::set_Relay méthode"
 linktitle: "set_Relay"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_Relay méthode. Définit une valeur de l’attribut ''relay'' en C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_Relay méthode. Définit une valeur de l'attribut ''relay'' en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.web.services.protocols/soapheader/set_relay/

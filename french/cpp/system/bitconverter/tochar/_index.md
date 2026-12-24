@@ -10,7 +10,7 @@ url: /fr/cpp/system/bitconverter/tochar/
 ## BitConverter::ToChar(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Convertit deux octets du tableau spécifié à partir de l'index spécifié en valeur char_t.
+Convertit deux octets du tableau spécifié à partir de l'index spécifié en une valeur char_t.
 
 ```cpp
 static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static char_t System::BitConverter::ToChar(const System::ArrayPtr<uint8_t> &valu
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) qui contient les octets à convertir |
-| startIndex | int | Index dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
+| startIndex | int | [Index](../../index/) dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Valeur char_t résultant de la conversion
 ## BitConverter::ToChar(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Convertit deux octets du tableau spécifié à partir de l'index spécifié en valeur char_t.
+Convertit deux octets du tableau spécifié à partir de l'index spécifié en une valeur char_t.
 
 ```cpp
 static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,7 +45,7 @@ static char_t System::BitConverter::ToChar(const System::Details::ArrayView<uint
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const System::Details::ArrayView\<uint8_t\>\& | ArrayView qui contient les octets à convertir |
-| startIndex | int | Index dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
+| startIndex | int | [Index](../../index/) dans le tableau à partir duquel commencer à prendre les octets pour la conversion |
 
 ### ReturnValue
 

@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::TimeZoneInfo::Equals"
+title: "System::TimeZoneInfo::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode Equals de la classe System::TimeZoneInfo en C++."
@@ -26,7 +26,7 @@ bool System::TimeZoneInfo::Equals(SharedPtr<Object> obj) override
 ## TimeZoneInfo::Equals(TimeZoneInfoPtr) method
 
 
-Détermine si l'objet actuel et l'objet spécifié sont égaux.
+Détermine si les objets actuel et spécifié sont égaux.
 
 ```cpp
 bool System::TimeZoneInfo::Equals(TimeZoneInfoPtr other) override

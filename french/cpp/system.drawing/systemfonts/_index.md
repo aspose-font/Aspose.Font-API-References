@@ -1,8 +1,8 @@
 ---
-title: "classe System::Drawing::SystemFonts"
-linktitle: "PolicesSystème"
+title: "System::Drawing::SystemFonts class"
+linktitle: "SystemFonts"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Drawing::SystemFonts. Fournit un ensemble d'objets Font pré-créés qui représentent les polices utilisées pour afficher du texte dans les éléments d'affichage Windows. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci, quel que soit le moyen, en C++."
+description: "System::Drawing::SystemFonts class. Fournit un ensemble d'objets Font pré-créés qui représentent les polices utilisées pour afficher du texte dans les éléments d'affichage Windows. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de ce type par quelque moyen que ce soit en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.drawing/systemfonts/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemfonts/
 ## SystemFonts class
 
 
-Fournit un ensemble d'objets [Font](../font/) pré-créés qui représentent les polices utilisées pour afficher du texte dans les éléments d'affichage [Windows](../../system.windows/). Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci, quel que soit le moyen.
+Fournit un ensemble d'objets [Font](../font/) pré‑créés qui représentent les polices utilisées pour afficher du texte dans les éléments d'affichage [Windows](../../system.windows/). Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui‑ci par quelque moyen que ce soit.
 
 ```cpp
 class SystemFonts : public System::Object

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_PreAuthenticate méthode"
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_PreAuthenticate méthode. Obtient une valeur indiquant si l'authentification préalable est activée en C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_PreAuthenticate méthode. Obtient une valeur qui indique si la pré-authentification est activée en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services.protocols/webclientprotocol/get_preauthenticate/
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::WebClientProtocol::get_PreAuthenticate()
 
 ### ReturnValue
 
-Une valeur indiquant si l'authentification préalable est activée.
+Une valeur qui indique si la pré-authentification est activée.
 
 ## Voir aussi
 

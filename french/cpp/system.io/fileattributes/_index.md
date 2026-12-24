@@ -22,21 +22,21 @@ enum class FileAttributes
 | --- | --- | --- |
 | Archive | 32 | L'entité du système de fichiers est candidate à la suppression ou à la sauvegarde. |
 | Compressed | 2048 | L'entité du système de fichiers est compressée. |
-| Appareil | 64 | Not used. |
+| Appareil | 64 | Non utilisé. |
 | Directory | 16 | L'entité du système de fichiers est un répertoire. |
 | Encrypted | 16384 | L'entité du système de fichiers est chiffrée. |
-| Masqué | 2 | L'entité du système de fichiers est masquée. |
-| IntegrityStream | 32768 | L'entité du système de fichiers contient une prise en charge de l'intégrité des données. |
+| Masqué | 2 | L'entité du système de fichiers est cachée. |
+| IntegrityStream | 32768 | L'entité du système de fichiers contient un support d'intégrité des données. |
 | Normal | 128 | L'entité du système de fichiers est un fichier qui n'a aucun attribut spécial. |
 | NotContentIndexed | 8192 | L'entité du système de fichiers ne sera pas indexée par le service d'indexation de contenu. |
 | NoScrubData | 131072 | L'entité du système de fichiers n'est pas incluse dans l'analyse d'intégrité des données. |
 | Offline | 4096 | L'entité du système de fichiers est hors ligne et ses données ne sont pas immédiatement disponibles. |
-| Lecture seule | 1 | L'entité du système de fichiers est en lecture seule. |
+| ReadOnly | 1 | L'entité du système de fichiers est en lecture seule. |
 | ReparsePoint | 1024 | L'entité du système de fichiers est un fichier qui contient un point de réanalyse. |
 | SparseFile | 512 | L'entité du système de fichiers est un fichier sparse. |
 | System | 4 | L'entité du système de fichiers est un fichier système. |
 | Temporary | 256 | L'entité du système de fichiers est un fichier temporaire. |
-| Invalide | 0 | Valeur invalide. |
+| Invalid | 0 | Valeur invalide. |
 
 ## Voir aussi
 

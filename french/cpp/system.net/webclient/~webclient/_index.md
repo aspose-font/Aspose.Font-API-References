@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebClient::~WebClient méthode"
+title: "méthode System::Net::WebClient::~WebClient"
 linktitle: "~WebClient"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebClient::~WebClient method. Détruit l'instance actuelle en C++."
+description: "méthode System::Net::WebClient::~WebClient. Détruit l'instance actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/webclient/~webclient/

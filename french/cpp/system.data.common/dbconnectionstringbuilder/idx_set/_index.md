@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::Common::DbConnectionStringBuilder::idx_set"
+title: "System::Data::Common::DbConnectionStringBuilder::idx_set méthode"
 linktitle: "idx_set"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::Common::DbConnectionStringBuilder::idx_set. Définit la valeur nommée en C++."
+description: "System::Data::Common::DbConnectionStringBuilder::idx_set méthode. Définit la valeur nommée en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.data.common/dbconnectionstringbuilder/idx_set/
@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_set(Str
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| mot-clé | String | Nom de la propriété. |
+| mot-clé | Chaîne | Nom de la propriété. |
 | valeur | Object::ptr | Valeur encapsulée de la propriété nommée. |
 
 ## Voir aussi

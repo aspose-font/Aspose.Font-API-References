@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::get_QualifiedName method"
+title: "System::Xml::Schema::XmlSchemaGroup::get_QualifiedName méthode"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaGroup::get_QualifiedName method. Retourne le nom qualifié du groupe de schéma en C++."
+description: "System::Xml::Schema::XmlSchemaGroup::get_QualifiedName méthode. Retourne le nom qualifié du groupe de schéma en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemagroup/get_qualifiedname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemagroup/get_qualifiedname/
 ## XmlSchemaGroup::get_QualifiedName method
 
 
-Renvoie le nom qualifié du groupe du schéma.
+Renvoie le nom qualifié du groupe de schéma.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaGroup::get_QualifiedName()

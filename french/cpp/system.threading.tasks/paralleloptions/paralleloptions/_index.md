@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::ParallelOptions constructeur"
 linktitle: "ParallelOptions"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ParallelOptions::ParallelOptions constructeur. Construit une instance de ParallelOptions avec les valeurs par défaut en C++."
+description: "System::Threading::Tasks::ParallelOptions::ParallelOptions constructeur. Construit une instance ParallelOptions avec des valeurs par défaut en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading.tasks/paralleloptions/paralleloptions/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/paralleloptions/paralleloptions/
 ## ParallelOptions::ParallelOptions constructor
 
 
-Construit une instance de [ParallelOptions](../) avec les valeurs par défaut.
+Construit une instance [ParallelOptions](../) avec des valeurs par défaut.
 
 ```cpp
 System::Threading::Tasks::ParallelOptions::ParallelOptions()

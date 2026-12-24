@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Threading::WaitHandle::WaitAll"
-linktitle: "AttendreTous"
+linktitle: "WaitAll"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::WaitHandle::WaitAll. Attend que toutes les poignées se déclenchent en C++."
+description: "Méthode System::Threading::WaitHandle::WaitAll. Attend que tous les handles se déclenchent en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/waithandle/waitall/
@@ -19,17 +19,16 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Poignées à attendre. |
+| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Handles à attendre. |
 
 ### ReturnValue
 
-Vrai lorsque chaque élément de waitHandles a reçu un signal ; sinon la méthode ne retourne jamais.
+Vrai lorsque chaque élément de waitHandles a reçu un signal ; sinon la méthode ne retourne jamais.
 
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -45,12 +44,12 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Poignées à attendre. |
-| millisecondsTimeout | int | [Timeout](../../timeout/) à attendre, en millisecondes ; -1 signifie attente infinie, 0 signifie vérification‑et‑retour, les valeurs positives sont des délais d’attente. |
+| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Handles à attendre. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) à attendre, en millisecondes ; -1 signifie attente infinie, 0 signifie vérification et retour, les valeurs positives sont des délais d'attente. |
 
 ### ReturnValue
 
-Vrai si toutes les poignées se sont déclenchées, faux si le délai d’attente est dépassé.
+Vrai si tous les handles se sont déclenchés, faux si le délai d'attente est dépassé.
 ## Remarques
 
 
@@ -59,7 +58,6 @@ Attend que tous les handles se déclenchent.
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -75,18 +73,17 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Poignées à attendre. |
+| waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Handles à attendre. |
 | timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) qui représente le nombre de millisecondes à attendre, ou un [System::TimeSpan](../../../system/timespan/) qui représente -1 millisecondes pour attendre indéfiniment. |
 
 ### ReturnValue
 
-Vrai si toutes les poignées se sont déclenchées, faux si le délai d’attente est dépassé.
+Vrai si tous les handles se sont déclenchés, faux si le délai d'attente est dépassé.
 
 ## Voir aussi
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

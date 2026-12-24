@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData méthode"
-linktitle: "ObtenirDonnéesCertificatBrutes"
+linktitle: "GetRawCertData"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetRawCertData méthode. Obtient les données brutes du certificat sous forme de tableau d'octets en C++."
 type: docs

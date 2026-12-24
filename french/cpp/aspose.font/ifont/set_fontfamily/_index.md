@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::IFont::set_FontFamily méthode"
-linktitle: "définir_FamilleDePolice"
+linktitle: "set_FontFamily"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::IFont::set_FontFamily méthode. Définit la famille de la police en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifont/set_fontfamily/
 ## IFont::set_FontFamily method
 
 
-Définit la famille de la [Font](../../font/).
+Définit la famille du [Font](../../font/).
 
 ```cpp
 virtual void Aspose::Font::IFont::set_FontFamily(System::String value)=0

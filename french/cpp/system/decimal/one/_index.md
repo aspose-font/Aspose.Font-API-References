@@ -1,6 +1,6 @@
 ---
 title: "Champ System::Decimal::One"
-linktitle: "Un"
+linktitle: "One"
 second_title: "Aspose.Font pour C++"
 description: "Champ System::Decimal::One. Représente le nombre 1 en C++."
 type: docs

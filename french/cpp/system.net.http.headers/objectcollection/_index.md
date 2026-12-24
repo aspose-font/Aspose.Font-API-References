@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ObjectCollection class"
+title: "System::Net::Http::Headers::ObjectCollection classe"
 linktitle: "ObjectCollection"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::ObjectCollection class. Représente la collection des objets en C++."
+description: "System::Net::Http::Headers::ObjectCollection classe. Représente la collection des objets en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.net.http.headers/objectcollection/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/objectcollection/
 ## ObjectCollection class
 
 
-Représente la collection des objets.
+Représente la collection des objets. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des défauts d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu’argument.
 
 ```cpp
 template<typename T>class ObjectCollection : public System::Collections::ObjectModel::Collection<T>
@@ -19,7 +19,7 @@ template<typename T>class ObjectCollection : public System::Collections::ObjectM
 
 | Paramètre | Description |
 | --- | --- |
-| T | Le type d’objet. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou en utilisant l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument. |
+| T | Le type d’objet. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu’argument. |
 ## Méthodes
 
 | Méthode | Description |

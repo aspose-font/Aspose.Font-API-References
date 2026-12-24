@@ -20,7 +20,7 @@ static void System::IO::File::Move(const String &sourceFileName, const String &d
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | sourceFileName | const String\& | Un fichier à déplacer |
-| destFileName | const String\& | Le nouvel emplacement d’un fichier référencé par **sourceFileName** |
+| destFileName | const String\& | Le nouvel emplacement d'un fichier référencé par **sourceFileName** |
 
 ## Voir aussi
 

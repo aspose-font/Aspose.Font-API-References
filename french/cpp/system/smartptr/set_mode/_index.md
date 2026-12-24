@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::set_Mode méthode"
-linktitle: "définir_Mode"
+title: "Méthode System::SmartPtr::set_Mode"
+linktitle: "set_Mode"
 second_title: "Aspose.Font pour C++"
-description: "System::SmartPtr::set_Mode méthode. Définit le mode du pointeur. Peut modifier les comptes de références de l'objet référencé en C++."
+description: "Méthode System::SmartPtr::set_Mode. Définit le mode du pointeur. Peut modifier les comptes de références de l'objet référencé en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system/smartptr/set_mode/

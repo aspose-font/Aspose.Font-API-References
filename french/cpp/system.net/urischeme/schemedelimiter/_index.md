@@ -2,7 +2,7 @@
 title: "System::Net::UriScheme::SchemeDelimiter champ"
 linktitle: "SchemeDelimiter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::UriScheme::SchemeDelimiter champ. La chaîne qui représente le délimiteur de schéma en C++."
+description: "System::Net::UriScheme::SchemeDelimiter field. La chaîne qui représente le délimiteur de schéma en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/urischeme/schemedelimiter/

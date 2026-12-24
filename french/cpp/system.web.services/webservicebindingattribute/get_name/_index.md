@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::get_Name méthode"
 linktitle: "get_Name"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Name méthode. Obtient le nom du binding en C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_Name méthode. Obtient le nom de la liaison en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.web.services/webservicebindingattribute/get_name/
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceBindingAttribute::get_Name()
 
 ### ReturnValue
 
-Le nom du binding.
+Le nom de la liaison.
 
 ## Voir aussi
 

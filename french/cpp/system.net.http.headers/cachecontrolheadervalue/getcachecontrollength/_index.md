@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength méthode"
 linktitle: "GetCacheControlLength"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength méthode. Convertit une chaîne passée depuis l'index spécifié en une instance de la classe CacheControlHeaderValue en C++."
+description: "Méthode System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength. Convertit une chaîne passée depuis l'index spécifié en une instance de la classe CacheControlHeaderValue en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/getcachecontrollength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/getcachecontrolleng
 ## CacheControlHeaderValue::GetCacheControlLength method
 
 
-Convertit une chaîne passée depuis l'index spécifié en une instance de la classe [CacheControlHeaderValue](../) class.
+Convertit une chaîne passée depuis l'index spécifié en une instance de la classe [CacheControlHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength(String input, int32_t startIndex, System::SharedPtr<CacheControlHeaderValue> storeValue, System::SharedPtr<CacheControlHeaderValue> &parsedValue)
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetCacheCont
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 | storeValue | System::SharedPtr\<CacheControlHeaderValue\> | Une valeur qui doit être ajoutée à l'objet analysé. |
 | parsedValue | System::SharedPtr\<CacheControlHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
@@ -32,7 +32,6 @@ La longueur d'une sous-chaîne analysée, sinon 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ System::ComponentModel::Component::Component()
 ## Remarques
 
 
-Construit l'objet [Component](../).
+Construit un objet [Component](../).
 ## Voir aussi
 
 * Class [Component](../)

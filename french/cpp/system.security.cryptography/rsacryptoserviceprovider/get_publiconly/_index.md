@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly méthode"
-linktitle: "obtenir_PublicOnly"
+linktitle: "get_PublicOnly"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly méthode. Vérifie si seule la clé publique est présente dans l'objet CSP en C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly() 
 
 ### ReturnValue
 
-Vrai si la clé publique est présente et la clé privée ne l'est pas, faux sinon.
+Vrai si la clé publique est présente et que la clé privée ne l’est pas, sinon faux.
 
 ## Voir aussi
 

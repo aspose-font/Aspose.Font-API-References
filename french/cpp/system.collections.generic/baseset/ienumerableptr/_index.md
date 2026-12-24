@@ -1,19 +1,19 @@
 ---
-title: "System::Collections::Generic::BaseSet::IEnumerablePtr typedef"
+title: "typedef System::Collections::Generic::BaseSet::IEnumerablePtr"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::BaseSet::IEnumerablePtr typedef. Pointeur vers l'interface énumérable en C++."
+description: "typedef System::Collections::Generic::BaseSet::IEnumerablePtr. Pointeur d'interface enumerable en C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /fr/cpp/system.collections.generic/baseset/ienumerableptr/
 ---
 ## IEnumerablePtr typedef
 
 
-Pointeur vers l’interface Enumerable.
+Pointeur d'interface Enumerable.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::IEnumerablePtr =  SharedPtr<IEnumerable<T>>
+using System::Collections::Generic::BaseSet< T, SET_T >::IEnumerablePtr = SharedPtr<IEnumerable<T>>
 ```
 
 ## Voir aussi

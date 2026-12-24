@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Cookie::set_Comment"
+title: "System::Net::Cookie::set_Comment méthode"
 linktitle: "set_Comment"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Cookie::set_Comment. Définit la valeur de l'attribut ''Comment'' en C++."
+description: "System::Net::Cookie::set_Comment méthode. Définit la valeur de l'attribut ''Comment'' en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.net/cookie/set_comment/
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Comment(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

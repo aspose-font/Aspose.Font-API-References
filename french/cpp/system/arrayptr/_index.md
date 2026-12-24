@@ -2,18 +2,18 @@
 title: "System::ArrayPtr typedef"
 linktitle: "ArrayPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::ArrayPtr typedef. Alias pour le type ''pointer to array'' en C++."
+description: "System::ArrayPtr typedef. Alias pour le type ''pointeur vers tableau'' en C++."
 type: docs
-weight: 9600
+weight: 10800
 url: /fr/cpp/system/arrayptr/
 ---
 ## ArrayPtr typedef
 
 
-Alias pour le type 'pointer to array'.
+Alias pour le type 'pointeur vers tableau'.
 
 ```cpp
-using System::ArrayPtr =  SmartPtr<Array<T>>
+using System::ArrayPtr = SmartPtr<Array<T>>
 ```
 
 

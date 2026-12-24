@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::MeteredCountService::IncreaseCredit"
+title: "Aspose::Font::MeteredCountService::IncreaseCredit méthode"
 linktitle: "IncreaseCredit"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::MeteredCountService::IncreaseCredit. Augmente le crédit de consommation du client et tente de télécharger en C++."
+description: "Aspose::Font::MeteredCountService::IncreaseCredit méthode. Augmente le crédit de consommation du client, et tente de télécharger en C++."
 type: docs
 weight: 800
 url: /fr/cpp/aspose.font/meteredcountservice/increasecredit/
@@ -39,7 +39,7 @@ void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit, bool isSe
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | crédit | int64_t | crédit augmenté |
-| isSend | bool | si les données sont téléchargées |
+| isSend | bool | si téléchargement des données |
 
 ## Voir aussi
 

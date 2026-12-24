@@ -1,10 +1,10 @@
 ---
-title: "Méthode idx_get de System::Text::StringBuilder"
+title: "System::Text::StringBuilder::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "Méthode idx_get de System::Text::StringBuilder. Obtient le caractère à la position spécifiée en C++."
+description: "System::Text::StringBuilder::idx_get méthode. Obtient le caractère à la position spécifiée en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system.text/stringbuilder/idx_get/
 ---
 ## StringBuilder::idx_get method
@@ -19,7 +19,7 @@ char_t System::Text::StringBuilder::idx_get(int index) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Position dans le builder. |
+| indice | int | Position dans le StringBuilder. |
 
 ### ReturnValue
 

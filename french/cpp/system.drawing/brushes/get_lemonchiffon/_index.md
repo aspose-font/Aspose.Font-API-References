@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_LemonChiffon méthode"
-linktitle: "obtenir_LemonChiffon"
+linktitle: "get_LemonChiffon"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_LemonChiffon méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFFACD en C++."
+description: "System::Drawing::Brushes::get_LemonChiffon méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFFACD en C++."
 type: docs
 weight: 6300
 url: /fr/cpp/system.drawing/brushes/get_lemonchiffon/

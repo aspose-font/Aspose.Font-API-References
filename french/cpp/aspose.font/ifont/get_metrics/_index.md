@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::IFont::get_Metrics méthode"
-linktitle: "obtenir_Métriques"
+linktitle: "get_Metrics"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::IFont::get_Metrics méthode. Obtient les métriques de la police en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifont/get_metrics/
 ## IFont::get_Metrics method
 
 
-Obtient les métriques de la [Font](../../font/).
+Obtient les métriques du [Font](../../font/).
 
 ```cpp
 virtual System::SharedPtr<IFontMetrics> Aspose::Font::IFont::get_Metrics()=0

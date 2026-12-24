@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute méthode. Définit le XmlSchemaAnyAttribute à utiliser pour la valeur de l'attribut en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaSimpleContentExtension::set_AnyAttribute. Définit le XmlSchemaAnyAttribute à utiliser pour la valeur de l'attribut en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentextension/set_anyattribute/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::Clone méthode"
+title: "Méthode System::Globalization::JapaneseCalendar::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Clone de System::Globalization::JapaneseCalendar. Informations RTTI en C++."
+description: "Méthode System::Globalization::JapaneseCalendar::Clone. Informations RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.globalization/japanesecalendar/clone/
@@ -23,7 +23,6 @@ Crée une copie de l'objet actuel et renvoie un pointeur partagé vers celui-ci.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [JapaneseCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

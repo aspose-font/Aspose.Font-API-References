@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Reflection::MemberInfo::ObjectPtr"
+title: "System::Reflection::MemberInfo::ObjectPtr typedef"
 linktitle: "ObjectPtr"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Reflection::MemberInfo::ObjectPtr. Alias pour un pointeur partagé vers Object en C++."
+description: "System::Reflection::MemberInfo::ObjectPtr typedef. Alias pour un pointeur partagé vers Object en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.reflection/memberinfo/objectptr/

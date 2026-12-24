@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetMonth méthode"
 linktitle: "GetMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::KoreanCalendar::GetMonth méthode. Obtient le mois pour le point de temps spécifié en C++."
+description: "System::Globalization::KoreanCalendar::GetMonth méthode. Obtient le mois pour le point temporel spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/koreancalendar/getmonth/

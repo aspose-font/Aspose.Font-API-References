@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache méthode"
 linktitle: "set_NoCache"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache méthode. Définit la valeur qui détermine si le client acceptera une réponse mise en cache en C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_NoCache méthode. Définit la valeur qui détermine si le client acceptera une réponse en cache en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/set_nocache/

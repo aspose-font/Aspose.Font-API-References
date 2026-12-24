@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Collections::IListImplRefType::Remove"
+title: "System::Collections::IListImplRefType::Remove méthode"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Collections::IListImplRefType::Remove. Supprime la première occurrence d'un élément spécifique de la liste en C++."
+description: "System::Collections::IListImplRefType::Remove méthode. Supprime la première occurrence d'un élément spécifique de la liste en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections/ilistimplreftype/remove/

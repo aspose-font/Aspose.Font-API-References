@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_ServerCertificateValidationCallback méthode"
 linktitle: "set_ServerCertificateValidationCallback"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::ServicePointManager::set_ServerCertificateValidationCallback méthode. Définit le rappel qui est utilisé pour valider un certificat de serveur en C++."
+description: "System::Net::ServicePointManager::set_ServerCertificateValidationCallback méthode. Définit le rappel utilisé pour valider un certificat serveur en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.net/servicepointmanager/set_servercertificatevalidationcallback/

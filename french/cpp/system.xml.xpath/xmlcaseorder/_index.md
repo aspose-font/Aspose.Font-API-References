@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XmlCaseOrder enum"
+title: "Énumération System::Xml::XPath::XmlCaseOrder"
 linktitle: "XmlCaseOrder"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XPath::XmlCaseOrder enum. Spécifie l'ordre de tri pour les lettres majuscules et minuscules en C++."
+description: "Énumération System::Xml::XPath::XmlCaseOrder. Spécifie l'ordre de tri pour les lettres majuscules et minuscules en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.xpath/xmlcaseorder/
@@ -20,7 +20,7 @@ enum class XmlCaseOrder
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Ignorer la casse. |
+| None | 0 | Ignorer la casse. |
 | UpperFirst | 1 | Les lettres majuscules sont triées avant les lettres minuscules. |
 | LowerFirst | 2 | Les lettres minuscules sont triées avant les lettres majuscules. |
 

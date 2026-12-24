@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::File::ReadAllText"
+title: "System::IO::File::ReadAllText méthode"
 linktitle: "ReadAllText"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::File::ReadAllText. Lit le contenu du fichier texte spécifié dans un seul objet String en utilisant l'encodage de caractères spécifié en C++."
+description: "Méthode System::IO::File::ReadAllText. Lit le contenu du fichier texte spécifié dans un seul objet String en utilisant le codage de caractères spécifié en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.io/file/readalltext/
@@ -20,7 +20,7 @@ static String System::IO::File::ReadAllText(const String &path, const EncodingPt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | chemin | const String\& | Le chemin du fichier à lire |
-| encoding | const EncodingPtr\& | L'encodage de caractères à utiliser |
+| encoding | const EncodingPtr\& | Le codage des caractères à utiliser |
 
 ### ReturnValue
 

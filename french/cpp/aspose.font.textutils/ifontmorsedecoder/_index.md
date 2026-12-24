@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::IFontMorseDecoder classe"
 linktitle: "IFontMorseDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TextUtils::IFontMorseDecoder class. Déclare la fonctionnalité de décoder le code Morse en glyphes de la police spécifiée en C++."
+description: "Aspose::Font::TextUtils::IFontMorseDecoder classe. Déclare la fonctionnalité de décoder le code Morse en glyphes de la police spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.textutils/ifontmorsedecoder/
@@ -20,8 +20,8 @@ class IFontMorseDecoder : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, System::SharedPtr\<IFont\>, MorseAlphabets, char16_t, char16_t) | Déchiffre le code Morse en glyphes de la police spécifiée. |
-| virtual [Decode](./decode/)(System::String, System::SharedPtr\<IFont\>, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) | Déchiffre le code Morse et dessine le résultat au format PNG. |
+| virtual [Decode](./decode/)(const System::String\&, const System::SharedPtr\<IFont\>\&, MorseAlphabets, char16_t, char16_t) | Déchiffre le code Morse en glyphes de la police spécifiée. |
+| virtual [Decode](./decode/)(const System::String\&, const System::SharedPtr\<IFont\>\&, double, Renderers::RenderingUtils::LineSpacingType, int32_t, int32_t, MorseAlphabets, char16_t, char16_t) | Déchiffre le code Morse et dessine le résultat au format PNG. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

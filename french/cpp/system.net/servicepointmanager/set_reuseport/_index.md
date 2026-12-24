@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/set_reuseport/
 ## ServicePointManager::set_ReusePort method
 
 
-Définit une valeur indiquant si les sockets de connexion de sortie utilisent l’option 'SO_REUSE_UNICASTPORT'.
+Définit une valeur indiquant si les sockets de connexion de sortie utilisent l'option 'SO_REUSE_UNICASTPORT'.
 
 ```cpp
 static void System::Net::ServicePointManager::set_ReusePort(bool value)

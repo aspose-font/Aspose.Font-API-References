@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Init method"
+title: "Méthode System::Array::Init"
 linktitle: "Init"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::Init method. Remplit le tableau représenté par l'objet actuel avec les valeurs du tableau spécifié en C++."
+description: "Méthode System::Array::Init. Remplit le tableau représenté par l'objet actuel avec les valeurs du tableau spécifié en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system/array/init/
@@ -19,7 +19,7 @@ ArrayPtr<T> System::Array<T>::Init(const T inits[])
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| initialisations | const T | Le tableau dont il faut copier les valeurs |
+| inits | const T | Le tableau dont les valeurs sont copiées |
 
 ### ReturnValue
 

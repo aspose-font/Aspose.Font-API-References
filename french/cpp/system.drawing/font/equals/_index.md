@@ -23,7 +23,7 @@ bool System::Drawing::Font::Equals(System::SharedPtr<System::Object> obj) overri
 
 ### ReturnValue
 
-Vrai si l'objet actuel et les objets spécifiés sont identiques, sinon - faux
+Vrai si l'objet actuel et l'objet spécifié sont identiques, sinon - faux
 
 ## Voir aussi
 

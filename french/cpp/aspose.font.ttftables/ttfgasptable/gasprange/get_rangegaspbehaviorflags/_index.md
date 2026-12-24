@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeGaspBehaviorFlags méthode"
 linktitle: "get_RangeGaspBehaviorFlags"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeGaspBehaviorFlags méthode. Indicateurs décrivant le comportement souhaité du rasteriseur en C++."
+description: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::get_RangeGaspBehaviorFlags méthode. Indicateurs décrivant le comportement souhaité du rastériseur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfgasptable/gasprange/get_rangegaspbehaviorflags/

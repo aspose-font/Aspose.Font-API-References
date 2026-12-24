@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchema::get_Elements"
+title: "System::Xml::Schema::XmlSchema::get_Elements méthode"
 linktitle: "get_Elements"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::Schema::XmlSchema::get_Elements. Retourne la valeur post‑compilation du schéma pour tous les éléments du schéma en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschema/get_elements/
 ## XmlSchema::get_Elements method
 
 
-Renvoie la valeur post‑schema‑compilation de tous les éléments du schéma.
+Renvoie la valeur après compilation du schéma pour tous les éléments du schéma.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_Elements()

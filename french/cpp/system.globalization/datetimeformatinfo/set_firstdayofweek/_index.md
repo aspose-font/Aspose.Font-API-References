@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::DateTimeFormatInfo::set_FirstDayOfWeek"
+title: "System::Globalization::DateTimeFormatInfo::set_FirstDayOfWeek méthode"
 linktitle: "set_FirstDayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::DateTimeFormatInfo::set_FirstDayOfWeek. Définit le premier jour de la semaine en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_FirstDayOfWeek method. Définit le premier jour de la semaine en C++."
 type: docs
 weight: 5000
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_firstdayofweek/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_FirstDayOfWeek(DayOfWeek val
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | JourDeLaSemaine | Jour de la semaine. |
+| valeur | DayOfWeek | Jour de la semaine. |
 
 ## Voir aussi
 

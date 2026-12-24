@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize méthode"
-linktitle: "définir_TailleBloc"
+linktitle: "set_BlockSize"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize méthode. Définit la taille du bloc de l'opération cryptographique en C++."
 type: docs

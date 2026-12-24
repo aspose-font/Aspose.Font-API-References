@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Generic::List::set_Capacity"
+title: "System::Collections::Generic::List::set_Capacity method"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Generic::List::set_Capacity. Définit la capacité de la liste en C++."
+description: "System::Collections::Generic::List::set_Capacity method. Définit la capacité de la liste en C++."
 type: docs
 weight: 4300
 url: /fr/cpp/system.collections.generic/list/set_capacity/

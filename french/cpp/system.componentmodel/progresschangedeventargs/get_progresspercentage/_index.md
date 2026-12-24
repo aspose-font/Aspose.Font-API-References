@@ -2,7 +2,7 @@
 title: "System::ComponentModel::ProgressChangedEventArgs::get_ProgressPercentage méthode"
 linktitle: "get_ProgressPercentage"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::ProgressChangedEventArgs::get_ProgressPercentage méthode. Obtient le pourcentage de progression de la tâche asynchrone en C++."
+description: "System::ComponentModel::ProgressChangedEventArgs::get_ProgressPercentage méthode. Obtient le pourcentage d’avancement de la tâche asynchrone en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.componentmodel/progresschangedeventargs/get_progresspercentage/

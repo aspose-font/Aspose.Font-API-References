@@ -1,16 +1,16 @@
 ---
-title: "méthode System::String::Replace"
+title: "Méthode System::String::Replace"
 linktitle: "Remplacer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::Replace. Remplace toutes les occurrences du caractère dans la chaîne en C++."
+description: "Méthode System::String::Replace. Remplace toutes les occurrences d'un caractère dans la chaîne en C++."
 type: docs
-weight: 4000
+weight: 4100
 url: /fr/cpp/system/string/replace/
 ---
 ## String::Replace(char_t, char_t) const method
 
 
-Remplace toutes les occurrences du caractère dans la chaîne.
+Remplace toutes les occurrences d'un caractère dans la chaîne.
 
 ```cpp
 String System::String::Replace(char_t oldValue, char_t newValue) const
@@ -29,13 +29,12 @@ String System::String::Replace(char_t oldValue, char_t newValue) const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Replace(const String\&, const String\&) const method
 
 
-Remplace toutes les occurrences de la recherche dans cette chaîne.
+Remplace toutes les occurrences de lookup dans cette chaîne.
 
 ```cpp
 String System::String::Replace(const String &oldValue, const String &newValue) const
@@ -53,7 +52,6 @@ String System::String::Replace(const String &oldValue, const String &newValue) c
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::set_LingerTime méthode"
+title: "Méthode System::Net::Sockets::LingerOption::set_LingerTime"
 linktitle: "set_LingerTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::LingerOption::set_LingerTime method. Définit un délai d'expiration en secondes en C++."
+description: "Méthode System::Net::Sockets::LingerOption::set_LingerTime. Définit un délai d’attente en secondes en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.sockets/lingeroption/set_lingertime/

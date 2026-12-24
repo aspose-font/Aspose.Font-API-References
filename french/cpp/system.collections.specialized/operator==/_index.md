@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::operator== méthode"
+title: "méthode System::Collections::Specialized::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::operator== méthode. Vérifie si deux objets spécifiés sont égaux en C++."
+description: "Méthode System::Collections::Specialized::operator==. Vérifie si deux objets spécifiés sont égaux en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.specialized/operator==/
@@ -24,7 +24,7 @@ bool System::Collections::Specialized::operator==(BitVector32::Section a, BitVec
 
 ### ReturnValue
 
-true si les objets sont égaux, sinon - false.
+true si égaux, sinon - false.
 
 ## Voir aussi
 

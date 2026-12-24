@@ -2,7 +2,7 @@
 title: "Méthode System::Net::CookieCollection::get_IsOtherVersionSeen"
 linktitle: "get_IsOtherVersionSeen"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::CookieCollection::get_IsOtherVersionSeen. Retourne une valeur indiquant si la collection contient un cookie dont la version n'est pas égale à Cookie::MaxSupportedVersion en C++."
+description: "Méthode System::Net::CookieCollection::get_IsOtherVersionSeen. Retourne une valeur qui indique si la collection contient un cookie dont la version n'est pas égale à Cookie::MaxSupportedVersion en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net/cookiecollection/get_isotherversionseen/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/cookiecollection/get_isotherversionseen/
 ## CookieCollection::get_IsOtherVersionSeen method
 
 
-Retourne une valeur indiquant si la collection contient un cookie dont la version n'est pas égale à [Cookie::MaxSupportedVersion](../../cookie/maxsupportedversion/).
+Retourne une valeur qui indique si la collection contient un cookie dont la version n'est pas égale à [Cookie::MaxSupportedVersion](../../cookie/maxsupportedversion/).
 
 ```cpp
 bool System::Net::CookieCollection::get_IsOtherVersionSeen()

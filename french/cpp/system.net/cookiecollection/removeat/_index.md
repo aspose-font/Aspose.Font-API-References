@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::CookieCollection::RemoveAt"
-linktitle: "SupprimerÀ"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::CookieCollection::RemoveAt. Supprime un cookie à l'index spécifié en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::CookieCollection::RemoveAt(int32_t idx)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idx | int32_t | Un index d'un cookie qui doit être supprimé. |
+| idx | int32_t | Un indice d'un cookie qui doit être supprimé. |
 
 ## Voir aussi
 

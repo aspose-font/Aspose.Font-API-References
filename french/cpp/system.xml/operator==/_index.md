@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::operator== méthode"
+title: "System::Xml::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::operator== méthode. Compare deux objets XmlQualifiedName en C++."
+description: "System::Xml::operator== method. Compare deux objets XmlQualifiedName en C++."
 type: docs
 weight: 7000
 url: /fr/cpp/system.xml/operator==/

@@ -4,7 +4,7 @@ linktitle: "DEFAULT_CODE_PAGE"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::Encoding::DEFAULT_CODE_PAGE champ. Valeur de page de code par défaut en C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /fr/cpp/system.text/encoding/default_code_page/
 ---
 ## DEFAULT_CODE_PAGE field

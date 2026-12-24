@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup méthode"
 linktitle: "set_SubstitutionGroup"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup méthode. Définit le nom d'un élément qui est substitué par cet élément en C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_SubstitutionGroup méthode. Définit le nom d'un élément qui est remplacé par cet élément en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.xml.schema/xmlschemaelement/set_substitutiongroup/

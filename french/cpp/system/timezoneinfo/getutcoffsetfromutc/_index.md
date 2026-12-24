@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/getutcoffsetfromutc/
 ## TimeZoneInfo::GetUtcOffsetFromUtc(DateTime, const TimeZoneInfoPtr\&) method
 
 
-Fonction d'aide interne qui renvoie le décalage UTC pour une date-heure UTC dans un fuseau horaire spécifié. POUR USAGE INTERNE.
+Fonction d'aide interne qui renvoie le décalage UTC pour une date‑heure UTC dans un fuseau horaire spécifié. POUR USAGE INTERNE.
 
 ```cpp
 static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const TimeZoneInfoPtr &zone)
@@ -27,7 +27,7 @@ static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const T
 ## TimeZoneInfo::GetUtcOffsetFromUtc(DateTime, const TimeZoneInfoPtr\&, bool\&, bool\&) method
 
 
-Fonction d'aide interne qui renvoie le décalage UTC pour une date-heure UTC dans un fuseau horaire spécifié. POUR USAGE INTERNE.
+Fonction d'aide interne qui renvoie le décalage UTC pour une date‑heure UTC dans un fuseau horaire spécifié. POUR USAGE INTERNE.
 
 ```cpp
 static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const TimeZoneInfoPtr &zone, bool &is_daylight_savings, bool &is_ambiguous_local_dst)

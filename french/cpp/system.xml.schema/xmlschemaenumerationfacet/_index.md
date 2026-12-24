@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaEnumerationFacet"
+title: "classe System::Xml::Schema::XmlSchemaEnumerationFacet"
 linktitle: "XmlSchemaEnumerationFacet"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::Schema::XmlSchemaEnumerationFacet. Représente la facette enumeration du XML Schema tel que spécifié par le World Wide Web Consortium (W3C). Cette classe spécifie une liste de valeurs valides pour un élément simpleType. La déclaration est contenue dans une déclaration de restriction en C++."
+description: "classe System::Xml::Schema::XmlSchemaEnumerationFacet. Représente la facette d'énumération du XML Schema telle que spécifiée par le World Wide Web Consortium (W3C). Cette classe spécifie une liste de valeurs valides pour un élément simpleType. La déclaration est contenue dans une déclaration de restriction en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml.schema/xmlschemaenumerationfacet/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaenumerationfacet/
 ## XmlSchemaEnumerationFacet class
 
 
-Représente la facette **enumeration** du XML [Schema](../) tel que spécifié par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe spécifie une liste de valeurs valides pour un élément simpleType. La déclaration est contenue dans une déclaration **restriction**.
+Représente la facette **enumeration** du XML [Schema](../) telle que spécifiée par le World Wide [Web](../../system.web/) Consortium (W3C). Cette classe spécifie une liste de valeurs valides pour un élément simpleType. La déclaration est contenue dans une déclaration **restriction**.
 
 ```cpp
 class XmlSchemaEnumerationFacet : public System::Xml::Schema::XmlSchemaFacet
@@ -30,7 +30,7 @@ class XmlSchemaEnumerationFacet : public System::Xml::Schema::XmlSchemaFacet
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

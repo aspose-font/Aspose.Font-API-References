@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil méthode"
-linktitle: "obtenir_IsNil"
+linktitle: "get_IsNil"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil méthode. Renvoie une valeur indiquant si la valeur de ce nœud XML validé est nil en C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_IsNil méthode. Retourne une valeur indiquant si la valeur de ce nœud XML validé est nulle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/ixmlschemainfo/get_isnil/

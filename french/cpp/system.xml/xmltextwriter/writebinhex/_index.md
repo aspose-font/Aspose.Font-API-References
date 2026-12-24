@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlTextWriter::WriteBinHex"
+title: "Méthode System::Xml::XmlTextWriter::WriteBinHex"
 linktitle: "WriteBinHex"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlTextWriter::WriteBinHex. Encode les octets binaires spécifiés en binhex et écrit le texte résultant en C++."
+description: "Méthode System::Xml::XmlTextWriter::WriteBinHex. Encode les octets binaires spécifiés en binhex et écrit le texte résultant en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml/xmltextwriter/writebinhex/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteBinHex(ArrayPtr<uint8_t> buffer, int32_t i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) tableau à encoder. |
+| buffer | ArrayPtr\<uint8_t\> | Tableau de [Byte](../../../system/byte/) à encoder. |
 | indice | int32_t | La position dans le tampon indiquant le début des octets à écrire. |
 | count | int32_t | Le nombre d'octets à écrire. |
 

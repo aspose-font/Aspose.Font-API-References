@@ -1,8 +1,8 @@
 ---
-title: "System::Object::WeakRefAdded méthode"
+title: "Méthode System::Object::WeakRefAdded"
 linktitle: "WeakRefAdded"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Object::WeakRefAdded. Incrémente le compteur de références faibles. Ne doit pas être appelée directement ; utilisez plutôt les pointeurs intelligents ou ThisProtector en C++."
+description: "Méthode System::Object::WeakRefAdded. Incrémente le compteur de références faibles. Ne doit pas être appelée directement ; utilisez plutôt des pointeurs intelligents ou ThisProtector en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system/object/weakrefadded/

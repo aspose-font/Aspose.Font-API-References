@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathItem::ValueAs"
+title: "System::Xml::XPath::XPathItem::ValueAs méthode"
 linktitle: "ValueAs"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathItem::ValueAs. Retourne la valeur de l'élément comme le type spécifié en C++."
+description: "System::Xml::XPath::XPathItem::ValueAs méthode. Retourne la valeur de l'élément comme le type spécifié en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml.xpath/xpathitem/valueas/
@@ -19,16 +19,15 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | Le type auquel retourner la valeur de l'élément. |
+| returnType | const TypeInfo\& | Le type dans lequel retourner la valeur de l'élément. |
 
 ### ReturnValue
 
-La valeur de l'élément au type demandé.
+La valeur de l'élément dans le type demandé.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [XPathItem](../)
 * Namespace [System::Xml::XPath](../../)
@@ -36,7 +35,7 @@ La valeur de l'élément au type demandé.
 ## XPathItem::ValueAs(const TypeInfo\&, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, renvoie la valeur de l'élément au type spécifié en utilisant l'objet [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indiqué pour résoudre les préfixes d'espace de noms.
+Lorsqu'il est remplacé dans une classe dérivée, retourne la valeur de l'élément dans le type spécifié en utilisant l'objet [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indiqué pour résoudre les préfixes d'espace de noms.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo &returnType, SharedPtr<IXmlNamespaceResolver> nsResolver)=0
@@ -45,17 +44,16 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathItem::ValueAs(const TypeInfo 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| returnType | const TypeInfo\& | Le type auquel renvoyer la valeur de l'élément. |
+| returnType | const TypeInfo\& | Le type dans lequel retourner la valeur de l'élément. |
 | nsResolver | SharedPtr\<IXmlNamespaceResolver\> | L'objet [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilisé pour résoudre les préfixes d'espace de noms. |
 
 ### ReturnValue
 
-La valeur de l'élément au type demandé.
+La valeur de l'élément dans le type demandé.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathItem](../)

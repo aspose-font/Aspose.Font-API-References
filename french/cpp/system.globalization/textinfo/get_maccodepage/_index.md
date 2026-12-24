@@ -19,7 +19,7 @@ virtual int System::Globalization::TextInfo::get_MacCodePage() const
 
 ### ReturnValue
 
-ID de la page de code.
+ID de page de code.
 
 ## Voir aussi
 

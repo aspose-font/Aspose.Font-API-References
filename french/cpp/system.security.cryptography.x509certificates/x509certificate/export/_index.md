@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::Export méthode"
 linktitle: "Export"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export method. Exporte l'objet actuel vers un tableau d'octets en utilisant le format spécifié. NON IMPLEMENTÉ en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Export méthode. Exporte l'objet actuel vers un tableau d'octets en utilisant le format spécifié. NON IMPLÉMENTÉ en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/export/
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | content_type | X509ContentType | Spécifie comment formater les données de sortie. |
-| password | const SecureStringPtr\& | Le mot de passe requis pour accéder aux données du certificat. |
+| mot de passe | const SecureStringPtr\& | Le mot de passe requis pour accéder aux données du certificat. |
 
 ### ReturnValue
 
@@ -72,7 +72,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | content_type | X509ContentType | Spécifie comment formater les données de sortie. |
-| password | const String\& | Le mot de passe requis pour accéder aux données du certificat. |
+| mot de passe | const String\& | Le mot de passe requis pour accéder aux données du certificat. |
 
 ### ReturnValue
 

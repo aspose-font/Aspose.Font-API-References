@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::_KeyCollection::virtualizeBeginConstIterator méthode"
+title: "Méthode System::Collections::Generic::_KeyCollection::virtualizeBeginConstIterator"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::_KeyCollection::virtualizeBeginConstIterator méthode. Obtient l'implémentation de l'itérateur const begin pour le conteneur actuel en C++."
+description: "Méthode System::Collections::Generic::_KeyCollection::virtualizeBeginConstIterator. Obtient l'implémentation de l'itérateur const de début pour le conteneur actuel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.generic/_keycollection/virtualizebeginconstiterator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<TKey> * System::Collections::Generic::_
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

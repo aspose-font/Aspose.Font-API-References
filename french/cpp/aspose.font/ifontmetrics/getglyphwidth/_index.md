@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::GetGlyphWidth method"
+title: "Aspose::Font::IFontMetrics::GetGlyphWidth méthode"
 linktitle: "GetGlyphWidth"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFontMetrics::GetGlyphWidth method. Retourne la largeur du glyphe en C++."
+description: "Aspose::Font::IFontMetrics::GetGlyphWidth méthode. Renvoie la largeur du glyphe en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/aspose.font/ifontmetrics/getglyphwidth/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font/ifontmetrics/getglyphwidth/
 Renvoie la largeur du glyphe.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Identifiant du glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identifiant du glyphe. |
 
 ### ReturnValue
 

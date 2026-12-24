@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Collections::Generic::SortedSetPtr::SortedSetPtr"
+title: "System::Collections::Generic::SortedSetPtr::SortedSetPtr constructeur"
 linktitle: "SortedSetPtr"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Collections::Generic::SortedSetPtr::SortedSetPtr. Constructeur de pointeur nul en C++."
+description: "System::Collections::Generic::SortedSetPtr::SortedSetPtr constructeur. Constructeur de pointeur nul en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.generic/sortedsetptr/sortedsetptr/

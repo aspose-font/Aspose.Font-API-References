@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_CookieContainer méthode"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_CookieContainer méthode. Obtient un conteneur utilisé pour stocker les cookies en C++."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_CookieContainer méthode. Obtient un conteneur qui est utilisé pour stocker les cookies en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services.protocols/httpwebclientprotocol/get_cookiecontainer/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Net::CookieContainer> System::Web::Services::Protocols
 
 ### ReturnValue
 
-Un conteneur utilisé pour stocker les cookies.
+Un conteneur qui est utilisé pour stocker les cookies.
 
 ## Voir aussi
 

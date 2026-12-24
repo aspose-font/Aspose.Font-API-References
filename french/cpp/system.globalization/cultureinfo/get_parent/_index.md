@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::get_Parent"
+title: "System::Globalization::CultureInfo::get_Parent méthode"
 linktitle: "get_Parent"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::get_Parent. Obtient la culture parente en C++."
+description: "System::Globalization::CultureInfo::get_Parent method. Obtient la culture parente en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.globalization/cultureinfo/get_parent/

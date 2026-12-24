@@ -1,8 +1,8 @@
 ---
-title: "System::Version::get_MinorRevision méthode"
+title: "Méthode System::Version::get_MinorRevision"
 linktitle: "get_MinorRevision"
 second_title: "Aspose.Font pour C++"
-description: "System::Version::get_MinorRevision méthode. Retourne la valeur de 16 bits basse du numéro de révision en C++."
+description: "Méthode System::Version::get_MinorRevision. Retourne la valeur de 16 bits basse du numéro de révision en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system/version/get_minorrevision/

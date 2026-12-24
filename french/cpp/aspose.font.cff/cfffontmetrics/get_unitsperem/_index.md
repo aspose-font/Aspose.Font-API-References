@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::get_UnitsPerEM méthode"
+title: "Méthode Aspose::Font::Cff::CffFontMetrics::get_UnitsPerEM"
 linktitle: "get_UnitsPerEM"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Cff::CffFontMetrics::get_UnitsPerEM méthode. Obtient la valeur UnitsPerEM en C++."
+description: "Méthode Aspose::Font::Cff::CffFontMetrics::get_UnitsPerEM. Obtient la valeur UnitsPerEM en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.cff/cfffontmetrics/get_unitsperem/

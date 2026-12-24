@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::GetEra"
+title: "System::Globalization::HebrewCalendar::GetEra méthode"
 linktitle: "GetEra"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::GetEra. Obtient l'ère pour le point temporel spécifié en C++."
+description: "System::Globalization::HebrewCalendar::GetEra méthode. Obtient l'ère pour le point temporel spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.globalization/hebrewcalendar/getera/

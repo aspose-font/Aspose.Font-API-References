@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_FontType méthode"
-linktitle: "obtenir_TypeDePolice"
+title: "Méthode Aspose::Font::Sources::FontDefinition::get_FontType"
+linktitle: "get_FontType"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FontType method. Obtient le type de police en C++."
+description: "Méthode Aspose::Font::Sources::FontDefinition::get_FontType. Obtient le type de police en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.sources/fontdefinition/get_fonttype/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.sources/fontdefinition/get_fonttype/
 ## FontDefinition::get_FontType method
 
 
-Obtient le type [Font](../../../aspose.font/font/).
+Obtient le type de [Font](../../../aspose.font/font/).
 
 ```cpp
 Aspose::Font::FontType Aspose::Font::Sources::FontDefinition::get_FontType() const

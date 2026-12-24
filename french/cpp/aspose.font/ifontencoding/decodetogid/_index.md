@@ -2,7 +2,7 @@
 title: "Méthode Aspose::Font::IFontEncoding::DecodeToGid"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::IFontEncoding::DecodeToGid. Décode un code caractère et renvoie l'identifiant de glyphe. L'identifiant de glyphe est un numéro unique pour un glyphe, qui dépend du type de police. Par exemple : l'identifiant de Type1 est un nom de glyphe, instance de la classe (GlyphStringId). L'identifiant de TTF est un indice entier, instance de la classe (GlyphUInt32Id). Remarque : le code caractère n'est pas nécessairement un unicode. Le code caractère est un indice de caractère dans la « table » d'encodage de la police en C++."
+description: "Méthode Aspose::Font::IFontEncoding::DecodeToGid. Décode un code caractère et renvoie l'identifiant de glyphe. L'identifiant de glyphe est un numéro unique pour un glyphe, dépendant du type de police. Par exemple : l'identifiant de Type1 est un nom de glyphe, instance de la classe (GlyphStringId). L'identifiant de TTF est un indice entier, instance de la classe (GlyphUInt32Id). Remarque : le code caractère n'est pas nécessairement un Unicode. Le code caractère est un indice de caractère dans la \\\"table\\\" d'encodage de la police en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font/ifontencoding/decodetogid/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifontencoding/decodetogid/
 ## IFontEncoding::DecodeToGid method
 
 
-Décode un code caractère et renvoie l'identifiant de glyphe. L'identifiant de glyphe est un numéro unique pour un glyphe, qui dépend du type de police. Par exemple : l'identifiant de [Type1](../../../aspose.font.type1/) est un nom de glyphe, instance de la classe ([GlyphStringId](../)). L'identifiant de TTF est un indice entier, instance de la classe ([GlyphUInt32Id](../)). Remarque : le code caractère n'est pas nécessairement un unicode. Le code caractère est un indice de caractère dans la « table » d'encodage de [Font](../../font/).
+Décode un code caractère et renvoie l'identifiant de glyphe. L'identifiant de glyphe est un numéro unique pour un glyphe, dépendant du type de police. Par exemple : l'identifiant de [Type1](../../../aspose.font.type1/) est un nom de glyphe, instance de la classe ([GlyphStringId](../)). L'identifiant de TTF est un indice entier, instance de la classe ([GlyphUInt32Id](../)). Remarque : le code caractère n'est pas nécessairement un Unicode. Le code caractère est un indice de caractère dans l'encodage de la [Font](../../font/) \"table\".
 
 ```cpp
 virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGid(uint32_t charCode)=0

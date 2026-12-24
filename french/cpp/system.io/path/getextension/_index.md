@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::IO::Path::GetExtension"
+title: "System::IO::Path::GetExtension méthode"
 linktitle: "GetExtension"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::Path::GetExtension méthode. Retourne l'extension du fichier référencé par le chemin spécifié en C++."

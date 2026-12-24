@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ConvertAll method"
+title: "System::Collections::Generic::List::ConvertAll méthode"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::List::ConvertAll method. Crée une liste d'éléments convertis en un type différent en C++."
+description: "System::Collections::Generic::List::ConvertAll méthode. Crée une liste d'éléments convertis en un type différent en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.collections.generic/list/convertall/
@@ -27,12 +27,11 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 ### ReturnValue
 
-Une liste nouvellement créée d'éléments convertis.
+Une nouvelle liste d'éléments convertis.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

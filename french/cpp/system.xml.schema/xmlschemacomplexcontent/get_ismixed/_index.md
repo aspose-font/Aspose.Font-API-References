@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplexcontent/get_ismixed/
 ## XmlSchemaComplexContent::get_IsMixed method
 
 
-Renvoie des informations qui déterminent si le type possède un modèle de contenu mixte.
+Renvoie les informations qui déterminent si le type possède un modèle de contenu mixte.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed()

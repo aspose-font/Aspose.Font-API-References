@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_IsMixed méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaComplexType::get_IsMixed"
 linktitle: "get_IsMixed"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_IsMixed méthode. Retourne les informations qui déterminent si le type complexe possède un modèle de contenu mixte (balises à l'intérieur du contenu) en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaComplexType::get_IsMixed. Retourne l'information qui détermine si le type complexe possède un modèle de contenu mixte (balises à l'intérieur du contenu) en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_ismixed/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_ismixed/
 ## XmlSchemaComplexType::get_IsMixed method
 
 
-Renvoie l'information qui détermine si le type complexe possède un modèle de contenu mixte (balises dans le contenu).
+Renvoie l'information qui détermine si le type complexe possède un modèle de contenu mixte (balises à l'intérieur du contenu).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaComplexType::get_IsMixed() override

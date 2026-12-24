@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CompareInfo::GetSortKey"
+title: "méthode System::Globalization::CompareInfo::GetSortKey"
 linktitle: "GetSortKey"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CompareInfo::GetSortKey. Obtient l'objet SortKey pour la chaîne spécifiée en C++."
+description: "méthode System::Globalization::CompareInfo::GetSortKey. Obtient l'objet SortKey pour la chaîne spécifiée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.globalization/compareinfo/getsortkey/

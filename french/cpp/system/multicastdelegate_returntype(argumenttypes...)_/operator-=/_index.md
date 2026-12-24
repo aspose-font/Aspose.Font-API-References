@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-="
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-= méthode"
 linktitle: "operator-="
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator-=. Supprime le délégué spécifié de la collection de délégués en C++."

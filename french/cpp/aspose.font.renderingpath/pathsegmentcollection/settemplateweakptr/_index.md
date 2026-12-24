@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr méthode"
+title: "Méthode SetTemplateWeakPtr de Aspose::Font::RenderingPath::PathSegmentCollection"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr méthode. Définit le n''th argument de modèle comme un pointeur faible (plutôt que partagé). Permet de changer les pointeurs dans les conteneurs en mode faible en C++."
+description: "Méthode SetTemplateWeakPtr de Aspose::Font::RenderingPath::PathSegmentCollection. Définit le n‑ième argument de modèle comme un pointeur faible (plutôt que partagé). Permet de basculer les pointeurs dans les conteneurs en mode faible en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/

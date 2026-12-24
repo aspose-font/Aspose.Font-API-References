@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_AliceBlue méthode"
-linktitle: "obtenir_AliceBlue"
+linktitle: "get_AliceBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_AliceBlue méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFF0F8FF en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_AliceBlue()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

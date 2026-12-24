@@ -19,7 +19,7 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| schéma | String | Le schéma qui peut être utilisé pour l’autorisation. |
+| scheme | Chaîne | Le schéma qui peut être utilisé pour l’autorisation. |
 
 ## Voir aussi
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| schéma | String | Le schéma qui peut être utilisé pour l’autorisation. |
-| paramètre | String | Les informations d’identification contenant les informations d’authentification. |
+| scheme | Chaîne | Le schéma qui peut être utilisé pour l’autorisation. |
+| parameter | Chaîne | Les informations d’identification contenant les informations d’authentification. |
 
 ## Voir aussi
 

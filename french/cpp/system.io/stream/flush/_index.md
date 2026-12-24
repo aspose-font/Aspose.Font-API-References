@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::Flush méthode"
+title: "System::IO::Stream::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Stream::Flush méthode. Vide les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent en C++."
+description: "System::IO::Stream::Flush method. Vide les tampons de ce flux'' et écrit toutes les données tamponnées dans le stockage sous-jacent en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/stream/flush/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/stream/flush/
 ## Stream::Flush method
 
 
-Efface les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent.
+Vide les tampons de ce flux et écrit toutes les données tamponnées dans le stockage sous-jacent.
 
 ```cpp
 virtual void System::IO::Stream::Flush()=0

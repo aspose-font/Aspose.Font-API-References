@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScriptSid méthode"
 linktitle: "SetPostScriptSid"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScriptSid méthode. Met à jour la valeur SID(string identifier) pour le champ PostScript dans les données CFF Top DICT en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScriptSid méthode. Met à jour la valeur SID(string identifier) du champ PostScript dans les données CFF Top DICT en C++."
 type: docs
 weight: 6600
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setpostscriptsid/

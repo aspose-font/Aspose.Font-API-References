@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::ResolveEntity méthode"
+title: "Méthode System::Xml::XmlNodeReader::ResolveEntity"
 linktitle: "ResolveEntity"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::ResolveEntity méthode. Résout la référence d'entité pour les nœuds EntityReference en C++."
+description: "Méthode System::Xml::XmlNodeReader::ResolveEntity. Résout la référence d'entité pour les nœuds EntityReference en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.xml/xmlnodereader/resolveentity/

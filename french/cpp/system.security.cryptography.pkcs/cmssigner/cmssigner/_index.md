@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner"
+title: "System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner constructeur"
 linktitle: "CmsSigner"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner. Initialise le signataire avec un certificat X509 en C++."
+description: "System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner constructeur. Initialise le signataire avec le certificat X509 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography.pkcs/cmssigner/cmssigner/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography.pkcs/cmssigner/cmssigner/
 ## CmsSigner::CmsSigner constructor
 
 
-Initialise le signataire avec un certificat X509.
+Initialise le signataire avec le certificat X509.
 
 ```cpp
 System::Security::Cryptography::Pkcs::CmsSigner::CmsSigner(const SharedPtr<X509Certificates::X509Certificate2> &certificate)

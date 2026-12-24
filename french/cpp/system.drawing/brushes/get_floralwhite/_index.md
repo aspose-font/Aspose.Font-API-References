@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_FloralWhite méthode"
-linktitle: "obtenir_BlancFloral"
+linktitle: "get_FloralWhite"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_FloralWhite méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFFAF0 en C++."
 type: docs

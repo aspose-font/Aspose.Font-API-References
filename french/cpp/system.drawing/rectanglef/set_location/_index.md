@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::RectangleF::set_Location"
+title: "System::Drawing::RectangleF::set_Location méthode"
 linktitle: "set_Location"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::set_Location. Définit la position du coin supérieur gauche du rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::RectangleF::set_Location méthode. Définit l'emplacement du coin supérieur gauche du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.drawing/rectanglef/set_location/

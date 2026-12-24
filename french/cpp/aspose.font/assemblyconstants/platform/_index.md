@@ -1,5 +1,5 @@
 ---
-title: "Champ Aspose::Font::AssemblyConstants::Platform"
+title: "Aspose::Font::AssemblyConstants::Platform champ"
 linktitle: "Plateforme"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le champ Platform de la classe Aspose::Font::AssemblyConstants en C++."

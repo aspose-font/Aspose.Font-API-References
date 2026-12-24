@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Metafile::GetMetafileHeader méthode"
 linktitle: "GetMetafileHeader"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::Metafile::GetMetafileHeader méthode. Retourne un en-tête associé à l'objet actuel en C++."
+description: "System::Drawing::Imaging::Metafile::GetMetafileHeader méthode. Renvoie un en-tête associé à l'objet actuel en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing.imaging/metafile/getmetafileheader/

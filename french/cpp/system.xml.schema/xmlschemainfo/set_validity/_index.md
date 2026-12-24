@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_Validity(XmlSchemaValidity value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | ValiditéXmlSchema | La valeur à définir. |
+| valeur | XmlSchemaValidity | La valeur à définir. |
 
 ## Voir aussi
 

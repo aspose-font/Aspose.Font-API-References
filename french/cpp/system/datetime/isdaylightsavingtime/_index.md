@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/isdaylightsavingtime/
 ## DateTime::IsDaylightSavingTime method
 
 
-Détermine si la valeur de date et d'heure représentée par l'objet actuel se situe dans la plage de l'heure d'été pour le fuseau horaire actuel.
+Détermine si la valeur de date et d'heure représentée par l'objet actuel se situe dans la période d'heure d'été pour le fuseau horaire actuel.
 
 ```cpp
 bool System::DateTime::IsDaylightSavingTime() const

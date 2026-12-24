@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::ICUEncoding::GetDecoder"
+title: "System::Text::ICUEncoding::GetDecoder méthode"
 linktitle: "GetDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::ICUEncoding::GetDecoder. Obtient un décodeur qui transmet les requêtes à cet objet en C++."
+description: "System::Text::ICUEncoding::GetDecoder méthode. Obtient un décodeur qui transmet les requêtes à cet objet en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.text/icuencoding/getdecoder/

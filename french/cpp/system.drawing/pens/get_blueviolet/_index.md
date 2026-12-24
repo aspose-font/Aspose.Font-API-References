@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_BlueViolet méthode"
-linktitle: "get_BleuViolet"
+title: "méthode System::Drawing::Pens::get_BlueViolet"
+linktitle: "get_BlueViolet"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_BlueViolet méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8A2BE2 en C++."
+description: "Méthode System::Drawing::Pens::get_BlueViolet. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8A2BE2 en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.drawing/pens/get_blueviolet/

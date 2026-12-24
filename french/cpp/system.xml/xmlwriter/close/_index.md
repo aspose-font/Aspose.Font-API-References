@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::Close"
-linktitle: "Fermer"
+title: "System::Xml::XmlWriter::Close méthode"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::Close. Lorsqu'elle est remplacée dans une classe dérivée, ferme ce flux ainsi que le flux sous-jacent en C++."
+description: "System::Xml::XmlWriter::Close méthode. Lorsqu'il est remplacé dans une classe dérivée, ferme ce flux ainsi que le flux sous-jacent en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlwriter/close/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/close/
 ## XmlWriter::Close method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, ferme ce flux ainsi que le flux sous-jacent.
+Lorsqu'elle est remplacée dans une classe dérivée, ferme ce flux ainsi que le flux sous-jacent.
 
 ```cpp
 virtual void System::Xml::XmlWriter::Close()

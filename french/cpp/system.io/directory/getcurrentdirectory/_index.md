@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Directory::GetCurrentDirectory"
+title: "System::IO::Directory::GetCurrentDirectory méthode"
 linktitle: "GetCurrentDirectory"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Directory::GetCurrentDirectory. Retourne le nom complet (chemin inclus) du répertoire actuel en C++."
+description: "System::IO::Directory::GetCurrentDirectory méthode. Retourne le nom complet (y compris le chemin) du répertoire actuel en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.io/directory/getcurrentdirectory/

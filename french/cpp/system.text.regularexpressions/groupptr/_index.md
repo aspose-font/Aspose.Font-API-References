@@ -10,7 +10,7 @@ url: /fr/cpp/system.text.regularexpressions/groupptr/
 ## GroupPtr typedef
 
 
-Pointeur vers le groupe.
+Pointeur vers un groupe.
 
 ```cpp
 typedef SharedPtr< Group > System::Text::RegularExpressions::GroupPtr

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_LocalName méthode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::get_LocalName méthode. Retourne le nom local du nœud actuel en C++."
+description: "System::Xml::XmlNodeReader::get_LocalName méthode. Renvoie le nom local du nœud actuel en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmlnodereader/get_localname/

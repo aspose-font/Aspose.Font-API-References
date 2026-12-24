@@ -1,16 +1,16 @@
 ---
-title: "Classe System::SmartPtrInfo"
+title: "classe System::SmartPtrInfo"
 linktitle: "SmartPtrInfo"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::SmartPtrInfo. Classe de service pour tester et modifier le contenu de SmartPtr''s sans connaître le type final. Utilisée pour la collecte des déchets et la détection des références en boucle, etc. Considérez‑la comme un ''pointeur vers pointeur''. Nous ne pouvons pas utiliser le type de base de SmartPtr''s car il n''en a aucun ; à la place, nous utilisons cette classe ''info'' en C++."
+description: "classe System::SmartPtrInfo. Classe de service pour tester et modifier le contenu de SmartPtr''s sans connaître le type final. Utilisée pour la collecte des déchets et la détection de références cycliques, etc. Considérez‑la comme un ''pointer to pointer''. Nous ne pouvons pas utiliser le type de base de SmartPtr''s car il n'en a pas ; à la place, nous utilisons cette classe ''info'' en C++."
 type: docs
-weight: 5600
+weight: 6500
 url: /fr/cpp/system/smartptrinfo/
 ---
 ## SmartPtrInfo class
 
 
-Classe de service pour tester et modifier le contenu de [SmartPtr](../smartptr/)'s sans connaître le type final. Utilisée pour la collecte des déchets et la détection des références en boucle, etc. Considérez‑la comme un 'pointeur vers pointeur'. Nous ne pouvons pas utiliser le type de base de [SmartPtr](../smartptr/)'s car il n'en a aucun ; à la place, nous utilisons cette classe 'info'.
+Classe de service pour tester et modifier le contenu de [SmartPtr](../smartptr/)'s sans connaître le type final. Utilisée pour la collecte des déchets et la détection de références cycliques, etc. Considérez‑la comme un 'pointer to pointer'. Nous ne pouvons pas utiliser le type de base de [SmartPtr](../smartptr/)'s car il n'en a pas ; à la place, nous utilisons cette classe 'info'.
 
 ```cpp
 class SmartPtrInfo
@@ -28,7 +28,7 @@ class SmartPtrInfo
 | [operator->](./operator-_/)() const | Permet d'appeler les méthodes de [Object](../object/) pointé par le pointeur référencé. |
 | [operator<](./operator_/)(const SmartPtrInfo\&) const | Compare les valeurs des pointeurs référencés par deux objets info. |
 | [SmartPtrInfo](./smartptrinfo/)() | Crée un objet [SmartPtrInfo](./) vide. |
-| explicit [SmartPtrInfo](./smartptrinfo/)(const SmartPtr\<T\>\&) | Crée un objet [SmartPtrInfo](./) avec des informations sur un pointeur intelligent spécifique. |
+| explicit [SmartPtrInfo](./smartptrinfo/)(const SmartPtr\<T\>\&) | Crée l'objet [SmartPtrInfo](./) avec des informations sur un pointeur intelligent spécifique. |
 ## Voir aussi
 
 * Namespace [System](../)

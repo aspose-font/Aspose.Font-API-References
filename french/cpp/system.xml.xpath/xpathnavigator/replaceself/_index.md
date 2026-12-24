@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(String newNode)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| newNode | String | La chaîne de données XML pour le nouveau nœud. |
+| newNode | Chaîne | La chaîne de données XML pour le nouveau nœud. |
 
 ## Voir aussi
 

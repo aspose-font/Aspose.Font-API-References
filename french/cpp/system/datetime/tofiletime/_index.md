@@ -2,7 +2,7 @@
 title: "System::DateTime::ToFileTime méthode"
 linktitle: "ToFileTime"
 second_title: "Aspose.Font pour C++"
-description: "System::DateTime::ToFileTime méthode. Retourne une valeur qui représente la valeur de date et d'heure représentée par l'objet actuel sous forme de temps de fichier en C++."
+description: "System::DateTime::ToFileTime méthode. Retourne une valeur qui représente la valeur de date et d'heure représentée par l'objet actuel sous forme de File time en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system/datetime/tofiletime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/datetime/tofiletime/
 ## DateTime::ToFileTime method
 
 
-Renvoie une valeur qui représente la valeur de date et d'heure représentée par l'objet actuel sous forme de temps de fichier.
+Renvoie une valeur qui représente la valeur de date et d'heure de l'objet actuel sous forme de temps de fichier.
 
 ```cpp
 int64_t System::DateTime::ToFileTime() const

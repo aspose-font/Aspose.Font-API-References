@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::AdjustmentRule::get_DateEnd method"
 linktitle: "get_DateEnd"
 second_title: "Aspose.Font pour C++"
-description: "System::TimeZoneInfo::AdjustmentRule::get_DateEnd method. Retourne un objet DateTime qui représente la date et l'heure auxquelles la règle d'ajustement cesse d'être effective en C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_DateEnd method. Retourne un objet DateTime qui représente la date et l'heure à laquelle la règle d'ajustement cesse d'être effective en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system/timezoneinfo/adjustmentrule/get_dateend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system/timezoneinfo/adjustmentrule/get_dateend/
 ## AdjustmentRule::get_DateEnd method
 
 
-Retourne un objet [DateTime](../../../datetime/) qui représente la date et l'heure auxquelles la règle d'ajustement cesse d'être effective.
+Retourne un objet [DateTime](../../../datetime/) qui représente la date et l'heure à laquelle la règle d'ajustement cesse d'être effective.
 
 ```cpp
 DateTime System::TimeZoneInfo::AdjustmentRule::get_DateEnd() const

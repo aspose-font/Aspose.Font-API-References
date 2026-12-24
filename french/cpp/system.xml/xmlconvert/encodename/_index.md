@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::EncodeName méthode"
 linktitle: "EncodeName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlConvert::EncodeName. Convertit le nom en un nom XML valide en C++."
+description: "System::Xml::XmlConvert::EncodeName méthode. Convertit le nom en un nom XML valide en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlconvert/encodename/
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::EncodeName(const String &name)
 
 ### ReturnValue
 
-Le nom avec tous les caractères invalides remplacés par une chaîne d’échappement.
+Le nom avec tous les caractères invalides remplacés par une chaîne d'échappement.
 
 ## Voir aussi
 

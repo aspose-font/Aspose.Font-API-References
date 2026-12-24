@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::get_Version méthode"
+title: "System::Globalization::CompareInfo::get_Version method"
 linktitle: "get_Version"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CompareInfo::get_Version méthode. Obtient des informations sur la version du tri en C++."
+description: "System::Globalization::CompareInfo::get_Version method. Obtient des informations sur la version de tri en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.globalization/compareinfo/get_version/

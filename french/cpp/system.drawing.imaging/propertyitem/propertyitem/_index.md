@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Drawing::Imaging::PropertyItem::PropertyItem"
+title: "System::Drawing::Imaging::PropertyItem::PropertyItem constructeur"
 linktitle: "PropertyItem"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::Imaging::PropertyItem::PropertyItem. Crée une nouvelle instance de la classe PropertyItem en C++."
+description: "System::Drawing::Imaging::PropertyItem::PropertyItem constructeur. Crée une nouvelle instance de la classe PropertyItem en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/propertyitem/propertyitem/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/propertyitem/propertyitem/
 ## PropertyItem::PropertyItem constructor
 
 
-Construit une nouvelle instance de la classe [PropertyItem](../).
+Crée une nouvelle instance de la classe [PropertyItem](../).
 
 ```cpp
 System::Drawing::Imaging::PropertyItem::PropertyItem()

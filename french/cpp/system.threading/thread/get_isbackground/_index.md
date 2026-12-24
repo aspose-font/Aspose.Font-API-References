@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsBackground()
 
 ### ReturnValue
 
-Vrai si le thread est en arrière-plan, faux sinon.
+True si le thread est en arrière-plan, false sinon.
 
 ## Voir aussi
 

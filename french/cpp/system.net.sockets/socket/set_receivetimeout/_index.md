@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::set_ReceiveTimeout méthode"
-linktitle: "définir_DélaiRéception"
+linktitle: "set_ReceiveTimeout"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::Socket::set_ReceiveTimeout méthode. Définit une période après laquelle un appel ''Receive'' expirera en C++."
 type: docs

@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::FontFamily constructeur"
 linktitle: "FontFamily"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::FontFamily::FontFamily constructor. Construit une nouvelle instance de la classe FontFamily qui représente une famille de polices avec le nom spécifié en C++."
+description: "System::Drawing::FontFamily::FontFamily constructeur. Crée une nouvelle instance de la classe FontFamily qui représente une famille de polices avec le nom spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/fontfamily/fontfamily/
@@ -19,7 +19,7 @@ System::Drawing::FontFamily::FontFamily(const String &name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | const String\& | Un nom de famille de police |
+| nom | const String\& | Un nom de famille de polices |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | const String\& | Un nom de famille de police |
+| nom | const String\& | Un nom de famille de polices |
 | font_collection | const SharedPtr\<Text::FontCollection\>\& | La FontCollection qui contient cette instance. |
 
 ## Voir aussi
@@ -62,7 +62,7 @@ System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| generic_family | Text::GenericFontFamilies | La valeur GenericFontFamilies pour construire le [FontFamily](../). |
+| generic_family | Text::GenericFontFamilies | La valeur GenericFontFamilies à utiliser pour construire le [FontFamily](../). |
 
 ## Voir aussi
 

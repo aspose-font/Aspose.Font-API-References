@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::AsyncCompletedEventArgs::get_Cancelled method"
+title: "Méthode System::ComponentModel::AsyncCompletedEventArgs::get_Cancelled"
 linktitle: "get_Cancelled"
 second_title: "Aspose.Font pour C++"
-description: "System::ComponentModel::AsyncCompletedEventArgs::get_Cancelled method. Obtient une valeur indiquant si une opération asynchrone a été annulée. true si l'opération en arrière-plan a été annulée ; sinon false. La valeur par défaut est false en C++."
+description: "Méthode System::ComponentModel::AsyncCompletedEventArgs::get_Cancelled. Obtient une valeur indiquant si une opération asynchrone a été annulée. true si l'opération en arrière-plan a été annulée ; sinon false. La valeur par défaut est false en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.componentmodel/asynccompletedeventargs/get_cancelled/

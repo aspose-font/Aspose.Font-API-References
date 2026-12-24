@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaValidator::get_SourceUri"
-linktitle: "obtenir_SourceUri"
+title: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri méthode"
+linktitle: "get_SourceUri"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaValidator::get_SourceUri. Renvoie l'URI source du nœud XML en cours de validation en C++."
+description: "System::Xml::Schema::XmlSchemaValidator::get_SourceUri méthode. Retourne l'URI source du nœud XML en cours de validation en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemavalidator/get_sourceuri/

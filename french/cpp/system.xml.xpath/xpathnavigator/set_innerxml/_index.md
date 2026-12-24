@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::set_InnerXml(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

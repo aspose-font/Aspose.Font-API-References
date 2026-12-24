@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSet::RemoveRecursive"
+title: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive méthode"
 linktitle: "RemoveRecursive"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSet::RemoveRecursive. Supprime le schéma du langage de définition XML Schema (XSD) spécifié ainsi que tous les schémas qu'il importe du XmlSchemaSet en C++."
+description: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive méthode. Supprime le schéma du langage de définition XML (XSD) spécifié ainsi que tous les schémas qu'il importe du XmlSchemaSet en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml.schema/xmlschemaset/removerecursive/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/removerecursive/
 ## XmlSchemaSet::RemoveRecursive method
 
 
-Supprime le schéma du langage de définition XML [Schema](../../) (XSD) spécifié ainsi que tous les schémas qu'il importe du [XmlSchemaSet](../).
+Supprime le [Schema](../../) du langage de définition XML (XSD) spécifié ainsi que tous les schémas qu'il importe du [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::RemoveRecursive(const SharedPtr<XmlSchema> &schemaToRemove)

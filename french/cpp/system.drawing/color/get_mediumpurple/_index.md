@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_MediumPurple méthode"
-linktitle: "obtenir_VioletMoyen"
+linktitle: "get_MediumPurple"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::get_MediumPurple. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF9370DB en C++."
+description: "System::Drawing::Color::get_MediumPurple méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF9370DB en C++."
 type: docs
 weight: 10600
 url: /fr/cpp/system.drawing/color/get_mediumpurple/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumPurple()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

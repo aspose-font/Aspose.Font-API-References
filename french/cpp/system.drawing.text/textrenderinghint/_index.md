@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Drawing::Text::TextRenderingHint"
+title: "System::Drawing::Text::TextRenderingHint enum"
 linktitle: "TextRenderingHint"
 second_title: "Aspose.Font pour C++"
-description: "énumération System::Drawing::Text::TextRenderingHint. Spécifie la qualité du rendu du texte en C++."
+description: "System::Drawing::Text::TextRenderingHint enum. Spécifie la qualité du rendu du texte en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.text/textrenderinghint/
@@ -20,12 +20,12 @@ enum class TextRenderingHint
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| SystemDefault | 0 | Glyph avec l'indice de rendu par défaut du système. |
-| SingleBitPerPixelGridFit | 1 | Bitmap Glyph avec hinting. |
-| SingleBitPerPixel | 2 | Bitmap Glyph sans hinting. |
-| AntiAliasGridFit | 3 | Anti-aliasing avec hinting. |
-| AntiAlias | 4 | Bitmap anti-alias Glyph sans hinting. |
-| ClearTypeGridFit | 5 | Bitmap CT Glyph avec hinting. |
+| SystemDefault | 0 | Glyphe avec l'indice de rendu par défaut du système. |
+| SingleBitPerPixelGridFit | 1 | Bitmap de glyphe avec hinting. |
+| SingleBitPerPixel | 2 | Bitmap de glyphe sans hinting. |
+| AntiAliasGridFit | 3 | Anticrénelage avec hinting. |
+| AntiAlias | 4 | Bitmap anti-crénelage de glyphe sans hinting. |
+| ClearTypeGridFit | 5 | Bitmap CT de glyphe avec hinting. |
 
 ## Voir aussi
 

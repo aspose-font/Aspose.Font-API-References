@@ -1,6 +1,6 @@
 ---
-title: "Constructeur Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory"
-linktitle: "FabriqueUtilitairesTexte"
+title: "Aspose::Font::Factories::TextUtilsFactory::TextUtilsFactory constructeur"
+linktitle: "TextUtilsFactory"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur TextUtilsFactory de la classe Aspose::Font::Factories::TextUtilsFactory en C++."
 type: docs

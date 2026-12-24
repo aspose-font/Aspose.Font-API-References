@@ -1,8 +1,8 @@
 ---
-title: "méthode get_SyncRoot de System::Collections::Generic::ICollection"
+title: "Méthode System::Collections::Generic::ICollection::get_SyncRoot"
 linktitle: "get_SyncRoot"
 second_title: "Aspose.Font pour C++"
-description: "méthode get_SyncRoot de System::Collections::Generic::ICollection. Obtient l'objet avec lequel la collection est synchronisée en C++."
+description: "Méthode System::Collections::Generic::ICollection::get_SyncRoot. Obtient l'objet par lequel la collection est synchronisée en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.generic/icollection/get_syncroot/
@@ -19,7 +19,6 @@ SharedPtr<Object> System::Collections::Generic::ICollection<T>::get_SyncRoot() c
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

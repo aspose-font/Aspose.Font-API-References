@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Globalization::TextInfo::ReadOnly"
-linktitle: "Lecture seule"
+linktitle: "ReadOnly"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::TextInfo::ReadOnly. Obtient une version en lecture seule de la culture en C++."
 type: docs

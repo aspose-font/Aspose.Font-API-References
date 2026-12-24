@@ -21,12 +21,12 @@ bool System::Security::Cryptography::operator<(std::nullptr_t, const HashAlgorit
 * Namespace [System::Security::Cryptography](../)
 * Library [Aspose.Font for C++](../../)
 ---
-titre: System::Security::Cryptography::operator> méthode
-titreLien: operator>
+title: System::Security::Cryptography::operator> méthode
+linktitle: operator>
 deuxième_titre: Aspose.Font pour C++
 description: 'Comment utiliser la méthode operator> de la classe en C++.'
-type: documentation
-poids: 7200
+type: docs
+weight: 7200
 url: /cpp/system.security.cryptography/operator_/
 ---
 ## System::Security::Cryptography::operator> method

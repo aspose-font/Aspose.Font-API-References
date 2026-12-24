@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MediumTurquoise méthode"
-linktitle: "obtenir_TurquoiseMoyen"
+linktitle: "get_MediumTurquoise"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MediumTurquoise méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF48D1CC en C++."
 type: docs

@@ -13,7 +13,7 @@ url: /fr/cpp/system.collections.concurrent/concurrentdictionary/thistype/
 Ce type.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType =  ConcurrentDictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType = ConcurrentDictionary<TKey, TValue>
 ```
 
 ## Voir aussi

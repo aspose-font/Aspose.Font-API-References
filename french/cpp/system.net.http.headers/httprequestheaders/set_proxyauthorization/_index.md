@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization méthode"
-linktitle: "définir_ProxyAuthorization"
+linktitle: "set_ProxyAuthorization"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization méthode. Définit une valeur de l'en-tête ''Proxy-Authorization'' en C++."
 type: docs

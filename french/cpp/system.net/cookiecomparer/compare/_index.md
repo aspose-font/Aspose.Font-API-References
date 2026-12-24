@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::CookieComparer::Compare"
+title: "System::Net::CookieComparer::Compare méthode"
 linktitle: "Compare"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::CookieComparer::Compare. Compare les objets spécifiés en C++."
+description: "System::Net::CookieComparer::Compare méthode. Compare les objets spécifiés en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/cookiecomparer/compare/
@@ -24,7 +24,7 @@ int System::Net::CookieComparer::Compare(args_type left, args_type right) const 
 
 ### ReturnValue
 
-Valeur négative si **left** est inférieur à **right** ; zéro s'ils sont égaux ; valeur positive si **left** est supérieur à **right**.
+Valeur négative si **left** est inférieur à **right** ; zéro s'ils sont égaux ; valeur positive si **left** est supérieur à **right**.
 
 ## Voir aussi
 

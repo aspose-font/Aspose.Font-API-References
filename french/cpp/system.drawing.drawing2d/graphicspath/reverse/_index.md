@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Drawing2D::GraphicsPath::Reverse"
-linktitle: "Inverser"
+title: "System::Drawing::Drawing2D::GraphicsPath::Reverse méthode"
+linktitle: "Reverse"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Drawing2D::GraphicsPath::Reverse. Inverse l'ordre des points dans le tableau PathPoints de ce GraphicsPath en C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Reverse méthode. Inverse l'ordre des points dans le tableau PathPoints de ce GraphicsPath en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/system.drawing.drawing2d/graphicspath/reverse/

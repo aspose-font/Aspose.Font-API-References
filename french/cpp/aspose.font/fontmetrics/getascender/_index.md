@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::GetAscender method"
+title: "Aspose::Font::FontMetrics::GetAscender méthode"
 linktitle: "GetAscender"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::FontMetrics::GetAscender method. Renvoie l'ascender pour une taille de police spécifique en C++."
+description: "Aspose::Font::FontMetrics::GetAscender méthode. Retourne l'ascender pour une taille de police spécifique en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/aspose.font/fontmetrics/getascender/
@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetAscender(double fontSize) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| fontSize | double | Taille du [Font](../../font/). |
+| fontSize | double | taille du [Font](../../font/). |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::AddSeconds méthode"
-linktitle: "AjouterSecondes"
+linktitle: "AddSeconds"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::AddSeconds méthode. Ajoute des secondes au point temporel en C++."
 type: docs

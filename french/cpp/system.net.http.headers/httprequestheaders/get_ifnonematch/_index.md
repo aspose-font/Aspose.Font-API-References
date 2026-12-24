@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch méthode"
-linktitle: "obtenir_IfNoneMatch"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch method"
+linktitle: "get_IfNoneMatch"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch méthode. Retourne une valeur de l'en-tête ''If-None-Match'' en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfNoneMatch method. Retourne une valeur de l'en-tête ''If-None-Match'' en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_ifnonematch/

@@ -1,5 +1,5 @@
 ---
-title: "constructeur Aspose::Font::Renderers::RenderingUtils::RenderingUtils"
+title: "Constructeur Aspose::Font::Renderers::RenderingUtils::RenderingUtils"
 linktitle: "RenderingUtils"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur RenderingUtils de la classe Aspose::Font::Renderers::RenderingUtils en C++."

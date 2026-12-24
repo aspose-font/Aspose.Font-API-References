@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::Graphics::set_TextContrast"
 linktitle: "set_TextContrast"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::set_TextContrast. NON IMPLEMENTÉE en C++."
+description: "Méthode System::Drawing::Graphics::set_TextContrast. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 8300
 url: /fr/cpp/system.drawing/graphics/set_textcontrast/

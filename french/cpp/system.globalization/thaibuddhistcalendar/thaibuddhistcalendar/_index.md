@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar"
+title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar constructeur"
 linktitle: "ThaiBuddhistCalendar"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar. Constructeur en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistCalendar constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistcalendar/

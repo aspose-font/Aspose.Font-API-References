@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::CryptoStream::Close méthode. Ferme la connexion en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Serialization::IXmlSerializable::ReadXml"
+title: "System::Xml::Serialization::IXmlSerializable::ReadXml méthode"
 linktitle: "ReadXml"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Serialization::IXmlSerializable::ReadXml. Désérialise l'objet à partir de sa représentation XML en C++."
+description: "System::Xml::Serialization::IXmlSerializable::ReadXml méthode. Désérialise l'objet à partir de sa représentation XML en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.serialization/ixmlserializable/readxml/

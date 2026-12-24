@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::RSAKeyValue::set_Key méthode"
-linktitle: "définir_Key"
+linktitle: "set_Key"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_Key de la classe System::Security::Cryptography::Xml::RSAKeyValue en C++."
 type: docs

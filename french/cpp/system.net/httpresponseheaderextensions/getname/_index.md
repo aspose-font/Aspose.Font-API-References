@@ -2,7 +2,7 @@
 title: "System::Net::HttpResponseHeaderExtensions::GetName méthode"
 linktitle: "GetName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpResponseHeaderExtensions::GetName method. Informations RTTI en C++."
+description: "System::Net::HttpResponseHeaderExtensions::GetName méthode. information RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/httpresponseheaderextensions/getname/

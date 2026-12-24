@@ -19,7 +19,7 @@ DSAParameters System::Security::Cryptography::DSACryptoServiceProvider::ExportPa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| include_private_parameters | bool | Indique s'il faut inclure les paramètres de clé privée dans le blob. |
+| include_private_parameters | bool | Indique s'il faut inclure les paramètres de la clé privée dans le blob. |
 
 ### ReturnValue
 

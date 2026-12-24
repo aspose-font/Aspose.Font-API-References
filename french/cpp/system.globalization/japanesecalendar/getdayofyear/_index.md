@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::GetDayOfYear méthode"
+title: "Méthode System::Globalization::JapaneseCalendar::GetDayOfYear"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::JapaneseCalendar::GetDayOfYear méthode. Obtient le jour de l'année pour le point temporel spécifié en C++."
+description: "Méthode System::Globalization::JapaneseCalendar::GetDayOfYear. Obtient le jour de l'année pour le point temporel spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.globalization/japanesecalendar/getdayofyear/

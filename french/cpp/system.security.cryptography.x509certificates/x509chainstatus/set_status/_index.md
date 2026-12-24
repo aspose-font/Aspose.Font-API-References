@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::set_Status méthode"
+title: "méthode set_Status de System::Security::Cryptography::X509Certificates::X509ChainStatus"
 linktitle: "set_Status"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_Status de la classe System::Security::Cryptography::X509Certificates::X509ChainStatus en C++."

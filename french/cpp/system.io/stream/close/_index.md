@@ -1,6 +1,6 @@
 ---
 title: "System::IO::Stream::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::IO::Stream::Close méthode. Ferme le flux en C++."
 type: docs

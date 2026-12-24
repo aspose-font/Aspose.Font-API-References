@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pen::set_DashOffset"
+title: "System::Drawing::Pen::set_DashOffset méthode"
 linktitle: "set_DashOffset"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pen::set_DashOffset. Définit la distance du début d'une ligne au commencement d'un motif de tirets en C++."
+description: "System::Drawing::Pen::set_DashOffset méthode. Définit la distance du début d'une ligne au commencement d'un motif de tirets en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.drawing/pen/set_dashoffset/

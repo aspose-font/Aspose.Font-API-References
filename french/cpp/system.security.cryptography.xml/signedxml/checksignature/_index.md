@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::SignedXml::CheckSignature méthode"
-linktitle: "VerifierSignature"
+linktitle: "CheckSignature"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode CheckSignature de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

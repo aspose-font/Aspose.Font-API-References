@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/ftp/uploadfile/
 ## UploadFile field
 
 
-La représentation sous forme de chaîne de la méthode 'STOR' du FTP.
+La représentation sous forme de chaîne de la méthode 'STOR' de FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::UploadFile

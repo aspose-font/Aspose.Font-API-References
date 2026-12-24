@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm méthode"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm. Obtient l'algorithme utilisé pour créer la signature d'un certificat en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm méthode. Obtient l'algorithme utilisé pour créer la signature d'un certificat en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/get_signaturealgorithm/
@@ -19,7 +19,7 @@ SharedPtr<Oid> System::Security::Cryptography::X509Certificates::X509Certificate
 
 ### ReturnValue
 
-Identifiant de l'algorithme.
+Identifiant d'algorithme.
 
 ## Voir aussi
 

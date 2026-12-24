@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright méthode"
-linktitle: "définir_Copyright"
+linktitle: "set_Copyright"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright méthode. Obtient/definit Copyright en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright méthode. Obtient/definit le Copyright en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_copyright/
@@ -10,10 +10,10 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_copyright/
 ## TopDictDataProvider::set_Copyright method
 
 
-Obtient/Définit Copyright.
+Obtient/definit Copyright.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Copyright(const System::String &value)
 ```
 
 ## Voir aussi

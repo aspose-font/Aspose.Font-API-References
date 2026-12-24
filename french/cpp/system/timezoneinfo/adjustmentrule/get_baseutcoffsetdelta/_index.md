@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::TimeZoneInfo::AdjustmentRule::get_BaseUtcOffsetDelta"
+title: "System::TimeZoneInfo::AdjustmentRule::get_BaseUtcOffsetDelta méthode"
 linktitle: "get_BaseUtcOffsetDelta"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TimeZoneInfo::AdjustmentRule::get_BaseUtcOffsetDelta. Retourne un delta par rapport au décalage UTC par défaut en C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_BaseUtcOffsetDelta méthode. Retourne un delta par rapport au décalage UTC par défaut en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/timezoneinfo/adjustmentrule/get_baseutcoffsetdelta/

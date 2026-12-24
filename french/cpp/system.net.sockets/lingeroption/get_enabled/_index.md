@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::get_Enabled méthode"
-linktitle: "obtenir_Enabled"
+title: "Méthode System::Net::Sockets::LingerOption::get_Enabled"
+linktitle: "get_Enabled"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::LingerOption::get_Enabled method. Informations RTTI en C++."
+description: "Méthode System::Net::Sockets::LingerOption::get_Enabled. Informations RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.sockets/lingeroption/get_enabled/
@@ -19,11 +19,11 @@ bool System::Net::Sockets::LingerOption::get_Enabled()
 
 ### ReturnValue
 
-Une valeur indiquant si le socket retardera la fermeture afin d'envoyer toutes les données en attente.
+Une valeur qui indique si le socket retardera la fermeture dans le but d'envoyer toutes les données en attente.
 ## Remarques
 
 
-Obtient une valeur indiquant si le socket retardera la fermeture afin d'envoyer toutes les données en attente.
+Obtient une valeur qui indique si le socket retardera la fermeture afin d'envoyer toutes les données en attente.
 ## Voir aussi
 
 * Class [LingerOption](../)

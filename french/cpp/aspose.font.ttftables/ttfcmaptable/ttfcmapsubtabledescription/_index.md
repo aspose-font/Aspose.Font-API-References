@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription classe"
+title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription class"
 linktitle: "TtfCMapSubtableDescription"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription classe. Fournit des informations brèves sur la sous-table CMap en C++."
+description: "Classe Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription. Fournit des informations brèves sur la sous-table CMap en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/

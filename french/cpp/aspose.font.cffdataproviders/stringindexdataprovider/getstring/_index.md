@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString méthode"
 linktitle: "GetString"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString method. Obtient la chaîne à l'index spécifié depuis la structure CFF String INDEX en C++."
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetString méthode. Obtient la chaîne à l'index spécifié depuis la structure CFF String INDEX en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getstring/
@@ -19,11 +19,11 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int32_t | Index de la chaîne, l'index représente le numéro ordinal dans la structure CFF INDEX, pas le SID. |
+| indice | int32_t | Index de la chaîne, l'index représente le numéro ordinal dans la structure CFF INDEX, pas le SID |
 
 ### ReturnValue
 
-String
+Chaîne
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::IComponent class"
+title: "classe System::ComponentModel::IComponent"
 linktitle: "IComponent"
 second_title: "Aspose.Font pour C++"
-description: "classe System::ComponentModel::IComponent. Classe factice pour le code utilisant IComponent afin de compiler après traduction. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::ComponentModel::IComponent. Classe factice pour le code utilisant IComponent afin de compiler après traduction. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.componentmodel/icomponent/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.componentmodel/icomponent/
 ## IComponent class
 
 
-Classe factice pour le code utilisant IComponent afin de compiler après traduction. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
+Classe factice pour le code utilisant IComponent afin de compiler après traduction. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class IComponent : public virtual System::Object

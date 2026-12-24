@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontMetrics::get_FontBBox méthode"
+title: "Méthode Aspose::Font::Cff::CffFontMetrics::get_FontBBox"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Cff::CffFontMetrics::get_FontBBox méthode. Obtient la valeur FontBBox en C++."
+description: "Méthode Aspose::Font::Cff::CffFontMetrics::get_FontBBox. Obtient la valeur FontBBox en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.cff/cfffontmetrics/get_fontbbox/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ICallbackStartEndOperations class"
+title: "Classe Aspose::Font::ICallbackStartEndOperations"
 linktitle: "ICallbackStartEndOperations"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::ICallbackStartEndOperations class. Conçu pour être utilisé dans les scénarios où une logique doit être exécutée avant le début de la méthode et après la fin de la méthode. Les paramètres pour StartCallbackOperation(ICallbackOperationParams) et EndCallbackOperation(ICallbackOperationParams) doivent être définis par les classes qui doivent hériter de l'interface ICallbackOperationParams en C++."
+description: "Classe Aspose::Font::ICallbackStartEndOperations. Conçue pour être utilisée dans des scénarios où une logique doit être exécutée avant le début de la méthode et après la fin de la méthode. Les paramètres pour StartCallbackOperation(ICallbackOperationParams) et EndCallbackOperation(ICallbackOperationParams) doivent être définis par les classes qui doivent hériter de l'interface ICallbackOperationParams en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font/icallbackstartendoperations/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/icallbackstartendoperations/
 ## ICallbackStartEndOperations class
 
 
-Conçu pour être utilisé dans les scénarios où une logique doit être exécutée avant le début de la méthode et après la fin de la méthode. Les paramètres pour [StartCallbackOperation(ICallbackOperationParams)](../) et [EndCallbackOperation(ICallbackOperationParams)](../) doivent être définis par les classes qui doivent hériter de l'interface [ICallbackOperationParams](../icallbackoperationparams/).
+Conçue pour être utilisée dans des scénarios où une logique doit être exécutée avant le début de la méthode et après la fin de la méthode. Les paramètres pour [StartCallbackOperation(ICallbackOperationParams)](../) et [EndCallbackOperation(ICallbackOperationParams)](../) doivent être définis par les classes qui doivent hériter de l'interface [ICallbackOperationParams](../icallbackoperationparams/).
 
 ```cpp
 class ICallbackStartEndOperations : public virtual System::Object
@@ -20,8 +20,8 @@ class ICallbackStartEndOperations : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [EndCallbackOperation](./endcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
-| virtual [StartCallbackOperation](./startcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
+| virtual [EndCallbackOperation](./endcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
+| virtual [StartCallbackOperation](./startcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlNode::set_Value méthode"
+title: "méthode System::Xml::XmlNode::set_Value"
 linktitle: "set_Value"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::set_Value méthode. Définit la valeur du nœud en C++."
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::set_Value(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

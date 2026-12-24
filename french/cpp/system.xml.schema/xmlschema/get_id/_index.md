@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchema::get_Id"
+title: "System::Xml::Schema::XmlSchema::get_Id méthode"
 linktitle: "get_Id"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchema::get_Id. Renvoie l'ID de chaîne en C++."
+description: "System::Xml::Schema::XmlSchema::get_Id méthode. Retourne l’ID de chaîne en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml.schema/xmlschema/get_id/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschema/get_id/
 ## XmlSchema::get_Id method
 
 
-Renvoie l'ID de chaîne.
+Renvoie l'ID sous forme de chaîne.
 
 ```cpp
 String System::Xml::Schema::XmlSchema::get_Id()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchema::get_Id()
 
 ### ReturnValue
 
-L'ID de la chaîne. La valeur par défaut est [String::Empty](../../../system/string/empty/).
+L’ID de la chaîne. La valeur par défaut est [String::Empty](../../../system/string/empty/).
 
 ## Voir aussi
 

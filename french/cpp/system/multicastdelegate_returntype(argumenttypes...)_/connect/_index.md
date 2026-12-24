@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect méthode"
 linktitle: "connecter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect. Ajoute le délégué spécifié à la collection en C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::connect méthode. Ajoute le délégué spécifié à la collection en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system/multicastdelegate_returntype(argumenttypes...)_/connect/
@@ -126,11 +126,38 @@ template<class R,class...> MulticastDelegate & System::MulticastDelegate<ReturnT
 | Paramètre | Description |
 | --- | --- |
 | R | Le type de retour de l'objet fonction à ajouter à la collection |
-| Args | La liste d'arguments de l'objet fonction à ajouter à la collection |
+| Args | La liste des arguments de l'objet fonction à ajouter à la collection |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | f | std::function\<R(Args...)> | L'objet fonction à ajouter à la collection |
+
+### ReturnValue
+
+Une référence à l'objet lui-même
+
+## Voir aussi
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::connect(T\&&) method
+
+
+Ajoute les délégués de l'objet MulticastDelegate temporaire spécifié à la collection de délégués. Permet de connecter le résultat d'un cast au type de délégué de l'événement, par ex. connect(static_cast<Handler>(lambda)), ce qui correspond à la traduction du code C# tel que 'event += ((a, b) => ...)'.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::connect(T &&other)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T | Doit être exactement MulticastDelegate (rvalue uniquement) ; limité afin que les autres appelables résolvent toujours vers [connect(Callback)](./) |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| autre | T\&& | Une instance temporaire de la classe MulticastDelegate à ajouter à la collection de délégués |
 
 ### ReturnValue
 

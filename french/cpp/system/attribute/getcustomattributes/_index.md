@@ -1,8 +1,8 @@
 ---
-title: "System::Attribute::GetCustomAttributes method"
+title: "Méthode System::Attribute::GetCustomAttributes"
 linktitle: "GetCustomAttributes"
 second_title: "Aspose.Font pour C++"
-description: "System::Attribute::GetCustomAttributes method. Renvoie tous les attributs personnalisés appliqués au type spécifié en C++."
+description: "Méthode System::Attribute::GetCustomAttributes. Retourne tous les attributs personnalisés appliqués au type spécifié en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/attribute/getcustomattributes/

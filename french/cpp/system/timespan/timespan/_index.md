@@ -33,7 +33,6 @@ System::TimeSpan::TimeSpan(const TimeSpan &)=default
 ## Voir aussi
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TimeSpan(int, int, int, int, int) constructor
@@ -48,11 +47,11 @@ System::TimeSpan::TimeSpan(int days, int hours, int minutes, int seconds, int mi
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| jours | int | Le nombre de jours dans la composante jours de l'intervalle de temps à représenter par l'instance en cours de construction |
-| heures | int | Le nombre d'heures dans la composante heures de l'intervalle de temps à représenter par l'instance en cours de construction |
-| minutes | int | Le nombre de minutes dans la composante minutes de l'intervalle de temps à représenter par l'instance en cours de construction |
-| secondes | int | Le nombre de secondes dans la composante secondes de l'intervalle de temps à représenter par l'instance en cours de construction |
-| millisecondes | int | Le nombre de millisecondes dans la composante millisecondes de l'intervalle de temps à représenter par l'instance en cours de construction |
+| jours | int | Le nombre de jours dans le composant jours de l'intervalle de temps à représenter par l'instance en cours de construction |
+| heures | int | Le nombre d'heures dans le composant heures de l'intervalle de temps à représenter par l'instance en cours de construction |
+| minutes | int | Le nombre de minutes dans le composant minutes de l'intervalle de temps à représenter par l'instance en cours de construction |
+| secondes | int | Le nombre de secondes dans le composant secondes de l'intervalle de temps à représenter par l'instance en cours de construction |
+| millisecondes | int | Le nombre de millisecondes dans le composant millisecondes de l'intervalle de temps à représenter par l'instance en cours de construction |
 
 ## Voir aussi
 
@@ -71,9 +70,9 @@ System::TimeSpan::TimeSpan(int hours, int minutes, int seconds)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| heures | int | Le nombre d'heures dans la composante heures de l'intervalle de temps à représenter par l'instance en cours de construction |
-| minutes | int | Le nombre de minutes dans la composante minutes de l'intervalle de temps à représenter par l'instance en cours de construction |
-| secondes | int | Le nombre de secondes dans la composante secondes de l'intervalle de temps à représenter par l'instance en cours de construction |
+| heures | int | Le nombre d'heures dans le composant heures de l'intervalle de temps à représenter par l'instance en cours de construction |
+| minutes | int | Le nombre de minutes dans le composant minutes de l'intervalle de temps à représenter par l'instance en cours de construction |
+| secondes | int | Le nombre de secondes dans le composant secondes de l'intervalle de temps à représenter par l'instance en cours de construction |
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::get_SigningKeyName méthode"
-linktitle: "obtenir_NomCléSignature"
+title: "méthode System::Security::Cryptography::Xml::SignedXml::get_SigningKeyName"
+linktitle: "get_SigningKeyName"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_SigningKeyName de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

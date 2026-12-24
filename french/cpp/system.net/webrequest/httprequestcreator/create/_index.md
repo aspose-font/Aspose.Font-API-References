@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequest::HttpRequestCreator::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::WebRequest::HttpRequestCreator::Create méthode. Crée une nouvelle instance de la classe WebRequest en utilisant l'URI spécifié en C++."
 type: docs
@@ -23,12 +23,11 @@ System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Creat
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [WebRequest](../../)
 * Class [Uri](../../../../system/uri/)
 * Class [HttpRequestCreator](../)
 * Class [WebRequest](../../)

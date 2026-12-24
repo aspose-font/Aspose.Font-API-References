@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::IO::Stream::get_CanTimeout"
+title: "System::IO::Stream::get_CanTimeout méthode"
 linktitle: "get_CanTimeout"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::IO::Stream::get_CanTimeout. Obtient une valeur qui détermine si le flux actuel peut expirer en C++."
+description: "System::IO::Stream::get_CanTimeout méthode. Obtient une valeur qui détermine si le flux actuel peut expirer en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.io/stream/get_cantimeout/

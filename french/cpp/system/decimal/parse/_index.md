@@ -27,7 +27,6 @@ Une nouvelle instance de la classe [Decimal](../) représentant une valeur équi
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -53,7 +52,6 @@ Une nouvelle instance de la classe [Decimal](../) représentant une valeur équi
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -73,7 +71,7 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | s | const String\& | La représentation sous forme de chaîne d'une valeur décimale à convertir |
-| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** vers un objet [Decimal](../). |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** en un objet [Decimal](../). |
 
 ### ReturnValue
 
@@ -81,7 +79,6 @@ Une nouvelle instance de la classe [Decimal](../) représentant une valeur équi
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Class [Decimal](../)
@@ -100,7 +97,7 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | s | const String\& | La représentation sous forme de chaîne d'une valeur décimale à convertir |
-| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** vers un objet [Decimal](../). |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs d'énumération qui fournit des informations supplémentaires sur **s**, sur les éléments de style pouvant être présents dans **s**, ou sur la conversion de **s** en un objet [Decimal](../). |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Fournisseur de format |
 
 ### ReturnValue
@@ -109,7 +106,6 @@ Une nouvelle instance de la classe [Decimal](../) représentant une valeur équi
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Typedef [SharedPtr](../../sharedptr/)

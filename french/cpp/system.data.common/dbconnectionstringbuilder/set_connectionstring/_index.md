@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::Common::DbConnectionStringBuilder::set_ConnectionString"
+title: "System::Data::Common::DbConnectionStringBuilder::set_ConnectionString méthode"
 linktitle: "set_ConnectionString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::Common::DbConnectionStringBuilder::set_ConnectionString. Définit la chaîne de connexion complète en C++."
+description: "System::Data::Common::DbConnectionStringBuilder::set_ConnectionString méthode. Définit la chaîne de connexion complète en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.data.common/dbconnectionstringbuilder/set_connectionstring/
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbConnectionStringBuilder::set_ConnectionStri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | chaîne de connexion. |
+| valeur | Chaîne | chaîne de connexion. |
 
 ## Voir aussi
 

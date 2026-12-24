@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermission::IsUnrestricted méthode"
+title: "Méthode System::Security::Permissions::SecurityPermission::IsUnrestricted"
 linktitle: "IsUnrestricted"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Permissions::SecurityPermission::IsUnrestricted méthode. Vérifie si la permission est illimitée en C++."
+description: "Méthode System::Security::Permissions::SecurityPermission::IsUnrestricted. Vérifie si l’autorisation est illimitée en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.permissions/securitypermission/isunrestricted/
@@ -19,7 +19,7 @@ bool System::Security::Permissions::SecurityPermission::IsUnrestricted()
 
 ### ReturnValue
 
-Vrai si la permission est illimitée, faux sinon.
+Vrai si l’autorisation est illimitée, faux sinon.
 
 ## Voir aussi
 

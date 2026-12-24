@@ -23,7 +23,7 @@ static String System::IO::Path::GetFullPath(const String &path)
 
 ### ReturnValue
 
-Le chemin absolu faisant référence à la même entité (qui n'a pas besoin d'exister) que **path**
+Le chemin absolu faisant référence à la même entité (qui n'a pas besoin d'exister) comme **path**
 
 ## Voir aussi
 

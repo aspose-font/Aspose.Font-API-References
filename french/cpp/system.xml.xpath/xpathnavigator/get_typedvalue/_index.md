@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XPath::XPathNavigator::get_TypedValue"
-linktitle: "obtenir_ValeurTypée"
+title: "System::Xml::XPath::XPathNavigator::get_TypedValue méthode"
+linktitle: "get_TypedValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XPath::XPathNavigator::get_TypedValue. Retourne le nœud actuel sous forme d'objet encapsulé du type le plus approprié en C++."
+description: "System::Xml::XPath::XPathNavigator::get_TypedValue méthode. Retourne le nœud actuel sous forme d'objet encapsulé du type le plus approprié en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.xml.xpath/xpathnavigator/get_typedvalue/
@@ -24,7 +24,6 @@ Le nœud actuel sous forme d'objet encapsulé du type le plus approprié.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

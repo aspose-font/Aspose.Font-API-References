@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr typedef"
+title: "Typedef System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "Typedef System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemamaxexclusivefacet/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemamaxexclusivefacet/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr =  SharedPtr<XmlSchemaMaxExclusiveFacet>
+using System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr = SharedPtr<XmlSchemaMaxExclusiveFacet>
 ```
 
 ## Voir aussi

@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/idnmapping/set_usestd3asciirules/
 ## IdnMapping::set_UseStd3AsciiRules method
 
 
-Définit le drapeau indiquant si les conventions de nommage standard sont utilisées dans les opérations.
+Définit le drapeau qui indique si les conventions de nommage standard sont utilisées dans les opérations.
 
 ```cpp
 void System::Globalization::IdnMapping::set_UseStd3AsciiRules(bool value)

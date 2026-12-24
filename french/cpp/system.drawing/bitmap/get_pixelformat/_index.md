@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Bitmap::get_PixelFormat"
+title: "System::Drawing::Bitmap::get_PixelFormat méthode"
 linktitle: "get_PixelFormat"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Bitmap::get_PixelFormat. Retourne le format de pixel de l'image représentée par l'objet actuel en C++."
+description: "System::Drawing::Bitmap::get_PixelFormat méthode. Retourne le format de pixel de l'image représentée par l'objet actuel en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing/bitmap/get_pixelformat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/bitmap/get_pixelformat/
 ## Bitmap::get_PixelFormat method
 
 
-Renvoie le format de pixel de l'image représentée par l'objet actuel.
+Renvoie le format de pixel de l’image représentée par l’objet actuel.
 
 ```cpp
 virtual Imaging::PixelFormat System::Drawing::Bitmap::get_PixelFormat() const override

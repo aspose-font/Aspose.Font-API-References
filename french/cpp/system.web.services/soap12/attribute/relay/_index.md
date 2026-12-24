@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap12::Attribute::Relay champ"
-linktitle: "Relais"
+linktitle: "Relay"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap12::Attribute::Relay field. La représentation sous forme de chaîne du nom d'attribut ''relay'' en C++."
+description: "System::Web::Services::Soap12::Attribute::Relay champ. La représentation sous forme de chaîne du nom d'attribut ''relay'' en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.web.services/soap12/attribute/relay/

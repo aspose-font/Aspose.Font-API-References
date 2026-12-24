@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/get_clipbounds/
 ## Graphics::get_ClipBounds method
 
 
-Renvoie un rectangle qui délimite la zone de rognage de la surface représentée par l'objet actuel.
+Renvoie un rectangle qui délimite la zone de découpage de la surface représentée par l'objet actuel.
 
 ```cpp
 RectangleF System::Drawing::Graphics::get_ClipBounds() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement method"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement méthode"
 linktitle: "ValidateElement"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement method. Valide l'élément dans le contexte actuel en C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement méthode. Valide l'élément dans le contexte actuel en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml.schema/xmlschemavalidator/validateelement/
@@ -21,7 +21,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 | --- | --- | --- |
 | localName | const String\& | Le nom local de l'élément à valider. |
 | namespaceUri | const String\& | L'URI d'espace de noms de l'élément à valider. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après une validation réussie du nom de l'élément. Ce paramètre peut être **nullptr**. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après la validation réussie du nom de l'élément. Ce paramètre peut être **nullptr**. |
 
 ## Voir aussi
 
@@ -45,11 +45,11 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 | --- | --- | --- |
 | localName | const String\& | Le nom local de l'élément à valider. |
 | namespaceUri | const String\& | L'URI d'espace de noms de l'élément à valider. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après une validation réussie du nom de l'élément. Ce paramètre peut être **nullptr**. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après la validation réussie du nom de l'élément. Ce paramètre peut être **nullptr**. |
 | xsiType | const String\& | La valeur de l'attribut **xsi:Type** de l'élément. Ce paramètre peut être **nullptr**. |
 | xsiNil | const String\& | La valeur de l'attribut **xsi:Nil** de l'élément. Ce paramètre peut être **nullptr**. |
-| xsiSchemaLocation | const String\& | La valeur d'attribut **xsi:SchemaLocation** de l'élément. Ce paramètre peut être **nullptr**. |
-| xsiNoNamespaceSchemaLocation | const String\& | La valeur d'attribut **xsi:NoNamespaceSchemaLocation** de l'élément. Ce paramètre peut être **nullptr**. |
+| xsiSchemaLocation | const String\& | La valeur de l'attribut **xsi:SchemaLocation** de l'élément. Ce paramètre peut être **nullptr**. |
+| xsiNoNamespaceSchemaLocation | const String\& | La valeur de l'attribut **xsi:NoNamespaceSchemaLocation** de l'élément. Ce paramètre peut être **nullptr**. |
 
 ## Voir aussi
 

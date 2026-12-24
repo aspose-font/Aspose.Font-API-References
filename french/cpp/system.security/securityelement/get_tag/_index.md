@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::SecurityElement::get_Tag"
+title: "System::Security::SecurityElement::get_Tag méthode"
 linktitle: "get_Tag"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::SecurityElement::get_Tag. Obtient le nom de la balise en C++."
+description: "System::Security::SecurityElement::get_Tag méthode. Obtient le nom de la balise en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.security/securityelement/get_tag/

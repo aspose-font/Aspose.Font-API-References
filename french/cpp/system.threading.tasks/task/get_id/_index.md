@@ -1,10 +1,10 @@
 ---
-title: "méthode System::Threading::Tasks::Task::get_Id"
+title: "System::Threading::Tasks::Task::get_Id méthode"
 linktitle: "get_Id"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_Id de la classe System::Threading::Tasks::Task en C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /fr/cpp/system.threading.tasks/task/get_id/
 ---
 ## Task::get_Id method

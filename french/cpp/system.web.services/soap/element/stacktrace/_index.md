@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/element/stacktrace/
 ## StackTrace field
 
 
-La représentation sous forme de chaîne du nom de l'élément 'StackTrace'.
+La représentation sous forme de chaîne du nom d'élément 'StackTrace'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::StackTrace

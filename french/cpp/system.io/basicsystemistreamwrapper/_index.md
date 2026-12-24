@@ -1,8 +1,8 @@
 ---
-title: "Classe System::IO::BasicSystemIStreamWrapper"
+title: "System::IO::BasicSystemIStreamWrapper class"
 linktitle: "BasicSystemIStreamWrapper"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::IO::BasicSystemIStreamWrapper. Représente un wrapper de type std::istream qui utilise BasicSystemIOStreamBuf comme tampon interne en C++."
+description: "System::IO::BasicSystemIStreamWrapper class. Représente un wrapper de type std::istream qui utilise BasicSystemIOStreamBuf comme tampon interne en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/basicsystemistreamwrapper/
@@ -24,7 +24,7 @@ template<typename Elem,typename Traits>class BasicSystemIStreamWrapper : public 
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) | Construit une nouvelle instance de [BasicSystemIStreamWrapper](./). |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(const BasicSystemIStreamWrapper\&) | Constructeur de copie. Supprimé. |
 | [BasicSystemIStreamWrapper](./basicsystemistreamwrapper/)(BasicSystemIStreamWrapper\&&) | Constructeur de déplacement. |
-| [operator=](./operator=/)(const BasicSystemIStreamWrapper\&) | Opérateur d'affectation par copie. Supprimé. |
+| [operator=](./operator=/)(const BasicSystemIStreamWrapper\&) | Opérateur d'affectation de copie. Supprimé. |
 | [operator=](./operator=/)(BasicSystemIStreamWrapper\&&) | Opérateur d'affectation par déplacement. |
 | [swap](./swap/)(BasicSystemIStreamWrapper\&) | Appel à swap *this et **right**, s'ils ne sont pas égaux. |
 ## Typedefs

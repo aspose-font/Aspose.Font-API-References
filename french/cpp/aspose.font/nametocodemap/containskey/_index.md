@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::NameToCodeMap::ContainsKey méthode"
+title: "Méthode Aspose::Font::NameToCodeMap::ContainsKey"
 linktitle: "ContainsKey"
 second_title: "Aspose.Font pour C++"
 description: "Méthode Aspose::Font::NameToCodeMap::ContainsKey. Retourne true si la clé est déjà dans la carte en C++."
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font/nametocodemap/containskey/
 ## NameToCodeMap::ContainsKey method
 
 
-Renvoie true si la clé est déjà dans la map.
+Renvoie true si la clé est déjà présente dans la map.
 
 ```cpp
-bool Aspose::Font::NameToCodeMap::ContainsKey(System::String name)
+bool Aspose::Font::NameToCodeMap::ContainsKey(const System::String &name)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | System::String | Nom du glyphe. |
+| nom | const System::String\& | Nom du glyphe. |
 
 ### ReturnValue
 

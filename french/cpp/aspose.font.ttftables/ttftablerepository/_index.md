@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfTableRepository"
+title: "Aspose::Font::TtfTables::TtfTableRepository classe"
 linktitle: "TtfTableRepository"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfTableRepository. Représente le référentiel des tables TTF en C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository classe. Représente le référentiel des tables TTF en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/aspose.font.ttftables/ttftablerepository/

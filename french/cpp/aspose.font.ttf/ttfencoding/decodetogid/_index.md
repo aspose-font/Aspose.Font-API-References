@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::DecodeToGid méthode"
+title: "Aspose::Font::Ttf::TtfEncoding::DecodeToGid method"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::TtfEncoding::DecodeToGid méthode. L'implémentation DecodeToGlyphId de la police TTF trouve la table Unicode et renvoie l'identifiant du glyphe pour le caractère Unicode. L'identifiant du glyphe est un nombre unique pour un glyphe, qui dépend du type de police. Par exemple : l'identifiant de Type1 est un nom de glyphe, instance de la classe (GlyphStringId). L'identifiant de TTF est un indice entier, instance de la classe (GlyphUInt32Id) en C++."
+description: "Aspose::Font::Ttf::TtfEncoding::DecodeToGid method. L'implémentation DecodeToGlyphId de TTF Font'' trouve la table unicode et renvoie l'identifiant du glyphe pour le caractère unicode. L'identifiant du glyphe est un nombre unique pour un glyphe, qui dépend du type de police. Par exemple : l'id de Type1'' est un nom de glyphe, instance de la classe (GlyphStringId). L'id de TTF'' est un indice entier, instance de la classe (GlyphUInt32Id) en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttf/ttfencoding/decodetogid/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/ttfencoding/decodetogid/
 ## TtfEncoding::DecodeToGid method
 
 
-TTF [Font](../../../aspose.font/font/) implémentation de DecodeToGlyphId trouve la table Unicode et renvoie l'identifiant du glyphe pour le caractère Unicode. L'identifiant du glyphe est un nombre unique pour un glyphe, qui dépend du type de police. Par exemple : l'identifiant de [Type1](../../../aspose.font.type1/) est un nom de glyphe, instance de la classe ([GlyphStringId](../)). L'identifiant de TTF est un indice entier, instance de la classe ([GlyphUInt32Id](../)).
+L'implémentation DecodeToGlyphId de TTF [Font](../../../aspose.font/font/) trouve la table unicode et renvoie l'identifiant du glyphe pour le caractère unicode. L'identifiant du glyphe est un nombre unique pour un glyphe, qui dépend du type de police. Par exemple : l'id de [Type1](../../../aspose.font.type1/) est un nom de glyphe, instance de la classe ([GlyphStringId](../)). L'id de TTF est un indice entier, instance de la classe ([GlyphUInt32Id](../)).
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGid(uint32_t unicode) override

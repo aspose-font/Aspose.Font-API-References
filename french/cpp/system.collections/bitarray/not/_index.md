@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::BitArray::Not méthode"
-linktitle: "Non"
+linktitle: "Not"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::Not méthode. Négatif le BitSet en C++."
+description: "System::Collections::BitArray::Not méthode. Inverse le BitSet en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.collections/bitarray/not/
@@ -19,7 +19,7 @@ BitArrayPtr System::Collections::BitArray::Not()
 
 ### ReturnValue
 
-BitSet négatif.
+BitSet inversé.
 
 ## Voir aussi
 

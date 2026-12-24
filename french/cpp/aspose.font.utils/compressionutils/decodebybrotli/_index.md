@@ -1,8 +1,8 @@
 ---
-title: "méthode Aspose::Font::Utils::CompressionUtils::DecodeByBrotli"
+title: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli méthode"
 linktitle: "DecodeByBrotli"
 second_title: "Aspose.Font pour C++"
-description: "méthode Aspose::Font::Utils::CompressionUtils::DecodeByBrotli. Décompresse le tableau d'octets compressé avec Brotli fourni en C++."
+description: "Aspose::Font::Utils::CompressionUtils::DecodeByBrotli méthode. Décompresse le tableau d'octets compressé avec Brotli fourni en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.utils/compressionutils/decodebybrotli/
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font.utils/compressionutils/decodebybrotli/
 ## CompressionUtils::DecodeByBrotli method
 
 
-Décompresse le tableau d'octets compressé avec Brotli fourni.
+Décompresse le tableau d'octets compressé avec **Brotli** donné.
 
 ```cpp
-static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(System::ArrayPtr<uint8_t> input)
+static System::ArrayPtr<uint8_t> Aspose::Font::Utils::CompressionUtils::DecodeByBrotli(const System::ArrayPtr<uint8_t> &input)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | System::ArrayPtr\<uint8_t\> | Les données compressées. |
+| entrée | const System::ArrayPtr\<uint8_t\>\& | Les données compressées. |
 
 ### ReturnValue
 

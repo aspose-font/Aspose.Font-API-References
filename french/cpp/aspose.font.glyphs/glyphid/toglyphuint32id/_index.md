@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphId::ToGlyphUInt32Id méthode"
+title: "Méthode Aspose::Font::Glyphs::GlyphId::ToGlyphUInt32Id"
 linktitle: "ToGlyphUInt32Id"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Glyphs::GlyphId::ToGlyphUInt32Id méthode. Conversion virtuelle en GlyphUInt32Id. GlyphUInt32Id remplace pour retourner l'instance en C++."
+description: "Méthode Aspose::Font::Glyphs::GlyphId::ToGlyphUInt32Id. Cast virtuel vers GlyphUInt32Id. GlyphUInt32Id surcharge pour retourner l'instance en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.glyphs/glyphid/toglyphuint32id/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyphid/toglyphuint32id/
 ## GlyphId::ToGlyphUInt32Id method
 
 
-Conversion virtuelle en [GlyphUInt32Id](../../glyphuint32id/). [GlyphUInt32Id](../../glyphuint32id/) remplace pour retourner l'instance.
+Cast virtuel vers [GlyphUInt32Id](../../glyphuint32id/). [GlyphUInt32Id](../../glyphuint32id/) surcharge pour retourner l'instance.
 
 ```cpp
 virtual System::SharedPtr<GlyphUInt32Id> Aspose::Font::Glyphs::GlyphId::ToGlyphUInt32Id()

@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToDateTime méthode"
+title: "Méthode System::Runtime::Serialization::IFormatterConverter::ToDateTime"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToDateTime méthode. Convertit une valeur en un DateTime en C++."
+description: "Méthode System::Runtime::Serialization::IFormatterConverter::ToDateTime. Convertit une valeur en DateTime en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.runtime.serialization/iformatterconverter/todatetime/
@@ -29,7 +29,6 @@ La valeur convertie.
 
 * Class [DateTime](../../../system/datetime/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

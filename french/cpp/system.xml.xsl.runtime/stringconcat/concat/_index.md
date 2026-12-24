@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::Runtime::StringConcat::Concat méthode"
+title: "Méthode System::Xml::Xsl::Runtime::StringConcat::Concat"
 linktitle: "Concat"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::Runtime::StringConcat::Concat méthode. Concatène une nouvelle chaîne au résultat en C++."
+description: "Méthode System::Xml::Xsl::Runtime::StringConcat::Concat. Concatène une nouvelle chaîne au résultat en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.xsl.runtime/stringconcat/concat/

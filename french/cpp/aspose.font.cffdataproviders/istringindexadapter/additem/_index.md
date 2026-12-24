@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/istringindexadapter/additem/
 
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem(System::String name)=0
+virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem(const System::String &name)=0
 ```
 
 ## Voir aussi

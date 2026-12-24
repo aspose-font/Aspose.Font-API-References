@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Int32::TryParse"
+title: "System::Int32::TryParse méthode"
 linktitle: "TryParse"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode TryParse de la classe System::Int32 en C++."
@@ -46,7 +46,7 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 ## Int32::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, int32_t\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation textuelle d'un nombre en l'entier signé de 32 bits équivalent en utilisant les informations de formatage fournies et le style de nombre.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier signé 32 bits équivalent en utilisant les informations de formatage fournies et le style numérique.
 
 ```cpp
 static bool System::Int32::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, int32_t &result)
@@ -56,9 +56,9 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | La chaîne à convertir. |
-| styles | Globalization::NumberStyles | Une combinaison bit à bit des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
+| styles | Globalization::NumberStyles | Une combinaison binaire des valeurs de l'énumération NumberStyles qui spécifie le style autorisé de la représentation sous forme de chaîne d'un nombre. |
 | fournisseur | const SharedPtr\<IFormatProvider\>\& | Un pointeur vers un objet qui contient les informations de format de chaîne. |
-| résultat | int32_t\& | La référence à une variable entier signé 32 bits où le résultat de la conversion est placé. |
+| résultat | int32_t\& | La référence à une variable d'entier signé de 32 bits où le résultat de la conversion est placé. |
 
 ### ReturnValue
 
@@ -92,7 +92,7 @@ static bool System::Int32::TryParse(const String &value, Globalization::NumberSt
 ## Int32::TryParse(const String\&, int32_t\&) method
 
 
-Convertit la chaîne spécifiée contenant la représentation textuelle d'un nombre en l'entier signé de 32 bits équivalent.
+Convertit la chaîne spécifiée contenant la représentation sous forme de chaîne d'un nombre en l'entier signé 32 bits équivalent.
 
 ```cpp
 static bool System::Int32::TryParse(const String &value, int32_t &result)
@@ -102,7 +102,7 @@ static bool System::Int32::TryParse(const String &value, int32_t &result)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | La chaîne à convertir. |
-| résultat | int32_t\& | La référence à une variable entier signé 32 bits où le résultat de la conversion est placé. |
+| résultat | int32_t\& | La référence à une variable d'entier signé de 32 bits où le résultat de la conversion est placé. |
 
 ### ReturnValue
 

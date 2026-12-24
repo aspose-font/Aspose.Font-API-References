@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension constructeur"
+title: "constructeur X509Extension de System::Security::Cryptography::X509Certificates::X509Extension"
 linktitle: "X509Extension"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension constructeur. Informations RTTI en C++."
+description: "constructeur X509Extension de System::Security::Cryptography::X509Certificates::X509Extension. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography.x509certificates/x509extension/x509extension/
@@ -20,7 +20,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | encoded_extension | const SharedPtr\<AsnEncodedData\>\& | Données encodées associées au certificat. |
-| critique | bool | Signe de criticité. |
+| critical | bool | Indicateur de criticité. |
 ## Remarques
 
 
@@ -28,7 +28,6 @@ Constructeur.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,7 +45,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | identifiant [Object](../../../system/object/) associé à l'extension. |
 | raw_data | const ByteArrayPtr\& | Données brutes associées au certificat. |
-| critique | bool | Signe de criticité. |
+| critical | bool | Indicateur de criticité. |
 
 ## Voir aussi
 
@@ -70,7 +69,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | --- | --- | --- |
 | oid | const String\& | identifiant [Object](../../../system/object/) associé à l'extension. |
 | raw_data | const ByteArrayPtr\& | Données brutes associées au certificat. |
-| critique | bool | Signe de criticité. |
+| critical | bool | Indicateur de criticité. |
 
 ## Voir aussi
 

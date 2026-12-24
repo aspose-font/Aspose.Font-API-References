@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfposttable/get_maxmemtype42/
 ## TtfPostTable::get_MaxMemType42 method
 
 
-Obtient uint32 maxMemType42 Utilisation mémoire maximale lorsqu'une police TrueType est téléchargée en tant que Type 42 [Font](../../../aspose.font/font/).
+Obtient uint32 maxMemType42 Utilisation mémoire maximale lorsqu'une police TrueType est téléchargée en tant que [Police](../../../aspose.font/font/) Type 42.
 
 ```cpp
 uint32_t Aspose::Font::TtfTables::TtfPostTable::get_MaxMemType42()

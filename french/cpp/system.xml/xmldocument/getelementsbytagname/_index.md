@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlDocument::GetElementsByTagName"
+title: "Méthode System::Xml::XmlDocument::GetElementsByTagName"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlDocument::GetElementsByTagName. Retourne un XmlNodeList contenant une liste de tous les éléments descendants qui correspondent au XmlDocument::get_LocalName et XmlNode::get_NamespaceURI spécifiés en C++."
+description: "Méthode System::Xml::XmlDocument::GetElementsByTagName. Retourne un XmlNodeList contenant la liste de tous les éléments descendants qui correspondent aux XmlDocument::get_LocalName et XmlNode::get_NamespaceURI spécifiés en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.xml/xmldocument/getelementsbytagname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmldocument/getelementsbytagname/
 ## XmlDocument::GetElementsByTagName(String, String) method
 
 
-Retourne un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les éléments descendants qui correspondent aux [XmlDocument::get_LocalName](../get_localname/) et [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) spécifiés.
+Retourne un [XmlNodeList](../../xmlnodelist/) contenant la liste de tous les éléments descendants qui correspondent aux [XmlDocument::get_LocalName](../get_localname/) et [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) spécifiés.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(String localName, String namespaceURI)
@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le LocalName à correspondre. La valeur spéciale **\"*\"** correspond à toutes les balises. |
-| namespaceURI | String | NamespaceURI à correspondre. |
+| localName | Chaîne | Le LocalName à correspondre. La valeur spéciale **\"*\"** correspond à toutes les balises. |
+| namespaceURI | Chaîne | NamespaceURI à correspondre. |
 
 ### ReturnValue
 
-Un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les nœuds correspondants. Si aucun nœud ne correspond aux **localName** et **namespaceURI** spécifiés, la collection retournée sera vide.
+Un [XmlNodeList](../../xmlnodelist/) contenant la liste de tous les nœuds correspondants. Si aucun nœud ne correspond aux **localName** et **namespaceURI** spécifiés, la collection retournée sera vide.
 
 ## Voir aussi
 
@@ -37,7 +37,7 @@ Un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les nœuds corr
 ## XmlDocument::GetElementsByTagName(String) method
 
 
-Retourne un [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les éléments descendants qui correspondent au nom spécifié.
+Retourne un [XmlNodeList](../../xmlnodelist/) contenant la liste de tous les éléments descendants qui correspondent au nom spécifié.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(String name)
@@ -46,11 +46,11 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié à faire correspondre. Il est comparé à la valeur **get_Name** du nœud correspondant. La valeur spéciale **\"*\"** correspond à toutes les balises. |
+| nom | Chaîne | Le nom qualifié à correspondre. Il est comparé à la valeur **get_Name** du nœud correspondant. La valeur spéciale **\"*\"** correspond à toutes les balises. |
 
 ### ReturnValue
 
-Une [XmlNodeList](../../xmlnodelist/) contenant une liste de tous les nœuds correspondants. Si aucun nœud ne correspond à **name**, la collection retournée sera vide.
+Un [XmlNodeList](../../xmlnodelist/) contenant la liste de tous les nœuds correspondants. Si aucun nœud ne correspond au **name**, la collection retournée sera vide.
 
 ## Voir aussi
 

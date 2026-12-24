@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::IfUnmodifiedSince champ"
 linktitle: "IfUnmodifiedSince"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpKnownHeaderNames::IfUnmodifiedSince champ. Le nom d'en-tête ''If-Unmodified-Since'' en C++."
+description: "System::Net::HttpKnownHeaderNames::IfUnmodifiedSince champ. Le nom d'en-tête ''If-Unmodified-SInce'' en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.net/httpknownheadernames/ifunmodifiedsince/

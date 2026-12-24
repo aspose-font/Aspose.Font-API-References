@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::AddYears méthode"
-linktitle: "AjouterAnnées"
+linktitle: "AddYears"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::AddYears méthode. Ajoute des années au point temporel en C++."
 type: docs

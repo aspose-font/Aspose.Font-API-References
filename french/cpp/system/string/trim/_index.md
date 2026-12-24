@@ -1,10 +1,10 @@
 ---
-title: "méthode System::String::Trim"
+title: "Méthode System::String::Trim"
 linktitle: "Trim"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::String::Trim. Supprime tous les caractères d'espace du début et de la fin de la chaîne en C++."
 type: docs
-weight: 5800
+weight: 5900
 url: /fr/cpp/system/string/trim/
 ---
 ## String::Trim() const method
@@ -24,13 +24,12 @@ String System::String::Trim() const
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(char_t) const method
 
 
-Supprime toutes les occurrences du caractère passé du début et de la fin de la chaîne.
+Supprime toutes les occurrences du caractère fourni du début et de la fin de la chaîne.
 
 ```cpp
 String System::String::Trim(char_t ch) const
@@ -48,13 +47,12 @@ Résultat de la suppression.
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(const ArrayPtr\<char_t\>\&) const method
 
 
-Supprime toutes les occurrences des caractères passés du début et de la fin de la chaîne.
+Supprime toutes les occurrences des caractères fournis du début et de la fin de la chaîne.
 
 ```cpp
 String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
@@ -71,7 +69,6 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 ## String::Trim(const String\&) const method
 
 
-Supprime toutes les occurrences des caractères passés du début et de la fin de la chaîne.
+Supprime toutes les occurrences des caractères fournis du début et de la fin de la chaîne.
 
 ```cpp
 String System::String::Trim(const String &anyOf) const
@@ -96,7 +93,6 @@ String System::String::Trim(const String &anyOf) const
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

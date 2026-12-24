@@ -19,15 +19,14 @@ bool System::Decimal::operator==(const Decimal &d) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| d | const Decimal\& | L'objet [Decimal](../) avec lequel comparer l'objet actuel |
+| d | const Decimal\& | L'objet [Decimal](../) à comparer avec l'objet actuel |
 
 ### ReturnValue
 
-Vrai si les valeurs représentées par les objets actuel et spécifié sont égales, sinon - faux
+Vrai si la valeur représentée par les objets actuel et spécifié sont égales, sinon - false
 
 ## Voir aussi
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

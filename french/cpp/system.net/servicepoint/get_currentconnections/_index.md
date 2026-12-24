@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::ServicePoint::get_CurrentConnections"
-linktitle: "obtenir_CurrentConnections"
+linktitle: "get_CurrentConnections"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::ServicePoint::get_CurrentConnections. Retourne un nombre de connexions ouvertes en C++."
 type: docs
@@ -19,7 +19,7 @@ int32_t System::Net::ServicePoint::get_CurrentConnections()
 
 ### ReturnValue
 
-Un nombre de connexions ouvertes.
+Un certain nombre de connexions ouvertes.
 
 ## Voir aussi
 

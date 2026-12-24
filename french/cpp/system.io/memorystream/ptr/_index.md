@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::MemoryStream::Ptr typedef. Un alias pour un pointeur partagé vers lui-même en C++."
+description: "System::IO::MemoryStream::Ptr typedef. Un alias pour un pointeur partagé vers l'objet lui‑même en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.io/memorystream/ptr/

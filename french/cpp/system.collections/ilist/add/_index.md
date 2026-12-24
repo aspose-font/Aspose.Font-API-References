@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IList::Add méthode"
-linktitle: "Add"
+title: "Méthode System::Collections::IList::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::IList::Add méthode. Ajoute l'élément à la fin de la liste en C++."
+description: "Méthode System::Collections::IList::Add. Ajoute l'élément à la fin de la liste en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections/ilist/add/

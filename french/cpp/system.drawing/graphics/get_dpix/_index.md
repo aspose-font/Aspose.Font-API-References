@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::get_DpiX"
+title: "méthode System::Drawing::Graphics::get_DpiX"
 linktitle: "get_DpiX"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::get_DpiX. Retourne la résolution horizontale en C++."
+description: "méthode System::Drawing::Graphics::get_DpiX. Retourne la résolution horizontale en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.drawing/graphics/get_dpix/

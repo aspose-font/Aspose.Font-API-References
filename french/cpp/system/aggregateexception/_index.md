@@ -4,7 +4,7 @@ linktitle: "AggregateException"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::AggregateException en C++."
 type: docs
-weight: 9500
+weight: 10500
 url: /fr/cpp/system/aggregateexception/
 ---
 ## AggregateException typedef
@@ -13,7 +13,7 @@ url: /fr/cpp/system/aggregateexception/
 
 
 ```cpp
-using System::AggregateException =  ExceptionWrapper<Details_AggregateException>
+using System::AggregateException = ExceptionWrapper<Details_AggregateException>
 ```
 
 ## Voir aussi

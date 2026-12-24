@@ -1,8 +1,8 @@
 ---
-title: "méthode System::IO::BinaryWriter::Flush"
+title: "System::IO::BinaryWriter::Flush méthode"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::IO::BinaryWriter::Flush. Vide le flux de sortie en C++."
+description: "System::IO::BinaryWriter::Flush méthode. Vide le flux de sortie en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.io/binarywriter/flush/

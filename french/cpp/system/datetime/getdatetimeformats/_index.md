@@ -2,7 +2,7 @@
 title: "Méthode System::DateTime::GetDateTimeFormats"
 linktitle: "GetDateTimeFormats"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTime::GetDateTimeFormats. Retourne un tableau de chaînes où chaque élément est la représentation sous forme de chaîne de l'objet actuel formaté avec l'un des spécificateurs de format de date et d'heure standard en C++."
+description: "Méthode System::DateTime::GetDateTimeFormats. Retourne un tableau de chaînes où chaque élément est la représentation sous forme de chaîne de l'objet actuel formatée avec l'un des spécificateurs de format de date et d'heure standard en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system/datetime/getdatetimeformats/
@@ -47,7 +47,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
 ## DateTime::GetDateTimeFormats(char_t, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Renvoie un tableau de chaînes où chaque élément est la représentation sous forme de chaîne de l'objet actuel formaté avec le spécificateur de format de date et d'heure standard spécifié et le fournisseur de format.
+Renvoie un tableau de chaînes où chaque élément est la représentation sous forme de chaîne de l'objet actuel formatée avec le spécificateur de format de date et d'heure standard spécifié et le fournisseur de format.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const SharedPtr<IFormatProvider> &provider) const

@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.generic/basedictionary/getvalueordefault/
 ## BaseDictionary::GetValueOrDefault(const key_t\&) const method
 
 
-Renvoie la valeur si trouvée ; sinon **Value()**.
+Renvoie la valeur si trouvée ; sinon **Value()**.
 
 ```cpp
 mapped_t System::Collections::Generic::BaseDictionary<Map>::GetValueOrDefault(const key_t &key) const override
@@ -24,7 +24,7 @@ mapped_t System::Collections::Generic::BaseDictionary<Map>::GetValueOrDefault(co
 ## BaseDictionary::GetValueOrDefault(const key_t\&, const mapped_t\&) const method
 
 
-Renvoie la valeur si trouvée ; sinon **defaultValue**.
+Renvoie la valeur si trouvée ; sinon **defaultValue**.
 
 ```cpp
 mapped_t System::Collections::Generic::BaseDictionary<Map>::GetValueOrDefault(const key_t &key, const mapped_t &defaultValue) const override

@@ -10,7 +10,7 @@ url: /fr/cpp/system/nullable/get_hasvalue/
 ## Nullable::get_HasValue method
 
 
-Détermine si l'objet actuel représente une valeur quelconque.
+Détermine si l'objet actuel représente une valeur.
 
 ```cpp
 bool System::Nullable<T>::get_HasValue() const

@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::get_AMDesignator méthode"
-linktitle: "obtenir_IndicateurAM"
+linktitle: "get_AMDesignator"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::get_AMDesignator méthode. Obtient le désignateur AM en C++."
 type: docs

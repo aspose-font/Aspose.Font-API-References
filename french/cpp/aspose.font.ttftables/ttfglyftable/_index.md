@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfGlyfTable"
+title: "Aspose::Font::TtfTables::TtfGlyfTable classe"
 linktitle: "TtfGlyfTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfGlyfTable. Représente la table \"glyf\" du fichier de police TTF en C++."
+description: "Aspose::Font::TtfTables::TtfGlyfTable classe. Représente la table \"glyf\" du fichier de police TTF en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.ttftables/ttfglyftable/
@@ -22,7 +22,7 @@ class TtfGlyfTable : public Aspose::Font::TtfTables::TtfTableBase
 | --- | --- |
 | virtual [ContainsGlyph](./containsglyph/)(int32_t) | Renvoie true si la table contient un glyphe avec glyphIndex. |
 | static [get_Tag](./get_tag/)() | Obtient le tag de la table. |
-| virtual [GetGlyph](./getglyph/)(uint32_t) | Renvoie un glyphe par glyph index. |
+| virtual [GetGlyph](./getglyph/)(uint32_t) | Renvoie un glyphe par son indice de glyphe. |
 ## Voir aussi
 
 * Class [TtfTableBase](../ttftablebase/)

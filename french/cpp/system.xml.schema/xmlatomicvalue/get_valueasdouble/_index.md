@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble méthode"
-linktitle: "obtenir_ValeurEnDouble"
+linktitle: "get_ValueAsDouble"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble méthode. Retourne la valeur de l'élément XML ou de l'attribut validé en tant que Double en C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble méthode. Retourne la valeur de l'élément ou attribut XML validé'' en tant que Double en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlatomicvalue/get_valueasdouble/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlatomicvalue/get_valueasdouble/
 ## XmlAtomicValue::get_ValueAsDouble method
 
 
-Retourne la valeur de l'élément XML ou de l'attribut validé en tant que [Double](../../../system/double/).
+Retourne la valeur de l'élément ou attribut XML validé en tant que [Double](../../../system/double/).
 
 ```cpp
 double System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble() override
@@ -19,7 +19,7 @@ double System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble() override
 
 ### ReturnValue
 
-La valeur de l'élément XML ou de l'attribut validé en tant que [Double](../../../system/double/).
+La valeur de l'élément ou attribut XML validé en tant que [Double](../../../system/double/).
 
 ## Voir aussi
 

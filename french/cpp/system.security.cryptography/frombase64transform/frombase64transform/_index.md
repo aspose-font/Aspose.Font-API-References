@@ -33,7 +33,7 @@ System::Security::Cryptography::FromBase64Transform::FromBase64Transform(FromBas
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| espaces blancs | FromBase64TransformMode | Spécifie le mode de gestion des espaces blancs |
+| espaces blancs | FromBase64TransformMode | Spécifie si le mode de gestion des espaces blancs |
 
 ## Voir aussi
 

@@ -25,6 +25,5 @@ Le [TaskScheduler](../) associé à la tâche en cours d'exécution.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TaskScheduler](../)
-* Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

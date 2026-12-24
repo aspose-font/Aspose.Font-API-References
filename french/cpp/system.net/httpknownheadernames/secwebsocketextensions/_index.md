@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::SecWebSocketExtensions champ"
-linktitle: "ExtensionsWebSocketSécurisées"
+linktitle: "SecWebSocketExtensions"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::SecWebSocketExtensions champ. Le nom d'en-tête ''Sec-WebSocket-Extensions'' en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::Pen constructeur"
+title: "Constructeur System::Drawing::Pen::Pen"
 linktitle: "Pen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::Pen constructeur. Crée un nouvel objet Pen représentant la couleur spécifiée en C++."
+description: "Constructeur System::Drawing::Pen::Pen. Crée un nouvel objet Pen représentant la couleur spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/pen/pen/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/pen/
 ## Pen::Pen(const Color\&) constructor
 
 
-Construit un nouvel objet [Pen](../) représentant la couleur spécifiée.
+Crée un nouvel objet [Pen](../) représentant la couleur spécifiée.
 
 ```cpp
 System::Drawing::Pen::Pen(const Color &color)
@@ -19,7 +19,7 @@ System::Drawing::Pen::Pen(const Color &color)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| couleur | const Color\& | La couleur du Pen représentée par l'objet en cours de construction. |
+| couleur | const Color\& | La couleur du pen représenté par l'objet en cours de construction |
 
 ## Voir aussi
 
@@ -30,7 +30,7 @@ System::Drawing::Pen::Pen(const Color &color)
 ## Pen::Pen(const Color\&, float) constructor
 
 
-Construit un nouvel objet [Pen](../) représentant la couleur et la largeur spécifiées.
+Crée un nouvel objet [Pen](../) représentant la couleur et la largeur spécifiées.
 
 ```cpp
 System::Drawing::Pen::Pen(const Color &color, float width)
@@ -39,8 +39,8 @@ System::Drawing::Pen::Pen(const Color &color, float width)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| couleur | const Color\& | La couleur du Pen représentée par l'objet en cours de construction. |
-| width | float | La largeur du Pen représentée par l'objet en cours de construction. |
+| couleur | const Color\& | La couleur du pen représenté par l'objet en cours de construction |
+| largeur | float | La largeur du pen représenté par l'objet en cours de construction. |
 
 ## Voir aussi
 
@@ -51,7 +51,7 @@ System::Drawing::Pen::Pen(const Color &color, float width)
 ## Pen::Pen(const SharedPtr\<Brush\>\&) constructor
 
 
-Construit un nouvel objet [Pen](../) et l'initialise avec l'objet [Brush](../../brush/) spécifié.
+Crée un nouvel objet [Pen](../) et l'initialise avec l'objet [Brush](../../brush/) spécifié.
 
 ```cpp
 System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush)
@@ -60,7 +60,7 @@ System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | L'objet [Brush](../../brush/) qui spécifie les propriétés de remplissage du Pen représenté par l'objet en cours de construction. |
+| brush | const SharedPtr\<Brush\>\& | L'objet [Brush](../../brush/) qui spécifie les propriétés de remplissage du pen représenté par l'objet en cours de construction. |
 
 ## Voir aussi
 
@@ -72,7 +72,7 @@ System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush)
 ## Pen::Pen(const SharedPtr\<Brush\>\&, float) constructor
 
 
-Construit un nouvel objet [Pen](../) et l'initialise avec l'objet [Brush](../../brush/) spécifié.
+Crée un nouvel objet [Pen](../) et l'initialise avec l'objet [Brush](../../brush/) spécifié.
 
 ```cpp
 System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush, float width)
@@ -81,8 +81,8 @@ System::Drawing::Pen::Pen(const SharedPtr<Brush> &brush, float width)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | L'objet [Brush](../../brush/) qui spécifie les propriétés de remplissage du Pen représenté par l'objet en cours de construction. |
-| width | float | La largeur du Pen représentée par l'objet en cours de construction. |
+| brush | const SharedPtr\<Brush\>\& | L'objet [Brush](../../brush/) qui spécifie les propriétés de remplissage du pen représenté par l'objet en cours de construction. |
+| largeur | float | La largeur du pen représenté par l'objet en cours de construction. |
 
 ## Voir aussi
 

@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberGroupSizes(const ArrayPt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) de chiffres par groupe, de gauche à droite ; chaque élément doit être compris entre 1 et 9, le dernier peut être 0 ce qui signifie "tout combiner" ; le dernier élément se répète. |
+| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) de chiffres par groupe, de gauche à droite; chaque élément doit être compris entre 1 et 9, le dernier peut être 0 ce qui signifie "tout combiner"; le dernier élément se répète. |
 
 ## Voir aussi
 

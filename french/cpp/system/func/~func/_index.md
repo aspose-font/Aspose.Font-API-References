@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Func::~Func"
+title: "System::Func::~Func méthode"
 linktitle: "~Func"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Func::~Func . Destructeur en C++."
+description: "System::Func::~Func méthode. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system/func/~func/

@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Decimal::ToStringInternal"
+title: "Méthode System::Decimal::ToStringInternal"
 linktitle: "ToStringInternal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Decimal::ToStringInternal. Retourne la représentation sous forme de chaîne de la valeur représentée par l'objet. Pour usage interne en C++."
+description: "Méthode System::Decimal::ToStringInternal. Retourne la représentation sous forme de chaîne de la valeur représentée par l'objet. À usage interne en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system/decimal/tostringinternal/

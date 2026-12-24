@@ -2,7 +2,7 @@
 title: "Méthode System::Web::HttpUtility::HtmlDecode"
 linktitle: "HtmlDecode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Web::HttpUtility::HtmlDecode. Décode le fragment HTML en C++."
+description: "Méthode System::Web::HttpUtility::HtmlDecode. Décode le fragment Html en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web/httputility/htmldecode/
@@ -19,11 +19,11 @@ static String System::Web::HttpUtility::HtmlDecode(const String &str)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment HTML à décoder. |
+| str | const String\& | Fragment Html à décoder. |
 
 ### ReturnValue
 
-Fragment HTML décodé.
+Fragment Html décodé.
 
 ## Voir aussi
 
@@ -43,7 +43,7 @@ static void System::Web::HttpUtility::HtmlDecode(const String &str, const Shared
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| str | const String\& | Fragment HTML à décoder. |
+| str | const String\& | Fragment Html à décoder. |
 | sortie | const SharedPtr\<IO::TextWriter\>\& | Un objet TextWriter pour la sortie. |
 
 ## Voir aussi

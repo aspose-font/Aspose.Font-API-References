@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Orange méthode"
-linktitle: "obtenir_Orange"
+linktitle: "get_Orange"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Orange méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFA500 en C++."
 type: docs

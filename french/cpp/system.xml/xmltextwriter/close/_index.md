@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextWriter::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlTextWriter::Close méthode. Ferme ce flux ainsi que le flux sous-jacent en C++."
 type: docs

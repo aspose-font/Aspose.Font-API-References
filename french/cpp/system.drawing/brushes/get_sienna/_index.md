@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Sienna méthode"
-linktitle: "obtenir_Sienne"
+linktitle: "get_Sienna"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Sienna méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFA0522D en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Round méthode"
-linktitle: "Arrondi"
+title: "Méthode System::Drawing::Point::Round"
+linktitle: "Round"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Point::Round méthode. Construit un objet Point à partir de l'objet PointF spécifié en arrondissant les valeurs des coordonnées X et Y de l'objet PointF à l'entier le plus proche en C++."
+description: "Méthode System::Drawing::Point::Round. Construit un objet Point à partir de l'objet PointF spécifié en arrondissant les valeurs des coordonnées X et Y de l'objet PointF à l'entier le plus proche en C++"
 type: docs
 weight: 1700
 url: /fr/cpp/system.drawing/point/round/
@@ -27,7 +27,6 @@ Un objet [Point](../) construit à partir de **point**
 
 ## Voir aussi
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

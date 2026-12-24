@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetRawBytes méthode"
 linktitle: "GetRawBytes"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetRawBytes method. Obtient tous les octets de la structure CFF INDEX en C++."
+description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::GetRawBytes méthode. Obtient tous les octets de la structure CFF INDEX en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.cffdataproviders/stringindexdataprovider/getrawbytes/

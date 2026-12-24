@@ -1,5 +1,5 @@
 ---
-title: "Constructeur System::Runtime::CompilerServices::ValueTaskAwaiter::ValueTaskAwaiter"
+title: "System::Runtime::CompilerServices::ValueTaskAwaiter::ValueTaskAwaiter constructeur"
 linktitle: "ValueTaskAwaiter"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur ValueTaskAwaiter de la classe System::Runtime::CompilerServices::ValueTaskAwaiter en C++."

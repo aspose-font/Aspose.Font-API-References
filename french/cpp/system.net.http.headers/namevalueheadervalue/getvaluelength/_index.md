@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength méthode"
-linktitle: "ObtenirValueLength"
+title: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength method"
+linktitle: "GetValueLength"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength méthode. Retourne la longueur d'une valeur à partir de l'index spécifié en C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::GetValueLength method. Renvoie la longueur d'une valeur à partir de l'index spécifié en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net.http.headers/namevalueheadervalue/getvaluelength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetValueLength(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 
 ### ReturnValue

@@ -1,5 +1,5 @@
 ---
-title: "constructeur System::Net::SocketAddress::SocketAddress"
+title: "Constructeur System::Net::SocketAddress::SocketAddress"
 linktitle: "SocketAddress"
 second_title: "Aspose.Font pour C++"
 description: "Constructeur System::Net::SocketAddress::SocketAddress. Crée une nouvelle instance en C++."
@@ -40,7 +40,7 @@ System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family, int32_t
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | famille | Sockets::AddressFamily | La famille d'adresses. |
-| taille | int32_t | La taille du tampon sous-jacent. |
+| size | int32_t | La taille du tampon sous-jacent. |
 
 ## Voir aussi
 

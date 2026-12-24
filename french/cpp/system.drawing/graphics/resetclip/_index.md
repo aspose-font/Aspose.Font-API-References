@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::ResetClip méthode"
-linktitle: "RéinitialiserClip"
+title: "System::Drawing::Graphics::ResetClip method"
+linktitle: "ResetClip"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::ResetClip méthode. Réinitialise la région de découpe pour cet objet graphique à une région infinie en C++."
+description: "System::Drawing::Graphics::ResetClip method. Réinitialise la région de découpe pour cet objet graphique à une région infinie en C++."
 type: docs
 weight: 6800
 url: /fr/cpp/system.drawing/graphics/resetclip/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/resetclip/
 ## Graphics::ResetClip method
 
 
-Réinitialise la région de découpage de ce graphique à une région infinie.
+Réinitialise la région de découpage pour ce graphique à une région infinie.
 
 ```cpp
 void System::Drawing::Graphics::ResetClip()

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTime::get_Day"
+title: "System::DateTime::get_Day méthode"
 linktitle: "get_Day"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTime::get_Day. Retourne le numéro ordinal du jour du mois représenté par l'objet actuel en C++."
+description: "System::DateTime::get_Day méthode. Renvoie le numéro ordinal du jour du mois représenté par l'objet actuel en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system/datetime/get_day/

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Point::operator PointF méthode"
-linktitle: "opérateur PointF"
+linktitle: "operator PointF"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Point::operator PointF method. Construit une instance de l'objet PointF et l'initialise avec les valeurs des coordonnées X et Y de l'objet Point actuel en C++."
+description: "System::Drawing::Point::operator PointF méthode. Construit une instance de l'objet PointF et l'initialise avec les valeurs des coordonnées X et Y de l'objet Point actuel en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/point/operatorpointf/

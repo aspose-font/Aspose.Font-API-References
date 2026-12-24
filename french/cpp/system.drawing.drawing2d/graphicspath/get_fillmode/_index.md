@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode méthode"
-linktitle: "obtenir_ModeRemplissage"
+linktitle: "get_FillMode"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode méthode. Retourne le mode de remplissage de l'objet actuel en C++."
 type: docs

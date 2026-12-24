@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptXOffset method"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptXOffset méthode"
 linktitle: "get_YSuperscriptXOffset"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptXOffset méthode. Obtient la valeur YSuperscriptXOffset en C++."

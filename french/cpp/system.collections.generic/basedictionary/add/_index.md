@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::BaseDictionary::Add méthode. Ajoute une paire clé-valeur dans le dictionnaire en C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseDictionary<Map>::Add(const key_t &key, co
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const key_t\& | Clé pour insérer la valeur. |
+| key | const key_t\& | Clé pour insérer la valeur. |
 | valeur | const mapped_t\& | Valeur à insérer. |
 
 ## Voir aussi

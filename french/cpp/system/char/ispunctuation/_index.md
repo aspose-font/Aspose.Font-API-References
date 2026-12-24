@@ -2,7 +2,7 @@
 title: "System::Char::IsPunctuation méthode"
 linktitle: "IsPunctuation"
 second_title: "Aspose.Font pour C++"
-description: "System::Char::IsPunctuation méthode. Détermine si le caractère spécifié est classé comme un caractère de ponctuation en C++."
+description: "System::Char::IsPunctuation method. Détermine si le caractère spécifié est classé comme un caractère de ponctuation en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system/char/ispunctuation/
@@ -23,7 +23,7 @@ static bool System::Char::IsPunctuation(char_t c)
 
 ### ReturnValue
 
-Vrai si le caractère spécifié est un caractère de ponctuation, sinon - false
+Vrai si le caractère spécifié est un caractère de ponctuation, sinon - faux
 
 ## Voir aussi
 
@@ -47,7 +47,7 @@ static bool System::Char::IsPunctuation(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vrai si le caractère à l'index spécifié est un caractère de ponctuation, sinon - false
+Vrai si le caractère à l'index spécifié est un caractère de ponctuation, sinon - faux
 
 ## Voir aussi
 

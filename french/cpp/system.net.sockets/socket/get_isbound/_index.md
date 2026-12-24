@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/socket/get_isbound/
 ## Socket::get_IsBound method
 
 
-Renvoie une valeur indiquant si le socket est lié à un port local spécifique.
+Renvoie une valeur qui indique si le socket est lié à un port local spécifique.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_IsBound()

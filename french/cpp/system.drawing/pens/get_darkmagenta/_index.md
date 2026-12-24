@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_DarkMagenta méthode"
-linktitle: "obtenir_MagentaFoncé"
+linktitle: "get_DarkMagenta"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_DarkMagenta méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8B008B en C++."
 type: docs

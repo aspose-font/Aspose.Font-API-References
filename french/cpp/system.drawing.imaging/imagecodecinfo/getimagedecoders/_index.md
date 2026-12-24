@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders méthode"
-linktitle: "ObtenirDécodeursImage"
+title: "Méthode System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders"
+linktitle: "GetImageDecoders"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders méthode. Retourne un tableau d'objets ImageCodecInfo qui représentent les décodeurs d'images pris en charge en C++."
+description: "Méthode System::Drawing::Imaging::ImageCodecInfo::GetImageDecoders. Retourne un tableau d'objets ImageCodecInfo qui représentent les décodeurs d'images pris en charge en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/imagecodecinfo/getimagedecoders/

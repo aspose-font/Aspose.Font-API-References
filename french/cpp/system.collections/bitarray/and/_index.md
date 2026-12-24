@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::And method"
+title: "System::Collections::BitArray::And méthode"
 linktitle: "And"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::BitArray::And method. Calcule le ''and'' binaire entre deux BitSets en C++."
+description: "System::Collections::BitArray::And méthode. Calcule le ''and'' binaire entre deux BitSets en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections/bitarray/and/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/bitarray/and/
 ## BitArray::And method
 
 
-Calcule le 'and' bit à bit entre deux BitSets.
+Calcule le 'et' bit à bit entre deux BitSets.
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)

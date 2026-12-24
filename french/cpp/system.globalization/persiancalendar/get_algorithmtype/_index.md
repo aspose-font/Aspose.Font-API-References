@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::get_AlgorithmType méthode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::PersianCalendar::get_AlgorithmType méthode. Obtient le type d'algorithme en C++."
+description: "System::Globalization::PersianCalendar::get_AlgorithmType méthode. Récupère le type d'algorithme en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/persiancalendar/get_algorithmtype/

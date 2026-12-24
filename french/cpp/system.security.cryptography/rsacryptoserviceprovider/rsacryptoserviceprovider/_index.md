@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider constructeur"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider. Informations RTTI en C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider constructeur. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/rsacryptoserviceprovider/rsacryptoserviceprovider/
@@ -37,7 +37,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| paramètres | const RSAParameters\& | Paramètres d'algorithme. |
+| paramètres | const RSAParameters\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 
@@ -56,7 +56,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres d'algorithme. |
+| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 
@@ -97,7 +97,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | key_size | int32_t | Taille de la clé en bits. |
-| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres d'algorithme. |
+| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Xml::Serialization::XmlSerializerNamespaces::get_Namespaces"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::get_Namespaces méthode"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_Namespaces de la classe System::Xml::Serialization::XmlSerializerNamespaces en C++."

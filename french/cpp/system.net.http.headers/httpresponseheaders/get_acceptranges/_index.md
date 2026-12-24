@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_AcceptRanges méthode"
-linktitle: "obtenir_AcceptRanges"
+title: "Méthode System::Net::Http::Headers::HttpResponseHeaders::get_AcceptRanges"
+linktitle: "get_AcceptRanges"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_AcceptRanges méthode. Informations RTTI en C++."
+description: "Méthode System::Net::Http::Headers::HttpResponseHeaders::get_AcceptRanges. Informations RTTI en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/get_acceptranges/
@@ -23,7 +23,7 @@ Une valeur de l'en-tête 'Accept-Ranges'.
 ## Remarques
 
 
-Retourne une valeur de l'en-tête 'Accept-Ranges'.
+Renvoie une valeur de l'en-tête 'Accept-Ranges'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

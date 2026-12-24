@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Drawing::Drawing2D::HatchBrush::HatchBrush"
+title: "constructeur System::Drawing::Drawing2D::HatchBrush::HatchBrush"
 linktitle: "HatchBrush"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::Drawing2D::HatchBrush::HatchBrush. Informations RTTI en C++."
+description: "constructeur System::Drawing::Drawing2D::HatchBrush::HatchBrush. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.drawing2d/hatchbrush/hatchbrush/
@@ -19,13 +19,13 @@ System::Drawing::Drawing2D::HatchBrush::HatchBrush(HatchStyle hatch_style, Color
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| style_hachure | StyleHachure | Spécifie le style de hachure de la brosse. |
-| couleur_avant | Couleur | Couleur de premier plan de la brosse |
-| couleur_arrière | Couleur | Couleur d’arrière-plan de la brosse |
+| hatch_style | HatchStyle | Spécifie le style de hachure pour le pinceau |
+| fore_color | Couleur | Couleur de premier plan du pinceau |
+| back_color | Couleur | Couleur d'arrière-plan du pinceau |
 ## Remarques
 
 
-Construit une nouvelle instance de la classe [HatchBrush](../) qui représente une brosse avec le style de hachure, la couleur de premier plan et la couleur d’arrière-plan spécifiés.
+Construit une nouvelle instance de la classe [HatchBrush](../) qui représente un pinceau avec le style de hachure, la couleur de premier plan et la couleur d'arrière-plan spécifiés.
 ## Voir aussi
 
 * Enum [HatchStyle](../../hatchstyle/)

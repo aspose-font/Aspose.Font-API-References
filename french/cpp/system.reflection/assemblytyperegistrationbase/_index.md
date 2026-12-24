@@ -10,7 +10,7 @@ url: /fr/cpp/system.reflection/assemblytyperegistrationbase/
 ## AssemblyTypeRegistrationBase class
 
 
-Type de base pour les singletons afin d'enregistrer le type dans l'assembly en cours d'exécution.
+Type de base pour les singletons qui enregistrent le type dans l'assembly en cours d'exécution.
 
 ```cpp
 class AssemblyTypeRegistrationBase

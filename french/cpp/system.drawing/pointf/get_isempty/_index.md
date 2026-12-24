@@ -19,7 +19,7 @@ bool System::Drawing::PointF::get_IsEmpty() const
 
 ### ReturnValue
 
-Vrai si les coordonnées X et Y représentées par l'objet actuel sont 0 ; sinon - faux
+Vrai si les coordonnées X et Y représentées par l'objet actuel sont à 0 ; sinon - faux
 
 ## Voir aussi
 

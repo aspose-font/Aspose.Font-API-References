@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::ResetTransform méthode"
+title: "Méthode System::Drawing::Pen::ResetTransform"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::ResetTransform méthode. Réinitialise la matrice de transformation de l'objet actuel afin qu'elle devienne une matrice identité en C++."
+description: "Méthode System::Drawing::Pen::ResetTransform. Réinitialise la matrice de transformation de l'objet actuel afin qu'elle devienne une matrice identité en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing/pen/resettransform/

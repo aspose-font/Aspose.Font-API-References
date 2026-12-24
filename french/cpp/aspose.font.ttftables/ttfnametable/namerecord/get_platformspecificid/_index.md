@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId méthode"
-linktitle: "obtenir_IdSpécifiquePlateforme"
+linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId méthode. Identifiant d'encodage spécifique à la plateforme en C++."
 type: docs

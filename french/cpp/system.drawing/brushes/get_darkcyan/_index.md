@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkCyan méthode"
-linktitle: "obtenir_CyanFoncé"
+linktitle: "get_DarkCyan"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkCyan méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF008B8B en C++."
 type: docs

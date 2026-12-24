@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::FindUnicodeTable méthode"
+title: "Méthode Aspose::Font::TtfTables::TtfCMapTable::FindUnicodeTable"
 linktitle: "FindUnicodeTable"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::FindUnicodeTable méthode. Recherche et retourne le CMap unicode. s'il existe un CMap ucs-4 - le retourne en premier ; sinon - retourne tout CMap unicode qu'il peut trouver en C++."
+description: "Méthode Aspose::Font::TtfTables::TtfCMapTable::FindUnicodeTable. Recherche et retourne le CMap Unicode. s'il existe un CMap ucs-4 - le retourne en premier ; sinon - retourne tout CMap Unicode qu'il peut trouver en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.ttftables/ttfcmaptable/findunicodetable/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfcmaptable/findunicodetable/
 ## TtfCMapTable::FindUnicodeTable method
 
 
-Recherche et renvoie la CMap unicode. si une CMap ucs-4 existe - la renvoie en premier ; sinon - renvoie toute CMap unicode qu'elle peut trouver.
+Recherche et renvoie le CMap Unicode. s'il existe un CMap ucs-4 - le renvoie en premier ; sinon - renvoie tout CMap Unicode qu'il peut trouver.
 
 ```cpp
 System::SharedPtr<TtfCMapFormats::TtfCMapFormatBaseTable> Aspose::Font::TtfTables::TtfCMapTable::FindUnicodeTable()

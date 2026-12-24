@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal"
+title: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal method"
 linktitle: "get_KeysInternal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal. Obtient une collection d’enveloppe pour accéder aux clés du dictionnaire en C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal method. Obtient la collection wrapper pour accéder aux clés du dictionnaire en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.concurrent/concurrentdictionary/get_keysinternal/

@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::operator== méthode"
+title: "Méthode System::TypeInfo::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "System::TypeInfo::operator== méthode. Détermine si les objets TypeInfo actuels et spécifiés sont égaux en C++."
+description: "Méthode System::TypeInfo::operator==. Détermine si les objets TypeInfo actuels et spécifiés sont égaux en C++."
 type: docs
-weight: 4800
+weight: 5100
 url: /fr/cpp/system/typeinfo/operator==/
 ---
 ## TypeInfo::operator==(const TypeInfo\&) const method
@@ -19,15 +19,14 @@ bool System::TypeInfo::operator==(const TypeInfo &info) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| info | const TypeInfo\& | L'objet [TypeInfo](../) à comparer |
+| info | const TypeInfo\& | L'objet [TypeInfo](../) à comparer avec |
 
 ### ReturnValue
 
-Vrai si les hachages des objets sont égaux, sinon - faux
+True si les hachages des objets sont égaux, sinon - false
 
 ## Voir aussi
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

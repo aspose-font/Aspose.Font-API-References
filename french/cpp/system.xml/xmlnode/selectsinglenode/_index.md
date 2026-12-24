@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::SelectSingleNode méthode"
-linktitle: "SélectionnerNœudUnique"
+title: "méthode System::Xml::XmlNode::SelectSingleNode"
+linktitle: "SelectSingleNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::SelectSingleNode méthode. Sélectionne le premier XmlNode qui correspond à l’expression XPath en C++."
+description: "System::Xml::XmlNode::SelectSingleNode méthode. Sélectionne le premier XmlNode qui correspond à l'expression XPath en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.xml/xmlnode/selectsinglenode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnode/selectsinglenode/
 ## XmlNode::SelectSingleNode(const String\&) method
 
 
-Sélectionne le premier [XmlNode](../) qui correspond à l’expression [XPath](../../../system.xml.xpath/).
+Sélectionne le premier [XmlNode](../) qui correspond à l'expression [XPath](../../../system.xml.xpath/).
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath)
@@ -19,11 +19,11 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| xpath | const String\& | L’expression [XPath](../../../system.xml.xpath/). |
+| xpath | const String\& | L'expression [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 
-Le premier [XmlNode](../) qui correspond à la requête [XPath](../../../system.xml.xpath/) ou **nullptr** si aucun nœud correspondant n’est trouvé.
+Le premier [XmlNode](../) qui correspond à la requête [XPath](../../../system.xml.xpath/) ou **nullptr** si aucun nœud correspondant n'est trouvé.
 
 ## Voir aussi
 
@@ -36,7 +36,7 @@ Le premier [XmlNode](../) qui correspond à la requête [XPath](../../../system.
 ## XmlNode::SelectSingleNode(const String\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Sélectionne le premier [XmlNode](../) qui correspond à l’expression [XPath](../../../system.xml.xpath/). Tous les préfixes trouvés dans l’expression [XPath](../../../system.xml.xpath/) sont résolus à l’aide du [XmlNamespaceManager](../../xmlnamespacemanager/) fourni.
+Sélectionne le premier [XmlNode](../) qui correspond à l'expression [XPath](../../../system.xml.xpath/). Tous les préfixes trouvés dans l'expression [XPath](../../../system.xml.xpath/) sont résolus à l'aide du [XmlNamespaceManager](../../xmlnamespacemanager/) fourni.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath, const SharedPtr<XmlNamespaceManager> &nsmgr)
@@ -45,12 +45,12 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath, c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| xpath | const String\& | L’expression [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Un [XmlNamespaceManager](../../xmlnamespacemanager/) à utiliser pour résoudre les espaces de noms des préfixes dans l’expression [XPath](../../../system.xml.xpath/). |
+| xpath | const String\& | L'expression [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Un [XmlNamespaceManager](../../xmlnamespacemanager/) à utiliser pour résoudre les espaces de noms des préfixes dans l'expression [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 
-Le premier [XmlNode](../) qui correspond à la requête [XPath](../../../system.xml.xpath/) ou **nullptr** si aucun nœud correspondant n’est trouvé.
+Le premier [XmlNode](../) qui correspond à la requête [XPath](../../../system.xml.xpath/) ou **nullptr** si aucun nœud correspondant n'est trouvé.
 
 ## Voir aussi
 

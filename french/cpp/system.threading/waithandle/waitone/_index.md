@@ -2,7 +2,7 @@
 title: "Méthode System::Threading::WaitHandle::WaitOne"
 linktitle: "WaitOne"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::WaitHandle::WaitOne. Attend que la poignée se déclenche pendant une période illimitée en C++."
+description: "Méthode System::Threading::WaitOne. Attend que le handle se déclenche pendant une période illimitée en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.threading/waithandle/waitone/
@@ -19,7 +19,7 @@ virtual bool System::Threading::WaitHandle::WaitOne()
 
 ### ReturnValue
 
-Retourne toujours vrai car aucun délai d’attente ne se produit.
+Retourne toujours vrai car aucun délai d'attente ne se produit.
 
 ## Voir aussi
 
@@ -38,11 +38,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| millisecondsTimeout | int | [Timeout](../../timeout/) à attendre, en millisecondes ; -1 signifie attente infinie, 0 signifie vérification‑et‑retour, les valeurs positives sont des délais d’attente. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) à attendre, en millisecondes ; -1 signifie attente infinie, 0 signifie vérification et retour, les valeurs positives sont des délais d'attente. |
 
 ### ReturnValue
 
-Vrai si la poignée s’est déclenchée, faux si le délai d’attente est dépassé.
+Vrai si le handle a été déclenché, faux si le délai d’attente est dépassé.
 
 ## Voir aussi
 
@@ -61,12 +61,12 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, boo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| millisecondsTimeout | int | [Timeout](../../timeout/) à attendre, en millisecondes ; -1 signifie attente infinie, 0 signifie vérification‑et‑retour, les valeurs positives sont des délais d’attente. |
-| exitContext | bool | Si vrai, l’attente doit libérer le verrou sur la poignée avant d’attendre celle‑ci. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) à attendre, en millisecondes ; -1 signifie attente infinie, 0 signifie vérification et retour, les valeurs positives sont des délais d'attente. |
+| exitContext | bool | Si vrai, l’attente doit libérer le verrou sur le handle avant d’attendre. |
 
 ### ReturnValue
 
-Vrai si la poignée s’est déclenchée, faux si le délai d’attente est dépassé.
+Vrai si le handle a été déclenché, faux si le délai d’attente est dépassé.
 
 ## Voir aussi
 
@@ -89,7 +89,7 @@ virtual bool System::Threading::WaitHandle::WaitOne(TimeSpan timeout)
 
 ### ReturnValue
 
-Vrai si la poignée s’est déclenchée, faux si le délai d’attente est dépassé.
+Vrai si le handle a été déclenché, faux si le délai d’attente est dépassé.
 
 ## Voir aussi
 

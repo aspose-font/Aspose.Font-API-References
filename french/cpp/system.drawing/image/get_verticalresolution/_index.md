@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Image::get_VerticalResolution"
+title: "System::Drawing::Image::get_VerticalResolution méthode"
 linktitle: "get_VerticalResolution"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Image::get_VerticalResolution. Retourne la résolution verticale de l'image représentée par l'objet actuel en pixels par pouce en C++."
+description: "System::Drawing::Image::get_VerticalResolution méthode. Retourne la résolution verticale de l'image représentée par l'objet actuel en pixels par pouce en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.drawing/image/get_verticalresolution/

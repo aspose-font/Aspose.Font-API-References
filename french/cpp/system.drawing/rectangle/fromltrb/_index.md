@@ -31,6 +31,5 @@ Une instance de la classe [Rectangle](../) qui représente le rectangle spécifi
 ## Voir aussi
 
 * Class [Rectangle](../)
-* Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

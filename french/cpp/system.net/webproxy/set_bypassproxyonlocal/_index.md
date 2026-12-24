@@ -2,7 +2,7 @@
 title: "Méthode System::Net::WebProxy::set_BypassProxyOnLocal"
 linktitle: "set_BypassProxyOnLocal"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::WebProxy::set_BypassProxyOnLocal. Définit une valeur indiquant si le serveur proxy doit être utilisé pour les adresses locales en C++."
+description: "Méthode System::Net::WebProxy::set_BypassProxyOnLocal. Définit une valeur qui indique si le serveur proxy doit être utilisé pour les adresses locales en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net/webproxy/set_bypassproxyonlocal/

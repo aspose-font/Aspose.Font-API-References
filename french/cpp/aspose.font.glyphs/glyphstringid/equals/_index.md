@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Glyphs::GlyphStringId::Equals"
+title: "Aspose::Font::Glyphs::GlyphStringId::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Glyphs::GlyphStringId::Equals. Retourne true si les identifiants de chaîne sont égaux en C++."
+description: "Aspose::Font::Glyphs::GlyphStringId::Equals méthode. Retourne vrai si les identifiants de chaîne sont égaux en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.glyphs/glyphstringid/equals/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyphstringid/equals/
 ## GlyphStringId::Equals method
 
 
-Renvoie vrai si les ID de chaîne sont égaux.
+Renvoie true si les ID de chaîne sont égaux.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphStringId::Equals(System::SharedPtr<System::Object> obj) override

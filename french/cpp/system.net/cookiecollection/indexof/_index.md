@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::CookieCollection::IndexOf"
-linktitle: "IndexDe"
+title: "System::Net::CookieCollection::IndexOf méthode"
+linktitle: "IndexOf"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::CookieCollection::IndexOf. Retourne l'index du cookie spécifié en C++."
+description: "Méthode System::Net::CookieCollection::IndexOf. Retourne un indice du cookie spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net/cookiecollection/indexof/
@@ -23,7 +23,7 @@ int32_t System::Net::CookieCollection::IndexOf(System::SharedPtr<Cookie> cookie)
 
 ### ReturnValue
 
-Un index du cookie spécifié s'il est trouvé, sinon -1.
+Un indice du cookie spécifié s'il est trouvé, sinon -1.
 
 ## Voir aussi
 

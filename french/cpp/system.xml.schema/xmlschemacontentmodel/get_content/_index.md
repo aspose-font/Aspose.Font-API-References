@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaContentModel::get_Content méthode"
 linktitle: "get_Content"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaContentModel::get_Content méthode. Renvoie le contenu du type en C++."
+description: "System::Xml::Schema::XmlSchemaContentModel::get_Content méthode. Retourne le contenu du type en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemacontentmodel/get_content/

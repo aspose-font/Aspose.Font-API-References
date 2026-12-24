@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Crimson méthode"
-linktitle: "get_Cramoisi"
+linktitle: "get_Crimson"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Crimson méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFDC143C en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Crimson()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

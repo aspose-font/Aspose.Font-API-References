@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::set_Position méthode"
-linktitle: "définir_Position"
+title: "System::IO::Stream::set_Position method"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::Stream::set_Position méthode. Définit la position du flux en C++."
+description: "System::IO::Stream::set_Position method. Définit la position du flux'' en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.io/stream/set_position/

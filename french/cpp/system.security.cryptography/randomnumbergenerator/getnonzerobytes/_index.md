@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes méthode"
-linktitle: "ObtenirOctetsNonNuls"
+title: "Méthode System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes"
+linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes méthode. Remplit les éléments du tableau existant avec des octets aléatoires non nuls en C++."
+description: "Méthode System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes. Remplit les éléments existants du tableau avec des octets aléatoires non nuls en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/randomnumbergenerator/getnonzerobytes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/randomnumbergenerator/getnonzerobytes/
 ## RandomNumberGenerator::GetNonZeroBytes(ArrayPtr\<uint8_t\>) method
 
 
-Remplit les éléments existants du tableau avec des octets aléatoires non nuls.
+Remplit les éléments du tableau existant avec des octets aléatoires non nuls.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes(ArrayPtr<uint8_t> bytes)
@@ -30,7 +30,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBy
 ## RandomNumberGenerator::GetNonZeroBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-Remplit les éléments de la vue du tableau existante avec des octets aléatoires non nuls.
+Remplit les éléments de la vue du tableau existant avec des octets aléatoires non nuls.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes(System::Details::ArrayView<uint8_t> bytes)

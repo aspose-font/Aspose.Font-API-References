@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightPink méthode"
-linktitle: "obtenir_RoseClair"
+linktitle: "get_LightPink"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightPink méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFB6C1 en C++."
 type: docs

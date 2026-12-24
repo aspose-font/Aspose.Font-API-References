@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey méthode"
-linktitle: "ObtenirCléPublique"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey method"
+linktitle: "GetPublicKey"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey méthode. Obtient la clé publique du certificat sous forme de tableau d'octets en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKey method. Obtient la clé publique du certificat sous forme de tableau d'octets en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getpublickey/

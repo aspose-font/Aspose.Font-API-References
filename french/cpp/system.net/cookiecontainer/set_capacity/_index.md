@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::set_Capacity méthode"
+title: "Méthode System::Net::CookieContainer::set_Capacity"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::set_Capacity méthode. Définit la capacité de la collection en C++."
+description: "Méthode System::Net::CookieContainer::set_Capacity. Définit la capacité de la collection en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net/cookiecontainer/set_capacity/

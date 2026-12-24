@@ -20,15 +20,15 @@ class Type1MetricFont : public Aspose::Font::Type1::Type1Font
 
 | Méthode | Description |
 | --- | --- |
-| [get_Encoding](./get_encoding/)() override | L'encodage est défini dans le fichier de métriques. StandardAdobeEncoding: l'encodage est rempli automatiquement. |
+| [get_Encoding](./get_encoding/)() override | L'encodage est défini dans le fichier de métriques. StandardAdobeEncoding : l'encodage est rempli automatiquement. |
 | [get_FontFamily](./get_fontfamily/)() override | Obtient la famille du [Font](../../aspose.font/font/). |
 | [get_FontName](./get_fontname/)() override | Obtient le nom du [Font](../../aspose.font/font/). |
 | [get_FontStyle](./get_fontstyle/)() override | Obtient le style de la [Font](../../aspose.font/font/). Il s'agit d'une valeur calculée et représentée sous forme de type généralisé. |
-| [get_NumGlyphs](./get_numglyphs/)() override | Obtient le nombre de glyphes dans la [Font](../../aspose.font/font/). |
+| [get_NumGlyphs](./get_numglyphs/)() override | Obtient le nombre de glyphes dans le [Font](../../aspose.font/font/). |
 | [get_Style](./get_style/)() override | Obtient le style du [Font](../../aspose.font/font/). |
-| [GetAllGlyphIds](./getallglyphids/)() override | Renvoie tous les identifiants de glyphes, disponibles dans le [Font](../../aspose.font/font/). Non pris en charge pour le type [Type1MetricFont](./). |
-| [GetGlyphById](./getglyphbyid/)(System::String) override | Renvoie le glyphe par identifiant de glyphe. Non pris en charge pour le type [Type1MetricFont](./). |
-| [GetGlyphById](./getglyphbyid/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Renvoie le glyphe par identifiant de glyphe. Non pris en charge pour le type [Type1MetricFont](./). |
+| [GetAllGlyphIds](./getallglyphids/)() override | Renvoie tous les identifiants de glyphes disponibles dans le [Font](../../aspose.font/font/). Non pris en charge pour le type [Type1MetricFont](./). |
+| [GetGlyphById](./getglyphbyid/)(const System::String\&) override | Renvoie le glyphe par identifiant de glyphe. Non pris en charge pour le type [Type1MetricFont](./). |
+| [GetGlyphById](./getglyphbyid/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Renvoie le glyphe par identifiant de glyphe. Non pris en charge pour le type [Type1MetricFont](./). |
 ## Voir aussi
 
 * Class [Type1Font](../type1font/)

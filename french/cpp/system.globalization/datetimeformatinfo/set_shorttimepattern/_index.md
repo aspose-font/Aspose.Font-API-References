@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern méthode"
-linktitle: "définir_ModèleHeureCourte"
+linktitle: "set_ShortTimePattern"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern méthode. Définit le format d'heure court en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_ShortTimePattern méthode. Définit le modèle d'heure court en C++."
 type: docs
 weight: 6000
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_shorttimepattern/

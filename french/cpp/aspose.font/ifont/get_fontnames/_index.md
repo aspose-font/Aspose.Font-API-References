@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::IFont::get_FontNames méthode"
-linktitle: "obtenir_NomsDePolice"
+linktitle: "get_FontNames"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::IFont::get_FontNames méthode. Obtient les noms de la police en C++."
+description: "Aspose::Font::IFont::get_FontNames méthode. Obtient les noms de police en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font/ifont/get_fontnames/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font/ifont/get_fontnames/
 ## IFont::get_FontNames method
 
 
-Obtient les noms de la [Font](../../font/).
+Obtient les noms du [Font](../../font/).
 
 ```cpp
 virtual System::SharedPtr<MultiLanguageString> Aspose::Font::IFont::get_FontNames()=0

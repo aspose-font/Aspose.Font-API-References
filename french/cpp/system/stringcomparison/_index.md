@@ -1,10 +1,10 @@
 ---
-title: "System::StringComparison énumération"
+title: "System::StringComparison énum"
 linktitle: "StringComparison"
 second_title: "Aspose.Font pour C++"
-description: "System::StringComparison énumération. Définit le style de comparaison de chaînes en C++."
+description: "Enum System::StringComparison. Définit le style de comparaison de chaînes en C++."
 type: docs
-weight: 8600
+weight: 9600
 url: /fr/cpp/system/stringcomparison/
 ---
 ## StringComparison enum
@@ -20,12 +20,12 @@ enum class StringComparison
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| CurrentCulture | 0 | Utilisez la culture actuelle. |
-| CurrentCultureIgnoreCase | 1 | Utilisez la culture actuelle, mais ignorez la casse. |
-| InvariantCulture | 2 | Utilisez la culture invariante. |
-| InvariantCultureIgnoreCase | 3 | Utilisez la culture invariante, mais ignorez la casse. |
-| Ordinal | 4 | Utilisez les règles de tri ordinales. |
-| OrdinalIgnoreCase | 5 | Utilisez les règles de tri ordinales, mais ignorez la casse. |
+| CurrentCulture | 0 | Utiliser la culture actuelle. |
+| CurrentCultureIgnoreCase | 1 | Utiliser la culture actuelle, mais ignorer la casse. |
+| InvariantCulture | 2 | Utiliser la culture invariante. |
+| InvariantCultureIgnoreCase | 3 | Utiliser la culture invariante, mais ignorer la casse. |
+| Ordinal | 4 | Utiliser les règles de tri ordinales. |
+| OrdinalIgnoreCase | 5 | Utiliser les règles de tri ordinales, mais ignorer la casse. |
 
 ## Voir aussi
 

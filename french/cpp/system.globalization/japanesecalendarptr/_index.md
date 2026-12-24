@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendarPtr définition de type"
-linktitle: "PointeurCalendrierJaponais"
+title: "System::Globalization::JapaneseCalendarPtr typedef"
+linktitle: "JapaneseCalendarPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::JapaneseCalendarPtr définition de type. Type de pointeur JapaneseCalendar en C++."
+description: "System::Globalization::JapaneseCalendarPtr typedef. Type de pointeur JapaneseCalendar en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.globalization/japanesecalendarptr/

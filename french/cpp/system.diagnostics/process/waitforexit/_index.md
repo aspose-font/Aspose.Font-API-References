@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::WaitForExit méthode"
 linktitle: "WaitForExit"
 second_title: "Aspose.Font pour C++"
-description: "System::Diagnostics::Process::WaitForExit méthode. Attend que le processus se termine, ne renvoie pas avant que ce soit fini en C++."
+description: "System::Diagnostics::Process::WaitForExit méthode. Attend que le processus se termine, ne renvoie pas tant que ce n''est pas fini en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.diagnostics/process/waitforexit/
@@ -33,11 +33,11 @@ bool System::Diagnostics::Process::WaitForExit(int milliseconds)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| millisecondes | int | Délai d'attente maximal. |
+| millisecondes | int | Délai d''attente maximal. |
 
 ### ReturnValue
 
-Vrai si le processus est terminé, faux si le délai d'attente est dépassé.
+Vrai si le processus est terminé, faux si le délai d''expiration est dépassé.
 
 ## Voir aussi
 

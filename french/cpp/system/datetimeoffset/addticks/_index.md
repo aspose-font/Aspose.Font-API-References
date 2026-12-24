@@ -28,6 +28,5 @@ Résultat de l'opération.
 ## Voir aussi
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

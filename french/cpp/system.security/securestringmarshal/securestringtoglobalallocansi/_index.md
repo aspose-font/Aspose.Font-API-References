@@ -23,7 +23,7 @@ static IntPtr System::Security::SecureStringMarshal::SecureStringToGlobalAllocAn
 
 ### ReturnValue
 
-L’adresse dans la mémoire non gérée.
+L'adresse dans la mémoire non gérée.
 
 ## Voir aussi
 

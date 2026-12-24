@@ -2,7 +2,7 @@
 title: "Méthode System::Net::WebProxy::get_BypassList"
 linktitle: "get_BypassList"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::WebProxy::get_BypassList. Obtient la liste des adresses qui n'utilisent pas le serveur proxy en C++."
+description: "Méthode System::Net::WebProxy::get_BypassList. Obtient la liste des adresses qui n’utilisent pas le serveur proxy en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/webproxy/get_bypasslist/

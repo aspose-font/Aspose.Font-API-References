@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Security::Cryptography::Xml::Transform::get_Context"
-linktitle: "obtenir_Context"
+linktitle: "get_Context"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode get_Context de la classe System::Security::Cryptography::Xml::Transform en C++."
 type: docs

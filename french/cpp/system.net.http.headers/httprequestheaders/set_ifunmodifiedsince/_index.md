@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince méthode"
-linktitle: "définir_IfUnmodifiedSince"
+linktitle: "set_IfUnmodifiedSince"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince méthode. Définit une valeur de l'en-tête ''If-Unmodified-Since'' en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
 title: "System::Text::DecoderFallbackBuffer::Fallback méthode"
-linktitle: "Fallback"
+linktitle: "Repli"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::DecoderFallbackBuffer::Fallback méthode. Implémente la procédure réelle de repli en C++."
+description: "System::Text::DecoderFallbackBuffer::Fallback method. Met en œuvre la procédure de repli réelle en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text/decoderfallbackbuffer/fallback/
@@ -20,7 +20,7 @@ virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> byt
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) d'octets incluant celui que le décodeur ne parvient pas à décoder. |
-| indice | int | Indice de l'octet qui a déclenché l'erreur. |
+| index | int | [Index](../../../system/index/) de l'octet qui a déclenché l'erreur. |
 
 ### ReturnValue
 

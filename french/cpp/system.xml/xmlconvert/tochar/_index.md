@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToChar méthode"
+title: "Méthode System::Xml::XmlConvert::ToChar"
 linktitle: "ToChar"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::ToChar méthode. Convertit la chaîne en un équivalent Char en C++."
+description: "Méthode System::Xml::XmlConvert::ToChar. Convertit la String en un équivalent Char en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmlconvert/tochar/

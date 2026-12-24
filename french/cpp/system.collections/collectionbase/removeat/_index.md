@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::RemoveAt méthode"
-linktitle: "SupprimerÀ"
+title: "méthode System::Collections::CollectionBase::RemoveAt"
+linktitle: "RemoveAt"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::CollectionBase::RemoveAt méthode. Supprime l'élément à l'index spécifié de l'instance de la collection. Cette méthode n'est pas surchargeable en C++."
+description: "méthode System::Collections::CollectionBase::RemoveAt. Supprime l'élément à l'index spécifié de l'instance de la collection. Cette méthode n'est pas surdéfinissable en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections/collectionbase/removeat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections/collectionbase/removeat/
 ## CollectionBase::RemoveAt method
 
 
-Supprime l'élément à l'index spécifié de l'instance de la collection. Cette méthode n'est pas surchargeable.
+Supprime l'élément à l'index spécifié de l'instance de la collection. Cette méthode n'est pas remplaçable.
 
 ```cpp
 void System::Collections::CollectionBase<T>::RemoveAt(int32_t index)

@@ -23,7 +23,7 @@ BitArrayPtr System::Collections::BitArray::Xor(const BitArrayPtr &value)
 
 ### ReturnValue
 
-Résultat du 'xor' binaire.
+Résultat du ''xor'' binaire.
 
 ## Voir aussi
 

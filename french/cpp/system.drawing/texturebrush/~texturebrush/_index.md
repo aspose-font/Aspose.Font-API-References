@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::TextureBrush::~TextureBrush"
+title: "System::Drawing::TextureBrush::~TextureBrush méthode"
 linktitle: "~TextureBrush"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::TextureBrush::~TextureBrush. Destructeur en C++."
+description: "System::Drawing::TextureBrush::~TextureBrush méthode. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing/texturebrush/~texturebrush/

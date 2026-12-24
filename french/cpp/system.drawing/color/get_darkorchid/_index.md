@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::get_DarkOrchid"
-linktitle: "obtenir_OrchidéeSombre"
+title: "System::Drawing::Color::get_DarkOrchid méthode"
+linktitle: "get_DarkOrchid"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::get_DarkOrchid. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FF9932CC en C++."
+description: "System::Drawing::Color::get_DarkOrchid méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF9932CC en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.drawing/color/get_darkorchid/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkOrchid()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

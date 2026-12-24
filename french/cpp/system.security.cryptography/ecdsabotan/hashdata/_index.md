@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::HashData méthode"
 linktitle: "HashData"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ECDsaBotan::HashData méthode. Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage spécifié en C++."
+description: "System::Security::Cryptography::ECDsaBotan::HashData method. Calcule la valeur de hachage du tableau de données spécifié en utilisant l'algorithme de hachage spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security.cryptography/ecdsabotan/hashdata/

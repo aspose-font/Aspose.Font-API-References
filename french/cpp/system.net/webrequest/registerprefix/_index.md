@@ -19,7 +19,7 @@ static bool System::Net::WebRequest::RegisterPrefix(String prefix, System::Share
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| préfixe | String | L'URI ou le préfixe d'URI. |
+| prefix | Chaîne | L'URI ou le préfixe d'URI. |
 | creator | System::SharedPtr\<IWebRequestCreate\> | Crée de nouvelles instances de la classe [WebRequest](../). |
 
 ### ReturnValue

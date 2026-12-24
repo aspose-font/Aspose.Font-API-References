@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlsignificantwhitespace/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlSignificantWhitespace::Ptr =  SharedPtr<XmlSignificantWhitespace>
+using System::Xml::XmlSignificantWhitespace::Ptr = SharedPtr<XmlSignificantWhitespace>
 ```
 
 ## Voir aussi

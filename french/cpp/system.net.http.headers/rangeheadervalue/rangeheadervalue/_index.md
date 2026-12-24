@@ -33,8 +33,8 @@ System::Net::Http::Headers::RangeHeaderValue::RangeHeaderValue(Nullable<int64_t>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| de | Nullable\<int64_t\> | La position à laquelle l'envoi des données doit commencer. |
-| à | Nullable\<int64_t\> | La position à laquelle l'envoi des données doit s'arrêter. |
+| de | Nullable\<int64_t\> | La position à laquelle l'envoi de données doit commencer. |
+| à | Nullable\<int64_t\> | La position à laquelle l'envoi de données doit s'arrêter. |
 
 ## Voir aussi
 

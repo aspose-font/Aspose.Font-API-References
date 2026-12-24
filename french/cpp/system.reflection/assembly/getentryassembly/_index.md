@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetEntryAssembly méthode"
+title: "System::Reflection::Assembly::GetEntryAssembly method"
 linktitle: "GetEntryAssembly"
 second_title: "Aspose.Font pour C++"
-description: "System::Reflection::Assembly::GetEntryAssembly méthode. Obtient l'assembly d'entrée en C++."
+description: "Méthode System::Reflection::Assembly::GetEntryAssembly. Obtient l'assembly d'entrée en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.reflection/assembly/getentryassembly/
@@ -24,7 +24,6 @@ Pointeur vers l'assembly d'entrée.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

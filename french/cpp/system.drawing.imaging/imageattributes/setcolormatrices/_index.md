@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetColorMatrices méthode"
-linktitle: "DéfinirMatricesCouleur"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::SetColorMatrices"
+linktitle: "SetColorMatrices"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetColorMatrices méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::SetColorMatrices. NON IMPLÉMENTÉE en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.imaging/imageattributes/setcolormatrices/

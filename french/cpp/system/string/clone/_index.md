@@ -24,6 +24,5 @@ Copie complète de la chaîne actuelle qui n'est jamais nulle.
 ## Voir aussi
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

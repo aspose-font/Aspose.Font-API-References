@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::set_Age méthode"
-linktitle: "définir_Age"
+title: "Méthode System::Net::Http::Headers::HttpResponseHeaders::set_Age"
+linktitle: "set_Age"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_Age méthode. Définit une valeur de l'en-tête ''Age'' en C++."
+description: "Méthode System::Net::Http::Headers::HttpResponseHeaders::set_Age. Définit une valeur de l'en-tête ''Age'' en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/set_age/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpresponseheaders/set_age/
 ## HttpResponseHeaders::set_Age method
 
 
-Définit la valeur de l’en‑tête 'Age'.
+Définit la valeur de l’en‑tête « Age ».
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_Age(Nullable<TimeSpan> value)

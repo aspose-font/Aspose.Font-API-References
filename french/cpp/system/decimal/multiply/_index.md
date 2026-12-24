@@ -29,6 +29,5 @@ Le résultat de la multiplication de **d1** et **d2**.
 ## Voir aussi
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

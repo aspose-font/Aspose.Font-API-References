@@ -4,7 +4,7 @@ linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::IList::idx_get méthode. Obtient l'élément à l'index spécifié en C++."
 type: docs
-weight: 200
+weight: 300
 url: /fr/cpp/system.collections.generic/ilist/idx_get/
 ---
 ## IList::idx_get method
@@ -19,7 +19,7 @@ virtual T System::Collections::Generic::IList<T>::idx_get(int index) const =0
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indice | int | Index de l'élément à obtenir. |
+| index | int | [Index](../../../system/index/) de l'élément à obtenir. |
 
 ### ReturnValue
 

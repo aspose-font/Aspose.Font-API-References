@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/get_isemptyelement/
 ## XmlReader::get_IsEmptyElement method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient une valeur indiquant si le nœud actuel est un élément vide (par exemple, **<MyElement/>**).
+Lorsqu'elle est remplacée dans une classe dérivée, obtient une valeur indiquant si le nœud actuel est un élément vide (par exemple, **<MyElement/>**).
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_IsEmptyElement()=0

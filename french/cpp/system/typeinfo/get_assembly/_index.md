@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::TypeInfo::get_Assembly"
+title: "System::TypeInfo::get_Assembly méthode"
 linktitle: "get_Assembly"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::TypeInfo::get_Assembly. NON IMPLEMENTÉ. Retourne un pointeur vers l'assembly dans lequel le type représenté par l'objet actuel est déclaré en C++."
+description: "System::TypeInfo::get_Assembly méthode. NON IMPLEMENTÉ. Retourne un pointeur vers l'assembly dans lequel le type représenté par l'objet actuel est déclaré en C++."
 type: docs
-weight: 900
+weight: 1000
 url: /fr/cpp/system/typeinfo/get_assembly/
 ---
 ## TypeInfo::get_Assembly method

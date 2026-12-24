@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDeclaration::set_Encoding méthode"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDeclaration::set_Encoding méthode. Définit le niveau d’encodage du document XML en C++."
+description: "System::Xml::XmlDeclaration::set_Encoding méthode. Définit le niveau d'encodage du document XML en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml/xmldeclaration/set_encoding/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webrequestmethods/ftp/uploadfilewithuniquename/
 ## UploadFileWithUniqueName field
 
 
-La représentation sous forme de chaîne de la méthode 'STOU' du FTP.
+La représentation sous forme de chaîne de la méthode 'STOU' de FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName

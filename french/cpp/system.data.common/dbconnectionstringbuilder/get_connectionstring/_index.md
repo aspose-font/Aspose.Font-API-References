@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Data::Common::DbConnectionStringBuilder::get_ConnectionString"
+title: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString méthode"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Data::Common::DbConnectionStringBuilder::get_ConnectionString. Obtient la chaîne de connexion complète en C++."
+description: "System::Data::Common::DbConnectionStringBuilder::get_ConnectionString méthode. Obtient la chaîne de connexion complète en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.data.common/dbconnectionstringbuilder/get_connectionstring/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::WriteByte method"
+title: "System::IO::BasicSTDIOStreamWrapper::WriteByte méthode"
 linktitle: "WriteByte"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSTDIOStreamWrapper::WriteByte method. Si le mode d'encapsulation est binaire, écrit dans le flux la valeur entière non signée de 8 bits spécifiée, sinon la convertit en type char_type puis écrit le résultat dans le flux en C++."
+description: "System::IO::BasicSTDIOStreamWrapper::WriteByte méthode. Si le mode d'encapsulation est binaire, écrit dans le flux la valeur entière non signée de 8 bits spécifiée, sinon la convertit en type char_type puis écrit le résultat dans le flux en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.io/basicstdiostreamwrapper/writebyte/

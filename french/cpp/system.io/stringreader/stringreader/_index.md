@@ -2,7 +2,7 @@
 title: "System::IO::StringReader::StringReader constructeur"
 linktitle: "StringReader"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::StringReader::StringReader constructeur. Crée une nouvelle instance de la classe StringReader qui lit les caractères de la chaîne spécifiée en C++."
+description: "System::IO::StringReader::StringReader constructeur. Construit une nouvelle instance de la classe StringReader qui lit les caractères de la chaîne spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/stringreader/stringreader/

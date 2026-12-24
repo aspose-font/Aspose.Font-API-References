@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Timers::Timer::set_AutoReset"
-linktitle: "définir_AutoReset"
+title: "System::Timers::Timer::set_AutoReset méthode"
+linktitle: "set_AutoReset"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Timers::Timer::set_AutoReset. Définit le minuteur en mode auto‑reset ou le désactive en C++."
+description: "System::Timers::Timer::set_AutoReset méthode. Définit le minuteur en mode réinitialisation automatique ou le désactive en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.timers/timer/set_autoreset/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/set_autoreset/
 ## Timer::set_AutoReset method
 
 
-Configure la minuterie en mode réinitialisation automatique ou le désactive.
+Définit le minuteur en mode réinitialisation automatique ou le désactive.
 
 ```cpp
 void System::Timers::Timer::set_AutoReset(bool autoreset)

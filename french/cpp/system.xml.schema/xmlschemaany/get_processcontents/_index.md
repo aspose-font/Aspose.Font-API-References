@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents méthode"
 linktitle: "get_ProcessContents"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents méthode. Retourne des informations sur la façon dont une application ou un processeur XML doit gérer la validation des documents XML pour les éléments spécifiés par l'élément any en C++."
+description: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents méthode. Retourne des informations sur la façon dont une application ou un processeur XML doit gérer la validation des documents XML pour les éléments spécifiés par l’élément any en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemaany/get_processcontents/

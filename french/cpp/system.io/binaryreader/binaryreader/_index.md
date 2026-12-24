@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::BinaryReader constructeur"
+title: "Constructeur System::IO::BinaryReader::BinaryReader"
 linktitle: "BinaryReader"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BinaryReader::BinaryReader constructeur. Construit une instance de la classe BinaryReader qui lit les données du flux spécifié en utilisant l'encodage UTF-8 en C++."
+description: "Constructeur System::IO::BinaryReader::BinaryReader. Construit une instance de la classe BinaryReader qui lit les données depuis le flux spécifié en utilisant l'encodage UTF-8 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.io/binaryreader/binaryreader/
@@ -19,7 +19,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const SharedPtr\<Stream\>\& | Le flux d'entrée |
+| entrée | const SharedPtr\<Stream\>\& | Le flux d'entrée |
 
 ## Voir aussi
 
@@ -31,7 +31,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-Construit une instance de la classe [BinaryReader](../) qui lit les données du flux spécifié en utilisant le codage spécifié.
+Construit une instance de la classe [BinaryReader](../) qui lit les données du flux spécifié en utilisant l'encodage spécifié.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding)
@@ -40,8 +40,8 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const SharedPtr\<Stream\>\& | Le flux d'entrée |
-| encoding | const SharedPtr\<Text::Encoding\>\& | L'encodage à utiliser |
+| entrée | const SharedPtr\<Stream\>\& | Le flux d'entrée |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Le codage à utiliser |
 
 ## Voir aussi
 
@@ -54,7 +54,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&, bool) constructor
 
 
-Construit une instance de la classe [BinaryReader](../) qui lit les données du flux spécifié en utilisant le codage spécifié.
+Construit une instance de la classe [BinaryReader](../) qui lit les données du flux spécifié en utilisant l'encodage spécifié.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding, bool leaveOpen)
@@ -63,8 +63,8 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | const SharedPtr\<Stream\>\& | Le flux d'entrée |
-| encoding | const SharedPtr\<Text::Encoding\>\& | L'encodage à utiliser |
+| entrée | const SharedPtr\<Stream\>\& | Le flux d'entrée |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Le codage à utiliser |
 | leaveOpen | bool | Spécifie si le flux **input** doit rester ouvert (true) après que l'objet actuel a été libéré ou non (false) |
 
 ## Voir aussi

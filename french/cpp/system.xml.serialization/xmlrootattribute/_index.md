@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Serialization::XmlRootAttribute"
+title: "System::Xml::Serialization::XmlRootAttribute classe"
 linktitle: "XmlRootAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::Serialization::XmlRootAttribute. Marque la cible de l'attribut comme un élément racine XML et contrôle sa sérialisation XML. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Xml::Serialization::XmlRootAttribute. Marque la cible de l'attribut comme un élément racine XML et contrôle sa sérialisation XML. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en argument en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.serialization/xmlrootattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.serialization/xmlrootattribute/
 ## XmlRootAttribute class
 
 
-Marque la cible de l'attribut comme un élément racine XML et contrôle sa sérialisation XML. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la passer aux fonctions en tant qu'argument.
+Marque la cible de l'attribut comme un élément racine XML et contrôle sa sérialisation XML. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en argument.
 
 ```cpp
 class XmlRootAttribute : public System::Object

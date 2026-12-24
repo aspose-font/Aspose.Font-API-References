@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlElement::get_SchemaInfo"
+title: "System::Xml::XmlElement::get_SchemaInfo méthode"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlElement::get_SchemaInfo. Retourne l'ensemble d'informations post-validation de schéma qui a été assigné à ce nœud à la suite de la validation de schéma en C++."
+description: "System::Xml::XmlElement::get_SchemaInfo méthode. Retourne l'ensemble d'informations post-validation du schéma qui a été attribué à ce nœud à la suite de la validation du schéma en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmlelement/get_schemainfo/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlelement/get_schemainfo/
 ## XmlElement::get_SchemaInfo method
 
 
-Renvoie l'ensemble d'informations post-validation de schéma qui a été attribué à ce nœud à la suite de la validation de schéma.
+Renvoie l'ensemble d'informations post-validation de schéma qui a été attribué à ce nœud à la suite de la validation du schéma.
 
 ```cpp
 SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() override
@@ -19,7 +19,7 @@ SharedPtr<Schema::IXmlSchemaInfo> System::Xml::XmlElement::get_SchemaInfo() over
 
 ### ReturnValue
 
-Un objet IXmlSchemaInfo contenant l'ensemble d'informations post-validation de schéma de ce nœud.
+Un objet IXmlSchemaInfo contenant l'ensemble d'informations post-validation du schéma de ce nœud.
 
 ## Voir aussi
 

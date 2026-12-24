@@ -37,7 +37,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IComparer\<T\>\>\& | Objet [Comparer](../../comparer/) à associer avec [SortedSet](../). |
+| comparer | const SharedPtr\<IComparer\<T\>\>\& | [Comparer](../../comparer/) objet à associer avec [SortedSet](../). |
 
 ## Voir aussi
 
@@ -49,7 +49,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<
 ## SortedSet::SortedSet(const SharedPtr\<IEnumerable\<T\>\>\&) constructor
 
 
-Crée un [SortedSet](../) basé sur des valeurs énumérables.
+Crée [SortedSet](../) à partir de valeurs énumérables.
 
 ```cpp
 System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IEnumerable<T>> &items)

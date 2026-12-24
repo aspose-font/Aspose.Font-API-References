@@ -2,7 +2,7 @@
 title: "System::Globalization::CalendarAlgorithmType enum"
 linktitle: "CalendarAlgorithmType"
 second_title: "Aspose.Font pour C++"
-description: "enum System::Globalization::CalendarAlgorithmType. Type de calendrier en C++."
+description: "System::Globalization::CalendarAlgorithmType enum. Type de calendrier en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.globalization/calendaralgorithmtype/
@@ -20,8 +20,8 @@ enum class CalendarAlgorithmType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| LunarCalendar | 0 | Calendrier basé sur la lune. |
-| LunisolarCalendar | 1 | Calendrier lunaire et solaire. |
+| LunarCalendar | 0 | Calendrier basé sur le cycle lunaire. |
+| LunisolarCalendar | 1 | Calendrier basé sur le cycle lunaire et solaire. |
 | SolarCalendar | 2 | Calendrier solaire. |
 | Inconnu | 3 | Calendrier inconnu. |
 

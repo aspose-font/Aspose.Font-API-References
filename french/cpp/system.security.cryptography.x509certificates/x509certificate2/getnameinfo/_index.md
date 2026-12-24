@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo méthode"
 linktitle: "GetNameInfo"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Security::Cryptography::X509Certificates::X509Certificate2::GetNameInfo. Obtient le nom du sujet ou de l'émetteur à partir du certificat en C++."
 type: docs
-weight: 2100
+weight: 1700
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/getnameinfo/
 ---
 ## X509Certificate2::GetNameInfo method

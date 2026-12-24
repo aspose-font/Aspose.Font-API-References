@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::LinkedList::AddLast méthode"
+title: "Méthode System::Collections::Generic::LinkedList::AddLast"
 linktitle: "AddLast"
 second_title: "Aspose.Font pour C++"
 description: "System::Collections::Generic::LinkedList::AddLast méthode. Ajoute newNode à la fin de la liste en C++."
@@ -40,7 +40,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddLas
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| élément | const T\& | Élément à ajouter. |
+| element | const T\& | Élément à ajouter. |
 
 ### ReturnValue
 

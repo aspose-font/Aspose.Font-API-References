@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Aquamarine méthode"
-linktitle: "obtenir_AigueMarine"
+linktitle: "get_Aquamarine"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Aquamarine méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF7FFFD4 en C++."
 type: docs

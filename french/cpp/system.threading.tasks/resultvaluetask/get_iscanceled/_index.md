@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCanceled() const
 
 ### ReturnValue
 
-bool true si la tâche a été annulée ; sinon, false.
+bool True si la tâche a été annulée ; sinon, false.
 ## Remarques
 
 

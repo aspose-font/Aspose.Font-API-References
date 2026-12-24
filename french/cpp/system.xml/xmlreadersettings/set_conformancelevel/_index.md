@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_ConformanceLevel méthode"
+title: "Méthode System::Xml::XmlReaderSettings::set_ConformanceLevel"
 linktitle: "set_ConformanceLevel"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::set_ConformanceLevel méthode. Définit le niveau de conformité auquel le XmlReader doit se conformer en C++."
+description: "Méthode System::Xml::XmlReaderSettings::set_ConformanceLevel. Définit le niveau de conformité auquel le XmlReader doit se conformer en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system.xml/xmlreadersettings/set_conformancelevel/

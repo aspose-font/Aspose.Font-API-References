@@ -2,7 +2,7 @@
 title: "Aspose::Font::TextUtils::IMorseDecoder classe"
 linktitle: "IMorseDecoder"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TextUtils::IMorseDecoder classe. Déclare la fonctionnalité de décodage du code Morse en C++."
+description: "Aspose::Font::TextUtils::IMorseDecoder classe. Déclare la fonctionnalité de déchiffrer le code Morse en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.textutils/imorsedecoder/
@@ -20,7 +20,7 @@ class IMorseDecoder : public virtual System::Object
 
 | Méthode | Description |
 | --- | --- |
-| virtual [Decode](./decode/)(System::String, MorseAlphabets, char16_t, char16_t) | Décode le code Morse. |
+| virtual [Decode](./decode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | Déchiffre le code Morse. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

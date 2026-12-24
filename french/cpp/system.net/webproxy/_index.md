@@ -2,15 +2,15 @@
 title: "Classe System::Net::WebProxy"
 linktitle: "WebProxy"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::WebProxy. Représente un serveur proxy web http. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Net::WebProxy. Représente un serveur proxy web http. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /fr/cpp/system.net/webproxy/
 ---
 ## WebProxy class
 
 
-Représente un serveur proxy web http. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente un serveur proxy web http. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class WebProxy : public System::Net::IWebProxy
@@ -26,7 +26,7 @@ class WebProxy : public System::Net::IWebProxy
 | virtual [get_Credentials](./get_credentials/)() | Obtient les informations d'identification qui sont envoyées au serveur proxy pour l'authentification. |
 | [get_UseDefaultCredentials](./get_usedefaultcredentials/)() | Obtient une valeur indiquant si les informations d'identification par défaut doivent être envoyées avec les requêtes. |
 | static [GetDefaultProxy](./getdefaultproxy/)() | Renvoie le proxy qui utilise les paramètres non dynamiques d'Internet Explorer. |
-| virtual [GetProxy](./getproxy/)(System::SharedPtr\<Uri\>) | Renvoie l'URI proxy pour une requête web. |
+| virtual [GetProxy](./getproxy/)(System::SharedPtr\<Uri\>) | Renvoie l'URI proxifié pour une requête web. |
 | virtual [IsBypassed](./isbypassed/)(System::SharedPtr\<Uri\>) | Vérifie si le serveur proxy n'est pas utilisé pour l'URI spécifié. |
 | [set_Address](./set_address/)(System::SharedPtr\<Uri\>) | Définit l'adresse du serveur proxy actuel. |
 | [set_BypassList](./set_bypasslist/)(System::ArrayPtr\<String\>) | Définit la liste des adresses qui n'utilisent pas le serveur proxy. |

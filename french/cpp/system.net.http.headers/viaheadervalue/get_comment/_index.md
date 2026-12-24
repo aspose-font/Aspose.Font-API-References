@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/viaheadervalue/get_comment/
 ## ViaHeaderValue::get_Comment method
 
 
-Renvoie le commentaire de la valeur de l’en-tête 'Via'.
+Renvoie le commentaire de la valeur de l''en‑tête ''Via''.
 
 ```cpp
 String System::Net::Http::Headers::ViaHeaderValue::get_Comment()

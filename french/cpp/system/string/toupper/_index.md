@@ -1,10 +1,10 @@
 ---
 title: "System::String::ToUpper méthode"
-linktitle: "EnMajuscule"
+linktitle: "ToUpper"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::String::ToUpper. Convertit tous les caractères de la chaîne en majuscules en C++."
+description: "System::String::ToUpper méthode. Convertit tous les caractères de la chaîne en majuscules en C++."
 type: docs
-weight: 5400
+weight: 5500
 url: /fr/cpp/system/string/toupper/
 ---
 ## String::ToUpper() const method
@@ -23,7 +23,6 @@ Chaîne convertie.
 
 ## Voir aussi
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,6 @@ Chaîne convertie.
 
 ## Voir aussi
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)

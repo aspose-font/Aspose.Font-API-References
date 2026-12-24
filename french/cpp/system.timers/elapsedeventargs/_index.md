@@ -1,8 +1,8 @@
 ---
-title: "classe System::Timers::ElapsedEventArgs"
+title: "Classe System::Timers::ElapsedEventArgs"
 linktitle: "ElapsedEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Timers::ElapsedEventArgs. Arguments de l'événement de minuterie en C++."
+description: "Classe System::Timers::ElapsedEventArgs. Arguments de l'événement de minuteur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.timers/elapsedeventargs/
@@ -26,7 +26,7 @@ class ElapsedEventArgs : public System::EventArgs
 
 | Champ | Description |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé "vide" [EventArgs](../../system/eventargs/) (pointeur nul). |
+| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé « vide » [EventArgs](../../system/eventargs/) (pointeur nul). |
 ## Voir aussi
 
 * Class [EventArgs](../../system/eventargs/)

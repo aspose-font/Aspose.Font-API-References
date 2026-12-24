@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::get_D méthode"
 linktitle: "get_D"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TransformationMatrix::get_D méthode. Obtient la valeur D de la matrice de transformation en C++."
+description: "Aspose::Font::TransformationMatrix::get_D méthode. Obtient la valeur de la matrice de transformation D en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font/transformationmatrix/get_d/

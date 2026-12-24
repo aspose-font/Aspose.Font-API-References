@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion method"
 linktitle: "set_SoapVersion"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion. Définit la version SOAP en C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::set_SoapVersion method. Définit la version SOAP en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.web.services.protocols/soaphttpclientprotocol/set_soapversion/

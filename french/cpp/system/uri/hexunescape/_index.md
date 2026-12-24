@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::HexUnescape méthode"
+title: "System::Uri::HexUnescape method"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Uri::HexUnescape. Convertit la représentation hexadécimale spécifiée d'un caractère en un caractère en C++."
+description: "System::Uri::HexUnescape method. Convertit la représentation hexadécimale spécifiée d'un caractère en caractère en C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system/uri/hexunescape/
@@ -24,7 +24,7 @@ static char16_t System::Uri::HexUnescape(const String &pattern, int32_t &index)
 
 ### ReturnValue
 
-Le caractère représenté par le codage hexadécimal à la position **index**. Si le caractère à **index** n'est pas encodé en hexadécimal, le caractère à **index** est renvoyé. La valeur de **index** est incrémentée pour pointer vers le caractère suivant celui renvoyé.
+Le caractère représenté par l'encodage hexadécimal à la position **index**. Si le caractère à **index** n'est pas encodé en hexadécimal, le caractère à **index** est renvoyé. La valeur de **index** est incrémentée pour pointer vers le caractère suivant celui renvoyé.
 
 ## Voir aussi
 

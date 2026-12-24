@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer méthode"
-linktitle: "obtenir_Trailer"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer method"
+linktitle: "get_Trailer"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer méthode. Retourne une valeur de l'en-tête ''Trailer'' en C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Trailer method. Renvoie une valeur de l'en-tête ''Trailer'' en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/get_trailer/

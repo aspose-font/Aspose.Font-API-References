@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo::LineTo constructeur"
+title: "Constructeur Aspose::Font::RenderingPath::LineTo::LineTo"
 linktitle: "LineTo"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::LineTo::LineTo constructeur. Initialise un nouvel objet LineTo en C++."
+description: "Constructeur Aspose::Font::RenderingPath::LineTo::LineTo. Initialise un nouvel objet LineTo en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.renderingpath/lineto/lineto/

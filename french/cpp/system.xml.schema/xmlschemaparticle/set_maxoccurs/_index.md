@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs(Decimal value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | Décimal | La valeur à définir. |
+| valeur | Decimal | La valeur à définir. |
 
 ## Voir aussi
 

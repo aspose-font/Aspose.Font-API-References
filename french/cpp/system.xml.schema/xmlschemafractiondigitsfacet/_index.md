@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet classe"
-linktitle: "FacetteChiffresFractionnairesXmlSchema"
+linktitle: "XmlSchemaFractionDigitsFacet"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet classe. Spécifie une restriction sur le nombre de chiffres pouvant être saisis pour la valeur fractionnaire d'un élément simpleType. La valeur de fractionDigits doit être un entier positif. Représente le facet fractionDigits du World Wide Web Consortium (W3C) en C++."
+description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet classe. Spécifie une restriction sur le nombre de chiffres pouvant être saisis pour la valeur fractionnaire d'un élément simpleType. La valeur de fractionDigits doit être un entier positif. Représente le facette fractionDigits du World Wide Web Consortium (W3C) en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.xml.schema/xmlschemafractiondigitsfacet/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemafractiondigitsfacet/
 ## XmlSchemaFractionDigitsFacet class
 
 
-Spécifie une restriction sur le nombre de chiffres pouvant être saisis pour la valeur fractionnaire d'un élément simpleType. La valeur de fractionDigits doit être un entier positif. Représente le facet **fractionDigits** du World Wide [Web](../../system.web/) Consortium (W3C).
+Spécifie une restriction sur le nombre de chiffres pouvant être saisis pour la valeur fractionnaire d'un élément simpleType. La valeur de fractionDigits doit être un entier positif. Représente le facette **fractionDigits** du World Wide [Web](../../system.web/) Consortium (W3C).
 
 ```cpp
 class XmlSchemaFractionDigitsFacet : public System::Xml::Schema::XmlSchemaNumericFacet
@@ -30,7 +30,7 @@ class XmlSchemaFractionDigitsFacet : public System::Xml::Schema::XmlSchemaNumeri
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

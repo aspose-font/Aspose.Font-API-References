@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId énum"
+title: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId enum"
 linktitle: "MacPlatformSpecificId"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::MacPlatformSpecificId enum. Représente l'énumération PlatformSpecificId de la plateforme Macintosh en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfnametable/macplatformspecificid/
 ## MacPlatformSpecificId enum
 
 
-Représente l'énumération Macintosh PlatformSpecificId.
+Représente l'énumération PlatformSpecificId de la plateforme Macintosh.
 
 ```cpp
 enum class MacPlatformSpecificId
@@ -20,13 +20,13 @@ enum class MacPlatformSpecificId
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Latin | 0 | Valeur spécifique à la plateforme Roman. |
-| Japonais | 1 | Valeur spécifique à la plateforme Japonaise. |
-| Chinois_traditionnel | 2 | Valeur spécifique à la plateforme Chinois traditionnel. |
-| Coréen | 3 | Valeur spécifique à la plateforme Coréenne. |
-| Arabe | 4 | Valeur spécifique à la plateforme Arabe. |
-| Hébreu | 5 | Valeur spécifique à la plateforme hébraïque. |
-| Grec | 6 | Valeur spécifique à la plateforme grecque. |
+| Roman | 0 | Valeur spécifique à la plateforme Roman. |
+| Japanese | 1 | Valeur spécifique à la plateforme japonaise. |
+| Traditional_Chinese | 2 | Valeur spécifique à la plateforme en chinois traditionnel. |
+| Korean | 3 | Valeur spécifique à la plateforme coréenne. |
+| Arabe | 4 | Valeur spécifique à la plateforme arabe. |
+| Hebrew | 5 | Valeur spécifique à la plateforme hébraïque. |
+| Greek | 6 | Valeur spécifique à la plateforme grecque. |
 | Russe | 7 | Valeur spécifique à la plateforme russe. |
 | RSymbol | 8 | Valeur spécifique à la plateforme RSymbol. |
 | Devanagari | 9 | Valeur spécifique à la plateforme Devanagari. |
@@ -34,25 +34,25 @@ enum class MacPlatformSpecificId
 | Gujarati | 11 | Valeur spécifique à la plateforme Gujarati. |
 | Oriya | 12 | Valeur spécifique à la plateforme Oriya. |
 | Bengali | 13 | Valeur spécifique à la plateforme Bengali. |
-| Tamil | 14 | Valeur spécifique à la plateforme Tamil. |
-| Telugu | 15 | Valeur spécifique à la plateforme Telugu. |
+| Tamoul | 14 | Valeur spécifique à la plateforme tamoul. |
+| Télougou | 15 | Valeur spécifique à la plateforme télougou. |
 | Kannada | 16 | Valeur spécifique à la plateforme Kannada. |
 | Malayalam | 17 | Valeur spécifique à la plateforme Malayalam. |
-| Cingalais | 18 | Valeur spécifique à la plateforme cingalaise. |
-| Birman | 19 | Valeur spécifique à la plateforme birmane. |
-| Khmer | 20 | Valeur spécifique à la plateforme khmère. |
-| Thaï | 21 | Valeur spécifique à la plateforme thaï. |
-| Laotien | 22 | Valeur spécifique à la plateforme laotienne. |
-| Géorgien | 23 | Valeur spécifique à la plateforme géorgienne. |
-| Arménien | 24 | Valeur spécifique à la plateforme arménienne. |
-| Simplified_Chinese | 25 | Valeur spécifique à la plateforme chinois simplifié. |
-| Tibétain | 26 | Valeur spécifique à la plateforme tibétaine. |
-| Mongol | 27 | Valeur spécifique à la plateforme mongole. |
-| Geez | 28 | Valeur spécifique à la plateforme Geez. |
-| Slavic | 29 | Valeur spécifique à la plateforme slave. |
-| Vietnamien | 30 | Valeur spécifique à la plateforme vietnamienne. |
+| Sinhalese | 18 | Valeur spécifique à la plateforme cinghalaise. |
+| Burmese | 19 | Valeur spécifique à la plateforme birmane. |
+| Khmer | 20 | Valeur spécifique à la plateforme Khmer. |
+| Thaï | 21 | Valeur spécifique à la plateforme Thaï. |
+| Laotien | 22 | Valeur spécifique à la plateforme Laotien. |
+| Géorgien | 23 | Valeur spécifique à la plateforme Géorgien. |
+| Arménien | 24 | Valeur spécifique à la plateforme Arménien. |
+| Chinois_simplifié | 25 | Valeur spécifique à la plateforme Chinois simplifié. |
+| Tibétain (Région: RPC) valeur LanguageId. | 26 | Valeur spécifique à la plateforme Tibétain. |
+| Mongol | 27 | Valeur spécifique à la plateforme Mongol. |
+| Guèze | 28 | Valeur spécifique à la plateforme Guèze. |
+| Slave | 29 | Valeur spécifique à la plateforme Slave. |
+| Vietnamese | 30 | Valeur spécifique à la plateforme Vietnamien. |
 | Sindhi | 31 | Valeur spécifique à la plateforme Sindhi. |
-| Non interprété | 32 | Valeur spécifique à la plateforme non interprétée. |
+| Non interprété | 32 | Valeur spécifique à la plateforme Non interprété. |
 
 ## Voir aussi
 

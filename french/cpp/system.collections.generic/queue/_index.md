@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::Queue classe"
+title: "System::Collections::Generic::Queue class"
 linktitle: "Queue"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::Queue classe. Déclaration anticipée de la classe Queue en C++."
+description: "System::Collections::Generic::Queue class. Déclaration anticipée de la classe Queue en C++."
 type: docs
-weight: 3600
+weight: 4100
 url: /fr/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -27,17 +27,17 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 
 | Méthode | Description |
 | --- | --- |
-| virtual [Clear](./clear/)() | Supprime tous les éléments de la queue. |
-| virtual [Contains](./contains/)(const T\&) const | Vérifie si la queue contient un élément spécifique en utilisant l'opérateur == pour comparer les éléments. |
+| virtual [Clear](./clear/)() | Supprime tous les éléments de la file. |
+| virtual [Contains](./contains/)(const T\&) const | Vérifie si la file contient un élément spécifique en utilisant l'opérateur == pour comparer les éléments. |
 | [data](./data/)() | Accesseur de la structure de données sous-jacente. |
 | [data](./data/)() const | Accesseur de la structure de données sous-jacente. |
-| [Dequeue](./dequeue/)() | Obtient l'élément du début de la queue. |
-| [Enqueue](./enqueue/)(const T\&) | Place l'élément à la fin de la queue. |
-| virtual [get_Count](./get_count/)() const | Obtient le nombre d'éléments dans la queue. |
-| [GetEnumerator](./getenumerator/)() override | Obtient l'énumérateur pour parcourir la queue. |
-| [Peek](./peek/)() | Obtient l'élément du début de la queue, mais ne le supprime pas de la queue. |
-| [Queue](./queue/)() | Construit une queue vide. |
-| [Queue](./queue/)(int) | Construit une queue vide. |
+| [Dequeue](./dequeue/)() | Récupère l'élément du début de la file d'attente. |
+| [Enqueue](./enqueue/)(const T\&) | Place l'élément à la fin de la file d'attente. |
+| virtual [get_Count](./get_count/)() const | Obtient le nombre d'éléments dans la file d'attente. |
+| [GetEnumerator](./getenumerator/)() override | Obtient l'énumérateur pour parcourir la file d'attente. |
+| [Peek](./peek/)() | Récupère l'élément du début de la file d'attente, mais ne le supprime pas de la file. |
+| [Queue](./queue/)() | Construit une file d'attente vide. |
+| [Queue](./queue/)(int) | Construit une file d'attente vide. |
 | [Queue](./queue/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Constructeur de copie. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Obtient l'implémentation de l'itérateur const begin pour le conteneur actuel. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Obtient l'implémentation de l'itérateur begin pour le conteneur actuel. |
@@ -75,22 +75,22 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &queue)
 
 int main()
 {
-  // Créez l'instance de la classe Queue.
+  // Créez l'instance de la classe Queue-class.
   auto queue = MakeObject<Queue<int>>();
 
-  // Remplissez la queue.
+  // Remplissez la file d'attente.
   queue->Enqueue(1);
   queue->Enqueue(2);
   queue->Enqueue(3);
 
-  // Affichez le premier élément de la queue. La méthode Peek ne supprime pas d'élément de la queue.
+  // Affiche le premier élément de la file d'attente. La méthode Peek ne supprime pas d'élément de la file d'attente.
   std::cout << queue->Peek() << std::endl;
-  // Affichez les éléments de la queue.
+  // Affiche les éléments de la file d'attente.
   PrintItems(queue);
 
-  // Affichez le premier élément de la queue. La méthode Dequeue supprime un élément de la queue.
+  // Affiche le premier élément de la file d'attente. La méthode Dequeue supprime un élément de la file d'attente.
   std::cout << queue->Dequeue() << std::endl;
-  // Affichez les éléments de la queue.
+  // Affiche les éléments de la file d'attente.
   PrintItems(queue);
 
   return 0;

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::Specialized::StringCollection::Contains"
+title: "System::Collections::Specialized::StringCollection::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::Specialized::StringCollection::Contains. Vérifie si une chaîne spécifique est présente dans le conteneur en C++."
+description: "System::Collections::Specialized::StringCollection::Contains méthode. Vérifie si une chaîne spécifique est présente dans le conteneur en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.collections.specialized/stringcollection/contains/

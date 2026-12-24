@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::GetLastAccessTime méthode"
+title: "Méthode System::IO::File::GetLastAccessTime"
 linktitle: "GetLastAccessTime"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::File::GetLastAccessTime méthode. Retourne l'heure du dernier accès de l'entité spécifiée en heure locale en C++."
+description: "Méthode System::IO::File::GetLastAccessTime. Retourne la dernière heure d'accès de l'entité spécifiée en heure locale en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.io/file/getlastaccesstime/
@@ -19,11 +19,11 @@ static DateTime System::IO::File::GetLastAccessTime(const String &path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| chemin | const String\& | L'entité dont l'heure du dernier accès doit être récupérée |
+| chemin | const String\& | L'entité dont il faut récupérer la dernière heure d'accès |
 
 ### ReturnValue
 
-Un objet [DateTime](../../../system/datetime/) représentant l'heure du dernier accès de l'entité spécifiée en heure locale
+Un objet [DateTime](../../../system/datetime/) représentant la dernière heure d'accès de l'entité spécifiée en heure locale
 
 ## Voir aussi
 

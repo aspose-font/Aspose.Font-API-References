@@ -19,8 +19,8 @@ void System::Threading::ThreadPoolImpl::GetAvailableThreads(int &wt, int &cpt)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| wt | int\& | Référence à la variable pour stocker le nombre de threads de travail disponibles. |
-| cpt | int\& | Référence à la variable pour stocker le nombre de threads [IO](../../../system.io/) disponibles. |
+| wt | int\& | Référence à une variable pour stocker le nombre de threads de travail disponibles. |
+| cpt | int\& | Référence à une variable pour stocker le nombre de threads [IO](../../../system.io/) disponibles. |
 
 ## Voir aussi
 

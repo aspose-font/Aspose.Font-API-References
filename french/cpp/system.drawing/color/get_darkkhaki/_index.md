@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_DarkKhaki méthode"
-linktitle: "obtenir_KakiFoncé"
+linktitle: "get_DarkKhaki"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Color::get_DarkKhaki méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFBDB76B en C++."
+description: "System::Drawing::Color::get_DarkKhaki méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFBDB76B en C++."
 type: docs
 weight: 4800
 url: /fr/cpp/system.drawing/color/get_darkkhaki/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkKhaki()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Emf méthode"
+title: "Méthode System::Drawing::Imaging::ImageFormat::get_Emf"
 linktitle: "get_Emf"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Emf méthode. Retourne un pointeur partagé vers un objet ImageFormat qui représente le format de métafichier amélioré en C++."
+description: "Méthode System::Drawing::Imaging::ImageFormat::get_Emf. Retourne un pointeur partagé vers un objet ImageFormat qui représente le format de métafichier amélioré en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing.imaging/imageformat/get_emf/

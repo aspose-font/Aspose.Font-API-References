@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue"
+title: "System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue constructeur"
 linktitle: "ProductInfoHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue constructeur. Construit une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/productinfoheadervalue/productinfoheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| commentaire | String | Le commentaire. |
+| comment | Chaîne | Le commentaire. |
 
 ## Voir aussi
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| productName | String | Le nom du jeton du produit. |
-| productVersion | String | La version du jeton du produit. |
+| productName | Chaîne | Le nom du jeton du produit. |
+| productVersion | Chaîne | La version du jeton du produit. |
 
 ## Voir aussi
 
@@ -60,7 +60,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Syste
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| product | System::SharedPtr\<ProductHeaderValue\> | L'instance de la classe ProductHeaderValue utilisée pour initialiser la nouvelle instance. |
+| product | System::SharedPtr\<ProductHeaderValue\> | L'instance de la classe ProductHeaderValue-class qui est utilisée pour initialiser la nouvelle instance. |
 
 ## Voir aussi
 

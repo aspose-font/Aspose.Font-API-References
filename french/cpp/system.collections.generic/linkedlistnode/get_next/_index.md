@@ -25,6 +25,5 @@ Pointeur vers le nœud suivant (le cas échéant) ou null.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../)
-* Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

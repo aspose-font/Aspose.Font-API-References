@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt32 méthode"
+title: "Méthode System::Runtime::InteropServices::Marshal::WriteInt32"
 linktitle: "WriteInt32"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt32 méthode. Écrit un int en mémoire en C++."
+description: "Méthode System::Runtime::InteropServices::Marshal::WriteInt32. Écrit un int dans la mémoire en C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /fr/cpp/system.runtime.interopservices/marshal/writeint32/
 ---
 ## Marshal::WriteInt32 method
 
 
-Écrit un int en mémoire.
+Écrit un entier en mémoire.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::WriteInt32(IntPtr ptr, int offset, int32_t value)
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::WriteInt32(IntPtr ptr, in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | IntPtr | Tampon mémoire. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tampon. |
 | décalage | int | Décalage vers le tampon mémoire. |
 | valeur | int32_t | à écrire. |
 

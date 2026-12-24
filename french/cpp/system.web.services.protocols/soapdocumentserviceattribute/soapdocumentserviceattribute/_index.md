@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute constructeur"
+title: "Constructeur System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute"
 linktitle: "SoapDocumentServiceAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute constructeur. Crée une nouvelle instance en C++."
+description: "Constructeur System::Web::Services::Protocols::SoapDocumentServiceAttribute::SoapDocumentServiceAttribute. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services.protocols/soapdocumentserviceattribute/soapdocumentserviceattribute/

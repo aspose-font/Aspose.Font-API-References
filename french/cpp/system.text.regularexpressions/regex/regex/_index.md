@@ -1,6 +1,6 @@
 ---
 title: "System::Text::RegularExpressions::Regex::Regex constructeur"
-linktitle: "Expression régulière"
+linktitle: "Regex"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::RegularExpressions::Regex::Regex constructeur. Construit une expression régulière vide en C++."
 type: docs
@@ -33,7 +33,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| motif | const String\& | Modèle syntaxé en C#. |
+| motif | const String\& | Motif syntaxé C#. |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| motif | const String\& | Modèle syntaxé en C#. |
+| motif | const String\& | Motif syntaxé C#. |
 | options | RegexOptions | [Regex](../) options de correspondance. |
 
 ## Voir aussi
@@ -75,9 +75,9 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| motif | const String\& | Modèle syntaxé en C#. |
+| motif | const String\& | Motif syntaxé C#. |
 | options | RegexOptions | [Regex](../) options de correspondance. |
-| matchTimeout | TimeSpan | Délai d'attente pour interrompre la correspondance. |
+| matchTimeout | TimeSpan | Délai d’attente pour interrompre la correspondance. |
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString méthode"
-linktitle: "ObtenirHachageCertificatChaîne"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString method"
+linktitle: "GetCertHashString"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetCertHashString method. Obtient le hachage SHA1 de l'objet actuel sous forme de chaîne hexadécimale en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "méthode get_Comparer de System::Collections::ObjectModel::KeyedCollection"
+title: "System::Collections::ObjectModel::KeyedCollection::get_Comparer méthode"
 linktitle: "get_Comparer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode get_Comparer de System::Collections::ObjectModel::KeyedCollection. Obtient le comparateur en C++."
+description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer méthode. Obtient le comparateur en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.collections.objectmodel/keyedcollection/get_comparer/

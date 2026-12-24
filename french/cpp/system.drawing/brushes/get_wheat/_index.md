@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Wheat méthode"
-linktitle: "obtenir_Ble"
+linktitle: "get_Wheat"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Wheat méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF5DEB3 en C++."
 type: docs

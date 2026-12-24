@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::get_Position méthode"
+title: "Méthode System::IO::FileStream::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::FileStream::get_Position méthode. Retourne la position actuelle du flux en C++."
+description: "Méthode System::IO::FileStream::get_Position. Retourne la position actuelle du flux en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.io/filestream/get_position/

@@ -1,6 +1,6 @@
 ---
 title: "Champ System::Web::Services::Soap::Prefix"
-linktitle: "Prefix"
+linktitle: "Préfixe"
 second_title: "Aspose.Font pour C++"
 description: "Champ System::Web::Services::Soap::Prefix. Le préfixe SOAP en C++."
 type: docs

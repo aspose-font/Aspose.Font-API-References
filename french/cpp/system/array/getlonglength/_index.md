@@ -1,8 +1,8 @@
 ---
-title: "System::Array::GetLongLength méthode"
+title: "Méthode System::Array::GetLongLength"
 linktitle: "GetLongLength"
 second_title: "Aspose.Font pour C++"
-description: "System::Array::GetLongLength méthode. Retourne le nombre d'éléments dans la dimension spécifiée en tant qu'entier 64 bits en C++."
+description: "Méthode System::Array::GetLongLength. Retourne le nombre d'éléments dans la dimension spécifiée sous forme d'entier 64 bits en C++."
 type: docs
 weight: 2300
 url: /fr/cpp/system/array/getlonglength/

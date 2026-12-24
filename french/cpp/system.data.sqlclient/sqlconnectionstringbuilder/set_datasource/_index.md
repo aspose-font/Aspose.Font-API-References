@@ -10,7 +10,7 @@ url: /fr/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_datasource/
 ## SqlConnectionStringBuilder::set_DataSource method
 
 
-Obtient la source de données (par ex. le nom d'hôte et le port).
+Obtient la source de données (p. ex. nom d'hôte et port).
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_DataSource(const String &value)

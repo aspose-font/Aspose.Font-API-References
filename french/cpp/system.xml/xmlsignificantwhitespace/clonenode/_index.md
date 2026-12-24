@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlSignificantWhitespace::CloneNode(bool deep) o
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| profond | bool | **true** pour cloner récursivement le sous‑arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑-même. Pour les nœuds d'espaces blancs significatifs, le nœud cloné inclut toujours la valeur de données, quel que soit le paramètre. |
+| deep | bool | **true** pour cloner récursivement le sous-arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑-même. Pour les nœuds d'espaces blancs significatifs, le nœud cloné inclut toujours la valeur de données, quel que soit le paramètre. |
 
 ### ReturnValue
 

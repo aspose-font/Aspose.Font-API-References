@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfcmaptable/
 ## TtfCMapTable class
 
 
-Représente la table "cmap" du fichier [Font](../../aspose.font/font/) TTF.
+Représente la table "cmap" du fichier TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfCMapTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -23,7 +23,7 @@ class TtfCMapTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Méthode | Description |
 | --- | --- |
-| [FindUnicodeTable](./findunicodetable/)() | Recherche et renvoie la CMap unicode. si une CMap ucs-4 existe - la renvoie en premier ; sinon - renvoie toute CMap unicode qu'elle peut trouver. |
+| [FindUnicodeTable](./findunicodetable/)() | Recherche et renvoie le CMap Unicode. s'il existe un CMap ucs-4 - le renvoie en premier ; sinon - renvoie tout CMap Unicode qu'il peut trouver. |
 | static [get_Tag](./get_tag/)() | Obtient le tag de la table. |
 | [GetAllSubtables](./getallsubtables/)() | Renvoie toutes les sous‑tables de la table CMap. |
 | [GetPlatformTables](./getplatformtables/)(uint16_t, uint16_t) | Renvoie les sous‑tables CMap pour planformId et platformSpecificId. |

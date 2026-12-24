@@ -19,11 +19,11 @@ virtual bool System::Object::Equals(ptr obj)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | ptr | [Object](../) à comparer avec l'actuel. |
+| obj | ptr | [Object](../) pour comparer à l'actuel. |
 
 ### ReturnValue
 
-Vrai si les objets sont considérés égaux et faux sinon.
+Vrai si les objets sont considérés comme égaux et faux sinon.
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ Vrai si les objets sont considérés égaux et faux sinon.
 ## Object::Equals(double const\&, double const\&) method
 
 
-Émule la comparaison en virgule flottante de style C# où deux NaN sont considérés égaux même si, selon IEC 60559:1989, NaN n'est égal à aucune valeur, y compris NaN.
+Émule la comparaison en virgule flottante de style C# où deux NaN sont considérés comme égaux même si, selon IEC 60559:1989, NaN n'est égal à aucune valeur, y compris NaN.
 
 ```cpp
 bool System::Object::Equals(double const &objA, double const &objB)
@@ -43,8 +43,8 @@ bool System::Object::Equals(double const &objA, double const &objB)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| objA | double const\& | Valeur flottante LHS. |
-| objB | double const\& | Valeur flottante RHS. |
+| objA | double const\& | Valeur à virgule flottante LHS. |
+| objB | double const\& | Valeur à virgule flottante RHS. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ Vrai si **objA** et **objB** sont tous deux NaN ou égaux, sinon faux.
 ## Object::Equals(float const\&, float const\&) method
 
 
-Émule la comparaison en virgule flottante de style C# où deux NaN sont considérés égaux même si, selon IEC 60559:1989, NaN n'est égal à aucune valeur, y compris NaN.
+Émule la comparaison en virgule flottante de style C# où deux NaN sont considérés comme égaux même si, selon IEC 60559:1989, NaN n'est égal à aucune valeur, y compris NaN.
 
 ```cpp
 bool System::Object::Equals(float const &objA, float const &objB)
@@ -67,41 +67,12 @@ bool System::Object::Equals(float const &objA, float const &objB)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| objA | float const\& | Valeur flottante LHS. |
-| objB | float const\& | Valeur flottante RHS. |
+| objA | float const\& | Valeur à virgule flottante LHS. |
+| objB | float const\& | Valeur à virgule flottante RHS. |
 
 ### ReturnValue
 
 Vrai si **objA** et **objB** sont tous deux NaN ou égaux, sinon faux.
-
-## Voir aussi
-
-* Class [Object](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## Object::Equals(T1 const\&, T2 const\&) method
-
-
-Compare les objets de type référence dans le style C#.
-
-```cpp
-template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| T1 | Type du premier objet à comparer. |
-| T2 | Type du deuxième objet à comparer. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| objA | T1 const\& | Premier objet à comparer. |
-| objB | T2 const\& | Deuxième objet à comparer. |
-
-### ReturnValue
-
-Vrai si les objets correspondent soit par référence, soit sémantiquement (par une comparaison similaire à [Object.Equals](./)), sinon faux.
 
 ## Voir aussi
 
@@ -131,6 +102,35 @@ template<typename T1,typename T2> static std::enable_if<!IsSmartPtr<T1>::value &
 ### ReturnValue
 
 Vrai si les objets sont considérés égaux par l'opérateur d'égalité disponible, sinon faux.
+
+## Voir aussi
+
+* Class [Object](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Object::Equals(T1 const\&, T2 const\&) method
+
+
+Compare les objets de type référence dans le style C#.
+
+```cpp
+template<typename T1,typename T2> static std::enable_if<IsSmartPtr<T1>::value &&IsSmartPtr<T2>::value, bool>::type System::Object::Equals(T1 const &objA, T2 const &objB)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| T1 | Type du premier objet à comparer. |
+| T2 | Type du deuxième objet à comparer. |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| objA | T1 const\& | Premier objet à comparer. |
+| objB | T2 const\& | Deuxième objet à comparer. |
+
+### ReturnValue
+
+Vrai si les objets correspondent soit par référence, soit sémantiquement (par une comparaison similaire à [Object.Equals](./)), sinon faux.
 
 ## Voir aussi
 

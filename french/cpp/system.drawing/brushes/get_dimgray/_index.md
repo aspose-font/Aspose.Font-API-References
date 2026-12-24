@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_DimGray méthode"
+title: "Méthode System::Drawing::Brushes::get_DimGray"
 linktitle: "get_DimGray"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_DimGray méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF696969 en C++."
+description: "Méthode System::Drawing::Brushes::get_DimGray. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF696969 en C++."
 type: docs
 weight: 4100
 url: /fr/cpp/system.drawing/brushes/get_dimgray/

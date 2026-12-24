@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::get_LocalName méthode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocumentFragment::get_LocalName méthode. Retourne le nom local du nœud en C++."
+description: "System::Xml::XmlDocumentFragment::get_LocalName méthode. Renvoie le nom local du nœud en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmldocumentfragment/get_localname/

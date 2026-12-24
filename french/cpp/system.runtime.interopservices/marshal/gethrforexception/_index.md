@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::GetHRForException"
+title: "System::Runtime::InteropServices::Marshal::GetHRForException méthode"
 linktitle: "GetHRForException"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::GetHRForException. Obtient le HResult à partir d'une exception en C++."
+description: "System::Runtime::InteropServices::Marshal::GetHRForException méthode. Obtient le HResult à partir d'une exception en C++."
 type: docs
-weight: 400
+weight: 500
 url: /fr/cpp/system.runtime.interopservices/marshal/gethrforexception/
 ---
 ## Marshal::GetHRForException method
 
 
-Obtient le HResult de l'exception.
+Obtient le HResult à partir d'une exception.
 
 ```cpp
 static int32_t System::Runtime::InteropServices::Marshal::GetHRForException(const System::Exception &exc)

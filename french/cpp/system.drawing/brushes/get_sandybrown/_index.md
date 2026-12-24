@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_SandyBrown méthode"
-linktitle: "obtenir_BrunSablé"
+linktitle: "get_SandyBrown"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_SandyBrown méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF4A460 en C++."
 type: docs

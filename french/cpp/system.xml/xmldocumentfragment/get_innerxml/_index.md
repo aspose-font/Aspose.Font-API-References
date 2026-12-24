@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocumentFragment::get_InnerXml méthode"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocumentFragment::get_InnerXml méthode. Retourne le balisage représentant les enfants de ce nœud en C++."
+description: "System::Xml::XmlDocumentFragment::get_InnerXml méthode. Renvoie le balisage représentant les enfants de ce nœud en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmldocumentfragment/get_innerxml/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::GenerateKey méthode"
-linktitle: "GénérerClé"
+title: "méthode System::Security::Cryptography::SymmetricAlgorithm::GenerateKey"
+linktitle: "GenerateKey"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::GenerateKey méthode. Génère une clé aléatoire pour l'algorithme. Remplace celle existante (le cas échéant) en C++."
+description: "méthode System::Security::Cryptography::SymmetricAlgorithm::GenerateKey. Génère une clé aléatoire pour l'algorithme. Remplace celle existante (le cas échéant) en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/symmetricalgorithm/generatekey/

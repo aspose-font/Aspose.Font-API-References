@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::AddHeaders méthode"
+title: "Méthode System::Net::Http::Headers::HttpResponseHeaders::AddHeaders"
 linktitle: "AddHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::AddHeaders méthode. Concatène l'instance de la classe HttpHeaders spécifiée avec celle actuelle en C++."
+description: "Méthode System::Net::Http::Headers::HttpResponseHeaders::AddHeaders. Concatène l'instance de la classe HttpHeaders spécifiée avec celle actuelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/addheaders/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpresponseheaders/addheaders/
 ## HttpResponseHeaders::AddHeaders method
 
 
-Concatène l'instance HttpHeaders-class spécifiée avec celle actuelle.
+Concatène l'instance de classe HttpHeaders spécifiée avec celle actuelle.
 
 ```cpp
 virtual void System::Net::Http::Headers::HttpResponseHeaders::AddHeaders(System::SharedPtr<HttpHeaders> sourceHeaders) override
@@ -24,7 +24,6 @@ virtual void System::Net::Http::Headers::HttpResponseHeaders::AddHeaders(System:
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpHeaders](../../httpheaders/)
 * Class [HttpResponseHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDOStreamWrapper::SetLength méthode"
+title: "Méthode System::IO::BasicSTDOStreamWrapper::SetLength"
 linktitle: "SetLength"
 second_title: "Aspose.Font pour C++"
-description: "System::IO::BasicSTDOStreamWrapper::SetLength méthode. Définit la longueur du flux représenté par l'objet actuel en C++."
+description: "Méthode System::IO::BasicSTDOStreamWrapper::SetLength. Définit la longueur du flux représenté par l'objet actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.io/basicstdostreamwrapper/setlength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.io/basicstdostreamwrapper/setlength/
 ## BasicSTDOStreamWrapper::SetLength method
 
 
-Définit la longueur du flux représentée par l'objet actuel.
+Définit la longueur du flux représenté par l'objet actuel.
 
 ```cpp
 virtual void System::IO::BasicSTDOStreamWrapper<T, typename>::SetLength(int64_t value) override

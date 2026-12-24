@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::StringBuilder::Append"
+title: "System::Text::StringBuilder::Append méthode"
 linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::StringBuilder::Append. Ajoute un caractère au builder en C++."
+description: "System::Text::StringBuilder::Append méthode. Ajoute un caractère au builder en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text/stringbuilder/append/
@@ -28,7 +28,6 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(char_t, int) method
@@ -44,7 +43,7 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | c | char_t | Valeur du caractère. |
-| count | int | Combien de fois répéter le caractère inséré. |
+| count | int | Combien de fois répéter le caractère à insérer. |
 
 ### ReturnValue
 
@@ -53,13 +52,12 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&) method
 
 
-Ajoute un tableau de caractères au constructeur.
+Ajoute le tableau de caractères au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
@@ -76,7 +74,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -84,7 +81,7 @@ Ce pointeur.
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-Ajoute une tranche de tableau de caractères au constructeur.
+Ajoute une tranche du tableau de caractères au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr, int startIndex, int charCount)
@@ -103,7 +100,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -111,7 +107,7 @@ Ce pointeur.
 ## StringBuilder::Append(const SharedPtr\<StringBuilder\>\&) method
 
 
-Ajoute le contenu du constructeur au constructeur.
+Ajoute le contenu du builder au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilder> &builder)
@@ -120,7 +116,7 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| constructeur | const SharedPtr\<StringBuilder\>\& | Constructeur d'où ajouter le contenu. |
+| builder | const SharedPtr\<StringBuilder\>\& | Builder à partir duquel ajouter du contenu. |
 
 ### ReturnValue
 
@@ -128,7 +124,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -136,7 +131,7 @@ Ce pointeur.
 ## StringBuilder::Append(const SharedPtr\<T\>\&) method
 
 
-Ajoute la représentation sous forme de chaîne de l'objet au constructeur.
+Ajoute la représentation sous forme de chaîne de l'objet au builder.
 
 ```cpp
 template<class T> StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<T> &obj)
@@ -157,7 +152,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -165,7 +159,7 @@ Ce pointeur.
 ## StringBuilder::Append(const String\&) method
 
 
-Ajoute une chaîne au constructeur.
+Ajoute la chaîne au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str)
@@ -182,7 +176,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -190,7 +183,7 @@ Ce pointeur.
 ## StringBuilder::Append(const String\&, int, int) method
 
 
-Ajoute une tranche de chaîne au constructeur.
+Ajoute une tranche de chaîne au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str, int startIndex, int charCount)
@@ -209,7 +202,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -217,7 +209,7 @@ Ce pointeur.
 ## StringBuilder::Append(double) method
 
 
-Ajoute une valeur à virgule flottante au constructeur.
+Ajoute une valeur à virgule flottante au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(double df)
@@ -235,13 +227,12 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(E) method
 
 
-Ajoute la représentation sous forme de chaîne de la valeur d'énumération au constructeur.
+Ajoute la représentation sous forme de chaîne de la valeur d'énumération au builder.
 
 ```cpp
 template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type System::Text::StringBuilder::Append(E e)
@@ -263,13 +254,12 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(float) method
 
 
-Ajoute une valeur à virgule flottante au constructeur.
+Ajoute une valeur à virgule flottante au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(float f)
@@ -287,13 +277,12 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(int) method
 
 
-Ajoute une valeur entière au constructeur.
+Ajoute une valeur entière au builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(int i)
@@ -311,13 +300,12 @@ Ce pointeur.
 ## Voir aussi
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(T) method
 
 
-Ajoute une valeur arithmétique au constructeur.
+Ajoute une valeur arithmétique au builder.
 
 ```cpp
 template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder *>::type System::Text::StringBuilder::Append(T value)
@@ -338,7 +326,6 @@ Ce pointeur.
 
 ## Voir aussi
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

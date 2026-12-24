@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::get_MinSupportedDateTime méthode"
+title: "Méthode System::Globalization::HijriCalendar::get_MinSupportedDateTime"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::HijriCalendar::get_MinSupportedDateTime méthode. Point temporel minimal pris en charge par le calendrier en C++."
+description: "Méthode System::Globalization::HijriCalendar::get_MinSupportedDateTime. Point temporel minimal pris en charge par le calendrier en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.globalization/hijricalendar/get_minsupporteddatetime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/hijricalendar/get_minsupporteddatetime/
 ## HijriCalendar::get_MinSupportedDateTime method
 
 
-Point temporel minimal pris en charge par le calendrier.
+Point minimal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::HijriCalendar::get_MinSupportedDateTime() const override

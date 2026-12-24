@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr classe"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr class"
 linktitle: "X509Certificate2CollectionPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr classe. Pointeur vers une collection de certificats X509. Ce type est un pointeur pour gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr class. Pointeur vers une collection de certificats X509. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 600
+weight: 900
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2collectionptr/
 ---
 ## X509Certificate2CollectionPtr class
 
 
-Pointeur vers une collection de certificats X509. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et transmis aux fonctions soit par valeur, soit par référence constante.
+Pointeur vers une collection de certificats X509. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante.
 
 ```cpp
 class X509Certificate2CollectionPtr : public System::SmartPtr<T0>

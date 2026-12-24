@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::DateTimeOffset::Equals"
+title: "System::DateTimeOffset::Equals méthode"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::DateTimeOffset::Equals. Vérifie si deux objets DateTimeOffset représentent le même point dans le temps en C++."
+description: "System::DateTimeOffset::Equals méthode. Vérifie si deux objets DateTimeOffset représentent le même point dans le temps en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system/datetimeoffset/equals/
@@ -27,7 +27,6 @@ true si l'objet actuel est égal à **other**, sinon - false.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -77,7 +76,6 @@ true si **first** est égal à **second**, sinon - false.
 
 ## Voir aussi
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

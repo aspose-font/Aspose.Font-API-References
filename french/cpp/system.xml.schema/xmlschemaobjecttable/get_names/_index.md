@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectTable::get_Names méthode"
-linktitle: "obtenir_Names"
+linktitle: "get_Names"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaObjectTable::get_Names méthode. Retourne une collection de tous les éléments nommés dans le XmlSchemaObjectTable en C++."
 type: docs

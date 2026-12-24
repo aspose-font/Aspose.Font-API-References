@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_Cornsilk méthode"
-linktitle: "obtenir_SoieDeMais"
+linktitle: "get_Cornsilk"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_Cornsilk méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFF8DC en C++."
 type: docs
