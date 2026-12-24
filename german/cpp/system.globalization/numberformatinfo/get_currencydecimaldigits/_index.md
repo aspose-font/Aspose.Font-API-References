@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits Methode"
 linktitle: "get_CurrencyDecimalDigits"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits Methode. Gibt die Anzahl der Dezimalstellen für Währungen in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits Methode. Gibt die Anzahl der Dezimalstellen der Währung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/numberformatinfo/get_currencydecimaldigits/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_currencydecimaldigits/
 ## NumberFormatInfo::get_CurrencyDecimalDigits method
 
 
-Gibt die Anzahl der Dezimalstellen der Währung zurück.
+Liefert die Anzahl der Dezimalstellen der Währung.
 
 ```cpp
 int System::Globalization::NumberFormatInfo::get_CurrencyDecimalDigits() const

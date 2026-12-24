@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfheadtable/get_ymax/
 ## TtfHeadTable::get_YMax method
 
 
-Liest FWord yMax für alle Glyph‑Bounding‑Boxen.
+Liest FWord yMax für alle Glyphenbegrenzungsrahmen.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_YMax() const

@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Permissions Namensraum"
+title: "Namespace System::Security::Permissions"
 linktitle: "System::Security::Permissions"
 second_title: "Aspose.Font für C++"
-description: "Wie man das System::Security::Permissions‑Namespace in C++ verwendet."
+description: "Wie man den Namespace System::Security::Permissions in C++ verwendet."
 type: docs
-weight: 6400
+weight: 6900
 url: /de/cpp/system.security.permissions/
 ---
 
@@ -14,7 +14,7 @@ url: /de/cpp/system.security.permissions/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [SecurityPermission](./securitypermission/) | Klasse, die Sicherheitsberechtigung beschreibt. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
+| [SecurityPermission](./securitypermission/) | Klasse, die eine Sicherheitsberechtigung beschreibt. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/)-Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
 ## Enums
 
 | Aufzählung | Beschreibung |

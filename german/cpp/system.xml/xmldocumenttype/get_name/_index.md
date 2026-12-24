@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentType::get_Name-Methode"
+title: "System::Xml::XmlDocumentType::get_Name Methode"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocumentType::get_Name-Methode. Gibt den qualifizierten Namen des Knotens in C++ zurück."
+description: "System::Xml::XmlDocumentType::get_Name Methode. Gibt den qualifizierten Namen des Knotens in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmldocumenttype/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_Name() override
 
 ### ReturnValue
 
-Für DocumentType‑Knoten gibt diese Methode den Namen des Dokumenttyps zurück.
+Für DocumentType-Knoten gibt diese Methode den Namen des Dokumenttyps zurück.
 
 ## Siehe auch
 

@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font für C++"
 description: "System::String::operator==-Methode. Gleichheitsvergleichsoperator in C++."
 type: docs
-weight: 3200
+weight: 3300
 url: /de/cpp/system/string/operator==/
 ---
 ## String::operator==(const String\&) const method
@@ -27,7 +27,6 @@ true, wenn beide Strings null sind oder beide nicht null und übereinstimmen, so
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

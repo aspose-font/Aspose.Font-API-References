@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_PlatformId Methode"
+title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId Methode"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_PlatformId Methode. Plattformidentifikationscode in C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformId Methode. Plattform‑Identifikatorcode in C++."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformid/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ICollection::Contains-Methode"
+title: "System::Collections::Generic::ICollection::Contains Methode"
 linktitle: "Contains"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ICollection::Contains-Methode. Prüft, ob ein Element in der Sammlung vorhanden ist in C++."
+description: "System::Collections::Generic::ICollection::Contains Methode. Prüft, ob ein Element in der Sammlung vorhanden ist in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/icollection/contains/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/icollection/contains/
 ## ICollection::Contains method
 
 
-Prüft, ob ein Element in der Sammlung vorhanden ist.
+Überprüft, ob ein Element in der Sammlung vorhanden ist.
 
 ```cpp
 virtual bool System::Collections::Generic::ICollection<T>::Contains(const T &item) const =0
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ICollection<T>::Contains(const T &ite
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-Wahr, wenn das Element vorhanden ist, sonst falsch.
+True, wenn das Element vorhanden ist, sonst false.
 
 ## Siehe auch
 

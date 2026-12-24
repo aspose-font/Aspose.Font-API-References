@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_quotechar/
 ## XmlValidatingReader::get_QuoteChar method
 
 
-Gibt das Anführungszeichen‑Zeichen zurück, das zum Einschließen des Werts eines Attributknotens verwendet wird.
+Gibt das Anführungszeichen zurück, das zum Einschließen des Wertes eines Attributknotens verwendet wird.
 
 ```cpp
 char16_t System::Xml::XmlValidatingReader::get_QuoteChar() override
@@ -19,7 +19,7 @@ char16_t System::Xml::XmlValidatingReader::get_QuoteChar() override
 
 ### ReturnValue
 
-Das Anführungszeichenzeichen (" oder ') das verwendet wird, um den Wert eines Attributknotens zu umschließen.
+Das Anführungszeichen‑Zeichen (\" oder ') wird verwendet, um den Wert eines Attributknotens zu umschließen.
 
 ## Siehe auch
 

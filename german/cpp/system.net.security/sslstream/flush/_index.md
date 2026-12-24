@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::Flush Methode"
+title: "System::Net::Security::SslStream::Flush-Methode"
 linktitle: "Flush"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::Flush Methode. Leert die Puffer dieses Streams und schreibt alle gepufferten Daten in den zugrunde liegenden Speicher in C++."
+description: "System::Net::Security::SslStream::Flush-Methode. Löscht die Puffer dieses Streams und schreibt alle gepufferten Daten in den zugrunde liegenden Speicher in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.net.security/sslstream/flush/

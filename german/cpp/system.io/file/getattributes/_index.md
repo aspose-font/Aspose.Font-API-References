@@ -2,7 +2,7 @@
 title: "System::IO::File::GetAttributes Methode"
 linktitle: "GetAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::GetAttributes-Methode. Gibt die Attribute der angegebenen Entität in C++ zurück."
+description: "System::IO::File::GetAttributes Methode. Gibt die Attribute der angegebenen Entität in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.io/file/getattributes/

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readstartelement/
 ## XmlReader::ReadStartElement() method
 
 
-Überprüft, ob der aktuelle Knoten ein Element ist und bewegt den Reader zum nächsten Knoten.
+Überprüft, ob der aktuelle Knoten ein Element ist und bewegt den Reader zum nächsten Knoten weiter.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement()
@@ -25,7 +25,7 @@ virtual void System::Xml::XmlReader::ReadStartElement()
 ## XmlReader::ReadStartElement(String, String) method
 
 
-Prüft, ob der aktuelle Inhaltsknoten ein Element mit den angegebenen [XmlReader::get_LocalName](../get_localname/)- und [XmlReader::get_NamespaceURI](../get_namespaceuri/)-Werten ist und bewegt den Reader zum nächsten Knoten.
+Prüft, ob der aktuelle Inhaltsknoten ein Element mit den angegebenen [XmlReader::get_LocalName](../get_localname/) und [XmlReader::get_NamespaceURI](../get_namespaceuri/) Werten ist und bewegt den Reader zum nächsten Knoten.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement(String localname, String ns)
@@ -46,7 +46,7 @@ virtual void System::Xml::XmlReader::ReadStartElement(String localname, String n
 ## XmlReader::ReadStartElement(String) method
 
 
-Prüft, ob der aktuelle Inhaltsknoten ein Element mit dem angegebenen [XmlReader::get_Name](../get_name/)-Wert ist und bewegt den Reader zum nächsten Knoten.
+Prüft, ob der aktuelle Inhaltsknoten ein Element mit dem angegebenen [XmlReader::get_Name](../get_name/) Wert ist und bewegt den Reader zum nächsten Knoten.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement(String name)

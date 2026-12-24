@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::StackTrace Feld"
 linktitle: "StackTrace"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::Element::StackTrace Feld. Die String-Darstellung des ''StackTrace''-Elementnamens in C++."
+description: "System::Web::Services::Soap::Element::StackTrace Feld. Die Zeichenkettenrepräsentation des ''StackTrace'' Elementnamens in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.web.services/soap/element/stacktrace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/element/stacktrace/
 ## StackTrace field
 
 
-Die Zeichenkettenrepräsentation des Elementnamens 'StackTrace'.
+Die String-Darstellung des Elementnamens 'StackTrace'.
 
 ```cpp
 static const String System::Web::Services::Soap::Element::StackTrace

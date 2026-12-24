@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::AppendText-Methode"
+title: "System::IO::File::AppendText Methode"
 linktitle: "AppendText"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::AppendText-Methode. Erstellt ein StreamWriter-Objekt, das Text an die angegebene Datei anhängt und UTF-8-Codierung verwendet. Wenn die angegebene Datei nicht existiert, wird sie in C++ erstellt."
+description: "System::IO::File::AppendText Methode. Erstellt ein StreamWriter-Objekt, das Text an die angegebene Datei anhängt und UTF-8-Kodierung verwendet. Wenn die angegebene Datei nicht existiert, wird sie in C++ erstellt."
 type: docs
 weight: 300
 url: /de/cpp/system.io/file/appendtext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/file/appendtext/
 ## File::AppendText method
 
 
-Erstellt ein [StreamWriter](../../streamwriter/)-Objekt, das Text an die angegebene Datei anhängt und UTF-8-Codierung verwendet. Wenn die angegebene Datei nicht existiert, wird sie erstellt.
+Erstellt ein [StreamWriter](../../streamwriter/) Objekt, das Text an die angegebene Datei anhängt und UTF-8-Kodierung verwendet. Wenn die angegebene Datei nicht existiert, wird sie erstellt.
 
 ```cpp
 static StreamWriterPtr System::IO::File::AppendText(const String &path)
@@ -23,7 +23,7 @@ static StreamWriterPtr System::IO::File::AppendText(const String &path)
 
 ### ReturnValue
 
-Ein Shared‑Pointer auf das erstellte [StreamWriter](../../streamwriter/)‑Objekt, das mit der angegebenen Datei verknüpft ist
+Ein Shared Pointer auf das erstellte [StreamWriter](../../streamwriter/) Objekt, das mit der angegebenen Datei verknüpft ist
 
 ## Siehe auch
 

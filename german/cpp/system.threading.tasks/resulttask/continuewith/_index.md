@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultTask::ContinueWith Methode"
+title: "System::Threading::Tasks::ResultTask::ContinueWith-Methode"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultTask::ContinueWith Methode. Erstellt eine Fortsetzung, die ausgeführt wird, wenn die ResultTask in C++ abgeschlossen ist."
+description: "System::Threading::Tasks::ResultTask::ContinueWith method. Erstellt eine Fortsetzung, die ausgeführt wird, wenn die ResultTask in C++ abgeschlossen ist."
 type: docs
 weight: 400
 url: /de/cpp/system.threading.tasks/resulttask/continuewith/
@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::ResultTask<T>::ContinueWith(const Action<RTask
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| continuationAction | const Action\<RTaskPtr\<T\>\>\& | [Action](../../../system/action/) zum Ausführen, wenn diese Aufgabe abgeschlossen ist und diese ResultTask empfängt |
+| continuationAction | const Action\<RTaskPtr\<T\>\>\& | [Action](../../../system/action/) zum Ausführen, wenn diese Aufgabe abgeschlossen ist, wobei diese ResultTask übergeben wird |
 
 ### ReturnValue
 
@@ -79,7 +79,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Funktion, um das Fortsetzungsergebnis zu erhalten, wenn diese Aufgabe abgeschlossen ist, und diese ResultTask empfängt |
+| continuationFunction | const Func\<RTaskPtr\<T\>, TNewResult\>\& | Funktion, um das Fortsetzungsergebnis zu erhalten, wenn diese Aufgabe abgeschlossen ist, wobei diese ResultTask übergeben wird |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ template<typename TNewResult> RTaskPtr<TNewResult> System::Threading::Tasks::Res
 
 
 
-Die Fortsetzungsfunktion erhält dieses [ResultTask](../), um auf den Ergebniswert zuzugreifen.
+Die Fortsetzungsfunktion erhält diese [ResultTask](../), um auf den Ergebniswert zuzugreifen
 
 ## Siehe auch
 
@@ -109,11 +109,11 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::Con
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TResult | Ein Typ von Task-Ergebnis |
+| TResult | Ein Typ von Aufgabenresultat |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| continuationFunction | const Func\<TaskPtr, TResult\>\& | Funktion, um das Ergebnis zu erhalten, wenn diese Aufgabe abgeschlossen ist. |
+| continuationFunction | const Func\<TaskPtr, TResult\>\& | Funktion, um das Ergebnis zu erhalten, wenn diese Aufgabe abgeschlossen ist |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Remove(TKey
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | TKey | Schlüssel zum Entfernen. |
+| Schlüssel | TKey | Zu entfernender Schlüssel. |
 
 ### ReturnValue
 

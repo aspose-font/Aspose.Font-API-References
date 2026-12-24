@@ -19,7 +19,7 @@ virtual bool System::Collections::Specialized::NameValueCollection::Remove(const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const String\& | Zu entfernendes Element. |
+| Element | const String\& | Element zum Entfernen. |
 
 ### ReturnValue
 

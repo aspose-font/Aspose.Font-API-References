@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::get_Comparer Methode"
 linktitle: "get_Comparer"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer Methode. Ruft den Vergleichsoperator in C++ ab."
+description: "System::Collections::ObjectModel::KeyedCollection::get_Comparer Methode. Gibt den Comparer in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.objectmodel/keyedcollection/get_comparer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/keyedcollection/get_comparer/
 ## KeyedCollection::get_Comparer method
 
 
-Gibt den Vergleichsoperator zurück.
+Ermittelt den Vergleichsoperator.
 
 ```cpp
 System::SharedPtr<System::Collections::Generic::IEqualityComparer<TKey>> System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::get_Comparer()
@@ -19,7 +19,7 @@ System::SharedPtr<System::Collections::Generic::IEqualityComparer<TKey>> System:
 
 ### ReturnValue
 
-Zeiger auf den verwendeten Vergleich.
+Zeiger auf den verwendeten Comparer.
 
 ## Siehe auch
 

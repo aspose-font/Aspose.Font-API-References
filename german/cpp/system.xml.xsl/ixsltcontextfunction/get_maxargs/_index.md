@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs Methode"
+title: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs-Methode"
 linktitle: "get_Maxargs"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs Methode. Gibt die maximale Anzahl von Argumenten für die Funktion zurück. Dies ermöglicht dem Benutzer, zwischen überladenen Funktionen in C++ zu unterscheiden."
+description: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs-Methode. Gibt die maximale Anzahl von Argumenten für die Funktion zurück. Dies ermöglicht dem Benutzer, zwischen überladenen Funktionen in C++ zu unterscheiden."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.xsl/ixsltcontextfunction/get_maxargs/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/ixsltcontextfunction/get_maxargs/
 ## IXsltContextFunction::get_Maxargs method
 
 
-Gibt die maximale Anzahl von Argumenten für die Funktion zurück. Dies ermöglicht dem Benutzer, zwischen überladenen Funktionen zu unterscheiden.
+Gibt die maximale Anzahl von Argumenten für die Funktion zurück. Dies ermöglicht es dem Benutzer, zwischen überladenen Funktionen zu unterscheiden.
 
 ```cpp
 virtual int32_t System::Xml::Xsl::IXsltContextFunction::get_Maxargs()=0

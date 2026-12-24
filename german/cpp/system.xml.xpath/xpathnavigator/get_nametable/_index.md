@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_NameTable Methode"
+title: "System::Xml::XPath::XPathNavigator::get_NameTable-Methode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::get_NameTable Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie die XmlNameTable des XPathNavigator in C++ zurück."
+description: "System::Xml::XPath::XPathNavigator::get_NameTable-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, ruft sie das XmlNameTable des XPathNavigator in C++ ab."
 type: docs
 weight: 2300
 url: /de/cpp/system.xml.xpath/xpathnavigator/get_nametable/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_nametable/
 ## XPathNavigator::get_NameTable method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie die [XmlNameTable](../../../system.xml/xmlnametable/) des [XPathNavigator](../) zurück.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, ruft sie das [XmlNameTable](../../../system.xml/xmlnametable/) des [XPathNavigator](../) ab.
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XPath::XPathNavigator::get_NameTable()=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XPath::XPathNavigator::get_NameTabl
 
 ### ReturnValue
 
-Ein [XmlNameTable](../../../system.xml/xmlnametable/)-Objekt, das es Ihnen ermöglicht, die atomisierte Version eines [String](../../../system/string/) innerhalb des XML-Dokuments abzurufen.
+Ein [XmlNameTable](../../../system.xml/xmlnametable/)-Objekt, das es Ihnen ermöglicht, die atomisierte Version einer [String](../../../system/string/)-Zeichenfolge innerhalb des XML-Dokuments zu erhalten.
 
 ## Siehe auch
 

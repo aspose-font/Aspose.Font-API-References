@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSA::ToXmlString Methode"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSA::ToXmlString Methode. Exportiert alle Parameter im XML‑Format in C++."
+description: "System::Security::Cryptography::DSA::ToXmlString Methode. Exportiert alle Parameter im XML-Format in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography/dsa/toxmlstring/

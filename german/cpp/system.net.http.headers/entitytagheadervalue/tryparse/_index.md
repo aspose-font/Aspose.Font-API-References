@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::EntityTagHeaderValue::TryParse Methode"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::TryParse-Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der EntityTagHeaderValue-Klasse in C++ zu konvertieren."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der EntityTagHeaderValue-Klasse in C++ zu konvertieren."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http.headers/entitytagheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/entitytagheadervalue/tryparse/
 ## EntityTagHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [EntityTagHeaderValue](../) Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [EntityTagHeaderValue](../)-Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::EntityTagHeaderValue::TryParse(String input, System::SharedPtr<EntityTagHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::EntityTagHeaderValue::TryParse(String in
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

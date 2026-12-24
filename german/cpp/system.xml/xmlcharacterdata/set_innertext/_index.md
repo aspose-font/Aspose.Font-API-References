@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::set_InnerText Methode"
+title: "System::Xml::XmlCharacterData::set_InnerText-Methode"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCharacterData::set_InnerText Methode. Setzt die verketteten Werte des Knotens und aller seiner Kindknoten in C++."
+description: "System::Xml::XmlCharacterData::set_InnerText-Methode. Setzt die zusammengefügten Werte des Knotens und aller seiner Kindknoten in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlcharacterdata/set_innertext/

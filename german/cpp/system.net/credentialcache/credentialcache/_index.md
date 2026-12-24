@@ -10,7 +10,7 @@ url: /de/cpp/system.net/credentialcache/credentialcache/
 ## CredentialCache::CredentialCache constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::CredentialCache::CredentialCache()

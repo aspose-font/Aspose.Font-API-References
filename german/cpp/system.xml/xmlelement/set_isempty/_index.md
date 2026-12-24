@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::set_IsEmpty Methode"
 linktitle: "set_IsEmpty"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlElement::set_IsEmpty Methode. Setzt das Tag-Format des Elements in C++."
+description: "System::Xml::XmlElement::set_IsEmpty Methode. Legt das Tag-Format des Elements in C++ fest."
 type: docs
 weight: 2400
 url: /de/cpp/system.xml/xmlelement/set_isempty/
@@ -19,7 +19,7 @@ void System::Xml::XmlElement::set_IsEmpty(bool value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | bool | Der zu setzende Wert. Beim Setzen dieses Wertes, wenn er auf **true** gesetzt ist, werden die Kindknoten des Elements entfernt und das Element wird im Kurz-Tag-Format serialisiert. Wenn er auf **false** gesetzt ist, wird der Wert geändert (unabhängig davon, ob das Element Inhalt hat oder nicht); ist das Element leer, wird es im Langformat serialisiert. |
+| Wert | bool | Der zu setzende Wert. Beim Setzen dieses Wertes, wenn er auf **true** gesetzt wird, werden die Kindknoten des Elements entfernt und das Element wird im Kurz-Tag-Format serialisiert. Wenn er auf **false** gesetzt wird, wird der Wert geändert (unabhängig davon, ob das Element Inhalt hat oder nicht); ist das Element leer, wird es im Langformat serialisiert. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructor"
+title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef Konstruktor"
 linktitle: "XmlSchemaAttributeGroupRef"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef constructor. Initialisiert eine neue Instanz der XmlSchemaAttributeGroupRef-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::XmlSchemaAttributeGroupRef Konstruktor. Initialisiert eine neue Instanz der XmlSchemaAttributeGroupRef-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemaattributegroupref/xmlschemaattributegroupref/

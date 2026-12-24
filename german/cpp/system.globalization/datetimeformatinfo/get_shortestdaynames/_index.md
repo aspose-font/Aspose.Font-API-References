@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_ShortestDayNames Methode"
 linktitle: "get_ShortestDayNames"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_ShortestDayNames Methode. Ermittelt die kürzesten Tagesnamen, die in C++ möglich sind."
+description: "System::Globalization::DateTimeFormatInfo::get_ShortestDayNames Methode. Gibt die kürzest möglichen Tagesnamen in C++ zurück."
 type: docs
 weight: 2300
 url: /de/cpp/system.globalization/datetimeformatinfo/get_shortestdaynames/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_shortestdaynames/
 ## DateTimeFormatInfo::get_ShortestDayNames method
 
 
-Liefert die kürzesten Tagesnamen, die möglich sind.
+Liefert die kürzest möglichen Tagesnamen.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_ShortestDayNames() const

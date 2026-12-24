@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/ihasxmlnode/
 ## IHasXmlNode class
 
 
-Ermöglicht einer Klasse, einen [XmlNode](../xmlnode/) aus dem aktuellen Kontext oder der aktuellen Position zurückzugeben.
+Ermöglicht einer Klasse, ein [XmlNode](../xmlnode/) aus dem aktuellen Kontext oder der aktuellen Position zurückzugeben.
 
 ```cpp
 class IHasXmlNode : public virtual System::Object
@@ -20,7 +20,7 @@ class IHasXmlNode : public virtual System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [GetNode](./getnode/)() | Gibt den [XmlNode](../xmlnode/) für die aktuelle Position zurück. |
+| virtual [GetNode](./getnode/)() | Gibt das [XmlNode](../xmlnode/) für die aktuelle Position zurück. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

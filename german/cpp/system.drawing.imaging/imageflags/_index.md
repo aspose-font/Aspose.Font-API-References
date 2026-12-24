@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/imageflags/
 ## ImageFlags enum
 
 
-Stellt Attribute der Pixeldaten dar, die von einem [Image](../../system.drawing/image/) Objekt repräsentiert werden.
+Stellt Attribute der Pixeldaten dar, die von einem [Image](../../system.drawing/image/)-Objekt repräsentiert werden.
 
 ```cpp
 enum class ImageFlags
@@ -20,10 +20,10 @@ enum class ImageFlags
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 |  |
+| None | 0 |  |
 | Skalierbar | 1 | Skalierbar. |
-| HasAlpha | 2 | Enthält Alpha-Informationen. |
-| HasTranslucent | 4 | Es gibt Alpha-Werte größer als 0 und kleiner als 255. |
+| HasAlpha | 2 | Enthält Alphainformationen. |
+| HasTranslucent | 4 | Es gibt Alphawerte größer als 0 und kleiner als 255. |
 | PartiallyScalable | 8 |  |
 | ColorSpaceRgb | 16 | Die Pixeldaten werden im RGB-Farbraum dargestellt. |
 | ColorSpaceCmyk | 32 | Die Pixeldaten werden im CMYK-Farbraum dargestellt. |
@@ -33,7 +33,7 @@ enum class ImageFlags
 | HasRealDpi | 4096 | Die DPI-Informationen werden im Bild gespeichert. |
 | HasRealPixelSize | 8192 | Die Größe eines Pixels wird im Bild gespeichert. |
 | ReadOnly | 65536 | Die Pixeldaten sind schreibgeschützt. |
-| Caching | 131072 | Kann für schnelleren Zugriff zwischengespeichert werden. |
+| Zwischenspeicherung | 131072 | Kann für schnelleren Zugriff zwischengespeichert werden. |
 
 ## Siehe auch
 

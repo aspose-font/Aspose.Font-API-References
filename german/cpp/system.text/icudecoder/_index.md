@@ -2,9 +2,9 @@
 title: "System::Text::ICUDecoder Klasse"
 linktitle: "ICUDecoder"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUDecoder Klasse. Decoder, der ICU zum Dekodieren verwendet. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::ICUDecoder Klasse. Decoder, der ICU für die Dekodierung verwendet. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
-weight: 2000
+weight: 2200
 url: /de/cpp/system.text/icudecoder/
 ---
 ## ICUDecoder class
@@ -33,9 +33,9 @@ class ICUDecoder : public System::Text::Decoder
 | virtual [~ICUDecoder](./~icudecoder/)() | Destruktor. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [Base](./base/) | [Base](./base/) Typ. |
+| [Base](./base/) | Typ [Base](./base/). |
 ## Siehe auch
 
 * Class [Decoder](../decoder/)

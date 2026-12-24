@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_DashCap-Methode"
 linktitle: "set_DashCap"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_DashCap-Methode. Legt einen Wert fest, der die an beiden Enden einer gestrichelten Linie verwendete Kappe in C++ angibt."
+description: "System::Drawing::Pen::set_DashCap-Methode. Legt einen Wert fest, der die an beiden Enden einer gestrichelten Linie verwendete Kappe angibt in C++."
 type: docs
 weight: 2900
 url: /de/cpp/system.drawing/pen/set_dashcap/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_dashcap/
 ## Pen::set_DashCap method
 
 
-Setzt einen Wert, der die an beiden Enden einer gestrichelten Linie verwendete Kappe angibt.
+Legt einen Wert fest, der die Endkappe an beiden Enden einer gestrichelten Linie angibt.
 
 ```cpp
 void System::Drawing::Pen::set_DashCap(Drawing2D::DashCap value)

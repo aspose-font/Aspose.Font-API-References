@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemOStreamWrapper::operator= Methode"
+title: "System::IO::BasicSystemOStreamWrapper::operator=-Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSystemOStreamWrapper::operator= Methode. Move-Zuweisungsoperator in C++."
+description: "System::IO::BasicSystemOStreamWrapper::operator=-Methode. Move-Zuweisungsoperator in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/basicsystemostreamwrapper/operator=/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicsystemostreamwrapper/operator=/
 ## BasicSystemOStreamWrapper::operator=(BasicSystemOStreamWrapper\&&) method
 
 
-Move-Zuweisungsoperator.
+Move‑Zuweisungsoperator.
 
 ```cpp
 BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>::operator=(BasicSystemOStreamWrapper &&right) noexcept
@@ -28,7 +28,6 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 ## Siehe auch
 
 * Class [BasicSystemOStreamWrapper](../)
-* Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemOStreamWrapper::operator=(const BasicSystemOStreamWrapper\&) method
@@ -42,7 +41,6 @@ BasicSystemOStreamWrapper & System::IO::BasicSystemOStreamWrapper<Elem, Traits>:
 
 ## Siehe auch
 
-* Class [BasicSystemOStreamWrapper](../)
 * Class [BasicSystemOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

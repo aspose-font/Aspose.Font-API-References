@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=‑Methode"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!= Methode"
 linktitle: "operator!="
 second_title: "Aspose.Font für C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=‑Methode. Bestimmt, ob zwei Instanzen von MulticastDelegate – das aktuelle Objekt und das angegebene Objekt – in C++ ungleich sind."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!= Methode. Bestimmt, ob zwei Instanzen von MulticastDelegate – das aktuelle Objekt und das angegebene Objekt – in C++ ungleich sind."
 type: docs
 weight: 1400
 url: /de/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator!=/
@@ -19,11 +19,11 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const M
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const MulticastDelegate\& | Das MulticastDelegate-Objekt zum Vergleich |
+| anderes | const MulticastDelegate\& | Das MulticastDelegate-Objekt, mit dem verglichen werden soll |
 
 ### ReturnValue
 
-True, wenn beide Objekte dieselbe Delegatensammlung repräsentieren, andernfalls – false
+Wahr, wenn beide Objekte dieselbe Delegatensammlung repräsentieren, andernfalls – falsch
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ True, wenn beide Objekte dieselbe Delegatensammlung repräsentieren, andernfalls
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator!=(const std::nullptr_t\&) const method
 
 
-Bestimmt, ob die Delegaten‑Sammlung nicht leer ist.
+Bestimmt, ob die Delegaten-Sammlung nicht leer ist.
 
 ```cpp
 bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const std::nullptr_t &) const
@@ -42,7 +42,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator!=(const s
 
 ### ReturnValue
 
-True, wenn die Delegatensammlung nicht leer ist, andernfalls – false
+Wahr, wenn die Delegatensammlung nicht leer ist, andernfalls – falsch
 
 ## Siehe auch
 

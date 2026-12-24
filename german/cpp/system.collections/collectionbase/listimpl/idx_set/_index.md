@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::idx_set-Methode"
+title: "System::Collections::CollectionBase::ListImpl::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::idx_set-Methode. Setzt das Element am angegebenen Index in C++."
+description: "System::Collections::CollectionBase::ListImpl::idx_set method. Setzt das Element am angegebenen Index in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections/collectionbase/listimpl/idx_set/

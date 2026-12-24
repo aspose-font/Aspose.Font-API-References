@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::get_Height Methode"
 linktitle: "get_Height"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::RectangleF::get_Height Methode. Gibt die Höhe des Rechtecks zurück, das durch das aktuelle Objekt in C++ dargestellt wird."
+description: "System::Drawing::RectangleF::get_Height Methode. Gibt die Höhe des durch das aktuelle Objekt dargestellten Rechtecks in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing/rectanglef/get_height/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectanglef/get_height/
 ## RectangleF::get_Height method
 
 
-Gibt die Höhe des durch das aktuelle Objekt dargestellten Rechtecks zurück.
+Gibt die Höhe des vom aktuellen Objekt dargestellten Rechtecks zurück.
 
 ```cpp
 float System::Drawing::RectangleF::get_Height() const

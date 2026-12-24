@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::GetMaxThreads Methode"
+title: "System::Threading::ThreadPoolImpl::GetMaxThreads-Methode"
 linktitle: "GetMaxThreads"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPoolImpl::GetMaxThreads Methode. Gibt die maximale Anzahl gleichzeitiger Threads in C++ zurück."
+description: "System::Threading::ThreadPoolImpl::GetMaxThreads-Methode. Ermittelt die maximale Anzahl gleichzeitiger Threads in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.threading/threadpoolimpl/getmaxthreads/
@@ -20,7 +20,7 @@ void System::Threading::ThreadPoolImpl::GetMaxThreads(int &wt, int &cpt)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | wt | int\& | Referenz auf eine Variable, um die maximale Anzahl verfügbarer Worker-Threads zu speichern. |
-| cpt | int\& | Referenz auf eine Variable, um die maximale Anzahl verfügbarer [IO](../../../system.io/) Threads zu speichern. |
+| cpt | int\& | Referenz auf Variable zum Speichern der maximalen Anzahl verfügbarer [IO](../../../system.io/) Threads. |
 
 ## Siehe auch
 

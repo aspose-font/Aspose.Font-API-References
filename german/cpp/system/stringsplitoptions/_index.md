@@ -1,16 +1,16 @@
 ---
-title: "System::StringSplitOptions Enum"
+title: "System::StringSplitOptions enum"
 linktitle: "StringSplitOptions"
 second_title: "Aspose.Font für C++"
-description: "System::StringSplitOptions Enum. Bestimmt das Aufteilungsverhalten von Zeichenketten in C++."
+description: "System::StringSplitOptions‑Enum. Bestimmt das Aufteilungsverhalten von Zeichenketten in C++."
 type: docs
-weight: 8700
+weight: 9700
 url: /de/cpp/system/stringsplitoptions/
 ---
 ## StringSplitOptions enum
 
 
-Bestimmt das Verhalten beim Aufteilen von Zeichenketten.
+Bestimmt das Verhalten beim Aufteilen von Strings.
 
 ```cpp
 enum class StringSplitOptions
@@ -20,7 +20,7 @@ enum class StringSplitOptions
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Leere Zeichenketten beim Aufteilen beibehalten. |
+| None | 0 | Leere Zeichenketten beim Aufteilen beibehalten. |
 | RemoveEmptyEntries | 1 | Leere Zeichenketten beim Aufteilen verwerfen. |
 
 ## Siehe auch

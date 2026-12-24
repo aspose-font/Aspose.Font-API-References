@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClientHandler::set_Credentials Methode"
+title: "System::Net::Http::HttpClientHandler::set_Credentials-Methode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClientHandler::set_Credentials Methode. Setzt die Authentifizierungsinformationen in C++."
+description: "System::Net::Http::HttpClientHandler::set_Credentials-Methode. Legt die Authentifizierungsinformationen in C++ fest."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http/httpclienthandler/set_credentials/

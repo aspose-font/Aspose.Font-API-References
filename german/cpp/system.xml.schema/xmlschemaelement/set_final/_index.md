@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/set_final/
 ## XmlSchemaElement::set_Final method
 
 
-Setzt den **Final**‑Wert, um anzuzeigen, dass keine weiteren Ableitungen erlaubt sind.
+Setzt den **Final**-Wert, um anzuzeigen, dass keine weiteren Ableitungen erlaubt sind.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_Final(XmlSchemaDerivationMethod value)

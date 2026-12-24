@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/get_dnssafehost/
 ## Uri::get_DnsSafeHost method
 
 
-Gibt einen nicht entschlüsselten Hostnamen zurück.
+Gibt einen nicht-escaped Hostnamen zurück.
 
 ```cpp
 String System::Uri::get_DnsSafeHost() const

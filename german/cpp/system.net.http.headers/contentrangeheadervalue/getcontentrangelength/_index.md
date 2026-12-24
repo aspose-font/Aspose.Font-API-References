@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::GetContentRangeLength method"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::GetContentRangeLength-Methode"
 linktitle: "GetContentRangeLength"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::GetContentRangeLength method. Konvertiert einen übergebenen String ab der angegebenen Position in eine Instanz der Klasse ContentRangeHeaderValue in C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::GetContentRangeLength-Methode. Konvertiert einen übergebenen String ab der angegebenen Position in eine Instanz der ContentRangeHeaderValue-Klasse in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.http.headers/contentrangeheadervalue/getcontentrangelength/
@@ -25,13 +25,12 @@ static int32_t System::Net::Http::Headers::ContentRangeHeaderValue::GetContentRa
 
 ### ReturnValue
 
-Die Länge eines geparsten Teilstrings, sonst 0.
+Die Länge eines geparsten Teilstrings, andernfalls 0.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ContentRangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

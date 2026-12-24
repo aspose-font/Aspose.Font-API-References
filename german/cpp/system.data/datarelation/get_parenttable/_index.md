@@ -19,11 +19,11 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Paren
 
 ### ReturnValue
 
-Tabellenobjekt.
+Table-Objekt.
 ## Hinweise
 
 
-Ruft Informationen der Eltertabelle ab.
+Gibt die Informationen der Eltertabelle zurück.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

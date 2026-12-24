@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_NextSibling Methode"
 linktitle: "get_NextSibling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_NextSibling Methode. Gibt den Knoten zurück, der unmittelbar nach diesem Knoten in C++ folgt."
+description: "System::Xml::XmlNode::get_NextSibling Methode. Gibt den Knoten zurück, der diesem Knoten unmittelbar folgt, in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml/xmlnode/get_nextsibling/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_NextSibling() final
 
 ### ReturnValue
 
-Der nächste [XmlNode](../). Wenn kein nächster Knoten existiert, wird **nullptr** zurückgegeben.
+Der nächste [XmlNode](../). Wenn es keinen nächsten Knoten gibt, wird **nullptr** zurückgegeben.
 
 ## Siehe auch
 

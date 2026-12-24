@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_Name() override
 
 ### ReturnValue
 
-Für [XmlDeclaration](../)‑Knoten ist der Name **xml**.
+Für [XmlDeclaration](../)-Knoten ist der Name **xml**.
 
 ## Siehe auch
 

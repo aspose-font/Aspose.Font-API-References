@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::AddCompletionAction Methode"
+title: "System::Threading::Tasks::Task::AddCompletionAction-Methode"
 linktitle: "AddCompletionAction"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::AddCompletionAction Methode. Fügt eine Fortsetzungsaktion hinzu, die bei Abschluss in C++ ausgeführt wird."
+description: "System::Threading::Tasks::Task::AddCompletionAction-Methode. Fügt eine Fortsetzungsaktion hinzu, die nach Abschluss in C++ ausgeführt wird."
 type: docs
 weight: 400
 url: /de/cpp/system.threading.tasks/task/addcompletionaction/

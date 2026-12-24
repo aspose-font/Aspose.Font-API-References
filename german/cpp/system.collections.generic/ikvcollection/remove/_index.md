@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::Remove-Methode"
+title: "System::Collections::Generic::IKVCollection::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IKVCollection::Remove-Methode. Entfernt ein Element aus dem Container in C++."
+description: "System::Collections::Generic::IKVCollection::Remove Methode. Entfernt ein Element aus dem Container in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections.generic/ikvcollection/remove/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IKVCollection<T>::Remove(const T &ite
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu entfernendes Element. |
+| Element | const T\& | Element zum Entfernen. |
 
 ### ReturnValue
 

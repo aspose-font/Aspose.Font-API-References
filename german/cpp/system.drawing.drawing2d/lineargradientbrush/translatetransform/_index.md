@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform‑Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform Methode"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform‑Methode. Verschiebt die Transformationsmatrix des aktuellen Objekts in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform Methode. Verschiebt die Transformationsmatrix des aktuellen Objekts in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/translatetransform/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::LinearGradientBrush::TranslateTransform(float d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| dx | float | Der X-Wert, um den die Matrix verschoben wird |
-| dy | float | Der Y-Wert, um den die Matrix verschoben wird |
+| dx | float | Der X‑Wert, um den die Matrix verschoben wird |
+| dy | float | Der Y‑Wert, um den die Matrix verschoben wird |
 | Reihenfolge | Drawing2D::MatrixOrder | Gibt die Reihenfolge der Operation an |
 
 ## Siehe auch

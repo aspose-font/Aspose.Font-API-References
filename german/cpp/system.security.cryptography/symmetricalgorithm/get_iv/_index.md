@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_iv/
 ## SymmetricAlgorithm::get_IV method
 
 
-Liefert den Initialwert der kryptografischen Operation. Erstellt einen neuen, falls noch keiner erstellt wurde.
+Gibt den Initialwert der kryptografischen Operation zurück. Erstellt einen neuen, falls noch keiner erstellt wurde.
 
 ```cpp
 virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::SymmetricAlgorithm::get_IV()

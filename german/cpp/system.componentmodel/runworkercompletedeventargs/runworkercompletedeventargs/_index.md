@@ -19,9 +19,9 @@ System::ComponentModel::RunWorkerCompletedEventArgs::RunWorkerCompletedEventArgs
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| result | const System::SharedPtr\<System::Object\>\& | Das Ergebnis einer asynchronen Operation. |
-| Fehler | const System::Exception\& | Jeder Fehler, der während des asynchronen Vorgangs aufgetreten ist. |
-| abgebrochen | bool | Ein Wert, der angibt, ob der asynchrone Vorgang abgebrochen wurde. |
+| Ergebnis | const System::SharedPtr\<System::Object\>\& | Das Ergebnis einer asynchronen Operation. |
+| Fehler | const System::Exception\& | Ein beliebiger Fehler, der während der asynchronen Operation aufgetreten ist. |
+| abgebrochen | bool | Ein Wert, der angibt, ob die asynchrone Operation abgebrochen wurde. |
 ## Hinweise
 
 

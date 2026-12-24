@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::get_ReceiveTimeout()
 
 ### ReturnValue
 
-Ein Zeitraum, nach dem ein 'Receive'-Aufruf abläuft.
+Ein Zeitraum, nach dem ein 'Receive'-Aufruf zeitlich abläuft.
 
 ## Siehe auch
 

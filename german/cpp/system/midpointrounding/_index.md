@@ -4,7 +4,7 @@ linktitle: "MidpointRounding"
 second_title: "Aspose.Font für C++"
 description: "System::MidpointRounding Enum. Gibt das Verhalten von Rundungsfunktionen in C++ an."
 type: docs
-weight: 8300
+weight: 9300
 url: /de/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum
@@ -21,7 +21,7 @@ enum class MidpointRounding
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | ToEven | 0 | Rundet auf die nächste gerade Zahl. |
-| AwayFromZero | 1 | Rundet auf die nächste Zahl, die von Null entfernt ist. |
+| AwayFromZero | 1 | Rundet auf die nächste Zahl, die vom Nullpunkt entfernt ist. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_CanResolveEntity Methode"
+title: "System::Xml::XmlReader::get_CanResolveEntity-Methode"
 linktitle: "get_CanResolveEntity"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::get_CanResolveEntity Methode. Gibt einen Wert zurück, der angibt, ob dieser Reader Entitäten in C++ analysieren und auflösen kann."
+description: "System::Xml::XmlReader::get_CanResolveEntity-Methode. Gibt einen Wert zurück, der angibt, ob dieser Reader Entitäten in C++ analysieren und auflösen kann."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlreader/get_canresolveentity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_canresolveentity/
 ## XmlReader::get_CanResolveEntity method
 
 
-Gibt einen Wert zurück, der angibt, ob dieser Reader Entitäten analysieren und auflösen kann.
+Gibt einen Wert zurück, der angibt, ob dieser Leser Entitäten analysieren und auflösen kann.
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_CanResolveEntity()

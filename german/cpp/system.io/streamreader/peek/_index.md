@@ -19,7 +19,7 @@ virtual int System::IO::StreamReader::Peek() override
 
 ### ReturnValue
 
-Zeichen, das mit UTF‑16 kodiert ist, lesen; wenn das gelesene Zeichen durch zwei Codepunkte in UTF‑16 kodiert wird, wird nur das hohe Surrogat zurückgegeben; wenn kein Zeichen gelesen wurde, wird -1 zurückgegeben
+Liest ein Zeichen, das mit UTF‑16 kodiert ist; wenn das gelesene Zeichen durch zwei Codepunkte in UTF‑16 kodiert wird, wird nur das hohe Surrogat zurückgegeben; wenn kein Zeichen gelesen wurde, wird -1 zurückgegeben.
 
 ## Siehe auch
 

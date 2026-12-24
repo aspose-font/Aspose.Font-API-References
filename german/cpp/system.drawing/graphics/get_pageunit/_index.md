@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_PageUnit Methode"
+title: "System::Drawing::Graphics::get_PageUnit-Methode"
 linktitle: "get_PageUnit"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::get_PageUnit Methode. Gibt die Maßeinheiten zurück, die für Seitenkoordinaten auf der von dem aktuellen Objekt repräsentierten Oberfläche in C++ verwendet werden."
+description: "System::Drawing::Graphics::get_PageUnit-Methode. Gibt die Maßeinheiten zurück, die für Seitenkoordinaten auf der von dem aktuellen Objekt dargestellten Oberfläche in C++ verwendet werden."
 type: docs
 weight: 5100
 url: /de/cpp/system.drawing/graphics/get_pageunit/

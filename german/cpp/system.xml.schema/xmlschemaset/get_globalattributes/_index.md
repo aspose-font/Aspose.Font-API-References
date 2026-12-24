@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_GlobalAttributes method"
+title: "System::Xml::Schema::XmlSchemaSet::get_GlobalAttributes Methode"
 linktitle: "get_GlobalAttributes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_GlobalAttributes method. Gibt alle globalen Attribute in allen XML Schema Definitionssprache (XSD) Schemas im XmlSchemaSet in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSet::get_GlobalAttributes Methode. Gibt alle globalen Attribute in allen XML Schema-Definitionssprachen (XSD)-Schemata im XmlSchemaSet in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemaset/get_globalattributes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaset/get_globalattributes/
 ## XmlSchemaSet::get_GlobalAttributes method
 
 
-Gibt alle globalen Attribute in allen XML [Schema](../../) der Definitionssprache (XSD) Schemas im [XmlSchemaSet](../) zurück.
+Gibt alle globalen Attribute in allen XML [Schema](../../) Definitionssprachen (XSD)-Schemata im [XmlSchemaSet](../) zurück.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaSet::get_GlobalAttributes()

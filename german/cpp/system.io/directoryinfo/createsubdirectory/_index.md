@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::CreateSubdirectory-Methode"
+title: "System::IO::DirectoryInfo::CreateSubdirectory Methode"
 linktitle: "CreateSubdirectory"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::CreateSubdirectory-Methode. Erstellt Unterverzeichnisse im angegebenen Pfad in C++."
+description: "System::IO::DirectoryInfo::CreateSubdirectory Methode. Erstellt Unterverzeichnisse im angegebenen Pfad in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/directoryinfo/createsubdirectory/
@@ -23,7 +23,7 @@ DirectoryInfoPtr System::IO::DirectoryInfo::CreateSubdirectory(const String &pat
 
 ### ReturnValue
 
-Das zuletzt in **path** angegebene Verzeichnis.
+Das letzte Verzeichnis, das in **path** angegeben ist.
 
 ## Siehe auch
 

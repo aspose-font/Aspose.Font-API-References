@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ColorTranslator::ToHtml-Methode"
+title: "System::Drawing::ColorTranslator::ToHtml Methode"
 linktitle: "ToHtml"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::ColorTranslator::ToHtml-Methode. Konvertiert das angegebene Color-Objekt in die Zeichenkettenrepräsentation der entsprechenden HTML-Farbe in C++."
+description: "System::Drawing::ColorTranslator::ToHtml Methode. Konvertiert das angegebene Color-Objekt in die Zeichenkettenrepräsentation der entsprechenden HTML-Farbe in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/colortranslator/tohtml/

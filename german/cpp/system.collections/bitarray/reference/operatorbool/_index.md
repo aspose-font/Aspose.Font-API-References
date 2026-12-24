@@ -19,7 +19,7 @@ System::Collections::BitArray::Reference::operator bool() const
 
 ### ReturnValue
 
-true, wenn das Bit ungleich null ist, false andernfalls.
+Wahr, wenn das Bit ungleich Null ist, sonst falsch.
 
 ## Siehe auch
 

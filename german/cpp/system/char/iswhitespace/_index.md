@@ -23,7 +23,7 @@ static bool System::Char::IsWhiteSpace(char_t c)
 
 ### ReturnValue
 
-True, wenn das angegebene Zeichen ein Leerzeichen‑Zeichen ist, sonst - false
+True, wenn das angegebene Zeichen ein Leerzeichen‑Zeichen ist, andernfalls - false
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ static bool System::Char::IsWhiteSpace(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein Leerzeichen‑Zeichen ist, sonst - false
+True, wenn das Zeichen am angegebenen Index ein Leerzeichen‑Zeichen ist, andernfalls - false
 
 ## Siehe auch
 
@@ -67,11 +67,11 @@ static bool System::Char::IsWhiteSpace(const String &str, int index)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | const String\& | Ein String |
-| Index | int | Ein nullbasierter Index in der angegebenen Zeichenkette |
+| Index | int | Ein nullbasierter Index im angegebenen String |
 
 ### ReturnValue
 
-True, wenn das Zeichen am angegebenen Index ein Leerzeichen‑Zeichen ist, sonst - false
+True, wenn das Zeichen am angegebenen Index ein Leerzeichen‑Zeichen ist, andernfalls - false
 
 ## Siehe auch
 

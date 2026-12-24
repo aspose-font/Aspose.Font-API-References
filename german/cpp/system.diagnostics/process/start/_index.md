@@ -1,8 +1,8 @@
 ---
 title: "System::Diagnostics::Process::Start-Methode"
-linktitle: "Starten"
+linktitle: "Start"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Process::Start-Methode. Startet Prozess mit vordefinierten Parametern in C++."
+description: "System::Diagnostics::Process::Start-Methode. Startet einen Prozess mit vordefinierten Parametern in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.diagnostics/process/start/

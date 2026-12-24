@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::BitmapDataPtr typedef"
 linktitle: "BitmapDataPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::BitmapDataPtr typedef. Ein Alias für einen Shared‑Pointer auf eine Instanz der Klasse BitmapData in C++."
+description: "System::Drawing::Imaging::BitmapDataPtr typedef. Ein Alias für einen Shared Pointer zu einer Instanz der Klasse BitmapData in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.drawing.imaging/bitmapdataptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/bitmapdataptr/
 ## BitmapDataPtr typedef
 
 
-Ein Alias für einen Shared‑Pointer auf eine Instanz der Klasse [BitmapData](../bitmapdata/).
+Ein Alias für einen Shared Pointer zu einer Instanz der Klasse [BitmapData](../bitmapdata/).
 
 ```cpp
 typedef SharedPtr<BitmapData> System::Drawing::Imaging::BitmapDataPtr

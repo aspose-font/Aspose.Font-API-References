@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDeclaration::get_Value Methode"
+title: "System::Xml::XmlDeclaration::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDeclaration::get_Value Methode. Gibt den Wert der XmlDeclaration in C++ zurück."
+description: "System::Xml::XmlDeclaration::get_Value method. Gibt den Wert der XmlDeclaration in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmldeclaration/get_value/

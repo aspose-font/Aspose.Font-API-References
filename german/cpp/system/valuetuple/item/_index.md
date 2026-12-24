@@ -1,8 +1,8 @@
 ---
-title: "Methode System::ValueTuple::Item"
-linktitle: "Item"
+title: "System::ValueTuple::Item Methode"
+linktitle: "Element"
 second_title: "Aspose.Font für C++"
-description: "System::ValueTuple::Item-Methode. Gibt die Referenz zum Wert der Komponente des ValueTuple-Objekts in C++ zurück."
+description: "System::ValueTuple::Item Methode. Gibt die Referenz zum Wert der Komponente des ValueTuple-Objekts in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system/valuetuple/item/
@@ -10,7 +10,7 @@ url: /de/cpp/system/valuetuple/item/
 ## ValueTuple::Item() method
 
 
-Gibt die Referenz zum Wert der Komponente des [ValueTuple](../)-Objekts zurück.
+Gibt die Referenz zum Wert der Komponente des [ValueTuple](../) Objekts zurück.
 
 ```cpp
 template<std::size_t> std::tuple_element_t<Index, tuple_t> & System::ValueTuple<Args>::Item()
@@ -23,13 +23,14 @@ template<std::size_t> std::tuple_element_t<Index, tuple_t> & System::ValueTuple<
 
 ## Siehe auch
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ValueTuple::Item() const method
 
 
-Gibt den Wert der Komponente des [ValueTuple](../)-Objekts zurück.
+Gibt den Wert der Komponente des [ValueTuple](../) Objekts zurück.
 
 ```cpp
 template<std::size_t> const std::tuple_element_t<Index, tuple_t> & System::ValueTuple<Args>::Item() const
@@ -42,6 +43,7 @@ template<std::size_t> const std::tuple_element_t<Index, tuple_t> & System::Value
 
 ## Siehe auch
 
+* Class [Index](../../index/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

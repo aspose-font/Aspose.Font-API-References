@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule Methode"
+title: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule-Methode"
 linktitle: "CreateFloatingDateRule"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule Methode. Erstellt eine Instanz der Klasse TransitionTime, die eine Regel für ein variables Datum (Zeitumstellung, die an einem bestimmten Tag einer bestimmten Woche eines bestimmten Monats stattfindet) in C++ darstellt."
+description: "System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule-Methode. Erstellt eine Instanz der Klasse TransitionTime, die eine Gleitdatumsregel darstellt (Zeitumstellung, die an einem bestimmten Tag einer bestimmten Woche eines bestimmten Monats erfolgt) in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system/timezoneinfo/transitiontime/createfloatingdaterule/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/transitiontime/createfloatingdaterule/
 ## TransitionTime::CreateFloatingDateRule method
 
 
-Konstruiert eine Instanz der Klasse [TransitionTime](../), die eine Regel für ein variables Datum (Zeitumstellung, die an einem bestimmten Tag einer bestimmten Woche eines bestimmten Monats stattfindet) darstellt.
+Erstellt eine Instanz der Klasse [TransitionTime](../), die eine Gleitdatumsregel darstellt (Zeitumstellung, die an einem bestimmten Tag einer bestimmten Woche eines bestimmten Monats erfolgt).
 
 ```cpp
 static TransitionTime System::TimeZoneInfo::TransitionTime::CreateFloatingDateRule(DateTime time_of_day, int month, int week, DayOfWeek day_of_week)
@@ -30,7 +30,6 @@ Eine Instanz der Klasse [TransitionTime](../), die die beschriebene Zeitumstellu
 
 ## Siehe auch
 
-* Class [TransitionTime](../)
 * Class [DateTime](../../../datetime/)
 * Enum [DayOfWeek](../../../dayofweek/)
 * Class [TransitionTime](../)

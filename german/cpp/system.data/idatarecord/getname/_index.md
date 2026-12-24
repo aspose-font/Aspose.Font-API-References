@@ -2,7 +2,7 @@
 title: "System::Data::IDataRecord::GetName Methode"
 linktitle: "GetName"
 second_title: "Aspose.Font für C++"
-description: "System::Data::IDataRecord::GetName Methode. Ermittelt den Namen des Feldes an der angegebenen Position in C++."
+description: "System::Data::IDataRecord::GetName Methode. Gibt den Namen des Feldes an der angegebenen Position in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.data/idatarecord/getname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data/idatarecord/getname/
 ## IDataRecord::GetName method
 
 
-Liefert den Namen des Feldes an der angegebenen Position.
+Gibt den Namen des Feldes an der angegebenen Position zurück.
 
 ```cpp
 virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
@@ -19,11 +19,11 @@ virtual System::String System::Data::IDataRecord::GetName(const int32_t index)=0
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | const int32_t | Index, um den Namen des Feldes abzurufen. |
+| index | const int32_t | [Index](../../../system/index/) um den Namen des Feldes zu erhalten bei. |
 
 ### ReturnValue
 
-Feldname am angegebenen Index.
+Feldname an angegebenem Index.
 
 ## Siehe auch
 

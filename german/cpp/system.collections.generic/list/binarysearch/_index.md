@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::BinarySearch Methode"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::BinarySearch Methode. Sucht ein Element in einer sortierten Liste in C++."
+description: "System::Collections::Generic::List::BinarySearch Methode. Sucht nach einem Element in einer sortierten Liste in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.collections.generic/list/binarysearch/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/binarysearch/
 ## List::BinarySearch(const T\&) const method
 
 
-Sucht nach einem Element in einer sortierten Liste.
+Sucht ein Element in einer sortierten Liste.
 
 ```cpp
 int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
@@ -19,11 +19,11 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-Index des Elements in der sortierten Liste oder Komplement des nächstgelegenen Index.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Index des Elements in der sortierten Liste oder Komplement des nächstgelegenen 
 ## List::BinarySearch(const T\&, const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\&) const method
 
 
-Sucht nach einem Element in einer sortierten Liste.
+Sucht ein Element in einer sortierten Liste.
 
 ```cpp
 int System::Collections::Generic::List<T>::BinarySearch(const T &item, const SharedPtr<System::Collections::Generic::IComparer<T>> &comparer) const
@@ -42,12 +42,12 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item, const Sha
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) zu verwenden. |
 
 ### ReturnValue
 
-Index des Elements in der sortierten Liste oder Komplement des nächstgelegenen Index.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Siehe auch
 
@@ -59,7 +59,7 @@ Index des Elements in der sortierten Liste oder Komplement des nächstgelegenen 
 ## List::BinarySearch(int, int, const T\&, const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\&) const method
 
 
-Sucht nach einem Element in einer sortierten Liste.
+Sucht ein Element in einer sortierten Liste.
 
 ```cpp
 int System::Collections::Generic::List<T>::BinarySearch(int index, int count, const T &item, const SharedPtr<System::Collections::Generic::IComparer<T>> &comparer) const
@@ -68,14 +68,14 @@ int System::Collections::Generic::List<T>::BinarySearch(int index, int count, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Bereichsbeginn. |
-| count | int | Bereichsgröße. |
-| Element | const T\& | Zu suchendes Element. |
+| index | int | [Range](../../../system/range/) Anfang. |
+| count | int | [Range](../../../system/range/) Größe. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) zu verwenden. |
 
 ### ReturnValue
 
-Index des Elements in der sortierten Liste oder Komplement des nächstgelegenen Index.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Siehe auch
 

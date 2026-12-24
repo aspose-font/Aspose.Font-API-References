@@ -23,8 +23,8 @@ class TtfLocaTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [get_Offsets](./get_offsets/)() | Ermittelt Glyphen‑Offsetliste. |
-| static [get_Tag](./get_tag/)() | Liefert das Tabellentag. |
+| virtual [get_Offsets](./get_offsets/)() | Liefert Glyph‑Offset‑Liste. |
+| static [get_Tag](./get_tag/)() | Ermittelt das Tabellentag. |
 ## Siehe auch
 
 * Class [TtfTableBase](../ttftablebase/)

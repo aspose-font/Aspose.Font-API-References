@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadToDescendant-Methode"
 linktitle: "ReadToDescendant"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadToDescendant-Methode. Führt den XmlReader zum nächsten Nachfahren-Element mit dem angegebenen lokalen Namen und Namespace-URI in C++."
+description: "System::Xml::XmlReader::ReadToDescendant-Methode. Verschiebt den XmlReader zum nächsten Nachfahren-Element mit dem angegebenen lokalen Namen und Namespace-URI in C++."
 type: docs
 weight: 7100
 url: /de/cpp/system.xml/xmlreader/readtodescendant/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readtodescendant/
 ## XmlReader::ReadToDescendant(String, String) method
 
 
-Führt den [XmlReader](../) zum nächsten Nachfahren-Element mit dem angegebenen lokalen Namen und Namespace-URI.
+Verschiebt den [XmlReader](../) zum nächsten Nachfahren-Element mit dem angegebenen lokalen Namen und Namespace-URI.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String namespaceURI)
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String n
 ## XmlReader::ReadToDescendant(String) method
 
 
-Führt den [XmlReader](../) zum nächsten Nachfahren-Element mit dem angegebenen qualifizierten Namen.
+Verschiebt den [XmlReader](../) zum nächsten Nachfahren-Element mit dem angegebenen qualifizierten Namen.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String name)

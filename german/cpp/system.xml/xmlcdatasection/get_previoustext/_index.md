@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCDataSection::get_PreviousText-Methode"
+title: "System::Xml::XmlCDataSection::get_PreviousText Methode"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCDataSection::get_PreviousText-Methode. Gibt den Textknoten zurück, der diesem Knoten unmittelbar vorausgeht in C++."
+description: "System::Xml::XmlCDataSection::get_PreviousText Methode. Gibt den Textknoten zurück, der diesem Knoten in C++ unmittelbar vorausgeht."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmlcdatasection/get_previoustext/

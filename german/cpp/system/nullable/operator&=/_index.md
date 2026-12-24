@@ -19,7 +19,7 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T1 | Der Template-Parameter, um SFINAE zum Funktionieren zu bringen. |
+| T1 | Der Template-Parameter, um SFINAE zu aktivieren. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -27,11 +27,10 @@ template<typename T1> std::enable_if<std::is_same<T1, bool>::value, Nullable<T>>
 
 ### ReturnValue
 
-Eine Referenz auf das aktuelle Objekt.
+Eine Referenz auf das Objekt selbst.
 
 ## Siehe auch
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

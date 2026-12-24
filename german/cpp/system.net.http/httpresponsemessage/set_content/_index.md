@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::set_Content Methode"
+title: "System::Net::Http::HttpResponseMessage::set_Content-Methode"
 linktitle: "set_Content"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpResponseMessage::set_Content Methode. Setzt den Inhalt der HTTP-Antwort in C++."
+description: "System::Net::Http::HttpResponseMessage::set_Content-Methode. Legt den Inhalt der HTTP-Antwort in C++ fest."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http/httpresponsemessage/set_content/

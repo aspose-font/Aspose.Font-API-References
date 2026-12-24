@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::TransferCodingHeaderValue::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der TransferCodingHeaderValue‑Klasse in C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::Parse Methode. Wandelt einen übergebenen String in eine Instanz der TransferCodingHeaderValue-Klasse in C++ um."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http.headers/transfercodingheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/transfercodingheadervalue/parse/
 ## TransferCodingHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [TransferCodingHeaderValue](../)-Klasse.
+Wandelt einen übergebenen String in eine Instanz der [TransferCodingHeaderValue](../) Klasse um.
 
 ```cpp
 static System::SharedPtr<TransferCodingHeaderValue> System::Net::Http::Headers::TransferCodingHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<TransferCodingHeaderValue> System::Net::Http::Headers::
 
 ### ReturnValue
 
-Eine Instanz der [TransferCodingHeaderValue](../)-Klasse.
+Eine Instanz der [TransferCodingHeaderValue](../) Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

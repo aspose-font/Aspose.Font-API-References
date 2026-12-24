@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator Methode"
+title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator-Methode"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator Methode. Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container in C++."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator-Methode. Gibt die Implementierung des begin const Iterator für den aktuellen Container in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginconstiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.xml/keyinfo/virtualizebeginconstiterat
 ## KeyInfo::virtualizeBeginConstIterator method
 
 
-Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System::Security::Cryptography::Xml::KeyInfo::virtualizeBeginConstIterator() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::ResultValueTask-Konstruktor"
+title: "System::Threading::Tasks::ResultValueTask::ResultValueTask Konstruktor"
 linktitle: "ResultValueTask"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultValueTask::ResultValueTask-Konstruktor. Erstellt ein leeres, nicht initialisiertes ResultValueTask in C++."
+description: "System::Threading::Tasks::ResultValueTask::ResultValueTask Konstruktor. Erstellt ein leeres, nicht initialisiertes ResultValueTask in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
 ## ResultValueTask::ResultValueTask() constructor
 
 
-Konstruiert ein leeres, nicht initialisiertes [ResultValueTask](../).
+Erstellt ein leeres, nicht initialisiertes [ResultValueTask](../).
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
@@ -20,7 +20,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
 
 
 
-Die Aufgabe ist nicht abgeschlossen und enthält kein Ergebnis. Der Versuch, das Ergebnis abzurufen, löst eine Ausnahme aus.
+Der Task ist nicht abgeschlossen und enthält kein Ergebnis. Der Versuch, das Ergebnis abzurufen, löst eine Ausnahme aus.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Die Aufgabe ist nicht abgeschlossen und enthält kein Ergebnis. Der Versuch, das
 ## ResultValueTask::ResultValueTask(const RTaskPtr\<T\>\&) constructor
 
 
-Konstruiert ein [ResultValueTask](../) aus einem Shared Pointer zu einem [ResultTask<T>](../../resulttask/).
+Erstellt ein [ResultValueTask](../) aus einem Shared Pointer zu einem [ResultTask<T>](../../resulttask/).
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> &task)
@@ -39,7 +39,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgabe | const RTaskPtr\<T\>\& | Die Aufgabe, die verpackt werden soll. Kann für eine leere Aufgabe null sein. |
+| Task | const RTaskPtr\<T\>\& | Der Task, der eingewickelt werden soll. Kann für einen leeren Task null sein. |
 ## Hinweise
 
 
@@ -55,7 +55,7 @@ Das [ResultValueTask](../) wird den Zustand und das Ergebnis der bereitgestellte
 ## ResultValueTask::ResultValueTask(const T\&) constructor
 
 
-Konstruiert ein abgeschlossenes [ResultValueTask](../) mit dem angegebenen Ergebnis.
+Erstellt ein abgeschlossenes [ResultValueTask](../) mit dem angegebenen Ergebnis.
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)
@@ -64,12 +64,12 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| result | const T\& | Der Ergebniswert, der in einer abgeschlossenen Aufgabe verpackt werden soll. |
+| Ergebnis | const T\& | Der Ergebniswert, der in einer abgeschlossenen Aufgabe verpackt werden soll. |
 ## Hinweise
 
 
 
-Dies erstellt eine erfolgreich abgeschlossene Aufgabe, die den Wert sofort zurückgibt.
+Dies erzeugt eine erfolgreich abgeschlossene Aufgabe, die den Wert sofort zurückgibt.
 
 ## Siehe auch
 

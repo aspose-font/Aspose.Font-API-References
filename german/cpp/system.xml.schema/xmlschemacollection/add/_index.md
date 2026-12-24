@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::Add Methode"
-linktitle: "Add"
+title: "System::Xml::Schema::XmlSchemaCollection::Add method"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaCollection::Add Methode. Fügt das XmlSchema zur Sammlung in C++ hinzu."
+description: "System::Xml::Schema::XmlSchemaCollection::Add method. Fügt das XmlSchema zur Sammlung in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemacollection/add/
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 
 ### ReturnValue
 
-Das [XmlSchema](../../xmlschema/)-Objekt.
+Das [XmlSchema](../../xmlschema/) Objekt.
 
 ## Siehe auch
 
@@ -45,11 +45,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const SharedP
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | schema | const SharedPtr\<XmlSchema\>\& | Das [XmlSchema](../../xmlschema/) zum Hinzufügen zur Sammlung. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) wird verwendet, um in **include**- und **import**-Elementen referenzierte Namespaces aufzulösen. Wenn dies **nullptr** ist, werden externe Verweise nicht aufgelöst. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) wird verwendet, um Namespaces, die in **include**- und **import**-Elementen referenziert werden, aufzulösen. Wenn dies **nullptr** ist, werden externe Verweise nicht aufgelöst. |
 
 ### ReturnValue
 
-Das zur Schemasammlung hinzugefügte [XmlSchema](../../xmlschema/).
+Das [XmlSchema](../../xmlschema/) zur Schemasammlung hinzugefügt.
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ Das zur Schemasammlung hinzugefügte [XmlSchema](../../xmlschema/).
 ## XmlSchemaCollection::Add(const SharedPtr\<XmlSchemaCollection\>\&) method
 
 
-Fügt alle im übergebenen Sammlung definierten Namespaces (einschließlich ihrer zugehörigen Schemas) zu dieser Sammlung hinzu.
+Fügt alle im angegebenen Sammlung definierten Namespaces (einschließlich ihrer zugehörigen Schemata) zu dieser Sammlung hinzu.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaCollection> &schema)
@@ -76,7 +76,6 @@ void System::Xml::Schema::XmlSchemaCollection::Add(const SharedPtr<XmlSchemaColl
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaCollection](../)
 * Class [XmlSchemaCollection](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -92,12 +91,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ns | const String\& | Der dem Schema zugeordnete Namespace-URI. Für XML-Schemata ist dies typischerweise das **targetNamespace**. |
+| ns | const String\& | Der dem Schema zugeordnete Namespace-URI. Für XML-Schemas ist dies typischerweise das **targetNamespace**. |
 | reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) mit dem hinzuzufügenden Schema. |
 
 ### ReturnValue
 
-Das zur Schemasammlung hinzugefügte [XmlSchema](../../xmlschema/); **nullptr**, wenn das hinzuzufügende Schema ein XDR-Schema ist oder wenn Kompilierungsfehler im Schema vorliegen.
+Das [XmlSchema](../../xmlschema/) zur Schemasammlung hinzugefügt; **nullptr**, wenn das hinzuzufügende Schema ein XDR-Schema ist oder Kompilierungsfehler im Schema vorliegen.
 
 ## Siehe auch
 
@@ -120,13 +119,13 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ns | const String\& | Der dem Schema zugeordnete Namespace-URI. Für XML-Schemata ist dies typischerweise das **targetNamespace**. |
+| ns | const String\& | Der dem Schema zugeordnete Namespace-URI. Für XML-Schemas ist dies typischerweise das **targetNamespace**. |
 | reader | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) mit dem hinzuzufügenden Schema. |
-| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) wird verwendet, um in **include**- und **import**-Elementen oder dem **x-schema**-Attribut (XDR-Schemata) referenzierte Namespaces aufzulösen. Wenn dies **nullptr** ist, werden externe Verweise nicht aufgelöst. |
+| resolver | const SharedPtr\<System::Xml::XmlResolver\>\& | Der [XmlResolver](../../../system.xml/xmlresolver/) wird verwendet, um Namespaces, die in **include**- und **import**-Elementen oder im **x-schema**-Attribut (XDR-Schemas) referenziert werden, aufzulösen. Wenn dies **nullptr** ist, werden externe Verweise nicht aufgelöst. |
 
 ### ReturnValue
 
-Das zur Schemasammlung hinzugefügte [XmlSchema](../../xmlschema/); **nullptr**, wenn das hinzuzufügende Schema ein XDR-Schema ist oder wenn Kompilierungsfehler im Schema vorliegen.
+Das [XmlSchema](../../xmlschema/) zur Schemasammlung hinzugefügt; **nullptr**, wenn das hinzuzufügende Schema ein XDR-Schema ist oder Kompilierungsfehler im Schema vorliegen.
 
 ## Siehe auch
 
@@ -141,7 +140,7 @@ Das zur Schemasammlung hinzugefügte [XmlSchema](../../xmlschema/); **nullptr**,
 ## XmlSchemaCollection::Add(const String\&, const String\&) method
 
 
-Fügt das Schema, das über die angegebene URL gefunden wird, zur Schemasammlung hinzu.
+Fügt das Schema, das über die angegebene URL gefunden wird, in die Schemasammlung ein.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String &ns, const String &uri)
@@ -150,12 +149,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::Add(const String 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ns | const String\& | Der dem Schema zugeordnete Namespace-URI. Für XML-Schemata ist dies typischerweise das **targetNamespace**. |
+| ns | const String\& | Der dem Schema zugeordnete Namespace-URI. Für XML-Schemas ist dies typischerweise das **targetNamespace**. |
 | uri | const String\& | Die URL, die das zu ladende Schema angibt. |
 
 ### ReturnValue
 
-Das zur Schemasammlung hinzugefügte [XmlSchema](../../xmlschema/); **nullptr**, wenn das hinzuzufügende Schema ein XDR-Schema ist oder wenn Kompilierungsfehler im Schema vorliegen.
+Das [XmlSchema](../../xmlschema/) zur Schemasammlung hinzugefügt; **nullptr**, wenn das hinzuzufügende Schema ein XDR-Schema ist oder Kompilierungsfehler im Schema vorliegen.
 
 ## Siehe auch
 

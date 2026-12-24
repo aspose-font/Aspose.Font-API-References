@@ -1,5 +1,5 @@
 ---
-title: "System::TimeZoneInfo::IsInvalidTime Methode"
+title: "System::TimeZoneInfo::IsInvalidTime-Methode"
 linktitle: "IsInvalidTime"
 second_title: "Aspose.Font für C++"
 description: "System::TimeZoneInfo::IsInvalidTime-Methode. Prüft, ob das angegebene Datum und die Uhrzeit in C++ ungültig ist."
@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::IsInvalidTime(DateTime date_time) const
 
 ### ReturnValue
 
-True ist date_time ungültig.
+Wahr, wenn date_time ungültig ist.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformSpecificId Methode"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformSpecificId Methode. Gibt PlatformSpecificId in C++ zurück."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable::get_PlatformSpecificId Methode. Ruft PlatformSpecificId in C++ ab."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/get_platformspecificid/

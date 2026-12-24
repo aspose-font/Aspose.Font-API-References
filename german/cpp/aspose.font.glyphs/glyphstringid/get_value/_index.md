@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphStringId::get_Value-Methode"
+title: "Aspose::Font::Glyphs::GlyphStringId::get_Value Methode"
 linktitle: "get_Value"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::GlyphStringId::get_Value-Methode. Gibt den Zeichenkettenwert in C++ zurück."
+description: "Aspose::Font::Glyphs::GlyphStringId::get_Value Methode. Ruft den Zeichenkettenwert in C++ ab."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.glyphs/glyphstringid/get_value/

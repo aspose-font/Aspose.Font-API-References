@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::KVPairIterator::KVPairIterator constructor"
 linktitle: "KVPairIterator"
 second_title: "Aspose.Font für C++"
-description: "Wie man den Konstruktor KVPairIterator der Klasse System::Collections::Generic::KVPairIterator in C++ verwendet."
+description: "Wie verwendet man den KVPairIterator-Konstruktor der System::Collections::Generic::KVPairIterator-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/kvpairiterator/kvpairiterator/

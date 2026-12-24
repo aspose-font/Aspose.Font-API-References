@@ -10,7 +10,7 @@ url: /de/cpp/system.net/ipaddress/ipaddress/
 ## IPAddress::IPAddress() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPAddress::IPAddress()
@@ -24,7 +24,7 @@ System::Net::IPAddress::IPAddress()
 ## IPAddress::IPAddress(int64_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPAddress::IPAddress(int64_t newAddress)
@@ -43,7 +43,7 @@ System::Net::IPAddress::IPAddress(int64_t newAddress)
 ## IPAddress::IPAddress(System::ArrayPtr\<uint8_t\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address)
@@ -52,7 +52,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::ArrayPtr\<uint8_t\> | Das Byte-Array, das eine IP-Adresse enthält. |
+| Adresse | System::ArrayPtr\<uint8_t\> | Das Byte-Array, das eine IP-Adresse enthält. |
 
 ## Siehe auch
 
@@ -63,7 +63,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address)
 ## IPAddress::IPAddress(System::ArrayPtr\<uint8_t\>, int64_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address, int64_t scopeid)
@@ -72,8 +72,8 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address, int64_t sco
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::ArrayPtr\<uint8_t\> | Das Byte-Array, das eine IP-Adresse enthält. |
-| scopeid | int64_t | Der Scope-Bezeichner. |
+| Adresse | System::ArrayPtr\<uint8_t\> | Das Byte-Array, das eine IP-Adresse enthält. |
+| scopeid | int64_t | Der Bereichsbezeichner. |
 
 ## Siehe auch
 

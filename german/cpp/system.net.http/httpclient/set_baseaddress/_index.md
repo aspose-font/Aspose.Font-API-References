@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient::set_BaseAddress Methode"
 linktitle: "set_BaseAddress"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClient::set_BaseAddress Methode. Legt die Basisadresse der Ressource fest, die zum Senden von Anfragen in C++ verwendet wird."
+description: "System::Net::Http::HttpClient::set_BaseAddress Methode. Setzt die Basisadresse der Ressource, die zum Senden von Anfragen verwendet wird, in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http/httpclient/set_baseaddress/

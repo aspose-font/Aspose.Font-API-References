@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileSystemInfo::set_CreationTime Methode"
+title: "System::IO::FileSystemInfo::set_CreationTime‑Methode"
 linktitle: "set_CreationTime"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileSystemInfo::set_CreationTime Methode. Setzt die Erstellungszeit der durch das aktuelle Objekt dargestellten Entität als lokale Zeit in C++."
+description: "System::IO::FileSystemInfo::set_CreationTime‑Methode. Legt die Erstellungszeit der durch das aktuelle Objekt dargestellten Entität als lokale Zeit in C++ fest."
 type: docs
 weight: 1600
 url: /de/cpp/system.io/filesysteminfo/set_creationtime/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filesysteminfo/set_creationtime/
 ## FileSystemInfo::set_CreationTime method
 
 
-Setzt die Erstellungszeit der Entität, die vom aktuellen Objekt repräsentiert wird, als lokale Zeit.
+Setzt die Erstellungszeit des vom aktuellen Objekt dargestellten Elements als lokale Zeit.
 
 ```cpp
 void System::IO::FileSystemInfo::set_CreationTime(DateTime value)
@@ -19,7 +19,7 @@ void System::IO::FileSystemInfo::set_CreationTime(DateTime value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | DateTime | Ein [DateTime](../../../system/datetime/)‑Objekt, das die als lokale Zeit festzulegende Zeit darstellt |
+| value | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als lokale Zeit festzulegende Zeit darstellt |
 
 ## Siehe auch
 

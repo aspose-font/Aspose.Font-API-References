@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_usloweropticalpointsize/
 ## TtfOs2Table::get_USLowerOpticalPointSize method
 
 
-Ruft den Wert von USLowerOpticalPointSize ab.
+Liest den Wert von USLowerOpticalPointSize.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USLowerOpticalPointSize() const

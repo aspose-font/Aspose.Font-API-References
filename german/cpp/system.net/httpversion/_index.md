@@ -4,7 +4,7 @@ linktitle: "HttpVersion"
 second_title: "Aspose.Font für C++"
 description: "System::Net::HttpVersion Klasse. Enthält Versionen von HTTP in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /de/cpp/system.net/httpversion/
 ---
 ## HttpVersion class

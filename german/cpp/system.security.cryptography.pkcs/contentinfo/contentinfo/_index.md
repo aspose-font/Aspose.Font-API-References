@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::ContentInfo::ContentInfo Konstruktor"
+title: "System::Security::Cryptography::Pkcs::ContentInfo::ContentInfo-Konstruktor"
 linktitle: "ContentInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Pkcs::ContentInfo::ContentInfo Konstruktor. Konstruktor in C++."
+description: "System::Security::Cryptography::Pkcs::ContentInfo::ContentInfo-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.pkcs/contentinfo/contentinfo/

@@ -10,7 +10,7 @@ url: /de/cpp/system/string/begin/
 ## String::begin method
 
 
-Gibt einen Zeiger auf den Anfang des tatsächlichen String-Puffers zurück. Allokiert niemals etwas neu. Garantiert nicht, dass der Puffer nullterminiert ist.
+Gibt einen Zeiger auf den Anfang des tatsächlichen String‑Puffers zurück. Allokiert niemals etwas neu. Garantiert nicht, dass der Puffer nullterminiert ist.
 
 ```cpp
 const UChar * System::String::begin() const

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::SetNamedItem Methode"
 linktitle: "SetNamedItem"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttributeCollection::SetNamedItem Methode. Fügt ein XmlNode hinzu, indem das Ergebnis von XmlNode::get_Name verwendet wird, in C++."
+description: "System::Xml::XmlAttributeCollection::SetNamedItem Methode. Fügt einen XmlNode anhand seines XmlNode::get_Name-Ergebnisses in C++ hinzu."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlattributecollection/setnameditem/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlattributecollection/setnameditem/
 ## XmlAttributeCollection::SetNamedItem method
 
 
-Fügt ein [XmlNode](../../xmlnode/) mithilfe seines [XmlNode::get_Name](../../xmlnode/get_name/) Ergebnisses hinzu.
+Fügt einen [XmlNode](../../xmlnode/) anhand seines [XmlNode::get_Name](../../xmlnode/get_name/) Ergebnisses hinzu.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttributeCollection::SetNamedItem(SharedPtr<XmlNode> node) override
@@ -23,7 +23,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttributeCollection::SetNamedItem(SharedPtr<X
 
 ### ReturnValue
 
-Wenn der **node** einen vorhandenen Knoten mit demselben Namen ersetzt, wird der alte Knoten zurückgegeben; andernfalls wird der hinzugefügte Knoten zurückgegeben.
+Wenn der **node** einen bestehenden Knoten mit demselben Namen ersetzt, wird der alte Knoten zurückgegeben; andernfalls wird der hinzugefügte Knoten zurückgegeben.
 
 ## Siehe auch
 

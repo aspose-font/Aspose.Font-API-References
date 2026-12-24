@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::ParseExact Methode"
+title: "System::DateTime::ParseExact-Methode"
 linktitle: "ParseExact"
 second_title: "Aspose.Font für C++"
-description: "Wie man die ParseExact‑Methode der System::DateTime‑Klasse in C++ verwendet."
+description: "Wie man die ParseExact-Methode der System::DateTime‑Klasse in C++ verwendet."
 type: docs
 weight: 6700
 url: /de/cpp/system/datetime/parseexact/
@@ -18,7 +18,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -50,7 +48,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 ## DateTime::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes in das entsprechende [DateTime](../)‑Objekt unter Verwendung der angegebenen Formate, kulturspezifischer Formatinformationen und des Stils. Das Format der Zeichenkettenrepräsentation muss exakt einem oder mehreren der angegebenen Formate entsprechen. Wirft eine Ausnahme, wenn die Konvertierung fehlschlägt.
+Konvertiert die angegebene Zeichenketten­darstellung eines Datums‑ und Zeitwerts in das entsprechende [DateTime](../)-Objekt unter Verwendung der angegebenen Formate, kulturspezifischer Formatinformationen und des Stils. Das Format der Zeichenketten­darstellung muss exakt einem oder mehreren der angegebenen Formate entsprechen. Wirft eine Ausnahme, wenn die Konvertierung fehlschlägt.
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles)
@@ -59,18 +57,17 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes, die konvertiert werden soll. |
+| s | const String\& | Die Zeichenketten­darstellung eines Datums‑ und Zeitwerts, die konvertiert werden soll. |
 | Formate | const ArrayPtr\<String\>\& | Das Array der Zeichenkettenformate. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)‑Objekt, das kulturspezifische Formatinformationen bereitstellt. |
-| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Enumerationswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** zu einem [DateTime](../)‑Objekt liefert. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)-Objekt, das kulturspezifische Formatinformationen bereitstellt. |
+| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Aufzählungswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** in ein [DateTime](../)-Objekt liefert. |
 
 ### ReturnValue
 
-Eine neue Instanz der [DateTime](../)‑Klasse, die den Datums‑ und Uhrzeitwert darstellt, der dem durch die angegebene Zeichenkette repräsentierten Wert entspricht.
+Eine neue Instanz der [DateTime](../)-Klasse, die den Datums‑ und Zeitwert darstellt, der dem von der angegebenen Zeichenkette dargestellten entspricht.
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const ArrayPtr<Str
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
@@ -108,7 +104,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -138,7 +132,7 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 ## DateTime::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes in das entsprechende [DateTime](../)‑Objekt unter Verwendung des angegebenen Formats und kulturspezifischer Formatinformationen. Das Format der Zeichenkettenrepräsentation muss exakt dem angegebenen Format entsprechen. Wirft eine Ausnahme, wenn die Konvertierung fehlschlägt.
+Konvertiert die angegebene Zeichenketten­darstellung eines Datums‑ und Zeitwerts in das entsprechende [DateTime](../)-Objekt unter Verwendung des angegebenen Formats und kulturspezifischer Formatinformationen. Das Format der Zeichenketten­darstellung muss exakt dem angegebenen Format entsprechen. Wirft eine Ausnahme, wenn die Konvertierung fehlschlägt.
 
 ```cpp
 static DateTime System::DateTime::ParseExact(const String &s, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -147,18 +141,17 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes, die konvertiert werden soll. |
+| s | const String\& | Die Zeichenketten­darstellung eines Datums‑ und Zeitwerts, die konvertiert werden soll. |
 | Format | const String\& | Das Zeichenkettenformat. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)‑Objekt, das kulturspezifische Formatinformationen bereitstellt. |
-| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Enumerationswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** zu einem [DateTime](../)‑Objekt liefert. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)-Objekt, das kulturspezifische Formatinformationen bereitstellt. |
+| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Aufzählungswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** in ein [DateTime](../)-Objekt liefert. |
 
 ### ReturnValue
 
-Eine neue Instanz der [DateTime](../)‑Klasse, die den Datums‑ und Uhrzeitwert darstellt, der dem durch die angegebene Zeichenkette repräsentierten Wert entspricht.
+Eine neue Instanz der [DateTime](../)-Klasse, die den Datums‑ und Zeitwert darstellt, der dem von der angegebenen Zeichenkette dargestellten entspricht.
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static DateTime System::DateTime::ParseExact(const String &s, const String &form
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

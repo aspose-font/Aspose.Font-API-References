@@ -23,12 +23,11 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::CreateDefault(Syst
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

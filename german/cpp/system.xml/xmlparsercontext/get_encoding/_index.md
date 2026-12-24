@@ -19,7 +19,7 @@ SharedPtr<System::Text::Encoding> System::Xml::XmlParserContext::get_Encoding()
 
 ### ReturnValue
 
-Ein Encoding‑Objekt, das den Kodierungstyp angibt.
+Ein Encoding-Objekt, das den Kodierungstyp angibt.
 
 ## Siehe auch
 

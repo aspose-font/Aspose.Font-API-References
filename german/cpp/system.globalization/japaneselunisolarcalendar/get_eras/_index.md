@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::get_Eras Methode"
 linktitle: "get_Eras"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::get_Eras Methode. Gibt die Liste der im Kalender vorhandenen Äras zurück in C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::get_Eras-Methode. Gibt die Liste der im Kalender vorhandenen Äras in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/japaneselunisolarcalendar/get_eras/

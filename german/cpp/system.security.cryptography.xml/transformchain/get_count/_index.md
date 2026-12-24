@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::TransformChain::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_Count-Methode der System::Security::Cryptography::Xml::TransformChain-Klasse in C++ verwendet."
+description: "Wie man die Methode get_Count der Klasse System::Security::Cryptography::Xml::TransformChain in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.xml/transformchain/get_count/

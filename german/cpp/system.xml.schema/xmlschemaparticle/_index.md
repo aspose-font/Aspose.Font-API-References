@@ -20,25 +20,25 @@ class XmlSchemaParticle : public System::Xml::Schema::XmlSchemaAnnotated
 
 | Methode | Beschreibung |
 | --- | --- |
-| [get_MaxOccurs](./get_maxoccurs/)() | Gibt die maximale Anzahl an Wiederholungen des Partikels zurück. |
-| [get_MaxOccursString](./get_maxoccursstring/)() | Gibt die Zahl als Zeichenkettenwert zurück. Maximale Anzahl an Wiederholungen des Partikels. |
-| [get_MinOccurs](./get_minoccurs/)() | Gibt die minimale Anzahl an Wiederholungen des Partikels zurück. |
-| [get_MinOccursString](./get_minoccursstring/)() | Gibt die Zahl als Zeichenkettenwert zurück. Die minimale Anzahl an Wiederholungen des Partikels. |
-| [set_MaxOccurs](./set_maxoccurs/)(Decimal) | Setzt die maximale Anzahl an Wiederholungen des Partikels. |
-| [set_MaxOccursString](./set_maxoccursstring/)(const String\&) | Setzt die Zahl als Zeichenkettenwert. Maximale Anzahl an Wiederholungen des Partikels. |
-| [set_MinOccurs](./set_minoccurs/)(Decimal) | Setzt die minimale Anzahl an Wiederholungen des Partikels. |
-| [set_MinOccursString](./set_minoccursstring/)(const String\&) | Legt die Zahl als Zeichenkettenwert fest. Die minimale Anzahl, wie oft das Partikel auftreten kann. |
-| [XmlSchemaParticle](./xmlschemaparticle/)() | Initialisiert eine neue Instanz der Klasse [XmlSchemaParticle](./). |
+| [get_MaxOccurs](./get_maxoccurs/)() | Gibt die maximale Anzahl von Vorkommen des Partikels zurück. |
+| [get_MaxOccursString](./get_maxoccursstring/)() | Gibt die Zahl als Zeichenkettenwert zurück. Maximale Anzahl von Vorkommen des Partikels. |
+| [get_MinOccurs](./get_minoccurs/)() | Gibt die minimale Anzahl von Vorkommen des Partikels zurück. |
+| [get_MinOccursString](./get_minoccursstring/)() | Gibt die Zahl als Zeichenkettenwert zurück. Minimale Anzahl von Vorkommen des Partikels. |
+| [set_MaxOccurs](./set_maxoccurs/)(Decimal) | Legt die maximale Anzahl von Vorkommen des Partikels fest. |
+| [set_MaxOccursString](./set_maxoccursstring/)(const String\&) | Setzt die Zahl als Zeichenkettenwert. Maximale Anzahl von Vorkommen des Partikels. |
+| [set_MinOccurs](./set_minoccurs/)(Decimal) | Legt die minimale Anzahl von Vorkommen des Partikels fest. |
+| [set_MinOccursString](./set_minoccursstring/)(const String\&) | Setzt die Zahl als Zeichenkettenwert. Minimale Anzahl von Vorkommen des Partikels. |
+| [XmlSchemaParticle](./xmlschemaparticle/)() | Initialisiert eine neue Instanz der [XmlSchemaParticle](./) Klasse. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Hinweise
 
 
 
-Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

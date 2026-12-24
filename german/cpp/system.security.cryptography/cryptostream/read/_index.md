@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Read Methode"
-linktitle: "Read"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
 description: "System::Security::Cryptography::CryptoStream::Read Methode. Liest Daten aus dem Stream in C++."
 type: docs
@@ -19,9 +19,9 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const ArrayPtr<uint8_
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Ziel‑Datenpuffer. |
-| Offset | int32_t | Versatz im Zielpuffer. |
-| count | int32_t | Anzahl der zu lesenden Bytes. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Ziel-Datenpuffer. |
+| Versatz | int32_t | Versatz im Zielpuffer. |
+| Anzahl | int32_t | Anzahl der zu lesenden Bytes. |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const System::Details
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Ziel‑Datenpuffer. |
-| Offset | int32_t | Versatz im Zielpuffer. |
-| count | int32_t | Anzahl der zu lesenden Bytes. |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Ziel-Datenpuffer. |
+| Versatz | int32_t | Versatz im Zielpuffer. |
+| Anzahl | int32_t | Anzahl der zu lesenden Bytes. |
 
 ### ReturnValue
 

@@ -39,7 +39,7 @@ String System::DateTimeOffset::ToString(const SharedPtr<IFormatProvider> &provid
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
 
 ### ReturnValue
 
@@ -90,7 +90,7 @@ String System::DateTimeOffset::ToString(const String &format, const SharedPtr<IF
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Format | const String\& | Formatzeichenfolge. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
 
 ### ReturnValue
 

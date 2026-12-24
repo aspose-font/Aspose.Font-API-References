@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultTask::Complete-Methode"
 linktitle: "Complete"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultTask::Complete-Methode. Setzt den Ergebniswert für die Aufgabe und schließt sie in C++ ab."
+description: "System::Threading::Tasks::ResultTask::Complete-Methode. Setzt den Ergebniswert für den Task und schließt ihn in C++ ab."
 type: docs
 weight: 200
 url: /de/cpp/system.threading.tasks/resulttask/complete/

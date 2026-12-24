@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Beige Methode"
 linktitle: "get_Beige"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Beige Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFF5F5DC in C++ ist."
+description: "System::Drawing::Brushes::get_Beige Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFF5F5DC in C++ ist."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/brushes/get_beige/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_beige/
 ## Brushes::get_Beige method
 
 
-Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFF5F5DC ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFF5F5DC ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Beige()

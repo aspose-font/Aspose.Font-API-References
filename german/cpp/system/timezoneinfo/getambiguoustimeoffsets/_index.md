@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::GetAmbiguousTimeOffsets-Methode"
 linktitle: "GetAmbiguousTimeOffsets"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZoneInfo::GetAmbiguousTimeOffsets-Methode. Gibt UTC-Daten und -Uhrzeiten zurück, denen ein angegebenes Datum und eine angegebene Uhrzeit in C++ zugeordnet werden kann."
+description: "System::TimeZoneInfo::GetAmbiguousTimeOffsets-Methode. Gibt UTC-Daten und -Uhrzeiten zurück, denen ein angegebenes Datum und eine Uhrzeit in C++ zugeordnet werden können."
 type: docs
 weight: 2200
 url: /de/cpp/system/timezoneinfo/getambiguoustimeoffsets/
@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/getambiguoustimeoffsets/
 ## TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeOffset\&) const method
 
 
-Liefert UTC-Daten und -Uhrzeiten, auf die ein angegebenes Datum und eine angegebene Uhrzeit abgebildet werden können.
+Liefert UTC-Daten und -Uhrzeiten, denen ein angegebenes Datum und eine angegebene Uhrzeit zugeordnet werden können.
 
 ```cpp
 ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeOffset &date_time_offset) const
@@ -36,7 +36,7 @@ ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(const DateTimeO
 ## TimeZoneInfo::GetAmbiguousTimeOffsets(DateTime) const method
 
 
-Liefert UTC-Daten und -Uhrzeiten, auf die ein angegebenes Datum und eine angegebene Uhrzeit abgebildet werden können.
+Liefert UTC-Daten und -Uhrzeiten, denen ein angegebenes Datum und eine angegebene Uhrzeit zugeordnet werden können.
 
 ```cpp
 ArrayPtr<TimeSpan> System::TimeZoneInfo::GetAmbiguousTimeOffsets(DateTime date_time) const

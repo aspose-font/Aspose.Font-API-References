@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::FlushAsync-Methode"
+title: "System::IO::FileStream::FlushAsync Methode"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileStream::FlushAsync Methode. Löscht asynchron alle Puffer für diesen Stream, veranlasst, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen in C++."
+description: "System::IO::FileStream::FlushAsync Methode. Leert asynchron alle Puffer dieses Streams, bewirkt, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/filestream/flushasync/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/filestream/flushasync/
 ## FileStream::FlushAsync method
 
 
-Löscht asynchron alle Puffer für diesen Stream, sorgt dafür, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen.
+Löscht asynchron alle Puffer für diesen Stream, veranlasst, dass gepufferte Daten in das zugrunde liegende Gerät geschrieben werden, und überwacht Abbruchanforderungen.
 
 ```cpp
 TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &cancellationToken) override

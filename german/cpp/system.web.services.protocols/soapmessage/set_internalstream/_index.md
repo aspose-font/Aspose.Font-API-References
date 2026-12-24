@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::set_InternalStream Methode"
 linktitle: "set_InternalStream"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_InternalStream Methode. Legt den Stream fest, der die SOAP-Nachrichtendaten in C++ enthält."
+description: "System::Web::Services::Protocols::SoapMessage::set_InternalStream Methode. Setzt den Stream, der die SOAP-Nachrichtendaten in C++ enthält."
 type: docs
 weight: 2200
 url: /de/cpp/system.web.services.protocols/soapmessage/set_internalstream/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapmessage/set_internalstream/
 ## SoapMessage::set_InternalStream method
 
 
-Setzt den Stream, der die SOAP-Nachrichtendaten enthält.
+Legt den Stream fest, der die SOAP-Nachrichtendaten enthält.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::set_InternalStream(System::SharedPtr<System::IO::Stream> value)

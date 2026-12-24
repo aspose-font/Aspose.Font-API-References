@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::SignedXml::ComputeSignature Methode"
 linktitle: "ComputeSignature"
 second_title: "Aspose.Font für C++"
-description: "Wie man die ComputeSignature Methode der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man die ComputeSignature-Methode der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography.xml/signedxml/computesignature/

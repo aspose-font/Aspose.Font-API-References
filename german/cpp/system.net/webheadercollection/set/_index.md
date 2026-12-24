@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::Set-Methode"
+title: "System::Net::WebHeaderCollection::Set Methode"
 linktitle: "Set"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::Set-Methode. Setzt den Wert des angegebenen Headers in C++."
+description: "System::Net::WebHeaderCollection::Set Methode. Setzt den Wert des angegebenen Headers in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net/webheadercollection/set/

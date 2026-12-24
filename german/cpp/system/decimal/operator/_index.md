@@ -2,7 +2,7 @@
 title: "System::Decimal::operator/ Methode"
 linktitle: "operator/"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::operator/ Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Division des vom aktuellen Objekt dargestellten Wertes durch den vom angegebenen Objekt dargestellten Wert ist, in C++."
+description: "System::Decimal::operator/ Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Division des von dem aktuellen Objekt dargestellten Wertes durch den von dem angegebenen Objekt dargestellten Wert in C++ ist."
 type: docs
 weight: 2100
 url: /de/cpp/system/decimal/operator/
@@ -27,7 +27,6 @@ Eine neue Instanz der [Decimal](../)-Klasse, die einen Wert darstellt, der das E
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

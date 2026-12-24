@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement class"
+title: "System::Security::SecurityElement Klasse"
 linktitle: "SecurityElement"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement class. XML-Objektmodell zum Kodieren von Sicherheitsobjekten. Nicht implementiert. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::SecurityElement Klasse. XML-Objektmodell zur Kodierung von Sicherheitsobjekten. Nicht implementiert. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 300
 url: /de/cpp/system.security/securityelement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securityelement/
 ## SecurityElement class
 
 
-XML-Objektmodell zum Kodieren von Sicherheitsobjekten. Nicht implementiert. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+XML-Objektmodell zur Kodierung von Sicherheitsobjekten. Nicht implementiert. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class SecurityElement : public System::Object
@@ -21,22 +21,22 @@ class SecurityElement : public System::Object
 | Methode | Beschreibung |
 | --- | --- |
 | [AddAttribute](./addattribute/)(const String\&, const String\&) | Fügt dem Tag ein Attribut hinzu. |
-| [AddChild](./addchild/)(SecurityElement) | Fügt ein untergeordnetes Tag hinzu. |
+| [AddChild](./addchild/)(SecurityElement) | Fügt ein Kind-Tag hinzu. |
 | [Attribute](./attribute/)(const String\&) | Ermittelt den Attributwert. |
-| [Copy](./copy/)() | Kopiert das Tag. |
+| [Copy](./copy/)() | Klont das Tag. |
 | [Equal](./equal/)(SecurityElement) | Prüft die Gleichheit von Parametern. |
 | static [Escape](./escape/)(const String\&) | Maskiert Zeichen in einer XML-Zeichenkette. |
 | static [FromString](./fromstring/)(const String\&) | Erstellt ein Element aus XML-Code. |
 | [get_Attributes](./get_attributes/)() | Ermittelt die Tag-Attribute. |
-| [get_Children](./get_children/)() | Ermittelt die untergeordneten Objekte des Tags. |
-| [get_Tag](./get_tag/)() | Ermittelt den Tag-Namen. |
-| [get_Text](./get_text/)() | Ermittelt den inneren Text des Tags. |
+| [get_Children](./get_children/)() | Ermittelt die Kindobjekte des Tags. |
+| [get_Tag](./get_tag/)() | Ruft den Tag-Namen ab. |
+| [get_Text](./get_text/)() | Ruft den inneren Text des Tags ab. |
 | static [IsValidAttributeName](./isvalidattributename/)(const String\&) | Überprüft, ob der Attributname gültig ist. |
 | static [IsValidAttributeValue](./isvalidattributevalue/)(const String\&) | Überprüft, ob der Attributwert gültig ist. |
 | static [IsValidTag](./isvalidtag/)(const String\&) | Überprüft, ob das Tag gültig ist. |
 | static [IsValidText](./isvalidtext/)(const String\&) | Überprüft, ob der Text gültig ist. |
-| [SearchForChildByTag](./searchforchildbytag/)(const String\&) | Ermittelt das untergeordnete Tag anhand des Namens. |
-| [SearchForTextOfTag](./searchfortextoftag/)(const String\&) | Ermittelt den inneren Text des untergeordneten Tags anhand des Tag-Namens. |
+| [SearchForChildByTag](./searchforchildbytag/)(const String\&) | Ruft das untergeordnete Tag anhand des Namens ab. |
+| [SearchForTextOfTag](./searchfortextoftag/)(const String\&) | Ruft den inneren Text des untergeordneten Tags anhand des Tag-Namens ab. |
 | [SecurityElement](./securityelement/)(const String\&) | Konstruktor. |
 | [SecurityElement](./securityelement/)(const String\&, const String\&) | Konstruktor. |
 | [set_Attributes](./set_attributes/)(System::Collections::Generic::Dictionary\<String, String\>) | Setzt Tag-Attribute. |

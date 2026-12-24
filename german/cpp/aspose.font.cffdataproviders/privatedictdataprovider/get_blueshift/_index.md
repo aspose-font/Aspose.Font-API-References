@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_blueshift/
 ## PrivateDictDataProvider::get_BlueShift method
 
 
-Liest/Schreibt BlueShift.
+Liest/Setzt BlueShift.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueShift()

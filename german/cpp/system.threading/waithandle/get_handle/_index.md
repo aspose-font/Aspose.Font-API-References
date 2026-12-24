@@ -2,7 +2,7 @@
 title: "System::Threading::WaitHandle::get_Handle Methode"
 linktitle: "get_Handle"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::WaitHandle::get_Handle-Methode. Holt das Handle in C++."
+description: "System::Threading::WaitHandle::get_Handle Methode. Gibt das Handle in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.threading/waithandle/get_handle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/waithandle/get_handle/
 ## WaitHandle::get_Handle method
 
 
-Ermittelt das Handle.
+Liefert das Handle.
 
 ```cpp
 wait_handle_t System::Threading::WaitHandle::get_Handle()

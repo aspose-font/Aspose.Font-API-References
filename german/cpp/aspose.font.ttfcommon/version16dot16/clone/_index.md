@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfCommon::Version16Dot16::Clone Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfCommon::Version16Dot16::Clone Methode. Erstellt eine Kopie des Version16Dot16‑Objekts in C++."
+description: "Aspose::Font::TtfCommon::Version16Dot16::Clone Methode. Erstellt eine Kopie des Version16Dot16-Objekts in C++."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.ttfcommon/version16dot16/clone/

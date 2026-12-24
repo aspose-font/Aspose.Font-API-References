@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset Methode"
 linktitle: "get_AcceptCharset"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset Methode. Gibt einen Wert des ''Accept-Charset''-Headers in C++ zurück."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset Methode. Gibt einen Wert des ''Accept-Charset'' Headers in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/httprequestheaders/get_acceptcharset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httprequestheaders/get_acceptcharset/
 ## HttpRequestHeaders::get_AcceptCharset method
 
 
-Gibt einen Wert des 'Accept-Charset'-Headers zurück.
+Gibt den Wert des 'Accept-Charset' Headers zurück.
 
 ```cpp
 System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<StringWithQualityHeaderValue>>> System::Net::Http::Headers::HttpRequestHeaders::get_AcceptCharset()
@@ -19,7 +19,7 @@ System::SharedPtr<HttpHeaderValueCollection<System::SharedPtr<StringWithQualityH
 
 ### ReturnValue
 
-Ein Wert des 'Accept-Charset'-Headers.
+Ein Wert des 'Accept-Charset' Headers.
 
 ## Siehe auch
 

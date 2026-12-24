@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Orchid Methode"
 linktitle: "get_Orchid"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Orchid Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFDA70D6 in C++ ist."
+description: "System::Drawing::Brushes::get_Orchid Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFDA70D6 in C++ ist."
 type: docs
 weight: 10200
 url: /de/cpp/system.drawing/brushes/get_orchid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_orchid/
 ## Brushes::get_Orchid method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFDA70D6 ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFDA70D6 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Orchid()

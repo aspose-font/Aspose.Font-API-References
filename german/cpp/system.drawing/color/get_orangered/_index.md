@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_orangered/
 ## Color::get_OrangeRed method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFF4500 ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFF4500 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_OrangeRed()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_OrangeRed()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

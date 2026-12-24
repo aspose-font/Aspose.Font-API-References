@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::PropertyItem::set_Id Methode"
 linktitle: "set_Id"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::PropertyItem::set_Id Methode. Legt die ID der vom aktuellen Objekt dargestellten Eigenschaft in C++ fest."
+description: "System::Drawing::Imaging::PropertyItem::set_Id Methode. Legt die ID der durch das aktuelle Objekt dargestellten Eigenschaft in C++ fest."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.imaging/propertyitem/set_id/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/propertyitem/set_id/
 ## PropertyItem::set_Id method
 
 
-Setzt die ID der durch das aktuelle Objekt dargestellten Eigenschaft.
+Setzt die ID der vom aktuellen Objekt dargestellten Eigenschaft.
 
 ```cpp
 void System::Drawing::Imaging::PropertyItem::set_Id(int32_t value)

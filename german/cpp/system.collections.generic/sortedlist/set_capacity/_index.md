@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::set_Capacity Methode"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::set_Capacity Methode. Setzt die aktuelle Listenkapazität in C++."
+description: "System::Collections::Generic::SortedList::set_Capacity-Methode. Setzt die aktuelle Listenkapazität in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections.generic/sortedlist/set_capacity/

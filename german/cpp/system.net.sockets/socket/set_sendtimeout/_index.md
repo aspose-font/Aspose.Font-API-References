@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_SendTimeout Methode"
+title: "System::Net::Sockets::Socket::set_SendTimeout-Methode"
 linktitle: "set_SendTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_SendTimeout Methode. Legt einen Zeitraum fest, nach dem ein ''Send''-Aufruf in C++ timeoutet."
+description: "System::Net::Sockets::Socket::set_SendTimeout-Methode. Legt einen Zeitraum fest, nach dem ein ''Send''-Aufruf in C++ abläuft."
 type: docs
 weight: 6000
 url: /de/cpp/system.net.sockets/socket/set_sendtimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/set_sendtimeout/
 ## Socket::set_SendTimeout method
 
 
-Legt einen Zeitraum fest, nach dem ein 'Send'-Aufruf zeitlich abläuft.
+Legt einen Zeitraum fest, nach dem ein 'Send'-Aufruf abläuft.
 
 ```cpp
 void System::Net::Sockets::Socket::set_SendTimeout(int32_t value)

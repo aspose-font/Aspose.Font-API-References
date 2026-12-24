@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::FromResult Methode"
 linktitle: "FromResult"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::FromResult Methode. Erstellt eine Aufgabe, die erfolgreich mit dem angegebenen Ergebnis in C++ abgeschlossen wurde."
+description: "System::Threading::Tasks::FromResult Methode. Erstellt eine Aufgabe, die mit dem angegebenen Ergebnis in C++ erfolgreich abgeschlossen wurde."
 type: docs
 weight: 1500
 url: /de/cpp/system.threading.tasks/fromresult/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/fromresult/
 ## System::Threading::Tasks::FromResult method
 
 
-Erstellt eine Aufgabe, die erfolgreich mit dem angegebenen Ergebnis abgeschlossen wurde.
+Erstellt eine Aufgabe, die mit dem angegebenen Ergebnis erfolgreich abgeschlossen wurde.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::FromResult(TResult result)
@@ -23,7 +23,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::FromResul
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| result | TResult | Der Ergebniswert, mit dem die Aufgabe abgeschlossen werden soll. |
+| Ergebnis | TResult | Der Ergebniswert, mit dem die Aufgabe abgeschlossen werden soll. |
 
 ### ReturnValue
 

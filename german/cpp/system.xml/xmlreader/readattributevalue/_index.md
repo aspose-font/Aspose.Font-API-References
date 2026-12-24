@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadAttributeValue Methode"
+title: "System::Xml::XmlDocument::Load Methode"
 linktitle: "ReadAttributeValue"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadAttributeValue Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, analysiert sie den Attributwert in einen oder mehrere Text-, EntityReference- oder EndEntity‑Knoten in C++."
+description: "Load"
 type: docs
 weight: 3800
 url: /de/cpp/system.xml/xmlreader/readattributevalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readattributevalue/
 ## XmlReader::ReadAttributeValue method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, analysiert sie den Attributwert in einen oder mehrere **[Text](../../../system.text/)**, **EntityReference** oder **EndEntity** Knoten.
+System::Xml::XmlDocument::Load Methode. Lädt das XML‑Dokument aus dem angegebenen Stream in C++.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadAttributeValue()=0

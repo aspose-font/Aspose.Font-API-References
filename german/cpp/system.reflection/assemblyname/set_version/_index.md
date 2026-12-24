@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assemblyname/set_version/
 ## AssemblyName::set_Version method
 
 
-Setzt die Assembly-Version.
+Setzt die Versionsnummer der Assembly.
 
 ```cpp
 void System::Reflection::AssemblyName::set_Version(const Version &version)

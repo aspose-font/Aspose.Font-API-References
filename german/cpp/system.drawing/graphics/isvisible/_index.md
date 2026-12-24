@@ -70,7 +70,7 @@ bool System::Drawing::Graphics::IsVisible(int32_t x, int32_t y, int32_t width, i
 ## Graphics::IsVisible(Point) method
 
 
-Bestimmt, ob der angegebene Punkt innerhalb des sichtbaren Clip‑Bereichs des aktuellen [Graphics](../)-Objekts enthalten ist.
+Bestimmt, ob der angegebene Punkt innerhalb des sichtbaren Beschneidungsbereichs des aktuellen [Graphics](../)-Objekts liegt.
 
 ```cpp
 bool System::Drawing::Graphics::IsVisible(Point point)
@@ -83,7 +83,7 @@ bool System::Drawing::Graphics::IsVisible(Point point)
 
 ### ReturnValue
 
-Wahr, wenn **point** innerhalb des sichtbaren Clip‑Bereichs des aktuellen [Graphics](../)-Objekts enthalten ist, sonst - falsch
+Wahr, wenn **point** innerhalb des sichtbaren Beschneidungsbereichs des aktuellen [Graphics](../)-Objekts liegt, andernfalls - falsch
 
 ## Siehe auch
 

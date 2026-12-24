@@ -1,5 +1,5 @@
 ---
-title: "System::IO::Directory::GetCurrentDirectory-Methode"
+title: "System::IO::Directory::GetCurrentDirectory Methode"
 linktitle: "GetCurrentDirectory"
 second_title: "Aspose.Font für C++"
 description: "System::IO::Directory::GetCurrentDirectory-Methode. Gibt den vollständigen Namen (einschließlich Pfad) des aktuellen Verzeichnisses in C++ zurück."

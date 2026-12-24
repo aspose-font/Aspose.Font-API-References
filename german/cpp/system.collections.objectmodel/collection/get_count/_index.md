@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/get_count/
 ## Collection::get_Count method
 
 
-Gibt die Anzahl der Elemente zurück.
+Ermittelt die Anzahl der Elemente.
 
 ```cpp
 int System::Collections::ObjectModel::Collection<T>::get_Count() const override

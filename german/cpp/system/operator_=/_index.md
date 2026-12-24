@@ -1,16 +1,16 @@
 ---
-title: "System::operator<= Methode"
+title: "System::operator<=-Methode"
 linktitle: "operator<="
 second_title: "Aspose.Font für C++"
-description: "System::operator<= Methode. Bestimmt, ob der angegebene Wert kleiner oder gleich dem von dem angegebenen Nullable-Objekt dargestellten Wert ist, indem operator<=() auf diese Werte in C++ angewendet wird."
+description: "System::operator<=-Methode. Bestimmt, ob der angegebene Wert kleiner oder gleich dem von dem angegebenen Nullable-Objekt dargestellten Wert ist, indem operator<=() auf diese Werte in C++ angewendet wird."
 type: docs
-weight: 32000
+weight: 34000
 url: /de/cpp/system/operator_=/
 ---
 ## System::operator<=(const T1\&, const Nullable\<T2\>\&) method
 
 
-Bestimmt, ob der angegebene Wert kleiner oder gleich dem von dem angegebenen [Nullable](../nullable/) Objekt ist, indem [operator<=()](./) auf diese Werte angewendet wird.
+Bestimmt, ob der angegebene Wert kleiner oder gleich dem von dem angegebenen [Nullable](../nullable/)-Objekt dargestellten Wert ist, indem [operator<=()](./) auf diese Werte angewendet wird.
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator<=(const T1 &some, const Nullable<T2> &other)
@@ -29,7 +29,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-Wahr, wenn der erste Operand kleiner oder gleich dem zweiten Operand ist, sonst – falsch
+True, wenn der erste Operand kleiner oder gleich dem zweiten Operand ist, sonst - false
 
 ## Siehe auch
 
@@ -93,18 +93,18 @@ bool System::operator<=(std::nullptr_t, TimeSpan)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: System::operator>= Methode
+title: System::operator>=-Methode
 linktitle: operator>=
 second_title: Aspose.Font für C++
-description: 'System::operator>= Methode. Bestimmt, ob der angegebene Wert größer oder gleich dem von dem angegebenen Nullable-Objekt dargestellten Wert ist, indem operator>=() auf diese Werte in C++ angewendet wird.'
+description: 'System::operator>=-Methode. Bestimmt, ob der angegebene Wert größer oder gleich dem von dem angegebenen Nullable-Objekt dargestellten Wert ist, indem operator>=() auf diese Werte in C++ angewendet wird.'
 type: docs
-weight: 34700
+weight: 36700
 url: /cpp/system/operator_=/
 ---
 ## System::operator>=(const T1\&, const Nullable\<T2\>\&) method
 
 
-Bestimmt, ob der angegebene Wert größer oder gleich dem von dem angegebenen [Nullable](../nullable/) Objekt ist, indem [operator>=()](./) auf diese Werte angewendet wird.
+Bestimmt, ob der angegebene Wert größer oder gleich dem von dem angegebenen [Nullable](../nullable/)-Objekt dargestellten Wert ist, indem [operator>=()](./) auf diese Werte angewendet wird.
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator>=(const T1 &some, const Nullable<T2> &other)
@@ -123,7 +123,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-Wahr, wenn der erste Operand größer oder gleich dem zweiten Operand ist, sonst – falsch
+True, wenn der erste Operand größer oder gleich dem zweiten Operand ist, sonst - false
 
 ## Siehe auch
 

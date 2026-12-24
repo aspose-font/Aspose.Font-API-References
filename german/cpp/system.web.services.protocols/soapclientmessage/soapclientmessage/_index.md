@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapclientmessage/soapclientmessage/
 ## SoapClientMessage::SoapClientMessage constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::SharedPtr<SoapHttpClientProtocol> client, System::SharedPtr<SoapMethodStubInfo> msi, String url, System::ArrayPtr<System::SharedPtr<Object>> parameters)
@@ -19,8 +19,8 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Client | System::SharedPtr\<SoapHttpClientProtocol\> | Eine Instanz der Client-Proxy-Klasse. |
-| msi | System::SharedPtr\<SoapMethodStubInfo\> | Informationen zum Methoden-Stub. |
+| Client | System::SharedPtr\<SoapHttpClientProtocol\> | Eine Instanz der Client‑Proxy‑Klasse. |
+| msi | System::SharedPtr\<SoapMethodStubInfo\> | Informationen zum Methoden‑Stub. |
 | url | String | Die URL eines XML-Webdienstes. |
 | Parameter | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Eine Sammlung von Parametern. |
 
@@ -30,7 +30,6 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 * Class [SoapHttpClientProtocol](../../soaphttpclientprotocol/)
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapClientMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

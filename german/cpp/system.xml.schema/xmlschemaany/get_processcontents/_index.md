@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents Methode"
+title: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents-Methode"
 linktitle: "get_ProcessContents"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents Methode. Gibt Informationen darüber zurück, wie eine Anwendung oder ein XML-Prozessor die Validierung von XML-Dokumenten für die durch das any-Element angegebenen Elemente in C++ handhaben soll."
+description: "System::Xml::Schema::XmlSchemaAny::get_ProcessContents-Methode. Gibt Informationen darüber zurück, wie eine Anwendung oder ein XML-Prozessor die Validierung von XML-Dokumenten für die durch das any-Element angegebenen Elemente in C++ handhaben soll."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemaany/get_processcontents/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaany/get_processcontents/
 ## XmlSchemaAny::get_ProcessContents method
 
 
-Gibt Informationen darüber zurück, wie eine Anwendung oder ein XML-Prozessor die Validierung von XML-Dokumenten für die durch das **any**-Element angegebenen Elemente handhaben soll.
+Gibt Informationen darüber zurück, wie eine Anwendung oder ein XML‑Prozessor die Validierung von XML‑Dokumenten für die durch das **any**-Element angegebenen Elemente handhaben soll.
 
 ```cpp
 XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAny::get_ProcessContents()
@@ -19,7 +19,7 @@ XmlSchemaContentProcessing System::Xml::Schema::XmlSchemaAny::get_ProcessContent
 
 ### ReturnValue
 
-Einer der Werte von [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/). Wenn kein **processContents**-Attribut angegeben ist, ist der Standard **Strict**.
+Einer der Werte von [XmlSchemaContentProcessing](../../xmlschemacontentprocessing/). Wenn kein **processContents** Attribut angegeben ist, ist der Standardwert **Strict**.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName Methode"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName Methode. Gibt den Namen eines komplexen Typs zurück, von dem dieser Typ durch Einschränkung abgeleitet ist, in C++."
+description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName Methode. Gibt den Namen eines komplexen Typs zurück, von dem dieser Typ durch Einschränkung in C++ abgeleitet wird."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypename/

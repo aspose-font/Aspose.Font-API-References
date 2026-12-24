@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs-Konstruktor"
+title: "System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs Konstruktor"
 linktitle: "XmlNodeChangedEventArgs"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs-Konstruktor. Initialisiert eine neue Instanz der XmlNodeChangedEventArgs-Klasse in C++."
+description: "System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs Konstruktor. Initialisiert eine neue Instanz der XmlNodeChangedEventArgs‑Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlnodechangedeventargs/xmlnodechangedeventargs/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnodechangedeventargs/xmlnodechangedeventargs/
 ## XmlNodeChangedEventArgs::XmlNodeChangedEventArgs constructor
 
 
-Initialisiert eine neue Instanz der [XmlNodeChangedEventArgs](../)-Klasse.
+Initialisiert eine neue Instanz der [XmlNodeChangedEventArgs](../) Klasse.
 
 ```cpp
 System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs(const SharedPtr<XmlNode> &node, const SharedPtr<XmlNode> &oldParent, const SharedPtr<XmlNode> &newParent, const String &oldValue, const String &newValue, XmlNodeChangedAction action)
@@ -24,7 +24,7 @@ System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs(const SharedPtr<Xm
 | newParent | const SharedPtr\<XmlNode\>\& | Der neue übergeordnete [XmlNode](../../xmlnode/) des [XmlNode](../../xmlnode/), der das Ereignis ausgelöst hat. |
 | oldValue | const String\& | Der alte Wert des [XmlNode](../../xmlnode/), der das Ereignis ausgelöst hat. |
 | newValue | const String\& | Der neue Wert des [XmlNode](../../xmlnode/), der das Ereignis ausgelöst hat. |
-| action | XmlNodeChangedAction | Der [XmlNodeChangedAction](../../xmlnodechangedaction/). |
+| action | XmlNodeChangedAction | Die [XmlNodeChangedAction](../../xmlnodechangedaction/). |
 
 ## Siehe auch
 

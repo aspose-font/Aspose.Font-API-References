@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlEntityReference::get_LocalName-Methode"
+title: "System::Xml::XmlEntityReference::get_LocalName Methode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlEntityReference::get_LocalName-Methode. Gibt den lokalen Namen des Knotens in C++ zurück."
+description: "System::Xml::XmlEntityReference::get_LocalName Methode. Gibt den lokalen Namen des Knotens in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlentityreference/get_localname/

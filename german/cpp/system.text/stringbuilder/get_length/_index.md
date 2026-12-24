@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::get_Length Methode"
+title: "System::Text::StringBuilder::get_Length-Methode"
 linktitle: "get_Length"
 second_title: "Aspose.Font für C++"
-description: "System::Text::StringBuilder::get_Length Methode. Gibt die Länge der aktuell im Builder befindlichen Zeichenkette in C++ zurück."
+description: "System::Text::StringBuilder::get_Length-Methode. Gibt die aktuelle Länge der Zeichenkette im Builder in C++ zurück."
 type: docs
-weight: 900
+weight: 1000
 url: /de/cpp/system.text/stringbuilder/get_length/
 ---
 ## StringBuilder::get_Length method
@@ -19,7 +19,7 @@ int System::Text::StringBuilder::get_Length() const
 
 ### ReturnValue
 
-Anzahl der aktuell im Builder gespeicherten Zeichen.
+Anzahl der derzeit im Builder gespeicherten Zeichen.
 
 ## Siehe auch
 

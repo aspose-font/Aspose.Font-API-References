@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl-Methode"
+title: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl Methode"
 linktitle: "~ThreadPoolImpl"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl-Methode. Destruktor. Wartet auf alle Threads, falls sie noch nicht beendet wurden, in C++."
+description: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl Methode. Destruktor. Wartet (join) auf alle Threads, falls sie noch nicht beendet wurden, in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.threading/threadpoolimpl/~threadpoolimpl/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/threadpoolimpl/~threadpoolimpl/
 ## ThreadPoolImpl::~ThreadPoolImpl method
 
 
-Destruktor. Führt join für alle Threads aus, falls sie noch nicht beendet wurden.
+Destruktor. Führt Join für alle Threads aus, falls sie noch nicht beendet wurden.
 
 ```cpp
 System::Threading::ThreadPoolImpl::~ThreadPoolImpl()

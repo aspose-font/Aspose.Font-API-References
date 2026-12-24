@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject Methode"
+title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject-Methode"
 linktitle: "GetExtensionObject"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject Methode. Gibt das mit dem angegebenen Namespace verbundene Objekt in C++ zurück."
+description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject-Methode. Gibt das mit dem angegebenen Namespace verknüpfte Objekt in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetExtensionObject(const S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| namespaceUri | const String\& | Die Namespace-URI des Objekts. |
+| namespaceUri | const String\& | Der Namespace-URI des Objekts. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Das Namespace-URI-Objekt oder **nullptr**, falls keines gefunden wurde.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

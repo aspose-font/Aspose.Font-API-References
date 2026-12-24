@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Bisque Methode"
 linktitle: "get_Bisque"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_Bisque Methode. Gibt ein Pen-Objekt mit einer Breite von 1 und dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFFE4C4 hat in C++."
+description: "System::Drawing::Pens::get_Bisque Methode. Gibt ein Pen‑Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFFE4C4 in C++ hat."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing/pens/get_bisque/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_bisque/
 ## Pens::get_Bisque method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 und dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFFE4C4 hat.
+Gibt ein [Pen](../../pen/)‑Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FFFFE4C4 hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Bisque()

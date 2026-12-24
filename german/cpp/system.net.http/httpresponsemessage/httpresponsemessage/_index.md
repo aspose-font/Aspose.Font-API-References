@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpresponsemessage/httpresponsemessage/
 ## HttpResponseMessage::HttpResponseMessage() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpResponseMessage::HttpResponseMessage()
@@ -24,7 +24,7 @@ System::Net::Http::HttpResponseMessage::HttpResponseMessage()
 ## HttpResponseMessage::HttpResponseMessage(HttpStatusCode) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpResponseMessage::HttpResponseMessage(HttpStatusCode statusCode)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Gray Methode"
 linktitle: "get_Gray"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Gray Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF808080 in C++ ist."
+description: "System::Drawing::Brushes::get_Gray Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF808080 ist, in C++."
 type: docs
 weight: 5100
 url: /de/cpp/system.drawing/brushes/get_gray/

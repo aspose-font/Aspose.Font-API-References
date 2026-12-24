@@ -32,8 +32,8 @@ class Soap12
 | --- | --- |
 | static [Encoding](./encoding/) | Der Wert des Attributs 'xmlns:SOAP-ENC'. |
 | static [Namespace](./namespace/) | Der Wert des Attributs 'xmlns:soapenv'. |
-| static [Prefix](./prefix/) | Der SOAP-Version‑1.2‑Präfix. |
-| static [RpcNamespace](./rpcnamespace/) | Der Wert des 'xmlns:rpc'-Attributs. |
+| static [Prefix](./prefix/) | Das Präfix der SOAP-Version 1.2. |
+| static [RpcNamespace](./rpcnamespace/) | Der Wert des Attributs 'xmlns:rpc'. |
 ## Siehe auch
 
 * Namespace [System::Web::Services](../)

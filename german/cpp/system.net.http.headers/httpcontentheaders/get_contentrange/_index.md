@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange Methode"
+title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange method"
 linktitle: "get_ContentRange"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange Methode. Ermittelt einen Wert des ''Content-Range''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentRange method. Liest einen Wert des ''Content-Range''-Headers in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentrange/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentrange/
 ## HttpContentHeaders::get_ContentRange method
 
 
-Liest einen Wert des 'Content-Range'-Headers.
+Liest den Wert des 'Content-Range'-Headers.
 
 ```cpp
 System::SharedPtr<ContentRangeHeaderValue> System::Net::Http::Headers::HttpContentHeaders::get_ContentRange()

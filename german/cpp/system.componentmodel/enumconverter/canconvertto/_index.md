@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/enumconverter/canconvertto/
 ## EnumConverter::CanConvertTo method
 
 
-Prüft, ob Typen konvertierbar sind; nicht implementiert.
+Überprüft, ob Typen konvertierbar sind; nicht implementiert.
 
 ```cpp
 bool System::ComponentModel::EnumConverter::CanConvertTo(const System::SharedPtr<ITypeDescriptorContext> &context, const System::TypeInfo &destinationType)

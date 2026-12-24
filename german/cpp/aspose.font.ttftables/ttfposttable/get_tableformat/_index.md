@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPostTable::get_TableFormat Methode"
 linktitle: "get_TableFormat"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_TableFormat Methode. Gibt das feste Format (Version) dieser Tabelle zurück. Verwenden Sie die Eigenschaften MajorNumber und MinorNUmber des Objekts Version16Dot16 in hexadezimaler Schreibweise, um die verwendete Version in C++ zu ermitteln."
+description: "Aspose::Font::TtfTables::TtfPostTable::get_TableFormat Methode. Gibt das feste Format (Version) dieser Tabelle zurück. Verwenden Sie die Eigenschaften MajorNumber und MinorNUmber des Objekts Version16Dot16 in hexadezimaler Schreibweise, um die in C++ verwendete Version zu ermitteln."
 type: docs
 weight: 1000
 url: /de/cpp/aspose.font.ttftables/ttfposttable/get_tableformat/

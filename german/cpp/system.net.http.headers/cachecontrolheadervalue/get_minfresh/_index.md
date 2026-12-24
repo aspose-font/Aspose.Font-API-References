@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh method"
 linktitle: "get_MinFresh"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh Methode. Gibt den Wert zurück, der die Frischelebensdauer bestimmt, in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh method. Ruft den Wert ab, der die Frischelebensdauer in C++ bestimmt."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_minfresh/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_minfresh/
 ## CacheControlHeaderValue::get_MinFresh method
 
 
-Gibt den Wert zurück, der die Frischelebensdauer bestimmt.
+Ermittelt den Wert, der die Frischelebensdauer bestimmt.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh()

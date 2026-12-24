@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveTo Methode"
+title: "System::Xml::XPath::XPathNavigator::MoveTo-Methode"
 linktitle: "MoveTo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveTo Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den XPathNavigator an dieselbe Position wie den angegebenen XPathNavigator in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveTo-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den XPathNavigator an dieselbe Position wie den angegebenen XPathNavigator in C++."
 type: docs
 weight: 5000
 url: /de/cpp/system.xml.xpath/xpathnavigator/moveto/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveTo(SharedPtr<XPathNavigator
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | SharedPtr\<XPathNavigator\> | Der [XPathNavigator](../) ist auf den Knoten positioniert, zu dem Sie wechseln möchten. |
+| other | SharedPtr\<XPathNavigator\> | Der [XPathNavigator](../), der auf den Knoten positioniert ist, zu dem Sie wechseln möchten. |
 
 ### ReturnValue
 

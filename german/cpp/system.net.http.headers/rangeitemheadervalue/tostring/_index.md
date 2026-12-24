@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RangeItemHeaderValue::ToString-Methode"
+title: "System::Net::Http::Headers::RangeItemHeaderValue::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::ToString-Methode. Analog zur C#-Methode Object.ToString(). Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String in C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::ToString-Methode. Analog zur C#-Methode Object.ToString(). Ermöglicht die Konvertierung benutzerdefinierter Objekte in einen String in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/rangeitemheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeitemheadervalue/tostring/
 ## RangeItemHeaderValue::ToString method
 
 
-Analog der C# [Object.ToString()](../../../system/object/tostring/) Methode. Ermöglicht das Konvertieren benutzerdefinierter Objekte in einen String.
+Analogie zur C# [Object.ToString()](../../../system/object/tostring/)-Methode. Ermöglicht die Umwandlung benutzerdefinierter Objekte in einen String.
 
 ```cpp
 String System::Net::Http::Headers::RangeItemHeaderValue::ToString() const override

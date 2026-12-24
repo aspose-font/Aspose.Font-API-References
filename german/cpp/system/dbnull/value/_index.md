@@ -2,7 +2,7 @@
 title: "System::DBNull::Value Feld"
 linktitle: "Wert"
 second_title: "Aspose.Font für C++"
-description: "System::DBNull::Value Feld. Shared Pointer zu einer Instanz von DBNull in C++."
+description: "System::DBNull::Value Feld. Shared pointer zu einer Instanz von DBNull in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/dbnull/value/
@@ -10,7 +10,7 @@ url: /de/cpp/system/dbnull/value/
 ## Value field
 
 
-Shared Pointer zu einer Instanz von [DBNull](../).
+Shared pointer zu einer Instanz von [DBNull](../).
 
 ```cpp
 static const System::SharedPtr<DBNull> System::DBNull::Value

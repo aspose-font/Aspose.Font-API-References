@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/secureattributename/
 ## SecureAttributeName field
 
 
-Der Name des Attributs 'Secure'.
+Der Name des 'Secure'-Attributs.
 
 ```cpp
 static const String System::Net::Cookie::SecureAttributeName

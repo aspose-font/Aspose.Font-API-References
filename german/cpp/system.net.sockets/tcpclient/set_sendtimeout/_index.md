@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::set_SendTimeout Methode"
 linktitle: "set_SendTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpClient::set_SendTimeout Methode. Setzt einen Wert, der eine Zeitspanne angibt, nach der das Senden von Daten in C++ abläuft."
+description: "System::Net::Sockets::TcpClient::set_SendTimeout method. Legt einen Wert fest, der die Zeitdauer angibt, nach der das Senden von Daten in C++ abläuft."
 type: docs
 weight: 2500
 url: /de/cpp/system.net.sockets/tcpclient/set_sendtimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/tcpclient/set_sendtimeout/
 ## TcpClient::set_SendTimeout method
 
 
-Setzt einen Wert, der eine Zeitdauer angibt, nach der das Senden von Daten abläuft.
+Legt einen Wert fest, der eine Zeitdauer angibt, nach der das Senden von Daten abläuft.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_SendTimeout(int32_t value)

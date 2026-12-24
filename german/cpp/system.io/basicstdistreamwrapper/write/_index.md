@@ -1,6 +1,6 @@
 ---
 title: "System::IO::BasicSTDIStreamWrapper::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::IO::BasicSTDIStreamWrapper::Write Methode. Wenn der Wrapper-Modus binär ist, schreibt er den angegebenen Teilbereich von Bytes aus dem angegebenen Byte-Array in den Stream, andernfalls konvertiert er den angegebenen Teilbereich von Bytes aus dem angegebenen Byte-Array in den Typ char_type und schreibt das Ergebnis in den Stream. Nicht unterstützt! in C++."
 type: docs
@@ -19,9 +19,9 @@ virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::Write(const ArrayP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält. |
-| Offset | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt. |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das Array, das die zu schreibenden Bytes enthält. |
+| Versatz | int32_t | Ein nullbasierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt. |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich. |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ virtual void System::IO::BasicSTDIStreamWrapper<T, typename>::Write(const System
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Die Array-Ansicht, die die zu schreibenden Bytes enthält |
-| Offset | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Die Array‑Ansicht, die die zu schreibenden Bytes enthält |
+| Versatz | int32_t | Ein nullbasierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Elemente im zu schreibenden Teilbereich |
 
 ## Siehe auch
 

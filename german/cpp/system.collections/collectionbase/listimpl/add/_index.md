@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::Add-Methode"
-linktitle: "Add"
+title: "System::Collections::CollectionBase::ListImpl::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::Add-Methode. Fügt ein Element am Ende der Sammlung in C++ hinzu."
+description: "System::Collections::CollectionBase::ListImpl::Add Methode. Fügt ein Element am Ende der Sammlung in C++ hinzu."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/collectionbase/listimpl/add/

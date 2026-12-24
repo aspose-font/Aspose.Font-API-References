@@ -1,8 +1,8 @@
 ---
-title: "System::Object::WeakRefRemoved-Methode"
+title: "System::Object::WeakRefRemoved Methode"
 linktitle: "WeakRefRemoved"
 second_title: "Aspose.Font für C++"
-description: "System::Object::WeakRefRemoved-Methode. Verringert die schwache Referenzzählung. Sollte nicht direkt aufgerufen werden; stattdessen sollten Smart-Pointer oder ThisProtector in C++ verwendet werden."
+description: "System::Object::WeakRefRemoved Methode. Verringert die schwache Referenzanzahl. Sollte nicht direkt aufgerufen werden; stattdessen sollten Smart‑Pointer oder ThisProtector in C++ verwendet werden."
 type: docs
 weight: 2100
 url: /de/cpp/system/object/weakrefremoved/
@@ -10,7 +10,7 @@ url: /de/cpp/system/object/weakrefremoved/
 ## Object::WeakRefRemoved method
 
 
-Verringert die schwache Referenzzählung. Sollte nicht direkt aufgerufen werden; stattdessen sollten Smart‑Pointer oder ThisProtector verwendet werden.
+Verringert den schwachen Referenzzähler. Sollte nicht direkt aufgerufen werden; stattdessen Smart‑Pointer oder ThisProtector verwenden.
 
 ```cpp
 void System::Object::WeakRefRemoved()

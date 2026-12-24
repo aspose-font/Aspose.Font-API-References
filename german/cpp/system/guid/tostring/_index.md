@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::ToString-Methode"
+title: "System::Guid::ToString Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Guid::ToString-Methode. Konvertiert den vom aktuellen Objekt dargestellten GUID in seine Zeichenkettenrepräsentation in C++."
+description: "System::Guid::ToString-Methode. Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenkettenrepräsentation in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system/guid/tostring/
@@ -10,7 +10,7 @@ url: /de/cpp/system/guid/tostring/
 ## Guid::ToString() const method
 
 
-Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenketten­darstellung.
+Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenkettenrepräsentation.
 
 ```cpp
 String System::Guid::ToString() const
@@ -25,7 +25,7 @@ String System::Guid::ToString() const
 ## Guid::ToString(const String\&) const method
 
 
-Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenketten­darstellung unter Verwendung des angegebenen Zeichenkettenformats.
+Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenkettenrepräsentation unter Verwendung des angegebenen Zeichenkettenformats.
 
 ```cpp
 String System::Guid::ToString(const String &format) const
@@ -49,7 +49,7 @@ Die Zeichenkettenrepräsentation des GUID-Werts, der vom aktuellen Objekt darges
 ## Guid::ToString(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const method
 
 
-Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenketten­darstellung unter Verwendung des angegebenen Zeichenkettenformats und der Kultur.
+Konvertiert die vom aktuellen Objekt dargestellte GUID in ihre Zeichenkettenrepräsentation unter Verwendung des angegebenen Zeichenkettenformats und der Kultur.
 
 ```cpp
 String System::Guid::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const

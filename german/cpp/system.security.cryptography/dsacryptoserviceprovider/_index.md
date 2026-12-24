@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider Klasse"
 linktitle: "DSACryptoServiceProvider"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider Klasse. DSA-Algorithmus in CSP-Form. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::DSACryptoServiceProvider Klasse. DSA‑Algorithmus in CSP‑Form. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1000
 url: /de/cpp/system.security.cryptography/dsacryptoserviceprovider/
@@ -21,26 +21,26 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 
 | Methode | Beschreibung |
 | --- | --- |
-| [CreateSignature](./createsignature/)(ByteArrayPtr) override | Erstellen Sie eine [DSA](../dsa/) Signatur für die angegebenen Daten. |
-| [Dispose](./dispose/)() override | Gibt die mit dem Objekt verbundenen Daten frei. |
+| [CreateSignature](./createsignature/)(ByteArrayPtr) override | Erstelle eine [DSA](../dsa/) Signatur für die angegebenen Daten. |
+| [Dispose](./dispose/)() override | Gibt Daten frei, die dem Objekt zugeordnet sind. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)() | Konstruktor. Verwendet Standardparameter. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(const DSAParameters\&) | Konstruktor. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(const SharedPtr\<CspParameters\>\&) | Konstruktor. Nicht implementiert. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(int32_t) | Konstruktor. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(int32_t, const SharedPtr\<CspParameters\>\&) | Konstruktor. Nicht implementiert. |
-| [ExportCspBlob](./exportcspblob/)(bool) override | Exportiert ein Blob mit Informationen zum Schlüssel. Nicht implementiert. |
+| [ExportCspBlob](./exportcspblob/)(bool) override | Exportiert Blob mit Informationen zum Schlüssel. Nicht implementiert. |
 | [ExportParameters](./exportparameters/)(bool) override | Exportiert CSP-Parameter. |
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | Ruft ein [CspKeyContainerInfo](../cspkeycontainerinfo/) Objekt ab. |
-| [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Prüft den mit dem Objekt verbundenen Schlüsselaustausch‑Algorithmus. |
+| [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Prüft den Schlüsselaustauschalgorithmus, der dem Objekt zugeordnet ist. |
 | [get_KeySize](./get_keysize/)() override | Ermittelt die Schlüssellänge. |
-| [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Prüft, ob der Schlüssel im CSP‑Objekt persistiert ist. |
-| [get_PublicOnly](./get_publiconly/)() const | Prüft, ob nur ein öffentlicher Schlüssel im CSP‑Objekt vorhanden ist. |
-| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Ruft den zu verwendenden Signaturalgorithmus ab. |
-| static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | Prüft, ob der Schlüssel im Maschinen‑Store anstelle des Benutzer‑Stores persistiert. |
-| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | Importiert ein Blob mit Informationen zum Schlüssel. Nicht implementiert. |
+| [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Prüft, ob der Schlüssel im CSP-Objekt gespeichert ist. |
+| [get_PublicOnly](./get_publiconly/)() const | Prüft, ob nur der öffentliche Schlüssel im CSP-Objekt vorhanden ist. |
+| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Liefert den zu verwendenden Signatur‑Algorithmus. |
+| static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | Prüft, ob der Schlüssel im Maschinen‑Speicher statt im Benutzerspeicher gespeichert wird. |
+| [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | Importiert Blob mit Informationen zum Schlüssel. Nicht implementiert. |
 | [ImportParameters](./importparameters/)(DSAParameters) override | Importiert alle Parameter aus der Datenstruktur. |
-| [set_PersistKeyInCsp](./set_persistkeyincsp/)(bool) | Definiert, ob der Schlüssel im CSP‑Objekt persistiert ist. |
-| static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | Definiert, ob der Schlüssel im Maschinen‑Store anstelle des Benutzer‑Stores persistiert. |
+| [set_PersistKeyInCsp](./set_persistkeyincsp/)(bool) | Definiert, ob der Schlüssel im CSP-Objekt gespeichert wird. |
+| static [set_UseMachineKeyStore](./set_usemachinekeystore/)(bool) | Definiert, ob der Schlüssel im Maschinen‑Speicher statt im Benutzerspeicher gespeichert wird. |
 | [SignData](./signdata/)(const ByteArrayPtr\&) | Berechnet die Signatur des angegebenen Eingabewerts. |
 | [SignData](./signdata/)(const SharedPtr\<IO::Stream\>\&) | Berechnet die Signatur des angegebenen Eingabewerts. |
 | [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t) | Berechnet die Signatur des angegebenen Eingabewerts. |
@@ -53,7 +53,7 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, int32_t, int32_t, const ByteArrayPtr\&, const HashAlgorithmName\&) | Überprüft, ob die Signatur der angegebenen Daten gültig ist. |
 | [VerifyData](./verifydata/)(const StreamPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | Überprüft, ob die Signatur des angegebenen Binärstroms gültig ist. |
 | [VerifyHash](./verifyhash/)(const ByteArrayPtr\&, const String\&, const ByteArrayPtr\&) | Prüft die Datensignatur. |
-| [VerifySignature](./verifysignature/)(ByteArrayPtr, ByteArrayPtr) override | Verifizieren Sie die [DSA](../dsa/) Signatur für die angegebenen Daten. |
+| [VerifySignature](./verifysignature/)(ByteArrayPtr, ByteArrayPtr) override | Verifiziere die [DSA](../dsa/) Signatur für die angegebenen Daten. |
 ## Siehe auch
 
 * Class [DSA](../dsa/)

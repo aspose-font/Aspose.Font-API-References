@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::IsNull Methode"
-linktitle: "IsNull"
+linktitle: "IstNull"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::IsNull-Methode. Gibt immer false in C++ zurück."
+description: "System::Drawing::Color::IsNull Methode. Gibt immer false in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing/color/isnull/

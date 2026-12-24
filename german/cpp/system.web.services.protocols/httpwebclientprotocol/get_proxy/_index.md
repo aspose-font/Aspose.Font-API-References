@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy Methode"
 linktitle: "get_Proxy"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy Methode. Ruft Proxy-Informationen in C++ ab."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy Methode. Holt Proxy‑Informationen in C++"
 type: docs
 weight: 600
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_proxy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_proxy/
 ## HttpWebClientProtocol::get_Proxy method
 
 
-Ermittelt Proxy-Informationen.
+Gibt Proxy-Informationen zurück.
 
 ```cpp
 System::SharedPtr<Net::IWebProxy> System::Web::Services::Protocols::HttpWebClientProtocol::get_Proxy()
@@ -19,7 +19,7 @@ System::SharedPtr<Net::IWebProxy> System::Web::Services::Protocols::HttpWebClien
 
 ### ReturnValue
 
-Proxy-Informationen.
+Proxy‑Informationen.
 
 ## Siehe auch
 

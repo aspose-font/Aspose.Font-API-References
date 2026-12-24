@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::~StreamWriter-Methode"
+title: "System::IO::StreamWriter::~StreamWriter Methode"
 linktitle: "~StreamWriter"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StreamWriter::~StreamWriter-Methode. Destruktor in C++."
+description: "System::IO::StreamWriter::~StreamWriter Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.io/streamwriter/~streamwriter/

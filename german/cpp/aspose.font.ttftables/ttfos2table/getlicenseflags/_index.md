@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/getlicenseflags/
 ## TtfOs2Table::GetLicenseFlags method
 
 
-Ruft eingebettete Flags (fsType) in der Objektrepräsentation ab.
+Liest ein eingebettetes Flag (fsType) in der Objektrepräsentation.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Ttf::LicenseFlags> Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags()

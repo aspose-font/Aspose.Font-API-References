@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::get_PostscriptNames Methode"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffFont::get_PostscriptNames Methode. Ruft Postscript‑Schriftnamen in C++ ab."
+description: "Aspose::Font::Cff::CffFont::get_PostscriptNames Methode. Gibt die Postscript-Font-Namen in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/aspose.font.cff/cfffont/get_postscriptnames/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/get_postscriptnames/
 ## CffFont::get_PostscriptNames method
 
 
-Ruft postscript [Font](../../../aspose.font/font/) Namen ab.
+Ermittelt die Postscript-[Font](../../../aspose.font/font/) Namen.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Cff::CffFont::get_PostscriptNames() override

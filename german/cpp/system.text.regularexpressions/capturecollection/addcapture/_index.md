@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollection::AddCapture Methode"
 linktitle: "AddCapture"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::CaptureCollection::AddCapture Methode. Servicemethode zum Hinzufügen einer Erfassung in die Sammlung in C++."
+description: "System::Text::RegularExpressions::CaptureCollection::AddCapture Methode. Dienstmethode zum Hinzufügen einer Erfassung zur Sammlung in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.text.regularexpressions/capturecollection/addcapture/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/capturecollection/addcapture/
 ## CaptureCollection::AddCapture method
 
 
-Dienstmethode zum Hinzufügen einer Erfassung zur Sammlung.
+Dienstmethode zum Hinzufügen eines Captures zur Sammlung.
 
 ```cpp
 void System::Text::RegularExpressions::CaptureCollection::AddCapture(const CapturePtr &item)

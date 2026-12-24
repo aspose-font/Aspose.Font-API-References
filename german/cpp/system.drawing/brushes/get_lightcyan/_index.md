@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightCyan Methode"
 linktitle: "get_LightCyan"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightCyan Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFE0FFFF in C++ ist."
+description: "System::Drawing::Brushes::get_LightCyan Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFE0FFFF in C++ ist."
 type: docs
 weight: 6600
 url: /de/cpp/system.drawing/brushes/get_lightcyan/

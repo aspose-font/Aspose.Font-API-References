@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/const_reverse_iterator/
 ## const_reverse_iterator typedef
 
 
-Typ des konstanten Reverse-Iterators.
+Konstanter Reverse-Iterator-Typ.
 
 ```cpp
 typedef vector_t::const_reverse_iterator System::Collections::Generic::List< T >::const_reverse_iterator

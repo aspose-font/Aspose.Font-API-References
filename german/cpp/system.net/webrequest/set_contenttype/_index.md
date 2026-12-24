@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_ContentType-Methode"
+title: "System::Net::WebRequest::set_ContentType Methode"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::set_ContentType-Methode. Legt den MIME-Typ der Anforderung in C++ fest."
+description: "System::Net::WebRequest::set_ContentType Methode. Setzt den MIME-Typ der Anforderung in C++."
 type: docs
 weight: 3100
 url: /de/cpp/system.net/webrequest/set_contenttype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/set_contenttype/
 ## WebRequest::set_ContentType method
 
 
-Setzt den MIME-Typ der Anforderung.
+Legt den MIME‑Typ der Anforderung fest.
 
 ```cpp
 virtual void System::Net::WebRequest::set_ContentType(String value)=0

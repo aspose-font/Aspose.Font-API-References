@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheader/get_relay/
 ## SoapHeader::get_Relay method
 
 
-Gibt den Wert des 'relay'-Attributs zurück.
+Liefert den Wert des Attributs 'relay'.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapHeader::get_Relay()

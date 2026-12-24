@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::Parse Methode"
+title: "System::DateTime::Parse-Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::Parse Methode. Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums- und Uhrzeitwerts in das entsprechende DateTime-Objekt in C++."
+description: "System::DateTime::Parse-Methode. Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums- und Uhrzeitwerts in das entsprechende DateTime-Objekt in C++."
 type: docs
 weight: 6600
 url: /de/cpp/system/datetime/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/parse/
 ## DateTime::Parse(const String\&) method
 
 
-Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums- und Uhrzeitwerts in das entsprechende [DateTime](../)-Objekt.
+Konvertiert die angegebene Zeichenfolgendarstellung eines Datums- und Uhrzeitwerts in das entsprechende [DateTime](../)-Objekt.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s)
@@ -19,15 +19,14 @@ static DateTime System::DateTime::Parse(const String &s)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes, die konvertiert werden soll. |
+| s | const String\& | Die Zeichenketten­darstellung eines Datums‑ und Zeitwerts, die konvertiert werden soll. |
 
 ### ReturnValue
 
-Eine neue Instanz der [DateTime](../)‑Klasse, die den Datums‑ und Uhrzeitwert darstellt, der dem durch die angegebene Zeichenkette repräsentierten Wert entspricht.
+Eine neue Instanz der [DateTime](../)-Klasse, die den Datums‑ und Zeitwert darstellt, der dem von der angegebenen Zeichenkette dargestellten entspricht.
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Class [DateTime](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -62,7 +60,6 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -73,7 +70,7 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<Globali
 ## DateTime::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Konvertiert die angegebene Zeichenkettenrepräsentation eines Datums- und Uhrzeitwerts in das entsprechende [DateTime](../)-Objekt unter Verwendung kulturspezifischer Formatinformationen.
+Konvertiert die angegebene Zeichenfolgendarstellung eines Datums- und Uhrzeitwerts in das entsprechende [DateTime](../)-Objekt unter Verwendung kulturspezifischer Formatinformationen.
 
 ```cpp
 static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -82,17 +79,16 @@ static DateTime System::DateTime::Parse(const String &s, const SharedPtr<IFormat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| s | const String\& | Die Zeichenkettenrepräsentation eines Datums‑ und Uhrzeitwertes, die konvertiert werden soll. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)‑Objekt, das kulturspezifische Formatinformationen bereitstellt. |
-| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Enumerationswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** zu einem [DateTime](../)‑Objekt liefert. |
+| s | const String\& | Die Zeichenketten­darstellung eines Datums‑ und Zeitwerts, die konvertiert werden soll. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Das [IFormatProvider](../../iformatprovider/)-Objekt, das kulturspezifische Formatinformationen bereitstellt. |
+| styles | Globalization::DateTimeStyles | Eine bitweise Kombination der Aufzählungswerte, die zusätzliche Informationen über **s**, über Stilelemente, die in **s** vorhanden sein können, oder über die Konvertierung von **s** in ein [DateTime](../)-Objekt liefert. |
 
 ### ReturnValue
 
-Eine neue Instanz der [DateTime](../)‑Klasse, die den Datums‑ und Uhrzeitwert darstellt, der dem durch die angegebene Zeichenkette repräsentierten Wert entspricht.
+Eine neue Instanz der [DateTime](../)-Klasse, die den Datums‑ und Zeitwert darstellt, der dem von der angegebenen Zeichenkette dargestellten entspricht.
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -111,7 +107,6 @@ static DateTime System::DateTime::Parse(const String &s, std::nullptr_t, Globali
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)

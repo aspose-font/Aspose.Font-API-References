@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::get_Ordinal Methode"
+title: "System::StringComparer::get_Ordinal-Methode"
 linktitle: "get_Ordinal"
 second_title: "Aspose.Font für C++"
-description: "System::StringComparer::get_Ordinal Methode. Ordinal comparer Singleton in C++."
+description: "System::StringComparer::get_Ordinal-Methode. Ordinal-Vergleicher-Singleton in C++."
 type: docs
 weight: 600
 url: /de/cpp/system/stringcomparer/get_ordinal/
@@ -10,7 +10,7 @@ url: /de/cpp/system/stringcomparer/get_ordinal/
 ## StringComparer::get_Ordinal method
 
 
-Singleton des ordinalen Comparers.
+Singleton des ordinalen Vergleichers.
 
 ```cpp
 static StringComparerPtr System::StringComparer::get_Ordinal()
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_Ordinal()
 
 ### ReturnValue
 
-Zeiger auf ordinal comparer.
+Zeiger auf den ordinalen Vergleicher.
 
 ## Siehe auch
 

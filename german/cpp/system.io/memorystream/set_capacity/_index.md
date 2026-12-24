@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::set_Capacity-Methode"
+title: "System::IO::MemoryStream::set_Capacity Methode"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::set_Capacity-Methode. Setzt die Kapazität des zugrunde liegenden Speicherpuffers in C++."
+description: "System::IO::MemoryStream::set_Capacity Methode. Setzt die Kapazität des zugrunde liegenden Speicherpuffers in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.io/memorystream/set_capacity/
@@ -19,7 +19,7 @@ void System::IO::MemoryStream::set_Capacity(int value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int | Die neue Kapazität in Bytes, die gesetzt werden soll |
+| Wert | int | Die neue Kapazität in Bytes, die festgelegt werden soll |
 
 ## Siehe auch
 

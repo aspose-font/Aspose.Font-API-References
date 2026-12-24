@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize Methode"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize method"
 linktitle: "get_KeySize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize Methode. Ermittelt die vom Algorithmus in C++ verwendete Schlüssellänge."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize method. Gibt die vom Algorithmus in C++ verwendete Schlüssellänge zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keysize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keysize/
 ## RSACryptoServiceProvider::get_KeySize method
 
 
-Ermittelt die Schlüssellänge, die vom Algorithmus verwendet wird.
+Ermittelt die vom Algorithmus verwendete Schlüssellänge.
 
 ```cpp
 int32_t System::Security::Cryptography::RSACryptoServiceProvider::get_KeySize() override

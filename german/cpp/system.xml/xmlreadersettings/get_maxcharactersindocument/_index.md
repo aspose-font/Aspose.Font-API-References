@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::get_MaxCharactersInDocument Methode"
 linktitle: "get_MaxCharactersInDocument"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::get_MaxCharactersInDocument Methode. Gibt einen Wert zurück, der die maximal zulässige Anzahl von Zeichen in einem XML-Dokument angibt. Ein Wert von Null (0) bedeutet, dass es keine Begrenzungen für die Größe des XML-Dokuments gibt. Ein von Null verschiedener Wert gibt die maximale Größe in Zeichen in C++ an."
+description: "System::Xml::XmlReaderSettings::get_MaxCharactersInDocument Methode. Gibt einen Wert zurück, der die maximal zulässige Anzahl von Zeichen in einem XML-Dokument angibt. Ein Wert von Null (0) bedeutet, dass es keine Begrenzung der Größe des XML-Dokuments gibt. Ein von Null verschiedener Wert gibt die maximale Größe in Zeichen in C++ an."
 type: docs
 weight: 1400
 url: /de/cpp/system.xml/xmlreadersettings/get_maxcharactersindocument/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/get_maxcharactersindocument/
 ## XmlReaderSettings::get_MaxCharactersInDocument method
 
 
-Gibt einen Wert zurück, der die maximal zulässige Anzahl von Zeichen in einem XML-Dokument angibt. Ein Wert von null (0) bedeutet, dass es keine Begrenzung der Größe des XML-Dokuments gibt. Ein von null verschiedener Wert gibt die maximale Größe in Zeichen an.
+Gibt einen Wert zurück, der die maximal zulässige Anzahl von Zeichen in einem XML‑Dokument angibt. Ein Wert von Null (0) bedeutet, dass es keine Begrenzung der Größe des XML‑Dokuments gibt. Ein von Null verschiedener Wert gibt die maximale Größe in Zeichen an.
 
 ```cpp
 int64_t System::Xml::XmlReaderSettings::get_MaxCharactersInDocument()

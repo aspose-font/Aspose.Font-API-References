@@ -1,16 +1,16 @@
 ---
 title: "System::Less Methode"
-linktitle: "Less"
+linktitle: "Kleiner"
 second_title: "Aspose.Font für C++"
-description: "System::Less Methode. Implementiert die ''<''-bezogene Musterübersetzung in C++."
+description: "System::Less Methode. Implementiert die ''<''-relative Musterauswertung in C++."
 type: docs
-weight: 24000
+weight: 25800
 url: /de/cpp/system/less/
 ---
 ## System::Less method
 
 
-Implementiert die '<'-bezogene Musterübersetzung.
+Implementiert die '<'-relative Musterauswertung.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT &left, const ConstantT &constant)
@@ -20,7 +20,7 @@ template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT 
 | Parameter | Beschreibung |
 | --- | --- |
 | ExpressionT | Typ des linken Ausdrucks. |
-| ConstantT | Typ des Konstantenausdrucks. |
+| ConstantT | Typ des konstanten Ausdrucks. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT 
 
 ### ReturnValue
 
-true, wenn die Typprüfung erfolgreich ist, sonst false.
+wahr, wenn die Typprüfung erfolgreich ist, sonst falsch.
 
 ## Siehe auch
 

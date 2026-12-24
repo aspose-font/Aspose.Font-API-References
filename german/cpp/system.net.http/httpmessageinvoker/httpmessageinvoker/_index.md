@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMessageInvoker::HttpMessageInvoker Konstruktor"
+title: "System::Net::Http::HttpMessageInvoker::HttpMessageInvoker-Konstruktor"
 linktitle: "HttpMessageInvoker"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpMessageInvoker::HttpMessageInvoker Konstruktor. RTTI-Informationen in C++."
+description: "System::Net::Http::HttpMessageInvoker::HttpMessageInvoker-Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http/httpmessageinvoker/httpmessageinvoker/
@@ -19,11 +19,11 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
+| Handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
@@ -34,7 +34,7 @@ Erstellt eine neue Instanz.
 ## HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr\<HttpMessageHandler\>, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<HttpMessageHandler> handler, bool disposeHandler)
@@ -43,7 +43,7 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
+| Handler | System::SharedPtr\<HttpMessageHandler\> | Der HTTP-Handler, der zum Senden von Anfragen verwendet wird. |
 | disposeHandler | bool | Der Wert, der angibt, ob der Handler freigegeben werden muss, wenn diese Instanz freigegeben wird. |
 
 ## Siehe auch

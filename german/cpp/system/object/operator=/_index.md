@@ -10,7 +10,7 @@ url: /de/cpp/system/object/operator=/
 ## Object::operator= method
 
 
-Zuweisungsoperator. Kopiert nichts, sondern initialisiert lediglich ein neues Objekt und ermöglicht das Kopierkonstrukt von Unterklassen.
+Zuweisungsoperator. Kopiert eigentlich nichts, sondern initialisiert nur ein neues Objekt und ermöglicht das Kopieren beim Konstruieren von Unterklassen.
 
 ```cpp
 Object & System::Object::operator=(Object const &x)
@@ -23,7 +23,6 @@ Object & System::Object::operator=(Object const &x)
 
 ## Siehe auch
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

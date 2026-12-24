@@ -2,7 +2,7 @@
 title: "System::Data::DataSet::get_Relations Methode"
 linktitle: "get_Relations"
 second_title: "Aspose.Font für C++"
-description: "System::Data::DataSet::get_Relations Methode. Gibt die Beziehungen zwischen Tabellen im Datensatz in C++ zurück."
+description: "System::Data::DataSet::get_Relations Methode. Ermittelt die Beziehungen zwischen Tabellen im Datensatz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.data/dataset/get_relations/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data/dataset/get_relations/
 ## DataSet::get_Relations method
 
 
-Ermittelt die Beziehungen zwischen Tabellen im Datensatz.
+Gibt die Beziehungen zwischen Tabellen im Datensatz zurück.
 
 ```cpp
 System::SharedPtr<DataRelationCollection> System::Data::DataSet::get_Relations()
@@ -19,7 +19,7 @@ System::SharedPtr<DataRelationCollection> System::Data::DataSet::get_Relations()
 
 ### ReturnValue
 
-Tabellenbeziehungssammlungsobjekt.
+Tabellenbeziehungsobjekt.
 
 ## Siehe auch
 

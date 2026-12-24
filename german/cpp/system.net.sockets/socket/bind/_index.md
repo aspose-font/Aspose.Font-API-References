@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Bind Methode"
+title: "System::Net::Sockets::Socket::Bind-Methode"
 linktitle: "Bind"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Bind Methode. Bindet den Socket an den angegebenen lokalen Endpunkt in C++."
+description: "System::Net::Sockets::Socket::Bind-Methode. Bindet den Socket an den angegebenen lokalen Endpunkt in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.sockets/socket/bind/

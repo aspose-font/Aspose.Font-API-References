@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlSignificantWhitespace::CloneNode(bool deep) o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Unterbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Für signifikante Leerzeichen‑Knoten enthält der geklonte Knoten stets den Datenwert, unabhängig von der Parametereinstellung. |
+| tief | bool | **true** zum rekursiven Klonen des Unterbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. Für signifikante Leerzeichen-Knoten enthält der geklonte Knoten stets den Datenwert, unabhängig von der Parametereinstellung. |
 
 ### ReturnValue
 

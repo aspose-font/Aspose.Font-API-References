@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/lastmodified/
 ## LastModified field
 
 
-Der 'Last-Modified'-Header-Name.
+Der 'Last-Modified'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::LastModified

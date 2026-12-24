@@ -2,7 +2,7 @@
 title: "System::Reflection::AssemblyName::set_Name Methode"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::AssemblyName::set_Name Methode. Setzt den Assembly-Namen in C++."
+description: "System::Reflection::AssemblyName::set_Name Methode. Legt den Namen der Assembly in C++ fest."
 type: docs
 weight: 400
 url: /de/cpp/system.reflection/assemblyname/set_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assemblyname/set_name/
 ## AssemblyName::set_Name method
 
 
-Setzt den Assembly-Namen.
+Setzt den Namen der Assembly.
 
 ```cpp
 void System::Reflection::AssemblyName::set_Name(const String &name)

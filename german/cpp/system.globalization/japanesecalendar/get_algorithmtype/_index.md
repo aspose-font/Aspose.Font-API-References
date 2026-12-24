@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseCalendar::get_AlgorithmType Methode"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseCalendar::get_AlgorithmType Methode. Ermittelt den Algorithmustyp in C++."
+description: "System::Globalization::JapaneseCalendar::get_AlgorithmType Methode. Gibt den Algorithmustyp in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.globalization/japanesecalendar/get_algorithmtype/

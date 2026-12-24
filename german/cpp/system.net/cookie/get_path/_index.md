@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_path/
 ## Cookie::get_Path method
 
 
-Liefert den Wert des Attributs 'Path'.
+Ermittelt den Wert des 'Path'-Attributs.
 
 ```cpp
 String System::Net::Cookie::get_Path() const

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::KeyedCollection::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::ObjectModel::KeyedCollection::Add Methode. Fügt ein Element am Ende des Containers in C++ hinzu."
 type: docs

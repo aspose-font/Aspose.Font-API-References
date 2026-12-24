@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_PreviousSibling Methode"
 linktitle: "get_PreviousSibling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_PreviousSibling Methode. Gibt den Knoten zurück, der diesem Knoten in C++ unmittelbar vorausgeht."
+description: "System::Xml::XmlNode::get_PreviousSibling Methode. Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht, in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.xml/xmlnode/get_previoussibling/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/get_previoussibling/
 ## XmlNode::get_PreviousSibling method
 
 
-Gibt den Knoten zurück, der diesem Knoten unmittelbar vorausgeht.
+Gibt den Knoten zurück, der unmittelbar diesem Knoten vorausgeht.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousSibling() final
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_PreviousSibling() final
 
 ### ReturnValue
 
-Der vorausgehende [XmlNode](../). Wenn kein vorausgehender Knoten existiert, wird **nullptr** zurückgegeben.
+Der vorherige [XmlNode](../). Wenn es keinen vorherigen Knoten gibt, wird **nullptr** zurückgegeben.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::Compare Methode"
+title: "System::StringComparer::Compare-Methode"
 linktitle: "Compare"
 second_title: "Aspose.Font für C++"
-description: "System::StringComparer::Compare Methode. Vergleicht zwei Zeichenketten mit den aktuellen Einstellungen in C++."
+description: "System::StringComparer::Compare-Methode. Vergleicht zwei Zeichenketten unter Verwendung der aktuellen Einstellungen in C++."
 type: docs
 weight: 800
 url: /de/cpp/system/stringcomparer/compare/
@@ -19,12 +19,12 @@ virtual int System::StringComparer::Compare(args_type x, args_type y) const over
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | args_type | LHS Zeichenkettenwert. |
-| y | args_type | RHS Zeichenkettenwert. |
+| x | args_type | Wert der linken Zeichenkette (LHS). |
+| y | args_type | Wert der rechten Zeichenkette (RHS). |
 
 ### ReturnValue
 
-Negativer Wert, wenn **x** vor **y** kommt, Null, wenn sie gleich sind, und positiver Wert sonst.
+Negativer Wert, wenn **x** **y** vorausgeht, Null, wenn sie gleich sind, und sonst ein positiver Wert.
 
 ## Siehe auch
 

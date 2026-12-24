@@ -2,7 +2,7 @@
 title: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs Konstruktor"
 linktitle: "PropertyChangedEventArgs"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs Konstruktor. Initialisiert die PropertyChanged-Ereignisargumente in C++."
+description: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs Konstruktor. Initialisiert PropertyChanged-Ereignisargumente in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.componentmodel/propertychangedeventargs/propertychangedeventargs/
@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/propertychangedeventargs/propertychangedevent
 ## PropertyChangedEventArgs::PropertyChangedEventArgs constructor
 
 
-Initialisiert die Argumente des PropertyChanged-Ereignisses.
+Initialisiert die Argumente des PropertyChanged‑Ereignisses.
 
 ```cpp
 System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs(const String &propertyName)

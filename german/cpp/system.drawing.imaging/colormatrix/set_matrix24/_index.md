@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix24/
 ## ColorMatrix::set_Matrix24 method
 
 
-Setzt einen Wert in die 2. Zeile und 4. Spalte.
+Setzt einen Wert in der 2. Zeile und 4. Spalte.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix24(float value)

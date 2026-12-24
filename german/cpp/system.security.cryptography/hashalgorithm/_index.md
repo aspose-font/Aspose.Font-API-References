@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm Klasse"
 linktitle: "HashAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::HashAlgorithm Klasse. Basisklasse für Hash‑Algorithmen. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::HashAlgorithm Klasse. Basisklasse für Hash‑Algorithmen. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1600
 url: /de/cpp/system.security.cryptography/hashalgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/hashalgorithm/
 ## HashAlgorithm class
 
 
-Basisklasse für Hash‑Algorithmen. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Basisklasse für Hash‑Algorithmen. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/)‑Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class HashAlgorithm : public System::Security::Cryptography::ICryptoTransform
@@ -20,8 +20,8 @@ class HashAlgorithm : public System::Security::Cryptography::ICryptoTransform
 
 | Methode | Beschreibung |
 | --- | --- |
-| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&) | Hasht den Puffer. |
-| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&, int, int) | Hasht einen Pufferabschnitt. |
+| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&) | Hasht Puffer. |
+| [ComputeHash](./computehash/)(const ArrayPtr\<uint8_t\>\&, int, int) | Hasht Pufferabschnitt. |
 | [ComputeHash](./computehash/)(SharedPtr\<IO::Stream\> const\&) | Liest den Stream bis zum Ende und berechnet den Hash für die gelesenen Daten. |
 | static [Create](./create/)(const String\&) | Erstellt einen Hash‑Algorithmus basierend auf dem Namen. |
 | virtual [get_Hash](./get_hash/)() | Gibt den Wert des berechneten Hash‑Codes zurück. |

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes Methode"
+title: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes-Methode"
 linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes Methode. Legt die qualifizierten Attribute fest, die nicht zum Zielnamensraum des Schemas gehören, in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/set_unhandledattributes/
 ## XmlSchema::set_UnhandledAttributes method
 
 
-Setzt die qualifizierten Attribute, die nicht zum Zielnamensraum des Schemas gehören.
+Legt die qualifizierten Attribute fest, die nicht zum Zielnamensraum des Schemas gehören.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::set_UnhandledAttributes(const ArrayPtr<SharedPtr<XmlAttribute>> &value)

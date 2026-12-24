@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Renderers::RenderingUtils class"
+title: "Aspose::Font::Renderers::RenderingUtils Klasse"
 linktitle: "RenderingUtils"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Renderers::RenderingUtils class. Stellt Hilfsmethoden für das Rendern in C++ bereit."
+description: "Aspose::Font::Renderers::RenderingUtils Klasse. Stellt Hilfsmethoden für das Rendern in C++ bereit."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.renderers/renderingutils/
@@ -25,10 +25,10 @@ class RenderingUtils
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Strom zurück. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Strom zurück. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Strom zurück. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Strom zurück. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Stream zurück. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Stream zurück. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Stream zurück. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) Text in BitMap. Gibt das Ergebnis im PNG-Format als Byte‑Stream zurück. |
 | [RenderingUtils](./renderingutils/)() |  |
 ## Siehe auch
 

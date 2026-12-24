@@ -1,16 +1,16 @@
 ---
-title: "System::Drawing::Image::GetThumbnailImage Methode"
+title: "System::Drawing::Image::GetThumbnailImage‑Methode"
 linktitle: "GetThumbnailImage"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::GetThumbnailImage Methode. Erstellt ein Miniaturbild für dieses System::Drawing::Image-Objekt in C++."
+description: "System::Drawing::Image::GetThumbnailImage‑Methode. Erstellt ein Thumbnail für dieses System::Drawing::Image‑Objekt in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /de/cpp/system.drawing/image/getthumbnailimage/
 ---
 ## Image::GetThumbnailImage method
 
 
-Erstellt ein Miniaturbild für dieses [System::Drawing::Image](../)-Objekt.
+Erstellt ein Thumbnail für dieses [System::Drawing::Image](../) Objekt.
 
 ```cpp
 SharedPtr<Image> System::Drawing::Image::GetThumbnailImage(int thumbWidth, int thumbHeight, Image::GetThumbnailImageAbort callback, IntPtr callbackData)
@@ -19,9 +19,9 @@ SharedPtr<Image> System::Drawing::Image::GetThumbnailImage(int thumbWidth, int t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| thumbWidth | int | Eine Breite des Miniaturbildes |
-| thumbHeight | int | Eine Höhe des Miniaturbildes |
-| Rückruf | Image::GetThumbnailImageAbort | Ignoriert |
+| thumbWidth | int | Eine Breite des Thumbnails |
+| thumbHeight | int | Eine Höhe des Thumbnails |
+| Callback | Image::GetThumbnailImageAbort | Ignoriert |
 | callbackData | IntPtr | Ignoriert |
 
 ### ReturnValue

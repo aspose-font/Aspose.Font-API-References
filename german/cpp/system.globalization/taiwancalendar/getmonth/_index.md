@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::GetMonth Methode"
+title: "System::Globalization::TaiwanCalendar::GetMonth-Methode"
 linktitle: "GetMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::GetMonth Methode. Gibt den Monat für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::GetMonth-Methode. Gibt den Monat für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.globalization/taiwancalendar/getmonth/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/taiwancalendar/getmonth/
 ## TaiwanCalendar::GetMonth method
 
 
-Liefert den Monat für den angegebenen Zeitpunkt.
+Ermittelt den Monat für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetMonth(DateTime time) const override

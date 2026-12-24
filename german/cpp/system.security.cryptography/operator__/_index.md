@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::operator<< Methode"
 linktitle: "operator<<"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::operator<< Methode. Fügt Daten in den Stream ein, wobei UTF-8-Kodierung in C++ verwendet wird."
+description: "System::Security::Cryptography::operator<< Methode. Fügt Daten in den Stream ein, wobei UTF-8-Codierung in C++ verwendet wird."
 type: docs
 weight: 6600
 url: /de/cpp/system.security.cryptography/operator__/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/operator__/
 ## System::Security::Cryptography::operator<<(std::ostream\&, const HashAlgorithmName\&) method
 
 
-Daten in den Stream mit UTF-8-Kodierung einfügen.
+Fügt Daten in den Stream ein, wobei UTF‑8‑Kodierung verwendet wird.
 
 ```cpp
 std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, const HashAlgorithmName &name)
@@ -19,8 +19,8 @@ std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::ostream\& | Ausgabestream zum Einfügen von Daten. |
-| name | const HashAlgorithmName\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::ostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| name | const HashAlgorithmName\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ std::ostream & System::Security::Cryptography::operator<<(std::ostream &stream, 
 ## System::Security::Cryptography::operator<<(std::wostream\&, const HashAlgorithmName\&) method
 
 
-Daten in den Stream einfügen.
+Fügt Daten in den Stream ein.
 
 ```cpp
 std::wostream & System::Security::Cryptography::operator<<(std::wostream &stream, const HashAlgorithmName &name)
@@ -42,8 +42,8 @@ std::wostream & System::Security::Cryptography::operator<<(std::wostream &stream
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Stream | std::wostream\& | Ausgabestream zum Einfügen von Daten. |
-| name | const HashAlgorithmName\& | Zum Einfügen von [Data](../../system.data/). |
+| Stream | std::wostream\& | Ausgabestream, in den Daten eingefügt werden. |
+| name | const HashAlgorithmName\& | [Data](../../system.data/) zum Einfügen. |
 
 ### ReturnValue
 

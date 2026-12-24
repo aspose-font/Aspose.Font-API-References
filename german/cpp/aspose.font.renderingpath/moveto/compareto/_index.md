@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::MoveTo::CompareTo Methode"
 linktitle: "CompareTo"
 second_title: "Aspose.Font für C++"
-description: "Wie man die CompareTo-Methode der Klasse Aspose::Font::RenderingPath::MoveTo in C++ verwendet."
+description: "Wie man die CompareTo-Methode der Aspose::Font::RenderingPath::MoveTo Klasse in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.renderingpath/moveto/compareto/

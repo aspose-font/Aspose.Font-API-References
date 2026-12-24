@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Reset method"
-linktitle: "Zurücksetzen"
+title: "System::Threading::Semaphore::Reset Methode"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Semaphore::Reset method. Setzt das Semaphore in den nicht-signalierten Zustand. Nicht unterstützt in C++."
+description: "System::Threading::Semaphore::Reset Methode. Setzt das Semaphor in den nicht-signalierten Zustand. Nicht unterstützt in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.threading/semaphore/reset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/semaphore/reset/
 ## Semaphore::Reset method
 
 
-Setzt den Semaphor in den nicht‑signalierten Zustand. Nicht unterstützt.
+Setzt den Semaphore in den nicht-signalisierten Zustand. Nicht unterstützt.
 
 ```cpp
 virtual bool System::Threading::Semaphore::Reset()

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_NewLineHandling Methode"
 linktitle: "set_NewLineHandling"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_NewLineHandling Methode. Legt einen Wert fest, der angibt, ob Zeilenumbrüche in der Ausgabe in C++ normalisiert werden sollen."
+description: "System::Xml::XmlWriterSettings::set_NewLineHandling Methode. Setzt einen Wert, der angibt, ob Zeilenumbrüche in der Ausgabe in C++ normalisiert werden sollen."
 type: docs
 weight: 2700
 url: /de/cpp/system.xml/xmlwritersettings/set_newlinehandling/

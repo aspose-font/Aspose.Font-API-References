@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/hebrewcalendar/getdaysinmonth/
 ## HebrewCalendar::GetDaysInMonth method
 
 
-Liefert die Anzahl der Tage in einem bestimmten Monat.
+Ermittelt die Anzahl der Tage in einem bestimmten Monat.
 
 ```cpp
 int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -20,7 +20,7 @@ int System::Globalization::HebrewCalendar::GetDaysInMonth(int year, int month, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Jahr | int | Jahr. |
-| Monat | int | Monat, um die Anzahl der Tage zu erhalten. |
+| Monat | int | Monat, für den die Anzahl der Tage ermittelt wird. |
 | Ära | int | Ära. |
 
 ### ReturnValue

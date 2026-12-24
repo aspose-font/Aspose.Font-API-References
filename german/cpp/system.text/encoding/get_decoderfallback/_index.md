@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_DecoderFallback Methode"
 linktitle: "get_DecoderFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_DecoderFallback Methode. Gibt den Decoder-Fallback in C++ zurück."
+description: "System::Text::Encoding::get_DecoderFallback Methode. Gibt den Decoder‑Fallback in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.text/encoding/get_decoderfallback/

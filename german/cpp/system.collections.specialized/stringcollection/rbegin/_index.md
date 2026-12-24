@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::rbegin-Methode"
 linktitle: "rbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::rbegin-Methode. Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Wenn der Container leer ist, ist der zurückgegebene Iterator gleich rend() in C++."
+description: "System::Collections::Specialized::StringCollection::rbegin-Methode. Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht-umgekehrten Containers. Ist der Container leer, ist der zurückgegebene Iterator gleich rend() in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.collections.specialized/stringcollection/rbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/rbegin/
 ## StringCollection::rbegin() const method
 
 
-Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Ist der Container leer, ist der zurückgegebene Iterator gleich [rend()](../rend/).
+Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht-umgekehrten Containers. Ist der Container leer, ist der zurückgegebene Iterator gleich [rend()](../rend/).
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::rbegin() const noexcept
@@ -30,7 +30,7 @@ Ein Iterator, der auf das letzte Element des const-qualifizierten Containers zei
 ## StringCollection::rbegin() method
 
 
-Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht umgekehrten Containers. Ist der Container leer, ist der zurückgegebene Iterator gleich [rend()](../rend/).
+Gibt einen Reverse-Iterator auf das erste Element des umgekehrten Containers zurück. Er entspricht dem letzten Element des nicht-umgekehrten Containers. Ist der Container leer, ist der zurückgegebene Iterator gleich [rend()](../rend/).
 
 ```cpp
 reverse_iterator System::Collections::Specialized::StringCollection::rbegin() noexcept

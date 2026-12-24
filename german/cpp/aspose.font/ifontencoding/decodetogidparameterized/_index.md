@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontEncoding::DecodeToGidParameterized method"
+title: "Aspose::Font::IFontEncoding::DecodeToGidParameterized-Methode"
 linktitle: "DecodeToGidParameterized"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFontEncoding::DecodeToGidParameterized method. Parametrisierte Dekodiermethode in C++."
+description: "Aspose::Font::IFontEncoding::DecodeToGidParameterized-Methode. Parametrisierte Dekodiermethode in C++."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font/ifontencoding/decodetogidparameterized/
@@ -13,22 +13,22 @@ url: /de/cpp/aspose.font/ifontencoding/decodetogidparameterized/
 Parametrisierte Dekodiermethode.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode)=0
+virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode)=0
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Implementierung des [IEncodingParameters](../../iencodingparameters/) Interfaces. |
-| charCode | uint32_t | Zeichencode, für den der Glyph-Bezeichner ermittelt werden soll. |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Implementierung des [IEncodingParameters](../../iencodingparameters/) Interfaces. |
+| charCode | uint32_t | Zeichencode, um den Glyph-Bezeichner zu erhalten. |
 
 ### ReturnValue
 
-Glyph‑Bezeichner bezogen auf übergebenen Zeichencode.
+Glyph‑Bezeichner, der zum übergebenen Zeichencode gehört.
 ## Hinweise
 
 
-Einige Font‑Typen können mehrere Kodierungsalgorithmen/Karten haben. Daher wird das [IEncodingParameters](../../iencodingparameters/) Interface verwendet, um konkrete Font‑Kodierungsparameter zu erstellen.
+Einige Schriftarten können mehrere Codierungsalgorithmen/Karten haben. Daher wird das [IEncodingParameters](../../iencodingparameters/) Interface verwendet, um konkrete Schriftcodierungsparameter zu erstellen.
 
 ## Siehe auch
 

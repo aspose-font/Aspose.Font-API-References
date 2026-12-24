@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_BaseURI Methode"
+title: "System::Xml::XmlNodeReader::get_BaseURI-Methode"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::get_BaseURI Methode. Gibt die Basis‑URI des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XmlNodeReader::get_BaseURI-Methode. Gibt die Basis-URI des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlnodereader/get_baseuri/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::get_BaseURI() override
 
 ### ReturnValue
 
-Die Basis‑URI des aktuellen Knotens.
+Die Basis-URI des aktuellen Knotens.
 
 ## Siehe auch
 

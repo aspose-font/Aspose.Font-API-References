@@ -24,7 +24,7 @@ bool System::Threading::ThreadPoolImpl::SetMaxThreads(int wt, int cpt)
 
 ### ReturnValue
 
-True, wenn die Parameter akzeptiert wurden, sonst false.
+Wahr, wenn die Parameter akzeptiert wurden, sonst falsch.
 
 ## Siehe auch
 

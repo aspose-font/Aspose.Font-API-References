@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Enumerator::MoveNext-Methode"
+title: "System::Collections::BitArray::Enumerator::MoveNext method"
 linktitle: "MoveNext"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Enumerator::MoveNext-Methode. Bewegt zum nächsten Bit in C++."
+description: "System::Collections::BitArray::Enumerator::MoveNext method. Bewegt zum nächsten Bit in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections/bitarray/enumerator/movenext/

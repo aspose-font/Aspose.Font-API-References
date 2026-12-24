@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::set_CurrentCulture-Methode"
+title: "System::Threading::Thread::set_CurrentCulture method"
 linktitle: "set_CurrentCulture"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::set_CurrentCulture-Methode. Setzt die Thread-Kultur in C++."
+description: "System::Threading::Thread::set_CurrentCulture method. Legt die Thread‑Kultur in C++ fest."
 type: docs
 weight: 1600
 url: /de/cpp/system.threading/thread/set_currentculture/
@@ -19,7 +19,7 @@ void System::Threading::Thread::set_CurrentCulture(const SharedPtr<Globalization
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ci | const SharedPtr\<Globalization::CultureInfo\>\& | Kultur, die vom Thread verwendet wird. |
+| ci | const SharedPtr\<Globalization::CultureInfo\>\& | Kultur, die vom Thread verwendet werden soll. |
 
 ## Siehe auch
 

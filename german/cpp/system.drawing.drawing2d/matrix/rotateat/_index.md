@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::RotateAt-Methode"
+title: "System::Drawing::Drawing2D::Matrix::RotateAt method"
 linktitle: "RotateAt"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::RotateAt-Methode. Rotiert die vom aktuellen Objekt dargestellte Matrix im Uhrzeigersinn um den angegebenen Punkt herum um den angegebenen Winkel in C++."
+description: "System::Drawing::Drawing2D::Matrix::RotateAt method. Dreht die vom aktuellen Objekt dargestellte Matrix im Uhrzeigersinn um den angegebenen Punkt herum um den angegebenen Winkel in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.drawing.drawing2d/matrix/rotateat/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Winkel | float | Der Winkel, um den die Matrix gedreht werden soll |
+| Winkel | float | Der Winkel, um den die Matrix gedreht wird |
 | Punkt | const PointF\& | Gibt das Rotationszentrum an |
 
 ## Siehe auch
@@ -40,9 +40,9 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Winkel | float | Der Winkel, um den die Matrix gedreht werden soll |
+| Winkel | float | Der Winkel, um den die Matrix gedreht wird |
 | Punkt | const PointF\& | Gibt das Rotationszentrum an |
-| Reihenfolge | MatrixOrder | Die Reihenfolge, in der die Drehung angewendet wird |
+| Reihenfolge | MatrixOrder | Die Reihenfolge, in der die Rotation angewendet wird |
 
 ## Siehe auch
 

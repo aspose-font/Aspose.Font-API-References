@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::get_Alignment-Methode"
+title: "System::Drawing::StringFormat::get_Alignment‑Methode"
 linktitle: "get_Alignment"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::StringFormat::get_Alignment-Methode. Gibt einen Wert zurück, der die horizontale Ausrichtung des Strings in C++ angibt."
+description: "System::Drawing::StringFormat::get_Alignment‑Methode. Gibt einen Wert zurück, der die horizontale Ausrichtung der Zeichenkette in C++ angibt."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/stringformat/get_alignment/

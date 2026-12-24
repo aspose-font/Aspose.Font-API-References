@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlwhitespace/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlWhitespace::Ptr =  SharedPtr<XmlWhitespace>
+using System::Xml::XmlWhitespace::Ptr = SharedPtr<XmlWhitespace>
 ```
 
 ## Siehe auch

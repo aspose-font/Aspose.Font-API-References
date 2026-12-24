@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetLastAccessTime Methode"
 linktitle: "GetLastAccessTime"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::GetLastAccessTime Methode. Gibt die letzte Zugriffszeit des angegebenen Objekts als lokale Zeit in C++ zurück."
+description: "System::IO::Directory::GetLastAccessTime Methode. Gibt die letzte Zugriffszeit der angegebenen Entität als lokale Zeit in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.io/directory/getlastaccesstime/
@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetLastAccessTime(const String &path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Die Entität, deren letzte Zugriffszeit abgerufen werden soll |
+| Pfad | const String\& | Das Element, dessen letzte Zugriffszeit abgerufen werden soll |
 
 ### ReturnValue
 
-Ein [DateTime](../../../system/datetime/)-Objekt, das die letzte Zugriffszeit der angegebenen Entität als lokale Zeit darstellt
+Ein [DateTime](../../../system/datetime/)-Objekt, das die letzte Zugriffszeit des angegebenen Elements als lokale Zeit darstellt
 
 ## Siehe auch
 

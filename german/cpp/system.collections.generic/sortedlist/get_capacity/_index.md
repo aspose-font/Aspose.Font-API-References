@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sortedlist/get_capacity/
 ## SortedList::get_Capacity method
 
 
-Ermittelt die aktuelle Listenkapazität.
+Gibt die aktuelle Kapazität der Liste zurück.
 
 ```cpp
 int System::Collections::Generic::SortedList<TKey, TValue>::get_Capacity() const

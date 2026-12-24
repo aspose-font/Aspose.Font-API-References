@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInference::get_TypeInference Methode"
 linktitle: "get_TypeInference"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInference::get_TypeInference Methode. Gibt den XmlSchemaInference::InferenceOption-Wert zurück, der die aus dem XML-Dokument abgeleiteten Typen in C++ beeinflusst."
+description: "System::Xml::Schema::XmlSchemaInference::get_TypeInference Methode. Gibt den Wert XmlSchemaInference::InferenceOption zurück, der die aus dem XML-Dokument abgeleiteten Typen in C++ beeinflusst."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemainference/get_typeinference/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainference/get_typeinference/
 ## XmlSchemaInference::get_TypeInference method
 
 
-Gibt den [XmlSchemaInference::InferenceOption](../inferenceoption/) Wert zurück, der die aus dem XML-Dokument abgeleiteten Typen beeinflusst.
+Gibt den Wert [XmlSchemaInference::InferenceOption](../inferenceoption/) zurück, der die aus dem XML-Dokument abgeleiteten Typen beeinflusst.
 
 ```cpp
 XmlSchemaInference::InferenceOption System::Xml::Schema::XmlSchemaInference::get_TypeInference()

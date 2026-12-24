@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/transf
 ## TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue()
@@ -24,7 +24,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 ## TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue(String value)
@@ -44,7 +44,7 @@ System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCoding
 ## TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue(String, double) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TransferCodingWithQualityHeaderValue(String value, double quality)

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::ListExt::ListType typedef"
 linktitle: "ListType"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man System::Collections::Generic::ListExt::ListType typedef der System::Collections::Generic::ListExt Klasse in C++."
+description: "Wie man den System::Collections::Generic::ListExt::ListType typedef der System::Collections::Generic::ListExt Klasse in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/listext/listtype/

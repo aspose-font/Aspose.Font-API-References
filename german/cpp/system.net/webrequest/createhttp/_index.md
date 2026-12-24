@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::CreateHttp method"
+title: "System::Net::WebRequest::CreateHttp Methode"
 linktitle: "CreateHttp"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::CreateHttp method. Erstellt eine neue Instanz der WebRequest-Klasse unter Verwendung der angegebenen URI in C++."
+description: "System::Net::WebRequest::CreateHttp Methode. Erstellt eine neue Instanz der WebRequest-Klasse unter Verwendung der angegebenen URI in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net/webrequest/createhttp/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/createhttp/
 ## WebRequest::CreateHttp(String) method
 
 
-Erstellt eine neue Instanz der [WebRequest](../)-Klasse mit der angegebenen URI.
+Erstellt eine neue Instanz der [WebRequest](../)-Klasse unter Verwendung des angegebenen URI.
 
 ```cpp
 static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(String requestUriString)
@@ -23,7 +23,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 ## Hinweise
 
 
@@ -41,7 +41,7 @@ NotSupportedException wird ausgelöst, wenn die angegebene URI mit einem anderen
 ## WebRequest::CreateHttp(System::SharedPtr\<Uri\>) method
 
 
-Erstellt eine neue Instanz der [WebRequest](../)-Klasse mit der angegebenen URI.
+Erstellt eine neue Instanz der [WebRequest](../)-Klasse unter Verwendung des angegebenen URI.
 
 ```cpp
 static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(System::SharedPtr<Uri> requestUri)
@@ -54,7 +54,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 ### ReturnValue
 
-Eine neu erstellte Instanz der WebRequest-Klasse.
+Eine neu erstellte WebRequest-class-Instanz.
 ## Hinweise
 
 

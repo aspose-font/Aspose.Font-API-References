@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::Reset-Methode"
-linktitle: "Zurücksetzen"
+title: "System::Drawing::Drawing2D::GraphicsPath::Reset Methode"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Reset-Methode. Leert den Pfad, indem alle Punkte daraus in C++ entfernt werden."
+description: "System::Drawing::Drawing2D::GraphicsPath::Reset Methode. Leert den Pfad, indem alle Punkte in C++ daraus entfernt werden."
 type: docs
 weight: 3200
 url: /de/cpp/system.drawing.drawing2d/graphicspath/reset/

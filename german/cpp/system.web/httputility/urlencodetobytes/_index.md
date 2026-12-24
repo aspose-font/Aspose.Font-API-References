@@ -10,7 +10,7 @@ url: /de/cpp/system.web/httputility/urlencodetobytes/
 ## HttpUtility::UrlEncodeToBytes(const String\&) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(const String &str)
@@ -19,7 +19,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | URI-Fragment zu kodieren. |
+| str | const String\& | Zu kodierendes URI-Fragment. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Kodiertes URI-Fragment.
 ## HttpUtility::UrlEncodeToBytes(const String\&, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(const String &str, const System::SharedPtr<Text::Encoding> &e)
@@ -44,8 +44,8 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | URI-Fragment zu kodieren. |
-| e | const System::SharedPtr\<Text::Encoding\>\& | Kodierung zu verwenden. |
+| str | const String\& | Zu kodierendes URI-Fragment. |
+| e | const System::SharedPtr\\<Text::Encoding\\>\\& | Zu verwendende Kodierung. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ Kodiertes URI-Fragment.
 ## HttpUtility::UrlEncodeToBytes(const System::ArrayPtr\<uint8_t\>\&) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(const System::ArrayPtr<uint8_t> &bytes)
@@ -72,7 +72,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | const System::ArrayPtr\<uint8_t\>\& | URI-Fragment zu kodieren. |
+| Bytes | const System::ArrayPtr\<uint8_t\>\& | Zu kodierendes URI-Fragment. |
 
 ### ReturnValue
 
@@ -87,7 +87,7 @@ Kodiertes URI-Fragment.
 ## HttpUtility::UrlEncodeToBytes(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Kodiert URI-Fragment.
+Kodiert URI‑Fragment.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count)
@@ -96,9 +96,9 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Bytes | const System::ArrayPtr\<uint8_t\>\& | URI-Fragment zu kodieren. |
-| Offset | int32_t | Versatz im angegebenen Byte-Array. |
-| count | int32_t | Anzahl der zu lesenden Bytes. |
+| Bytes | const System::ArrayPtr\<uint8_t\>\& | Zu kodierendes URI-Fragment. |
+| Versatz | int32_t | Versatz im angegebenen Byte-Array. |
+| Anzahl | int32_t | Anzahl der Bytes, die gelesen werden sollen. |
 
 ### ReturnValue
 

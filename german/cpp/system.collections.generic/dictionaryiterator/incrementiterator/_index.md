@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::IncrementIterator method"
+title: "System::Collections::Generic::DictionaryIterator::IncrementIterator Methode"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::DictionaryIterator::IncrementIterator method. Bewegt den Iterator einen Schritt vorwärts in C++."
+description: "System::Collections::Generic::DictionaryIterator::IncrementIterator Methode. Bewegt den Iterator einen Schritt vorwärts in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/dictionaryiterator/incrementiterator/

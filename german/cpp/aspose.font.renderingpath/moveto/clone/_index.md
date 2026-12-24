@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::MoveTo::Clone Methode"
+title: "Aspose::Font::RenderingPath::MoveTo::Clone-Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::MoveTo::Clone Methode. Erstellt ein neues Objekt, das eine Kopie der aktuellen Instanz in C++ darstellt."
+description: "Aspose::Font::RenderingPath::MoveTo::Clone-Methode. Erstellt ein neues Objekt, das eine Kopie der aktuellen Instanz in C++ ist."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.renderingpath/moveto/clone/

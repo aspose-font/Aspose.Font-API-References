@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_bluescale/
 ## PrivateDictDataProvider::set_BlueScale method
 
 
-Liest/Schreibt BlueScale.
+Liest/Setzt BlueScale.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueScale(double value)

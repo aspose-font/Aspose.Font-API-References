@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::IsMatch Methode"
+title: "System::Text::RegularExpressions::Regex::IsMatch-Methode"
 linktitle: "IsMatch"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::IsMatch Methode. Vergleicht das Regex mit einer Zeichenkette in C++."
+description: "System::Text::RegularExpressions::Regex::IsMatch-Methode. Prüft das Regex gegen einen String in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.text.regularexpressions/regex/ismatch/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/ismatch/
 ## Regex::IsMatch(const String\&, int) method
 
 
-Führt einen Abgleich des Regex mit einer Zeichenkette durch.
+Führt einen Regex-Abgleich gegen die Zeichenkette durch.
 
 ```cpp
 bool System::Text::RegularExpressions::Regex::IsMatch(const String &input, int startat=0)
@@ -19,12 +19,12 @@ bool System::Text::RegularExpressions::Regex::IsMatch(const String &input, int s
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Eingabe | const String\& | Zielstring. |
+| Eingabe | const String\& | Zielzeichenfolge. |
 | startat | int | Startindex. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenkette dem Regex entspricht, sonst falsch.
+Wahr, wenn der String dem Regex entspricht, sonst falsch.
 
 ## Siehe auch
 
@@ -46,13 +46,13 @@ static bool System::Text::RegularExpressions::Regex::IsMatch(const String &input
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
 | Muster | const String\& | Regexp-Muster. |
-| Optionen | RegexOptions | Abgleichoptionen. |
-| matchTimeout | TimeSpan | Zeitlimit. |
-| startat | int | [Match](../../match/) Anfangsposition. |
+| options | RegexOptions | Matching-Optionen. |
+| matchTimeout | TimeSpan | Timeout. |
+| startat | int | [Match](../../match/) Startposition. |
 
 ### ReturnValue
 
-Wahr, wenn ein Treffer gefunden wird, sonst falsch.
+Wahr, wenn eine Übereinstimmung gefunden wird, sonst falsch.
 
 ## Siehe auch
 

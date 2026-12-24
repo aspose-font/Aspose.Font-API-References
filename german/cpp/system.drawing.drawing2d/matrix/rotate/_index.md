@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Rotate-Methode"
-linktitle: "Drehen"
+title: "System::Drawing::Drawing2D::Matrix::Rotate Methode"
+linktitle: "Rotate"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::Rotate-Methode. Dreht die vom aktuellen Objekt dargestellte Matrix in C++ im Uhrzeigersinn um den angegebenen Winkel."
+description: "System::Drawing::Drawing2D::Matrix::Rotate Methode. Dreht die durch das aktuelle Objekt dargestellte Matrix im Uhrzeigersinn um den angegebenen Winkel in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing.drawing2d/matrix/rotate/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::Rotate(float angle)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Winkel | float | Der Winkel, um den die Matrix gedreht werden soll |
+| Winkel | float | Der Winkel, um den die Matrix gedreht wird |
 
 ## Siehe auch
 
@@ -38,8 +38,8 @@ void System::Drawing::Drawing2D::Matrix::Rotate(float angle, MatrixOrder order)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Winkel | float | Der Winkel, um den die Matrix gedreht werden soll |
-| Reihenfolge | MatrixOrder | Die Reihenfolge, in der die Drehung angewendet wird |
+| Winkel | float | Der Winkel, um den die Matrix gedreht wird |
+| Reihenfolge | MatrixOrder | Die Reihenfolge, in der die Rotation angewendet wird |
 
 ## Siehe auch
 

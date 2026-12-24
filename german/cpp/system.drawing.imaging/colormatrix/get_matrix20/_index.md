@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 Methode"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 method"
 linktitle: "get_Matrix20"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 Methode. Gibt einen Wert in der 2. Zeile und 0. Spalte in C++ zurück."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 method. Gibt einen Wert in der 2. Zeile und 0. Spalte in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix20/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix20/
 ## ColorMatrix::get_Matrix20 method
 
 
-Gibt einen Wert in Zeile 2 und Spalte 0 zurück.
+Gibt einen Wert in der 2. Zeile und der 0. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix20() const

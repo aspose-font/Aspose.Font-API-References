@@ -2,7 +2,7 @@
 title: "System::Net::Security::AuthenticatedStream::get_IsAuthenticated Methode"
 linktitle: "get_IsAuthenticated"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::AuthenticatedStream::get_IsAuthenticated Methode. Gibt einen Wert zurück, der angibt, ob die Authentifizierung in C++ erfolgreich bestanden wurde."
+description: "System::Net::Security::AuthenticatedStream::get_IsAuthenticated Methode. Gibt einen Wert zurück, der angibt, ob die Authentifizierung erfolgreich bestanden wurde in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.security/authenticatedstream/get_isauthenticated/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.security/authenticatedstream/get_isauthenticated/
 ## AuthenticatedStream::get_IsAuthenticated method
 
 
-Gibt einen Wert zurück, der angibt, ob die Authentifizierung erfolgreich durchgeführt wurde.
+Gibt einen Wert zurück, der angibt, ob die Authentifizierung erfolgreich bestanden wurde.
 
 ```cpp
 virtual bool System::Net::Security::AuthenticatedStream::get_IsAuthenticated() const =0

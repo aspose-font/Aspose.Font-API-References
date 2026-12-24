@@ -53,7 +53,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityCompa
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | [Comparer](../../comparer/) Objekt, das mit einem HashSet verknüpft werden soll. |
+| comparer | const SharedPtr\<IEqualityComparer\<T\>\>\& | [Comparer](../../comparer/) Objekt, das mit hashset verknüpft werden soll. |
 
 ## Siehe auch
 

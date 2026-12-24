@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Flush Methode"
+title: "System::IO::StreamWriter::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font für C++"
-description: "System::IO::StreamWriter::Flush Methode. Spült den Inhalt des Puffers in den zugrunde liegenden Stream und spült anschließend den zugrunde liegenden Stream in C++."
+description: "System::IO::StreamWriter::Flush method. Schreibt den Inhalt des Puffers in den zugrunde liegenden Stream und spült anschließend den zugrunde liegenden Stream in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/streamwriter/flush/

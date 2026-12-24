@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::DSA::ImportParameters(DSAParameters
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Parameter | DSAParameters | Struktur, aus der Parameter importiert werden. |
+| Parameter | DSAParameters | Struktur zum Importieren von Parametern aus. |
 
 ## Siehe auch
 

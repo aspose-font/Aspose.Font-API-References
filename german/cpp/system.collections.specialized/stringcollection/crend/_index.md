@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::crend-Methode"
 linktitle: "crend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::crend-Methode. Gibt einen Reverse‑Iterator auf das Element zurück, das dem letzten Element des umgekehrten Containers folgt. Es entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Versuch, darauf zuzugreifen, führt zu undefiniertem Verhalten in C++."
+description: "System::Collections::Specialized::StringCollection::crend-Methode. Gibt einen Reverse-Iterator auf das Element zurück, das dem letzten Element des umgekehrten Containers folgt. Es entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections.specialized/stringcollection/crend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/crend/
 ## StringCollection::crend method
 
 
-Gibt einen Reverse‑Iterator auf das Element zurück, das dem letzten Element des umgekehrten Containers folgt. Er entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
+Gibt einen Reverse‑Iterator auf das Element nach dem letzten Element des umgekehrten Containers zurück. Er entspricht dem Element, das dem ersten Element des nicht umgekehrten Containers vorausgeht. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::crend() const noexcept

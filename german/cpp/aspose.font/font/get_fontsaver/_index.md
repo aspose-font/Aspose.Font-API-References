@@ -2,7 +2,7 @@
 title: "Aspose::Font::Font::get_FontSaver Methode"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Font::get_FontSaver Methode. Ermittelt die Font-Speicherfunktionalität in C++."
+description: "Aspose::Font::Font::get_FontSaver Methode. Ermittelt die Speicherfunktionalität der Schrift in C++."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font/font/get_fontsaver/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/font/get_fontsaver/
 ## Font::get_FontSaver method
 
 
-Ermittelt die [Font](../)-Speicherfunktionalität.
+Ermittelt die Speicherfunktionalität der [Font](../).
 
 ```cpp
 System::SharedPtr<IFontSaver> Aspose::Font::Font::get_FontSaver() override

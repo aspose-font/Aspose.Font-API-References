@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_Name Methode"
+title: "System::Xml::XmlNode::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_Name Methode. Gibt den qualifizierten Namen des Knotens zurück, wenn sie in einer abgeleiteten Klasse in C++ überschrieben wird."
+description: "System::Xml::XmlNode::get_Name method. Gibt den qualifizierten Namen des Knotens zurück, wenn er in einer abgeleiteten Klasse in C++ überschrieben wird."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlnode/get_name/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/get_name/
 ## XmlNode::get_Name method
 
 
-Gibt den qualifizierten Namen des Knotens zurück, wenn in einer abgeleiteten Klasse überschrieben.
+Gibt den qualifizierten Namen des Knotens zurück, wenn er in einer abgeleiteten Klasse überschrieben wird.
 
 ```cpp
 virtual String System::Xml::XmlNode::get_Name()=0
@@ -27,19 +27,19 @@ Der qualifizierte Name des Knotens.
 Der zurückgegebene Name hängt vom [XmlNode::get_NodeType](../get_nodetype/) des Knotens ab: |||
 |-|-|
 | Typ | Name |
-| Attribute | Der qualifizierte Name des Attributs. |
+| Attribut | Der qualifizierte Name des Attributs. |
 | CDATA | #cdata-section |
 | Comment | #comment |
 | Document | #document |
 | DocumentFragment | #document-fragment |
-| DocumentType | Der Dokumenttypname. |
+| DocumentType | Der Name des Dokumenttyps. |
 | Element | Der qualifizierte Name des Elements. |
-| Entity | Der Name der Entität. |
+| Entity | Der Name der Entity. |
 | EntityReference | Der Name der referenzierten Entität. |
 | Notation | Der Notationsname. |
 | ProcessingInstruction | Das Ziel der Verarbeitungsanweisung. |
 | Text | #text |
-| Whitespace | #whitespace |
+| Leerzeichen | #whitespace |
 | SignificantWhitespace | #significant-whitespace |
 | XmlDeclaration | #xml-declaration |
 

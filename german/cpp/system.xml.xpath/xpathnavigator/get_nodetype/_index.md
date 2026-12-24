@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_NodeType Methode"
+title: "System::Xml::XPath::XPathNavigator::get_NodeType-Methode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::get_NodeType Methode. Wenn in einer abgeleiteten Klasse überschrieben, gibt den XPathNodeType des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XPath::XPathNavigator::get_NodeType-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, ermittelt sie den XPathNodeType des aktuellen Knotens in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
 ## XPathNavigator::get_NodeType method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, gibt den [XPathNodeType](../../xpathnodetype/) des aktuellen Knotens zurück.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, ermittelt sie den [XPathNodeType](../../xpathnodetype/) des aktuellen Knotens.
 
 ```cpp
 virtual XPathNodeType System::Xml::XPath::XPathNavigator::get_NodeType()=0
@@ -19,7 +19,7 @@ virtual XPathNodeType System::Xml::XPath::XPathNavigator::get_NodeType()=0
 
 ### ReturnValue
 
-Einer der [XPathNodeType](../../xpathnodetype/) Werte, die den aktuellen Knoten darstellen.
+Einer der [XPathNodeType](../../xpathnodetype/)-Werte, der den aktuellen Knoten darstellt.
 
 ## Siehe auch
 

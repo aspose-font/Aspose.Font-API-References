@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals Methode. Gibt true zurück, wenn die IDs gleich sind in C++."
 type: docs
@@ -19,11 +19,11 @@ bool Aspose::Font::Glyphs::GlyphUInt32Id::Equals(System::SharedPtr<System::Objec
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | Glyph-Bezeichner zum Vergleichen mit |
+| obj | System::SharedPtr\<System::Object\> | Glyph-Identifikator zum Vergleichen mit |
 
 ### ReturnValue
 
-Vergleichsergebnis
+Ergebnis des Vergleichs
 
 ## Siehe auch
 

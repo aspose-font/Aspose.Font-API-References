@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepoint/settcpkeepalive/
 ## ServicePoint::SetTcpKeepAlive method
 
 
-Setzt den Wert, der angibt, ob die Option 'Keep-Alive' aktiviert ist.
+Legt den Wert fest, der angibt, ob die Option 'Keep-Alive' aktiviert ist.
 
 ```cpp
 void System::Net::ServicePoint::SetTcpKeepAlive(bool enabled, int32_t keepAliveTime, int32_t keepAliveInterval)

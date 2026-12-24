@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::GetBrightness Methode"
 linktitle: "GetBrightness"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::GetBrightness Methode. Gibt die Helligkeitskomponente der vom aktuellen Objekt dargestellten Farbe zurück in C++."
+description: "System::Drawing::Color::GetBrightness Methode. Gibt die Helligkeitskomponente der Farbe zurück, die vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing/color/getbrightness/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaPatternFacet::XmlSchemaPatternFacet Konstruktor"
+title: "System::Xml::Schema::XmlSchemaPatternFacet::XmlSchemaPatternFacet-Konstruktor"
 linktitle: "XmlSchemaPatternFacet"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaPatternFacet::XmlSchemaPatternFacet Konstruktor. Initialisiert eine neue Instanz der XmlSchemaPatternFacet-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaPatternFacet::XmlSchemaPatternFacet-Konstruktor. Initialisiert eine neue Instanz der XmlSchemaPatternFacet-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemapatternfacet/xmlschemapatternfacet/

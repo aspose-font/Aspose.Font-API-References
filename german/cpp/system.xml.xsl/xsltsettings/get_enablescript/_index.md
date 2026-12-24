@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::get_EnableScript Methode"
+title: "System::Xml::Xsl::XsltSettings::get_EnableScript-Methode"
 linktitle: "get_EnableScript"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltSettings::get_EnableScript Methode. Gibt einen Wert zurück, der angibt, ob die Unterstützung für eingebettete Skriptblöcke in C++ aktiviert ist."
+description: "System::Xml::Xsl::XsltSettings::get_EnableScript-Methode. Gibt einen Wert zurück, der angibt, ob die Unterstützung eingebetteter Skriptblöcke in C++ aktiviert werden soll."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.xsl/xsltsettings/get_enablescript/

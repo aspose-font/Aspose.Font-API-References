@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmldocumentfragment/writeto/
 ## XmlDocumentFragment::WriteTo method
 
 
-Speichert den Knoten im angegebenen [XmlWriter](../../xmlwriter/).
+Speichert den Knoten in den angegebenen [XmlWriter](../../xmlwriter/).
 
 ```cpp
 void System::Xml::XmlDocumentFragment::WriteTo(const SharedPtr<XmlWriter> &w) override

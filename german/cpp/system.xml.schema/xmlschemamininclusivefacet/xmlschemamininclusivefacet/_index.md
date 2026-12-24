@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemamininclusivefacet/xmlschemamininclusivef
 ## XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaMinInclusiveFacet](../)‑Klasse.
+Initialisiert eine neue Instanz der Klasse [XmlSchemaMinInclusiveFacet](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaMinInclusiveFacet::XmlSchemaMinInclusiveFacet()

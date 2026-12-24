@@ -23,7 +23,7 @@ static String System::Char::ConvertFromUtf32(uint32_t utf32)
 
 ### ReturnValue
 
-Eine Instanz der Klasse [System::String](../../string/), die die angegebene UTF-32-Codeeinheit darstellt.
+Eine Instanz der [System::String](../../string/) Klasse, die die angegebene UTF-32-Codeeinheit darstellt.
 
 ## Siehe auch
 

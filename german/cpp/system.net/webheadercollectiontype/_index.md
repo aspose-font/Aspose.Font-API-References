@@ -2,15 +2,15 @@
 title: "System::Net::WebHeaderCollectionType Aufzählung"
 linktitle: "WebHeaderCollectionType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollectionType Aufzählung. Enumeriert die Typen der Protokollheadersammlung in C++."
+description: "System::Net::WebHeaderCollectionType Aufzählung. Enumeriert die Typen der Protokoll‑Header‑Sammlung in C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /de/cpp/system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum
 
 
-Enumeriert die Typen der Protokoll-Header-Sammlung.
+Enumeriert die Typen der Protokoll‑Header‑Sammlung.
 
 ```cpp
 enum class WebHeaderCollectionType : uint8_t
@@ -21,7 +21,7 @@ enum class WebHeaderCollectionType : uint8_t
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | Unbekannt | 0 | Eine Sammlung enthält Elemente unbekannten Typs. |
-| WebRequest | 1 | Eine Sammlung enthält die Header von Webanfragen. |
+| WebRequest | 1 | Eine Sammlung enthält die Header von Webanforderungen. |
 | WebResponse | 2 | Eine Sammlung enthält die Header von Webantworten. |
 
 ## Siehe auch

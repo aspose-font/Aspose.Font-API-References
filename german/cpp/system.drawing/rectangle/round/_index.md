@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::Round Methode"
 linktitle: "Round"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::Round Methode. Erstellt ein Rectangle-Objekt aus dem angegebenen RectangleF-Objekt, indem die Positions- und Größenwerte des RectangleF-Objekts auf die nächsten Ganzzahlen gerundet werden in C++."
+description: "System::Drawing::Rectangle::Round Methode. Erstellt ein Rectangle‑Objekt aus dem angegebenen RectangleF‑Objekt, indem die Positions‑ und Größenwerte des RectangleF‑Objekts auf die nächsten Ganzzahlen gerundet werden in C++."
 type: docs
 weight: 3200
 url: /de/cpp/system.drawing/rectangle/round/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/round/
 ## Rectangle::Round method
 
 
-Erstellt ein [Rectangle](../) Objekt aus dem angegebenen [RectangleF](../../rectanglef/) Objekt, indem die Positions- und Größenwerte des [RectangleF](../../rectanglef/) Objekts auf die nächsten Ganzzahlen gerundet werden.
+Erstellt ein [Rectangle](../) Objekt aus dem angegebenen [RectangleF](../../rectanglef/) Objekt, indem die Positions‑ und Größenwerte des [RectangleF](../../rectanglef/) Objekts auf die nächsten Ganzzahlen gerundet werden.
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Round(const RectangleF &rect)
@@ -19,7 +19,7 @@ static Rectangle System::Drawing::Rectangle::Round(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Das [RectangleF](../../rectanglef/) Objekt, das konvertiert werden soll |
+| rect | const RectangleF\& | Das [RectangleF](../../rectanglef/) Objekt zum Konvertieren |
 
 ### ReturnValue
 
@@ -27,8 +27,6 @@ Das [Rectangle](../) Objekt, das aus **rect** konstruiert wurde
 
 ## Siehe auch
 
-* Class [Rectangle](../)
-* Class [RectangleF](../../rectanglef/)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

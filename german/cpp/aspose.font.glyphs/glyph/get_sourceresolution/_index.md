@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyph/get_sourceresolution/
 ## Glyph::get_SourceResolution method
 
 
-Liefert die Auflösung des Quell‑Befehlssatzes.
+Ermittelt die Auflösung des Quellbefehlsatzes.
 
 ```cpp
 int32_t Aspose::Font::Glyphs::Glyph::get_SourceResolution() const

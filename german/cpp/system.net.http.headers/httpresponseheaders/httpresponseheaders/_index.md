@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpresponseheaders/httpresponseheaders/
 ## HttpResponseHeaders::HttpResponseHeaders constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::HttpResponseHeaders::HttpResponseHeaders()

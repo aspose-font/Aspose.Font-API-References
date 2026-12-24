@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readcontentasfloat/
 ## XmlReader::ReadContentAsFloat method
 
 
-Liest den Textinhalt an der aktuellen Position als single‑präzise Gleitkommazahl.
+Liest den Textinhalt an der aktuellen Position als eine single-precision Fließkommazahl.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadContentAsFloat()

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::IPPacketInformation Konstruktor"
+title: "System::Net::Sockets::IPPacketInformation::IPPacketInformation-Konstruktor"
 linktitle: "IPPacketInformation"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation constructor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation-Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.sockets/ippacketinformation/ippacketinformation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/ippacketinformation/ippacketinformation/
 ## IPPacketInformation::IPPacketInformation() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::IPPacketInformation::IPPacketInformation()
@@ -24,7 +24,7 @@ System::Net::Sockets::IPPacketInformation::IPPacketInformation()
 ## IPPacketInformation::IPPacketInformation(System::SharedPtr\<IPAddress\>, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::IPPacketInformation::IPPacketInformation(System::SharedPtr<IPAddress> address, int32_t networkInterface)
@@ -33,8 +33,8 @@ System::Net::Sockets::IPPacketInformation::IPPacketInformation(System::SharedPtr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| address | System::SharedPtr\<IPAddress\> | Die Adresse, von der das Paket empfangen wird. |
-| networkInterface | int32_t | Die Netzwerk‑Schnittstelleninformationen. |
+| Adresse | System::SharedPtr\<IPAddress\> | Die Adresse, von der das Paket empfangen wird. |
+| networkInterface | int32_t | Die Informationen zur Netzwerkschnittstelle. |
 
 ## Siehe auch
 

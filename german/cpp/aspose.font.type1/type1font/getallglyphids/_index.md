@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1Font::GetAllGlyphIds Methode"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1Font::GetAllGlyphIds Methode. Gibt ein Array aller Glyph-IDs zurück, die in der Schrift verfügbar sind. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Die Glyph-ID von Type1Font kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) in C++ sein."
+description: "Aspose::Font::Type1::Type1Font::GetAllGlyphIds Methode. Gibt ein Array aller Glyph-IDs zurück, die im Font verfügbar sind. Eine Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Eine Type1Font Glyph-ID kann eine Instanz der Klasse (GlyphStringId) oder der Klasse (GlyphUInt32Id) in C++ sein."
 type: docs
 weight: 1400
 url: /de/cpp/aspose.font.type1/type1font/getallglyphids/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1font/getallglyphids/
 ## Type1Font::GetAllGlyphIds method
 
 
-Gibt ein Array aller Glyph-IDs zurück, die in der [Font](../../../aspose.font/font/) verfügbar sind. Die Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. [Type1](../../)[Font](../../../aspose.font/font/) Glyph-ID kann eine Instanz der Klasse ([GlyphStringId](../)) oder der Klasse ([GlyphUInt32Id](../)) sein.
+Gibt ein Array aller Glyph-IDs zurück, die im [Font](../../../aspose.font/font/) verfügbar sind. Eine Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Die [Type1](../../)[Font](../../../aspose.font/font/) Glyph-ID kann eine Instanz der ([GlyphStringId](../)) Klasse oder der ([GlyphUInt32Id](../)) Klasse sein.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1Font::GetAllGlyphIds() override
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1F
 
 ### ReturnValue
 
-Alle Glyph‑Bezeichner, die im [Font](../../../aspose.font/font/) verfügbar sind.
+Alle Glyph-Bezeichner, die im [Font](../../../aspose.font/font/) verfügbar sind.
 
 ## Siehe auch
 

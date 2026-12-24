@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::ArrayType Feld"
+title: "System::Web::Services::Soap::ArrayType-Feld"
 linktitle: "ArrayType"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Soap::ArrayType Feld. Die Zeichenkettenrepräsentation des Suffixes ''Array'' in C++."
+description: "System::Web::Services::Soap::ArrayType-Feld. Die String-Darstellung des ''Array''-Suffixes in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services/soap/arraytype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/soap/arraytype/
 ## ArrayType field
 
 
-Die Zeichenkettenrepräsentation des '[Array](../../../system/array/)' Suffixes.
+Die String-Darstellung des '[Array](../../../system/array/)'-Suffixes.
 
 ```cpp
 static const String System::Web::Services::Soap::ArrayType

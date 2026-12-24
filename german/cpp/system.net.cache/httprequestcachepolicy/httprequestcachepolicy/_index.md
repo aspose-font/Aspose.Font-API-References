@@ -10,7 +10,7 @@ url: /de/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
 ## HttpRequestCachePolicy::HttpRequestCachePolicy() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy()
@@ -24,7 +24,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy()
 ## HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime cacheSyncDate)
@@ -33,7 +33,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime cach
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cacheSyncDate | DateTime | Die Zeit, zu der im Cache gespeicherte Ressourcen neu validiert werden müssen. |
+| cacheSyncDate | DateTime | Die Zeit, zu der Ressourcen, die im Cache gespeichert sind, erneut validiert werden müssen. |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime cach
 ## HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeControl, TimeSpan) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeControl cacheAgeControl, TimeSpan ageOrFreshOrStale)
@@ -53,7 +53,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cacheAgeControl | HttpCacheAgeControl | Steuert das Caching-Verhalten für Ressourcen. |
+| cacheAgeControl | HttpCacheAgeControl | Steuert das Caching‑Verhalten für Ressourcen. |
 | ageOrFreshOrStale | TimeSpan | Eine Zeitspanne. |
 
 ## Siehe auch
@@ -66,7 +66,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 ## HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeControl, TimeSpan, TimeSpan) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeControl cacheAgeControl, TimeSpan maxAge, TimeSpan freshOrStale)
@@ -75,8 +75,8 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cacheAgeControl | HttpCacheAgeControl | Steuert das Caching-Verhalten für Ressourcen. |
-| maxAge | TimeSpan | Das max age, das für Ressourcen zulässig ist. |
+| cacheAgeControl | HttpCacheAgeControl | Steuert das Caching‑Verhalten für Ressourcen. |
+| maxAge | TimeSpan | Das maximale Alter, das für Ressourcen zulässig ist. |
 | freshOrStale | TimeSpan | Eine Zeitspanne. |
 
 ## Siehe auch
@@ -89,7 +89,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 ## HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeControl, TimeSpan, TimeSpan, DateTime) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeControl cacheAgeControl, TimeSpan maxAge, TimeSpan freshOrStale, DateTime cacheSyncDate)
@@ -98,10 +98,10 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cacheAgeControl | HttpCacheAgeControl | Steuert das Caching-Verhalten für Ressourcen. |
-| maxAge | TimeSpan | Das max age, das für Ressourcen zulässig ist. |
+| cacheAgeControl | HttpCacheAgeControl | Steuert das Caching‑Verhalten für Ressourcen. |
+| maxAge | TimeSpan | Das maximale Alter, das für Ressourcen zulässig ist. |
 | freshOrStale | TimeSpan | Eine Zeitspanne. |
-| cacheSyncDate | DateTime | Die Zeit, zu der im Cache gespeicherte Ressourcen neu validiert werden müssen. |
+| cacheSyncDate | DateTime | Die Zeit, zu der Ressourcen, die im Cache gespeichert sind, erneut validiert werden müssen. |
 
 ## Siehe auch
 
@@ -114,7 +114,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 ## HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCacheLevel) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCacheLevel level)

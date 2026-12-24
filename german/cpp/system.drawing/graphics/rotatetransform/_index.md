@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::RotateTransform Methode"
+title: "System::Drawing::Graphics::RotateTransform-Methode"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::RotateTransform Methode. Wendet die angegebene Drehung auf die Welttransformationsmatrix des aktuellen Graphics-Objekts in der angegebenen Reihenfolge in C++ an."
+description: "System::Drawing::Graphics::RotateTransform-Methode. Wendet die angegebene Rotation auf die Welttransformationsmatrix des aktuellen Graphics-Objekts in der angegebenen Reihenfolge in C++ an."
 type: docs
 weight: 7100
 url: /de/cpp/system.drawing/graphics/rotatetransform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/rotatetransform/
 ## Graphics::RotateTransform method
 
 
-Wendet die angegebene Drehung auf die Welttransformationsmatrix des aktuellen [Graphics](../) Objekts in der angegebenen Reihenfolge an.
+Wendet die angegebene Rotation auf die Welttransformationsmatrix des aktuellen [Graphics](../)-Objekts in der angegebenen Reihenfolge an.
 
 ```cpp
 void System::Drawing::Graphics::RotateTransform(float angle, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)

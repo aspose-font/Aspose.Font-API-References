@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::ToUpper-Methode"
+title: "System::Globalization::TextInfo::ToUpper Methode"
 linktitle: "ToUpper"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::ToUpper-Methode. Konvertiert ein Zeichen in Großbuchstaben in C++."
+description: "System::Globalization::TextInfo::ToUpper Methode. Konvertiert ein Zeichen in Großbuchstaben in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.globalization/textinfo/toupper/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/textinfo/toupper/
 ## TextInfo::ToUpper(char_t) const method
 
 
-Konvertiert ein Zeichen in Großbuchstaben.
+Konvertiert Zeichen in Großbuchstaben.
 
 ```cpp
 virtual char_t System::Globalization::TextInfo::ToUpper(char_t c) const
@@ -19,7 +19,7 @@ virtual char_t System::Globalization::TextInfo::ToUpper(char_t c) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| c | char_t | Zu konvertierendes Zeichen. |
+| c | char_t | Zeichen zum Konvertieren. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Konvertiertes Zeichen.
 ## TextInfo::ToUpper(String) const method
 
 
-Konvertiert eine Zeichenkette in Großbuchstaben.
+Konvertiert Zeichenkette in Großbuchstaben.
 
 ```cpp
 virtual String System::Globalization::TextInfo::ToUpper(String str) const
@@ -46,7 +46,7 @@ virtual String System::Globalization::TextInfo::ToUpper(String str) const
 
 ### ReturnValue
 
-Konvertierter String.
+Konvertierte Zeichenkette.
 
 ## Siehe auch
 

@@ -24,12 +24,12 @@ template<class T>class Comparer : public System::Collections::Generic::IComparer
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [get_Default](./get_default/)() | Gibt einen Standard‑Sortierreihenfolge‑Comparer für den durch das generische Argument angegebenen Typ zurück. |
+| static [get_Default](./get_default/)() | Gibt einen Standard‑Sortierreihenfolge‑Comparer für den durch das generische Argument angegebene Typ zurück. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [BaseType](./basetype/) | Implementierte Schnittstelle. |
+| [BaseType](./basetype/) | Implementiertes Interface. |
 | [ThisType](./thistype/) | Aktueller Typ. |
 
 ## Siehe auch

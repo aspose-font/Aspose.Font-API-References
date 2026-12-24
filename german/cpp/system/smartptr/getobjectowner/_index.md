@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::GetObjectOwner Methode"
+title: "System::SmartPtr::GetObjectOwner method"
 linktitle: "GetObjectOwner"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::GetObjectOwner Methode. Gibt das referenzierte Objekt in C++ zurück."
+description: "System::SmartPtr::GetObjectOwner method. Gibt das referenzierte Objekt in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system/smartptr/getobjectowner/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/getobjectowner/
 ## SmartPtr::GetObjectOwner method
 
 
-Gibt das referenzierte Objekt zurück.
+Liefert das referenzierte Objekt.
 
 ```cpp
 Object * System::SmartPtr<T>::GetObjectOwner() const
@@ -19,7 +19,7 @@ Object * System::SmartPtr<T>::GetObjectOwner() const
 
 ### ReturnValue
 
-Gibt einen rohen Zeiger auf das referenzierte Objekt oder nullptr zurück.
+Rückgabe des rohen Zeigers auf das referenzierte Objekt oder nullptr.
 
 ## Siehe auch
 

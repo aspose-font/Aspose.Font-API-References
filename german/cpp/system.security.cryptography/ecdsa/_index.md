@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsa Klasse"
 linktitle: "ECDsa"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::ECDsa Klasse. Basisklasse für Implementierungen des ECDsa-Algorithmus. Objekte dieser Klasse dürfen nur mit der System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::ECDsa Klasse. Basisklasse für Implementierungen des ECDsa-Algorithmus. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1300
 url: /de/cpp/system.security.cryptography/ecdsa/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/ecdsa/
 ## ECDsa class
 
 
-Basisklasse für Implementierungen des [ECDsa](./) Algorithmus. Objekte dieser Klasse dürfen nur mit der [System::MakeObject()](../../system/makeobject/) Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Basisklasse für Implementierungen des [ECDsa](./)-Algorithmus. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class ECDsa : public System::Security::Cryptography::AsymmetricAlgorithm
@@ -28,10 +28,10 @@ class ECDsa : public System::Security::Cryptography::AsymmetricAlgorithm
 | virtual [ExportParameters](./exportparameters/)(bool) | Exportiert benannte oder explizite Parameter. |
 | virtual [GenerateKey](./generatekey/)(const ECCurve\&) | Erzeugt ein neues öffentliches/privates Schlüsselpaar für die angegebene Kurve. |
 | [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | RTTI-Informationen. |
-| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Ruft den zu verwendenden Signaturalgorithmus ab. |
+| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Liefert den zu verwendenden Signatur‑Algorithmus. |
 | virtual [ImportParameters](./importparameters/)(const ECParameters\&) | Importiert alle Parameter aus der Datenstruktur. |
-| virtual [SignData](./signdata/)(const ByteArrayPtr\&, const HashAlgorithmName\&) | Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis. |
-| virtual [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) | Berechnet den Hashwert des angegebenen Datenarrays mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis. |
+| virtual [SignData](./signdata/)(const ByteArrayPtr\&, const HashAlgorithmName\&) | Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und signiert das Ergebnis. |
+| virtual [SignData](./signdata/)(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) | Berechnet den Hashwert des angegebenen Datenarrays mithilfe des angegebenen Hash-Algorithmus und signiert das Ergebnis. |
 | virtual [SignData](./signdata/)(const StreamPtr\&, const HashAlgorithmName\&) | Berechnet den Hashwert des angegebenen Binärstroms mit dem angegebenen Hash-Algorithmus und signiert das Ergebnis. |
 | virtual [SignHash](./signhash/)(const ByteArrayPtr\&) | Berechnet die Signatur des angegebenen Eingabewerts. |
 | [VerifyData](./verifydata/)(const ByteArrayPtr\&, const ByteArrayPtr\&, const HashAlgorithmName\&) | Überprüft, ob die Signatur der angegebenen Daten gültig ist. |

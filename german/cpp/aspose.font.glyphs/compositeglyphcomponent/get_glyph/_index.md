@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph Methode"
 linktitle: "get_Glyph"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph Methode. Gibt das Komponenten-Glyph in C++ zurück."
+description: "Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph Methode. Gibt das Komponenten‑Glyph in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.glyphs/compositeglyphcomponent/get_glyph/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/compositeglyphcomponent/get_glyph/
 ## CompositeGlyphComponent::get_Glyph method
 
 
-Liefert das Komponenten‑Glyph.
+Liest das Komponenten-Glyph aus.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Glyphs::Glyph> Aspose::Font::Glyphs::CompositeGlyphComponent::get_Glyph() const

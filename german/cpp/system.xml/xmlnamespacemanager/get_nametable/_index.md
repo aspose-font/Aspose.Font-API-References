@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::get_NameTable Methode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamespaceManager::get_NameTable Methode. Gibt das XmlNameTable zurück, das mit diesem Objekt in C++ verknüpft ist."
+description: "System::Xml::XmlNamespaceManager::get_NameTable Methode. Gibt die XmlNameTable zurück, die mit diesem Objekt in C++ verknüpft ist."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/xmlnamespacemanager/get_nametable/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamespacemanager/get_nametable/
 ## XmlNamespaceManager::get_NameTable method
 
 
-Gibt das [XmlNameTable](../../xmlnametable/) zurück, das mit diesem Objekt verknüpft ist.
+Gibt die [XmlNameTable](../../xmlnametable/) zurück, die mit diesem Objekt verknüpft ist.
 
 ```cpp
 virtual SharedPtr<XmlNameTable> System::Xml::XmlNamespaceManager::get_NameTable()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlNamespaceManager::get_NameTable(
 
 ### ReturnValue
 
-Das [XmlNameTable](../../xmlnametable/) wird von diesem Objekt verwendet.
+Die von diesem Objekt verwendete [XmlNameTable](../../xmlnametable/).
 
 ## Siehe auch
 

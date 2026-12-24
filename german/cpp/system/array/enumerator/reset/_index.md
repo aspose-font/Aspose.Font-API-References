@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::Reset Methode"
-linktitle: "Zurücksetzen"
+title: "System::Array::Enumerator::Enumerator Konstruktor. Erstellt ein neues Enumerator‑Objekt, das das angegebene Array in C++ repräsentiert."
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Enumerator::Reset Methode. Setzt den Index des aktuellen Elements'' in C++ zurück."
+description: "Erstellt ein neues [Enumerator](../)‑Objekt, das das angegebene Array darstellt."
 type: docs
 weight: 500
 url: /de/cpp/system/array/enumerator/reset/

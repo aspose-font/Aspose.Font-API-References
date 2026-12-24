@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortKey::ToString Methode"
+title: "System::Globalization::SortKey::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::SortKey::ToString Methode. Konvertiert das aktuelle Objekt in seine Stringdarstellung in C++."
+description: "System::Globalization::SortKey::ToString-Methode. Konvertiert das aktuelle Objekt in seine Zeichenkettenrepräsentation in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.globalization/sortkey/tostring/
@@ -19,7 +19,7 @@ String System::Globalization::SortKey::ToString() const override
 
 ### ReturnValue
 
-Ein String, der das aktuelle [SortKey](../)-Objekt darstellt.
+Eine Zeichenkette, die das aktuelle [SortKey](../)-Objekt darstellt.
 
 ## Siehe auch
 

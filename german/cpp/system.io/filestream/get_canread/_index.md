@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::get_CanRead-Methode"
+title: "System::IO::FileStream::get_CanRead Methode"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileStream::get_CanRead-Methode. Bestimmt, ob der Stream in C++ lesbar ist."
+description: "System::IO::FileStream::get_CanRead Methode. Bestimmt, ob der Stream in C++ lesbar ist."
 type: docs
 weight: 600
 url: /de/cpp/system.io/filestream/get_canread/
@@ -19,7 +19,7 @@ bool System::IO::FileStream::get_CanRead() const override
 
 ### ReturnValue
 
-Wahr, wenn der Stream lesbar ist; andernfalls – falsch.
+True, wenn der Stream lesbar ist; andernfalls - false.
 
 ## Siehe auch
 

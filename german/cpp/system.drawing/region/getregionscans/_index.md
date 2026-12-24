@@ -2,7 +2,7 @@
 title: "System::Drawing::Region::GetRegionScans Methode"
 linktitle: "GetRegionScans"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::GetRegionScans Methode. Gibt ein Array von RectangleF-Strukturen zurück, die diese Region annähern, nachdem die angegebene Matrix-Transformation in C++ angewendet wurde."
+description: "System::Drawing::Region::GetRegionScans Methode. Gibt ein Array von RectangleF-Strukturen zurück, das diese Region annähert, nachdem die angegebene Matrixtransformation in C++ angewendet wurde."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing/region/getregionscans/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/getregionscans/
 ## Region::GetRegionScans method
 
 
-Gibt ein Array von [RectangleF](../../rectanglef/) Strukturen zurück, die dieses [Region](../) annähern, nachdem die angegebene Matrix-Transformation angewendet wurde.
+Gibt ein Array von [RectangleF](../../rectanglef/)-Strukturen zurück, das diese [Region](../) annähert, nachdem die angegebene Matrixtransformation angewendet wurde.
 
 ```cpp
 ArrayPtr<RectangleF> System::Drawing::Region::GetRegionScans(const SharedPtr<Drawing2D::Matrix> &matrix) const

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::SortKey::Compare Methode"
+title: "System::Globalization::SortKey::Compare-Methode"
 linktitle: "Compare"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::SortKey::Compare Methode. Vergleicht zwei SortKey-Objekte in C++."
+description: "System::Globalization::SortKey::Compare-Methode. Vergleicht zwei SortKey-Objekte in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/sortkey/compare/

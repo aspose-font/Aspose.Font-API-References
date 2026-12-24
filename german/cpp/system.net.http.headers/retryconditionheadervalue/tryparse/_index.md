@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/retryconditionheadervalue/tryparse/
 ## RetryConditionHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [RetryConditionHeaderValue](../) Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [RetryConditionHeaderValue](../)-Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::RetryConditionHeaderValue::TryParse(String input, System::SharedPtr<RetryConditionHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::RetryConditionHeaderValue::TryParse(Stri
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RetryConditionHeaderValue](../)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

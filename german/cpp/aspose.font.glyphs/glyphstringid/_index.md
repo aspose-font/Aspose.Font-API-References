@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyphstringid/
 ## GlyphStringId class
 
 
-Stellt die String‑Glyph‑ID dar.
+Stellt eine String‑Glyph‑ID dar.
 
 ```cpp
 class GlyphStringId : public Aspose::Font::Glyphs::GlyphId
@@ -22,13 +22,13 @@ class GlyphStringId : public Aspose::Font::Glyphs::GlyphId
 | --- | --- |
 | [CompareTo](./compareto/)(System::SharedPtr\<GlyphId\>) override |  |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Gibt true zurück, wenn die String-IDs gleich sind. |
-| static [get_NotDefId](./get_notdefid/)() | Liefert nicht den Standardwert. |
+| static [get_NotDefId](./get_notdefid/)() | Liefert keinen Standardwert. |
 | [get_Value](./get_value/)() const | Liefert den String-Wert. |
 | [GetHashCode](./gethashcode/)() const override | Implementierung von GetHashCode. |
-| [GlyphStringId](./glyphstringid/)(System::String) | Initialisiert ein neues [GlyphStringId](./)-Objekt. |
-| [set_Value](./set_value/)(System::String) | Setzt den String-Wert. |
+| [GlyphStringId](./glyphstringid/)(const System::String\&) | Initialisiert ein neues [GlyphStringId](./)-Objekt. |
+| [set_Value](./set_value/)(const System::String\&) | Setzt den Zeichenkettenwert. |
 | [ToGlyphStringId](./toglyphstringid/)() override | Wandelt [GlyphId](../glyphid/) in [GlyphStringId](./) um. |
-| [ToString](./tostring/)() const override | Gibt den String-Wert der Glyph-ID zurück. |
+| [ToString](./tostring/)() const override | Gibt den Zeichenkettenwert der Glyphen-ID zurück. |
 ## Siehe auch
 
 * Class [GlyphId](../glyphid/)

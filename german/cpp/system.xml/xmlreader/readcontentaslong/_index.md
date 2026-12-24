@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsLong-Methode"
+title: "System::Xml::XmlReader::ReadContentAsLong Methode"
 linktitle: "ReadContentAsLong"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReader::ReadContentAsLong-Methode. Liest den Textinhalt an der aktuellen Position als 64‑Bit‑Vorzeichen‑Integer in C++."
+description: "System::Xml::XmlReader::ReadContentAsLong Methode. Liest den Textinhalt an der aktuellen Position als 64-Bit-vorzeichenbehaftete Ganzzahl in C++."
 type: docs
 weight: 4900
 url: /de/cpp/system.xml/xmlreader/readcontentaslong/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/readcontentaslong/
 ## XmlReader::ReadContentAsLong method
 
 
-Liest den Textinhalt an der aktuellen Position als 64‑Bit‑vorzeichenbehaftete Ganzzahl.
+Liest den Textinhalt an der aktuellen Position als einen 64‑Bit vorzeichenbehafteten Integer.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadContentAsLong()
@@ -19,7 +19,7 @@ virtual int64_t System::Xml::XmlReader::ReadContentAsLong()
 
 ### ReturnValue
 
-Der Textinhalt als 64‑Bit‑Vorzeichen‑Integer.
+Der Textinhalt als 64-Bit-vorzeichenbehaftete Ganzzahl.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteSurrogateCharEntity Methode"
 linktitle: "WriteSurrogateCharEntity"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextWriter::WriteSurrogateCharEntity Methode. Erzeugt und schreibt die Surrogat‑Zeichen‑Entität für das Surrogat‑Zeichenpaar in C++."
+description: "System::Xml::XmlTextWriter::WriteSurrogateCharEntity Methode. Erzeugt und schreibt die Surrogatzeichen-Entität für das Surrogatzeichenpaar in C++."
 type: docs
 weight: 4000
 url: /de/cpp/system.xml/xmltextwriter/writesurrogatecharentity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writesurrogatecharentity/
 ## XmlTextWriter::WriteSurrogateCharEntity method
 
 
-Erzeugt und schreibt die Surrogat-Zeichenentität für das Surrogat-Zeichenpaar.
+Erzeugt und schreibt die Surrogat‑Zeichen-Entität für das Surrogat‑Zeichenpaar.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteSurrogateCharEntity(char16_t lowChar, char16_t highChar) override

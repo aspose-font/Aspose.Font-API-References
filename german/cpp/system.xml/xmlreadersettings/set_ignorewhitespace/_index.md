@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_ignorewhitespace/
 ## XmlReaderSettings::set_IgnoreWhitespace method
 
 
-Setzt einen Wert, der angibt, ob unbedeutende Leerzeichen ignoriert werden sollen.
+Legt einen Wert fest, der angibt, ob unbedeutende Leerzeichen ignoriert werden sollen.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_IgnoreWhitespace(bool value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::RegisterPrefix-Methode"
+title: "System::Net::WebRequest::RegisterPrefix Methode"
 linktitle: "RegisterPrefix"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::RegisterPrefix-Methode. Registriert den WebRequest-Nachfolger für die angegebene URI in C++."
+description: "System::Net::WebRequest::RegisterPrefix Methode. Registriert den WebRequest-Abkömmling für die angegebene URI in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net/webrequest/registerprefix/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/registerprefix/
 ## WebRequest::RegisterPrefix method
 
 
-Registriert den [WebRequest](../)-Nachfolger für die angegebene URI.
+Registriert den [WebRequest](../)-Abkömmling für die angegebene URI.
 
 ```cpp
 static bool System::Net::WebRequest::RegisterPrefix(String prefix, System::SharedPtr<IWebRequestCreate> creator)
@@ -24,7 +24,7 @@ static bool System::Net::WebRequest::RegisterPrefix(String prefix, System::Share
 
 ### ReturnValue
 
-Wahr, wenn der [WebRequest](../)-Nachfolger erfolgreich für die angegebene URI registriert wurde, andernfalls falsch.
+Wahr, wenn der [WebRequest](../)-Abkömmling erfolgreich für die angegebene URI registriert wurde, andernfalls falsch.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::EqualsExact Methode"
+title: "System::DateTimeOffset::EqualsExact-Methode"
 linktitle: "EqualsExact"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::EqualsExact Methode. Prüft, ob zwei DateTimeOffset‑Objekte denselben Zeitpunkt darstellen und denselben Offset haben in C++."
+description: "System::DateTimeOffset::EqualsExact-Methode. Prüft, ob zwei DateTimeOffset-Objekte denselben Zeitpunkt darstellen und denselben Offset haben in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system/datetimeoffset/equalsexact/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/equalsexact/
 ## DateTimeOffset::EqualsExact(const DateTimeOffset\&) const method
 
 
-Prüft, ob zwei [DateTimeOffset](../)‑Objekte denselben Zeitpunkt darstellen und denselben Offset haben.
+Prüft, ob zwei [DateTimeOffset](../)-Objekte denselben Zeitpunkt darstellen und denselben Offset haben.
 
 ```cpp
 bool System::DateTimeOffset::EqualsExact(const DateTimeOffset &other) const
@@ -28,13 +28,12 @@ true, wenn das aktuelle Objekt exakt gleich **other** ist, sonst - false.
 ## Siehe auch
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::EqualsExact(const SharedPtr\<Object\>\&) const method
 
 
-Prüft, ob zwei [DateTimeOffset](../)‑Objekte denselben Zeitpunkt darstellen und denselben Offset haben.
+Prüft, ob zwei [DateTimeOffset](../)-Objekte denselben Zeitpunkt darstellen und denselben Offset haben.
 
 ```cpp
 bool System::DateTimeOffset::EqualsExact(const SharedPtr<Object> &obj) const

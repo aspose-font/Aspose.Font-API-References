@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeHeaderValue::get_Unit Methode"
 linktitle: "get_Unit"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::get_Unit Methode. RTTI‑Informationen in C++."
+description: "System::Net::Http::Headers::RangeHeaderValue::get_Unit Methode. RTTI-Informationen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/rangeheadervalue/get_unit/
@@ -23,7 +23,7 @@ Die Einheit.
 ## Hinweise
 
 
-Liefert eine Einheit.
+Ruft eine Einheit ab.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

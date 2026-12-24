@@ -1,8 +1,8 @@
 ---
 title: "System::Guid::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Guid::Equals Methode. Bestimmt, ob die von dem aktuellen und dem angegebenen Objekt dargestellten GUIDs in C++ gleich sind."
+description: "System::Guid::Equals Methode. Bestimmt, ob die vom aktuellen und vom angegebenen Objekt dargestellten GUIDs in C++ gleich sind."
 type: docs
 weight: 400
 url: /de/cpp/system/guid/equals/
@@ -10,7 +10,7 @@ url: /de/cpp/system/guid/equals/
 ## Guid::Equals method
 
 
-Bestimmt, ob die von dem aktuellen und dem angegebenen Objekt dargestellten GUIDs gleich sind.
+Bestimmt, ob die vom aktuellen und angegebenen Objekt dargestellten GUIDs gleich sind.
 
 ```cpp
 bool System::Guid::Equals(const Guid &g) const
@@ -27,7 +27,6 @@ Wahr, wenn die von dem aktuellen und dem angegebenen Objekt dargestellten GUIDs 
 
 ## Siehe auch
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

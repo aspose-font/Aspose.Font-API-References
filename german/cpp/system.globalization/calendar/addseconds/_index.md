@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddSeconds-Methode"
+title: "System::Globalization::Calendar::AddSeconds Methode"
 linktitle: "AddSeconds"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar::AddSeconds-Methode. Fügt Sekunden zu einem Zeitpunkt hinzu in C++."
+description: "System::Globalization::Calendar::AddSeconds Methode. Fügt Sekunden zu einem Zeitpunkt in C++ hinzu."
 type: docs
 weight: 700
 url: /de/cpp/system.globalization/calendar/addseconds/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/addseconds/
 ## Calendar::AddSeconds method
 
 
-Fügt dem Zeitpunkt Sekunden hinzu.
+Fügt Sekunden zum Zeitpunkt hinzu.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddSeconds(DateTime time, int seconds) const

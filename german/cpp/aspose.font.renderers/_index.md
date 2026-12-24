@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::Renderers Namespace"
+title: "Aspose::Font::Renderers Namensraum"
 linktitle: "Aspose::Font::Renderers"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie den Aspose::Font::Renderers Namespace in C++."
+description: "So verwenden Sie den Aspose::Font::Renderers Namensraum in C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /de/cpp/aspose.font.renderers/
 ---
 
@@ -14,7 +14,7 @@ url: /de/cpp/aspose.font.renderers/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [GlyphOutlineRenderer](./glyphoutlinerenderer/) | Stellt einen Glyph-Umriss-Renderer dar. |
-| [GlyphRendererBase](./glyphrendererbase/) | Stellt die Basisklasse für Glyph-Renderer dar. |
+| [GlyphOutlineRenderer](./glyphoutlinerenderer/) | Stellt den Glyphen-Umriss-Renderer dar. |
+| [GlyphRendererBase](./glyphrendererbase/) | Stellt die Basisklasse für Glyphen-Renderer dar. |
 | [IGlyphRenderer](./iglyphrenderer/) | Schnittstelle zum Rendern von Glyphen. |
 | [RenderingUtils](./renderingutils/) | Bietet Hilfsmethoden für das Rendern. |

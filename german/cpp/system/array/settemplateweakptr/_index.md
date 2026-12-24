@@ -4,7 +4,7 @@ linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font für C++"
 description: "System::Array::SetTemplateWeakPtr Methode. Lässt das Array gespeicherte Zeiger als schwach behandeln (falls zutreffend) in C++."
 type: docs
-weight: 4000
+weight: 4100
 url: /de/cpp/system/array/settemplateweakptr/
 ---
 ## Array::SetTemplateWeakPtr method

@@ -10,7 +10,7 @@ url: /de/cpp/system.text/icuencoding/getpreamble/
 ## ICUEncoding::GetPreamble method
 
 
-Gibt eine Byte‑Sequenz zurück, die die Codierung bezeichnet (z. b. BOM).
+Gibt eine Bytefolge zurück, die die Kodierung bezeichnet (z. B. BOM).
 
 ```cpp
 ArrayPtr<uint8_t> System::Text::ICUEncoding::GetPreamble() override
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Text::ICUEncoding::GetPreamble() override
 
 ### ReturnValue
 
-Byte‑Sequenz‑Präambel.
+Byte‑Sequenz Präambel.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IEnumerablePtr Typedef"
+title: "System::Collections::Generic::ISet::IEnumerablePtr-Typedef"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ISet::IEnumerablePtr Typedef. RTTI-Informationen in C++."
+description: "System::Collections::Generic::ISet::IEnumerablePtr-Typedef. RTTI-Informationen in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.collections.generic/iset/ienumerableptr/
@@ -19,7 +19,7 @@ typedef SharedPtr<IEnumerable<T> > System::Collections::Generic::ISet< T >::IEnu
 ## Hinweise
 
 
-Aufzählungstyp zum Vergleichen des Inhalts des aktuellen Sets mit.
+Aufzählungstyp, um den Inhalt der aktuellen Menge zu vergleichen.
 ## Siehe auch
 
 * Class [ISet](../)

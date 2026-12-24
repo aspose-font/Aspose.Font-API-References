@@ -1,8 +1,8 @@
 ---
-title: "System::ArraySegment::ArraySegment‑Konstruktor"
+title: "System::ArraySegment::ArraySegment Konstruktor"
 linktitle: "ArraySegment"
 second_title: "Aspose.Font für C++"
-description: "Wie man den ArraySegment‑Konstruktor der System::ArraySegment‑Klasse in C++ verwendet."
+description: "Wie man den ArraySegment‑Konstruktor der Klasse System::ArraySegment in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system/arraysegment/arraysegment/

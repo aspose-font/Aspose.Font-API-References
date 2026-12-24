@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Move-Methode"
-linktitle: "Verschieben"
+title: "System::IO::File::Move Methode"
+linktitle: "Move"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::Move-Methode. Verschiebt die angegebene Datei an den neuen Speicherort in C++."
+description: "System::IO::File::Move Methode. Verschiebt die angegebene Datei an den neuen Speicherort in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.io/file/move/
@@ -19,8 +19,8 @@ static void System::IO::File::Move(const String &sourceFileName, const String &d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sourceFileName | const String\& | Eine Datei zum Verschieben |
-| destFileName | const String\& | Der neue Speicherort einer Datei, auf die **sourceFileName** verweist |
+| sourceFileName | const String\& | Eine zu verschiebende Datei |
+| destFileName | const String\& | Der neue Speicherort einer Datei, die durch **sourceFileName** referenziert wird |
 
 ## Siehe auch
 

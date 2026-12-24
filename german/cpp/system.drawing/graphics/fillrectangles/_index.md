@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::FillRectangles Methode"
 linktitle: "FillRectangles"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::FillRectangles Methode. Füllt eine Reihe von Rechtecken mit dem angegebenen Pinsel in C++."
+description: "System::Drawing::Graphics::FillRectangles-Methode. Füllt eine Reihe von Rechtecken mit dem angegebenen Pinsel in C++."
 type: docs
 weight: 3800
 url: /de/cpp/system.drawing/graphics/fillrectangles/
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein Pinsel, der beim Füllen der Rechtecke verwendet wird |
-| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) von Rechtecken zum Zeichnen |
+| Pinsel | const SharedPtr\<Brush\>\& | Ein Pinsel, der beim Füllen der Rechtecke verwendet wird |
+| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) von zu zeichnenden Rechtecken |
 
 ## Siehe auch
 
@@ -43,8 +43,8 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Ein Pinsel, der beim Füllen der Rechtecke verwendet wird |
-| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) von Rechtecken zum Zeichnen |
+| Pinsel | const SharedPtr\<Brush\>\& | Ein Pinsel, der beim Füllen der Rechtecke verwendet wird |
+| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) von zu zeichnenden Rechtecken |
 
 ## Siehe auch
 

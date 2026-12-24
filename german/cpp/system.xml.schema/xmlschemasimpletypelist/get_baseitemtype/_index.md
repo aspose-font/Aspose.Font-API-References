@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType-Methode"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType Methode"
 linktitle: "get_BaseItemType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType-Methode. Gibt das XmlSchemaSimpleType zurück, das den Typ des simpleType-Elements basierend auf den Werten von XmlSchemaSimpleTypeList::get_ItemType und XmlSchemaSimpleTypeList::get_ItemTypeName des einfachen Typs in C++ darstellt."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_BaseItemType Methode. Gibt das XmlSchemaSimpleType zurück, das den Typ des simpleType-Elements basierend auf den Werten von XmlSchemaSimpleTypeList::get_ItemType und XmlSchemaSimpleTypeList::get_ItemTypeName des einfachen Typs in C++ darstellt."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemasimpletypelist/get_baseitemtype/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeList::get
 
 ### ReturnValue
 
-Das [XmlSchemaSimpleType](../../xmlschemasimpletype/), das den Typ des **simpleType**-Elements darstellt.
+Das [XmlSchemaSimpleType](../../xmlschemasimpletype/) das den Typ des **simpleType**-Elements darstellt.
 
 ## Siehe auch
 

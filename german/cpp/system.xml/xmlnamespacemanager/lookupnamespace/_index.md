@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::LookupNamespace Methode"
+title: "System::Xml::XmlNamespaceManager::LookupNamespace-Methode"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamespaceManager::LookupNamespace-Methode. Gibt die Namespace-URI für das angegebene Präfix in C++ zurück."
+description: "System::Xml::XmlNamespaceManager::LookupNamespace-Methode. Gibt die Namespace‑URI für das angegebene Präfix in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.xml/xmlnamespacemanager/lookupnamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamespacemanager/lookupnamespace/
 ## XmlNamespaceManager::LookupNamespace method
 
 
-Gibt die Namespace‑URI für das angegebene Präfix zurück.
+Gibt die Namensraum-URI für das angegebene Präfix zurück.
 
 ```cpp
 String System::Xml::XmlNamespaceManager::LookupNamespace(const String &prefix) override
@@ -19,11 +19,11 @@ String System::Xml::XmlNamespaceManager::LookupNamespace(const String &prefix) o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| prefix | const String\& | Das Präfix, dessen Namespace-URI Sie auflösen möchten. Um den Standard‑Namespace zu verwenden, übergeben Sie [String::Empty](../../../system/string/empty/). |
+| prefix | const String\& | Das Präfix, dessen Namespace‑URI Sie auflösen möchten. Um den Standard‑Namespace zu erhalten, übergeben Sie [String::Empty](../../../system/string/empty/). |
 
 ### ReturnValue
 
-Die Namespace-URI für **prefix** oder **nullptr**, falls kein zugeordneter Namespace vorhanden ist. Der zurückgegebene String ist atomisiert. Weitere Informationen zu atomisierten Strings finden Sie in der Klasse [XmlNameTable](../../xmlnametable/).
+Die Namespace‑URI für **prefix** oder **nullptr**, wenn kein zugeordneter Namespace vorhanden ist. Der zurückgegebene String ist atomisiert. Weitere Informationen zu atomisierten Strings finden Sie in der Klasse [XmlNameTable](../../xmlnametable/).
 
 ## Siehe auch
 

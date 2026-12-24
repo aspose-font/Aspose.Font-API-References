@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pointf/get_x/
 ## PointF::get_X method
 
 
-Gibt den vom aktuellen Objekt dargestellten X‑Koordinatenwert zurück.
+Gibt den Wert der X‑Koordinate zurück, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 float System::Drawing::PointF::get_X() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderexceptionfallbackbuffer/fallback/
 ## EncoderExceptionFallbackBuffer::Fallback(char_t, int) method
 
 
-Behandelt Kodierungsfehler.
+Behandelt Codierungsfehler.
 
 ```cpp
 virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charUnknown, int index) override
@@ -20,11 +20,11 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | charUnknown | char_t | Unbekannte Zeichen; ignoriert. |
-| Index | int | Unbekannter Zeichenversatz; ignoriert. |
+| Index | int | Unbekannter Zeichen-Offset; ignoriert. |
 
 ### ReturnValue
 
-Gibt nie tatsächlich zurück, wirft stattdessen eine Ausnahme.
+Gibt nie tatsächlich zurück, wirft stattdessen.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Gibt nie tatsächlich zurück, wirft stattdessen eine Ausnahme.
 ## EncoderExceptionFallbackBuffer::Fallback(char_t, char_t, int) method
 
 
-Behandelt Kodierungsfehler.
+Behandelt Codierungsfehler.
 
 ```cpp
 virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charUnknownHigh, char_t charUnknownLow, int index) override
@@ -45,11 +45,11 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 | --- | --- | --- |
 | charUnknownHigh | char_t | Hoher Teil des Surrogatpaars, das den Fehler ausgelöst hat. |
 | charUnknownLow | char_t | Niedriger Teil des Surrogatpaars, das den Fehler ausgelöst hat. |
-| Index | int | Unbekannter Zeichenversatz; ignoriert. |
+| Index | int | Unbekannter Zeichenoffset; ignoriert. |
 
 ### ReturnValue
 
-Gibt nie tatsächlich zurück, wirft stattdessen eine Ausnahme.
+Gibt nie tatsächlich zurück, wirft stattdessen.
 
 ## Siehe auch
 

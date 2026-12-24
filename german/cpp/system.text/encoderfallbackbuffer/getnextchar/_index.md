@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderfallbackbuffer/getnextchar/
 ## EncoderFallbackBuffer::GetNextChar method
 
 
-Extrahiert das nächste Zeichen im Fallback-Puffer.
+Extrahiert das nächste Zeichen im Fallback‑Puffer.
 
 ```cpp
 virtual char_t System::Text::EncoderFallbackBuffer::GetNextChar()=0

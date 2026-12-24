@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::VolumeSeparatorChar Feld"
+title: "System::IO::Path::VolumeSeparatorChar-Feld"
 linktitle: "VolumeSeparatorChar"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::VolumeSeparatorChar Feld. Ein Laufwerks-Trennzeichen in C++."
+description: "System::IO::Path::VolumeSeparatorChar-Feld. Ein Laufwerks‑Trennzeichen in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.io/path/volumeseparatorchar/

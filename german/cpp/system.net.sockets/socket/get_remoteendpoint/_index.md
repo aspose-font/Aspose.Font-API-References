@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_RemoteEndPoint Methode"
+title: "System::Net::Sockets::Socket::get_RemoteEndPoint method"
 linktitle: "get_RemoteEndPoint"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_RemoteEndPoint Methode. Gibt den Remote-Endpunkt in C++ zurück."
+description: "System::Net::Sockets::Socket::get_RemoteEndPoint method. Gibt den Remote-Endpunkt in C++ zurück."
 type: docs
 weight: 3300
 url: /de/cpp/system.net.sockets/socket/get_remoteendpoint/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/get_remoteendpoint/
 ## Socket::get_RemoteEndPoint method
 
 
-Gibt den entfernten Endpunkt zurück.
+Gibt den Remote-Endpunkt zurück.
 
 ```cpp
 System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_RemoteEndPoint()

@@ -19,7 +19,7 @@ System::Xml::ReadState System::Xml::XmlValidatingReader::get_ReadState() overrid
 
 ### ReturnValue
 
-Einer der [ReadState](../../readstate/)-Werte.
+Einer der [ReadState](../../readstate/) Werte.
 
 ## Siehe auch
 

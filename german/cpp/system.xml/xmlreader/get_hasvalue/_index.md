@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Xml::XmlReader::get_HasValue"
+title: "System::Xml::XmlReader::get_HasValue Methode"
 linktitle: "get_HasValue"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Xml::XmlReader::get_HasValue. Gibt, wenn sie in einer abgeleiteten Klasse überschrieben wird, einen Wert zurück, der angibt, ob der aktuelle Knoten in C++ einen XmlReader::get_Value-Wert haben kann."
+description: "System::Xml::XmlReader::get_HasValue Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie einen Wert zurück, der angibt, ob der aktuelle Knoten einen XmlReader::get_Value Wert in C++ haben kann."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml/xmlreader/get_hasvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/get_hasvalue/
 ## XmlReader::get_HasValue method
 
 
-Gibt, wenn sie in einer abgeleiteten Klasse überschrieben wird, einen Wert zurück, der angibt, ob der aktuelle Knoten einen [XmlReader::get_Value](../get_value/)-Wert haben kann.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, gibt sie einen Wert zurück, der angibt, ob der aktuelle Knoten einen [XmlReader::get_Value](../get_value/) Wert haben kann.
 
 ```cpp
 virtual bool System::Xml::XmlReader::get_HasValue()

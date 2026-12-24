@@ -2,7 +2,7 @@
 title: "System::Globalization::CalendarWeekRule enum"
 linktitle: "CalendarWeekRule"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::CalendarWeekRule enum. Wie man die erste Woche des Jahres in C++ bestimmt."
+description: "System::Globalization::CalendarWeekRule enum. Wie die erste Woche des Jahres in C++ bestimmt wird."
 type: docs
 weight: 3200
 url: /de/cpp/system.globalization/calendarweekrule/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_CloseInput-Methode"
+title: "System::Xml::XmlReaderSettings::set_CloseInput Methode"
 linktitle: "set_CloseInput"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::set_CloseInput-Methode. Legt einen Wert fest, der angibt, ob der zugrunde liegende Stream oder TextReader geschlossen werden soll, wenn der Reader in C++ geschlossen wird."
+description: "System::Xml::XmlReaderSettings::set_CloseInput Methode. Legt einen Wert fest, der angibt, ob der zugrunde liegende Stream oder TextReader geschlossen werden soll, wenn der Reader in C++ geschlossen wird."
 type: docs
 weight: 2200
 url: /de/cpp/system.xml/xmlreadersettings/set_closeinput/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_closeinput/
 ## XmlReaderSettings::set_CloseInput method
 
 
-Setzt einen Wert, der angibt, ob der zugrunde liegende Stream oder TextReader geschlossen werden soll, wenn der Reader geschlossen wird.
+Legt einen Wert fest, der angibt, ob der zugrunde liegende Stream oder TextReader geschlossen werden soll, wenn der Reader geschlossen wird.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_CloseInput(bool value)

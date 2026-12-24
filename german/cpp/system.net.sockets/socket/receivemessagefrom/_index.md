@@ -19,9 +19,9 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::ArrayPtr<uint8_
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::ArrayPtr\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags\& | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 | ipPacketInformation | IPPacketInformation\& | Der Ausgabeparameter, dem Informationen über das Paket zugewiesen werden. |
@@ -52,9 +52,9 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::Details::ArrayV
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::ArrayView\<uint8_t\> | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags\& | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 | ipPacketInformation | IPPacketInformation\& | Der Ausgabeparameter, dem Informationen über das Paket zugewiesen werden. |
@@ -84,9 +84,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
-| Offset | int32_t | Der Offset in Bytes im angegebenen Array. |
-| size | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
+| Puffer | System::Details::StackArray\<uint8_t, N\>\& | Das Byte-Array, in dem die empfangenen Daten zugewiesen werden. |
+| Versatz | int32_t | Der Versatz in Bytes im angegebenen Array. |
+| Größe | int32_t | Die Anzahl der zu empfangenden Bytes, die dem angegebenen Byte-Array ab dem Index 'offset' zugewiesen werden. |
 | socketFlags | SocketFlags\& | Das Empfangsverhalten. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Der entfernte Endpunkt. |
 | ipPacketInformation | IPPacketInformation\& | Der Ausgabeparameter, dem Informationen über das Paket zugewiesen werden. |

@@ -19,7 +19,7 @@ System::SharedPtr<System::Drawing::Graphics> System::Windows::Forms::Control::Cr
 ## Hinweise
 
 
-Erstellt Grafiken, die mit dem Steuerelement verknüpft sind.
+Erstellt Grafiken, die mit dem Steuerelement verbunden sind.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

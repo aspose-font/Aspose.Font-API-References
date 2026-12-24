@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::HttpOnlyAttributeName-Feld"
+title: "System::Net::Cookie::HttpOnlyAttributeName Feld"
 linktitle: "HttpOnlyAttributeName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::HttpOnlyAttributeName-Feld. Der Name des ''HttpOnly''-Attributs in C++."
+description: "System::Net::Cookie::HttpOnlyAttributeName Feld. Der Name des ''HttpOnly''-Attributs in C++."
 type: docs
 weight: 4900
 url: /de/cpp/system.net/cookie/httponlyattributename/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/httponlyattributename/
 ## HttpOnlyAttributeName field
 
 
-Der Name des Attributs 'HttpOnly'.
+Der Name des 'HttpOnly'-Attributs.
 
 ```cpp
 static const String System::Net::Cookie::HttpOnlyAttributeName

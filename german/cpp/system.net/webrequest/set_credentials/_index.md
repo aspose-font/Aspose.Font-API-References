@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/set_credentials/
 ## WebRequest::set_Credentials method
 
 
-Setzt Authentifizierungsinformationen, die mit der aktuellen Anforderung verknüpft sind.
+Legt Authentifizierungsinformationen fest, die mit der aktuellen Anforderung verknüpft sind.
 
 ```cpp
 virtual void System::Net::WebRequest::set_Credentials(System::SharedPtr<ICredentials> value)

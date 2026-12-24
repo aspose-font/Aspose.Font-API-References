@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::ConfigureAwait-Methode"
+title: "System::Threading::Tasks::ResultValueTask::ConfigureAwait Methode"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait-Methode. Konfiguriert einen Awaiter für diese Aufgabe in C++."
+description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait Methode. Konfiguriert einen Awaiter für diese Aufgabe in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.threading.tasks/resultvaluetask/configureawait/
@@ -19,11 +19,11 @@ Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T> System::Threadi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | true, um zu versuchen, die Fortsetzung zurück zum erfassten ursprünglichen Kontext zu marshallen; andernfalls false. |
+| continueOnCapturedContext | bool | true, um zu versuchen, die Fortsetzung zurück in den erfassten ursprünglichen Kontext zu marshallen; andernfalls false. |
 
 ### ReturnValue
 
-ConfiguredResultValueTaskAwaitable<T> Ein Objekt, das konfiguriert, wie Awaiter für diese Aufgabe funktionieren.
+ConfiguredResultValueTaskAwaitable<T> Ein Objekt, das konfiguriert, wie Awaiter sich für diese Aufgabe verhalten.
 
 ## Siehe auch
 

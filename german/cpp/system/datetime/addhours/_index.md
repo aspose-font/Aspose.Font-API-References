@@ -2,7 +2,7 @@
 title: "System::DateTime::AddHours-Methode"
 linktitle: "AddHours"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::AddHours-Methode. Gibt eine neue Instanz der DateTime‑Klasse zurück, die den Datums‑ und Zeitwert darstellt, der die Summe des vom aktuellen Objekt dargestellten Wertes und der angegebenen Anzahl von Stunden in C++ ist."
+description: "System::DateTime::AddHours-Methode. Gibt eine neue Instanz der DateTime-Klasse zurück, die den Datums- und Uhrzeitwert darstellt, der die Summe des vom aktuellen Objekt dargestellten Werts und der angegebenen Anzahl von Stunden in C++ ist."
 type: docs
 weight: 400
 url: /de/cpp/system/datetime/addhours/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/addhours/
 ## DateTime::AddHours method
 
 
-Gibt eine neue Instanz der [DateTime](../)-Klasse zurück, die den Datums‑ und Zeitwert darstellt, der die Summe des vom aktuellen Objekt dargestellten Wertes und der angegebenen Anzahl von Stunden ist.
+Gibt eine neue Instanz der [DateTime](../)-Klasse zurück, die den Datums- und Uhrzeitwert darstellt, der die Summe des vom aktuellen Objekt dargestellten Werts und der angegebenen Anzahl von Stunden ist.
 
 ```cpp
 DateTime System::DateTime::AddHours(double value) const
@@ -23,11 +23,10 @@ DateTime System::DateTime::AddHours(double value) const
 
 ### ReturnValue
 
-Eine neue Instanz der [DateTime](../)-Klasse, die den Datums‑ und Zeitwert darstellt, der die Summe des vom aktuellen Objekt dargestellten Wertes und **value** Stunden ist
+Eine neue Instanz der [DateTime](../)-Klasse, die den Datums- und Uhrzeitwert darstellt, der die Summe des vom aktuellen Objekt dargestellten Werts und **value** Stunden ist
 
 ## Siehe auch
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::get_Count-Methode"
+title: "System::Xml::XmlNamedNodeMap::get_Count‑Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamedNodeMap::get_Count-Methode. Gibt die Anzahl der Knoten im XmlNamedNodeMap in C++ zurück."
+description: "System::Xml::XmlNamedNodeMap::get_Count‑Methode. Gibt die Anzahl der Knoten in der XmlNamedNodeMap in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmlnamednodemap/get_count/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamednodemap/get_count/
 ## XmlNamedNodeMap::get_Count method
 
 
-Gibt die Anzahl der Knoten im [XmlNamedNodeMap](../) zurück.
+Gibt die Anzahl der Knoten in der [XmlNamedNodeMap](../) zurück.
 
 ```cpp
 virtual int32_t System::Xml::XmlNamedNodeMap::get_Count()

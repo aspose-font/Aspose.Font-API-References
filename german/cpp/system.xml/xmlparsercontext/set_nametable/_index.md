@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_NameTable-Methode"
+title: "System::Xml::XmlParserContext::set_NameTable method"
 linktitle: "set_NameTable"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::set_NameTable-Methode. Legt die XmlNameTable fest, die zum Atomisieren von Zeichenketten verwendet wird. Weitere Informationen zu atomisierten Zeichenketten finden Sie in XmlNameTable in C++."
+description: "System::Xml::XmlParserContext::set_NameTable method. Setzt die XmlNameTable, die zum Atomisieren von Zeichenketten verwendet wird. Weitere Informationen zu atomisierten Zeichenketten finden Sie in der XmlNameTable in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml/xmlparsercontext/set_nametable/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlparsercontext/set_nametable/
 ## XmlParserContext::set_NameTable method
 
 
-Legt die [XmlNameTable](../../xmlnametable/) fest, die zum Atomisieren von Zeichenketten verwendet wird. Weitere Informationen zu atomisierten Zeichenketten finden Sie unter [XmlNameTable](../../xmlnametable/).
+Setzt die [XmlNameTable](../../xmlnametable/) die zum Atomisieren von Zeichenketten verwendet wird. Weitere Informationen zu atomisierten Zeichenketten finden Sie in der [XmlNameTable](../../xmlnametable/).
 
 ```cpp
 void System::Xml::XmlParserContext::set_NameTable(const SharedPtr<XmlNameTable> &value)

@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_windowscodepage/
 ## Encoding::get_WindowsCodePage method
 
 
-Gibt die [Windows](../../../system.windows/) Codepage‑ID zurück.
+Gibt die [Windows](../../../system.windows/) Codepage-ID zurück.
 
 ```cpp
 virtual int System::Text::Encoding::get_WindowsCodePage()

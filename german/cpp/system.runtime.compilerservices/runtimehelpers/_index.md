@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::CompilerServices::RuntimeHelpers Klasse"
+title: "System::Runtime::CompilerServices::RuntimeHelpers class"
 linktitle: "RuntimeHelpers"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::CompilerServices::RuntimeHelpers Klasse. Hilfsklasse zum Abrufen einiger Objektinformationen zur Laufzeit in C++."
+description: "System::Runtime::CompilerServices::RuntimeHelpers class. Stellt eine Reihe von statischen Methoden und Eigenschaften bereit, die Unterstützung für Compiler in C++ bieten."
 type: docs
-weight: 800
+weight: 900
 url: /de/cpp/system.runtime.compilerservices/runtimehelpers/
 ---
 ## RuntimeHelpers class
 
 
-Hilfsklasse, um einige Objektinformationen zur Laufzeit zu erhalten.
+Stellt einen Satz statischer Methoden und Eigenschaften bereit, die Unterstützung für Compiler bieten.
 
 ```cpp
 class RuntimeHelpers

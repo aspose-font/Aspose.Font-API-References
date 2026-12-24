@@ -20,12 +20,12 @@ enum class StringTrimming
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Kein Trimmen. |
-| Zeichen | 1 | Auf das nächste Zeichen trimmen. |
-| Wort | 2 | Auf das nächste Wort trimmen. |
-| EllipsisCharacter | 3 | Auf das nächste Zeichen trimmen und am Ende der Zeichenkette ein Auslassungszeichen einfügen. |
-| EllipsisWord | 4 | Auf das nächste Wort trimmen und am Ende der Zeichenkette ein Auslassungszeichen einfügen. |
-| EllipsisPath | 5 | Der Mittelteil wird aus beschnittenen Zeilen entfernt und durch ein Auslassungszeichen ersetzt. So viel wie möglich vom letzten durch Schrägstriche getrennten Segment der Zeile beibehalten. |
+| None | 0 | Kein Trimmen. |
+| Zeichen | 1 | Auf das nächste Zeichen kürzen. |
+| Wort | 2 | Auf das nächste Wort kürzen. |
+| EllipsisCharacter | 3 | Auf das nächste Zeichen kürzen und am Ende der Zeichenkette ein Auslassungszeichen einfügen. |
+| EllipsisWord | 4 | Auf das nächste Wort kürzen und am Ende der Zeichenkette ein Auslassungszeichen einfügen. |
+| EllipsisPath | 5 | Der Mittelteil wird aus gekürzten Zeilen entfernt und durch ein Auslassungszeichen ersetzt. So viel wie möglich vom letzten durch Schrägstriche getrennten Segment der Zeile beibehalten. |
 
 ## Siehe auch
 

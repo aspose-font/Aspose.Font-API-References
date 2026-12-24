@@ -20,8 +20,8 @@ class TtfCMapFormat4Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBa
 
 | Methode | Beschreibung |
 | --- | --- |
-| [GetAllCodes](./getallcodes/)() override | Ermittelt alle Codes aus der aktuellen CMap-Untertabelle. |
-| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Ermittelt einen Glyphenindex für einen gegebenen Zeichencode. |
+| [GetAllCodes](./getallcodes/)() override | Liefert alle Codes aus der aktuellen CMap‑Untertabelle. |
+| [GetGlyphIndex](./getglyphindex/)(uint32_t) override | Liefert einen Glyphen‑Index für einen gegebenen Zeichencode. |
 ## Siehe auch
 
 * Class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)

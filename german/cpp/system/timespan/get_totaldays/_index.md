@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::get_TotalDays-Methode"
+title: "System::TimeSpan::get_TotalDays Methode"
 linktitle: "get_TotalDays"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan::get_TotalDays-Methode. Gibt den Wert des aktuellen TimeSpan-Objekts zurück, ausgedrückt in ganzen und Bruchteilen von Tagen in C++."
+description: "System::TimeSpan::get_TotalDays Methode. Gibt den Wert des aktuellen TimeSpan-Objekts zurück, ausgedrückt in ganzen und Bruchteilen von Tagen in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system/timespan/get_totaldays/

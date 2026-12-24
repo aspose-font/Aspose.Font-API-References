@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/compareinfo/get_lcid/
 ## CompareInfo::get_LCID method
 
 
-Liefert die LCID der Kultur, die mit dem Vergleichsobjekt verknüpft ist.
+Ermittelt die LCID der Kultur, die dem Vergleichsobjekt zugeordnet ist.
 
 ```cpp
 int System::Globalization::CompareInfo::get_LCID() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentrangeheadervalue/contentrangeheaderv
 ## ContentRangeHeaderValue::ContentRangeHeaderValue(int64_t, int64_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int64_t from, int64_t to)
@@ -19,8 +19,8 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| from | int64_t | Eine Position, an der das Senden von Daten beginnen muss. |
-| to | int64_t | Eine Position, an der das Senden von Daten s muss |
+| von | int64_t | Eine Position, an der das Senden von Daten beginnen muss. |
+| bis | int64_t | Eine Position, an der das Senden von Daten erfolgen muss s |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 ## ContentRangeHeaderValue::ContentRangeHeaderValue(int64_t, int64_t, int64_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int64_t from, int64_t to, int64_t length)
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| from | int64_t | Eine Position, an der das Senden von Daten beginnen muss. |
-| to | int64_t | Eine Position, an der das Senden von Daten gestoppt werden muss. |
+| von | int64_t | Eine Position, an der das Senden von Daten beginnen muss. |
+| bis | int64_t | Eine Position, an der das Senden von Daten gestoppt werden muss. |
 | Länge | int64_t | Die Länge eines Entitätskörpers. |
 
 ## Siehe auch
@@ -51,7 +51,7 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 ## ContentRangeHeaderValue::ContentRangeHeaderValue(int64_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int64_t length)

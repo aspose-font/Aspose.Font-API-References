@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::GetLeapMonth-Methode"
+title: "System::Globalization::JapaneseCalendar::GetLeapMonth Methode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::JapaneseCalendar::GetLeapMonth-Methode. Gibt den Schaltmonat für das angegebene Jahr in C++ zurück."
+description: "System::Globalization::JapaneseCalendar::GetLeapMonth Methode. Gibt den Schaltmonat für das angegebene Jahr in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/system.globalization/japanesecalendar/getleapmonth/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/japanesecalendar/getleapmonth/
 ## JapaneseCalendar::GetLeapMonth(int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ Schaltmonat des angegebenen Jahres oder Null, wenn das Jahr keinen Schaltmonat h
 ## JapaneseCalendar::GetLeapMonth(int, int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 int System::Globalization::JapaneseCalendar::GetLeapMonth(int year, int era) const override

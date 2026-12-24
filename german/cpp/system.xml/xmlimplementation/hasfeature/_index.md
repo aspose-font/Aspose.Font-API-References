@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlImplementation::HasFeature Methode"
+title: "System::Xml::XmlImplementation::HasFeature-Methode"
 linktitle: "HasFeature"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlImplementation::HasFeature-Methode. Prüft, ob die Document Object Model (DOM)-Implementierung ein bestimmtes Feature in C++ implementiert."
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlimplementation/hasfeature/
 ## XmlImplementation::HasFeature method
 
 
-Prüft, ob die Document [Object](../../../system/object/) Model (DOM)-Implementierung ein bestimmtes Feature implementiert.
+Prüft, ob das Document [Object](../../../system/object/) Model (DOM) ein bestimmtes Feature implementiert.
 
 ```cpp
 bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const String &strVersion)
@@ -19,8 +19,8 @@ bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| strFeature | const String\& | Der Paketname des zu testenden Features. Dieser Name ist nicht case‑sensitiv. |
-| strVersion | const String\& | Dies ist die Versionsnummer des zu testenden Paketnamens. Wenn die Version nicht angegeben ist (**nullptr**), führt die Unterstützung jeder Version des Features dazu, dass die Methode **true** zurückgibt. |
+| strFeature | const String\& | Der Paketname des zu testenden Features. Dieser Name ist nicht case-sensitiv. |
+| strVersion | const String\& | Dies ist die Versionsnummer des zu testenden Paketnamens. Wenn die Version nicht angegeben ist (**nullptr**), führt die Unterstützung einer beliebigen Version des Features dazu, dass die Methode **true** zurückgibt. |
 
 ### ReturnValue
 

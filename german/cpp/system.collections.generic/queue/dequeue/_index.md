@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::Dequeue Methode"
 linktitle: "Dequeue"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Queue::Dequeue Methode. Holt das Element vom Anfang der Warteschlange in C++."
+description: "System::Collections::Generic::Queue::Dequeue Methode. Holt ein Element vom Anfang der Warteschlange in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/queue/dequeue/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/queue/dequeue/
 ## Queue::Dequeue method
 
 
-Ruft das Element am Anfang der Warteschlange ab.
+Holt das Element vom Anfang der Warteschlange.
 
 ```cpp
 T System::Collections::Generic::Queue<T>::Dequeue()

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializationwriter/
 ## XmlSerializationWriter class
 
 
-Dienstklasse, die das Erlebnis von [XmlWriter](../../system.xml/xmlwriter/) verbessert.
+Dienstklasse, die das [XmlWriter](../../system.xml/xmlwriter/) Erlebnis verbessert.
 
 ```cpp
 class XmlSerializationWriter : public System::Object
@@ -20,7 +20,7 @@ class XmlSerializationWriter : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Initialize](./initialize/)(System::SharedPtr\<XmlWriter\>, System::SharedPtr\<XmlSerializerNamespaces\>) | Initialisiert die Klasse [XmlSerializationReader](../xmlserializationreader/). |
+| [Initialize](./initialize/)(System::SharedPtr\<XmlWriter\>, System::SharedPtr\<XmlSerializerNamespaces\>) | Initialisiert die [XmlSerializationReader](../xmlserializationreader/) Klasse. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

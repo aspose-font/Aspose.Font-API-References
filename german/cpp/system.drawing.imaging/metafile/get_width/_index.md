@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Metafile::get_Width Methode"
+title: "System::Drawing::Imaging::Metafile::get_Width-Methode"
 linktitle: "get_Width"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::Metafile::get_Width Methode. Gibt die Breite des Bildes in Pixeln in C++ zurück."
+description: "System::Drawing::Imaging::Metafile::get_Width-Methode. Gibt die Breite des Bildes in Pixeln in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing.imaging/metafile/get_width/

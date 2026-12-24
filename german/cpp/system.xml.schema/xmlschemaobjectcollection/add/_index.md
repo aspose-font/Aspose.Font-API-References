@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaObjectCollection::Add-Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::Schema::XmlSchemaObjectCollection::Add-Methode. Fügt ein XmlSchemaObject zur XmlSchemaObjectCollection in C++ hinzu."
 type: docs

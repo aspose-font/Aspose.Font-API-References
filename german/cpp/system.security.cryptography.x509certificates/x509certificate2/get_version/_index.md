@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version Methode"
 linktitle: "get_Version"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version Methode. Gibt die Versionsnummer des Zertifikatsformats zurück in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version Methode. Ermittelt die Versionsnummer des Zertifikatsformats in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_version/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_Version method
 
 
-Liefert die Versionsnummer des Zertifikatsformats.
+Gibt die Versionsnummer des Zertifikatsformats zurück.
 
 ```cpp
 int32_t System::Security::Cryptography::X509Certificates::X509Certificate2::get_Version() const

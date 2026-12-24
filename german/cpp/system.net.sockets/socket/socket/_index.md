@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Socket Konstruktor"
+title: "System::Net::Sockets::Socket::Socket-Konstruktor"
 linktitle: "Socket"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::Socket Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::Sockets::Socket::Socket-Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.sockets/socket/socket/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.sockets/socket/socket/
 ## Socket::Socket(System::Net::Sockets::AddressFamily, System::Net::Sockets::SocketType, System::Net::Sockets::ProtocolType) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::Socket::Socket(System::Net::Sockets::AddressFamily addressFamily, System::Net::Sockets::SocketType socketType, System::Net::Sockets::ProtocolType protocolType)
@@ -34,7 +34,7 @@ System::Net::Sockets::Socket::Socket(System::Net::Sockets::AddressFamily address
 ## Socket::Socket(System::Net::Sockets::SocketType, System::Net::Sockets::ProtocolType) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Sockets::Socket::Socket(System::Net::Sockets::SocketType socketType, System::Net::Sockets::ProtocolType protocolType)

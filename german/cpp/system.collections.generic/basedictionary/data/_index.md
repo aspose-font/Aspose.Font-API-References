@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::data-Methode"
+title: "System::Collections::Generic::BaseDictionary::data Methode"
 linktitle: "Daten"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::data-Methode. Zugriff auf den zugrunde liegenden Datenspeicher in C++."
+description: "System::Collections::Generic::BaseDictionary::data Methode. Zugriff auf den zugrunde liegenden Datenspeicher in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.generic/basedictionary/data/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/data/
 ## BaseDictionary::data() method
 
 
-Zugriff auf die zugrunde liegende Datenspeicherung.
+Zugriff auf den zugrunde liegenden Datenspeicher.
 
 ```cpp
 Map & System::Collections::Generic::BaseDictionary<Map>::data()
@@ -29,7 +29,7 @@ Referenz auf den zugrunde liegenden Datenspeicher.
 ## BaseDictionary::data() const method
 
 
-Zugriff auf die zugrunde liegende Datenspeicherung.
+Zugriff auf den zugrunde liegenden Datenspeicher.
 
 ```cpp
 const Map & System::Collections::Generic::BaseDictionary<Map>::data() const

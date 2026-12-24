@@ -1,16 +1,16 @@
 ---
-title: "Klasse System::ScopedCulture"
+title: "System::ScopedCulture Klasse"
 linktitle: "ScopedCulture"
 second_title: "Aspose.Font für C++"
-description: "Klasse System::ScopedCulture. Stellt eine Kultur dar, die im Geltungsbereich in C++ verwendet wird."
+description: "System::ScopedCulture Klasse. Stellt eine Kultur dar, die innerhalb des Geltungsbereichs in C++ verwendet wird."
 type: docs
-weight: 5400
+weight: 6200
 url: /de/cpp/system/scopedculture/
 ---
 ## ScopedCulture class
 
 
-Stellt eine im Geltungsbereich verwendete Kultur dar.
+Stellt eine Kultur dar, die innerhalb des Geltungsbereichs verwendet wird.
 
 ```cpp
 class ScopedCulture

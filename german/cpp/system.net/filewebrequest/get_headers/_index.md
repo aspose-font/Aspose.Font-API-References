@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::get_Headers Methode"
 linktitle: "get_Headers"
 second_title: "Aspose.Font für C++"
-description: "System::Net::FileWebRequest::get_Headers Methode. Gibt die Sammlung der HTTP-Header in C++ zurück."
+description: "System::Net::FileWebRequest::get_Headers Methode. Ruft die Sammlung der HTTP-Header in C++ ab."
 type: docs
 weight: 800
 url: /de/cpp/system.net/filewebrequest/get_headers/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebrequest/get_headers/
 ## FileWebRequest::get_Headers method
 
 
-Liest die Sammlung der HTTP-Header.
+Gibt die Sammlung der HTTP-Header zurück.
 
 ```cpp
 System::SharedPtr<WebHeaderCollection> System::Net::FileWebRequest::get_Headers() override

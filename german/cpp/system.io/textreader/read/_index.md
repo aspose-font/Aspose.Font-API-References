@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextReader::Read Methode"
-linktitle: "Read"
+title: "System::IO::TextReader::Read method"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::IO::TextReader::Read Methode. Liest ein einzelnes Zeichen aus dem Stream in C++."
+description: "System::IO::TextReader::Read-Methode. Liest ein einzelnes Zeichen aus dem Stream in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.io/textreader/read/
@@ -19,7 +19,7 @@ virtual int System::IO::TextReader::Read()
 
 ### ReturnValue
 
-Zeichen, das mit UTF‑16 kodiert ist, lesen; wenn das gelesene Zeichen durch zwei Codepunkte in UTF‑16 kodiert wird, wird nur das hohe Surrogat zurückgegeben.
+Liest ein Zeichen, das mit UTF‑16 kodiert ist; wenn das gelesene Zeichen durch zwei Codepunkte in UTF‑16 kodiert wird, wird nur das hohe Surrogat zurückgegeben.
 
 ## Siehe auch
 
@@ -38,9 +38,9 @@ virtual int System::IO::TextReader::Read(ArrayPtr<char_t> buffer, int index, int
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | Das UTF-16-Zeichenarray, in das die aus dem Stream gelesenen Zeichen geschrieben werden sollen |
+| Puffer | ArrayPtr\<char_t\> | Das UTF-16-Zeichenarray, in das die aus dem Stream gelesenen Zeichen geschrieben werden sollen |
 | Index | int | Ein 0‑basierter Index in **buffer**, an dem das Schreiben beginnen soll |
-| count | int | Die Anzahl der Zeichen, die aus dem Strom gelesen werden sollen |
+| Anzahl | int | Die Anzahl der Zeichen, die aus dem Stream gelesen werden sollen |
 
 ### ReturnValue
 

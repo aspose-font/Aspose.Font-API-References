@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::get_IsParam Methode"
+title: "System::Xml::Xsl::IXsltContextVariable::get_IsParam-Methode"
 linktitle: "get_IsParam"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_IsParam Methode. Gibt einen Wert zurück, der angibt, ob die Variable ein Extensible Stylesheet Language Transformations (XSLT)-Parameter ist. Dies kann ein Parameter für ein Stylesheet oder eine Vorlage in C++ sein."
+description: "System::Xml::Xsl::IXsltContextVariable::get_IsParam-Methode. Gibt einen Wert zurück, der angibt, ob die Variable ein Extensible Stylesheet Language Transformations (XSLT)-Parameter ist. Dies kann ein Parameter für ein Stylesheet oder eine Vorlage in C++ sein."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.xsl/ixsltcontextvariable/get_isparam/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/ixsltcontextvariable/get_isparam/
 ## IXsltContextVariable::get_IsParam method
 
 
-Gibt einen Wert zurück, der angibt, ob die Variable ein Extensible Stylesheet Language Transformations (XSLT)-Parameter ist. Dies kann ein Parameter für ein Stylesheet oder eine Vorlage sein.
+Gibt einen Wert zurück, der angibt, ob die Variable ein Extensible Stylesheet Language Transformations (XSLT)-Parameter ist. Dies kann ein Parameter eines Stylesheets oder einer Vorlage sein.
 
 ```cpp
 virtual bool System::Xml::Xsl::IXsltContextVariable::get_IsParam()=0

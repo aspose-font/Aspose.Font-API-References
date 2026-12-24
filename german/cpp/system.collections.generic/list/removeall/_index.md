@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::RemoveAll-Methode"
+title: "System::Collections::Generic::List::RemoveAll Methode"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::RemoveAll-Methode. Entfernt alle Elemente, die einem bestimmten Prädikat in C++ entsprechen."
+description: "System::Collections::Generic::List::RemoveAll Methode. Entfernt alle Elemente, die einem bestimmten Prädikat in C++ entsprechen."
 type: docs
 weight: 3800
 url: /de/cpp/system.collections.generic/list/removeall/
@@ -19,7 +19,7 @@ int System::Collections::Generic::List<T>::RemoveAll(Predicate<T> match)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| match | Predicate\<T\> | [Predicate](../../../system/predicate/) zum Überprüfen von Elementen. |
+| match | Predicate\<T\> | Um Elemente mit [Predicate](../../../system/predicate/) zu prüfen. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::Enumerator Klasse"
+title: "System::Collections::Generic::Stack::Enumerator-Klasse"
 linktitle: "Enumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::Stack::Enumerator class. Enumerator zum Durchlaufen des Stapels. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Collections::Generic::Stack::Enumerator-Klasse. Enumerator zum Durchlaufen des Stapels. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.collections.generic/stack/enumerator/

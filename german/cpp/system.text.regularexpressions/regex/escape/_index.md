@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Regex::Escape Methode"
 linktitle: "Escape"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Regex::Escape Methode. Escape-Zeichen für Sonderzeichen, um den String als Teil des Musters in C++ zu verwenden."
+description: "System::Text::RegularExpressions::Regex::Escape Methode. Escaped Sonderzeichen, um den String als Teil des Musters in C++ zu verwenden."
 type: docs
 weight: 1100
 url: /de/cpp/system.text.regularexpressions/regex/escape/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/regex/escape/
 ## Regex::Escape method
 
 
-Maskiert Sonderzeichen, um die Zeichenkette als Teil des Musters zu verwenden.
+Escaped spezielle Zeichen, um einen String als Teil des Musters zu verwenden.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Escape(const String &str)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/cookie/
 ## Cookie::Cookie() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cookie::Cookie()
@@ -24,7 +24,7 @@ System::Net::Cookie::Cookie()
 ## Cookie::Cookie(String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cookie::Cookie(String name, String value)
@@ -45,7 +45,7 @@ System::Net::Cookie::Cookie(String name, String value)
 ## Cookie::Cookie(String, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cookie::Cookie(String name, String value, String path)
@@ -54,7 +54,7 @@ System::Net::Cookie::Cookie(String name, String value, String path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Name | String | Der Name des Cookies. |
+| Name | String | Der Cookie-Name. |
 | Wert | String | Der Cookie-Wert. |
 | Pfad | String | Der Wert des 'Path'-Attributs. |
 
@@ -67,7 +67,7 @@ System::Net::Cookie::Cookie(String name, String value, String path)
 ## Cookie::Cookie(String, String, String, String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Cookie::Cookie(String name, String value, String path, String domain)
@@ -79,7 +79,7 @@ System::Net::Cookie::Cookie(String name, String value, String path, String domai
 | Name | String | Der Name des Cookies. |
 | Wert | String | Der Wert des Cookies. |
 | Pfad | String | Der Wert des 'Path'-Attributs. |
-| Domain | String | Der Wert des 'Domain'-Attributs. |
+| domain | String | Der Wert des 'Domain'-Attributs. |
 
 ## Siehe auch
 

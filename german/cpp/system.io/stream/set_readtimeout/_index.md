@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::set_ReadTimeout Methode"
+title: "System::IO::Stream::set_ReadTimeout method"
 linktitle: "set_ReadTimeout"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Stream::set_ReadTimeout Methode. Legt einen Wert fest, der bestimmt, ob der aktuelle Stream in C++ eine Zeitüberschreitung haben kann."
+description: "System::IO::Stream::set_ReadTimeout-Methode. Legt einen Wert fest, der bestimmt, ob der aktuelle Stream in C++ eine Zeitüberschreitung haben kann."
 type: docs
 weight: 2300
 url: /de/cpp/system.io/stream/set_readtimeout/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/stream/set_readtimeout/
 ## Stream::set_ReadTimeout method
 
 
-Setzt einen Wert, der bestimmt, ob der aktuelle Stream eine Zeitüberschreitung zulässt.
+Setzt einen Wert, der bestimmt, ob der aktuelle Stream zeitlich begrenzt werden kann.
 
 ```cpp
 virtual void System::IO::Stream::set_ReadTimeout(int timeout)

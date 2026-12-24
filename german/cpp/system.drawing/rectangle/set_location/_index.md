@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_Location Methode"
+title: "System::Drawing::Rectangle::set_Location method"
 linktitle: "set_Location"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::set_Location Methode. Legt die Position der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks in C++ fest."
+description: "System::Drawing::Rectangle::set_Location method. Setzt die Position der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.drawing/rectangle/set_location/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/set_location/
 ## Rectangle::set_Location method
 
 
-Legt die Position der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks fest.
+Setzt die Position der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks.
 
 ```cpp
 void System::Drawing::Rectangle::set_Location(Point value)

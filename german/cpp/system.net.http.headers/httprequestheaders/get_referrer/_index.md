@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer Methode"
 linktitle: "get_Referrer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer Methode. Ermittelt einen Wert des ''Referer''-Headers in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Referrer Methode. Gibt einen Wert des ''Referer'' Headers in C++ zurück."
 type: docs
 weight: 2500
 url: /de/cpp/system.net.http.headers/httprequestheaders/get_referrer/

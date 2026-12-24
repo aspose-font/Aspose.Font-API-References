@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::ContentEncoding Feld"
 linktitle: "ContentEncoding"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::ContentEncoding Feld. Der ''Content-Encoding''-Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::ContentEncoding Feld. Der ''Content-Encoding'' Header-Name in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.net/httpknownheadernames/contentencoding/

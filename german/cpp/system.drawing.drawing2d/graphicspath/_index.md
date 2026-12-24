@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath Klasse"
 linktitle: "GraphicsPath"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath Klasse. Stellt eine Menge verbundener Linien und Kurven dar. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath Klasse. Stellt eine Menge verbundener Linien und Kurven dar. Objekte dieser Klasse sollten nur über die System::MakeObject()-Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.drawing2d/graphicspath/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/graphicspath/
 ## GraphicsPath class
 
 
-Stellt eine Menge verbundener Linien und Kurven dar. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Stellt eine Menge verbundener Linien und Kurven dar. Objekte dieser Klasse sollten nur über die [System::MakeObject()](../../system/makeobject/)‑Funktion alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class GraphicsPath : public System::Object
@@ -56,10 +56,10 @@ class GraphicsPath : public System::Object
 | [AddRectangle](./addrectangle/)(const RectangleF\&) | Fügt das angegebene Rechteck zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
 | [AddRectangles](./addrectangles/)(const ArrayPtr\<Rectangle\>\&) | Fügt die angegebene Reihe von Rechtecken zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
 | [AddRectangles](./addrectangles/)(const ArrayPtr\<RectangleF\>\&) | Fügt die angegebene Reihe von Rechtecken zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
-| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Point, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenfolge zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
-| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, PointF, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenfolge zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
-| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Rectangle, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenfolge zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
-| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, RectangleF, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenfolge zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
+| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Point, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenkette zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
+| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, PointF, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenkette zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
+| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, Rectangle, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenkette zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
+| [AddString](./addstring/)(const String\&, const SharedPtr\<FontFamily\>\&, int, float, RectangleF, const SharedPtr\<StringFormat\>\&) | Fügt eine Textzeichenkette zum Pfad hinzu, der vom aktuellen Objekt dargestellt wird. |
 | virtual [Clone](./clone/)() | Erstellt eine Kopie des aktuellen Objekts. |
 | [CloseAllFigures](./closeallfigures/)() | Schließt alle offenen Figuren und startet eine neue. |
 | [CloseFigure](./closefigure/)() | Schließt die aktuelle Figur und startet eine neue. |
@@ -68,28 +68,29 @@ class GraphicsPath : public System::Object
 | [Flatten](./flatten/)(const MatrixPtr\&) | Glättet jede Kurve im Pfad, indem sie in eine Reihe verbundener Linien umgewandelt wird. Der Glättungswert von 0,25 wird verwendet. |
 | [Flatten](./flatten/)(const MatrixPtr\&, float) | Glättet jede Kurve im Pfad, indem sie in eine Reihe verbundener Linien umgewandelt wird. |
 | [get_FillMode](./get_fillmode/)() | Gibt den Füllmodus des aktuellen Objekts zurück. |
-| [get_PathData](./get_pathdata/)() | Gibt ein [PathData](../pathdata/) Objekt zurück, das die Punkte enthält, aus denen ein Pfad besteht, der vom aktuellen Objekt dargestellt wird, sowie deren Typen. |
-| [get_PathPoints](./get_pathpoints/)() const | Gibt ein Array zurück, das die Punkte enthält, aus denen ein Pfad besteht, der vom aktuellen Objekt dargestellt wird. |
-| [get_PathTypes](./get_pathtypes/)() const | Gibt ein Array zurück, das Werte enthält, die die Typen der Punkte angeben, aus denen ein Pfad besteht, der vom aktuellen Objekt dargestellt wird. |
-| [get_PointCount](./get_pointcount/)() const | Gibt die Anzahl der Punkte im Pfad zurück, der vom aktuellen Objekt dargestellt wird. |
-| [GetBounds](./getbounds/)(const MatrixPtr\&, const SharedPtr\<Pen\>\&) const | Gibt ein [RectangleF](../../system.drawing/rectanglef/)‑Objekt zurück, das ein Rechteck darstellt, das den Pfad, der vom aktuellen Objekt repräsentiert wird, begrenzt, wenn er mit der angegebenen Matrix transformiert wird. |
-| [GetFigureFlags](./getfigureflags/)() | Gibt einen Wert zurück, der eine bitweise Kombination von Detail::FigureType‑Werten ist und angibt, welche Figurtypen im Pfad enthalten sind, der vom aktuellen Objekt dargestellt wird. |
+| [get_PathData](./get_pathdata/)() | Gibt ein [PathData](../pathdata/)-Objekt zurück, das die Punkte enthält, aus denen ein Pfad besteht, der vom aktuellen Objekt dargestellt wird, sowie deren Typen. |
+| [get_PathPoints](./get_pathpoints/)() const | Gibt ein Array zurück, das Punkte enthält, die einen Pfad bilden, der durch das aktuelle Objekt dargestellt wird. |
+| [get_PathTypes](./get_pathtypes/)() const | Gibt ein Array zurück, das Werte enthält, die die Typen der Punkte angeben, die einen Pfad bilden, der durch das aktuelle Objekt dargestellt wird. |
+| [get_PointCount](./get_pointcount/)() const | Gibt die Anzahl der Punkte im Pfad zurück, der durch das aktuelle Objekt dargestellt wird. |
+| [GetBounds](./getbounds/)(const MatrixPtr\&, const SharedPtr\<Pen\>\&) const | Gibt ein [RectangleF](../../system.drawing/rectanglef/)‑Objekt zurück, das ein Rechteck darstellt, das den Pfad, der durch das aktuelle Objekt repräsentiert wird, begrenzt, wenn er mit der angegebenen Matrix transformiert wird. |
+| [GetFigureFlags](./getfigureflags/)() | Gibt einen Wert zurück, der eine bitweise Kombination von Detail::FigureType‑Werten ist und angibt, welche Figurtypen im Pfad enthalten sind, der durch das aktuelle Objekt dargestellt wird. |
 | [GetLastPoint](./getlastpoint/)() const | Gibt ein [PointF](../../system.drawing/pointf/)‑Objekt zurück, das den letzten Punkt im Pfad darstellt. |
-| [GraphicsPath](./graphicspath/)(FillMode) | Erstellt eine neue Instanz der Klasse [GraphicsPath](./) mit dem angegebenen Füllmodus. |
-| [GraphicsPath](./graphicspath/)(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Erstellt eine neue Instanz des Objekts [GraphicsPath](./), das den angegebenen Pfad darstellt. |
-| [GraphicsPath](./graphicspath/)(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Erstellt eine neue Instanz des Objekts [GraphicsPath](./), das den angegebenen Pfad darstellt. |
+| [GraphicsPath](./graphicspath/)(FillMode) | Konstruiert eine neue Instanz der Klasse [GraphicsPath](./) mit dem angegebenen Füllmodus. |
+| [GraphicsPath](./graphicspath/)(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Konstruiert eine neue Instanz des Objekts [GraphicsPath](./), das den angegebenen Pfad darstellt. |
+| [GraphicsPath](./graphicspath/)(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Konstruiert eine neue Instanz des Objekts [GraphicsPath](./), das den angegebenen Pfad darstellt. |
 | [GraphicsPath](./graphicspath/)(const SkPath\&) |  |
 | [IsOutlineVisible](./isoutlinevisible/)(const PointF\&, const SharedPtr\<Pen\>\&) | Gibt an, ob der angegebene Punkt innerhalb (unter) der Kontur dieses [GraphicsPath](./) liegt, wenn er mit dem angegebenen [Pen](../../system.drawing/pen/) gezeichnet wird. NICHT IMPLEMENTIERT. |
-| [IsVisible](./isvisible/)(const PointF\&) | Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der vom aktuellen Objekt dargestellt wird. |
-| [IsVisible](./isvisible/)(float, float) | Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der vom aktuellen Objekt dargestellt wird. |
+| [IsVisible](./isvisible/)(const PointF\&) | Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der durch das aktuelle Objekt dargestellt wird. |
+| [IsVisible](./isvisible/)(float, float) | Bestimmt, ob der angegebene Punkt innerhalb des Pfads liegt, der durch das aktuelle Objekt dargestellt wird. |
 | [Reset](./reset/)() | Leert den Pfad, indem alle Punkte daraus entfernt werden. |
 | [Reverse](./reverse/)() | Kehrt die Reihenfolge der Punkte im PathPoints‑Array dieses [GraphicsPath](./) um. |
 | [set_FillMode](./set_fillmode/)(FillMode) | Setzt den Füllmodus des aktuellen Objekts. |
 | [SetMarkers](./setmarkers/)() | NICHT IMPLEMENTIERT. |
 | [StartFigure](./startfigure/)() | Startet eine neue Figur. |
-| [Transform](./transform/)(const MatrixPtr\&) | Transformiert den vom aktuellen Objekt dargestellten Pfad, indem die angegebene Transformationsmatrix darauf angewendet wird. |
+| [Transform](./transform/)(const MatrixPtr\&) | Transformiert den Pfad, der durch das aktuelle Objekt dargestellt wird, indem die angegebene Transformationsmatrix darauf angewendet wird. |
 | [Transform](./transform/)(const SkMatrix\&) |  |
 | [Widen](./widen/)(const SharedPtr\<Pen\>\&) | Ersetzt diesen Pfad durch eine Kontur um den ursprünglichen Pfad. |
+| [Widen](./widen/)(const SharedPtr\<Pen\>\&, const MatrixPtr\&) | Ersetzt diesen Pfad durch eine Kontur um den ursprünglichen Pfad und wendet anschließend die angegebene Transformationsmatrix darauf an. |
 | [~GraphicsPath](./~graphicspath/)() | Destruktor. |
 ## Siehe auch
 

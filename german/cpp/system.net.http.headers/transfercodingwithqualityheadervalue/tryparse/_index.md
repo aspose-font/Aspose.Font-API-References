@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse-Methode"
+title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse-Methode. Versucht, einen übergebenen String zu einer Instanz der TransferCodingWithQualityHeaderValue-Klasse in C++ zu konvertieren."
+description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse-Methode. Versucht, einen übergebenen String in eine Instanz der TransferCodingWithQualityHeaderValue-Klasse in C++ zu konvertieren."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/trypar
 ## TransferCodingWithQualityHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String zu einer Instanz der [TransferCodingWithQualityHeaderValue](../)-Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [TransferCodingWithQualityHeaderValue](../)-Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse(String input, System::SharedPtr<TransferCodingWithQualityHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Tr
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingWithQualityHeaderValue](../)
 * Class [TransferCodingWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

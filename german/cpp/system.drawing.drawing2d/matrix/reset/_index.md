@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Reset Methode"
-linktitle: "Zurücksetzen"
+title: "System::Drawing::Drawing2D::Matrix::Reset method"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::Reset Methode. Setzt die von dem aktuellen Objekt dargestellte Matrix zurück, sodass sie zu einer Einheitsmatrix wird in C++."
+description: "System::Drawing::Drawing2D::Matrix::Reset method. Setzt die vom aktuellen Objekt dargestellte Matrix zurück, sodass sie in C++ eine Einheitsmatrix wird."
 type: docs
 weight: 1300
 url: /de/cpp/system.drawing.drawing2d/matrix/reset/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/matrix/reset/
 ## Matrix::Reset method
 
 
-Setzt die von dem aktuellen Objekt dargestellte Matrix zurück, sodass sie eine Einheitsmatrix wird.
+Setzt die von dem aktuellen Objekt dargestellte Matrix zurück, sodass sie zu einer Einheitsmatrix wird.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Reset()

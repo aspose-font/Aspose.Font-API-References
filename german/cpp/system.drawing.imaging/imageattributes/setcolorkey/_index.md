@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetColorKey Methode"
+title: "System::Drawing::Imaging::ImageAttributes::SetColorKey-Methode"
 linktitle: "SetColorKey"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetColorKey Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Imaging::ImageAttributes::SetColorKey-Methode. Legt den Farbbereich fest, der während des Renderns in C++ transparent gemacht wird."
 type: docs
 weight: 1500
 url: /de/cpp/system.drawing.imaging/imageattributes/setcolorkey/
@@ -10,12 +10,23 @@ url: /de/cpp/system.drawing.imaging/imageattributes/setcolorkey/
 ## ImageAttributes::SetColorKey method
 
 
-NICHT IMPLEMENTIERT.
+Setzt den Farbbereich, der während des Renderns transparent gemacht wird.
 
 ```cpp
 void System::Drawing::Imaging::ImageAttributes::SetColorKey(Color colorLow, Color colorHigh, ColorAdjustType type=ColorAdjustType::Default)
 ```
 
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| colorLow | Farbe | Der niedrigste Farb-Schlüsselwert. |
+| colorHigh | Farbe | Der höchste Farb-Schlüsselwert. |
+| Typ | ColorAdjustType | Die Kategorie, für die der Farbenschlüssel festgelegt wird. |
+## Hinweise
+
+
+
+[Color](../../../system.drawing/color/) keys are currently applied only by supported [Graphics::DrawImage](../../../system.drawing/graphics/drawimage/) overloads. Only the Default and [Bitmap](../../../system.drawing/bitmap/) adjustment categories affect image rendering. 
 
 ## Siehe auch
 

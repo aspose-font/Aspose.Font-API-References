@@ -19,7 +19,7 @@ String System::Xml::XmlElement::get_LocalName() override
 
 ### ReturnValue
 
-Der Name des aktuellen Knotens ohne das Präfix. Zum Beispiel ist der Wert von **get_LocalName** **book** für das Element **<bk:book>**.
+Der Name des aktuellen Knotens ohne das Präfix. Zum Beispiel ist der **get_LocalName**-Wert **book** für das Element **<bk:book>**.
 
 ## Siehe auch
 

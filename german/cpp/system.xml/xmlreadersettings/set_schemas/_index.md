@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_Schemas-Methode"
+title: "System::Xml::XmlReaderSettings::set_Schemas Methode"
 linktitle: "set_Schemas"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::set_Schemas-Methode. Legt das XmlSchemaSet fest, das bei der Durchführung einer Schema‑Validierung in C++ verwendet werden soll."
+description: "System::Xml::XmlReaderSettings::set_Schemas Methode. Legt das XmlSchemaSet fest, das bei der Durchführung einer Schema-Validierung in C++ verwendet wird."
 type: docs
 weight: 3400
 url: /de/cpp/system.xml/xmlreadersettings/set_schemas/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_schemas/
 ## XmlReaderSettings::set_Schemas method
 
 
-Legt das XmlSchemaSet fest, das bei der Durchführung der Schema‑Validierung verwendet werden soll.
+Legt das XmlSchemaSet fest, das bei der Durchführung der Schema‑Validierung verwendet wird.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_Schemas(const SharedPtr<Schema::XmlSchemaSet> &value)

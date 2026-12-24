@@ -19,11 +19,11 @@ static bool System::IO::Path::IsPathRooted(const String &path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Ein Pfad zum Überprüfen |
+| Pfad | const String\& | Ein zu prüfender Pfad |
 
 ### ReturnValue
 
-Wahr, wenn **path** einen Root enthält, sonst - falsch
+Wahr, wenn **path** eine Wurzel enthält, sonst - falsch
 
 ## Siehe auch
 

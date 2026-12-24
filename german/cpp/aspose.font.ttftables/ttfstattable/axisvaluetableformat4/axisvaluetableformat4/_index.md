@@ -13,15 +13,15 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/axisvaluet
 Konstruktor.
 
 ```cpp
-Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4(uint16_t flags, uint16_t valueNameId, System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValue>> axisValues)
+Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4(uint16_t flags, uint16_t valueNameId, const System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValue>> &axisValues)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Flags | uint16_t | Flags |
+| flags | uint16_t | Kennzeichen |
 | valueNameId | uint16_t | Die Namens-ID für Einträge in der 'name'-Tabelle, die eine Anzeigestring für diesen Attributwert bereitstellen |
-| axisValues | System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\> | Array von [AxisValue](../../axisvalue/) Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils für jede beitragende Achse. |
+| axisValues | const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\& | Array von [AxisValue](../../axisvalue/) Datensätzen, die die Kombination von Achsenwerten bereitstellen, jeweils für jede beitragende Achse. |
 
 ## Siehe auch
 

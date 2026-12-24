@@ -1,19 +1,19 @@
 ---
-title: "System::Compare‑Methode"
+title: "System::Compare Methode"
 linktitle: "Compare"
 second_title: "Aspose.Font für C++"
-description: "System::Compare‑Methode. Vergleicht zwei Werte in C++."
+description: "System::Compare Methode. Vergleicht zwei Gleitkommawerte in C++."
 type: docs
-weight: 15900
+weight: 17300
 url: /de/cpp/system/compare/
 ---
 ## System::Compare(const TA\&, const TB\&) method
 
 
-Vergleicht zwei Werte.
+Vergleicht zwei Gleitkommawerte.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 
@@ -38,10 +38,10 @@ template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::
 ## System::Compare(const TA\&, const TB\&) method
 
 
-Vergleicht zwei Gleitkommawerte.
+Vergleicht zwei Werte.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 

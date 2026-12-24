@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString‑Methode"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString Methode"
 linktitle: "get_MinOccursString"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString‑Methode. Gibt die Zahl als Zeichenkettenwert zurück. Die minimale Anzahl, wie oft das Partikel in C++ auftreten kann."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccursString Methode. Gibt die Zahl als Zeichenkettenwert zurück. Die minimale Anzahl, wie oft das Partikel in C++ auftreten kann."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemaparticle/get_minoccursstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaparticle/get_minoccursstring/
 ## XmlSchemaParticle::get_MinOccursString method
 
 
-Gibt die Zahl als Zeichenkettenwert zurück. Die minimale Anzahl an Wiederholungen des Partikels.
+Gibt die Zahl als Zeichenkettenwert zurück. Minimale Anzahl von Vorkommen des Partikels.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaParticle::get_MinOccursString()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaParticle::get_MinOccursString()
 
 ### ReturnValue
 
-Die Zahl als Zeichenkettenwert. [String::Empty](../../../system/string/empty/) zeigt an, dass **MinOccurs** dem Standardwert entspricht. Der Standard ist **nullptr**.
+Die Zahl als Zeichenkettenwert. [String::Empty](../../../system/string/empty/) zeigt an, dass **MinOccurs** dem Standardwert entspricht. Der Standardwert ist **nullptr**.
 
 ## Siehe auch
 

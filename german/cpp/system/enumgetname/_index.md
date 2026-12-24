@@ -2,9 +2,9 @@
 title: "System::EnumGetName Methode"
 linktitle: "EnumGetName"
 second_title: "Aspose.Font für C++"
-description: "Wie man die EnumGetName-Methode der Klasse in C++ verwendet."
+description: "Wie man die EnumGetName‑Methode der Klasse in C++ verwendet."
 type: docs
-weight: 18100
+weight: 19600
 url: /de/cpp/system/enumgetname/
 ---
 ## System::EnumGetName(T) method

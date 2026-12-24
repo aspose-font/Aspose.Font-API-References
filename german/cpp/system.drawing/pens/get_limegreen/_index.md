@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_LimeGreen-Methode"
+title: "System::Drawing::Pens::get_LimeGreen Methode"
 linktitle: "get_LimeGreen"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pens::get_LimeGreen-Methode. Gibt ein Pen-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF32CD32 in C++ hat."
+description: "System::Drawing::Pens::get_LimeGreen Methode. Gibt ein Pen Objekt mit einer Breite von 1 und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF32CD32 in C++."
 type: docs
 weight: 7800
 url: /de/cpp/system.drawing/pens/get_limegreen/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_limegreen/
 ## Pens::get_LimeGreen method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF32CD32 hat.
+Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 und dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF32CD32 hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LimeGreen()

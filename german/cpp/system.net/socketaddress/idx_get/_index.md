@@ -19,7 +19,7 @@ uint8_t System::Net::SocketAddress::idx_get(int32_t offset)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | int32_t | Der Elementindex. |
+| Versatz | int32_t | Der Elementindex. |
 
 ### ReturnValue
 

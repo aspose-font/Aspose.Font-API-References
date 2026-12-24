@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpResponseHeaders::get_Age Methode"
 linktitle: "get_Age"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Age Methode. Liest einen Wert des ''Age''-Headers in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Age Methode. Ermittelt einen Wert des ''Age''-Headers in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_age/

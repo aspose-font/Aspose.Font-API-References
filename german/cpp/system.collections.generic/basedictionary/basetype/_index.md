@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::BaseType typedef"
+title: "System::Collections::Generic::BaseDictionary::BaseType-Typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::BaseType typedef. Implementiertes Interface in C++."
+description: "System::Collections::Generic::BaseDictionary::BaseType-Typedef. Implementiertes Interface in C++."
 type: docs
 weight: 2600
 url: /de/cpp/system.collections.generic/basedictionary/basetype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/basetype/
 ## BaseType typedef
 
 
-Implementierte Schnittstelle.
+Implementiertes Interface.
 
 ```cpp
 typedef IDictionary<typename Map::key_type, typename Map::mapped_type> System::Collections::Generic::BaseDictionary< Map >::BaseType

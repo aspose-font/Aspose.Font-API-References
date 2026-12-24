@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::Security::Cryptography::CryptoStream::Write Methode. Schreibt Daten in den Stream in C++."
 type: docs
@@ -19,9 +19,9 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Quell‑Datenpuffer. |
-| Offset | int32_t | Versatz im Quellpuffer. |
-| count | int32_t | Anzahl der zu schreibenden Bytes. |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Quell-Datenpuffer. |
+| Versatz | int32_t | Versatz im Quellpuffer. |
+| Anzahl | int32_t | Anzahl der zu schreibenden Bytes. |
 
 ## Siehe auch
 
@@ -41,9 +41,9 @@ void System::Security::Cryptography::CryptoStream::Write(const System::Details::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Quell‑Datenpuffer. |
-| Offset | int32_t | Versatz im Quellpuffer. |
-| count | int32_t | Anzahl der zu schreibenden Bytes. |
+| Puffer | const System::Details::ArrayView\<uint8_t\>\& | Quell-Datenpuffer. |
+| Versatz | int32_t | Versatz im Quellpuffer. |
+| Anzahl | int32_t | Anzahl der zu schreibenden Bytes. |
 
 ## Siehe auch
 

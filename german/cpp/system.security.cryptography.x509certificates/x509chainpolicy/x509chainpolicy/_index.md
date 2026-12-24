@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::X509ChainPolicy Konstruktor"
 linktitle: "X509ChainPolicy"
 second_title: "Aspose.Font für C++"
-description: "Wie man den X509ChainPolicy‑Konstruktor der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
+description: "Wie man den X509ChainPolicy-Konstruktor der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainpolicy/x509chainpolicy/

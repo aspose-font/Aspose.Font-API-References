@@ -2,7 +2,7 @@
 title: "System::BitConverter::GetBytes-Methode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::GetBytes-Methode. Konvertiert den angegebenen booleschen Wert in ein Byte-Array in C++."
+description: "System::BitConverter::GetBytes-Methode. Konvertiert den angegebenen booleschen Wert in ein Byte‑Array in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/bitconverter/getbytes/
@@ -19,11 +19,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(bool value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | bool | Ein boolescher Wert, der konvertiert werden soll. |
+| Wert | bool | Ein boolescher Wert, der konvertiert werden soll |
 
 ### ReturnValue
 
-1-Byte-Array, das den angegebenen Wert darstellt.
+1‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(bool value)
 ## BitConverter::GetBytes(char_t) method
 
 
-Konvertiert den angegebenen char_t‑Wert in ein Byte‑Array.
+Konvertiert den angegebenen char_t-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(char_t value)
@@ -43,11 +43,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(char_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | char_t | Ein char_t-Wert, der konvertiert werden soll. |
+| Wert | char_t | Ein char_t‑Wert, der konvertiert werden soll |
 
 ### ReturnValue
 
-2-Byte-Array, das den angegebenen Wert darstellt.
+2‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -58,7 +58,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(char_t value)
 ## BitConverter::GetBytes(double) method
 
 
-Konvertiert den angegebenen double‑Precision‑Gleitkommawert in ein Byte‑Array.
+Konvertiert den angegebenen double-precision-Floating-Point-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(double value)
@@ -67,11 +67,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | double | Ein Gleitkommawert, der konvertiert werden soll. |
+| Wert | double | Ein Gleitkommawert, der konvertiert werden soll |
 
 ### ReturnValue
 
-8-Byte-Array, das den angegebenen Wert darstellt.
+8‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -82,7 +82,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(double value)
 ## BitConverter::GetBytes(float) method
 
 
-Konvertiert den angegebenen single‑Precision‑Gleitkommawert in ein Byte‑Array.
+Konvertiert den angegebenen single-precision-Floating-Point-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(float value)
@@ -91,11 +91,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(float value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | float | Ein Gleitkommawert, der konvertiert werden soll. |
+| Wert | float | Ein Gleitkommawert, der konvertiert werden soll |
 
 ### ReturnValue
 
-4-Byte-Array, das den angegebenen Wert darstellt.
+4‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -106,7 +106,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(float value)
 ## BitConverter::GetBytes(int) method
 
 
-Konvertiert den angegebenen 32‑Bit‑Ganzzahlwert in ein Byte‑Array.
+Konvertiert den angegebenen 32-Bit-Integer-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
@@ -115,11 +115,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int | Ein 32-Bit-Ganzzahlwert, der konvertiert werden soll. |
+| Wert | int | Ein 32‑Bit‑Integerwert, der konvertiert werden soll |
 
 ### ReturnValue
 
-4-Byte-Array, das den angegebenen Wert darstellt.
+4‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -130,7 +130,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int value)
 ## BitConverter::GetBytes(int16_t) method
 
 
-Konvertiert den angegebenen 16‑Bit‑Ganzzahlwert in ein Byte‑Array.
+Konvertiert den angegebenen 16-Bit-Integer-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
@@ -139,11 +139,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int16_t | Ein 16-Bit-Ganzzahlwert, der konvertiert werden soll. |
+| Wert | int16_t | Ein 16‑Bit‑Integerwert zum Konvertieren |
 
 ### ReturnValue
 
-2-Byte-Array, das den angegebenen Wert darstellt.
+2‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -154,7 +154,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int16_t value)
 ## BitConverter::GetBytes(int64_t) method
 
 
-Konvertiert den angegebenen 64‑Bit‑Ganzzahlwert in ein Byte‑Array.
+Konvertiert den angegebenen 64-Bit-Integer-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
@@ -163,11 +163,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Ein 64-Bit-Ganzzahlwert, der konvertiert werden soll. |
+| Wert | int64_t | Ein 64‑Bit‑Integerwert zum Konvertieren |
 
 ### ReturnValue
 
-8-Byte-Array, das den angegebenen Wert darstellt.
+8‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -178,7 +178,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(int64_t value)
 ## BitConverter::GetBytes(uint16_t) method
 
 
-Konvertiert den angegebenen vorzeichenlosen 16‑Bit‑Ganzzahlwert in ein Byte‑Array.
+Konvertiert den angegebenen unsigned 16-Bit-Integer-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
@@ -187,11 +187,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | uint16_t | Ein vorzeichenloser 16-Bit-Ganzzahlwert, der konvertiert werden soll. |
+| Wert | uint16_t | Ein vorzeichenloser 16‑Bit‑Integerwert zum Konvertieren |
 
 ### ReturnValue
 
-2-Byte-Array, das den angegebenen Wert darstellt.
+2‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -202,7 +202,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint16_t value)
 ## BitConverter::GetBytes(uint32_t) method
 
 
-Konvertiert den angegebenen vorzeichenlosen 32‑Bit‑Ganzzahlwert in ein Byte‑Array.
+Konvertiert den angegebenen unsigned 32-Bit-Integer-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
@@ -211,11 +211,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | uint32_t | Ein vorzeichenloser 32-Bit-Ganzzahlwert, der konvertiert werden soll. |
+| Wert | uint32_t | Ein vorzeichenloser 32‑Bit‑Integerwert zum Konvertieren |
 
 ### ReturnValue
 
-4-Byte-Array, das den angegebenen Wert darstellt.
+4‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 
@@ -226,7 +226,7 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint32_t value)
 ## BitConverter::GetBytes(uint64_t) method
 
 
-Konvertiert den angegebenen vorzeichenlosen 64‑Bit‑Ganzzahlwert in ein Byte‑Array.
+Konvertiert den angegebenen unsigned 64-Bit-Integer-Wert in ein Byte-Array.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint64_t value)
@@ -235,11 +235,11 @@ static System::ArrayPtr<uint8_t> System::BitConverter::GetBytes(uint64_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | uint64_t | Ein vorzeichenloser 64-Bit-Ganzzahlwert, der konvertiert werden soll. |
+| Wert | uint64_t | Ein vorzeichenloser 64‑Bit‑Integerwert zum Konvertieren |
 
 ### ReturnValue
 
-8-Byte-Array, das den angegebenen Wert darstellt.
+8‑Byte‑Array, das den angegebenen Wert darstellt
 
 ## Siehe auch
 

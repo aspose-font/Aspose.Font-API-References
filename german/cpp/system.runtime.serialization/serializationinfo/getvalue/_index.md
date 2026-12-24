@@ -2,7 +2,7 @@
 title: "System::Runtime::Serialization::SerializationInfo::GetValue-Methode"
 linktitle: "GetValue"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::Serialization::SerializationInfo::GetValue-Methode. Ruft einen Wert aus dem SerializationInfo-Speicher ab. Nicht in C++ implementiert."
+description: "System::Runtime::Serialization::SerializationInfo::GetValue-Methode. Ruft einen Wert aus dem SerializationInfo‑Speicher ab. Nicht in C++ implementiert."
 type: docs
 weight: 300
 url: /de/cpp/system.runtime.serialization/serializationinfo/getvalue/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::XmlDsigEnvelopedSignatureTransform-Konstruktor"
+title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::XmlDsigEnvelopedSignatureTransform Konstruktor"
 linktitle: "XmlDsigEnvelopedSignatureTransform"
 second_title: "Aspose.Font für C++"
-description: "Wie man den XmlDsigEnvelopedSignatureTransform-Konstruktor der Klasse System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform in C++ verwendet."
+description: "Wie man den XmlDsigEnvelopedSignatureTransform Konstruktor der Klasse System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform/xmldsigenvelopedsignaturetransform/

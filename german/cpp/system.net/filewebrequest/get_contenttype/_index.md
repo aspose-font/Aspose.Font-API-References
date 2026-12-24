@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebrequest/get_contenttype/
 ## FileWebRequest::get_ContentType method
 
 
-Liest den MIME-Typ der Anforderung.
+Gibt den MIME-Typ der Anforderung zurück.
 
 ```cpp
 String System::Net::FileWebRequest::get_ContentType() override
@@ -19,7 +19,7 @@ String System::Net::FileWebRequest::get_ContentType() override
 
 ### ReturnValue
 
-Der MIME-Typ der Anforderung.
+Der MIME-Typ der Anfrage.
 
 ## Siehe auch
 

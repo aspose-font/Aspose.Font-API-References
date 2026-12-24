@@ -1,8 +1,8 @@
 ---
 title: "System::Reflection::ConstructorInfo::Invoke Methode"
-linktitle: "Invoke"
+linktitle: "Aufrufen"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::ConstructorInfo::Invoke Methode. Ruft die durch die aktuelle Instanz dargestellte Methode oder den Konstruktor auf, wobei die angegebenen Parameter in C++ verwendet werden."
+description: "System::Reflection::ConstructorInfo::Invoke Methode. Führt die durch die aktuelle Instanz dargestellte Methode oder den Konstruktor aus, wobei die angegebenen Parameter in C++ verwendet werden."
 type: docs
 weight: 400
 url: /de/cpp/system.reflection/constructorinfo/invoke/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/constructorinfo/invoke/
 ## ConstructorInfo::Invoke method
 
 
-Ruft die durch die aktuelle Instanz dargestellte Methode oder den Konstruktor mit den angegebenen Parametern auf.
+Ruft die Methode oder den Konstruktor auf, der durch die aktuelle Instanz repräsentiert wird, unter Verwendung der angegebenen Parameter.
 
 ```cpp
 System::SharedPtr<System::Object> System::Reflection::ConstructorInfo::Invoke(const System::ArrayPtr<System::SharedPtr<System::Object>> &parameters)

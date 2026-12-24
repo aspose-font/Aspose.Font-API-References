@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequestMethods::Http::Get Feld"
-linktitle: "Holen"
+linktitle: "Get"
 second_title: "Aspose.Font für C++"
 description: "System::Net::WebRequestMethods::Http::Get Feld. Die Zeichenkettenrepräsentation der ''GET''-Methode von HTTP in C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
 title: "System::Net::FileWebRequest::Abort Methode"
-linktitle: "Abort"
+linktitle: "Abbruch"
 second_title: "Aspose.Font für C++"
-description: "System::Net::FileWebRequest::Abort-Methode. Bricht die aktuelle Anforderung in C++ ab."
+description: "System::Net::FileWebRequest::Abort Methode. Bricht die aktuelle Anforderung in C++ ab."
 type: docs
 weight: 200
 url: /de/cpp/system.net/filewebrequest/abort/

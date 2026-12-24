@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::get_CommandText Methode"
 linktitle: "get_CommandText"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbCommand::get_CommandText Methode. RTTI‑Informationen in C++."
+description: "System::Data::Common::DbCommand::get_CommandText Methode. RTTI-Informationen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.data.common/dbcommand/get_commandtext/
@@ -23,7 +23,7 @@ Befehlstext.
 ## Hinweise
 
 
-Liest den DB‑Befehlstext.
+Liest den DB-Befehlstext.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

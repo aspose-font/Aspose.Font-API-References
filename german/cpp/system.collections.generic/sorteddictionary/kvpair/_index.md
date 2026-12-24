@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::KVPair Typedef"
+title: "System::Collections::Generic::SortedDictionary::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::KVPair Typedef. Schlüssel‑Wert‑Paar‑Typ in C++."
+description: "System::Collections::Generic::SortedDictionary::KVPair typedef. Schlüssel-Wert-Paar-Typ in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.collections.generic/sorteddictionary/kvpair/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/kvpair/
 ## KVPair typedef
 
 
-Typ für Schlüssel‑Wert‑Paar.
+Typ des Schlüssel‑Wert‑Paares.
 
 ```cpp
 typedef KeyValuePair<TKey, TValue> System::Collections::Generic::SortedDictionary< TKey, TValue >::KVPair

@@ -20,8 +20,8 @@ enum class GenericFontFamilies
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Serif | 0 | Serif-Schriftfamilie. |
-| SansSerif | 1 | Sans‑Serif-Schriftfamilie. |
+| Serif | 0 | Serif‑Schriftfamilie. |
+| SansSerif | 1 | Sans-Serif-Schriftfamilie. |
 | Monospace | 2 | Monospace-Schriftfamilie. |
 
 ## Siehe auch

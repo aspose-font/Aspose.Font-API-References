@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToFirstAttribute Methode"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToFirstAttribute Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, verschiebt sie den XPathNavigator zum ersten Attribut des aktuellen Knotens in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstAttribute-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den XPathNavigator zum ersten Attribut des aktuellen Knotens in C++."
 type: docs
 weight: 5400
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetofirstattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetofirstattribute/
 ## XPathNavigator::MoveToFirstAttribute method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, verschiebt sie den [XPathNavigator](../) zum ersten Attribut des aktuellen Knotens.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den [XPathNavigator](../) zum ersten Attribut des aktuellen Knotens.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstAttribute()=0

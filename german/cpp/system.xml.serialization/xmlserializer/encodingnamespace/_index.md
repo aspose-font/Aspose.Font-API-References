@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::EncodingNamespace Feld"
+title: "System::Xml::Serialization::XmlSerializer::EncodingNamespace field"
 linktitle: "EncodingNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializer::EncodingNamespace Feld. Encoding-Namespace-Name in C++."
+description: "System::Xml::Serialization::XmlSerializer::EncodingNamespace field. Encoding-Namespace-Name in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.serialization/xmlserializer/encodingnamespace/

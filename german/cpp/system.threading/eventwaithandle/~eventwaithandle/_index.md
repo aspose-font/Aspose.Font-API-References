@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::EventWaitHandle::~EventWaitHandle-Methode"
+title: "System::Threading::EventWaitHandle::~EventWaitHandle Methode"
 linktitle: "~EventWaitHandle"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::EventWaitHandle::~EventWaitHandle-Methode. Destruktor in C++."
+description: "System::Threading::EventWaitHandle::~EventWaitHandle Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.threading/eventwaithandle/~eventwaithandle/

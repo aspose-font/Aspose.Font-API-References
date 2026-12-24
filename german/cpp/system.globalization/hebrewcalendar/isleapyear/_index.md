@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HebrewCalendar::IsLeapYear-Methode"
+title: "System::Globalization::HebrewCalendar::IsLeapYear Methode"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HebrewCalendar::IsLeapYear-Methode. Prüft, ob das Jahr ein Schaltjahr ist in C++."
+description: "System::Globalization::HebrewCalendar::IsLeapYear Methode. Prüft, ob das Jahr in C++ ein Schaltjahr ist."
 type: docs
 weight: 1500
 url: /de/cpp/system.globalization/hebrewcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ bool System::Globalization::HebrewCalendar::IsLeapYear(int year, int era) const 
 
 ### ReturnValue
 
-Wahr, wenn das angegebene Jahr ein Schaltjahr ist, andernfalls falsch.
+Wahr, wenn das angegebene Jahr ein Schaltjahr ist, sonst falsch.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::get_Location Methode"
 linktitle: "get_Location"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::get_Location Methode. Gibt eine Instanz der Klasse Point zurück, die den Ort der oberen linken Ecke des vom aktuellen Objekt in C++ dargestellten Rechtecks angibt."
+description: "System::Drawing::Rectangle::get_Location Methode. Gibt eine Instanz der Klasse Point zurück, die den Ort der oberen linken Ecke des vom aktuellen Objekt repräsentierten Rechtecks in C++ angibt."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/rectangle/get_location/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/get_location/
 ## Rectangle::get_Location method
 
 
-Gibt eine Instanz der [Point](../../point/) Klasse zurück, die den Ort der oberen linken Ecke des vom aktuellen Objekt dargestellten Rechtecks angibt.
+Gibt eine Instanz der [Point](../../point/) Klasse zurück, die den Ort der oberen linken Ecke des vom aktuellen Objekt repräsentierten Rechtecks angibt.
 
 ```cpp
 Point System::Drawing::Rectangle::get_Location() const

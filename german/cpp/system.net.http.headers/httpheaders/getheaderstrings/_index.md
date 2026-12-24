@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings-Methode"
+title: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings Methode"
 linktitle: "GetHeaderStrings"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings-Methode. Gibt eine Sammlung zurück, die Zeichenkettenrepräsentationen der Header‑Werte in C++ enthält."
+description: "System::Net::Http::Headers::HttpHeaders::GetHeaderStrings Methode. Gibt eine Sammlung zurück, die Zeichenkettenrepräsentationen der Header''-Werte in C++ enthält."
 type: docs
 weight: 900
 url: /de/cpp/system.net.http.headers/httpheaders/getheaderstrings/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpheaders/getheaderstrings/
 ## HttpHeaders::GetHeaderStrings method
 
 
-Gibt eine Sammlung zurück, die Zeichenkettenrepräsentationen der Headerwerte enthält.
+Gibt eine Sammlung zurück, die String‑Darstellungen der Header‑Werte enthält.
 
 ```cpp
 System::SharedPtr<Collections::Generic::IEnumerable<Collections::Generic::KeyValuePair<String, String>>> System::Net::Http::Headers::HttpHeaders::GetHeaderStrings()
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerable<Collections::Generic::KeyVal
 
 ### ReturnValue
 
-Eine Sammlung, die Zeichenkettenrepräsentationen der Header‑Werte enthält.
+Eine Sammlung, die Zeichenkettenrepräsentationen der Header'-Werte enthält.
 
 ## Siehe auch
 

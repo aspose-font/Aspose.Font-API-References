@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/metafileheader/get_bounds/
 ## MetafileHeader::get_Bounds method
 
 
-Gibt ein Begrenzungsrechteck einer mit dem aktuellen Objekt verbundenen Metadatei zurück.
+Gibt ein Begrenzungsrechteck einer Metadatei zurück, das dem aktuellen Objekt zugeordnet ist.
 
 ```cpp
 Rectangle System::Drawing::Imaging::MetafileHeader::get_Bounds() const

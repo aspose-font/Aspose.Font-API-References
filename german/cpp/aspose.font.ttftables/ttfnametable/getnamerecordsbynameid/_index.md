@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId-Methode"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId method"
 linktitle: "GetNameRecordsByNameId"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId-Methode. Gibt alle NameRecord-Strukturen zurück, deren NameId-Feld dem übergebenen nameId-Wert entspricht. Wenn keine Datensätze gefunden werden, wird ein leeres Array in C++ zurückgegeben."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId‑Methode. Gibt alle NameRecord‑Strukturen zurück, deren NameId‑Feld dem übergebenen nameId‑Wert entspricht. Wenn keine Datensätze gefunden werden, wird in C++ ein leeres Array zurückgegeben."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font.ttftables/ttfnametable/getnamerecordsbynameid/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfnametable/getnamerecordsbynameid/
 ## TtfNameTable::GetNameRecordsByNameId method
 
 
-Gibt alle [NameRecord](../namerecord/) Strukturen zurück, deren [NameId](../nameid/) Feld dem übergebenen *nameId* Wert entspricht. Wenn keine Datensätze gefunden werden, wird ein leeres Array zurückgegeben.
+Gibt alle [NameRecord](../namerecord/)‑Strukturen zurück, deren [NameId](../nameid/)‑Feld dem übergebenen *nameId*-Wert entspricht. Wenn keine Datensätze gefunden werden, wird ein leeres Array zurückgegeben.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfNameTable::NameRecord>> Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId(TtfNameTable::NameId nameId)

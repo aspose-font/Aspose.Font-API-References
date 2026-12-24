@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font für C++"
 description: "Wie man die operator==‑Methode der Klasse in C++ verwendet."
 type: docs
-weight: 32500
+weight: 34500
 url: /de/cpp/system/operator==/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -42,7 +42,7 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
+true, wenn die Zeichenketten übereinstimmen, sonst false.
 
 ## Siehe auch
 
@@ -66,7 +66,7 @@ bool System::operator==(const SharedPtr<Object> &left, const String &right)
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenkettenrepräsentation des Objekts dem String entspricht, sonst falsch.
+true, wenn die Zeichenkettenrepräsentation des Objekts dem String entspricht, sonst false.
 
 ## Siehe auch
 
@@ -78,7 +78,7 @@ Wahr, wenn die Zeichenkettenrepräsentation des Objekts dem String entspricht, s
 ## System::operator==(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) method
 
 
-Bestimmt, ob die von den aktuellen und angegebenen Objekten dargestellten URIs gleich sind.
+Bestimmt, ob die von den aktuellen und den angegebenen Objekten dargestellten URIs gleich sind.
 
 ```cpp
 bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
@@ -92,7 +92,7 @@ bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 ### ReturnValue
 
-Wahr, wenn die URIs gleich sind, sonst - falsch
+True, wenn die URIs gleich sind, sonst - false
 
 ## Siehe auch
 
@@ -122,7 +122,7 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 
 ### ReturnValue
 
-Wahr, wenn die Zeiger übereinstimmen, sonst falsch.
+True, wenn die Zeiger übereinstimmen, sonst false.
 
 ## Siehe auch
 
@@ -132,7 +132,7 @@ Wahr, wenn die Zeiger übereinstimmen, sonst falsch.
 ## System::operator==(const SmartPtr\<X\>\&, const Y *) method
 
 
-Gleichheitsvergleich eines Smart Pointers gegenüber einem einfachen (C) Pointer.
+Gleichheitsvergleich des Smart-Pointers gegenüber einem einfachen (C)-Zeiger.
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const SmartPtr<X> &x, const Y *y)
@@ -151,7 +151,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 ### ReturnValue
 
-Wahr, wenn die Zeiger übereinstimmen, sonst falsch.
+True, wenn die Zeiger übereinstimmen, sonst false.
 
 ## Siehe auch
 
@@ -181,7 +181,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-Wahr, wenn die Vergleichswerte gleich sind, sonst - falsch
+True, wenn die Vergleichswerte gleich sind, sonst - false
 
 ## Siehe auch
 
@@ -191,7 +191,7 @@ Wahr, wenn die Vergleichswerte gleich sind, sonst - falsch
 ## System::operator==(const X *, const SmartPtr\<Y\>\&) method
 
 
-Gleichheitsvergleich eines Smart Pointers gegenüber einem einfachen (C) Pointer.
+Gleichheitsvergleich des Smart-Pointers gegenüber einem einfachen (C)-Zeiger.
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const X *x, const SmartPtr<Y> &y)
@@ -210,7 +210,7 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 ### ReturnValue
 
-Wahr, wenn die Zeiger übereinstimmen, sonst falsch.
+True, wenn die Zeiger übereinstimmen, sonst false.
 
 ## Siehe auch
 
@@ -235,7 +235,7 @@ bool System::operator==(std::nullptr_t, const DateTimeOffset &)
 ## System::operator==(std::nullptr_t, const Nullable\<T\>\&) method
 
 
-Bestimmt, ob das angegebene [Nullable](../nullable/) Objekt einen Wert darstellt, der gleich null ist.
+Bestimmt, ob das angegebene [Nullable](../nullable/) Objekt einen Wert darstellt, der null entspricht.
 
 ```cpp
 template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &other)
@@ -244,7 +244,7 @@ template<typename T> bool System::operator==(std::nullptr_t, const Nullable<T> &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| other | std::nullptr_t | Eine konstante Referenz auf ein [Nullable](../nullable/) Objekt zum Testen |
+| other | std::nullptr_t | Eine konstante Referenz zu einem [Nullable](../nullable/)-Objekt zum Testen |
 
 ### ReturnValue
 
@@ -258,7 +258,7 @@ True, wenn das angegebene Objekt einen Nullwert darstellt, sonst false
 ## System::operator==(std::nullptr_t, const String\&) method
 
 
-Prüft, ob die Zeichenkette null ist.
+Überprüft, ob die Zeichenkette null ist.
 
 ```cpp
 bool System::operator==(std::nullptr_t, const String &str)
@@ -267,7 +267,7 @@ bool System::operator==(std::nullptr_t, const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | std::nullptr_t | [String](../string/) zum Prüfen. |
+| str | std::nullptr_t | [String](../string/) zum Überprüfen. |
 
 ### ReturnValue
 
@@ -295,7 +295,7 @@ bool System::operator==(std::nullptr_t, DateTime)
 ## System::operator==(std::nullptr_t, SmartPtr\<X\> const\&) method
 
 
-Überprüft, ob der Smart-Pointer null ist.
+Prüft, ob der Smart-Pointer null ist.
 
 ```cpp
 template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
@@ -304,11 +304,11 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigers. |
+| X | Typ des Zeigers, auf den verwiesen wird. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | std::nullptr_t | Zeiger zum Prüfen. |
+| x | std::nullptr_t | Zu prüfender Zeiger. |
 
 ### ReturnValue
 
@@ -322,7 +322,7 @@ True, wenn der Zeiger null ist, sonst false.
 ## System::operator==(std::nullptr_t, T const\&) method
 
 
-Überprüft, ob das Werttyp-Objekt (übersetzte C#-Struktur usw.) null ist.
+Prüft, ob ein Werttyp-Objekt (übersetzte C#-Struktur usw.) null ist.
 
 ```cpp
 template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>::value &&!std::is_array<T>::value &&detail::has_method_is_null<T>::value, bool>::type System::operator==(std::nullptr_t, T const &x)
@@ -335,11 +335,11 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | std::nullptr_t | [Object](../object/) zum Prüfen. |
+| x | std::nullptr_t | [Object](../object/) zu prüfen. |
 
 ### ReturnValue
 
-True, wenn das Objekt null ist, sonst false.
+Wahr, wenn das Objekt null ist, sonst falsch.
 
 ## Siehe auch
 
@@ -380,7 +380,7 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
+true, wenn die Zeichenketten übereinstimmen, sonst false.
 
 ## Siehe auch
 
@@ -390,7 +390,7 @@ Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
 ## System::operator==(T const\&, std::nullptr_t) method
 
 
-Überprüft, ob das Werttyp-Objekt (übersetzte C#-Struktur usw.) null ist.
+Prüft, ob ein Werttyp-Objekt (übersetzte C#-Struktur usw.) null ist.
 
 ```cpp
 template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>::value &&!std::is_array<T>::value &&detail::has_method_is_null<T>::value, bool>::type System::operator==(T const &x, std::nullptr_t)
@@ -403,11 +403,11 @@ template<class T> std::enable_if<!std::is_scalar<T>::value &&!std::is_pointer<T>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| x | T const\& | [Object](../object/) zum Prüfen. |
+| x | T const\& | [Object](../object/) zu prüfen. |
 
 ### ReturnValue
 
-True, wenn das Objekt null ist, sonst false.
+Wahr, wenn das Objekt null ist, sonst falsch.
 
 ## Siehe auch
 

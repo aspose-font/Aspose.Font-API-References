@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::MakeEmpty Methode"
+title: "System::Drawing::Region::MakeEmpty-Methode"
 linktitle: "MakeEmpty"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::MakeEmpty-Methode. Initialisiert das aktuelle Objekt zu einem leeren Inneren in C++."
+description: "System::Drawing::Region::MakeEmpty-Methode. Initialisiert das aktuelle Objekt zu einem leeren Innenbereich in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.drawing/region/makeempty/

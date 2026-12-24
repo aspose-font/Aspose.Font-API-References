@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/getstring/
 ## Encoding::GetString(ArrayPtr\<uint8_t\>) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes)
@@ -35,7 +35,7 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes)
 ## Encoding::GetString(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -45,8 +45,8 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int in
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
-| Index | int | Versatz des Eingabepuffers. |
-| count | int | Größe des Eingabepuffers. |
+| Index | int | Offset des Eingabepuffers. |
+| Anzahl | int | Größe des Eingabepuffers. |
 
 ### ReturnValue
 
@@ -59,10 +59,35 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int in
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
+## Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## Siehe auch
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
+* Class [Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Encoding::GetString(const System::Details::ArrayView\<uint8_t\>\&) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 virtual String System::Text::Encoding::GetString(const System::Details::ArrayView<uint8_t> &bytes)
@@ -86,7 +111,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 ## Encoding::GetString(const System::Details::ArrayView\<uint8_t\>\&, int, int) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 virtual String System::Text::Encoding::GetString(const System::Details::ArrayView<uint8_t> &bytes, int index, int count)
@@ -96,8 +121,8 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytes | const System::Details::ArrayView\<uint8_t\>\& | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
-| Index | int | Versatz des Eingabepuffers. |
-| count | int | Größe des Eingabepuffers. |
+| Index | int | Offset des Eingabepuffers. |
+| Anzahl | int | Größe des Eingabepuffers. |
 
 ### ReturnValue
 
@@ -112,7 +137,7 @@ virtual String System::Text::Encoding::GetString(const System::Details::ArrayVie
 ## Encoding::GetString(System::Details::StackArray\<uint8_t, N\>\&) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 template<std::size_t> String System::Text::Encoding::GetString(System::Details::StackArray<uint8_t, N> &bytes)
@@ -136,7 +161,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 ## Encoding::GetString(System::Details::StackArray\<uint8_t, N\>, int, int) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 template<std::size_t> String System::Text::Encoding::GetString(System::Details::StackArray<uint8_t, N> bytes, int index, int count)
@@ -146,8 +171,8 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytes | System::Details::StackArray\<uint8_t, N\> | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
-| Index | int | Versatz des Eingabepuffers. |
-| count | int | Größe des Eingabepuffers. |
+| Index | int | Offset des Eingabepuffers. |
+| Anzahl | int | Größe des Eingabepuffers. |
 
 ### ReturnValue
 
@@ -162,7 +187,7 @@ template<std::size_t> String System::Text::Encoding::GetString(System::Details::
 ## Encoding::GetString(uint8_t *, int) method
 
 
-Dekodiert einen Puffer von Bytes in eine Zeichenfolge.
+Dekodiert einen Puffer von Bytes in eine Zeichenkette.
 
 ```cpp
 virtual String System::Text::Encoding::GetString(uint8_t *bytes, int byte_count)

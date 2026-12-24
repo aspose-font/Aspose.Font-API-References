@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::SecWebSocketProtocol Feld"
 linktitle: "SecWebSocketProtocol"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::SecWebSocketProtocol Feld. Der ''Sec-WebSocket-Protocol'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::SecWebSocketProtocol Feld. Der ''Sec-WebSocket-Protocol''-Headername in C++."
 type: docs
 weight: 4900
 url: /de/cpp/system.net/httpknownheadernames/secwebsocketprotocol/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/secwebsocketprotocol/
 ## SecWebSocketProtocol field
 
 
-Der 'Sec-WebSocket-Protocol'-Header-Name.
+Der 'Sec-WebSocket-Protocol'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketProtocol

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::ValueType typedef"
+title: "System::Collections::Generic::List::ValueType Typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::List::ValueType typedef. Dieser Typ in C++."

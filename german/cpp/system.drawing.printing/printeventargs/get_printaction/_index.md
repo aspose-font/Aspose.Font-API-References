@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/printeventargs/get_printaction/
 ## PrintEventArgs::get_PrintAction method
 
 
-Gibt einen Wert zurück, der eine Druckaktion angibt, die vom aktuellen Objekt repräsentiert wird.
+Gibt einen Wert zurück, der die vom aktuellen Objekt dargestellte Druckaktion angibt.
 
 ```cpp
 PrintAction System::Drawing::Printing::PrintEventArgs::get_PrintAction()

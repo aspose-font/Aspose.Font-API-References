@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::set_XmlLang Methode"
+title: "System::Xml::XmlParserContext::set_XmlLang-Methode"
 linktitle: "set_XmlLang"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::set_XmlLang Methode. Setzt den aktuellen xml:lang‑Bereich in C++."
+description: "System::Xml::XmlParserContext::set_XmlLang-Methode. Legt den aktuellen xml:lang‑Bereich in C++ fest."
 type: docs
 weight: 2000
 url: /de/cpp/system.xml/xmlparsercontext/set_xmllang/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_BaseURI Methode"
+title: "System::Xml::XPath::XPathNavigator::get_BaseURI-Methode"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::get_BaseURI Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, ermittelt sie die Basis-URI für den aktuellen Knoten in C++."
+description: "System::Xml::XPath::XPathNavigator::get_BaseURI-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, ermittelt sie die Basis-URI für den aktuellen Knoten in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.xml.xpath/xpathnavigator/get_baseuri/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_baseuri/
 ## XPathNavigator::get_BaseURI method
 
 
-Wird in einer abgeleiteten Klasse überschrieben, liefert die Basis-URI für den aktuellen Knoten.
+Wird in einer abgeleiteten Klasse überschrieben, gibt die Basis-URI für den aktuellen Knoten zurück.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_BaseURI()=0

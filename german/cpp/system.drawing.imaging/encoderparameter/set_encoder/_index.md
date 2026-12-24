@@ -19,7 +19,7 @@ void System::Drawing::Imaging::EncoderParameter::set_Encoder(const EncoderPtr &v
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const EncoderPtr\& | Das [Encoder](../../encoder/) Objekt, mit dem das aktuelle [EncoderParameter](../) Objekt verknüpft werden soll |
+| value | const EncoderPtr\& | Das [Encoder](../../encoder/) Objekt, das mit dem aktuellen [EncoderParameter](../) Objekt verknüpft werden soll |
 
 ## Siehe auch
 

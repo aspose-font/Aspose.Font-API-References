@@ -33,7 +33,7 @@ System::IO::StringWriter::StringWriter(const IFormatProviderPtr &formatProvider)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| formatProvider | const IFormatProviderPtr\& | Ein [IFormatProvider](../../../system/iformatprovider/) Objekt, das vom zu konstruierenden Objekt verwendet wird |
+| formatProvider | const IFormatProviderPtr\& | Ein [IFormatProvider](../../../system/iformatprovider/) Objekt, das vom zu erstellenden Objekt verwendet wird |
 
 ## Siehe auch
 
@@ -53,7 +53,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sb | const System::SharedPtr\<Text::StringBuilder\>\& | Das StringBuilder‑Objekt, das vom zu erstellenden [StringWriter](../) verwendet wird |
+| sb | const System::SharedPtr\<Text::StringBuilder\>\& | Das StringBuilder-Objekt, das vom zu erstellenden [StringWriter](../) verwendet wird |
 
 ## Siehe auch
 
@@ -74,8 +74,8 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| sb | const System::SharedPtr\<Text::StringBuilder\>\& | Das StringBuilder‑Objekt, das vom zu erstellenden [StringWriter](../) verwendet wird |
-| formatProvider | const IFormatProviderPtr\& | Ein [IFormatProvider](../../../system/iformatprovider/) Objekt, das vom zu konstruierenden Objekt verwendet wird |
+| sb | const System::SharedPtr\<Text::StringBuilder\>\& | Das StringBuilder-Objekt, das vom zu erstellenden [StringWriter](../) verwendet wird |
+| formatProvider | const IFormatProviderPtr\& | Ein [IFormatProvider](../../../system/iformatprovider/) Objekt, das vom zu erstellenden Objekt verwendet wird |
 
 ## Siehe auch
 

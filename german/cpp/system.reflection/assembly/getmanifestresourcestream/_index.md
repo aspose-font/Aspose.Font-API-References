@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly::GetManifestResourceStream Methode"
 linktitle: "GetManifestResourceStream"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly::GetManifestResourceStream Methode. Erhält einen Stream, der mit einer Manifest-Ressource in C++ verbunden ist."
+description: "System::Reflection::Assembly::GetManifestResourceStream Methode. Ermittelt den Stream, der mit der Manifest-Ressource verbunden ist, in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.reflection/assembly/getmanifestresourcestream/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assembly/getmanifestresourcestream/
 ## Assembly::GetManifestResourceStream method
 
 
-Liefert den Stream, der mit der Manifest-Ressource verbunden ist.
+Gibt den Stream zurück, der mit der Manifest-Ressource verbunden ist.
 
 ```cpp
 virtual System::SharedPtr<System::IO::Stream> System::Reflection::Assembly::GetManifestResourceStream(String name) const

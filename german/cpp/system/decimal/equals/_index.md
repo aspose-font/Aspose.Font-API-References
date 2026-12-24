@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Equals-Methode"
-linktitle: "Gleich"
+title: "System::Decimal::Equals Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Equals-Methode. Bestimmt, ob die vom aktuellen Objekt und dem angegebenen Objekt dargestellten Werte in C++ gleich sind."
+description: "System::Decimal::Equals Methode. Bestimmt, ob die von dem aktuellen Objekt und dem angegebenen Objekt dargestellten Werte in C++ gleich sind."
 type: docs
 weight: 400
 url: /de/cpp/system/decimal/equals/
@@ -23,11 +23,10 @@ bool System::Decimal::Equals(const Decimal &d) const
 
 ### ReturnValue
 
-Wahr, wenn die vom aktuellen und vom angegebenen Objekt dargestellten Werte gleich sind, andernfalls – falsch.
+Wahr, wenn die vom aktuellen und dem angegebenen Objekt dargestellten Werte gleich sind, sonst - falsch
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,7 +46,7 @@ bool System::Decimal::Equals(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-Wahr, wenn die vom aktuellen und vom angegebenen Objekt dargestellten Werte gleich sind, andernfalls – falsch.
+Wahr, wenn die vom aktuellen und dem angegebenen Objekt dargestellten Werte gleich sind, sonst - falsch
 
 ## Siehe auch
 
@@ -73,11 +72,10 @@ static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
 
 ### ReturnValue
 
-Wahr, wenn die von **d1** und **d2** dargestellten Werte gleich sind, andernfalls - falsch
+Wahr, wenn die von **d1** und **d2** dargestellten Werte gleich sind, sonst – falsch
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

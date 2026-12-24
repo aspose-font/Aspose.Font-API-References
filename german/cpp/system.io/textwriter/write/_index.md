@@ -1,6 +1,6 @@
 ---
 title: "System::IO::TextWriter::Write Methode"
-linktitle: "Write"
+linktitle: "Schreiben"
 second_title: "Aspose.Font für C++"
 description: "System::IO::TextWriter::Write Methode. Schreibt die Zeichenkettenrepräsentation des angegebenen booleschen Werts in den Stream in C++."
 type: docs
@@ -57,7 +57,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
 
 ## Siehe auch
 
@@ -77,9 +77,9 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
-| Index | int32_t | Ein 0-basierter Index des Elements im **buffer**, an dem der zu schreibende Teilbereich beginnt |
-| count | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**-Array endet |
+| Puffer | const ArrayPtr\<char_t\>\& | Das Array, das die zu schreibenden Zeichen enthält |
+| Index | int32_t | Ein 0-basierter Index des Elements in **buffer**, an dem der zu schreibende Teilbereich beginnt |
+| Anzahl | int32_t | Die Anzahl der Zeichen im zu schreibenden Teilbereich; -1 gibt an, dass der Teilbereich dort endet, wo das **buffer**‑Array endet |
 
 ## Siehe auch
 
@@ -123,7 +123,6 @@ virtual void System::IO::TextWriter::Write(const SharedPtr<Object> &value)
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -139,7 +138,7 @@ template<class...> void System::IO::TextWriter::Write(const String &format, cons
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TArgs | Die Liste der Typen der zu schreibenden Werte |
+| TArgs | Die Liste der zu schreibenden Wertetypen |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -234,7 +233,7 @@ virtual void System::IO::TextWriter::Write(double value)
 ## TextWriter::Write(float) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen single‑precision Gleitkommawerts in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen einzelpräzisen Gleitkommawerts in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(float value)
@@ -291,7 +290,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 ## TextWriter::Write(uint32_t) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen unsigned 32‑Bit‑Ganzzahlwerts in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen vorzeichenlosen 32‑Bit‑Ganzzahlwerts in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint32_t value)
@@ -310,7 +309,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 ## TextWriter::Write(uint64_t) method
 
 
-Schreibt die Zeichenkettenrepräsentation des angegebenen unsigned 64‑Bit‑Ganzzahlwerts in den Stream.
+Schreibt die Zeichenkettenrepräsentation des angegebenen vorzeichenlosen 64‑Bit‑Ganzzahlwerts in den Stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint64_t value)

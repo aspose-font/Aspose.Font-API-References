@@ -2,7 +2,7 @@
 title: "System::DateTime::get_Hour-Methode"
 linktitle: "get_Hour"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::get_Hour-Methode. Gibt die Stundenkomponente des Datums- und Zeitwerts zurück, der vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::DateTime::get_Hour-Methode. Gibt die Stundenkomponente des von dem aktuellen Objekt dargestellten Datum‑ und Uhrzeitwerts in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system/datetime/get_hour/

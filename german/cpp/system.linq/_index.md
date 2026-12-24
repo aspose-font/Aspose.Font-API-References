@@ -1,10 +1,10 @@
 ---
-title: "System::Linq Namespace"
+title: "System::Linq‑Namensraum"
 linktitle: "System::Linq"
 second_title: "Aspose.Font für C++"
-description: "Wie man das System::Linq Namespace in C++ verwendet."
+description: "Wie man den System::Linq‑Namensraum in C++ verwendet."
 type: docs
-weight: 4500
+weight: 4900
 url: /de/cpp/system.linq/
 ---
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYSize Methode"
 linktitle: "get_YSuperscriptYSize"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYSize Methode. Ruft den YSuperscriptYSize-Wert in C++ ab."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYSize Methode. Gibt den YSuperscriptYSize-Wert in C++ zurück."
 type: docs
 weight: 3700
 url: /de/cpp/aspose.font.ttftables/ttfos2table/get_ysuperscriptysize/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_ysuperscriptysize/
 ## TtfOs2Table::get_YSuperscriptYSize method
 
 
-Ruft den Wert von YSuperscriptYSize ab.
+Liest den Wert von YSuperscriptYSize.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYSize() const

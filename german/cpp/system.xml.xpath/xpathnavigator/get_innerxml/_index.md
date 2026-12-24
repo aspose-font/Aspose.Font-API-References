@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_InnerXml-Methode"
+title: "System::Xml::XPath::XPathNavigator::get_InnerXml Methode"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::get_InnerXml-Methode. Gibt das Markup zurück, das die Kindknoten des aktuellen Knotens in C++ darstellt."
+description: "System::Xml::XPath::XPathNavigator::get_InnerXml Methode. Gibt das Markup zurück, das die Kindknoten des aktuellen Knotens in C++ darstellt."
 type: docs
 weight: 1700
 url: /de/cpp/system.xml.xpath/xpathnavigator/get_innerxml/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_innerxml/
 ## XPathNavigator::get_InnerXml method
 
 
-Gibt das Markup zurück, das die Kindknoten des aktuellen Knotens darstellt.
+Gibt das Markup zurück, das die untergeordneten Knoten des aktuellen Knotens darstellt.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_InnerXml()
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_InnerXml()
 
 ### ReturnValue
 
-Ein [String](../../../system/string/), der das Markup der Kindknoten des aktuellen Knotens enthält.
+Ein [String](../../../system/string/) der das Markup der Kindknoten des aktuellen Knotens enthält.
 
 ## Siehe auch
 

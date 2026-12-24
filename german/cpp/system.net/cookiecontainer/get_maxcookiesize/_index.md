@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecontainer/get_maxcookiesize/
 ## CookieContainer::get_MaxCookieSize method
 
 
-Liefert die maximale Cookie-Größe.
+Ermittelt die maximale Cookie-Größe.
 
 ```cpp
 int32_t System::Net::CookieContainer::get_MaxCookieSize()

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::Read Methode"
-linktitle: "Read"
+title: "System::Windows::Forms::Control::ControlCollection Klasse"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbDataReader::Read Methode. Liest den nächsten Datensatz aus der Datenbank in C++."
+description: "ControlCollection"
 type: docs
 weight: 300
 url: /de/cpp/system.data.common/dbdatareader/read/
@@ -19,7 +19,7 @@ virtual bool System::Data::Common::DbDataReader::Read()=0
 
 ### ReturnValue
 
-True, wenn es weitere Zeilen gibt, sonst false.
+Wahr, wenn weitere Zeilen vorhanden sind, sonst falsch.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbDataReader::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbDataReader::idx_get Methode. Holt das Element nach Index in C++."
+description: "System::Data::Common::DbDataReader::idx_get-Methode. Holt das Element per Index in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.data.common/dbdatareader/idx_get/
@@ -23,12 +23,11 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(int ordina
 
 ### ReturnValue
 
-Gepackter Elementwert.
+Geboxter Elementwert.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,12 +47,11 @@ virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(String nam
 
 ### ReturnValue
 
-Gepackter Elementwert.
+Geboxter Elementwert.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)

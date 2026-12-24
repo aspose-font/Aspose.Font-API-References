@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::BuildVersionInfo::BuildVersionInfo-Konstruktor"
+title: "Aspose::Font::BuildVersionInfo::BuildVersionInfo Konstruktor"
 linktitle: "BuildVersionInfo"
 second_title: "Aspose.Font für C++"
-description: "Wie man den BuildVersionInfo-Konstruktor der Klasse Aspose::Font::BuildVersionInfo in C++ verwendet."
+description: "Wie man den BuildVersionInfo‑Konstruktor der Klasse Aspose::Font::BuildVersionInfo in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font/buildversioninfo/buildversioninfo/

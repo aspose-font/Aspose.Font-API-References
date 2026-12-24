@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/stackframe/getfilename/
 ## StackFrame::GetFileName method
 
 
-Ruft den Dateinamen ab.
+Liefert den Dateinamen.
 
 ```cpp
 virtual System::String System::Diagnostics::StackFrame::GetFileName()

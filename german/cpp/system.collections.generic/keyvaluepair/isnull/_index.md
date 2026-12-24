@@ -1,6 +1,6 @@
 ---
-title: "System::Collections::Generic::KeyValuePair::IsNull-Methode"
-linktitle: "IsNull"
+title: "System::Collections::Generic::KeyValuePair::IsNull Methode"
+linktitle: "IstNull"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::KeyValuePair::IsNull-Methode. Gibt immer false zurück in C++."
 type: docs

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeconditionheadervalue/parse/
 ## RangeConditionHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der Klasse [RangeConditionHeaderValue](../).
+Konvertiert einen übergebenen String in eine Instanz der [RangeConditionHeaderValue](../)-Klasse.
 
 ```cpp
 static System::SharedPtr<RangeConditionHeaderValue> System::Net::Http::Headers::RangeConditionHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<RangeConditionHeaderValue> System::Net::Http::Headers::
 
 ### ReturnValue
 
-Eine Instanz der Klasse [RangeConditionHeaderValue](../).
+Eine Instanz der [RangeConditionHeaderValue](../)-Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RangeConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

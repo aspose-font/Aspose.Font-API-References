@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_AMDesignator Methode"
 linktitle: "set_AMDesignator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AMDesignator Methode. Legt den AM-Bezeichner in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_AMDesignator Methode. Setzt das AM‑Designator in C++."
 type: docs
 weight: 4500
 url: /de/cpp/system.globalization/datetimeformatinfo/set_amdesignator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_amdesignator/
 ## DateTimeFormatInfo::set_AMDesignator method
 
 
-Legt AM-Bezeichner fest.
+Setzt das AM‑Bezeichner.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_AMDesignator(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_AMDesignator(const String &v
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | AM-Designator-Zeichenkette. |
+| Wert | const String\& | AM‑Bezeichnerzeichenfolge. |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY Methode"
 linktitle: "get_LeftSidebearingY"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY Methode. Gibt die y-Koordinate des Glyph-Seitenabstands in C++ zurück."
+description: "Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY Methode. Gibt die y‑Koordinate des Glyph‑Seitenabstandes in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/aspose.font.glyphs/glyph/get_leftsidebearingy/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyph/get_leftsidebearingy/
 ## Glyph::get_LeftSidebearingY method
 
 
-Liefert die y‑Koordinate des Glyphen‑Side‑Bearings.
+Ermittelt die y-Koordinate des Glyph-Seitenabstands.
 
 ```cpp
 double Aspose::Font::Glyphs::Glyph::get_LeftSidebearingY()

@@ -1,16 +1,16 @@
 ---
-title: "System::Boolean class"
-linktitle: "Boolean"
+title: "System::Boolean Klasse"
+linktitle: "Boolesch"
 second_title: "Aspose.Font für C++"
-description: "System::Boolean class. Klasse, die statische Mitglieder des System.Boolean .Net Typs in C++ enthält."
+description: "System::Boolean Klasse. Klasse, die statische Mitglieder des System.Boolean .Net‑Typs in C++ enthält."
 type: docs
-weight: 600
+weight: 800
 url: /de/cpp/system/boolean/
 ---
 ## Boolean class
 
 
-Klasse, die statische Mitglieder des Typs [System.Boolean](./) .[Net](../../system.net/) enthält.
+Klasse, die statische Mitglieder des [System.Boolean](./) .[Net](../../system.net/) Typs enthält.
 
 ```cpp
 class Boolean
@@ -20,8 +20,8 @@ class Boolean
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [Parse](./parse/)(const String\&) | Konvertiert die angegebene Zeichenkette in einen Wert des bool-Typs. |
-| static [TryParse](./tryparse/)(const String\&, bool\&) | Konvertiert die angegebene Zeichenkette in einen Wert des bool-Typs. |
+| static [Parse](./parse/)(const String\&) | Konvertiert die angegebene Zeichenkette in einen bool‑Wert. |
+| static [TryParse](./tryparse/)(const String\&, bool\&) | Konvertiert die angegebene Zeichenkette in einen bool‑Wert. |
 ## Felder
 
 | Feld | Beschreibung |

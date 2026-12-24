@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::SetCurrentDirectory Methode"
+title: "System::IO::Directory::SetCurrentDirectory-Methode"
 linktitle: "SetCurrentDirectory"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::SetCurrentDirectory Methode. Setzt das aktuelle Verzeichnis in C++."
+description: "System::IO::Directory::SetCurrentDirectory-Methode. Setzt das aktuelle Verzeichnis in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.io/directory/setcurrentdirectory/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/setcurrentdirectory/
 ## Directory::SetCurrentDirectory method
 
 
-Legt das aktuelle Verzeichnis fest.
+Setzt das aktuelle Verzeichnis.
 
 ```cpp
 static void System::IO::Directory::SetCurrentDirectory(const String &path)
@@ -19,7 +19,7 @@ static void System::IO::Directory::SetCurrentDirectory(const String &path)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Der Pfad zu dem Verzeichnis, das zum aktuellen Verzeichnis gemacht werden soll |
+| Pfad | const String\& | Der Pfad zum Verzeichnis, das zum aktuellen gemacht werden soll |
 
 ## Siehe auch
 

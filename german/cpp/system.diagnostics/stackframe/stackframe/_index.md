@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackFrame::StackFrame Konstruktor"
 linktitle: "StackFrame"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::StackFrame::StackFrame Konstruktor. Keine Kopie in C++."
+description: "System::Diagnostics::StackFrame::StackFrame Konstruktor. Kein Kopieren in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.diagnostics/stackframe/stackframe/
@@ -19,7 +19,6 @@ System::Diagnostics::StackFrame::StackFrame(const StackFrame &)=delete
 ## Siehe auch
 
 * Class [StackFrame](../)
-* Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StackFrame::StackFrame(int) constructor
@@ -34,7 +33,7 @@ System::Diagnostics::StackFrame::StackFrame(int skip_frames)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| skip_frames | int | Wie viele Frames sollen übersprungen werden. |
+| skip_frames | int | Wie viele Frames zu überspringen sind. |
 
 ## Siehe auch
 

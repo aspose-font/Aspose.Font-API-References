@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::get_HostName Methode"
+title: "System::Net::IPHostEntry::get_HostName method"
 linktitle: "get_HostName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPHostEntry::get_HostName Methode. RTTI‑Informationen in C++."
+description: "System::Net::IPHostEntry::get_HostName method. RTTI-Informationen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net/iphostentry/get_hostname/
@@ -23,7 +23,7 @@ Der Hostname.
 ## Hinweise
 
 
-Ruft den Hostnamen ab.
+Ermittelt den Hostnamen.
 ## Siehe auch
 
 * Class [String](../../../system/string/)

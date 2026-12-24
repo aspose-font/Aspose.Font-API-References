@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator-Methode"
+title: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator Methode"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator-Methode. Gibt die Implementierung des End-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator Methode. Gibt die Implementierung des End-Iterators für den aktuellen Container in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography.xml/keyinfo/virtualizeenditerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.xml/keyinfo/virtualizeenditerator/
 ## KeyInfo::virtualizeEndIterator method
 
 
-Liefert die Implementierung des end‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<SharedPtr<Xml::KeyInfoClause>> * System::Security::Cryptography::Xml::KeyInfo::virtualizeEndIterator() override

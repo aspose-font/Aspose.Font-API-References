@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::~BinaryWriter-Methode"
+title: "System::IO::BinaryWriter::~BinaryWriter Methode"
 linktitle: "~BinaryWriter"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryWriter::~BinaryWriter-Methode. Destruktor in C++."
+description: "System::IO::BinaryWriter::~BinaryWriter Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.io/binarywriter/~binarywriter/

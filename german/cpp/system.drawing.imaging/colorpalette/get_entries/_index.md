@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colorpalette/get_entries/
 ## ColorPalette::get_Entries method
 
 
-Gibt ein Array von [Color](../../../system.drawing/color/)‑Objekten zurück, das vom aktuellen Objekt dargestellt wird.
+Gibt ein Array von [Color](../../../system.drawing/color/)-Objekten zurück, das vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 System::ArrayPtr<Color> System::Drawing::Imaging::ColorPalette::get_Entries() const

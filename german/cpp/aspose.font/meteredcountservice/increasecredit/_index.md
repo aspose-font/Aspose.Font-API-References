@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredCountService::IncreaseCredit Methode"
 linktitle: "IncreaseCredit"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::MeteredCountService::IncreaseCredit Methode. Erhöht das Verbrauchsguthaben des Kunden und versucht, in C++ hochzuladen."
+description: "Aspose::Font::MeteredCountService::IncreaseCredit Methode. Erhöhen Sie das Verbrauchsguthaben des Kunden und versuchen Sie, in C++ hochzuladen."
 type: docs
 weight: 800
 url: /de/cpp/aspose.font/meteredcountservice/increasecredit/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/meteredcountservice/increasecredit/
 ## MeteredCountService::IncreaseCredit(int64_t) method
 
 
-Erhöhe das Kundenverbrauchsguthaben und versuche, hochzuladen.
+Erhöhen Sie das Kundenverbrauchsguthaben und versuchen Sie, hochzuladen.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit)
@@ -29,7 +29,7 @@ void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit)
 ## MeteredCountService::IncreaseCredit(int64_t, bool) method
 
 
-Erhöhe das Kundenverbrauchsguthaben.
+Erhöhen Sie das Kundenverbrauchsguthaben.
 
 ```cpp
 void Aspose::Font::MeteredCountService::IncreaseCredit(int64_t credit, bool isSend)

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::XmlSchemaType-Konstruktor"
+title: "System::Xml::Schema::XmlSchemaType::XmlSchemaType Konstruktor"
 linktitle: "XmlSchemaType"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::Schema::XmlSchemaType::XmlSchemaType Konstruktor. Initialisiert eine neue Instanz der XmlSchemaType-Klasse in C++."
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/xmlschematype/
 ## XmlSchemaType::XmlSchemaType constructor
 
 
-Initialisiert eine neue Instanz der [XmlSchemaType](../)-Klasse.
+Initialisiert eine neue Instanz der [XmlSchemaType](../) Klasse.
 
 ```cpp
 System::Xml::Schema::XmlSchemaType::XmlSchemaType()

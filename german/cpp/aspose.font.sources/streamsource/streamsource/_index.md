@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::StreamSource Konstruktor"
+title: "Aspose::Font::Sources::StreamSource::StreamSource-Konstruktor"
 linktitle: "StreamSource"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Sources::StreamSource::StreamSource Konstruktor. Initialisiert die Instanz der Stream-Quelle in C++."
+description: "Aspose::Font::Sources::StreamSource::StreamSource Konstruktor. Initialisiert die Stream-Quelleninstanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.sources/streamsource/streamsource/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/streamsource/streamsource/
 ## StreamSource::StreamSource constructor
 
 
-Initialisiert die Stream‑Source‑Instanz.
+Initialisiert die StreamSource-Instanz.
 
 ```cpp
 Aspose::Font::Sources::StreamSource::StreamSource()

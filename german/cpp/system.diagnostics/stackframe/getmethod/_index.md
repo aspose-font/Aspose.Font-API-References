@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/stackframe/getmethod/
 ## StackFrame::GetMethod method
 
 
-Ruft Methodeninformationen ab.
+Liefert Methodeninformationen.
 
 ```cpp
 System::SharedPtr<System::Reflection::MethodBase> System::Diagnostics::StackFrame::GetMethod()

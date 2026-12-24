@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredState Aufzählung"
+title: "Aspose::Font::MeteredState enum"
 linktitle: "MeteredState"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::MeteredState Aufzählung. Stellt mögliche gemessene Zustände in C++ dar."
+description: "Aspose::Font::MeteredState enum. Stellt mögliche gemessene Zustände in C++ dar."
 type: docs
 weight: 3600
 url: /de/cpp/aspose.font/meteredstate/
@@ -20,8 +20,8 @@ enum class MeteredState
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Evaluation | 0 | Der gemessene Modus ist Evaluation. |
-| Bezahlt | 1 | Der gemessene Modus ist ein zahlender Kunde. |
+| Evaluation | 0 | Der gemessene Zustand ist Evaluation. |
+| Bezahlt | 1 | Der gemessene Zustand ist ein bezahlter Kunde. |
 
 ## Siehe auch
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::PersianCalendar::GetLeapMonth-Methode"
+title: "System::Globalization::PersianCalendar::GetLeapMonth Methode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::PersianCalendar::GetLeapMonth-Methode. Gibt den Schaltmonat für das angegebene Jahr in C++ zurück."
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/persiancalendar/getleapmonth/
 ## PersianCalendar::GetLeapMonth(int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ Schaltmonat des angegebenen Jahres oder Null, wenn das Jahr keinen Schaltmonat h
 ## PersianCalendar::GetLeapMonth(int, int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetLeapMonth(int year, int era) const override

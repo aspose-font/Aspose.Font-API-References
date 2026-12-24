@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfvheatable/get_linegap/
 ## TtfVheaTable::get_LineGap method
 
 
-Ruft LineGap ab. Der vertikale typografische Abstand für diesen Font.
+Gibt LineGap zurück. Der vertikale typografische Abstand für diesen Font.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfVheaTable::get_LineGap()

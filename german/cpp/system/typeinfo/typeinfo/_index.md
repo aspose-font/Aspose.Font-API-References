@@ -1,8 +1,8 @@
 ---
-title: "System::TypeInfo::TypeInfo-Konstruktor"
+title: "System::TypeInfo::TypeInfo Konstruktor"
 linktitle: "TypeInfo"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::TypeInfo-Konstruktor. Standardkonstruktor (kein Typ ist gesetzt) in C++."
+description: "System::TypeInfo::TypeInfo Konstruktor. Standardkonstruktor (kein Typ ist festgelegt) in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/typeinfo/typeinfo/
@@ -53,7 +53,7 @@ System::TypeInfo::TypeInfo(const char_t *name, uint32_t hash)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Name | const char_t * | Typname. |
-| hash | uint32_t | Typname-Hash. |
+| Hash | uint32_t | Typnamen‑Hash. |
 
 ## Siehe auch
 
@@ -72,7 +72,7 @@ System::TypeInfo::TypeInfo(const std::type_info &info)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| info | const std::type_info\& | Informationen über einen Typ. |
+| Info | const std::type_info\& | Informationen zu einem Typ. |
 
 ## Siehe auch
 

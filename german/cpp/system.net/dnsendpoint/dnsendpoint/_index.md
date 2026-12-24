@@ -10,7 +10,7 @@ url: /de/cpp/system.net/dnsendpoint/dnsendpoint/
 ## DnsEndPoint::DnsEndPoint(String, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port)
@@ -20,7 +20,7 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | host | String | Der Hostname. |
-| port | int32_t | Die Portnummer. |
+| Port | int32_t | Die Portnummer. |
 
 ## Siehe auch
 
@@ -31,7 +31,7 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port)
 ## DnsEndPoint::DnsEndPoint(String, int32_t, System::Net::Sockets::AddressFamily) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port, System::Net::Sockets::AddressFamily addressFamily)
@@ -41,7 +41,7 @@ System::Net::DnsEndPoint::DnsEndPoint(String host, int32_t port, System::Net::So
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | host | String | Der Hostname. |
-| port | int32_t | Die Portnummer. |
+| Port | int32_t | Die Portnummer. |
 | addressFamily | System::Net::Sockets::AddressFamily | Eine Adressfamilie, zu der eine neu erstellte Klasseninstanz gehören muss. |
 
 ## Siehe auch

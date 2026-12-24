@@ -19,11 +19,11 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator==(const M
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const MulticastDelegate\& | Das MulticastDelegate-Objekt zum Vergleich |
+| anderes | const MulticastDelegate\& | Das MulticastDelegate-Objekt, mit dem verglichen werden soll |
 
 ### ReturnValue
 
-True, wenn beide Objekte dieselbe Delegatensammlung repräsentieren, andernfalls – false
+Wahr, wenn beide Objekte dieselbe Delegatensammlung repräsentieren, andernfalls – falsch
 
 ## Siehe auch
 
@@ -42,7 +42,7 @@ bool System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator==(const s
 
 ### ReturnValue
 
-True, wenn die Delegatensammlung leer ist, andernfalls – false
+Wahr, wenn die Delegatensammlung leer ist, andernfalls – falsch
 
 ## Siehe auch
 

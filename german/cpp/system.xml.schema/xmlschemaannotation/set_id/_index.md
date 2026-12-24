@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnnotation::set_Id Methode"
+title: "System::Xml::Schema::XmlSchemaAnnotation::set_Id-Methode"
 linktitle: "set_Id"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAnnotation::set_Id Methode. Setzt die Zeichenketten-ID in C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::set_Id-Methode. Setzt die Zeichenketten-ID in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemaannotation/set_id/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaannotation/set_id/
 ## XmlSchemaAnnotation::set_Id method
 
 
-Setzt die Zeichenketten-ID.
+Setzt die String-ID.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAnnotation::set_Id(const String &value)

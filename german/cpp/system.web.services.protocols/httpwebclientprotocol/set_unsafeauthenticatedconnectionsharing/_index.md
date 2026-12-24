@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing Methode"
-linktitle: "set_UnsafeAuthenticatedConnectionSharing"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer-Methode"
+linktitle: "System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer-Methode. Legt einen Container fest, der zum Speichern von Cookies in C++ verwendet wird."
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing Methode. Legt einen Wert fest, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung in C++ verwendet."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing Methode. Setzt einen Wert, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM‑Authentifizierung in C++ verwendet."
 type: docs
 weight: 1300
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_unsafeauthenticatedconnectionsharing/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_unsafeauthe
 ## HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing method
 
 
-Legt einen Wert fest, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung verwendet.
+Setzt einen Wert, der angibt, ob die Verbindungsfreigabe aktiviert ist, wenn der Client NTLM-Authentifizierung verwendet.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing(bool value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoTransform Methode"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoTransform method"
 linktitle: "get_NoTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoTransform Methode. Gibt den Wert zurück, der bestimmt, ob ein Cache oder Proxy keinen Teil des Entity-Bodys ändern darf, in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoTransform method. Ruft den Wert ab, der bestimmt, ob ein Cache oder Proxy keinen Teil des Entity-Bodys ändern darf, in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_notransform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/get_notransform/
 ## CacheControlHeaderValue::get_NoTransform method
 
 
-Ermittelt den Wert, der bestimmt, ob ein Cache oder Proxy keinen Teil des Entity‑Bodys ändern darf.
+Ermittelt den Wert, der festlegt, ob ein Cache oder Proxy keinen Teil des Entity-Bodys ändern darf.
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_NoTransform()

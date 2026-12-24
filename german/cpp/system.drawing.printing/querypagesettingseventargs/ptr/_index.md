@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/querypagesettingseventargs/ptr/
 ## ptr typedef
 
 
-Ein Alias für einen Shared‑Pointer zu einer Instanz dieser Klasse.
+Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse.
 
 ```cpp
 typedef SharedPtr<QueryPageSettingsEventArgs> System::Drawing::Printing::QueryPageSettingsEventArgs::ptr

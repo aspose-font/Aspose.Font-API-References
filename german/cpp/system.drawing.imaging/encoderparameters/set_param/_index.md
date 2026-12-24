@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameters::set_Param Methode"
+title: "System::Drawing::Imaging::EncoderParameters::set_Param-Methode"
 linktitle: "set_Param"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::EncoderParameters::set_Param Methode. Weist dem aktuellen EncoderParameters-Objekt ein Array von EncoderParameter-Objekten in C++ zu."
+description: "System::Drawing::Imaging::EncoderParameters::set_Param-Methode. Weist ein Array von EncoderParameter-Objekten dem aktuellen EncoderParameters-Objekt in C++ zu."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing.imaging/encoderparameters/set_param/

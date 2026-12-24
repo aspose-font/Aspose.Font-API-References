@@ -19,7 +19,7 @@ virtual void System::IO::Stream::EndWrite(System::SharedPtr<System::IAsyncResult
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<System::IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das einen asynchronen Schreibvorgang darstellt |
+| asyncResult | System::SharedPtr\<System::IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)‑Objekt, das einen asynchronen Schreibvorgang darstellt |
 
 ## Siehe auch
 

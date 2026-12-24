@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RijndaelManaged::GenerateIV Methode"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RijndaelManaged::GenerateIV Methode. Erstellt einen zufälligen Initialwert und speichert ihn in den internen Daten des Algorithmus in C++."
+description: "System::Security::Cryptography::RijndaelManaged::GenerateIV Methode. Erstellt einen zufälligen Initialisierungsvektor und speichert ihn in den internen Daten des Algorithmus in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/rijndaelmanaged/generateiv/

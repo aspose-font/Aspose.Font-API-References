@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix42/
 ## ColorMatrix::set_Matrix42 method
 
 
-Setzt einen Wert in die 4. Zeile und 2. Spalte.
+Setzt einen Wert in die 4. Zeile und die 2. Spalte.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix42(float value)

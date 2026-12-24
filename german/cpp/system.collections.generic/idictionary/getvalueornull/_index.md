@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/idictionary/getvalueornull/
 ## IDictionary::GetValueOrNull method
 
 
-Gibt den Wert zurück, falls gefunden; sonst **null**, was nur für Referenztypen Sinn ergibt.
+Gibt den Wert zurück, falls gefunden; sonst **null**, was nur für Referenztypen sinnvoll ist.
 
 ```cpp
 virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::GetValueOrNull(const TKey &key) const

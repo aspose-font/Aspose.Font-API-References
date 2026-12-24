@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::get_RawData-Methode"
+title: "System::Security::Cryptography::AsnEncodedData::get_RawData Methode"
 linktitle: "get_RawData"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsnEncodedData::get_RawData Methode. Ruft rohe codierte Daten in C++ ab."
+description: "System::Security::Cryptography::AsnEncodedData::get_RawData Methode. Ruft rohe kodierte Daten in C++ ab."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography/asnencodeddata/get_rawdata/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asnencodeddata/get_rawdata/
 ## AsnEncodedData::get_RawData method
 
 
-Liefert die rohen codierten Daten.
+Ruft rohe codierte Daten ab.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::AsnEncodedData::get_RawData() const
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::AsnEncodedData::get_RawData() const
 
 ### ReturnValue
 
-Codiertes Datenarray im Byte-Format.
+Kodiertes Datenarray im Byte-Format.
 
 ## Siehe auch
 

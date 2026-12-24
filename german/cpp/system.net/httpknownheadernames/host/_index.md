@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::Host Feld"
 linktitle: "Host"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::Host Feld. Der ''Host'' Headername in C++."
+description: "System::Net::HttpKnownHeaderNames::Host Feld. Der ''Host'' Header-Name in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.net/httpknownheadernames/host/

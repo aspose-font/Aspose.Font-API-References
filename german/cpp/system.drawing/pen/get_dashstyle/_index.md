@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_DashStyle Methode"
+title: "System::Drawing::Pen::get_DashStyle-Methode"
 linktitle: "get_DashStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::get_DashStyle Methode. Gibt einen Wert zurück, der den Strichstil des aktuellen Pen-Objekts in C++ angibt."
+description: "System::Drawing::Pen::get_DashStyle-Methode. Gibt einen Wert zurück, der den Strichstil des aktuellen Pen-Objekts in C++ angibt."
 type: docs
 weight: 1100
 url: /de/cpp/system.drawing/pen/get_dashstyle/

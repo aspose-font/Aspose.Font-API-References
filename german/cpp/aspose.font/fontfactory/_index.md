@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontFactory Klasse"
 linktitle: "FontFactory"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontFactory Klasse. Enthält Funktionen zum Öffnen von Schriftarten verschiedener Typen und weitere Methoden zum Erzeugen verschiedener Objekte in C++."
+description: "Aspose::Font::FontFactory Klasse. Enthält Funktionen zum Öffnen von Schriftarten verschiedener Typen und weitere Methoden zum Erstellen verschiedener Objekte in C++."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font/fontfactory/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontfactory/
 ## FontFactory class
 
 
-Enthält Funktionen zum Öffnen von Schriftarten verschiedener Typen und weitere Methoden zum Erzeugen verschiedener Objekte.
+Enthält Funktionen zum Öffnen von Schriftarten verschiedener Typen sowie weitere Methoden zum Erstellen verschiedener Objekte.
 
 ```cpp
 class FontFactory : public Aspose::Font::Licensing::IVentureLicenseTarget
@@ -21,10 +21,10 @@ class FontFactory : public Aspose::Font::Licensing::IVentureLicenseTarget
 | Methode | Beschreibung |
 | --- | --- |
 | [FontFactory](./fontfactory/)() | Konstruktor. |
-| [Open](./open/)(System::SharedPtr\<Sources::FontDefinition\>) | Öffnet eine Schriftart unter Verwendung eines FontDefinition-Objekts. |
-| [Open](./open/)(FontType, System::SharedPtr\<Sources::StreamSource\>) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Stream-Quelle. |
-| [Open](./open/)(FontType, System::String) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Schriftartdateinamen. |
-| [Open](./open/)(FontType, System::ArrayPtr\<uint8_t\>) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Schriftartdaten-Byte-Array. |
+| [Open](./open/)(const System::SharedPtr\<Sources::FontDefinition\>\&) | Öffnet eine Schriftart mithilfe eines FontDefinition‑Objekts. |
+| [Open](./open/)(FontType, const System::SharedPtr\<Sources::StreamSource\>\&) | Öffnet eine Schriftart mithilfe des Schriftarttyps und einer Datenstromquelle. |
+| [Open](./open/)(FontType, const System::String\&) | Öffnet eine Schriftart mithilfe des Schriftarttyps und des Schriftartdateinamens. |
+| [Open](./open/)(FontType, const System::ArrayPtr\<uint8_t\>\&) | Öffnet eine Schriftart mithilfe des Schriftarttyps und eines Byte‑Arrays mit Schriftartdaten. |
 ## Siehe auch
 
 * Class [IVentureLicenseTarget](../../aspose.font.licensing/iventurelicensetarget/)

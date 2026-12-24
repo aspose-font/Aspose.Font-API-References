@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/screen/rectangle_/get_x/
 ## Rectangle_::get_X method
 
 
-Gibt die linke Position zurück.
+Ermittelt die linke Position.
 
 ```cpp
 int System::Windows::Forms::Screen::Rectangle_::get_X() const
@@ -19,7 +19,7 @@ int System::Windows::Forms::Screen::Rectangle_::get_X() const
 
 ### ReturnValue
 
-X-Koordinate.
+X‑Koordinate.
 
 ## Siehe auch
 

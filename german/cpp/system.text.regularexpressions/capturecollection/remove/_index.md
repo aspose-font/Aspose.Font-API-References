@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/capturecollection/remove/
 ## CaptureCollection::Remove method
 
 
-Deaktiviert das Ändern der Sammlung.
+Deaktiviert die Änderung der Sammlung.
 
 ```cpp
 bool System::Text::RegularExpressions::CaptureCollection::Remove(const CapturePtr &item) override
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::CaptureCollection::Remove(const CapturePt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const CapturePtr\& | Element zum Entfernen; ignoriert. |
+| Element | const CapturePtr\& | Zu entfernendes Element; ignoriert. |
 
 ### ReturnValue
 

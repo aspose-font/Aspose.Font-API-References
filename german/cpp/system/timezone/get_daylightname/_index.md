@@ -2,7 +2,7 @@
 title: "System::TimeZone::get_DaylightName Methode"
 linktitle: "get_DaylightName"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZone::get_DaylightName Methode. Gibt einen Namen für die Sommerzeit der Zeitzone zurück, die vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::TimeZone::get_DaylightName Methode. Gibt einen Namen für die Sommerzeit der vom aktuellen Objekt repräsentierten Zeitzone in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system/timezone/get_daylightname/

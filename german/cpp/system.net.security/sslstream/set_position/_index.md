@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::set_Position-Methode"
+title: "System::Net::Security::SslStream::set_Position Methode"
 linktitle: "set_Position"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::set_Position-Methode. Setzt die Position des Streams in C++."
+description: "System::Net::Security::SslStream::set_Position Methode. Legt die Position des Streams in C++ fest."
 type: docs
 weight: 3400
 url: /de/cpp/system.net.security/sslstream/set_position/
@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::set_Position(int64_t value) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Der Byte-Offset, auf den die Position des Streams gesetzt werden soll |
+| Wert | int64_t | Der Byteversatz, um die Position des Streams festzulegen |
 
 ## Siehe auch
 

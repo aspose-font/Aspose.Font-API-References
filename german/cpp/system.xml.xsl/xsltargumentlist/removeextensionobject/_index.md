@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject Methode"
+title: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject method"
 linktitle: "RemoveExtensionObject"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject Methode. Entfernt das Objekt mit der Namespace-URI aus der XsltArgumentList in C++."
+description: "System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject method. Entfernt das Objekt mit der Namespace-URI aus der XsltArgumentList in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.xsl/xsltargumentlist/removeextensionobject/
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveExtensionObject(cons
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| namespaceUri | const String\& | Die mit dem zu entfernenden Objekt verbundene Namespace-URI. |
+| namespaceUri | const String\& | Die Namespace-URI, die dem zu entfernenden Objekt zugeordnet ist. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Das Objekt mit der Namespace-URI oder **nullptr**, falls keines gefunden wurde.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

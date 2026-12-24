@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sortedlist/rend/
 ## SortedList::rend() const method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der const‑qualifizierten Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der const-qualifizierten Sammlung.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rend() const noexcept
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das theoretische Element zeigt, das dem ersten Ele
 ## SortedList::rend() method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung zurück.
+Erhält einen Rückwärts-Iterator für ein nicht vorhandenes Element vor dem Beginn der Sammlung.
 
 ```cpp
 reverse_iterator System::Collections::Generic::SortedList<TKey, TValue>::rend() noexcept

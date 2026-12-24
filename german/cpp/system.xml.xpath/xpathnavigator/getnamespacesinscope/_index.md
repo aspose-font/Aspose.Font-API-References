@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope Methode"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope Methode. Gibt die im Geltungsbereich befindlichen Namespaces des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope Methode. Gibt die im Geltungsbereich befindlichen Namensräume des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 4000
 url: /de/cpp/system.xml.xpath/xpathnavigator/getnamespacesinscope/
@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XPath:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Ein [XmlNamespaceScope](../../../system.xml/xmlnamespacescope/) Wert, der die zurückzugebenden Namespaces angibt. |
+| scope | XmlNamespaceScope | Ein [XmlNamespaceScope](../../../system.xml/xmlnamespacescope/) Wert, der die zurückzugebenden Namensräume angibt. |
 
 ### ReturnValue
 
-Eine IDictionary‑Sammlung von Namespace‑Namen, die nach Präfix indiziert sind.
+Eine IDictionary‑Sammlung von Namensraumnamen, die nach Präfix indiziert ist.
 
 ## Siehe auch
 

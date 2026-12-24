@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteStartElement Methode"
 linktitle: "WriteStartElement"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriter::WriteStartElement Methode. Wenn in einer abgeleiteten Klasse überschrieben, schreibt ein Start‑Tag mit dem angegebenen lokalen Namen in C++."
+description: "System::Xml::XmlWriter::WriteStartElement Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, schreibt sie ein Start-Tag mit dem angegebenen lokalen Namen in C++."
 type: docs
 weight: 3200
 url: /de/cpp/system.xml/xmlwriter/writestartelement/
@@ -40,7 +40,7 @@ void System::Xml::XmlWriter::WriteStartElement(const String &localName, const St
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | localName | const String\& | Der lokale Name des Elements. |
-| ns | const String\& | Der Namespace-URI, der dem Element zugeordnet werden soll. Wenn dieser Namespace bereits im Gültigkeitsbereich ist und ein zugehöriges Präfix hat, schreibt der writer dieses Präfix ebenfalls automatisch. |
+| ns | const String\& | Der Namespace-URI, der dem Element zugeordnet werden soll. Wenn dieser Namespace bereits im Gültigkeitsbereich ist und ein zugehöriges Präfix hat, schreibt der Writer dieses Präfix ebenfalls automatisch. |
 
 ## Siehe auch
 
@@ -60,7 +60,7 @@ virtual void System::Xml::XmlWriter::WriteStartElement(const String &prefix, con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Präfix | const String\& | Das Namespace-Präfix des Elements. |
+| Präfix | const String\& | Das Namensraum-Präfix des Elements. |
 | localName | const String\& | Der lokale Name des Elements. |
 | ns | const String\& | Der Namespace-URI, der dem Element zugeordnet werden soll. |
 

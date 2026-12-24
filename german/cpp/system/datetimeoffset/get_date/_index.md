@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Date Methode"
+title: "System::DateTimeOffset::get_Date-Methode"
 linktitle: "get_Date"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::get_Date Methode. Gibt den Datumsanteil des aktuellen Objekts in C++ zurück."
+description: "System::DateTimeOffset::get_Date-Methode. Gibt den Datumsanteil des aktuellen Objekts in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system/datetimeoffset/get_date/

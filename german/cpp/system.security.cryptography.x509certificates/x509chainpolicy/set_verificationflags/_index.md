@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_VerificationFlags Methode"
 linktitle: "set_VerificationFlags"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode set_VerificationFlags der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
+description: "Wie man die set_VerificationFlags-Methode der Klasse System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++ verwendet."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainpolicy/set_verificationflags/

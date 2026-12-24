@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold Feld"
 linktitle: "defaultThreshold"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold Feld. Schwellenwert für die Erstellung des Lookup‑Wörterbuchs, Standard in C++."
+description: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold Feld. Nachschlagewert für die Erstellungsgrenze des Wörterbuchs, Standard in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.objectmodel/keyedcollection/defaultthreshold/

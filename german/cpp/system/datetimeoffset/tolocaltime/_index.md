@@ -24,6 +24,5 @@ Aktuelles [DateTimeOffset](../)-Objekt in lokale Zeit konvertiert.
 ## Siehe auch
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

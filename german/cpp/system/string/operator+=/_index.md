@@ -4,7 +4,7 @@ linktitle: "operator+="
 second_title: "Aspose.Font für C++"
 description: "System::String::operator+= Methode. Konkatenationszuweisungsoperator in C++."
 type: docs
-weight: 2900
+weight: 3000
 url: /de/cpp/system/string/operator+=/
 ---
 ## String::operator+=(char_t) method
@@ -19,7 +19,7 @@ String & System::String::operator+=(char_t c)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| c | char_t | Zeichen, das am Ende des aktuellen Strings angehängt wird. |
+| c | char_t | Zeichen, das am Ende des aktuellen Strings hinzugefügt wird. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ String & System::String::operator+=(const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | [String](../) zum Anhängen an das Ende des aktuellen Strings. |
+| str | const String\& | [String](../) zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -67,7 +65,7 @@ String & System::String::operator+=(double value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | double | [Double](../../double/) zum Anhängen an das Ende des aktuellen Strings. |
+| value | double | [Double](../../double/) zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -75,7 +73,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -91,7 +88,7 @@ String & System::String::operator+=(int16_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int16_t | Short zum Anhängen an das Ende des aktuellen Strings. |
+| Wert | int16_t | Short zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -99,7 +96,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,7 +111,7 @@ String & System::String::operator+=(int32_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int32_t | Int zum Anhängen an das Ende des aktuellen Strings. |
+| Wert | int32_t | Int zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -123,7 +119,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -139,7 +134,7 @@ String & System::String::operator+=(int64_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | int64_t | Long zum Anhängen an das Ende des aktuellen Strings. |
+| Wert | int64_t | Long zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -147,7 +142,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -163,11 +157,11 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Wertetyp zum Konkatenieren mit dem String. Muss bool sein |
+| T | Wertetyp zum Konkatenieren mit einem String. Muss bool sein. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | T | [Boolean](../../boolean/) zum Anhängen an das Ende des aktuellen Strings. |
+| value | T | [Boolean](../../boolean/) zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -175,7 +169,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -191,7 +184,7 @@ String & System::String::operator+=(uint16_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | uint16_t | Unsigned short zum Anhängen an das Ende des aktuellen Strings. |
+| Wert | uint16_t | Unsigned short zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -199,7 +192,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -215,7 +207,7 @@ String & System::String::operator+=(uint32_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | uint32_t | Unsigned int zum Anhängen an das Ende des aktuellen Strings. |
+| Wert | uint32_t | Unsigned int zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -223,7 +215,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -239,7 +230,7 @@ String & System::String::operator+=(uint64_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | uint64_t | Unsigned long zum Anhängen an das Ende des aktuellen Strings. |
+| Wert | uint64_t | Unsigned long zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -247,7 +238,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -263,7 +253,7 @@ String & System::String::operator+=(uint8_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | uint8_t | [Byte](../../byte/) zum Anhängen an das Ende des aktuellen Strings. |
+| value | uint8_t | [Byte](../../byte/) zum Hinzufügen am Ende des aktuellen Strings. |
 
 ### ReturnValue
 
@@ -271,7 +261,6 @@ Selbstreferenz.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

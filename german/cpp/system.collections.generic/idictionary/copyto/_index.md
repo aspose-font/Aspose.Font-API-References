@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IDictionary::CopyTo Methode"
+title: "System::Collections::Generic::IDictionary::CopyTo-Methode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::CopyTo Methode. Kopiert den Inhalt des Wörterbuchs in vorhandene Array-Elemente in C++."
+description: "System::Collections::Generic::IDictionary::CopyTo-Methode. Kopiert den Inhalt des Wörterbuchs in vorhandene Array‑Elemente in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/idictionary/copyto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/idictionary/copyto/
 ## IDictionary::CopyTo method
 
 
-Kopiert den Inhalt des Dictionaries in vorhandene Array-Elemente.
+Kopiert den Inhalt des Dictionaries in vorhandene Array‑Elemente.
 
 ```cpp
 virtual void System::Collections::Generic::IDictionary<TKey, TValue>::CopyTo(ArrayPtr<KeyValuePair<TKey, TValue>> arr, int index) override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_SchemaInfo-Methode"
+title: "System::Xml::XPath::XPathNavigator::get_SchemaInfo Methode"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::get_SchemaInfo-Methode. Gibt die Schemainformationen zurück, die dem aktuellen Knoten als Ergebnis der Schemakontrolle in C++ zugewiesen wurden."
+description: "System::Xml::XPath::XPathNavigator::get_SchemaInfo Methode. Gibt die Schemainformation zurück, die dem aktuellen Knoten als Ergebnis der Schemagültigkeitsprüfung in C++ zugewiesen wurde."
 type: docs
 weight: 2700
 url: /de/cpp/system.xml.xpath/xpathnavigator/get_schemainfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/get_schemainfo/
 ## XPathNavigator::get_SchemaInfo method
 
 
-Gibt die Schemainformation zurück, die dem aktuellen Knoten infolge einer Schema‑Validierung zugewiesen wurde.
+Gibt die Schemainformation zurück, die dem aktuellen Knoten als Ergebnis der Schemavalidierung zugewiesen wurde.
 
 ```cpp
 virtual SharedPtr<System::Xml::Schema::IXmlSchemaInfo> System::Xml::XPath::XPathNavigator::get_SchemaInfo()
@@ -19,7 +19,7 @@ virtual SharedPtr<System::Xml::Schema::IXmlSchemaInfo> System::Xml::XPath::XPath
 
 ### ReturnValue
 
-Ein IXmlSchemaInfo-Objekt, das die Schemainformationen für den aktuellen Knoten enthält.
+Ein IXmlSchemaInfo-Objekt, das die Schemainformation für den aktuellen Knoten enthält.
 
 ## Siehe auch
 

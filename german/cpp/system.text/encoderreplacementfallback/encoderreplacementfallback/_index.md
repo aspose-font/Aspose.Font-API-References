@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback-Konstruktor"
+title: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback‑Konstruktor"
 linktitle: "EncoderReplacementFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback-Konstruktor. Konstruktor, der den Standard-\"?\"-Ersetzungsstring in C++ verwendet."
+description: "System::Text::EncoderReplacementFallback::EncoderReplacementFallback‑Konstruktor. Konstruktor, der den Standard-\"?\"-Ersatzstring in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.text/encoderreplacementfallback/encoderreplacementfallback/
@@ -33,7 +33,7 @@ System::Text::EncoderReplacementFallback::EncoderReplacementFallback(const Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| replacement_ | const String\& | Ersatzstring. |
+| replacement_ | const String\& | Ersatzzeichenfolge. |
 
 ## Siehe auch
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Text::UTF32Encoding::Equals Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Text::UTF32Encoding::Equals Methode. Vergleicht mit einem Objekt in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf32encoding/equals/
 ## UTF32Encoding::Equals method
 
 
-Vergleicht mit einem Objekt.
+Vergleicht mit Objekt.
 
 ```cpp
 bool System::Text::UTF32Encoding::Equals(SharedPtr<Object> obj) override
@@ -28,7 +28,6 @@ Wahr, wenn **obj** ein [UTF32Encoding](../) mit denselben Parametern ist, andern
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF32Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

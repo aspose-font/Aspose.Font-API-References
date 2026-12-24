@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::ProtocolType Enum"
+title: "System::Net::Sockets::ProtocolType Aufzählung"
 linktitle: "ProtocolType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::ProtocolType Enum. Enumeriert die Protokolltypen in C++."
+description: "System::Net::Sockets::ProtocolType Aufzählung. Enumeriert die Protokolltypen in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.sockets/protocoltype/
@@ -33,17 +33,17 @@ enum class ProtocolType
 | IPv6 | 41 | Das Internetprotokoll Version 6. |
 | IPv6RoutingHeader | 43 | Der IPv6 Routing-Header. |
 | IPv6FragmentHeader | 44 | Der IPv6 Fragment-Header. |
-| IPSecEncapsulatingSecurityPayload | 50 | Der IPv6 Encapsulating [Security](../../system.net.security/) Payload-Header. |
-| IPSecAuthenticationHeader | 51 | Der IPv6 Authentication-Header. |
+| IPSecEncapsulatingSecurityPayload | 50 | Der IPv6 kapselnde [Security](../../system.net.security/) Payload-Header. |
+| IPSecAuthenticationHeader | 51 | Der IPv6 Authentifizierungs-Header. |
 | IcmpV6 | 58 | Das Internet Control Message Protocol für IPv6. |
 | IPv6NoNextHeader | 59 | Der IPv6 No-Next-Header. |
-| IPv6DestinationOptions | 60 | Der IPv6 Destination Options-Header. |
+| IPv6DestinationOptions | 60 | Der IPv6 Destination-Options-Header. |
 | ND | 77 | Das [Net](../../system.net/) Disk-Protokoll. |
-| Raw | 255 | Das Raw IP-Paket-Protokoll. |
-| Nicht angegeben | 0 | Ein nicht angegebenes Protokoll. |
+| Raw | 255 | Das Raw-IP-Paket-Protokoll. |
+| Unspecified | 0 | Ein nicht spezifiziertes Protokoll. |
 | Ipx | 1000 | Das Internet Packet Exchange-Protokoll. |
 | Spx | 1256 | Das Sequenced Packet Exchange-Protokoll. |
-| SpxII | 1257 | Das Sequenced Packet Exchange Version‑2-Protokoll. |
+| SpxII | 1257 | Das Sequenced Packet Exchange Version-2-Protokoll. |
 | Unbekannt | n/a | Ein unbekanntes Protokoll. |
 
 ## Siehe auch

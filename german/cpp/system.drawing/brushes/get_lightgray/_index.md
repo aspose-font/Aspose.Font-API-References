@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightGray Methode"
 linktitle: "get_LightGray"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightGray Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFD3D3D3 in C++ ist."
+description: "System::Drawing::Brushes::get_LightGray Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFD3D3D3 in C++ ist."
 type: docs
 weight: 6800
 url: /de/cpp/system.drawing/brushes/get_lightgray/

@@ -19,7 +19,7 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::ope
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Rückruf | Callback | Der Delegat, der zur Sammlung hinzugefügt werden soll |
+| Callback | Callback | Der Delegat, der zur Sammlung hinzugefügt werden soll |
 
 ### ReturnValue
 

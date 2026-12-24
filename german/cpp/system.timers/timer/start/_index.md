@@ -1,8 +1,8 @@
 ---
 title: "System::Timers::Timer::Start Methode"
-linktitle: "Starten"
+linktitle: "Start"
 second_title: "Aspose.Font für C++"
-description: "System::Timers::Timer::Start Methode. Startet den Timer. Startet die Zeitmessung nicht neu, wenn der Timer bereits ausgeführt wird in C++."
+description: "System::Timers::Timer::Start Methode. Startet den Timer. Startet die Zeitzählung nicht neu, wenn der Timer bereits ausgeführt wird in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.timers/timer/start/

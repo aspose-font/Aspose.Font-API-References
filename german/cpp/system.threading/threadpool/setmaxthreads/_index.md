@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPool::SetMaxThreads-Methode"
+title: "System::Threading::ThreadPool::SetMaxThreads Methode"
 linktitle: "SetMaxThreads"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPool::SetMaxThreads-Methode. Legt die Anzahl der vom Pool in C++ verwalteten Threads fest."
+description: "System::Threading::ThreadPool::SetMaxThreads Methode. Legt die Anzahl der vom Pool besessenen Threads in C++ fest."
 type: docs
 weight: 700
 url: /de/cpp/system.threading/threadpool/setmaxthreads/
@@ -24,7 +24,7 @@ static bool System::Threading::ThreadPool::SetMaxThreads(int wt, int cpt)
 
 ### ReturnValue
 
-True, wenn die Parameter akzeptiert wurden, sonst false.
+Wahr, wenn die Parameter akzeptiert wurden, sonst falsch.
 
 ## Siehe auch
 

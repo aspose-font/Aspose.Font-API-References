@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_PostscriptNames Methode"
+title: "Aspose::Font::IFont::get_PostscriptNames-Methode"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::IFont::get_PostscriptNames Methode. Ruft Postscript‑Schriftartnamen in C++ ab."
+description: "Aspose::Font::IFont::get_PostscriptNames-Methode. Gibt die Postscript-Fontnamen in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/aspose.font/ifont/get_postscriptnames/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifont/get_postscriptnames/
 ## IFont::get_PostscriptNames method
 
 
-Ruft Postscript [Font](../../font/) Namen ab.
+Gibt die Postscript-[Font](../../font/)-Namen zurück.
 
 ```cpp
 virtual System::SharedPtr<MultiLanguageString> Aspose::Font::IFont::get_PostscriptNames()=0

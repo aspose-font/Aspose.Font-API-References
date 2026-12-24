@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo-Methode"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo-Methode. Kopiert Containerelemente in vorhandene Array-Elemente in C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo method. Kopiert Containerelemente in bestehende Array-Elemente in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.objectmodel/readonlycollection/copyto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/readonlycollection/copyto/
 ## ReadOnlyCollection::CopyTo method
 
 
-Kopiert Container‑Elemente in vorhandene Array‑Elemente.
+Kopiert Container-Elemente in vorhandene Array-Elemente.
 
 ```cpp
 virtual void System::Collections::ObjectModel::ReadOnlyCollection<T>::CopyTo(System::ArrayPtr<T> array, int index) override

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebresponse/httpwebresponse/
 ## HttpWebResponse::HttpWebResponse constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::HttpWebResponse::HttpWebResponse(System::SharedPtr<Http::HttpResponseMessage> _message, System::SharedPtr<Uri> requestUri, System::SharedPtr<CookieContainer> cookieContainer)
@@ -20,7 +20,7 @@ System::Net::HttpWebResponse::HttpWebResponse(System::SharedPtr<Http::HttpRespon
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | _message | System::SharedPtr\<Http::HttpResponseMessage\> | Die Antwortnachricht. |
-| requestUri | System::SharedPtr\<Uri\> | Der URI der Ressource. |
+| requestUri | System::SharedPtr\<Uri\> | Die URI der Ressource. |
 | cookieContainer | System::SharedPtr\<CookieContainer\> | Der Cookie-Container. |
 
 ## Siehe auch

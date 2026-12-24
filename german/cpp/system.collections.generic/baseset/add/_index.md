@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Add method"
-linktitle: "Add"
+title: "System::Collections::Generic::BaseSet::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::Add method. Fügt ein Element zum Set in C++ hinzu."
+description: "System::Collections::Generic::BaseSet::Add Methode. Fügt ein Element in das Set in C++ ein."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/baseset/add/

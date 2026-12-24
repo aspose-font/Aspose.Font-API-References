@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/interlocked/exchangeadd/
 ## Interlocked::ExchangeAdd(int32_t\&, int32_t) method
 
 
-Erhöht den Wert atomar über das exchange-add-Verfahren.
+Erhöht den Wert atomar mittels Austausch‑Add‑Verfahren.
 
 ```cpp
 static int32_t System::Threading::Interlocked::ExchangeAdd(int32_t &location1, int32_t value)
@@ -20,11 +20,11 @@ static int32_t System::Threading::Interlocked::ExchangeAdd(int32_t &location1, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | location1 | int32_t\& | Variablenreferenz zum Erhöhen. |
-| Wert | int32_t | Wert zum Hinzufügen zu **location1**. |
+| Wert | int32_t | Wert, der zu **location1** hinzugefügt wird. |
 
 ### ReturnValue
 
-Wert der Variablen unmittelbar nach dem Erhöhen.
+Wert der Variablen unmittelbar nachdem sie erhöht wurde.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Wert der Variablen unmittelbar nach dem Erhöhen.
 ## Interlocked::ExchangeAdd(int64_t\&, int64_t) method
 
 
-Erhöht den Wert atomar über das exchange-add-Verfahren.
+Erhöht den Wert atomar mittels Austausch‑Add‑Verfahren.
 
 ```cpp
 static int64_t System::Threading::Interlocked::ExchangeAdd(int64_t &location1, int64_t value)
@@ -44,11 +44,11 @@ static int64_t System::Threading::Interlocked::ExchangeAdd(int64_t &location1, i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | location1 | int64_t\& | Variablenreferenz zum Erhöhen. |
-| Wert | int64_t | Wert zum Hinzufügen zu **location1**. |
+| Wert | int64_t | Wert, der zu **location1** hinzugefügt wird. |
 
 ### ReturnValue
 
-Wert der Variablen unmittelbar nach dem Erhöhen.
+Wert der Variablen unmittelbar nachdem sie erhöht wurde.
 
 ## Siehe auch
 

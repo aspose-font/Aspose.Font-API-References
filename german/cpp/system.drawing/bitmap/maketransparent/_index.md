@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/bitmap/maketransparent/
 ## Bitmap::MakeTransparent method
 
 
-Ändert die Farbe aller Pixel mit der angegebenen Farbe zu transparent.
+Ändert die Farbe aller Pixel mit der angegebenen Farbe in transparent.
 
 ```cpp
 void System::Drawing::Bitmap::MakeTransparent(Color transparent_color=Color::get_LightGray())

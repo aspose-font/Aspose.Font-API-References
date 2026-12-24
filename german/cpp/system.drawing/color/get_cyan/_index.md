@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_cyan/
 ## Color::get_Cyan method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF00FFFF ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF00FFFF ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Cyan()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Cyan()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

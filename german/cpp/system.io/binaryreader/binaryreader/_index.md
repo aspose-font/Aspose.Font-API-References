@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::BinaryReader Konstruktor"
 linktitle: "BinaryReader"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryReader::BinaryReader Konstruktor. Erstellt eine Instanz der BinaryReader‑Klasse, die Daten aus dem angegebenen Stream mit UTF‑8‑Kodierung in C++ liest."
+description: "System::IO::BinaryReader::BinaryReader Konstruktor. Erstellt eine Instanz der BinaryReader-Klasse, die Daten aus dem angegebenen Stream mit UTF-8-Kodierung in C++ liest."
 type: docs
 weight: 100
 url: /de/cpp/system.io/binaryreader/binaryreader/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/binaryreader/binaryreader/
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&) constructor
 
 
-Erstellt eine Instanz der [BinaryReader](../)‑Klasse, die Daten aus dem angegebenen Stream mit UTF‑8‑Kodierung liest.
+Erstellt eine Instanz der [BinaryReader](../) Klasse, die Daten aus dem angegebenen Stream mit UTF-8-Kodierung liest.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
@@ -31,7 +31,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-Erstellt eine Instanz der [BinaryReader](../)‑Klasse, die Daten aus dem angegebenen Stream mit der angegebenen Kodierung liest.
+Erstellt eine Instanz der [BinaryReader](../) Klasse, die Daten aus dem angegebenen Stream mit der angegebenen Kodierung liest.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding)
@@ -54,7 +54,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&, bool) constructor
 
 
-Erstellt eine Instanz der [BinaryReader](../)‑Klasse, die Daten aus dem angegebenen Stream mit der angegebenen Kodierung liest.
+Erstellt eine Instanz der [BinaryReader](../) Klasse, die Daten aus dem angegebenen Stream mit der angegebenen Kodierung liest.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding, bool leaveOpen)

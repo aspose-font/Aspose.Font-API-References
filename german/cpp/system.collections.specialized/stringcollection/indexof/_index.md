@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::IndexOf-Methode"
+title: "System::Collections::Specialized::StringCollection::IndexOf Methode"
 linktitle: "IndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollection::IndexOf-Methode. Sucht nach einer bestimmten Zeichenkette im Container in C++."
+description: "System::Collections::Specialized::StringCollection::IndexOf Methode. Sucht nach einer bestimmten Zeichenkette im Container in C++."
 type: docs
 weight: 1800
 url: /de/cpp/system.collections.specialized/stringcollection/indexof/
@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::IndexOf(const System::St
 
 ### ReturnValue
 
-Index des ersten Vorkommens der angegebenen Zeichenkette oder -1, wenn nicht gefunden.
+[Index](../../../system/index/) of first occurrence of specified string or -1 if not found.
 
 ## Siehe auch
 

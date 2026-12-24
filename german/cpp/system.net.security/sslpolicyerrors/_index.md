@@ -20,9 +20,9 @@ enum class SslPolicyErrors
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Keine SSL-Richtlinienfehler. |
+| None | 0 | Keine SSL-Richtlinienfehler. |
 | RemoteCertificateNotAvailable | 1 | Das Zertifikat ist nicht verfügbar. |
-| RemoteCertificateNameMismatch | 2 | Der Zertifikatsnamen stimmt nicht überein. |
+| RemoteCertificateNameMismatch | 2 | Der Zertifikatsname stimmt nicht überein. |
 | RemoteCertificateChainErrors | 4 | Die Zertifikatskette enthält Fehler. |
 
 ## Siehe auch

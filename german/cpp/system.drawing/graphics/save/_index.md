@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Save method"
-linktitle: "Save"
+title: "System::Drawing::Graphics::Save Methode"
+linktitle: "Speichern"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::Save method. Speichert den aktuellen Zustand dieses Objekts und gibt den gespeicherten Zustand in C++ zurück."
+description: "System::Drawing::Graphics::Save Methode. Speichert den aktuellen Zustand dieses Objekts und gibt den gespeicherten Zustand in C++ zurück."
 type: docs
 weight: 7200
 url: /de/cpp/system.drawing/graphics/save/

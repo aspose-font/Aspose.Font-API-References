@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnode/getenumerator/
 ## XmlNode::GetEnumerator method
 
 
-Gibt einen Enumerator zurück, der die Kindknoten im aktuellen Knoten durchläuft.
+Gibt einen Enumerator zurück, der durch die Kindknoten des aktuellen Knotens iteriert.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::XmlNode::GetEnumerator() override

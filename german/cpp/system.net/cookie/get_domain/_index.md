@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_domain/
 ## Cookie::get_Domain method
 
 
-Liefert den Wert des Attributs 'Domain'.
+Ermittelt den Wert des 'Domain'-Attributs.
 
 ```cpp
 String System::Net::Cookie::get_Domain() const

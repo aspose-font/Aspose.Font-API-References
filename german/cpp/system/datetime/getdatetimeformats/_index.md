@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::GetDateTimeFormats Methode"
+title: "System::DateTime::GetDateTimeFormats‑Methode"
 linktitle: "GetDateTimeFormats"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::GetDateTimeFormats Methode. Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit einem der Standard‑Datum‑ und Zeitformatbezeichner in C++."
+description: "System::DateTime::GetDateTimeFormats‑Methode. Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit einem der standardmäßigen Datums‑ und Zeitformatbezeichner in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system/datetime/getdatetimeformats/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetime/getdatetimeformats/
 ## DateTime::GetDateTimeFormats() const method
 
 
-Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit einem der Standard‑Datum‑und‑Uhrzeit‑Formatbezeichner.
+Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit einem der Standard‑Datum‑ und Zeitformat‑Spezifizierer.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats() const
@@ -26,7 +26,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats() const
 ## DateTime::GetDateTimeFormats(char_t) const method
 
 
-Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit dem angegebenen Standard‑Datum‑und‑Uhrzeit‑Formatbezeichner.
+Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit dem angegebenen Standard‑Datum‑ und Zeitformat‑Spezifizierer.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
@@ -35,7 +35,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Format | char_t | Standard‑Datum‑ und Zeitformatbezeichner. |
+| Format | char_t | Standard‑Datums‑ und Zeitformatbezeichner. |
 
 ## Siehe auch
 
@@ -47,7 +47,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format) const
 ## DateTime::GetDateTimeFormats(char_t, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit dem angegebenen Standard‑Datum‑und‑Uhrzeit‑Formatbezeichner und Formatprovider.
+Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit dem angegebenen Standard‑Datum‑ und Zeitformat‑Spezifizierer und dem Formatprovider.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const SharedPtr<IFormatProvider> &provider) const
@@ -56,8 +56,8 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const Share
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Format | char_t | Standard‑Datum‑ und Zeitformatbezeichner. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
+| Format | char_t | Standard‑Datums‑ und Zeitformatbezeichner. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(char_t format, const Share
 ## DateTime::GetDateTimeFormats(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit einem der Standard‑Datum‑und‑Uhrzeit‑Formatbezeichner und dem angegebenen Formatprovider.
+Gibt ein Array von Zeichenketten zurück, wobei jedes Element die Zeichenkettenrepräsentation des aktuellen Objekts ist, formatiert mit einem der Standard‑Datum‑ und Zeitformat‑Spezifizierer und dem angegebenen Formatprovider.
 
 ```cpp
 ArrayPtr<String> System::DateTime::GetDateTimeFormats(const SharedPtr<IFormatProvider> &provider) const
@@ -80,7 +80,7 @@ ArrayPtr<String> System::DateTime::GetDateTimeFormats(const SharedPtr<IFormatPro
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
 
 ## Siehe auch
 

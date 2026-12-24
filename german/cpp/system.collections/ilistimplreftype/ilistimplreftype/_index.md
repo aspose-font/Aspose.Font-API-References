@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::IListImplRefType Konstruktor"
+title: "System::Collections::IListImplRefType::IListImplRefType-Konstruktor"
 linktitle: "IListImplRefType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IListImplRefType::IListImplRefType Konstruktor. Erstellt eine neue Objektinstanz in C++."
+description: "System::Collections::IListImplRefType::IListImplRefType-Konstruktor. Erstellt eine neue Objektinstanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections/ilistimplreftype/ilistimplreftype/

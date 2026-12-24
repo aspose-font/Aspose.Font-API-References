@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::DeriveBytes::GetBytes method"
+title: "System::Security::Cryptography::DeriveBytes::GetBytes-Methode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font für C++"
 description: "System::Security::Cryptography::DeriveBytes::GetBytes-Methode. RTTI-Informationen in C++."
@@ -23,7 +23,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::DeriveBytes::GetBytes(
 ## Hinweise
 
 
-Füllt vorhandene Array-Elemente mit pseudo‑zufälligen Schlüsselbytes.
+Füllt vorhandene Array-Elemente mit pseudozufälligen Schlüsselbytes.
 ## Siehe auch
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)

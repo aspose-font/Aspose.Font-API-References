@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::Type1FontMetrics::get_StdVW Methode"
 linktitle: "get_StdVW"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_StdVW Methode. Ermittelt den StdVW‑Wert in C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_StdVW Methode. Gibt den StdVW-Wert in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/aspose.font.type1/type1fontmetrics/get_stdvw/

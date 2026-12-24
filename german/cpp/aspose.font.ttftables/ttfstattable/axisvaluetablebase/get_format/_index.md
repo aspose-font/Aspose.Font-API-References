@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_format/
 ## AxisValueTableBase::get_Format method
 
 
-Gibt den Formatbezeichner (Versionsnummer) zurück.
+Liest den Format‑Bezeichner (Versionsnummer).
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format() const

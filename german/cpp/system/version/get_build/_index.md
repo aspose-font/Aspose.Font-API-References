@@ -2,7 +2,7 @@
 title: "System::Version::get_Build-Methode"
 linktitle: "get_Build"
 second_title: "Aspose.Font für C++"
-description: "System::Version::get_Build-Methode. Gibt die Build‑Nummer in C++ zurück."
+description: "System::Version::get_Build-Methode. Gibt die Build-Nummer in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system/version/get_build/

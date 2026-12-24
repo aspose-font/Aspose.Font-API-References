@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName Methode"
 linktitle: "set_FontName"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName Methode. Liest/Setzt FontName in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName Methode. Liest/Schreibt FontName in C++."
 type: docs
 weight: 3700
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
@@ -13,7 +13,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
 Liest/Schreibt FontName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(const System::String &value)
 ```
 
 ## Siehe auch

@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httprequestmessage/get_method/
 ## HttpRequestMessage::get_Method method
 
 
-Liefert die HTTP-Anfragemethode.
+Liefert die HTTP-Anforderungsmethode.
 
 ```cpp
 System::SharedPtr<HttpMethod> System::Net::Http::HttpRequestMessage::get_Method()

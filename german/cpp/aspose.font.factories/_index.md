@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::Factories Namespace"
+title: "Namensraum Aspose::Font::Factories"
 linktitle: "Aspose::Font::Factories"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie das Aspose::Font::Factories Namespace in C++."
+description: "Wie man den Namensraum Aspose::Font::Factories in C++ verwendet."
 type: docs
-weight: 700
+weight: 800
 url: /de/cpp/aspose.font.factories/
 ---
 

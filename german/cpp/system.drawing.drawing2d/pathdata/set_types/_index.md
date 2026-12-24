@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathData::set_Types-Methode"
+title: "System::Drawing::Drawing2D::PathData::set_Types Methode"
 linktitle: "set_Types"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PathData::set_Types-Methode. Legt ein Array fest, das die Werte enthält, die die Typen der entsprechenden Punkte im Points-Array in C++ angeben."
+description: "System::Drawing::Drawing2D::PathData::set_Types Methode. Legt ein Array fest, das die Werte enthält, die die Typen der entsprechenden Punkte im Points-Array in C++ angeben."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.drawing2d/pathdata/set_types/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/pathdata/set_types/
 ## PathData::set_Types method
 
 
-Legt ein Array fest, das die Werte enthält, die die Typen der entsprechenden Punkte im **Points**-Array angeben.
+Setzt ein Array, das die Werte enthält, die die Typen der entsprechenden Punkte im **Points**‑Array spezifizieren.
 
 ```cpp
 void System::Drawing::Drawing2D::PathData::set_Types(const ArrayPtr<uint8_t> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathData::set_Types(const ArrayPtr<uint8_t> &va
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const ArrayPtr\<uint8_t\>\& | Das zu setzende Array. |
+| Wert | const ArrayPtr\<uint8_t\>\& | Das zu setzende Array |
 
 ## Siehe auch
 

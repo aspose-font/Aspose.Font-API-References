@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar Klasse"
-linktitle: "Calendar"
+title: "System::Globalization::Calendar Klasse."
+linktitle: "Kalender"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::Calendar Klasse. Kalender, der definiert, wie Daten verarbeitet, berechnet, formatiert usw. Setzoperationen sind nur bei nicht schreibgeschützten Objekten möglich. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Globalization::Calendar Klasse. Kalender, der definiert, wie Daten verarbeitet, berechnet, formatiert usw. Setzoperationen sind nur bei nicht schreibgeschützten Objekten aktiviert. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/calendar/
@@ -20,56 +20,56 @@ class Calendar : public System::ICloneable
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [AddDays](./adddays/)(DateTime, int) const | Fügt dem Zeitpunkt Tage hinzu. |
-| virtual [AddHours](./addhours/)(DateTime, int) const | Fügt dem Zeitpunkt Stunden hinzu. |
-| virtual [AddMilliseconds](./addmilliseconds/)(DateTime, double) const | Fügt dem Zeitpunkt Millisekunden hinzu. |
-| virtual [AddMinutes](./addminutes/)(DateTime, int) const | Fügt dem Zeitpunkt Minuten hinzu. |
-| virtual [AddMonths](./addmonths/)(DateTime, int) const | Fügt dem Zeitpunkt Monate hinzu. |
-| virtual [AddSeconds](./addseconds/)(DateTime, int) const | Fügt dem Zeitpunkt Sekunden hinzu. |
-| virtual [AddWeeks](./addweeks/)(DateTime, int) const | Fügt dem Zeitpunkt Wochen hinzu. |
-| virtual [AddYears](./addyears/)(DateTime, int) const | Fügt dem Zeitpunkt Jahre hinzu. |
+| virtual [AddDays](./adddays/)(DateTime, int) const | Fügt Tage zum Zeitpunkt hinzu. |
+| virtual [AddHours](./addhours/)(DateTime, int) const | Fügt Stunden zum Zeitpunkt hinzu. |
+| virtual [AddMilliseconds](./addmilliseconds/)(DateTime, double) const | Fügt Millisekunden zum Zeitpunkt hinzu. |
+| virtual [AddMinutes](./addminutes/)(DateTime, int) const | Fügt Minuten zum Zeitpunkt hinzu. |
+| virtual [AddMonths](./addmonths/)(DateTime, int) const | Fügt Monate zum Zeitpunkt hinzu. |
+| virtual [AddSeconds](./addseconds/)(DateTime, int) const | Fügt Sekunden zum Zeitpunkt hinzu. |
+| virtual [AddWeeks](./addweeks/)(DateTime, int) const | Fügt Wochen zum Zeitpunkt hinzu. |
+| virtual [AddYears](./addyears/)(DateTime, int) const | Fügt Jahre zum Zeitpunkt hinzu. |
 | [Calendar](./calendar/)(const Calendar\&) | RTTI-Informationen. |
 | virtual [get_AlgorithmType](./get_algorithmtype/)() const | Liefert den Algorithmustyp. |
 | [get_CurrentEra](./get_currentera/)() const | Ermittelt den Index der aktuellen Ära. |
 | [get_CurrentEraValue](./get_currenteravalue/)() const | Ermittelt den Wert der aktuellen Ära. |
 | virtual [get_Eras](./get_eras/)() const | Liefert die Liste der im Kalender vorhandenen Äras. |
-| virtual [get_ID](./get_id/)() const | Ermittelt die Kalenderkennung. |
+| virtual [get_ID](./get_id/)() const | Ermittelt den Kalenderidentifikator. |
 | [get_IsReadOnly](./get_isreadonly/)() const | Prüft, ob der Kalender schreibgeschützt ist. |
 | virtual [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const | Maximaler Zeitpunkt, der vom Kalender unterstützt wird. |
 | virtual [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const | Minimaler Zeitpunkt, der vom Kalender unterstützt wird. |
-| virtual [get_TwoDigitYearMax](./get_twodigityearmax/)() const | Ermittelt das letzte Jahr, das mit einer zweistelligen Angabe dargestellt werden kann. |
+| virtual [get_TwoDigitYearMax](./get_twodigityearmax/)() const | Ermittelt das letzte Jahr, das mit einer zweistelligen Darstellung dargestellt werden kann. |
 | virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | Liefert den Tag des Monats für den angegebenen Zeitpunkt. |
-| virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | Liefert den Wochentag für den angegebenen Zeitpunkt. |
-| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | Liefert den Tag des Jahres für den angegebenen Zeitpunkt. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Liefert die Anzahl der Tage in einem bestimmten Monat. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | Liefert die Anzahl der Tage in einem bestimmten Monat. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Liefert die Anzahl der Tage in einem bestimmten Jahr. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int, int) const | Liefert die Anzahl der Tage in einem bestimmten Jahr. |
-| virtual [GetEra](./getera/)(DateTime) const | Liefert die Ära für den angegebenen Zeitpunkt. |
+| virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | Ermittelt den Wochentag für den angegebenen Zeitpunkt. |
+| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | Ermittelt den Tag des Jahres für den angegebenen Zeitpunkt. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Ermittelt die Anzahl der Tage in einem bestimmten Monat. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | Ermittelt die Anzahl der Tage in einem bestimmten Monat. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Ermittelt die Anzahl der Tage in einem bestimmten Jahr. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int, int) const | Ermittelt die Anzahl der Tage in einem bestimmten Jahr. |
+| virtual [GetEra](./getera/)(DateTime) const | Ermittelt die Ära für den angegebenen Zeitpunkt. |
 | virtual [GetHour](./gethour/)(DateTime) const | Ermittelt die Stunden für den angegebenen Zeitpunkt. |
-| virtual [GetLeapMonth](./getleapmonth/)(int) const | Liefert den Schaltmonat für das angegebene Jahr. |
-| virtual [GetLeapMonth](./getleapmonth/)(int, int) const | Liefert den Schaltmonat für das angegebene Jahr. |
+| virtual [GetLeapMonth](./getleapmonth/)(int) const | Ermittelt den Schaltmonat für das angegebene Jahr. |
+| virtual [GetLeapMonth](./getleapmonth/)(int, int) const | Ermittelt den Schaltmonat für das angegebene Jahr. |
 | virtual [GetMilliseconds](./getmilliseconds/)(DateTime) const | Ermittelt die Millisekunden für den angegebenen Zeitpunkt. |
 | virtual [GetMinute](./getminute/)(DateTime) const | Ermittelt die Minuten für den angegebenen Zeitpunkt. |
-| virtual [GetMonth](./getmonth/)(DateTime) const | Liefert den Monat für den angegebenen Zeitpunkt. |
-| virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Liefert die Anzahl der Monate im angegebenen Jahr. |
-| virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | Liefert die Anzahl der Monate im angegebenen Jahr. |
+| virtual [GetMonth](./getmonth/)(DateTime) const | Ermittelt den Monat für den angegebenen Zeitpunkt. |
+| virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Ermittelt die Anzahl der Monate im angegebenen Jahr. |
+| virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | Ermittelt die Anzahl der Monate im angegebenen Jahr. |
 | virtual [GetSecond](./getsecond/)(DateTime) const | Ermittelt die Sekunden für den angegebenen Zeitpunkt. |
 | virtual [GetWeekOfYear](./getweekofyear/)(DateTime, CalendarWeekRule, DayOfWeek) const | Ermittelt die Kalenderwoche des Jahres für den angegebenen Zeitpunkt. |
-| virtual [GetYear](./getyear/)(DateTime) const | Ermittelt das Jahr für den angegebenen Zeitpunkt. |
-| virtual [IsLeapDay](./isleapday/)(int, int, int) const | Prüft, ob der Tag ein Schalttag ist. |
-| virtual [IsLeapDay](./isleapday/)(int, int, int, int) const | Prüft, ob der Tag ein Schalttag ist. |
+| virtual [GetYear](./getyear/)(DateTime) const | Liefert das Jahr für den angegebenen Zeitpunkt. |
+| virtual [IsLeapDay](./isleapday/)(int, int, int) const | Prüft, ob der Tag ein Schaltjahr ist. |
+| virtual [IsLeapDay](./isleapday/)(int, int, int, int) const | Prüft, ob der Tag ein Schaltjahr ist. |
 | virtual [IsLeapMonth](./isleapmonth/)(int, int) const | Prüft, ob der Monat ein Schaltmonat ist. |
 | virtual [IsLeapMonth](./isleapmonth/)(int, int, int) const | Prüft, ob der Monat ein Schaltmonat ist. |
 | virtual [IsLeapYear](./isleapyear/)(int) const | Prüft, ob das Jahr ein Schaltjahr ist. |
 | virtual [IsLeapYear](./isleapyear/)(int, int) const | Prüft, ob das Jahr ein Schaltjahr ist. |
-| [IsValidDay](./isvalidday/)(int, int, int, int) const | Prüft die Werte für Jahr, Monat, Tag und Ära. |
+| [IsValidDay](./isvalidday/)(int, int, int, int) const | Überprüft Jahr-, Monats-, Tages- und Ära-Werte. |
 | [operator=](./operator=/)(const Calendar\&) |  |
 | static [ReadOnly](./readonly/)(const CalendarPtr\&) | Ermittelt die schreibgeschützte Version des Kalenders. |
-| virtual [set_TwoDigitYearMax](./set_twodigityearmax/)(int) | Setzt das letzte Jahr, das mit einer zweistelligen Angabe dargestellt werden kann. |
-| virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int) const | Konstruiert ein [DateTime](../../system/datetime/)‑Objekt aus Komponenten. |
-| virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int, int) const | Konstruiert ein [DateTime](../../system/datetime/)‑Objekt aus Komponenten. |
-| virtual [ToFourDigitYear](./tofourdigityear/)(int) const | Konvertiert das Jahr in ein vierstelliges Jahr mithilfe der Eigenschaft TwoDigitYearMax. |
+| virtual [set_TwoDigitYearMax](./set_twodigityearmax/)(int) | Legt das letzte Jahr fest, das mit einer zweistelligen Angabe dargestellt werden kann. |
+| virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int) const | Konstruiert ein [DateTime](../../system/datetime/) Objekt aus Komponenten. |
+| virtual [ToDateTime](./todatetime/)(int, int, int, int, int, int, int, int) const | Konstruiert ein [DateTime](../../system/datetime/) Objekt aus Komponenten. |
+| virtual [ToFourDigitYear](./tofourdigityear/)(int) const | Konvertiert das Jahr mithilfe der Eigenschaft TwoDigitYearMax in ein vierstelliges Jahr. |
 ## Siehe auch
 
 * Class [ICloneable](../../system/icloneable/)

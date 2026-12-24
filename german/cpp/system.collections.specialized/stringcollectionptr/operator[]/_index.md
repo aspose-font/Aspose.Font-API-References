@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollectionPtr::operator[] Methode"
+title: "System::Collections::Specialized::StringCollectionPtr::operator[]-Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::StringCollectionPtr::operator[] method. Zugriffs‑Funktion in C++."
+description: "System::Collections::Specialized::StringCollectionPtr::operator[]-Methode. Zugriffs‑Funktion in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.specialized/stringcollectionptr/operator[]/
@@ -19,11 +19,11 @@ System::String & System::Collections::Specialized::StringCollectionPtr::operator
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| idx | int | Index zum Abrufen des Elements. |
+| idx | int | [Index](../../../system/index/) zum Abrufen des Elements an. |
 
 ### ReturnValue
 
-Referenz auf die Zeichenkette an der angegebenen Position, entweder bestehend oder neu erstellt.
+Referenz auf die Zeichenkette an der angegebenen Position, entweder vorhandene oder neu erstellte.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/invokecompletedeventargs/invokecomple
 ## InvokeCompletedEventArgs::InvokeCompletedEventArgs constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEventArgs(Exception error, bool cancelled, System::SharedPtr<Object> userState, System::ArrayPtr<System::SharedPtr<Object>> results)
@@ -19,16 +19,15 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Fehler | Exception | Jeder Fehler, der während einer asynchronen Operation aufgetreten ist. |
+| Fehler | Exception | Ein beliebiger Fehler, der während einer asynchronen Operation aufgetreten ist. |
 | abgebrochen | bool | Ein Wert, der angibt, ob eine asynchrone Operation abgebrochen wurde. |
-| userState | System::SharedPtr\<Object\> | Das optionale vom Benutzer bereitgestellte Zustandsobjekt, das an die [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)) Methode übergeben wird. |
-| results | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Eine Sammlung von Ergebnissen asynchroner Operationen. |
+| userState | System::SharedPtr\<Object\> | Das optionale vom Benutzer bereitgestellte Zustandsobjekt, das an die Methode [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)) übergeben wird. |
+| Ergebnisse | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Eine Sammlung von Ergebnissen asynchroner Operationen. |
 
 ## Siehe auch
 
 * Typedef [Exception](../../../system/exception/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Array::GetSizeTLength-Methode"
-linktitle: "GetSizeTLength"
+title: "Methode System::Array::GetSizeTLength. Gibt eine std::size_t-Variable zurück, die die Gesamtzahl aller Elemente in allen Dimensionen des Arrays in C++ darstellt."
+linktitle: "Gesamtzahl aller Elemente in allen Dimensionen"
 second_title: "Aspose.Font für C++"
-description: "System::Array::GetSizeTLength-Methode. Gibt eine std::size_t-Variable zurück, die die Gesamtzahl aller Elemente in allen Dimensionen des Arrays in C++ darstellt."
+description: "Methode System::Array::Find"
 type: docs
 weight: 2500
 url: /de/cpp/system/array/getsizetlength/
@@ -19,7 +19,7 @@ size_t System::Array<T>::GetSizeTLength() const
 
 ### ReturnValue
 
-Gesamtzahl aller Elemente in allen Dimensionen
+Methode System::Array::Find. Durchsucht das angegebene Array nach dem ersten Element, das die Bedingungen des angegebenen Prädikats in C++ erfüllt.
 
 ## Siehe auch
 

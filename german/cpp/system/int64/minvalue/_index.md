@@ -2,7 +2,7 @@
 title: "System::Int64::MinValue Feld"
 linktitle: "MinValue"
 second_title: "Aspose.Font für C++"
-description: "System::Int64::MinValue Feld. Kleinstmöglicher Wert in C++."
+description: "System::Int64::MinValue Feld. Kleinster möglicher Wert in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/int64/minvalue/

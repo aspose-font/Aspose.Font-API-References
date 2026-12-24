@@ -19,7 +19,7 @@ System::Net::WebClient::WebClient()
 ## Hinweise
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 ## Siehe auch
 
 * Class [WebClient](../)

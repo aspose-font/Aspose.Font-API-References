@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::get_RawKind Methode"
 linktitle: "get_RawKind"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Printing::PaperSize::get_RawKind Methode. Gibt eine Ganzzahl zurück, die einen der System::Drawing::Printing::PaperSize Werte oder einen benutzerdefinierten Wert in C++ darstellt."
+description: "System::Drawing::Printing::PaperSize::get_RawKind Methode. Gibt eine Ganzzahl zurück, die einen der System::Drawing::Printing::PaperSize‑Werte oder einen benutzerdefinierten Wert in C++ darstellt."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.printing/papersize/get_rawkind/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.printing/papersize/get_rawkind/
 ## PaperSize::get_RawKind method
 
 
-Gibt eine Ganzzahl zurück, die einen der [System::Drawing::Printing::PaperSize](../) Werte oder einen benutzerdefinierten Wert darstellt.
+Gibt eine Ganzzahl zurück, die einen der [System::Drawing::Printing::PaperSize](../)‑Werte oder einen benutzerdefinierten Wert darstellt.
 
 ```cpp
 int32_t System::Drawing::Printing::PaperSize::get_RawKind() const
@@ -19,7 +19,7 @@ int32_t System::Drawing::Printing::PaperSize::get_RawKind() const
 
 ### ReturnValue
 
-Eine Ganzzahl, die einen der [System::Drawing::Printing::PaperSize](../) Werte oder einen benutzerdefinierten Wert darstellt.
+Eine Ganzzahl, die einen der [System::Drawing::Printing::PaperSize](../)‑Werte oder einen benutzerdefinierten Wert darstellt.
 
 ## Siehe auch
 

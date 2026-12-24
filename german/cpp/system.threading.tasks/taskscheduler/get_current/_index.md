@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::TaskScheduler::get_Current Methode"
+title: "System::Threading::Tasks::TaskScheduler::get_Current-Methode"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::TaskScheduler::get_Current Methode. Ruft den TaskScheduler ab, der mit der aktuell ausgeführten Aufgabe in C++ verknüpft ist."
+description: "System::Threading::Tasks::TaskScheduler::get_Current-Methode. Ruft den TaskScheduler ab, der mit der aktuell ausgeführten Aufgabe in C++ verknüpft ist."
 type: docs
 weight: 200
 url: /de/cpp/system.threading.tasks/taskscheduler/get_current/
@@ -24,7 +24,6 @@ Der [TaskScheduler](../), der mit der aktuell ausgeführten Aufgabe verknüpft i
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

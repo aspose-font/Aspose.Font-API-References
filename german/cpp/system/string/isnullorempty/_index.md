@@ -1,5 +1,5 @@
 ---
-title: "System::String::IsNullOrEmpty-Methode"
+title: "System::String::IsNullOrEmpty Methode"
 linktitle: "IsNullOrEmpty"
 second_title: "Aspose.Font für C++"
 description: "System::String::IsNullOrEmpty-Methode. Prüft, ob der String leer ist oder in C++ als null betrachtet wird."
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/isnullorempty/
 ## String::IsNullOrEmpty() const method
 
 
-Überprüft, ob der String leer ist oder als null betrachtet wird.
+Überprüft, ob die Zeichenkette leer ist oder als null betrachtet wird.
 
 ```cpp
 bool System::String::IsNullOrEmpty() const
@@ -29,7 +29,7 @@ true, wenn der String leer oder null ist, sonst false.
 ## String::IsNullOrEmpty(const String\&) method
 
 
-Überprüft, ob der übergebene String null oder leer ist.
+Überprüft, ob die übergebene Zeichenkette null oder leer ist.
 
 ```cpp
 static bool System::String::IsNullOrEmpty(const String &str)
@@ -38,7 +38,7 @@ static bool System::String::IsNullOrEmpty(const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | [String](../) zum Prüfen. |
+| str | const String\& | [String](../) zum Überprüfen. |
 
 ### ReturnValue
 
@@ -46,7 +46,6 @@ true, wenn der String null oder leer ist, sonst false.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

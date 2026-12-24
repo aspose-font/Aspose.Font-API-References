@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "Wie man die idx_get-Methode der Klasse Aspose::Font::CffDataProviders::IStringIndexAdapter in C++ verwendet."
+description: "Wie man die idx_get Methode der Aspose::Font::CffDataProviders::IStringIndexAdapter Klasse in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.cffdataproviders/istringindexadapter/idx_get/

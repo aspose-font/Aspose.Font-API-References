@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::reset-Methode"
+title: "System::SmartPtr::reset Methode"
 linktitle: "reset"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::reset-Methode. Setzt den Zeiger in C++ auf nullptr."
+description: "System::SmartPtr::reset Methode. Setzt den Zeiger in C++ auf nullptr."
 type: docs
 weight: 3200
 url: /de/cpp/system/smartptr/reset/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptr/reset/
 ## SmartPtr::reset() method
 
 
-Lässt den Zeiger auf nullptr zeigen.
+Setzt den Zeiger auf nullptr.
 
 ```cpp
 void System::SmartPtr<T>::reset()

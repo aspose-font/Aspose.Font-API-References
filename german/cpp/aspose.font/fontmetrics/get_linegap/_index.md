@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::get_LineGap Methode"
+title: "Aspose::Font::FontMetrics::get_LineGap-Methode"
 linktitle: "get_LineGap"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::get_LineGap Methode. Gibt den LineGap-Wert in C++ zurück."
+description: "Aspose::Font::FontMetrics::get_LineGap-Methode. Gibt den LineGap-Wert in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font/fontmetrics/get_linegap/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/fontmetrics/get_linegap/
 ## FontMetrics::get_LineGap method
 
 
-Gibt den LineGap-Wert zurück.
+Liefert den LineGap-Wert.
 
 ```cpp
 double Aspose::Font::FontMetrics::get_LineGap() override

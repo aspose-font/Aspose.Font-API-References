@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/webclientprotocol/set_connectiongroup
 ## WebClientProtocol::set_ConnectionGroupName method
 
 
-Setzt den Namen der Verbindungsgruppe.
+Legt den Namen der Verbindungsgruppe fest.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName(String value)

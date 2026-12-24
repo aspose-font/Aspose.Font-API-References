@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::RangeItemHeaderValue::Equals-Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Http::Headers::RangeItemHeaderValue::Equals-Methode. Vergleicht Objekte unter Verwendung der C#-Semantik von Object.Equals in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeitemheadervalue/equals/
 ## RangeItemHeaderValue::Equals method
 
 
-Vergleicht Objekte unter Verwendung der C# [Object.Equals](../../../system/object/equals/) Semantik.
+Vergleicht Objekte mit den Semantiken von C# [Object.Equals](../../../system/object/equals/).
 
 ```cpp
 bool System::Net::Http::Headers::RangeItemHeaderValue::Equals(System::SharedPtr<Object> obj) override
@@ -23,12 +23,11 @@ bool System::Net::Http::Headers::RangeItemHeaderValue::Equals(System::SharedPtr<
 
 ### ReturnValue
 
-True, wenn Objekte als gleich betrachtet werden, andernfalls false.
+True, wenn Objekte als gleich betrachtet werden, und false sonst.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RangeItemHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::Start Methode"
-linktitle: "Starten"
+title: "System::Threading::Thread::Start method"
+linktitle: "Start"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::Start Methode. Startet einen Thread mit einem Null‑Argument‑Objekt in C++."
+description: "System::Threading::Thread::Start method. Startet einen Thread mit einem Null-Argumentobjekt in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.threading/thread/start/

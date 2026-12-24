@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Divide-Methode"
+title: "System::Decimal::Divide Methode"
 linktitle: "Dividieren"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Divide-Methode. Teilt zwei angegebene Decimal‑Werte in C++."
+description: "System::Decimal::Divide Methode. Teilt zwei angegebene Decimal-Werte in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system/decimal/divide/
@@ -28,7 +28,6 @@ Das Ergebnis der Division von **d1** durch **d2**.
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

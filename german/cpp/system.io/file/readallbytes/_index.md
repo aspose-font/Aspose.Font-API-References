@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::ReadAllBytes Methode"
+title: "System::IO::File::ReadAllBytes-Methode"
 linktitle: "ReadAllBytes"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::ReadAllBytes Methode. Liest den Inhalt der angegebenen Binärdatei in ein Byte‑Array in C++."
+description: "System::IO::File::ReadAllBytes-Methode. Liest den Inhalt der angegebenen Binärdatei in ein Byte-Array in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.io/file/readallbytes/
@@ -23,7 +23,7 @@ static ArrayPtr<uint8_t> System::IO::File::ReadAllBytes(const String &path)
 
 ### ReturnValue
 
-Ein Byte‑Array, das den Inhalt der Datei enthält
+Ein Byte-Array, das den Inhalt der Datei enthält
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::Add-Methode"
-linktitle: "Add"
+title: "System::Net::Http::Headers::HttpHeaders::Add Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::Add-Methode. Validiert ein neues Namens‑Wert‑Paar und fügt es der aktuellen Sammlung in C++ hinzu."
+description: "System::Net::Http::Headers::HttpHeaders::Add Methode. Validiert ein neues Namens‑Wert‑Paar und fügt es der aktuellen Sammlung in C++ hinzu."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/httpheaders/add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpheaders/add/
 ## HttpHeaders::Add(String, String) method
 
 
-Validiert ein neues Name‑Wert‑Paar und fügt es der aktuellen Sammlung hinzu.
+Validiert ein neues Namens‑Wert‑Paar und fügt es der aktuellen Sammlung hinzu.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
@@ -31,7 +31,7 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 ## HttpHeaders::Add(String, System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>) method
 
 
-Validiert ein neues Name‑Wert‑Paar und fügt es der aktuellen Sammlung hinzu.
+Validiert ein neues Namens‑Werte‑Paar und fügt es der aktuellen Sammlung hinzu.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr<Collections::Generic::IEnumerable<String>> values)

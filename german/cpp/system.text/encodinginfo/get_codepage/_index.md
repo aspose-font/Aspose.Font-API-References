@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncodingInfo::get_CodePage Methode"
+title: "System::Text::EncodingInfo::get_CodePage-Methode"
 linktitle: "get_CodePage"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncodingInfo::get_CodePage Methode. Ermittelt die Codepage-ID in C++."
+description: "System::Text::EncodingInfo::get_CodePage-Methode. Gibt die Codepage-ID in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.text/encodinginfo/get_codepage/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encodinginfo/get_codepage/
 ## EncodingInfo::get_CodePage method
 
 
-Liefert die Codepage‑ID.
+Liefert die Codepage-ID.
 
 ```cpp
 int System::Text::EncodingInfo::get_CodePage() const

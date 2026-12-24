@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaanyattribute/get_namespace/
 ## XmlSchemaAnyAttribute::get_Namespace method
 
 
-Gibt die Namespaces zurück, die die Attribute enthalten, die verwendet werden können.
+Gibt die Namespaces zurück, die die verwendbaren Attribute enthalten.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAnyAttribute::get_Namespace()
 
 ### ReturnValue
 
-Namensräume für Attribute, die zur Verwendung verfügbar sind. Der Standard ist **##any**. Optional.
+Namespaces für Attribute, die zur Verwendung verfügbar sind. Der Standardwert ist **##any**. Optional.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_ulunicoderange/
 ## TtfOs2Table::get_ULUnicodeRange method
 
 
-Liefert den ULUnicodeRange-Wert.
+Liest den ULUnicodeRange-Wert.
 
 ```cpp
 System::ArrayPtr<uint32_t> Aspose::Font::TtfTables::TtfOs2Table::get_ULUnicodeRange() const

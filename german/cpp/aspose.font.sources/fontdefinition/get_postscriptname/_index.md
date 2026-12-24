@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/fontdefinition/get_postscriptname/
 ## FontDefinition::get_PostscriptName method
 
 
-Gibt den Postscript‑[Font](../../../aspose.font/font/) Namen zurück.
+Gibt den Postscript-[Font](../../../aspose.font/font/) Namen zurück.
 
 ```cpp
 virtual System::String Aspose::Font::Sources::FontDefinition::get_PostscriptName()

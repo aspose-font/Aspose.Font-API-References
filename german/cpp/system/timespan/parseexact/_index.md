@@ -18,7 +18,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -60,9 +58,9 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) von Formatzeichenfolgen. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| Stile | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
+| formats | const ArrayPtr\<String\>\& | [Array](../../array/) von Formatzeichenketten. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| styles | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
 
 ### ReturnValue
 
@@ -70,7 +68,6 @@ Zeitintervall, das dem String entspricht.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
@@ -108,7 +104,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -148,9 +142,9 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Format | const String\& | Standard‑ oder benutzerdefinierte Formatzeichenfolge. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| Stile | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
+| Format | const String\& | Standard- oder benutzerdefinierte Formatzeichenkette. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| styles | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
 
 ### ReturnValue
 
@@ -158,7 +152,6 @@ Zeitintervall, das dem String entspricht.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)

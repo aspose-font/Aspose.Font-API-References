@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::ImportParameters(const ECParame
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Parameter | const ECParameters\& | Struktur, aus der Parameter importiert werden. |
+| Parameter | const ECParameters\& | Struktur zum Importieren von Parametern aus. |
 
 ## Siehe auch
 

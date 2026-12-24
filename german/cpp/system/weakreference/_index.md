@@ -1,10 +1,10 @@
 ---
-title: "System::WeakReference-Klasse"
+title: "System::WeakReference Klasse"
 linktitle: "WeakReference"
 second_title: "Aspose.Font für C++"
-description: "System::WeakReference-Klasse. Stellt eine schwache Referenz dar, die ein Objekt referenziert, während das Objekt in C++ weiterhin gelöscht werden kann."
+description: "System::WeakReference Klasse. Stellt eine schwache Referenz dar, die ein Objekt referenziert, während das Objekt dennoch in C++ gelöscht werden kann."
 type: docs
-weight: 7600
+weight: 8500
 url: /de/cpp/system/weakreference/
 ---
 ## WeakReference class
@@ -19,7 +19,7 @@ template<typename...>class WeakReference
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Template-Argumente einer schwachen Referenz, die einen Typ des referenzierten Objekts deklarieren; die Anzahl der Argumente kann null oder eins sein. |
+| Args | Template‑Argumente einer schwachen Referenz, die einen Typ des referenzierten Objekts deklarieren; die Anzahl der Argumente kann null oder eins sein. |
 
 ## Siehe auch
 

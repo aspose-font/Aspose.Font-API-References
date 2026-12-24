@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates Methode"
 linktitle: "get_ClientCertificates"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates Methode. Gibt die Sammlung der Client-Zertifikate in C++ zurück."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_ClientCertificates Methode. Gibt die Sammlung der Client‑Zertifikate in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_clientcertificates/
@@ -19,7 +19,7 @@ System::SharedPtr<Security::Cryptography::X509Certificates::X509CertificateColle
 
 ### ReturnValue
 
-Die Sammlung der Client-Zertifikate.
+Die Sammlung der Client‑Zertifikate.
 
 ## Siehe auch
 

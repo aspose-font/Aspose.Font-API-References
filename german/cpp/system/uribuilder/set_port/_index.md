@@ -1,8 +1,8 @@
 ---
-title: "System::UriBuilder::set_Port Methode"
+title: "System::UriBuilder::set_Port-Methode"
 linktitle: "set_Port"
 second_title: "Aspose.Font für C++"
-description: "System::UriBuilder::set_Port Methode. Legt die Portnummer der URI in C++ fest."
+description: "System::UriBuilder::set_Port-Methode. Legt die Portnummer der URI in C++ fest."
 type: docs
 weight: 400
 url: /de/cpp/system/uribuilder/set_port/

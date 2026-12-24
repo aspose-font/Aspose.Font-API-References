@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF8Encoding::Equals Methode"
-linktitle: "Gleich"
+title: "System::Text::UTF8Encoding::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF8Encoding::Equals Methode. Vergleicht mit einem Objekt in C++."
+description: "System::Text::UTF8Encoding::Equals-Methode. Vergleicht mit einem Objekt in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.text/utf8encoding/equals/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/utf8encoding/equals/
 ## UTF8Encoding::Equals method
 
 
-Vergleicht mit einem Objekt.
+Vergleicht mit Objekt.
 
 ```cpp
 bool System::Text::UTF8Encoding::Equals(SharedPtr<Object> obj) override
@@ -28,7 +28,6 @@ Wahr, wenn **obj** ein [UTF8Encoding](../) mit denselben Parametern ist, andernf
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF8Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

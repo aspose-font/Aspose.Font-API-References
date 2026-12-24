@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::MoveTo method"
+title: "System::IO::DirectoryInfo::MoveTo Methode"
 linktitle: "MoveTo"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::MoveTo method. Verschiebt das vom aktuellen Objekt repräsentierte Verzeichnis und dessen gesamten Inhalt an den angegebenen Ort in C++."
+description: "System::IO::DirectoryInfo::MoveTo Methode. Verschiebt das vom aktuellen Objekt repräsentierte Verzeichnis und dessen gesamten Inhalt an den angegebenen Speicherort in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.io/directoryinfo/moveto/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/moveto/
 ## DirectoryInfo::MoveTo method
 
 
-Verschiebt das vom aktuellen Objekt repräsentierte Verzeichnis und dessen gesamten Inhalt an den angegebenen Speicherort.
+Verschiebt das vom aktuellen Objekt repräsentierte Verzeichnis und dessen gesamten Inhalt an den angegebenen Ort.
 
 ```cpp
 void System::IO::DirectoryInfo::MoveTo(const String &destDirName)

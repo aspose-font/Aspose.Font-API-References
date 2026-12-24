@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedEnum::IsBoxedEnum Methode"
+title: "Methode System::BoxedEnum::IsBoxedEnum"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedEnum::IsBoxedEnum Methode. Bestimmt, ob das aktuelle Objekt einen verpackten Wert des Enum‑Typs in C++ darstellt."
+description: "Methode System::BoxedEnum::IsBoxedEnum. Bestimmt, ob das aktuelle Objekt einen verpackten Wert des Aufzählungstyps in C++ darstellt."
 type: docs
 weight: 300
 url: /de/cpp/system/boxedenum/isboxedenum/
@@ -10,7 +10,7 @@ url: /de/cpp/system/boxedenum/isboxedenum/
 ## BoxedEnum::IsBoxedEnum method
 
 
-Bestimmt, ob das aktuelle Objekt einen verpackten Wert des Enum‑Typs darstellt.
+Bestimmt, ob das aktuelle Objekt einen verpackten Wert des Aufzählungstyps darstellt.
 
 ```cpp
 bool System::BoxedEnum<E, UT>::IsBoxedEnum() override

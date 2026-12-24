@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleTypeRes
 
 ### ReturnValue
 
-Eine der folgenden Facet-Klassen: [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/).
+Eine der folgenden Facettenklassen: [XmlSchemaLengthFacet](../../xmlschemalengthfacet/), [XmlSchemaMinLengthFacet](../../xmlschemaminlengthfacet/), [XmlSchemaMaxLengthFacet](../../xmlschemamaxlengthfacet/), [XmlSchemaPatternFacet](../../xmlschemapatternfacet/), [XmlSchemaEnumerationFacet](../../xmlschemaenumerationfacet/), [XmlSchemaMaxInclusiveFacet](../../xmlschemamaxinclusivefacet/), [XmlSchemaMaxExclusiveFacet](../../xmlschemamaxexclusivefacet/), [XmlSchemaMinInclusiveFacet](../../xmlschemamininclusivefacet/), [XmlSchemaMinExclusiveFacet](../../xmlschemaminexclusivefacet/), [XmlSchemaFractionDigitsFacet](../../xmlschemafractiondigitsfacet/), [XmlSchemaTotalDigitsFacet](../../xmlschematotaldigitsfacet/), [XmlSchemaWhiteSpaceFacet](../../xmlschemawhitespacefacet/).
 
 ## Siehe auch
 

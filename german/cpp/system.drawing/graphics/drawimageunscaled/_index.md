@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawImageUnscaled Methode"
 linktitle: "DrawImageUnscaled"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawImageUnscaled Methode. Zeichnet ein angegebenes Bild mit seiner ursprünglichen physischen Größe an einem angegebenen Ort in C++."
+description: "System::Drawing::Graphics::DrawImageUnscaled-Methode. Zeichnet ein angegebenes Bild mit seiner ursprünglichen physischen Größe an einem angegebenen Ort in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.drawing/graphics/drawimageunscaled/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| point | const Point\& | Die [Point](../../point/) Struktur, die die obere linke Ecke des gezeichneten Bildes angibt. |
+| point | const Point\& | Die [Point](../../point/)-Struktur, die die obere linke Ecke des gezeichneten Bildes angibt. |
 
 ## Siehe auch
 
@@ -66,8 +66,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | int | Die X‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
-| y | int | Die Y‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| x | int | Die X-Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| y | int | Die Y-Koordinate der oberen linken Ecke des gezeichneten Bildes |
 
 ## Siehe auch
 
@@ -89,10 +89,10 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bild | const SharedPtr\<Image\>\& | Das zu zeichnende Bild |
-| x | int | Die X‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
-| y | int | Die Y‑Koordinate der oberen linken Ecke des gezeichneten Bildes |
-| width | int | Nicht verwendet |
-| height | int | Nicht verwendet |
+| x | int | Die X-Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| y | int | Die Y-Koordinate der oberen linken Ecke des gezeichneten Bildes |
+| Breite | int | Nicht verwendet |
+| Höhe | int | Nicht verwendet |
 
 ## Siehe auch
 

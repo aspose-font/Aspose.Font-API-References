@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfHelpers::HelpersFactory Klasse"
 linktitle: "HelpersFactory"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfHelpers::HelpersFactory Klasse. Erstellt Objekte, die zum TtfHelpers-Namespace in C++ gehören."
+description: "Aspose::Font::TtfHelpers::HelpersFactory Klasse. Erstellt Objekte, die zum Namespace TtfHelpers in C++ gehören."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttfhelpers/helpersfactory/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttfhelpers/helpersfactory/
 ## HelpersFactory class
 
 
-Erstellt Objekte, die zum [TtfHelpers](../)-Namespace gehören.
+Erstellt Objekte, die zum Namespace [TtfHelpers](../) gehören.
 
 ```cpp
 class HelpersFactory
@@ -20,7 +20,7 @@ class HelpersFactory
 
 | Methode | Beschreibung |
 | --- | --- |
-| static [GetFontCharactersMerger](./getfontcharactersmerger/)(System::SharedPtr\<Ttf::TtfFont\>, System::SharedPtr\<Ttf::TtfFont\>) | Erstellt eine Instanz von [IFontCharactersMerger](../ifontcharactersmerger/). |
+| static [GetFontCharactersMerger](./getfontcharactersmerger/)(const System::SharedPtr\<Ttf::TtfFont\>\&, const System::SharedPtr\<Ttf::TtfFont\>\&) | Erstellt eine Instanz von [IFontCharactersMerger](../ifontcharactersmerger/). |
 | [HelpersFactory](./helpersfactory/)() |  |
 ## Siehe auch
 

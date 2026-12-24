@@ -2,7 +2,7 @@
 title: "System::Xml::NameTable::NameTable Konstruktor"
 linktitle: "NameTable"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::NameTable::NameTable Konstruktor. Initialisiert eine neue Instanz der NameTable‑Klasse in C++."
+description: "System::Xml::NameTable::NameTable Konstruktor. Initialisiert eine neue Instanz der Klasse NameTable in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/nametable/nametable/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/nametable/nametable/
 ## NameTable::NameTable constructor
 
 
-Initialisiert eine neue Instanz der [NameTable](../)‑Klasse.
+Initialisiert eine neue Instanz der Klasse [NameTable](../).
 
 ```cpp
 System::Xml::NameTable::NameTable()

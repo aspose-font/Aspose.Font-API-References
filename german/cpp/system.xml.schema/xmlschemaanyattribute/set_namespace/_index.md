@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaanyattribute/set_namespace/
 ## XmlSchemaAnyAttribute::set_Namespace method
 
 
-Legt die Namespaces fest, die die Attribute enthalten, die verwendet werden können.
+Legt die Namespaces fest, die die verwendbaren Attribute enthalten.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace(const String &value)

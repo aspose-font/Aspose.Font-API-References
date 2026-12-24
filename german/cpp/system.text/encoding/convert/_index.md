@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::Convert Methode"
+title: "System::Text::Encoding::Convert-Methode"
 linktitle: "Convert"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::Convert method. Konvertiert Bytes zwischen zwei Kodierungen in C++."
+description: "System::Text::Encoding::Convert-Methode. Konvertiert Bytes zwischen zwei Kodierungen in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.text/encoding/convert/
@@ -49,8 +49,8 @@ static ArrayPtr<uint8_t> System::Text::Encoding::Convert(const EncodingPtr &src_
 | src_encoding | const EncodingPtr\& | Quellkodierung. |
 | dst_encoding | const EncodingPtr\& | Zielkodierung. |
 | Bytes | const ArrayPtr\<uint8_t\>\& | Zu konvertierende Bytes. |
-| Index | int | Slice-Anfang. |
-| count | int | Slice-Größe. |
+| Index | int | Slice-Beginn. |
+| Anzahl | int | Abschnittsgröße. |
 
 ### ReturnValue
 

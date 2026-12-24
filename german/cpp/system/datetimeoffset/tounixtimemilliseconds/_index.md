@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToUnixTimeMilliseconds-Methode"
+title: "System::DateTimeOffset::ToUnixTimeMilliseconds Methode"
 linktitle: "ToUnixTimeMilliseconds"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::ToUnixTimeMilliseconds-Methode. Gibt die seit Beginn der Unix-Epoche vergangenen Millisekunden zurück in C++."
+description: "System::DateTimeOffset::ToUnixTimeMilliseconds Methode. Gibt die seit Beginn der Unix-Epoche vergangenen Millisekunden in C++ zurück."
 type: docs
 weight: 4700
 url: /de/cpp/system/datetimeoffset/tounixtimemilliseconds/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/tounixtimemilliseconds/
 ## DateTimeOffset::ToUnixTimeMilliseconds method
 
 
-Ermittelt die seit dem Start der Unix-Epoche vergangenen Millisekunden.
+Ermittelt die seit dem Beginn der Unix-Epoche verstrichenen Millisekunden.
 
 ```cpp
 int64_t System::DateTimeOffset::ToUnixTimeMilliseconds() const
@@ -19,7 +19,7 @@ int64_t System::DateTimeOffset::ToUnixTimeMilliseconds() const
 
 ### ReturnValue
 
-Anzahl der Millisekunden seit dem 01.01.1970 vergangen.
+Anzahl der seit dem 01.01.1970 vergangenen Millisekunden.
 
 ## Siehe auch
 

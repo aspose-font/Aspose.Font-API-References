@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebHeaderCollection::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Net::WebHeaderCollection::Add Methode. Fügt das angegebene Paar aus Header und Headerwert zur Sammlung in C++ hinzu."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/add/
 ## WebHeaderCollection::Add(HttpRequestHeader, String) method
 
 
-Fügt das angegebene Paar aus Header und Header‑Wert zur Sammlung hinzu.
+Fügt das angegebene Header-Paar und den Headerwert zur Sammlung hinzu.
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String value)
@@ -32,7 +32,7 @@ void System::Net::WebHeaderCollection::Add(HttpRequestHeader header, String valu
 ## WebHeaderCollection::Add(HttpResponseHeader, String) method
 
 
-Fügt das angegebene Paar aus Header und Header‑Wert zur Sammlung hinzu.
+Fügt das angegebene Header-Paar und den Headerwert zur Sammlung hinzu.
 
 ```cpp
 void System::Net::WebHeaderCollection::Add(HttpResponseHeader header, String value)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/idx_set/
 ## WebHeaderCollection::idx_set(HttpRequestHeader, String) method
 
 
-Setzt den Header‑Wert des angegebenen Headers.
+Setzt den Headerwert des angegebenen Headers.
 
 ```cpp
 void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String value)
@@ -32,7 +32,7 @@ void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String 
 ## WebHeaderCollection::idx_set(HttpResponseHeader, String) method
 
 
-Setzt den Header-Wert unter Verwendung des angegebenen Headers der Antwort.
+Setzt den Headerwert anhand des angegebenen Response-Headers.
 
 ```cpp
 void System::Net::WebHeaderCollection::idx_set(HttpResponseHeader header, String value)
@@ -54,7 +54,7 @@ void System::Net::WebHeaderCollection::idx_set(HttpResponseHeader header, String
 ## WebHeaderCollection::idx_set(String, String) method
 
 
-Setzt den Header-Wert unter Verwendung des angegebenen Header-Namens.
+Setzt den Headerwert anhand des angegebenen Headernamens.
 
 ```cpp
 void System::Net::WebHeaderCollection::idx_set(String name, String value)

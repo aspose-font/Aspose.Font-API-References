@@ -1,16 +1,16 @@
 ---
-title: "System::DynamicCast-Methode"
+title: "System::DynamicCast Methode"
 linktitle: "DynamicCast"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicCast-Methode. Führt einen dynamischen Cast auf Exception-Objekten in C++ durch."
+description: "System::DynamicCast Methode. Führt einen dynamischen Cast auf Exception‑Objekten in C++ durch."
 type: docs
-weight: 17000
+weight: 18500
 url: /de/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
 
 
-Führt einen dynamischen Cast auf [Exception](../exception/)-Objekten durch.
+Führt einen dynamischen Cast auf [Exception](../exception/) Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::DynamicCast(const TFrom &obj)
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TTo | Ziel‑[Exception](../exception/)-Typ. |
-| TFrom | Quell‑[Exception](../exception/)-Typ. |
+| TTo | Ziel-[Exception](../exception/)‑Typ. |
+| TFrom | Quell-[Exception](../exception/)‑Typ. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 Cast-Ergebnis, falls der Cast erlaubt ist.
 
 ## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen Explicit
 ## System::DynamicCast(SmartPtr\<TFrom\> const\&) method
 
 
-Führt einen dynamischen Cast auf [SmartPtr](../smartptr/) Objekten aus.
+Führt einen dynamischen Cast auf [SmartPtr](../smartptr/) Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &&!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::DynamicCast(SmartPtr<TFrom> const &obj)
@@ -61,10 +61,42 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 Cast-Ergebnis, falls der Cast erlaubt ist.
 
 ## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+Führt einen dynamischen Cast von Objekten zu [Exception](../exception/) Objekten durch.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| Parameter | Beschreibung |
+| --- | --- |
+| TTo | Ziel-[Exception](../exception/)‑Typ. |
+| TFrom | [Object](../object/) Typ. |
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | Quellzeiger. |
+
+### ReturnValue
+
+Cast-Ergebnis, falls der Cast erlaubt ist.
+
+## Deprecated
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
+
+## Siehe auch
+
+* Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
@@ -92,49 +124,17 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, T
 Entpackter Enum-Wert.
 
 ## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-Führt einen dynamischen Cast von Objekten zu [Exception](../exception/) Objekten aus.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| Parameter | Beschreibung |
-| --- | --- |
-| TTo | Ziel‑[Exception](../exception/)-Typ. |
-| TFrom | [Object](../object/) Typ. |
-
-| Parameter | Typ | Beschreibung |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Quellzeiger. |
-
-### ReturnValue
-
-Cast-Ergebnis, falls der Cast erlaubt ist.
-
-## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
-
-## Siehe auch
-
-* Class [Object](../object/)
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::DynamicCast(std::nullptr_t) method
 
 
-Führt einen dynamischen Cast von Null-Objekten aus.
+Führt dynamisches Cast von Null-Objekten aus.
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t) noexcept
@@ -150,7 +150,7 @@ template<typename TTo> CastResult<TTo>::type System::DynamicCast(std::nullptr_t)
 nullptr.
 
 ## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 
@@ -159,7 +159,7 @@ Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen Explicit
 ## System::DynamicCast(TFrom\&) method
 
 
-Führt einen dynamischen Cast bei Nicht-Zeiger-Objekten aus.
+Führt dynamisches Cast bei Nicht-Zeiger-Objekten aus.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>::value &&!IsSmartPtr<TFrom>::value &&std::is_convertible<TTo, TFrom>::value, TTo>::type System::DynamicCast(TFrom &obj)
@@ -180,7 +180,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TFrom>:
 Cast-Ergebnis.
 
 ## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 
@@ -189,7 +189,7 @@ Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen Explicit
 ## System::DynamicCast(TFrom) method
 
 
-Führt einen dynamischen Cast von IntPtr zu einem Zeiger aus.
+Führt dynamisches Cast von IntPtr zu Zeiger aus.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value &&std::is_same<IntPtr, TFrom>::value, TTo>::type System::DynamicCast(TFrom value) noexcept
@@ -210,7 +210,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_pointer<TTo>::value
 Cast-Ergebnis.
 
 ## Deprecated
-Zurückgelassen für Abwärtskompatibilität. Verwenden Sie stattdessen ExplicitCast.
+Zurückwärtskompatibilität beibehalten. Verwenden Sie stattdessen ExplicitCast.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetCharCount Methode"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::GetCharCount Methode. Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers in C++ benötigt werden."
+description: "System::Text::Encoding::GetCharCount Methode. Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte‑Puffers in C++ benötigt werden."
 type: docs
 weight: 1900
 url: /de/cpp/system.text/encoding/getcharcount/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/getcharcount/
 ## Encoding::GetCharCount(ArrayPtr\<uint8_t\>) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Dekodieren eines Byte-Puffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
@@ -34,7 +34,7 @@ Anzahl der Zeichen.
 ## Encoding::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Dekodieren eines Byte-Puffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -44,8 +44,8 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int in
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | ArrayPtr\<uint8_t\> | Bytes zum Dekodieren. |
-| Index | int | Slice-Anfang. |
-| count | int | Slice-Größe. |
+| Index | int | Slice-Beginn. |
+| Anzahl | int | Abschnittsgröße. |
 
 ### ReturnValue
 
@@ -60,7 +60,7 @@ Anzahl der Zeichen.
 ## Encoding::GetCharCount(const uint8_t *, int) method
 
 
-Ermittelt die Anzahl der Zeichen, die zum Dekodieren eines Byte-Puffers benötigt werden.
+Gibt die Anzahl der Zeichen zurück, die zum Dekodieren eines Byte-Puffers benötigt werden.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(const uint8_t *bytes, int count)
@@ -70,7 +70,7 @@ virtual int System::Text::Encoding::GetCharCount(const uint8_t *bytes, int count
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Bytes | const uint8_t * | Bytes zum Dekodieren. |
-| count | int | Byte-Anzahl. |
+| Anzahl | int | Byte-Anzahl. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::MoveToRoot Methode"
+title: "System::Xml::XPath::XPathNavigator::MoveToRoot-Methode"
 linktitle: "MoveToRoot"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToRoot Methode. Verschiebt den XPathNavigator zum Wurzelknoten, zu dem der aktuelle Knoten in C++ gehört."
+description: "System::Xml::XPath::XPathNavigator::MoveToRoot-Methode. Verschiebt den XPathNavigator zum Wurzelknoten, zu dem der aktuelle Knoten gehört, in C++."
 type: docs
 weight: 6500
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetoroot/

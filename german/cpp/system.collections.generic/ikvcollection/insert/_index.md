@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IKVCollection::Insert-Methode"
+title: "System::Collections::Generic::IKVCollection::Insert Methode"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IKVCollection::Insert-Methode. Fügt ein Element an der angegebenen Position in C++ ein."
+description: "System::Collections::Generic::IKVCollection::Insert Methode. Fügt ein Element an der angegebenen Position in C++ ein."
 type: docs
 weight: 1000
 url: /de/cpp/system.collections.generic/ikvcollection/insert/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/ikvcollection/insert/
 ## IKVCollection::Insert method
 
 
-Fügt ein Element an der angegebenen Position ein.
+Fügt das Element an der angegebenen Position ein.
 
 ```cpp
 virtual void System::Collections::Generic::IKVCollection<T>::Insert(int index, const T &item) override

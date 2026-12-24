@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_SizeInPoints Methode"
 linktitle: "get_SizeInPoints"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Font::get_SizeInPoints Methode. Gibt die Em-Größe der vom aktuellen Objekt dargestellten Schrift in Punkten in C++ zurück."
+description: "System::Drawing::Font::get_SizeInPoints Methode. Gibt die Em-Größe der vom aktuellen Objekt dargestellten Schriftart in Punkten in C++ zurück."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing/font/get_sizeinpoints/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::set_Namespaces Methode"
 linktitle: "set_Namespaces"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlValidatingReader::set_Namespaces Methode. Legt einen Wert fest, der angibt, ob Namespace-Unterstützung in C++ verwendet werden soll."
+description: "System::Xml::XmlValidatingReader::set_Namespaces Methode. Legt einen Wert fest, der angibt, ob Namespace-Unterstützung in C++ aktiviert werden soll."
 type: docs
 weight: 4900
 url: /de/cpp/system.xml/xmlvalidatingreader/set_namespaces/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/set_namespaces/
 ## XmlValidatingReader::set_Namespaces method
 
 
-Legt einen Wert fest, der angibt, ob Namespace-Unterstützung verwendet werden soll.
+Legt einen Wert fest, der angibt, ob Namespace‑Unterstützung aktiviert werden soll.
 
 ```cpp
 void System::Xml::XmlValidatingReader::set_Namespaces(bool value)

@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_IsMailNewsSave Methode"
 linktitle: "get_IsMailNewsSave"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_IsMailNewsSave Methode. Prüft, ob die Codierung in einem E-Mail-Client zum Speichern von Inhalten in C++ verwendet werden kann."
+description: "System::Text::Encoding::get_IsMailNewsSave Methode. Prüft, ob die Codierung im E-Mail-Client verwendet werden kann, um Inhalte in C++ zu speichern."
 type: docs
 weight: 1200
 url: /de/cpp/system.text/encoding/get_ismailnewssave/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_ismailnewssave/
 ## Encoding::get_IsMailNewsSave method
 
 
-Prüft, ob die Kodierung im E‑Mail‑Client zum Speichern von Inhalten verwendet werden kann.
+Überprüft, ob die Codierung im E-Mail-Client zum Speichern von Inhalten verwendet werden kann.
 
 ```cpp
 virtual bool System::Text::Encoding::get_IsMailNewsSave()
@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsMailNewsSave()
 
 ### ReturnValue
 
-Wahr, wenn die Codierung in einem E-Mail-Client zum Speichern von Inhalten verwendet werden kann, andernfalls falsch.
+True, wenn die Codierung im E-Mail-Client zum Speichern von Inhalten verwendet werden kann, false andernfalls.
 
 ## Siehe auch
 

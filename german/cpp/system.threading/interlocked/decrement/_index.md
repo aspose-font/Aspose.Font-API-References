@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Interlocked::Decrement Methode"
+title: "System::Threading::Interlocked::Decrement-Methode"
 linktitle: "Dekrement"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Interlocked::Decrement Methode. Dekrementiert den Wert atomar in C++."
+description: "System::Threading::Interlocked::Decrement-Methode. Dekrementiert den Wert atomar in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.threading/interlocked/decrement/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/interlocked/decrement/
 ## Interlocked::Decrement(int32_t\&) method
 
 
-Dekrementiert den Wert atomar.
+Verringert den Wert atomar.
 
 ```cpp
 static int32_t System::Threading::Interlocked::Decrement(int32_t &location)
@@ -23,7 +23,7 @@ static int32_t System::Threading::Interlocked::Decrement(int32_t &location)
 
 ### ReturnValue
 
-Wert der Variable unmittelbar nachdem sie dekrementiert wurde.
+Wert der Variablen unmittelbar nachdem sie dekrementiert wurde.
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Wert der Variable unmittelbar nachdem sie dekrementiert wurde.
 ## Interlocked::Decrement(int64_t\&) method
 
 
-Dekrementiert den Wert atomar.
+Verringert den Wert atomar.
 
 ```cpp
 static int64_t System::Threading::Interlocked::Decrement(int64_t &location)
@@ -46,7 +46,7 @@ static int64_t System::Threading::Interlocked::Decrement(int64_t &location)
 
 ### ReturnValue
 
-Wert der Variable unmittelbar nachdem sie dekrementiert wurde.
+Wert der Variablen unmittelbar nachdem sie dekrementiert wurde.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Oid::Oid‑Konstruktor"
+title: "System::Security::Cryptography::Oid::Oid Konstruktor"
 linktitle: "Oid"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Oid::Oid‑Konstruktor. RTTI‑Informationen in C++."
+description: "System::Security::Cryptography::Oid::Oid Konstruktor. RTTI‑Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/oid/oid/
@@ -37,12 +37,11 @@ System::Security::Cryptography::Oid::Oid(const SharedPtr<Oid> &oid)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | Bezeichner, von dem Daten kopiert werden sollen. |
+| oid | const SharedPtr\<Oid\>\& | Bezeichner, von dem Daten kopiert werden. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -58,7 +57,7 @@ System::Security::Cryptography::Oid::Oid(const String &oid)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| oid | const String\& | [String](../../../system/string/) Wert des Objektbezeichners. |
+| oid | const String\& | [String](../../../system/string/) Wert des Objektkennzeichners. |
 
 ## Siehe auch
 
@@ -78,7 +77,7 @@ System::Security::Cryptography::Oid::Oid(const String &value, const String &frie
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const String\& | [String](../../../system/string/) Wert des Objektbezeichners. |
+| value | const String\& | [String](../../../system/string/) Wert des Objektkennzeichners. |
 | friendly_name | const String\& | Benutzerfreundlicher Objektname. |
 
 ## Siehe auch

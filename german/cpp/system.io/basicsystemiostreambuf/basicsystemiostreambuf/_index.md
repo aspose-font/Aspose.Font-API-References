@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf Konstruktor"
+title: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf‑Konstruktor"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf Konstruktor. Erstellt eine neue Instanz von BasicSystemIOStreamBuf in C++."
+description: "System::IO::BasicSystemIOStreamBuf::BasicSystemIOStreamBuf‑Konstruktor. Erstellt eine neue Instanz von BasicSystemIOStreamBuf in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.io/basicsystemiostreambuf/basicsystemiostreambuf/
@@ -24,7 +24,7 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf()
 ## BasicSystemIOStreamBuf::BasicSystemIOStreamBuf(BasicSystemIOStreamBuf\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSystemIOStreamBuf &&right) noexcept
@@ -37,7 +37,6 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(BasicSy
 
 ## Siehe auch
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,7 +51,6 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const B
 
 ## Siehe auch
 
-* Class [BasicSystemIOStreamBuf](../)
 * Class [BasicSystemIOStreamBuf](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,7 +67,7 @@ System::IO::BasicSystemIOStreamBuf<Elem, Traits>::BasicSystemIOStreamBuf(const S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | const SharedPtr\<Stream\>\& | Smart‑Pointer auf den Stream |
-| mode | SystemIOStreamWrappingMode | Wrap‑Modus |
+| Modus | SystemIOStreamWrappingMode | Wrapper-Modus |
 | locale | const std::locale\& | [Stream](../../stream/)-Locale |
 
 ## Siehe auch

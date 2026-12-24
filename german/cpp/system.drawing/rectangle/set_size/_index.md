@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_Size Methode"
+title: "System::Drawing::Rectangle::set_Size method"
 linktitle: "set_Size"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::set_Size Methode. Legt die Breite und Höhe des vom aktuellen Objekt dargestellten Rechtecks in C++ fest."
+description: "System::Drawing::Rectangle::set_Size method. Legt die Breite und Höhe des vom aktuellen Objekt dargestellten Rechtecks in C++ fest."
 type: docs
 weight: 2500
 url: /de/cpp/system.drawing/rectangle/set_size/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/set_size/
 ## Rectangle::set_Size method
 
 
-Legt die Breite und Höhe des vom aktuellen Objekt dargestellten Rechtecks fest.
+Setzt die Breite und Höhe des vom aktuellen Objekt dargestellten Rechtecks.
 
 ```cpp
 void System::Drawing::Rectangle::set_Size(Size value)
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_Size(Size value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | Size | Eine Instanz der [Size](../../size/)-Klasse, die die zu setzenden Breiten‑ und Höhenwerte angibt |
+| value | Size | Eine Instanz der Klasse [Size](../../size/), die die zu setzenden Breiten- und Höhenwerte angibt |
 
 ## Siehe auch
 

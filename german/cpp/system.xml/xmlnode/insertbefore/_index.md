@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertBefore(SharedPtr<XmlNode>
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Der einzufügende Knoten. |
+| newChild | SharedPtr\<XmlNode\> | Der Knoten zum Einfügen. |
 | refChild | SharedPtr\<XmlNode\> | Der Referenzknoten. **newChild** wird vor diesem Knoten platziert. |
 
 ### ReturnValue
 
-Der Knoten, der eingefügt wird.
+Der einzufügende Knoten.
 
 ## Siehe auch
 

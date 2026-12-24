@@ -1,6 +1,6 @@
 ---
 title: "System::ValueTuple::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "Wie man die GetHashCode-Methode der System::ValueTuple-Klasse in C++ verwendet."
 type: docs

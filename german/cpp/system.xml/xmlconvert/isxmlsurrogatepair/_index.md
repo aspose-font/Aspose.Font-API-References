@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::IsXmlSurrogatePair-Methode"
+title: "System::Xml::XmlConvert::IsXmlSurrogatePair Methode"
 linktitle: "IsXmlSurrogatePair"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlConvert::IsXmlSurrogatePair-Methode. Prüft, ob das übergebene Surrogat-Paar von Zeichen ein gültiges XML-Zeichen in C++ ist."
+description: "System::Xml::XmlConvert::IsXmlSurrogatePair Methode. Prüft, ob das übergebene Surrogat-Paar von Zeichen ein gültiges XML-Zeichen in C++ ist."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlconvert/isxmlsurrogatepair/
 ## XmlConvert::IsXmlSurrogatePair method
 
 
-Prüft, ob das übergebene Surrogat‑Paar von Zeichen ein gültiges XML‑Zeichen ist.
+Prüft, ob das übergebene Surrogat-Paar von Zeichen ein gültiges XML‑Zeichen ist.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsXmlSurrogatePair(char16_t lowChar, char16_t highChar)

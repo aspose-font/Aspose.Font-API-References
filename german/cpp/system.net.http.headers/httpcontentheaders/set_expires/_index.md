@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_Expires Methode"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_Expires method"
 linktitle: "set_Expires"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_Expires Methode. Setzt einen Wert des ''Expires''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_Expires method. Setzt einen Wert des ''Expires''-Headers in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.net.http.headers/httpcontentheaders/set_expires/

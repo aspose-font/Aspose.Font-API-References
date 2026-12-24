@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_springgreen/
 ## Color::get_SpringGreen method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF00FF7F ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF00FF7F ist.
 
 ```cpp
 static Color System::Drawing::Color::get_SpringGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SpringGreen()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

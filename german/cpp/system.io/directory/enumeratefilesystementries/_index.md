@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/enumeratefilesystementries/
 ## Directory::EnumerateFileSystemEntries method
 
 
-Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt.
+Durchsucht die Dateien und Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist.
 
 ```cpp
 static StringEnumerablePtr System::IO::Directory::EnumerateFileSystemEntries(const String &path, const String &searchPattern=u"*", SearchOption searchOption=SearchOption::TopDirectoryOnly)
@@ -19,9 +19,9 @@ static StringEnumerablePtr System::IO::Directory::EnumerateFileSystemEntries(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Vollständiger oder relativer Pfad zum Verzeichnis, in dem gesucht werden soll |
+| Pfad | const String\& | Vollständiger oder relativer Pfad zu dem Verzeichnis, in dem gesucht werden soll |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Dateien und Verzeichnisse |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt, durchgeführt werden soll |
 
 ### ReturnValue
 

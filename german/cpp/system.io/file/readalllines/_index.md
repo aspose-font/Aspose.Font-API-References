@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::ReadAllLines Methode"
+title: "System::IO::File::ReadAllLines-Methode"
 linktitle: "ReadAllLines"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::ReadAllLines Methode. Liest den Inhalt der angegebenen Textdatei zeilenweise in ein Array von Zeichenketten unter Verwendung der angegebenen Zeichenkodierung in C++."
+description: "System::IO::File::ReadAllLines-Methode. Liest den Inhalt der angegebenen Textdatei zeilenweise in ein Array von Zeichenketten unter Verwendung der angegebenen Zeichenkodierung in C++."
 type: docs
 weight: 2400
 url: /de/cpp/system.io/file/readalllines/
@@ -24,7 +24,7 @@ static ArrayPtr<String> System::IO::File::ReadAllLines(const String &path, const
 
 ### ReturnValue
 
-Ein Zeichenketten-Array, dessen jedes Element eine einzelne Zeile aus der angegebenen Datei darstellt
+Ein String-Array, dessen jedes Element eine einzelne Zeile aus der angegebenen Datei darstellt
 
 ## Siehe auch
 

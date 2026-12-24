@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::get_AsyncState Methode"
+title: "System::Threading::Tasks::Task::get_AsyncState method"
 linktitle: "get_AsyncState"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::get_AsyncState Methode. Gibt das benutzerdefinierte Zustandsobjekt zurück, das mit der Aufgabe verknüpft ist, in C++."
+description: "System::Threading::Tasks::Task::get_AsyncState method. Gibt das benutzerdefinierte Zustandsobjekt zurück, das mit der Aufgabe in C++ verknüpft ist."
 type: docs
-weight: 1100
+weight: 1200
 url: /de/cpp/system.threading.tasks/task/get_asyncstate/
 ---
 ## Task::get_AsyncState method
 
 
-Liefert das benutzerdefinierte Zustandsobjekt, das mit der Aufgabe verknüpft ist.
+Ruft das benutzerdefinierte Zustandsobjekt ab, das mit der Aufgabe verknüpft ist.
 
 ```cpp
 const SharedPtr<Object> & System::Threading::Tasks::Task::get_AsyncState() const
@@ -24,7 +24,6 @@ const SharedPtr<Object> & System::Threading::Tasks::Task::get_AsyncState() const
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

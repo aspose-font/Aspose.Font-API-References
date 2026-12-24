@@ -1,5 +1,5 @@
 ---
-title: "System::Array::data_ptr method"
+title: "System::Array::data_ptr-Methode"
 linktitle: "data_ptr"
 second_title: "Aspose.Font für C++"
 description: "System::Array::data_ptr-Methode. Gibt einen rohen Zeiger auf den Anfang des Speicherpuffers zurück, in dem die Array-Elemente in C++ gespeichert sind."

@@ -19,7 +19,7 @@ virtual SharedPtr<DbConnection> System::Data::Common::DbProviderFactory::CreateC
 
 ### ReturnValue
 
-Leere Verbindung zur Datenbank, die von diesem Provider bereitgestellt wird.
+Leere Verbindung zur Datenbank, bereitgestellt von diesem Provider.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpRequestHeaderExtensions::GetName-Methode"
+title: "System::Net::HttpRequestHeaderExtensions::GetName Methode"
 linktitle: "GetName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpRequestHeaderExtensions::GetName-Methode. Gibt die Zeichenkettenrepräsentation des angegebenen Headers in C++ zurück."
+description: "System::Net::HttpRequestHeaderExtensions::GetName Methode. Gibt die Zeichenkettenrepräsentation des angegebenen Headers in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.net/httprequestheaderextensions/getname/

@@ -2,9 +2,9 @@
 title: "Aspose::Font::Ttf Namensraum"
 linktitle: "Aspose::Font::Ttf"
 second_title: "Aspose.Font für C++"
-description: "Wie man den Aspose::Font::Ttf Namensraum in C++ verwendet."
+description: "So verwenden Sie den Aspose::Font::Ttf Namensraum in C++."
 type: docs
-weight: 1700
+weight: 1900
 url: /de/cpp/aspose.font.ttf/
 ---
 
@@ -14,7 +14,7 @@ url: /de/cpp/aspose.font.ttf/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [LicenseFlags](./licenseflags/) | Stellt einen Hilfs-Wrapper für Einbettungsflags aus der 'OS/2'-Tabelle (Feld fsType) dar. |
+| [LicenseFlags](./licenseflags/) | Stellt einen Hilfswrapper für Einbettungsflags aus der 'OS/2'-Tabelle (Feld fsType) dar. |
 | [TtcFontFileDefinition](./ttcfontfiledefinition/) | Stellt die Dateidefinition für TTC [Font](../aspose.font/font/) dar. |
 | [TtcFontSource](./ttcfontsource/) | Stellt die TTC [Font](../aspose.font/font/) Quelle dar. |
 | [TtfEncoding](./ttfencoding/) | Stellt die TTF [Font](../aspose.font/font/) Kodierung dar. |

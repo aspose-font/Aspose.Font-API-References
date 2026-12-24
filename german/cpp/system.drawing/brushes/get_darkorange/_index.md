@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_darkorange/
 ## Brushes::get_DarkOrange method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FFFF8C00 ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFF8C00 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkOrange()

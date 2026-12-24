@@ -2,7 +2,7 @@
 title: "System::IO::Stream::ReadByte Methode"
 linktitle: "ReadByte"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Stream::ReadByte Methode. Liest ein einzelnes Byte aus dem Stream und gibt einen 32‑Bit‑Ganzzahlwert zurück, der dem Wert des gelesenen Bytes entspricht, in C++."
+description: "System::IO::Stream::ReadByte Methode. Liest ein einzelnes Byte aus dem Stream und gibt einen 32‑Bit‑Integer‑Wert zurück, der dem Wert des gelesenen Bytes entspricht, in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/stream/readbyte/

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlvalidatingreader/get_schemas/
 ## XmlValidatingReader::get_Schemas method
 
 
-Gibt eine XmlSchemaCollection zurück, die für die Validierung verwendet werden kann.
+Gibt eine XmlSchemaCollection zurück, die für die Validierung verwendet wird.
 
 ```cpp
 SharedPtr<Schema::XmlSchemaCollection> System::Xml::XmlValidatingReader::get_Schemas()

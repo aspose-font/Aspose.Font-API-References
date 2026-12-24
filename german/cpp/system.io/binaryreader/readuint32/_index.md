@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadUInt32 Methode"
 linktitle: "ReadUInt32"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryReader::ReadUInt32 Methode. Liest 4 Bytes aus dem Eingabestream und gibt sie als vorzeichenlosen 32‑Bit‑Ganzzahlwert in C++ zurück."
+description: "System::IO::BinaryReader::ReadUInt32 Methode. Liest 4 Bytes aus dem Eingabestream und gibt sie als vorzeichenlosen 32-Bit-Integer-Wert in C++ zurück."
 type: docs
 weight: 2200
 url: /de/cpp/system.io/binaryreader/readuint32/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/binaryreader/readuint32/
 ## BinaryReader::ReadUInt32 method
 
 
-Liest 4 Bytes aus dem Eingabestream und gibt sie als unsigned 32‑Bit‑Integer‑Wert zurück.
+Liest 4 Bytes aus dem Eingabestream und gibt sie als vorzeichenlose 32‑Bit‑Ganzzahlwert zurück.
 
 ```cpp
 virtual uint32_t System::IO::BinaryReader::ReadUInt32()
@@ -19,7 +19,7 @@ virtual uint32_t System::IO::BinaryReader::ReadUInt32()
 
 ### ReturnValue
 
-Ein vorzeichenloser 32‑Bit‑Ganzzahlwert gelesen
+Ein gelesener vorzeichenloser 32-Bit-Integer-Wert
 
 ## Siehe auch
 

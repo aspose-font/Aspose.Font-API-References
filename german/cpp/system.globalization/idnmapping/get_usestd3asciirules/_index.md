@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::get_UseStd3AsciiRules Methode"
+title: "System::Globalization::IdnMapping::get_UseStd3AsciiRules-Methode"
 linktitle: "get_UseStd3AsciiRules"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::IdnMapping::get_UseStd3AsciiRules Methode. Gibt das Flag zurück, das angibt, ob standardisierte Namenskonventionen in Vorgängen in C++ verwendet werden."
+description: "System::Globalization::IdnMapping::get_UseStd3AsciiRules-Methode. Gibt das Flag zurück, das angibt, ob standardisierte Namenskonventionen in Vorgängen in C++ verwendet werden."
 type: docs
 weight: 400
 url: /de/cpp/system.globalization/idnmapping/get_usestd3asciirules/

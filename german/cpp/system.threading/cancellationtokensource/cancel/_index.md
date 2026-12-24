@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::Cancel Methode"
+title: "System::Threading::CancellationTokenSource::Cancel-Methode"
 linktitle: "Abbrechen"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationTokenSource::Cancel Methode. Kommuniziert einen Abbruchantrag in C++."
+description: "System::Threading::CancellationTokenSource::Cancel-Methode. Gibt eine Anforderung zur Stornierung in C++ weiter."
 type: docs
 weight: 200
 url: /de/cpp/system.threading/cancellationtokensource/cancel/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/cancellationtokensource/cancel/
 ## CancellationTokenSource::Cancel method
 
 
-Übermittelt eine Abbruchanforderung.
+Kommuniziert eine Anforderung zum Abbruch.
 
 ```cpp
 void System::Threading::CancellationTokenSource::Cancel()
@@ -20,7 +20,7 @@ void System::Threading::CancellationTokenSource::Cancel()
 
 
 
-Rückrufe werden synchron während dieses Aufrufs ausgeführt.
+Rückrufe werden während dieses Aufrufs synchron ausgeführt.
 
 ## Siehe auch
 

@@ -1,16 +1,16 @@
 ---
-title: "System::MakeSharedPtr method"
-linktitle: "MakeSharedPtr"
+title: "System::MakeSharedPtr Methode"
+linktitle: "ErstelleSharedPtr"
 second_title: "Aspose.Font für C++"
-description: "System::MakeSharedPtr method. Konvertiert rohen Zeiger in Smart‑Pointer. Überladung für const‑Zeiger. Nützlich z. B. beim Verwenden der ''this''‑Variablen in C#‑Methoden, die in C++ als const übersetzt werden."
+description: "System::MakeSharedPtr Methode. Konvertiert rohen Zeiger zu Smart-Pointer. Überladung für const‑Zeiger. Nützlich z. B. beim Verwenden der ''this''‑Variablen in C#‑Methoden, die in C++ als const übersetzt werden."
 type: docs
-weight: 24900
+weight: 26700
 url: /de/cpp/system/makesharedptr/
 ---
 ## System::MakeSharedPtr(const X *) method
 
 
-Konvertiert rohen Zeiger in Smart‑Pointer. Überladung für const‑Zeiger. Nützlich z. B. beim Verwenden der 'this'‑Variablen in C#‑Methoden, die als const übersetzt werden.
+Konvertiert rohen Zeiger zu Smart-Pointer. Überladung für const‑Zeiger. Nützlich z. B. beim Verwenden der 'this'‑Variablen in C#‑Methoden, die als const übersetzt werden.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
@@ -19,7 +19,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigenden. |
+| X | Typ des Zeigers. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -27,7 +27,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
 
 ### ReturnValue
 
-Gemeinsamer Smart‑Pointer auf ein Objekt.
+Gemeinsamer Smart-Pointer zu Objekt.
 
 ## Siehe auch
 
@@ -37,7 +37,7 @@ Gemeinsamer Smart‑Pointer auf ein Objekt.
 ## System::MakeSharedPtr(X *) method
 
 
-Konvertiert rohen Zeiger in Smart‑Pointer.
+Konvertiert rohen Zeiger zu Smart-Pointer.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
@@ -46,7 +46,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| X | Typ des Zeigenden. |
+| X | Typ des Zeigers. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -54,7 +54,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
 
 ### ReturnValue
 
-Gemeinsamer Smart‑Pointer auf ein Objekt.
+Gemeinsamer Smart-Pointer zu Objekt.
 
 ## Siehe auch
 

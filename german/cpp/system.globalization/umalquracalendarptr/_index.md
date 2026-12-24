@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::UmAlQuraCalendarPtr Typedef"
+title: "System::Globalization::UmAlQuraCalendarPtr typedef"
 linktitle: "UmAlQuraCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::UmAlQuraCalendarPtr Typedef. UmAlQuraCalendar-Zeigertyp in C++."
+description: "System::Globalization::UmAlQuraCalendarPtr typedef. UmAlQuraCalendar Zeigertyp in C++."
 type: docs
 weight: 6800
 url: /de/cpp/system.globalization/umalquracalendarptr/

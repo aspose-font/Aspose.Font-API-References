@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_ProtocolVersion Methode"
+title: "System::Net::HttpWebRequest::set_ProtocolVersion-Methode"
 linktitle: "set_ProtocolVersion"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_ProtocolVersion Methode. RTTI-Informationen in C++."
+description: "System::Net::HttpWebRequest::set_ProtocolVersion-Methode. RTTI-Informationen in C++."
 type: docs
 weight: 5200
 url: /de/cpp/system.net/httpwebrequest/set_protocolversion/
@@ -19,11 +19,11 @@ void System::Net::HttpWebRequest::set_ProtocolVersion(System::Version version)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Version | System::Version | Eine HTTP-Version, die festzulegen ist. |
+| Version | System::Version | Eine HTTP-Version, die festgelegt werden soll. |
 ## Hinweise
 
 
-Setzt die HTTP-Version.
+Legt die HTTP-Version fest.
 ## Siehe auch
 
 * Class [Version](../../../system/version/)

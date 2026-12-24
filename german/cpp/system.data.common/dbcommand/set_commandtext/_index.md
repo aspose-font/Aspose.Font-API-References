@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::set_CommandText Methode"
 linktitle: "set_CommandText"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbCommand::set_CommandText Methode. Setzt den DB‑Befehlstext in C++."
+description: "System::Data::Common::DbCommand::set_CommandText Methode. Setzt den DB-Befehlstext in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.data.common/dbcommand/set_commandtext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data.common/dbcommand/set_commandtext/
 ## DbCommand::set_CommandText method
 
 
-Setzt den DB‑Befehlstext.
+Setzt den Text des DB‑Befehls.
 
 ```cpp
 virtual void System::Data::Common::DbCommand::set_CommandText(String value) const =0

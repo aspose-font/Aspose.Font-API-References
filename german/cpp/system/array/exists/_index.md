@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Exists Methode"
+title: "System::Array::Exists-Methode"
 linktitle: "Exists"
 second_title: "Aspose.Font für C++"
-description: "System::Array::Exists Methode. Bestimmt, ob das angegebene Array-Objekt ein Element enthält, das die Anforderungen des angegebenen Prädikats in C++ erfüllt."
+description: "System::Array::Exists-Methode. Bestimmt, ob das angegebene Array-Objekt ein Element enthält, das die Anforderungen des angegebenen Prädikats in C++ erfüllt."
 type: docs
-weight: 5000
+weight: 5200
 url: /de/cpp/system/array/exists/
 ---
 ## Array::Exists method
@@ -20,11 +20,11 @@ static bool System::Array<T>::Exists(ArrayPtr<T> arr, std::function<bool(T)> mat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | arr | ArrayPtr\<T\> | Das Array, in dem nach dem Element gesucht wird |
-| Übereinstimmung | std::function\<bool(T)> | Funktionsobjekt, das Anforderungen definiert und prüft, ob ein Element diese erfüllt |
+| Ein Prädikat, das die Bedingungen definiert, gegen die Array-Elemente abgeglichen werden sollen | std::function\<bool(T)> | Funktionsobjekt, das Anforderungen definiert und prüft, ob ein Element sie erfüllt |
 
 ### ReturnValue
 
-Wahr, wenn **arr** ein Element enthält, das die durch **match** definierten Anforderungen erfüllt
+Wahr, wenn **arr** ein Element enthält, das die von **match** definierten Anforderungen erfüllt
 
 ## Siehe auch
 

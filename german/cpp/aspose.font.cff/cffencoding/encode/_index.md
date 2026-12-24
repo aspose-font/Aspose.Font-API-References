@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::Encode-Methode"
+title: "Aspose::Font::Cff::CffEncoding::Encode method"
 linktitle: "Encode"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffEncoding::Encode-Methode. Kodiert das Glyph. Nicht unterstützt für CFF‑Font‑Typen in C++."
+description: "Aspose::Font::Cff::CffEncoding::Encode‑Methode. Kodiert das Glyph. Nicht unterstützt für CFF‑Font‑Typen in C++."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.cff/cffencoding/encode/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cffencoding/encode/
 ## CffEncoding::Encode method
 
 
-Kodiert das Glyph. Nicht unterstützt für CFF‑[Font](../../../aspose.font/font/)‑Typen.
+Kodiert das Glyph. Nicht unterstützt für CFF [Font](../../../aspose.font/font/) Typen.
 
 ```cpp
 void Aspose::Font::Cff::CffEncoding::Encode(uint32_t gid, uint32_t charCode) override
@@ -19,7 +19,7 @@ void Aspose::Font::Cff::CffEncoding::Encode(uint32_t gid, uint32_t charCode) ove
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| gid | uint32_t | Glyph-ID. |
+| gid | uint32_t | Glyph‑ID. |
 | charCode | uint32_t | CharCode, der mit der Glyph‑ID verknüpft ist. |
 
 ## Siehe auch

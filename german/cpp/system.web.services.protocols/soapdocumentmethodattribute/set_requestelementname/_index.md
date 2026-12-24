@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_reque
 ## SoapDocumentMethodAttribute::set_RequestElementName method
 
 
-Legt den Namen des XML-Elements fest, das mit der SOAP-Anforderung verknüpft ist und in einer Dienstbeschreibung als Operation definiert wird.
+Setzt den Namen des XML-Elements, das mit der SOAP-Anforderung verknüpft ist und in einer Servicebeschreibung als Operation definiert wird.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestElementName(String value)

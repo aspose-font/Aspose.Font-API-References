@@ -1,8 +1,8 @@
 ---
-title: "System::String::Equals Methode"
-linktitle: "Gleich"
+title: "System::String::Equals-Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::String::Equals Methode. Vergleich der Gleichheit von Strings. Verwendet den Vergleichsmodus System::StringComparison::Ordinal in C++."
+description: "System::String::Equals-Methode. Vergleich von Zeichenketten auf Gleichheit. Verwendet den Vergleichsmodus System::StringComparison::Ordinal in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system/string/equals/
@@ -19,15 +19,14 @@ bool System::String::Equals(const String &str) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | [String](../) zum Vergleich mit dem aktuellen. |
+| str | const String\& | [String](../) zum Vergleich mit der aktuellen. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
+true, wenn die Zeichenketten übereinstimmen, sonst false.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,16 +42,15 @@ bool System::String::Equals(const String &str, System::StringComparison comparis
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | [String](../) zum Vergleich mit dem aktuellen. |
+| str | const String\& | [String](../) zum Vergleich mit der aktuellen. |
 | comparison_type | System::StringComparison | [Comparison](../../comparison/) Modus (siehe [System::StringComparison](../../stringcomparison/) für Details). |
 
 ### ReturnValue
 
-true, wenn die Strings mit dem ausgewählten Vergleichstyp übereinstimmen, sonst false.
+true, wenn die Zeichenketten mit dem ausgewählten Vergleichstyp übereinstimmen, sonst false.
 
 ## Siehe auch
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -60,7 +58,7 @@ true, wenn die Strings mit dem ausgewählten Vergleichstyp übereinstimmen, sons
 ## String::Equals(const String\&, const String\&) method
 
 
-Equal vergleicht zwei Zeichenketten im Ordial-Vergleichsmodus.
+Vergleicht zwei Zeichenketten mit dem Ordial-Vergleichsmodus.
 
 ```cpp
 static bool System::String::Equals(const String &strA, const String &strB)
@@ -69,23 +67,22 @@ static bool System::String::Equals(const String &strA, const String &strB)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| strA | const String\& | Erster zu vergleichender String. |
-| strB | const String\& | Zweiter zu vergleichender String. |
+| strA | const String\& | Erster String zum Vergleichen. |
+| strB | const String\& | Zweiter String zum Vergleichen. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
+true, wenn die Zeichenketten übereinstimmen, sonst false.
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Equals(const String\&, const String\&, System::StringComparison) method
 
 
-Equal vergleicht zwei Zeichenketten.
+Vergleicht zwei Zeichenketten.
 
 ```cpp
 static bool System::String::Equals(const String &strA, const String &strB, System::StringComparison comparison_type)
@@ -94,17 +91,16 @@ static bool System::String::Equals(const String &strA, const String &strB, Syste
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| strA | const String\& | Erster zu vergleichender String. |
-| strB | const String\& | Zweiter zu vergleichender String. |
+| strA | const String\& | Erster String zum Vergleichen. |
+| strB | const String\& | Zweiter String zum Vergleichen. |
 | comparison_type | System::StringComparison | [Comparison](../../comparison/) Modus. |
 
 ### ReturnValue
 
-Wahr, wenn die Zeichenketten übereinstimmen, sonst falsch.
+true, wenn die Zeichenketten übereinstimmen, sonst false.
 
 ## Siehe auch
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

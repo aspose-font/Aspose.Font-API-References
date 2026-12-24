@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapmessage/soapmessage/
 ## SoapMessage::SoapMessage constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapMessage::SoapMessage()

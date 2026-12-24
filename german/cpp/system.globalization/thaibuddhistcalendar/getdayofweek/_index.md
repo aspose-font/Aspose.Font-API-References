@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek Methode"
+title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek-Methode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek Methode. Gibt den Wochentag für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek-Methode. Gibt den Wochentag für den angegebenen Zeitpunkt in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/
 ## ThaiBuddhistCalendar::GetDayOfWeek method
 
 
-Liefert den Wochentag für den angegebenen Zeitpunkt.
+Ermittelt den Wochentag für den angegebenen Zeitpunkt.
 
 ```cpp
 DayOfWeek System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek(DateTime time) const override
@@ -23,7 +23,7 @@ DayOfWeek System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek(DateTime tim
 
 ### ReturnValue
 
-Wochentag im übergebenen Zeitpunkt.
+Wochentag zum übergebenen Zeitpunkt.
 
 ## Siehe auch
 

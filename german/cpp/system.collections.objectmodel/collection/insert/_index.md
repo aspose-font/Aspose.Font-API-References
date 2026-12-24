@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::Collection::Insert Methode"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::Insert Methode. Fügt ein Element an der angegebenen Position in C++ ein."
+description: "System::Collections::ObjectModel::Collection::Insert Methode. Fügt das Element an der angegebenen Position in C++ ein."
 type: docs
 weight: 1400
 url: /de/cpp/system.collections.objectmodel/collection/insert/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/insert/
 ## Collection::Insert method
 
 
-Fügt ein Element an der angegebenen Position ein.
+Fügt das Element an der angegebenen Position ein.
 
 ```cpp
 void System::Collections::ObjectModel::Collection<T>::Insert(int index, const T &item) override
@@ -19,8 +19,8 @@ void System::Collections::ObjectModel::Collection<T>::Insert(int index, const T 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, an dem das Element eingefügt wird. |
-| Element | const T\& | Einzufügendes Element an der angegebenen Position. |
+| index | int | [Index](../../../system/index/) zum Einfügen des Elements in. |
+| Element | const T\& | Element zum Einfügen an der angegebenen Position. |
 
 ## Siehe auch
 

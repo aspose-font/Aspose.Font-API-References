@@ -2,7 +2,7 @@
 title: "System::Text::UTF8Encoding::GetMaxCharCount Methode"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF8Encoding::GetMaxCharCount Methode. Gibt die maximale Anzahl von Zeichen zurück, die zum Dekodieren einer angegebenen Anzahl von Bytes in C++ benötigt werden."
+description: "System::Text::UTF8Encoding::GetMaxCharCount-Methode. Gibt die maximale Anzahl von Zeichen zurück, die zum Dekodieren einer angegebenen Anzahl von Bytes in C++ erforderlich sind."
 type: docs
 weight: 600
 url: /de/cpp/system.text/utf8encoding/getmaxcharcount/

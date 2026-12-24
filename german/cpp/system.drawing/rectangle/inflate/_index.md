@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Rectangle::Inflate Methode"
-linktitle: "Aufblasen"
+linktitle: "Inflate"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Rectangle::Inflate Methode. Erhöht die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks, wobei die Lage des geometrischen Zentrums des Rechtecks beibehalten wird. Breite und Höhe werden in beide Richtungen um die durch die Breiten- und Höhenwerte des angegebenen Size-Objekts festgelegten Beträge entsprechend in C++ vergrößert."
+description: "System::Drawing::Rectangle::Inflate Methode. Erhöht die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks und behält dabei die Lage des geometrischen Zentrums des Rechtecks bei. Breite und Höhe werden in beide Richtungen um die durch die Breiten- und Höhenwerte des angegebenen Size‑Objekts festgelegten Beträge entsprechend in C++ vergrößert."
 type: docs
 weight: 1600
 url: /de/cpp/system.drawing/rectangle/inflate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/rectangle/inflate/
 ## Rectangle::Inflate(const Size\&) method
 
 
-Erhöht die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks, wobei die Lage des geometrischen Zentrums des Rechtecks beibehalten wird. Breite und Höhe werden in beide Richtungen um die durch die Breiten‑ und Höhenwerte des angegebenen Größenobjekts festgelegten Beträge entsprechend vergrößert.
+Erhöht die Breite und Höhe des vom aktuellen Objekt dargestellten Rechtecks und behält dabei die Lage des geometrischen Zentrums des Rechtecks bei. Die Breite und Höhe werden in beide Richtungen um die durch die Breiten- und Höhenwerte des angegebenen Größenobjekts festgelegten Beträge entsprechend erhöht.
 
 ```cpp
 void System::Drawing::Rectangle::Inflate(const Size &size)
@@ -30,7 +30,7 @@ void System::Drawing::Rectangle::Inflate(const Size &size)
 ## Rectangle::Inflate(int, int) method
 
 
-Erhöht die Breite und Höhe des durch das aktuelle Objekt dargestellten Rechtecks, wobei die Lage des geometrischen Zentrums des Rechtecks beibehalten wird. Breite und Höhe werden in beide Richtungen um die angegebenen Beträge vergrößert.
+Erhöht die Breite und Höhe des vom aktuellen Objekt dargestellten Rechtecks und behält dabei die Position des geometrischen Zentrums des Rechtecks bei. Breite und Höhe werden in beide Richtungen um die angegebenen Beträge vergrößert.
 
 ```cpp
 void System::Drawing::Rectangle::Inflate(int width, int height)
@@ -39,8 +39,8 @@ void System::Drawing::Rectangle::Inflate(int width, int height)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| width | int | Der Betrag, um den die Breite des Rechtecks in beide Richtungen erhöht werden soll. |
-| height | int | Der Betrag, um den die Höhe des Rechtecks in beide Richtungen erhöht werden soll. |
+| Breite | int | Der Betrag, um den die Breite des Rechtecks in beide Richtungen erhöht werden soll |
+| Höhe | int | Der Betrag, um den die Höhe des Rechtecks in beide Richtungen erhöht werden soll |
 
 ## Siehe auch
 
@@ -50,7 +50,7 @@ void System::Drawing::Rectangle::Inflate(int width, int height)
 ## Rectangle::Inflate(const Rectangle\&, int, int) method
 
 
-Erhöht die Breite und Höhe des durch das angegebene Objekt dargestellten Rechtecks, wobei die Lage des geometrischen Zentrums des Rechtecks beibehalten wird. Breite und Höhe werden in beide Richtungen um die angegebenen Beträge vergrößert.
+Erhöht die Breite und Höhe des vom angegebenen Objekt dargestellten Rechtecks und behält dabei die Lage des geometrischen Zentrums des Rechtecks bei. Die Breite und Höhe werden in beide Richtungen um die angegebenen Beträge erhöht.
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Inflate(const Rectangle &rect, int x, int y)
@@ -60,8 +60,8 @@ static Rectangle System::Drawing::Rectangle::Inflate(const Rectangle &rect, int 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rect | const Rectangle\& | Ein Rechteck zum Aufblasen |
-| x | int | Der Betrag, um den die Breite des Rechtecks in beide Richtungen erhöht werden soll. |
-| y | int | Der Betrag, um den die Höhe des Rechtecks in beide Richtungen erhöht werden soll. |
+| x | int | Der Betrag, um den die Breite des Rechtecks in beide Richtungen erhöht werden soll |
+| y | int | Der Betrag, um den die Höhe des Rechtecks in beide Richtungen erhöht werden soll |
 
 ### ReturnValue
 
@@ -69,7 +69,6 @@ Das [Rectangle](../) Objekt, das das vergrößerte Rechteck darstellt
 
 ## Siehe auch
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

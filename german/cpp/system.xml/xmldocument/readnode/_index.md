@@ -1,8 +1,8 @@
 ---
-title: "Methode System::Xml::XmlDocument::ReadNode"
+title: "System::Xml::XmlDocument::ReadNode Methode"
 linktitle: "ReadNode"
 second_title: "Aspose.Font für C++"
-description: "Methode System::Xml::XmlDocument::ReadNode. Erstellt ein XmlNode-Objekt basierend auf den Informationen im XmlReader. Der Reader muss in C++ auf einem Knoten oder Attribut positioniert sein."
+description: "System::Xml::XmlDocument::ReadNode Methode. Erstellt ein XmlNode-Objekt basierend auf den Informationen im XmlReader. Der Reader muss in C++ auf einem Knoten oder Attribut positioniert sein."
 type: docs
 weight: 3600
 url: /de/cpp/system.xml/xmldocument/readnode/

@@ -2,7 +2,7 @@
 title: "System::Runtime::Serialization::FormatterConverter Klasse"
 linktitle: "FormatterConverter"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::Serialization::FormatterConverter Klasse. Stellt eine Basisimplementierung des System::Runtime::Serialization::IFormatterConverter Interfaces in C++ dar."
+description: "System::Runtime::Serialization::FormatterConverter Klasse. Stellt eine Basisimplementierung des System::Runtime::Serialization::IFormatterConverter-Interfaces in C++ dar."
 type: docs
 weight: 100
 url: /de/cpp/system.runtime.serialization/formatterconverter/

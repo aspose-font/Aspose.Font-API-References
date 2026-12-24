@@ -47,7 +47,6 @@ Konstruktor.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,7 +67,6 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X500DistinguishedName](../)
 * Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -105,7 +103,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | distinguished_name | const String\& | Distinguished Name. |
-| Flags | X500DistinguishedNameFlags | Bitweise kombinierte Flags, die Eigenschaften des Namensaufbaus festlegen. |
+| flags | X500DistinguishedNameFlags | Bitweise kombinierte Flags, die Eigenschaften des Namensaufbaus angeben. |
 
 ## Siehe auch
 

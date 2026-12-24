@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::set_Uri Methode"
 linktitle: "set_Uri"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri Methode. Legt die XML‑Web‑Service‑URI in C++ fest."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_Uri Methode. Legt die URI des XML-Webdienstes in C++ fest."
 type: docs
 weight: 1500
 url: /de/cpp/system.web.services.protocols/webclientprotocol/set_uri/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/webclientprotocol/set_uri/
 ## WebClientProtocol::set_Uri method
 
 
-Legt die XML‑[Web](../../../system.web/)-Service‑URI fest.
+Legt die XML-[Web](../../../system.web/)-Dienst-URI fest.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_Uri(System::SharedPtr<Uri> uri)

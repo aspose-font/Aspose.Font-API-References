@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::InsertBefore-Methode"
+title: "System::Xml::XmlAttribute::InsertBefore Methode"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::InsertBefore-Methode. Fügt den angegebenen Knoten unmittelbar vor dem angegebenen Referenzknoten in C++ ein."
+description: "System::Xml::XmlAttribute::InsertBefore Methode. Fügt den angegebenen Knoten unmittelbar vor dem angegebenen Referenzknoten in C++ ein."
 type: docs
 weight: 1500
 url: /de/cpp/system.xml/xmlattribute/insertbefore/
@@ -19,12 +19,12 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertBefore(SharedPtr<XmlNode> ne
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Der zu einzufügende [XmlNode](../../xmlnode/). |
-| refChild | SharedPtr\<XmlNode\> | Der [XmlNode](../../xmlnode/), der der Referenzknoten ist. Der **newChild** wird vor diesem Knoten platziert. |
+| newChild | SharedPtr\<XmlNode\> | Der [XmlNode](../../xmlnode/) zum Einfügen. |
+| refChild | SharedPtr\<XmlNode\> | Der [XmlNode](../../xmlnode/) ist der Referenzknoten. Der **newChild** wird vor diesem Knoten platziert. |
 
 ### ReturnValue
 
-Der eingefügte [XmlNode](../../xmlnode/).
+Der [XmlNode](../../xmlnode/) eingefügt.
 
 ## Siehe auch
 

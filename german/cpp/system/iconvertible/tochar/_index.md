@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToChar Methode"
+title: "System::IConvertible::ToChar-Methode"
 linktitle: "ToChar"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToChar Methode. Konvertiert den Wert dieser Instanz in ein äquivalentes Unicode‑Zeichen unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToChar-Methode. Konvertiert den Wert dieser Instanz in ein entsprechendes Unicode‑Zeichen unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/iconvertible/tochar/

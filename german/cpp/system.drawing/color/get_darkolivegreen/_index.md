@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_darkolivegreen/
 ## Color::get_DarkOliveGreen method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF556B2F ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF556B2F ist.
 
 ```cpp
 static Color System::Drawing::Color::get_DarkOliveGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkOliveGreen()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

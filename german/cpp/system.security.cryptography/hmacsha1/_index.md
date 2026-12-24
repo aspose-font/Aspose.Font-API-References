@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HMACSHA1 Klasse"
 linktitle: "HMACSHA1"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::HMACSHA1 Klasse. Hash-basierter Message Authentication Code, der die SHA1-Hashfunktion verwendet. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Security::Cryptography::HMACSHA1 Klasse. Hash-basierter Message Authentication Code, der die SHA1-Hashfunktion nutzt. Nicht implementiert. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Umwickeln Sie diese Klasse immer mit einem System::SmartPtr-Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 1800
 url: /de/cpp/system.security.cryptography/hmacsha1/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/hmacsha1/
 ## HMACSHA1 class
 
 
-Hash-basierter Message [Authentication](../../system.security.authentication/) Code, der die [SHA1](../sha1/) Hashfunktion verwendet. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Hash-basierter Message [Authentication](../../system.security.authentication/) Code, der die [SHA1](../sha1/) Hashfunktion verwendet. Nicht implementiert. Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Umwickeln Sie diese Klasse immer mit einem [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class HMACSHA1 : public System::Security::Cryptography::HashAlgorithm

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse Methode"
 linktitle: "TryParse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der MediaTypeWithQualityHeaderValue‑Klasse in C++ zu konvertieren."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse Methode. Versucht, einen übergebenen String in eine Instanz der MediaTypeWithQualityHeaderValue Klasse in C++ zu konvertieren."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/mediatypewithqualityheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/mediatypewithqualityheadervalue/tryparse/
 ## MediaTypeWithQualityHeaderValue::TryParse method
 
 
-Versucht, einen übergebenen String in eine Instanz der [MediaTypeWithQualityHeaderValue](../)-Klasse zu konvertieren.
+Versucht, einen übergebenen String in eine Instanz der [MediaTypeWithQualityHeaderValue](../) Klasse zu konvertieren.
 
 ```cpp
 static bool System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryParse(String input, System::SharedPtr<MediaTypeWithQualityHeaderValue> &parsedValue)
@@ -24,13 +24,12 @@ static bool System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::TryPars
 
 ### ReturnValue
 
-Wahr, wenn das Parsen erfolgreich abgeschlossen ist, andernfalls falsch.
+Wahr, wenn das Parsen erfolgreich abgeschlossen ist, sonst falsch.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MediaTypeWithQualityHeaderValue](../)
 * Class [MediaTypeWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetEnumerator-Methode"
+title: "System::Net::Http::Headers::HttpHeaders::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpHeaders::GetEnumerator-Methode. Gibt einen Enumerator in C++ zurück."
+description: "System::Net::Http::Headers::HttpHeaders::GetEnumerator Methode. Gibt den Enumerator in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/httpheaders/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpheaders/getenumerator/
 ## HttpHeaders::GetEnumerator method
 
 
-Gibt Enumerator zurück.
+Ruft den Enumerator ab.
 
 ```cpp
 System::SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyValuePair<String, System::SharedPtr<Collections::Generic::IEnumerable<String>>>>> System::Net::Http::Headers::HttpHeaders::GetEnumerator() override
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyVal
 
 ### ReturnValue
 
-Zeiger auf das neu erstellte Enumerator‑Objekt, das verwendet werden kann, um durch das interfaced Objekt zu iterieren.
+Zeiger auf das neu erstellte Enumerator-Objekt, das verwendet werden kann, um durch das interfaced Objekt zu iterieren.
 
 ## Siehe auch
 

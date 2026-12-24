@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm Methode"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm Methode. Ermittelt den zu verwendenden Schlüsselaustauschalgorithmus in C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm Methode. Ermittelt den Schlüsselaustauschalgorithmus, der in C++ verwendet wird."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_keyexchangealgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricalgorithm/get_keyexchangealg
 ## AsymmetricAlgorithm::get_KeyExchangeAlgorithm method
 
 
-Ruft den zu verwendenden Schlüsselaustauschalgorithmus ab.
+Liefert den zu verwendenden Schlüsselaustausch‑Algorithmus.
 
 ```cpp
 virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_KeyExchangeAlgorithm()

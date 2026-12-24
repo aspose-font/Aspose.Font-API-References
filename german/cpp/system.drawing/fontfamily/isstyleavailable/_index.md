@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/isstyleavailable/
 ## FontFamily::IsStyleAvailable method
 
 
-Bestimmt, ob der angegebene Schriftsstil verfügbar ist.
+Bestimmt, ob der angegebene Schriftschnitt verfügbar ist.
 
 ```cpp
 bool System::Drawing::FontFamily::IsStyleAvailable(FontStyle style)

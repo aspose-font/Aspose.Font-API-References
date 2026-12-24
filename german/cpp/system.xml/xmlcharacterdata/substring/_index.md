@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlcharacterdata/substring/
 ## XmlCharacterData::Substring method
 
 
-Ruft einen Teilstring der gesamten Zeichenkette aus dem angegebenen Bereich ab.
+Ruft eine Teilzeichenfolge der gesamten Zeichenkette aus dem angegebenen Bereich ab.
 
 ```cpp
 virtual String System::Xml::XmlCharacterData::Substring(int32_t offset, int32_t count)
@@ -19,8 +19,8 @@ virtual String System::Xml::XmlCharacterData::Substring(int32_t offset, int32_t 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | int32_t | Die Position innerhalb der Zeichenkette, ab der abgerufen werden soll. Ein Versatz von null zeigt an, dass der Startpunkt am Anfang der Daten liegt. |
-| count | int32_t | Die Anzahl der abzurufenden Zeichen. |
+| Versatz | int32_t | Die Position innerhalb der Zeichenkette, ab der abgerufen werden soll. Ein Versatz von null bedeutet, dass der Startpunkt am Anfang der Daten liegt. |
+| Anzahl | int32_t | Die Anzahl der abzurufenden Zeichen. |
 
 ### ReturnValue
 

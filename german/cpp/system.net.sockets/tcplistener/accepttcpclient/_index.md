@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::AcceptTcpClient Methode"
 linktitle: "AcceptTcpClient"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpListener::AcceptTcpClient Methode. Akzeptiert die ausstehende Verbindungsanforderung und gibt die Instanz der TcpClient‑Klasse zurück, die zum Senden und Empfangen von Daten in C++ verwendet wird."
+description: "System::Net::Sockets::TcpListener::AcceptTcpClient Methode. Akzeptiert die ausstehende Verbindungsanfrage und gibt die Instanz der TcpClient-Klasse zurück, die zum Senden und Empfangen von Daten in C++ verwendet wird."
 type: docs
 weight: 300
 url: /de/cpp/system.net.sockets/tcplistener/accepttcpclient/
@@ -19,7 +19,7 @@ System::SharedPtr<TcpClient> System::Net::Sockets::TcpListener::AcceptTcpClient(
 
 ### ReturnValue
 
-Die TcpClient‑Klasseninstanz, die zum Senden und Empfangen von Daten verwendet wird.
+Die TcpClient-Klasseninstanz, die zum Senden und Empfangen von Daten verwendet wird.
 
 ## Siehe auch
 

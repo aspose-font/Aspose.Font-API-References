@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource Methode"
+title: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource-Methode"
 linktitle: "CreateLinkedTokenSource"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource Methode. Erstellt eine verknüpfte Tokenquelle, die abbricht, wenn einer der bereitgestellten Tokens in C++ abbricht."
+description: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource-Methode. Erstellt eine verknüpfte Tokenquelle, die abbricht, wenn einer der angegebenen Tokens in C++ abbricht."
 type: docs
 weight: 600
 url: /de/cpp/system.threading/cancellationtokensource/createlinkedtokensource/
@@ -19,23 +19,21 @@ static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSo
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| token1 | const CancellationToken\& | Erstes Abbruch-Token zum Überwachen. |
-| token2 | const CancellationToken\& | Zweites Abbruch-Token zum Überwachen. |
+| token1 | const CancellationToken\& | Erster zu überwachender CancellationToken. |
+| token2 | const CancellationToken\& | Zweiter Abbruch-Token zum Überwachen. |
 
 ### ReturnValue
 
-Neue Tokenquelle, die abbricht, wenn eines der Eingabe‑Tokens abbricht.
+Neue Token-Quelle, die abbricht, wenn einer der Eingabe-Token abbricht.
 ## Hinweise
 
 
 
-Die zurückgegebene Quelle wird sofort abbrechen, wenn eines der Eingabe‑Tokens bereits abgebrochen ist.
+Die zurückgegebene Quelle bricht sofort ab, wenn einer der Eingabe-Token bereits abgebrochen ist.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CancellationTokenSource](../)
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

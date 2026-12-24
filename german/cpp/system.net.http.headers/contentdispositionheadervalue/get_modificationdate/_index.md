@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate Methode"
 linktitle: "get_ModificationDate"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate Methode. Gibt das Änderungsdatum der Datei in C++ zurück."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate Methode. Gibt das Dateimodifikationsdatum in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificationdate/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_modificat
 ## ContentDispositionHeaderValue::get_ModificationDate method
 
 
-Ruft das Änderungsdatum der Datei ab.
+Liefert das Änderungsdatum der Datei.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderValue::get_ModificationDate()
@@ -19,7 +19,7 @@ Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderVal
 
 ### ReturnValue
 
-Das Änderungsdatum der Datei.
+Das Dateimodifikationsdatum.
 
 ## Siehe auch
 

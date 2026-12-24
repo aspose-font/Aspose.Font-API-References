@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::WebServiceAttribute constructor"
+title: "System::Web::Services::WebServiceAttribute::WebServiceAttribute Konstruktor"
 linktitle: "WebServiceAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceAttribute::WebServiceAttribute constructor. Erstellt eine neue Instanz in C++."
+description: "System::Web::Services::WebServiceAttribute::WebServiceAttribute Konstruktor. Erstellt eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services/webserviceattribute/webserviceattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webserviceattribute/webserviceattribute/
 ## WebServiceAttribute::WebServiceAttribute constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::WebServiceAttribute::WebServiceAttribute()

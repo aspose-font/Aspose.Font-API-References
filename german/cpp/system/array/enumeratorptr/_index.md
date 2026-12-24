@@ -2,15 +2,15 @@
 title: "System::Array::EnumeratorPtr typedef"
 linktitle: "EnumeratorPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Array::EnumeratorPtr typedef. Ein Alias für den Shared-Pointer-Typ, der auf ein IEnumerator-Objekt zeigt, das Elemente vom Typ T in C++ enthält."
+description: "System::Array::EnumeratorPtr typedef. Ein Alias für einen Shared-Pointer-Typ, der auf ein IEnumerator-Objekt zeigt, das Elemente des Typs T in C++ enthält."
 type: docs
-weight: 6300
+weight: 6500
 url: /de/cpp/system/array/enumeratorptr/
 ---
 ## EnumeratorPtr typedef
 
 
-Ein Alias für den Shared‑Pointer‑Typ, der auf ein IEnumerator‑Objekt zeigt, das Elemente vom Typ **T** enthält.
+Ein Alias für den Shared-Pointer-Typ, der auf ein IEnumerator-Objekt zeigt, das Elemente vom Typ **T** enthält.
 
 ```cpp
 typedef SharedPtr<Collections::Generic::IEnumerator<T> > System::Array< T >::EnumeratorPtr

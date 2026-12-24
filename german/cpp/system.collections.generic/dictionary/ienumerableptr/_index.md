@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/dictionary/ienumerableptr/
 ## IEnumerablePtr typedef
 
 
-Zeiger auf die aufzählbare Schnittstelle.
+Zeiger auf das aufzählbare Interface.
 
 ```cpp
 typedef SharedPtr< IEnumerable<KVPair> > System::Collections::Generic::Dictionary< TKey, TValue >::IEnumerablePtr

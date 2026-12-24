@@ -19,7 +19,7 @@ static const int32_t System::Net::ServicePointManager::DefaultNonPersistentConne
 ## Hinweise
 
 
-Die Standardanzahl nicht‑persistenter Verbindungen.
+Die Standardanzahl nicht-persistenter Verbindungen.
 ## Siehe auch
 
 * Class [ServicePointManager](../)

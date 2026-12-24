@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/getdecoder/
 ## Encoding::GetDecoder method
 
 
-Ermittelt einen Decoder, der Anfragen an dieses Objekt weiterleitet.
+Gibt einen Decoder zurück, der Anfragen an dieses Objekt weiterleitet.
 
 ```cpp
 virtual DecoderPtr System::Text::Encoding::GetDecoder()

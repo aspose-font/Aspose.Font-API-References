@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_BodyName Methode"
 linktitle: "get_BodyName"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_BodyName method. Gibt den mit dem Mail-Agent-Body kompatiblen Kodierungsnamen in C++ zurück."
+description: "System::Text::Encoding::get_BodyName Methode. Gibt den für Mail-Agent-Body kompatiblen Codierungsnamen in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.text/encoding/get_bodyname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_bodyname/
 ## Encoding::get_BodyName method
 
 
-Liefert den kodierungsnamen, der mit dem Mail‑Agent‑Body kompatibel ist.
+Liefert den für den Mail‑Agent‑Body kompatiblen Kodierungsnamen.
 
 ```cpp
 virtual String System::Text::Encoding::get_BodyName()

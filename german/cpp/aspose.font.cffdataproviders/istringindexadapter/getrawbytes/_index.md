@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::GetRawBytes Methode"
 linktitle: "GetRawBytes"
 second_title: "Aspose.Font für C++"
-description: "Wie man die GetRawBytes-Methode der Klasse Aspose::Font::CffDataProviders::IStringIndexAdapter in C++ verwendet."
+description: "Wie man die GetRawBytes Methode der Aspose::Font::CffDataProviders::IStringIndexAdapter Klasse in C++ verwendet."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.cffdataproviders/istringindexadapter/getrawbytes/

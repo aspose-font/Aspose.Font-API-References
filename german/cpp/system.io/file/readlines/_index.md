@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::ReadLines-Methode"
+title: "System::IO::File::ReadLines Methode"
 linktitle: "ReadLines"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::ReadLines-Methode. Liest den Inhalt der angegebenen Textdatei zeilenweise unter Verwendung der angegebenen Zeichenkodierung und gibt eine aufzählbare Sammlung von Zeichenketten zurück, von denen jede eine einzelne Zeile des Dateiinhalts in C++ darstellt."
+description: "System::IO::File::ReadLines Methode. Liest den Inhalt der angegebenen Textdatei zeilenweise unter Verwendung der angegebenen Zeichenkodierung und gibt eine aufzählbare Sammlung von Zeichenketten zurück, von denen jede eine einzelne Zeile des Dateiinhalts darstellt in C++."
 type: docs
 weight: 2600
 url: /de/cpp/system.io/file/readlines/

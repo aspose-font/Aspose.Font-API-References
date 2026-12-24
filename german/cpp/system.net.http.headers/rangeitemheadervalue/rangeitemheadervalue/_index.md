@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/rangeitemheadervalue/rangeitemheadervalue/
 ## RangeItemHeaderValue::RangeItemHeaderValue constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue(Nullable<int64_t> from, Nullable<int64_t> to)
@@ -19,8 +19,8 @@ System::Net::Http::Headers::RangeItemHeaderValue::RangeItemHeaderValue(Nullable<
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| from | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beginnen muss. |
-| to | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beendet werden muss. |
+| von | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beginnen muss. |
+| bis | Nullable\<int64_t\> | Die Position, an der das Senden von Daten beendet werden muss. |
 
 ## Siehe auch
 

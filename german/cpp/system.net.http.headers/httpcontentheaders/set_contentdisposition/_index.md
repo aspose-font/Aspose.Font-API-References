@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition method"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition Methode"
 linktitle: "set_ContentDisposition"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition method. Setzt einen Wert des ''Content-Disposition''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition Methode. Setzt einen Wert des ''Content-Disposition''-Headers in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.net.http.headers/httpcontentheaders/set_contentdisposition/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/set_contentdisposition/
 ## HttpContentHeaders::set_ContentDisposition method
 
 
-Setzt einen Wert des 'Content-Disposition'-Headers.
+Setzt den Wert des 'Content-Disposition'-Headers.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition(System::SharedPtr<ContentDispositionHeaderValue> value)

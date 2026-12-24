@@ -10,7 +10,7 @@ url: /de/cpp/system.data.common/dbdatareader/close/
 ## DbDataReader::Close method
 
 
-Schließt den Datenabruf‑Kanal.
+Schließt den Datenabrufkanal.
 
 ```cpp
 virtual void System::Data::Common::DbDataReader::Close()=0

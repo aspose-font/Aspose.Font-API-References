@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::Ptr‑Typedef"
+title: "System::Collections::Generic::SortedList::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::Ptr‑Typedef. Zeigertyp in C++."
+description: "System::Collections::Generic::SortedList::Ptr typedef. Zeigertyp in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.collections.generic/sortedlist/ptr/

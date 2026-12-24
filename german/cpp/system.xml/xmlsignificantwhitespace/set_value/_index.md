@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSignificantWhitespace::set_Value Methode"
 linktitle: "set_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlSignificantWhitespace::set_Value Methode. Setzt den Wert des Knotens in C++."
+description: "System::Xml::XmlSignificantWhitespace::set_Value Methode. Legt den Wert des Knotens in C++ fest."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlsignificantwhitespace/set_value/

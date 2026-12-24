@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/writecharentity/
 ## XmlTextWriter::WriteCharEntity method
 
 
-Erzwingt die Erzeugung einer Zeichenentität für den angegebenen Unicode-Zeichenwert.
+Erzwingt die Erzeugung einer Zeichenentität für den angegebenen Unicode‑Zeichenwert.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteCharEntity(char16_t ch) override

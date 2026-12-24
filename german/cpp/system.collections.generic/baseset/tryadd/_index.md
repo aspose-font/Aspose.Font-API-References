@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::TryAdd Methode"
 linktitle: "TryAdd"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::TryAdd Methode. Fügt ein Element in das Set in C++ ein."
+description: "System::Collections::Generic::BaseSet::TryAdd Methode. Fügt Element in das Set in C++ ein."
 type: docs
 weight: 1400
 url: /de/cpp/system.collections.generic/baseset/tryadd/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::TryAdd(const T &item)
 
 ### ReturnValue
 
-True, wenn das Element hinzugefügt wurde, false, wenn es bereits existiert.
+Wahr, wenn das Element hinzugefügt wurde, falsch, wenn es bereits existiert.
 
 ## Siehe auch
 

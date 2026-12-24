@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebresponse/get_method/
 ## HttpWebResponse::get_Method method
 
 
-Gibt die HTTP-Methode zurück.
+Gibt die HTTP‑Methode zurück.
 
 ```cpp
 virtual String System::Net::HttpWebResponse::get_Method()
@@ -19,7 +19,7 @@ virtual String System::Net::HttpWebResponse::get_Method()
 
 ### ReturnValue
 
-Die HTTP-Methode.
+Die HTTP‑Methode.
 
 ## Siehe auch
 

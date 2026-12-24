@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_LocalEndPoint method"
+title: "System::Net::Sockets::Socket::get_LocalEndPoint Methode"
 linktitle: "get_LocalEndPoint"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_LocalEndPoint method. Gibt den lokalen Endpunkt in C++ zurück."
+description: "System::Net::Sockets::Socket::get_LocalEndPoint Methode. Gibt den lokalen Endpunkt in C++ zurück."
 type: docs
 weight: 2700
 url: /de/cpp/system.net.sockets/socket/get_localendpoint/

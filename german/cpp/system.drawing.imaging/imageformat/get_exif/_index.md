@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/imageformat/get_exif/
 ## ImageFormat::get_Exif method
 
 
-Gibt einen Shared Pointer auf ein [ImageFormat](../)-Objekt zurück, das das Exchangeable [Image](../../../system.drawing/image/) File (Exif)-Format darstellt.
+Gibt einen Shared Pointer auf ein [ImageFormat](../)-Objekt zurück, das das Exchangeable [Image](../../../system.drawing/image/)-Dateiformat (Exif) darstellt.
 
 ```cpp
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Exif()

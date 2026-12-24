@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection Konstruktor"
+title: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection constructor"
 linktitle: "XmlSchemaCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection Konstruktor. Initialisiert eine neue Instanz der XmlSchemaCollection-Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection constructor. Initialisiert eine neue Instanz der XmlSchemaCollection-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemacollection/xmlschemacollection/
@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection()
 ## XmlSchemaCollection::XmlSchemaCollection(const SharedPtr\<XmlNameTable\>\&) constructor
 
 
-Initialisiert eine neue Instanz der Klasse [XmlSchemaCollection](../) mit der angegebenen [XmlNameTable](../../../system.xml/xmlnametable/). Die [XmlNameTable](../../../system.xml/xmlnametable/) wird beim Laden von Schemata verwendet.
+Initialisiert eine neue Instanz der [XmlSchemaCollection](../)-Klasse mit der angegebenen [XmlNameTable](../../../system.xml/xmlnametable/). Die [XmlNameTable](../../../system.xml/xmlnametable/) wird beim Laden von Schemata verwendet.
 
 ```cpp
 System::Xml::Schema::XmlSchemaCollection::XmlSchemaCollection(const SharedPtr<XmlNameTable> &nametable)

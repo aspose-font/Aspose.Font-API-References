@@ -10,7 +10,7 @@ url: /de/cpp/system/timezoneinfo/adjustmentrule/get_daylighttransitionstart/
 ## AdjustmentRule::get_DaylightTransitionStart method
 
 
-Gibt die Informationen über den Übergang von der Sommerzeit zur Standardzeit zurück.
+Gibt die Informationen über den Übergang von der Sommerzeit zur Normalzeit zurück.
 
 ```cpp
 TransitionTime System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionStart() const

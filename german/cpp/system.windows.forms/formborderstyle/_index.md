@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::FormBorderStyle Enum"
+title: "System::Windows::Forms::FormBorderStyle enum"
 linktitle: "FormBorderStyle"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::FormBorderStyle Enum. Definiert, wie der Rahmen in C++ gezeichnet wird."
+description: "System::Windows::Forms::FormBorderStyle enum. Definiert, wie der Rand in C++ dargestellt wird."
 type: docs
 weight: 1000
 url: /de/cpp/system.windows.forms/formborderstyle/
@@ -20,13 +20,13 @@ enum class FormBorderStyle
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Keine | 0 | Kein Rahmen überhaupt. |
-| FixedSingle | 1 | [Single](../../system/single/) Rahmen. |
-| Fixed3D | 2 | 3D-ähnlicher Rahmen. |
+| None | 0 | Kein Rand überhaupt. |
+| FixedSingle | 1 | [Single](../../system/single/) Rand. |
+| Fixed3D | 2 | 3D-ähnlicher Rand. |
 | FixedDialog | 3 | Dialogstil-Rahmen. |
 | Größenveränderbar | 4 | Größenveränderbarer Rahmen. |
-| FixedToolWindow | 5 | Unveränderbarer Werkzeugfenster-Rahmen. |
-| SizableToolWindow | 6 | Größenveränderbarer Werkzeugfenster-Rahmen. |
+| FixedToolWindow | 5 | Nicht vergrößerbarer Werkzeugfensterrahmen. |
+| SizableToolWindow | 6 | Vergrößerbarer Werkzeugfensterrahmen. |
 
 ## Siehe auch
 

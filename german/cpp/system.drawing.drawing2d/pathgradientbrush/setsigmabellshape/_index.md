@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::SetSigmaBellShape Methode"
 linktitle: "SetSigmaBellShape"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::SetSigmaBellShape method. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::SetSigmaBellShape Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.drawing.drawing2d/pathgradientbrush/setsigmabellshape/

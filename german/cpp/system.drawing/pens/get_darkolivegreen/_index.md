@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_darkolivegreen/
 ## Pens::get_DarkOliveGreen method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FF556B2F hat.
+Gibt ein [Pen](../../pen/)‑Objekt mit einer Breite von 1 zurück, dessen ARGB‑Farbe in hexadezimaler Schreibweise den Wert #FF556B2F hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkOliveGreen()

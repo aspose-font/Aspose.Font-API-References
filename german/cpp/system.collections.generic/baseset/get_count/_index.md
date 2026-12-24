@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::get_Count method"
+title: "System::Collections::Generic::BaseSet::get_Count Methode"
 linktitle: "get_Count"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::get_Count method. Gibt die Anzahl der Elemente im Set in C++ zurück."
+description: "System::Collections::Generic::BaseSet::get_Count Methode. Gibt die Anzahl der Elemente im Set in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/system.collections.generic/baseset/get_count/

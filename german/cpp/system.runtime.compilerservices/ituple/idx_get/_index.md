@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::CompilerServices::ITuple::idx_get-Methode"
+title: "System::Runtime::CompilerServices::ITuple::idx_get‑Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::CompilerServices::ITuple::idx_get-Methode. RTTI-Informationen in C++."
+description: "System::Runtime::CompilerServices::ITuple::idx_get‑Methode. RTTI-Informationen in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.runtime.compilerservices/ituple/idx_get/
@@ -23,15 +23,14 @@ virtual SharedPtr<Object> System::Runtime::CompilerServices::ITuple::idx_get(int
 
 ### ReturnValue
 
-Das Element an Position index im [Tuple](../../../system/tuple/)
+Das Element an Position index des [Tuple](../../../system/tuple/)
 ## Hinweise
 
 
-Gibt das Element an Position index zurück.
+Gibt das Element an Position index zurück
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ITuple](../)
 * Namespace [System::Runtime::CompilerServices](../../)
 * Library [Aspose.Font for C++](../../../)

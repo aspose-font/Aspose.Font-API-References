@@ -1,8 +1,8 @@
 ---
 title: "System::DynamicWeakPtr::Reference class"
-linktitle: "Reference"
+linktitle: "Referenz"
 second_title: "Aspose.Font für C++"
-description: "System::DynamicWeakPtr::Reference class. Referenzklasse, die sicherstellt, dass DynamicWeakPtr::Apply aufgerufen wird. Wird verwendet, wenn DynamicWeakPtr als SmartPtr-Referenzparameter an eine Funktion übergeben wird, die ihn in C++ zuweisen kann."
+description: "System::DynamicWeakPtr::Reference class. Reference-Klasse, die sicherstellt, dass DynamicWeakPtr::Apply aufgerufen wird. Wird verwendet, wenn DynamicWeakPtr als SmartPtr-Referenzparameter an eine Funktion übergeben wird, die ihr möglicherweise zuweist, in C++."
 type: docs
 weight: 700
 url: /de/cpp/system/dynamicweakptr/reference/
@@ -22,8 +22,8 @@ class Reference
 | --- | --- |
 | [operator DynamicWeakPtr_ &](./operatordynamicweakptr_&/)() const | Konvertierungsoperator. Ermöglicht die Verwendung von [Reference](./) in Kontexten, in denen [DynamicWeakPtr_](../dynamicweakptr_/) benötigt wird. |
 | [Reference](./reference/)(DynamicWeakPtr_\&) | Erstellt Smart-Pointer-Referenz. |
-| [Reference](./reference/)(Reference\&&) | Erzeugt Smart-Pointer-Referenz mittels Move. |
-| [~Reference](./~reference/)() | Zerstört Referenz. Stellt sicher, dass Apply() auf dem referenzierten Smart Pointer aufgerufen wird. |
+| [Reference](./reference/)(Reference\&&) | Erzeugt Smart-Pointer-Referenz durch Move-Konstruktion. |
+| [~Reference](./~reference/)() | Zerstört Referenz. Stellt sicher, dass Apply() auf dem referenzierten Smart-Pointer aufgerufen wird. |
 ## Siehe auch
 
 * Class [DynamicWeakPtr](../)

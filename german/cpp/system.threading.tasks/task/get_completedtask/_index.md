@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::get_CompletedTask Methode"
+title: "System::Threading::Tasks::Task::get_CompletedTask-Methode"
 linktitle: "get_CompletedTask"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::get_CompletedTask Methode. Gibt eine abgeschlossene Aufgabe (Singleton) in C++ zurück."
+description: "System::Threading::Tasks::Task::get_CompletedTask-Methode. Gibt eine abgeschlossene Aufgabe (Singleton) in C++ zurück."
 type: docs
-weight: 2600
+weight: 2700
 url: /de/cpp/system.threading.tasks/task/get_completedtask/
 ---
 ## Task::get_CompletedTask method
 
 
-Liefert eine abgeschlossene Aufgabe (Singleton).
+Ruft eine abgeschlossene Aufgabe (Singleton) ab.
 
 ```cpp
 static const TaskPtr & System::Threading::Tasks::Task::get_CompletedTask()

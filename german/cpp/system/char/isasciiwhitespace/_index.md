@@ -2,7 +2,7 @@
 title: "System::Char::IsAsciiWhiteSpace Methode"
 linktitle: "IsAsciiWhiteSpace"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsAsciiWhiteSpace Methode. Bestimmt, ob das angegebene Zeichen als ASCII‑Leerzeichen‑Zeichen in C++ klassifiziert wird."
+description: "System::Char::IsAsciiWhiteSpace Methode. Bestimmt, ob das angegebene Zeichen als ASCII-Leerzeichen klassifiziert wird in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/char/isasciiwhitespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system/char/isasciiwhitespace/
 ## Char::IsAsciiWhiteSpace method
 
 
-Bestimmt, ob das angegebene Zeichen als ASCII‑Leerzeichen klassifiziert wird.
+Bestimmt, ob das angegebene Zeichen als ASCII-Leerzeichen klassifiziert ist.
 
 ```cpp
 static constexpr bool System::Char::IsAsciiWhiteSpace(char_t c)
@@ -23,7 +23,7 @@ static constexpr bool System::Char::IsAsciiWhiteSpace(char_t c)
 
 ### ReturnValue
 
-True, wenn das angegebene Zeichen ein ASCII‑Leerzeichen‑Zeichen ist, sonst - false
+True, wenn das angegebene Zeichen ein ASCII-Leerzeichen ist, sonst - false
 
 ## Siehe auch
 

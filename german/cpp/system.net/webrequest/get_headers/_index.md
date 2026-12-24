@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/get_headers/
 ## WebRequest::get_Headers method
 
 
-Liest die Sammlung der HTTP-Header.
+Gibt die Sammlung der HTTP-Header zurück.
 
 ```cpp
 virtual System::SharedPtr<WebHeaderCollection> System::Net::WebRequest::get_Headers()=0

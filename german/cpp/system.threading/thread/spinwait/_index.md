@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::SpinWait-Methode"
+title: "System::Threading::Thread::SpinWait Methode"
 linktitle: "SpinWait"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Thread::SpinWait-Methode. Wartet auf eine bestimmte Anzahl von Schleifendurchläufen in C++."
+description: "System::Threading::Thread::SpinWait Methode. Wartet auf eine bestimmte Anzahl von Schleifendurchläufen in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.threading/thread/spinwait/
@@ -19,7 +19,7 @@ static void System::Threading::Thread::SpinWait(int iterations)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Durchläufe | int | Wie viele Durchläufe zu warten sind. |
+| Iterationen | int | Wie viele Schleifen zu warten sind. |
 
 ## Siehe auch
 

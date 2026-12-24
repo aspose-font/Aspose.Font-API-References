@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cfffont/set_style/
 ## CffFont::set_Style method
 
 
-Legt den Stil von [Font](../../../aspose.font/font/) fest. Dies ist ein Rohzeichenkettenwert, der von der [Font](../../../aspose.font/font/) Datei bereitgestellt wird.
+Legt den [Font](../../../aspose.font/font/) Stil fest. Dies ist ein Rohzeichenkettenwert, der von der [Font](../../../aspose.font/font/) Datei bereitgestellt wird.
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_Style(System::String value) override

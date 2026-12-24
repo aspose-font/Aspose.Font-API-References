@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxage/
 ## CacheControlHeaderValue::set_MaxAge method
 
 
-Legt den Maximalalterwert in Sekunden fest, der die Zeit bestimmt, während der der Client eine Antwort akzeptiert.
+Legt den maximalen Alterswert in Sekunden fest, der die Zeit bestimmt, während der der Client eine Antwort akzeptiert.
 
 ```cpp
 void System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge(Nullable<TimeSpan> value)

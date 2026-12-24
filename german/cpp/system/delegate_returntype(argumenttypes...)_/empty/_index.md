@@ -1,6 +1,6 @@
 ---
 title: "System::Delegate< ReturnType(ArgumentTypes...)>::Empty Methode"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
 description: "System::Delegate< ReturnType(ArgumentTypes...)>::Empty Methode. Bestimmt, ob das aktuelle Delegatenobjekt leer ist, z. B. nicht auf irgendeine Entität in C++ zeigt."
 type: docs

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent Methode"
 linktitle: "get_Ascent"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent Methode. Gibt den Aufstieg in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent Methode. Ruft den Aufstieg in C++ ab."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttfhheatable/get_ascent/

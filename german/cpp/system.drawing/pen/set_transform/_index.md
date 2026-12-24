@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Transform-Methode"
 linktitle: "set_Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_Transform-Methode. Legt ein Matrix-Objekt fest, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Stift in C++ angibt."
+description: "System::Drawing::Pen::set_Transform-Methode. Setzt ein Matrix-Objekt, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pen in C++ angibt."
 type: docs
 weight: 3700
 url: /de/cpp/system.drawing/pen/set_transform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_transform/
 ## Pen::set_Transform method
 
 
-Setzt ein Matrix-Objekt, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pen angibt.
+Legt ein Matrix-Objekt fest, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Stift angibt.
 
 ```cpp
 void System::Drawing::Pen::set_Transform(const SharedPtr<Drawing2D::Matrix> &value)

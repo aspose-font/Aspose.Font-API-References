@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemaany/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAny::Ptr =  SharedPtr<XmlSchemaAny>
+using System::Xml::Schema::XmlSchemaAny::Ptr = SharedPtr<XmlSchemaAny>
 ```
 
 ## Siehe auch

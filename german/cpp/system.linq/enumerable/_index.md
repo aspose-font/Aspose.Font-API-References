@@ -1,8 +1,8 @@
 ---
-title: "System::Linq::Enumerable-Klasse"
-linktitle: "Enumerable"
+title: "System::Linq::Enumerable Klasse"
+linktitle: "Aufzählbar"
 second_title: "Aspose.Font für C++"
-description: "System::Linq::Enumerable-Klasse. Stellt statische LINQ-Methoden in C++ bereit."
+description: "System::Linq::Enumerable Klasse. Stellt statische LINQ-Methoden in C++ bereit."
 type: docs
 weight: 100
 url: /de/cpp/system.linq/enumerable/
@@ -22,6 +22,7 @@ class Enumerable
 | --- | --- |
 | static [Empty](./empty/)() | Gibt ein leeres IEnumerable-Objekt zurück. |
 | static [Range](./range/)(int32_t, int32_t) | Erzeugt eine Sequenz von Ganzzahlen innerhalb eines angegebenen Bereichs. |
+| static [Repeat](./repeat/)(const TResult\&, int32_t) | Erzeugt eine Sequenz, die einen wiederholten Wert enthält. |
 ## Siehe auch
 
 * Namespace [System::Linq](../)

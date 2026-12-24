@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString Methode"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString Methode. Liest Algorithmusparameter aus einem XML-String in C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString Methode. Liest Algorithmusparameter aus einem XML‑String in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/asymmetricalgorithm/fromxmlstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/asymmetricalgorithm/fromxmlstring/
 ## AsymmetricAlgorithm::FromXmlString method
 
 
-Liest Algorithmusparameter aus einer XML-Zeichenkette.
+Liest Algorithmus‑Parameter aus einem XML‑String.
 
 ```cpp
 virtual void System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString(String xmlString)
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString(
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| xmlString | String | Parameterzeichenkette im XML-Format. |
+| xmlString | String | Parameterzeichenfolge im XML-Format. |
 
 ## Siehe auch
 

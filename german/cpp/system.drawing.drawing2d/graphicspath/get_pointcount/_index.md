@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount-Methode"
+title: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount Methode"
 linktitle: "get_PointCount"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount-Methode. Gibt die Anzahl der Punkte im Pfad zurück, der vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount Methode. Gibt die Anzahl der Punkte im Pfad zurück, der vom aktuellen Objekt in C++ dargestellt wird."
 type: docs
 weight: 2600
 url: /de/cpp/system.drawing.drawing2d/graphicspath/get_pointcount/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/graphicspath/get_pointcount/
 ## GraphicsPath::get_PointCount method
 
 
-Gibt die Anzahl der Punkte im Pfad zurück, der vom aktuellen Objekt dargestellt wird.
+Gibt die Anzahl der Punkte im Pfad zurück, der durch das aktuelle Objekt dargestellt wird.
 
 ```cpp
 int System::Drawing::Drawing2D::GraphicsPath::get_PointCount() const

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pens/get_mintcream/
 ## Pens::get_MintCream method
 
 
-Gibt ein [Pen](../../pen/) Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFF5FFFA hat.
+Gibt ein [Pen](../../pen/)-Objekt mit einer Breite von 1 zurück, dessen ARGB-Farbe in hexadezimaler Schreibweise den Wert #FFF5FFFA hat.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MintCream()

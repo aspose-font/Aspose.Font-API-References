@@ -19,7 +19,7 @@ bool System::Net::CookieCollection::get_IsOtherVersionSeen()
 
 ### ReturnValue
 
-True, wenn die Sammlung ein Cookie mit einer Version enthält, die nicht gleich [Cookie::MaxSupportedVersion](../../cookie/maxsupportedversion/) ist, sonst false.
+Wahr, wenn die Sammlung ein Cookie mit einer Version enthält, die nicht gleich [Cookie::MaxSupportedVersion](../../cookie/maxsupportedversion/) ist, andernfalls falsch.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::map_t typedef"
+title: "System::Collections::Generic::BaseDictionary::map_t-Typedef"
 linktitle: "map_t"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseDictionary::map_t typedef. Interner Map-Typ in C++."
+description: "System::Collections::Generic::BaseDictionary::map_t-Typedef. Interner Map-Typ in C++."
 type: docs
 weight: 3100
 url: /de/cpp/system.collections.generic/basedictionary/map_t/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/basedictionary/map_t/
 ## map_t typedef
 
 
-Interner Map-Typ.
+Interner Map‑Typ.
 
 ```cpp
 typedef Map System::Collections::Generic::BaseDictionary< Map >::map_t

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/maxforwards/
 ## MaxForwards field
 
 
-Der 'Max-Forwards'-Header-Name.
+Der 'Max-Forwards'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::MaxForwards

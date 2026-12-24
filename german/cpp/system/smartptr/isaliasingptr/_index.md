@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsAliasingPtr-Methode"
+title: "System::SmartPtr::IsAliasingPtr Methode"
 linktitle: "IsAliasingPtr"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::IsAliasingPtr-Methode. Prüft, ob der Zeiger auf ein anderes Objekt als das Eigentum (erstellt durch einen Alias-Konstruktor) in C++ zeigt."
+description: "System::SmartPtr::IsAliasingPtr Methode. Prüft, ob der Zeiger auf ein anderes Objekt als das Eigentum zeigt (erstellt durch einen Alias-Konstruktor) in C++."
 type: docs
 weight: 2000
 url: /de/cpp/system/smartptr/isaliasingptr/

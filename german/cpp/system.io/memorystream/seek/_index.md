@@ -1,6 +1,6 @@
 ---
 title: "System::IO::MemoryStream::Seek Methode"
-linktitle: "Suchen"
+linktitle: "Seek"
 second_title: "Aspose.Font für C++"
 description: "System::IO::MemoryStream::Seek Methode. Setzt die Position des Streams, der durch das aktuelle Objekt repräsentiert wird, in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/memorystream/seek/
 ## MemoryStream::Seek method
 
 
-Setzt die Position des Streams, die durch das aktuelle Objekt repräsentiert wird.
+Setzt die Position des Streams, die vom aktuellen Objekt repräsentiert wird.
 
 ```cpp
 int64_t System::IO::MemoryStream::Seek(int64_t offset, SeekOrigin origin) override
@@ -19,8 +19,8 @@ int64_t System::IO::MemoryStream::Seek(int64_t offset, SeekOrigin origin) overri
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | int64_t | Der Byte-Offset relativ zu einer Position, die durch **origin** angegeben ist |
-| origin | SeekOrigin | Gibt die Position an, von der aus und die Richtung, zu der der Offset berechnet wird |
+| Versatz | int64_t | Der Byteversatz relativ zu einer durch **origin** angegebenen Position |
+| origin | SeekOrigin | Gibt die Position an, von der aus und die Richtung, in die der Versatz berechnet wird |
 
 ### ReturnValue
 

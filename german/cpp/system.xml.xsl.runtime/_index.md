@@ -1,10 +1,10 @@
 ---
-title: "System::Xml::Xsl::Runtime Namensraum"
+title: "System::Xml::Xsl::Runtime‑Namensraum"
 linktitle: "System::Xml::Xsl::Runtime"
 second_title: "Aspose.Font für C++"
-description: "Wie man den System::Xml::Xsl::Runtime Namensraum in C++ verwendet."
+description: "Wie man den System::Xml::Xsl::Runtime‑Namensraum in C++ verwendet."
 type: docs
-weight: 8400
+weight: 9600
 url: /de/cpp/system.xml.xsl.runtime/
 ---
 

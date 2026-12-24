@@ -10,7 +10,7 @@ url: /de/cpp/system/lockcontext/unlock/
 ## LockContext::unlock method
 
 
-Objekt zum Entsperren.
+Entsperrt das Objekt.
 
 ```cpp
 void System::LockContext::unlock()

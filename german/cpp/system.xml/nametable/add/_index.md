@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NameTable::Add Methode"
-linktitle: "Add"
+title: "System::Xml::NameTable::Add-Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::NameTable::Add Methode. Atomisiert die angegebene Zeichenkette und fügt sie der NameTable in C++ hinzu."
+description: "System::Xml::NameTable::Add-Methode. Atomisiert die angegebene Zeichenkette und fügt sie dem NameTable in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.xml/nametable/add/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/nametable/add/
 ## NameTable::Add(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) method
 
 
-Atomisiert die angegebene Zeichenkette und fügt sie der [NameTable](../) hinzu.
+Atomisiert die angegebene Zeichenkette und fügt sie dem [NameTable](../) hinzu.
 
 ```cpp
 const String & System::Xml::NameTable::Add(const ArrayPtr<char16_t> &key, int32_t start, int32_t len) override
@@ -25,7 +25,7 @@ const String & System::Xml::NameTable::Add(const ArrayPtr<char16_t> &key, int32_
 
 ### ReturnValue
 
-Die atomisierte Zeichenkette oder die bereits vorhandene Zeichenkette, falls sie bereits in der [NameTable](../) existiert. Wenn **len** null ist, wird [String::Empty](../../../system/string/empty/) zurückgegeben.
+Die atomisierte Zeichenkette oder die bereits vorhandene Zeichenkette, falls sie bereits im [NameTable](../) existiert. Wenn **len** null ist, wird [String::Empty](../../../system/string/empty/) zurückgegeben.
 
 ## Siehe auch
 
@@ -37,7 +37,7 @@ Die atomisierte Zeichenkette oder die bereits vorhandene Zeichenkette, falls sie
 ## NameTable::Add(const String\&) method
 
 
-Atomisiert die angegebene Zeichenkette und fügt sie der [NameTable](../) hinzu.
+Atomisiert die angegebene Zeichenkette und fügt sie dem [NameTable](../) hinzu.
 
 ```cpp
 const String & System::Xml::NameTable::Add(const String &key) override
@@ -50,7 +50,7 @@ const String & System::Xml::NameTable::Add(const String &key) override
 
 ### ReturnValue
 
-Die atomisierte Zeichenkette oder die bereits vorhandene Zeichenkette, falls sie bereits in der [NameTable](../) existiert.
+Die atomisierte Zeichenkette oder die bereits vorhandene Zeichenkette, falls sie bereits im [NameTable](../) existiert.
 
 ## Siehe auch
 

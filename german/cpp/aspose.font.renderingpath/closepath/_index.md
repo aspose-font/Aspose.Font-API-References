@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::ClosePath Klasse"
 linktitle: "ClosePath"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::ClosePath Klasse. Stellt die ClosePath-Operation in C++ dar."
+description: "Aspose::Font::RenderingPath::ClosePath Klasse. Stellt die ClosePath‑Operation in C++ dar."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.renderingpath/closepath/
@@ -24,10 +24,10 @@ class ClosePath : public Aspose::Font::RenderingPath::IPathSegment
 | [ClosePath](./closepath/)(double, double) | Initialisiert ein neues [ClosePath](./)-Objekt. |
 | [CompareTo](./compareto/)(System::SharedPtr\<IPathSegment\>) override |  |
 | [Copy](./copy/)() override | Erstellt eine Kopie des Segmentobjekts. |
-| [get_X](./get_x/)() const | Liest Koordinate x. |
-| [get_Y](./get_y/)() const | Liest Koordinate y. |
-| [Shift](./shift/)(double, double) override | Führt eine Verschiebung um die x- und y-Koordinaten durch. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Transformiert Koordinaten mit der Transformationsmatrix. |
+| [get_X](./get_x/)() const | Liefert die Koordinate x. |
+| [get_Y](./get_y/)() const | Liefert die Koordinate y. |
+| [Shift](./shift/)(double, double) override | Verschiebt um die x‑ und y‑Koordinaten. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Transformiert Koordinaten mit der Transformationsmatrix. |
 ## Siehe auch
 
 * Class [IPathSegment](../ipathsegment/)

@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreader/close/
 ## XmlReader::Close method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, ändert sie den [XmlReader::get_ReadState](../get_readstate/) zu [ReadState::Closed](../../readstate/).
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, ändert sie [XmlReader::get_ReadState](../get_readstate/) zu [ReadState::Closed](../../readstate/).
 
 ```cpp
 virtual void System::Xml::XmlReader::Close()

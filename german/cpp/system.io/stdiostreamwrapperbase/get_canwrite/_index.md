@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_CanWrite Methode"
+title: "System::IO::STDIOStreamWrapperBase::get_CanWrite method"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font für C++"
 description: "System::IO::STDIOStreamWrapperBase::get_CanWrite Methode. Bestimmt, ob der Stream das Schreiben in C++ unterstützt."

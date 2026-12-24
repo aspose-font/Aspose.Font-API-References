@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::DeriveBytes::Reset method"
-linktitle: "Zurücksetzen"
+title: "System::Security::Cryptography::DeriveBytes::Reset-Methode"
+linktitle: "Reset"
 second_title: "Aspose.Font für C++"
 description: "Wie man die Reset-Methode der Klasse System::Security::Cryptography::DeriveBytes in C++ verwendet."
 type: docs

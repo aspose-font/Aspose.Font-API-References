@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::IButtonControl::PerformClick Methode"
 linktitle: "PerformClick"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::IButtonControl::PerformClick Methode. Führt einen Klick auf den Button in C++ aus."
+description: "System::Windows::Forms::IButtonControl::PerformClick Methode. Führt einen Klick auf die Schaltfläche aus in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.windows.forms/ibuttoncontrol/performclick/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/ibuttoncontrol/performclick/
 ## IButtonControl::PerformClick method
 
 
-Führt einen Klick auf dem Button aus.
+Führt einen Klick auf den Button aus.
 
 ```cpp
 virtual void System::Windows::Forms::IButtonControl::PerformClick()=0

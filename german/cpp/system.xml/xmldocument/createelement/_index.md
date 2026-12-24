@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::CreateElement-Methode"
+title: "System::Xml::XmlDocument::CreateElement method"
 linktitle: "CreateElement"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::CreateElement-Methode. Erstellt ein Element mit dem angegebenen Namen in C++."
@@ -19,7 +19,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &name
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| name | const String\& | Der qualifizierte Name des Elements. Wenn der Name einen Doppelpunkt enthält, spiegelt der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens vor dem Doppelpunkt wider und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens nach dem Doppelpunkt. Der qualifizierte Name darf kein Präfix **xmlns** enthalten. |
+| name | const String\& | Der qualifizierte Name des Elements. Enthält der Name einen Doppelpunkt, gibt der Wert [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens vor dem Doppelpunkt wieder und der Wert [XmlDocument::get_LocalName](../get_localname/) den Teil nach dem Doppelpunkt. Der qualifizierte Name darf kein Präfix **xmlns** enthalten. |
 
 ### ReturnValue
 
@@ -73,7 +73,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::CreateElement(const String &qual
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| qualifiedName | const String\& | Der qualifizierte Name des Elements. Wenn der Name einen Doppelpunkt enthält, dann wird der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens vor dem Doppelpunkt widerspiegeln und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens nach dem Doppelpunkt. Der qualifizierte Name darf kein Präfix **xmlns** enthalten. |
+| qualifiedName | const String\& | Der qualifizierte Name des Elements. Enthält der Name einen Doppelpunkt, dann gibt der Wert von [XmlNode::get_Prefix](../../xmlnode/get_prefix/) den Teil des Namens vor dem Doppelpunkt wieder und der Wert von [XmlDocument::get_LocalName](../get_localname/) den Teil des Namens nach dem Doppelpunkt. Der qualifizierte Name darf kein Präfix **xmlns** enthalten. |
 | namespaceURI | const String\& | Die Namespace-URI des Elements. |
 
 ### ReturnValue

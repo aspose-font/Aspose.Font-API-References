@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/charunicodeinfo/getunicodecategory/
 ## CharUnicodeInfo::GetUnicodeCategory(char16_t) method
 
 
-Gibt die Unicode-Kategorie des Zeichens zurück.
+Gibt die Unicode‑Kategorie des Zeichens zurück.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(char16_t ch)
@@ -34,7 +34,7 @@ Unicode‑Kategorie.
 ## CharUnicodeInfo::GetUnicodeCategory(const String\&, int) method
 
 
-Ermittelt die Unicode-Kategorie des Zeichens an dem angegebenen Index der Zeichenkette.
+Gibt die Unicode‑Kategorie des Zeichens am angegebenen Index der Zeichenkette zurück.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(const String &str, int index)
@@ -43,8 +43,8 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | Die Zeichenkette, die das Unicode-Zeichen enthält. |
-| Index | int | Der Index des Unicode-Zeichens. |
+| str | const String\& | Die Zeichenkette, die das Unicode‑Zeichen enthält. |
+| Index | int | Der Index des Unicode‑Zeichens. |
 
 ### ReturnValue
 

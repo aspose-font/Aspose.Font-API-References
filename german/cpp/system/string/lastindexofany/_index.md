@@ -2,7 +2,7 @@
 title: "System::String::LastIndexOfAny-Methode"
 linktitle: "LastIndexOfAny"
 second_title: "Aspose.Font für C++"
-description: "System::String::LastIndexOfAny-Methode. Durchsucht die gesamte Zeichenkette rückwärts nach einem der übergebenen Zeichen. Vergleicht das letzte Zeichen der Zeichenkette mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index der ersten gefundenen Übereinstimmung in C++ zurück."
+description: "System::String::LastIndexOfAny-Methode. Durchsucht die gesamte Zeichenkette rückwärts nach einem der übergebenen Zeichen. Vergleicht das letzte Zeichen der Zeichenkette mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index des ersten gefundenen Treffers in C++ zurück."
 type: docs
 weight: 2500
 url: /de/cpp/system/string/lastindexofany/
@@ -10,7 +10,7 @@ url: /de/cpp/system/string/lastindexofany/
 ## String::LastIndexOfAny(const ArrayPtr\<char_t\>\&) const method
 
 
-Sucht rückwärts nach beliebigen der übergebenen Zeichen im gesamten String. Vergleicht das letzte Zeichen des Strings mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index des ersten gefundenen Treffers zurück.
+Durchsucht die gesamte Zeichenkette rückwärts nach einem der übergebenen Zeichen. Vergleicht das letzte Zeichen der Zeichenkette mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index der ersten gefundenen Übereinstimmung zurück.
 
 ```cpp
 int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf) const
@@ -19,11 +19,11 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) von zu suchenden Zeichen. Die Reihenfolge ist egal. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) von Zeichen, nach denen gesucht werden soll. Die Reihenfolge ist unwichtig. |
 
 ### ReturnValue
 
-Index des letzten passenden Zeichens oder -1, wenn nicht gefunden.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Index des letzten passenden Zeichens oder -1, wenn nicht gefunden.
 ## String::LastIndexOfAny(const ArrayPtr\<char_t\>\&, int32_t) const method
 
 
-Sucht rückwärts nach beliebigen der übergebenen Zeichen im Teilstring. Vergleicht das letzte Zeichen des Strings mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index des ersten gefundenen Treffers zurück.
+Durchsucht den Teilstring rückwärts nach einem der übergebenen Zeichen. Vergleicht das letzte Zeichen des Teilstrings mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index der ersten gefundenen Übereinstimmung zurück.
 
 ```cpp
 int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex) const
@@ -43,12 +43,12 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t starti
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) von zu suchenden Zeichen. Die Reihenfolge ist egal. |
-| startindex | int32_t | Index, von dem die Suche gestartet wird. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) von Zeichen, nach denen gesucht werden soll. Die Reihenfolge ist unwichtig. |
+| startindex | int32_t | [Index](../../index/) ab dem die Suche beginnen soll. |
 
 ### ReturnValue
 
-Index des letzten passenden Zeichens oder -1, wenn nicht gefunden.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## Siehe auch
 
@@ -59,7 +59,7 @@ Index des letzten passenden Zeichens oder -1, wenn nicht gefunden.
 ## String::LastIndexOfAny(const ArrayPtr\<char_t\>\&, int32_t, int32_t) const method
 
 
-Sucht rückwärts nach beliebigen der übergebenen Zeichen im Teilstring. Vergleicht das letzte Zeichen des Strings mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index des ersten gefundenen Treffers zurück.
+Durchsucht den Teilstring rückwärts nach einem der übergebenen Zeichen. Vergleicht das letzte Zeichen des Teilstrings mit allen Zeichen in anyOf, dann das vorherige usw. Gibt den Index der ersten gefundenen Übereinstimmung zurück.
 
 ```cpp
 int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex, int32_t count) const
@@ -68,13 +68,13 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t starti
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) von zu suchenden Zeichen. Die Reihenfolge ist egal. |
-| startindex | int32_t | Index, von dem die Suche gestartet wird. |
-| count | int32_t | Anzahl der zu durchsuchenden Zeichen. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) von Zeichen, nach denen gesucht werden soll. Die Reihenfolge ist unwichtig. |
+| startindex | int32_t | [Index](../../index/) ab dem die Suche beginnen soll. |
+| Anzahl | int32_t | Anzahl der zu durchsuchenden Zeichen. |
 
 ### ReturnValue
 
-Index des letzten passenden Zeichens oder -1, wenn nicht gefunden.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## Siehe auch
 

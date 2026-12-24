@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::set_Name Methode"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Name Methode. Setzt den Namen des Elements in C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_Name Methode. Legt den Namen des Elements in C++ fest."
 type: docs
 weight: 2700
 url: /de/cpp/system.xml.schema/xmlschemaelement/set_name/

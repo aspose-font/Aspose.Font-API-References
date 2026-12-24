@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::IfNoneMatch Feld"
 linktitle: "IfNoneMatch"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpKnownHeaderNames::IfNoneMatch Feld. Der ''If-None-Match'' Header-Name in C++."
+description: "System::Net::HttpKnownHeaderNames::IfNoneMatch Feld. Der ''If-None-Match''-Headername in C++."
 type: docs
 weight: 3000
 url: /de/cpp/system.net/httpknownheadernames/ifnonematch/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/ifnonematch/
 ## IfNoneMatch field
 
 
-Der 'If-None-Match'-Header-Name.
+Der 'If-None-Match'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::IfNoneMatch

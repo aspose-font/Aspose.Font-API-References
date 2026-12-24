@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::Equals-Methode"
-linktitle: "Gleich"
+title: "System::TimeZoneInfo::Equals Methode"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Equals-Methode der System::TimeZoneInfo-Klasse in C++ verwendet."
+description: "Wie man die Equals‑Methode der System::TimeZoneInfo‑Klasse in C++ verwendet."
 type: docs
 weight: 1400
 url: /de/cpp/system/timezoneinfo/equals/
@@ -35,7 +35,7 @@ bool System::TimeZoneInfo::Equals(TimeZoneInfoPtr other) override
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | TimeZoneInfoPtr | Das Objekt, mit dem das aktuelle Objekt verglichen wird |
+| anderes | TimeZoneInfoPtr | Das Objekt, mit dem das aktuelle Objekt verglichen wird |
 
 ### ReturnValue
 

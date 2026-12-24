@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::CommentAttributeName Feld"
 linktitle: "CommentAttributeName"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::CommentAttributeName Feld. Der Name des ''Comment''-Attributs in C++."
+description: "System::Net::Cookie::CommentAttributeName Feld. Der ''Comment''-Attributname in C++."
 type: docs
 weight: 4300
 url: /de/cpp/system.net/cookie/commentattributename/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigXsltTransformUrl Feld"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigXsltTransformUrl-Feld"
 linktitle: "XmlDsigXsltTransformUrl"
 second_title: "Aspose.Font für C++"
-description: "Wie man das Feld XmlDsigXsltTransformUrl der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man das XmlDsigXsltTransformUrl-Feld der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 4200
 url: /de/cpp/system.security.cryptography.xml/signedxml/xmldsigxslttransformurl/

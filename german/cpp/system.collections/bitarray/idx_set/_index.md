@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::idx_set-Methode"
+title: "System::Collections::BitArray::idx_set Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::idx_set-Methode. Setter-Funktion in C++."
+description: "System::Collections::BitArray::idx_set Methode. Setter-Funktion in C++."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections/bitarray/idx_set/
@@ -19,7 +19,7 @@ void System::Collections::BitArray::idx_set(int index, bool value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index des zu setzenden Bits. |
+| index | int | [Index](../../../system/index/) des Bits, das gesetzt werden soll. |
 | Wert | bool | Neuer Bitwert. |
 
 ## Siehe auch

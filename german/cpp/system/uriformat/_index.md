@@ -4,7 +4,7 @@ linktitle: "UriFormat"
 second_title: "Aspose.Font für C++"
 description: "System::UriFormat-Enum. Gibt an, wie die URI in C++ escaped wird."
 type: docs
-weight: 9000
+weight: 10000
 url: /de/cpp/system/uriformat/
 ---
 ## UriFormat enum
@@ -20,7 +20,7 @@ enum class UriFormat
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| UriEscaped | 1 | Escaping gemäß RFC‑2396. |
+| UriEscaped | 1 | Escaping gemäß RFC-2396. |
 | Unescaped | 2 | Kein Escaping. |
 | SafeUnescaped | 3 | Nur die Zeichen, die im URI eine reservierte Bedeutung haben, werden escaped. |
 

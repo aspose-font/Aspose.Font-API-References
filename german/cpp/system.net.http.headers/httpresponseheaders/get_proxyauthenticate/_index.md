@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_ProxyAuthenticate method"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_ProxyAuthenticate Methode"
 linktitle: "get_ProxyAuthenticate"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_ProxyAuthenticate method. Gibt einen Wert des ''Proxy-Authenticate''-Headers in C++ zurück."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_ProxyAuthenticate Methode. Gibt einen Wert des ''Proxy-Authenticate''-Headers in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_proxyauthenticate/

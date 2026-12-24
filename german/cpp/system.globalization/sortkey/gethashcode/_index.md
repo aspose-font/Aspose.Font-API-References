@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::SortKey::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
 description: "System::Globalization::SortKey::GetHashCode Methode. Gibt den Hashcode für das aktuelle SortKey-Objekt in C++ zurück."
 type: docs
@@ -19,7 +19,7 @@ int System::Globalization::SortKey::GetHashCode() const override
 
 ### ReturnValue
 
-Ein 32‑bit vorzeichenbehafteter Ganzzahl‑Hashcode.
+Ein 32‑bit vorzeichenbehafteter Integer‑Hashcode.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_IsAbstract Methode"
+title: "System::Xml::Schema::XmlSchemaElement::set_IsAbstract method"
 linktitle: "set_IsAbstract"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_IsAbstract Methode. Legt Informationen fest, die angeben, ob das Element in einem Instanzdokument in C++ verwendet werden kann."
+description: "System::Xml::Schema::XmlSchemaElement::set_IsAbstract method. Setzt Informationen, um anzugeben, ob das Element in einem Instanzdokument in C++ verwendet werden kann."
 type: docs
 weight: 2500
 url: /de/cpp/system.xml.schema/xmlschemaelement/set_isabstract/

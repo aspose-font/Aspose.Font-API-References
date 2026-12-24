@@ -1,10 +1,10 @@
 ---
-title: "System::Diagnostics::TraceEventType-Enum"
+title: "System::Diagnostics::TraceEventType Enum"
 linktitle: "TraceEventType"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::TraceEventType-Enum. Identifiziert den Ereignistyp, der die Trace in C++ ausgelöst hat."
+description: "System::Diagnostics::TraceEventType Enum. Identifiziert den Typ des Ereignisses, das die Trace in C++ verursacht hat."
 type: docs
-weight: 1000
+weight: 1100
 url: /de/cpp/system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum
@@ -20,16 +20,16 @@ enum class TraceEventType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Kritisch | 1 | Schwerwiegender Fehler oder Anwendungsabsturz. |
-| Fehler | 2 | Wiederherstellbarer Fehler. |
+| Kritisch | 1 | Fataler Fehler oder Anwendungsabsturz. |
+| Error | 2 | Wiederherstellbarer Fehler. |
 | Warning | 4 | Nichtkritisches Problem. |
-| Information | 8 | Informative Meldung. |
+| Information | 8 | Informationsnachricht. |
 | Verbose | 16 | Debugging-Trace. |
-| Starten | 256 | Start einer logischen Operation. |
-| Stoppen | 512 | Stopp einer logischen Operation. |
+| Start | 256 | Start einer logischen Operation. |
+| Stopp | 512 | Stopp einer logischen Operation. |
 | Aussetzen | 1024 | Aussetzung einer logischen Operation. |
 | Fortsetzen | 2048 | Fortsetzung einer logischen Operation. |
-| Übertragung | 4096 | Änderung der Korrelationsidentität. |
+| Transfer | 4096 | Änderung der Korrelationsidentität. |
 
 ## Siehe auch
 

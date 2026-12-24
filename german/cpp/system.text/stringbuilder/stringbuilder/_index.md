@@ -54,7 +54,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const String\& | Anfangswert. |
-| Kapazität | int | Anfängliche Zeichenkettenkapazität. |
+| Kapazität | int | Anfängliche Kapazität der Zeichenkette. |
 
 ## Siehe auch
 
@@ -75,9 +75,9 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const String\& | Anfangswert. |
-| startIndex | int | Index des Beginns des Anfangswert‑Abschnitts. |
-| Länge | int | Länge des Anfangswert‑Abschnitts. |
-| Kapazität | int | Anfängliche Zeichenkettenkapazität. |
+| startIndex | int | [Index](../../../system/index/) des Anfangs des Anfangswert‑Slices. |
+| Länge | int | Länge des Anfangswert‑Slices. |
+| Kapazität | int | Anfängliche Kapazität der Zeichenkette. |
 
 ## Siehe auch
 
@@ -97,7 +97,7 @@ System::Text::StringBuilder::StringBuilder(int capacity)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Kapazität | int | Anfängliche Zeichenkettenkapazität. |
+| Kapazität | int | Anfängliche Kapazität der Zeichenkette. |
 
 ## Siehe auch
 

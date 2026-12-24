@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::SetBaseType method"
+title: "System::TypeInfo::SetBaseType-Methode"
 linktitle: "SetBaseType"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::SetBaseType method. Setzt den Deskriptor des Basistyps in C++."
+description: "System::TypeInfo::SetBaseType-Methode. Legt den Deskriptor des Basistyps in C++ fest."
 type: docs
-weight: 5100
+weight: 5500
 url: /de/cpp/system/typeinfo/setbasetype/
 ---
 ## TypeInfo::SetBaseType method

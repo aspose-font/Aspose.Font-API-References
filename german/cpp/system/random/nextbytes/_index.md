@@ -2,7 +2,7 @@
 title: "System::Random::NextBytes-Methode"
 linktitle: "NextBytes"
 second_title: "Aspose.Font für C++"
-description: "System::Random::NextBytes-Methode. Füllt die Elemente des angegebenen Byte-Arrays mit Zufallszahlen in C++."
+description: "System::Random::NextBytes-Methode. Füllt die Elemente des angegebenen Byte‑Arrays mit Zufallszahlen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system/random/nextbytes/
@@ -10,7 +10,7 @@ url: /de/cpp/system/random/nextbytes/
 ## Random::NextBytes method
 
 
-Füllt die Elemente des angegebenen Byte-Arrays mit Zufallszahlen.
+Füllt die Elemente des angegebenen Byte‑Arrays mit Zufallszahlen.
 
 ```cpp
 virtual void System::Random::NextBytes(const ArrayPtr<uint8_t> &buffer)
@@ -19,7 +19,7 @@ virtual void System::Random::NextBytes(const ArrayPtr<uint8_t> &buffer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Das zu füllende Array |
+| Puffer | const ArrayPtr\<uint8_t\>\& | Das zu füllende Array |
 
 ## Siehe auch
 

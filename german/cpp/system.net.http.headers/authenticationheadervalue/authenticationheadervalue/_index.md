@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue Konstruktor"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue-Konstruktor"
 linktitle: "AuthenticationHeaderValue"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue Konstruktor. Konstruktor in C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue-Konstruktor. Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net.http.headers/authenticationheadervalue/authenticationheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| scheme | String | Das Schema, das für die Autorisierung verwendet werden kann. |
+| Schema | String | Das Schema, das für die Autorisierung verwendet werden kann. |
 
 ## Siehe auch
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::AuthenticationHeaderValue::AuthenticationHeaderValue
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| scheme | String | Das Schema, das für die Autorisierung verwendet werden kann. |
-| parameter | String | Die Anmeldeinformationen, die die Authentifizierungsinformationen enthalten. |
+| Schema | String | Das Schema, das für die Autorisierung verwendet werden kann. |
+| Parameter | String | Die Anmeldeinformationen, die die Authentifizierungsinformationen enthalten. |
 
 ## Siehe auch
 

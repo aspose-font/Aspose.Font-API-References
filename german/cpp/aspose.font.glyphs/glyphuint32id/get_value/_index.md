@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.glyphs/glyphuint32id/get_value/
 ## GlyphUInt32Id::get_Value method
 
 
-Liefert den int‑Wert der ID.
+Liefert den int-Wert der ID.
 
 ```cpp
 uint32_t Aspose::Font::Glyphs::GlyphUInt32Id::get_Value() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA256::Create-Methode"
+title: "System::Security::Cryptography::SHA256::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::SHA256::Create-Methode. Erstellt eine Instanz des Hash-Algorithmus in C++."
+description: "System::Security::Cryptography::SHA256::Create Methode. Erstellt eine Instanz des Hash-Algorithmus in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography/sha256/create/
@@ -24,7 +24,6 @@ Neu erstellte Hasher-Instanz.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,7 +48,6 @@ Neu erstellte Hasher-Instanz.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [String](../../../system/string/)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)

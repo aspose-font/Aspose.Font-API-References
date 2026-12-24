@@ -1,8 +1,8 @@
 ---
 title: "System::Version::Equals-Methode"
-linktitle: "Gleich"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::Version::Equals-Methode. Bestimmt, ob die von dem aktuellen und dem angegebenen Objekt dargestellten Versionsnummern in C++ gleich sind."
+description: "System::Version::Equals-Methode. Bestimmt, ob die von dem aktuellen und den angegebenen Objekten dargestellten Versionsnummern in C++ gleich sind."
 type: docs
 weight: 300
 url: /de/cpp/system/version/equals/
@@ -19,15 +19,14 @@ bool System::Version::Equals(const Version &ver) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| ver | const Version\& | Ein [Version](../)-Objekt, um das aktuelle Objekt zu vergleichen |
+| ver | const Version\& | Ein [Version](../)-Objekt zum Vergleich des aktuellen Objekts |
 
 ### ReturnValue
 
-True, wenn die Versionsnummern, die vom aktuellen Objekt und dem angegebenen Objekt dargestellt werden, gleich sind, sonst - false
+Wahr, wenn die von dem aktuellen Objekt und dem angegebenen Objekt dargestellten Versionsnummern gleich sind, andernfalls - falsch
 
 ## Siehe auch
 
-* Class [Version](../)
 * Class [Version](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

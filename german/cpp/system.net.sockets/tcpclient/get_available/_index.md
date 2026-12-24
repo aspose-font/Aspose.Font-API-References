@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::get_Available Methode"
 linktitle: "get_Available"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpClient::get_Available Methode. Gibt die Anzahl der Bytes zurück, die empfangen wurden und zum Lesen bereit sind in C++."
+description: "System::Net::Sockets::TcpClient::get_Available Methode. Gibt die Anzahl der Bytes zurück, die empfangen wurden und zum Lesen bereitstehen in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.sockets/tcpclient/get_available/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::TcpClient::get_Available()
 
 ### ReturnValue
 
-Die Anzahl der Bytes, die empfangen wurden und zum Lesen bereit sind.
+Die Anzahl der Bytes, die empfangen wurden und zum Lesen bereitstehen.
 
 ## Siehe auch
 

@@ -46,7 +46,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 ## Byte::TryParse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, uint8_t\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende vorzeichenlose 8‑Bit‑Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
+Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 8‑Bit‑unsigned Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
 
 ```cpp
 static bool System::Byte::TryParse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider, uint8_t &result)
@@ -55,14 +55,14 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Stile | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettenrepräsentation einer Zahl festlegt. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
-| result | uint8_t\& | Die Referenz auf eine 8‑Bit‑vorzeichenlose Ganzzahlvariable, in die das Ergebnis der Konvertierung geschrieben wird. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| styles | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettendarstellung einer Zahl angibt. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Ergebnis | uint8_t\& | Die Referenz auf eine 8‑Bit‑vorzeichenlose Ganzzahlvariable, in die das Ergebnis der Konvertierung geschrieben wird. |
 
 ### ReturnValue
 
-Wahr, wenn die Konvertierung erfolgreich war, sonst – falsch.
+True, wenn die Konvertierung erfolgreich war, sonst - false.
 
 ## Siehe auch
 
@@ -92,7 +92,7 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 ## Byte::TryParse(const String\&, uint8_t\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende vorzeichenlose 8‑Bit‑Integer.
+Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 8‑Bit‑unsigned Integer.
 
 ```cpp
 static bool System::Byte::TryParse(const String &value, uint8_t &result)
@@ -101,12 +101,12 @@ static bool System::Byte::TryParse(const String &value, uint8_t &result)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| result | uint8_t\& | Die Referenz auf eine 8‑Bit‑vorzeichenlose Ganzzahlvariable, in die das Ergebnis der Konvertierung geschrieben wird. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| Ergebnis | uint8_t\& | Die Referenz auf eine 8‑Bit‑vorzeichenlose Ganzzahlvariable, in die das Ergebnis der Konvertierung geschrieben wird. |
 
 ### ReturnValue
 
-Wahr, wenn die Konvertierung erfolgreich war, sonst – falsch.
+True, wenn die Konvertierung erfolgreich war, sonst - false.
 
 ## Siehe auch
 

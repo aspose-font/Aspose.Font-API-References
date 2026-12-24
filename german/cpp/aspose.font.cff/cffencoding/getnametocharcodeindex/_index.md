@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex Methode"
+title: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex method"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex-Methode. Gibt die Zuordnung von Namen zu Zeichenkodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichenindex in der Font‑Kodierung \"table\" in C++."
+description: "Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex‑Methode. Gibt die Zuordnung von Namen zu Zeichenkodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichen‑Index in der Font‑Kodierungstabelle \"table\" in C++."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font.cff/cffencoding/getnametocharcodeindex/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cff/cffencoding/getnametocharcodeindex/
 ## CffEncoding::GetNameToCharCodeIndex method
 
 
-Gibt die Zuordnung von Namen zu Zeichenkodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichenindex in der [Font](../../../aspose.font/font/) Kodierung "table".
+Gibt die Zuordnung von Namen zu Zeichenkodierung zurück. Hinweis: Der Zeichencode ist kein Unicode. Der Zeichencode ist ein Zeichen‑Index in der [Font](../../../aspose.font/font/) Kodierungstabelle "table".
 
 ```cpp
 System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToCharCodeIndex() override

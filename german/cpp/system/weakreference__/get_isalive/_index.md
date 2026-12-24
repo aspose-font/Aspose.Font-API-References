@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference<>::get_IsAlive Methode"
+title: "System::WeakReference<>::get_IsAlive-Methode"
 linktitle: "get_IsAlive"
 second_title: "Aspose.Font für C++"
-description: "System::WeakReference<>::get_IsAlive Methode. Gibt einen Hinweis darauf, ob das vom aktuellen WeakReference-Objekt referenzierte Objekt in C++ gelöscht wurde."
+description: "System::WeakReference<>::get_IsAlive-Methode. Gibt an, ob das von dem aktuellen WeakReference-Objekt referenzierte Objekt in C++ gelöscht wurde."
 type: docs
 weight: 200
 url: /de/cpp/system/weakreference__/get_isalive/
@@ -10,7 +10,7 @@ url: /de/cpp/system/weakreference__/get_isalive/
 ## WeakReference<>::get_IsAlive method
 
 
-Gibt einen Hinweis darauf, ob das vom aktuellen [WeakReference](../../weakreference/) Objekt referenzierte Objekt gelöscht wurde.
+Gibt an, ob das von dem aktuellen [WeakReference](../../weakreference/)-Objekt referenzierte Objekt gelöscht wurde.
 
 ```cpp
 bool System::WeakReference<>::get_IsAlive() const

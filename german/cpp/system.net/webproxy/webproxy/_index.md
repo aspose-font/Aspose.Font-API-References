@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::WebProxy Konstruktor"
+title: "System::Net::WebProxy::WebProxy constructor"
 linktitle: "WebProxy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebProxy::WebProxy Konstruktor. Erstellt eine neue Instanz in C++."
+description: "System::Net::WebProxy::WebProxy constructor. Konstruiert eine neue Instanz in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.net/webproxy/webproxy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webproxy/webproxy/
 ## WebProxy::WebProxy() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy()
@@ -24,7 +24,7 @@ System::Net::WebProxy::WebProxy()
 ## WebProxy::WebProxy(String) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(String Address)
@@ -33,7 +33,7 @@ System::Net::WebProxy::WebProxy(String Address)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | String | Die Adresse des Proxy‑Servers. |
+| Adresse | String | Die Adresse des Proxy-Servers. |
 
 ## Siehe auch
 
@@ -44,7 +44,7 @@ System::Net::WebProxy::WebProxy(String Address)
 ## WebProxy::WebProxy(String, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
@@ -53,7 +53,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | String | Die Adresse des Proxy‑Servers. |
+| Adresse | String | Die Adresse des Proxy-Servers. |
 | BypassOnLocal | bool | Ein Wert, der angibt, ob der Proxy-Server für lokale Adressen verwendet werden muss. |
 
 ## Siehe auch
@@ -65,7 +65,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
 ## WebProxy::WebProxy(String, bool, System::ArrayPtr\<String\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::ArrayPtr<String> BypassList)
@@ -74,7 +74,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | String | Die Adresse des Proxy‑Servers. |
+| Adresse | String | Die Adresse des Proxy-Servers. |
 | BypassOnLocal | bool | Ein Wert, der angibt, ob der Proxy-Server für lokale Adressen verwendet werden muss. |
 | BypassList | System::ArrayPtr\<String\> | Die Liste der Adressen, die den Proxy-Server nicht verwenden. |
 
@@ -88,7 +88,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 ## WebProxy::WebProxy(String, bool, System::ArrayPtr\<String\>, System::SharedPtr\<ICredentials\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::ArrayPtr<String> BypassList, System::SharedPtr<ICredentials> Credentials)
@@ -97,10 +97,10 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | String | Die Adresse des Proxy‑Servers. |
+| Adresse | String | Die Adresse des Proxy-Servers. |
 | BypassOnLocal | bool | Ein Wert, der angibt, ob der Proxy-Server für lokale Adressen verwendet werden muss. |
 | BypassList | System::ArrayPtr\<String\> | Die Liste der Adressen, die den Proxy-Server nicht verwenden. |
-| Credentials | System::SharedPtr\<ICredentials\> | Die Anmeldeinformationen, die zur Authentifizierung an den Proxy-Server gesendet werden. |
+| Anmeldeinformationen | System::SharedPtr\<ICredentials\> | Die Anmeldeinformationen, die zur Authentifizierung an den Proxy-Server gesendet werden. |
 
 ## Siehe auch
 
@@ -114,7 +114,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 ## WebProxy::WebProxy(String, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(String Host, int32_t Port)
@@ -135,7 +135,7 @@ System::Net::WebProxy::WebProxy(String Host, int32_t Port)
 ## WebProxy::WebProxy(System::SharedPtr\<Uri\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address)
@@ -144,7 +144,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy‑Servers. |
+| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy-Servers. |
 
 ## Siehe auch
 
@@ -156,7 +156,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address)
 ## WebProxy::WebProxy(System::SharedPtr\<Uri\>, bool) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLocal)
@@ -165,7 +165,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy‑Servers. |
+| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy-Servers. |
 | BypassOnLocal | bool | Ein Wert, der angibt, ob der Proxy-Server für lokale Adressen verwendet werden muss. |
 
 ## Siehe auch
@@ -178,7 +178,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 ## WebProxy::WebProxy(System::SharedPtr\<Uri\>, bool, System::ArrayPtr\<String\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLocal, System::ArrayPtr<String> BypassList)
@@ -187,7 +187,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy‑Servers. |
+| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy-Servers. |
 | BypassOnLocal | bool | Ein Wert, der angibt, ob der Proxy-Server für lokale Adressen verwendet werden muss. |
 | BypassList | System::ArrayPtr\<String\> | Die Liste der Adressen, die den Proxy-Server nicht verwenden. |
 
@@ -203,7 +203,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 ## WebProxy::WebProxy(System::SharedPtr\<Uri\>, bool, System::ArrayPtr\<String\>, System::SharedPtr\<ICredentials\>) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLocal, System::ArrayPtr<String> BypassList, System::SharedPtr<ICredentials> Credentials)
@@ -212,10 +212,10 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy‑Servers. |
+| Adresse | System::SharedPtr\<Uri\> | Die Adresse des Proxy-Servers. |
 | BypassOnLocal | bool | Ein Wert, der angibt, ob der Proxy-Server für lokale Adressen verwendet werden muss. |
 | BypassList | System::ArrayPtr\<String\> | Die Liste der Adressen, die den Proxy-Server nicht verwenden. |
-| Credentials | System::SharedPtr\<ICredentials\> | Die Anmeldeinformationen, die zur Authentifizierung an den Proxy-Server gesendet werden. |
+| Anmeldeinformationen | System::SharedPtr\<ICredentials\> | Die Anmeldeinformationen, die zur Authentifizierung an den Proxy-Server gesendet werden. |
 
 ## Siehe auch
 

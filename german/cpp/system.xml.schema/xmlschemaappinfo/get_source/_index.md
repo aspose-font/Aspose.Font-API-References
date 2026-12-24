@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAppInfo::get_Source Methode"
+title: "System::Xml::Schema::XmlSchemaAppInfo::get_Source-Methode"
 linktitle: "get_Source"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAppInfo::get_Source Methode. Gibt die Quelle der Anwendungsinformationen in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAppInfo::get_Source-Methode. Gibt die Quelle der Anwendungsinformationen in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaappinfo/get_source/
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAppInfo::get_Source()
 
 ### ReturnValue
 
-Ein Uniform Resource Identifier (URI)-Verweis. Der Standardwert ist [String::Empty](../../../system/string/empty/). Optional.
+Ein Uniform Resource Identifier (URI)-Verweis. Der Standard ist [String::Empty](../../../system/string/empty/). Optional.
 
 ## Siehe auch
 

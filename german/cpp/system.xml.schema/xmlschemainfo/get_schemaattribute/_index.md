@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute Methode"
 linktitle: "get_SchemaAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute Methode. Gibt das kompilierte XmlSchemaAttribute-Objekt zurück, das diesem validierten XML-Knoten in C++ entspricht."
+description: "System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute Methode. Gibt das kompilierte XmlSchemaAttribute-Objekt zurück, das zu diesem validierten XML-Knoten in C++ gehört."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemainfo/get_schemaattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainfo/get_schemaattribute/
 ## XmlSchemaInfo::get_SchemaAttribute method
 
 
-Gibt das kompilierte [XmlSchemaAttribute](../../xmlschemaattribute/) Objekt zurück, das diesem validierten XML-Knoten entspricht.
+Gibt das kompilierte [XmlSchemaAttribute](../../xmlschemaattribute/) Objekt zurück, das zu diesem validierten XML-Knoten gehört.
 
 ```cpp
 SharedPtr<XmlSchemaAttribute> System::Xml::Schema::XmlSchemaInfo::get_SchemaAttribute() override

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1metricfont/get_fontstyle/
 ## Type1MetricFont::get_FontStyle method
 
 
-Ruft [Font](../../../aspose.font/font/) Stil ab. Dies ist ein Wert, der in einem verallgemeinerten Typ berechnet und dargestellt wird.
+Ruft den [Font](../../../aspose.font/font/) Stil ab. Dies ist ein in einem verallgemeinerten Typ berechneter und dargestellter Wert.
 
 ```cpp
 Aspose::Font::FontStyle Aspose::Font::Type1::Type1MetricFont::get_FontStyle() override

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::HttpUtilities Klasse"
+title: "Klasse System::Net::Http::HttpUtilities"
 linktitle: "HttpUtilities"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Http::HttpUtilities Klasse. Enthält die Hilfsmethoden in C++."

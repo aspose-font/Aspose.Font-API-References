@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper Konstruktor"
 linktitle: "BasicSystemIStreamWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper Konstruktor. Move‑Konstruktor in C++."
+description: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper Konstruktor. Move-Konstruktor in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.io/basicsystemistreamwrapper/basicsystemistreamwrapper/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/basicsystemistreamwrapper/basicsystemistreamwrapper/
 ## BasicSystemIStreamWrapper::BasicSystemIStreamWrapper(BasicSystemIStreamWrapper\&&) constructor
 
 
-Move-Konstruktor.
+Move‑Konstruktor.
 
 ```cpp
 System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(BasicSystemIStreamWrapper &&right) noexcept
@@ -23,7 +23,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(B
 
 ## Siehe auch
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -39,13 +38,12 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(c
 ## Siehe auch
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::BasicSystemIStreamWrapper(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) constructor
 
 
-Erzeugt eine neue Instanz von [BasicSystemIStreamWrapper](../).
+Erstellt eine neue Instanz von [BasicSystemIStreamWrapper](../).
 
 ```cpp
 System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(SharedPtr<Stream> str, SystemIOStreamWrappingMode mode=SystemIOStreamWrappingMode::Binary)
@@ -55,7 +53,7 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(S
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | SharedPtr\<Stream\> | Der Zeiger auf den Stream |
-| mode | SystemIOStreamWrappingMode | Wrap‑Modus |
+| Modus | SystemIOStreamWrappingMode | Wrapper-Modus |
 
 ## Siehe auch
 

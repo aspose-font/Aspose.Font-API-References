@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName Methode"
 linktitle: "get_RefName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName method. Gibt den Namen des referenzierten attributeGroup-Elements in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::get_RefName Methode. Gibt den Namen des referenzierten attributeGroup-Elements in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaattributegroupref/get_refname/

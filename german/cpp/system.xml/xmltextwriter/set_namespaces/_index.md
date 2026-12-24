@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextwriter/set_namespaces/
 ## XmlTextWriter::set_Namespaces method
 
 
-Legt einen Wert fest, der angibt, ob Namespace-Unterstützung verwendet werden soll.
+Legt einen Wert fest, der angibt, ob Namespace‑Unterstützung aktiviert werden soll.
 
 ```cpp
 void System::Xml::XmlTextWriter::set_Namespaces(bool value)

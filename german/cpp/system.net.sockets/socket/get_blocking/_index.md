@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_Blocking method"
+title: "System::Net::Sockets::Socket::get_Blocking Methode"
 linktitle: "get_Blocking"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_Blocking method. Liefert einen Wert, der angibt, ob der Socket im Blockierungsmodus ist, in C++."
+description: "System::Net::Sockets::Socket::get_Blocking Methode. Gibt einen Wert zurück, der anzeigt, ob der Socket im Blockierungsmodus ist, in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.net.sockets/socket/get_blocking/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_Blocking()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob der Socket im Blockierungsmodus ist.
+Ein Wert, der anzeigt, ob der Socket im Blockierungsmodus ist.
 
 ## Siehe auch
 

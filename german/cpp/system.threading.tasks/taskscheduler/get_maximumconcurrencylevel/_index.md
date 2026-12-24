@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel Methode"
 linktitle: "get_MaximumConcurrencyLevel"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel Methode. Gibt das maximale Parallelitätsniveau an, das dieser TaskScheduler in C++ unterstützen kann."
+description: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel-Methode. Gibt das maximale Parallelitätsniveau an, das dieser TaskScheduler in C++ unterstützen kann."
 type: docs
 weight: 500
 url: /de/cpp/system.threading.tasks/taskscheduler/get_maximumconcurrencylevel/
@@ -19,7 +19,7 @@ virtual int32_t System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyL
 
 ### ReturnValue
 
-Ein Integer, der das maximale Parallelitätsniveau darstellt.
+Ein ganzzahliger Wert, der das maximale Parallelitätsniveau darstellt.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl method"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl Methode"
 linktitle: "get_CacheControl"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl method. Ruft einen Wert des ''Cache-Control''-Headers in C++ ab."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl Methode. Ruft einen Wert des ''Cache-Control''-Headers in C++ ab."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_cachecontrol/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpresponseheaders/get_cachecontrol/
 ## HttpResponseHeaders::get_CacheControl method
 
 
-Liest einen Wert des 'Cache-Control'-Headers.
+Liest den Wert des 'Cache-Control' Headers.
 
 ```cpp
 System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::HttpResponseHeaders::get_CacheControl()

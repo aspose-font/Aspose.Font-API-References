@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDOStreamWrapper::operator= Methode"
 linktitle: "operator="
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSTDOStreamWrapper::operator= Methode. Kopierzuweisungsoperator. Gelöscht in C++."
+description: "System::IO::BasicSTDOStreamWrapper::operator= Methode. Kopierzuweisungsoperator. In C++ gelöscht."
 type: docs
 weight: 300
 url: /de/cpp/system.io/basicstdostreamwrapper/operator=/
@@ -18,7 +18,6 @@ BasicSTDOStreamWrapper & System::IO::BasicSTDOStreamWrapper<T, typename>::operat
 
 ## Siehe auch
 
-* Class [BasicSTDOStreamWrapper](../)
 * Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

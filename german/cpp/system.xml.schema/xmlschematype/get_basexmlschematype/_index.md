@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/get_basexmlschematype/
 ## XmlSchemaType::get_BaseXmlSchemaType method
 
 
-Gibt den nach der Kompilierung ermittelten Wert für den Basistyp dieses Schematyps zurück.
+Gibt den nach der Kompilierung erzeugten Wert für den Basistyp dieses Schematyps zurück.
 
 ```cpp
 SharedPtr<XmlSchemaType> System::Xml::Schema::XmlSchemaType::get_BaseXmlSchemaType()
@@ -24,7 +24,6 @@ Ein [XmlSchemaType](../) Objekt, das den Basistyp dieses Schematyps darstellt.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

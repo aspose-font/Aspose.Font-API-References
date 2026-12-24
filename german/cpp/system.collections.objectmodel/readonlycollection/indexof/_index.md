@@ -19,11 +19,11 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(con
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-Index des ersten Auftretens des angegebenen Elements oder negativer Wert, falls nicht gefunden.
+[Index](../../../system/index/) of the first occurrence of specified item or negative value if not found.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Xor Methode"
+title: "System::Drawing::Region::Xor-Methode"
 linktitle: "Xor"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Region::Xor-Methode. Ersetzt die Region, die vom aktuellen Objekt repräsentiert wird, durch die Teile dieser Region und der durch das angegebene Rechteck definierten Region, die nicht überschneiden, in C++."
+description: "System::Drawing::Region::Xor-Methode. Ersetzt die durch das aktuelle Objekt dargestellte Region durch die Teile dieser Region und der durch das angegebene Rechteck definierten Region, die sich in C++ nicht überschneiden."
 type: docs
 weight: 2000
 url: /de/cpp/system.drawing/region/xor/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/region/xor/
 ## Region::Xor(const Rectangle\&) method
 
 
-Ersetzt die von dem aktuellen Objekt dargestellte Region durch die Teile dieser Region und der durch das angegebene Rechteck definierten Region, die nicht miteinander schneiden.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch die Teile dieser Region und der durch das angegebene Rechteck definierten Region, die nicht überschneiden.
 
 ```cpp
 void System::Drawing::Region::Xor(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das eine Region definiert, die mit der vom aktuellen Objekt repräsentierten Region xor-verknüpft wird |
+| rect | const Rectangle\& | Ein Rechteck, das eine Region definiert, die mit der durch das aktuelle Objekt dargestellten Region xor-verknüpft werden soll. |
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 ## Region::Xor(const RectangleF\&) method
 
 
-Ersetzt die von dem aktuellen Objekt dargestellte Region durch die Teile dieser Region und der durch das angegebene Rechteck definierten Region, die nicht miteinander schneiden.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch die Teile dieser Region und der durch das angegebene Rechteck definierten Region, die nicht überschneiden.
 
 ```cpp
 void System::Drawing::Region::Xor(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const RectangleF\& | Ein Rechteck, das eine Region definiert, die mit der vom aktuellen Objekt repräsentierten Region xor-verknüpft wird |
+| rect | const RectangleF\& | Ein Rechteck, das eine Region definiert, die mit der durch das aktuelle Objekt dargestellten Region xor-verknüpft werden soll. |
 
 ## Siehe auch
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 ## Region::Xor(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Ersetzt die von dem aktuellen Objekt dargestellte Region durch die Teile dieser Region und der durch den angegebenen Pfad definierten Region, die nicht miteinander schneiden.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch die Teile dieser Region und des angegebenen Pfads, die nicht überschneiden.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine Region definiert, die mit der vom aktuellen Objekt repräsentierten Region xor-verknüpft wird. |
+| Pfad | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Ein Pfad, der eine Region definiert, die mit der durch das aktuelle Objekt dargestellten Region xor-verknüpft werden soll. |
 
 ## Siehe auch
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 ## Region::Xor(const SharedPtr\<Region\>\&) method
 
 
-Ersetzt die von dem aktuellen Objekt dargestellte Region durch die Teile dieser Region und der angegebenen Region, die nicht miteinander schneiden.
+Ersetzt die durch das aktuelle Objekt dargestellte Region durch die Teile dieser Region und der angegebenen Region, die nicht überschneiden.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Region | const SharedPtr\<Region\>\& | Eine Region, die mit der vom aktuellen Objekt repräsentierten Region xor-verknüpft wird. |
+| Region | const SharedPtr\<Region\>\& | Eine Region, die mit der durch das aktuelle Objekt dargestellten Region xor-verknüpft werden soll. |
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

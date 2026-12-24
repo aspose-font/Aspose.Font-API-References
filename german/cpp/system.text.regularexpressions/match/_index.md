@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match Klasse"
+title: "System::Text::RegularExpressions::Match class"
 linktitle: "Match"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Match Klasse. Einzelner Treffer eines regulären Ausdrucks in einem String. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
+description: "System::Text::RegularExpressions::Match class. Einzelnes Match eines regulären Ausdrucks über einen String. Objekte dieser Klasse sollten nur mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 600
 url: /de/cpp/system.text.regularexpressions/match/
@@ -20,13 +20,13 @@ class Match : public System::Text::RegularExpressions::Group
 
 | Methode | Beschreibung |
 | --- | --- |
-| [AddCapture](./addcapture/)(const CapturePtr\&) | Fügt eine Erfassung zum Treffer hinzu. |
-| [AddGroup](./addgroup/)(const GroupPtr\&) | Fügt eine Gruppe zum Treffer hinzu. |
-| static [get_Empty](./get_empty/)() | Zugriff auf leeren Treffer. |
-| [get_Groups](./get_groups/)() | Ruft die Gruppenliste ab. |
+| [AddCapture](./addcapture/)(const CapturePtr\&) | Fügt ein Capture zum Match hinzu. |
+| [AddGroup](./addgroup/)(const GroupPtr\&) | Fügt eine Gruppe zum Match hinzu. |
+| static [get_Empty](./get_empty/)() | Leerer Übereinstimmungszugriff. |
+| [get_Groups](./get_groups/)() | Erhält Gruppenliste. |
 | [Match](./match/)(const UStringPtr\&, int, int) | Konstruktor. |
 | [NextMatch](./nextmatch/)() | Iteration über Treffer. |
-| virtual [Result](./result/)(const String\&) | Formatiert einen String, indem Submatch-Referenzen durch ihre Werte ersetzt werden. |
+| virtual [Result](./result/)(const String\&) | Formatiert Zeichenkette, indem Submatch-Referenzen durch ihre Werte ersetzt werden. |
 | [SetMappedIndexes](./setmappedindexes/)(const std::vector\<int\>\&) |  |
 ## Siehe auch
 

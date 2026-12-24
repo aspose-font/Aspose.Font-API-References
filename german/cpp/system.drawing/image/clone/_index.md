@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Image::Clone Methode"
+title: "System::Drawing::Image::Clone-Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Image::Clone-Methode. Erstellt eine Kopie des aktuellen Objekts in C++."

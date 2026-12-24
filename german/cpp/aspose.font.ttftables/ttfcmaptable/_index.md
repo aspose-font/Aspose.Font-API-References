@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable class"
 linktitle: "TtfCMapTable"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable Klasse. Stellt die \"cmap\"-Tabelle der TTF‑Schriftdatei in C++ dar."
+description: "Aspose::Font::TtfTables::TtfCMapTable Klasse. Stellt die \"cmap\"-Tabelle der TTF-Schriftdatei in C++ dar."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.ttftables/ttfcmaptable/
@@ -23,10 +23,10 @@ class TtfCMapTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Methode | Beschreibung |
 | --- | --- |
-| [FindUnicodeTable](./findunicodetable/)() | Durchsucht und gibt die Unicode‑CMap zurück. Wenn es eine UCS‑4‑CMap gibt, wird diese zuerst zurückgegeben; andernfalls wird irgendeine gefundene Unicode‑CMap zurückgegeben. |
-| static [get_Tag](./get_tag/)() | Liefert das Tabellentag. |
-| [GetAllSubtables](./getallsubtables/)() | Gibt alle Untertabellen der CMap‑Tabelle zurück. |
-| [GetPlatformTables](./getplatformtables/)(uint16_t, uint16_t) | Gibt CMap‑Untertabellen für planformId und platformSpecificId zurück. |
+| [FindUnicodeTable](./findunicodetable/)() | Durchsucht und gibt die Unicode-CMap zurück. Wenn es eine UCS-4-CMap gibt, wird diese zuerst zurückgegeben; andernfalls wird irgendeine gefundene Unicode-CMap zurückgegeben. |
+| static [get_Tag](./get_tag/)() | Ermittelt das Tabellentag. |
+| [GetAllSubtables](./getallsubtables/)() | Gibt alle Untertabellen der CMap-Tabelle zurück. |
+| [GetPlatformTables](./getplatformtables/)(uint16_t, uint16_t) | Gibt CMap-Untertabellen für planformId und platformSpecificId zurück. |
 ## Siehe auch
 
 * Class [TtfTableBase](../ttftablebase/)

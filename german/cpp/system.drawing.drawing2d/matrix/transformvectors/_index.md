@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformVectors-Methode"
+title: "System::Drawing::Drawing2D::Matrix::TransformVectors Methode"
 linktitle: "TransformVectors"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformVectors-Methode. Wendet nur die Skalierungs- und Rotationskomponenten der vom aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte in C++ an."
+description: "System::Drawing::Drawing2D::Matrix::TransformVectors Methode. Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte in C++ an."
 type: docs
 weight: 1900
 url: /de/cpp/system.drawing.drawing2d/matrix/transformvectors/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/matrix/transformvectors/
 ## Matrix::TransformVectors(const ArrayPtr\<Point\>\&) method
 
 
-Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
+Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<Point> &pts)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<Point> 
 ## Matrix::TransformVectors(const ArrayPtr\<PointF\>\&) method
 
 
-Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
+Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<PointF> &pts)
@@ -52,7 +52,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const ArrayPtr<PointF>
 ## Matrix::TransformVectors(const System::Details::ArrayView\<Point\>\&) method
 
 
-Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
+Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details::ArrayView<Point> &pts)
@@ -72,7 +72,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details:
 ## Matrix::TransformVectors(const System::Details::ArrayView\<PointF\>\&) method
 
 
-Wendet nur die Skalierungs‑ und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
+Wendet nur die Skalierungs- und Rotationskomponenten der von dem aktuellen Objekt dargestellten Matrix auf die angegebenen Punkte an.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details::ArrayView<PointF> &pts)

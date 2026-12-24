@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::CancellationToken Klasse"
+title: "System::Threading::CancellationToken class"
 linktitle: "CancellationToken"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::CancellationToken Klasse. Gibt eine Benachrichtigung weiter, dass Vorgänge abgebrochen werden sollen. Diese Klasse bietet einen Mechanismus für kooperative Abbrüche zwischen Threads, wobei ein Thread andere darüber informieren kann, dass ein Vorgang in C++ abgebrochen werden soll."
+description: "System::Threading::CancellationToken class. Gibt eine Benachrichtigung weiter, dass Vorgänge abgebrochen werden sollen. Diese Klasse bietet einen Mechanismus für kooperative Abbrüche zwischen Threads, wobei ein Thread andere darüber informieren kann, dass ein Vorgang in C++ abgebrochen werden soll."
 type: docs
-weight: 200
+weight: 300
 url: /de/cpp/system.threading/cancellationtoken/
 ---
 ## CancellationToken class
 
 
-Verbreitet die Benachrichtigung, dass Vorgänge abgebrochen werden sollen. Diese Klasse bietet einen Mechanismus für kooperative Abbrüche zwischen Threads, sodass ein Thread andere Threads darüber informieren kann, dass ein Vorgang abgebrochen werden soll.
+Verbreitet die Benachrichtigung, dass Vorgänge abgebrochen werden sollen. Diese Klasse bietet einen Mechanismus für kooperative Abbrüche zwischen Threads, der es einem Thread ermöglicht, andere darüber zu informieren, dass ein Vorgang abgebrochen werden soll.
 
 ```cpp
 class CancellationToken : public System::Details::BoxableObjectBase

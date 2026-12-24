@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::IsInstanceOfType-Methode"
+title: "System::TypeInfo::IsInstanceOfType Methode"
 linktitle: "IsInstanceOfType"
 second_title: "Aspose.Font für C++"
-description: "System::TypeInfo::IsInstanceOfType-Methode. Bestimmt, ob das angegebene Objekt eine Instanz des aktuellen Typs in C++ ist."
+description: "System::TypeInfo::IsInstanceOfType Methode. Bestimmt, ob das angegebene Objekt eine Instanz des aktuellen Typs in C++ ist."
 type: docs
-weight: 4500
+weight: 4800
 url: /de/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method
@@ -19,7 +19,7 @@ bool System::TypeInfo::IsInstanceOfType(const SharedPtr<Object> &obj) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Das Objekt, das mit dem aktuellen Typ verglichen werden soll |
+| obj | const SharedPtr\<Object\>\& | Das Objekt, das mit dem aktuellen Typ verglichen wird |
 
 ### ReturnValue
 

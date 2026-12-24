@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness Methode"
 linktitle: "set_UnderlineThickness"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness Methode. Liest/Setzt UnderlineThickness in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness Methode. Liest/Schreibt UnderlineThickness in C++."
 type: docs
 weight: 4800
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_underlinethickness/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_underlinethick
 ## TopDictDataProvider::set_UnderlineThickness method
 
 
-Liest/Setzt UnderlineThickness.
+Liest/Schreibt UnderlineThickness.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness(int32_t value)

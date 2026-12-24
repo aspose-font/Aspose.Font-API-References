@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_Version Methode"
 linktitle: "get_Version"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_Version Methode. Gibt die Versionsnummer der vertikalen Header-Tabelle in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_Version Methode. Gibt Versionsnummer der vertikalen Header‑Tabelle in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/aspose.font.ttftables/ttfvheatable/get_version/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfvheatable/get_version/
 ## TtfVheaTable::get_Version method
 
 
-Ruft die Versionsnummer der vertikalen Header‑Tabelle ab.
+Gibt Versionsnummer der vertikalen Header‑Tabelle zurück.
 
 ```cpp
 System::SharedPtr<TtfCommon::Version16Dot16> Aspose::Font::TtfTables::TtfVheaTable::get_Version()

@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Drawing2D::Matrix::Shear Methode"
-linktitle: "Scheren"
+linktitle: "Shear"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::Matrix::Shear Methode. Wendet den angegebenen Schervektor auf die von dem aktuellen Objekt dargestellte Matrix in C++ an."
+description: "System::Drawing::Drawing2D::Matrix::Shear Methode. Wendet den angegebenen Schervektor auf die durch das aktuelle Objekt dargestellte Matrix in C++ an."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing.drawing2d/matrix/shear/

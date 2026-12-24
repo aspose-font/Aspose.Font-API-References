@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings method"
+title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings Methode"
 linktitle: "get_CompilationSettings"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings-Methode. Gibt die XmlSchemaCompilationSettings für das XmlSchemaSet in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings Methode. Gibt die XmlSchemaCompilationSettings für das XmlSchemaSet in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlschemaset/get_compilationsettings/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaCompilationSettings> System::Xml::Schema::XmlSchemaSet::get_C
 
 ### ReturnValue
 
-Die [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) für das [XmlSchemaSet](../). Standardmäßig ist eine [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/)-Instanz, bei der der Wert [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) auf **true** gesetzt ist.
+Die [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) für das [XmlSchemaSet](../). Standardmäßig ist eine [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) Instanz, bei der der Wert von [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) auf **true** gesetzt ist.
 
 ## Siehe auch
 

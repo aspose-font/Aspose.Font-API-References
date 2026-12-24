@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionClose method"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionClose Methode"
 linktitle: "get_ConnectionClose"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionClose method. Ruft einen Wert ab, der angibt, ob der ''Connection''-Headerwert ''Close'' enthält, in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionClose Methode. Ruft einen Wert ab, der angibt, ob der ''Connection''-Headerwert ''Close'' enthält, in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http.headers/httpresponseheaders/get_connectionclose/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpresponseheaders/get_connectionclose/
 ## HttpResponseHeaders::get_ConnectionClose method
 
 
-Liest einen Wert, der angibt, ob der 'Connection'-Headerwert 'Close' enthält.
+Liest einen Wert, der angibt, ob der 'Connection' Header den Wert 'Close' enthält.
 
 ```cpp
 Nullable<bool> System::Net::Http::Headers::HttpResponseHeaders::get_ConnectionClose()

@@ -2,7 +2,7 @@
 title: "System::ComponentModel::DoWorkEventArgs::set_Result Methode"
 linktitle: "set_Result"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::DoWorkEventArgs::set_Result Methode. Setzt die Result-Eigenschaft; nicht implementiert in C++."
+description: "System::ComponentModel::DoWorkEventArgs::set_Result Methode. Setzt die Result-Eigenschaft; nicht in C++ implementiert."
 type: docs
 weight: 400
 url: /de/cpp/system.componentmodel/doworkeventargs/set_result/

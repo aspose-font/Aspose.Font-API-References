@@ -23,7 +23,7 @@ RectangleF System::Drawing::Image::GetBounds(GraphicsUnit &page_unit)
 
 ### ReturnValue
 
-Eine Instanz der [RectangleF](../../rectanglef/) Klasse, die die Bildgrenze in den angegebenen Maßeinheiten darstellt
+Eine Instanz der [RectangleF](../../rectanglef/)-Klasse, die die Bildgrenze in den angegebenen Maßeinheiten darstellt.
 
 ## Siehe auch
 

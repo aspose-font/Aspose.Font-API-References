@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::Create-Methode"
+title: "System::IO::File::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::IO::File::Create-Methode. Erstellt eine neue Datei (oder überschreibt eine vorhandene) und öffnet sie für Lese- und Schreibzugriff unter Verwendung der angegebenen Puffergröße und Optionen in C++."
+description: "System::IO::File::Create Methode. Erstellt eine neue Datei (oder überschreibt eine bestehende) und öffnet sie für Lese- und Schreibzugriff unter Verwendung der angegebenen Puffergröße und Optionen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/file/create/
@@ -20,12 +20,12 @@ static FileStreamPtr System::IO::File::Create(const String &path, int32_t buffer
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Pfad | const String\& | Der Pfad der zu erstellenden oder zu überschreibenden Datei |
-| bufferSize | int32_t | Die Anzahl der beim Lesen aus und Schreiben in die Datei gepufferten Bytes |
-| Optionen | FileOptions | Gibt an, wie die Datei erstellt oder überschrieben werden soll |
+| bufferSize | int32_t | Die Anzahl der Bytes, die beim Lesen aus und Schreiben in die Datei gepuffert werden |
+| options | FileOptions | Gibt an, wie die Datei erstellt oder überschrieben werden soll |
 
 ### ReturnValue
 
-Ein Shared-Pointer auf das [FileStream](../../filestream/)-Objekt, das mit der angegebenen Datei verknüpft ist
+Ein Shared Pointer auf das [FileStream](../../filestream/) Objekt, das mit der angegebenen Datei verknüpft ist
 
 ## Siehe auch
 

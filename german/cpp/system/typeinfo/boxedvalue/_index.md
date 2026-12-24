@@ -1,10 +1,10 @@
 ---
-title: "Struktur System::TypeInfo::BoxedValue"
+title: "System::TypeInfo::BoxedValue-Struktur"
 linktitle: "BoxedValue"
 second_title: "Aspose.Font für C++"
-description: "Struktur System::TypeInfo::BoxedValue. TypeInfo-Struktur für die Klasse BoxedValue in C++."
+description: "System::TypeInfo::BoxedValue-Struktur. TypeInfo-Struktur für die BoxedValue-Klasse in C++."
 type: docs
-weight: 5700
+weight: 6100
 url: /de/cpp/system/typeinfo/boxedvalue/
 ---
 ## BoxedValue struct
@@ -20,7 +20,12 @@ template<class T>class BoxedValue : public System::TypeInfoPtr
 
 | Methode | Beschreibung |
 | --- | --- |
-| [BoxedValue](./boxedvalue/)() | Füllt den entsprechenden Typnamen. |
+| [BoxedValue](./boxedvalue/)() | Füllt den entsprechenden Typnamen aus. |
+## Felder
+
+| Feld | Beschreibung |
+| --- | --- |
+| [ptr](../../typeinfoptr/ptr/) | Einzigartiger Zeiger auf das [TypeInfo](../)-Objekt. |
 ## Siehe auch
 
 * Class [TypeInfo](../)

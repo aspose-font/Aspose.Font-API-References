@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolVersion method"
 linktitle: "get_ProtocolVersion"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolVersion Methode. Gibt die Protokollversion aus dem ''Via''-Headerwert in C++ zurück."
+description: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolVersion method. Gibt die Protokollversion aus dem ''Via''-Headerwert in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.net.http.headers/viaheadervalue/get_protocolversion/

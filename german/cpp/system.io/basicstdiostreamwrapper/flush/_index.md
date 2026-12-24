@@ -1,8 +1,8 @@
 ---
-title: "Methode System::IO::BasicSTDIOStreamWrapper::Flush"
+title: "System::IO::BasicSTDIOStreamWrapper::Flush Methode"
 linktitle: "Flush"
 second_title: "Aspose.Font für C++"
-description: "Methode System::IO::BasicSTDIOStreamWrapper::Flush. Löscht die Puffer dieses Streams und schreibt alle gepufferten Daten in den zugrunde liegenden Speicher in C++."
+description: "System::IO::BasicSTDIOStreamWrapper::Flush Methode. Löscht die Puffer dieses Streams und schreibt alle gepufferten Daten in den zugrunde liegenden Speicher in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.io/basicstdiostreamwrapper/flush/

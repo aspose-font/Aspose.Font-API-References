@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/maxsupportedversionstring/
 ## MaxSupportedVersionString field
 
 
-Die Zeichenkettenrepräsentation der maximal unterstützten Version.
+Die String-Darstellung der maximal unterstützten Version.
 
 ```cpp
 static const String System::Net::Cookie::MaxSupportedVersionString

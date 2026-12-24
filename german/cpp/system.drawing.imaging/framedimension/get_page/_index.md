@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/framedimension/get_page/
 ## FrameDimension::get_Page method
 
 
-Gibt die Seitendimension zurück.
+Gibt die Seitenabmessung zurück.
 
 ```cpp
 static FrameDimensionPtr System::Drawing::Imaging::FrameDimension::get_Page()

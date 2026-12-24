@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator-Methode"
+title: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator Methode"
 linktitle: "get_CurrencyGroupSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator-Methode. Gibt den Währungsgruppentrennzeichen in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator Methode. Ermittelt das Währungsgruppentrennzeichen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.globalization/numberformatinfo/get_currencygroupseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_currencygroupseparator/
 ## NumberFormatInfo::get_CurrencyGroupSeparator method
 
 
-Gibt das Tausendertrennzeichen der Währung zurück.
+Liefert das Tausendertrennzeichen der Währung.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_CurrencyGroupSeparator() const

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDatatype::get_Variety Methode"
 linktitle: "get_Variety"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaDatatype::get_Variety Methode. Gibt den XmlSchemaDatatypeVariety‑Wert für den einfachen Typ in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaDatatype::get_Variety Methode. Gibt den XmlSchemaDatatypeVariety-Wert für den einfachen Typ in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.xml.schema/xmlschemadatatype/get_variety/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkKhaki Methode"
 linktitle: "get_DarkKhaki"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DarkKhaki Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFBDB76B in C++ ist."
+description: "System::Drawing::Brushes::get_DarkKhaki Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFBDB76B in C++ ist."
 type: docs
 weight: 2700
 url: /de/cpp/system.drawing/brushes/get_darkkhaki/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_darkkhaki/
 ## Brushes::get_DarkKhaki method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FFBDB76B ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFBDB76B ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_DarkKhaki()

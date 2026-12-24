@@ -2,9 +2,9 @@
 title: "Aspose::Font::WoffExceptions Namensraum"
 linktitle: "Aspose::Font::WoffExceptions"
 second_title: "Aspose.Font für C++"
-description: "Wie man den Aspose::Font::WoffExceptions Namensraum in C++ verwendet."
+description: "So verwenden Sie den Aspose::Font::WoffExceptions Namensraum in C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /de/cpp/aspose.font.woffexceptions/
 ---
 
@@ -12,6 +12,6 @@ url: /de/cpp/aspose.font.woffexceptions/
 
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [WoffFormatException](./woffformatexception/) |  |

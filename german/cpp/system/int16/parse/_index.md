@@ -1,8 +1,8 @@
 ---
-title: "System::Int16::Parse Methode"
+title: "System::Int16::Parse method"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Int16::Parse Methode. Wandelt die angegebene Zeichenkette, die die String-Darstellung einer Zahl enthält, in das entsprechende 16‑Bit vorzeichenbehaftete Integer in C++ um."
+description: "System::Int16::Parse method. Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 16-bit Vorzeichen-Integer in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/int16/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system/int16/parse/
 ## Int16::Parse(const String\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 16‑Bit‑vorzeichenbehaftete Integer.
+Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende 16‑Bit‑vorzeichenbehaftete Integer.
 
 ```cpp
 static int16_t System::Int16::Parse(const String &value)
@@ -19,11 +19,11 @@ static int16_t System::Int16::Parse(const String &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
 
 ### ReturnValue
 
-Das 16‑Bit vorzeichenbehaftete Integer, das der durch die angegebene Zeichenkette dargestellten Zahl entspricht.
+Das 16-bit Vorzeichen-Integer, das der durch die angegebene Zeichenkette dargestellten Zahl entspricht.
 
 ## Siehe auch
 
@@ -68,7 +68,7 @@ static int16_t System::Int16::Parse(const String &value, const SharedPtr<Globali
 ## Int16::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 16‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen.
+Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende 16‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen.
 
 ```cpp
 static int16_t System::Int16::Parse(const String &value, const SharedPtr<IFormatProvider> &provider)
@@ -77,12 +77,12 @@ static int16_t System::Int16::Parse(const String &value, const SharedPtr<IFormat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
 
 ### ReturnValue
 
-Das 16‑Bit vorzeichenbehaftete Integer, das der durch die angegebene Zeichenkette dargestellten Zahl entspricht.
+Das 16-bit Vorzeichen-Integer, das der durch die angegebene Zeichenkette dargestellten Zahl entspricht.
 
 ## Siehe auch
 
@@ -131,7 +131,7 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 ## Int16::Parse(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Konvertiert die angegebene Zeichenkette, die die Zeichenkettenrepräsentation einer Zahl enthält, in das entsprechende 16‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
+Konvertiert die angegebene Zeichenkette, die die String‑Darstellung einer Zahl enthält, in das entsprechende 16‑Bit‑vorzeichenbehaftete Integer unter Verwendung der bereitgestellten Formatierungsinformationen und des Zahlenstils.
 
 ```cpp
 static int16_t System::Int16::Parse(const String &value, Globalization::NumberStyles styles, const SharedPtr<IFormatProvider> &provider)
@@ -140,13 +140,13 @@ static int16_t System::Int16::Parse(const String &value, Globalization::NumberSt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Die Zeichenkette zum Konvertieren. |
-| Stile | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettenrepräsentation einer Zahl festlegt. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
+| Wert | const String\& | Die zu konvertierende Zeichenkette. |
+| styles | Globalization::NumberStyles | Eine bitweise Kombination von Werten des NumberStyles‑Enums, die den zulässigen Stil der Zeichenkettendarstellung einer Zahl angibt. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Ein Zeiger auf ein Objekt, das die Zeichenkettenformatinformationen enthält. |
 
 ### ReturnValue
 
-Das 16‑Bit vorzeichenbehaftete Integer, das der durch die angegebene Zeichenkette dargestellten Zahl entspricht.
+Das 16-bit Vorzeichen-Integer, das der durch die angegebene Zeichenkette dargestellten Zahl entspricht.
 
 ## Siehe auch
 

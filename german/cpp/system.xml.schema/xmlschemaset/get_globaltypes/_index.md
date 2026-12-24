@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes-Methode"
+title: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes method"
 linktitle: "get_GlobalTypes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes-Methode. Gibt alle globalen einfachen und komplexen Typen in allen XML Schema Definition Language (XSD)-Schemata im XmlSchemaSet in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes method. Gibt alle globalen einfachen und komplexen Typen in allen XML Schema-Definitionssprache (XSD)-Schemata im XmlSchemaSet in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.schema/xmlschemaset/get_globaltypes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaset/get_globaltypes/
 ## XmlSchemaSet::get_GlobalTypes method
 
 
-Gibt alle globalen einfachen und komplexen Typen in allen XML [Schema](../../) Definition Language (XSD)-Schemata im [XmlSchemaSet](../) zurück.
+Gibt alle globalen einfachen und komplexen Typen in allen XML [Schema](../../)-Definitionssprache (XSD)-Schemata im [XmlSchemaSet](../) zurück.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaSet::get_GlobalTypes()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaSet::get_GlobalTyp
 
 ### ReturnValue
 
-Die Sammlung globaler einfacher und komplexer Typen.
+Die Sammlung der globalen einfachen und komplexen Typen.
 
 ## Siehe auch
 

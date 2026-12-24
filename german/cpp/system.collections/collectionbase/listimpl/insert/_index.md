@@ -2,7 +2,7 @@
 title: "System::Collections::CollectionBase::ListImpl::Insert Methode"
 linktitle: "Einfügen"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::CollectionBase::ListImpl::Insert-Methode. Fügt ein Element in die Sammlung an dem angegebenen Index in C++ ein."
+description: "System::Collections::CollectionBase::ListImpl::Insert Methode. Fügt ein Element in die Sammlung an der angegebenen Position in C++ ein."
 type: docs
 weight: 700
 url: /de/cpp/system.collections/collectionbase/listimpl/insert/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/collectionbase/listimpl/insert/
 ## ListImpl::Insert method
 
 
-Fügt ein Element in die Sammlung am angegebenen Index ein.
+Fügt ein Element an dem angegebenen Index in die Sammlung ein.
 
 ```cpp
 void System::Collections::CollectionBase<T>::ListImpl::Insert(int32_t index, const T &value)

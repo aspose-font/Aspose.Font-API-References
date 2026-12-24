@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_NewLineChars method"
+title: "System::Xml::XmlWriterSettings::set_NewLineChars Methode"
 linktitle: "set_NewLineChars"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWriterSettings::set_NewLineChars method. Legt die Zeichenfolge fest, die für Zeilenumbrüche in C++ verwendet wird."
+description: "System::Xml::XmlWriterSettings::set_NewLineChars Methode. Legt die Zeichenfolge fest, die für Zeilenumbrüche in C++ verwendet wird."
 type: docs
 weight: 2600
 url: /de/cpp/system.xml/xmlwritersettings/set_newlinechars/

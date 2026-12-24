@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper Konstruktor"
 linktitle: "BasicSTDOStreamWrapper"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper Konstruktor. Kopierkonstruktor. Gelöscht in C++."
+description: "System::IO::BasicSTDOStreamWrapper::BasicSTDOStreamWrapper Konstruktor. Kopierkonstruktor. In C++ gelöscht."
 type: docs
 weight: 100
 url: /de/cpp/system.io/basicstdostreamwrapper/basicstdostreamwrapper/
@@ -19,7 +19,6 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(const Ba
 ## Siehe auch
 
 * Class [BasicSTDOStreamWrapper](../)
-* Class [BasicSTDOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDOStreamWrapper::BasicSTDOStreamWrapper(std::basic_ostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
@@ -35,7 +34,7 @@ System::IO::BasicSTDOStreamWrapper<T, typename>::BasicSTDOStreamWrapper(std::bas
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | std::basic_ostream\<char_type, traits_type\>\& | Die Referenz auf den Stream |
-| mode | STDIOStreamWrappingMode | Wrap‑Modus |
+| Modus | STDIOStreamWrappingMode | Wrapper-Modus |
 
 ## Siehe auch
 

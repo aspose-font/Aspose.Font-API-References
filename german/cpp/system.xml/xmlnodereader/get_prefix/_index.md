@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_Prefix-Methode"
+title: "System::Xml::XmlNodeReader::get_Prefix Methode"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::get_Prefix-Methode. Gibt das Namespace-Präfix zurück, das dem aktuellen Knoten in C++ zugeordnet ist."
+description: "System::Xml::XmlNodeReader::get_Prefix Methode. Gibt das Namespace-Präfix zurück, das dem aktuellen Knoten in C++ zugeordnet ist."
 type: docs
 weight: 1800
 url: /de/cpp/system.xml/xmlnodereader/get_prefix/

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_AddressFamily Methode"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_AddressFamily Methode. Gibt die Adressfamilie in C++ zurück."
+description: "System::Net::Sockets::Socket::get_AddressFamily method. Gibt die Adressfamilie in C++ zurück."
 type: docs
 weight: 1700
 url: /de/cpp/system.net.sockets/socket/get_addressfamily/

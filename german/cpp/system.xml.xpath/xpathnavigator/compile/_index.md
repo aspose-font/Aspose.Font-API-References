@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::Compile-Methode"
-linktitle: "Compile"
+linktitle: "Kompilieren"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XPath::XPathNavigator::Compile-Methode. Kompiliert einen String, der einen XPath-Ausdruck darstellt, und gibt ein XPathExpression-Objekt in C++ zurück."
 type: docs

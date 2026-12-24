@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoding::GetChars Methode"
 linktitle: "GetChars"
 second_title: "Aspose.Font für C++"
-description: "System::Text::ICUEncoding::GetChars Methode. Gibt die Zeichen zurück, die durch das Dekodieren eines Byte-Puffers in C++ entstehen."
+description: "System::Text::ICUEncoding::GetChars Methode. Gibt die Zeichen zurück, die beim Dekodieren eines Byte-Puffers in C++ entstehen."
 type: docs
 weight: 500
 url: /de/cpp/system.text/icuencoding/getchars/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/icuencoding/getchars/
 ## ICUEncoding::GetChars(ArrayPtr\<uint8_t\>) method
 
 
-Ermittelt die Zeichen, die durch das Dekodieren eines Byte-Puffers entstehen.
+Gibt die Zeichen zurück, die durch das Dekodieren eines Byte-Puffers entstehen.
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes)
@@ -34,7 +34,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## ICUEncoding::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) method
 
 
-Ermittelt die Zeichen, die durch das Dekodieren eines Byte-Puffers entstehen.
+Gibt die Zeichen zurück, die durch das Dekodieren eines Byte-Puffers entstehen.
 
 ```cpp
 virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_index, int byte_count, ArrayPtr<char_t> chars, int char_index)
@@ -44,10 +44,10 @@ virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_i
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
-| byte_index | int | Versatz des Eingabepuffers. |
+| byte_index | int | Offset des Eingabepuffers. |
 | byte_count | int | Größe des Eingabepuffers. |
-| chars | ArrayPtr\<char_t\> | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| char_index | int | Versatz des Ausgabepuffers. |
+| chars | ArrayPtr\<char_t\> | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| char_index | int | Offset des Ausgabepuffers. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Anzahl der geschriebenen Zeichen.
 ## ICUEncoding::GetChars(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Ermittelt die Zeichen, die durch das Dekodieren eines Byte-Puffers entstehen.
+Gibt die Zeichen zurück, die durch das Dekodieren eines Byte-Puffers entstehen.
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -72,8 +72,8 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
-| Index | int | Versatz des Eingabepuffers. |
-| count | int | Größe des Eingabepuffers. |
+| Index | int | Offset des Eingabepuffers. |
+| Anzahl | int | Größe des Eingabepuffers. |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## ICUEncoding::GetChars(const uint8_t *, int, char_t *, int) method
 
 
-Ermittelt die Zeichen, die durch das Dekodieren eines Byte-Puffers entstehen.
+Gibt die Zeichen zurück, die durch das Dekodieren eines Byte-Puffers entstehen.
 
 ```cpp
 int System::Text::ICUEncoding::GetChars(const uint8_t *bytes, int byte_count, char_t *chars, int char_count) override
@@ -99,8 +99,8 @@ int System::Text::ICUEncoding::GetChars(const uint8_t *bytes, int byte_count, ch
 | --- | --- | --- |
 | bytes | const uint8_t * | [Buffer](../../../system/buffer/) zum Lesen von Bytes. |
 | byte_count | int | Größe des Eingabepuffers. |
-| chars | char_t * | [Buffer](../../../system/buffer/) zum Ablegen von Zeichen. |
-| char_count | int | Größe des Ausgabepuffers. |
+| chars | char_t * | Zum Einfügen von Zeichen in [Buffer](../../../system/buffer/). |
+| char_count | int | Ausgabepuffergröße. |
 
 ### ReturnValue
 

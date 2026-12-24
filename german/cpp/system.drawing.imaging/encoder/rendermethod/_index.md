@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Encoder::RenderMethod-Feld"
+title: "System::Drawing::Imaging::Encoder::RenderMethod Feld"
 linktitle: "RenderMethod"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::Encoder::RenderMethod-Feld. Eine Instanz der Encoder-Klasse, die die Parameterkategorie für die Render-Methode in C++ darstellt."
+description: "System::Drawing::Imaging::Encoder::RenderMethod Feld. Eine Instanz der Encoder-Klasse, die die Rendermethoden-Parameterkategorie in C++ darstellt."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing.imaging/encoder/rendermethod/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoder/rendermethod/
 ## RenderMethod field
 
 
-Eine Instanz der [Encoder](../)-Klasse, die die Parameterkategorie für die Render-Methode darstellt.
+Eine Instanz der [Encoder](../)-Klasse, die die Rendermethoden-Parameterkategorie darstellt.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::RenderMethod

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/exists/
 ## List::Exists method
 
 
-Prüft, ob ein Element, das ein bestimmtes Prädikat erfüllt, in der Liste existiert.
+Prüft, ob ein Element, das einem bestimmten Prädikat entspricht, in der Liste existiert.
 
 ```cpp
 bool System::Collections::Generic::List<T>::Exists(System::Predicate<T> match)
@@ -19,7 +19,7 @@ bool System::Collections::Generic::List<T>::Exists(System::Predicate<T> match)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) zum Überprüfen von Elementen. |
+| match | System::Predicate\<T\> | Um Elemente mit [Predicate](../../../system/predicate/) zu prüfen. |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::Dictionary Klasse"
-linktitle: "Dictionary"
+linktitle: "Wörterbuch"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Dictionary Klasse. Vorwärtsdeklaration der Dictionary‑Klasse in C++."
 type: docs
@@ -28,22 +28,22 @@ template<typename TKey,typename TValue>class Dictionary : public System::Collect
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Dictionary](./dictionary/)() | Erstellt ein leeres Wörterbuch. |
-| [Dictionary](./dictionary/)(const map_t\&) | Kopiert Daten von einer Map. |
+| [Dictionary](./dictionary/)() | Erstellt ein leeres Dictionary. |
+| [Dictionary](./dictionary/)(const map_t\&) | Kopiert Daten aus der Map. |
 | [Dictionary](./dictionary/)(int) | Überladung, die dem Erstellen eines vorab zugewiesenen Wörterbuchs entspricht; führt tatsächlich keine Zuweisung durch. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&) | Kopierkonstruktor. |
 | [Dictionary](./dictionary/)(const SharedPtr\<IDictionary\<TKey, TValue\>\>\&, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Kopierkonstruktor. |
-| [Dictionary](./dictionary/)(const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Erstellt ein leeres Wörterbuch. |
-| [Dictionary](./dictionary/)(int, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Erstellt ein leeres Wörterbuch. |
+| [Dictionary](./dictionary/)(const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Erstellt ein leeres Dictionary. |
+| [Dictionary](./dictionary/)(int, const SharedPtr\<IEqualityComparer\<TKey\>\>\&) | Erstellt ein leeres Dictionary. |
 | [GetEnumerator](./getenumerator/)() override | Erstellt ein Enumerator-Objekt. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
-| [IEnumerablePtr](./ienumerableptr/) | Zeiger auf die aufzählbare Schnittstelle. |
+| [IEnumerablePtr](./ienumerableptr/) | Zeiger auf das aufzählbare Interface. |
 | [IEnumeratorPtr](./ienumeratorptr/) | Zeiger auf den Enumerator. |
 | [KeyCollection](./keycollection/) | RTTI-Informationen. |
-| [KVPair](./kvpair/) | Typ für Schlüssel‑Wert‑Paar. |
+| [KVPair](./kvpair/) | Typ des Schlüssel‑Wert‑Paares. |
 | [map_t](./map_t/) | Zugrundeliegender Datentyp. |
 | [Ptr](./ptr/) | Zeigertyp. |
 | [ValueCollection](./valuecollection/) | Sammlung von Werten zum Extrahieren. |

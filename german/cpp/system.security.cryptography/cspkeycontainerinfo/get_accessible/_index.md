@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/cspkeycontainerinfo/get_accessible/
 ## CspKeyContainerInfo::get_Accessible method
 
 
-Liefert ein Flag, das angibt, ob ein Schlüssel im Container zugänglich ist.
+Liefert ein Flag, das angibt, ob ein Schlüssel in einem Container zugänglich ist.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Accessible() const

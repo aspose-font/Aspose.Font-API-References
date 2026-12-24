@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::KeyInfo::GetEnumerator Methode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Xml::KeyInfo::GetEnumerator Methode. Gibt den Enumerator in C++ zurück."
+description: "System::Security::Cryptography::Xml::KeyInfo::GetEnumerator-Methode. Gibt den Enumerator in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.xml/keyinfo/getenumerator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.xml/keyinfo/getenumerator/
 ## KeyInfo::GetEnumerator method
 
 
-Gibt Enumerator zurück.
+Ruft den Enumerator ab.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<KeyInfoClause>>> System::Security::Cryptography::Xml::KeyInfo::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<KeyInfoClause>>> System::S
 
 ### ReturnValue
 
-Zeiger auf das neu erstellte Enumerator‑Objekt, das verwendet werden kann, um durch das interfaced Objekt zu iterieren.
+Zeiger auf das neu erstellte Enumerator-Objekt, das verwendet werden kann, um durch das interfaced Objekt zu iterieren.
 
 ## Siehe auch
 

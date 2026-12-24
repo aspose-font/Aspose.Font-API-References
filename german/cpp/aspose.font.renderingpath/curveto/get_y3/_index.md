@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/curveto/get_y3/
 ## CurveTo::get_Y3 method
 
 
-Liest Koordinate y3.
+Liefert die Koordinate y3.
 
 ```cpp
 double Aspose::Font::RenderingPath::CurveTo::get_Y3() const

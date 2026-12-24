@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator== Methode"
+title: "System::SmartPtr::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtr::operator== Methode. Prüft, ob der Zeiger auf nullptr zeigt in C++."
+description: "System::SmartPtr::operator== method. Prüft, ob der Zeiger in C++ auf nullptr zeigt."
 type: docs
 weight: 2900
 url: /de/cpp/system/smartptr/operator==/

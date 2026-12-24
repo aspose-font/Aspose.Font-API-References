@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_method/
 ## HttpWebRequest::set_Method method
 
 
-Legt die HTTP-Methode fest.
+Legt die HTTP‑Methode fest.
 
 ```cpp
 void System::Net::HttpWebRequest::set_Method(String value) override

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepointmanager/get_securityprotocol/
 ## ServicePointManager::get_SecurityProtocol method
 
 
-Gibt den Sicherheitprotokolltyp zurück, der von ServicePoint‑Klasseninstanzen verwendet wird, die von der aktuellen Instanz verwaltet werden.
+Ruft den Sicherheitprotokolltyp ab, der von den ServicePoint-class-Instanzen verwendet wird, die von der aktuellen Instanz verwaltet werden.
 
 ```cpp
 static SecurityProtocolType System::Net::ServicePointManager::get_SecurityProtocol()

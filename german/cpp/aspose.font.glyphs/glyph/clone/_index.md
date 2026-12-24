@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::Clone Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Glyphs::Glyph::Clone Methode. Gibt eine Kopie des Glyph in C++ zurück."
+description: "Aspose::Font::Glyphs::Glyph::Clone Methode. Gibt eine Kopie des Glyphs in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.glyphs/glyph/clone/

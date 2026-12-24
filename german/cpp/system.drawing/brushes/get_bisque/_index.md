@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Bisque Methode"
 linktitle: "get_Bisque"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Bisque Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFFFE4C4 in C++ ist."
+description: "System::Drawing::Brushes::get_Bisque Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFFE4C4 in C++ ist."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing/brushes/get_bisque/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_bisque/
 ## Brushes::get_Bisque method
 
 
-Gibt die Volltonfarbe zurück, deren hexadezimaler Wert #FFFFE4C4 ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFE4C4 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Bisque()

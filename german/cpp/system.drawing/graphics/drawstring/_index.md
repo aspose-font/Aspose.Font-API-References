@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawString-Methode"
+title: "System::Drawing::Graphics::DrawString Methode"
 linktitle: "DrawString"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawString-Methode. Zeichnet die angegebene Zeichenkette an der angegebenen Position unter Verwendung der angegebenen Schriftart und des angegebenen Brushes in C++."
+description: "System::Drawing::Graphics::DrawString Methode. Zeichnet die angegebene Zeichenkette an der angegebenen Position unter Verwendung der angegebenen Schriftart und des angegebenen Pinsels in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.drawing/graphics/drawstring/
@@ -21,16 +21,15 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | --- | --- | --- |
 | str | const String\& | Die zu zeichnende Zeichenkette |
 | font | const SharedPtr\<Font\>\& | Eine zu verwendende Schriftart |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/)-Objekt zum Zeichnen |
-| x | float | Die X‑Koordinate des Ortes der oberen linken Ecke der gezeichneten Zeichenkette |
-| y | float | Die Y‑Koordinate des Ortes der oberen linken Ecke der gezeichneten Zeichenkette |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Zeichnen verwenden |
+| x | float | Die X‑Koordinate des Standorts der oberen linken Ecke der gezeichneten Zeichenkette |
+| y | float | Die Y‑Koordinate des Standorts der oberen linken Ecke der gezeichneten Zeichenkette |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | Gibt das Format der Zeichenkette an |
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -50,15 +49,14 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | --- | --- | --- |
 | str | const String\& | Die zu zeichnende Zeichenkette |
 | font | const SharedPtr\<Font\>\& | Eine zu verwendende Schriftart |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/)-Objekt zum Zeichnen |
-| topLeft | PointF | Gibt den Ort der oberen linken Ecke der gezeichneten Zeichenkette an |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Zeichnen verwenden |
+| topLeft | PointF | Gibt die Position der oberen linken Ecke der gezeichneten Zeichenkette an |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | Gibt das Format der Zeichenkette an |
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
@@ -79,7 +77,7 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | --- | --- | --- |
 | str | const String\& | Die zu zeichnende Zeichenkette |
 | font | const SharedPtr\<Font\>\& | Eine zu verwendende Schriftart |
-| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/)-Objekt zum Zeichnen |
+| brush | const SharedPtr\<Brush\>\& | Ein [Brush](../../brush/) Objekt zum Zeichnen verwenden |
 | layoutRectangle | RectangleF | Gibt ein Rechteck an, in dem die Zeichenkette gezeichnet wird |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | Gibt das Format der Zeichenkette an |
 
@@ -87,7 +85,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [RectangleF](../../rectanglef/)
 * Class [StringFormat](../../stringformat/)

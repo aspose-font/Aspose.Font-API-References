@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::get_Namespace method"
+title: "System::Web::Services::WebServiceAttribute::get_Namespace Methode"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceAttribute::get_Namespace method. Gibt den Standardsnamespace zurück, der für den XML-Webdienst in C++ verwendet wird."
+description: "System::Web::Services::WebServiceAttribute::get_Namespace Methode. Gibt den Standard-Namespace zurück, der für den XML-Webdienst in C++ verwendet wird."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services/webserviceattribute/get_namespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webserviceattribute/get_namespace/
 ## WebServiceAttribute::get_Namespace method
 
 
-Gibt den Standardsnamespace zurück, der für den XML [Web](../../../system.web/) Service verwendet wird.
+Gibt den Standard-Namespace zurück, der für den XML [Web](../../../system.web/) Dienst verwendet wird.
 
 ```cpp
 String System::Web::Services::WebServiceAttribute::get_Namespace()
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceAttribute::get_Namespace()
 
 ### ReturnValue
 
-Der Standardsnamespace, der für den XML [Web](../../../system.web/) Service verwendet wird.
+Der Standard-Namespace, der für den XML [Web](../../../system.web/) Dienst verwendet wird.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude::get_Annotation Methode"
+title: "System::Xml::Schema::XmlSchemaInclude::get_Annotation method"
 linktitle: "get_Annotation"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInclude::get_Annotation Methode. Gibt den Annotationswert in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaInclude::get_Annotation method. Gibt den Annotationswert in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemainclude/get_annotation/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainclude/get_annotation/
 ## XmlSchemaInclude::get_Annotation method
 
 
-Gibt den **annotation**-Wert zurück.
+Gibt den **annotation**‑Wert zurück.
 
 ```cpp
 SharedPtr<XmlSchemaAnnotation> System::Xml::Schema::XmlSchemaInclude::get_Annotation()

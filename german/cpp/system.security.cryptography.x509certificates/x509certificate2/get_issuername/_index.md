@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName Methode"
 linktitle: "get_IssuerName"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName Methode. Gibt den Namen der Partei zurück, die ein Zertifikat ausgestellt hat in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName Methode. Ermittelt den Namen der Partei, die ein Zertifikat ausgestellt hat, in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_issuername/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_IssuerName method
 
 
-Liefert den Namen der Partei, die ein Zertifikat ausgestellt hat.
+Gibt den Namen der Partei zurück, die das Zertifikat ausgestellt hat.
 
 ```cpp
 SharedPtr<X500DistinguishedName> System::Security::Cryptography::X509Certificates::X509Certificate2::get_IssuerName() const

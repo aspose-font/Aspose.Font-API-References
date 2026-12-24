@@ -10,7 +10,7 @@ url: /de/cpp/system/char/converttoutf32/
 ## Char::ConvertToUtf32(char_t, char_t) method
 
 
-Konvertiert das angegebene UTF-16-Surrogatpaar in eine UTF-32-Codeeinheit.
+Konvertiert das angegebene UTF‑16-Surrogatpaar in eine UTF‑32-Codeeinheit.
 
 ```cpp
 static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogate)
@@ -19,8 +19,8 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| highSurrogate | char_t | Der High-Surrogate des zu konvertierenden UTF-16-Surrogatpaars |
-| lowSurrogate | char_t | Der Low-Surrogate des zu konvertierenden UTF-16-Surrogatpaars |
+| highSurrogate | char_t | Der High Surrogate des zu konvertierenden UTF-16-Surrogatpaars |
+| lowSurrogate | char_t | Der Low Surrogate des zu konvertierenden UTF-16-Surrogatpaars |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ Eine UTF-32-Codeeinheit, die aus der Konvertierung resultiert
 ## Char::ConvertToUtf32(const String\&, int) method
 
 
-Konvertiert den Wert eines UTF-16-codierten Zeichens oder Surrogatpaars an einer angegebenen Position in einem String in eine UTF-32-Codeeinheit.
+Konvertiert den Wert eines UTF‑16-codierten Zeichens oder Surrogatpaars an einer angegebenen Position in einem String in eine UTF‑32-Codeeinheit.
 
 ```cpp
 static int System::Char::ConvertToUtf32(const String &s, int index)

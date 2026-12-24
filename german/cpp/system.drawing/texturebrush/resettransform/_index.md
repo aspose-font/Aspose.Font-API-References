@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::ResetTransform Methode"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::TextureBrush::ResetTransform Methode. Setzt die Transformationsmatrix des aktuellen Objekts zurück, sodass sie in C++ zu einer Einheitsmatrix wird."
+description: "System::Drawing::TextureBrush::ResetTransform Methode. Setzt die Transformationsmatrix des aktuellen Objekts'' zurück, sodass sie in C++ zu einer Einheitsmatrix wird."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing/texturebrush/resettransform/

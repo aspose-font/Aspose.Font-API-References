@@ -2,7 +2,7 @@
 title: "System::Threading::ThreadPoolImpl::JoinAll Methode"
 linktitle: "JoinAll"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPoolImpl::JoinAll-Methode. Verbindet alle eigenen Threads. Wartet unendlich in C++."
+description: "System::Threading::ThreadPoolImpl::JoinAll Methode. Wartet auf alle besessenen Threads. Wartet unendlich in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.threading/threadpoolimpl/joinall/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/threadpoolimpl/joinall/
 ## ThreadPoolImpl::JoinAll method
 
 
-Führt join für alle eigenen Threads aus. Wartet unendlich.
+Führt Join für alle eigenen Threads aus. Wartet unendlich.
 
 ```cpp
 void System::Threading::ThreadPoolImpl::JoinAll()

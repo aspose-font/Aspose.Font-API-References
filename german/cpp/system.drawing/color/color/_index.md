@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::Color-Konstruktor"
+title: "System::Drawing::Color::Color Konstruktor"
 linktitle: "Farbe"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::Color-Konstruktor. Erstellt eine \"leere\" Instanz der Color-Klasse, die in C++ keine Farbe darstellt."
+description: "System::Drawing::Color::Color Konstruktor. Erstellt eine \"leere\" Instanz der Color-Klasse, die in C++ keine Farbe darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/color/color/

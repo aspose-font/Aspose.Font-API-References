@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale-Methode"
+title: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale Methode"
 linktitle: "get_WidthScale"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale-Methode. Gibt die Skalierung dieser benutzerdefinierten Kappe in C++ zurück."
+description: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale Methode. Gibt die Skalierung dieses benutzerdefinierten Endes in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing.drawing2d/customlinecap/get_widthscale/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/customlinecap/get_widthscale/
 ## CustomLineCap::get_WidthScale method
 
 
-Gibt die Skalierung dieses benutzerdefinierten Abschlusses zurück.
+Gibt die Skalierung dieser benutzerdefinierten Kappe zurück.
 
 ```cpp
 float System::Drawing::Drawing2D::CustomLineCap::get_WidthScale() const

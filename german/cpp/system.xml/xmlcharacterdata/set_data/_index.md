@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::set_Data Methode"
+title: "System::Xml::XmlCharacterData::set_Data-Methode"
 linktitle: "set_Data"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCharacterData::set_Data Methode. Setzt die Daten des Knotens in C++."
+description: "System::Xml::XmlCharacterData::set_Data-Methode. Setzt die Daten des Knotens in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlcharacterdata/set_data/

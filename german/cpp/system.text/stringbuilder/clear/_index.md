@@ -1,6 +1,6 @@
 ---
 title: "System::Text::StringBuilder::Clear Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Text::StringBuilder::Clear Methode. Entfernt alle Zeichen aus dem Builder in C++."
 type: docs
@@ -23,7 +23,6 @@ Dieser Zeiger.
 
 ## Siehe auch
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

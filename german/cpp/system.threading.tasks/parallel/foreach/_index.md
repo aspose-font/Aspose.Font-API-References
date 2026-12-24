@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Parallel::ForEach Methode"
+title: "System::Threading::Tasks::Parallel::ForEach-Methode"
 linktitle: "ForEach"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Parallel::ForEach Methode. Führt eine foreach‑Operation auf einem IEnumerable aus, bei der die Iterationen in C++ parallel ausgeführt werden können."
+description: "System::Threading::Tasks::Parallel::ForEach-Methode. Führt eine foreach-Operation auf einem IEnumerable aus, bei der die Iterationen parallel in C++ ausgeführt werden können."
 type: docs
 weight: 100
 url: /de/cpp/system.threading.tasks/parallel/foreach/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/parallel/foreach/
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) method
 
 
-Führt eine foreach-Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können.
+Führt eine foreach‑Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const Action<TSource> &body)
@@ -28,12 +28,12 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 ### ReturnValue
 
-Eine [ParallelLoopResult](../../parallelloopresult/) Struktur, die Informationen darüber enthält, welcher Teil der Schleife abgeschlossen wurde.
+Eine [ParallelLoopResult](../../parallelloopresult/)-Struktur, die Informationen darüber enthält, welcher Teil der Schleife abgeschlossen wurde.
 ## Hinweise
 
 
 
-Verwendet die Standard‑[ParallelOptions](../../paralleloptions/) mit unbegrenzter Parallelität und ohne Abbruch.
+Verwendet die Standard-[ParallelOptions](../../paralleloptions/) mit unbegrenzter Parallelität und ohne Abbruch.
 ## Siehe auch
 
 * Class [ParallelLoopResult](../../parallelloopresult/)
@@ -46,7 +46,7 @@ Verwendet die Standard‑[ParallelOptions](../../paralleloptions/) mit unbegrenz
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) method
 
 
-Führt eine foreach-Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können.
+Führt eine foreach‑Operation auf einem IEnumerable aus, bei der die Iterationen parallel ausgeführt werden können.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const SharedPtr<ParallelOptions> &parallelOptions, const Action<TSource> &body)
@@ -65,12 +65,12 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 ### ReturnValue
 
-Eine [ParallelLoopResult](../../parallelloopresult/) Struktur, die Informationen darüber enthält, welcher Teil der Schleife abgeschlossen wurde.
+Eine [ParallelLoopResult](../../parallelloopresult/)-Struktur, die Informationen darüber enthält, welcher Teil der Schleife abgeschlossen wurde.
 ## Hinweise
 
 
 
-Diese Methode partitioniert die aufzählbare Quelle und führt den Body‑Delegaten gleichzeitig auf mehreren Threads aus.
+Diese Methode partitioniert das Quell-Enumerable und führt den Body-Delegaten gleichzeitig auf mehreren Threads aus.
 ## Siehe auch
 
 * Class [ParallelLoopResult](../../parallelloopresult/)

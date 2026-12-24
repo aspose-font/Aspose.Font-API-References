@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/propertyinfo/set_propertytype/
 ## PropertyInfo::set_PropertyType method
 
 
-Setzt den Typ dieser Property.
+Legt den Typ dieser Eigenschaft fest.
 
 ```cpp
 void System::Reflection::PropertyInfo::set_PropertyType(const TypeInfo &type)

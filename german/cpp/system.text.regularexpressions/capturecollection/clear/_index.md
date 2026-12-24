@@ -1,6 +1,6 @@
 ---
 title: "System::Text::RegularExpressions::CaptureCollection::Clear Methode"
-linktitle: "Clear"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
 description: "System::Text::RegularExpressions::CaptureCollection::Clear Methode. Deaktiviert das Leeren der Sammlung in C++."
 type: docs

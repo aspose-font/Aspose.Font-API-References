@@ -23,7 +23,7 @@ virtual mapped_t & System::Collections::Generic::BaseDictionary<Map>::operator[]
 
 ### ReturnValue
 
-Referenz auf einen bestehenden (oder erstellten) Wert, der mit **key** indiziert ist.
+Referenz auf einen vorhandenen (oder erstellten) Wert, der durch **key** indiziert ist.
 
 ## Siehe auch
 

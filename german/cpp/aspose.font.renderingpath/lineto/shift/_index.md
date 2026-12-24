@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo::Shift-Methode"
+title: "Aspose::Font::RenderingPath::LineTo::Shift Methode"
 linktitle: "Shift"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::LineTo::Shift-Methode. Führt eine Verschiebung um x‑ und y‑Koordinaten in C++ aus."
+description: "Aspose::Font::RenderingPath::LineTo::Shift Methode. Führt eine Verschiebung um x- und y-Koordinaten in C++ aus."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.renderingpath/lineto/shift/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/lineto/shift/
 ## LineTo::Shift method
 
 
-Führt eine Verschiebung um die x- und y-Koordinaten durch.
+Verschiebt um die x‑ und y‑Koordinaten.
 
 ```cpp
 void Aspose::Font::RenderingPath::LineTo::Shift(double dx, double dy) override

@@ -28,6 +28,5 @@ Die Referenz auf das eigene Objekt
 ## Siehe auch
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

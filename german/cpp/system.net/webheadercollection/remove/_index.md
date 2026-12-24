@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::Remove-Methode"
+title: "System::Net::WebHeaderCollection::Remove Methode"
 linktitle: "Entfernen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::Remove-Methode. Entfernt den angegebenen request''s Header in C++."
+description: "System::Net::WebHeaderCollection::Remove Methode. Entfernt den angegebenen Header der Anforderung in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.net/webheadercollection/remove/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/remove/
 ## WebHeaderCollection::Remove(HttpRequestHeader) method
 
 
-Entfernt den angegebenen Header der Anforderung.
+Entfernt den angegebenen Request-Header.
 
 ```cpp
 void System::Net::WebHeaderCollection::Remove(HttpRequestHeader header)
@@ -30,7 +30,7 @@ void System::Net::WebHeaderCollection::Remove(HttpRequestHeader header)
 ## WebHeaderCollection::Remove(HttpResponseHeader) method
 
 
-Entfernt den angegebenen Header der Antwort.
+Entfernt den angegebenen Response-Header.
 
 ```cpp
 void System::Net::WebHeaderCollection::Remove(HttpResponseHeader header)
@@ -50,7 +50,7 @@ void System::Net::WebHeaderCollection::Remove(HttpResponseHeader header)
 ## WebHeaderCollection::Remove(String) method
 
 
-Entfernt den Header anhand des angegebenen Header-Namens.
+Entfernt den Header anhand des angegebenen Headernamens.
 
 ```cpp
 void System::Net::WebHeaderCollection::Remove(String name)

@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/calendar/addmilliseconds/
 ## Calendar::AddMilliseconds method
 
 
-Fügt dem Zeitpunkt Millisekunden hinzu.
+Fügt Millisekunden zum Zeitpunkt hinzu.
 
 ```cpp
 virtual DateTime System::Globalization::Calendar::AddMilliseconds(DateTime time, double milliseconds) const

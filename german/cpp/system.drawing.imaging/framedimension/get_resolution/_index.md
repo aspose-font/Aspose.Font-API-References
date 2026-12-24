@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/framedimension/get_resolution/
 ## FrameDimension::get_Resolution method
 
 
-Gibt die Auflösungsdimension zurück.
+Gibt die Auflösungsabmessung zurück.
 
 ```cpp
 static FrameDimensionPtr System::Drawing::Imaging::FrameDimension::get_Resolution()

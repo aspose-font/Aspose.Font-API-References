@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Day Methode"
+title: "System::DateTimeOffset::get_Day-Methode"
 linktitle: "get_Day"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::get_Day Methode. Gibt den Tag des Monats des aktuellen Objekts in C++ zurück."
+description: "System::DateTimeOffset::get_Day-Methode. Gibt den Tag des Monats des aktuellen Objekts in C++ zurück."
 type: docs
 weight: 1600
 url: /de/cpp/system/datetimeoffset/get_day/

@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::FromCanceled Methode"
 linktitle: "FromCanceled"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::FromCanceled Methode. Erstellt einen Task, der aufgrund einer Stornierung mit dem angegebenen Token in C++ abgeschlossen ist."
+description: "System::Threading::Tasks::FromCanceled-Methode. Erstellt ein Task, das aufgrund einer Abbruch‑operation mit dem angegebenen Token in C++ abgeschlossen wurde."
 type: docs
 weight: 1200
 url: /de/cpp/system.threading.tasks/fromcanceled/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/fromcanceled/
 ## System::Threading::Tasks::FromCanceled method
 
 
-Erstellt einen Task, der aufgrund einer Stornierung mit dem angegebenen Token abgeschlossen ist.
+Erstellt ein Task, das aufgrund einer Abbruch‑operation mit dem angegebenen Token abgeschlossen wurde.
 
 ```cpp
 TaskPtr System::Threading::Tasks::FromCanceled(const CancellationToken &cancellationToken)
@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::FromCanceled(const CancellationToken &cancella
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| cancellationToken | const CancellationToken\& | Das Stornierungstoken, das den Task abgebrochen hat. |
+| cancellationToken | const CancellationToken\& | Das Abbruch‑Token, das den Task abgebrochen hat. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_Headers-Methode"
+title: "System::Net::WebRequest::set_Headers Methode"
 linktitle: "set_Headers"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequest::set_Headers-Methode. Legt die Sammlung der HTTP-Header in C++ fest."
+description: "System::Net::WebRequest::set_Headers Methode. Legt die Sammlung der HTTP-Header in C++ fest."
 type: docs
 weight: 3300
 url: /de/cpp/system.net/webrequest/set_headers/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/set_headers/
 ## WebRequest::set_Headers method
 
 
-Setzt die Sammlung der HTTP-Header.
+Legt die Sammlung der HTTP‑Header fest.
 
 ```cpp
 virtual void System::Net::WebRequest::set_Headers(System::SharedPtr<WebHeaderCollection> value)=0
@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_Headers(System::SharedPtr<WebHeaderCol
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | System::SharedPtr\<WebHeaderCollection\> | Die Sammlung der zu setzenden HTTP-Header. |
+| Wert | System::SharedPtr\\<WebHeaderCollection\\> | Die zu setzende Sammlung der HTTP-Header. |
 
 ## Siehe auch
 

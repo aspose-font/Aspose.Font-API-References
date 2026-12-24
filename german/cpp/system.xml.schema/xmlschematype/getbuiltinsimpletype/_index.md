@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType Methode"
+title: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType-Methode"
 linktitle: "GetBuiltInSimpleType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType-Methode. Gibt einen XmlSchemaSimpleType zurück, der den integrierten einfachen Typ des einfachen Typs darstellt, der durch den qualifizierten Namen in C++ angegeben wird."
+description: "System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType-Methode. Gibt ein XmlSchemaSimpleType zurück, das den integrierten einfachen Typ des einfachen Typs darstellt, der durch den qualifizierten Namen in C++ angegeben ist."
 type: docs
 weight: 1600
 url: /de/cpp/system.xml.schema/xmlschematype/getbuiltinsimpletype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschematype/getbuiltinsimpletype/
 ## XmlSchemaType::GetBuiltInSimpleType(const SharedPtr\<XmlQualifiedName\>\&) method
 
 
-Gibt ein [XmlSchemaSimpleType](../../xmlschemasimpletype/) zurück, das den integrierten einfachen Typ des einfachen Typs darstellt, der durch den qualifizierten Namen angegeben wird.
+Gibt ein [XmlSchemaSimpleType](../../xmlschemasimpletype/) zurück, das den integrierten einfachen Typ des einfachen Typs darstellt, der durch den qualifizierten Namen angegeben ist.
 
 ```cpp
 static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBuiltInSimpleType(const SharedPtr<XmlQualifiedName> &qualifiedName)
@@ -23,7 +23,7 @@ static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBui
 
 ### ReturnValue
 
-Der [XmlSchemaSimpleType](../../xmlschemasimpletype/) der den integrierten einfachen Typ darstellt.
+Der [XmlSchemaSimpleType](../../xmlschemasimpletype/) stellt den integrierten einfachen Typ dar.
 
 ## Siehe auch
 
@@ -49,7 +49,7 @@ static SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaType::GetBui
 
 ### ReturnValue
 
-Der [XmlSchemaSimpleType](../../xmlschemasimpletype/) der den integrierten einfachen Typ darstellt.
+Der [XmlSchemaSimpleType](../../xmlschemasimpletype/) stellt den integrierten einfachen Typ dar.
 
 ## Siehe auch
 

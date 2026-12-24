@@ -1,10 +1,10 @@
 ---
-title: "System::Drawing::Image::IsMultiImage Methode"
+title: "System::Drawing::Image::IsMultiImage-Methode"
 linktitle: "IsMultiImage"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Image::IsMultiImage Methode. Gibt zurück, ob das Originalformat ein Multi‑Image ist in C++."
+description: "System::Drawing::Image::IsMultiImage-Methode. Gibt zurück, ob das Originalformat ein Multi-Bild ist in C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /de/cpp/system.drawing/image/ismultiimage/
 ---
 ## Image::IsMultiImage method

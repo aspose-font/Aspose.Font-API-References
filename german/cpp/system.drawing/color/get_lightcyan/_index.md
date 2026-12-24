@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_LightCyan Methode"
 linktitle: "get_LightCyan"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_LightCyan Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFE0FFFF in C++ ist."
+description: "System::Drawing::Color::get_LightCyan Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFE0FFFF in C++ ist."
 type: docs
 weight: 8700
 url: /de/cpp/system.drawing/color/get_lightcyan/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightCyan()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

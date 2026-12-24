@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Color::FromName-Methode"
+title: "System::Drawing::Color::FromName Methode"
 linktitle: "FromName"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::FromName-Methode. Erstellt eine Instanz der Color-Klasse, die eine Farbe mit dem angegebenen Namen in C++ darstellt."
+description: "System::Drawing::Color::FromName Methode. Erstellt eine Instanz der Color-Klasse, die eine Farbe mit dem angegebenen Namen in C++ darstellt."
 type: docs
 weight: 2100
 url: /de/cpp/system.drawing/color/fromname/
@@ -23,11 +23,10 @@ static Color System::Drawing::Color::FromName(const String &name)
 
 ### ReturnValue
 
-Eine Instanz der [Color](../)-Klasse, die eine Farbe mit dem Namen **name** darstellt
+Eine Instanz der [Color](../)-Klasse, die eine Farbe mit dem Namen **name** darstellt.
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [String](../../../system/string/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

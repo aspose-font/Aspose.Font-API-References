@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform-Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method"
 linktitle: "get_Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform-Methode. Gibt eine Kopie eines Matrix-Objekts zurück, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel spezifiziert, in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Transform method. Gibt eine Kopie eines Matrix‑Objekts zurück, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel in C++ angibt."
 type: docs
 weight: 800
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/get_transform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/get_transform/
 ## LinearGradientBrush::get_Transform method
 
 
-Gibt eine Kopie eines [Matrix](../../matrix/) Objekts zurück, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel spezifiziert.
+Gibt eine Kopie eines [Matrix](../../matrix/)‑Objekts zurück, das die geometrischen Transformationen für den vom aktuellen Objekt dargestellten Pinsel angibt.
 
 ```cpp
 SharedPtr<Matrix> System::Drawing::Drawing2D::LinearGradientBrush::get_Transform() const

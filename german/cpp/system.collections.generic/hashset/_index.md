@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::HashSet Klasse"
 linktitle: "HashSet"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::HashSet Klasse. Vorwärtsdeklaration der HashSet Klasse in C++."
+description: "System::Collections::Generic::HashSet Klasse. Vorwärtsdeklaration der HashSet‑Klasse in C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /de/cpp/system.collections.generic/hashset/
 ---
 ## HashSet class
 
 
-Vorwärtsdeklaration der [HashSet](./)-Klasse.
+Vorwärtsdeklaration der [HashSet](./) Klasse.
 
 ```cpp
 template<typename T>class HashSet : public System::Collections::Generic::BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
@@ -26,7 +26,7 @@ template<typename T>class HashSet : public System::Collections::Generic::BaseSet
 | [HashSet](./hashset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Erstellt ein HashSet basierend auf aufzählbaren Werten. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [BaseType](./basetype/) | Basistyp. |
 | [ThisPtr](./thisptr/) | Zeigertyp. |
@@ -34,7 +34,7 @@ template<typename T>class HashSet : public System::Collections::Generic::BaseSet
 ## Hinweise
 
 
-Set-Implementierung basierend auf Hashing. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Set-Implementierung basierend auf Hashing. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

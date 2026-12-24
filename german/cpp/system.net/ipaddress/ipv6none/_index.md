@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::IPv6None Feld"
+title: "System::Net::IPAddress::IPv6None‑Feld"
 linktitle: "IPv6None"
 second_title: "Aspose.Font für C++"
-description: "System::Net::IPAddress::IPv6None Feld. Die IPv6-Adresse, die angibt, dass der Server keine Netzwerkschnittstelle abhören darf, in C++."
+description: "System::Net::IPAddress::IPv6None‑Feld. Die IPv6‑Adresse, die angibt, ob der Server keine Netzwerk‑Schnittstelle abhören darf, in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.net/ipaddress/ipv6none/

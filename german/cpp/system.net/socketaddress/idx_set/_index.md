@@ -19,7 +19,7 @@ void System::Net::SocketAddress::idx_set(int32_t offset, uint8_t value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | int32_t | Der Elementindex. |
+| Versatz | int32_t | Der Elementindex. |
 | Wert | uint8_t | Der zu setzende Wert. |
 
 ## Siehe auch

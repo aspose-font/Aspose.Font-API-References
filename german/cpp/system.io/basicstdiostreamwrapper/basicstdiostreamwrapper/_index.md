@@ -1,8 +1,8 @@
 ---
-title: "Konstruktor System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper"
+title: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper Konstruktor"
 linktitle: "BasicSTDIOStreamWrapper"
 second_title: "Aspose.Font für C++"
-description: "Konstruktor System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper. Kopierkonstruktor. In C++ gelöscht."
+description: "System::IO::BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper Konstruktor. Kopierkonstruktor. In C++ gelöscht."
 type: docs
 weight: 100
 url: /de/cpp/system.io/basicstdiostreamwrapper/basicstdiostreamwrapper/
@@ -19,7 +19,6 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(const 
 ## Siehe auch
 
 * Class [BasicSTDIOStreamWrapper](../)
-* Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIOStreamWrapper::BasicSTDIOStreamWrapper(std::basic_iostream\<char_type, traits_type\>\&, STDIOStreamWrappingMode, STDIOStreamPositionPreference) constructor
@@ -35,8 +34,8 @@ System::IO::BasicSTDIOStreamWrapper<T, typename>::BasicSTDIOStreamWrapper(std::b
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | str | std::basic_iostream\<char_type, traits_type\>\& | Die Referenz auf den Stream |
-| mode | STDIOStreamWrappingMode | Wrap‑Modus |
-| pref_pos | STDIOStreamPositionPreference | Position, die als Lese- und Schreibposition bevorzugt wird, wenn sie unterschiedlich sind |
+| Modus | STDIOStreamWrappingMode | Wrapper-Modus |
+| pref_pos | STDIOStreamPositionPreference | Position, die als Lese- und Schreibposition bevorzugt wird, falls sie unterschiedlich sind. |
 
 ## Siehe auch
 

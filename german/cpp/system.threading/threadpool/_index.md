@@ -2,9 +2,9 @@
 title: "System::Threading::ThreadPool Klasse"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::ThreadPool Klasse. Thread‑Pool‑API, die das Einreihen von Jobs in eine Warteschlange ermöglicht, die von einem Pool von Arbeiter‑Threads gelesen wird. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten niemals Instanzen davon auf irgendeine Weise in C++ erstellen."
+description: "System::Threading::ThreadPool Klasse. Thread‑Pool‑API, die das Einreihen von Aufgaben in eine Warteschlange ermöglicht, die von einem Pool von Arbeitsthreads gelesen wird. Dies ist ein statischer Typ ohne Instanzdienste. Sie sollten unter keinen Umständen Instanzen davon in C++ erstellen."
 type: docs
-weight: 1300
+weight: 1600
 url: /de/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -24,10 +24,10 @@ class ThreadPool : public System::Object
 | static [GetInstance](./getinstance/)() | RTTI-Informationen. |
 | static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | Ermittelt die maximale Anzahl gleichzeitiger Threads. |
 | static [GetMinThreads](./getminthreads/)(int\&, int\&) | Ermittelt die minimale Anzahl von Threads, die vom Pool erstellt werden. |
-| static [JoinAllThreads](./joinallthreads/)() | Führt join für alle eigenen Threads aus. Wartet unendlich. |
+| static [JoinAllThreads](./joinallthreads/)() | Führt Join für alle eigenen Threads aus. Wartet unendlich. |
 | [operator=](./operator=/)(const ThreadPool\&) | Kein Kopieren. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Legt ein Arbeitselement in die Warteschlange, das mit einem Callback ohne Parameter vorhanden ist. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Legt ein Arbeitselement in die Warteschlange, das mit einem Callback ohne Parameter vorhanden ist. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Legt ein Arbeitselement in die Warteschlange, das mit einem Rückruf ohne Parameter vorhanden ist. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Legt ein Arbeitselement in die Warteschlange, das mit einem Rückruf ohne Parameter vorhanden ist. |
 | static [SetMaxThreads](./setmaxthreads/)(int, int) | Setzt die Anzahl der vom Pool verwalteten Threads. |
 | static [SetMinThreads](./setminthreads/)(int, int) | Setzt die minimale Anzahl der vom Pool verwalteten Threads. |
 | [ThreadPool](./threadpool/)(const ThreadPool\&) | Kein Kopieren. |

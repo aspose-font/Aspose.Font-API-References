@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpResponse::ClearHeaders-Methode"
+title: "System::Web::HttpResponse::ClearHeaders Methode"
 linktitle: "ClearHeaders"
 second_title: "Aspose.Font für C++"
-description: "System::Web::HttpResponse::ClearHeaders-Methode. Nicht in C++ implementiert."
+description: "System::Web::HttpResponse::ClearHeaders Methode. Nicht implementiert in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.web/httpresponse/clearheaders/

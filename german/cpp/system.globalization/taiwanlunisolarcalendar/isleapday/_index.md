@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/taiwanlunisolarcalendar/isleapday/
 ## TaiwanLunisolarCalendar::IsLeapDay(int, int, int) const method
 
 
-Prüft, ob der Tag ein Schalttag ist.
+Prüft, ob der Tag ein Schaltjahr ist.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int day) const
@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, wenn das angegebene Datum ein Schaltjahr ist, sonst false.
+Wahr, wenn das angegebene Datum ein Schalttag ist, sonst falsch.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ True, wenn das angegebene Datum ein Schaltjahr ist, sonst false.
 ## TaiwanLunisolarCalendar::IsLeapDay(int, int, int, int) const method
 
 
-Prüft, ob der Tag ein Schalttag ist.
+Prüft, ob der Tag ein Schaltjahr ist.
 
 ```cpp
 bool System::Globalization::TaiwanLunisolarCalendar::IsLeapDay(int year, int month, int day, int era) const override
@@ -51,7 +51,7 @@ bool System::Globalization::TaiwanLunisolarCalendar::IsLeapDay(int year, int mon
 
 ### ReturnValue
 
-True, wenn das angegebene Datum ein Schaltjahr ist, sonst false.
+Wahr, wenn das angegebene Datum ein Schalttag ist, sonst falsch.
 
 ## Siehe auch
 

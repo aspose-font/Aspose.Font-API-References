@@ -25,6 +25,5 @@ Ein [Matrix](../)-Objekt, das eine exakte Kopie des aktuellen Objekts ist.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Matrix](../)
-* Class [Matrix](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/secwebsocketversion/
 ## SecWebSocketVersion field
 
 
-Der 'Sec-WebSocket-Version'-Header-Name.
+Der 'Sec-WebSocket-Version'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::SecWebSocketVersion

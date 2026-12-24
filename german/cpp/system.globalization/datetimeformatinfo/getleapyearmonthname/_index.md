@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName Methode"
 linktitle: "GetLeapYearMonthName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName Methode. Ermittelt den Namen des Schaltmonats in C++."
+description: "System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName Methode. Ruft den Namen des Schaltmonats in C++ ab."
 type: docs
 weight: 3700
 url: /de/cpp/system.globalization/datetimeformatinfo/getleapyearmonthname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getleapyearmonthname/
 ## DateTimeFormatInfo::GetLeapYearMonthName method
 
 
-Liefert den Schaltmonat‑Namen.
+Ruft den Schaltjahr‑Monatsnamen ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetLeapYearMonthName(int month) const

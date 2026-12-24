@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_keylist/_keylist/
 ## _KeyList::_KeyList constructor
 
 
-Initialisiert die Sammlung, die auf das angegebene Wörterbuch verweist.
+Initialisiert die Sammlung, die das angegebene Wörterbuch referenziert.
 
 ```cpp
 System::Collections::Generic::_KeyList<Dict>::_KeyList(const typename Dict::Ptr &dict)

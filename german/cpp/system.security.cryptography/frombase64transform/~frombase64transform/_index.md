@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform Methode"
+title: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform-Methode"
 linktitle: "~FromBase64Transform"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform Methode. Destruktor in C++."
+description: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform-Methode. Destruktor in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography/frombase64transform/~frombase64transform/

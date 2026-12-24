@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes Methode"
 linktitle: "GetBytes"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes Methode. Füllt vorhandene Array-Elemente mit pseudozufälligen Schlüsselbytes in C++."
+description: "System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes Methode. Füllt vorhandene Array‑Elemente mit pseudo‑zufälligen Schlüsselbytes in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography/rfc2898derivebytes/getbytes/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rfc2898derivebytes/getbytes/
 ## Rfc2898DeriveBytes::GetBytes method
 
 
-Füllt vorhandene Array-Elemente mit pseudo‑zufälligen Schlüsselbytes.
+Füllt vorhandene Array-Elemente mit pseudozufälligen Schlüsselbytes.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::Security::Cryptography::Rfc2898DeriveBytes::GetBytes(int32_t cb) override

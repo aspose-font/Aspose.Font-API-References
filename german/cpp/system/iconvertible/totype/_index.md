@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToType-Methode"
+title: "System::IConvertible::ToType Methode"
 linktitle: "ToType"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToType-Methode. Konvertiert den Wert dieser Instanz in ein System::Object des angegebenen System::Type, das einen äquivalenten Wert hat, unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToType Methode. Konvertiert den Wert dieser Instanz in ein System::Object des angegebenen System::Type, das einen äquivalenten Wert hat, unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system/iconvertible/totype/
@@ -24,7 +24,7 @@ virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const Typ
 
 ### ReturnValue
 
-Eine [System::Object](../../object/)-Instanz vom Typ conversionType, deren Wert dem Wert dieser Instanz entspricht.
+Ein [System::Object](../../object/)-Instanz vom Typ conversionType, deren Wert dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

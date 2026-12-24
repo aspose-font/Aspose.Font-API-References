@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::get_CanSeek-Methode"
+title: "System::IO::MemoryStream::get_CanSeek Methode"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font für C++"
-description: "System::IO::MemoryStream::get_CanSeek-Methode. Bestimmt, ob der Stream das Suchen in C++ unterstützt."
+description: "System::IO::MemoryStream::get_CanSeek Methode. Bestimmt, ob der Stream das Suchen unterstützt in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.io/memorystream/get_canseek/
@@ -19,7 +19,7 @@ bool System::IO::MemoryStream::get_CanSeek() const override
 
 ### ReturnValue
 
-True, wenn der Stream das Suchen unterstützt; andernfalls - false
+Wahr, wenn der Stream das Suchen unterstützt; andernfalls - falsch
 
 ## Siehe auch
 

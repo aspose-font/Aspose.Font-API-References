@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::get_Encoding Methode"
+title: "Aspose::Font::Ttf::TtfFont::get_Encoding-Methode"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtfFont::get_Encoding Methode. Gibt die Font‑Kodierung in C++ zurück."
+description: "Aspose::Font::Ttf::TtfFont::get_Encoding-Methode. Gibt die Font‑Kodierung in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttf/ttffont/get_encoding/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttf/ttffont/get_encoding/
 ## TtfFont::get_Encoding method
 
 
-Gibt die [Font](../../../aspose.font/font/) Kodierung zurück.
+Gibt die Kodierung der [Font](../../../aspose.font/font/) zurück.
 
 ```cpp
 System::SharedPtr<IFontEncoding> Aspose::Font::Ttf::TtfFont::get_Encoding() override

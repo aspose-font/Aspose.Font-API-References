@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::cend method"
+title: "System::Collections::Generic::LinkedList::cend Methode"
 linktitle: "cend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::cend method. Gibt einen Iterator für ein nicht vorhandenes const‑qualifiziertes Element hinter dem Ende der Sammlung in C++ zurück."
+description: "System::Collections::Generic::LinkedList::cend Methode. Gibt einen Iterator für ein nicht vorhandenes const‑qualifiziertes Element hinter dem Ende der Sammlung in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.collections.generic/linkedlist/cend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/cend/
 ## LinkedList::cend method
 
 
-Erhält einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung.
+Gibt einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::cend() const noexcept

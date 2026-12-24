@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Cookie::set_Port method"
+title: "System::Net::Cookie::set_Port Methode"
 linktitle: "set_Port"
 second_title: "Aspose.Font für C++"
 description: "System::Net::Cookie::set_Port Methode. Setzt den Wert des ''Port''-Attributs in C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference<>::get_Target Methode"
+title: "System::WeakReference<>::get_Target-Methode"
 linktitle: "get_Target"
 second_title: "Aspose.Font für C++"
-description: "System::WeakReference<>::get_Target Methode. Gibt das Objekt (das Ziel) zurück, das vom aktuellen WeakReference-Objekt in C++ referenziert wird."
+description: "System::WeakReference<>::get_Target-Methode. Gibt das Objekt (das Ziel) zurück, das vom aktuellen WeakReference-Objekt in C++ referenziert wird."
 type: docs
 weight: 300
 url: /de/cpp/system/weakreference__/get_target/
@@ -10,7 +10,7 @@ url: /de/cpp/system/weakreference__/get_target/
 ## WeakReference<>::get_Target method
 
 
-Gibt das Objekt (das Ziel) zurück, das vom aktuellen [WeakReference](../../weakreference/) Objekt referenziert wird.
+Gibt das Objekt (das Ziel) zurück, das vom aktuellen [WeakReference](../../weakreference/)-Objekt referenziert wird.
 
 ```cpp
 const WeakPtr<Object> & System::WeakReference<>::get_Target() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality-Methode"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality Methode"
 linktitle: "get_Quality"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality-Methode. Gibt eine Qualität in C++ zurück."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::get_Quality Methode. Gibt eine Qualität in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http.headers/stringwithqualityheadervalue/get_quality/

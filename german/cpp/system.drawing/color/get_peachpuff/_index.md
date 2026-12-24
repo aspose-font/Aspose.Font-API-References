@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_peachpuff/
 ## Color::get_PeachPuff method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFFDAB9 ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFDAB9 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_PeachPuff()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PeachPuff()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

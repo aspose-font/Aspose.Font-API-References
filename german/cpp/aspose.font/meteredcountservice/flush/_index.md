@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredCountService::Flush Methode"
 linktitle: "Flush"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Flush-Methode der Klasse Aspose::Font::MeteredCountService in C++ verwendet."
+description: "Wie verwendet man die Flush-Methode der Klasse Aspose::Font::MeteredCountService in C++."
 type: docs
 weight: 400
 url: /de/cpp/aspose.font/meteredcountservice/flush/

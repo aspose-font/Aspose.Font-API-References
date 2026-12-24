@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Metafile::get_PixelFormat Methode"
+title: "System::Drawing::Imaging::Metafile::get_PixelFormat-Methode"
 linktitle: "get_PixelFormat"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::Metafile::get_PixelFormat Methode. Gibt einen Wert zurück, der das Pixel-Format in C++ angibt."
+description: "System::Drawing::Imaging::Metafile::get_PixelFormat-Methode. Gibt einen Wert zurück, der das Pixel-Format in C++ angibt."
 type: docs
 weight: 500
 url: /de/cpp/system.drawing.imaging/metafile/get_pixelformat/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/metafile/get_pixelformat/
 ## Metafile::get_PixelFormat method
 
 
-Gibt einen Wert zurück, der das Pixel-Format angibt.
+Gibt einen Wert zurück, der das Pixel‑Format angibt.
 
 ```cpp
 virtual Imaging::PixelFormat System::Drawing::Imaging::Metafile::get_PixelFormat() const override

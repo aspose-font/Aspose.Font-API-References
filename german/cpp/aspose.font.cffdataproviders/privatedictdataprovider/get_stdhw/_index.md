@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_stdhw/
 ## PrivateDictDataProvider::get_StdHW method
 
 
-Liest/Schreibt StdHW.
+Liest/Setzt StdHW.
 
 ```cpp
 int32_t Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_StdHW()

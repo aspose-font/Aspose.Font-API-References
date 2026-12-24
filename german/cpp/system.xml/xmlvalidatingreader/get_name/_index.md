@@ -27,12 +27,12 @@ Der qualifizierte Name des aktuellen Knotens. Zum Beispiel ist **Name** **bk:boo
 Der zurückgegebene Name hängt vom XmlValidatingReader::NodeType des Knotens ab. Die folgenden Knotentypen geben die aufgeführten Werte zurück. Alle anderen Knotentypen geben eine leere Zeichenfolge zurück. |||
 |-|-|
 | Knotentyp | Name |
-| Attribute | Der Name des Attributs. |
-| DocumentType | Der Dokumenttypname. |
+| Attribut | Der Name des Attributs. |
+| DocumentType | Der Name des Dokumenttyps. |
 | Element | Der Tag-Name. |
 | EntityReference | Der Name der referenzierten Entität. |
 | ProcessingInstruction | Das Ziel der Verarbeitungsanweisung. |
-| XmlDeclaration | Die wörtliche Zeichenkette xml. |
+| XmlDeclaration | Die literal Zeichenfolge xml. |
 
 ## Siehe auch
 

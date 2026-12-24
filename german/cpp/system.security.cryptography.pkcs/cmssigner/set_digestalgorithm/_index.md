@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm Methode"
+title: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm-Methode"
 linktitle: "set_DigestAlgorithm"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm Methode. Legt den Hash-Algorithmus fest, der mit der Signatur in C++ verwendet wird."
+description: "System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm-Methode. Legt den Hash-Algorithmus fest, der mit der Signatur in C++ verwendet wird."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography.pkcs/cmssigner/set_digestalgorithm/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.pkcs/cmssigner/set_digestalgorithm/
 ## CmsSigner::set_DigestAlgorithm method
 
 
-Setzt den Hash-Algorithmus, der mit der Signatur verwendet wird.
+Setzt den Hash-Algorithmus, der für die Signatur verwendet wird.
 
 ```cpp
 void System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm(const SharedPtr<Oid> &value)
@@ -19,7 +19,7 @@ void System::Security::Cryptography::Pkcs::CmsSigner::set_DigestAlgorithm(const 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| value | const SharedPtr\<Oid\>\& | [Oid](../../../system.security.cryptography/oid/) Algorithmuszeiger. |
+| value | const SharedPtr\<Oid\>\& | [Oid](../../../system.security.cryptography/oid/) Algorithmus-Zeiger. |
 
 ## Siehe auch
 

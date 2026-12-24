@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSA::Encrypt Methode"
-linktitle: "Encrypt"
+title: "System::Security::Cryptography::RSA::Encrypt-Methode"
+linktitle: "Verschlüsseln"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSA::Encrypt Methode. Verschlüsselt Eingabedaten mit dem angegebenen Padding-Modus in C++."
+description: "System::Security::Cryptography::RSA::Encrypt-Methode. Verschlüsselt Eingabedaten mit dem angegebenen Padding-Modus in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography/rsa/encrypt/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsa/encrypt/
 ## RSA::Encrypt method
 
 
-Verschlüsselt Eingabedaten mit dem angegebenen Auffüllmodus.
+Verschlüsselt Eingabedaten unter Verwendung des angegebenen Auffüllmodus.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::RSA::Encrypt(ByteArrayPtr data, SharedPtr<RSAEncryptionPadding> padding)
@@ -19,8 +19,8 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Encrypt(ByteArrayPtr d
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) Array zum Verschlüsseln. |
-| Padding | SharedPtr\<RSAEncryptionPadding\> | Padding-Modus. |
+| data | ByteArrayPtr | [Byte](../../../system/byte/)-Array zum Verschlüsseln. |
+| Auffüllung | SharedPtr\<RSAEncryptionPadding\> | Padding-Modus. |
 
 ### ReturnValue
 

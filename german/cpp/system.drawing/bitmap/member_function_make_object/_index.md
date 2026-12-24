@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::MEMBER_FUNCTION_MAKE_OBJECT Methode"
+title: "System::Drawing::Bitmap::MEMBER_FUNCTION_MAKE_OBJECT-Methode"
 linktitle: "MEMBER_FUNCTION_MAKE_OBJECT"
 second_title: "Aspose.Font für C++"
-description: "Wie man die MEMBER_FUNCTION_MAKE_OBJECT Methode der Klasse System::Drawing::Bitmap in C++ verwendet."
+description: "Wie man die MEMBER_FUNCTION_MAKE_OBJECT-Methode der System::Drawing::Bitmap-Klasse in C++ verwendet."
 type: docs
 weight: 1700
 url: /de/cpp/system.drawing/bitmap/member_function_make_object/
@@ -18,7 +18,6 @@ System::Drawing::Bitmap::MEMBER_FUNCTION_MAKE_OBJECT(Bitmap, CODEPORTING_ARGS(co
 
 ## Siehe auch
 
-* Class [Bitmap](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Image](../../image/)
 * Class [Bitmap](../)

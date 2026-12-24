@@ -1,10 +1,10 @@
 ---
-title: "System::Xml::Resolvers Namespace"
+title: "System::Xml::Resolvers Namensraum"
 linktitle: "System::Xml::Resolvers"
 second_title: "Aspose.Font für C++"
-description: "Wie man das System::Xml::Resolvers Namespace in C++ verwendet."
+description: "So verwenden Sie den System::Xml::Resolvers Namensraum in C++."
 type: docs
-weight: 7900
+weight: 9100
 url: /de/cpp/system.xml.resolvers/
 ---
 

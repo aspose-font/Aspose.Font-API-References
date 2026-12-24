@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlDocument::Save Methode"
-linktitle: "Save"
+linktitle: "Speichern"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlDocument::Save Methode. Speichert das XML-Dokument in den angegebenen Stream in C++."
 type: docs
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<IO::TextWriter> writer)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schreiber | SharedPtr\<IO::TextWriter\> | Der TextWriter, in den Sie speichern möchten. |
+| writer | SharedPtr\<IO::TextWriter\> | Der TextWriter, in den Sie speichern möchten. |
 
 ## Siehe auch
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XmlDocument::Save(SharedPtr<XmlWriter> w)
 ## XmlDocument::Save(String) method
 
 
-Speichert das XML-Dokument in die angegebene Datei. Wenn die angegebene Datei existiert, überschreibt diese Methode sie.
+Speichert das XML-Dokument in die angegebene Datei. Wenn die angegebene Datei bereits existiert, überschreibt diese Methode sie.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Save(String filename)

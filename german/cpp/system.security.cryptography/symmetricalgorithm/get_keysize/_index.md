@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/symmetricalgorithm/get_keysize/
 ## SymmetricAlgorithm::get_KeySize method
 
 
-Liefert die Schlüssellänge der kryptografischen Operation.
+Gibt die Schlüssellänge der kryptografischen Operation zurück.
 
 ```cpp
 virtual int System::Security::Cryptography::SymmetricAlgorithm::get_KeySize()

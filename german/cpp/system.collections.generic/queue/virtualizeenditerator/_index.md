@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/queue/virtualizeenditerator/
 ## Queue::virtualizeEndIterator method
 
 
-Liefert die Implementierung des end‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<T> * System::Collections::Generic::Queue<T>::virtualizeEndIterator() override

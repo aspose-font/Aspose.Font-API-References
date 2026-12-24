@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Aqua Methode"
 linktitle: "get_Aqua"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Aqua Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF00FFFF in C++ ist."
+description: "System::Drawing::Brushes::get_Aqua Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF00FFFF in C++ ist."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/brushes/get_aqua/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_aqua/
 ## Brushes::get_Aqua method
 
 
-Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF00FFFF ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF00FFFF ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Aqua()

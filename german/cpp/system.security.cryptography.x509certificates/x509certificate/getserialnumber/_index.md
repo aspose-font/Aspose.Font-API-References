@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber Methode"
 linktitle: "GetSerialNumber"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber Methode. Gibt die Seriennummer des Zertifikats als Byte-Array in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber Methode. Gibt die Seriennummer des Zertifikats als Byte-Array zurück, in C++."
 type: docs
 weight: 2300
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getserialnumber/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Metafile::PlayRecord Methode"
+title: "System::Drawing::Imaging::Metafile::PlayRecord-Methode"
 linktitle: "PlayRecord"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::Metafile::PlayRecord Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Imaging::Metafile::PlayRecord-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing.imaging/metafile/playrecord/

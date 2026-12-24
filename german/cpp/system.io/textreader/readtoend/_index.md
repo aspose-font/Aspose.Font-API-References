@@ -1,5 +1,5 @@
 ---
-title: "System::IO::TextReader::ReadToEnd Methode"
+title: "System::IO::TextReader::ReadToEnd method"
 linktitle: "ReadToEnd"
 second_title: "Aspose.Font für C++"
 description: "System::IO::TextReader::ReadToEnd Methode. Liest Zeichen aus dem Stream bis zum Ende des Streams in C++."
@@ -19,7 +19,7 @@ virtual System::String System::IO::TextReader::ReadToEnd()
 
 ### ReturnValue
 
-Ein String, der die gelesenen Zeichen enthält
+Eine Zeichenkette, die die gelesenen Zeichen enthält
 
 ## Siehe auch
 

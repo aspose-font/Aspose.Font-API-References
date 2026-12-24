@@ -4,13 +4,13 @@ linktitle: "wait_handle_t"
 second_title: "Aspose.Font für C++"
 description: "System::Threading::wait_handle_t typedef. Handle-Typ in C++."
 type: docs
-weight: 2500
+weight: 2800
 url: /de/cpp/system.threading/wait_handle_t/
 ---
 ## wait_handle_t typedef
 
 
-Handle-Typ.
+Handle‑Typ.
 
 ```cpp
 typedef void* System::Threading::wait_handle_t

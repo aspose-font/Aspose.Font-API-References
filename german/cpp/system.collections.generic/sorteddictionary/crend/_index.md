@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::crend Methode"
+title: "System::Collections::Generic::SortedDictionary::crend method"
 linktitle: "crend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::crend Methode. Gibt einen Reverse-Iterator für ein nicht vorhandenes const‑qualifiziertes Element vor dem Beginn der Sammlung in C++ zurück."
+description: "System::Collections::Generic::SortedDictionary::crend method. Gibt einen Reverse-Iterator für ein nicht existierendes const-qualifiziertes Element vor dem Beginn der Sammlung in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.collections.generic/sorteddictionary/crend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/crend/
 ## SortedDictionary::crend method
 
 
-Gibt einen Reverse‑Iterator für ein nicht vorhandenes const‑qualifiziertes Element vor dem Beginn der Sammlung zurück.
+Ruft einen Reverse-Iterator für ein nicht vorhandenes const-qualifiziertes Element vor dem Beginn der Sammlung ab.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das theoretische const‑qualifizierte Element zeigt, das dem ersten Element in der Map vorausgeht (letztes im Reverse).
+Ein Reverse-Iterator, der auf das theoretische const-qualifizierte Element zeigt, das dem ersten Element in der Karte vorausgeht (letztes im Reverse).
 
 ## Siehe auch
 

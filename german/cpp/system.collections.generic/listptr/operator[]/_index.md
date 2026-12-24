@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListPtr::operator[] Methode"
+title: "System::Collections::Generic::ListPtr::operator[]-Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::ListPtr::operator[] Methode. Zugriffsmethode in C++."
+description: "System::Collections::Generic::ListPtr::operator[]-Methode. Zugriffsmethode in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/listptr/operator[]/
@@ -19,7 +19,7 @@ std::vector<T>::reference System::Collections::Generic::ListPtr<T>::operator[](i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| idx | int | Index zum Zugriff auf das Element. |
+| idx | int | [Index](../../../system/index/) zum Zugriff auf das Element. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ std::vector<T>::const_reference System::Collections::Generic::ListPtr<T>::operat
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| idx | int | Index zum Zugriff auf das Element. |
+| idx | int | [Index](../../../system/index/) zum Zugriff auf das Element. |
 
 ### ReturnValue
 

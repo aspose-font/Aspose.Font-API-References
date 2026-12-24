@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo Konstruktor"
 linktitle: "XmlSchemaInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo Konstruktor. Initialisiert eine neue Instanz der XmlSchemaInfo‑Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaInfo::XmlSchemaInfo Konstruktor. Initialisiert eine neue Instanz der XmlSchemaInfo-Klasse in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.schema/xmlschemainfo/xmlschemainfo/

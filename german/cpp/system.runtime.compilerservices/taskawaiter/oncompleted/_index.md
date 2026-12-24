@@ -2,7 +2,7 @@
 title: "System::Runtime::CompilerServices::TaskAwaiter::OnCompleted Methode"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font für C++"
-description: "Wie man die OnCompleted-Methode der Klasse System::Runtime::CompilerServices::TaskAwaiter in C++ verwendet."
+description: "Wie man die OnCompleted‑Methode der Klasse System::Runtime::CompilerServices::TaskAwaiter in C++ verwendet."
 type: docs
 weight: 400
 url: /de/cpp/system.runtime.compilerservices/taskawaiter/oncompleted/

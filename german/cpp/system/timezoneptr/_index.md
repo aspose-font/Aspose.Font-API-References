@@ -1,10 +1,10 @@
 ---
-title: "System::TimeZonePtr Typedef"
+title: "System::TimeZonePtr typedef"
 linktitle: "TimeZonePtr"
 second_title: "Aspose.Font für C++"
-description: "System::TimeZonePtr Typedef. Gemeinsamer Zeiger auf eine Instanz der TimeZone‑Klasse in C++."
+description: "System::TimeZonePtr typedef. Gemeinsamer Zeiger auf eine Instanz der TimeZone‑Klasse in C++."
 type: docs
-weight: 13500
+weight: 14800
 url: /de/cpp/system/timezoneptr/
 ---
 ## TimeZonePtr typedef

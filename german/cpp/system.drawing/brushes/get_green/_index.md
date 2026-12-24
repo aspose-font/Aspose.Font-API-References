@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Green Methode"
 linktitle: "get_Green"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Green Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF008000 in C++ ist."
+description: "System::Drawing::Brushes::get_Green Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF008000 in C++ ist."
 type: docs
 weight: 5200
 url: /de/cpp/system.drawing/brushes/get_green/

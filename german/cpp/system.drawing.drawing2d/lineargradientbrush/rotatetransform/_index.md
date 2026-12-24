@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform‑Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform Methode"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform‑Methode. Dreht die Transformationsmatrix des aktuellen Objekts in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform Methode. Dreht die Transformationsmatrix des aktuellen Objekts in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform(float angl
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Winkel | float | Der Winkel, um den die Matrix gedreht werden soll |
+| Winkel | float | Der Winkel, um den die Matrix gedreht wird |
 | Reihenfolge | MatrixOrder | Gibt die Reihenfolge der Operation an |
 
 ## Siehe auch

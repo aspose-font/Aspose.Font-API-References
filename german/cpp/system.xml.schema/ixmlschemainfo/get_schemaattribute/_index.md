@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute Methode"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute-Methode"
 linktitle: "get_SchemaAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute Methode. Gibt das kompilierte XmlSchemaAttribute zurück, das diesem validierten XML-Knoten in C++ entspricht."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaAttribute-Methode. Gibt das kompilierte XmlSchemaAttribute zurück, das diesem validierten XML-Knoten in C++ entspricht."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/ixmlschemainfo/get_schemaattribute/

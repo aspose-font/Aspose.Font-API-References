@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWhitespace::get_PreviousText Methode"
+title: "System::Xml::XmlWhitespace::get_PreviousText-Methode"
 linktitle: "get_PreviousText"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlWhitespace::get_PreviousText Methode. Gibt den Textknoten zurück, der diesem Knoten unmittelbar vorausgeht in C++."
+description: "System::Xml::XmlWhitespace::get_PreviousText-Methode. Gibt den Textknoten zurück, der diesem Knoten unmittelbar vorausgeht, in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.xml/xmlwhitespace/get_previoustext/

@@ -24,7 +24,7 @@ T System::Nullable<T>::GetValueOrDefault()
 ## Nullable::GetValueOrDefault(T) method
 
 
-Gibt den vom aktuellen Objekt dargestellten Wert zurück oder den angegebenen Wert, wenn der vom aktuellen Objekt dargestellte Wert null ist.
+Gibt den vom aktuellen Objekt dargestellten Wert zurück oder den angegebenen Wert, falls der vom aktuellen Objekt dargestellte Wert null ist.
 
 ```cpp
 T System::Nullable<T>::GetValueOrDefault(T default_value)
@@ -33,11 +33,11 @@ T System::Nullable<T>::GetValueOrDefault(T default_value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| default_value | T | Der von der Methode zurückgegebene Wert, wenn der vom aktuellen Objekt dargestellte Wert null ist. |
+| default_value | T | Der von der Methode zurückgegebene Wert, wenn der vom aktuellen Objekt dargestellte Wert null ist |
 
 ### ReturnValue
 
-Eine Kopie des vom aktuellen Objekt dargestellten Wertes, wenn er nicht null ist; andernfalls wird der angegebene Wert zurückgegeben.
+Eine Kopie des vom aktuellen Objekt dargestellten Wertes, wenn er nicht null ist; andernfalls wird der angegebene Wert zurückgegeben
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/combinemode/
 ## CombineMode enum
 
 
-Gibt an, wie Beschnittregionen kombiniert werden.
+Gibt an, wie Clipping‑Regionen kombiniert werden.
 
 ```cpp
 enum class CombineMode
@@ -20,12 +20,12 @@ enum class CombineMode
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Ersetzen | 0 | Eine Beschneidungsregion wird durch eine andere ersetzt. |
+| Replace | 0 | Eine Beschneidungsregion wird durch eine andere ersetzt. |
 | Intersect | 1 | Die beiden Beschneidungsregionen werden durch Bilden ihrer Schnittmenge kombiniert. |
 | Union | 2 | Die beiden Beschneidungsregionen werden durch Bilden ihrer Vereinigung kombiniert. |
-| Xor | 3 | Die beiden Beschneidungsregionen werden kombiniert, indem nur der von einer der beiden Regionen eingeschlossene Bereich genommen wird, jedoch nicht beide. |
-| Ausschließen | 4 | Zwei Beschneidungsregionen werden kombiniert, indem der Bereich der ersten Region genommen wird, der nicht mit der zweiten überlappt. |
-| Komplement | 5 | Zwei Beschneidungsregionen werden kombiniert, indem der Bereich der zweiten Region genommen wird, der nicht mit der ersten überlappt. |
+| Xor | 3 | Die beiden Beschneidungsregionen werden kombiniert, indem nur der Bereich genommen wird, der von einer der beiden Regionen eingeschlossen ist, jedoch nicht von beiden. |
+| Exclude | 4 | Zwei Beschneidungsregionen werden kombiniert, indem der Bereich der ersten Region genommen wird, der nicht mit der zweiten überschneidet. |
+| Complement | 5 | Zwei Beschneidungsregionen werden kombiniert, indem der Bereich der zweiten Region genommen wird, der nicht mit der ersten überschneidet. |
 
 ## Siehe auch
 

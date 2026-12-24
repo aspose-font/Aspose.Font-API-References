@@ -27,7 +27,7 @@ class TtfHmtxTable : public Aspose::Font::TtfTables::TtfTableBase
 | [get_AdditionalAdvanceWidth](./get_additionaladvancewidth/)() | In der hmtx‑Tabelle können Fälle auftreten, in denen die Gesamtzahl der Glyphen nicht gleich hhea.numberOfHMetrics ist. Für diese Fälle enthält die hmtx‑Tabelle ein zusätzliches Array 'leftSideBearing', das der Eigenschaft [LeftSidebearings](../) entspricht. Aber Glyphen mit Indizes von hhea.numOfLongHorMetrics bis maxp.numGlyphs haben ebenfalls Breiten. Und diese Breiten haben gemäß der Spezifikation für die hmtx‑Tabelle folgende Werte: "Hier wird angenommen, dass die advanceWidth dieselbe ist wie die advanceWidth für den letzten Eintrag oben". |
 | [get_HMetrics](./get_hmetrics/)() | Liefert horizontale Metriken. |
 | [get_LeftSidebearings](./get_leftsidebearings/)() | Liefert linke Seitenabstände. |
-| static [get_Tag](./get_tag/)() | Liefert das Tabellentag. |
+| static [get_Tag](./get_tag/)() | Ermittelt das Tabellentag. |
 ## Siehe auch
 
 * Class [TtfTableBase](../ttftablebase/)

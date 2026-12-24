@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IDictionary::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IDictionary::BaseType typedef. RTTI-Informationen in C++."
+description: "System::Collections::Generic::IDictionary::BaseType typedef. RTTI-Information in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system.collections.generic/idictionary/basetype/

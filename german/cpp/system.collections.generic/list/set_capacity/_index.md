@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::set_Capacity-Methode"
+title: "System::Collections::Generic::List::set_Capacity Methode"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::set_Capacity-Methode. Setzt die Listenkapazität in C++."
+description: "System::Collections::Generic::List::set_Capacity Methode. Setzt die Listenkapazität in C++."
 type: docs
 weight: 4300
 url: /de/cpp/system.collections.generic/list/set_capacity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/list/set_capacity/
 ## List::set_Capacity method
 
 
-Setzt die Listenkapazität.
+Setzt die Kapazität der Liste.
 
 ```cpp
 void System::Collections::Generic::List<T>::set_Capacity(int capacity)

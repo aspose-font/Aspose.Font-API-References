@@ -1,8 +1,8 @@
 ---
-title: "System::ScopedCulture::~ScopedCulture Methode"
+title: "Methode System::ScopedCulture::~ScopedCulture"
 linktitle: "~ScopedCulture"
 second_title: "Aspose.Font für C++"
-description: "Wie man die ~ScopedCulture-Methode der Klasse System::ScopedCulture in C++ verwendet."
+description: "Wie man die Methode ~ScopedCulture der Klasse System::ScopedCulture in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system/scopedculture/~scopedculture/

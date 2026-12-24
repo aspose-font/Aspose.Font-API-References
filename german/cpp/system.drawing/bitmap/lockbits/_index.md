@@ -19,13 +19,13 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das den Bereich des Bildes angibt, der gesperrt werden soll |
-| Flags | Imaging::ImageLockMode | Gibt den Zugriffslevel für das Bitmap an |
+| rect | const Rectangle\& | Ein Rechteck, das den Bereich des Bildes zum Sperren angibt |
+| flags | Imaging::ImageLockMode | Gibt den Zugriffslevel für das Bitmap an |
 | Format | Imaging::PixelFormat | Das Datenformat dieses Bitmaps |
 
 ### ReturnValue
 
-Ein Shared‑Pointer zu einem BitmapData‑Objekt, das Informationen über den durchgeführten Sperrvorgang enthält
+Ein Shared-Pointer auf ein BitmapData-Objekt, das Informationen über den durchgeführten Sperrvorgang enthält
 
 ## Siehe auch
 
@@ -48,14 +48,14 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rect | const Rectangle\& | Ein Rechteck, das den Bereich des Bildes angibt, der gesperrt werden soll |
-| Flags | Imaging::ImageLockMode | Gibt den Zugriffslevel für das Bitmap an |
+| rect | const Rectangle\& | Ein Rechteck, das den Bereich des Bildes zum Sperren angibt |
+| flags | Imaging::ImageLockMode | Gibt den Zugriffslevel für das Bitmap an |
 | Format | Imaging::PixelFormat | Das Datenformat dieses Bitmaps |
 | bitmap_data | const Imaging::BitmapDataPtr\& | Enthält Informationen über den Sperrvorgang |
 
 ### ReturnValue
 
-Ein Shared‑Pointer zu einem BitmapData‑Objekt, das Informationen über den durchgeführten Sperrvorgang enthält
+Ein Shared-Pointer auf ein BitmapData-Objekt, das Informationen über den durchgeführten Sperrvorgang enthält
 
 ## Siehe auch
 

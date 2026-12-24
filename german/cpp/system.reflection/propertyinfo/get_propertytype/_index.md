@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/propertyinfo/get_propertytype/
 ## PropertyInfo::get_PropertyType method
 
 
-Ruft den Eigenschaftstyp ab.
+Liest den Eigenschaftstyp.
 
 ```cpp
 TypeInfo System::Reflection::PropertyInfo::get_PropertyType()

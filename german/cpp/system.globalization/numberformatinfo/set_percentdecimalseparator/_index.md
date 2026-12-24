@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_percentdecimalseparator/
 ## NumberFormatInfo::set_PercentDecimalSeparator method
 
 
-Legt das Dezimaltrennzeichen für Prozentwerte fest.
+Legt das Dezimaltrennzeichen in Prozentwerten fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentDecimalSeparator(const String &value)

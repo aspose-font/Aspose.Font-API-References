@@ -23,7 +23,7 @@ System::SharedPtr<DataRowCollection> System::Data::DataTable::get_Rows()
 ## Hinweise
 
 
-Ermittelt die im Tabelle vorhandenen Zeilen.
+Gibt die in der Tabelle vorhandenen Zeilen zurück.
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

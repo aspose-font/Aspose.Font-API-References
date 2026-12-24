@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/ixmllineinfo/
 ## IXmlLineInfo class
 
 
-Stellt eine Schnittstelle bereit, die einer Klasse das Zurückgeben von Zeilen- und Positionsinformationen ermöglicht.
+Stellt eine Schnittstelle bereit, die es einer Klasse ermöglicht, Zeilen- und Positionsinformationen zurückzugeben.
 
 ```cpp
 class IXmlLineInfo : public virtual System::Object

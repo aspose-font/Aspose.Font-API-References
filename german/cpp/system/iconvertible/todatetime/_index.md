@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToDateTime Methode"
+title: "System::IConvertible::ToDateTime-Methode"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToDateTime Methode. Konvertiert den Wert dieser Instanz in ein äquivalentes System::DateTime unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToDateTime-Methode. Konvertiert den Wert dieser Instanz in ein entsprechendes System::DateTime unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/iconvertible/todatetime/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/todatetime/
 ## IConvertible::ToDateTime method
 
 
-Konvertiert den Wert dieser Instanz in ein äquivalentes [System::DateTime](../../datetime/) unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in ein entsprechendes [System::DateTime](../../datetime/) unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual System::DateTime System::IConvertible::ToDateTime(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual System::DateTime System::IConvertible::ToDateTime(System::SharedPtr<Syst
 
 ### ReturnValue
 
-Eine [System::DateTime](../../datetime/) Instanz, die dem Wert dieser Instanz entspricht.
+Eine [System::DateTime](../../datetime/)-Instanz, die dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

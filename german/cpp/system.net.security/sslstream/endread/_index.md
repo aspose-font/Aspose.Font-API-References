@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::EndRead-Methode"
+title: "System::Net::Security::SslStream::EndRead Methode"
 linktitle: "EndRead"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Security::SslStream::EndRead-Methode. Wartet, bis die angegebene asynchrone Leseoperation in C++ abgeschlossen ist."
+description: "System::Net::Security::SslStream::EndRead Methode. Wartet, bis die angegebene asynchrone Leseoperation in C++ abgeschlossen ist."
 type: docs
 weight: 700
 url: /de/cpp/system.net.security/sslstream/endread/
@@ -19,11 +19,11 @@ int32_t System::Net::Security::SslStream::EndRead(System::SharedPtr<IAsyncResult
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/)‑Objekt, das eine asynchrone Leseoperation darstellt |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Ein [IAsyncResult](../../../system/iasyncresult/) Objekt, das einen asynchronen Lesevorgang darstellt |
 
 ### ReturnValue
 
-Die Anzahl der während der von **asyncResult** dargestellten Leseoperation gelesenen Bytes
+Die Anzahl der während des Lesevorgangs gelesenen Bytes, dargestellt durch **asyncResult**
 
 ## Siehe auch
 

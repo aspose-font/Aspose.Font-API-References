@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToUInt64 Methode"
+title: "Methode System::BitConverter::ToUInt64"
 linktitle: "ToUInt64"
 second_title: "Aspose.Font für C++"
-description: "System::BitConverter::ToUInt64 Methode. Konvertiert acht Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 64‑Bit‑Ganzzahlwert in C++."
+description: "Methode System::BitConverter::ToUInt64. Konvertiert acht Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 64‑Bit‑Integerwert in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system/bitconverter/touint64/
@@ -10,7 +10,7 @@ url: /de/cpp/system/bitconverter/touint64/
 ## BitConverter::ToUInt64(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Konvertiert acht Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 64-bit Integerwert.
+Konvertiert acht Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen unsigned 64-Bit-Integer-Wert.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static uint64_t System::BitConverter::ToUInt64(const System::ArrayPtr<uint8_t> &
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-Vorzeichenloser 64‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
+Vorzeichenloser 64‑Bit‑Integerwert, der aus der Konvertierung resultiert.
 
 ## Siehe auch
 
@@ -35,7 +35,7 @@ Vorzeichenloser 64‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
 ## BitConverter::ToUInt64(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Konvertiert acht Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen vorzeichenlosen 64-bit Integerwert.
+Konvertiert acht Bytes aus dem angegebenen Array, beginnend am angegebenen Index, in einen unsigned 64-Bit-Integer-Wert.
 
 ```cpp
 static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -45,11 +45,11 @@ static uint64_t System::BitConverter::ToUInt64(const System::Details::ArrayView<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, das Bytes zum Konvertieren enthält |
-| startIndex | int | Index im Array, an dem die Bytes für die Konvertierung entnommen werden sollen |
+| startIndex | int | [Index](../../index/) im Array, an dem das Entnehmen von Bytes für die Konvertierung beginnt |
 
 ### ReturnValue
 
-Vorzeichenloser 64‑Bit‑Ganzzahlwert, der aus der Konvertierung resultiert
+Vorzeichenloser 64‑Bit‑Integerwert, der aus der Konvertierung resultiert.
 
 ## Siehe auch
 

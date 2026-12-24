@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SizeF::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::SizeF::Add Methode. Gibt ein neues SizeF-Objekt zurück, das die Summe der angegebenen SizeF-Objekte ist, d. h. dessen Breitenwert gleich der Summe der Breitenwerte der angegebenen Objekte und dessen Höhenwert gleich der Summe der Höhenwerte der angegebenen Objekte ist in C++."
+description: "System::Drawing::SizeF::Add Methode. Gibt ein neues SizeF‑Objekt zurück, das die Summe der angegebenen SizeF‑Objekte ist, d. h. dessen Breitenwert gleich der Summe der Breitenwerte der angegebenen Objekte und dessen Höhenwert gleich der Summe der Höhenwerte der angegebenen Objekte ist in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.drawing/sizef/add/
@@ -28,7 +28,6 @@ Das [SizeF](../) Objekt, das die Summe von **size1** und **size2** ist
 
 ## Siehe auch
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_PapayaWhip Methode"
 linktitle: "get_PapayaWhip"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_PapayaWhip Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFEFD5 in C++ ist."
+description: "System::Drawing::Brushes::get_PapayaWhip Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFFFEFD5 in C++ ist."
 type: docs
 weight: 10700
 url: /de/cpp/system.drawing/brushes/get_papayawhip/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_papayawhip/
 ## Brushes::get_PapayaWhip method
 
 
-Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFFFEFD5 ist.
+Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFFFEFD5 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_PapayaWhip()

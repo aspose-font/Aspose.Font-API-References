@@ -10,7 +10,7 @@ url: /de/cpp/system.text/icuencoder/getbytecount/
 ## ICUEncoder::GetByteCount(ArrayPtr\<char_t\>, int, int, bool) method
 
 
-Ermittelt die Anzahl der Bytes, die zum Kodieren eines Puffers benötigt werden.
+Ermittelt die Anzahl der Bytes, die zum Codieren eines Puffers benötigt werden.
 
 ```cpp
 virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int index, int count, bool flush)
@@ -19,14 +19,14 @@ virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int i
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | ArrayPtr\<char_t\> | Zeichen zum Kodieren. |
-| index | int | [Buffer](../../../system/buffer/) Versatz. |
-| count | int | Anzahl der zu codierenden Zeichen. |
-| flush | bool | Wenn true, wird der interne Encoder-Zustand nach der Berechnung bereinigt. |
+| chars | ArrayPtr\<char_t\> | Zu kodierende Zeichen. |
+| index | int | [Buffer](../../../system/buffer/) Offset. |
+| Anzahl | int | Anzahl der zu codierenden Zeichen. |
+| flush | bool | Wenn true, wird der interne Encoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 
-Anzahl der Bytes, die zum Codieren des Puffers erforderlich sind.
+Anzahl der Bytes, die zum Kodieren des Puffers erforderlich sind.
 
 ## Siehe auch
 
@@ -37,7 +37,7 @@ Anzahl der Bytes, die zum Codieren des Puffers erforderlich sind.
 ## ICUEncoder::GetByteCount(const char_t *, int, bool) method
 
 
-Ermittelt die Anzahl der Bytes, die zum Kodieren eines Puffers benötigt werden.
+Ermittelt die Anzahl der Bytes, die zum Codieren eines Puffers benötigt werden.
 
 ```cpp
 virtual int System::Text::ICUEncoder::GetByteCount(const char_t *chars, int count, bool flush)
@@ -46,13 +46,13 @@ virtual int System::Text::ICUEncoder::GetByteCount(const char_t *chars, int coun
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| chars | const char_t * | Zeichen zum Kodieren. |
-| count | int | Anzahl der zu codierenden Zeichen. |
-| flush | bool | Wenn true, wird der interne Encoder-Zustand nach der Berechnung bereinigt. |
+| chars | const char_t * | Zu kodierende Zeichen. |
+| Anzahl | int | Anzahl der zu codierenden Zeichen. |
+| flush | bool | Wenn true, wird der interne Encoder‑Zustand nach der Berechnung bereinigt. |
 
 ### ReturnValue
 
-Anzahl der Bytes, die zum Codieren des Puffers erforderlich sind.
+Anzahl der Bytes, die zum Kodieren des Puffers erforderlich sind.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::Supports-Methode"
+title: "System::Xml::XmlNode::Supports Methode"
 linktitle: "Supports"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::Supports-Methode. Prüft, ob die DOM-Implementierung ein bestimmtes Feature in C++ unterstützt."
+description: "System::Xml::XmlNode::Supports-Methode. Prüft, ob die DOM-Implementierung ein bestimmtes Feature in C++ implementiert."
 type: docs
 weight: 4400
 url: /de/cpp/system.xml/xmlnode/supports/
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlNode::Supports(String feature, String version)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Funktion | String | Der Paketname des zu testenden Features. Dieser Name ist nicht case‑sensitiv. |
-| Version | String | Die Versionsnummer des zu testenden Paketnamens. Wenn die Version nicht angegeben ist (null), führt die Unterstützung einer beliebigen Version des Features dazu, dass die Methode true zurückgibt. |
+| Feature | String | Der Paketname des zu testenden Features. Dieser Name ist nicht case-sensitiv. |
+| Version | String | Die Versionsnummer des zu testenden Paketnamens. Wenn die Version nicht angegeben ist (null), führt die Unterstützung jeder Version des Features dazu, dass die Methode **true** zurückgibt. |
 
 ### ReturnValue
 

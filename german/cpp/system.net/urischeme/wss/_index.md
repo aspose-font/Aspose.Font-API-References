@@ -1,8 +1,8 @@
 ---
-title: "System::Net::UriScheme::Wss Feld"
+title: "System::Net::UriScheme::Wss-Feld"
 linktitle: "Wss"
 second_title: "Aspose.Font für C++"
-description: "System::Net::UriScheme::Wss Feld. Die WSS-Zeichenkettenrepräsentation in C++."
+description: "System::Net::UriScheme::Wss-Feld. Die WSS-Zeichenkettenrepräsentation in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.net/urischeme/wss/

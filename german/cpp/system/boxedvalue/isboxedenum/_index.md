@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::IsBoxedEnum Methode"
+title: "System::BoxedValue::IsBoxedEnum-Methode"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedValue::IsBoxedEnum Methode. Bestimmt, ob das aktuelle Objekt einen verpackten Wert des Enum-Typs in C++ darstellt."
+description: "System::BoxedValue::IsBoxedEnum-Methode. Bestimmt, ob das aktuelle Objekt einen verpackten Wert vom Enum-Typ in C++ darstellt."
 type: docs
 weight: 800
 url: /de/cpp/system/boxedvalue/isboxedenum/
@@ -19,7 +19,7 @@ bool System::BoxedValue<T>::IsBoxedEnum() override
 
 ### ReturnValue
 
-Immer false
+Immer falsch
 
 ## Siehe auch
 

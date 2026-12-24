@@ -38,7 +38,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(const Delegate &)=defau
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(Delegate\&&) method
 
 
-Move-Kopierkonstruktor. Übernimmt das Eigentum einer Entität, auf die der angegebene Delegat zeigt.
+Move-Kopie-Konstruktor. Übernimmt den Besitz einer Entität, auf die das angegebene Delegat zeigt.
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
@@ -47,7 +47,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| o | Delegate\\&& | Das Delegate-Objekt, von dem die referenzierte Entität verschoben werden soll |
+| o | Delegate\&& | Das Delegate-Objekt, von dem die referenzierte Entität verschoben werden soll |
 
 ## Siehe auch
 
@@ -57,7 +57,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(int, T\&) method
 
 
-Konstruktor. Erstellt einen Delegaten aus dem angegebenen Funktionsobjekt.
+Konstruktor. Erstellt ein Delegat aus dem angegebenen Funktionsobjekt.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int functor_tag, T &functor)
@@ -71,7 +71,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | functor_tag | int | Ein Dummy-Ganzzahlwert; dieses Argument wird verwendet, um Mehrdeutigkeiten zu lösen |
-| functor | T\& | Ein Funktionsobjekt, auf das der neu erstellte Delegat zeigen wird |
+| Funktor | T\& | Ein Funktionsobjekt, auf das das neu erstellte Delegat zeigen wird |
 
 ## Siehe auch
 
@@ -81,7 +81,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(long, T\&&) method
 
 
-Move-Konstruktor. Erstellt einen Delegaten aus dem angegebenen Funktionsobjekt.
+Move-Konstruktor. Erstellt ein Delegat aus dem angegebenen Funktionsobjekt.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long functor_tag, T &&functor)
@@ -95,7 +95,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | functor_tag | long | Ein Dummy-Ganzzahlwert; dieses Argument wird verwendet, um Mehrdeutigkeiten zu lösen |
-| functor | T\&& | Ein Funktionsobjekt, auf das der neu erstellte Delegat zeigen wird |
+| Funktor | T\&& | Ein Funktionsobjekt, auf das das neu erstellte Delegat zeigen wird |
 
 ## Siehe auch
 
@@ -105,7 +105,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(MemberType ClassType::*, ClassType *) method
 
 
-Konstruktor. Erstellt einen Delegaten, der auf die angegebene nicht-statische Methode des angegebenen Objekts zeigt.
+Konstruktor. Erstellt ein Delegat, das auf die angegebene nicht-statische Methode des angegebenen Objekts zeigt.
 
 ```cpp
 template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(MemberType ClassType::*member, ClassType *obj)
@@ -114,13 +114,13 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 
 | Parameter | Beschreibung |
 | --- | --- |
-| MemberType | Der Typ der nicht-statischen Methode, die der Konstruktor als Argument akzeptiert |
+| MemberType | Der Typ der nicht‑statischen Methode, die der Konstruktor als Argument akzeptiert |
 | ClassType | Der Typ des Objekts, das der Konstruktor als Argument akzeptiert |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Mitglied | MemberType ClassType::* | Ein Zeiger auf die nicht-statische Methode, auf die der neu erstellte Delegat zeigen wird |
-| obj | ClassType * | Ein Zeiger auf eine Objekt-Mitgliedsmethode, auf die der neu erstellte Delegat zeigen wird |
+| Mitglied | MemberType ClassType::* | Ein Zeiger auf die nicht‑statische Methode, auf die das neu erstellte Delegat zeigen wird |
+| obj | ClassType * | Ein Zeiger auf eine Objektmitgliedsmethode, auf die das neu erstellte Delegat zeigen wird |
 
 ## Siehe auch
 
@@ -130,7 +130,7 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(MemberType MemberClass::*, const SharedPtr\<ClassType\>\&) method
 
 
-Konstruktor. Erstellt einen Delegaten, der auf die angegebene nicht-statische Methode des angegebenen Objekts zeigt.
+Konstruktor. Erstellt ein Delegat, das auf die angegebene nicht-statische Methode des angegebenen Objekts zeigt.
 
 ```cpp
 template<class MemberType,class MemberClass,class ClassType> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(MemberType MemberClass::*member, const SharedPtr<ClassType> &obj)
@@ -139,13 +139,13 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 
 | Parameter | Beschreibung |
 | --- | --- |
-| MemberType | Der Typ der nicht-statischen Methode, die der Konstruktor als Argument akzeptiert |
+| MemberType | Der Typ der nicht‑statischen Methode, die der Konstruktor als Argument akzeptiert |
 | ClassType | Der Typ des Objekts, das der Konstruktor als Argument akzeptiert |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Mitglied | MemberType MemberClass::* | Ein Zeiger auf die nicht-statische Methode, auf die der neu erstellte Delegat zeigen wird |
-| obj | const SharedPtr\<ClassType\>\& | Ein SharedPtr\<ClassType\>&-Pointer auf eine Objekt-Mitgliedsmethode, auf die der neu erstellte Delegat zeigen wird |
+| Mitglied | MemberType MemberClass::* | Ein Zeiger auf die nicht‑statische Methode, auf die das neu erstellte Delegat zeigen wird |
+| obj | const SharedPtr\<ClassType\>\& | Ein Shared‑Pointer auf eine Objektmitgliedsmethode, auf die das neu erstellte Delegat zeigen wird |
 
 ## Siehe auch
 
@@ -166,7 +166,7 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 | Parameter | Beschreibung |
 | --- | --- |
 | R | Der Rückgabetyp des Funktionsobjekts, das der Konstruktor als Argument akzeptiert |
-| Argumente | Die Argumentliste des Funktionsobjekts, das der Konstruktor als Argument akzeptiert |
+| Args | Die Argumentliste des Funktionsobjekts, das der Konstruktor als Argument akzeptiert |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -180,7 +180,7 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) method
 
 
-Konstruktor. Erstellt einen Delegaten aus dem angegebenen Zeiger auf das Funktionsobjekt, das von std::bind() erzeugt wurde.
+Konstruktor. Erstellt ein Delegat aus dem angegebenen Zeiger auf das von std::bind() erzeugte Funktionsobjekt.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<std::is_bind_expression<T>::value>::type *=0)
@@ -193,7 +193,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Funktion | T | Zeiger auf einen „bind‑Ausdruck“ – einen Funktionszeiger, der von std::bind() erzeugt wird – auf den die neu erstellte Delegate‑Instanz zeigen wird |
+| Funktion | T | Zeiger auf einen \"bind expression\" – einen Funktionszeiger, der von std::bind() erzeugt wurde – auf den die neu erstellte Delegate‑Instanz zeigen wird |
 
 ## Siehe auch
 

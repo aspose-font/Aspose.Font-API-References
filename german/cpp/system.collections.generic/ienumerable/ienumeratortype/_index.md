@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::IEnumeratorType typedef"
 linktitle: "IEnumeratorType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::IEnumeratorType typedef. RTTI‑Informationen in C++."
+description: "System::Collections::Generic::IEnumerable::IEnumeratorType typedef. RTTI-Informationen in C++."
 type: docs
-weight: 3700
+weight: 4500
 url: /de/cpp/system.collections.generic/ienumerable/ienumeratortype/
 ---
 ## IEnumeratorType typedef

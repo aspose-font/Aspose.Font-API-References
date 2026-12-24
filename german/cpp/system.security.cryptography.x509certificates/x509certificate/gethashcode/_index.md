@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode Methode"
-linktitle: "HashCodeAbrufen"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode-Methode"
+linktitle: "GetHashCode"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode Methode. Gibt den Hashcode des Zertifikats in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode-Methode. Ruft den Hashcode des Zertifikats in C++ ab."
 type: docs
 weight: 1300
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/gethashcode/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/getha
 ## X509Certificate::GetHashCode method
 
 
-Liefert den Hashcode des Zertifikats.
+Liefert den Zertifikat-Hashcode.
 
 ```cpp
 int32_t System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode() const override
@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::X509Certificates::X509Certificate::GetHa
 
 ### ReturnValue
 
-Hashcode als Ganzzahl.
+Hashcode als ganze Zahl.
 
 ## Siehe auch
 

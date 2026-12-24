@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlResolver::set_Credentials-Methode"
+title: "System::Xml::XmlResolver::set_Credentials Methode"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlResolver::set_Credentials-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, legt sie die Anmeldeinformationen fest, die zur Authentifizierung von Webanfragen in C++ verwendet werden."
+description: "System::Xml::XmlResolver::set_Credentials Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, legt sie die Anmeldeinformationen fest, die für die Authentifizierung von Webanfragen in C++ verwendet werden."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlresolver/set_credentials/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlresolver/set_credentials/
 ## XmlResolver::set_Credentials method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, setzt es die Anmeldeinformationen, die für die Authentifizierung von Webanfragen verwendet werden.
+Wenn in einer abgeleiteten Klasse überschrieben, legt sie die Anmeldeinformationen fest, die für die Authentifizierung von Webanfragen verwendet werden.
 
 ```cpp
 virtual void System::Xml::XmlResolver::set_Credentials(SharedPtr<Net::ICredentials> value)

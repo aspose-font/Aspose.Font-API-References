@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CompositingMode enum"
+title: "System::Drawing::Drawing2D::CompositingMode Enum"
 linktitle: "CompositingMode"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::CompositingMode enum. Gibt an, wie Quellfarben und Hintergrundfarben in C++ kombiniert werden."
+description: "System::Drawing::Drawing2D::CompositingMode Enum. Gibt an, wie Quellfarben und Hintergrundfarben in C++ kombiniert werden."
 type: docs
 weight: 1500
 url: /de/cpp/system.drawing.drawing2d/compositingmode/

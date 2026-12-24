@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::get_Domain Methode"
+title: "System::Net::NetworkCredential::get_Domain method"
 linktitle: "get_Domain"
 second_title: "Aspose.Font für C++"
-description: "System::Net::NetworkCredential::get_Domain Methode. Gibt die Domäne zurück, die die Anmeldeinformationen verifiziert, in C++."
+description: "System::Net::NetworkCredential::get_Domain method. Gibt die Domäne zurück, die die Anmeldeinformationen in C++ überprüft."
 type: docs
 weight: 200
 url: /de/cpp/system.net/networkcredential/get_domain/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/networkcredential/get_domain/
 ## NetworkCredential::get_Domain method
 
 
-Ruft die Domäne ab, die die Anmeldeinformationen überprüft.
+Liefert die Domäne, die die Anmeldeinformationen überprüft.
 
 ```cpp
 String System::Net::NetworkCredential::get_Domain()
@@ -19,7 +19,7 @@ String System::Net::NetworkCredential::get_Domain()
 
 ### ReturnValue
 
-Die Domäne, die die Anmeldeinformationen verifiziert.
+Die Domäne, die die Anmeldeinformationen überprüft.
 
 ## Siehe auch
 

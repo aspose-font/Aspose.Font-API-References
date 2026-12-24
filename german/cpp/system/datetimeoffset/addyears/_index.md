@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::AddYears Methode"
+title: "System::DateTimeOffset::AddYears-Methode"
 linktitle: "AddYears"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::AddYears Methode. Fügt dem DateTimeOffset‑Objekt in C++ eine angegebene Anzahl von Jahren hinzu."
+description: "System::DateTimeOffset::AddYears-Methode. Fügt dem DateTimeOffset-Objekt in C++ eine angegebene Anzahl von Jahren hinzu."
 type: docs
 weight: 1000
 url: /de/cpp/system/datetimeoffset/addyears/
@@ -27,7 +27,6 @@ Ergebnis der Operation.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

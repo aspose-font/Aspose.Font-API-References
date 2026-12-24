@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_DualMode-Methode"
+title: "System::Net::Sockets::Socket::get_DualMode Methode"
 linktitle: "get_DualMode"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::get_DualMode-Methode. Gibt einen Wert zurück, der angibt, ob das Socket im Dualmodus ist, in C++."
+description: "System::Net::Sockets::Socket::get_DualMode Methode. Gibt einen Wert zurück, der angibt, ob das Socket im Dualmodus ist, in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.net.sockets/socket/get_dualmode/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_DualMode()
 
 ### ReturnValue
 
-Ein Wert gibt an, ob der Socket im Dualmodus ist.
+Ein Wert, der angibt, ob das Socket im Dualmodus ist.
 
 ## Siehe auch
 

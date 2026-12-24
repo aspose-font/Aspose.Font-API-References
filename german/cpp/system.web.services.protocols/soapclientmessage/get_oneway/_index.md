@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay Methode"
 linktitle: "get_OneWay"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay Methode. Gibt einen Wert zurück, der angibt, ob ein Client nicht darauf wartet, dass ein Server die Verarbeitung einer Methode in C++ abschließt."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_OneWay Methode. Gibt einen Wert zurück, der angibt, ob ein Client nicht darauf wartet, dass ein Server die Verarbeitung einer Methode in C++ beendet."
 type: docs
 weight: 400
 url: /de/cpp/system.web.services.protocols/soapclientmessage/get_oneway/
@@ -19,7 +19,7 @@ virtual bool System::Web::Services::Protocols::SoapClientMessage::get_OneWay()
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob ein Client nicht darauf wartet, dass ein Server die Verarbeitung einer Methode beendet.
+Ein Wert, der angibt, ob ein Client nicht wartet, bis ein Server die Verarbeitung einer Methode abgeschlossen hat.
 
 ## Siehe auch
 

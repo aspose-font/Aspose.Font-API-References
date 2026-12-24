@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::CurveTo::Clone Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::CurveTo::Clone Methode. Erstellt ein neues Objekt, das eine Kopie der aktuellen Instanz in C++ ist."
+description: "Aspose::Font::RenderingPath::CurveTo::Clone Methode. Erstellt ein neues Objekt, das eine Kopie der aktuellen Instanz in C++ darstellt."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.renderingpath/curveto/clone/

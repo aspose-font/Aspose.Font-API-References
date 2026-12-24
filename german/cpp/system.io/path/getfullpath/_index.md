@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetFullPath Methode"
+title: "System::IO::Path::GetFullPath-Methode"
 linktitle: "GetFullPath"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::GetFullPath Methode. Konvertiert den angegebenen Pfad in einen absoluten Pfad in C++."
+description: "System::IO::Path::GetFullPath-Methode. Wandelt den angegebenen Pfad in C++ in einen absoluten Pfad um."
 type: docs
 weight: 800
 url: /de/cpp/system.io/path/getfullpath/

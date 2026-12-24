@@ -2,18 +2,18 @@
 title: "System::Collections::Generic::IEnumerable::iterator typedef"
 linktitle: "Iterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::iterator typedef. Iteratortyp in C++."
+description: "System::Collections::Generic::IEnumerable::iterator typedef. Iterator‑Typ in C++."
 type: docs
-weight: 3800
+weight: 4600
 url: /de/cpp/system.collections.generic/ienumerable/iterator/
 ---
 ## iterator typedef
 
 
-Iteratortyp.
+Iterator-Typ.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::iterator =  System::Details::VirtualizedIterator<T>
+using System::Collections::Generic::IEnumerable< T >::iterator = System::Details::VirtualizedIterator<T>
 ```
 
 ## Siehe auch

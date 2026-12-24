@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IXmlNamespaceResolver-Klasse"
+title: "System::Xml::IXmlNamespaceResolver Klasse"
 linktitle: "IXmlNamespaceResolver"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::IXmlNamespaceResolver-Klasse. Bietet schreibgeschützten Zugriff auf eine Menge von Präfix‑ und Namespace‑Zuordnungen in C++."
+description: "System::Xml::IXmlNamespaceResolver Klasse. Bietet schreibgeschützten Zugriff auf eine Menge von Präfix- und Namespace-Zuordnungen in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml/ixmlnamespaceresolver/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/ixmlnamespaceresolver/
 ## IXmlNamespaceResolver class
 
 
-Bietet schreibgeschützten Zugriff auf eine Menge von Präfix- und Namespace‑Zuordnungen.
+Bietet schreibgeschützten Zugriff auf eine Menge von Präfix- und Namespace-Zuordnungen.
 
 ```cpp
 class IXmlNamespaceResolver : public virtual System::Object

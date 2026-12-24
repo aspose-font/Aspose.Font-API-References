@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::CheckValidity Methode"
 linktitle: "CheckValidity"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::CheckValidity Methode. Überprüft, ob die XML-Daten im XPathNavigator dem in C++ bereitgestellten XML‑Schema-Definitionssprache (XSD)-Schema entsprechen."
+description: "System::Xml::XPath::XPathNavigator::CheckValidity Methode. Überprüft, dass die XML‑Daten im XPathNavigator dem in C++ bereitgestellten XML‑Schema‑Definitionssprache (XSD)‑Schema entsprechen."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
 ## XPathNavigator::CheckValidity method
 
 
-Überprüft, ob die XML-Daten im [XPathNavigator](../) dem bereitgestellten XML [Schema](../../../system.xml.schema/) Definitionssprache (XSD)-Schema entsprechen.
+Überprüft, dass die XML‑Daten im [XPathNavigator](../) dem bereitgestellten XML-[Schema](../../../system.xml.schema/)‑Definitionssprache (XSD)‑Schema entsprechen.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System::Xml::Schema::XmlSchemaSet> schemas, System::Xml::Schema::ValidationEventHandler validationEventHandler)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System:
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | Das XmlSchemaSet, das die Schemas enthält, die zum Validieren der im [XPathNavigator](../) enthaltenen XML-Daten verwendet werden. |
-| validationEventHandler | System::Xml::Schema::ValidationEventHandler | Der ValidationEventHandler, der Informationen über Warnungen und Fehler bei der Schemainvalidierung empfängt. |
+| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | Das XmlSchemaSet, das die Schemata enthält, die zum Validieren der im [XPathNavigator](../) enthaltenen XML‑Daten verwendet werden. |
+| validationEventHandler | System::Xml::Schema::ValidationEventHandler | Der ValidationEventHandler, der Informationen über Warnungen und Fehler bei der Schemagültigkeitsprüfung empfängt. |
 
 ### ReturnValue
 

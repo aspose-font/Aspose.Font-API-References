@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator*-Methode"
+title: "System::Decimal::operator* Methode"
 linktitle: "operator*"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::operator*-Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation der vom aktuellen und dem angegebenen Objekt in C++ dargestellten Werte ist."
+description: "System::Decimal::operator* Methode. Gibt eine neue Instanz der Decimal-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation der vom aktuellen und vom angegebenen Objekt dargestellten Werte in C++ ist."
 type: docs
 weight: 1300
 url: /de/cpp/system/decimal/operator_/
@@ -10,7 +10,7 @@ url: /de/cpp/system/decimal/operator_/
 ## Decimal::operator* method
 
 
-Gibt eine neue Instanz der [Decimal](../)-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation der vom aktuellen und dem angegebenen Objekt dargestellten Werte ist.
+Gibt eine neue Instanz der [Decimal](../)-Klasse zurück, die einen Wert darstellt, der das Ergebnis der Multiplikation der vom aktuellen und vom angegebenen Objekt dargestellten Werte ist.
 
 ```cpp
 Decimal System::Decimal::operator*(const Decimal &d) const
@@ -23,27 +23,26 @@ Decimal System::Decimal::operator*(const Decimal &d) const
 
 ### ReturnValue
 
-Eine neue Instanz der [Decimal](../)-Klasse, die einen Wert darstellt, der das Ergebnis der Multiplikation der vom aktuellen und dem angegebenen Objekt dargestellten Werte ist
+Eine neue Instanz der [Decimal](../)-Klasse, die einen Wert darstellt, der das Ergebnis der Multiplikation der vom aktuellen und vom angegebenen Objekt dargestellten Werte ist.
 
 ## Siehe auch
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::Decimal::operator<-Methode
+title: System::Decimal::operator< Methode
 Linktitel: operator<
 second_title: Aspose.Font für C++
-description: 'System::Decimal::operator<-Methode. Bestimmt, ob der vom aktuellen Objekt dargestellte Wert kleiner ist als der vom angegebenen Objekt in C++ dargestellte Wert.'
+description: 'System::Decimal::operator< Methode. Bestimmt, ob der vom aktuellen Objekt dargestellte Wert kleiner ist als der vom angegebenen Objekt dargestellte Wert in C++.'
 type: docs
-weight: 2300
+Gewicht: 2300
 url: /cpp/system/decimal/operator_/
 ---
 ## Decimal::operator< method
 
 
-Ermittelt, ob der vom aktuellen Objekt dargestellte Wert kleiner ist als der vom angegebenen Objekt dargestellte Wert.
+Bestimmt, ob der vom aktuellen Objekt dargestellte Wert kleiner ist als der vom angegebenen Objekt dargestellte Wert.
 
 ```cpp
 bool System::Decimal::operator<(const Decimal &d) const
@@ -61,22 +60,21 @@ Wahr, wenn der vom aktuellen Objekt dargestellte Wert kleiner ist als der vom **
 ## Siehe auch
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::Decimal::operator>-Methode
+Titel: System::Decimal::operator> Methode
 Linktitel: operator>
 second_title: Aspose.Font für C++
-description: 'System::Decimal::operator>-Methode. Bestimmt, ob der vom aktuellen Objekt dargestellte Wert größer ist als der vom angegebenen Objekt in C++ dargestellte Wert.'
+Beschreibung: 'System::Decimal::operator> Methode. Bestimmt, ob der vom aktuellen Objekt dargestellte Wert größer ist als der vom angegebenen Objekt in C++ dargestellte Wert.'
 type: docs
-weight: 2700
+Gewicht: 2700
 url: /cpp/system/decimal/operator_/
 ---
 ## Decimal::operator> method
 
 
-Ermittelt, ob der vom aktuellen Objekt dargestellte Wert größer ist als der vom angegebenen Objekt dargestellte Wert.
+Bestimmt, ob der vom aktuellen Objekt dargestellte Wert größer ist als der vom angegebenen Objekt dargestellte Wert.
 
 ```cpp
 bool System::Decimal::operator>(const Decimal &d) const
@@ -93,7 +91,6 @@ Wahr, wenn der vom aktuellen Objekt dargestellte Wert größer ist als der vom *
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

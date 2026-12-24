@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::SortedDictionaryPtr Klasse"
 linktitle: "SortedDictionaryPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionaryPtr Klasse. Sortierter Wörterbuchzeiger mit Zugriffsoperatoren. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekt''s. Er sollte auf dem Stack zugewiesen und an Funktionen entweder per Wert oder per const-Referenz in C++ übergeben werden."
+description: "System::Collections::Generic::SortedDictionaryPtr Klasse. Sortierter Wörterbuch-Zeiger mit Zugriffsoperatoren. Dieser Typ ist ein Zeiger, um die Löschung anderer Objekt''s zu verwalten. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const-Referenz in C++ übergeben werden."
 type: docs
-weight: 4100
+weight: 4600
 url: /de/cpp/system.collections.generic/sorteddictionaryptr/
 ---
 ## SortedDictionaryPtr class
 
 
-Zeiger auf sortiertes Wörterbuch mit Zugriffsoperatoren. Dieser Typ ist ein Zeiger zur Verwaltung der Löschung anderer Objekte. Er sollte auf dem Stack zugewiesen und an Funktionen entweder per Wert oder per const-Referenz übergeben werden.
+Zeiger auf ein sortiertes Wörterbuch mit Zugriffsoperatoren. Dieser Typ ist ein Zeiger, der die Löschung anderer Objekte verwaltet. Er sollte auf dem Stack alloziert und an Funktionen entweder per Wert oder per const-Referenz übergeben werden.
 
 ```cpp
 template<typename T,typename V>class SortedDictionaryPtr : public System::SmartPtr<T0>

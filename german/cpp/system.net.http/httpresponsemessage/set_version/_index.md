@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::set_Version Methode"
 linktitle: "set_Version"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpResponseMessage::set_Version Methode. Setzt die HTTP-Version in C++."
+description: "System::Net::Http::HttpResponseMessage::set_Version Methode. Legt die HTTP-Version in C++ fest."
 type: docs
 weight: 1500
 url: /de/cpp/system.net.http/httpresponsemessage/set_version/

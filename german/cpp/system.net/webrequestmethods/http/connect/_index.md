@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Http::Connect Feld"
 linktitle: "Connect"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequestMethods::Http::Connect Feld. Die String-Darstellung der ''CONNECT''-Methode von HTTP in C++."
+description: "System::Net::WebRequestMethods::Http::Connect Feld. Die Zeichenkettenrepräsentation der ''CONNECT''-Methode von HTTP in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.net/webrequestmethods/http/connect/

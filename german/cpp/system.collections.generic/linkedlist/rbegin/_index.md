@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::rbegin Methode"
 linktitle: "rbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::rbegin Methode. Gibt einen Reverse-Iterator zum letzten Element der const-qualifizierten Sammlung (erstes im Rückwärtslauf) in C++ zurück."
+description: "System::Collections::Generic::LinkedList::rbegin Methode. Gibt einen Reverse‑Iterator zum letzten Element der const‑qualifizierten Sammlung (erstes im Reverse) in C++ zurück."
 type: docs
 weight: 2200
 url: /de/cpp/system.collections.generic/linkedlist/rbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/rbegin/
 ## LinkedList::rbegin() const method
 
 
-Gibt einen Reverse‑Iterator auf das letzte Element der const‑qualifizierten Sammlung zurück (erstes im Reverse).
+Erhält einen Rückwärts-Iterator zum letzten Element der const-qualifizierten Sammlung (erstes im Rückwärtsmodus).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() con
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das letzte Element in der const-qualifizierten verketteten Liste zeigt (erstes im Rückwärtslauf).
+Ein Reverse‑Iterator, der auf das letzte Element in der const‑qualifizierten verketteten Liste zeigt (erstes im Reverse).
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Ein Reverse-Iterator, der auf das letzte Element in der const-qualifizierten ver
 ## LinkedList::rbegin() method
 
 
-Gibt einen Reverse‑Iterator auf das letzte Element der Sammlung zurück (erstes im Reverse).
+Erhält einen Rückwärts-Iterator zum letzten Element der Sammlung (erstes im Rückwärtsmodus).
 
 ```cpp
 reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() noexcept
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das letzte Element in der verketteten Liste zeigt (erstes im Rückwärtsmodus).
+Ein Reverse‑Iterator, der auf das letzte Element in der verketteten Liste zeigt (erstes im Reverse).
 
 ## Siehe auch
 

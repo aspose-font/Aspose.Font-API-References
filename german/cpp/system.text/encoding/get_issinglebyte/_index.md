@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::get_IsSingleByte Methode"
+title: "System::Text::Encoding::get_IsSingleByte-Methode"
 linktitle: "get_IsSingleByte"
 second_title: "Aspose.Font für C++"
-description: "System::Text::Encoding::get_IsSingleByte method. Prüft, ob die Kodierung ein einzelnes Byte ist in C++."
+description: "System::Text::Encoding::get_IsSingleByte-Methode. Prüft, ob die Kodierung ein einzelnes Byte verwendet in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.text/encoding/get_issinglebyte/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoding/get_issinglebyte/
 ## Encoding::get_IsSingleByte method
 
 
-Prüft, ob die Kodierung ein Byte pro Zeichen ist.
+Überprüft, ob die Codierung ein Einzelbyte‑Encoding ist.
 
 ```cpp
 virtual bool System::Text::Encoding::get_IsSingleByte()
@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsSingleByte()
 
 ### ReturnValue
 
-True, wenn ein einzelnes Zeichen in ein einzelnes Byte kodiert wird, sonst false.
+Wahr, wenn ein einzelnes Zeichen in ein einzelnes Byte kodiert wird, andernfalls falsch.
 
 ## Siehe auch
 

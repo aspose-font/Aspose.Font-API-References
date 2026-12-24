@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookiecontainer/cookiecontainer/
 ## CookieContainer::CookieContainer() constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::CookieContainer::CookieContainer()
@@ -24,7 +24,7 @@ System::Net::CookieContainer::CookieContainer()
 ## CookieContainer::CookieContainer(int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::CookieContainer::CookieContainer(int32_t capacity)
@@ -43,7 +43,7 @@ System::Net::CookieContainer::CookieContainer(int32_t capacity)
 ## CookieContainer::CookieContainer(int32_t, int32_t, int32_t) constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::CookieContainer::CookieContainer(int32_t capacity, int32_t perDomainCapacity, int32_t maxCookieSize)

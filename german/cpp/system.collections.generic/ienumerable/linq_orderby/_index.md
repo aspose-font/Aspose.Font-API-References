@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy method"
+title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy Methode"
 linktitle: "LINQ_OrderBy"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LINQ_OrderBy-Methode der System::Collections::Generic::IEnumerable-Klasse in C++ verwendet."
+description: "Wie man die LINQ_OrderBy Methode der System::Collections::Generic::IEnumerable Klasse in C++ verwendet."
 type: docs
-weight: 2300
+weight: 2500
 url: /de/cpp/system.collections.generic/ienumerable/linq_orderby/
 ---
 ## IEnumerable::LINQ_OrderBy(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderBy(const Func\<T, Key\>\&) method
 
 
-Sortiert die Elemente einer Sequenz in aufsteigender Reihenfolge nach den vom keySelector ausgewählten Schlüsselwerten.
+Sortiert die Elemente einer Sequenz in aufsteigender Reihenfolge gemäß den vom keySelector ausgewählten Schlüsselwerten.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderBy(const Func<T, Key> &keySelector)

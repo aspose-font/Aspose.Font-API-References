@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_NativeCalendarName Methode"
 linktitle: "get_NativeCalendarName"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_NativeCalendarName Methode. Gibt den nativen Kalendernamen zurück, falls in C++ verfügbar."
+description: "System::Globalization::DateTimeFormatInfo::get_NativeCalendarName Methode. Gibt den nativen Kalendernamen zurück, falls verfügbar in C++."
 type: docs
 weight: 1900
 url: /de/cpp/system.globalization/datetimeformatinfo/get_nativecalendarname/

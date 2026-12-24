@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID Methode"
 linktitle: "set_UserID"
 second_title: "Aspose.Font für C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID Methode. Legt die für die Verbindung zu verwendende Benutzer-ID fest in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID Methode. Legt die Benutzer-ID fest, die für die Verbindung in C++ verwendet wird."
 type: docs
 weight: 1600
 url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_userid/
@@ -10,7 +10,7 @@ url: /de/cpp/system.data.sqlclient/sqlconnectionstringbuilder/set_userid/
 ## SqlConnectionStringBuilder::set_UserID method
 
 
-Legt die für die Verbindung zu verwendende Benutzer-ID fest.
+Setzt die für die Verbindung zu verwendende Benutzer-ID.
 
 ```cpp
 void System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID(const String &value)
@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_UserID(const Strin
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Benutzer-ID-Zeichenfolge. |
+| Wert | const String\& | Benutzer-ID-Zeichenkette. |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Floor-Methode"
-linktitle: "Abrunden"
+title: "System::Decimal::Floor Methode"
+linktitle: "Floor"
 second_title: "Aspose.Font für C++"
-description: "System::Decimal::Floor-Methode. Gibt den größten ganzzahligen Wert zurück, der kleiner oder gleich dem angegebenen Wert in C++ ist."
+description: "System::Decimal::Floor Methode. Gibt den größten ganzzahligen Wert zurück, der kleiner oder gleich dem angegebenen Wert in C++ ist."
 type: docs
 weight: 3600
 url: /de/cpp/system/decimal/floor/
@@ -27,7 +27,6 @@ Der größte ganzzahlige Wert, der kleiner oder gleich **d** ist
 
 ## Siehe auch
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

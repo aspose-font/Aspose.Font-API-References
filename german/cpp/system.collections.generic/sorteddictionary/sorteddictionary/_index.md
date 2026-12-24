@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::SortedDictionary Konstruktor"
+title: "System::Collections::Generic::SortedDictionary::SortedDictionary constructor"
 linktitle: "SortedDictionary"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::SortedDictionary Konstruktor. Erstellt ein leeres Wörterbuch in C++."
+description: "System::Collections::Generic::SortedDictionary::SortedDictionary constructor. Konstruiert ein leeres Wörterbuch in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/sorteddictionary/sorteddictionary/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/sorteddictionary/
 ## SortedDictionary::SortedDictionary() constructor
 
 
-Konstruiert ein leeres Wörterbuch.
+Erstellt ein leeres Wörterbuch.
 
 ```cpp
 System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary()
@@ -24,7 +24,7 @@ System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary()
 ## SortedDictionary::SortedDictionary(const SharedPtr\<IComparer\<typename BasePointerType\<TKey\>::type\>\>\&) constructor
 
 
-Konstruiert ein leeres Wörterbuch.
+Erstellt ein leeres Wörterbuch.
 
 ```cpp
 System::Collections::Generic::SortedDictionary<TKey, TValue>::SortedDictionary(const SharedPtr<IComparer<typename BasePointerType<TKey>::type>> &comparer)

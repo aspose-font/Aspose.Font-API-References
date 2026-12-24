@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateNode Methode"
+title: "System::Xml::XmlDocument::CreateNode-Methode"
 linktitle: "CreateNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::CreateNode Methode. Erstellt ein XmlNode mit dem angegebenen Knotentyp, XmlDocument::get_Name und XmlNode::get_NamespaceURI in C++."
+description: "System::Xml::XmlDocument::CreateNode-Methode. Erstellt ein XmlNode mit dem angegebenen Knotentyp, XmlDocument::get_Name und XmlNode::get_NamespaceURI in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.xml/xmldocument/createnode/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &no
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| nodeTypeString | const String\& | Die [String](../../../system/string/) Version des [XmlNodeType](../../xmlnodetype/) des neuen Knotens. Dieser Parameter muss einer der in der nachstehenden Tabelle aufgeführten Werte sein. |
+| nodeTypeString | const String\& | [String](../../../system/string/) version des [XmlNodeType](../../xmlnodetype/) des neuen Knotens. Dieser Parameter muss einer der in der nachstehenden Tabelle aufgeführten Werte sein. |
 | name | const String\& | Der qualifizierte Name des neuen Knotens. Wenn der Name einen Doppelpunkt enthält, wird er in die Komponenten [XmlNode::get_Prefix](../../xmlnode/get_prefix/) und [XmlDocument::get_LocalName](../get_localname/) zerlegt. |
 | namespaceURI | const String\& | Der Namespace-URI des neuen Knotens. |
 
@@ -30,10 +30,10 @@ Der neue [XmlNode](../../xmlnode/).
 
 
 
-Der **nodeTypeString** Parameter ist case‑sensitive und muss einer der Werte in der folgenden Tabelle sein: |||
+Der **nodeTypeString**-Parameter ist case‑sensitive und muss einer der Werte in der folgenden Tabelle sein: |||
 |-|-|
 | nodeTypeString | XmlNodeType |
-| Attribut | Attribute |
+| Attribut | Attribut |
 | CDATAAbschnitt | CDATA |
 | Kommentar | Comment |
 | Dokument | Document |
@@ -42,9 +42,9 @@ Der **nodeTypeString** Parameter ist case‑sensitive und muss einer der Werte i
 | Element | Element |
 | Entitätsreferenz | EntityReference |
 | Verarbeitungsanweisung | ProcessingInstruction |
-| bedeutende Leerzeichen | SignificantWhitespace |
+| bedeutendeLeerzeichen | SignificantWhitespace |
 | Text | Text |
-| Leerzeichen | Whitespace |
+| Leerzeichen | Leerzeichen |
 
 ## Siehe auch
 
@@ -67,7 +67,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | type | XmlNodeType | Der [XmlNodeType](../../xmlnodetype/) des neuen Knotens. |
-| name | const String\& | Der qualifizierte Name des neuen Knotens. Wenn der Name einen Doppelpunkt enthält, wird er in die Komponenten [XmlNode::get_Prefix](../../xmlnode/get_prefix/) und [XmlDocument::get_LocalName](../get_localname/) zerlegt. |
+| name | const String\& | Der qualifizierte Name des neuen Knotens. Enthält der Name einen Doppelpunkt, wird er in die Komponenten [XmlNode::get_Prefix](../../xmlnode/get_prefix/) und [XmlDocument::get_LocalName](../get_localname/) zerlegt. |
 | namespaceURI | const String\& | Der Namespace-URI des neuen Knotens. |
 
 ### ReturnValue

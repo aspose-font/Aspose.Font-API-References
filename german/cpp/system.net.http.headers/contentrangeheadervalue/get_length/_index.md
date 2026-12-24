@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length method"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length-Methode"
 linktitle: "get_Length"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length method. Ermittelt die Länge eines Entitätskörpers in C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length-Methode. Gibt die Länge eines Entity-Bodys in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/contentrangeheadervalue/get_length/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentrangeheadervalue/get_length/
 ## ContentRangeHeaderValue::get_Length method
 
 
-Gibt die Länge des Entity-Body zurück.
+Ermittelt die Länge eines Entity-Body.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentRangeHeaderValue::get_Length()

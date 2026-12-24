@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDateTime-Methode"
+title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDateTime Methode"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDateTime-Methode. Gibt den validierten Wert des XML-Elements oder Attributs als DateTime in C++ zurück."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDateTime Methode. Gibt den validierten Wert des XML-Elements oder Attributs als DateTime in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.schema/xmlatomicvalue/get_valueasdatetime/

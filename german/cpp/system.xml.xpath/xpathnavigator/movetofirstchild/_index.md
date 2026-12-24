@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToFirstChild Methode"
 linktitle: "MoveToFirstChild"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToFirstChild-Methode. Wenn in einer abgeleiteten Klasse überschrieben, bewegt sie den XPathNavigator zum ersten Kindknoten des aktuellen Knotens in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstChild Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den XPathNavigator zum ersten Kindknoten des aktuellen Knotens in C++."
 type: docs
 weight: 5500
 url: /de/cpp/system.xml.xpath/xpathnavigator/movetofirstchild/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/movetofirstchild/
 ## XPathNavigator::MoveToFirstChild method
 
 
-Wenn in einer abgeleiteten Klasse überschrieben, bewegt sie den [XPathNavigator](../) zum ersten Kindknoten des aktuellen Knotens.
+Wenn sie in einer abgeleiteten Klasse überschrieben wird, bewegt sie den [XPathNavigator](../) zum ersten Kindknoten des aktuellen Knotens.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstChild()=0

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get Methode. Zugriffsmethode. Nicht in C++ implementiert."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection::idx_get Methode. Zugriffsmethode. Nicht implementiert in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.x509certificates/x509extensioncollection/idx_get/

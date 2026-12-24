@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::get_NodeType-Methode"
+title: "System::Xml::XmlAttribute::get_NodeType Methode"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlAttribute::get_NodeType-Methode. Gibt den Typ des aktuellen Knotens in C++ zurück."
+description: "System::Xml::XmlAttribute::get_NodeType Methode. Gibt den Typ des aktuellen Knotens in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlattribute/get_nodetype/

@@ -2,7 +2,7 @@
 title: "System::Collections::IEnumerator::MoveNext Methode"
 linktitle: "MoveNext"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::IEnumerator::MoveNext Methode. Bewegt den Enumerator zum nächsten Element. Wenn zuvor kein Element referenziert wurde, wird die Referenz auf das erste verfügbare Element gesetzt. Wenn das Ende des Containers erreicht ist, tut sie in C++ nichts."
+description: "System::Collections::IEnumerator::MoveNext Methode. Verschiebt den Enumerator zum nächsten Element. Wenn vorher kein Element referenziert wurde, wird die Referenz auf das erste verfügbare Element gesetzt. Wenn das Ende des Containers erreicht wurde, passiert nichts in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.collections/ienumerator/movenext/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/ienumerator/movenext/
 ## IEnumerator::MoveNext method
 
 
-Bewegt den Enumerator zum nächsten Element. Wenn zuvor kein Element referenziert wurde, wird die Referenz auf das erste verfügbare Element gesetzt. Wird das Ende des Containers erreicht, geschieht nichts.
+Bewegt den Enumerator zum nächsten Element. Wenn zuvor kein Element referenziert wurde, wird die Referenz auf das erste verfügbare Element gesetzt. Wenn das Ende des Containers erreicht ist, passiert nichts.
 
 ```cpp
 virtual bool System::Collections::IEnumerator::MoveNext()=0

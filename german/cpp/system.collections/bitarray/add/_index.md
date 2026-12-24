@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Add Methode"
-linktitle: "Add"
+title: "System::Collections::BitArray::Add-Methode"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Add-Methode. Fügt den Wert am Ende des Containers in C++ hinzu."
+description: "System::Collections::BitArray::Add method. Fügt den Wert am Ende des Containers in C++ hinzu."
 type: docs
 weight: 200
 url: /de/cpp/system.collections/bitarray/add/

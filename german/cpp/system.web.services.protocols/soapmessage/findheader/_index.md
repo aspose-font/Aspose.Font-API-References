@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::FindHeader Methode"
+title: "System::Web::Services::Protocols::SoapMessage::FindHeader method"
 linktitle: "FindHeader"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapMessage::FindHeader method. Findet die Headerzuordnung anhand des angegebenen Headertyps in C++."
+description: "System::Web::Services::Protocols::SoapMessage::FindHeader method. Findet die Headerzuordnung nach dem angegebenen Headertyp in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services.protocols/soapmessage/findheader/
@@ -20,11 +20,11 @@ System::SharedPtr<SoapHeaderMapping> System::Web::Services::Protocols::SoapMessa
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | headersInfo | System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\> | Die Sammlung der Headerzuordnungen. |
-| headerType | const TypeInfo\& | Der gesuchte Headertyp. |
+| headerType | const TypeInfo\& | Der Header-Typ, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-Die Headerzuordnung.
+Die Header-Zuordnung.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters-Methode"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters Methode"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters-Methode. RTTI-Informationen in C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters Methode. RTTI-Informationen in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http.headers/namevaluewithparametersheadervalue/get_parameters/
@@ -28,7 +28,6 @@ Gibt Parameter der aktuellen Instanz zurück.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [NameValueHeaderValue](../../namevalueheadervalue/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

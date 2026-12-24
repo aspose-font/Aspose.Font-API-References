@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfmaxptable/get_maxfunctiondefs/
 ## TtfMaxpTable::get_MaxFunctionDefs method
 
 
-Liefert uint16 maxFunctionDefs Anzahl der FDEFs.
+Liefert uint16 maxFunctionDefs, die Anzahl der FDEFs.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxFunctionDefs() const

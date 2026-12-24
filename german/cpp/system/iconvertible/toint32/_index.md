@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToInt32 Methode"
+title: "System::IConvertible::ToInt32-Methode"
 linktitle: "ToInt32"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToInt32 Methode. Konvertiert den Wert dieser Instanz in einen äquivalenten 32‑Bit vorzeichenbehafteten Ganzzahlwert unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToInt32-Methode. Konvertiert den Wert dieser Instanz in ein entsprechendes 32‑Bit‑vorzeichenbehaftetes Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 900
 url: /de/cpp/system/iconvertible/toint32/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/toint32/
 ## IConvertible::ToInt32 method
 
 
-Konvertiert den Wert dieser Instanz in ein äquivalentes 32‑Bit‑vorzeichenbehaftetes Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in einen äquivalenten 32‑Bit‑vorzeichenbehafteten Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual int32_t System::IConvertible::ToInt32(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int32_t System::IConvertible::ToInt32(System::SharedPtr<System::IFormatP
 
 ### ReturnValue
 
-Ein 32‑Bit vorzeichenbehafteter Ganzzahlwert, der dem Wert dieser Instanz entspricht
+Ein 32‑Bit‑vorzeichenbehaftetes Integer, das dem Wert dieser Instanz entspricht
 
 ## Siehe auch
 

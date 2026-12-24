@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::Replace Methode"
-linktitle: "Ersetzen"
+title: "System::IO::FileInfo::Replace-Methode"
+linktitle: "Replace"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileInfo::Replace Methode. Ersetzt den Inhalt einer angegebenen Zieldatei durch die von dem aktuellen FileInfo-Objekt repräsentierte Datei und erstellt ein Backup der ersetzten Datei in C++."
+description: "System::IO::FileInfo::Replace-Methode. Ersetzt den Inhalt einer angegebenen Zieldatei durch die Datei, die vom aktuellen FileInfo-Objekt repräsentiert wird, und erstellt in C++ eine Sicherungskopie der ersetzten Datei."
 type: docs
 weight: 2000
 url: /de/cpp/system.io/fileinfo/replace/
@@ -24,7 +24,7 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 
 ### ReturnValue
 
-Ein FileInfor-Objekt, das die Datei bezeichnet, auf die **destinationFileName** verweist.
+Ein FileInfor-Objekt, das die Datei darstellt, auf die **destinationFileName** zeigt.
 
 ## Siehe auch
 
@@ -51,7 +51,7 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 
 ### ReturnValue
 
-Ein FileInfor-Objekt, das die Datei bezeichnet, auf die **destinationFileName** verweist.
+Ein FileInfor-Objekt, das die Datei darstellt, auf die **destinationFileName** zeigt.
 
 ## Siehe auch
 

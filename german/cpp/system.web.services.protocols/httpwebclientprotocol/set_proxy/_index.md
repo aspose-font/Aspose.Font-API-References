@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy Methode"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy Methode. Legt Proxy-Informationen in C++ fest."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy Methode. Setzt Proxy-Informationen in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_proxy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/set_proxy/
 ## HttpWebClientProtocol::set_Proxy method
 
 
-Legt Proxy-Informationen fest.
+Setzt Proxy-Informationen.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy(System::SharedPtr<Net::IWebProxy> value)

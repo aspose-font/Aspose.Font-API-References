@@ -19,7 +19,7 @@ virtual void System::Drawing::Bitmap::RotateFlip(RotateFlipType rotate_flip_type
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| rotate_flip_type | RotateFlipType | Der Typ der Dreh- und/oder Spiegel-Operation |
+| rotate_flip_type | RotateFlipType | Der Typ der Dreh‑ und/oder Spiegel‑Operation |
 
 ## Siehe auch
 

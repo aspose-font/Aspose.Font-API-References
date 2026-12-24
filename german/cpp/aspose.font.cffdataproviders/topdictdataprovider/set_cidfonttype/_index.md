@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType Methode"
 linktitle: "set_CidFontType"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType Methode. Liest/Setzt CIDFontType in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_CidFontType Methode. Liest/Schreibt CIDFontType in C++."
 type: docs
 weight: 3100
 url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_cidfonttype/

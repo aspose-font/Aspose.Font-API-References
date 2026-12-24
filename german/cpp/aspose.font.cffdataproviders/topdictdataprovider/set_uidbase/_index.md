@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_uidbase/
 ## TopDictDataProvider::set_UidBase method
 
 
-Liest/Setzt UIDBase.
+Liest/Schreibt UIDBase.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_UidBase(int32_t value)

@@ -19,6 +19,5 @@ const StackTrace & System::Diagnostics::StackTrace::operator=(const StackTrace &
 ## Siehe auch
 
 * Class [StackTrace](../)
-* Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

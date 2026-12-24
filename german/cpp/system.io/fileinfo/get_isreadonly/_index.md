@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::get_IsReadOnly method"
+title: "System::IO::FileInfo::get_IsReadOnly-Methode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::IO::FileInfo::get_IsReadOnly method. Gibt einen Wert zurück, der angibt, ob das ReadOnly-Attribut in C++ gesetzt ist."
+description: "System::IO::FileInfo::get_IsReadOnly-Methode. Gibt einen Wert zurück, der angibt, ob das ReadOnly-Attribut in C++ gesetzt ist."
 type: docs
 weight: 1200
 url: /de/cpp/system.io/fileinfo/get_isreadonly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/fileinfo/get_isreadonly/
 ## FileInfo::get_IsReadOnly method
 
 
-Gibt einen Wert zurück, der angibt, ob das Attribut ReadOnly gesetzt ist.
+Gibt einen Wert zurück, der angibt, ob das ReadOnly‑Attribut gesetzt ist.
 
 ```cpp
 bool System::IO::FileInfo::get_IsReadOnly()
@@ -19,7 +19,7 @@ bool System::IO::FileInfo::get_IsReadOnly()
 
 ### ReturnValue
 
-True, wenn das ReadOnly-Attribut gesetzt ist, sonst false.
+True, wenn das ReadOnly-Attribut gesetzt ist, andernfalls - false
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding Methode"
 linktitle: "get_ContentEncoding"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding Methode. Erhält einen Wert des ''Content-Encoding''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding Methode. Ermittelt einen Wert des ''Content-Encoding''-Headers in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentencoding/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_contentencoding/
 ## HttpContentHeaders::get_ContentEncoding method
 
 
-Ruft einen Wert des 'Content-Encoding'-Headers ab.
+Liest den Wert des 'Content-Encoding'-Headers.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::Headers::HttpContentHeaders::get_ContentEncoding()

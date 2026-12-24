@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Color-Methode"
 linktitle: "set_Color"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_Color-Methode. Legt die Farbe dieses Stifts in C++ fest."
+description: "System::Drawing::Pen::set_Color-Methode. Setzt die Farbe dieses pen''s in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.drawing/pen/set_color/

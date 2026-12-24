@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::Transform::get_Context Methode"
 linktitle: "get_Context"
 second_title: "Aspose.Font für C++"
-description: "Wie man die Methode get_Context der Klasse System::Security::Cryptography::Xml::Transform in C++ verwendet."
+description: "Wie man die get_Context-Methode der System::Security::Cryptography::Xml::Transform-Klasse in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography.xml/transform/get_context/

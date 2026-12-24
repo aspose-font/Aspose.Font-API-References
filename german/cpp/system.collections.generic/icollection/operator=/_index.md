@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/icollection/operator=/
 ## ICollection::operator=(const ICollection\&) method
 
 
-Move-Zuweisungsoperator.
+Move‑Zuweisungsoperator.
 
 ```cpp
 ICollection & System::Collections::Generic::ICollection<T>::operator=(const ICollection &)
@@ -24,13 +24,12 @@ Referenz auf dieses.
 ## Siehe auch
 
 * Class [ICollection](../)
-* Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ICollection::operator=(ICollection\&&) method
 
 
-Move-Zuweisungsoperator.
+Move‑Zuweisungsoperator.
 
 ```cpp
 ICollection & System::Collections::Generic::ICollection<T>::operator=(ICollection &&) noexcept
@@ -43,7 +42,6 @@ Referenz auf dieses.
 
 ## Siehe auch
 
-* Class [ICollection](../)
 * Class [ICollection](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

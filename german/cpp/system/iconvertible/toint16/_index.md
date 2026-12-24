@@ -2,7 +2,7 @@
 title: "System::IConvertible::ToInt16-Methode"
 linktitle: "ToInt16"
 second_title: "Aspose.Font für C++"
-description: "System::IConvertible::ToInt16-Methode. Konvertiert den Wert dieser Instanz in eine äquivalente 16‑Bit‑vorzeichenbehaftete Ganzzahl unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
+description: "System::IConvertible::ToInt16-Methode. Konvertiert den Wert dieser Instanz in ein entsprechendes 16‑Bit‑vorzeichenbehaftetes Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen in C++."
 type: docs
 weight: 800
 url: /de/cpp/system/iconvertible/toint16/
@@ -10,7 +10,7 @@ url: /de/cpp/system/iconvertible/toint16/
 ## IConvertible::ToInt16 method
 
 
-Konvertiert den Wert dieser Instanz in ein äquivalentes 16‑Bit‑vorzeichenbehaftetes Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
+Konvertiert den Wert dieser Instanz in einen äquivalenten 16‑Bit‑vorzeichenbehafteten Integer unter Verwendung der angegebenen kulturspezifischen Formatierungsinformationen.
 
 ```cpp
 virtual int16_t System::IConvertible::ToInt16(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int16_t System::IConvertible::ToInt16(System::SharedPtr<System::IFormatP
 
 ### ReturnValue
 
-Eine 16‑Bit‑vorzeichenbehaftete Ganzzahl, die dem Wert dieser Instanz entspricht.
+Ein 16‑Bit‑vorzeichenbehaftetes Integer, das dem Wert dieser Instanz entspricht.
 
 ## Siehe auch
 

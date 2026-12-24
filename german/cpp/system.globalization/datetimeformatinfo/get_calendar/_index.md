@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_Calendar Methode"
 linktitle: "get_Calendar"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::get_Calendar Methode. Ermittelt den dem Formatierer zugeordneten Kalender in C++."
+description: "System::Globalization::DateTimeFormatInfo::get_Calendar Methode. Gibt den mit dem Formatter verknüpften Kalender in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.globalization/datetimeformatinfo/get_calendar/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/get_calendar/
 ## DateTimeFormatInfo::get_Calendar method
 
 
-Liefert dem Formatierer zugeordneten Kalender.
+Liefert den dem Formatierer zugehörigen Kalender.
 
 ```cpp
 SharedPtr<Calendar> System::Globalization::DateTimeFormatInfo::get_Calendar() const

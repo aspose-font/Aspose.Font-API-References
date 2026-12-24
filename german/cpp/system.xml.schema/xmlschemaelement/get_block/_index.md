@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Block Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_Block-Methode"
 linktitle: "get_Block"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Block Methode. Gibt eine Block‑Ableitung in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaElement::get_Block-Methode. Gibt eine Block-Ableitung in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_block/

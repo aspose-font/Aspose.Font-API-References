@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemanotation/set_system/
 ## XmlSchemaNotation::set_System method
 
 
-Setzt den **system**-Bezeichner.
+Setzt den **system**‑Identifier.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaNotation::set_System(const String &value)

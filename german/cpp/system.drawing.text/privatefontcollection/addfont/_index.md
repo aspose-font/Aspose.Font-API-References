@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::PrivateFontCollection::AddFont method"
+title: "System::Drawing::Text::PrivateFontCollection::AddFont Methode"
 linktitle: "AddFont"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Text::PrivateFontCollection::AddFont‑Methode. Fügt die angegebene Schriftart zur Sammlung in C++ hinzu."
+description: "System::Drawing::Text::PrivateFontCollection::AddFont Methode. Fügt die angegebene Schriftart zur Sammlung in C++ hinzu."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing.text/privatefontcollection/addfont/
@@ -19,8 +19,8 @@ void System::Drawing::Text::PrivateFontCollection::AddFont(const System::ArrayPt
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Daten | const System::ArrayPtr\<uint8_t\>\& | Ein Byte‑Array, das die Schriftartdaten enthält |
-| len | int | Die Größe des **data**‑Puffers in Bytes |
+| Daten | const System::ArrayPtr\<uint8_t\>\& | Ein Byte-Array, das die Schriftartdaten enthält |
+| len | int | Die Größe des **data**-Puffers in Bytes |
 
 ## Siehe auch
 

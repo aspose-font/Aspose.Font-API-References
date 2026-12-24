@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_HasChildNodes-Methode"
+title: "System::Xml::XmlNode::get_HasChildNodes Methode"
 linktitle: "get_HasChildNodes"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNode::get_HasChildNodes-Methode. Gibt einen Wert zurück, der angibt, ob dieser Knoten in C++ untergeordnete Knoten hat."
+description: "System::Xml::XmlNode::get_HasChildNodes Methode. Gibt einen Wert zurück, der angibt, ob dieser Knoten in C++ Kindknoten hat."
 type: docs
 weight: 900
 url: /de/cpp/system.xml/xmlnode/get_haschildnodes/

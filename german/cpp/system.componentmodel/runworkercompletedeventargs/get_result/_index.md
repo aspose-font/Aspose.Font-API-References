@@ -10,7 +10,7 @@ url: /de/cpp/system.componentmodel/runworkercompletedeventargs/get_result/
 ## RunWorkerCompletedEventArgs::get_Result method
 
 
-Ermittelt einen Wert, der das Ergebnis einer asynchronen Operation darstellt.
+Liefert einen Wert, der das Ergebnis einer asynchronen Operation darstellt.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::RunWorkerCompletedEventArgs::get_Result() const

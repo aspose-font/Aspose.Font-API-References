@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifontsubset/get_usedglyphs/
 ## IFontSubset::get_UsedGlyphs method
 
 
-Ermittelt die Liste der verwendeten Glyphen-IDs.
+Ermittelt die Liste der verwendeten Glyph-IDs.
 
 ```cpp
 virtual System::SharedPtr<Glyphs::GlyphIdList> Aspose::Font::IFontSubset::get_UsedGlyphs()=0

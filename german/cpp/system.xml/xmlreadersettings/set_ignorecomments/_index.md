@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_ignorecomments/
 ## XmlReaderSettings::set_IgnoreComments method
 
 
-Setzt einen Wert, der angibt, ob Kommentare ignoriert werden sollen.
+Legt einen Wert fest, der angibt, ob Kommentare ignoriert werden sollen.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_IgnoreComments(bool value)

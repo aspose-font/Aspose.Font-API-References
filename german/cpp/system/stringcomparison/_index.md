@@ -4,13 +4,13 @@ linktitle: "StringComparison"
 second_title: "Aspose.Font für C++"
 description: "Enum System::StringComparison. Definiert den Zeichenkettenvergleichsstil in C++."
 type: docs
-weight: 8600
+weight: 9600
 url: /de/cpp/system/stringcomparison/
 ---
 ## StringComparison enum
 
 
-Definiert den Stil des Zeichenkettenvergleichs.
+Definiert den Stil des String-Vergleichs.
 
 ```cpp
 enum class StringComparison
@@ -21,11 +21,11 @@ enum class StringComparison
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | CurrentCulture | 0 | Verwenden Sie die aktuelle Kultur. |
-| CurrentCultureIgnoreCase | 1 | Verwenden Sie die aktuelle Kultur, ignorieren Sie jedoch die Groß-/Kleinschreibung. |
+| CurrentCultureIgnoreCase | 1 | Verwenden Sie die aktuelle Kultur, aber ignorieren Sie die Groß-/Kleinschreibung. |
 | InvariantCulture | 2 | Verwenden Sie die Invariantkultur. |
 | InvariantCultureIgnoreCase | 3 | Verwenden Sie die Invariantkultur, aber ignorieren Sie die Groß-/Kleinschreibung. |
 | Ordinal | 4 | Verwenden Sie ordinale Sortierregeln. |
-| OrdinalIgnoreCase | 5 | Verwenden Sie ordinale Sortierregeln, aber ignorieren Sie die Groß-/Kleinschreibung. |
+| OrdinalIgnoreCase | 5 | Verwenden Sie ordinalen Sortierregeln, aber ignorieren Sie die Groß-/Kleinschreibung. |
 
 ## Siehe auch
 

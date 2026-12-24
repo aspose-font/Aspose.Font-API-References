@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlSerializer Klasse"
 linktitle: "XmlSerializer"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializer Klasse. Führt die Serialisierung und Deserialisierung von Objekten in und aus XML-Dokumenten durch. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() erstellt werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr‑Zeiger ein und verwenden Sie diesen Zeiger, um sie als Argument an Funktionen in C++ zu übergeben."
+description: "System::Xml::Serialization::XmlSerializer Klasse. Führt die Serialisierung und Deserialisierung von Objekten in und aus XML-Dokumenten durch. Objekte dieser Klasse sollten ausschließlich mit der Funktion System::MakeObject() alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen System::SmartPtr-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen in C++ zu übergeben."
 type: docs
 weight: 600
 url: /de/cpp/system.xml.serialization/xmlserializer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializer/
 ## XmlSerializer class
 
 
-Führt die Serialisierung und Deserialisierung von Objekten in und aus XML-Dokumenten durch. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs im Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
+Führt die Serialisierung und Deserialisierung von Objekten in und aus XML-Dokumenten durch. Objekte dieser Klasse sollten ausschließlich mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ```cpp
 class XmlSerializer : public System::Object
@@ -20,7 +20,7 @@ class XmlSerializer : public System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [CanDeserialize](./candeserialize/)(System::SharedPtr\<XmlReader\>) | Überprüft, ob ein bestimmter Reader sich im deserialisierbaren Zustand befindet. |
+| virtual [CanDeserialize](./candeserialize/)(System::SharedPtr\<XmlReader\>) | Überprüft, ob ein bestimmter Reader sich in einem deserialisierbaren Zustand befindet. |
 | [Deserialize](./deserialize/)(System::SharedPtr\<IO::Stream\>) | Deserialisiert ein XML-Dokument in ein Objekt. |
 | [Deserialize](./deserialize/)(System::SharedPtr\<IO::TextReader\>) | Deserialisiert ein XML-Dokument in ein Objekt. |
 | [Deserialize](./deserialize/)(System::SharedPtr\<XmlReader\>) | Deserialisiert ein XML-Dokument in ein Objekt. |

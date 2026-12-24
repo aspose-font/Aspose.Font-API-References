@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaXPath::set_XPath method"
+title: "System::Xml::Schema::XmlSchemaXPath::set_XPath Methode"
 linktitle: "set_XPath"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaXPath::set_XPath method. Setzt das Attribut für den XPath-Ausdruck in C++."
+description: "System::Xml::Schema::XmlSchemaXPath::set_XPath Methode. Setzt das Attribut für den XPath-Ausdruck in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemaxpath/set_xpath/

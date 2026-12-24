@@ -19,7 +19,7 @@ PaperKind System::Drawing::Printing::PaperSize::get_Kind() const
 
 ### ReturnValue
 
-Einer der [System::Drawing::Printing::PaperKind](../../paperkind/) Werte.
+Einer der [System::Drawing::Printing::PaperKind](../../paperkind/)‑Werte.
 
 ## Siehe auch
 

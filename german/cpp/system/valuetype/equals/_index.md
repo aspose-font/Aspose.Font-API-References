@@ -1,8 +1,8 @@
 ---
-title: "System::ValueType::Equals-Methode"
-linktitle: "Gleich"
+title: "Methode System::ValueType::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font für C++"
-description: "System::ValueType::Equals-Methode. Unterstützt den Vergleich von Werttypen und Referenztypen in C++."
+description: "Methode System::ValueType::Equals. Unterstützt den Vergleich von Werttypen und Referenztypen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system/valuetype/equals/
@@ -19,7 +19,7 @@ static bool System::ValueType::Equals(const SharedPtr<Object> &o)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| o | const SharedPtr\<Object\>\& | Referenztyp-Objekt zum Vergleichen mit. |
+| o | const SharedPtr\<Object\>\& | Referenztyp-Objekt zum Vergleich. |
 
 ### ReturnValue
 

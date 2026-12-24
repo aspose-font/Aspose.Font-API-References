@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Sort method"
+title: "System::Collections::Generic::List::Sort-Methode"
 linktitle: "Sortieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::List::Sort Methode. Sortiert die Elemente in der Liste mit dem Standardvergleich in C++."
+description: "System::Collections::Generic::List::Sort-Methode. Sortiert Elemente in der Liste mithilfe des Standardvergleichs in C++."
 type: docs
 weight: 4400
 url: /de/cpp/system.collections.generic/list/sort/
@@ -33,7 +33,7 @@ void System::Collections::Generic::List<T>::Sort(Comparison<T> comparison, bool)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| comparison | Comparison\<T\> | [Comparison](../../../system/comparison/) zu verwenden. |
+| comparison | Comparison\<T\> | [Comparison](../../../system/comparison/) zur Verwendung. |
 
 ## Siehe auch
 
@@ -53,7 +53,7 @@ void System::Collections::Generic::List<T>::Sort(const SharedPtr<System::Collect
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Vergleichsfunktion | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | Comparator zu verwenden. |
+| Vergleichsfunktion | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | Comparator zur Verwendung. |
 
 ## Siehe auch
 
@@ -75,8 +75,8 @@ void System::Collections::Generic::List<T>::Sort(int index, int count, SharedPtr
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Index | int | Startindex des Abschnitts. |
-| count | int | Slice-Größe. |
-| Vergleichsfunktion | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | Comparator zu verwenden. |
+| Anzahl | int | Abschnittsgröße. |
+| Vergleichsfunktion | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | Comparator zur Verwendung. |
 
 ## Siehe auch
 

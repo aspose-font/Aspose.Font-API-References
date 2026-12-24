@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey Methode"
 linktitle: "set_PrivateKey"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey Methode. Legt den privaten Schlüssel fest oder löscht ihn, der mit dem Zertifikat in C++ verknüpft ist."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_PrivateKey Methode. Setzt oder löscht den privaten Schlüssel, der dem Zertifikat zugeordnet ist, in C++."
 type: docs
-weight: 2800
+weight: 2200
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/set_privatekey/
 ---
 ## X509Certificate2::set_PrivateKey method

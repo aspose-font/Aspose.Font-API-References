@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightBlue Methode"
 linktitle: "get_LightBlue"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightBlue Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFADD8E6 ist, in C++."
+description: "System::Drawing::Brushes::get_LightBlue Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFADD8E6 in C++ ist."
 type: docs
 weight: 6400
 url: /de/cpp/system.drawing/brushes/get_lightblue/

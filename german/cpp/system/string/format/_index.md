@@ -2,9 +2,9 @@
 title: "System::String::Format-Methode"
 linktitle: "Format"
 second_title: "Aspose.Font für C++"
-description: "System::String::Format-Methode. Formatiert einen String im C#‑Stil in C++."
+description: "System::String::Format-Methode. Formatiert Zeichenfolge im C#-Stil in C++."
 type: docs
-weight: 6600
+weight: 6700
 url: /de/cpp/system/string/format/
 ---
 ## String::Format(const SharedPtr\<IFormatProvider\>\&, const String\&, const Args\&...) method
@@ -19,17 +19,16 @@ template<class...> String System::String::Format(const SharedPtr<IFormatProvider
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Argumente für den Format-String. |
+| Args | Argumente für die Formatzeichenfolge. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| fp | const SharedPtr\<IFormatProvider\>\& | Formatanbieter, der zum Konvertieren von Argumenten in Strings verwendet wird. |
+| fp | const SharedPtr\<IFormatProvider\>\& | Formatanbieter, der zum Konvertieren von Argumenten in Zeichenfolgen verwendet wird. |
 | Format | const String\& | Formatzeichenfolge. |
-| args | const Args\&... | Argumente für den Format-String. |
+| args | const Args\&... | Argumente für die Formatzeichenfolge. |
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Class [String](../)
@@ -47,16 +46,15 @@ template<class...> String System::String::Format(const String &format, const Arg
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Argumente für den Format-String. |
+| Args | Argumente für die Formatzeichenfolge. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Format | const String\& | Formatzeichenfolge. |
-| args | const Args\&... | Argumente für den Format-String. |
+| args | const Args\&... | Argumente für die Formatzeichenfolge. |
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,16 +70,15 @@ template<class T> String System::String::Format(const String &format, const Syst
 
 | Parameter | Beschreibung |
 | --- | --- |
-| T | Argumente für den Format-String. |
+| T | Argumente für die Formatzeichenfolge. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Format | const String\& | Formatzeichenfolge. |
-| args | const System::ArrayPtr\<T\>\& | Argumente für den Format-String. |
+| args | const System::ArrayPtr\<T\>\& | Argumente für die Formatzeichenfolge. |
 
 ## Siehe auch
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -98,16 +95,15 @@ template<std::size_t,class...> String System::String::Format(std::nullptr_t, con
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Argumente für den Format-String. |
+| Args | Argumente für die Formatzeichenfolge. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Format | std::nullptr_t | Formatzeichenfolge. |
-| args | const char16_t(&) | Argumente für den Format-String. |
+| args | const char16_t(&) | Argumente für die Formatzeichenfolge. |
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -123,16 +119,15 @@ template<class...> String System::String::Format(std::nullptr_t, const String &f
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Argumente | Argumente für den Format-String. |
+| Args | Argumente für die Formatzeichenfolge. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Format | std::nullptr_t | Formatzeichenfolge. |
-| args | const String\& | Argumente für den Format-String. |
+| args | const String\& | Argumente für die Formatzeichenfolge. |
 
 ## Siehe auch
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

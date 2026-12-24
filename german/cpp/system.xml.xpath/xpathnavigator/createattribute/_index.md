@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::CreateAttribute Methode"
 linktitle: "CreateAttribute"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::CreateAttribute Methode. Erstellt einen Attributknoten im aktuellen Elementknoten unter Verwendung des Namespace-Präfixes, des lokalen Namens und des Namespace-URI, die zusammen mit dem angegebenen Wert in C++ spezifiziert werden."
+description: "System::Xml::XPath::XPathNavigator::CreateAttribute Methode. Erstellt einen Attributknoten im aktuellen Elementknoten unter Verwendung des Namespace-Präfixes, des lokalen Namens und des Namespace-URI, die mit dem angegebenen Wert in C++ angegeben wurden."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.xpath/xpathnavigator/createattribute/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/createattribute/
 ## XPathNavigator::CreateAttribute method
 
 
-Erstellt einen Attributknoten im aktuellen Elementknoten unter Verwendung des angegebenen Namespace-Präfixes, des lokalen Namens und des angegebenen Namespace-URI mit dem angegebenen Wert.
+Erstellt einen Attributknoten im aktuellen Elementknoten unter Verwendung des angegebenen Namespace‑Präfixes, des lokalen Namens und der angegebenen Namespace‑URI mit dem angegebenen Wert.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::CreateAttribute(String prefix, String localName, String namespaceURI, String value)

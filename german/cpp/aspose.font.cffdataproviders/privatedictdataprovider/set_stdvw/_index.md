@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stdvw/
 ## PrivateDictDataProvider::set_StdVW method
 
 
-Liest/Schreibt StdVW.
+Liest/Setzt StdVW.
 
 ```cpp
 void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StdVW(int32_t value)

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/stringcollection/cend/
 ## StringCollection::cend method
 
 
-Gibt einen Iterator auf das Element zurück, das dem letzten Element des Containers folgt. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
+Gibt einen Iterator auf das Element nach dem letzten Element des Containers zurück. Dieses Element dient als Platzhalter; ein Zugriff darauf führt zu undefiniertem Verhalten.
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::cend() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::cend() const 
 
 ### ReturnValue
 
-Ein Iterator, der auf das theoretische, const‑qualifizierte Element zeigt, das nach dem letzten Element des Containers platziert ist.
+Ein Iterator, der auf das theoretisch const-qualifizierte Element nach dem letzten Element des Containers zeigt.
 
 ## Siehe auch
 

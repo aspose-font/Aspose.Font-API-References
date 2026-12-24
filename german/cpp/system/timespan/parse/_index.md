@@ -2,7 +2,7 @@
 title: "System::TimeSpan::Parse Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::TimeSpan::Parse Methode. Konvertiert einen String in ein äquivalentes TimeSpan-Objekt in C++."
+description: "System::TimeSpan::Parse Methode. Konvertiert einen String in ein äquivalentes TimeSpan‑Objekt in C++."
 type: docs
 weight: 4200
 url: /de/cpp/system/timespan/parse/
@@ -27,7 +27,6 @@ Zeitintervall, das dem String entspricht.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -61,7 +59,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -81,7 +78,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
 
 ### ReturnValue
 
@@ -89,7 +86,6 @@ Zeitintervall, das dem String entspricht.
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -107,7 +103,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 
 ## Siehe auch
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar::GetYear Methode"
 linktitle: "GetYear"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TaiwanCalendar::GetYear Methode. Gibt das Jahr für den angegebenen Zeitpunkt in C++ zurück."
+description: "System::Globalization::TaiwanCalendar::GetYear Methode. Ermittelt das Jahr für den angegebenen Zeitpunkt in C++."
 type: docs
 weight: 1600
 url: /de/cpp/system.globalization/taiwancalendar/getyear/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/taiwancalendar/getyear/
 ## TaiwanCalendar::GetYear method
 
 
-Ermittelt das Jahr für den angegebenen Zeitpunkt.
+Liefert das Jahr für den angegebenen Zeitpunkt.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetYear(DateTime time) const override

@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendarPtr typedef"
 linktitle: "ThaiBuddhistCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::ThaiBuddhistCalendarPtr typedef. ThaiBuddhistCalendar-Zeigertyp in C++."
+description: "System::Globalization::ThaiBuddhistCalendarPtr typedef. ThaiBuddhistCalendar Zeigertyp in C++."
 type: docs
 weight: 6700
 url: /de/cpp/system.globalization/thaibuddhistcalendarptr/

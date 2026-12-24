@@ -1,5 +1,5 @@
 ---
-title: "System::Uri::UriSchemeNews-Feld"
+title: "System::Uri::UriSchemeNews Feld"
 linktitle: "UriSchemeNews"
 second_title: "Aspose.Font für C++"
 description: "System::Uri::UriSchemeNews Feld. Gibt an, dass die Uri eine Internet-Newsgroup ist und über das Network News Transport Protocol in C++ zugegriffen wird."

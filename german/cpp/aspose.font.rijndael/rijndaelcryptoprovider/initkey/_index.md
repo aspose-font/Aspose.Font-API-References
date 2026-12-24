@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method"
+title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey-Methode"
 linktitle: "InitKey"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey method. Initialisiert die Schlüsselexpansion in C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey-Methode. Initialisiert die Schlüsselexpansion in C++."
 type: docs
 weight: 700
 url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
@@ -10,16 +10,16 @@ url: /de/cpp/aspose.font.rijndael/rijndaelcryptoprovider/initkey/
 ## RijndaelCryptoProvider::InitKey method
 
 
-Initialisiert die Schlüssel-Expansion.
+Initialisiert die Schlüsselerweiterung.
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(System::ArrayPtr<uint8_t> key)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::InitKey(const System::ArrayPtr<uint8_t> &key)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | System::ArrayPtr\<uint8_t\> | Der Schlüsselwert. |
+| Schlüssel | const System::ArrayPtr\<uint8_t\>\& | Der Schlüsselwert. |
 
 ## Siehe auch
 

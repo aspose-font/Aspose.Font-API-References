@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getInternalPtr method"
+title: "System::SmartPtrInfo::getInternalPtr Methode"
 linktitle: "getInternalPtr"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtrInfo::getInternalPtr method. Gibt den Rohzeiger auf das Objekt zurück, auf das der referenzierte Zeiger in C++ zeigt."
+description: "System::SmartPtrInfo::getInternalPtr Methode. Gibt den Rohzeiger auf das Objekt zurück, auf das der referenzierte Zeiger in C++ zeigt."
 type: docs
 weight: 200
 url: /de/cpp/system/smartptrinfo/getinternalptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptrinfo/getinternalptr/
 ## SmartPtrInfo::getInternalPtr method
 
 
-Ermittelt das rohe Objekt, auf das der referenzierte Zeiger zeigt.
+Erhält das rohe Objekt, auf das der referenzierte Zeiger zeigt.
 
 ```cpp
 const void * System::SmartPtrInfo::getInternalPtr() const
@@ -19,7 +19,7 @@ const void * System::SmartPtrInfo::getInternalPtr() const
 
 ### ReturnValue
 
-Rohzeiger auf das Objekt, auf das der referenzierte Smart Pointer zeigt.
+Rohzeiger auf das Objekt, auf das der referenzierte Smart-Pointer zeigt.
 
 ## Siehe auch
 

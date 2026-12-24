@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::cbegin Methode"
 linktitle: "cbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::IEnumerable::cbegin Methode. Gibt einen Iterator zurück, der auf das erste const‑qualifizierte Element (falls vorhanden) der Sammlung in C++ zeigt."
+description: "System::Collections::Generic::IEnumerable::cbegin-Methode. Gibt einen Iterator zurück, der auf das erste const‑qualifizierte Element (falls vorhanden) der Sammlung in C++ zeigt."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/ienumerable/cbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/ienumerable/cbegin/
 ## IEnumerable::cbegin method
 
 
-Gibt einen Iterator zurück, der auf das erste const‑qualifizierte Element (falls vorhanden) der Sammlung zeigt.
+Gibt einen Iterator zurück, der auf das erste const-qualifizierte Element (falls vorhanden) der Sammlung zeigt.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::cbegin() const

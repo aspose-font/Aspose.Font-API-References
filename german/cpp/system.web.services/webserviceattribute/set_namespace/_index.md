@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::set_Namespace method"
+title: "System::Web::Services::WebServiceAttribute::set_Namespace Methode"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceAttribute::set_Namespace method. Legt den Standardsnamespace fest, der für den XML-Webdienst in C++ verwendet wird."
+description: "System::Web::Services::WebServiceAttribute::set_Namespace Methode. Legt den Standard-Namespace fest, der für den XML-Webdienst in C++ verwendet wird."
 type: docs
 weight: 700
 url: /de/cpp/system.web.services/webserviceattribute/set_namespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webserviceattribute/set_namespace/
 ## WebServiceAttribute::set_Namespace method
 
 
-Legt den Standardsnamespace fest, der für den XML [Web](../../../system.web/) Service verwendet wird.
+Legt den Standard-Namespace fest, der für den XML [Web](../../../system.web/) Dienst verwendet wird.
 
 ```cpp
 void System::Web::Services::WebServiceAttribute::set_Namespace(String value)

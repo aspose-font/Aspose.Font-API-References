@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::get_WrapMode Methode"
 linktitle: "get_WrapMode"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::TextureBrush::get_WrapMode Methode. Gibt einen Wert zurück, der angibt, wie der vom aktuellen Objekt dargestellte Pinsel in C++ gekachelt wird."
+description: "System::Drawing::TextureBrush::get_WrapMode Methode. Gibt einen Wert zurück, der angibt, wie der Pinsel, der durch das aktuelle Objekt repräsentiert wird, in C++ gekachelt ist."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/texturebrush/get_wrapmode/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Ftp-Klasse"
+title: "System::Net::WebRequestMethods::Ftp Klasse"
 linktitle: "Ftp"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebRequestMethods::Ftp-Klasse. Stellt die Zeichenkettenkonstanten von FTP in C++ dar."
+description: "System::Net::WebRequestMethods::Ftp Klasse. Stellt die Zeichenkettenkonstanten von FTP in C++ dar."
 type: docs
 weight: 200
 url: /de/cpp/system.net/webrequestmethods/ftp/

@@ -23,7 +23,7 @@ Anzahl der Elemente.
 ## Hinweise
 
 
-Ermittelt die Anzahl der Elemente in der Sammlung.
+Liefert die Anzahl der Elemente in der Sammlung.
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition Methode"
 linktitle: "get_UnderlinePosition"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition Methode. Ermittelt den FWord underlinePosition‑Wert in C++."
+description: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlinePosition Methode. Gibt den FWord underlinePosition-Wert in C++ zurück."
 type: docs
 weight: 1100
 url: /de/cpp/aspose.font.ttftables/ttfposttable/get_underlineposition/

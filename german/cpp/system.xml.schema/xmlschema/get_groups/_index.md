@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_Groups Methode"
 linktitle: "get_Groups"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchema::get_Groups Methode. Gibt den nach der Schema-Kompilierung ermittelten Wert aller Gruppen im Schema in C++ zurück."
+description: "System::Xml::Schema::XmlSchema::get_Groups Methode. Gibt den nach‑Schema‑Kompilierung ermittelten Wert aller Gruppen im Schema in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.schema/xmlschema/get_groups/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschema/get_groups/
 ## XmlSchema::get_Groups method
 
 
-Gibt den nach der Schema‑Kompilierung ermittelten Wert aller Gruppen im Schema zurück.
+Gibt den post-schema-compilation-Wert aller Gruppen im Schema zurück.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_Groups()

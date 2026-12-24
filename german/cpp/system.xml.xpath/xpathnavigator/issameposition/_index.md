@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::IsSamePosition-Methode"
+title: "System::Xml::XPath::XPathNavigator::IsSamePosition Methode"
 linktitle: "IsSamePosition"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::IsSamePosition-Methode. Wenn sie in einer abgeleiteten Klasse überschrieben wird, bestimmt sie, ob sich der aktuelle XPathNavigator an derselben Position wie der angegebene XPathNavigator in C++ befindet."
+description: "System::Xml::XPath::XPathNavigator::IsSamePosition Methode. Wenn in einer abgeleiteten Klasse überschrieben, bestimmt sie, ob der aktuelle XPathNavigator sich an derselben Position wie der angegebene XPathNavigator in C++ befindet."
 type: docs
 weight: 4600
 url: /de/cpp/system.xml.xpath/xpathnavigator/issameposition/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xpath/xpathnavigator/issameposition/
 ## XPathNavigator::IsSamePosition method
 
 
-Wenn sie in einer abgeleiteten Klasse überschrieben wird, bestimmt sie, ob sich der aktuelle [XPathNavigator](../) an derselben Position wie der angegebene [XPathNavigator](../) befindet.
+Wenn in einer abgeleiteten Klasse überschrieben, bestimmt, ob der aktuelle [XPathNavigator](../) sich an derselben Position wie der angegebene [XPathNavigator](../) befindet.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::IsSamePosition(SharedPtr<XPathNavigator> other)=0

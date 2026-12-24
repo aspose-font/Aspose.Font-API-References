@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::BitmapData::set_Scan0 Methode"
+title: "System::Drawing::Imaging::BitmapData::set_Scan0-Methode"
 linktitle: "set_Scan0"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Imaging::BitmapData::set_Scan0-Methode. Legt die Adresse der ersten Pixeldaten im Bitmap in C++ fest."

@@ -21,18 +21,17 @@ static int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetCacheCont
 | --- | --- | --- |
 | Eingabe | String | Ein zu parsender String. |
 | startIndex | int32_t | Eine Startposition für das Parsen. |
-| storeValue | System::SharedPtr\<CacheControlHeaderValue\> | Ein Wert, der zum geparsten Objekt hinzugefügt werden muss. |
+| storeValue | System::SharedPtr\<CacheControlHeaderValue\> | Ein Wert, der dem geparsten Objekt hinzugefügt werden muss. |
 | parsedValue | System::SharedPtr\<CacheControlHeaderValue\>\& | Eine Instanz, in der ein geparstes Objekt zugewiesen wird. |
 
 ### ReturnValue
 
-Die Länge eines geparsten Teilstrings, sonst 0.
+Die Länge eines geparsten Teilstrings, andernfalls 0.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

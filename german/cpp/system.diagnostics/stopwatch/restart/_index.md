@@ -10,7 +10,7 @@ url: /de/cpp/system.diagnostics/stopwatch/restart/
 ## Stopwatch::Restart method
 
 
-Setzt das gemessene Intervall auf Null und startet anschließend die Zeitmessung.
+Setzt das gemessene Intervall auf Null und startet dann die Zeitmessung.
 
 ```cpp
 void System::Diagnostics::Stopwatch::Restart()

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/get_items/
 ## Collection::get_Items() method
 
 
-Interner Zugriff auf die Datenstruktur.
+Interner Datenstruktur‑Zugriff.
 
 ```cpp
 SharedPtr<Generic::IList<T>> System::Collections::ObjectModel::Collection<T>::get_Items()
@@ -31,7 +31,7 @@ Zeiger auf interne Liste.
 ## Collection::get_Items() const method
 
 
-Interner Zugriff auf die Datenstruktur.
+Interner Datenstruktur‑Zugriff.
 
 ```cpp
 const Generic::ListPtr<T> System::Collections::ObjectModel::Collection<T>::get_Items() const

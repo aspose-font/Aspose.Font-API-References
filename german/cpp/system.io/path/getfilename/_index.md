@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Path::GetFileName Methode"
+title: "System::IO::Path::GetFileName-Methode"
 linktitle: "GetFileName"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Path::GetFileName Methode. Gibt den Namen der Datei zurück, auf die der angegebene Pfad in C++ verweist."
+description: "System::IO::Path::GetFileName-Methode. Gibt den Namen der Datei zurück, auf die der angegebene Pfad in C++ verweist."
 type: docs
 weight: 600
 url: /de/cpp/system.io/path/getfilename/

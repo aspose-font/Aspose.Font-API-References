@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::DaysInMonth Methode"
+title: "System::DateTime::DaysInMonth‑Methode"
 linktitle: "DaysInMonth"
 second_title: "Aspose.Font für C++"
-description: "System::DateTime::DaysInMonth Methode. Gibt die Anzahl der Tage im angegebenen Monat des angegebenen Jahres in C++ zurück."
+description: "System::DateTime::DaysInMonth‑Methode. Gibt die Anzahl der Tage im angegebenen Monat des angegebenen Jahres in C++ zurück."
 type: docs
 weight: 5600
 url: /de/cpp/system/datetime/daysinmonth/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStorage Methode"
 linktitle: "get_MaxStorage"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStorage Methode. Gibt uint16 maxStorage Anzahl von Speicherbereichspositionen in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStorage Methode. Gibt uint16 maxStorage Anzahl der Speicherbereichspositionen in C++ zurück."
 type: docs
 weight: 1200
 url: /de/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstorage/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstorage/
 ## TtfMaxpTable::get_MaxStorage method
 
 
-Ermittelt uint16 maxStorage Anzahl der Speicherbereichspositionen.
+Liefert uint16 maxStorage Anzahl der Speicherbereichs‑Positionen.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStorage() const

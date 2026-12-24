@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpknownheadernames/proxyconnection/
 ## ProxyConnection field
 
 
-Der 'Proxy-Connection'-Header-Name.
+Der 'Proxy-Connection'-Headername.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ProxyConnection

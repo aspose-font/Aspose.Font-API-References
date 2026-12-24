@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::set_Value-Methode"
+title: "System::Net::Http::Headers::NameValueHeaderValue::set_Value Methode"
 linktitle: "set_Value"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::set_Value-Methode. Setzt einen Wert der aktuellen Instanz in C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::set_Value Methode. Setzt einen Wert der aktuellen Instanz in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net.http.headers/namevalueheadervalue/set_value/

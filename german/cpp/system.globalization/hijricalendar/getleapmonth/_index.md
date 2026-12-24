@@ -2,7 +2,7 @@
 title: "System::Globalization::HijriCalendar::GetLeapMonth Methode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::HijriCalendar::GetLeapMonth Methode. RTTI-Informationen in C++."
+description: "System::Globalization::HijriCalendar::GetLeapMonth Methode. RTTI‑Informationen in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.globalization/hijricalendar/getleapmonth/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## HijriCalendar::GetLeapMonth(int, int) const method
 
 
-Liefert den Schaltmonat für das angegebene Jahr.
+Ermittelt den Schaltmonat für das angegebene Jahr.
 
 ```cpp
 int System::Globalization::HijriCalendar::GetLeapMonth(int year, int era) const override

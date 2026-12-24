@@ -10,7 +10,7 @@ url: /de/cpp/system.web/httputility/urlencodeunicode/
 ## HttpUtility::UrlEncodeUnicode method
 
 
-Kodiert URI-Fragment unter Verwendung von Unicode.
+Kodiert URI‑Fragment unter Verwendung von Unicode.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncodeUnicode(const String &str)
@@ -19,7 +19,7 @@ static String System::Web::HttpUtility::UrlEncodeUnicode(const String &str)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| str | const String\& | URI-Fragment zu kodieren. |
+| str | const String\& | Zu kodierendes URI-Fragment. |
 
 ### ReturnValue
 

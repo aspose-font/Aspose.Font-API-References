@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Aquamarine Methode"
 linktitle: "get_Aquamarine"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_Aquamarine Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF7FFFD4 in C++ ist."
+description: "System::Drawing::Brushes::get_Aquamarine Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FF7FFFD4 in C++ ist."
 type: docs
 weight: 400
 url: /de/cpp/system.drawing/brushes/get_aquamarine/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_aquamarine/
 ## Brushes::get_Aquamarine method
 
 
-Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FF7FFFD4 ist.
+Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FF7FFFD4 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Aquamarine()

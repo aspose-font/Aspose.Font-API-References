@@ -2,7 +2,7 @@
 title: "System::SmartPtrInfo::operator< Methode"
 linktitle: "operator<"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtrInfo::operator< Methode. Vergleicht die Werte der von zwei Info-Objekten referenzierten Zeiger mittels < in C++."
+description: "System::SmartPtrInfo::operator< Methode. Vergleicht die Werte der von zwei Info-Objekten referenzierten Zeiger in C++ mittels <."
 type: docs
 weight: 800
 url: /de/cpp/system/smartptrinfo/operator_/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptrinfo/operator_/
 ## SmartPtrInfo::operator< method
 
 
-Vergleicht die Werte von Zeigern, die von zwei Info‑Objekten referenziert werden, mittels '<'.
+Vergleicht (weniger‑als) die Werte von Zeigern, die von zwei Info‑Objekten referenziert werden.
 
 ```cpp
 bool System::SmartPtrInfo::operator<(const SmartPtrInfo &other) const
@@ -19,15 +19,14 @@ bool System::SmartPtrInfo::operator<(const SmartPtrInfo &other) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const SmartPtrInfo\& | Informationen über den zu vergleichenden Zeiger. |
+| anderes | const SmartPtrInfo\& | Information zum zu vergleichenden Zeiger. |
 
 ### ReturnValue
 
-True, wenn der Wert des von dem aktuellen Info-Objekt referenzierten Zeigers dem Wert des anderen vorausgeht, sonst false.
+Wahr, wenn der von dem aktuellen Info-Objekt referenzierte Zeigerwert dem Wert des anderen Zeigers vorausgeht, andernfalls falsch.
 
 ## Siehe auch
 
-* Class [SmartPtrInfo](../)
 * Class [SmartPtrInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

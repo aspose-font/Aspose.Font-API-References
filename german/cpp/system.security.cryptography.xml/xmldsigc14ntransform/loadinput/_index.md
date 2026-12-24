@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInput Methode"
 linktitle: "LoadInput"
 second_title: "Aspose.Font für C++"
-description: "Wie verwendet man die LoadInput‑Methode der Klasse System::Security::Cryptography::Xml::XmlDsigC14NTransform in C++."
+description: "Wie man die LoadInput Methode der System::Security::Cryptography::Xml::XmlDsigC14NTransform Klasse in C++ verwendet."
 type: docs
 weight: 700
 url: /de/cpp/system.security.cryptography.xml/xmldsigc14ntransform/loadinput/
@@ -19,7 +19,6 @@ void System::Security::Cryptography::Xml::XmlDsigC14NTransform::LoadInput(Shared
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlDsigC14NTransform](../)
 * Namespace [System::Security::Cryptography::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

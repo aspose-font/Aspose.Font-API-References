@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawBezier Methode"
+title: "System::Drawing::Graphics::DrawBezier-Methode"
 linktitle: "DrawBezier"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::DrawBezier Methode. NICHT IMPLEMENTIERT in C++."
+description: "System::Drawing::Graphics::DrawBezier-Methode. NICHT IMPLEMENTIERT in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.drawing/graphics/drawbezier/

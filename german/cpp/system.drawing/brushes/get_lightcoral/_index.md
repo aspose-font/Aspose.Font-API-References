@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_LightCoral Methode"
 linktitle: "get_LightCoral"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_LightCoral Methode. Gibt die feste Füllfarbe zurück, deren hexadezimaler Wert #FFF08080 in C++ ist."
+description: "System::Drawing::Brushes::get_LightCoral Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFF08080 in C++ ist."
 type: docs
 weight: 6500
 url: /de/cpp/system.drawing/brushes/get_lightcoral/

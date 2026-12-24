@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/capturecollection/get_count/
 ## CaptureCollection::get_Count method
 
 
-Gibt die Anzahl der Erfassungen zurück.
+Gibt die Anzahl der Captures zurück.
 
 ```cpp
 int System::Text::RegularExpressions::CaptureCollection::get_Count() const override
@@ -19,7 +19,7 @@ int System::Text::RegularExpressions::CaptureCollection::get_Count() const overr
 
 ### ReturnValue
 
-Anzahl der enthaltenen Erfassungen.
+Enthaltene Erfassungsanzahl.
 
 ## Siehe auch
 

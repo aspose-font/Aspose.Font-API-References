@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix04 Methode"
 linktitle: "set_Matrix04"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix04 Methode. Setzt einen Wert in der 0. Zeile und der 4. Spalte in C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix04 Methode. Setzt einen Wert in der 0. Zeile und 4. Spalte in C++."
 type: docs
 weight: 3300
 url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix04/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/set_matrix04/
 ## ColorMatrix::set_Matrix04 method
 
 
-Setzt einen Wert in Zeile 0 und Spalte 4.
+Setzt einen Wert in der 0. Zeile und 4. Spalte.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix04(float value)

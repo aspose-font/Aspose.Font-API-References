@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/getmonthgenitivename/
 ## DateTimeFormatInfo::GetMonthGenitiveName method
 
 
-Liefert den Genitiv‑Monatsnamen.
+Ruft den Genitiv‑Monatsnamen ab.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName(int month) const

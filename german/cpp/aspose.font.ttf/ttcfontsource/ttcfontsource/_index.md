@@ -2,24 +2,24 @@
 title: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource Konstruktor"
 linktitle: "TtcFontSource"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource Konstruktor. Erstellt TTC-Font-Quelle basierend auf dem IStreamSource-Stream, der ein Objekt bereitstellt, in C++."
+description: "Aspose::Font::Ttf::TtcFontSource::TtcFontSource Konstruktor. Erstellt eine TTC‑Font‑Quelle basierend auf dem IStreamSource‑Stream, der ein Objekt in C++ bereitstellt."
 type: docs
 weight: 100
 url: /de/cpp/aspose.font.ttf/ttcfontsource/ttcfontsource/
 ---
-## TtcFontSource::TtcFontSource(System::SharedPtr\<Sources::StreamSource\>) constructor
+## TtcFontSource::TtcFontSource(const System::SharedPtr\<Sources::StreamSource\>\&) constructor
 
 
-Erstellt TTC [Font](../../../aspose.font/font/) Quelle basierend auf dem IStreamSource-Stream, der ein Objekt bereitstellt.
+Erstellt eine TTC [Font](../../../aspose.font/font/) Quelle basierend auf dem IStreamSource‑Stream, der ein Objekt bereitstellt.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::StreamSource> source)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::SharedPtr<Sources::StreamSource> &source)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| source | System::SharedPtr\<Sources::StreamSource\> | Quell-Stream zum Extrahieren von TTC [Font](../../../aspose.font/font/) Sammlungsdaten aus. |
+| source | const System::SharedPtr\<Sources::StreamSource\>\& | Quell‑Stream, um TTC‑[Font](../../../aspose.font/font/)‑Sammlungsdaten zu extrahieren. |
 
 ## Siehe auch
 
@@ -28,19 +28,19 @@ Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::Strea
 * Class [TtcFontSource](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtcFontSource::TtcFontSource(System::String) constructor
+## TtcFontSource::TtcFontSource(const System::String\&) constructor
 
 
-Erstellt TTC [Font](../../../aspose.font/font/) Quelle basierend auf dem Dateipfad der TTC-Font-Sammlung.
+Erstellt eine TTC‑[Font](../../../aspose.font/font/) Quelle basierend auf dem Pfad zur TTC‑Font‑Sammlungsdatei.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::String filePath)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::String &filePath)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| filePath | System::String | [Font](../../../aspose.font/font/) Sammlungsdatei. |
+| filePath | const System::String\& | [Font](../../../aspose.font/font/) Sammlungsdatei. |
 
 ## Siehe auch
 

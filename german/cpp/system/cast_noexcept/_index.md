@@ -1,16 +1,16 @@
 ---
-title: "System::Cast_noexcept-Methode"
+title: "Methode System::Cast_noexcept"
 linktitle: "Cast_noexcept"
 second_title: "Aspose.Font für C++"
-description: "System::Cast_noexcept-Methode. Führt einen Cast auf SmartPtr-Objekten in C++ durch."
+description: "Methode System::Cast_noexcept. Führt einen Cast auf SmartPtr-Objekten in C++ durch."
 type: docs
-weight: 15500
+weight: 16800
 url: /de/cpp/system/cast_noexcept/
 ---
 ## System::Cast_noexcept method
 
 
-Führt einen Cast auf [SmartPtr](../smartptr/)-Objekten durch.
+Führt einen Cast auf [SmartPtr](../smartptr/) Objekten durch.
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::Cast_noexcept(SmartPtr<TFrom> const &obj)
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 ### ReturnValue
 
-Cast-Ergebnis, wenn der Cast erlaubt ist, sonst nullptr.
+Gibt das Cast‑Ergebnis zurück, wenn der Cast erlaubt ist, sonst nullptr.
 
 ## Siehe auch
 

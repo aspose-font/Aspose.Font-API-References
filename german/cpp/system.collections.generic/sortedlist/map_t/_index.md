@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::map_t typedef"
+title: "System::Collections::Generic::SortedList::map_t-Typedef"
 linktitle: "map_t"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::map_t typedef. Unterliegender Datentyp in C++."
+description: "System::Collections::Generic::SortedList::map_t-Typedef. Unterliegender Datentyp in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.collections.generic/sortedlist/map_t/

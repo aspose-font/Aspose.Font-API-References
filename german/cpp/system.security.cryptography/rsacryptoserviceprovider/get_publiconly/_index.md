@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly Methode"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly method"
 linktitle: "get_PublicOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly Methode. Prüft, ob nur ein öffentlicher Schlüssel im CSP-Objekt in C++ vorhanden ist."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly method. Prüft, ob nur ein öffentlicher Schlüssel im CSP-Objekt in C++ vorhanden ist."
 type: docs
 weight: 1100
 url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_publiconly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rsacryptoserviceprovider/get_publiconl
 ## RSACryptoServiceProvider::get_PublicOnly method
 
 
-Prüft, ob nur ein öffentlicher Schlüssel im CSP‑Objekt vorhanden ist.
+Prüft, ob nur der öffentliche Schlüssel im CSP-Objekt vorhanden ist.
 
 ```cpp
 bool System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly() const
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::get_PublicOnly() 
 
 ### ReturnValue
 
-True, wenn ein öffentlicher Schlüssel vorhanden ist und kein privater, sonst false.
+Wahr, wenn ein öffentlicher Schlüssel vorhanden ist und kein privater, sonst falsch.
 
 ## Siehe auch
 

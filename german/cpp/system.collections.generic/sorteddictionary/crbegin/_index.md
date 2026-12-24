@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::crbegin method"
 linktitle: "crbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedDictionary::crbegin method. Gibt einen Reverse-Iterator auf das zuletzt const‑qualifizierte Element der Sammlung (erstes im Reverse) in C++ zurück."
+description: "System::Collections::Generic::SortedDictionary::crbegin method. Gibt einen Reverse-Iterator zum letzten const‑qualifizierten Element der Sammlung (erstes im Reverse) in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.collections.generic/sorteddictionary/crbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/sorteddictionary/crbegin/
 ## SortedDictionary::crbegin method
 
 
-Gibt einen Reverse‑Iterator auf das letzte const‑qualifizierte Element der Sammlung zurück (erstes im Reverse).
+Ruft einen Reverse-Iterator zum letzten const-qualifizierten Element der Sammlung ab (erstes im Reverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TValue>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das zuletzt const‑qualifizierte Element in der Map zeigt (erstes im Reverse).
+Ein Reverse-Iterator, der auf das letzte const‑qualifizierte Element in der Map zeigt (erstes im Reverse).
 
 ## Siehe auch
 

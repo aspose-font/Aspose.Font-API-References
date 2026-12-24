@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ValueTask::ValueTask Konstruktor"
 linktitle: "ValueTask"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::ValueTask::ValueTask Konstruktor. Konstruiert ein leeres, nicht initialisiertes ValueTask in C++."
+description: "System::Threading::Tasks::ValueTask::ValueTask Konstruktor. Erstellt ein leeres, nicht initialisiertes ValueTask in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.threading.tasks/valuetask/valuetask/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading.tasks/valuetask/valuetask/
 ## ValueTask::ValueTask() constructor
 
 
-Konstruiert ein leeres, nicht initialisiertes [ValueTask](../).
+Erstellt ein leeres, nicht initialisiertes [ValueTask](../).
 
 ```cpp
 System::Threading::Tasks::ValueTask::ValueTask()
@@ -20,7 +20,7 @@ System::Threading::Tasks::ValueTask::ValueTask()
 
 
 
-Die Aufgabe ist nicht abgeschlossen und enthält kein Ergebnis. Der Versuch, das Ergebnis abzurufen, löst eine Ausnahme aus.
+Der Task ist nicht abgeschlossen und enthält kein Ergebnis. Der Versuch, das Ergebnis abzurufen, löst eine Ausnahme aus.
 
 ## Siehe auch
 
@@ -30,7 +30,7 @@ Die Aufgabe ist nicht abgeschlossen und enthält kein Ergebnis. Der Versuch, das
 ## ValueTask::ValueTask(const TaskPtr\&) constructor
 
 
-Konstruiert ein [ValueTask](../) aus einem Shared Pointer zu einem [Task](../../task/).
+Erstellt ein [ValueTask](../) aus einem Shared Pointer zu einem [Task](../../task/).
 
 ```cpp
 System::Threading::Tasks::ValueTask::ValueTask(const TaskPtr &task)
@@ -39,12 +39,12 @@ System::Threading::Tasks::ValueTask::ValueTask(const TaskPtr &task)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Aufgabe | const TaskPtr\& | Die Aufgabe, die verpackt werden soll. Kann für eine leere Aufgabe null sein. |
+| Task | const TaskPtr\& | Der Task, der eingewickelt werden soll. Kann für einen leeren Task null sein. |
 ## Hinweise
 
 
 
-Das [ValueTask](../) stellt den Zustand der bereitgestellten Aufgabe dar.
+Das [ValueTask](../) wird den Zustand des bereitgestellten Tasks darstellen.
 
 ## Siehe auch
 

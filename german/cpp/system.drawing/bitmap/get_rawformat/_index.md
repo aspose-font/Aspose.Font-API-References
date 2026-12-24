@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::get_RawFormat Methode"
 linktitle: "get_RawFormat"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Bitmap::get_RawFormat Methode. Gibt das Dateiformat des Bildes zurück, das durch das aktuelle Objekt dargestellt wird, in C++."
+description: "System::Drawing::Bitmap::get_RawFormat Methode. Gibt das Dateiformat des Bildes zurück, das vom aktuellen Objekt dargestellt wird, in C++."
 type: docs
 weight: 900
 url: /de/cpp/system.drawing/bitmap/get_rawformat/

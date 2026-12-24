@@ -19,11 +19,11 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::Contains(const T &item) co
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Element | const T\& | Zu suchendes Element. |
+| Element | const T\& | Element, nach dem gesucht werden soll. |
 
 ### ReturnValue
 
-True, wenn das Element im Set vorhanden ist, false sonst.
+Wahr, wenn das Element im Set vorhanden ist, sonst falsch.
 
 ## Siehe auch
 

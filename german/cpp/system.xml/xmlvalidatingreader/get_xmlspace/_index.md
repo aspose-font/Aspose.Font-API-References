@@ -19,7 +19,7 @@ System::Xml::XmlSpace System::Xml::XmlValidatingReader::get_XmlSpace() override
 
 ### ReturnValue
 
-Einer der Werte von [XmlSpace](../../xmlspace/). Wenn kein **xml:space**‑Geltungsbereich existiert, wird dieser Wert standardmäßig auf [XmlSpace::None](../../xmlspace/) gesetzt.
+Einer der Werte von [XmlSpace](../../xmlspace/). Wenn kein **xml:space**‑Geltungsbereich existiert, ist dieser Wert standardmäßig [XmlSpace::None](../../xmlspace/).
 
 ## Siehe auch
 

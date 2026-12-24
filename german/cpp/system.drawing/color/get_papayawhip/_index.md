@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_papayawhip/
 ## Color::get_PapayaWhip method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFFEFD5 ist.
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FFFFEFD5 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_PapayaWhip()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PapayaWhip()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

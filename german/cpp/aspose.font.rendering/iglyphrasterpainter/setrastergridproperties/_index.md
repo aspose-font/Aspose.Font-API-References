@@ -2,7 +2,7 @@
 title: "Aspose::Font::Rendering::IGlyphRasterPainter::SetRasterGridProperties-Methode"
 linktitle: "SetRasterGridProperties"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie die SetRasterGridProperties-Methode der Klasse Aspose::Font::Rendering::IGlyphRasterPainter in C++."
+description: "Wie man die SetRasterGridProperties-Methode der Klasse Aspose::Font::Rendering::IGlyphRasterPainter in C++ verwendet."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.rendering/iglyphrasterpainter/setrastergridproperties/

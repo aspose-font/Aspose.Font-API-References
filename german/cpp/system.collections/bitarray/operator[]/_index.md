@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::operator[]-Methode"
+title: "System::Collections::BitArray::operator[] Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::operator[]-Methode. Zugriffs‑Funktion in C++."
+description: "System::Collections::BitArray::operator[] Methode. Zugriffsfunktion in C++."
 type: docs
 weight: 1700
 url: /de/cpp/system.collections/bitarray/operator[]/
@@ -19,7 +19,7 @@ Reference System::Collections::BitArray::operator[](int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index des zuzugreifenden Bits. |
+| index | int | [Index](../../../system/index/) von Bit zum Zugriff. |
 
 ### ReturnValue
 

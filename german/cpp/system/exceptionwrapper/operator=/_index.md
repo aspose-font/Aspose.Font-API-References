@@ -19,7 +19,7 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(const ExceptionWrapper
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | const ExceptionWrapper\& | Andere Instanz der Wrapper‑Klasse, die zugewiesen werden muss. |
+| anderes | const ExceptionWrapper\\& | Andere Instanz der Wrapper‑Klasse, die zugewiesen werden muss. |
 
 ### ReturnValue
 
@@ -28,13 +28,12 @@ Instanz mit neu zugewiesenem Wert.
 ## Siehe auch
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::operator=(ExceptionWrapper\&&) method
 
 
-Move-Zuweisungsoperator.
+Move‑Zuweisungsoperator.
 
 ```cpp
 ExceptionWrapper & System::ExceptionWrapper<T>::operator=(ExceptionWrapper &&other) noexcept
@@ -43,7 +42,7 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(ExceptionWrapper &&oth
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| andere | ExceptionWrapper\&& | Andere Instanz der Wrapper‑Klasse, die verschoben werden muss. |
+| anderes | ExceptionWrapper\\&& | Andere Instanz der Wrapper‑Klasse, die verschoben werden muss. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ Instanz mit neu verschobenem Wert.
 
 ## Siehe auch
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

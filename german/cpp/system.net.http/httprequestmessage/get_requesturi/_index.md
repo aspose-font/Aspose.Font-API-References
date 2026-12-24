@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::get_RequestUri Methode"
+title: "System::Net::Http::HttpRequestMessage::get_RequestUri method"
 linktitle: "get_RequestUri"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpRequestMessage::get_RequestUri Methode. Ruft die URI der angeforderten Ressource in C++ ab."
+description: "System::Net::Http::HttpRequestMessage::get_RequestUri method. Ermittelt die URI der angeforderten Ressource in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.net.http/httprequestmessage/get_requesturi/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextReader::get_EOF Methode"
+title: "System::Xml::XmlTextReader::get_EOF-Methode"
 linktitle: "get_EOF"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlTextReader::get_EOF Methode. Gibt einen Wert zurück, der angibt, ob der Leser am Ende des Streams positioniert ist, in C++."
+description: "System::Xml::XmlTextReader::get_EOF-Methode. Gibt einen Wert zurück, der angibt, ob der Reader am Ende des Streams in C++ positioniert ist."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml/xmltextreader/get_eof/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmltextreader/get_eof/
 ## XmlTextReader::get_EOF method
 
 
-Gibt einen Wert zurück, der angibt, ob der Reader am Ende des Streams positioniert ist.
+Gibt einen Wert zurück, der angibt, ob der Leser am Ende des Streams positioniert ist.
 
 ```cpp
 bool System::Xml::XmlTextReader::get_EOF() override

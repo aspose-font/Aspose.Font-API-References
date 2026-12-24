@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services.protocols/soapheader/soapheader/
 ## SoapHeader::SoapHeader constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Web::Services::Protocols::SoapHeader::SoapHeader(System::SharedPtr<Xml::XmlElement> elem)

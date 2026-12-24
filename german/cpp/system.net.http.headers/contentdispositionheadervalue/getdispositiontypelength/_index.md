@@ -25,13 +25,12 @@ static int32_t System::Net::Http::Headers::ContentDispositionHeaderValue::GetDis
 
 ### ReturnValue
 
-Die Länge eines geparsten Teilstrings, sonst 0.
+Die Länge eines geparsten Teilstrings, andernfalls 0.
 
 ## Siehe auch
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

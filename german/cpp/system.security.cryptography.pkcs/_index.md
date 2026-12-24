@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::Pkcs Namespace"
+title: "System::Security::Cryptography::Pkcs Namensraum"
 linktitle: "System::Security::Cryptography::Pkcs"
 second_title: "Aspose.Font für C++"
-description: "Wie man den System::Security::Cryptography::Pkcs Namespace in C++ verwendet."
+description: "Wie man den System::Security::Cryptography::Pkcs Namensraum in C++ verwendet."
 type: docs
-weight: 6100
+weight: 6600
 url: /de/cpp/system.security.cryptography.pkcs/
 ---
 
@@ -14,6 +14,6 @@ url: /de/cpp/system.security.cryptography.pkcs/
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [CmsSigner](./cmssigner/) | Stellt eine API zum Signieren von Objekten mit CMS bereit. Signiert Objekte nicht selbst, verwenden Sie die Klasse SignedCMS dafür. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
-| [ContentInfo](./contentinfo/) | Inhaltsinformationen wie im CMS/PKCS #7-Standard definiert. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
-| [SignedCms](./signedcms/) | Signiert Inhalte gemäß dem CMS/PKCS #7-Standard. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erstellen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
+| [CmsSigner](./cmssigner/) | Stellt eine API zum Signieren von Objekten mit CMS bereit. Signiert Objekte nicht selbst, verwenden Sie die Klasse SignedCMS, um dies zu tun. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/) Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
+| [ContentInfo](./contentinfo/) | Inhaltsinformationen gemäß CMS/PKCS #7-Standard. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |
+| [SignedCms](./signedcms/) | Signaturinhalt gemäß CMS/PKCS #7-Standard. Nicht implementiert. Objekte dieser Klasse sollten nur über die Funktion [System::MakeObject()](../system/makeobject/) alloziert werden. Erzeugen Sie niemals eine Instanz dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion-Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../system/smartptr/)-Zeiger ein und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben. |

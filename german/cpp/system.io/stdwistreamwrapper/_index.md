@@ -13,7 +13,7 @@ url: /de/cpp/system.io/stdwistreamwrapper/
 Spezialisierungen von [BasicSTDIStreamWrapper](../basicstdistreamwrapper/) für wchar_t‑Zeichentypen.
 
 ```cpp
-using System::IO::STDWIStreamWrapper =  BasicSTDIStreamWrapper<std::wistream>
+using System::IO::STDWIStreamWrapper = BasicSTDIStreamWrapper<std::wistream>
 ```
 
 ## Siehe auch

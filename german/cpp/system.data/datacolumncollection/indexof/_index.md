@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataColumnCollection::IndexOf-Methode"
+title: "System::Data::DataColumnCollection::IndexOf Methode"
 linktitle: "IndexOf"
 second_title: "Aspose.Font für C++"
-description: "System::Data::DataColumnCollection::IndexOf-Methode. Sucht nach Spalte in der Sammlung in C++."
+description: "System::Data::DataColumnCollection::IndexOf Methode. Sucht nach Spalte in der Sammlung in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.data/datacolumncollection/indexof/

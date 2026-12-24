@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::get_Data-Methode"
+title: "System::Xml::XmlCharacterData::get_Data Methode"
 linktitle: "get_Data"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlCharacterData::get_Data-Methode. Gibt die Daten des Knotens in C++ zurück."
+description: "System::Xml::XmlCharacterData::get_Data Methode. Gibt die Daten des Knotens in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml/xmlcharacterdata/get_data/

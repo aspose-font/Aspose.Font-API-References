@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::MetafileFrameUnit Enum"
+title: "System::Drawing::Imaging::MetafileFrameUnit enum"
 linktitle: "MetafileFrameUnit"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Imaging::MetafileFrameUnit enum. Gibt die Maßeinheit für das Rechteck an, das zum Skalieren und Positionieren einer Metadatei in C++ verwendet wird."
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/metafileframeunit/
 ## MetafileFrameUnit enum
 
 
-Gibt die Maßeinheit für das Rechteck an, das zum Skalieren und Positionieren einer Metadatei verwendet wird.
+Gibt die Maßeinheit für das Rechteck an, das zur Größenbestimmung und Positionierung einer Metadatei verwendet wird.
 
 ```cpp
 enum class MetafileFrameUnit
@@ -20,12 +20,12 @@ enum class MetafileFrameUnit
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Pixel | n/a | Gibt ein Pixel als Maßeinheit an. |
+| Pixel | n/a | Gibt einen Pixel als Maßeinheit an. |
 | Point | n/a | Gibt einen Druckerpunkt als Maßeinheit an. |
-| Inch | n/a | Gibt einen Zoll als Maßeinheit an. |
+| Zoll | n/a | Gibt einen Zoll als Maßeinheit an. |
 | Document | n/a | Gibt 1/300 Zoll als Maßeinheit an. |
 | Millimeter | n/a | Gibt einen Millimeter als Maßeinheit an. |
-| GdiCompatible | n/a | Gibt .01 Millimeter als Maßeinheit an. Bereitgestellt zur Kompatibilität mit GDI. |
+| GdiCompatible | n/a | Gibt 0,01 Millimeter als Maßeinheit an. Bereitgestellt zur Kompatibilität mit GDI. |
 
 ## Siehe auch
 

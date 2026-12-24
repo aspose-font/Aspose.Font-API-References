@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Concurrent::ConcurrentDictionary::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary::Add Methode. Fügt einen Wert in das Wörterbuch in C++ ein."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Add Methode. Fügt einen Wert in das Dictionary in C++ ein."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.concurrent/concurrentdictionary/add/

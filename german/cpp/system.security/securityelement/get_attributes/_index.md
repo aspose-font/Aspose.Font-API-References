@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::get_Attributes-Methode"
+title: "System::Security::SecurityElement::get_Attributes Methode"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::get_Attributes-Methode. Gibt die Tag-Attribute in C++ zurück."
+description: "System::Security::SecurityElement::get_Attributes Methode. Gibt die Tag-Attribute in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.security/securityelement/get_attributes/

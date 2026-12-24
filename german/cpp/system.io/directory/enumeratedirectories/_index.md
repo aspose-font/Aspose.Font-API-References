@@ -2,7 +2,7 @@
 title: "System::IO::Directory::EnumerateDirectories Methode"
 linktitle: "EnumerateDirectories"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::EnumerateDirectories Methode. Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist, in C++."
+description: "System::IO::Directory::EnumerateDirectories Methode. Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt, in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.io/directory/enumeratedirectories/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/enumeratedirectories/
 ## Directory::EnumerateDirectories method
 
 
-Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt.
+Durchsucht die Verzeichnisse, die die angegebenen Suchkriterien erfüllen, entweder im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist.
 
 ```cpp
 static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const String &path, const String &searchPattern=u"*", SearchOption searchOption=SearchOption::TopDirectoryOnly)
@@ -19,13 +19,13 @@ static StringEnumerablePtr System::IO::Directory::EnumerateDirectories(const Str
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Vollständiger oder relativer Pfad zum Verzeichnis, in dem gesucht werden soll |
+| Pfad | const String\& | Vollständiger oder relativer Pfad zu dem Verzeichnis, in dem gesucht werden soll |
 | searchPattern | const String\& | Das Namensmuster der zu suchenden Verzeichnisse |
-| searchOption | SearchOption | Gibt an, ob die Suche nur im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis verwurzelt ist, durchgeführt werden muss. |
+| searchOption | SearchOption | Gibt an, ob die Suche nur im angegebenen Verzeichnis oder im gesamten Verzeichnisbaum, der im angegebenen Verzeichnis wurzelt, durchgeführt werden soll |
 
 ### ReturnValue
 
-Die aufzählbare Sammlung von vollständigen Pfaden der gefundenen Verzeichnisse, deren Namen dem **searchPattern** entsprechen
+Die aufzählbare Sammlung voller Pfade der gefundenen Verzeichnisse, deren Namen mit **searchPattern** übereinstimmen
 
 ## Siehe auch
 

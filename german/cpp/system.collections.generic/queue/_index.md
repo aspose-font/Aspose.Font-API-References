@@ -1,10 +1,10 @@
 ---
 title: "System::Collections::Generic::Queue Klasse"
-linktitle: "Warteschlange"
+linktitle: "Queue"
 second_title: "Aspose.Font für C++"
 description: "System::Collections::Generic::Queue Klasse. Vorwärtsdeklaration der Queue-Klasse in C++."
 type: docs
-weight: 3600
+weight: 4100
 url: /de/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -28,24 +28,24 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | Methode | Beschreibung |
 | --- | --- |
 | virtual [Clear](./clear/)() | Löscht alle Elemente in der Warteschlange. |
-| virtual [Contains](./contains/)(const T\&) const | Überprüft, ob die Warteschlange ein bestimmtes Element enthält, indem der Operator == zum Vergleichen der Elemente verwendet wird. |
+| virtual [Contains](./contains/)(const T\&) const | Prüft, ob die Warteschlange ein bestimmtes Element enthält, indem der Operator == zum Vergleich der Elemente verwendet wird. |
 | [data](./data/)() | Zugriff auf die zugrunde liegende Datenstruktur. |
 | [data](./data/)() const | Zugriff auf die zugrunde liegende Datenstruktur. |
-| [Dequeue](./dequeue/)() | Ruft das Element am Anfang der Warteschlange ab. |
+| [Dequeue](./dequeue/)() | Holt das Element vom Anfang der Warteschlange. |
 | [Enqueue](./enqueue/)(const T\&) | Fügt ein Element am Ende der Warteschlange ein. |
 | virtual [get_Count](./get_count/)() const | Ermittelt die Anzahl der Elemente in der Warteschlange. |
-| [GetEnumerator](./getenumerator/)() override | Ruft einen Enumerator ab, um durch die Warteschlange zu iterieren. |
-| [Peek](./peek/)() | Ruft das Element am Anfang der Warteschlange ab, entfernt es jedoch nicht aus der Warteschlange. |
-| [Queue](./queue/)() | Erstellt eine leere Warteschlange. |
-| [Queue](./queue/)(int) | Erstellt eine leere Warteschlange. |
+| [GetEnumerator](./getenumerator/)() override | Erhält einen Enumerator, um durch die Warteschlange zu iterieren. |
+| [Peek](./peek/)() | Holt das Element vom Anfang der Warteschlange, entfernt es jedoch nicht aus der Warteschlange. |
+| [Queue](./queue/)() | Konstruiert eine leere Warteschlange. |
+| [Queue](./queue/)(int) | Konstruiert eine leere Warteschlange. |
 | [Queue](./queue/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Kopierkonstruktor. |
-| [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Liefert die Implementierung des begin‑const‑Iterators für den aktuellen Container. |
-| [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Liefert die Implementierung des begin‑Iterators für den aktuellen Container. |
-| [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Liefert die Implementierung des end‑const‑Iterators für den aktuellen Container. |
-| [virtualizeEndIterator](./virtualizeenditerator/)() override | Liefert die Implementierung des end‑Iterators für den aktuellen Container. |
+| [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Gibt die Implementierung des begin const-Iterators für den aktuellen Container zurück. |
+| [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Gibt die Implementierung des begin-Iterators für den aktuellen Container zurück. |
+| [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Gibt die Implementierung des end const-Iterators für den aktuellen Container zurück. |
+| [virtualizeEndIterator](./virtualizeenditerator/)() override | Gibt die Implementierung des end-Iterators für den aktuellen Container zurück. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Container von Elementen desselben Typs. |
 | [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) Typ. |
@@ -75,7 +75,7 @@ void PrintItems(const SmartPtr<IEnumerable<int>> &queue)
 
 int main()
 {
-  // Erstelle die Instanz der Queue-Klasse.
+  // Erstelle eine Instanz der Queue-Klasse.
   auto queue = MakeObject<Queue<int>>();
 
   // Fülle die Warteschlange.

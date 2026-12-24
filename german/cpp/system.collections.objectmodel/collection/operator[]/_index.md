@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::operator[]-Methode"
+title: "System::Collections::ObjectModel::Collection::operator[] Methode"
 linktitle: "operator[]"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::ObjectModel::Collection::operator[]-Methode. Gibt den Wert am angegebenen Index in C++ zurück."
+description: "System::Collections::ObjectModel::Collection::operator[] method. Ruft den Wert am angegebenen Index in C++ ab."
 type: docs
 weight: 1500
 url: /de/cpp/system.collections.objectmodel/collection/operator[]/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/collection/operator[]/
 ## Collection::operator[](int) method
 
 
-Liefert den Wert am angegebenen Index.
+Ruft den Wert am angegebenen Index ab.
 
 ```cpp
 T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
@@ -19,11 +19,11 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem der Wert abgerufen wird. |
+| index | int | [Index](../../../system/index/) um den Wert zu erhalten. |
 
 ### ReturnValue
 
-Verweis auf vorhandenen Wert an angegebenem Index.
+Referenz auf den vorhandenen Wert am angegebenen Index.
 
 ## Siehe auch
 
@@ -33,7 +33,7 @@ Verweis auf vorhandenen Wert an angegebenem Index.
 ## Collection::operator[](int) const method
 
 
-Liefert den Wert am angegebenen Index.
+Ruft den Wert am angegebenen Index ab.
 
 ```cpp
 const T & System::Collections::ObjectModel::Collection<T>::operator[](int index) const
@@ -42,11 +42,11 @@ const T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int | Index, von dem der Wert abgerufen wird. |
+| index | int | [Index](../../../system/index/) um den Wert zu erhalten. |
 
 ### ReturnValue
 
-Konstante Referenz auf vorhandenen Wert an angegebenem Index.
+Konstante Referenz auf den vorhandenen Wert am angegebenen Index.
 
 ## Siehe auch
 

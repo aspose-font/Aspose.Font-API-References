@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Xor-Methode"
+title: "System::Collections::BitArray::Xor Methode"
 linktitle: "Xor"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::Xor-Methode. Berechnet das bitweise ''xor'' zwischen zwei BitSets in C++."
+description: "System::Collections::BitArray::Xor Methode. Berechnet das bitweise ''xor'' zwischen zwei BitSets in C++."
 type: docs
 weight: 2700
 url: /de/cpp/system.collections/bitarray/xor/
@@ -19,7 +19,7 @@ BitArrayPtr System::Collections::BitArray::Xor(const BitArrayPtr &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const BitArrayPtr\& | RHS-Operand. |
+| Wert | const BitArrayPtr\& | RHS‑Operand. |
 
 ### ReturnValue
 

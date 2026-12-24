@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClientHandler::get_CookieContainer Methode"
+title: "System::Net::Http::HttpClientHandler::get_CookieContainer method"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpClientHandler::get_CookieContainer Methode. Ruft den Cookie-Container ab, der zum Speichern von Server-Cookies in C++ verwendet wird."
+description: "System::Net::Http::HttpClientHandler::get_CookieContainer method. Gibt den Cookie-Container zurück, der in C++ zum Speichern von Server-Cookies verwendet wird."
 type: docs
 weight: 300
 url: /de/cpp/system.net.http/httpclienthandler/get_cookiecontainer/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http/httpclienthandler/get_cookiecontainer/
 ## HttpClientHandler::get_CookieContainer method
 
 
-Liest den Cookie-Container, der zum Speichern von Server-Cookies verwendet wird.
+Liefert den Cookie-Container, der zum Speichern von Server-Cookies verwendet wird.
 
 ```cpp
 System::SharedPtr<System::Net::CookieContainer> System::Net::Http::HttpClientHandler::get_CookieContainer()

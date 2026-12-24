@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::EastAsianLunisolarCalendarPtr Typedef"
+title: "System::Globalization::EastAsianLunisolarCalendarPtr typedef"
 linktitle: "EastAsianLunisolarCalendarPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::EastAsianLunisolarCalendarPtr Typedef. EastAsianLunisolarCalendar-Zeigertyp in C++."
+description: "System::Globalization::EastAsianLunisolarCalendarPtr typedef. EastAsianLunisolarCalendar Zeigertyp in C++."
 type: docs
 weight: 4700
 url: /de/cpp/system.globalization/eastasianlunisolarcalendarptr/

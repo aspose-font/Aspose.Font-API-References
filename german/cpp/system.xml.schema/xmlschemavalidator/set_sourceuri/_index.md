@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri Methode"
 linktitle: "set_SourceUri"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri Methode. Legt die Quell-URI für den zu validierenden XML-Knoten in C++ fest."
+description: "System::Xml::Schema::XmlSchemaValidator::set_SourceUri Methode. Legt die Quell-URI für den in C++ zu validierenden XML-Knoten fest."
 type: docs
 weight: 1200
 url: /de/cpp/system.xml.schema/xmlschemavalidator/set_sourceuri/

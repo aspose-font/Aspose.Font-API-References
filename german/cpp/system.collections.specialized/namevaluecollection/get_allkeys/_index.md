@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::get_AllKeys-Methode"
+title: "System::Collections::Specialized::NameValueCollection::get_AllKeys Methode"
 linktitle: "get_AllKeys"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::NameValueCollection::get_AllKeys Methode. Ruft alle Schlüssel in C++ ab."
+description: "System::Collections::Specialized::NameValueCollection::get_AllKeys Methode. Gibt alle Schlüssel in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.collections.specialized/namevaluecollection/get_allkeys/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.specialized/namevaluecollection/get_allkeys/
 ## NameValueCollection::get_AllKeys method
 
 
-Liefert alle Schlüssel.
+Ruft alle Schlüssel ab.
 
 ```cpp
 virtual System::ArrayPtr<String> System::Collections::Specialized::NameValueCollection::get_AllKeys()

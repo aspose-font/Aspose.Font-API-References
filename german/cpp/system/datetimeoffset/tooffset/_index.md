@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::ToOffset-Methode"
 linktitle: "ToOffset"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::ToOffset-Methode. Ersetzt den Offset des aktuellen Objekts durch den angegebenen Offset in C++."
+description: "System::DateTimeOffset::ToOffset-Methode. Ersetzt den Versatz des aktuellen Objekts durch den angegebenen Versatz in C++."
 type: docs
 weight: 4400
 url: /de/cpp/system/datetimeoffset/tooffset/
@@ -19,15 +19,14 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Offset | TimeSpan | UTC-Offset. |
+| Versatz | TimeSpan | UTC-Versatz. |
 
 ### ReturnValue
 
-Aktuelles [DateTimeOffset](../)-Objekt in das Datum und die Uhrzeit mit dem angegebenen Offset konvertiert.
+Aktuelles [DateTimeOffset](../)-Objekt in Datum und Uhrzeit mit angegebenem Versatz konvertiert.
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

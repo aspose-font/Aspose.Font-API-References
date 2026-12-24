@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseKVCollection::BaseKVCollection Konstruktor"
+title: "System::Collections::Generic::BaseKVCollection::BaseKVCollection-Konstruktor"
 linktitle: "BaseKVCollection"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseKVCollection::BaseKVCollection Konstruktor. Erstellt eine Sammlung in C++."
+description: "System::Collections::Generic::BaseKVCollection::BaseKVCollection-Konstruktor. Erstellt die Sammlung in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.collections.generic/basekvcollection/basekvcollection/
@@ -19,7 +19,7 @@ System::Collections::Generic::BaseKVCollection<Dict, KV>::BaseKVCollection(const
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| dict | const typename Dict::Ptr\& | Zeiger auf [Dictionary](../../dictionary/) zum Halten. |
+| dict | const typename Dict::Ptr\& | [Dictionary](../../dictionary/) Zeiger zum Halten. |
 
 ## Siehe auch
 

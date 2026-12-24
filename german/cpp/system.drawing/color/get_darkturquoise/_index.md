@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_DarkTurquoise Methode"
 linktitle: "get_DarkTurquoise"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Color::get_DarkTurquoise Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF00CED1 in C++ ist."
+description: "System::Drawing::Color::get_DarkTurquoise Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF00CED1 in C++ ist."
 type: docs
 weight: 5800
 url: /de/cpp/system.drawing/color/get_darkturquoise/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_darkturquoise/
 ## Color::get_DarkTurquoise method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF00CED1 ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FF00CED1 ist.
 
 ```cpp
 static Color System::Drawing::Color::get_DarkTurquoise()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkTurquoise()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

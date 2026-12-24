@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webrequest/webrequestprefixelement/webrequestprefixeleme
 ## WebRequestPrefixElement::WebRequestPrefixElement constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement(String P, System::SharedPtr<IWebRequestCreate> C)
@@ -20,7 +20,7 @@ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement(String
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | P | String | Das Präfix. |
-| C | System::SharedPtr\<IWebRequestCreate\> | Erstellt eine neue Instanz der [WebRequest](../../) Klasse. |
+| C | System::SharedPtr\<IWebRequestCreate\> | Erstellt neue Instanzen der Klasse [WebRequest](../../). |
 
 ## Siehe auch
 

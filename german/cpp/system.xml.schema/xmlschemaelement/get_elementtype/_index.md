@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_ElementType Methode"
+title: "System::Xml::Schema::XmlSchemaElement::get_ElementType-Methode"
 linktitle: "get_ElementType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_ElementType Methode. Gibt ein Objekt zurück, das auf dem XmlSchemaElement oder XmlSchemaElement des Elements basiert und die nach der Kompilierung erfolgte Interpretation des ElementType‑Werts in C++ enthält."
+description: "System::Xml::Schema::XmlSchemaElement::get_ElementType-Methode. Gibt ein Objekt zurück, das auf dem XmlSchemaElement oder XmlSchemaElement des Elements basiert und die nach der Kompilierung erfolgte Interpretation des ElementType-Wertes in C++ enthält."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.schema/xmlschemaelement/get_elementtype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaelement/get_elementtype/
 ## XmlSchemaElement::get_ElementType method
 
 
-Gibt ein Objekt zurück, das auf dem [XmlSchemaElement](../) oder [XmlSchemaElement](../) des Elements basiert und die nach der Kompilierung erfolgte Interpretation des **ElementType**‑Werts enthält.
+Gibt ein Objekt zurück, das auf dem [XmlSchemaElement](../) oder [XmlSchemaElement](../) des Elements basiert und die nach der Kompilierung erfolgte Interpretation des **ElementType**-Wertes enthält.
 
 ```cpp
 SharedPtr<Object> System::Xml::Schema::XmlSchemaElement::get_ElementType()
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaElement::get_ElementType()
 
 ### ReturnValue
 
-Das Laufzeitobjekt. Die nach der Kompilierung erfolgte Interpretation des **ElementType**‑Werts.
+Das Laufzeitobjekt. Die nach der Kompilierung erfolgte Interpretation des **ElementType**-Wertes.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaElement](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

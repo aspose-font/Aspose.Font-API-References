@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaContentModel::set_Content Methode"
 linktitle: "set_Content"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaContentModel::set_Content Methode. Setzt den Inhalt des Typs in C++."
+description: "System::Xml::Schema::XmlSchemaContentModel::set_Content Methode. Legt den Inhalt des Typs in C++ fest."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemacontentmodel/set_content/

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol Methode"
 linktitle: "get_PerMilleSymbol"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol Methode. Gibt das Promille-Symbol in C++ zurück."
+description: "System::Globalization::NumberFormatInfo::get_PerMilleSymbol Methode. Gibt das Promille‑Symbol in C++ zurück."
 type: docs
 weight: 2800
 url: /de/cpp/system.globalization/numberformatinfo/get_permillesymbol/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/get_permillesymbol/
 ## NumberFormatInfo::get_PerMilleSymbol method
 
 
-Gibt das Promillezeichen zurück.
+Ermittelt das Promillezeichen.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PerMilleSymbol() const
@@ -19,7 +19,7 @@ String System::Globalization::NumberFormatInfo::get_PerMilleSymbol() const
 
 ### ReturnValue
 
-Promille-Symbol.
+Promille‑Symbol.
 
 ## Siehe auch
 

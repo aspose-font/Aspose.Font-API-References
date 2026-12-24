@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name Methode"
 linktitle: "set_Name"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name method. Setzt den Namen der Attributgruppe in C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_Name Methode. Setzt den Namen der Attributgruppe in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.xml.schema/xmlschemaattributegroup/set_name/

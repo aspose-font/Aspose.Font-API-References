@@ -1,5 +1,5 @@
 ---
-title: "System::Array::Clone method"
+title: "System::Array::Clone-Methode"
 linktitle: "Clone"
 second_title: "Aspose.Font für C++"
 description: "System::Array::Clone-Methode. Klont das Array in C++."

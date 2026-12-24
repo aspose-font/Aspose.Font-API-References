@@ -10,7 +10,7 @@ url: /de/cpp/system.net/servicepointmanager/get_maxservicepointidletime/
 ## ServicePointManager::get_MaxServicePointIdleTime method
 
 
-Gibt die maximale Leerlaufzeit von ServicePoint‑Klasseninstanzen zurück.
+Ruft die maximale Leerlaufzeit der ServicePoint-class-Instanzen ab.
 
 ```cpp
 static int32_t System::Net::ServicePointManager::get_MaxServicePointIdleTime()

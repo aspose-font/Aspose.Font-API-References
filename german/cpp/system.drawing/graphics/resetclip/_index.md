@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::ResetClip Methode"
 linktitle: "ResetClip"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::ResetClip Methode. Setzt den Clip‑Bereich für diese Grafik auf einen unendlichen Bereich in C++ zurück."
+description: "System::Drawing::Graphics::ResetClip-Methode. Setzt die Clip-Region für diese Grafik auf eine unendliche Region in C++."
 type: docs
 weight: 6800
 url: /de/cpp/system.drawing/graphics/resetclip/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/resetclip/
 ## Graphics::ResetClip method
 
 
-Setzt die Clip-Region für diese Grafik auf eine unendliche Region zurück.
+Setzt den Clip‑Bereich für diese Grafik auf einen unendlichen Bereich zurück.
 
 ```cpp
 void System::Drawing::Graphics::ResetClip()

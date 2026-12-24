@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat Methode"
 linktitle: "get_MetricDataFormat"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat method. Gibt das metrische Datenformat in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_MetricDataFormat Methode. Gibt das metric data format in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/aspose.font.ttftables/ttfhheatable/get_metricdataformat/

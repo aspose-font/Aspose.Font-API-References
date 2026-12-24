@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/keyedcollection/contains/
 ## KeyedCollection::Contains method
 
 
-Prüft, ob der Schlüssel im Container vorhanden ist.
+Überprüft, ob der Schlüssel im Container vorhanden ist.
 
 ```cpp
 bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Contains(TKey key)
@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Contains(TK
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schlüssel | TKey | Schlüssel zum Suchen. |
+| Schlüssel | TKey | Schlüssel, nach dem gesucht wird. |
 
 ### ReturnValue
 

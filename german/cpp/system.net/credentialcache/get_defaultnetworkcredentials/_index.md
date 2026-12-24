@@ -10,7 +10,7 @@ url: /de/cpp/system.net/credentialcache/get_defaultnetworkcredentials/
 ## CredentialCache::get_DefaultNetworkCredentials method
 
 
-Gibt die Netzwerk-Anmeldedaten des aktuellen Benutzers oder der Anwendung zurück.
+Gibt die Netzwerk-Anmeldeinformationen des aktuellen Benutzers oder der Anwendung zurück.
 
 ```cpp
 static System::SharedPtr<NetworkCredential> System::Net::CredentialCache::get_DefaultNetworkCredentials()

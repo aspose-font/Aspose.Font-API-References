@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::StringInfo::SubstringByTextElements Methode"
+title: "System::Globalization::StringInfo::SubstringByTextElements-Methode"
 linktitle: "SubstringByTextElements"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::StringInfo::SubstringByTextElements Methode. Gibt Teilzeichenkette von Textelementen vom angegebenen Textelement bis zum letzten Textelement in C++ zurück."
+description: "System::Globalization::StringInfo::SubstringByTextElements-Methode. Gibt Teilzeichenfolge von Textelementen vom angegebenen Textelement bis zum letzten Textelement in C++ zurück."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/stringinfo/substringbytextelements/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/stringinfo/substringbytextelements/
 ## StringInfo::SubstringByTextElements(int) const method
 
 
-Liefert einen Teilstring von Textelementen vom angegebenen Textelement bis zum letzten Textelement.
+Ermittelt die Teilzeichenkette von Textelementen vom angegebenen Textelement bis zum letzten Textelement.
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element) const
@@ -19,11 +19,11 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| starting_text_element | int | Index eines Textelements. |
+| starting_text_element | int | [Index](../../../system/index/) eines Textelements. |
 
 ### ReturnValue
 
-Teilzeichenkette von Textelementen.
+Teilzeichenfolge von Textelementen.
 
 ## Siehe auch
 
@@ -34,7 +34,7 @@ Teilzeichenkette von Textelementen.
 ## StringInfo::SubstringByTextElements(int, int) const method
 
 
-Liefert einen Teilstring von Textelementen vom angegebenen Textelement über die angegebene Anzahl von Textelementen.
+Ermittelt die Teilzeichenkette von Textelementen vom angegebenen Textelement über die angegebene Anzahl von Textelementen.
 
 ```cpp
 String System::Globalization::StringInfo::SubstringByTextElements(int starting_text_element, int length_in_text_elements) const
@@ -43,12 +43,12 @@ String System::Globalization::StringInfo::SubstringByTextElements(int starting_t
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| starting_text_element | int | Index eines Textelements. |
+| starting_text_element | int | [Index](../../../system/index/) eines Textelements. |
 | length_in_text_elements | int | Anzahl der Textelemente. |
 
 ### ReturnValue
 
-Teilzeichenkette von Textelementen.
+Teilzeichenfolge von Textelementen.
 
 ## Siehe auch
 

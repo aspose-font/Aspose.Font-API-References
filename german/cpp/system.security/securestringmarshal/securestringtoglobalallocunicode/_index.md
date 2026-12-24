@@ -10,7 +10,7 @@ url: /de/cpp/system.security/securestringmarshal/securestringtoglobalallocunicod
 ## SecureStringMarshal::SecureStringToGlobalAllocUnicode method
 
 
-Kopiert den Inhalt der angegebenen SecureString in nicht verwalteten Speicher.
+Kopiert den Inhalt des angegebenen SecureString in nicht verwalteten Speicher.
 
 ```cpp
 static IntPtr System::Security::SecureStringMarshal::SecureStringToGlobalAllocUnicode(const SharedPtr<Security::SecureString> &s)

@@ -20,7 +20,7 @@ void System::Drawing::Imaging::ImageAttributes::SetColorMatrix(const SharedPtr<C
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | newColorMatrix | const SharedPtr\<ColorMatrix\>\& | Die Farbkorrekturmatrix zum Festlegen |
-| mode | ColorMatrixFlag | Gibt den Typ des Bildes und der Farbe an, die von der Farbkorrekturmatrix betroffen sein werden |
+| Modus | ColorMatrixFlag | Gibt den Typ des Bildes und der Farbe an, die von der Farbkorrekturmatrix betroffen sein werden |
 | Typ | ColorAdjustType | Gibt den Objekttyp an, für den die Farbkorrekturmatrix festgelegt wird |
 
 ## Siehe auch

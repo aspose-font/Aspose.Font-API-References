@@ -2,7 +2,7 @@
 title: "System::Char::IsSeparator-Methode"
 linktitle: "IsSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Char::IsSeparator-Methode. Bestimmt, ob das angegebene Zeichen als Trennzeichen in C++ klassifiziert wird."
+description: "System::Char::IsSeparator-Methode. Bestimmt, ob das angegebene Zeichen als Trennzeichen klassifiziert wird in C++."
 type: docs
 weight: 1500
 url: /de/cpp/system/char/isseparator/

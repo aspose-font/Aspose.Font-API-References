@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::Dispose Methode"
+title: "System::Drawing::Pen::Dispose-Methode"
 linktitle: "Dispose"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::Dispose Methode. Gibt alle vom aktuellen Objekt in C++ erworbenen Betriebsressourcen frei."
+description: "System::Drawing::Pen::Dispose-Methode. Gibt alle vom aktuellen Objekt in C++ erworbenen Betriebsressourcen frei."
 type: docs
 weight: 300
 url: /de/cpp/system.drawing/pen/dispose/

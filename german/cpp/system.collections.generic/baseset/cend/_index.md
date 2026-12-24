@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseSet::cend Methode"
 linktitle: "cend"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::BaseSet::cend Methode. Erhält einen Iterator für ein nicht vorhandenes const-qualifiziertes Element hinter dem Ende der Sammlung in C++."
+description: "System::Collections::Generic::BaseSet::cend Methode. Gibt einen Iterator für ein nicht existierendes, const-qualifiziertes Element hinter dem Ende der Sammlung in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system.collections.generic/baseset/cend/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/baseset/cend/
 ## BaseSet::cend method
 
 
-Erhält einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung.
+Gibt einen Iterator für ein nicht existierendes const‑qualifiziertes Element hinter dem Ende der Sammlung zurück.
 
 ```cpp
 const_iterator System::Collections::Generic::BaseSet<T, SET_T>::cend() const noexcept

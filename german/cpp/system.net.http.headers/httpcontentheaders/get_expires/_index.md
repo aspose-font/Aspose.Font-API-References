@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders::get_Expires Methode"
 linktitle: "get_Expires"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::get_Expires Methode. Erhält einen Wert des ''Expires''-Headers in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::get_Expires Methode. Ermittelt einen Wert des ''Expires''-Headers in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.http.headers/httpcontentheaders/get_expires/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpcontentheaders/get_expires/
 ## HttpContentHeaders::get_Expires method
 
 
-Liest einen Wert des 'Expires'-Headers.
+Liest den Wert des 'Expires'-Headers.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::HttpContentHeaders::get_Expires()

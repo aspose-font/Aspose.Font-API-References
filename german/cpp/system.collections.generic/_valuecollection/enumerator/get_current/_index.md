@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueCollection::Enumerator::get_Current Methode"
 linktitle: "get_Current"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::_ValueCollection::Enumerator::get_Current Methode. Gibt den aktuellen Wert in C++ zurück."
+description: "System::Collections::Generic::_ValueCollection::Enumerator::get_Current Methode. Ruft den aktuellen Wert in C++ ab."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/_valuecollection/enumerator/get_current/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/_valuecollection/enumerator/get_current/
 ## Enumerator::get_Current method
 
 
-Gibt den aktuellen Wert zurück.
+Liefert den aktuellen Wert.
 
 ```cpp
 MakeConstRef_t<TValue> System::Collections::Generic::_ValueCollection<Dict>::Enumerator::get_Current() const override

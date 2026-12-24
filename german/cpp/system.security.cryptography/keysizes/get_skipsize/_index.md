@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::KeySizes::get_SkipSize Methode"
 linktitle: "get_SkipSize"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::KeySizes::get_SkipSize Methode. Gibt den gültigen Schritt der Schlüssellänge in C++ zurück."
+description: "System::Security::Cryptography::KeySizes::get_SkipSize Methode. Gibt den gültigen Schlüssellängen-Schritt in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.security.cryptography/keysizes/get_skipsize/

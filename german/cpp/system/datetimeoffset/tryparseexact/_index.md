@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::TryParseExact-Methode"
+title: "System::DateTimeOffset::TryParseExact Methode"
 linktitle: "TryParseExact"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::TryParseExact-Methode. Versucht, die angegebene Zeichenkette in ein DateTimeOffset-Objekt zu konvertieren, wobei die angegebenen Formate, der Formatprovider und der Formatstil verwendet werden in C++."
+description: "System::DateTimeOffset::TryParseExact Methode. Versucht, die angegebene Zeichenkette in ein DateTimeOffset-Objekt unter Verwendung der angegebenen Formate, des Formatproviders und des Formatstils in C++ zu konvertieren."
 type: docs
 weight: 5800
 url: /de/cpp/system/datetimeoffset/tryparseexact/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/tryparseexact/
 ## DateTimeOffset::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTimeOffset\&) method
 
 
-Versucht, die angegebene Zeichenkette in ein [DateTimeOffset](../)-Objekt zu konvertieren, wobei die angegebenen Formate, der Formatprovider und der Formatstil verwendet werden.
+Versucht, die angegebene Zeichenkette in ein [DateTimeOffset](../)-Objekt unter Verwendung der angegebenen Formate, des Formatproviders und des Formatstils zu konvertieren.
 
 ```cpp
 static bool System::DateTimeOffset::TryParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTimeOffset &result)
@@ -21,8 +21,8 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) zum Konvertieren. |
 | Formate | const ArrayPtr\<String\>\& | Arrays von Formatzeichenketten. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
-| Stile | Globalization::DateTimeStyles | Datums- und Zeitformatierungsstile. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
+| styles | Globalization::DateTimeStyles | Datums- und Zeitformatierungsstile. |
 | result | DateTimeOffset\& | [DateTimeOffset](../), das dem **input** entspricht. |
 
 ### ReturnValue
@@ -37,13 +37,12 @@ true, wenn der **input** erfolgreich konvertiert wurde, sonst - false.
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTimeOffset\&) method
 
 
-Versucht, die angegebene Zeichenkette in ein [DateTimeOffset](../)-Objekt zu konvertieren, wobei das angegebene Format, der Formatprovider und der Formatstil verwendet werden.
+Versucht, die angegebene Zeichenkette in ein [DateTimeOffset](../)-Objekt unter Verwendung des angegebenen Formats, des Formatproviders und des Formatstils zu konvertieren.
 
 ```cpp
 static bool System::DateTimeOffset::TryParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTimeOffset &result)
@@ -54,8 +53,8 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) zum Konvertieren. |
 | Format | const String\& | Formatzeichenfolge. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider. |
-| Stile | Globalization::DateTimeStyles | Datums- und Zeitformatierungsstile. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatanbieter. |
+| styles | Globalization::DateTimeStyles | Datums- und Zeitformatierungsstile. |
 | result | DateTimeOffset\& | [DateTimeOffset](../), das dem **input** entspricht. |
 
 ### ReturnValue
@@ -68,7 +67,6 @@ true, wenn der **input** erfolgreich konvertiert wurde, sonst - false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

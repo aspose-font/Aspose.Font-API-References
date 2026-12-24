@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Flush-Methode"
+title: "System::Drawing::Graphics::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::Flush-Methode. Löst die sofortige Ausführung aller ausstehenden Zeichenoperationen in C++ aus."
+description: "System::Drawing::Graphics::Flush method. Löst die sofortige Ausführung aller ausstehenden Zeichenoperationen in C++ aus."
 type: docs
 weight: 4000
 url: /de/cpp/system.drawing/graphics/flush/

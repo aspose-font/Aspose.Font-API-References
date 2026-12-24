@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::set_Alignment Methode"
+title: "System::Drawing::StringFormat::set_Alignment-Methode"
 linktitle: "set_Alignment"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::StringFormat::set_Alignment Methode. Legt die horizontale Ausrichtung des Strings in C++ fest."
+description: "System::Drawing::StringFormat::set_Alignment-Methode. Legt die horizontale Ausrichtung der Zeichenkette in C++ fest."
 type: docs
 weight: 1200
 url: /de/cpp/system.drawing/stringformat/set_alignment/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/stringformat/set_alignment/
 ## StringFormat::set_Alignment method
 
 
-Setzt die horizontale Ausrichtung der Zeichenkette.
+Legt die horizontale Ausrichtung der Zeichenkette fest.
 
 ```cpp
 void System::Drawing::StringFormat::set_Alignment(StringAlignment value)

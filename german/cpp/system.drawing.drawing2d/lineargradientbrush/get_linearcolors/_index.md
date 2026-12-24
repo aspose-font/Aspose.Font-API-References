@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::get_LinearColors‑Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_LinearColors-Methode"
 linktitle: "get_LinearColors"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_LinearColors‑Methode. Gibt die Anfangs‑ und Endfarben dieses Farbverlaufs in C++ zurück."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_LinearColors-Methode. Gibt die Anfangs- und Endfarben dieses Farbverlaufs in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/get_linearcolors/

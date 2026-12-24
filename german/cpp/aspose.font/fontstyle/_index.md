@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontStyle Enum"
+title: "Aspose::Font::FontStyle Aufzählung"
 linktitle: "FontStyle"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontStyle Enum. Gibt den Schriftstil in C++ an."
+description: "Aspose::Font::FontStyle Aufzählung. Gibt den Font-Stil in C++ an."
 type: docs
 weight: 3300
 url: /de/cpp/aspose.font/fontstyle/

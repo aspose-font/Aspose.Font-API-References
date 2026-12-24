@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaattribute/get_attributeschematype/
 ## XmlSchemaAttribute::get_AttributeSchemaType method
 
 
-Gibt ein [XmlSchemaSimpleType](../../xmlschemasimpletype/) Objekt zurück, das den Typ des Attributs basierend auf dem [XmlSchemaAttribute::get_SchemaType](../get_schematype/) oder dem [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) Wert des Attributs darstellt.
+Gibt ein [XmlSchemaSimpleType](../../xmlschemasimpletype/) Objekt zurück, das den Typ des Attributs basierend auf dem [XmlSchemaAttribute::get_SchemaType](../get_schematype/) oder [XmlSchemaAttribute::get_SchemaTypeName](../get_schematypename/) Wert des Attributs darstellt.
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaAttribute::get_AttributeSchemaType()

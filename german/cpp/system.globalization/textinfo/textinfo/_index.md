@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::TextInfo-Konstruktor"
+title: "System::Globalization::TextInfo::TextInfo Konstruktor"
 linktitle: "TextInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::TextInfo-Konstruktor. RTTI-Informationen in C++."
+description: "System::Globalization::TextInfo::TextInfo Konstruktor. RTTI-Informationen in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/textinfo/textinfo/
@@ -18,7 +18,6 @@ System::Globalization::TextInfo::TextInfo(const TextInfo &)=delete
 
 ## Siehe auch
 
-* Class [TextInfo](../)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::DefaultBoxedValue::DefaultBoxedValue Konstruktor"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font für C++"
-description: "System::DefaultBoxedValue::DefaultBoxedValue Konstruktor. Erstellt eine neue Instanz der Klasse DefaultBoxedValue, die den angegebenen Wert in C++ repräsentiert."
+description: "System::DefaultBoxedValue::DefaultBoxedValue Konstruktor. Erstellt eine neue Instanz der Klasse DefaultBoxedValue, die den angegebenen Wert in C++ darstellt."
 type: docs
 weight: 100
 url: /de/cpp/system/defaultboxedvalue/defaultboxedvalue/
@@ -10,7 +10,7 @@ url: /de/cpp/system/defaultboxedvalue/defaultboxedvalue/
 ## DefaultBoxedValue::DefaultBoxedValue constructor
 
 
-Erstellt eine neue Instanz der Klasse [DefaultBoxedValue](../), die den angegebenen Wert repräsentiert.
+Erstellt eine neue Instanz der Klasse [DefaultBoxedValue](../), die den angegebenen Wert darstellt.
 
 ```cpp
 System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
@@ -19,7 +19,7 @@ System::DefaultBoxedValue<T>::DefaultBoxedValue(const T &value)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const T\& | Der Wert zum Verpacken |
+| Wert | const T\& | Der zu verpackende Wert |
 
 ## Siehe auch
 

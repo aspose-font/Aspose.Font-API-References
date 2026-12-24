@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_StartCap-Methode"
 linktitle: "set_StartCap"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::set_StartCap-Methode. Legt das Linienende am Anfang des aktuellen Pen-Objekts in C++ fest."
+description: "System::Drawing::Pen::set_StartCap-Methode. Legt das Startkap der Linie des aktuellen Pen-Objekts in C++ fest."
 type: docs
 weight: 3600
 url: /de/cpp/system.drawing/pen/set_startcap/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/pen/set_startcap/
 ## Pen::set_StartCap method
 
 
-Legt das Linienende am Anfang des aktuellen [Pen](../)-Objekts fest.
+Legt das Startkap der Linie des aktuellen [Pen](../)-Objekts fest.
 
 ```cpp
 void System::Drawing::Pen::set_StartCap(Drawing2D::LineCap value)

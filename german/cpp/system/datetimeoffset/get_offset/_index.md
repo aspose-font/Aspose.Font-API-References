@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_Offset-Methode"
 linktitle: "get_Offset"
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::get_Offset-Methode. Gibt den Offset zu UTC in C++ zurück."
+description: "System::DateTimeOffset::get_Offset-Methode. Gibt den Versatz von UTC in C++ zurück."
 type: docs
 weight: 2400
 url: /de/cpp/system/datetimeoffset/get_offset/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/get_offset/
 ## DateTimeOffset::get_Offset method
 
 
-Gibt den Offset zu UTC zurück.
+Liefert den Offset zu UTC.
 
 ```cpp
 TimeSpan System::DateTimeOffset::get_Offset() const

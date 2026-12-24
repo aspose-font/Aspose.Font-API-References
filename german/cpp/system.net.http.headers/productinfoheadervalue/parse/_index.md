@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductInfoHeaderValue::Parse Methode"
+title: "System::Net::Http::Headers::ProductInfoHeaderValue::Parse-Methode"
 linktitle: "Parsen"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::Headers::ProductInfoHeaderValue::Parse Methode. Konvertiert einen übergebenen String in eine Instanz der ProductInfoHeaderValue‑Klasse in C++."
+description: "System::Net::Http::Headers::ProductInfoHeaderValue::Parse-Methode. Konvertiert einen übergebenen String in eine Instanz der ProductInfoHeaderValue-Klasse in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.net.http.headers/productinfoheadervalue/parse/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/productinfoheadervalue/parse/
 ## ProductInfoHeaderValue::Parse method
 
 
-Konvertiert einen übergebenen String in eine Instanz der [ProductInfoHeaderValue](../)‑Klasse.
+Konvertiert einen übergebenen String in eine Instanz der [ProductInfoHeaderValue](../)-Klasse.
 
 ```cpp
 static System::SharedPtr<ProductInfoHeaderValue> System::Net::Http::Headers::ProductInfoHeaderValue::Parse(String input)
@@ -23,12 +23,11 @@ static System::SharedPtr<ProductInfoHeaderValue> System::Net::Http::Headers::Pro
 
 ### ReturnValue
 
-Eine Instanz der [ProductInfoHeaderValue](../)‑Klasse.
+Eine Instanz der [ProductInfoHeaderValue](../)-Klasse.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductInfoHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ProductInfoHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

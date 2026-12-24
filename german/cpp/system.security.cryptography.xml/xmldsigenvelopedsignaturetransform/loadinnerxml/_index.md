@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::LoadInnerXml-Methode"
+title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::LoadInnerXml Methode"
 linktitle: "LoadInnerXml"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LoadInnerXml-Methode der Klasse System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform in C++ verwendet."
+description: "Wie man die LoadInnerXml Methode der Klasse System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform in C++ verwendet."
 type: docs
 weight: 500
 url: /de/cpp/system.security.cryptography.xml/xmldsigenvelopedsignaturetransform/loadinnerxml/

@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbConnection::set_ConnectionString Methode"
 linktitle: "set_ConnectionString"
 second_title: "Aspose.Font für C++"
-description: "System::Data::Common::DbConnection::set_ConnectionString Methode. Setzt Verbindungsinformationen (z. B. Server und Port) in C++."
+description: "System::Data::Common::DbConnection::set_ConnectionString Methode. Legt Verbindungsinformationen (z. B. Server und Port) in C++ fest."
 type: docs
 weight: 300
 url: /de/cpp/system.data.common/dbconnection/set_connectionstring/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::MoveTo::get_Y Methode"
+title: "Aspose::Font::RenderingPath::MoveTo::get_Y-Methode"
 linktitle: "get_Y"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::RenderingPath::MoveTo::get_Y Methode. Gibt die Koordinate y in C++ zurück."
+description: "Aspose::Font::RenderingPath::MoveTo::get_Y-Methode. Liefert die y-Koordinate in C++."
 type: docs
 weight: 600
 url: /de/cpp/aspose.font.renderingpath/moveto/get_y/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.renderingpath/moveto/get_y/
 ## MoveTo::get_Y method
 
 
-Liest Koordinate y.
+Liefert die Koordinate y.
 
 ```cpp
 double Aspose::Font::RenderingPath::MoveTo::get_Y() const

@@ -1,16 +1,16 @@
 ---
-title: "System::BuildObject method"
+title: "System::BuildObject‑Methode"
 linktitle: "BuildObject"
 second_title: "Aspose.Font für C++"
-description: "System::BuildObject method. Erstelle ein Objekt mit gemeinsamem Besitz in C++."
+description: "System::BuildObject‑Methode. Erzeugt ein Objekt mit gemeinsamem Besitz in C++."
 type: docs
-weight: 15300
+weight: 16600
 url: /de/cpp/system/buildobject/
 ---
 ## System::BuildObject method
 
 
-Erstelle ein Objekt mit gemeinsamem Besitz.
+Erzeugt ein Objekt mit gemeinsamem Besitz.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System::BuildObject(Args &&... args)
@@ -20,7 +20,7 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 | Parameter | Beschreibung |
 | --- | --- |
 | T | Typ des zu erstellenden Objekts |
-| Argumente | Argumenttypen für die Objekterstellung |
+| Args | Argumenttypen für die Objekterstellung |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 
 ### ReturnValue
 
-ObjectBuilder konfiguriert für die Konstruktion von Shared-Pointer
+ObjectBuilder konfiguriert für die Konstruktion von Shared-Pointern
 ## Hinweise
 
 

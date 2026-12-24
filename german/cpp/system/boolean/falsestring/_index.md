@@ -2,7 +2,7 @@
 title: "System::Boolean::FalseString Feld"
 linktitle: "FalseString"
 second_title: "Aspose.Font für C++"
-description: "System::Boolean::FalseString Feld. Zeichenkettenrepräsentation des ''false''-Booleschen Werts in C++."
+description: "System::Boolean::FalseString Feld. Zeichenkettenrepräsentation des ''false'' booleschen Werts in C++."
 type: docs
 weight: 300
 url: /de/cpp/system/boolean/falsestring/

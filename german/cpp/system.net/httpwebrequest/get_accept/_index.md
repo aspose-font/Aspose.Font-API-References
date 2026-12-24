@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_Accept-Methode"
+title: "System::Net::HttpWebRequest::get_Accept Methode"
 linktitle: "get_Accept"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_Accept Methode. Ruft den ''Accept'' HTTP-Header-Wert in C++ ab."
+description: "System::Net::HttpWebRequest::get_Accept Methode. Ruft den ''Accept''-HTTP-Headerwert in C++ ab."
 type: docs
 weight: 800
 url: /de/cpp/system.net/httpwebrequest/get_accept/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/get_accept/
 ## HttpWebRequest::get_Accept method
 
 
-Liest den Wert des HTTP-Headers 'Accept'.
+Gibt den Wert des HTTP-Headers 'Accept' zurück.
 
 ```cpp
 String System::Net::HttpWebRequest::get_Accept()
@@ -19,7 +19,7 @@ String System::Net::HttpWebRequest::get_Accept()
 
 ### ReturnValue
 
-Der 'Accept'-HTTP-Header-Wert.
+Der 'Accept'-HTTP-Headerwert.
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::TryParseExact-Methode"
+title: "System::TimeSpan::TryParseExact Methode"
 linktitle: "TryParseExact"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie die TryParseExact-Methode der System::TimeSpan-Klasse in C++."
+description: "Wie man die TryParseExact-Methode der System::TimeSpan-Klasse in C++ verwendet."
 type: docs
 weight: 4500
 url: /de/cpp/system/timespan/tryparseexact/
@@ -24,7 +24,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -42,7 +41,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,7 +61,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -82,7 +79,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
@@ -98,10 +94,10 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) von Formatzeichenfolgen. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| Stile | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
-| result | TimeSpan\& | Zeitintervall, das dem String entspricht. |
+| formats | const ArrayPtr\<String\>\& | [Array](../../array/) von Formatzeichenketten. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| styles | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
+| Ergebnis | TimeSpan\& | Zeitintervall, das dem String entspricht. |
 
 ### ReturnValue
 
@@ -114,7 +110,6 @@ True, wenn die Zeichenkette erfolgreich konvertiert wurde; andernfalls false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -131,9 +126,9 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| formats | const ArrayPtr\<String\>\& | [Array](../../array/) von Formatzeichenfolgen. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| result | TimeSpan\& | Zeitintervall, das dem String entspricht. |
+| formats | const ArrayPtr\<String\>\& | [Array](../../array/) von Formatzeichenketten. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| Ergebnis | TimeSpan\& | Zeitintervall, das dem String entspricht. |
 
 ### ReturnValue
 
@@ -145,7 +140,6 @@ True, wenn die Zeichenkette erfolgreich konvertiert wurde; andernfalls false.
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -164,7 +158,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) method
@@ -180,7 +173,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const ArrayPtr<
 
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -200,7 +192,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) method
@@ -217,7 +208,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -237,7 +227,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) method
@@ -255,7 +244,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) method
@@ -271,10 +259,10 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Format | const String\& | Standard‑ oder benutzerdefinierte Formatzeichenfolge. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| Stile | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
-| result | TimeSpan\& | Zeitintervall, das dem String entspricht. |
+| Format | const String\& | Standard- oder benutzerdefinierte Formatzeichenkette. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| styles | Globalization::TimeSpanStyles | Definiert Elemente, die im Eingabestring vorhanden sein können. |
+| Ergebnis | TimeSpan\& | Zeitintervall, das dem String entspricht. |
 
 ### ReturnValue
 
@@ -286,7 +274,6 @@ True, wenn die Zeichenkette erfolgreich konvertiert wurde; andernfalls false.
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -303,9 +290,9 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Eingabe | const String\& | Eingabezeichenkette. |
-| Format | const String\& | Standard‑ oder benutzerdefinierte Formatzeichenfolge. |
-| Anbieter | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
-| result | TimeSpan\& | Zeitintervall, das dem String entspricht. |
+| Format | const String\& | Standard- oder benutzerdefinierte Formatzeichenkette. |
+| Provider | const SharedPtr\<IFormatProvider\>\& | Formatprovider, der kulturspezifische Formatierungsinformationen bereitstellt. |
+| Ergebnis | TimeSpan\& | Zeitintervall, das dem String entspricht. |
 
 ### ReturnValue
 
@@ -316,7 +303,6 @@ True, wenn die Zeichenkette erfolgreich konvertiert wurde; andernfalls false.
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -334,7 +320,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::TryParseExact(const String\&, const String\&, std::nullptr_t, TimeSpan\&) method
@@ -349,7 +334,6 @@ static bool System::TimeSpan::TryParseExact(const String &input, const String &f
 ## Siehe auch
 
 * Class [String](../../string/)
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

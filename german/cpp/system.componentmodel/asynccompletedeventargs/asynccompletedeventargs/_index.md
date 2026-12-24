@@ -33,8 +33,8 @@ System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs(const S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Fehler | const System::Exception\& | Jeder Fehler, der während des asynchronen Vorgangs aufgetreten ist. |
-| abgebrochen | bool | Ein Wert, der angibt, ob der asynchrone Vorgang abgebrochen wurde. |
+| Fehler | const System::Exception\& | Ein beliebiger Fehler, der während der asynchronen Operation aufgetreten ist. |
+| abgebrochen | bool | Ein Wert, der angibt, ob die asynchrone Operation abgebrochen wurde. |
 | userState | const System::SharedPtr\<System::Object\>\& | Das optionale vom Benutzer bereitgestellte Zustandsobjekt, das an die Methode [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../backgroundworker/runworkerasync/)([System.Object](../../../system/object/)) übergeben wird. |
 
 ## Siehe auch

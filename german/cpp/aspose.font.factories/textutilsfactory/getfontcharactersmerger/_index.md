@@ -2,7 +2,7 @@
 title: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger Methode"
 linktitle: "GetFontCharactersMerger"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger Methode. Ruft Instanz der FontCharactersMerger-Klasse in C++ ab."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger Methode. Gibt eine Instanz der Klasse FontCharactersMerger in C++ zurück."
 type: docs
 weight: 200
 url: /de/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
@@ -10,22 +10,22 @@ url: /de/cpp/aspose.font.factories/textutilsfactory/getfontcharactersmerger/
 ## TextUtilsFactory::GetFontCharactersMerger method
 
 
-Ruft Instanz der [FontCharactersMerger](../) Klasse ab.
+Ruft die Instanz der [FontCharactersMerger](../) Klasse ab.
 
 ```cpp
-System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(System::SharedPtr<Font> primaryFont, System::SharedPtr<Font> secondaryFont, FontType outType)
+System::SharedPtr<Common_FontMerger::FontCharactersMerger> Aspose::Font::Factories::TextUtilsFactory::GetFontCharactersMerger(const System::SharedPtr<Font> &primaryFont, const System::SharedPtr<Font> &secondaryFont, FontType outType)
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| primaryFont | System::SharedPtr\<Font\> | Primäre Schriftart, aus der Glyphen entnommen werden |
-| secondaryFont | System::SharedPtr\<Font\> | Sekundäre Schriftart, aus der Glyphen entnommen werden |
+| primaryFont | const System::SharedPtr\<Font\>\& | Primäre Schriftart, aus der Glyphen entnommen werden |
+| secondaryFont | const System::SharedPtr\<Font\>\& | Sekundäre Schriftart, aus der Glyphen entnommen werden |
 | outType | FontType | Das Format der zusammengeführten Ausgabeschriftart. |
 
 ### ReturnValue
 
-Schriftarten-Merger-Schnittstelle oder null, wenn kein geeigneter Merger für das Eingabe-Schriftartformat gefunden wird.
+Schriftarten‑Zusammenführungs‑Schnittstelle oder null, wenn kein geeigneter Zusammenführer für das Eingabe‑Schriftartformat gefunden wurde.
 
 ## Siehe auch
 

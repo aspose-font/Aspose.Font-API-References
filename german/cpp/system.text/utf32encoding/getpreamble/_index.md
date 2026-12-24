@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Text::UTF32Encoding::GetPreamble() override
 
 ### ReturnValue
 
-Wenn die Ausgabe des BOM aktiviert ist, wird ein Array mit BOM-Zeichen zurückgegeben, andernfalls wird ein leeres Array zurückgegeben.
+Wenn die BOM-Ausgabe aktiviert ist, wird ein Array mit BOM-Zeichen zurückgegeben, andernfalls wird ein leeres Array zurückgegeben.
 
 ## Siehe auch
 

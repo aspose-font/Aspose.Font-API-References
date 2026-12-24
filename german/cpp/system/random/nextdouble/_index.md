@@ -1,5 +1,5 @@
 ---
-title: "System::Random::NextDouble-Methode"
+title: "System::Random::NextDouble‑Methode"
 linktitle: "NextDouble"
 second_title: "Aspose.Font für C++"
 description: "System::Random::NextDouble-Methode. Gibt eine Zufallszahl zwischen 0,0 und 1,0 in C++ zurück."

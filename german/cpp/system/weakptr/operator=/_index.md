@@ -10,7 +10,7 @@ url: /de/cpp/system/weakptr/operator=/
 ## WeakPtr::operator= method
 
 
-Weist dem schwachen Zeiger einen Wert zu. Ruft den spezifischen Zuweisungsoperator von [SmartPtr_](../smartptr_/ ) auf.
+Weist dem schwachen Zeiger einen Wert zu. Ruft den spezifischen Zuweisungsoperator von [SmartPtr_](../smartptr_/).
 
 ```cpp
 template<typename Q> WeakPtr & System::WeakPtr<T>::operator=(Q &&value)
@@ -19,15 +19,14 @@ template<typename Q> WeakPtr & System::WeakPtr<T>::operator=(Q &&value)
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Q | Argumenttyp, der von den Zuweisungsoperatoren von [System::SmartPtr](../../smartptr/) unterstützt wird. |
+| Q | Argumenttyp, unterstützt von den Zuweisungsoperatoren von [System::SmartPtr](../../smartptr/). |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | Q\\&& | Zeiger, von dem der Wert des Zeigers kopiert wird. |
+| Wert | Q\&& | Zeiger, von dem der Pointee-Wert kopiert wird. |
 
 ## Siehe auch
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

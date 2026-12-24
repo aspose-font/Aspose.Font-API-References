@@ -2,7 +2,7 @@
 title: "System::Uri::HexUnescape Methode"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font für C++"
-description: "System::Uri::HexUnescape Methode. Wandelt die angegebene hexadezimale Darstellung eines Zeichens in ein Zeichen um in C++."
+description: "System::Uri::HexUnescape Methode. Wandelt die angegebene hexadezimale Darstellung eines Zeichens in ein Zeichen in C++ um."
 type: docs
 weight: 4000
 url: /de/cpp/system/uri/hexunescape/
@@ -10,7 +10,7 @@ url: /de/cpp/system/uri/hexunescape/
 ## Uri::HexUnescape method
 
 
-Wandelt die angegebene hexadezimale Darstellung eines Zeichens in ein Zeichen um.
+Konvertiert die angegebene hexadezimale Darstellung eines Zeichens in ein Zeichen.
 
 ```cpp
 static char16_t System::Uri::HexUnescape(const String &pattern, int32_t &index)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::ReadOnly Methode"
+title: "System::Globalization::DateTimeFormatInfo::ReadOnly-Methode"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::ReadOnly Methode. Gibt die schreibgeschützte Version des Formatierers in C++ zurück."
+description: "System::Globalization::DateTimeFormatInfo::ReadOnly-Methode. Gibt die schreibgeschützte Version des Formatters in C++ zurück."
 type: docs
 weight: 6700
 url: /de/cpp/system.globalization/datetimeformatinfo/readonly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/readonly/
 ## DateTimeFormatInfo::ReadOnly method
 
 
-Gibt die schreibgeschützte Version des Formatters zurück.
+Ermittelt die schreibgeschützte Version des Formatierers.
 
 ```cpp
 static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::ReadOnly(const DateTimeFormatInfoPtr &info)
@@ -19,7 +19,7 @@ static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::ReadOnly
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| info | const DateTimeFormatInfoPtr\& | Formatter, um die schreibgeschützte Version zu erhalten. |
+| Info | const DateTimeFormatInfoPtr\& | Formatter, um die schreibgeschützte Version zu erhalten. |
 
 ### ReturnValue
 

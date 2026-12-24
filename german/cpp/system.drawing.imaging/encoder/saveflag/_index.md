@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/encoder/saveflag/
 ## SaveFlag field
 
 
-Eine Instanz der Klasse [Encoder](../), die die Parameterkategorie für das Speicher‑Flag darstellt.
+Eine Instanz der [Encoder](../)-Klasse, die die Parameterkategorie für das Speicher‑Flag repräsentiert.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::SaveFlag

@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::getOwned method"
+title: "System::SmartPtrInfo::getOwned Methode"
 linktitle: "getOwned"
 second_title: "Aspose.Font für C++"
-description: "System::SmartPtrInfo::getOwned method. Gibt den Zeiger auf das besessene Objekt in C++ zurück."
+description: "System::SmartPtrInfo::getOwned Methode. Gibt den Zeiger auf das besessene Objekt in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system/smartptrinfo/getowned/
@@ -10,7 +10,7 @@ url: /de/cpp/system/smartptrinfo/getowned/
 ## SmartPtrInfo::getOwned method
 
 
-Ermittelt den Zeiger, der dem Objekt gehört.
+Erhält den vom Objekt besessenen Zeiger.
 
 ```cpp
 Object * System::SmartPtrInfo::getOwned() const
@@ -19,7 +19,7 @@ Object * System::SmartPtrInfo::getOwned() const
 
 ### ReturnValue
 
-Rohzeiger auf das vom Smart Pointer besessene Objekt.
+Rohzeiger auf das vom Smart-Pointer besessene Objekt.
 
 ## Siehe auch
 

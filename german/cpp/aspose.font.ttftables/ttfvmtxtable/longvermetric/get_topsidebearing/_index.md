@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing Methode"
 linktitle: "get_TopSideBearing"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing Methode. Ermittelt den oberen Seitenabstandswert in C++."
+description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_TopSideBearing Methode. Gibt den Wert des oberen Seitenabstands in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_topsidebearing/

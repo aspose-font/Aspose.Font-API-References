@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::CloneNode Methode"
+title: "System::Xml::XmlProcessingInstruction::CloneNode method. Erstellt ein Duplikat dieses Knotens in C++."
 linktitle: "CloneNode"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlProcessingInstruction::CloneNode Methode. Erstellt ein Duplikat dieses Knotens in C++."
+description: "System::Xml::XmlProcessingInstruction::CloneNode Methode. Erstellt eine Kopie dieses Knotens in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml/xmlprocessinginstruction/clonenode/
@@ -19,11 +19,11 @@ SharedPtr<XmlNode> System::Xml::XmlProcessingInstruction::CloneNode(bool deep) o
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| deep | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
+| tief | bool | **true** zum rekursiven Klonen des Teilbaums unter dem angegebenen Knoten; **false** zum Klonen nur des Knotens selbst. |
 
 ### ReturnValue
 
-Der duplizierte Knoten.
+Der doppelte Knoten.
 
 ## Siehe auch
 

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfmaxptable/get_tableversion/
 ## TtfMaxpTable::get_TableVersion method
 
 
-Ermittelt die Formatversion. Verwenden Sie die Eigenschaften MajorNumber und MinorNUmber des Objekts [Version16Dot16](../) in hexadezimaler Schreibweise, um die verwendete Version zu erkennen.
+Liefert Formatversion. Verwenden Sie die Eigenschaften MajorNumber und MinorNUmber des Objekts [Version16Dot16](../) in hexadezimaler Schreibweise, um die verwendete Version zu ermitteln.
 
 ```cpp
 System::SharedPtr<TtfCommon::Version16Dot16> Aspose::Font::TtfTables::TtfMaxpTable::get_TableVersion() const

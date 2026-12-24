@@ -2,7 +2,7 @@
 title: "System::OperatingSystem::get_VersionString Methode"
 linktitle: "get_VersionString"
 second_title: "Aspose.Font für C++"
-description: "System::OperatingSystem::get_VersionString Methode. Gibt die Zeichenketten‑Darstellung der Version des Betriebssystems zurück, das durch das aktuelle Objekt in C++ repräsentiert wird."
+description: "System::OperatingSystem::get_VersionString Methode. Gibt die Zeichenketten‑Darstellung der Version des vom aktuellen Objekt dargestellten Betriebssystems in C++ zurück."
 type: docs
 weight: 500
 url: /de/cpp/system/operatingsystem/get_versionstring/
@@ -10,7 +10,7 @@ url: /de/cpp/system/operatingsystem/get_versionstring/
 ## OperatingSystem::get_VersionString method
 
 
-Gibt die Zeichenkettenrepräsentation der Version des vom aktuellen Objekt dargestellten Betriebssystems zurück.
+Gibt die String‑Darstellung der Version des vom aktuellen Objekt dargestellten Betriebssystems zurück.
 
 ```cpp
 String System::OperatingSystem::get_VersionString() const

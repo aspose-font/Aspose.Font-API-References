@@ -4,7 +4,7 @@ linktitle: "FileInfoPtr"
 second_title: "Aspose.Font für C++"
 description: "System::FileInfoPtr typedef. Ein Alias für einen Smart‑Pointer, der auf eine Instanz der Klasse System::IO::FileInfo in C++ zeigt."
 type: docs
-weight: 11800
+weight: 13000
 url: /de/cpp/system/fileinfoptr/
 ---
 ## FileInfoPtr typedef

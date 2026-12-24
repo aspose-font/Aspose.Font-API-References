@@ -20,8 +20,8 @@ class CharacterRange
 
 | Methode | Beschreibung |
 | --- | --- |
-| [CharacterRange](./characterrange/)(int32_t, int32_t) | Konstruiert eine neue Instanz der Klasse [CharacterRange](./), die den angegebenen Bereich darstellt. |
-| [CharacterRange](./characterrange/)() | Konstruiert eine neue Instanz der Klasse [CharacterRange](./), die einen leeren Bereich darstellt. |
+| [CharacterRange](./characterrange/)(int32_t, int32_t) | Konstruiert eine neue Instanz der [CharacterRange](./) Klasse, die den angegebenen Bereich darstellt. |
+| [CharacterRange](./characterrange/)() | Konstruiert eine neue Instanz der [CharacterRange](./) Klasse, die einen leeren Bereich darstellt. |
 | [get_First](./get_first/)() const | Gibt die Position des ersten Zeichens des vom aktuellen Objekt dargestellten Bereichs zurück. |
 | [get_Length](./get_length/)() const | Gibt die Anzahl der Zeichen im vom aktuellen Objekt dargestellten Bereich zurück. |
 | [operator!=](./operator!=/)(const CharacterRange\&) const | Bestimmt, ob das aktuelle und das angegebene Objekt unterschiedliche Bereiche darstellen. |

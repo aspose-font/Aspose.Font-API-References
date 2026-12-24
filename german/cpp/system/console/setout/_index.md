@@ -1,10 +1,10 @@
 ---
-title: "System::Console::SetOut-Methode"
+title: "System::Console::SetOut Methode"
 linktitle: "SetOut"
 second_title: "Aspose.Font für C++"
-description: "System::Console::SetOut-Methode. Weist das angegebene Objekt der class'' Out-Eigenschaft in C++ zu."
+description: "System::Console::SetOut Methode. Weist das angegebene Objekt der Out-Eigenschaft der Klasse in C++ zu."
 type: docs
-weight: 900
+weight: 1000
 url: /de/cpp/system/console/setout/
 ---
 ## Console::SetOut method

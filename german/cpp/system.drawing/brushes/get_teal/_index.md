@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/brushes/get_teal/
 ## Brushes::get_Teal method
 
 
-Gibt die Vollton‑Füllfarbe zurück, deren hexadezimaler Wert #FF008080 ist.
+Gibt die Vollfüllfarbe zurück, deren hexadezimaler Wert #FF008080 ist.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Teal()

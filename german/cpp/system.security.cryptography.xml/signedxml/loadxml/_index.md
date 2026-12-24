@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::LoadXml Methode"
+title: "System::Security::Cryptography::Xml::SignedXml::LoadXml-Methode"
 linktitle: "LoadXml"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LoadXml Methode der Klasse System::Security::Cryptography::Xml::SignedXml in C++ verwendet."
+description: "Wie man die LoadXml-Methode der System::Security::Cryptography::Xml::SignedXml-Klasse in C++ verwendet."
 type: docs
 weight: 1600
 url: /de/cpp/system.security.cryptography.xml/signedxml/loadxml/

@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/adjustablearrowcap/set_filled/
 ## AdjustableArrowCap::set_Filled method
 
 
-Setzt einen Wert, der festlegt, ob der vom aktuellen Objekt dargestellte Pfeil ausgefüllt ist.
+Setzt einen Wert, der festlegt, ob der durch das aktuelle Objekt dargestellte Pfeil ausgefüllt ist.
 
 ```cpp
 void System::Drawing::Drawing2D::AdjustableArrowCap::set_Filled(bool value)

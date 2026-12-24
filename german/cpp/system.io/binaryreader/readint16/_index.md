@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadInt16 Methode"
 linktitle: "ReadInt16"
 second_title: "Aspose.Font für C++"
-description: "System::IO::BinaryReader::ReadInt16 Methode. Liest 2 Bytes aus dem Eingabestream und gibt sie als 16‑Bit‑Ganzzahlwert in C++ zurück."
+description: "System::IO::BinaryReader::ReadInt16 Methode. Liest 2 Bytes aus dem Eingabestream und gibt sie als 16-Bit-Integer-Wert in C++ zurück."
 type: docs
 weight: 1500
 url: /de/cpp/system.io/binaryreader/readint16/
@@ -19,7 +19,7 @@ virtual int16_t System::IO::BinaryReader::ReadInt16()
 
 ### ReturnValue
 
-Ein 16‑Bit‑Ganzzahlwert gelesen
+Ein gelesener 16-Bit-Integer-Wert
 
 ## Siehe auch
 

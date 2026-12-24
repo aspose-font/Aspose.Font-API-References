@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_SendChunked Methode"
 linktitle: "get_SendChunked"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::get_SendChunked Methode. Gibt einen Wert zurück, der angibt, ob Daten in Segmenten gesendet werden müssen in C++."
+description: "System::Net::HttpWebRequest::get_SendChunked Methode. Gibt einen Wert zurück, der angibt, ob Daten in Segmenten gesendet werden müssen, in C++."
 type: docs
 weight: 2800
 url: /de/cpp/system.net/httpwebrequest/get_sendchunked/

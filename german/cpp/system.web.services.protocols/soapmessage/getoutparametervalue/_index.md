@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::GetOutParameterValue Methode"
 linktitle: "GetOutParameterValue"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapMessage::GetOutParameterValue Methode. Ruft den Wert des Ausgangsparameters am angegebenen Index in C++ ab."
+description: "System::Web::Services::Protocols::SoapMessage::GetOutParameterValue Methode. Ruft den Ausgabparameterwert am angegebenen Index in C++ ab."
 type: docs
 weight: 1700
 url: /de/cpp/system.web.services.protocols/soapmessage/getoutparametervalue/
@@ -19,16 +19,15 @@ System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetOutP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Index | int32_t | Der Index des Ausgangsparameters. |
+| Index | int32_t | Der Index des Ausgabparameters. |
 
 ### ReturnValue
 
-Der Wert des Ausgangsparameters.
+Der Ausgabparameterwert.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

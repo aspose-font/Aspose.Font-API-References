@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_DateSeparator-Methode"
 linktitle: "set_DateSeparator"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::DateTimeFormatInfo::set_DateSeparator-Methode. Legt das Datums-Trennzeichen in C++ fest."
+description: "System::Globalization::DateTimeFormatInfo::set_DateSeparator-Methode. Legt das Datums‑Trennzeichen in C++ fest."
 type: docs
 weight: 4800
 url: /de/cpp/system.globalization/datetimeformatinfo/set_dateseparator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_dateseparator/
 ## DateTimeFormatInfo::set_DateSeparator method
 
 
-Legt Datumstrennzeichen fest.
+Setzt das Datums‑trennzeichen.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_DateSeparator(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_DateSeparator(const String &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const String\& | Datums-Trennzeichen. |
+| Wert | const String\& | Datums‑Trennzeichen. |
 
 ## Siehe auch
 

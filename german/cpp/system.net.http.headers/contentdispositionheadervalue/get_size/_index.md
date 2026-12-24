@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/contentdispositionheadervalue/get_size/
 ## ContentDispositionHeaderValue::get_Size method
 
 
-Ruft eine ungefähre Dateigröße ab.
+Liefert eine ungefähre Dateigröße.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentDispositionHeaderValue::get_Size()

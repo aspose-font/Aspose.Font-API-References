@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::Abort method"
-linktitle: "Abort"
+title: "System::Web::Services::Protocols::WebClientProtocol::Abort Methode"
+linktitle: "Abbruch"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::Abort method. Bricht die Anfrage in C++ ab."
+description: "System::Web::Services::Protocols::WebClientProtocol::Abort Methode. Bricht die Anforderung in C++ ab."
 type: docs
 weight: 100
 url: /de/cpp/system.web.services.protocols/webclientprotocol/abort/

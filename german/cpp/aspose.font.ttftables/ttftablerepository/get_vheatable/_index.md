@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable-Methode"
 linktitle: "get_VheaTable"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable-Methode. Ruft die vhea-Tabelle in C++ ab."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable-Methode. Gibt die vhea-Tabelle in C++ zurück."
 type: docs
 weight: 1800
 url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_vheatable/
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttftablerepository/get_vheatable/
 ## TtfTableRepository::get_VheaTable method
 
 
-Liest vhea-Tabelle.
+Liest die vhea-Tabelle.
 
 ```cpp
 System::SharedPtr<TtfVheaTable> Aspose::Font::TtfTables::TtfTableRepository::get_VheaTable() const

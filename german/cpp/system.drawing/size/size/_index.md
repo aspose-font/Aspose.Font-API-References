@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Size::Size-Konstruktor"
-linktitle: "Size"
+linktitle: "Größe"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Size::Size-Konstruktor. Erstellt ein neues Size-Objekt und initialisiert seine Breiten- und Höhenwerte mit 0 in C++."
+description: "System::Drawing::Size::Size-Konstruktor. Erstellt ein neues Size-Objekt und initialisiert dessen Breiten- und Höhenwerte mit 0 in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/size/size/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/size/size/
 ## Size::Size() constructor
 
 
-Erstellt ein neues [Size](../)-Objekt und initialisiert seine Breiten- und Höhenwerte mit 0.
+Erstellt ein neues [Size](../)-Objekt und initialisiert dessen Breiten- und Höhenwerte mit 0.
 
 ```cpp
 System::Drawing::Size::Size()
@@ -24,7 +24,7 @@ System::Drawing::Size::Size()
 ## Size::Size(const Point\&) constructor
 
 
-Erstellt ein neues [Size](../)-Objekt und initialisiert seine Breiten- und Höhenwerte mit den X- und Y-Koordinaten des angegebenen Punktes entsprechend.
+Erstellt ein neues [Size](../)-Objekt und initialisiert es mit den X- und Y-Koordinaten des angegebenen Punktes entsprechend.
 
 ```cpp
 System::Drawing::Size::Size(const Point &point)
@@ -33,7 +33,7 @@ System::Drawing::Size::Size(const Point &point)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| point | const Point\& | Ein [Point](../../point/)-Objekt, dessen X- und Y-Koordinaten verwendet werden, um die Breiten- und Höhenwerte des zu erstellenden [Size](../)-Objekts zu initialisieren. |
+| point | const Point\& | Ein [Point](../../point/)-Objekt, dessen X- und Y-Koordinaten verwendet werden, um die Breiten- und Höhenwerte des zu erstellenden [Size](../)-Objekts zu initialisieren |
 
 ## Siehe auch
 
@@ -53,8 +53,8 @@ System::Drawing::Size::Size(int width, int height)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| width | int | Der Wert für die Breite |
-| height | int | Der Wert für die Höhe |
+| Breite | int | Der Wert für die Breite |
+| Höhe | int | Der Wert für die Höhe |
 
 ## Siehe auch
 

@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::IButtonControl::NotifyDefault Methode"
 linktitle: "NotifyDefault"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::IButtonControl::NotifyDefault Methode. Macht das Steuerelement zum Standard- oder Nicht-Standard‑Steuerelement in C++."
+description: "System::Windows::Forms::IButtonControl::NotifyDefault Methode. Macht das Steuerelement zum Standard oder nicht-Standard in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.windows.forms/ibuttoncontrol/notifydefault/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/ibuttoncontrol/notifydefault/
 ## IButtonControl::NotifyDefault method
 
 
-Setzt das Steuerelement auf Standard‑ oder Nicht‑Standard‑Zustand.
+Setzt das Steuerelement auf Standard- oder Nicht-Standard-Zustand.
 
 ```cpp
 virtual void System::Windows::Forms::IButtonControl::NotifyDefault(bool value)=0

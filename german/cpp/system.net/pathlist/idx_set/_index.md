@@ -2,7 +2,7 @@
 title: "System::Net::PathList::idx_set Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Net::PathList::idx_set Methode. Setzt die Cookie-Sammlung nach dem angegebenen Pfad in C++."
+description: "System::Net::PathList::idx_set Methode. Setzt die Cookie-Sammlung nach angegebenem Pfad in C++."
 type: docs
 weight: 600
 url: /de/cpp/system.net/pathlist/idx_set/

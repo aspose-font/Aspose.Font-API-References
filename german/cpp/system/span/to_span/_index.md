@@ -10,7 +10,7 @@ url: /de/cpp/system/span/to_span/
 ## Span::to_Span method
 
 
-Konvertiert ein Array in einen [Span](../).
+Konvertiert ein Array zu einem [Span](../).
 
 ```cpp
 static ThisType System::Span<T>::to_Span(const typename BaseType::ArrayPtrT &array)
@@ -27,7 +27,6 @@ Ein Span, der das Array darstellt.
 
 ## Siehe auch
 
-* Class [Span](../)
 * Class [Span](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

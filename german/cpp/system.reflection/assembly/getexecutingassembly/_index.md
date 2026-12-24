@@ -2,7 +2,7 @@
 title: "System::Reflection::Assembly::GetExecutingAssembly Methode"
 linktitle: "GetExecutingAssembly"
 second_title: "Aspose.Font für C++"
-description: "System::Reflection::Assembly::GetExecutingAssembly Methode. Gibt die ausführende Assembly in C++ zurück."
+description: "System::Reflection::Assembly::GetExecutingAssembly Methode. Ermittelt die ausführende Assembly in C++."
 type: docs
 weight: 1200
 url: /de/cpp/system.reflection/assembly/getexecutingassembly/
@@ -10,7 +10,7 @@ url: /de/cpp/system.reflection/assembly/getexecutingassembly/
 ## Assembly::GetExecutingAssembly method
 
 
-Liefert die ausführende Assembly.
+Gibt die ausführende Assembly zurück.
 
 ```cpp
 static System::SharedPtr<Assembly> System::Reflection::Assembly::GetExecutingAssembly()
@@ -19,12 +19,11 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetExecutingAss
 
 ### ReturnValue
 
-Zeiger auf die ausführende Assembly.
+Zeiger auf die ausführende aseembly.
 
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

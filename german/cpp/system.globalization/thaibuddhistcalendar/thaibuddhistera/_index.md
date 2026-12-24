@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra Feld"
+title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra-Feld"
 linktitle: "ThaiBuddhistEra"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra Feld. Aktuelle Thai-Buddhistische Ära in C++."
+description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra-Feld. Aktuelle thailändische buddhistische Ära in C++."
 type: docs
 weight: 2100
 url: /de/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistera/

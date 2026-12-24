@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle‑Methode"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle Methode"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle‑Methode. Gibt ein begrenzendes Rechteck in C++ zurück."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle Methode. Gibt ein begrenzendes Rechteck in C++ zurück."
 type: docs
 weight: 700
 url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/
 ## LinearGradientBrush::get_Rectangle method
 
 
-Gibt ein begrenzendes Rechteck zurück.
+Gibt ein Begrenzungsrechteck zurück.
 
 ```cpp
 RectangleF System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle()

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::Read Methode"
-linktitle: "Read"
+linktitle: "Lesen"
 second_title: "Aspose.Font für C++"
 description: "System::Xml::XmlTextReader::Read Methode. Liest den nächsten Knoten aus dem Stream in C++."
 type: docs

@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/get_first/
 ## LinkedList::get_First method
 
 
-Gibt einen Zeiger auf das erste Element in der Liste zurück.
+Ermittelt den Zeiger auf das erste Element in der Liste.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::get_First() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject-Methode"
 linktitle: "get_Subject"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject Methode. Gibt den unterscheidenden Namen des Subjekts aus dem Zertifikat in C++ zurück."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject-Methode. Ruft den unterscheidenden Namen des Subjekts aus dem Zertifikat in C++ ab."
 type: docs
 weight: 700
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/get_subject/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate/get_s
 ## X509Certificate::get_Subject method
 
 
-Erhält den distinguished name des Subjekts aus dem Zertifikat.
+Erhält den unterscheidenden Namen des Subjekts aus dem Zertifikat.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject() const
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X509Certificate::get_Su
 
 ### ReturnValue
 
-Betreffname des Zertifikats.
+Subject-Name des Zertifikats.
 
 ## Siehe auch
 

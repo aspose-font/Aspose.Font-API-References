@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::HasNamespace Methode"
 linktitle: "HasNamespace"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNamespaceManager::HasNamespace Methode. Gibt einen Wert zurück, der angibt, ob das angegebene Präfix einen im aktuellen geschobenen Geltungsbereich definierten Namespace in C++ hat."
+description: "System::Xml::XmlNamespaceManager::HasNamespace Methode. Gibt einen Wert zurück, der angibt, ob das angegebene Präfix einen für den aktuell gepushten Gültigkeitsbereich definierten Namespace in C++ hat."
 type: docs
 weight: 700
 url: /de/cpp/system.xml/xmlnamespacemanager/hasnamespace/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlnamespacemanager/hasnamespace/
 ## XmlNamespaceManager::HasNamespace method
 
 
-Gibt einen Wert zurück, der angibt, ob das angegebene Präfix für den aktuell gepushten Bereich einen definierten Namensraum hat.
+Gibt einen Wert zurück, der angibt, ob das angegebene Präfix für den aktuell gepushten Gültigkeitsbereich einen definierten Namensraum hat.
 
 ```cpp
 virtual bool System::Xml::XmlNamespaceManager::HasNamespace(String prefix)

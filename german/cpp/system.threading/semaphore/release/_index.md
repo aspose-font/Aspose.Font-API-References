@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Semaphore::Release-Methode"
+title: "System::Threading::Semaphore::Release Methode"
 linktitle: "Release"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Semaphore::Release-Methode. Gibt die Sperre des Semaphores in C++ frei."
+description: "System::Threading::Semaphore::Release Methode. Gibt die Sperre des Semaphors in C++ frei."
 type: docs
 weight: 200
 url: /de/cpp/system.threading/semaphore/release/
@@ -10,7 +10,7 @@ url: /de/cpp/system.threading/semaphore/release/
 ## Semaphore::Release() method
 
 
-Gibt die Sperre des Semaphors frei.
+Löst die Sperre des Semaphors.
 
 ```cpp
 int System::Threading::Semaphore::Release()
@@ -29,7 +29,7 @@ Die Anzahl der Sperren unmittelbar bevor [Release()](./) aufgerufen wurde.
 ## Semaphore::Release(int) method
 
 
-Gibt mehrere Sperren des Semaphors frei.
+Löst mehrere Sperren des Semaphors.
 
 ```cpp
 int System::Threading::Semaphore::Release(int releaseCount)

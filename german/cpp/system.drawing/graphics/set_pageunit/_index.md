@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_PageUnit Methode"
 linktitle: "set_PageUnit"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::set_PageUnit Methode. Legt die Maßeinheiten fest, die für Seitenkoordinaten auf der durch das aktuelle Objekt dargestellten Oberfläche in C++ verwendet werden."
+description: "System::Drawing::Graphics::set_PageUnit Methode. Legt die Maßeinheiten fest, die für Seitenkoordinaten auf der durch das aktuelle Objekt repräsentierten Oberfläche in C++ verwendet werden."
 type: docs
 weight: 7900
 url: /de/cpp/system.drawing/graphics/set_pageunit/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/set_pageunit/
 ## Graphics::set_PageUnit method
 
 
-Legt die Maßeinheiten fest, die für Seitenkoordinaten auf der vom aktuellen Objekt dargestellten Oberfläche verwendet werden.
+Legt die für Seitenkoordinaten auf der von dem aktuellen Objekt dargestellten Oberfläche verwendeten Maßeinheiten fest.
 
 ```cpp
 void System::Drawing::Graphics::set_PageUnit(GraphicsUnit value)

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::operator== Methode"
+title: "System::DateTimeOffset::operator==-Methode"
 linktitle: "operator=="
 second_title: "Aspose.Font für C++"
-description: "System::DateTimeOffset::operator== Methode. Bestimmt, ob das aktuelle Objekt und das angegebene DateTimeOffset-Objekt denselben Datums- und Uhrzeitwert in C++ darstellen."
+description: "System::DateTimeOffset::operator==-Methode. Bestimmt, ob das aktuelle Objekt und das angegebene DateTimeOffset-Objekt denselben Datums- und Zeitwert in C++ darstellen."
 type: docs
 weight: 3800
 url: /de/cpp/system/datetimeoffset/operator==/
@@ -10,7 +10,7 @@ url: /de/cpp/system/datetimeoffset/operator==/
 ## DateTimeOffset::operator==(const DateTimeOffset\&) const method
 
 
-Bestimmt, ob das aktuelle Objekt und das angegebene [DateTimeOffset](../)-Objekt denselben Datums- und Uhrzeitwert darstellen.
+Bestimmt, ob das aktuelle Objekt und das angegebene [DateTimeOffset](../)-Objekt denselben Datums- und Zeitwert darstellen.
 
 ```cpp
 bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
@@ -23,11 +23,10 @@ bool System::DateTimeOffset::operator==(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-Wahr, wenn das aktuelle Objekt und das angegebene Objekt denselben Datums- und Uhrzeitwert darstellen, andernfalls – falsch
+Wahr, wenn das aktuelle Objekt und das angegebene Objekt denselben Datums- und Zeitwert darstellen, andernfalls – falsch
 
 ## Siehe auch
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

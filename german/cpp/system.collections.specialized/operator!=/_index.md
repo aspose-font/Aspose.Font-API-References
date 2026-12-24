@@ -24,7 +24,7 @@ bool System::Collections::Specialized::operator!=(BitVector32::Section a, BitVec
 
 ### ReturnValue
 
-true, wenn sie nicht gleich sind, sonst - false.
+true, wenn ungleich, sonst - false.
 
 ## Siehe auch
 

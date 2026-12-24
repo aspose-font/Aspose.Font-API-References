@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webresponse/get_contenttype/
 ## WebResponse::get_ContentType method
 
 
-Gibt den MIME-Typ der Ressource zurück.
+Gibt den MIME‑Typ der Ressource zurück.
 
 ```cpp
 virtual String System::Net::WebResponse::get_ContentType()=0
@@ -19,7 +19,7 @@ virtual String System::Net::WebResponse::get_ContentType()=0
 
 ### ReturnValue
 
-Der MIME-Typ der Ressource.
+Der MIME‑Typ der Ressource.
 
 ## Siehe auch
 

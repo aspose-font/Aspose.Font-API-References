@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/texturebrush/translatetransform/
 ## TextureBrush::TranslateTransform method
 
 
-Verschiebt die lokale geometrische Transformation um die angegebenen Abmessungen in der angegebenen Reihenfolge.
+Verschiebt die lokale geometrische Transformation um die angegebenen Dimensionen in der angegebenen Reihenfolge.
 
 ```cpp
 void System::Drawing::TextureBrush::TranslateTransform(float dx, float dy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)

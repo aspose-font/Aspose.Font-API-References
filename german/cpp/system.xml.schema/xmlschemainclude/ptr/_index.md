@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef. Ein Alias für einen gemeinsamen Zeiger auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.xml.schema/xmlschemainclude/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml.schema/xmlschemainclude/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInclude::Ptr =  SharedPtr<XmlSchemaInclude>
+using System::Xml::Schema::XmlSchemaInclude::Ptr = SharedPtr<XmlSchemaInclude>
 ```
 
 ## Siehe auch

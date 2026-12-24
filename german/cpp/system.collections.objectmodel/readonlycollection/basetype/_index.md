@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.objectmodel/readonlycollection/basetype/
 ## BaseType typedef
 
 
-Implementierte Schnittstelle.
+Implementiertes Interface.
 
 ```cpp
 typedef Generic::IList<T> System::Collections::ObjectModel::ReadOnlyCollection< T >::BaseType

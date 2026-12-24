@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::GetTypoLineGap Methode"
+title: "Aspose::Font::FontMetrics::GetTypoLineGap-Methode"
 linktitle: "GetTypoLineGap"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::FontMetrics::GetTypoLineGap Methode. Gibt den Zeilenabstand für eine bestimmte Schriftgröße in C++ zurück."
+description: "Aspose::Font::FontMetrics::GetTypoLineGap-Methode. Gibt die Zeilenlücke für eine bestimmte Schriftgröße in C++ zurück."
 type: docs
 weight: 1800
 url: /de/cpp/aspose.font/fontmetrics/gettypolinegap/

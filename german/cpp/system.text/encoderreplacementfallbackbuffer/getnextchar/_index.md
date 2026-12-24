@@ -2,7 +2,7 @@
 title: "System::Text::EncoderReplacementFallbackBuffer::GetNextChar Methode"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font für C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::GetNextChar Methode. Ermittelt das nächste verfügbare Zeichen in C++."
+description: "System::Text::EncoderReplacementFallbackBuffer::GetNextChar Methode. Gibt das nächste verfügbare Zeichen in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.text/encoderreplacementfallbackbuffer/getnextchar/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/encoderreplacementfallbackbuffer/getnextchar/
 ## EncoderReplacementFallbackBuffer::GetNextChar method
 
 
-Liefert das nächste verfügbare Zeichen.
+Ermittelt das nächste verfügbare Zeichen.
 
 ```cpp
 virtual char_t System::Text::EncoderReplacementFallbackBuffer::GetNextChar() override
@@ -19,7 +19,7 @@ virtual char_t System::Text::EncoderReplacementFallbackBuffer::GetNextChar() ove
 
 ### ReturnValue
 
-Nächstes Zeichen in der Ersetzungszeichenfolge oder 0x00, wenn das Ende erreicht ist.
+Nächstes Zeichen in der Ersetzungszeichenkette oder 0x00, wenn das Ende erreicht ist.
 
 ## Siehe auch
 

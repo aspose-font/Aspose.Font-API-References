@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RC2Managed::CreateEncryptor Methode"
+title: "System::Security::Cryptography::RC2Managed::CreateEncryptor-Methode"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::RC2Managed::CreateEncryptor Methode. Erstellt ein Verschlüsselungsobjekt mit den vom Algorithmusobjekt definierten Parametern in C++."
+description: "System::Security::Cryptography::RC2Managed::CreateEncryptor method. Erstellt ein Verschlüsselungsobjekt mit den vom Algorithmusobjekt definierten Parametern in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.security.cryptography/rc2managed/createencryptor/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography/rc2managed/createencryptor/
 ## RC2Managed::CreateEncryptor() method
 
 
-Erstellt ein Verschlüsselungs-Objekt mit Parametern, die vom Algorithmus-Objekt definiert werden.
+Erstellt ein Encryptor-Objekt mit Parametern, die vom Algorithmusobjekt definiert werden.
 
 ```cpp
 virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlgorithm::CreateEncryptor()
@@ -26,7 +26,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 ## RC2Managed::CreateEncryptor(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Erstellt ein Verschlüsselungs-Objekt mit expliziten Parametern.
+Erstellt ein Encryptor-Objekt mit expliziten Parametern.
 
 ```cpp
 SharedPtr<ICryptoTransform> System::Security::Cryptography::RC2Managed::CreateEncryptor(System::ArrayPtr<uint8_t> rgbKey, System::ArrayPtr<uint8_t> rgbIV) override
@@ -36,7 +36,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RC2Managed::CreateEn
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | rgbKey | System::ArrayPtr\<uint8_t\> | Verschlüsselungsschlüssel in Byte-Array-Form. |
-| rgbIV | System::ArrayPtr\<uint8_t\> | Initialwert in Byte-Array-Form. |
+| rgbIV | System::ArrayPtr\<uint8_t\> | Initialer Wert in Byte-Array-Form. |
 
 ### ReturnValue
 

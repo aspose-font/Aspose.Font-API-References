@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpRequestHeader enum"
+title: "System::Net::HttpRequestHeader Enum"
 linktitle: "HttpRequestHeader"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpRequestHeader enum. Enumeriert die Anforderungsheader in C++."
+description: "System::Net::HttpRequestHeader Enum. Enumeriert die Anforderungsheader in C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /de/cpp/system.net/httprequestheader/
 ---
 ## HttpRequestHeader enum
 
 
-Enumeriert die Anforderungsheader.
+Enumeriert die Anforderungs‑Header.
 
 ```cpp
 enum class HttpRequestHeader
@@ -57,7 +57,7 @@ enum class HttpRequestHeader
 | MaxForwards | 34 | Der 'Max-Forwards'-Header. |
 | ProxyAuthorization | 35 | Der 'Proxy-Authorization'-Header. |
 | Referer | 36 | Der 'Referer'-Header. |
-| Range | 37 | Der 'Range'-Header. |
+| Range | 37 | Der '[Range](../../system/range/)'-Header. |
 | Te | 38 | Der 'TE'-Header. |
 | Translate | 39 | Der 'Translate'-Header. |
 | UserAgent | 40 | Der 'User-Agent'-Header. |

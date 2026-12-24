@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::GetMaxByteCount Methode"
 linktitle: "GetMaxByteCount"
 second_title: "Aspose.Font für C++"
-description: "System::Text::UTF7Encoding::GetMaxByteCount Methode. Gibt die maximale Anzahl von Bytes zurück, die zum Codieren einer angegebenen Anzahl von Zeichen in C++ benötigt werden."
+description: "System::Text::UTF7Encoding::GetMaxByteCount Methode. Gibt die maximale Anzahl von Bytes zurück, die zum Kodieren einer angegebenen Anzahl von Zeichen in C++ benötigt werden."
 type: docs
 weight: 1100
 url: /de/cpp/system.text/utf7encoding/getmaxbytecount/

@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni Methode"
 linktitle: "StringToHGlobalUni"
 second_title: "Aspose.Font für C++"
-description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni Methode. Kopiert den Inhalt einer angegebenen Zeichenkette in nicht verwalteten Speicher in C++."
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni Methode. Kopiert den Inhalt einer angegebenen Zeichenfolge in nicht verwalteten Speicher in C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /de/cpp/system.runtime.interopservices/marshal/stringtohglobaluni/
 ---
 ## Marshal::StringToHGlobalUni method
 
 
-Kopiert den Inhalt eines angegebenen Strings in nicht verwalteten Speicher.
+Kopiert den Inhalt einer angegebenen Zeichenkette in nicht verwalteten Speicher.
 
 ```cpp
 static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalUni(const String &s)

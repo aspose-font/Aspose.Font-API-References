@@ -1,8 +1,8 @@
 ---
 title: "System::Security::SecurityElement::Attribute Methode"
-linktitle: "Attribute"
+linktitle: "Attribut"
 second_title: "Aspose.Font für C++"
-description: "System::Security::SecurityElement::Attribute Methode. Gibt den Attributwert in C++ zurück."
+description: "System::Security::SecurityElement::Attribute method. Gibt den Attributwert in C++ zurück."
 type: docs
 weight: 400
 url: /de/cpp/system.security/securityelement/attribute/

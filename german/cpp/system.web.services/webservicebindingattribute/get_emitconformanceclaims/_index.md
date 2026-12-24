@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims method"
+title: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims Methode"
 linktitle: "get_EmitConformanceClaims"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims method. Gibt einen Wert zurück, der angibt, ob die Bindung Konformitätsansprüche in C++ aussendet."
+description: "System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims Methode. Gibt einen Wert zurück, der angibt, ob die Bindung Konformitätsansprüche in C++ ausgibt."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services/webservicebindingattribute/get_emitconformanceclaims/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.services/webservicebindingattribute/get_emitconformancec
 ## WebServiceBindingAttribute::get_EmitConformanceClaims method
 
 
-Ruft einen Wert ab, der angibt, ob die Bindung Konformitätsansprüche aussendet.
+Liefert einen Wert, der angibt, ob die Bindung Konformitätsansprüche ausgibt.
 
 ```cpp
 bool System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaims()
@@ -19,7 +19,7 @@ bool System::Web::Services::WebServiceBindingAttribute::get_EmitConformanceClaim
 
 ### ReturnValue
 
-Ein Wert, der angibt, ob die Bindung Konformitätsansprüche aussendet.
+Ein Wert, der angibt, ob die Bindung Konformitätsansprüche ausgibt.
 
 ## Siehe auch
 

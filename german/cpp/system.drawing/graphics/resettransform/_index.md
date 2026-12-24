@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::ResetTransform Methode"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Graphics::ResetTransform Methode. Setzt die Welt-Transformationsmatrix des aktuellen Objekts zurück, sodass sie zu einer Einheitsmatrix in C++ wird."
+description: "System::Drawing::Graphics::ResetTransform Methode. Setzt die Welt-Transformationsmatrix des aktuellen Objekts zurück, sodass sie zu einer Einheitsmatrix wird in C++."
 type: docs
 weight: 6900
 url: /de/cpp/system.drawing/graphics/resettransform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/graphics/resettransform/
 ## Graphics::ResetTransform method
 
 
-Setzt die Welt-Transformationsmatrix des aktuellen Objekts zurück, sodass sie zu einer Einheitsmatrix wird.
+Setzt die Welttransformationsmatrix des aktuellen Objekts zurück, sodass sie zu einer Einheitsmatrix wird.
 
 ```cpp
 void System::Drawing::Graphics::ResetTransform()

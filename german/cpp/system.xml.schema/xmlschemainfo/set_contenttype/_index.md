@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::set_ContentType Methode"
 linktitle: "set_ContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_ContentType Methode. Legt das XmlSchemaContentType‑Objekt fest, das dem Inhaltstyp dieses validierten XML‑Knotens in C++ entspricht."
+description: "System::Xml::Schema::XmlSchemaInfo::set_ContentType Methode. Setzt das XmlSchemaContentType-Objekt, das dem Inhaltstyp dieses validierten XML-Knotens in C++ entspricht."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml.schema/xmlschemainfo/set_contenttype/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemainfo/set_contenttype/
 ## XmlSchemaInfo::set_ContentType method
 
 
-Legt das [XmlSchemaContentType](../../xmlschemacontenttype/)-Objekt fest, das dem Inhaltstyp dieses validierten XML‑Knotens entspricht.
+Setzt das [XmlSchemaContentType](../../xmlschemacontenttype/)-Objekt, das dem Inhaltstyp dieses validierten XML-Knotens entspricht.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaInfo::set_ContentType(XmlSchemaContentType value)

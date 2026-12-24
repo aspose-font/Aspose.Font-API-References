@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthnames/
 ## DateTimeFormatInfo::set_AbbreviatedMonthNames method
 
 
-Legt abgekürzte Monatsnamen fest.
+Setzt die abgekürzten Monatsnamen.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthNames(const ArrayPtr<String> &value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::set_ExclusiveAddressUse Methode"
+title: "System::Net::Sockets::Socket::set_ExclusiveAddressUse-Methode"
 linktitle: "set_ExclusiveAddressUse"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::Socket::set_ExclusiveAddressUse Methode. Legt einen Wert fest, der angibt, ob nur ein Prozess den Socket an einen Port binden kann in C++."
+description: "System::Net::Sockets::Socket::set_ExclusiveAddressUse-Methode. Legt einen Wert fest, der angibt, ob nur ein Prozess den Socket an einen Port binden kann, in C++."
 type: docs
 weight: 5300
 url: /de/cpp/system.net.sockets/socket/set_exclusiveaddressuse/

@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallback::get_ExceptionFallback Methode"
 linktitle: "get_ExceptionFallback"
 second_title: "Aspose.Font für C++"
-description: "System::Text::DecoderFallback::get_ExceptionFallback Methode. Ruft die standardmäßige Ausnahme-Fallback-Implementierung in C++ ab."
+description: "System::Text::DecoderFallback::get_ExceptionFallback Methode. Gibt die Standard-Exception-Fallback-Implementierung in C++ zurück."
 type: docs
 weight: 100
 url: /de/cpp/system.text/decoderfallback/get_exceptionfallback/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text/decoderfallback/get_exceptionfallback/
 ## DecoderFallback::get_ExceptionFallback method
 
 
-Ruft die standardmäßige Ausnahme-Fallback-Implementierung ab.
+Liefert die standardmäßige Ausnahme‑Fallback‑Implementierung.
 
 ```cpp
 static const DecoderFallbackPtr System::Text::DecoderFallback::get_ExceptionFallback()
@@ -19,7 +19,7 @@ static const DecoderFallbackPtr System::Text::DecoderFallback::get_ExceptionFall
 
 ### ReturnValue
 
-Fallback-Objekt.
+Fallback‑Objekt.
 
 ## Siehe auch
 

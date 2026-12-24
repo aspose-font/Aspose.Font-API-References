@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_seashell/
 ## Color::get_SeaShell method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FFFFF5EE ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #FFFFF5EE ist.
 
 ```cpp
 static Color System::Drawing::Color::get_SeaShell()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SeaShell()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

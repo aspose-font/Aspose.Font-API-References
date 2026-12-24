@@ -23,7 +23,7 @@ static Globalization::UnicodeCategory System::Char::GetUnicodeCategory(char_t ch
 
 ### ReturnValue
 
-Einer der Werte der UnicodeCategory‑Aufzählung, der die Unicode‑Kategorie angibt, zu der das angegebene Zeichen gehört.
+Einer der Werte der UnicodeCategory‑Aufzählung, der die Unicode‑Kategorie repräsentiert, zu der das angegebene Zeichen gehört.
 
 ## Siehe auch
 

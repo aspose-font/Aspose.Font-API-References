@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId-Enum"
+title: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId enum"
 linktitle: "MSPlatformSpecificId"
 second_title: "Aspose.Font für C++"
 description: "Aspose::Font::TtfTables::TtfNameTable::MSPlatformSpecificId-Enum. Stellt die Microsoft-Plattform PlatformSpecificId-Aufzählung in C++ dar."
@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfnametable/msplatformspecificid/
 ## MSPlatformSpecificId enum
 
 
-Stellt die Microsoft-Plattform PlatformSpecificId-Aufzählung dar.
+Stellt die Aufzählung PlatformSpecificId der Microsoft‑Plattform dar.
 
 ```cpp
 enum class MSPlatformSpecificId

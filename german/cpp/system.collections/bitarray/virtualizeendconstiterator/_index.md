@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::virtualizeEndConstIterator-Methode"
+title: "System::Collections::BitArray::virtualizeEndConstIterator Methode"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::BitArray::virtualizeEndConstIterator-Methode. Gibt die Implementierung des end const-Iterators für den aktuellen Container in C++ zurück."
+description: "System::Collections::BitArray::virtualizeEndConstIterator Methode. Liefert die Implementierung des end const Iterator für den aktuellen Container in C++."
 type: docs
 weight: 2500
 url: /de/cpp/system.collections/bitarray/virtualizeendconstiterator/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections/bitarray/virtualizeendconstiterator/
 ## BitArray::virtualizeEndConstIterator method
 
 
-Liefert die Implementierung des end‑const‑Iterators für den aktuellen Container.
+Gibt die Implementierung des end const-Iterators für den aktuellen Container zurück.
 
 ```cpp
 System::Details::VirtualizedIteratorBase<bool> * System::Collections::BitArray::virtualizeEndConstIterator() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_NamespaceManager-Methode"
+title: "System::Xml::XmlParserContext::get_NamespaceManager Methode"
 linktitle: "get_NamespaceManager"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlParserContext::get_NamespaceManager-Methode. Gibt den XmlNamespaceManager in C++ zurück."
+description: "System::Xml::XmlParserContext::get_NamespaceManager Methode. Gibt den XmlNamespaceManager in C++ zurück."
 type: docs
 weight: 600
 url: /de/cpp/system.xml/xmlparsercontext/get_namespacemanager/

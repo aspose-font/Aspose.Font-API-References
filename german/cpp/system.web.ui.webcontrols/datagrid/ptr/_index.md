@@ -1,8 +1,8 @@
 ---
-title: "System::Web::UI::WebControls::DataGrid::ptr-Typedef"
+title: "System::Web::UI::WebControls::DataGrid::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Web::UI::WebControls::DataGrid::ptr-Typedef. Selbstzeiger-Typ in C++."
+description: "System::Web::UI::WebControls::DataGrid::ptr typedef. Selbstzeiger-Typ in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.web.ui.webcontrols/datagrid/ptr/
@@ -10,7 +10,7 @@ url: /de/cpp/system.web.ui.webcontrols/datagrid/ptr/
 ## ptr typedef
 
 
-Selbstzeiger-Typ.
+Selbstzeigertyp.
 
 ```cpp
 typedef SharedPtr<DataGrid> System::Web::UI::WebControls::DataGrid::ptr

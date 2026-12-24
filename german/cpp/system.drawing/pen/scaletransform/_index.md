@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::ScaleTransform Methode"
+title: "System::Drawing::Pen::ScaleTransform-Methode"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Pen::ScaleTransform Methode. Skaliert die lokale geometrische Transformation um die angegebenen Faktoren in der angegebenen Reihenfolge in C++."
+description: "System::Drawing::Pen::ScaleTransform-Methode. Skaliert die lokale geometrische Transformation um die angegebenen Faktoren in der angegebenen Reihenfolge in C++."
 type: docs
 weight: 2200
 url: /de/cpp/system.drawing/pen/scaletransform/
@@ -20,7 +20,7 @@ void System::Drawing::Pen::ScaleTransform(float sx, float sy, Drawing2D::MatrixO
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | sx | float | Skalierungsfaktor, mit dem die Skalierung in X-Richtung durchgeführt wird |
-| sy | float | Skalierungsfaktor, mit dem die Skalierung in Y‑Richtung durchgeführt wird |
+| sy | float | Skalierungsfaktor, mit dem die Skalierung in Y-Achsenrichtung durchgeführt wird |
 | Reihenfolge | Drawing2D::MatrixOrder | Gibt die Reihenfolge der Operation an |
 
 ## Siehe auch

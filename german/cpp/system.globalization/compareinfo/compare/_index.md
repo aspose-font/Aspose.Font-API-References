@@ -19,13 +19,13 @@ virtual int System::Globalization::CompareInfo::Compare(const String &a, const S
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| a | const String\& | LHS-Zeichenkette. |
-| b | const String\& | RHS-Zeichenkette. |
+| a | const String\& | LHS Zeichenkette. |
+| b | const String\& | RHS Zeichenkette. |
 | options | CompareOptions | [String](../../../system/string/) Vergleichstyp. |
 
 ### ReturnValue
 
-Negativer Wert, wenn die LHS-Zeichenkette der RHS-Zeichenkette vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
+Negativer Wert, wenn die LHS Zeichenkette der RHS Zeichenkette vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
 
 ## Siehe auch
 
@@ -37,7 +37,7 @@ Negativer Wert, wenn die LHS-Zeichenkette der RHS-Zeichenkette vorausgeht, null 
 ## CompareInfo::Compare(const String\&, const String\&) const method
 
 
-Vergleicht Zeichenketten. Nicht implementiert.
+Vergleicht Zeichenfolgen. Nicht implementiert.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, const String &string2) const
@@ -46,12 +46,12 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, c
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| string1 | const String\& | LHS-Zeichenkette. |
-| string2 | const String\& | RHS-Zeichenkette. |
+| string1 | const String\& | LHS Zeichenkette. |
+| string2 | const String\& | RHS Zeichenkette. |
 
 ### ReturnValue
 
-Negativer Wert, wenn die LHS-Zeichenkette der RHS-Zeichenkette vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
+Negativer Wert, wenn die LHS Zeichenkette der RHS Zeichenkette vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
 
 ## Siehe auch
 
@@ -62,7 +62,7 @@ Negativer Wert, wenn die LHS-Zeichenkette der RHS-Zeichenkette vorausgeht, null 
 ## CompareInfo::Compare(const String\&, int, const String\&, int) const method
 
 
-Vergleicht das Endsegment einer Zeichenkette mit dem Endsegment einer zweiten Zeichenkette. Nicht implementiert.
+Vergleicht den Endabschnitt einer Zeichenkette mit dem Endabschnitt einer zweiten Zeichenkette. Nicht implementiert.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, const String &string2, int offset2) const
@@ -78,7 +78,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 ### ReturnValue
 
-Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, Null, wenn sie übereinstimmen, sonst ein positiver Wert.
+Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
 
 ## Siehe auch
 
@@ -89,7 +89,7 @@ Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettena
 ## CompareInfo::Compare(const String\&, int, const String\&, int, CompareOptions) const method
 
 
-Vergleicht das Endsegment einer Zeichenkette mit dem Endsegment einer zweiten Zeichenkette mittels Zeichenkettenvergleichsmethoden. Nicht implementiert.
+Vergleicht den Endabschnitt einer Zeichenkette mit dem Endabschnitt einer zweiten Zeichenkette mithilfe von Zeichenkettenvergleichsmethoden. Nicht implementiert.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, const String &string2, int offset2, CompareOptions options) const
@@ -102,11 +102,11 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 | offset1 | int | Startindex der Zeichen in **string1**. |
 | string2 | const String\& | Zweite Zeichenkette. |
 | offset2 | int | Startindex der Zeichen in **string2**. |
-| options | CompareOptions | Vergleichsoptionen für [String](../../../system/string/). |
+| options | CompareOptions | [String](../../../system/string/) Vergleichsoptionen. |
 
 ### ReturnValue
 
-Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, Null, wenn sie übereinstimmen, sonst ein positiver Wert.
+Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
 
 ## Siehe auch
 
@@ -136,7 +136,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 ### ReturnValue
 
-Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, Null, wenn sie übereinstimmen, sonst ein positiver Wert.
+Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
 
 ## Siehe auch
 
@@ -147,7 +147,7 @@ Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettena
 ## CompareInfo::Compare(const String\&, int, int, const String\&, int, int, CompareOptions) const method
 
 
-Vergleicht einen Abschnitt einer Zeichenkette mit einem Abschnitt einer zweiten Zeichenkette mittels Zeichenkettenvergleichsmethoden. Nicht implementiert.
+Vergleicht einen Abschnitt einer Zeichenkette mit einem Abschnitt einer zweiten Zeichenkette mithilfe von Zeichenkettenvergleichsmethoden. Nicht implementiert.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, int length1, const String &string2, int offset2, int length2, CompareOptions options) const
@@ -162,11 +162,11 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 | string2 | const String\& | Zweite Zeichenkette. |
 | offset2 | int | Startindex der Zeichen in **string2**. |
 | length2 | int | Anzahl der Zeichen in **string2**, die verglichen werden sollen. |
-| options | CompareOptions | Vergleichsoptionen für [String](../../../system/string/). |
+| options | CompareOptions | [String](../../../system/string/) Vergleichsoptionen. |
 
 ### ReturnValue
 
-Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, Null, wenn sie übereinstimmen, sonst ein positiver Wert.
+Negativer Wert, wenn der erste Zeichenkettenabschnitt dem zweiten Zeichenkettenabschnitt vorausgeht, null wenn sie übereinstimmen, sonst ein positiver Wert.
 
 ## Siehe auch
 

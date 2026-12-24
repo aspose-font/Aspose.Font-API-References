@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::X509ChainStatus Konstruktor"
 linktitle: "X509ChainStatus"
 second_title: "Aspose.Font für C++"
-description: "Wie man den X509ChainStatus Konstruktor der Klasse System::Security::Cryptography::X509Certificates::X509ChainStatus in C++ verwendet."
+description: "Wie man den Konstruktor X509ChainStatus der Klasse System::Security::Cryptography::X509Certificates::X509ChainStatus in C++ verwendet."
 type: docs
 weight: 100
 url: /de/cpp/system.security.cryptography.x509certificates/x509chainstatus/x509chainstatus/

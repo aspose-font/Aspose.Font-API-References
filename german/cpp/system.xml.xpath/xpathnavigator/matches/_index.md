@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Matches-Methode"
+title: "System::Xml::XPath::XPathNavigator::Matches Methode"
 linktitle: "Übereinstimmungen"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XPath::XPathNavigator::Matches-Methode. Bestimmt, ob der aktuelle Knoten den angegebenen XPathExpression in C++ entspricht."
+description: "System::Xml::XPath::XPathNavigator::Matches Methode. Bestimmt, ob der aktuelle Knoten den angegebenen XPathExpression in C++ entspricht."
 type: docs
 weight: 4900
 url: /de/cpp/system.xml.xpath/xpathnavigator/matches/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::Matches(SharedPtr<XPathExpressi
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| expr | SharedPtr\<XPathExpression\> | Ein [XPathExpression](../../xpathexpression/)-Objekt, das den kompilierten [XPath](../../)-Ausdruck enthält. |
+| expr | SharedPtr\<XPathExpression\> | Ein [XPathExpression](../../xpathexpression/) Objekt, das den kompilierten [XPath](../../) Ausdruck enthält. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XPath::XPathNavigator::Matches(SharedPtr<XPathExpressi
 ## XPathNavigator::Matches(String) method
 
 
-Bestimmt, ob der aktuelle Knoten den angegebenen [XPath](../../)-Ausdruck entspricht.
+Bestimmt, ob der aktuelle Knoten den angegebenen [XPath](../../) Ausdruck entspricht.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::Matches(String xpath)

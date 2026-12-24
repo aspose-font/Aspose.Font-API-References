@@ -10,21 +10,21 @@ url: /de/cpp/aspose.font/ifontmetrics/measurestring/
 ## IFontMetrics::MeasureString method
 
 
-Misst die Zeichenkette und gibt die Zeichenkettenbreite zurück.
+Misst die Zeichenkette und gibt die Breite der Zeichenkette zurück.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::MeasureString(System::String unicode, double fontSize)=0
+virtual double Aspose::Font::IFontMetrics::MeasureString(const System::String &unicode, double fontSize)=0
 ```
 
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| unicode | System::String | Unicode-Zeichenfolge. |
+| unicode | const System::String\& | Unicode-Zeichenfolge. |
 | fontSize | double | [Font](../../font/) Größe. |
 
 ### ReturnValue
 
-Stringbreite.
+String-Breite.
 
 ## Siehe auch
 

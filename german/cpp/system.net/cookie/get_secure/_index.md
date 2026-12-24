@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Secure Methode"
 linktitle: "get_Secure"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Cookie::get_Secure-Methode. Gibt den Wert des ''Secure''-Attributs in C++ zurück."
+description: "System::Net::Cookie::get_Secure Methode. Ruft den Wert des ''Secure''-Attributs in C++ ab."
 type: docs
 weight: 1800
 url: /de/cpp/system.net/cookie/get_secure/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/cookie/get_secure/
 ## Cookie::get_Secure method
 
 
-Liest den Wert des 'Secure'-Attributs.
+Ermittelt den Wert des 'Secure'-Attributs.
 
 ```cpp
 bool System::Net::Cookie::get_Secure() const

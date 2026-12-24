@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/colormatrix/get_matrix23/
 ## ColorMatrix::get_Matrix23 method
 
 
-Gibt einen Wert in Zeile 2 und Spalte 3 zurück.
+Gibt einen Wert in der 2. Zeile und der 3. Spalte zurück.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix23() const

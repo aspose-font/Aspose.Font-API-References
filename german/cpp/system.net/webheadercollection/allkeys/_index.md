@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::AllKeys-Methode"
+title: "System::Net::WebHeaderCollection::AllKeys Methode"
 linktitle: "AllKeys"
 second_title: "Aspose.Font für C++"
-description: "System::Net::WebHeaderCollection::AllKeys-Methode. Gibt eine Sammlung von Headernamen zurück, die in der Sammlung gespeichert sind, in C++."
+description: "System::Net::WebHeaderCollection::AllKeys Methode. Gibt eine Sammlung von Headernamen zurück, die in der Sammlung in C++ gespeichert sind."
 type: docs
 weight: 300
 url: /de/cpp/system.net/webheadercollection/allkeys/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/webheadercollection/allkeys/
 ## WebHeaderCollection::AllKeys method
 
 
-Gibt eine Sammlung von Header‑Namen zurück, die in der Sammlung gespeichert sind.
+Gibt eine Sammlung von Headernamen zurück, die in der Sammlung gespeichert sind.
 
 ```cpp
 System::ArrayPtr<String> System::Net::WebHeaderCollection::AllKeys()

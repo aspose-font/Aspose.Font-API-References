@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::get_Particle Methode"
+title: "System::Xml::Schema::XmlSchemaGroup::get_Particle method"
 linktitle: "get_Particle"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaGroup::get_Particle Methode. Gibt eine der Klassen XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaGroup::get_Particle method. Gibt eine der Klassen XmlSchemaChoice, XmlSchemaAll oder XmlSchemaSequence in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemagroup/get_particle/

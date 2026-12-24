@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_OrderByDescending Methode"
 linktitle: "LINQ_OrderByDescending"
 second_title: "Aspose.Font für C++"
-description: "Wie man die LINQ_OrderByDescending Methode der Klasse System::Collections::Generic::IEnumerable in C++ verwendet."
+description: "Wie man die LINQ_OrderByDescending Methode der System::Collections::Generic::IEnumerable Klasse in C++ verwendet."
 type: docs
-weight: 2400
+weight: 2600
 url: /de/cpp/system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderByDescending(const Func\<T, Key\>\&) method
 
 
-Sortiert die Elemente einer Sequenz in absteigender Reihenfolge nach den vom keySelector ausgewählten Schlüsselwerten.
+Sortiert die Elemente einer Sequenz in absteigender Reihenfolge gemäß den vom keySelector ausgewählten Schlüsselwerten.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderByDescending(const Func<T, Key> &keySelector)
@@ -40,7 +40,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 ### ReturnValue
 
-Ein IOrderedEnumerable, dessen Elemente nach dem Schlüssel in absteigender Reihenfolge sortiert sind.
+Ein IOrderedEnumerable, dessen Elemente in absteigender Reihenfolge des Schlüssels sortiert sind
 
 ## Siehe auch
 

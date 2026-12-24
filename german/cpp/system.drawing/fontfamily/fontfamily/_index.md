@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::FontFamily Konstruktor"
+title: "System::Drawing::FontFamily::FontFamily constructor"
 linktitle: "FontFamily"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::FontFamily::FontFamily Konstruktor. Erstellt eine neue Instanz der Klasse FontFamily, die eine Schriftfamilie mit dem angegebenen Namen in C++ repräsentiert."
+description: "System::Drawing::FontFamily::FontFamily constructor. Konstruiert eine neue Instanz der FontFamily-Klasse, die eine Schriftfamilie mit dem angegebenen Namen in C++ repräsentiert."
 type: docs
 weight: 100
 url: /de/cpp/system.drawing/fontfamily/fontfamily/
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/fontfamily/fontfamily/
 ## FontFamily::FontFamily(const String\&) constructor
 
 
-Erstellt eine neue Instanz der Klasse [FontFamily](../), die eine Schriftfamilie mit dem angegebenen Namen repräsentiert.
+Konstruiert eine neue Instanz der [FontFamily](../)-Klasse, die eine Schriftfamilie mit dem angegebenen Namen repräsentiert.
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(const String &name)
@@ -30,7 +30,7 @@ System::Drawing::FontFamily::FontFamily(const String &name)
 ## FontFamily::FontFamily(const String\&, const SharedPtr\<Text::FontCollection\>\&) constructor
 
 
-Erstellt eine neue Instanz von [FontFamily](../) in der angegebenen FontCollection mit dem angegebenen Namen.
+Konstruiert eine neue Instanz von [FontFamily](../) in der angegebenen FontCollection mit dem angegebenen Namen.
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text::FontCollection> &font_collection)
@@ -53,7 +53,7 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 ## FontFamily::FontFamily(Text::GenericFontFamilies) constructor
 
 
-Erstellt eine neue Instanz von [FontFamily](../) aus der angegebenen generischen Schriftfamilie.
+Konstruiert eine neue Instanz von [FontFamily](../) aus der angegebenen generischen Schriftfamilie.
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family)
@@ -62,7 +62,7 @@ System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| generic_family | Text::GenericFontFamilies | Der GenericFontFamilies-Wert zum Erstellen der [FontFamily](../). |
+| generic_family | Text::GenericFontFamilies | Der GenericFontFamilies-Wert zum Erzeugen der [FontFamily](../). |
 
 ## Siehe auch
 

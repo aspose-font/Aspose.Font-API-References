@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlSignificantWhitespace::Ptr Typedef"
+title: "System::Xml::XmlSignificantWhitespace::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlSignificantWhitespace::Ptr Typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
+description: "System::Xml::XmlSignificantWhitespace::Ptr typedef. Ein Alias für einen Shared Pointer zu einer Instanz dieser Klasse in C++."
 type: docs
 weight: 1000
 url: /de/cpp/system.xml/xmlsignificantwhitespace/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlsignificantwhitespace/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlSignificantWhitespace::Ptr =  SharedPtr<XmlSignificantWhitespace>
+using System::Xml::XmlSignificantWhitespace::Ptr = SharedPtr<XmlSignificantWhitespace>
 ```
 
 ## Siehe auch

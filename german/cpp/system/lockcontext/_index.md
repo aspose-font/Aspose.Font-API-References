@@ -1,16 +1,16 @@
 ---
-title: "System::LockContext class"
+title: "System::LockContext Klasse"
 linktitle: "LockContext"
 second_title: "Aspose.Font für C++"
-description: "System::LockContext class. Guard‑Objekt, das die C# lock()-Anweisung in C++ implementiert."
+description: "System::LockContext Klasse. Guard-Objekt, das die C# lock()-Anweisung in C++ implementiert."
 type: docs
-weight: 4300
+weight: 4700
 url: /de/cpp/system/lockcontext/
 ---
 ## LockContext class
 
 
-Wächterobjekt, das die C#-lock()-Anweisung implementiert.
+Schutzobjekt, das die C#‑lock()-Anweisung implementiert.
 
 ```cpp
 class LockContext
@@ -20,8 +20,8 @@ class LockContext
 
 | Methode | Beschreibung |
 | --- | --- |
-| [LockContext](./lockcontext/)(Object *) | Objekt zum Sperren. |
-| [unlock](./unlock/)() | Objekt zum Entsperren. |
+| [LockContext](./lockcontext/)(Object *) | Sperrt das Objekt. |
+| [unlock](./unlock/)() | Entsperrt das Objekt. |
 | [~LockContext](./~lockcontext/)() | Entsperrt das Objekt, falls es noch nicht gesperrt ist. |
 ## Siehe auch
 

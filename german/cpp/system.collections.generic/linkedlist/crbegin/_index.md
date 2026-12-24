@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::crbegin Methode"
 linktitle: "crbegin"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::LinkedList::crbegin Methode. Gibt einen Reverse-Iterator zum letzten const-qualifizierten Element der Sammlung (erstes im Rückwärtslauf) in C++ zurück."
+description: "System::Collections::Generic::LinkedList::crbegin Methode. Gibt einen Reverse-Iterator auf das letzte const-qualifizierte Element der Sammlung (erstes im Reverse) in C++ zurück."
 type: docs
 weight: 1300
 url: /de/cpp/system.collections.generic/linkedlist/crbegin/
@@ -10,7 +10,7 @@ url: /de/cpp/system.collections.generic/linkedlist/crbegin/
 ## LinkedList::crbegin method
 
 
-Gibt einen Reverse‑Iterator auf das letzte const‑qualifizierte Element der Sammlung zurück (erstes im Reverse).
+Ruft einen Reverse-Iterator zum letzten const-qualifizierten Element der Sammlung ab (erstes im Reverse).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::LinkedList<T>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::crbegin() co
 
 ### ReturnValue
 
-Ein Reverse-Iterator, der auf das letzte const-qualifizierte Element in der verketteten Liste zeigt (erstes im Rückwärtslauf).
+Ein Reverse-Iterator, der auf das letzte const-qualifizierte Element in der verketteten Liste zeigt (erstes im Reverse).
 
 ## Siehe auch
 

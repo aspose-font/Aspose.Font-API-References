@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::XslTransform Klasse"
 linktitle: "XslTransform"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Xsl::XslTransform Klasse. Transformiert XML-Daten mithilfe eines Extensible Stylesheet Language for Transformations (XSLT) Stylesheets in C++."
+description: "System::Xml::Xsl::XslTransform Klasse. Transformiert XML-Daten mithilfe eines Extensible Stylesheet Language for Transformations (XSLT)-Stylesheets in C++."
 type: docs
 weight: 700
 url: /de/cpp/system.xml.xsl/xsltransform/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.xsl/xsltransform/
 ## XslTransform class
 
 
-Transformiert XML-Daten mithilfe eines Extensible Stylesheet Language for Transformations (XSLT)-Stylesheets.
+Transformiert XML‑Daten mithilfe eines Extensible Stylesheet Language for Transformations (XSLT)-Stylesheets.
 
 ```cpp
 class XslTransform : public System::Object
@@ -41,23 +41,23 @@ class XslTransform : public System::Object
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen [XmlReader](../../system.xml/xmlreader/) aus. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen TextWriter aus. |
 | [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen TextWriter aus. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen Stream aus. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen Stream aus. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen [XmlWriter](../../system.xml/xmlwriter/) aus. |
-| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&) | Transformiert die XML-Daten im IXPathNavigable mit den angegebenen **args** und gibt das Ergebnis an einen [XmlWriter](../../system.xml/xmlwriter/) aus. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen **args** und gibt das Ergebnis in einen Stream aus. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) | Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen **args** und gibt das Ergebnis in einen Stream aus. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen **args** und gibt das Ergebnis an einen [XmlWriter](../../system.xml/xmlwriter/) aus. |
+| [Transform](./transform/)(const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&) | Transformiert die XML-Daten im IXPathNavigable mithilfe der angegebenen **args** und gibt das Ergebnis an einen [XmlWriter](../../system.xml/xmlwriter/) aus. |
 | [Transform](./transform/)(const String\&, const String\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Transformiert die XML-Daten in der Eingabedatei und gibt das Ergebnis in einer Ausgabedatei aus. |
 | [Transform](./transform/)(const String\&, const String\&) | Transformiert die XML-Daten in der Eingabedatei und gibt das Ergebnis in einer Ausgabedatei aus. |
-| [XslTransform](./xsltransform/)() | Initialisiert eine neue Instanz der [XslTransform](./) Klasse. |
+| [XslTransform](./xsltransform/)() | Initialisiert eine neue Instanz der Klasse [XslTransform](./). |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [Ptr](./ptr/) | Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse. |
 ## Hinweise
 
 
 
-Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) alloziert werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertion‑Fehlern führt. Wickeln Sie diese Klasse immer in einen [System::SmartPtr](../../system/smartptr/)‑Pointer und verwenden Sie diesen Pointer, um ihn als Argument an Funktionen zu übergeben.
+Objekte dieser Klasse sollten nur mit der Funktion [System::MakeObject()](../../system/makeobject/) zugewiesen werden. Erstellen Sie niemals Instanzen dieses Typs auf dem Stack oder mit dem Operator new, da dies zu Laufzeitfehlern und/oder Assertionsfehlern führt. Wickeln Sie diese Klasse stets in einen [System::SmartPtr](../../system/smartptr/) Zeiger und verwenden Sie diesen Zeiger, um ihn als Argument an Funktionen zu übergeben.
 
 ## Siehe auch
 

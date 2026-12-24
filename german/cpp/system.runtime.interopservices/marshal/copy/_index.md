@@ -1,5 +1,5 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::Copy Methode"
+title: "System::Runtime::InteropServices::Marshal::Copy-Methode"
 linktitle: "Copy"
 second_title: "Aspose.Font für C++"
 description: "System::Runtime::InteropServices::Marshal::Copy-Methode. Implementiert public static void Copy(char[] source, int startIndex, IntPtr destination, int length) in C++."
@@ -19,13 +19,13 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Container | Quell-Container-Typ. |
+| Container | Quell-Containertyp. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const container\& | Zeiger auf Quelldaten. |
+| Quelle | const container\& | Quell-Datenzeiger. |
 | startIndex | int | Startindex der Quelle. |
-| destination | IntPtr | Zeiger auf Zieldaten. |
+| destination | IntPtr | Ziel-Datenzeiger. |
 | Länge | int | Anzahl der zu kopierenden Elemente. |
 
 ## Siehe auch
@@ -45,13 +45,13 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Parameter | Beschreibung |
 | --- | --- |
-| Container | Quell-Container-Typ. |
+| Container | Quell-Containertyp. |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const container\& | Zeiger auf Quelldaten. |
+| Quelle | const container\& | Quell-Datenzeiger. |
 | startIndex | int | Startindex der Quelle. |
-| destination | void * | Zeiger auf Zieldaten. |
+| destination | void * | Ziel-Datenzeiger. |
 | Länge | int | Anzahl der zu kopierenden Elemente. |
 
 ## Siehe auch
@@ -75,7 +75,7 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const IntPtr | Zeiger auf Quelldaten. |
+| Quelle | const IntPtr | Quell-Datenzeiger. |
 | destination | container\&& | Container, in den Daten kopiert werden. |
 | startIndex | int | Startindex der Quelle. |
 | Länge | int | Anzahl der zu kopierenden Elemente. |
@@ -101,7 +101,7 @@ template<typename container> static void System::Runtime::InteropServices::Marsh
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Quelle | const void * | Zeiger auf Quelldaten. |
+| Quelle | const void * | Quell-Datenzeiger. |
 | destination | container\&& | Container, in den Daten kopiert werden. |
 | startIndex | int | Startindex der Quelle. |
 | Länge | int | Anzahl der zu kopierenden Elemente. |

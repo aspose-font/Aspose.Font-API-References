@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpMethod::get_Method Methode"
 linktitle: "get_Method"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Http::HttpMethod::get_Method Methode. Gibt eine Zeichenkettenrepräsentation der HTTP-Methode in C++ zurück."
+description: "System::Net::Http::HttpMethod::get_Method Methode. Gibt eine String-Darstellung der HTTP-Methode in C++ zurück."
 type: docs
 weight: 1000
 url: /de/cpp/system.net.http/httpmethod/get_method/
@@ -19,7 +19,7 @@ String System::Net::Http::HttpMethod::get_Method()
 
 ### ReturnValue
 
-Eine Zeichenkettenrepräsentation der HTTP-Methode.
+Eine String-Darstellung der HTTP-Methode.
 
 ## Siehe auch
 

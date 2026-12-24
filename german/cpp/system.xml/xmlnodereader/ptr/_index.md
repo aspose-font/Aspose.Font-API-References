@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::Ptr Typedef"
+title: "System::Xml::XmlNodeReader::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlNodeReader::Ptr Typedef. Ein Alias für einen Shared-Pointer zu einer Instanz dieser Klasse in C++."
+description: "System::Xml::XmlNodeReader::Ptr typedef. Ein Alias für einen Shared-Pointer auf eine Instanz dieser Klasse in C++."
 type: docs
 weight: 3900
 url: /de/cpp/system.xml/xmlnodereader/ptr/
@@ -13,7 +13,7 @@ url: /de/cpp/system.xml/xmlnodereader/ptr/
 Ein Alias für einen Shared‑Pointer auf eine Instanz dieser Klasse.
 
 ```cpp
-using System::Xml::XmlNodeReader::Ptr =  SharedPtr<XmlNodeReader>
+using System::Xml::XmlNodeReader::Ptr = SharedPtr<XmlNodeReader>
 ```
 
 ## Siehe auch

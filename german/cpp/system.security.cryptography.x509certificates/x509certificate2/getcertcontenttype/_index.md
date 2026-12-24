@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType-Methode"
 linktitle: "GetCertContentType"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType Methode. Ermittelt den Typ des Zertifikats, das im angegebenen Byte-Array enthalten ist, in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType-Methode. Gibt den Typ des Zertifikats zurück, das im angegebenen Byte-Array in C++ enthalten ist."
 type: docs
-weight: 3100
+weight: 2500
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/getcertcontenttype/
 ---
 ## X509Certificate2::GetCertContentType(const ByteArrayPtr\&) method
 
 
-Liefert den Typ des Zertifikats, das im angegebenen Byte-Array enthalten ist.
+Gibt den Typ des Zertifikats zurück, das im angegebenen Byte-Array enthalten ist.
 
 ```cpp
 static X509ContentType System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType(const ByteArrayPtr &raw_data)
@@ -35,7 +35,7 @@ Typ des X.509-Zertifikats.
 ## X509Certificate2::GetCertContentType(const String\&) method
 
 
-Liefert den Typ des Zertifikats, das in der angegebenen Datei enthalten ist.
+Gibt den Typ des Zertifikats zurück, das in der angegebenen Datei enthalten ist.
 
 ```cpp
 static X509ContentType System::Security::Cryptography::X509Certificates::X509Certificate2::GetCertContentType(const String &filename)

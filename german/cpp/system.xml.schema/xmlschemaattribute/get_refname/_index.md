@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_RefName Methode"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_RefName-Methode"
 linktitle: "get_RefName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_RefName Methode. Gibt den Namen eines im Schema (oder einem anderen durch den angegebenen Namespace angegebenen Schema) deklarierten Attributs in C++ zurück."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_RefName-Methode. Gibt den Namen eines im Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) deklarierten Attributs in C++ zurück."
 type: docs
 weight: 900
 url: /de/cpp/system.xml.schema/xmlschemaattribute/get_refname/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.schema/xmlschemaattribute/get_refname/
 ## XmlSchemaAttribute::get_RefName method
 
 
-Gibt den Namen eines im aktuellen Schema (oder einem anderen durch den angegebenen Namespace angegebenen Schema) deklarierten Attributs zurück.
+Gibt den Namen eines in diesem Schema (oder einem anderen durch den angegebenen Namespace bezeichneten Schema) deklarierten Attributs zurück.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaAttribute::get_RefName()

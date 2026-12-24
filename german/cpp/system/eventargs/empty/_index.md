@@ -1,6 +1,6 @@
 ---
 title: "System::EventArgs::Empty Feld"
-linktitle: "Empty"
+linktitle: "Leer"
 second_title: "Aspose.Font für C++"
 description: "System::EventArgs::Empty Feld. Ein statisches Mitglied, das einen \"leeren\" EventArgs Shared Pointer (Nullzeiger) in C++ darstellt."
 type: docs

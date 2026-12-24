@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase Konstruktor"
+title: "System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase constructor"
 linktitle: "STDIOStreamWrapperBase"
 second_title: "Aspose.Font für C++"
 description: "System::IO::STDIOStreamWrapperBase::STDIOStreamWrapperBase Konstruktor. Kopierkonstruktor. In C++ gelöscht."
@@ -18,7 +18,6 @@ System::IO::STDIOStreamWrapperBase<T, typename>::STDIOStreamWrapperBase(const ST
 
 ## Siehe auch
 
-* Class [STDIOStreamWrapperBase](../)
 * Class [STDIOStreamWrapperBase](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

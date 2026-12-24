@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::get_IsRightToLeft Methode"
+title: "System::Globalization::TextInfo::get_IsRightToLeft-Methode"
 linktitle: "get_IsRightToLeft"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::TextInfo::get_IsRightToLeft Methode. Prüft, ob der Text von links nach rechts in C++ geschrieben wird."
+description: "System::Globalization::TextInfo::get_IsRightToLeft-Methode. Prüft, ob der Text in C++ von links nach rechts geschrieben wird."
 type: docs
 weight: 800
 url: /de/cpp/system.globalization/textinfo/get_isrighttoleft/

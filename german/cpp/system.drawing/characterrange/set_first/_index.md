@@ -2,7 +2,7 @@
 title: "System::Drawing::CharacterRange::set_First Methode"
 linktitle: "set_First"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::CharacterRange::set_First Methode. Setzt die Position des ersten Zeichens des vom aktuellen Objekt dargestellten Bereichs in C++."
+description: "System::Drawing::CharacterRange::set_First Methode. Legt die Position des ersten Zeichens des vom aktuellen Objekt dargestellten Bereichs in C++ fest."
 type: docs
 weight: 600
 url: /de/cpp/system.drawing/characterrange/set_first/

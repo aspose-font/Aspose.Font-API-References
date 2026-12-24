@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.sources/filesystemstreamsource/
 ## FileSystemStreamSource class
 
 
-Stellt eine Stream-Quelle basierend auf dem Dateisystem dar.
+Stellt eine Stream-Quelle dar, die auf dem Dateisystem basiert.
 
 ```cpp
 class FileSystemStreamSource : public Aspose::Font::Sources::StreamSource
@@ -20,11 +20,11 @@ class FileSystemStreamSource : public Aspose::Font::Sources::StreamSource
 
 | Methode | Beschreibung |
 | --- | --- |
-| [Clone](./clone/)() override | Klont das Objekt [FileSystemStreamSource](./). |
-| [FileSystemStreamSource](./filesystemstreamsource/)(System::String) | Initialisiert ein neues Objekt [FileSystemStreamSource](./). |
-| [get_FileName](./get_filename/)() const | Ruft den Dateinamen ab. |
-| [GetFontStream](./getfontstream/)() override | Gibt den Schriftart‑Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen. |
-| [set_FileName](./set_filename/)(System::String) | Setzt den Dateinamen. |
+| [Clone](./clone/)() override | Klonen des [FileSystemStreamSource](./)-Objekts. |
+| [FileSystemStreamSource](./filesystemstreamsource/)(const System::String\&) | Initialisiert ein neues [FileSystemStreamSource](./)-Objekt. |
+| [get_FileName](./get_filename/)() const | Liest den Dateinamen. |
+| [GetFontStream](./getfontstream/)() override | Gibt den Font-Dateistream zurück. Vergessen Sie nicht, den Stream nach der Verwendung zu schließen. |
+| [set_FileName](./set_filename/)(const System::String\&) | Setzt den Dateinamen. |
 ## Siehe auch
 
 * Class [StreamSource](../streamsource/)

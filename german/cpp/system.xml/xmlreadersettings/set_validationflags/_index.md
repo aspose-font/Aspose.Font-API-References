@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_ValidationFlags-Methode"
+title: "System::Xml::XmlReaderSettings::set_ValidationFlags Methode"
 linktitle: "set_ValidationFlags"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlReaderSettings::set_ValidationFlags-Methode. Legt einen Wert fest, der die Schema‑Validierungseinstellungen angibt. Diese Einstellung gilt für XmlReader‑Objekte, die Schemata validieren (XmlReaderSettings::get_ValidationType‑Wert ist ValidationType::Schema) in C++."
+description: "System::Xml::XmlReaderSettings::set_ValidationFlags Methode. Legt einen Wert fest, der die Schema‑Validierungseinstellungen angibt. Diese Einstellung gilt für XmlReader‑Objekte, die Schemata validieren (XmlReaderSettings::get_ValidationType‑Wert ist ValidationType::Schema) in C++."
 type: docs
 weight: 3500
 url: /de/cpp/system.xml/xmlreadersettings/set_validationflags/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml/xmlreadersettings/set_validationflags/
 ## XmlReaderSettings::set_ValidationFlags method
 
 
-Legt einen Wert fest, der die Schema‑Validierungseinstellungen angibt. Diese Einstellung gilt für [XmlReader](../../xmlreader/)‑Objekte, die Schemata validieren ([XmlReaderSettings::get_ValidationType](../get_validationtype/)‑Wert ist [ValidationType::Schema](../../validationtype/)).
+Legt einen Wert fest, der die Schema‑Validierungseinstellungen angibt. Diese Einstellung gilt für [XmlReader](../../xmlreader/)-Objekte, die Schemata validieren ([XmlReaderSettings::get_ValidationType](../get_validationtype/)-Wert ist [ValidationType::Schema](../../validationtype/)).
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_ValidationFlags(Schema::XmlSchemaValidationFlags value)

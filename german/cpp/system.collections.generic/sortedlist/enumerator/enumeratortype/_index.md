@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::Enumerator::EnumeratorType typedef"
 linktitle: "EnumeratorType"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Generic::SortedList::Enumerator::EnumeratorType typedef. Enumerator‑Typalias in C++."
+description: "System::Collections::Generic::SortedList::Enumerator::EnumeratorType typedef. Enumerator-Typalias in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.collections.generic/sortedlist/enumerator/enumeratortype/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkSalmon Methode"
 linktitle: "get_DarkSalmon"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Brushes::get_DarkSalmon Methode. Gibt die solide Füllfarbe zurück, deren hexadezimaler Wert #FFE9967A ist in C++."
+description: "System::Drawing::Brushes::get_DarkSalmon Methode. Gibt die einfarbige Füllfarbe zurück, deren hexadezimaler Wert #FFE9967A in C++ ist."
 type: docs
 weight: 3300
 url: /de/cpp/system.drawing/brushes/get_darksalmon/

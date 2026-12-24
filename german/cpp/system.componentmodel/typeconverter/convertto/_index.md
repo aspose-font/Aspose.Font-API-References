@@ -2,7 +2,7 @@
 title: "System::ComponentModel::TypeConverter::ConvertTo Methode"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font für C++"
-description: "System::ComponentModel::TypeConverter::ConvertTo Methode. Konvertiert ein Objekt in einen spezifischen Typ in C++."
+description: "System::ComponentModel::TypeConverter::ConvertTo Methode. Konvertiert ein Objekt in einen bestimmten Typ in C++."
 type: docs
 weight: 500
 url: /de/cpp/system.componentmodel/typeconverter/convertto/

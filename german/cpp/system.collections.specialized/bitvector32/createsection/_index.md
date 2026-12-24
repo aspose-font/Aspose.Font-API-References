@@ -40,7 +40,7 @@ static BitVector32::Section System::Collections::Specialized::BitVector32::Creat
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | maxValue | int16_t | angegebener Maximalwert. |
-| vorherige | BitVector32::Section | vorherige Reihe |
+| vorherige | BitVector32::Section | vorherige Serie |
 
 ## Siehe auch
 

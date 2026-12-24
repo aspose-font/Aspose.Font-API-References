@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::get_SendBufferSize Methode"
 linktitle: "get_SendBufferSize"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpClient::get_SendBufferSize Methode. Gibt die Größe des Puffers zurück, der zum Senden von Daten in C++ verwendet wird."
+description: "System::Net::Sockets::TcpClient::get_SendBufferSize method. Gibt die Größe des Puffers zurück, der zum Senden von Daten in C++ verwendet wird."
 type: docs
 weight: 1500
 url: /de/cpp/system.net.sockets/tcpclient/get_sendbuffersize/

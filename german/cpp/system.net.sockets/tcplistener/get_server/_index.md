@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::get_Server-Methode"
+title: "System::Net::Sockets::TcpListener::get_Server Methode"
 linktitle: "get_Server"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::TcpListener::get_Server-Methode. RTTI-Informationen in C++."
+description: "System::Net::Sockets::TcpListener::get_Server Methode. RTTI-Informationen in C++."
 type: docs
 weight: 1100
 url: /de/cpp/system.net.sockets/tcplistener/get_server/

@@ -20,8 +20,8 @@ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey(const Sha
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | Identifikationsobjekt, das den öffentlichen Schlüssel darstellt. |
-| Parameter | const SharedPtr\<AsnEncodedData\>\& | ASN.1-kodierte öffentliche Schlüsselparameter. |
-| key_value | const SharedPtr\<AsnEncodedData\> | ASN.1-kodierter öffentlicher Schlüsselwert. |
+| Parameter | const SharedPtr\<AsnEncodedData\>\& | ASN.1-codierte öffentliche Schlüsselparameter. |
+| key_value | const SharedPtr\<AsnEncodedData\> | ASN.1-codierter öffentlicher Schlüsselwert. |
 
 ## Siehe auch
 

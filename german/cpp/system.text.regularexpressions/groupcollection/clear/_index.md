@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection::Clear-Methode"
-linktitle: "Clear"
+title: "System::Text::RegularExpressions::GroupCollection::Clear Methode"
+linktitle: "Löschen"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::GroupCollection::Clear-Methode. Deaktiviert das Entfernen von Elementen aus der Sammlung in C++."
+description: "System::Text::RegularExpressions::GroupCollection::Clear Methode. Deaktiviert das Entfernen von Elementen aus der Sammlung in C++."
 type: docs
 weight: 400
 url: /de/cpp/system.text.regularexpressions/groupcollection/clear/

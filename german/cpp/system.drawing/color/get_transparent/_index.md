@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Color::get_Transparent Methode"
+title: "System::Drawing::Color::get_Transparent-Methode"
 linktitle: "get_Transparent"
 second_title: "Aspose.Font für C++"
 description: "System::Drawing::Color::get_Transparent Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #00FFFFFF in C++ ist."
@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing/color/get_transparent/
 ## Color::get_Transparent method
 
 
-Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #00FFFFFF ist.
+Gibt eine Farbe zurück, deren ARGB‑Wert in hexadezimaler Schreibweise #00FFFFFF ist.
 
 ```cpp
 static Color System::Drawing::Color::get_Transparent()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Transparent()
 
 ## Siehe auch
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

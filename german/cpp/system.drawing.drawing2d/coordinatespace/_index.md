@@ -21,8 +21,8 @@ enum class CoordinateSpace
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
 | World | 0 | Die Koordinaten befinden sich im Weltkoordinaten-Kontext. |
-| Seite | 1 | Die Koordinaten befinden sich im Seitenkoordinaten-Kontext. |
-| Gerät | 2 | Gibt an, dass die Koordinaten im Gerätekoordinaten-Kontext liegen. |
+| Seite | 1 | Die Koordinaten befinden sich im Seitenkoordinatenkontext. |
+| Gerät | 2 | Gibt an, dass die Koordinaten im Gerätekoordinatenkontext liegen. |
 
 ## Siehe auch
 

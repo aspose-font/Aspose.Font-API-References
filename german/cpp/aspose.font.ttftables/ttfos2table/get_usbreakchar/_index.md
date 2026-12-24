@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_usbreakchar/
 ## TtfOs2Table::get_USBreakChar method
 
 
-Ruft den Wert von USBreakChar ab.
+Liest den Wert von USBreakChar.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USBreakChar() const

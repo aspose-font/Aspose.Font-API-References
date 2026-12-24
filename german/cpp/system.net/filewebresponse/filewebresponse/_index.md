@@ -10,7 +10,7 @@ url: /de/cpp/system.net/filewebresponse/filewebresponse/
 ## FileWebResponse::FileWebResponse constructor
 
 
-Erstellt eine neue Instanz.
+Konstruiert eine neue Instanz.
 
 ```cpp
 System::Net::FileWebResponse::FileWebResponse(System::SharedPtr<Uri> uri)

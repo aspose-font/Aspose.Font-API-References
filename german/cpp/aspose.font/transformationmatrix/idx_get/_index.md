@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::idx_get Methode"
 linktitle: "idx_get"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TransformationMatrix::idx_get Methode. Stellt Zugriff auf das zugrunde liegende Array in C++ bereit."
+description: "Aspose::Font::TransformationMatrix::idx_get Methode. Bietet Zugriff auf das zugrunde liegende Array in C++."
 type: docs
 weight: 800
 url: /de/cpp/aspose.font/transformationmatrix/idx_get/

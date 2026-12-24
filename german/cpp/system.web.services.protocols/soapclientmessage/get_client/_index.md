@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapClientMessage::get_Client Methode"
 linktitle: "get_Client"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::SoapClientMessage::get_Client Methode. Gibt eine Instanz der Client-Proxy-Klasse in C++ zurück."
+description: "System::Web::Services::Protocols::SoapClientMessage::get_Client Methode. Gibt eine Instanz der Client‑Proxy‑Klasse in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.web.services.protocols/soapclientmessage/get_client/
@@ -19,7 +19,7 @@ System::SharedPtr<SoapHttpClientProtocol> System::Web::Services::Protocols::Soap
 
 ### ReturnValue
 
-Eine Instanz der Client-Proxy-Klasse.
+Eine Instanz der Client‑Proxy‑Klasse.
 
 ## Siehe auch
 

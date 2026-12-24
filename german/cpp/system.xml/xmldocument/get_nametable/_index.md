@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_NameTable-Methode"
+title: "System::Xml::XmlDocument::get_NameTable Methode"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::XmlDocument::get_NameTable-Methode. Gibt die XmlNameTable zurück, die mit dieser Implementierung in C++ verknüpft ist."
+description: "System::Xml::XmlDocument::get_NameTable Methode. Gibt die XmlNameTable zurück, die mit dieser Implementierung in C++ verknüpft ist."
 type: docs
 weight: 2500
 url: /de/cpp/system.xml/xmldocument/get_nametable/
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlDocument::get_NameTable()
 
 ### ReturnValue
 
-Eine [XmlNameTable](../../xmlnametable/) ermöglicht das Abrufen der atomisierten Version einer Zeichenkette im Dokument.
+Eine [XmlNameTable](../../xmlnametable/), die es ermöglicht, die atomisierte Version einer Zeichenkette im Dokument zu erhalten.
 
 ## Siehe auch
 

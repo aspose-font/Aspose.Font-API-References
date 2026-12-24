@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical Methode"
+title: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical method"
 linktitle: "get_Critical"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical Methode. Überprüft, ob die Erweiterung kritisch ist in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical method. Überprüft, ob die Erweiterung kritisch ist in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.security.cryptography.x509certificates/x509extension/get_critical/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509extension/get_cri
 ## X509Extension::get_Critical method
 
 
-Prüft, ob die Erweiterung kritisch ist.
+Überprüft, ob die Erweiterung kritisch ist.
 
 ```cpp
 bool System::Security::Cryptography::X509Certificates::X509Extension::get_Critical() const
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Extension::get_Critic
 
 ### ReturnValue
 
-True, wenn die Erweiterung kritisch ist, sonst false.
+Wahr, wenn die Erweiterung kritisch ist, sonst falsch.
 
 ## Siehe auch
 

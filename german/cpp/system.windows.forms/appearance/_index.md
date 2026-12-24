@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Appearance Enum"
-linktitle: "Appearance"
+title: "System::Windows::Forms::Appearance-Enum"
+linktitle: "Aussehen"
 second_title: "Aspose.Font für C++"
-description: "System::Windows::Forms::Appearance Enum. Definiert, wie das Steuerelement in C++ aussieht."
+description: "System::Windows::Forms::Appearance-Enum. Definiert, wie das Steuerelement in C++ aussieht."
 type: docs
 weight: 500
 url: /de/cpp/system.windows.forms/appearance/
@@ -10,7 +10,7 @@ url: /de/cpp/system.windows.forms/appearance/
 ## Appearance enum
 
 
-Definiert, wie das Steuerelement aussieht.
+Definiert das Aussehen des Steuerelements.
 
 ```cpp
 enum class Appearance
@@ -20,8 +20,8 @@ enum class Appearance
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Normal | 0 | Das standardmäßige Erscheinungsbild, das von der Steuerelementklasse definiert wird. |
-| Button | 1 | Das Erscheinungsbild eines [Windows](../../system.windows/)‑Buttons. |
+| Normal | 0 | Das standardmäßige Aussehen, das von der Steuerelementklasse definiert wird. |
+| Button | 1 | Das Aussehen eines [Windows](../../system.windows/)-Buttons. |
 
 ## Siehe auch
 

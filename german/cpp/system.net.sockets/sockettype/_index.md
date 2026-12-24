@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SocketType Enum"
+title: "System::Net::Sockets::SocketType Aufzählung"
 linktitle: "SocketType"
 second_title: "Aspose.Font für C++"
-description: "System::Net::Sockets::SocketType Enum. Enumeriert die Socket-Typen in C++."
+description: "System::Net::Sockets::SocketType Aufzählung. Listet die Socket‑Typen in C++ auf."
 type: docs
 weight: 1800
 url: /de/cpp/system.net.sockets/sockettype/
@@ -20,10 +20,10 @@ enum class SocketType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| Stream | 1 | Der Typ, der zuverlässige, bidirektionale, verbindungsbasierte Bytestreams ohne Datenverdopplung und ohne Erhaltung von Grenzen unterstützt. |
-| Dgram | 2 | Der Typ, der Datagramme unterstützt, welche verbindungslos und unzuverlässig sind und eine feste maximale Länge haben. |
+| Stream | 1 | Der Typ, der zuverlässige, bidirektionale, verbindungsbasierte Bytestreams ohne Datenduplizierung und ohne Erhaltung von Grenzen unterstützt. |
+| Dgram | 2 | Der Typ, der Datagramme unterstützt, welche verbindungslos, unzuverlässig und von fester maximaler Länge sind. |
 | Raw | 3 | Der Typ, der Zugriff auf das zugrunde liegende Transportprotokoll ermöglicht. |
-| Rdm | 4 | Der Typ, der verbindungslose, nachrichtenorientierte, zuverlässig zugestellte Nachrichten unterstützt und Nachrichten‑grenzen in den Daten bewahrt. |
+| Rdm | 4 | Der Typ, der verbindungslose, nachrichtenorientierte, zuverlässig zugestellte Nachrichten unterstützt und Nachrichten­grenzen in den Daten bewahrt. |
 | Seqpacket | 5 | Der Typ, der verbindungsorientierten und zuverlässigen bidirektionalen Transfer geordneter Bytestreams über ein Netzwerk bereitstellt. |
 | Unbekannt | n/a | Ein unbekannter Typ. |
 

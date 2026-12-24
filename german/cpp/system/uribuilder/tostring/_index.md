@@ -1,8 +1,8 @@
 ---
-title: "System::UriBuilder::ToString Methode"
+title: "System::UriBuilder::ToString-Methode"
 linktitle: "ToString"
 second_title: "Aspose.Font für C++"
-description: "System::UriBuilder::ToString Methode. Gibt die Zeichenkettenrepräsentation der vom aktuellen Objekt in C++ erstellten URI zurück."
+description: "System::UriBuilder::ToString-Methode. Gibt die Zeichenkettenrepräsentation der von dem aktuellen Objekt in C++ erstellten URI zurück."
 type: docs
 weight: 600
 url: /de/cpp/system/uribuilder/tostring/

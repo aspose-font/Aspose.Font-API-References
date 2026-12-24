@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UserAgent Methode"
 linktitle: "get_UserAgent"
 second_title: "Aspose.Font für C++"
-description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UserAgent Methode. Gibt einen Wert des ''User-Agent''-Headers in C++ zurück."
+description: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UserAgent Methode. Ermittelt einen Wert des ''User-Agent''-Headers in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.web.services.protocols/httpwebclientprotocol/get_useragent/

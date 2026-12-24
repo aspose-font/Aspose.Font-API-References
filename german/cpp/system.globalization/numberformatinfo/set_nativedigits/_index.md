@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/set_nativedigits/
 ## NumberFormatInfo::set_NativeDigits method
 
 
-Legt die Ziffernsymbole (0 bis 9) fest.
+Legt Ziffernsymbole (0 bis 9) fest.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NativeDigits(const ArrayPtr<String> &value)

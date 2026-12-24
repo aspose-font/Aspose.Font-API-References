@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors(const Arr
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Wert | const ArrayPtr\<Color\>\& | Ein Array von Farben zum Festlegen |
+| Wert | const ArrayPtr\<Color\>\& | Ein Array von Farben zum Setzen |
 
 ## Siehe auch
 

@@ -1,8 +1,8 @@
 ---
-title: "System::ObjectExt::Coalesce Methode"
+title: "System::ObjectExt::Coalesce-Methode"
 linktitle: "Coalesce"
 second_title: "Aspose.Font für C++"
-description: "System::ObjectExt::Coalesce Methode. Implementierung der ''??''‑Operator‑Übersetzung für nullable Typen in C++."
+description: "System::ObjectExt::Coalesce-Methode. Implementierung der ''??'' Operator-Übersetzung für nullable Typen in C++."
 type: docs
 weight: 500
 url: /de/cpp/system/objectext/coalesce/
@@ -25,11 +25,11 @@ template<typename T0,typename T1> static T0 System::ObjectExt::Coalesce(System::
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | System::Nullable\<T0\> | LHS-Wert. |
-| func | T1 | RHS‑Ausdruck. |
+| func | T1 | RHS-Ausdruck. |
 
 ### ReturnValue
 
-Wenn der LHS‑Wert nicht null ist, wird LHS zurückgegeben, andernfalls wird der RHS‑Ausdruck berechnet und das Ergebnis zurückgegeben.
+Wenn der LHS-Wert nicht null ist, wird LHS zurückgegeben, andernfalls wird der RHS-Ausdruck berechnet und das Ergebnis zurückgegeben.
 
 ## Siehe auch
 
@@ -55,11 +55,11 @@ template<typename T0,typename T1> static auto System::ObjectExt::Coalesce(T0 val
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
 | Wert | T0 | LHS-Wert. |
-| func | T1 | RHS‑Ausdruck. |
+| func | T1 | RHS-Ausdruck. |
 
 ### ReturnValue
 
-Wenn der LHS‑Wert nicht null ist, wird LHS zurückgegeben, andernfalls wird der RHS‑Ausdruck berechnet und das Ergebnis zurückgegeben.
+Wenn der LHS-Wert nicht null ist, wird LHS zurückgegeben, andernfalls wird der RHS-Ausdruck berechnet und das Ergebnis zurückgegeben.
 
 ## Siehe auch
 

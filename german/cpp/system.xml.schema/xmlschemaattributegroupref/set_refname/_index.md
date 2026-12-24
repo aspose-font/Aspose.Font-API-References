@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName method"
+title: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName Methode"
 linktitle: "set_RefName"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName method. Setzt den Namen des referenzierten attributeGroup-Elements in C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroupRef::set_RefName Methode. Setzt den Namen des referenzierten attributeGroup-Elements in C++."
 type: docs
 weight: 300
 url: /de/cpp/system.xml.schema/xmlschemaattributegroupref/set_refname/

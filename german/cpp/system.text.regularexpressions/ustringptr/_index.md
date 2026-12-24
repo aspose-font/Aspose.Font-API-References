@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::UStringPtr Typedef"
+title: "System::Text::RegularExpressions::UStringPtr typedef"
 linktitle: "UStringPtr"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::UStringPtr Typedef. Gemeinsame UnicodeString, um Kopieren in C++ zu vermeiden."
+description: "System::Text::RegularExpressions::UStringPtr typedef. Geteilter UnicodeString, um Kopieren in C++ zu vermeiden."
 type: docs
 weight: 1700
 url: /de/cpp/system.text.regularexpressions/ustringptr/

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck Methode"
 linktitle: "get_EnableUpaCheck"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck Methode. Gibt einen Wert zurück, der angibt, ob das XmlSchemaSet auf Verstöße gegen Unique Particle Attribution (UPA) prüfen soll in C++."
+description: "System::Xml::Schema::XmlSchemaCompilationSettings::get_EnableUpaCheck-Methode. Gibt einen Wert zurück, der angibt, ob das XmlSchemaSet auf Verstöße gegen Unique Particle Attribution (UPA) prüfen soll in C++."
 type: docs
 weight: 200
 url: /de/cpp/system.xml.schema/xmlschemacompilationsettings/get_enableupacheck/

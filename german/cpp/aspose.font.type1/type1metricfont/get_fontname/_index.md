@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.type1/type1metricfont/get_fontname/
 ## Type1MetricFont::get_FontName method
 
 
-Gibt den Namen des [Font](../../../aspose.font/font/) zurück.
+Gibt den [Font](../../../aspose.font/font/) Namen zurück.
 
 ```cpp
 System::String Aspose::Font::Type1::Type1MetricFont::get_FontName() override

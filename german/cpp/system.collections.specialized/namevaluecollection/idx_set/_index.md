@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::idx_set Methode"
 linktitle: "idx_set"
 second_title: "Aspose.Font für C++"
-description: "System::Collections::Specialized::NameValueCollection::idx_set method. Setzt den Wert eines Eintrags in C++."
+description: "System::Collections::Specialized::NameValueCollection::idx_set Methode. Setzt den Wert eines Eintrags in C++."
 type: docs
 weight: 1400
 url: /de/cpp/system.collections.specialized/namevaluecollection/idx_set/

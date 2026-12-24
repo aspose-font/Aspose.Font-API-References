@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph Methode"
+title: "Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph method"
 linktitle: "GetGlyph"
 second_title: "Aspose.Font für C++"
-description: "Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph Methode. Gibt ein Glyph anhand des Glyph-Index in C++ zurück."
+description: "Aspose::Font::TtfTables::TtfGlyfTable::GetGlyph method. Gibt ein Glyph anhand des Glyph-Index in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/aspose.font.ttftables/ttfglyftable/getglyph/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::TtfTables::TtfGlyfTable::
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphIndex | uint32_t | Glyph-Index. |
+| glyphIndex | uint32_t | Glyph‑Index. |
 
 ### ReturnValue
 

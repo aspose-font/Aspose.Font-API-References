@@ -1,25 +1,21 @@
 ---
-title: "System::IO::Compression Namespace"
+title: "System::IO::Compression Namensraum"
 linktitle: "System::IO::Compression"
 second_title: "Aspose.Font für C++"
-description: "So verwenden Sie den System::IO::Compression Namespace in C++."
+description: "So verwenden Sie den System::IO::Compression Namensraum in C++."
 type: docs
-weight: 4400
+weight: 4800
 url: /de/cpp/system.io.compression/
 ---
 
 
 
-## Enums
-
-| Aufzählung | Beschreibung |
-| --- | --- |
-| [CompressionLevel](./compressionlevel/) | Gibt Werte an, die anzeigen, ob ein Komprimierungsvorgang Geschwindigkeit oder Komprimierungsgröße betont. |
 ## Typedefs
 
-| Typedef. | Beschreibung |
+| Typedef | Beschreibung |
 | --- | --- |
 | [BrotliStream](./brotlistream/) | Ein Alias für **Aspose::Brotli::BrotliStream**. |
-| [CompressionMode](./compressionmode/) | Ein Alias für das Enum **Aspose::Zip::CompressionMode**. |
+| [CompressionLevel](./compressionlevel/) | Ein Alias für **Aspose::Zip::CompressionLevel** Enum. |
+| [CompressionMode](./compressionmode/) | Ein Alias für **Aspose::Zip::CompressionMode** Enum. |
 | [DeflateStream](./deflatestream/) | Ein Alias für **Aspose::Zip::DeflateStream**. |
 | [GZipStream](./gzipstream/) | Ein Alias für **Aspose::Zip::GZipStream**. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializationWriter::Initialize Methode"
-linktitle: "Initialisieren"
+title: "System::Xml::Serialization::XmlSerializationWriter::Initialize method"
+linktitle: "Initialize"
 second_title: "Aspose.Font für C++"
-description: "System::Xml::Serialization::XmlSerializationWriter::Initialize Methode. Initialisiert die XmlSerializationReader-Klasse in C++."
+description: "System::Xml::Serialization::XmlSerializationWriter::Initialize method. Initialisiert die Klasse XmlSerializationReader in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.xml.serialization/xmlserializationwriter/initialize/
@@ -10,7 +10,7 @@ url: /de/cpp/system.xml.serialization/xmlserializationwriter/initialize/
 ## XmlSerializationWriter::Initialize method
 
 
-Initialisiert die [XmlSerializationReader](../../xmlserializationreader/)-Klasse.
+Initialisiert die Klasse [XmlSerializationReader](../../xmlserializationreader/).
 
 ```cpp
 void System::Xml::Serialization::XmlSerializationWriter::Initialize(System::SharedPtr<XmlWriter> writer, System::SharedPtr<XmlSerializerNamespaces> nss)
@@ -19,7 +19,7 @@ void System::Xml::Serialization::XmlSerializationWriter::Initialize(System::Shar
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Schreiber | System::SharedPtr\<XmlWriter\> | Writer zur Verwendung. |
+| writer | System::SharedPtr\<XmlWriter\> | Writer zum Verwenden. |
 | nss | System::SharedPtr\<XmlSerializerNamespaces\> | Namespace-Speicher. |
 
 ## Siehe auch

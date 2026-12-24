@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Tasks::Task::get_CurrentId Methode"
+title: "System::Threading::Tasks::Task::get_CurrentId-Methode"
 linktitle: "get_CurrentId"
 second_title: "Aspose.Font für C++"
-description: "Wie man die get_CurrentId Methode der Klasse System::Threading::Tasks::Task in C++ verwendet."
+description: "Wie man die get_CurrentId-Methode der Klasse System::Threading::Tasks::Task in C++ verwendet."
 type: docs
-weight: 2700
+weight: 2800
 url: /de/cpp/system.threading.tasks/task/get_currentid/
 ---
 ## Task::get_CurrentId method

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::NumberFormatInfo Konstruktor"
 linktitle: "NumberFormatInfo"
 second_title: "Aspose.Font für C++"
-description: "System::Globalization::NumberFormatInfo::NumberFormatInfo Konstruktor. Standardkonstruktor (invariantes NumberFormatInfo) in C++."
+description: "System::Globalization::NumberFormatInfo::NumberFormatInfo Konstruktor. Standardkonstruktor (invariante NumberFormatInfo) in C++."
 type: docs
 weight: 100
 url: /de/cpp/system.globalization/numberformatinfo/numberformatinfo/
@@ -10,7 +10,7 @@ url: /de/cpp/system.globalization/numberformatinfo/numberformatinfo/
 ## NumberFormatInfo::NumberFormatInfo constructor
 
 
-Standardkonstruktor (invariantes [NumberFormatInfo](../)).
+Standardkonstruktor (invariante [NumberFormatInfo](../)).
 
 ```cpp
 System::Globalization::NumberFormatInfo::NumberFormatInfo()

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::CookieCollection::Add Methode"
-linktitle: "Add"
+linktitle: "Addieren"
 second_title: "Aspose.Font für C++"
 description: "System::Net::CookieCollection::Add Methode. Fügt ein Cookie zur Sammlung in C++ hinzu."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Cookie | const System::SharedPtr\<Cookie\>\& | Der Cookie, der hinzugefügt werden soll. |
+| Cookie | const System::SharedPtr\<Cookie\>\& | Das Cookie zum Hinzufügen. |
 
 ## Siehe auch
 
@@ -45,7 +45,6 @@ void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cook
 ## Siehe auch
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieCollection](../)
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

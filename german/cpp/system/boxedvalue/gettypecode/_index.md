@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::GetTypeCode Methode"
+title: "System::BoxedValue::GetTypeCode-Methode"
 linktitle: "GetTypeCode"
 second_title: "Aspose.Font für C++"
-description: "System::BoxedValue::GetTypeCode Methode. Gibt den Wert zurück, der den Typ des vom aktuellen Objekt dargestellten verpackten Werts in C++ repräsentiert."
+description: "System::BoxedValue::GetTypeCode-Methode. Gibt den Wert zurück, der den Typ des vom aktuellen Objekt dargestellten verpackten Werts in C++ repräsentiert."
 type: docs
 weight: 500
 url: /de/cpp/system/boxedvalue/gettypecode/
@@ -19,7 +19,7 @@ TypeCode System::BoxedValue<T>::GetTypeCode() const override
 
 ### ReturnValue
 
-Wert des [TypeCode](../../typecode/) Enums, der den Typ des vom aktuellen Objekt dargestellten verpackten Werts repräsentiert.
+Wert des [TypeCode](../../typecode/)-Enums, der den Typ des vom aktuellen Objekt dargestellten verpackten Werts repräsentiert.
 
 ## Siehe auch
 

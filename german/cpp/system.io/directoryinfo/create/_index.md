@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::Create method"
+title: "System::IO::DirectoryInfo::Create Methode"
 linktitle: "Create"
 second_title: "Aspose.Font für C++"
-description: "System::IO::DirectoryInfo::Create method. Erstellt ein Verzeichnis am Pfad, der vom aktuellen Objekt in C++ repräsentiert wird."
+description: "System::IO::DirectoryInfo::Create Methode. Erstellt ein Verzeichnis am Pfad, der vom aktuellen Objekt in C++ repräsentiert wird."
 type: docs
 weight: 200
 url: /de/cpp/system.io/directoryinfo/create/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directoryinfo/create/
 ## DirectoryInfo::Create method
 
 
-Erstellt ein Verzeichnis am Pfad, der vom aktuellen Objekt repräsentiert wird.
+Erstellt ein Verzeichnis am Pfad, der durch das aktuelle Objekt repräsentiert wird.
 
 ```cpp
 void System::IO::DirectoryInfo::Create()

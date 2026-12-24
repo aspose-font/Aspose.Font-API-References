@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::Result Methode"
+title: "System::Text::RegularExpressions::Match::Result-Methode"
 linktitle: "Ergebnis"
 second_title: "Aspose.Font für C++"
-description: "System::Text::RegularExpressions::Match::Result Methode. Formatiert die Zeichenkette, indem Submatch‑Referenzen durch ihre Werte in C++ ersetzt werden."
+description: "System::Text::RegularExpressions::Match::Result-Methode. Formatiert die Zeichenkette, indem Submatch-Referenzen durch ihre Werte in C++ ersetzt werden."
 type: docs
 weight: 600
 url: /de/cpp/system.text.regularexpressions/match/result/
@@ -10,7 +10,7 @@ url: /de/cpp/system.text.regularexpressions/match/result/
 ## Match::Result method
 
 
-Formatiert einen String, indem Submatch-Referenzen durch ihre Werte ersetzt werden.
+Formatiert Zeichenkette, indem Submatch-Referenzen durch ihre Werte ersetzt werden.
 
 ```cpp
 virtual String System::Text::RegularExpressions::Match::Result(const String &replacement)
@@ -19,11 +19,11 @@ virtual String System::Text::RegularExpressions::Match::Result(const String &rep
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Ersatz | const String\& | Formatieren Sie die Zeichenkette mit '$?'-artigen Ersetzungen. |
+| Ersatz | const String\& | Zeichenkette mit '$?'-artigen Ersetzungen formatieren. |
 
 ### ReturnValue
 
-Formatzeichenkette mit Ersetzungen durchgeführt.
+Zeichenkette mit bereits durchgeführten Ersetzungen formatieren.
 
 ## Siehe auch
 

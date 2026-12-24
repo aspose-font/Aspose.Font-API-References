@@ -10,7 +10,7 @@ url: /de/cpp/system.drawing.imaging/imageattributesptr/
 ## ImageAttributesPtr typedef
 
 
-Ein Alias für einen Shared Pointer zu einer Instanz der [ImageAttributes](../imageattributes/) Klasse.
+Ein Alias für einen Shared Pointer zu einer Instanz der [ImageAttributes](../imageattributes/)-Klasse.
 
 ```cpp
 typedef SharedPtr<ImageAttributes> System::Drawing::Imaging::ImageAttributesPtr

@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font.ttftables/ttfos2table/get_uswinascent/
 ## TtfOs2Table::get_USWinAscent method
 
 
-Ruft den Wert von USWinAscent ab.
+Liest den Wert von USWinAscent.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USWinAscent() const

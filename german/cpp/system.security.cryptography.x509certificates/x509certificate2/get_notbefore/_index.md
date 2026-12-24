@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotBefore Methode"
 linktitle: "get_NotBefore"
 second_title: "Aspose.Font für C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotBefore Methode. Ruft das lokale Datum und die Uhrzeit ab, zu der ein Zertifikat in C++ gültig wird."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotBefore Methode. Ermittelt das lokale Datum und die Uhrzeit, zu der ein Zertifikat gültig wird, in C++."
 type: docs
 weight: 800
 url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_notbefore/
@@ -10,7 +10,7 @@ url: /de/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_NotBefore method
 
 
-Liefert das lokale Datum und die Uhrzeit, zu der ein Zertifikat gültig wird.
+Gibt das lokale Datum und die Uhrzeit zurück, zu der ein Zertifikat gültig wird.
 
 ```cpp
 DateTime System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotBefore() const

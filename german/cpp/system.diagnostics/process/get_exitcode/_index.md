@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Process::get_ExitCode Methode"
+title: "System::Diagnostics::Process::get_ExitCode-Methode"
 linktitle: "get_ExitCode"
 second_title: "Aspose.Font für C++"
-description: "System::Diagnostics::Process::get_ExitCode Methode. Gibt den Exit-Code des Prozesses in C++ zurück."
+description: "System::Diagnostics::Process::get_ExitCode-Methode. Gibt den Exit-Code des Prozesses in C++ zurück."
 type: docs
 weight: 300
 url: /de/cpp/system.diagnostics/process/get_exitcode/

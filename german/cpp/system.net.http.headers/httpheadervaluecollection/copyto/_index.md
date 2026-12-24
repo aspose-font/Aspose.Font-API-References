@@ -10,7 +10,7 @@ url: /de/cpp/system.net.http.headers/httpheadervaluecollection/copyto/
 ## HttpHeaderValueCollection::CopyTo method
 
 
-Kopiert alle Elemente der Sammlung in vorhandene Array‑Elemente.
+Kopiert alle Sammlungs‑Elemente in vorhandene Array‑Elemente.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaderValueCollection<T>::CopyTo(System::ArrayPtr<T> array, int32_t arrayIndex) override

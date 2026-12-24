@@ -2,7 +2,7 @@
 title: "System::IO::Directory::SetLastAccessTimeUtc Methode"
 linktitle: "SetLastAccessTimeUtc"
 second_title: "Aspose.Font für C++"
-description: "System::IO::Directory::SetLastAccessTimeUtc Methode. Setzt die letzte Zugriffszeit des angegebenen Elements als UTC‑Zeit in C++."
+description: "System::IO::Directory::SetLastAccessTimeUtc Methode. Legt die letzte Zugriffszeit der angegebenen Entität als UTC-Zeit in C++ fest."
 type: docs
 weight: 2500
 url: /de/cpp/system.io/directory/setlastaccesstimeutc/
@@ -10,7 +10,7 @@ url: /de/cpp/system.io/directory/setlastaccesstimeutc/
 ## Directory::SetLastAccessTimeUtc method
 
 
-Legt die letzte Zugriffszeit des angegebenen Elements als UTC-Zeit fest.
+Setzt die letzte Zugriffszeit der angegebenen Entität auf die UTC-Zeit.
 
 ```cpp
 static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, DateTime date)
@@ -19,8 +19,8 @@ static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, Date
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Pfad | const String\& | Das Element, dessen letzte Zugriffszeit gesetzt werden soll |
-| date | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als UTC-Zeit zu setzende Zeit darstellt |
+| Pfad | const String\& | Die Entität, deren letzte Zugriffszeit gesetzt werden soll |
+| date | DateTime | Ein [DateTime](../../../system/datetime/) Objekt, das die als UTC-Zeit zu setzende Zeit repräsentiert |
 
 ## Siehe auch
 

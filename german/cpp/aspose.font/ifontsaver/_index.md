@@ -10,7 +10,7 @@ url: /de/cpp/aspose.font/ifontsaver/
 ## IFontSaver class
 
 
-Definiert eine Schnittstelle für die [Font](../font/) Speicherfunktionalität.
+Definiert eine Schnittstelle für die Speicherfunktionalität von [Font](../font/).
 
 ```cpp
 class IFontSaver : public virtual System::Object
@@ -20,9 +20,9 @@ class IFontSaver : public virtual System::Object
 
 | Methode | Beschreibung |
 | --- | --- |
-| virtual [Save](./save/)(System::SharedPtr\<System::IO::Stream\>) | Speichert die [Font](../font/) im Originalformat. |
-| virtual [Save](./save/)(System::String) | Speichert die [Font](../font/) im Originalformat. |
-| virtual [SaveToFormat](./savetoformat/)(System::SharedPtr\<System::IO::Stream\>, FontSavingFormats) | Speichert die [Font](../font/) im angegebenen Format. |
+| virtual [Save](./save/)(const System::SharedPtr\<System::IO::Stream\>\&) | Speichert das [Font](../font/) im Originalformat. |
+| virtual [Save](./save/)(const System::String\&) | Speichert das [Font](../font/) im Originalformat. |
+| virtual [SaveToFormat](./savetoformat/)(const System::SharedPtr\<System::IO::Stream\>\&, FontSavingFormats) | Speichert das [Font](../font/) im angegebenen Format. |
 ## Siehe auch
 
 * Class [Object](../../system/object/)

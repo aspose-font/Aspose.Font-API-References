@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddLines Methode"
 linktitle: "AddLines"
 second_title: "Aspose.Font für C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddLines Methode. Fügt die angegebene Reihe zusammenhängender Liniensegmente zu dem Pfad hinzu, der vom aktuellen Objekt in C++ dargestellt wird."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddLines Methode. Fügt die angegebene Reihe zusammenhängender Liniensegmente zum Pfad hinzu, der vom aktuellen Objekt in C++ repräsentiert wird."
 type: docs
 weight: 1000
 url: /de/cpp/system.drawing.drawing2d/graphicspath/addlines/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &p
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<Point\>\& | Ein Array, das Punkte enthält, die die hinzuzufügenden Liniensegmente angeben |
+| points | const ArrayPtr\<Point\>\& | Ein Array, das Punkte enthält, die die hinzuzufügenden Liniensegmente angeben |
 
 ## Siehe auch
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<PointF> &
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| Punkte | const ArrayPtr\<PointF\>\& | Ein Array, das Punkte enthält, die die hinzuzufügenden Liniensegmente angeben |
+| points | const ArrayPtr\<PointF\>\& | Ein Array, das Punkte enthält, die die hinzuzufügenden Liniensegmente angeben |
 
 ## Siehe auch
 

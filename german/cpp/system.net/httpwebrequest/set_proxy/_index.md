@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_Proxy-Methode"
+title: "System::Net::HttpWebRequest::set_Proxy Methode"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font für C++"
-description: "System::Net::HttpWebRequest::set_Proxy-Methode. Legt den HTTP-Proxy in C++ fest."
+description: "System::Net::HttpWebRequest::set_Proxy Methode. Legt den HTTP-Proxy in C++ fest."
 type: docs
 weight: 5300
 url: /de/cpp/system.net/httpwebrequest/set_proxy/
@@ -10,7 +10,7 @@ url: /de/cpp/system.net/httpwebrequest/set_proxy/
 ## HttpWebRequest::set_Proxy method
 
 
-Legt den HTTP-Proxy fest.
+Legt den HTTP‑Proxy fest.
 
 ```cpp
 void System::Net::HttpWebRequest::set_Proxy(System::SharedPtr<IWebProxy> value) override

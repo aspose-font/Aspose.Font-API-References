@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::ContinueWith Methode"
+title: "System::Threading::Tasks::Task::ContinueWith method"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font für C++"
-description: "System::Threading::Tasks::Task::ContinueWith Methode. Erstellt eine Fortsetzung, die ausgeführt wird, wenn die Aufgabe in C++ abgeschlossen ist."
+description: "System::Threading::Tasks::Task::ContinueWith method. Erstellt eine Fortsetzung, die ausgeführt wird, wenn die Aufgabe in C++ abgeschlossen ist."
 type: docs
 weight: 800
 url: /de/cpp/system.threading.tasks/task/continuewith/
@@ -44,11 +44,11 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::Con
 
 | Parameter | Beschreibung |
 | --- | --- |
-| TResult | Ein Typ von Task-Ergebnis |
+| TResult | Ein Typ von Aufgabenresultat |
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| continuationFunction | const Func\<TaskPtr, TResult\>\& | Funktion, um das Ergebnis zu erhalten, wenn diese Aufgabe abgeschlossen ist. |
+| continuationFunction | const Func\<TaskPtr, TResult\>\& | Funktion, um das Ergebnis zu erhalten, wenn diese Aufgabe abgeschlossen ist |
 
 ### ReturnValue
 
