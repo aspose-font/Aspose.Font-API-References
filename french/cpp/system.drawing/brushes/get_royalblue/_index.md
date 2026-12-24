@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_RoyalBlue méthode"
-linktitle: "obtenir_BleuRoyal"
+linktitle: "get_RoyalBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_RoyalBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF4169E1 en C++."
 type: docs

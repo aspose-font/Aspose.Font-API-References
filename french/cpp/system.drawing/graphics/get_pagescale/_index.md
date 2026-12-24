@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::get_PageScale"
+title: "System::Drawing::Graphics::get_PageScale méthode"
 linktitle: "get_PageScale"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::get_PageScale. Retourne le facteur d'échelle entre les unités du monde et les unités de page pour l'objet Graphics actuel en C++."
+description: "System::Drawing::Graphics::get_PageScale méthode. Retourne l'échelle entre les unités du monde et les unités de page pour l'objet Graphics actuel en C++."
 type: docs
 weight: 5000
 url: /fr/cpp/system.drawing/graphics/get_pagescale/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/get_pagescale/
 ## Graphics::get_PageScale method
 
 
-Retourne le facteur d'échelle entre les unités du monde et les unités de page pour l'objet [Graphics](../) actuel.
+Retourne l'échelle entre les unités du monde et les unités de page pour l'objet [Graphics](../) actuel.
 
 ```cpp
 float System::Drawing::Graphics::get_PageScale() const

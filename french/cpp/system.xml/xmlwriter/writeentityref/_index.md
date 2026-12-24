@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteEntityRef méthode"
 linktitle: "WriteEntityRef"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriter::WriteEntityRef méthode. Lorsqu'elle est remplacée dans une classe dérivée, écrit une référence d'entité sous la forme &name; en C++."
+description: "System::Xml::XmlWriter::WriteEntityRef méthode. Lorsqu'elle est remplacée dans une classe dérivée, elle écrit une référence d'entité sous la forme &name; en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml/xmlwriter/writeentityref/

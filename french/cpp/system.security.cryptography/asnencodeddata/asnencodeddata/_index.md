@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Security::Cryptography::AsnEncodedData::AsnEncodedData"
+title: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData constructeur"
 linktitle: "AsnEncodedData"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Security::Cryptography::AsnEncodedData::AsnEncodedData. Constructeur en C++."
+description: "System::Security::Cryptography::AsnEncodedData::AsnEncodedData constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/asnencodeddata/asnencodeddata/
@@ -19,7 +19,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const ByteArrayPt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| raw_data | const ByteArrayPtr\& | Données encodées au format brut d'octets. |
+| raw_data | const ByteArrayPtr\& | Données encodées au format d'octet brut. |
 
 ## Voir aussi
 
@@ -48,7 +48,6 @@ Constructeur de copie.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsnEncodedData](../)
-* Class [AsnEncodedData](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## AsnEncodedData::AsnEncodedData(const SharedPtr\<Oid\>\&, const ByteArrayPtr\&) constructor
@@ -64,7 +63,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const SharedPtr<O
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) identifiant des données encodées. |
-| raw_data | const ByteArrayPtr\& | Données encodées au format brut d'octets. |
+| raw_data | const ByteArrayPtr\& | Données encodées au format d'octet brut. |
 
 ## Voir aussi
 
@@ -87,7 +86,7 @@ System::Security::Cryptography::AsnEncodedData::AsnEncodedData(const String &oid
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | oid | const String\& | [Object](../../../system/object/) identifiant des données encodées. |
-| raw_data | const ByteArrayPtr\& | Données encodées au format brut d'octets. |
+| raw_data | const ByteArrayPtr\& | Données encodées au format d'octet brut. |
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Globalization::TextInfo::ToLower"
-linktitle: "EnMinuscule"
+linktitle: "ToLower"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::TextInfo::ToLower. Convertit le caractère en minuscule en C++."
 type: docs

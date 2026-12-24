@@ -2,7 +2,7 @@
 title: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime méthode"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime méthode. Point maximal dans le temps pris en charge par le calendrier en C++."
+description: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime méthode. Point temporel maximal pris en charge par le calendrier en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.globalization/chineselunisolarcalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/chineselunisolarcalendar/get_maxsupporteddatet
 ## ChineseLunisolarCalendar::get_MaxSupportedDateTime method
 
 
-Point temporel maximal pris en charge par le calendrier.
+Point maximal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime() const override

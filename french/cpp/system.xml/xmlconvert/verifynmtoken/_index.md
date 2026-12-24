@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlconvert/verifynmtoken/
 ## XmlConvert::VerifyNMTOKEN method
 
 
-Vérifie que la chaîne est un NMTOKEN valide selon la recommandation W3C XML [Schema](../../../system.xml.schema/) Part2 : Datatypes.
+Vérifie que la chaîne est un NMTOKEN valide selon le W3C XML [Schema](../../../system.xml.schema/) Part2 : Datatypes recommandation.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyNMTOKEN(const String &name)
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyNMTOKEN(const String &name)
 
 ### ReturnValue
 
-Le jeton de nom, s'il s'agit d'un NMTOKEN valide.
+Le jeton de nom, s’il s’agit d’un NMTOKEN valide.
 
 ## Voir aussi
 

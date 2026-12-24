@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlReader::Dispose"
+title: "System::Xml::XmlReader::Dispose method"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::Dispose. Libère toutes les ressources utilisées par l'instance actuelle de la classe XmlReader en C++."
+description: "System::Xml::XmlReader::Dispose method. Libère toutes les ressources utilisées par l'instance actuelle de la classe XmlReader en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlreader/dispose/

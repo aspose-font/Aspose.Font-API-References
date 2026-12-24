@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::NameRecord classe"
 linktitle: "NameRecord"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord class. Représente la structure NameRecord de la ''name'' table en C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::NameRecord classe. Représente la structure NameRecord de la table ''name'' en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/aspose.font.ttftables/ttfnametable/namerecord/

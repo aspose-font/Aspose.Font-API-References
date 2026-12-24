@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::get_CanSeek méthode"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::CryptoStream::get_CanSeek méthode. Vérifie si le flux est recherchable en C++."
+description: "System::Security::Cryptography::CryptoStream::get_CanSeek méthode. Vérifie si le flux est positionnable en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.security.cryptography/cryptostream/get_canseek/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::CryptoStream::get_CanSeek() const override
 
 ### ReturnValue
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ## Voir aussi
 

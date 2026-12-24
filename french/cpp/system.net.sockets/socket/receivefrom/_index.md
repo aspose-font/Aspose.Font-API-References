@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::ReceiveFrom méthode"
 linktitle: "ReceiveFrom"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::ReceiveFrom méthode. Reçoit les données de l'endpoint spécifié et les écrit dans le tableau d'octets spécifié en C++."
+description: "System::Net::Sockets::Socket::ReceiveFrom méthode. Reçoit des données de l'extrémité spécifiée et les écrit dans le tableau d'octets spécifié en C++."
 type: docs
 weight: 4400
 url: /fr/cpp/system.net.sockets/socket/receivefrom/
@@ -19,11 +19,11 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -50,39 +50,10 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
-
-### ReturnValue
-
-Le nombre d'octets reçus.
-
-## Voir aussi
-
-* Typedef [ArrayPtr](../../../system/arrayptr/)
-* Enum [SocketFlags](../../socketflags/)
-* Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EndPoint](../../../system.net/endpoint/)
-* Class [Socket](../)
-* Namespace [System::Net::Sockets](../../)
-* Library [Aspose.Font for C++](../../../)
-## Socket::ReceiveFrom(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>\&) method
-
-
-Reçoit des données du point de terminaison spécifié et les écrit dans le tableau d'octets spécifié.
-
-```cpp
-int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags, System::SharedPtr<EndPoint> &remoteEP)
-```
-
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -109,9 +80,38 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
+
+### ReturnValue
+
+Le nombre d'octets reçus.
+
+## Voir aussi
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Enum [SocketFlags](../../socketflags/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [EndPoint](../../../system.net/endpoint/)
+* Class [Socket](../)
+* Namespace [System::Net::Sockets](../../)
+* Library [Aspose.Font for C++](../../../)
+## Socket::ReceiveFrom(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>\&) method
+
+
+Reçoit des données du point de terminaison spécifié et les écrit dans le tableau d'octets spécifié.
+
+```cpp
+int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buffer, SocketFlags socketFlags, System::SharedPtr<EndPoint> &remoteEP)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| socketFlags | SocketFlags | Le comportement de réception. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -138,8 +138,8 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::ArrayPtr<uint8_t> buff
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -165,11 +165,11 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -195,10 +195,10 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -224,9 +224,9 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -252,8 +252,8 @@ int32_t System::Net::Sockets::Socket::ReceiveFrom(System::Details::ArrayView<uin
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -278,11 +278,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -308,10 +308,10 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 
@@ -337,8 +337,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveFrom(System::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
-| remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint distant. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
+| remoteEP | System::SharedPtr\<EndPoint\>\& | L'extrémité distante. |
 
 ### ReturnValue
 

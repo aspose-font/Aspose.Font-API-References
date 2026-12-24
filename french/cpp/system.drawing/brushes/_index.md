@@ -2,7 +2,7 @@
 title: "Classe System::Drawing::Brushes"
 linktitle: "Brushes"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Drawing::Brushes. Fournit un ensemble d'objets SolidBrush précréés. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit en C++."
+description: "Classe System::Drawing::Brushes. Fournit un ensemble d’objets SolidBrush pré‑créés. Il s’agit d’un type statique sans services d’instance. Vous ne devez jamais créer d’instances de ce type par quelque moyen que ce soit en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing/brushes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/brushes/
 ## Brushes class
 
 
-Fournit un ensemble d'objets [SolidBrush](../solidbrush/) précréés. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit.
+Fournit un ensemble d’objets [SolidBrush](../solidbrush/) pré‑créés. Il s’agit d’un type statique sans services d’instance. Vous ne devez jamais créer d’instances de ce type par quelque moyen que ce soit.
 
 ```cpp
 class Brushes

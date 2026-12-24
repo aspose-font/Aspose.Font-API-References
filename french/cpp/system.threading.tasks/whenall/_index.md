@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::WhenAll méthode"
+title: "System::Threading::Tasks::WhenAll method"
 linktitle: "WhenAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::WhenAll méthode. Crée une tâche qui se terminera lorsque toutes les tâches fournies seront terminées en C++."
+description: "Méthode System::Threading::Tasks::WhenAll. Crée une tâche qui se terminera lorsque toutes les tâches fournies seront terminées en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.threading.tasks/whenall/

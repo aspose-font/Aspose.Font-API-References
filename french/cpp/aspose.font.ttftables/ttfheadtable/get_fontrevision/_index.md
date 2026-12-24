@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision"
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision méthode"
 linktitle: "get_FontRevision"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision. Obtient le fontRevision fixe défini par le fabricant de la police en C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision méthode. Obtient le fontRevision fixe défini par le fabricant de la police en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.ttftables/ttfheadtable/get_fontrevision/

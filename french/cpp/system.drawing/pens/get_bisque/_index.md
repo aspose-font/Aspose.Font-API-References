@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Bisque méthode"
+title: "méthode System::Drawing::Pens::get_Bisque"
 linktitle: "get_Bisque"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Bisque méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFE4C4 en C++."
+description: "Méthode System::Drawing::Pens::get_Bisque. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFE4C4 en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/pens/get_bisque/

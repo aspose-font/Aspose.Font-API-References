@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Runtime::Serialization::FormatterConverter::ToInt16"
-linktitle: "VersInt16"
+linktitle: "ToInt16"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Runtime::Serialization::FormatterConverter::ToInt16. Convertit une valeur en int16_t en C++."
 type: docs
@@ -28,7 +28,6 @@ La valeur convertie.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

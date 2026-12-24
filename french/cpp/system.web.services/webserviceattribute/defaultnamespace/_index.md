@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::DefaultNamespace field"
+title: "System::Web::Services::WebServiceAttribute::DefaultNamespace champ"
 linktitle: "DefaultNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Web::Services::WebServiceAttribute::DefaultNamespace. Informations RTTI en C++."
+description: "System::Web::Services::WebServiceAttribute::DefaultNamespace champ. Informations RTTI en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.web.services/webserviceattribute/defaultnamespace/

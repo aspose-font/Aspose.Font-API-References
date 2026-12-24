@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaInfo::set_IsNil méthode"
-linktitle: "définir_IsNil"
+linktitle: "set_IsNil"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_IsNil méthode. Définit une valeur indiquant si la valeur pour ce nœud XML validé est nulle en C++."
+description: "System::Xml::Schema::XmlSchemaInfo::set_IsNil méthode. Définit une valeur indiquant si la valeur de ce nœud XML validé est nulle en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml.schema/xmlschemainfo/set_isnil/

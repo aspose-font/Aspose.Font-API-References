@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlWriter::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::Flush. Lorsqu'elle est remplacée dans une classe dérivée, vide tout ce qui se trouve dans le tampon vers les flux sous-jacents et vide également le flux sous-jacent en C++."
+description: "Méthode System::Xml::XmlWriter::Flush. Lorsqu'elle est remplacée dans une classe dérivée, elle vide tout ce qui se trouve dans le tampon vers les flux sous-jacents et vide également le flux sous-jacent en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlwriter/flush/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/flush/
 ## XmlWriter::Flush method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, vide tout ce qui se trouve dans le tampon vers les flux sous-jacents et vide également le flux sous-jacent.
+Lorsqu'elle est remplacée dans une classe dérivée, vide tout ce qui se trouve dans le tampon vers les flux sous-jacents et vide également le flux sous-jacent.
 
 ```cpp
 virtual void System::Xml::XmlWriter::Flush()=0

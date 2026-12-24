@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacollectionenumerator/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr =  SharedPtr<XmlSchemaCollectionEnumerator>
+using System::Xml::Schema::XmlSchemaCollectionEnumerator::Ptr = SharedPtr<XmlSchemaCollectionEnumerator>
 ```
 
 ## Voir aussi

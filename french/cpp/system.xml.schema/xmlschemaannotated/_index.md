@@ -1,8 +1,8 @@
 ---
-title: "classe System::Xml::Schema::XmlSchemaAnnotated"
+title: "System::Xml::Schema::XmlSchemaAnnotated classe"
 linktitle: "XmlSchemaAnnotated"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Xml::Schema::XmlSchemaAnnotated. La classe de base pour tout élément pouvant contenir des éléments d'annotation en C++."
+description: "System::Xml::Schema::XmlSchemaAnnotated classe. La classe de base pour tout élément pouvant contenir des éléments d'annotation en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.schema/xmlschemaannotated/
@@ -35,7 +35,7 @@ class XmlSchemaAnnotated : public System::Xml::Schema::XmlSchemaObject
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

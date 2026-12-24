@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Globalization::JulianCalendarPtr"
+title: "System::Globalization::JulianCalendarPtr typedef"
 linktitle: "JulianCalendarPtr"
 second_title: "Aspose.Font pour C++"
-description: "typedef System::Globalization::JulianCalendarPtr. Type de pointeur JulianCalendar en C++."
+description: "System::Globalization::JulianCalendarPtr typedef. Type de pointeur JulianCalendar en C++."
 type: docs
 weight: 5400
 url: /fr/cpp/system.globalization/juliancalendarptr/

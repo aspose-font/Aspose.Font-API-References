@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le nombre de mois. |
+| année | int | Année pour laquelle obtenir le nombre de mois. |
 
 ### ReturnValue
 
@@ -42,12 +42,12 @@ int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le nombre de mois. |
+| année | int | Année pour laquelle obtenir le nombre de mois. |
 | ère | int | Ère. |
 
 ### ReturnValue
 
-Nombre de mois dans l'année spécifiée de l'ère spécifiée.
+Nombre de mois dans l'année spécifiée d'une ère spécifiée.
 
 ## Voir aussi
 

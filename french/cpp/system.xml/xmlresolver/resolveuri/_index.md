@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlResolver::ResolveUri"
+title: "System::Xml::XmlResolver::ResolveUri méthode"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlResolver::ResolveUri. Lorsqu'elle est redéfinie dans une classe dérivée, résout l'URI absolu à partir des URI de base et relatifs en C++."
+description: "System::Xml::XmlResolver::ResolveUri méthode. Lorsqu'elle est remplacée dans une classe dérivée, elle résout l'URI absolu à partir des URI de base et relatifs en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlresolver/resolveuri/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlresolver/resolveuri/
 ## XmlResolver::ResolveUri method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, résout l'URI absolu à partir des URI de base et relatifs.
+Lorsqu'elle est remplacée dans une classe dérivée, résout l'URI absolu à partir de l'URI de base et des URI relatifs.
 
 ```cpp
 virtual SharedPtr<Uri> System::Xml::XmlResolver::ResolveUri(SharedPtr<Uri> baseUri, String relativeUri)
@@ -20,7 +20,7 @@ virtual SharedPtr<Uri> System::Xml::XmlResolver::ResolveUri(SharedPtr<Uri> baseU
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | baseUri | SharedPtr\<Uri\> | L’URI de base utilisée pour résoudre l’URI relative. |
-| relativeUri | String | L’URI à résoudre. L’URI peut être absolue ou relative. Si elle est absolue, cette valeur remplace effectivement la valeur **baseUri**. Si elle est relative, elle se combine avec **baseUri** pour former une URI absolue. |
+| relativeUri | Chaîne | L’URI à résoudre. L’URI peut être absolue ou relative. Si elle est absolue, cette valeur remplace effectivement la valeur de **baseUri**. Si elle est relative, elle se combine avec **baseUri** pour créer une URI absolue. |
 
 ### ReturnValue
 

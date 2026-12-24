@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodechangedeventargs/
 ## XmlNodeChangedEventArgs class
 
 
-Fournit des données pour les événements **XmlDocument::NodeChanged**, **XmlDocument::NodeChanging**, **XmlDocument::NodeInserted**, **XmlDocument::NodeInserting**, **XmlDocument::NodeRemoved** et **XmlDocument::NodeRemoving**.
+Fournit des données pour les événements [XmlDocument::NodeChanged](../xmldocument/nodechanged/), [XmlDocument::NodeChanging](../xmldocument/nodechanging/), [XmlDocument::NodeInserted](../xmldocument/nodeinserted/), [XmlDocument::NodeInserting](../xmldocument/nodeinserting/), [XmlDocument::NodeRemoved](../xmldocument/noderemoved/) et [XmlDocument::NodeRemoving](../xmldocument/noderemoving/).
 
 ```cpp
 class XmlNodeChangedEventArgs : public System::EventArgs
@@ -31,7 +31,7 @@ class XmlNodeChangedEventArgs : public System::EventArgs
 
 | Champ | Description |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé "vide" [EventArgs](../../system/eventargs/) (pointeur nul). |
+| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé « vide » [EventArgs](../../system/eventargs/) (pointeur nul). |
 ## Typedefs
 
 | Typedef | Description |
@@ -41,7 +41,7 @@ class XmlNodeChangedEventArgs : public System::EventArgs
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

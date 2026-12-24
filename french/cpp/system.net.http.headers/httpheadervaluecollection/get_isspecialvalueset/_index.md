@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::get_IsSpecialValueSet"
-linktitle: "obtenir_EstValeurSpécialeDéfinie"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::get_IsSpecialValueSet méthode"
+linktitle: "get_IsSpecialValueSet"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::get_IsSpecialValueSet. Obtient une valeur indiquant si la collection actuelle contient une « valeur spéciale » en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::get_IsSpecialValueSet méthode. Obtient une valeur qui indique si la collection actuelle contient une \\\"valeur spéciale\\\" en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/get_isspecialvalueset/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/get_isspecialvalu
 ## HttpHeaderValueCollection::get_IsSpecialValueSet method
 
 
-Obtient une valeur qui indique si la collection actuelle contient une "special value".
+Obtient une valeur indiquant si la collection actuelle contient une "valeur spéciale".
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::get_IsSpecialValueSet()
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::get_IsSpecialValu
 
 ### ReturnValue
 
-Une valeur indiquant si la collection actuelle contient une « valeur spéciale ».
+Une valeur qui indique si la collection actuelle contient une \"valeur spéciale\".
 
 ## Voir aussi
 

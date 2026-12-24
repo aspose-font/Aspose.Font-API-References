@@ -2,7 +2,7 @@
 title: "classe System::Collections::Specialized::BitVector32"
 linktitle: "BitVector32"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Collections::Specialized::BitVector32. Fournit un vecteur de bits léger et simple avec un accès facile aux entiers ou aux Boolean à un stockage de 32 bits en C++."
+description: "Classe System::Collections::Specialized::BitVector32. Fournit un vecteur de bits léger et simple avec un accès facile aux entiers ou aux booléens dans un stockage de 32 bits en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.collections.specialized/bitvector32/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/bitvector32/
 ## BitVector32 class
 
 
-Fournit un vecteur de bits léger et simple avec un accès facile aux entiers ou aux [Boolean](../../system/boolean/) à un stockage de 32 bits.
+Fournit un vecteur de bits léger et simple avec un accès facile aux entiers ou aux [Boolean](../../system/boolean/) dans un stockage de 32 bits.
 
 ```cpp
 class BitVector32
@@ -23,9 +23,9 @@ class BitVector32
 
 | Méthode | Description |
 | --- | --- |
-| [BitVector32](./bitvector32/)() | Initialise une nouvelle instance vide du [BitVector32](./). |
+| [BitVector32](./bitvector32/)() | Initialise une nouvelle instance vide de [BitVector32](./). |
 | [BitVector32](./bitvector32/)(int32_t) | Initialise une nouvelle instance de la structure [BitVector32](./) avec les données internes spécifiées. |
-| [BitVector32](./bitvector32/)(const BitVector32\&) | Initialise une nouvelle instance de la structure [BitVector32](./) avec les informations de la valeur spécifiée. |
+| [BitVector32](./bitvector32/)(const BitVector32\&) | Initialise une nouvelle instance de la structure [BitVector32](./) avec les informations contenues dans la valeur spécifiée. |
 | static [CreateMask](./createmask/)() | Crée le premier masque d'une série. |
 | static [CreateMask](./createmask/)(int32_t) | Crée le masque suivant d'une série. |
 | static [CreateSection](./createsection/)(int16_t) | Crée la première section d'une série, avec la valeur maximale spécifiée. |
@@ -36,7 +36,7 @@ class BitVector32
 | [idx_get](./idx_get/)(int32_t) | Obtient une valeur indiquant si tous les bits spécifiés sont définis. |
 | [idx_get](./idx_get/)(BitVector32::Section) | Obtient la valeur de la section spécifiée. |
 | [idx_set](./idx_set/)(int32_t, bool) | Définit une valeur indiquant si tous les bits spécifiés sont définis. |
-| [idx_set](./idx_set/)(BitVector32::Section, int32_t) | Définit la valeur pour la section spécifiée. |
+| [idx_set](./idx_set/)(BitVector32::Section, int32_t) | Définit la valeur de la section spécifiée. |
 | static [ToString](./tostring/)(const BitVector32\&) | Convertit la valeur représentée par le paramètre value en chaîne. |
 | [ToString](./tostring/)() const | Convertit la valeur représentée par l'objet actuel en chaîne. |
 ## Voir aussi

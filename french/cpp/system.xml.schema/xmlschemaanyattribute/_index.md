@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAnyAttribute classe"
-linktitle: "AttributQuelconqueXmlSchema"
+linktitle: "XmlSchemaAnyAttribute"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAnyAttribute classe. Représente l'élément anyAttribute du World Wide Web Consortium (W3C) en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaanyattribute/
 ## XmlSchemaAnyAttribute class
 
 
-Représente le World Wide [Web](../../system.web/) Consortium (W3C) **anyAttribute** élément.
+Représente l'élément **anyAttribute** du World Wide [Web](../../system.web/) Consortium (W3C).
 
 ```cpp
 class XmlSchemaAnyAttribute : public System::Xml::Schema::XmlSchemaAnnotated
@@ -23,7 +23,7 @@ class XmlSchemaAnyAttribute : public System::Xml::Schema::XmlSchemaAnnotated
 | [get_Namespace](./get_namespace/)() | Renvoie les espaces de noms contenant les attributs qui peuvent être utilisés. |
 | [get_ProcessContents](./get_processcontents/)() | Renvoie des informations sur la façon dont une application ou un processeur XML doit gérer la validation des documents XML pour les attributs spécifiés par l'élément **anyAttribute**. |
 | [set_Namespace](./set_namespace/)(const String\&) | Définit les espaces de noms contenant les attributs qui peuvent être utilisés. |
-| [set_ProcessContents](./set_processcontents/)(XmlSchemaContentProcessing) | Définit les informations sur la façon dont une application ou un processeur XML doit gérer la validation des documents XML pour les attributs spécifiés par l'élément **anyAttribute**. |
+| [set_ProcessContents](./set_processcontents/)(XmlSchemaContentProcessing) | Définit les informations sur la manière dont une application ou un processeur XML doit gérer la validation des documents XML pour les attributs spécifiés par l'élément **anyAttribute**. |
 | [XmlSchemaAnyAttribute](./xmlschemaanyattribute/)() | Initialise une nouvelle instance de la classe [XmlSchemaAnyAttribute](./). |
 ## Typedefs
 
@@ -34,7 +34,7 @@ class XmlSchemaAnyAttribute : public System::Xml::Schema::XmlSchemaAnnotated
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

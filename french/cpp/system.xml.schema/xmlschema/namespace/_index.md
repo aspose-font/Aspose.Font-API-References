@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::Namespace champ"
+title: "champ System::Xml::Schema::XmlSchema::Namespace"
 linktitle: "Espace de noms"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchema::Namespace champ. L'espace de noms du schéma XML. Ce champ est constant en C++."
+description: "champ System::Xml::Schema::XmlSchema::Namespace. L’espace de noms du schéma XML. Ce champ est constant en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.xml.schema/xmlschema/namespace/

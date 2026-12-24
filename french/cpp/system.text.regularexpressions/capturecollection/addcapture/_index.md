@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollection::AddCapture méthode"
 linktitle: "AddCapture"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::CaptureCollection::AddCapture méthode. Méthode de service pour ajouter une capture dans la collection en C++."
+description: "System::Text::RegularExpressions::CaptureCollection::AddCapture method. Méthode de service pour ajouter une capture dans la collection en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text.regularexpressions/capturecollection/addcapture/

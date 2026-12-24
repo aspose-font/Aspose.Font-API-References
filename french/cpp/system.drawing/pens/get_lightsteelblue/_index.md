@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_LightSteelBlue méthode"
-linktitle: "obtenir_BleuAcierClair"
+linktitle: "get_LightSteelBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_LightSteelBlue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB0C4DE en C++."
 type: docs

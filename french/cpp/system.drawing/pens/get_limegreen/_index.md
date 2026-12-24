@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Pens::get_LimeGreen"
-linktitle: "obtenir_VertCitron"
+linktitle: "get_LimeGreen"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Pens::get_LimeGreen. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF32CD32 en C++."
 type: docs

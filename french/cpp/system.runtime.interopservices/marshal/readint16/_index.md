@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::ReadInt16"
+title: "méthode System::Runtime::InteropServices::Marshal::ReadInt16"
 linktitle: "ReadInt16"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::ReadInt16. Lit un short depuis la mémoire en C++."
+description: "méthode System::Runtime::InteropServices::Marshal::ReadInt16. Lit un short depuis la mémoire en C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /fr/cpp/system.runtime.interopservices/marshal/readint16/
 ---
 ## Marshal::ReadInt16 method
 
 
-Lit un short depuis la mémoire.
+Lit un entier court depuis la mémoire.
 
 ```cpp
 static int16_t System::Runtime::InteropServices::Marshal::ReadInt16(IntPtr ptr, int offset=0)
@@ -19,7 +19,7 @@ static int16_t System::Runtime::InteropServices::Marshal::ReadInt16(IntPtr ptr, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | IntPtr | Tampon mémoire. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tampon. |
 | décalage | int | Décalage vers le tampon mémoire. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "méthode SetTemplateWeakPtr de System::Collections::ObjectModel::KeyedCollection"
+title: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr méthode"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font pour C++"
-description: "Méthode SetTemplateWeakPtr de System::Collections::ObjectModel::KeyedCollection. Fait en sorte qu'un argument de modèle spécifique soit traité comme pointeur faible au lieu de pointeur partagé (le cas échéant) en C++."
+description: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr méthode. Rend un argument de modèle spécifique traité comme pointeur faible au lieu de pointeur partagé (le cas échéant) en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.objectmodel/keyedcollection/settemplateweakptr/

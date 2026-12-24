@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Collections::Concurrent::ConcurrentDictionary::Remove"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Remove method"
 linktitle: "Supprimer"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Collections::Concurrent::ConcurrentDictionary::Remove. Supprime un élément du conteneur en C++."
@@ -19,7 +19,7 @@ virtual bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const TKey\& | Clé de l'élément à supprimer. |
+| key | const TKey\& | Clé pour supprimer l'élément à. |
 
 ### ReturnValue
 

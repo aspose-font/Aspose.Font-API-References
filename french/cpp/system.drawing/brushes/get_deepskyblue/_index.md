@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DeepSkyBlue méthode"
-linktitle: "obtenir_BleuCielProfond"
+linktitle: "get_DeepSkyBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DeepSkyBlue méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF00BFFF en C++."
 type: docs

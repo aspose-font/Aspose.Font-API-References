@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Cookie::set_Port method"
+title: "System::Net::Cookie::set_Port méthode"
 linktitle: "set_Port"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Cookie::set_Port méthode. Définit la valeur de l'attribut ''Port'' en C++."
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Port(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

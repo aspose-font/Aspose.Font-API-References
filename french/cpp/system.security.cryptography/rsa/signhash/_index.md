@@ -21,7 +21,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::SignHash(ByteArrayPtr 
 | --- | --- | --- |
 | hachage | ByteArrayPtr | Valeur de hachage. |
 | hash_algorithm | HashAlgorithmName | Algorithme de hachage. |
-| padding | SharedPtr\<RSASignaturePadding\> | Mode de remplissage. renvoie la signature [RSA](../) pour le hachage spécifié. |
+| padding | SharedPtr\<RSASignaturePadding\> | Mode de remplissage. Retourne la signature [RSA](../) pour le hachage spécifié. |
 
 ## Voir aussi
 

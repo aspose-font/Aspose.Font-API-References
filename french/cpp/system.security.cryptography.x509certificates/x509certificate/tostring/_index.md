@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString méthode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString méthode. Renvoie les informations du certificat au format texte en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::ToString method. Renvoie les informations du certificat au format texte en C++."
 type: docs
 weight: 2800
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/tostring/
@@ -39,7 +39,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| verbeux | bool | true pour afficher des informations supplémentaires sur le certificat. |
+| verbose | bool | true pour afficher des informations supplémentaires sur le certificat. |
 
 ### ReturnValue
 

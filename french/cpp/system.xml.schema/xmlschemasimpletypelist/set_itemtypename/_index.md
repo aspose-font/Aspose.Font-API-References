@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName méthode"
+title: "méthode System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName"
 linktitle: "set_ItemTypeName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName méthode. Définit le nom d'un type de données intégré ou d'un élément simpleType défini dans ce schéma (ou un autre schéma indiqué par l'espace de noms spécifié) en C++."
+description: "méthode System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemTypeName. Définit le nom d’un type de données intégré ou d’un élément simpleType défini dans ce schéma (ou dans un autre schéma indiqué par l’espace de noms spécifié) en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtypename/

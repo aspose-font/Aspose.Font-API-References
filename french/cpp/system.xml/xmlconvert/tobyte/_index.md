@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToByte méthode"
+title: "Méthode System::Xml::XmlConvert::ToByte"
 linktitle: "ToByte"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::ToByte méthode. Convertit la chaîne en un équivalent Byte en C++."
+description: "Méthode System::Xml::XmlConvert::ToByte. Convertit la String en un équivalent Byte en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmlconvert/tobyte/

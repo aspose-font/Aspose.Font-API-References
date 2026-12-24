@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/get_dashcap/
 ## Pen::get_DashCap method
 
 
-Renvoie une valeur indiquant le cap utilisé aux deux extrémités d'une ligne pointillée.
+Renvoie une valeur qui indique le cap utilisé aux deux extrémités d'une ligne en pointillés.
 
 ```cpp
 Drawing2D::DashCap System::Drawing::Pen::get_DashCap() const

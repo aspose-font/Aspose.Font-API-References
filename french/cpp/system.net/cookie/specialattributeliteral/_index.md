@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::SpecialAttributeLiteral champ"
 linktitle: "SpecialAttributeLiteral"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Cookie::SpecialAttributeLiteral field. Le préfixe des noms des attributs spéciaux'' en C++."
+description: "System::Net::Cookie::SpecialAttributeLiteral champ. Le préfixe des noms des attributs spéciaux en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.net/cookie/specialattributeliteral/

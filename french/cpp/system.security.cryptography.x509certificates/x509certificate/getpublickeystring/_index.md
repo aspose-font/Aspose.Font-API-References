@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString méthode"
-linktitle: "ObtenirCléPubliqueChaîne"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString method"
+linktitle: "GetPublicKeyString"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString méthode. Obtient la clé publique du certificat sous forme de chaîne hexadécimale en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetPublicKeyString method. Obtient la clé publique du certificat sous forme de chaîne hexadécimale en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getpublickeystring/

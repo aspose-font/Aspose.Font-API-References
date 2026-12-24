@@ -59,7 +59,7 @@ void System::Net::WebHeaderCollection::Remove(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 
 ## Voir aussi
 

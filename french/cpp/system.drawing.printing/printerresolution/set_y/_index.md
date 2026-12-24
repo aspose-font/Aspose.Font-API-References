@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrinterResolution::set_Y"
+title: "System::Drawing::Printing::PrinterResolution::set_Y méthode"
 linktitle: "set_Y"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrinterResolution::set_Y. Définit la résolution verticale en C++."
+description: "System::Drawing::Printing::PrinterResolution::set_Y méthode. Définit la résolution verticale en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.printing/printerresolution/set_y/

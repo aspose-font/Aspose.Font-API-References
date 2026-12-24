@@ -2,15 +2,15 @@
 title: "classe System::Tuple"
 linktitle: "Tuple"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Tuple. Classe qui représente une structure de données tuple. Le nombre maximal d'éléments est de 8 en C++."
+description: "Classe System::Tuple. Classe qui représente une structure de données tuple. Le nombre maximal d'éléments est de 8 en C++."
 type: docs
-weight: 6400
+weight: 7300
 url: /fr/cpp/system/tuple/
 ---
 ## Tuple class
 
 
-Classe qui représente une structure de données tuple. Le nombre maximal d'éléments est 8.
+Classe qui représente une structure de données tuple. Le nombre maximal d’éléments est de 8.
 
 ```cpp
 template<typename ...>class Tuple : public System::Runtime::CompilerServices::ITuple

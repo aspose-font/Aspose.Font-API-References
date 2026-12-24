@@ -24,7 +24,7 @@ void System::Net::CookieContainer::set_MaxCookieSize(int32_t value)
 
 
 
-Un nouveau cookie sera tronqué lorsque sa taille dépassera la taille maximale du cookie.
+Un nouveau cookie sera tronqué lorsque sa taille dépasse la taille maximale du cookie.
 
 ## Voir aussi
 

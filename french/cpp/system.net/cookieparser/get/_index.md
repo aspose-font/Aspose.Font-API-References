@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieParser::Get méthode"
+title: "Méthode System::Net::CookieParser::Get"
 linktitle: "Get"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieParser::Get méthode. Retourne une instance basée sur la chaîne spécifiée en C++."
+description: "Méthode System::Net::CookieParser::Get. Retourne une instance basée sur la chaîne spécifiée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/cookieparser/get/

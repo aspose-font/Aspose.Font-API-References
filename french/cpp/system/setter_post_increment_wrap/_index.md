@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::setter_post_increment_wrap"
+title: "System::setter_post_increment_wrap méthode"
 linktitle: "setter_post_increment_wrap"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::setter_post_increment_wrap. Le traducteur traduit les expressions post‑incrément de C#''s ciblant la propriété de l''instance qui possède un setter et un getter définis, en appel de cette fonction (surcharge pour le getter const) en C++."
+description: "System::setter_post_increment_wrap méthode. Le traducteur traduit les expressions post‑incrément de C#''s ciblant la propriété d'une instance qui possède un setter et un getter définis, en appel de cette fonction (surcharge pour le getter const) en C++."
 type: docs
-weight: 38000
+weight: 40000
 url: /fr/cpp/system/setter_post_increment_wrap/
 ---
 ## System::setter_post_increment_wrap(Host *const, T(HostConstGet::*)() const, void(HostSet::*)(T)) method
 
 
-Le traducteur traduit les expressions post‑incrément de C#'s ciblant la propriété de l'instance qui possède un setter et un getter définis, en appel de cette fonction (surcharge pour le getter const).
+Le traducteur traduit les expressions post‑incrément de C#'s ciblant la propriété d'une instance qui possède un setter et un getter définis, en appel de cette fonction (surcharge pour le getter const).
 
 ```cpp
 template<typename T,typename Host,typename HostConstGet,typename HostSet> std::enable_if<std::is_base_of<HostConstGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_post_increment_wrap(Host *const host, T(HostConstGet::*pGetter)() const, void(HostSet::*pSetter)(T))
@@ -20,7 +20,7 @@ template<typename T,typename Host,typename HostConstGet,typename HostSet> std::e
 | Paramètre | Description |
 | --- | --- |
 | T | Le type de la propriété. |
-| Host | - classe de l’instance à modifier |
+| Host | - classe de l'instance à modifier |
 | HostConstGet | - L'hôte lui‑même, ou son type de base, où le getter de la propriété est défini |
 | HostSet | - L'hôte lui‑même, ou son type de base, où le setter de la propriété est défini |
 
@@ -36,13 +36,12 @@ La valeur de la propriété avant l'incrémentation
 
 ## Voir aussi
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_post_increment_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
 
 
-Le traducteur traduit les expressions post‑incrément de C# ciblant la propriété d'une instance qui possède un setter et un getter définis, en appel de cette fonction (surcharge pour le getter non const).
+Le traducteur traduit les expressions post-incrément de C# ciblant la propriété d'une instance qui possède un setter et un getter définis, en appel de cette fonction (surcharge pour le getter non const).
 
 ```cpp
 template<typename T,typename Host,typename HostGet,typename HostSet> std::enable_if<std::is_base_of<HostGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_post_increment_wrap(Host *const host, T(HostGet::*pGetter)(), void(HostSet::*pSetter)(T))
@@ -52,7 +51,7 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 | Paramètre | Description |
 | --- | --- |
 | T | Le type de la propriété. |
-| Host | - classe de l’instance à modifier |
+| Host | - classe de l'instance à modifier |
 | HostGet | - L'hôte lui‑même, ou son type de base, où le getter de la propriété est défini |
 | HostSet | - L'hôte lui‑même, ou son type de base, où le setter de la propriété est défini |
 
@@ -68,13 +67,12 @@ La valeur de la propriété avant l'incrémentation
 
 ## Voir aussi
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_post_increment_wrap(T(*)(), void(*)(T)) method
 
 
-Le traducteur traduit les expressions post‑incrément de C# ciblant la propriété d'une classe qui possède un setter et un getter définis, en appel de cette fonction.
+Le traducteur traduit les expressions post-incrément de C# ciblant la propriété d'une classe qui possède un setter et un getter définis, en appel de cette fonction.
 
 ```cpp
 template<typename T> T System::setter_post_increment_wrap(T(*pGetter)(), void(*pSetter)(T))

@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::get_CancellationToken méthode"
 linktitle: "get_CancellationToken"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ParallelOptions::get_CancellationToken méthode. Obtient le CancellationToken associé à cette instance de ParallelOptions en C++."
+description: "System::Threading::Tasks::ParallelOptions::get_CancellationToken méthode. Obtient le CancellationToken associé à cette instance ParallelOptions en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.threading.tasks/paralleloptions/get_cancellationtoken/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/paralleloptions/get_cancellationtoken/
 ## ParallelOptions::get_CancellationToken method
 
 
-Obtient le [CancellationToken](../../../system.threading/cancellationtoken/) associé à cette instance de [ParallelOptions](../).
+Obtient le [CancellationToken](../../../system.threading/cancellationtoken/) associé à cette instance [ParallelOptions](../).
 
 ```cpp
 const CancellationToken & System::Threading::Tasks::ParallelOptions::get_CancellationToken()

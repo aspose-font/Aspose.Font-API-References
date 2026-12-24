@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::Font::get_Bold"
 linktitle: "get_Bold"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Font::get_Bold. Détermine si la police représentée par l'objet actuel possède le style gras appliqué en C++."
+description: "Méthode System::Drawing::Font::get_Bold. Détermine si la police représentée par l'objet actuel a le style gras appliqué en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/font/get_bold/

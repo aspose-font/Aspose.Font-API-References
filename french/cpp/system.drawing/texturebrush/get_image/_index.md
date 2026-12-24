@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::TextureBrush::get_Image"
+title: "System::Drawing::TextureBrush::get_Image méthode"
 linktitle: "get_Image"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::TextureBrush::get_Image. Retourne une image utilisée par l'objet TextureBrush actuel en C++."
+description: "System::Drawing::TextureBrush::get_Image méthode. Retourne une image utilisée par l'objet TextureBrush actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing/texturebrush/get_image/

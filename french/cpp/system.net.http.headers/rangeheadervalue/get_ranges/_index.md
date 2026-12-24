@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::RangeHeaderValue::get_Ranges méthode"
-linktitle: "obtenir_Pla​ges"
+linktitle: "get_Ranges"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::RangeHeaderValue::get_Ranges méthode. Retourne la collection des intervalles en C++."
 type: docs

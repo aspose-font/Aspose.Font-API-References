@@ -56,7 +56,7 @@ bool System::Threading::Thread::Join(TimeSpan timeout)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| timeout | TimeSpan | Un [TimeSpan](../../../system/timespan/) défini sur la durée d'attente pour que le thread se termine. |
+| timeout | TimeSpan | Un [TimeSpan](../../../system/timespan/) défini à la durée d'attente pour que le thread se termine. |
 
 ### ReturnValue
 

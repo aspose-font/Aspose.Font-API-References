@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/font/get_originalfontname/
 ## Font::get_OriginalFontName method
 
 
-Renvoie le nom initialement spécifié de la police.
+Renvoie le nom original spécifié de la police.
 
 ```cpp
 String System::Drawing::Font::get_OriginalFontName()

@@ -1,10 +1,10 @@
 ---
-title: "méthode System::MakeAsync"
-linktitle: "CréerAsync"
+title: "Méthode System::MakeAsync"
+linktitle: "MakeAsync"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode MakeAsync de la classe en C++."
 type: docs
-weight: 24400
+weight: 26200
 url: /fr/cpp/system/makeasync/
 ---
 ## System::MakeAsync(const Details::AsyncFunction\&) method

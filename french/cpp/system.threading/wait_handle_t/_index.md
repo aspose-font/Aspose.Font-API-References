@@ -4,13 +4,13 @@ linktitle: "wait_handle_t"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::wait_handle_t typedef. Type de poignée en C++."
 type: docs
-weight: 2500
+weight: 2800
 url: /fr/cpp/system.threading/wait_handle_t/
 ---
 ## wait_handle_t typedef
 
 
-Type de handle.
+Type de poignée.
 
 ```cpp
 typedef void* System::Threading::wait_handle_t

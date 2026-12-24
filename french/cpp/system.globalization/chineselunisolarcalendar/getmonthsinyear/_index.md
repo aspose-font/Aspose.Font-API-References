@@ -33,12 +33,12 @@ int System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear(int year, i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le nombre de mois. |
+| année | int | Année pour laquelle obtenir le nombre de mois. |
 | ère | int | Ère. |
 
 ### ReturnValue
 
-Nombre de mois dans l'année spécifiée de l'ère spécifiée.
+Nombre de mois dans l'année spécifiée d'une ère spécifiée.
 
 ## Voir aussi
 

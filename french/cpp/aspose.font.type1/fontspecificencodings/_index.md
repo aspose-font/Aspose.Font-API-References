@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.type1/fontspecificencodings/
 ## FontSpecificEncodings class
 
 
-Représente des encodages spécifiques pour les polices sensibles aux consommateurs.
+Représente des encodages spécifiques pour les polices conscientes du consommateur.
 
 ```cpp
 class FontSpecificEncodings : public System::Object
@@ -20,7 +20,7 @@ class FontSpecificEncodings : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [RegisterEncoding](./registerencoding/)(System::String, System::ArrayPtr\<System::String\>) | Enregistre l'encodage pour les polices conscientes du consommateur. |
+| [RegisterEncoding](./registerencoding/)(const System::String\&, const System::ArrayPtr\<System::String\>\&) | Enregistre l'encodage pour les polices conscientes du consommateur. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

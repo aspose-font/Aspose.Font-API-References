@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix44 méthode"
-linktitle: "obtenir_Matrix44"
+title: "Méthode System::Drawing::Imaging::ColorMatrix::get_Matrix44"
+linktitle: "get_Matrix44"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix44 méthode. Renvoie une valeur dans la 4ᵉ ligne et la 4ᵉ colonne en C++."
+description: "Méthode System::Drawing::Imaging::ColorMatrix::get_Matrix44. Retourne une valeur dans la 4ᵉ ligne et la 4ᵉ colonne en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix44/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/get_matrix44/
 ## ColorMatrix::get_Matrix44 method
 
 
-Renvoie une valeur dans la 4e ligne et la 4e colonne.
+Renvoie une valeur dans la 4ᵉ ligne et la 4ᵉ colonne.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix44() const

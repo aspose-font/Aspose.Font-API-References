@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::CheckState énumération"
+title: "Enumération System::Windows::Forms::CheckState"
 linktitle: "CheckState"
 second_title: "Aspose.Font pour C++"
-description: "System::Windows::Forms::CheckState enum. État du contrôle cochable (par ex. case à cocher) en C++."
+description: "Enumération System::Windows::Forms::CheckState. État d'un contrôle cochable (par ex. case à cocher) en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.windows.forms/checkstate/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.windows.forms/checkstate/
 ## CheckState enum
 
 
-État du contrôle sélectionnable (p. ex. case à cocher).
+État du contrôle cochable (par ex. case à cocher).
 
 ```cpp
 enum class CheckState
@@ -20,9 +20,9 @@ enum class CheckState
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| NonCoché | 0 | Non coché. |
+| Non coché | 0 | Non coché. |
 | Coché | 1 | Coché. |
-| Indéterminé | 2 | État de transition généralement représenté en ombré. |
+| Indéterminé | 2 | État de transition généralement représenté comme ombré. |
 
 ## Voir aussi
 

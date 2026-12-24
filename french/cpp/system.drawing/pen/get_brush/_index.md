@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_Brush méthode"
 linktitle: "get_Brush"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pen::get_Brush méthode. Retourne l'objet Brush de ce stylo en C++."
+description: "System::Drawing::Pen::get_Brush méthode. Renvoie l'objet Brush de ce stylo en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.drawing/pen/get_brush/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pen/get_brush/
 ## Pen::get_Brush method
 
 
-Retourne l'objet [Brush](../../brush/) de ce stylo.
+Renvoie l'objet [Brush](../../brush/) de ce stylo.
 
 ```cpp
 SharedPtr<Brush> System::Drawing::Pen::get_Brush()

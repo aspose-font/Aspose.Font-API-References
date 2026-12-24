@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::get_Keys méthode"
 linktitle: "get_Keys"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::get_Keys method. Obtient toutes les clés en C++."
+description: "System::Collections::Specialized::NameValueCollection::get_Keys méthode. Obtient toutes les clés en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.specialized/namevaluecollection/get_keys/

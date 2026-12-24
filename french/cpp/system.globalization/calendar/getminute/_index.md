@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::GetMinute méthode"
-linktitle: "ObtenirMinute"
+linktitle: "GetMinute"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::GetMinute méthode. Obtient les minutes pour le point temporel spécifié en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::Http::HttpContent::DefaultStringEncoding"
+title: "System::Net::Http::HttpContent::DefaultStringEncoding field"
 linktitle: "DefaultStringEncoding"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::Http::HttpContent::DefaultStringEncoding. L'encodage par défaut en C++."
+description: "System::Net::Http::HttpContent::DefaultStringEncoding field. L’encodage par défaut en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http/httpcontent/defaultstringencoding/

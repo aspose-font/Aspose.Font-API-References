@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInferenceException typedef"
+title: "typedef System::Xml::Schema::XmlSchemaInferenceException"
 linktitle: "XmlSchemaInferenceException"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef System::Xml::Schema::XmlSchemaInferenceException en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemainferenceexception/
 
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInferenceException =  System::ExceptionWrapper<Details_XmlSchemaInferenceException>
+using System::Xml::Schema::XmlSchemaInferenceException = System::ExceptionWrapper<Details_XmlSchemaInferenceException>
 ```
 
 ## Voir aussi

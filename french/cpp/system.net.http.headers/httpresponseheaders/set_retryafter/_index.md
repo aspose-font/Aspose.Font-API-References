@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter méthode"
-linktitle: "définir_RetryAfter"
+title: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter method"
+linktitle: "set_RetryAfter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter méthode. Définit une valeur de l'en-tête ''Retry-After'' en C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter method. Définit une valeur de l'en-tête ''Retry-After'' en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.net.http.headers/httpresponseheaders/set_retryafter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpresponseheaders/set_retryafter/
 ## HttpResponseHeaders::set_RetryAfter method
 
 
-Définit la valeur de l’en‑tête 'Retry-After'.
+Définit la valeur de l’en‑tête « Retry-After ».
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter(System::SharedPtr<RetryConditionHeaderValue> value)

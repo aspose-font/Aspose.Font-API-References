@@ -1,10 +1,10 @@
 ---
-title: "System::Text::DecoderExceptionFallbackBuffer class"
+title: "Classe System::Text::DecoderExceptionFallbackBuffer"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::DecoderExceptionFallbackBuffer class. Tampon pour la stratégie de repli de décodage qui lève des exceptions. Ne stocke en fait rien, mais lève une exception à la place. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Text::DecoderExceptionFallbackBuffer. Tampon pour la stratégie de repli de décodage qui lance des exceptions. Ne stocke rien en réalité, mais lance une exception à la place. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() function. Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 400
+weight: 500
 url: /fr/cpp/system.text/decoderexceptionfallbackbuffer/
 ---
 ## DecoderExceptionFallbackBuffer class
@@ -23,7 +23,7 @@ class DecoderExceptionFallbackBuffer : public System::Text::DecoderFallbackBuffe
 | [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/)() | Constructeur. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | Gère les échecs de décodage. |
 | [get_Remaining](./get_remaining/)() const override | Obtient le nombre de caractères restants. |
-| [GetNextChar](./getnextchar/)() override | Obtient le caractère disponible suivant. |
+| [GetNextChar](./getnextchar/)() override | Obtient le caractère suivant disponible. |
 | [MovePrevious](./moveprevious/)() override | Se déplace au caractère précédent. |
 ## Voir aussi
 

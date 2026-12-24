@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Snow méthode"
-linktitle: "obtenir_Snow"
+linktitle: "get_Snow"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Snow méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFFFFAFA en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Snow()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "classe System::Drawing::Pens"
+title: "Classe System::Drawing::Pens"
 linktitle: "Stylos"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Drawing::Pens. Fournit un ensemble d'objets Pen pré‑créés. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit en C++."
+description: "Classe System::Drawing::Pens. Fournit un ensemble d'objets Pen pré-créés. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/pens/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/
 ## Pens class
 
 
-Fournit un ensemble d'objets [Pen](../pen/) pré‑créés. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit.
+Fournit un ensemble d'objets [Pen](../pen/) pré-créés. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit.
 
 ```cpp
 class Pens
@@ -45,82 +45,82 @@ class Pens
 | static [get_DarkCyan](./get_darkcyan/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF008B8B. |
 | static [get_DarkGoldenrod](./get_darkgoldenrod/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB8860B. |
 | static [get_DarkGray](./get_darkgray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFA9A9A9. |
-| static [get_DarkGreen](./get_darkgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF006400. |
-| static [get_DarkKhaki](./get_darkkhaki/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFBDB76B. |
-| static [get_DarkMagenta](./get_darkmagenta/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8B008B. |
-| static [get_DarkOliveGreen](./get_darkolivegreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF556B2F. |
-| static [get_DarkOrange](./get_darkorange/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF8C00. |
-| static [get_DarkOrchid](./get_darkorchid/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9932CC. |
-| static [get_DarkRed](./get_darkred/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8B0000. |
-| static [get_DarkSalmon](./get_darksalmon/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE9967A. |
-| static [get_DarkSeaGreen](./get_darkseagreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8FBC8F. |
-| static [get_DarkSlateBlue](./get_darkslateblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF483D8B. |
-| static [get_DarkSlateGray](./get_darkslategray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF2F4F4F. |
-| static [get_DarkTurquoise](./get_darkturquoise/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00CED1. |
-| static [get_DarkViolet](./get_darkviolet/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9400D3. |
-| static [get_DeepPink](./get_deeppink/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF1493. |
-| static [get_DeepSkyBlue](./get_deepskyblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00BFFF. |
-| static [get_DimGray](./get_dimgray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF696969. |
-| static [get_DodgerBlue](./get_dodgerblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF1E90FF. |
-| static [get_Firebrick](./get_firebrick/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB22222. |
-| static [get_FloralWhite](./get_floralwhite/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFAF0. |
-| static [get_ForestGreen](./get_forestgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF228B22. |
-| static [get_Fuchsia](./get_fuchsia/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF00FF. |
-| static [get_Gainsboro](./get_gainsboro/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDCDCDC. |
-| static [get_GhostWhite](./get_ghostwhite/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF8F8FF. |
-| static [get_Gold](./get_gold/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFD700. |
-| static [get_Goldenrod](./get_goldenrod/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDAA520. |
-| static [get_Gray](./get_gray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF808080. |
-| static [get_Green](./get_green/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF008000. |
-| static [get_GreenYellow](./get_greenyellow/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFADFF2F. |
-| static [get_Honeydew](./get_honeydew/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF0FFF0. |
-| static [get_HotPink](./get_hotpink/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF69B4. |
-| static [get_IndianRed](./get_indianred/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFCD5C5C. |
-| static [get_Indigo](./get_indigo/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF4B0082. |
-| static [get_Ivory](./get_ivory/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFF0. |
-| static [get_Khaki](./get_khaki/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF0E68C. |
-| static [get_Lavender](./get_lavender/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE6E6FA. |
-| static [get_LavenderBlush](./get_lavenderblush/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF0F5. |
-| static [get_LawnGreen](./get_lawngreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF7CFC00. |
-| static [get_LemonChiffon](./get_lemonchiffon/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFACD. |
-| static [get_LightBlue](./get_lightblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFADD8E6. |
-| static [get_LightCoral](./get_lightcoral/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF08080. |
-| static [get_LightCyan](./get_lightcyan/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE0FFFF. |
-| static [get_LightGoldenrodYellow](./get_lightgoldenrodyellow/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFAFAD2. |
-| static [get_LightGray](./get_lightgray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFD3D3D3. |
-| static [get_LightGreen](./get_lightgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF90EE90. |
-| static [get_LightPink](./get_lightpink/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFB6C1. |
-| static [get_LightSalmon](./get_lightsalmon/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFA07A. |
-| static [get_LightSeaGreen](./get_lightseagreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF20B2AA. |
-| static [get_LightSkyBlue](./get_lightskyblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF87CEFA. |
-| static [get_LightSlateGray](./get_lightslategray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF778899. |
-| static [get_LightSteelBlue](./get_lightsteelblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB0C4DE. |
-| static [get_LightYellow](./get_lightyellow/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFE0. |
-| static [get_Lime](./get_lime/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF00. |
-| static [get_LimeGreen](./get_limegreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF32CD32. |
-| static [get_Linen](./get_linen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFAF0E6. |
-| static [get_Magenta](./get_magenta/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF00FF. |
-| static [get_Maroon](./get_maroon/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF800000. |
-| static [get_MediumAquamarine](./get_mediumaquamarine/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF66CDAA. |
-| static [get_MediumBlue](./get_mediumblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF0000CD. |
-| static [get_MediumOrchid](./get_mediumorchid/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFBA55D3. |
-| static [get_MediumPurple](./get_mediumpurple/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9370DB. |
-| static [get_MediumSeaGreen](./get_mediumseagreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF3CB371. |
-| static [get_MediumSlateBlue](./get_mediumslateblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF7B68EE. |
-| static [get_MediumSpringGreen](./get_mediumspringgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FA9A. |
-| static [get_MediumTurquoise](./get_mediumturquoise/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF48D1CC. |
-| static [get_MediumVioletRed](./get_mediumvioletred/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFC71585. |
-| static [get_MidnightBlue](./get_midnightblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF191970. |
-| static [get_MintCream](./get_mintcream/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF5FFFA. |
-| static [get_MistyRose](./get_mistyrose/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFE4E1. |
-| static [get_Moccasin](./get_moccasin/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFE4B5. |
-| static [get_NavajoWhite](./get_navajowhite/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFDEAD. |
-| static [get_Navy](./get_navy/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF000080. |
-| static [get_OldLace](./get_oldlace/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFDF5E6. |
-| static [get_Olive](./get_olive/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF808000. |
-| static [get_OliveDrab](./get_olivedrab/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF6B8E23. |
-| static [get_Orange](./get_orange/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFA500. |
-| static [get_OrangeRed](./get_orangered/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF4500. |
+| static [get_DarkGreen](./get_darkgreen/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF006400. |
+| static [get_DarkKhaki](./get_darkkhaki/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFBDB76B. |
+| static [get_DarkMagenta](./get_darkmagenta/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8B008B. |
+| static [get_DarkOliveGreen](./get_darkolivegreen/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF556B2F. |
+| static [get_DarkOrange](./get_darkorange/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF8C00. |
+| static [get_DarkOrchid](./get_darkorchid/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9932CC. |
+| static [get_DarkRed](./get_darkred/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8B0000. |
+| static [get_DarkSalmon](./get_darksalmon/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFE9967A. |
+| static [get_DarkSeaGreen](./get_darkseagreen/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF8FBC8F. |
+| static [get_DarkSlateBlue](./get_darkslateblue/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF483D8B. |
+| static [get_DarkSlateGray](./get_darkslategray/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF2F4F4F. |
+| static [get_DarkTurquoise](./get_darkturquoise/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00CED1. |
+| static [get_DarkViolet](./get_darkviolet/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9400D3. |
+| static [get_DeepPink](./get_deeppink/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF1493. |
+| static [get_DeepSkyBlue](./get_deepskyblue/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00BFFF. |
+| static [get_DimGray](./get_dimgray/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF696969. |
+| static [get_DodgerBlue](./get_dodgerblue/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF1E90FF. |
+| static [get_Firebrick](./get_firebrick/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB22222. |
+| static [get_FloralWhite](./get_floralwhite/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFAF0. |
+| static [get_ForestGreen](./get_forestgreen/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF228B22. |
+| static [get_Fuchsia](./get_fuchsia/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF00FF. |
+| static [get_Gainsboro](./get_gainsboro/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDCDCDC. |
+| static [get_GhostWhite](./get_ghostwhite/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF8F8FF. |
+| static [get_Gold](./get_gold/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFD700. |
+| static [get_Goldenrod](./get_goldenrod/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDAA520. |
+| static [get_Gray](./get_gray/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF808080. |
+| static [get_Green](./get_green/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF008000. |
+| static [get_GreenYellow](./get_greenyellow/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFADFF2F. |
+| static [get_Honeydew](./get_honeydew/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFF0FFF0. |
+| static [get_HotPink](./get_hotpink/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFF69B4. |
+| static [get_IndianRed](./get_indianred/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFCD5C5C. |
+| static [get_Indigo](./get_indigo/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF4B0082. |
+| static [get_Ivory](./get_ivory/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFFFF0. |
+| static [get_Khaki](./get_khaki/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFF0E68C. |
+| static [get_Lavender](./get_lavender/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFE6E6FA. |
+| static [get_LavenderBlush](./get_lavenderblush/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFF0F5. |
+| static [get_LawnGreen](./get_lawngreen/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF7CFC00. |
+| static [get_LemonChiffon](./get_lemonchiffon/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFFACD. |
+| static [get_LightBlue](./get_lightblue/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFADD8E6. |
+| static [get_LightCoral](./get_lightcoral/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFF08080. |
+| static [get_LightCyan](./get_lightcyan/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFE0FFFF. |
+| static [get_LightGoldenrodYellow](./get_lightgoldenrodyellow/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFAFAD2. |
+| static [get_LightGray](./get_lightgray/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFD3D3D3. |
+| static [get_LightGreen](./get_lightgreen/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF90EE90. |
+| static [get_LightPink](./get_lightpink/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFB6C1. |
+| static [get_LightSalmon](./get_lightsalmon/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFA07A. |
+| static [get_LightSeaGreen](./get_lightseagreen/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF20B2AA. |
+| static [get_LightSkyBlue](./get_lightskyblue/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF87CEFA. |
+| static [get_LightSlateGray](./get_lightslategray/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF778899. |
+| static [get_LightSteelBlue](./get_lightsteelblue/)() | Renvoie un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFB0C4DE. |
+| static [get_LightYellow](./get_lightyellow/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFFFE0. |
+| static [get_Lime](./get_lime/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF00FF00. |
+| static [get_LimeGreen](./get_limegreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF32CD32. |
+| static [get_Linen](./get_linen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFAF0E6. |
+| static [get_Magenta](./get_magenta/)() | Retourne un [Pen](../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF00FF. |
+| static [get_Maroon](./get_maroon/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF800000. |
+| static [get_MediumAquamarine](./get_mediumaquamarine/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF66CDAA. |
+| static [get_MediumBlue](./get_mediumblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF0000CD. |
+| static [get_MediumOrchid](./get_mediumorchid/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFBA55D3. |
+| static [get_MediumPurple](./get_mediumpurple/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF9370DB. |
+| static [get_MediumSeaGreen](./get_mediumseagreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF3CB371. |
+| static [get_MediumSlateBlue](./get_mediumslateblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF7B68EE. |
+| static [get_MediumSpringGreen](./get_mediumspringgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF00FA9A. |
+| static [get_MediumTurquoise](./get_mediumturquoise/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF48D1CC. |
+| static [get_MediumVioletRed](./get_mediumvioletred/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFC71585. |
+| static [get_MidnightBlue](./get_midnightblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF191970. |
+| static [get_MintCream](./get_mintcream/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFF5FFFA. |
+| static [get_MistyRose](./get_mistyrose/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFE4E1. |
+| static [get_Moccasin](./get_moccasin/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFE4B5. |
+| static [get_NavajoWhite](./get_navajowhite/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFDEAD. |
+| static [get_Navy](./get_navy/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF000080. |
+| static [get_OldLace](./get_oldlace/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFDF5E6. |
+| static [get_Olive](./get_olive/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF808000. |
+| static [get_OliveDrab](./get_olivedrab/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FF6B8E23. |
+| static [get_Orange](./get_orange/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFFA500. |
+| static [get_OrangeRed](./get_orangered/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur de #FFFF4500. |
 | static [get_Orchid](./get_orchid/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDA70D6. |
 | static [get_PaleGoldenrod](./get_palegoldenrod/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFEEE8AA. |
 | static [get_PaleGreen](./get_palegreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF98FB98. |
@@ -146,21 +146,21 @@ class Pens
 | static [get_SkyBlue](./get_skyblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF87CEEB. |
 | static [get_SlateBlue](./get_slateblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF6A5ACD. |
 | static [get_SlateGray](./get_slategray/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF708090. |
-| static [get_Snow](./get_snow/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFAFA. |
-| static [get_SpringGreen](./get_springgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF7F. |
-| static [get_SteelBlue](./get_steelblue/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF4682B4. |
-| static [get_Tan](./get_tan/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFD2B48C. |
-| static [get_Teal](./get_teal/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF008080. |
-| static [get_Thistle](./get_thistle/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFD8BFD8. |
-| static [get_Tomato](./get_tomato/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFF6347. |
-| static [get_Transparent](./get_transparent/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #00FFFFFF. |
-| static [get_Turquoise](./get_turquoise/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF40E0D0. |
-| static [get_Violet](./get_violet/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFEE82EE. |
-| static [get_Wheat](./get_wheat/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF5DEB3. |
-| static [get_White](./get_white/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFFF. |
-| static [get_WhiteSmoke](./get_whitesmoke/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF5F5F5. |
-| static [get_Yellow](./get_yellow/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFF00. |
-| static [get_YellowGreen](./get_yellowgreen/)() | Renvoie un objet [Pen](../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9ACD32. |
+| static [get_Snow](./get_snow/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFAFA. |
+| static [get_SpringGreen](./get_springgreen/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF7F. |
+| static [get_SteelBlue](./get_steelblue/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FF4682B4. |
+| static [get_Tan](./get_tan/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFD2B48C. |
+| static [get_Teal](./get_teal/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FF008080. |
+| static [get_Thistle](./get_thistle/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFD8BFD8. |
+| static [get_Tomato](./get_tomato/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFFF6347. |
+| static [get_Transparent](./get_transparent/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #00FFFFFF. |
+| static [get_Turquoise](./get_turquoise/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FF40E0D0. |
+| static [get_Violet](./get_violet/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFEE82EE. |
+| static [get_Wheat](./get_wheat/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFF5DEB3. |
+| static [get_White](./get_white/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFFF. |
+| static [get_WhiteSmoke](./get_whitesmoke/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFF5F5F5. |
+| static [get_Yellow](./get_yellow/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFF00. |
+| static [get_YellowGreen](./get_yellowgreen/)() | Renvoie un objet [Pen](../pen/) d'une largeur de 1 dont la couleur ARGB en notation hexadécimale a la valeur #FF9ACD32. |
 ## Voir aussi
 
 * Namespace [System::Drawing](../)

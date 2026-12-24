@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::set_Position méthode"
-linktitle: "définir_Position"
+linktitle: "set_Position"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::CryptoStream::set_Position méthode. Recherche la position dans le flux. Non pris en charge en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/cryptostream/set_position/
 ## CryptoStream::set_Position method
 
 
-Positionne le pointeur dans le flux. Non pris en charge.
+Recherche la position dans le flux. Non pris en charge.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::set_Position(int64_t value) override

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::TcpListener::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::TcpListener::Create méthode. Crée une nouvelle instance en utilisant le numéro de port spécifié en C++."
 type: docs
@@ -28,7 +28,6 @@ Une instance de la classe TcpListener nouvellement créée.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TcpListener](../)
 * Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

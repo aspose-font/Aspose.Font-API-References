@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatusFlags énum"
+title: "System::Security::Cryptography::X509Certificates::X509ChainStatusFlags enum"
 linktitle: "X509ChainStatusFlags"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser l'énum System::Security::Cryptography::X509Certificates::X509ChainStatusFlags en C++."
+description: "Comment utiliser l'énumération System::Security::Cryptography::X509Certificates::X509ChainStatusFlags en C++."
 type: docs
-weight: 1800
+weight: 2100
 url: /fr/cpp/system.security.cryptography.x509certificates/x509chainstatusflags/
 ---
 ## X509ChainStatusFlags enum
@@ -20,32 +20,32 @@ enum class X509ChainStatusFlags
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| PasDErreur | 0 |  |
-| TempsNonValide | 1 |  |
-| TempsNonImbriqué | 2 |  |
-| Révoqué | 4 |  |
-| SignatureNonValide | 8 |  |
-| NonValidePourUtilisation | 16 |  |
-| RacineNonFiable | 32 |  |
-| StatutDeRévocationInconnu | 64 |  |
-| Cyclique | 128 |  |
-| ExtensionInvalide | 256 |  |
-| ContraintesDePolitiqueInvalides | 512 |  |
-| ContraintesDeBaseInvalides | 1024 |  |
-| ContraintesDeNomInvalides | 2048 |  |
-| ContraintesDeNomNonSupportées | 4096 |  |
-| ContraintesDeNomNonDéfinies | 8192 |  |
-| ContraintesDeNomNonPermises | 16384 |  |
-| ContraintesDeNomExclues | 32768 |  |
-| ChaînePartielle | 65536 |  |
-| CtlNonValideTemps | 131072 |  |
-| CtlSignatureNonValide | 262144 |  |
-| CtlNonValidePourUtilisation | 524288 |  |
-| RévocationHorsLigne | 16777216 |  |
-| PasDePolitiqueDeChaîneDÉmission | 33554432 |  |
-| MéfianceExplicite | 67108864 |  |
-| ExtensionCritiqueNonSupportée | 134217728 |  |
-| SignatureFaible | 1048576 |  |
+| NoError | 0 |  |
+| NotTimeValid | 1 |  |
+| NotTimeNested | 2 |  |
+| Revoked | 4 |  |
+| NotSignatureValid | 8 |  |
+| NotValidForUsage | 16 |  |
+| UntrustedRoot | 32 |  |
+| RevocationStatusUnknown | 64 |  |
+| Cyclic | 128 |  |
+| InvalidExtension | 256 |  |
+| InvalidPolicyConstraints | 512 |  |
+| InvalidBasicConstraints | 1024 |  |
+| InvalidNameConstraints | 2048 |  |
+| HasNotSupportedNameConstraint | 4096 |  |
+| HasNotDefinedNameConstraint | 8192 |  |
+| HasNotPermittedNameConstraint | 16384 |  |
+| HasExcludedNameConstraint | 32768 |  |
+| PartialChain | 65536 |  |
+| CtlNotTimeValid | 131072 |  |
+| CtlNotSignatureValid | 262144 |  |
+| CtlNotValidForUsage | 524288 |  |
+| OfflineRevocation | 16777216 |  |
+| NoIssuanceChainPolicy | 33554432 |  |
+| ExplicitDistrust | 67108864 |  |
+| HasNotSupportedCriticalExtension | 134217728 |  |
+| HasWeakSignature | 1048576 |  |
 
 ## Voir aussi
 

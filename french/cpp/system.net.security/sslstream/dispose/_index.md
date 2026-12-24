@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::Dispose"
+title: "System::Net::Security::SslStream::Dispose méthode"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::Dispose. Libère toutes les ressources utilisées par l'objet actuel et ferme le flux en C++."
+description: "System::Net::Security::SslStream::Dispose méthode. Libère toutes les ressources utilisées par l'objet actuel et ferme le flux en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.security/sslstream/dispose/

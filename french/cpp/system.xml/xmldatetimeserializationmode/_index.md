@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDateTimeSerializationMode énum"
+title: "énumération System::Xml::XmlDateTimeSerializationMode"
 linktitle: "XmlDateTimeSerializationMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDateTimeSerializationMode enum. Spécifie comment traiter la valeur temporelle lors de la conversion entre chaîne et DateTime en C++."
+description: "énumération System::Xml::XmlDateTimeSerializationMode. Spécifie comment traiter la valeur temporelle lors de la conversion entre chaîne et DateTime en C++."
 type: docs
 weight: 5800
 url: /fr/cpp/system.xml/xmldatetimeserializationmode/

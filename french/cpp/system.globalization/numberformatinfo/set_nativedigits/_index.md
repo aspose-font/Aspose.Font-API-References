@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::NumberFormatInfo::set_NativeDigits"
+title: "System::Globalization::NumberFormatInfo::set_NativeDigits méthode"
 linktitle: "set_NativeDigits"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::NumberFormatInfo::set_NativeDigits. Définit les symboles de chiffres (0 à 9) en C++."
+description: "System::Globalization::NumberFormatInfo::set_NativeDigits méthode. Définit les symboles de chiffres (0 à 9) en C++."
 type: docs
 weight: 4200
 url: /fr/cpp/system.globalization/numberformatinfo/set_nativedigits/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NativeDigits(const ArrayPtr<St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) de symboles de chiffres. |
+| value | const ArrayPtr\<String\>\& | [Tableau](../../../system/array/) des symboles de chiffres. |
 
 ## Voir aussi
 

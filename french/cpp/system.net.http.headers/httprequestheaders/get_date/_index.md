@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Date méthode"
-linktitle: "obtenir_Date"
+linktitle: "get_Date"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::get_Date méthode. Obtient une valeur de l'en-tête ''Date'' en C++."
 type: docs

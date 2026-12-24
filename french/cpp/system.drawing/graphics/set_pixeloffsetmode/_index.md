@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::set_PixelOffsetMode méthode"
-linktitle: "définir_PixelOffsetMode"
+title: "Méthode System::Drawing::Graphics::set_PixelOffsetMode"
+linktitle: "set_PixelOffsetMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::set_PixelOffsetMode méthode. Définit une valeur qui spécifie comment les pixels doivent être décalés lors du rendu sur la surface représentée par l'objet actuel en C++."
+description: "System::Drawing::Graphics::set_PixelOffsetMode method. Définit une valeur qui spécifie comment les pixels doivent être décalés lors du rendu sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 8000
 url: /fr/cpp/system.drawing/graphics/set_pixeloffsetmode/

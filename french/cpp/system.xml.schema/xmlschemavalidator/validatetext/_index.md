@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::ValidateText method"
+title: "Méthode System::Xml::Schema::XmlSchemaValidator::ValidateText"
 linktitle: "ValidateText"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateText method. Vérifie si la chaîne de texte spécifiée est autorisée dans le contexte de l'élément actuel, et accumule le texte pour la validation si l'élément actuel possède un contenu simple en C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateText méthode. Vérifie si la chaîne de texte spécifiée est autorisée dans le contexte de l'élément actuel, et accumule le texte pour la validation si l'élément actuel possède un contenu simple en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml.schema/xmlschemavalidator/validatetext/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemavalidator/validatetext/
 ## XmlSchemaValidator::ValidateText(const String\&) method
 
 
-Valide si la **string** texte spécifiée est autorisée dans le contexte de l'élément actuel, et accumule le texte pour la validation si l'élément actuel a un contenu simple.
+Valide si la **string** texte spécifiée est autorisée dans le contexte de l'élément actuel, et accumule le texte pour la validation si l'élément actuel possède un contenu simple.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &elementValue)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &element
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| elementValue | const String\& | Une **string** de texte à valider dans le contexte de l'élément actuel. |
+| elementValue | const String\& | Une **chaîne** de texte à valider dans le contexte de l'élément actuel. |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(XmlValueGetter elemen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | Un rappel [XmlValueGetter](../../xmlvaluegetter/) utilisé pour transmettre la valeur texte sous une forme compatible avec le type du langage de définition XML [Schema](../../) (XSD) de l'attribut. |
+| elementValue | XmlValueGetter | Un rappel [XmlValueGetter](../../xmlvaluegetter/) utilisé pour transmettre la valeur du texte sous une forme compatible avec le type du langage de définition XML [Schema](../../) (XSD) de l'attribut. |
 
 ## Voir aussi
 

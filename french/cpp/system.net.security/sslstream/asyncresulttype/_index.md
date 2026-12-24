@@ -1,8 +1,8 @@
 ---
-title: "Typedef System::Net::Security::SslStream::AsyncResultType"
+title: "System::Net::Security::SslStream::AsyncResultType typedef"
 linktitle: "AsyncResultType"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Net::Security::SslStream::AsyncResultType. Informations RTTI en C++."
+description: "System::Net::Security::SslStream::AsyncResultType typedef. Informations RTTI en C++."
 type: docs
 weight: 3900
 url: /fr/cpp/system.net.security/sslstream/asyncresulttype/

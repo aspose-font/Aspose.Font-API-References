@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable méthode"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable"
 linktitle: "ClearBrushRemapTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::ClearBrushRemapTable. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.imaging/imageattributes/clearbrushremaptable/

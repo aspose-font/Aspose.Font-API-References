@@ -1,8 +1,8 @@
 ---
-title: "Enumération System::Xml::NewLineHandling"
+title: "énumération System::Xml::NewLineHandling"
 linktitle: "NewLineHandling"
 second_title: "Aspose.Font pour C++"
-description: "Enumération System::Xml::NewLineHandling. Spécifie comment gérer les sauts de ligne en C++."
+description: "énumération System::Xml::NewLineHandling. Spécifie comment gérer les sauts de ligne en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.xml/newlinehandling/
@@ -22,7 +22,7 @@ enum class NewLineHandling
 | --- | --- | --- |
 | Replace | 0 | Les caractères de nouvelle ligne sont remplacés pour correspondre au caractère spécifié dans la valeur de [XmlWriterSettings::set_NewLineChars](../xmlwritersettings/set_newlinechars/). |
 | Entitize | 1 | Les caractères de nouvelle ligne sont transformés en entités. Ce paramètre préserve tous les caractères lorsque la sortie est lue par un [XmlReader](../xmlreader/) normalisateur. |
-| Aucun | 2 | Les caractères de nouvelle ligne restent inchangés. La sortie est identique à l'entrée. |
+| None | 2 | Les caractères de nouvelle ligne restent inchangés. La sortie est identique à l'entrée. |
 
 ## Voir aussi
 

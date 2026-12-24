@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::ToString méthode"
+title: "Méthode System::Collections::Specialized::BitVector32::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::BitVector32::ToString méthode. Convertit la valeur représentée par l'objet actuel en chaîne en C++."
+description: "Méthode System::Collections::Specialized::BitVector32::ToString. Convertit la valeur représentée par l'objet actuel en chaîne en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.collections.specialized/bitvector32/tostring/
@@ -43,7 +43,6 @@ représentation sous forme de chaîne de l'objet
 ## Voir aussi
 
 * Class [String](../../../system/string/)
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

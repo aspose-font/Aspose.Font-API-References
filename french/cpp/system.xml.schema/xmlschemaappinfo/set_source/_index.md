@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAppInfo::set_Source méthode"
-linktitle: "définir_Source"
+linktitle: "set_Source"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAppInfo::set_Source méthode. Définit la source des informations d'application en C++."
 type: docs

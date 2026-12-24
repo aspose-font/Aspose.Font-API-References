@@ -20,11 +20,11 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyHash(ByteArrayPtr hash, B
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | hachage | ByteArrayPtr | Hachage calculé pour les données reçues. |
-| signature | ByteArrayPtr | Signature telle que reçue. |
+| signature | ByteArrayPtr | Signature telle qu'elle a été reçue. |
 
 ### ReturnValue
 
-True si la signature est valide, false sinon.
+Vrai si la signature est valide, faux sinon.
 
 ## Voir aussi
 

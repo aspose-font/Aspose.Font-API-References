@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ToBase64Transform::TransformFinalBlock méthode"
+title: "méthode System::Security::Cryptography::ToBase64Transform::TransformFinalBlock"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ToBase64Transform::TransformFinalBlock méthode. Traite le dernier bloc de données et calcule la valeur de sortie en C++."
+description: "méthode System::Security::Cryptography::ToBase64Transform::TransformFinalBlock. Traite le dernier bloc de données et calcule la valeur de sortie en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.security.cryptography/tobase64transform/transformfinalblock/
@@ -20,7 +20,7 @@ System::ArrayPtr<uint8_t> System::Security::Cryptography::ToBase64Transform::Tra
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | inputBuffer | System::ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) pour lire les données depuis. |
-| inputOffset | int32_t | Décalage du tampon d'entrée. |
+| inputOffset | int32_t | Offset du tampon d'entrée. |
 | inputCount | int32_t | Nombre d'octets à traiter. |
 
 ### ReturnValue

@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::Calendar::GetHour méthode"
-linktitle: "ObtenirHeure"
+linktitle: "GetHour"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::GetHour méthode. Obtient les heures pour le point temporel spécifié en C++."
 type: docs
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetHour(DateTime time) const
 
 ### ReturnValue
 
-Heures dans le point temporel passé.
+Heures dans le point temporel fourni.
 
 ## Voir aussi
 

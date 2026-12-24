@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Web::Services::Soap12::Encoding"
+title: "System::Web::Services::Soap12::Encoding champ"
 linktitle: "Encoding"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Web::Services::Soap12::Encoding. La valeur de l'attribut ''xmlns:SOAP-ENC'' en C++."
+description: "System::Web::Services::Soap12::Encoding champ. La valeur de l'attribut ''xmlns:SOAP-ENC'' en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.web.services/soap12/encoding/

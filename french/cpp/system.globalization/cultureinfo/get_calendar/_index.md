@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::get_Calendar méthode"
+title: "Méthode System::Globalization::CultureInfo::get_Calendar"
 linktitle: "get_Calendar"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CultureInfo::get_Calendar méthode. Obtient le calendrier utilisé par la culture en C++."
+description: "Méthode System::Globalization::CultureInfo::get_Calendar. Obtient le calendrier utilisé par la culture en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.globalization/cultureinfo/get_calendar/

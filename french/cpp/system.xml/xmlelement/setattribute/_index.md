@@ -19,9 +19,9 @@ virtual String System::Xml::XmlElement::SetAttribute(String localName, String na
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
-| valeur | String | La valeur à définir pour l'attribut. |
+| localName | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
+| valeur | Chaîne | La valeur à définir pour l'attribut. |
 
 ### ReturnValue
 
@@ -45,8 +45,8 @@ virtual void System::Xml::XmlElement::SetAttribute(String name, String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'attribut à créer ou modifier. Il s'agit d'un nom qualifié. Si le nom contient deux‑points, il est analysé en préfixe et composantes de nom local. |
-| valeur | String | La valeur à définir pour l'attribut. |
+| nom | Chaîne | Le nom de l'attribut à créer ou modifier. Il s'agit d'un nom qualifié. Si le nom contient deux‑points, il est analysé en préfixe et composant de nom local. |
+| valeur | Chaîne | La valeur à définir pour l'attribut. |
 
 ## Voir aussi
 

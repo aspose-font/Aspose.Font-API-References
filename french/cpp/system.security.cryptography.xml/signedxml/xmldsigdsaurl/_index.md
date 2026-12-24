@@ -1,5 +1,5 @@
 ---
-title: "Champ System::Security::Cryptography::Xml::SignedXml::XmlDsigDSAUrl"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigDSAUrl champ"
 linktitle: "XmlDsigDSAUrl"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le champ XmlDsigDSAUrl de la classe System::Security::Cryptography::Xml::SignedXml en C++."

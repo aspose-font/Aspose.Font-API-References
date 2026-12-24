@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName méthode"
 linktitle: "set_FriendlyName"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName method. Définit le nom convivial du certificat'' en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::set_FriendlyName méthode. Définit le nom convivial du certificat en C++."
 type: docs
-weight: 2700
+weight: 2100
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/set_friendlyname/
 ---
 ## X509Certificate2::set_FriendlyName method

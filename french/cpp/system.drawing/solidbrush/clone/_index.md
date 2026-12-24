@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/solidbrush/clone/
 ## SolidBrush::Clone method
 
 
-Crée une copie de l'objet actuel.
+Crée une copie de l’objet actuel.
 
 ```cpp
 virtual SharedPtr<Object> System::Drawing::SolidBrush::Clone() override
@@ -24,7 +24,6 @@ Un pointeur partagé vers la copie de l'objet actuel.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SolidBrush](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

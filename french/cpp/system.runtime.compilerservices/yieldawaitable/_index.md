@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Runtime::CompilerServices::YieldAwaitable"
+title: "System::Runtime::CompilerServices::YieldAwaitable classe"
 linktitle: "YieldAwaitable"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Runtime::CompilerServices::YieldAwaitable. Un type awaitable retourné par TaskUtils::Yield() en C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable classe. Un type awaitable qui est retourné par TaskUtils::Yield() en C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /fr/cpp/system.runtime.compilerservices/yieldawaitable/
 ---
 ## YieldAwaitable class
@@ -27,7 +27,7 @@ class YieldAwaitable
 ## Remarques
 
 
-Ce type permet de rendre le contrôle au contexte appelant dans les méthodes asynchrones.
+Ce type permet de céder le contrôle au contexte appelant dans les méthodes asynchrones.
 ## Voir aussi
 
 * Namespace [System::Runtime::CompilerServices](../)

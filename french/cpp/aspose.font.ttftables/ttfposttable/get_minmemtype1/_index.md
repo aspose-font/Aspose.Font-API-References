@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfposttable/get_minmemtype1/
 ## TtfPostTable::get_MinMemType1 method
 
 
-Obtient uint32 minMemType1 Utilisation mémoire minimale lorsqu'une police TrueType est téléchargée en tant que Type 1 [Font](../../../aspose.font/font/).
+Obtient uint32 minMemType1 Utilisation mémoire minimale lorsqu'une police TrueType est téléchargée en tant que [Police](../../../aspose.font/font/) Type 1.
 
 ```cpp
 uint32_t Aspose::Font::TtfTables::TtfPostTable::get_MinMemType1()

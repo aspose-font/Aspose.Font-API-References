@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_PapayaWhip méthode"
-linktitle: "obtenir_PapayeCrème"
+linktitle: "get_PapayaWhip"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_PapayaWhip méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFEFD5 en C++."
 type: docs

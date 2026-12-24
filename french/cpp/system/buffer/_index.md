@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Buffer"
-linktitle: "Buffer"
+title: "classe System::Buffer"
+linktitle: "Tampon"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Buffer. Contient des méthodes qui manipulent des tableaux d'octets bruts. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit en C++."
+description: "Classe System::Buffer. Contient des méthodes qui manipulent des tableaux d'octets bruts. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celle-ci par quelque moyen que ce soit en C++."
 type: docs
-weight: 1000
+weight: 1200
 url: /fr/cpp/system/buffer/
 ---
 ## Buffer class
 
 
-Contient des méthodes qui manipulent des tableaux d'octets bruts. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui-ci par quelque moyen que ce soit.
+Contient des méthodes qui manipulent des tableaux d'octets bruts. Il s'agit d'un type statique sans services d'instance. Vous ne devez jamais créer d'instances de celui‑ci, quel que soit le moyen.
 
 ```cpp
 class Buffer
@@ -22,6 +22,7 @@ class Buffer
 | --- | --- |
 | static [BlockCopy](./blockcopy/)(const uint8_t *, int, uint8_t *, int, int) | Copie un nombre spécifié d'octets du tampon source vers le tampon de destination. |
 | static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Interprète deux tableaux typés spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre. |
+| static [BlockCopy](./blockcopy/)(const SharedPtr\<ArrayBase\>\&, int, const SharedPtr\<ArrayBase\>\&, int, int) | Interprète deux tableaux spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre. |
 | static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | Interprète deux tableaux typés spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre. |
 | static [BlockCopy](./blockcopy/)(const SharedPtr\<Array\<TSrc\>\>\&, int, const System::Details::ArrayView\<TDst\>\&, int, int) | Interprète deux tableaux typés spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre. |
 | static [BlockCopy](./blockcopy/)(const System::Details::ArrayView\<TSrc\>\&, int, const SharedPtr\<Array\<TDst\>\>\&, int, int) | Interprète deux tableaux typés spécifiés comme des tableaux bruts d'octets et copie les données de l'un à l'autre. |
@@ -57,7 +58,7 @@ void Print(const SmartPtr<Array<uint8_t>> &source, int size)
 
 int main()
 {
-  // Crée et remplit le tableau.
+  // Créez et remplissez le tableau.
   const int SIZE = 16;
   auto first = MakeObject<Array<uint8_t>>(SIZE);
   for (auto i = 0; i < SIZE; ++i)
@@ -65,17 +66,17 @@ int main()
     first[i] = static_cast<uint8_t>(i * 2);
   }
 
-  // Affiche les éléments du tableau.
+  // Affichez les éléments du tableau.
   Print(first, SIZE);
 
-  // Crée un tableau qui contient une partie du premier.
+  // Créez un tableau qui contient une partie du premier.
   auto second = MakeObject<Array<uint8_t>>(SIZE / 2);
   Buffer::BlockCopy(first, SIZE / 2, second, 0, SIZE / 2);
 
-  // Affiche les éléments du deuxième tableau.
+  // Affichez les éléments du deuxième tableau.
   Print(second, SIZE / 2);
 
-  // Définit la valeur de l'élément à l'index 0 et affiche les éléments du tableau.
+  // Définissez la valeur de l'élément à l'index 0 et affichez les éléments du tableau.
   Buffer::SetByte(second, 0, 128);
   Print(second, SIZE / 2);
 

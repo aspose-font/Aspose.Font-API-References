@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFontsSettings::CffFontsSettings constructeur"
 linktitle: "CffFontsSettings"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Cff::CffFontsSettings::CffFontsSettings constructeur. Constructeur en C++."
+description: "Constructeur Aspose::Font::Cff::CffFontsSettings::CffFontsSettings. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.cff/cfffontssettings/cfffontssettings/

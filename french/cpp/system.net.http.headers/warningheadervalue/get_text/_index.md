@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::WarningHeaderValue::get_Text méthode"
 linktitle: "get_Text"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::get_Text method. Retourne le texte d'avertissement en C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::get_Text méthode. Renvoie le texte d'avertissement en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net.http.headers/warningheadervalue/get_text/

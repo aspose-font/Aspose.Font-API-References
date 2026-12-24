@@ -2,7 +2,7 @@
 title: "System::Xml::XmlParserContext::set_NameTable méthode"
 linktitle: "set_NameTable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlParserContext::set_NameTable méthode. Définit le XmlNameTable utilisé pour atomiser les chaînes. Pour plus d'informations sur les chaînes atomisées, voir XmlNameTable en C++."
+description: "Méthode System::Xml::XmlParserContext::set_NameTable. Définit le XmlNameTable utilisé pour atomiser les chaînes. Pour plus d'informations sur les chaînes atomisées, voir XmlNameTable en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml/xmlparsercontext/set_nametable/

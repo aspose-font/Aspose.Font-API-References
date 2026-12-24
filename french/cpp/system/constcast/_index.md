@@ -4,7 +4,7 @@ linktitle: "ConstCast"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::ConstCast. Fin des conversions obsolètes en C++."
 type: docs
-weight: 16200
+weight: 17600
 url: /fr/cpp/system/constcast/
 ---
 ## System::ConstCast method
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -28,11 +28,11 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 ### ReturnValue
 
-Résultat du cast si le cast est autorisé, sinon nullptr.
+Résultat du cast si le cast est autorisé ou nullptr sinon.
 ## Remarques
 
 
-Effectue une conversion const sur les objets [SmartPtr](../smartptr/).
+Effectue un cast const sur les objets [SmartPtr](../smartptr/).
 ## Voir aussi
 
 * Class [SmartPtr](../smartptr/)

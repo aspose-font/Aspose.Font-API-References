@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::StreamSource::MustCloseAfterUse méthode"
+title: "Méthode Aspose::Font::Sources::StreamSource::MustCloseAfterUse"
 linktitle: "MustCloseAfterUse"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::StreamSource::MustCloseAfterUse méthode. Les classes dérivées peuvent empêcher la fermeture du flux. Renvoie true si la source du flux souhaite que le flux soit fermé après utilisation. Sinon renvoie false en C++."
+description: "Méthode Aspose::Font::Sources::StreamSource::MustCloseAfterUse. Les classes dérivées peuvent empêcher la fermeture du flux. Retourne true si la source du flux souhaite que le flux soit fermé après utilisation. Sinon retourne false en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.sources/streamsource/mustcloseafteruse/
@@ -19,7 +19,7 @@ virtual bool Aspose::Font::Sources::StreamSource::MustCloseAfterUse()
 
 ### ReturnValue
 
-Vrai si la source du flux souhaite que le flux soit fermé après utilisation, sinon faux.
+True si la source du flux souhaite que le flux soit fermé après utilisation, sinon false.
 
 ## Voir aussi
 

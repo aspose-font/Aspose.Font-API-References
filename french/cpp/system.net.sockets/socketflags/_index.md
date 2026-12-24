@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/socketflags/
 ## SocketFlags enum
 
 
-Fournit des valeurs constantes pour les messages de socket.
+Fournit des valeurs constantes pour les messages du socket.
 
 ```cpp
 enum class SocketFlags
@@ -20,14 +20,14 @@ enum class SocketFlags
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Aucun indicateur n'est utilisé pour cet appel. |
+| None | 0 | Aucun drapeau n'est utilisé pour cet appel. |
 | OutOfBand | 1 | Les données hors bande sont en cours de traitement. |
-| Peek | 2 | Faire un peek sur un message entrant. |
+| Peek | 2 | Inspecter un message entrant. |
 | NePasRoutage | 4 | Envoyer un message sans utiliser les tables de routage. |
-| Truncated | 256 | Un message est trop volumineux pour tenir dans le tampon spécifié. Il a été tronqué. |
-| ControlDataTruncated | 512 | Les données de contrôle dépassent 64 KB et ne tiennent pas dans le tampon interne. Elles ont été tronquées. |
+| Tronqué | 256 | Un message est trop volumineux pour tenir dans le tampon spécifié. Il a été tronqué. |
+| ControlDataTruncated | 512 | Les données de contrôle sont supérieures à 64 KB et ne tiennent pas dans le tampon interne. Elles ont été tronquées. |
 | Diffusion | 1024 | Un paquet de diffusion. |
-| Multicast | 2048 | Un paquet multicast. |
+| Multidiffusion | 2048 | Un paquet de multidiffusion. |
 | Partiel | 32768 | Un message envoyé ou reçu partiellement. |
 
 ## Voir aussi

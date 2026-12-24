@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::Schema::XmlSchemaType::IsDerivedFrom"
-linktitle: "EstDérivéDe"
+linktitle: "IsDerivedFrom"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::Schema::XmlSchemaType::IsDerivedFrom. Retourne une valeur indiquant si le type de schéma dérivé spécifié est dérivé du type de schéma de base spécifié en C++."
 type: docs
@@ -20,8 +20,8 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | derivedType | SharedPtr\<XmlSchemaType\> | Le [XmlSchemaType](../) dérivé à tester. |
-| baseType | const SharedPtr\<XmlSchemaType\>\& | Le [XmlSchemaType](../) de base contre lequel tester le [XmlSchemaType](../) dérivé. |
-| except | XmlSchemaDerivationMethod | Une des valeurs du [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) représentant une méthode de dérivation de type à exclure du test. |
+| baseType | const SharedPtr\<XmlSchemaType\>\& | Le [XmlSchemaType](../) de base pour tester le [XmlSchemaType](../) dérivé. |
+| except | XmlSchemaDerivationMethod | Une des valeurs de [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/) représentant une méthode de dérivation de type à exclure du test. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ static bool System::Xml::Schema::XmlSchemaType::IsDerivedFrom(SharedPtr<XmlSchem
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaType](../)
 * Enum [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/)
 * Class [XmlSchemaType](../)
 * Namespace [System::Xml::Schema](../../)

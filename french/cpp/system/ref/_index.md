@@ -2,15 +2,15 @@
 title: "Méthode System::Ref"
 linktitle: "Ref"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Ref. Wrapper pour s'assurer que Ref(std::ref(DynamicWeakPtr)) fonctionne en C++."
+description: "Méthode System::Ref. Enveloppe pour s'assurer que Ref(std::ref(DynamicWeakPtr)) fonctionne en C++."
 type: docs
-weight: 36700
+weight: 38700
 url: /fr/cpp/system/ref/
 ---
 ## System::Ref(const std::reference_wrapper\<T\>\&) method
 
 
-Wrapper pour s'assurer que Ref(std::ref(DynamicWeakPtr)) fonctionne.
+Enveloppe pour s'assurer que Ref(std::ref(DynamicWeakPtr)) fonctionne.
 
 ```cpp
 template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::reference_wrapper<T> &wrapper)
@@ -23,7 +23,7 @@ template<typename T> decltype(Ref(std::declval<T &>())) System::Ref(const std::r
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| enveloppe | const std::reference_wrapper\<T\>\& | wrapper std pour désenvelopper. |
+| enveloppe | const std::reference_wrapper\<T\>\& | Enveloppe std pour dérouler. |
 
 ### ReturnValue
 
@@ -45,8 +45,8 @@ template<typename T,SmartPtrMode,unsigned int ...> DynamicWeakPtr<T, trunkMode, 
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type pointeur. |
-| trunkMode | Mode du pointeur intelligent lui-même. |
+| T | Type pointé. |
+| trunkMode | Mode du pointeur intelligent lui‑même. |
 | weakLeafs | Indices des arguments de modèle pour lesquels la méthode SetTemplateWeakPtr doit être appelée. |
 
 | Paramètre | Type | Description |
@@ -65,7 +65,7 @@ Référence du pointeur intelligent.
 ## System::Ref(T\&) method
 
 
-Fonction d'aide pour acquérir des références aux objets. Utilisée pour garantir que [System::DynamicWeakPtr](../dynamicweakptr/) met à jour l'objet référencé après les affectations.
+Fonction d'aide pour acquérir des références à des objets. Utilisée pour garantir que [System::DynamicWeakPtr](../dynamicweakptr/) met à jour l'objet référencé après les affectations.
 
 ```cpp
 template<typename T> T & System::Ref(T &value)
@@ -74,15 +74,15 @@ template<typename T> T & System::Ref(T &value)
 
 | Paramètre | Description |
 | --- | --- |
-| T | Type pour créer une référence à. |
+| T | Type à référencer. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | T\& | Valeur pour créer une référence à. |
+| valeur | T\& | Valeur à référencer. |
 
 ### ReturnValue
 
-Référence à la valeur passée à cette fonction.
+Référence à la valeur transmise à cette fonction.
 
 ## Voir aussi
 

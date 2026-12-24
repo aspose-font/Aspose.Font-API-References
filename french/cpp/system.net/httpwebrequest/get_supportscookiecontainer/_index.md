@@ -1,8 +1,8 @@
 ---
 title: "System::Net::HttpWebRequest::get_SupportsCookieContainer méthode"
-linktitle: "obtenir_SupportsCookieContainer"
+linktitle: "get_SupportsCookieContainer"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpWebRequest::get_SupportsCookieContainer méthode. Retourne une valeur qui indique si la requête actuelle peut utiliser un conteneur de cookies en C++."
+description: "System::Net::HttpWebRequest::get_SupportsCookieContainer method. Retourne une valeur qui indique si la requête actuelle peut utiliser un conteneur de cookies en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.net/httpwebrequest/get_supportscookiecontainer/

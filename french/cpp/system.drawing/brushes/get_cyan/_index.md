@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_Cyan méthode"
-linktitle: "obtenir_Cyan"
+linktitle: "get_Cyan"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_Cyan méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF00FFFF en C++."
+description: "System::Drawing::Brushes::get_Cyan méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF00FFFF en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing/brushes/get_cyan/

@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_CompareInfo méthode"
 linktitle: "get_CompareInfo"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CultureInfo::get_CompareInfo méthode. Obtient le comparateur de chaînes qui respecte les règles culturelles en C++."
+description: "System::Globalization::CultureInfo::get_CompareInfo méthode. Obtient le comparateur de chaînes qui respecte les règles de culture en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.globalization/cultureinfo/get_compareinfo/

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::DnsEndPoint classe"
+title: "classe System::Net::DnsEndPoint"
 linktitle: "DnsEndPoint"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::DnsEndPoint. Contient les informations utilisées par l’application pour se connecter au service. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des assertions. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument en C++."
+description: "classe System::Net::DnsEndPoint. Contient les informations utilisées par l'application pour se connecter au service. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 800
+weight: 900
 url: /fr/cpp/system.net/dnsendpoint/
 ---
 ## DnsEndPoint class
 
 
-Contient les informations utilisées par l’application pour se connecter au service. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des assertions. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument.
+Contient les informations utilisées par l'application pour se connecter au service. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class DnsEndPoint : public System::Net::EndPoint
@@ -26,7 +26,7 @@ class DnsEndPoint : public System::Net::EndPoint
 | [get_AddressFamily](./get_addressfamily/)() override | Informations RTTI. |
 | [get_Host](./get_host/)() | Informations RTTI. |
 | [get_Port](./get_port/)() | Renvoie le numéro de port. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | [ToString](./tostring/)() const override | Analogue de la méthode C# [Object.ToString()](../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne. |
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_Proxy méthode"
+title: "Méthode System::Net::WebRequest::set_Proxy"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest::set_Proxy méthode. Définit le proxy HTTP en C++."
+description: "Méthode System::Net::WebRequest::set_Proxy. Définit le proxy HTTP en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.net/webrequest/set_proxy/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::SetLength"
+title: "System::Net::Security::SslStream::SetLength méthode"
 linktitle: "SetLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::SetLength. Définit la longueur du flux représenté par l'objet actuel en C++."
+description: "System::Net::Security::SslStream::SetLength méthode. Définit la longueur du flux représenté par l'objet actuel en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.net.security/sslstream/setlength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.security/sslstream/setlength/
 ## SslStream::SetLength method
 
 
-Définit la longueur du flux représentée par l'objet actuel.
+Définit la longueur du flux représenté par l'objet actuel.
 
 ```cpp
 void System::Net::Security::SslStream::SetLength(int64_t value) override

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphStringId::get_NotDefId méthode"
 linktitle: "get_NotDefId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Glyphs::GlyphStringId::get_NotDefId. Obtient la valeur non par défaut en C++."
+description: "Aspose::Font::Glyphs::GlyphStringId::get_NotDefId méthode. Obtient la valeur non par défaut en C++."
 type: docs
 weight: 900
 url: /fr/cpp/aspose.font.glyphs/glyphstringid/get_notdefid/
@@ -19,7 +19,6 @@ static System::SharedPtr<GlyphStringId> Aspose::Font::Glyphs::GlyphStringId::get
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GlyphStringId](../)
 * Class [GlyphStringId](../)
 * Namespace [Aspose::Font::Glyphs](../../)
 * Library [Aspose.Font for C++](../../../)

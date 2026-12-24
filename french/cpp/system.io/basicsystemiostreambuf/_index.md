@@ -25,7 +25,7 @@ template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std
 | explicit [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(const SharedPtr\<Stream\>\&, SystemIOStreamWrappingMode, const std::locale\&) | Construit une nouvelle instance de [BasicSystemIOStreamBuf](./). |
 | [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(const BasicSystemIOStreamBuf\&) | Constructeur de copie. Supprimé. |
 | [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(BasicSystemIOStreamBuf\&&) | Constructeur de déplacement. |
-| [operator=](./operator=/)(const BasicSystemIOStreamBuf\&) | Opérateur d'affectation par copie. Supprimé. |
+| [operator=](./operator=/)(const BasicSystemIOStreamBuf\&) | Opérateur d'affectation de copie. Supprimé. |
 | [operator=](./operator=/)(BasicSystemIOStreamBuf\&&) | Opérateur d'affectation par déplacement. |
 | [swap](./swap/)(BasicSystemIOStreamBuf\&) | Appel à swap *this et right, s'ils ne sont pas égaux. |
 | [~BasicSystemIOStreamBuf](./~basicsystemiostreambuf/)() override | Destructeur. |

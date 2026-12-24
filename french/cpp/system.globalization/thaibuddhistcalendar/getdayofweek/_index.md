@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek"
+title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek méthode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek. Obtient le jour de la semaine pour le point temporel spécifié en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek méthode. Obtient le jour de la semaine pour le point temporel spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/

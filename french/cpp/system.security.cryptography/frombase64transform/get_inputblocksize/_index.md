@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::FromBase64Transform::get_InputBlockSize(
 
 ### ReturnValue
 
-Nombre d'octets dans le bloc d'entrée.
+Nombre d’octets dans le bloc d’entrée.
 
 ## Voir aussi
 

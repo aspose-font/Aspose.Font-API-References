@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize méthode"
-linktitle: "définir_TailleRétroaction"
+linktitle: "set_FeedbackSize"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize méthode. Définit la taille de rétroaction de l'opération cryptographique en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/symmetricalgorithm/set_feedbacksize/
 ## SymmetricAlgorithm::set_FeedbackSize method
 
 
-Définit la taille de rétroaction de l'opération cryptographique.
+Définit la taille du retour d'information de l'opération cryptographique.
 
 ```cpp
 virtual void System::Security::Cryptography::SymmetricAlgorithm::set_FeedbackSize(int value)

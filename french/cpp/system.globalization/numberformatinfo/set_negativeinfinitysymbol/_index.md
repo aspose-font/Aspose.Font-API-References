@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_negativeinfinitysymbol/
 ## NumberFormatInfo::set_NegativeInfinitySymbol method
 
 
-Définit le symbole d'infini négatif.
+Définit le symbole de l'infini négatif.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_NegativeInfinitySymbol(const String &value)

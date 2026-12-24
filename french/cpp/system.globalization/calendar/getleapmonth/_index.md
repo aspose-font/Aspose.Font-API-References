@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year, int era) con
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

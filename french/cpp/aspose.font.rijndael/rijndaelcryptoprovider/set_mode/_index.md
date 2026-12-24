@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode méthode"
-linktitle: "définir_Mode"
+linktitle: "set_Mode"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode method. Définit le mode de chiffrement (CBC, ECB) en C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_Mode méthode. Définit le mode de chiffrement (CBC, ECB) en C++."
 type: docs
 weight: 900
 url: /fr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_mode/

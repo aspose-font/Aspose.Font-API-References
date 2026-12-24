@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToDecimal méthode"
+title: "Méthode System::Runtime::Serialization::IFormatterConverter::ToDecimal"
 linktitle: "ToDecimal"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToDecimal méthode. Convertit une valeur en un Decimal en C++."
+description: "Méthode System::Runtime::Serialization::IFormatterConverter::ToDecimal. Convertit une valeur en Decimal en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.runtime.serialization/iformatterconverter/todecimal/
@@ -29,7 +29,6 @@ La valeur convertie.
 
 * Class [Decimal](../../../system/decimal/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

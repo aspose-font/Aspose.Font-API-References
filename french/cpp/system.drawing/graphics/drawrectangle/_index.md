@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Graphics::DrawRectangle"
+title: "méthode System::Drawing::Graphics::DrawRectangle"
 linktitle: "DrawRectangle"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::DrawRectangle. Dessine le rectangle spécifié en utilisant le stylo spécifié sur la surface représentée par l'objet actuel en C++."
+description: "méthode System::Drawing::Graphics::DrawRectangle. Dessine le rectangle spécifié en utilisant le stylo spécifié sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.drawing/graphics/drawrectangle/
@@ -22,8 +22,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, float x
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du rectangle |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle à dessiner |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle à dessiner |
-| width | float | La largeur du rectangle à dessiner |
-| height | float | La hauteur du rectangle à dessiner |
+| largeur | float | La largeur du rectangle à dessiner |
+| hauteur | float | La hauteur du rectangle à dessiner |
 
 ## Voir aussi
 
@@ -47,8 +47,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, int x, 
 | stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du rectangle |
 | x | int | La coordonnée X du coin supérieur gauche du rectangle à dessiner |
 | y | int | La coordonnée Y du coin supérieur gauche du rectangle à dessiner |
-| width | int | La largeur du rectangle à dessiner |
-| height | int | La hauteur du rectangle à dessiner |
+| largeur | int | La largeur du rectangle à dessiner |
+| hauteur | int | La hauteur du rectangle à dessiner |
 
 ## Voir aussi
 

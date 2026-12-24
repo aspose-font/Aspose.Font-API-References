@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Security::Cryptography::Xml::SignedXml::GetIdElement"
+title: "System::Security::Cryptography::Xml::SignedXml::GetIdElement méthode"
 linktitle: "GetIdElement"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode GetIdElement de la classe System::Security::Cryptography::Xml::SignedXml en C++."

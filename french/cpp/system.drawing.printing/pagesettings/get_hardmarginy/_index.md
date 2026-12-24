@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PageSettings::get_HardMarginY"
+title: "System::Drawing::Printing::PageSettings::get_HardMarginY méthode"
 linktitle: "get_HardMarginY"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PageSettings::get_HardMarginY. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Printing::PageSettings::get_HardMarginY méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing.printing/pagesettings/get_hardmarginy/

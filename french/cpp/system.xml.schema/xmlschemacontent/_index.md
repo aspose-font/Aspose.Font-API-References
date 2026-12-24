@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaContent classe"
 linktitle: "XmlSchemaContent"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaContent class. Une classe abstraite pour le contenu du schéma en C++."
+description: "System::Xml::Schema::XmlSchemaContent classe. Une classe abstraite pour le contenu du schéma en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml.schema/xmlschemacontent/

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpResponseMessage::get_RequestMessage méthode"
-linktitle: "obtenir_RequestMessage"
+linktitle: "get_RequestMessage"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpResponseMessage::get_RequestMessage méthode. Obtient le message de requête HTTP en C++."
 type: docs

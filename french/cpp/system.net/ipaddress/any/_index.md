@@ -1,6 +1,6 @@
 ---
 title: "Champ System::Net::IPAddress::Any"
-linktitle: "Tout"
+linktitle: "Any"
 second_title: "Aspose.Font pour C++"
 description: "Champ System::Net::IPAddress::Any. Informations RTTI en C++."
 type: docs

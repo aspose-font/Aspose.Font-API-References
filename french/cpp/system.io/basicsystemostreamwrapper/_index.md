@@ -24,7 +24,7 @@ template<typename Elem,typename Traits>class BasicSystemOStreamWrapper : public 
 | [BasicSystemOStreamWrapper](./basicsystemostreamwrapper/)(SharedPtr\<Stream\>, SystemIOStreamWrappingMode) | Construit une nouvelle instance de [BasicSystemOStreamWrapper](./). |
 | [BasicSystemOStreamWrapper](./basicsystemostreamwrapper/)(const BasicSystemOStreamWrapper\&) | Constructeur de copie. Supprimé. |
 | [BasicSystemOStreamWrapper](./basicsystemostreamwrapper/)(BasicSystemOStreamWrapper\&&) | Constructeur de déplacement. |
-| [operator=](./operator=/)(const BasicSystemOStreamWrapper\&) | Opérateur d'affectation par copie. Supprimé. |
+| [operator=](./operator=/)(const BasicSystemOStreamWrapper\&) | Opérateur d'affectation de copie. Supprimé. |
 | [operator=](./operator=/)(BasicSystemOStreamWrapper\&&) | Opérateur d'affectation par déplacement. |
 | [swap](./swap/)(BasicSystemOStreamWrapper\&) | Appel à swap *this et **right**, s'ils ne sont pas égaux. |
 ## Typedefs

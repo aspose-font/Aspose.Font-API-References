@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::IOControl méthode"
+title: "Méthode System::Net::Sockets::Socket::IOControl"
 linktitle: "IOControl"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::IOControl méthode. Définit les modes de fonctionnement bas niveau pour le socket en C++."
+description: "Méthode System::Net::Sockets::Socket::IOControl. Définit les modes de fonctionnement bas niveau pour le socket dans C++."
 type: docs
 weight: 4000
 url: /fr/cpp/system.net.sockets/socket/iocontrol/

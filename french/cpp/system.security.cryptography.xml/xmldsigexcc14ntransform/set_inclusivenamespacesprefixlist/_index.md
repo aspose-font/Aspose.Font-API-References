@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::set_InclusiveNamespacesPrefixList méthode"
+title: "Méthode System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::set_InclusiveNamespacesPrefixList"
 linktitle: "set_InclusiveNamespacesPrefixList"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_InclusiveNamespacesPrefixList de la classe System::Security::Cryptography::Xml::XmlDsigExcC14NTransform en C++."

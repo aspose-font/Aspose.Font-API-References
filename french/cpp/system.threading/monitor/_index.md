@@ -4,7 +4,7 @@ linktitle: "Monitor"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Threading::Monitor. La classe Monitor fournit un mécanisme qui synchronise l'accès aux objets en C++."
 type: docs
-weight: 800
+weight: 1100
 url: /fr/cpp/system.threading/monitor/
 ---
 ## Monitor class
@@ -23,20 +23,20 @@ class Monitor : public System::Object
 | static [Enter](./enter/)(const SharedPtr\<Object\>\&) | Acquiert un verrou exclusif sur un objet spécifié. |
 | static [Enter](./enter/)(const System::SharedPtr\<Object\>\&, bool\&) | Acquiert un verrou exclusif sur l'objet spécifié et définit de manière atomique une valeur indiquant si le verrou a été pris. |
 | static [Exit](./exit/)(const SharedPtr\<Object\>\&) | Libère un verrou exclusif sur l'objet spécifié. |
-| static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | Détermine si le thread actuel détient le verrou sur l'objet spécifié. |
-| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Notifie un thread dans la file d'attente d'attente d'un changement d'état de l'objet verrouillé Non implémenté. |
-| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Notifie tous les threads en attente d'un changement d'état de l'objet Non implémenté. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Tente d'acquérir un verrou exclusif sur l'objet spécifié Non implémenté. |
+| static [IsEntered](./isentered/)(const System::SharedPtr\<Object\>\&) | Détermine si le thread actuel possède le verrou sur l'objet spécifié. |
+| static [Pulse](./pulse/)(const SharedPtr\<Object\>\&) | Notifie un thread dans la file d'attente d'attente d'un changement d'état de l'objet verrouillé. Non implémenté. |
+| static [PulseAll](./pulseall/)(const SharedPtr\<Object\>\&) | Notifie tous les threads en attente d'un changement d'état de l'objet. Non implémenté. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&) | Tente d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, bool\&) | Tente d'acquérir un verrou exclusif sur l'objet spécifié et définit de manière atomique une valeur indiquant si le verrou a été pris. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Tente, pendant le nombre de millisecondes spécifié, d'acquérir un verrou exclusif sur l'objet spécifié Non implémenté. |
-| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Tente, pendant la durée spécifiée, d'acquérir un verrou exclusif sur l'objet spécifié Non implémenté. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, int32_t) | Tente, pendant le nombre de millisecondes spécifié, d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté. |
+| static [TryEnter](./tryenter/)(const SharedPtr\<Object\>\&, TimeSpan) | Tente, pendant la durée spécifiée, d'acquérir un verrou exclusif sur l'objet spécifié. Non implémenté. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, int32_t, bool\&) | Tente, pendant la durée spécifiée, d'acquérir un verrou exclusif sur l'objet spécifié et définit de manière atomique une valeur indiquant si le verrou a été pris. |
 | static [TryEnter](./tryenter/)(const System::SharedPtr\<Object\>\&, TimeSpan, bool\&) | Tente, pendant la durée spécifiée, d'acquérir un verrou exclusif sur l'objet spécifié et définit de manière atomique une valeur indiquant si le verrou a été pris. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine ensuite. Non implémenté. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine ensuite. Non implémenté. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t, bool) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine par la suite. Non implémenté. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan, bool) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Optionnellement, sort du domaine de synchronisation pour le contexte synchronisé avant l'attente et récupère le domaine par la suite. Non implémenté. |
 | static [Wait](./wait/)(const SharedPtr\<Object\>\&, int32_t) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Non implémenté. |
 | static [Wait](./wait/)(const SharedPtr\<Object\>\&, TimeSpan) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Si l'intervalle d'expiration spécifié s'écoule, le thread entre dans la file d'attente prête. Non implémenté. |
-| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou Non implémenté. |
+| static [Wait](./wait/)(const SharedPtr\<Object\>\&) | Libère le verrou sur un objet et bloque le thread actuel jusqu'à ce qu'il récupère le verrou. Non implémenté. |
 ## Remarques
 
 

@@ -4,7 +4,7 @@ linktitle: "Verify"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Verify méthode. Vérifie la chaîne de certificats en C++."
 type: docs
-weight: 3000
+weight: 2400
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/verify/
 ---
 ## X509Certificate2::Verify method
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::X509Certificates::X509Certificate2::Verify(
 
 ### ReturnValue
 
-Vrai si le certificat est valide, faux sinon.
+Vrai si le certificat est valide, sinon faux.
 
 ## Voir aussi
 

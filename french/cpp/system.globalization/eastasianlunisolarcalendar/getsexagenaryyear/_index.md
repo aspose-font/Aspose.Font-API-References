@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear méthode"
+title: "Méthode System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear"
 linktitle: "GetSexagenaryYear"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear méthode. Récupère l'année du cycle sexagésimal en C++."
+description: "Méthode System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear. Obtient l'année du cycle sexagésimal en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/eastasianlunisolarcalendar/getsexagenaryyear/

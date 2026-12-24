@@ -35,11 +35,11 @@ template<typename T>class ResultValueTask : public System::IEquatable<ResultValu
 | [get_IsFaulted](./get_isfaulted/)() const | Obtient une valeur indiquant si la tâche s'est terminée à cause d'une exception non gérée. |
 | [get_Result](./get_result/)() | Obtient le résultat de la tâche terminée. |
 | [GetAwaiter](./getawaiter/)() const | Obtient un awaiter pour cette tâche afin de prendre en charge les expressions await. |
-| [operator!=](./operator!=/)(const ResultValueTask\&) const | Opérateur d'inégalité pour [ResultValueTask](./). |
-| [operator==](./operator==/)(const ResultValueTask\&) const | Opérateur d'égalité pour [ResultValueTask](./). |
+| [operator!=](./operator!=/)(const ResultValueTask\&) const | Opérateur d’inégalité pour [ResultValueTask](./). |
+| [operator==](./operator==/)(const ResultValueTask\&) const | Opérateur d’égalité pour [ResultValueTask](./). |
 | [ResultValueTask](./resultvaluetask/)() | Construit un [ResultValueTask](./) vide et non initialisé. |
 | [ResultValueTask](./resultvaluetask/)(const T\&) | Construit un [ResultValueTask](./) terminé avec le résultat spécifié. |
-| [ResultValueTask](./resultvaluetask/)(const RTaskPtr\<T\>\&) | Construit un [ResultValueTask](./) à partir d'un pointeur partagé vers un [ResultTask<T>](../resulttask/). |
+| [ResultValueTask](./resultvaluetask/)(const RTaskPtr\<T\>\&) | Construit un [ResultValueTask](./) à partir d’un pointeur partagé vers un [ResultTask<T>](../resulttask/). |
 ## Remarques
 
 

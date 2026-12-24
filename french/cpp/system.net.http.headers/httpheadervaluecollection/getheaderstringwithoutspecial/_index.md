@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial"
-linktitle: "ObtenirChaîneEn-têteSansSpécial"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial méthode"
+linktitle: "GetHeaderStringWithoutSpecial"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial. Retourne une représentation sous forme de chaîne de la collection actuelle sans une « valeur spéciale » en C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::GetHeaderStringWithoutSpecial méthode. Retourne une représentation sous forme de chaîne de la collection actuelle sans une \\\"valeur spéciale\\\" en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/getheaderstringwithoutspecial/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpheadervaluecollection/getheaderstringwi
 ## HttpHeaderValueCollection::GetHeaderStringWithoutSpecial method
 
 
-Renvoie une représentation sous forme de chaîne de la collection actuelle sans une "special value".
+Renvoie une représentation sous forme de chaîne de la collection actuelle sans une "valeur spéciale".
 
 ```cpp
 String System::Net::Http::Headers::HttpHeaderValueCollection<T>::GetHeaderStringWithoutSpecial()
@@ -19,7 +19,7 @@ String System::Net::Http::Headers::HttpHeaderValueCollection<T>::GetHeaderString
 
 ### ReturnValue
 
-Une représentation sous forme de chaîne de la collection actuelle sans une « valeur spéciale ».
+Une représentation sous forme de chaîne de la collection actuelle sans une \"valeur spéciale\".
 
 ## Voir aussi
 

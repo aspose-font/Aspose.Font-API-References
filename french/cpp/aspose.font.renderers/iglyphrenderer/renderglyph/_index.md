@@ -1,26 +1,26 @@
 ---
-title: "Méthode Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph"
+title: "Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph method"
 linktitle: "RenderGlyph"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph méthode. Rend le glyphe en C++."
+description: "Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph method. Rend le glyphe en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.renderers/iglyphrenderer/renderglyph/
 ---
-## IGlyphRenderer::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>) method
+## IGlyphRenderer::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
 Rend le glyphe.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| police | System::SharedPtr\<IFont\> | La police qui contient le glyphe. |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Indice de glyphe physique dans la police. Notez que ce n'est pas un Unicode. |
+| font | const System::SharedPtr\<IFont\>\& | La police qui contient le glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Indice physique du glyphe dans la police. Notez que ce n'est pas un unicode. |
 
 ## Voir aussi
 
@@ -30,22 +30,22 @@ virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::Shared
 * Class [IGlyphRenderer](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## IGlyphRenderer::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<Glyphs::Glyph\>, System::SharedPtr\<TransformationMatrix\>) method
+## IGlyphRenderer::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<Glyphs::Glyph\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
 Rend le glyphe, un objectif de cette version surchargée - à utiliser avec le cache des glyphes.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<Glyphs::Glyph> glyph, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<Glyphs::Glyph> &glyph, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| police | System::SharedPtr\<IFont\> | La police qui contient le glyphe. |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Indice de glyphe physique dans la police. Notez que ce n'est pas un Unicode. |
-| glyphe | System::SharedPtr\<Glyphs::Glyph\> | Glyphe à rendre. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrice appliquée aux coordonnées du glyphe. |
+| font | const System::SharedPtr\<IFont\>\& | La police qui contient le glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Indice physique du glyphe dans la police. Notez que ce n'est pas un unicode. |
+| glyphe | const System::SharedPtr\<Glyphs::Glyph\>\& | Glyphe à rendre. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrice appliquée aux coordonnées du glyphe. |
 
 ## Voir aussi
 
@@ -57,21 +57,21 @@ virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::Shared
 * Class [IGlyphRenderer](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## IGlyphRenderer::RenderGlyph(System::SharedPtr\<IFont\>, System::SharedPtr\<Glyphs::GlyphId\>, System::SharedPtr\<TransformationMatrix\>) method
+## IGlyphRenderer::RenderGlyph(const System::SharedPtr\<IFont\>\&, const System::SharedPtr\<Glyphs::GlyphId\>\&, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
 Rend le glyphe.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::SharedPtr<IFont> font, System::SharedPtr<Glyphs::GlyphId> glyphId, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(const System::SharedPtr<IFont> &font, const System::SharedPtr<Glyphs::GlyphId> &glyphId, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| police | System::SharedPtr\<IFont\> | La police qui contient le glyphe. |
-| idGlyph | System::SharedPtr\<Glyphs::GlyphId\> | Indice de glyphe physique dans la police. Notez que ce n'est pas un Unicode. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrice appliquée aux coordonnées du glyphe. |
+| font | const System::SharedPtr\<IFont\>\& | La police qui contient le glyphe. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Indice physique du glyphe dans la police. Notez que ce n'est pas un unicode. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrice appliquée aux coordonnées du glyphe. |
 
 ## Voir aussi
 
@@ -82,20 +82,20 @@ virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::Shared
 * Class [IGlyphRenderer](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## IGlyphRenderer::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t) method
+## IGlyphRenderer::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t) method
 
 
 Rend le glyphe.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| police | System::SharedPtr\<IFont\> | La police qui contient le glyphe. |
-| glyphIndex | uint32_t | Indice de glyphe physique dans la police. Notez que ce n'est pas un Unicode. |
+| font | const System::SharedPtr\<IFont\>\& | La police qui contient le glyphe. |
+| glyphIndex | uint32_t | Indice physique du glyphe dans la police. Notez que ce n'est pas un unicode. |
 
 ## Voir aussi
 
@@ -104,21 +104,21 @@ virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::Shared
 * Class [IGlyphRenderer](../)
 * Namespace [Aspose::Font::Renderers](../../)
 * Library [Aspose.Font for C++](../../../)
-## IGlyphRenderer::RenderGlyph(System::SharedPtr\<IFont\>, uint32_t, System::SharedPtr\<TransformationMatrix\>) method
+## IGlyphRenderer::RenderGlyph(const System::SharedPtr\<IFont\>\&, uint32_t, const System::SharedPtr\<TransformationMatrix\>\&) method
 
 
 Rend le glyphe.
 
 ```cpp
-virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(System::SharedPtr<IFont> font, uint32_t glyphIndex, System::SharedPtr<TransformationMatrix> glyphPlacementMatrix)=0
+virtual void Aspose::Font::Renderers::IGlyphRenderer::RenderGlyph(const System::SharedPtr<IFont> &font, uint32_t glyphIndex, const System::SharedPtr<TransformationMatrix> &glyphPlacementMatrix)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| police | System::SharedPtr\<IFont\> | La police qui contient le glyphe. |
-| glyphIndex | uint32_t | Indice de glyphe physique dans la police. Notez que ce n'est pas un Unicode. |
-| glyphPlacementMatrix | System::SharedPtr\<TransformationMatrix\> | Matrice appliquée aux coordonnées du glyphe. |
+| font | const System::SharedPtr\<IFont\>\& | La police qui contient le glyphe. |
+| glyphIndex | uint32_t | Indice physique du glyphe dans la police. Notez que ce n'est pas un unicode. |
+| glyphPlacementMatrix | const System::SharedPtr\<TransformationMatrix\>\& | Matrice appliquée aux coordonnées du glyphe. |
 
 ## Voir aussi
 

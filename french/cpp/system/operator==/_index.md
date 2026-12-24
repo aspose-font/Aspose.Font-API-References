@@ -1,10 +1,10 @@
 ---
-title: "méthode System::operator=="
+title: "Méthode System::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode operator== de la classe en C++."
 type: docs
-weight: 32500
+weight: 34500
 url: /fr/cpp/system/operator==/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -33,16 +33,16 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 | Paramètre | Description |
 | --- | --- |
-| Chars | Type littéral [String](../string/). |
+| Chars | type littéral [String](../string/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| left | Chars\& | Littéral [String](../string/) à comparer. |
+| left | Chars\& | littéral [String](../string/) à comparer. |
 | right | const String\& | [String](../string/) à comparer. |
 
 ### ReturnValue
 
-vrai si les chaînes correspondent, faux sinon.
+true si les chaînes correspondent, false sinon.
 
 ## Voir aussi
 
@@ -61,12 +61,12 @@ bool System::operator==(const SharedPtr<Object> &left, const String &right)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| left | const SharedPtr\<Object\>\& | [Object](../object/) à convertir en chaîne et à comparer. |
+| left | const SharedPtr\<Object\>\& | [Object](../object/) pour convertir en chaîne et comparer. |
 | right | const String\& | [String](../string/) à comparer. |
 
 ### ReturnValue
 
-vrai si la représentation sous forme de chaîne de l'objet est égale à la chaîne, faux sinon.
+true si la représentation sous forme de chaîne de l'objet est égale à la chaîne, false sinon.
 
 ## Voir aussi
 
@@ -78,7 +78,7 @@ vrai si la représentation sous forme de chaîne de l'objet est égale à la cha
 ## System::operator==(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&) method
 
 
-Détermine si les URI représentés par les objets actuel et spécifié sont égaux.
+Détermine si les URI représentés par l'objet actuel et l'objet spécifié sont égaux.
 
 ```cpp
 bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
@@ -87,12 +87,12 @@ bool System::operator==(const SharedPtr<Uri> &uri1, const SharedPtr<Uri> &uri2)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uri1 | const SharedPtr\<Uri\>\& | Premier objet [Uri](../uri/) à comparer |
-| uri2 | const SharedPtr\<Uri\>\& | Deuxième objet [Uri](../uri/) à comparer |
+| uri1 | const SharedPtr\<Uri\>\& | Le premier objet [Uri](../uri/) à comparer |
+| uri2 | const SharedPtr\<Uri\>\& | Le deuxième objet [Uri](../uri/) à comparer |
 
 ### ReturnValue
 
-Vrai si les URI sont égaux, sinon - faux
+True si les URI sont égaux, sinon - false
 
 ## Voir aussi
 
@@ -103,7 +103,7 @@ Vrai si les URI sont égaux, sinon - faux
 ## System::operator==(const SmartPtr\<X\>\&, const SmartPtr\<Y\>\&) method
 
 
-Compare l'égalité de deux pointeurs intelligents.
+Equal compare deux pointeurs intelligents.
 
 ```cpp
 template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const SmartPtr<Y> &y)
@@ -112,8 +112,8 @@ template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const Sm
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type pointé du premier pointeur. |
-| Y | Type d'objet pointé du deuxième pointeur. |
+| X | Type de l'objet pointé du premier pointeur. |
+| Y | Type de l'objet pointé du deuxième pointeur. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -132,7 +132,7 @@ Vrai si les pointeurs correspondent, faux sinon.
 ## System::operator==(const SmartPtr\<X\>\&, const Y *) method
 
 
-Comparaison d'égalité du pointeur intelligent avec un pointeur simple (C).
+Comparaison d'égalité du pointeur intelligent contre un pointeur simple (C).
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const SmartPtr<X> &x, const Y *y)
@@ -171,13 +171,13 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Paramètre | Description |
 | --- | --- |
-| T1 | Le type de la première valeur comparande |
-| T2 | Le type sous-jacent de l'objet [Nullable](../nullable/) qui représente la deuxième valeur comparande |
+| T1 | Le type de la première valeur comparée |
+| T2 | Le type sous-jacent de l'objet [Nullable](../nullable/) qui représente la valeur du deuxième comparand |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| quelques | const T1\& | Une référence constante à la valeur qui doit être utilisée comme première comparande |
-| other | const Nullable\<T2\>\& | Une référence constante à l'objet [Nullable](../nullable/) dont la valeur représentée doit être utilisée comme deuxième comparande |
+| quelques | const T1\& | Une référence constante à la valeur qui doit être utilisée comme premier comparand |
+| other | const Nullable\<T2\>\& | Une référence constante à l'objet [Nullable](../nullable/) dont la valeur représentée doit être utilisée comme deuxième comparand |
 
 ### ReturnValue
 
@@ -191,7 +191,7 @@ Vrai si les comparandes sont égaux, sinon - faux
 ## System::operator==(const X *, const SmartPtr\<Y\>\&) method
 
 
-Comparaison d'égalité du pointeur intelligent avec un pointeur simple (C).
+Comparaison d'égalité du pointeur intelligent contre un pointeur simple (C).
 
 ```cpp
 template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&detail::has_no_operator_equal<X, Y>::value, bool>::type System::operator==(const X *x, const SmartPtr<Y> &y)
@@ -304,7 +304,7 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type d'objet pointé du pointeur. |
+| X | Type pointé du pointeur. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -380,7 +380,7 @@ template<class T,typename std::enable_if< IsStringPointer< T, char_t >::value >:
 
 ### ReturnValue
 
-vrai si les chaînes correspondent, faux sinon.
+true si les chaînes correspondent, false sinon.
 
 ## Voir aussi
 

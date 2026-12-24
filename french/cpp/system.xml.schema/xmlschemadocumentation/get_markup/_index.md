@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup méthode"
-linktitle: "obtenir_Markup"
+linktitle: "get_Markup"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup méthode. Renvoie un tableau d'objets XmlNode qui représente les nœuds enfants documentation en C++."
+description: "System::Xml::Schema::XmlSchemaDocumentation::get_Markup méthode. Retourne un tableau d'objets XmlNode qui représente les nœuds enfants de documentation en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemadocumentation/get_markup/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemadocumentation/get_markup/
 ## XmlSchemaDocumentation::get_Markup method
 
 
-Renvoie un tableau d'objets [XmlNode](../../../system.xml/xmlnode/) qui représente les nœuds enfants documentation.
+Retourne un tableau d'objets [XmlNode](../../../system.xml/xmlnode/) qui représente les nœuds enfants de documentation.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaDocumentation::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaDocumentation::get_Ma
 
 ### ReturnValue
 
-Le tableau qui représente les nœuds enfants documentation.
+Le tableau qui représente les nœuds enfants de documentation.
 
 ## Voir aussi
 

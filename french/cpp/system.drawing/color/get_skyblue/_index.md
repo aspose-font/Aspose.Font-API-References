@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Color::get_SkyBlue"
-linktitle: "get_BleuCiel"
+title: "System::Drawing::Color::get_SkyBlue méthode"
+linktitle: "get_SkyBlue"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Color::get_SkyBlue. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF87CEEB en C++."
+description: "System::Drawing::Color::get_SkyBlue méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF87CEEB en C++."
 type: docs
 weight: 14500
 url: /fr/cpp/system.drawing/color/get_skyblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SkyBlue()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

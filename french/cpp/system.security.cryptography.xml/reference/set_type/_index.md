@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::Xml::Reference::set_Type méthode"
-linktitle: "définir_Type"
+linktitle: "set_Type"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_Type de la classe System::Security::Cryptography::Xml::Reference en C++."
 type: docs

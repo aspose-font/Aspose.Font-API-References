@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SystemColors::get_Window méthode"
-linktitle: "obtenir_Window"
+linktitle: "get_Window"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SystemColors::get_Window méthode. Retourne un objet Color qui représente la couleur d'arrière-plan dans la zone client d'une fenêtre en C++."
+description: "System::Drawing::SystemColors::get_Window méthode. Retourne un objet Color qui représente la couleur d''arrière-plan de la zone client d''une fenêtre en C++."
 type: docs
 weight: 3100
 url: /fr/cpp/system.drawing/systemcolors/get_window/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_window/
 ## SystemColors::get_Window method
 
 
-Retourne un objet [Color](../../color/) qui représente la couleur d'arrière-plan dans la zone client d'une fenêtre.
+Retourne un objet [Color](../../color/) qui représente la couleur d''arrière-plan de la zone client d''une fenêtre.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Window()

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile méthode"
-linktitle: "DéfinirProfilCouleurCanalSortie"
+title: "Méthode System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile"
+linktitle: "SetOutputChannelColorProfile"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile méthode. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::Imaging::ImageAttributes::SetOutputChannelColorProfile. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing.imaging/imageattributes/setoutputchannelcolorprofile/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo::GetDecimalDigitValue méthode"
+title: "Méthode System::Globalization::CharUnicodeInfo::GetDecimalDigitValue"
 linktitle: "GetDecimalDigitValue"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::CharUnicodeInfo::GetDecimalDigitValue méthode. Obtient la valeur décimale du chiffre du caractère spécifié en C++."
+description: "Méthode System::Globalization::CharUnicodeInfo::GetDecimalDigitValue. Obtient la valeur décimale du chiffre du caractère spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/charunicodeinfo/getdecimaldigitvalue/
@@ -43,7 +43,7 @@ static int System::Globalization::CharUnicodeInfo::GetDecimalDigitValue(const St
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | str | const String\& | La chaîne contenant le caractère Unicode. |
-| indice | int | L'index du caractère unicode. |
+| indice | int | L'index du caractère Unicode. |
 
 ### ReturnValue
 

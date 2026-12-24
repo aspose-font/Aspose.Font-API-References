@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlparsercontext/get_publicid/
 ## XmlParserContext::get_PublicId method
 
 
-Renvoie l’identifiant public.
+Renvoie l'identifiant public.
 
 ```cpp
 String System::Xml::XmlParserContext::get_PublicId()

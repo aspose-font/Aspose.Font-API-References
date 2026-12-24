@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::TtfTables::TtfStatTable"
+title: "Aspose::Font::TtfTables::TtfStatTable classe"
 linktitle: "TtfStatTable"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::TtfTables::TtfStatTable. Représente la table des attributs de style (STAT) de la police OpenType en C++."
+description: "Aspose::Font::TtfTables::TtfStatTable classe. Représente la table des attributs de style (STAT) de la police OpenType en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/aspose.font.ttftables/ttfstattable/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfstattable/
 ## TtfStatTable class
 
 
-Représente la table Style Attributes Table(STAT) de la police OpenType.
+Représente la table des attributs de style (STAT) de la police OpenType.
 
 ```cpp
 class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -34,16 +34,16 @@ class TtfStatTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Méthode | Description |
 | --- | --- |
-| [AddAxisRecord](./addaxisrecord/)(System::SharedPtr\<TtfStatTable::AxisRecord\>) | Ajoute une structure Axis Record à la table. |
-| [AddAxisValueTable](./addaxisvaluetable/)(System::SharedPtr\<TtfStatTable::AxisValueTableBase\>) | Ajoute une structure Axis Value Table à la table. |
+| [AddAxisRecord](./addaxisrecord/)(const System::SharedPtr\<TtfStatTable::AxisRecord\>\&) | Ajoute une structure Axis Record à la table. |
+| [AddAxisValueTable](./addaxisvaluetable/)(const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\&) | Ajoute une structure Axis Value Table à la table. |
 | [ClearAxisRecords](./clearaxisrecords/)() | Supprime tous les enregistrements d'axe de la table. |
 | [ClearAxisValueTables](./clearaxisvaluetables/)() | Supprime toutes les tables de valeurs d'axe de la table. |
-| [get_AxisRecords](./get_axisrecords/)() | Renvoie le tableau des axes de conception. Le tableau d'axes est un tableau de structures de type Axis Record. Spec : l'enregistrement d'axe fournit des informations sur un seul axe de conception. |
+| [get_AxisRecords](./get_axisrecords/)() | Renvoie le tableau des axes de conception. Le tableau des axes est un tableau de structures de type Axis Record. Spec : l'enregistrement d'axe fournit des informations sur un seul axe de conception. |
 | [get_AxisValueCount](./get_axisvaluecount/)() | Renvoie le nombre de tables de valeurs d'axe. |
-| [get_AxisValueTables](./get_axisvaluetables/)() | Renvoie le tableau des Axis Value Tables. Spec : les Axis Value Tables fournissent des détails concernant une valeur d'attribut de style spécifique sur un axe de variation de conception particulier, ou une combinaison de valeurs d'axes de variation de conception, ainsi que la relation de ces valeurs avec les libellés utilisés comme éléments dans les noms de sous‑famille. |
-| [get_DesignAxisCount](./get_designaxiscount/)() | Renvoie le nombre d'enregistrements d'axe. Spec : dans une police contenant une table 'fvar', cette valeur doit être supérieure ou égale à la valeur axisCount de la table 'fvar'. Dans toutes les polices, elle doit être supérieure à zéro si axisValueCount est supérieur à zéro. |
-| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Spec : Nom utilisé comme solution de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous‑famille ne contenant que des éléments éligibles à l'ellipse. |
-| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Spec : ID de nom utilisé comme solution de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous‑famille ne contenant que des éléments éligibles à l'ellipse. |
+| [get_AxisValueTables](./get_axisvaluetables/)() | Renvoie le tableau des Axis Value Tables. Spec : les Axis Value Tables fournissent des détails concernant une valeur d'attribut de style spécifique sur un axe de variation de conception particulier, ou une combinaison de valeurs d'axes de variation de conception, et la relation de ces valeurs aux libellés utilisés comme éléments dans les noms de sous‑familles. |
+| [get_DesignAxisCount](./get_designaxiscount/)() | Renvoie le nombre d'enregistrements d'axe. Spec : dans une police contenant une table 'fvar', cette valeur doit être supérieure ou égale à la valeur axisCount de la table 'fvar'. Dans toutes les polices, elle doit être supérieure à zéro si axisValueCount est supérieur à zéro. |
+| [get_ElidedFallbackName](./get_elidedfallbackname/)() | Spec : Nom utilisé comme solution de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous‑famille ne contenant que des éléments éligibles à l'élision. |
+| [get_ElidedFallbackNameId](./get_elidedfallbacknameid/)() | Spec : ID de nom utilisé comme solution de secours lorsque la projection des noms dans un modèle de police particulier produit un nom de sous‑famille ne contenant que des éléments éligibles à l'élision. |
 | static [get_Tag](./get_tag/)() | Obtient le tag de la table. |
 ## Voir aussi
 

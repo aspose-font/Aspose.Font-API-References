@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::FromBase64Transform::Clear méthode"
-linktitle: "Clear"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::FromBase64Transform::Clear méthode. Libère toutes les ressources en C++."
 type: docs

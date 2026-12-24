@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_YellowGreen méthode"
-linktitle: "get_VertJaune"
+title: "méthode System::Drawing::Pens::get_YellowGreen"
+linktitle: "get_YellowGreen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_YellowGreen méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9ACD32 en C++."
+description: "Méthode System::Drawing::Pens::get_YellowGreen. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF9ACD32 en C++."
 type: docs
 weight: 14100
 url: /fr/cpp/system.drawing/pens/get_yellowgreen/

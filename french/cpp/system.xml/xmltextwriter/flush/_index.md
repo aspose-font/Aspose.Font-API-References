@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlTextWriter::Flush"
+title: "méthode System::Xml::XmlTextWriter::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlTextWriter::Flush. Vide tout ce qui se trouve dans le tampon vers les flux sous-jacents et vide également le flux sous-jacent en C++."
+description: "méthode System::Xml::XmlTextWriter::Flush. Vide tout ce qui se trouve dans le tampon vers les flux sous-jacents et vide également le flux sous-jacent en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmltextwriter/flush/

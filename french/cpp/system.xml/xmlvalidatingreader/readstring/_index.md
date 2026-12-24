@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlValidatingReader::ReadString méthode"
-linktitle: "LireChaîne"
+linktitle: "ReadString"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::ReadString method. Lit le contenu d'un élément ou d'un nœud texte sous forme de chaîne en C++."
+description: "System::Xml::XmlValidatingReader::ReadString méthode. Lit le contenu d'un élément ou d'un nœud texte sous forme de chaîne en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.xml/xmlvalidatingreader/readstring/

@@ -2,9 +2,9 @@
 title: "Classe System::Threading::Timer"
 linktitle: "Timer"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Threading::Timer. Classe de minuterie qui exécute un élément de travail dans un thread séparé après un délai. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînerait des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Threading::Timer. Classe de minuteur qui exécute une tâche dans un thread séparé après un délai. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 1500
+weight: 1800
 url: /fr/cpp/system.threading/timer/
 ---
 ## Timer class
@@ -20,9 +20,9 @@ class Timer : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [Change](./change/)(int64_t, int64_t) | Replanifie ou annule la minuterie. |
-| [Change](./change/)(System::TimeSpan, System::TimeSpan) | Replanifie ou annule la minuterie. |
-| [Dispose](./dispose/)() | Annule la planification de la minuterie. |
+| [Change](./change/)(int64_t, int64_t) | Re-planifie ou annule le minuteur. |
+| [Change](./change/)(System::TimeSpan, System::TimeSpan) | Re-planifie ou annule le minuteur. |
+| [Dispose](./dispose/)() | Annule la planification du minuteur. |
 | [Timer](./timer/)(TimerCallback) | Constructeur. |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, int64_t, int64_t) | Constructeur. |
 | [Timer](./timer/)(TimerCallback, const System::SharedPtr\<System::Object\>\&, System::TimeSpan, System::TimeSpan) | Constructeur. |

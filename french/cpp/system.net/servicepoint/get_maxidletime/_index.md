@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::ServicePoint::get_MaxIdleTime"
-linktitle: "obtenir_MaxIdleTime"
+linktitle: "get_MaxIdleTime"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::ServicePoint::get_MaxIdleTime. Obtient une durée en millisecondes après laquelle une connexion inactive sera fermée en C++."
 type: docs

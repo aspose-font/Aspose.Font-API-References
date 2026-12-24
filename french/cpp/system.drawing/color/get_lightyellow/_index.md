@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Color::get_LightYellow"
-linktitle: "obtenir_JauneClair"
+linktitle: "get_LightYellow"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Color::get_LightYellow. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFFFFFE0 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightYellow()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

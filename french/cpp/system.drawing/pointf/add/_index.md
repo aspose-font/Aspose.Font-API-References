@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::PointF::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::PointF::Add méthode. Ajoute les valeurs de largeur et de hauteur de l'objet Size spécifié aux valeurs des coordonnées X et Y de l'objet PointF spécifié de manière correspondante en C++."
 type: docs
@@ -19,7 +19,7 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const Size &size
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| point | const PointF\& | Le point à traduire |
+| point | const PointF\& | Le point à translater |
 | size | const Size\& | L'objet [Size](../../size/) qui spécifie les valeurs à ajouter aux valeurs des coordonnées du **point** |
 
 ### ReturnValue
@@ -28,7 +28,6 @@ Un nouvel objet [PointF](../) dont la valeur de la coordonnée X est égale à l
 
 ## Voir aussi
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -36,7 +35,7 @@ Un nouvel objet [PointF](../) dont la valeur de la coordonnée X est égale à l
 ## PointF::Add(const PointF\&, const SizeF\&) method
 
 
-Ajoute les valeurs de largeur et de hauteur de l'objet [SizeF](../../sizef/) spécifié aux valeurs des coordonnées X et Y de l'objet [PointF](../) spécifié de manière correspondante.
+Ajoute les valeurs de largeur et de hauteur de l'objet [SizeF](../../sizef/) spécifié aux valeurs des coordonnées X et Y de l'objet [PointF](../) spécifié, respectivement.
 
 ```cpp
 static PointF System::Drawing::PointF::Add(const PointF &point, const SizeF &size)
@@ -45,7 +44,7 @@ static PointF System::Drawing::PointF::Add(const PointF &point, const SizeF &siz
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| point | const PointF\& | Le point à traduire |
+| point | const PointF\& | Le point à translater |
 | size | const SizeF\& | L'objet [SizeF](../../sizef/) qui spécifie les valeurs à ajouter aux valeurs des coordonnées du **point** |
 
 ### ReturnValue
@@ -54,7 +53,6 @@ Un nouvel objet [PointF](../) dont la valeur de la coordonnée X est égale à l
 
 ## Voir aussi
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

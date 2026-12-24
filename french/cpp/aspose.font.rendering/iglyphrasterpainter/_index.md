@@ -1,8 +1,8 @@
 ---
-title: "Classe Aspose::Font::Rendering::IGlyphRasterPainter"
+title: "Aspose::Font::Rendering::IGlyphRasterPainter classe"
 linktitle: "IGlyphRasterPainter"
 second_title: "Aspose.Font pour C++"
-description: "Classe Aspose::Font::Rendering::IGlyphRasterPainter. Définit une façon raster de dessiner des glyphes en C++."
+description: "Aspose::Font::Rendering::IGlyphRasterPainter classe. Définit une façon raster de dessiner des glyphes en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.rendering/iglyphrasterpainter/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.rendering/iglyphrasterpainter/
 ## IGlyphRasterPainter class
 
 
-Définit une méthode raster pour dessiner les glyphes.
+Définit une méthode raster pour dessiner des glyphes.
 
 ```cpp
 class IGlyphRasterPainter : public Aspose::Font::Rendering::IGlyphPainter

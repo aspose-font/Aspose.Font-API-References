@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetDaysInYear méthode"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::KoreanCalendar::GetDaysInYear méthode. Obtient le nombre de jours dans une année spécifique en C++."
+description: "System::Globalization::KoreanCalendar::GetDaysInYear méthode. Obtient le nombre de jours dans l'année spécifiée en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.globalization/koreancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/koreancalendar/getdaysinyear/
 ## KoreanCalendar::GetDaysInYear(int) const method
 
 
-Obtient le nombre de jours dans l'année spécifiée.
+Obtient le nombre de jours dans une année spécifique.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Nombre de jours dans l'année spécifiée.
 ## KoreanCalendar::GetDaysInYear(int, int) const method
 
 
-Obtient le nombre de jours dans l'année spécifiée.
+Obtient le nombre de jours dans une année spécifique.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDaysInYear(int year, int era) const override

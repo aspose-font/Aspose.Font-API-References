@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<System::String> * System::Collections::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

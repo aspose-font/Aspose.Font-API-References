@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Color::operator=="
+title: "System::Drawing::Color::operator== méthode"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Color::operator==. Détermine si les objets Color actuels et spécifiés représentent la même couleur en C++."
+description: "System::Drawing::Color::operator== méthode. Détermine si les objets Color actuels et spécifiés représentent la même couleur en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/color/operator==/
@@ -23,18 +23,17 @@ bool System::Drawing::Color::operator==(const Color &r) const
 
 ### ReturnValue
 
-Vrai si les deux objets, actuel et spécifié, représentent la même couleur, sinon - faux
+Vrai si les objets actuels et spécifiés représentent la même couleur, sinon - faux
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Color::operator==(const std::nullptr_t\&) const method
 
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ```cpp
 bool System::Drawing::Color::operator==(const std::nullptr_t &r) const

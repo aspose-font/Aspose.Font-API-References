@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::HebrewCalendar::Clone"
+title: "System::Globalization::HebrewCalendar::Clone méthode"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::HebrewCalendar::Clone. Informations RTTI en C++."
+description: "System::Globalization::HebrewCalendar::Clone méthode. Information RTTI en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.globalization/hebrewcalendar/clone/
@@ -23,7 +23,6 @@ Crée une copie de l'objet actuel et renvoie un pointeur partagé vers celui-ci.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HebrewCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

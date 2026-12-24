@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/set_matrix11/
 ## ColorMatrix::set_Matrix11 method
 
 
-Définit une valeur dans la 1ère ligne et la 1ère colonne.
+Définit une valeur dans la 1ᵉ ligne et la 1ᵉ colonne.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix11(float value)

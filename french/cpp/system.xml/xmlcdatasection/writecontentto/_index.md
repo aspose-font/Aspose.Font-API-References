@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::WriteContentTo méthode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlCDataSection::WriteContentTo method. Enregistre les enfants du nœud dans le XmlWriter spécifié en C++."
+description: "System::Xml::XmlCDataSection::WriteContentTo méthode. Enregistre les enfants du nœud dans le XmlWriter spécifié en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmlcdatasection/writecontentto/

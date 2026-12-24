@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::Union méthode"
 linktitle: "Union"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::Union. Retourne un rectangle qui est le résultat de l'union des rectangles spécifiés en C++."
+description: "System::Drawing::RectangleF::Union méthode. Retourne un rectangle qui est le résultat de l'union des rectangles spécifiés en C++."
 type: docs
 weight: 3000
 url: /fr/cpp/system.drawing/rectanglef/union/
@@ -28,7 +28,6 @@ Le résultat de l'union de **a** avec **b**
 
 ## Voir aussi
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

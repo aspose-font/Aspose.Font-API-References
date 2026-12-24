@@ -1,6 +1,6 @@
 ---
-title: "System::Globalization::Calendar::get_CurrentEraValue méthode"
-linktitle: "obtenir_ValeurÈreActuelle"
+title: "Méthode System::Globalization::Calendar::get_CurrentEraValue"
+linktitle: "get_CurrentEraValue"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::Calendar::get_CurrentEraValue méthode. Obtient la valeur de l'ère actuelle en C++."
 type: docs

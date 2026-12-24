@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::get_CurrentUICulture."
+title: "Méthode System::Globalization::CultureInfo::get_CurrentUICulture"
 linktitle: "get_CurrentUICulture"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::get_CurrentUICulture. Obtient la culture UI du thread actuel en C++."
+description: "System::Globalization::CultureInfo::get_CurrentUICulture method. Obtient la culture UI du thread actuel en C++."
 type: docs
 weight: 3700
 url: /fr/cpp/system.globalization/cultureinfo/get_currentuiculture/
@@ -19,7 +19,7 @@ static const CultureInfoPtr & System::Globalization::CultureInfo::get_CurrentUIC
 
 ### ReturnValue
 
-Objet de culture.
+Objet Culture.
 
 ## Voir aussi
 

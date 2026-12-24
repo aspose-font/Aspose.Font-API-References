@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::set_KeyInfo méthode"
-linktitle: "definir_InfoClé"
+title: "méthode System::Security::Cryptography::Xml::SignedXml::set_KeyInfo"
+linktitle: "set_KeyInfo"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_KeyInfo de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

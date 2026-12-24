@@ -33,10 +33,10 @@ System::Drawing::Printing::PaperSize::PaperSize(PaperKind kind, System::String n
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| type | TypeDePapier | Le type du papier. |
+| type | PaperKind | Le type du papier. |
 | nom | System::String | Le nom du papier. |
-| width | int32_t | La largeur du papier, en centièmes de pouce. |
-| height | int32_t | La hauteur du papier, en centièmes de pouce. |
+| largeur | int32_t | La largeur du papier, en centièmes de pouce. |
+| hauteur | int32_t | La hauteur du papier, en centièmes de pouce. |
 
 ## Voir aussi
 
@@ -58,8 +58,8 @@ System::Drawing::Printing::PaperSize::PaperSize(System::String name, int32_t wid
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | nom | System::String | Le nom du papier. |
-| width | int32_t | La largeur du papier, en centièmes de pouce. |
-| height | int32_t | La hauteur du papier, en centièmes de pouce. |
+| largeur | int32_t | La largeur du papier, en centièmes de pouce. |
+| hauteur | int32_t | La hauteur du papier, en centièmes de pouce. |
 
 ## Voir aussi
 

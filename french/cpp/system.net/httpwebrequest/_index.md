@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpWebRequest classe"
+title: "Classe System::Net::HttpWebRequest"
 linktitle: "HttpWebRequest"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::HttpWebRequest. Représente la requête web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Net::HttpWebRequest. Représente la requête web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() function. Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2000
+weight: 2100
 url: /fr/cpp/system.net/httpwebrequest/
 ---
 ## HttpWebRequest class
 
 
-Représente la requête web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente la requête web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class HttpWebRequest : public System::Net::WebRequest
@@ -20,27 +20,27 @@ class HttpWebRequest : public System::Net::WebRequest
 
 | Méthode | Description |
 | --- | --- |
-| [Abort](./abort/)() override | Interrompt la requête en cours. |
-| virtual [AddRange](./addrange/)(int32_t) | Ajoute l'en-tête 'Range' à la requête en cours. |
-| virtual [AddRange](./addrange/)(System::String, int32_t, int32_t) | Ajoute l'en-tête 'Range' à la requête en cours. |
+| [Abort](./abort/)() override | Annule la requête en cours. |
+| virtual [AddRange](./addrange/)(int32_t) | Ajoute l'en-tête '[Range](../../system/range/)' à la requête en cours. |
+| virtual [AddRange](./addrange/)(System::String, int32_t, int32_t) | Ajoute l'en-tête '[Range](../../system/range/)' à la requête en cours. |
 | [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) override | Initie une opération asynchrone pour obtenir un flux afin d'écrire des données vers la ressource. |
 | [BeginGetResponse](./begingetresponse/)(AsyncCallback, System::SharedPtr\<Object\>) override | Initie une requête asynchrone pour la ressource. |
 | [EndGetRequestStream](./endgetrequeststream/)(System::SharedPtr\<IAsyncResult\>) override | Attend que l'opération asynchrone spécifiée pour obtenir un flux se termine. |
 | [EndGetResponse](./endgetresponse/)(System::SharedPtr\<IAsyncResult\>) override | Attend que la requête asynchrone spécifiée pour la ressource se termine. |
 | [get_Accept](./get_accept/)() | Obtient la valeur de l'en-tête HTTP 'Accept'. |
-| virtual [get_AllowAutoRedirect](./get_allowautoredirect/)() | Obtient une valeur indiquant si la requête doit suivre les redirections. |
+| virtual [get_AllowAutoRedirect](./get_allowautoredirect/)() | Obtient une valeur qui indique si la requête doit suivre les redirections. |
 | virtual [get_AllowReadStreamBuffering](./get_allowreadstreambuffering/)() | Obtient une valeur indiquant si les données reçues de la ressource doivent être mises en mémoire tampon. |
-| virtual [get_AllowWriteStreamBuffering](./get_allowwritestreambuffering/)() | Obtient une valeur indiquant si la mise en mémoire tampon est activée pour l'envoi de données. |
+| virtual [get_AllowWriteStreamBuffering](./get_allowwritestreambuffering/)() | Obtient une valeur qui indique si la mise en mémoire tampon est activée pour l'envoi de données. |
 | virtual [get_ClientCertificates](./get_clientcertificates/)() | Obtient la collection des certificats associés à la requête en cours. |
 | [get_ConnectionGroupName](./get_connectiongroupname/)() override | Obtient le nom du groupe de connexion. |
 | [get_ContentLength](./get_contentlength/)() override | Obtient le nombre d'octets des données de la requête à envoyer. |
 | [get_ContentType](./get_contenttype/)() override | Obtient le type MIME de la requête. |
-| [get_ContinueTimeout](./get_continuetimeout/)() | Obtient un délai d'attente pour attendre la réception du code d'état 100-Continue. |
+| [get_ContinueTimeout](./get_continuetimeout/)() | Obtient un délai d'attente pour attendre jusqu'à ce que le code d'état 100-Continue soit reçu. |
 | virtual [get_CookieContainer](./get_cookiecontainer/)() | Obtient un conteneur de cookies associé à la requête web en cours. |
 | [get_Credentials](./get_credentials/)() override | Obtient les informations d'authentification associées à la requête en cours. |
-| virtual [get_HaveResponse](./get_haveresponse/)() | Renvoie une valeur indiquant si une réponse est reçue. |
+| virtual [get_HaveResponse](./get_haveresponse/)() | Renvoie une valeur qui indique si une réponse est reçue. |
 | [get_Headers](./get_headers/)() override | Obtient la collection des en-têtes HTTP. |
-| virtual [get_KeepAlive](./get_keepalive/)() | Obtient une valeur indiquant si la requête en cours doit contenir l'en-tête 'Keep-Alive'. |
+| virtual [get_KeepAlive](./get_keepalive/)() | Obtient une valeur indiquant si la requête actuelle doit contenir l'en-tête 'Keep-Alive'. |
 | virtual [get_MaximumAutomaticRedirections](./get_maximumautomaticredirections/)() | Obtient le nombre maximal de redirections autorisées. |
 | [get_Method](./get_method/)() override | Obtient la méthode HTTP. |
 | [get_PreAuthenticate](./get_preauthenticate/)() override | Obtient une valeur indiquant si la requête doit être pré-authentifiée. |

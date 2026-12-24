@@ -1,16 +1,16 @@
 ---
-title: "énumération System::UriPartial"
+title: "System::UriPartial enum"
 linktitle: "UriPartial"
 second_title: "Aspose.Font pour C++"
-description: "énumération System::UriPartial. Représente les parties d'une URI pour la méthode Uri.GetLeftPart en C++."
+description: "System::UriPartial enum. Représente les parties d’une URI pour la méthode Uri.GetLeftPart en C++."
 type: docs
-weight: 9300
+weight: 10300
 url: /fr/cpp/system/uripartial/
 ---
 ## UriPartial enum
 
 
-Représente les parties d'une URI pour la méthode [Uri.GetLeftPart](../uri/getleftpart/).
+Représente les parties d’une URI pour la méthode [Uri.GetLeftPart](../uri/getleftpart/).
 
 ```cpp
 enum class UriPartial

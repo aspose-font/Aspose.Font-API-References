@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDeclaration::set_Standalone méthode"
 linktitle: "set_Standalone"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDeclaration::set_Standalone méthode. Définit la valeur de l’attribut standalone en C++."
+description: "System::Xml::XmlDeclaration::set_Standalone méthode. Définit la valeur de l'attribut standalone en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmldeclaration/set_standalone/

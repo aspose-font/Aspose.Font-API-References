@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes méthode"
-linktitle: "ObtenirOctetsNonNuls"
+linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes méthode. Remplit les éléments existants du tableau avec des octets aléatoires non nuls en C++."
+description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes méthode. Remplit les éléments du tableau existant avec des octets aléatoires non nuls en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobytes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobyt
 ## RNGCryptoServiceProvider::GetNonZeroBytes(ArrayPtr\<uint8_t\>) method
 
 
-Remplit les éléments existants du tableau avec des octets aléatoires non nuls.
+Remplit les éléments du tableau existant avec des octets aléatoires non nuls.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(ArrayPtr<uint8_t> bytes) override
@@ -30,7 +30,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(A
 ## RNGCryptoServiceProvider::GetNonZeroBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-Remplit les éléments de la vue du tableau existante avec des octets aléatoires non nuls.
+Remplit les éléments de la vue du tableau existant avec des octets aléatoires non nuls.
 
 ```cpp
 void System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes(System::Details::ArrayView<uint8_t> bytes) override

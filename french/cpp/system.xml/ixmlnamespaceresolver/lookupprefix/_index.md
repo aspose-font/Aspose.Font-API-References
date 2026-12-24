@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::IXmlNamespaceResolver::LookupPrefix"
+title: "System::Xml::IXmlNamespaceResolver::LookupPrefix méthode"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::IXmlNamespaceResolver::LookupPrefix. Retourne le préfixe qui est mappé à l'URI d'espace de noms spécifié en C++."
+description: "System::Xml::IXmlNamespaceResolver::LookupPrefix méthode. Retourne le préfixe qui est mappé à l'URI d'espace de noms spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/ixmlnamespaceresolver/lookupprefix/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/ixmlnamespaceresolver/lookupprefix/
 ## IXmlNamespaceResolver::LookupPrefix method
 
 
-Renvoie le préfixe qui est mappé à l'URI de l'espace de noms spécifié.
+Renvoie le préfixe qui est associé à l'URI d'espace de noms spécifié.
 
 ```cpp
 virtual String System::Xml::IXmlNamespaceResolver::LookupPrefix(const String &namespaceName)=0
@@ -19,7 +19,7 @@ virtual String System::Xml::IXmlNamespaceResolver::LookupPrefix(const String &na
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nomEspaceDeNoms | const String\& | L'URI d'espace de noms dont vous souhaitez trouver le préfixe. |
+| namespaceName | const String\& | L'URI d'espace de noms dont vous souhaitez trouver le préfixe. |
 
 ### ReturnValue
 

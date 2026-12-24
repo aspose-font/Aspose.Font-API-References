@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength"
-linktitle: "ObtenirEntityTagLength"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength méthode"
+linktitle: "GetEntityTagLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength. Convertit une chaîne passée depuis l'index spécifié en une instance de la classe EntityTagHeaderValue en C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength méthode. Convertit une chaîne passée à partir de l'index spécifié en une instance de la classe EntityTagHeaderValue en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http.headers/entitytagheadervalue/getentitytaglength/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/entitytagheadervalue/getentitytaglength/
 ## EntityTagHeaderValue::GetEntityTagLength method
 
 
-Convertit une chaîne passée depuis l'index spécifié en une instance de la classe [EntityTagHeaderValue](../).
+Convertit une chaîne passée à partir de l'index spécifié en une instance de la classe [EntityTagHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength(String input, int32_t startIndex, System::SharedPtr<EntityTagHeaderValue> &parsedValue)
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 | parsedValue | System::SharedPtr\<EntityTagHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
 
@@ -31,7 +31,6 @@ La longueur d'une sous-chaîne analysée, sinon 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [NameValueWithParametersHeaderValue](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueWithParametersHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

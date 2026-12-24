@@ -26,7 +26,6 @@ La collection des propriétés de la requête HTTP.
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../../system.collections.generic/idictionary/)
 * Class [String](../../../system/string/)
-* Class [Object](../../../system/object/)
 * Class [HttpRequestMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

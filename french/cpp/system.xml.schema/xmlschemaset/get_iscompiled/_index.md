@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::Schema::XmlSchemaSet::get_IsCompiled"
+title: "System::Xml::Schema::XmlSchemaSet::get_IsCompiled méthode"
 linktitle: "get_IsCompiled"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::Schema::XmlSchemaSet::get_IsCompiled. Retourne une valeur indiquant si les schémas XML Schema definition language (XSD) du XmlSchemaSet ont été compilés en C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_IsCompiled méthode. Retourne une valeur indiquant si les schémas du langage de définition XML Schema (XSD) dans le XmlSchemaSet ont été compilés en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml.schema/xmlschemaset/get_iscompiled/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/get_iscompiled/
 ## XmlSchemaSet::get_IsCompiled method
 
 
-Retourne une valeur indiquant si les schémas XML [Schema](../../) definition language (XSD) du [XmlSchemaSet](../) ont été compilés.
+Retourne une valeur indiquant si les schémas du langage de définition XML [Schema](../../) (XSD) dans le [XmlSchemaSet](../) ont été compilés.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::get_IsCompiled()

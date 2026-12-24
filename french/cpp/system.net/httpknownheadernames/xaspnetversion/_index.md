@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::XAspNetVersion champ"
-linktitle: "VersionXAspNet"
+linktitle: "XAspNetVersion"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::XAspNetVersion champ. Le nom d'en-tête ''X-AspNet-Version'' en C++."
 type: docs

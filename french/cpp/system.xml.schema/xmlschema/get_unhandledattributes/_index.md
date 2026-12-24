@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchema::get_UnhandledAttributes"
-linktitle: "obtenir_UnhandledAttributes"
+title: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes méthode"
+linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchema::get_UnhandledAttributes. Renvoie les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma en C++."
+description: "System::Xml::Schema::XmlSchema::get_UnhandledAttributes méthode. Retourne les attributs qualifiés qui n'appartiennent pas à l'espace de noms cible du schéma en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.xml.schema/xmlschema/get_unhandledattributes/

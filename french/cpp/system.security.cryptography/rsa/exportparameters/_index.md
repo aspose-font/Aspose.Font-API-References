@@ -19,7 +19,7 @@ virtual RSAParameters System::Security::Cryptography::RSA::ExportParameters(bool
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| include_private_parameters | bool | True pour exporter à la fois les paramètres privés et publics, false pour n'exporter que les paramètres publics. |
+| include_private_parameters | bool | Vrai pour exporter à la fois les paramètres privés et publics, faux pour n'exporter que les paramètres publics. |
 
 ### ReturnValue
 

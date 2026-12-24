@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::Contains"
+title: "System::Collections::ObjectModel::Collection::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::ObjectModel::Collection::Contains. Vérifie si l'élément est présent dans la collection en C++."
+description: "System::Collections::ObjectModel::Collection::Contains méthode. Vérifie si l’élément est présent dans la collection en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.objectmodel/collection/contains/

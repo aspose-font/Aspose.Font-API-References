@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters méthode"
-linktitle: "ObtenirParamètresAlgorithmeClé"
+linktitle: "GetKeyAlgorithmParameters"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters méthode. Obtient les informations de clé pour le certificat actuel sous forme d'un tableau d'octets en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters méthode. Obtient les informations de clé pour le certificat actuel sous forme de tableau d'octets en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithmparameters/

@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmlnodechangedeventargs/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlNodeChangedEventArgs::Ptr =  SharedPtr<XmlNodeChangedEventArgs>
+using System::Xml::XmlNodeChangedEventArgs::Ptr = SharedPtr<XmlNodeChangedEventArgs>
 ```
 
 ## Voir aussi

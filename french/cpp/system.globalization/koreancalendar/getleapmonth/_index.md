@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetLeapMonth méthode"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::KoreanCalendar::GetLeapMonth method. Obtient le mois intercalaire pour l'année spécifiée en C++."
+description: "System::Globalization::KoreanCalendar::GetLeapMonth méthode. Obtient le mois intercalaire pour l'année spécifiée en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.globalization/koreancalendar/getleapmonth/
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ int System::Globalization::KoreanCalendar::GetLeapMonth(int year, int era) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

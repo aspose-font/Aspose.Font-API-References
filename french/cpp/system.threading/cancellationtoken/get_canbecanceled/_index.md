@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::CancellationToken::get_CanBeCanceled"
+title: "Méthode System::Threading::Mutex::get_CanBeCanceled"
 linktitle: "get_CanBeCanceled"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::CancellationToken::get_CanBeCanceled. Obtient si ce jeton peut être dans l'état annulé en C++."
+description: "Méthode System::Threading::Mutex::get_CanBeCanceled. Obtient si ce jeton peut être dans l'état annulé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.threading/cancellationtoken/get_canbecanceled/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtoken/get_canbecanceled/
 ## CancellationToken::get_CanBeCanceled method
 
 
-Obtient si ce jeton peut être dans l'état annulé.
+Obtient si ce jeton peut être dans l’état annulé.
 
 ```cpp
 bool System::Threading::CancellationToken::get_CanBeCanceled() const
@@ -19,7 +19,7 @@ bool System::Threading::CancellationToken::get_CanBeCanceled() const
 
 ### ReturnValue
 
-true si ce jeton peut être dans l'état annulé ; sinon, false.
+true si ce jeton peut être dans l'état annulé; sinon, false.
 ## Remarques
 
 

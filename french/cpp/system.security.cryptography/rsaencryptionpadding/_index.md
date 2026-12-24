@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPadding class"
+title: "System::Security::Cryptography::RSAEncryptionPadding classe"
 linktitle: "RSAEncryptionPadding"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding class. Mode de remplissage et paramètres pour les opérations de chiffrement ou de déchiffrement RSA en C++."
+description: "System::Security::Cryptography::RSAEncryptionPadding classe. Mode de remplissage et paramètres pour les opérations de chiffrement ou de déchiffrement RSA en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.security.cryptography/rsaencryptionpadding/
@@ -30,7 +30,7 @@ class RSAEncryptionPadding : public System::IEquatable<SharedPtr<RSAEncryptionPa
 | static [get_OaepSHA384](./get_oaepsha384/)() | Obtient le mode OAEP avec l'algorithme de hachage [SHA384](../sha384/). |
 | static [get_OaepSHA512](./get_oaepsha512/)() | Obtient le mode OAEP avec l'algorithme de hachage [SHA512](../sha512/). |
 | static [get_Pkcs1](./get_pkcs1/)() | Informations RTTI. |
-| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/) . Permet le hachage d'objets personnalisés. |
+| [GetHashCode](./gethashcode/)() const override | Analogue de la méthode C# [Object.GetHashCode()](../../system/object/gethashcode/). Permet le hachage d'objets personnalisés. |
 | [ToString](./tostring/)() const override | Analogue de la méthode C# [Object.ToString()](../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne. |
 ## Voir aussi
 

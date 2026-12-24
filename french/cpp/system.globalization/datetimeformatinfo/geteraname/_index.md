@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetEraName méthode"
 linktitle: "GetEraName"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::GetEraName méthode. Obtient le nom de l'ère en C++."
+description: "System::Globalization::DateTimeFormatInfo::GetEraName méthode. Obtient le nom de l’ère en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.globalization/datetimeformatinfo/geteraname/
@@ -23,7 +23,7 @@ String System::Globalization::DateTimeFormatInfo::GetEraName(int era) const
 
 ### ReturnValue
 
-Nom de l'ère.
+Nom de l’ère.
 
 ## Voir aussi
 

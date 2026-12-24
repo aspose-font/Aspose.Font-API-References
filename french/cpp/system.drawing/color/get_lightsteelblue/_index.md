@@ -1,6 +1,6 @@
 ---
-title: "méthode System::Drawing::Color::get_LightSteelBlue"
-linktitle: "obtenir_BleuAcierClair"
+title: "System::Drawing::Color::get_LightSteelBlue méthode"
+linktitle: "get_LightSteelBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_LightSteelBlue méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFB0C4DE en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSteelBlue()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

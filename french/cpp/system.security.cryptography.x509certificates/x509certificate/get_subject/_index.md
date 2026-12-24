@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject méthode"
-linktitle: "obtenir_Sujet"
+linktitle: "get_Subject"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject method. Obtient le nom distinctif du sujet à partir du certificat en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Subject méthode. Obtient le nom distinctif du sujet du certificat en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate/get_subject/

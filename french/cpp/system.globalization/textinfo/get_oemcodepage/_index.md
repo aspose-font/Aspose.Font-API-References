@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Globalization::TextInfo::get_OEMCodePage"
-linktitle: "obtenir_OEMCodePage"
+linktitle: "get_OEMCodePage"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::TextInfo::get_OEMCodePage. Obtient la page de code OEM en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual int System::Globalization::TextInfo::get_OEMCodePage() const
 
 ### ReturnValue
 
-ID de la page de code.
+ID de page de code.
 
 ## Voir aussi
 

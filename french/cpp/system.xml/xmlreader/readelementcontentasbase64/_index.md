@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Xml::XmlReader::ReadElementContentAsBase64"
-linktitle: "LireContenuÉlémentEnBase64"
+linktitle: "ReadElementContentAsBase64"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::XmlReader::ReadElementContentAsBase64. Lit l'élément et décode le contenu Base64 en C++."
 type: docs

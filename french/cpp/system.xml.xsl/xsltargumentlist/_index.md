@@ -20,14 +20,19 @@ class XsltArgumentList : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [AddExtensionObject](./addextensionobject/)(const String\&, const SharedPtr\<Object\>\&) | Ajoute un nouvel objet à la [XsltArgumentList](./) et l'associe à l'URI de l'espace de noms. |
-| [AddParam](./addparam/)(const String\&, const String\&, const SharedPtr\<Object\>\&) | Ajoute un paramètre à la [XsltArgumentList](./) et l'associe au nom qualifié de l'espace de noms. |
-| [Clear](./clear/)() | Supprime tous les paramètres et objets d'extension de la [XsltArgumentList](./). |
-| [GetExtensionObject](./getextensionobject/)(const String\&) | Renvoie l'objet associé à l'espace de noms donné. |
-| [GetParam](./getparam/)(const String\&, const String\&) | Renvoie le paramètre associé au nom qualifié de l'espace de noms. |
-| [RemoveExtensionObject](./removeextensionobject/)(const String\&) | Supprime l'objet avec l'URI de l'espace de noms de la [XsltArgumentList](./). |
+| [AddExtensionObject](./addextensionobject/)(const String\&, const SharedPtr\<Object\>\&) | Ajoute un nouvel objet à la [XsltArgumentList](./) et l’associe à l’URI de l’espace de noms. |
+| [AddParam](./addparam/)(const String\&, const String\&, const SharedPtr\<Object\>\&) | Ajoute un paramètre à la [XsltArgumentList](./) et l’associe au nom qualifié de l’espace de noms. |
+| [Clear](./clear/)() | Supprime tous les paramètres et objets d’extension de la [XsltArgumentList](./). |
+| [GetExtensionObject](./getextensionobject/)(const String\&) | Renvoie l’objet associé à l’espace de noms donné. |
+| [GetParam](./getparam/)(const String\&, const String\&) | Renvoie le paramètre associé au nom qualifié de l’espace de noms. |
+| [RemoveExtensionObject](./removeextensionobject/)(const String\&) | Supprime l’objet avec l’URI de l’espace de noms de la [XsltArgumentList](./). |
 | [RemoveParam](./removeparam/)(const String\&, const String\&) | Supprime le paramètre de la [XsltArgumentList](./). |
 | [XsltArgumentList](./xsltargumentlist/)() | Implémente une nouvelle instance de la [XsltArgumentList](./). |
+## Champs
+
+| Champ | Description |
+| --- | --- |
+| [XsltMessageEncountered](./xsltmessageencountered/) | Se produit lorsqu’un message est spécifié dans la feuille de style par l’élément **xsl:message**. |
 ## Typedefs
 
 | Typedef | Description |
@@ -37,7 +42,7 @@ class XsltArgumentList : public System::Object
 
 
 
-Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instances de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ## Voir aussi
 

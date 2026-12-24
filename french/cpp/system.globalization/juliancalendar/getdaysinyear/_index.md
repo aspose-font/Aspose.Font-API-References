@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/juliancalendar/getdaysinyear/
 ## JulianCalendar::GetDaysInYear(int) const method
 
 
-Obtient le nombre de jours dans l'année spécifiée.
+Obtient le nombre de jours dans une année spécifique.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Nombre de jours dans l'année spécifiée.
 ## JulianCalendar::GetDaysInYear(int, int) const method
 
 
-Obtient le nombre de jours dans l'année spécifiée.
+Obtient le nombre de jours dans une année spécifique.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetDaysInYear(int year, int era) const override

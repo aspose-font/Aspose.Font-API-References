@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Moccasin méthode"
-linktitle: "get_Mocassin"
+linktitle: "get_Moccasin"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Moccasin méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFFFE4B5 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Moccasin()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames méthode"
-linktitle: "définir_NomsJoursAbrégés"
+linktitle: "set_AbbreviatedDayNames"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames méthode. Définit les noms abrégés des jours en C++."
 type: docs

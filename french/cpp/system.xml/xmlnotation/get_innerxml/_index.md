@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::get_InnerXml"
+title: "System::Xml::XmlNotation::get_InnerXml méthode"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::get_InnerXml. Retourne le balisage représentant les enfants de ce nœud en C++."
+description: "System::Xml::XmlNotation::get_InnerXml méthode. Retourne le balisage représentant les enfants de ce nœud en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlnotation/get_innerxml/

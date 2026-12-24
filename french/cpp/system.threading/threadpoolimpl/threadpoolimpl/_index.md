@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Threading::ThreadPoolImpl::ThreadPoolImpl"
+title: "System::Threading::ThreadPoolImpl::ThreadPoolImpl constructeur"
 linktitle: "ThreadPoolImpl"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Threading::ThreadPoolImpl::ThreadPoolImpl. Constructeur en C++."
+description: "System::Threading::ThreadPoolImpl::ThreadPoolImpl constructeur. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.threading/threadpoolimpl/threadpoolimpl/

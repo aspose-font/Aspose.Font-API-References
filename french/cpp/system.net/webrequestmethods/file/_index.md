@@ -1,6 +1,6 @@
 ---
 title: "Classe System::Net::WebRequestMethods::File"
-linktitle: "Fichier"
+linktitle: "File"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Net::WebRequestMethods::File. Représente les constantes de chaîne pour le téléchargement et le téléversement d'un fichier en C++."
 type: docs

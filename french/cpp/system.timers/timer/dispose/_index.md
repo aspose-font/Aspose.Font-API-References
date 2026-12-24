@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/dispose/
 ## Timer::Dispose method
 
 
-Arrête la minuterie, libère les ressources allouées.
+Arrête le minuteur, libère les ressources allouées.
 
 ```cpp
 void System::Timers::Timer::Dispose()

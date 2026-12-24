@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Mode méthode"
+title: "Méthode Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Mode"
 linktitle: "get_Mode"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Mode method. Obtient le mode de chiffrement (CBC, ECB) en C++."
+description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::get_Mode méthode. Obtient le mode de chiffrement (CBC, ECB) en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.rijndael/rijndaelcryptoprovider/get_mode/

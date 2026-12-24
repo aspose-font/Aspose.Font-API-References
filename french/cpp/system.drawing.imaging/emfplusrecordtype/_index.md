@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EmfPlusRecordType énum"
+title: "System::Drawing::Imaging::EmfPlusRecordType énumération"
 linktitle: "EmfPlusRecordType"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::EmfPlusRecordType enum. Représente les méthodes qui peuvent être utilisées avec un métafichier pour lire et écrire des commandes graphiques en C++."
+description: "System::Drawing::Imaging::EmfPlusRecordType énumération. Représente les méthodes qui peuvent être utilisées avec un métafichier pour lire et écrire des commandes graphiques en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.drawing.imaging/emfplusrecordtype/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/emfplusrecordtype/
 ## EmfPlusRecordType enum
 
 
-Représente les méthodes pouvant être utilisées avec un métafichier pour lire et écrire des commandes graphiques.
+Représente les méthodes qui peuvent être utilisées avec un métafichier pour lire et écrire des commandes graphiques.
 
 ```cpp
 enum class EmfPlusRecordType
@@ -145,36 +145,36 @@ enum class EmfPlusRecordType
 | EmfCreateColorSpaceW | 122 | Reportez-vous à "Enhanced-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
 | EmfMax | 122 | Reportez-vous à "Enhanced-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
 | EmfPlusRecordBase | 16384 | Reportez-vous à "Enhanced-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| Invalide | 16384 | Données invalides. |
-| En-tête | 16385 | Identifie un enregistrement qui est l'en-tête EMF+. |
+| Invalid | 16384 | Données invalides. |
+| En‑tête | 16385 | Identifie un enregistrement qui est l’en‑tête EMF+. |
 | Min | 16385 | La valeur minimale pour cette énumération. |
-| FinDeFichier | 16386 | Identifie un enregistrement qui marque le dernier enregistrement EMF+ d'un métafichier. |
-| Commentaire | 16387 | Reportez-vous à System::Drawing::Graphics::AddMetafileComment(System::Byte[]). |
-| GetDC | 16388 | Reportez-vous à [System::Drawing::Graphics::GetHdc](../../system.drawing/graphics/gethdc/). |
-| MultiFormatStart | 16389 | Marque le début d'une section à formats multiples. |
+| EndOfFile | 16386 | Identifie un enregistrement qui marque le dernier enregistrement EMF+ d’un métafichier. |
+| Comment | 16387 | Reportez‑vous à System::Drawing::Graphics::AddMetafileComment(System::Byte[]). |
+| GetDC | 16388 | Reportez‑vous à [System::Drawing::Graphics::GetHdc](../../system.drawing/graphics/gethdc/). |
+| MultiFormatStart | 16389 | Marque le début d’une section à formats multiples. |
 | MultiFormatSection | 16390 | Marque une section à formats multiples. |
 | MultiFormatEnd | 16391 | Marque la fin d'une section à formats multiples. |
 | Object | 16392 | Marque un objet. |
-| Clear | 16393 | Reportez-vous à [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
-| FillRects | 16394 | Reportez-vous à la surcharge:System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/) méthodes. |
-| DrawRects | 16395 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/) méthodes. |
-| FillPolygon | 16396 | Reportez-vous à la surcharge:System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/) méthodes. |
-| DrawLines | 16397 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/) méthodes. |
-| FillEllipse | 16398 | Reportez-vous à la surcharge:System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/) méthodes. |
-| DrawEllipse | 16399 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/) méthodes. |
-| FillPie | 16400 | Reportez-vous à la surcharge:System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/) méthodes. |
-| DrawPie | 16401 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/) méthodes. |
-| DrawArc | 16402 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/) méthodes. |
-| RemplirRégion | 16403 | Reportez-vous à System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
-| RemplirChemin | 16404 | Reportez-vous à System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
-| DrawPath | 16405 | Reportez-vous à System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
-| FillClosedCurve | 16406 | Reportez-vous à la surcharge:System::[Drawing::Graphics::FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/) méthodes. |
-| DrawClosedCurve | 16407 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/) méthodes. |
-| DrawCurve | 16408 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawCurve](../../system.drawing/graphics/drawcurve/) méthodes. |
-| DrawBeziers | 16409 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawBeziers](../../system.drawing/graphics/drawbeziers/) méthodes. |
-| DrawImage | 16410 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) méthodes. |
-| DrawImagePoints | 16411 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) méthodes. |
-| DrawString | 16412 | Reportez-vous à la surcharge:System::[Drawing::Graphics::DrawString](../../system.drawing/graphics/drawstring/) méthodes. |
+| Clear | 16393 | Référez-vous à [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
+| FillRects | 16394 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/). |
+| DrawRects | 16395 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/). |
+| FillPolygon | 16396 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/). |
+| DrawLines | 16397 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/). |
+| FillEllipse | 16398 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/). |
+| DrawEllipse | 16399 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/). |
+| FillPie | 16400 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/). |
+| DrawPie | 16401 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/). |
+| DrawArc | 16402 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/). |
+| FillRegion | 16403 | Référez-vous à System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
+| FillPath | 16404 | Référez-vous à System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
+| DrawPath | 16405 | Référez-vous à System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
+| FillClosedCurve | 16406 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/). |
+| DrawClosedCurve | 16407 | Référez-vous aux méthodes de surcharge:System::[Drawing::Graphics::DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/). |
+| DrawCurve | 16408 | Reportez-vous à Overload:System::[Drawing::Graphics::DrawCurve](../../system.drawing/graphics/drawcurve/) méthodes. |
+| DrawBeziers | 16409 | Reportez-vous à Overload:System::[Drawing::Graphics::DrawBeziers](../../system.drawing/graphics/drawbeziers/) méthodes. |
+| DrawImage | 16410 | Reportez-vous à Overload:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) méthodes. |
+| DrawImagePoints | 16411 | Reportez-vous à Overload:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) méthodes. |
+| DrawString | 16412 | Reportez-vous à Overload:System::[Drawing::Graphics::DrawString](../../system.drawing/graphics/drawstring/) méthodes. |
 | SetRenderingOrigin | 16413 | Reportez-vous à System::Drawing::Graphics::RenderingOrigin. |
 | SetAntiAliasMode | 16414 | Reportez-vous à System::Drawing::Graphics::SmoothingMode. |
 | SetTextRenderingHint | 16415 | Reportez-vous à System::Drawing::Graphics::TextRenderingHint. |
@@ -184,94 +184,94 @@ enum class EmfPlusRecordType
 | SetCompositingMode | 16419 | Reportez-vous à System::Drawing::Graphics::CompositingMode. |
 | SetCompositingQuality | 16420 | Reportez-vous à System::Drawing::Graphics::CompositingQuality. |
 | Save | 16421 | Reportez-vous à [System::Drawing::Graphics::Save](../../system.drawing/graphics/save/). |
-| Restaurer | 16422 | Reportez-vous à System::Drawing::Graphics::Restore(System::Drawing::Drawing2D::GraphicsState). |
-| BeginContainer | 16423 | Reportez-vous à [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) méthodes. |
-| BeginContainerNoParams | 16424 | Reportez-vous à [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) méthodes. |
+| Restore | 16422 | Reportez-vous à System::Drawing::Graphics::Restore(System::Drawing::Drawing2D::GraphicsState). |
+| BeginContainer | 16423 | Reportez-vous aux méthodes [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/). |
+| BeginContainerNoParams | 16424 | Reportez-vous aux méthodes [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/). |
 | EndContainer | 16425 | Reportez-vous à System::Drawing::Graphics::EndContainer(System::Drawing::Drawing2D::GraphicsContainer). |
-| SetWorldTransform | 16426 | Reportez-vous à Surcharge:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) méthodes. |
+| SetWorldTransform | 16426 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/). |
 | ResetWorldTransform | 16427 | Reportez-vous à [System::Drawing::Graphics::ResetTransform](../../system.drawing/graphics/resettransform/). |
-| MultiplyWorldTransform | 16428 | Reportez-vous à Surcharge:System::[Drawing::Graphics::MultiplyTransform](../../system.drawing/graphics/multiplytransform/) méthodes. |
-| TranslateWorldTransform | 16429 | Reportez-vous à Surcharge:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) méthodes. |
-| ScaleWorldTransform | 16430 | Reportez-vous à Surcharge:System::[Drawing::Graphics::ScaleTransform](../../system.drawing/graphics/scaletransform/) méthodes. |
-| RotateWorldTransform | 16431 | Reportez-vous à Surcharge:System::[Drawing::Graphics::RotateTransform](../../system.drawing/graphics/rotatetransform/) méthodes. |
-| SetPageTransform | 16432 | Reportez-vous à Surcharge:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) méthodes. |
+| MultiplyWorldTransform | 16428 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::MultiplyTransform](../../system.drawing/graphics/multiplytransform/). |
+| TranslateWorldTransform | 16429 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/). |
+| ScaleWorldTransform | 16430 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::ScaleTransform](../../system.drawing/graphics/scaletransform/). |
+| RotateWorldTransform | 16431 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::RotateTransform](../../system.drawing/graphics/rotatetransform/). |
+| SetPageTransform | 16432 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/). |
 | ResetClip | 16433 | Reportez-vous à [System::Drawing::Graphics::ResetClip](../../system.drawing/graphics/resetclip/). |
-| SetClipRect | 16434 | Reportez-vous à Surcharge:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) méthodes. |
-| SetClipPath | 16435 | Reportez-vous à Surcharge:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) méthodes. |
-| SetClipRegion | 16436 | Reportez-vous à Surcharge:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) méthodes. |
-| OffsetClip | 16437 | Reportez-vous à Surcharge:System::[Drawing::Graphics::TranslateClip](../../system.drawing/graphics/translateclip/) méthodes. |
+| SetClipRect | 16434 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/). |
+| SetClipPath | 16435 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/). |
+| SetClipRegion | 16436 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/). |
+| OffsetClip | 16437 | Reportez-vous aux méthodes de surcharge System::[Drawing::Graphics::TranslateClip](../../system.drawing/graphics/translateclip/). |
 | DrawDriverString | 16438 | Spécifie une chaîne de caractères, un emplacement et des informations de formatage. |
 | Max | 16438 | La valeur maximale pour cette énumération. |
 | Total | 16439 | Utilisé en interne. |
-| WmfRecordBase | 65536 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSaveDC | 65566 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfRealizePalette | 65589 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetPalEntries | 65591 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfCreatePalette | 65783 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetBkMode | 65794 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetMapMode | 65795 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetROP2 | 65796 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetRelAbs | 65797 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetPolyFillMode | 65798 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetStretchBltMode | 65799 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetTextCharExtra | 65800 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfRestoreDC | 65831 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfInvertRegion | 65834 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfPaintRegion | 65835 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSelectClipRegion | 65836 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSelectObject | 65837 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetTextAlign | 65838 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfRecordBase | 65536 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSaveDC | 65566 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfRealizePalette | 65589 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetPalEntries | 65591 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfCreatePalette | 65783 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetBkMode | 65794 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetMapMode | 65795 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetROP2 | 65796 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetRelAbs | 65797 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetPolyFillMode | 65798 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetStretchBltMode | 65799 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetTextCharExtra | 65800 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfRestoreDC | 65831 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfInvertRegion | 65834 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfPaintRegion | 65835 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSelectClipRegion | 65836 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSelectObject | 65837 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetTextAlign | 65838 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
 | WmfResizePalette | 65849 | Augmente ou diminue la taille d'une palette logique en fonction de la valeur spécifiée. |
-| WmfDibCreatePatternBrush | 65858 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetLayout | 65865 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfDeleteObject | 66032 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfCreatePatternBrush | 66041 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetBkColor | 66049 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetTextColor | 66057 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetTextJustification | 66058 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetWindowOrg | 66059 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetWindowExt | 66060 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetViewportOrg | 66061 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetViewportExt | 66062 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfOffsetWindowOrg | 66063 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfOffsetViewportOrg | 66065 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfLineTo | 66067 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfMoveTo | 66068 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfOffsetCilpRgn | 66080 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfFillRegion | 66088 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetMapperFlags | 66097 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSelectPalette | 66100 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfCreatePenIndirect | 66298 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfCreateFontIndirect | 66299 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfCreateBrushIndirect | 66300 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfPolygon | 66340 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfPolyline | 66341 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfScaleWindowExt | 66576 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfScaleViewportExt | 66578 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfExcludeClipRect | 66581 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfIntersectClipRect | 66582 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfEllipse | 66584 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfFloodFill | 66585 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfRectangle | 66587 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetPixel | 66591 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfFrameRegion | 66601 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfAnimatePalette | 66614 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfTextOut | 66849 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfPolyPolygon | 66872 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfExtFloodFill | 66888 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfRoundRect | 67100 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfPatBlt | 67101 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfEscape | 67110 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfCreateRegion | 67327 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfArc | 67607 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfPie | 67610 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfChord | 67632 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfBitBlt | 67874 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfDibBitBlt | 67904 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfExtTextOut | 68146 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfStretchBlt | 68387 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfDibStretchBlt | 68417 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
-| WmfSetDibToDev | 68915 | Reportez à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfDibCreatePatternBrush | 65858 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetLayout | 65865 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfDeleteObject | 66032 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfCreatePatternBrush | 66041 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetBkColor | 66049 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetTextColor | 66057 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetTextJustification | 66058 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetWindowOrg | 66059 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetWindowExt | 66060 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetViewportOrg | 66061 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetViewportExt | 66062 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfOffsetWindowOrg | 66063 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfOffsetViewportOrg | 66065 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfLineTo | 66067 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfMoveTo | 66068 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfOffsetCilpRgn | 66080 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfFillRegion | 66088 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetMapperFlags | 66097 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSelectPalette | 66100 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfCreatePenIndirect | 66298 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfCreateFontIndirect | 66299 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfCreateBrushIndirect | 66300 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfPolygon | 66340 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfPolyline | 66341 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfScaleWindowExt | 66576 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfScaleViewportExt | 66578 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfExcludeClipRect | 66581 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfIntersectClipRect | 66582 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfEllipse | 66584 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfFloodFill | 66585 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfRectangle | 66587 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetPixel | 66591 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfFrameRegion | 66601 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfAnimatePalette | 66614 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfTextOut | 66849 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfPolyPolygon | 66872 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfExtFloodFill | 66888 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfRoundRect | 67100 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfPatBlt | 67101 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfEscape | 67110 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfCreateRegion | 67327 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfArc | 67607 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfPie | 67610 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfChord | 67632 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfBitBlt | 67874 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfDibBitBlt | 67904 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfExtTextOut | 68146 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfStretchBlt | 68387 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfDibStretchBlt | 68417 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
+| WmfSetDibToDev | 68915 | Référez-vous à "Windows-Format Metafiles" dans la section GDI de la bibliothèque MSDN. |
 | WmfStretchDib | 69443 | Copie les données de couleur d'un rectangle de pixels dans un DIB vers le rectangle de destination spécifié. |
 
 ## Voir aussi

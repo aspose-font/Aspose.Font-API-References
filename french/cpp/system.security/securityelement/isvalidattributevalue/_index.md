@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidAttributeValue méthode"
 linktitle: "IsValidAttributeValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::SecurityElement::IsValidAttributeValue. Vérifie si la valeur de l'attribut est valide en C++."
+description: "System::Security::SecurityElement::IsValidAttributeValue méthode. Vérifie si la valeur de l'attribut est valide en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.security/securityelement/isvalidattributevalue/

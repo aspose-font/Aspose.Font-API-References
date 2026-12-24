@@ -22,7 +22,7 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, c
 | données | const ByteArrayPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
 | hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Mode de remplissage. retourne true si la signature est valide, sinon - false. |
+| remplissage | const SharedPtr\<RSASignaturePadding\>\& | Mode de remplissage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -49,7 +49,7 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, i
 | count | int32_t | Nombre d'octets à hacher. |
 | signature | const ByteArrayPtr\& | Données de signature. |
 | hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Mode de remplissage. retourne true si la signature est valide, sinon - false. |
+| remplissage | const SharedPtr\<RSASignaturePadding\>\& | Mode de remplissage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -74,7 +74,7 @@ bool System::Security::Cryptography::RSA::VerifyData(const StreamPtr &stream, co
 | flux | const StreamPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
 | hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. |
-| padding | const SharedPtr\<RSASignaturePadding\>\& | Mode de remplissage. retourne true si la signature est valide, sinon - false. |
+| remplissage | const SharedPtr\<RSASignaturePadding\>\& | Mode de remplissage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 

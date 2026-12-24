@@ -1,16 +1,16 @@
 ---
-title: "System::Func class"
+title: "classe System::Func"
 linktitle: "Func"
 second_title: "Aspose.Font pour C++"
-description: "System::Func class. Délégation de fonction. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
+description: "Classe System::Func. Délégué de fonction. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /fr/cpp/system/func/
 ---
 ## Func class
 
 
-Délégation de fonction. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe [System::SmartPtr](../smartptr/) pour gérer les objets de ce type.
+Délégué de fonction. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe [System::SmartPtr](../smartptr/) pour gérer les objets de ce type.
 
 ```cpp
 template<typename...>class Func : public System::MulticastDelegate<::System::Detail::FuncArgsReorderer<void(), Args...>::type>
@@ -25,7 +25,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 | Méthode | Description |
 | --- | --- |
 | [Func](./func/)() | Constructeur par défaut qui crée un Func nul. |
-| [Func](./func/)(T\&&) | Constructeur qui crée l'objet [Func](./) et lui assigne une valeur (soit un rappel réel, soit nullptr). |
+| [Func](./func/)(T\&&) | Constructeur qui crée un objet [Func](./) et lui assigne une valeur (soit un rappel réel, soit nullptr). |
 | [Func](./func/)(const Func\&) | Constructeur de copie. |
 | [Func](./func/)(Func\&&) | Constructeur de déplacement. |
 | [operator=](./operator=/)(const Func\&) | Assignation par copie. |
@@ -39,7 +39,7 @@ template<typename...>class Func : public System::MulticastDelegate<::System::Det
 #include "system/func.h"
 #include <iostream>
 
-// Cette fonction accepte une instance de la délégation System::Func en tant que paramètre.
+// Cette fonction accepte une instance du délégué System::Func en paramètre.
 void Print(int x, const System::Func<int, int> &func)
 {
   std::cout << func(x) << std::endl;
@@ -47,7 +47,7 @@ void Print(int x, const System::Func<int, int> &func)
 
 int main()
 {
-  // Créez une instance de la délégation System::Func.
+  // Créez une instance du délégué System::Func.
   auto func = static_cast<System::Func<int, int>>([](int x) -> int
   {
     return x * x;

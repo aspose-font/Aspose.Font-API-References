@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringDictionary classe"
+title: "classe System::Collections::Specialized::StringDictionary"
 linktitle: "StringDictionary"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Specialized::StringDictionary. Dictionnaire de chaînes à chaînes. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() fonction. Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Collections::Specialized::StringDictionary. Dictionnaire de chaînes à chaînes. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.collections.specialized/stringdictionary/

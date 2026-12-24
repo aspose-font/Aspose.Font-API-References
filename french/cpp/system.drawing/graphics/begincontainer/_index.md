@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::Graphics::BeginContainer"
 linktitle: "BeginContainer"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::BeginContainer. Enregistre un conteneur avec l'état actuel de cet objet, ouvre et utilise un nouveau conteneur et renvoie le conteneur enregistré en C++."
+description: "System::Drawing::Graphics::BeginContainer method. Enregistre un conteneur avec l'état actuel de cet objet, ouvre et utilise un nouveau conteneur et renvoie le conteneur enregistré en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing/graphics/begincontainer/
@@ -37,7 +37,7 @@ SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContaine
 | --- | --- | --- |
 | dstrect | Rectangle | Le rectangle qui spécifie une transformation d'échelle du nouveau conteneur. Utilisé conjointement avec **srcrect** |
 | srcrect | Rectangle | Le rectangle qui spécifie une transformation d'échelle du nouveau conteneur. Utilisé conjointement avec **dstrect** |
-| unité | GraphicsUnit | La valeur qui spécifie l'unité de mesure du nouveau conteneur |
+| unit | GraphicsUnit | La valeur qui spécifie l'unité de mesure du nouveau conteneur |
 
 ## Voir aussi
 
@@ -62,7 +62,7 @@ SharedPtr<Drawing2D::GraphicsContainer> System::Drawing::Graphics::BeginContaine
 | --- | --- | --- |
 | dstrect | RectangleF | Le rectangle qui spécifie une transformation d'échelle du nouveau conteneur. Utilisé conjointement avec **srcrect** |
 | srcrect | RectangleF | Le rectangle qui spécifie une transformation d'échelle du nouveau conteneur. Utilisé conjointement avec **dstrect** |
-| unité | GraphicsUnit | La valeur qui spécifie l'unité de mesure du nouveau conteneur |
+| unit | GraphicsUnit | La valeur qui spécifie l'unité de mesure du nouveau conteneur |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::ValidationEventHandler_add méthode"
 linktitle: "ValidationEventHandler_add"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::ValidationEventHandler_add méthode. Ajoute un gestionnaire d'événements pour recevoir des informations sur les erreurs de validation des schémas de définition de type de document (DTD), XML-Data Reduced (XDR) et du langage de définition de schéma XML (XSD) en C++."
+description: "Méthode System::Xml::XmlValidatingReader::ValidationEventHandler_add. Ajoute un gestionnaire d'événements pour recevoir des informations sur les erreurs de validation des définitions de type de document (DTD), des schémas XML-Data Reduced (XDR) et du langage de définition de schéma XML (XSD) en C++."
 type: docs
 weight: 5200
 url: /fr/cpp/system.xml/xmlvalidatingreader/validationeventhandler_add/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlvalidatingreader/validationeventhandler_add/
 ## XmlValidatingReader::ValidationEventHandler_add method
 
 
-Ajoute un gestionnaire d'événements pour recevoir des informations sur les erreurs de validation des schémas de définition de type de document (DTD), XML-Data Reduced (XDR) et du langage de définition de schéma XML [Schema](../../../system.xml.schema/) (XSD).
+Ajoute un gestionnaire d'événements pour recevoir des informations sur la définition de type de document (DTD), le schéma XML-Data Reduced (XDR) et le langage de définition de schéma XML [Schema](../../../system.xml.schema/) (XSD) ainsi que les erreurs de validation de schéma.
 
 ```cpp
 template<class...> void System::Xml::XmlValidatingReader::ValidationEventHandler_add(Args... value)

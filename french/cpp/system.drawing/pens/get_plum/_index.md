@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Pens::get_Plum"
-linktitle: "obtenir_Prune"
+linktitle: "get_Plum"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Pens::get_Plum. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDDA0DD en C++."
 type: docs

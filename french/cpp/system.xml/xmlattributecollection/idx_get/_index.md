@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttributeCollection::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttributeCollection::idx_get méthode. Renvoie l'attribut avec le nom local et l'URI (Uniform Resource Identifier) d'espace de noms spécifiés en C++."
+description: "System::Xml::XmlAttributeCollection::idx_get méthode. Retourne l'attribut avec le nom local et l'Uniform Resource Identifier (URI) d'espace de noms spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlattributecollection/idx_get/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlattributecollection/idx_get/
 ## XmlAttributeCollection::idx_get(const String\&, const String\&) method
 
 
-Renvoie l'attribut avec le nom local et l'Uniform Resource Identifier (URI) d'espace de noms spécifiés.
+Renvoie l'attribut avec le nom local et l'identifiant uniforme de ressource (URI) de l'espace de noms spécifiés.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const String &localName, const String &namespaceURI)

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName méthode"
 linktitle: "SetName"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName method. Définit le nom de la police à l'index spécifié en C++."
+description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName méthode. Définit le nom de police à l'index spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
 Définit le nom de la police à l'index spécifié.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(System::String name, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(const System::String &name, int32_t index)=0
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | System::String | [Font](../../../aspose.font/font/) nom |
+| name | const System::String\& | [Font](../../../aspose.font/font/) nom |
 | index | int32_t | [Font](../../../aspose.font/font/) index |
 
 ## Voir aussi

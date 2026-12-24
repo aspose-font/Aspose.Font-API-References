@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_MediumAquamarine méthode"
-linktitle: "obtenir_AquamarineMoyen"
+linktitle: "get_MediumAquamarine"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_MediumAquamarine méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF66CDAA en C++."
 type: docs

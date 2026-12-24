@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_Particle méthode"
 linktitle: "get_Particle"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_Particle méthode. Retourne le type de compositeur comme l'une des classes XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll ou XmlSchemaSequence en C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_Particle méthode. Retourne le type de compositeur parmi les classes XmlSchemaGroupRef, XmlSchemaChoice, XmlSchemaAll ou XmlSchemaSequence en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_particle/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_particle/
 ## XmlSchemaComplexType::get_Particle method
 
 
-Retourne le type de compositeur comme l'une des classes [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), ou [XmlSchemaSequence](../../xmlschemasequence/).
+Retourne le type de compositeur parmi les classes [XmlSchemaGroupRef](../../xmlschemagroupref/), [XmlSchemaChoice](../../xmlschemachoice/), [XmlSchemaAll](../../xmlschemaall/), ou [XmlSchemaSequence](../../xmlschemasequence/).
 
 ```cpp
 SharedPtr<XmlSchemaParticle> System::Xml::Schema::XmlSchemaComplexType::get_Particle()

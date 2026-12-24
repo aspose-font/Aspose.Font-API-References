@@ -1,8 +1,8 @@
 ---
-title: "champ Broadcast de System::Net::IPAddress"
+title: "Champ System::Net::IPAddress::Broadcast"
 linktitle: "Diffusion"
 second_title: "Aspose.Font pour C++"
-description: "champ Broadcast de System::Net::IPAddress. L'adresse de diffusion IPv4 en C++."
+description: "Champ System::Net::IPAddress::Broadcast. L'adresse de diffusion IPv4 en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.net/ipaddress/broadcast/

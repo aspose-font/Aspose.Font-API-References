@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::Remove(const Shared
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | const SharedPtr\<XmlAttribute\>\& | L'attribut à supprimer. |
+| node | const SharedPtr\<XmlAttribute\>\& | L'attribut à supprimer. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrinterSettings::get_FromPage"
+title: "System::Drawing::Printing::PrinterSettings::get_FromPage méthode"
 linktitle: "get_FromPage"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrinterSettings::get_FromPage. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Printing::PrinterSettings::get_FromPage méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.printing/printersettings/get_frompage/

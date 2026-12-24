@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.type1/type1fontmetrics/get_xheight/
 ## Type1FontMetrics::get_XHeight method
 
 
-Obtient la valeur XHeight.
+Obtient la valeur de XHeight.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_XHeight() const

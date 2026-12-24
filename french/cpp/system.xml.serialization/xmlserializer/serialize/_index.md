@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Serialization::XmlSerializer::Serialize"
+title: "Méthode Serialize de System::Xml::Serialization::XmlSerializer"
 linktitle: "Sérialiser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Serialization::XmlSerializer::Serialize. Sérialise le document en XML en C++."
+description: "Méthode Serialize de System::Xml::Serialization::XmlSerializer. Sérialise le document en XML en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.serialization/xmlserializer/serialize/
@@ -26,7 +26,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,13 +43,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 | --- | --- | --- |
 | flux | System::SharedPtr\<IO::Stream\> | Flux de destination. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) à sérialiser. |
-| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage de l'espace de noms. |
+| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage d'espace de noms. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Stream](../../../system.io/stream/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -74,7 +72,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -92,13 +89,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<IO::
 | --- | --- | --- |
 | textWriter | System::SharedPtr\<IO::TextWriter\> | Flux de destination. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) à sérialiser. |
-| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage de l'espace de noms. |
+| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage d'espace de noms. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TextWriter](../../../system.io/textwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -122,7 +118,6 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -140,13 +135,12 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | --- | --- | --- |
 | xmlWriter | System::SharedPtr\<XmlWriter\> | Flux de destination. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) à sérialiser. |
-| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage de l'espace de noms. |
+| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage d'espace de noms. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -165,14 +159,13 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | --- | --- | --- |
 | xmlWriter | System::SharedPtr\<XmlWriter\> | Flux de destination. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) à sérialiser. |
-| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage de l'espace de noms. |
-| encodingStyle | String | Style à utiliser lors de la sérialisation de l'objet. |
+| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage d'espace de noms. |
+| encodingStyle | Chaîne | Style à utiliser lors de la sérialisation de l'objet. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)
@@ -192,15 +185,14 @@ void System::Xml::Serialization::XmlSerializer::Serialize(System::SharedPtr<XmlW
 | --- | --- | --- |
 | xmlWriter | System::SharedPtr\<XmlWriter\> | Flux de destination. |
 | o | System::SharedPtr\<Object\> | [Object](../../../system/object/) à sérialiser. |
-| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage de l'espace de noms. |
-| encodingStyle | String | Style à utiliser lors de la sérialisation de l'objet. |
+| espaces de noms | System::SharedPtr\<XmlSerializerNamespaces\> | Stockage d'espace de noms. |
+| encodingStyle | Chaîne | Style à utiliser lors de la sérialisation de l'objet. |
 | id | String | [Object](../../../system/object/) id à utiliser lors de sa sérialisation. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlWriter](../../../system.xml/xmlwriter/)
-* Class [Object](../../../system/object/)
 * Class [XmlSerializerNamespaces](../../xmlserializernamespaces/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

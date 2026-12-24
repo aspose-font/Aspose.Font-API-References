@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Contains method"
+title: "System::Xml::Schema::XmlSchemaSet::Contains méthode"
 linktitle: "Contains"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSet::Contains method. Indique si l'objet XmlSchema de définition de langage XML Schema (XSD) spécifié se trouve dans le XmlSchemaSet en C++."
+description: "System::Xml::Schema::XmlSchemaSet::Contains méthode. Indique si l'objet XmlSchema du langage de définition XML Schema (XSD) spécifié se trouve dans le XmlSchemaSet en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaset/contains/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/contains/
 ## XmlSchemaSet::Contains(const SharedPtr\<XmlSchema\>\&) method
 
 
-Indique si l'objet [XmlSchema](../../xmlschema/) de définition de langage XML [Schema](../../) (XSD) spécifié se trouve dans le [XmlSchemaSet](../).
+Indique si l'objet [XmlSchema](../../xmlschema/) du langage de définition XML [Schema](../../) (XSD) spécifié se trouve dans le [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &schema)
@@ -35,7 +35,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &sch
 ## XmlSchemaSet::Contains(String) method
 
 
-Indique si un schéma XML [Schema](../../) de langage de définition (XSD) avec l'URI d'espace de noms cible spécifié se trouve dans le [XmlSchemaSet](../).
+Indique si un schéma XML [Schema](../../) du langage de définition (XSD) avec l'URI d'espace de noms cible spécifié se trouve dans le [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetNamespace | String | La propriété **targetNamespace** du schéma. |
+| targetNamespace | Chaîne | La propriété **targetNamespace** du schéma. |
 
 ### ReturnValue
 

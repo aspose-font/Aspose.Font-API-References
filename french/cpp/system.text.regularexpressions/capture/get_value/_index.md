@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Text::RegularExpressions::Capture::get_Value"
+title: "System::Text::RegularExpressions::Capture::get_Value méthode"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Text::RegularExpressions::Capture::get_Value. Obtient la sous-chaîne capturée en C++."
+description: "System::Text::RegularExpressions::Capture::get_Value méthode. Obtient la sous-chaîne capturée en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.text.regularexpressions/capture/get_value/

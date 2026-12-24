@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlSignificantWhitespace::get_PreviousText() ove
 
 ### ReturnValue
 
-Retourne [XmlNode](../../xmlnode/).
+Renvoie [XmlNode](../../xmlnode/).
 
 ## Voir aussi
 

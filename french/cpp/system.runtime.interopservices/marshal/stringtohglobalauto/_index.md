@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::Runtime::InteropServices::Marshal::StringToHGlobalAuto"
+title: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto méthode"
 linktitle: "StringToHGlobalAuto"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Runtime::InteropServices::Marshal::StringToHGlobalAuto. Copie le contenu d'une chaîne spécifiée dans la mémoire non gérée, en convertissant au format ANSI si nécessaire en C++."
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAuto méthode. Copie le contenu d'une chaîne spécifiée dans la mémoire non gérée, en convertissant au format ANSI si nécessaire en C++."
 type: docs
-weight: 1500
+weight: 1700
 url: /fr/cpp/system.runtime.interopservices/marshal/stringtohglobalauto/
 ---
 ## Marshal::StringToHGlobalAuto method
 
 
-Copie le contenu d'une chaîne spécifiée dans la mémoire non gérée, en le convertissant au format ANSI si nécessaire.
+Copie le contenu d'une chaîne spécifiée dans la mémoire non gérée, en convertissant au format ANSI si nécessaire.
 
 ```cpp
 static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalAuto(const String &s)
@@ -23,7 +23,7 @@ static IntPtr System::Runtime::InteropServices::Marshal::StringToHGlobalAuto(con
 
 ### ReturnValue
 
-L’adresse, dans la mémoire non gérée.
+L'adresse, dans la mémoire non gérée.
 
 ## Voir aussi
 

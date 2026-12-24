@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::get_PublicId méthode"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlEntity::get_PublicId. Retourne la valeur de l'identifiant public dans la déclaration d'entité en C++."
+description: "System::Xml::XmlEntity::get_PublicId méthode. Retourne la valeur de l'identifiant public dans la déclaration d'entité en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmlentity/get_publicid/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlentity/get_publicid/
 ## XmlEntity::get_PublicId method
 
 
-Renvoie la valeur de l'identifiant public de la déclaration d'entité.
+Renvoie la valeur de l'identifiant public dans la déclaration d'entité.
 
 ```cpp
 String System::Xml::XmlEntity::get_PublicId()

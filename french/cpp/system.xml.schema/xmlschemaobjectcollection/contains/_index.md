@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaobjectcollection/contains/
 ## XmlSchemaObjectCollection::Contains method
 
 
-Indique si le [XmlSchemaObject](../../xmlschemaobject/) spécifié se trouve dans la [XmlSchemaObjectCollection](../).
+Indique si le [XmlSchemaObject](../../xmlschemaobject/) spécifié se trouve dans le [XmlSchemaObjectCollection](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaObjectCollection::Contains(const SharedPtr<XmlSchemaObject> &item)

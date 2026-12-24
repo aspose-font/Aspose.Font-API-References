@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::TripleDESManaged::GenerateIV méthode"
+title: "Méthode System::Security::Cryptography::TripleDESManaged::GenerateIV"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::TripleDESManaged::GenerateIV method. Crée une valeur initiale aléatoire et la stocke dans les internes de l'algorithme en C++."
+description: "Méthode System::Security::Cryptography::TripleDESManaged::GenerateIV. Crée une valeur initiale aléatoire et la stocke dans les internes de algorithm''s en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/tripledesmanaged/generateiv/

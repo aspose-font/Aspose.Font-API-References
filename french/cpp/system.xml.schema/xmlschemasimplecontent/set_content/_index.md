@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSimpleContent::set_Content"
+title: "System::Xml::Schema::XmlSchemaSimpleContent::set_Content méthode"
 linktitle: "set_Content"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSimpleContent::set_Content. Retourne l'un des XmlSchemaSimpleContentRestriction ou XmlSchemaSimpleContentExtension en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContent::set_Content méthode. Retourne l'un des XmlSchemaSimpleContentRestriction ou XmlSchemaSimpleContentExtension en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontent/set_content/

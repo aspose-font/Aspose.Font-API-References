@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInfo::get_ContentType méthode"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInfo::get_ContentType méthode. Renvoie l'objet XmlSchemaContentType qui correspond au type de contenu de ce nœud XML validé en C++."
+description: "System::Xml::Schema::XmlSchemaInfo::get_ContentType méthode. Retourne l'objet XmlSchemaContentType qui correspond au type de contenu de ce nœud XML validé en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemainfo/get_contenttype/

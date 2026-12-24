@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipaddress/getaddressbytes/
 ## IPAddress::GetAddressBytes method
 
 
-Renvoie un tableau d’octets de l’adresse IP.
+Renvoie un tableau d'octets de l'adresse IP.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::IPAddress::GetAddressBytes()

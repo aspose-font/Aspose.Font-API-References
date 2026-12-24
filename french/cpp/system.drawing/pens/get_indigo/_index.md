@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Pens::get_Indigo méthode"
-linktitle: "obtenir_Indigo"
+linktitle: "get_Indigo"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_Indigo méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF4B0082 en C++."
+description: "System::Drawing::Pens::get_Indigo méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF4B0082 en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.drawing/pens/get_indigo/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_indigo/
 ## Pens::get_Indigo method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF4B0082.
+Renvoie un objet [Pen](../../pen/) d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF4B0082.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Indigo()

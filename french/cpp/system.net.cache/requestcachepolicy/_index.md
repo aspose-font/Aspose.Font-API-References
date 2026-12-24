@@ -2,7 +2,7 @@
 title: "System::Net::Cache::RequestCachePolicy classe"
 linktitle: "RequestCachePolicy"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::Cache::RequestCachePolicy. Politique de cache de requête courante utilisée pour la mise en cache de Http, FTP, etc. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "System::Net::Cache::RequestCachePolicy classe. Politique de cache de requête commune utilisée pour la mise en cache de Http, FTP, etc. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.cache/requestcachepolicy/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.cache/requestcachepolicy/
 ## RequestCachePolicy class
 
 
-Politique de cache de requête courante utilisée pour la mise en cache de [Http](../../system.net.http/), FTP, etc. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
+Politique de cache de requête commune utilisée pour la mise en cache de [Http](../../system.net.http/), FTP, etc. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class RequestCachePolicy : public System::Object

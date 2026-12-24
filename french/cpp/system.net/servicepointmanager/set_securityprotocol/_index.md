@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/servicepointmanager/set_securityprotocol/
 ## ServicePointManager::set_SecurityProtocol method
 
 
-Définit le type de protocole de sécurité utilisé par les instances de la classe ServicePoint-class gérées par l’instance actuelle.
+Définit le type de protocole de sécurité utilisé par les instances de la classe ServicePoint gérées par l'instance actuelle.
 
 ```cpp
 static void System::Net::ServicePointManager::set_SecurityProtocol(SecurityProtocolType value)

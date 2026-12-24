@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Tasks::ValueTask::get_IsFaulted"
+title: "System::Threading::Tasks::ValueTask::get_IsFaulted méthode"
 linktitle: "get_IsFaulted"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::ValueTask::get_IsFaulted. Obtient une valeur indiquant si la tâche s'est terminée à cause d'une exception non gérée en C++."
+description: "System::Threading::Tasks::ValueTask::get_IsFaulted méthode. Obtient une valeur indiquant si la tâche s'est terminée à cause d'une exception non gérée en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.threading.tasks/valuetask/get_isfaulted/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsFaulted() const
 
 ### ReturnValue
 
-bool true si la tâche est en échec ; sinon, false.
+bool True si la tâche est en échec ; sinon, false.
 
 ## Voir aussi
 

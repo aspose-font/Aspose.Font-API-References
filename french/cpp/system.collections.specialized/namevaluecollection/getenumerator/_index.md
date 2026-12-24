@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::GetEnumerator méthode"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::GetEnumerator méthode. Récupère l'énumérateur pour parcourir la collection en C++."
+description: "System::Collections::Specialized::NameValueCollection::GetEnumerator méthode. Récupère un énumérateur pour parcourir la collection en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.collections.specialized/namevaluecollection/getenumerator/

@@ -1,10 +1,10 @@
 ---
-title: "System::UriKind énum"
+title: "Énumération System::UriKind"
 linktitle: "UriKind"
 second_title: "Aspose.Font pour C++"
-description: "System::UriKind énum. Représente les différents types d'URI en C++."
+description: "Énumération System::UriKind. Représente les différents types d'URI en C++."
 type: docs
-weight: 9200
+weight: 10200
 url: /fr/cpp/system/urikind/
 ---
 ## UriKind enum

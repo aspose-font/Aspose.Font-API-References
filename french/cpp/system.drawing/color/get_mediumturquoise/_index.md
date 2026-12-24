@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_MediumTurquoise méthode"
-linktitle: "obtenir_TurquoiseMoyen"
+linktitle: "get_MediumTurquoise"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_MediumTurquoise méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF48D1CC en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_MediumTurquoise()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

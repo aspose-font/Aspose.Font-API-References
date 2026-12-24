@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName méthode"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName méthode. Renvoie le nom qualifié de la contrainte d'identité, qui contient l'interprétation post-compilation de la valeur QualifiedName en C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName méthode. Retourne le nom qualifié de la contrainte d'identité, qui contient l'interprétation post-compilation de la valeur QualifiedName en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaidentityconstraint/get_qualifiedname/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_blockresolved/
 ## XmlSchemaComplexType::get_BlockResolved method
 
 
-Renvoie la valeur après que le type a été compilé vers l'ensemble d'informations post-validation du schéma (infoset). Cette valeur indique comment le type est appliqué lorsque **xsi:type** est utilisé dans le document d'instance.
+Renvoie la valeur après que le type a été compilé vers le jeu d'informations post‑validation du schéma (infoset). Cette valeur indique comment le type est appliqué lorsque **xsi:type** est utilisé dans le document d'instance.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved()

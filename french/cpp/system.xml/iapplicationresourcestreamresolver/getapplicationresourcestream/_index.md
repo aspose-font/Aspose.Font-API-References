@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream méthode"
+title: "Méthode System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream"
 linktitle: "GetApplicationResourceStream"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream méthode. Retourne un flux de ressource d'application depuis l'URI spécifié en C++."
+description: "Méthode System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream. Retourne un flux de ressources d'application à partir de l'URI spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourcestream/
@@ -23,7 +23,7 @@ virtual SharedPtr<IO::Stream> System::Xml::IApplicationResourceStreamResolver::G
 
 ### ReturnValue
 
-Un flux de ressource d'application.
+Un flux de ressources d'application.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Xml::Schema::XmlSchemaObject::XmlSchemaObject"
-linktitle: "ObjetXmlSchema"
+title: "System::Xml::Schema::XmlSchemaObject::XmlSchemaObject constructeur"
+linktitle: "XmlSchemaObject"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Xml::Schema::XmlSchemaObject::XmlSchemaObject. Initialise une nouvelle instance de la classe XmlSchemaObject en C++."
+description: "System::Xml::Schema::XmlSchemaObject::XmlSchemaObject constructeur. Initialise une nouvelle instance de la classe XmlSchemaObject en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemaobject/xmlschemaobject/

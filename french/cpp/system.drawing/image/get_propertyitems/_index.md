@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Drawing::Image::get_PropertyItems"
+title: "System::Drawing::Image::get_PropertyItems méthode"
 linktitle: "get_PropertyItems"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Drawing::Image::get_PropertyItems. Obtient tous les éléments de propriété (pièces de métadonnées) stockés dans cette image en C++."
+description: "System::Drawing::Image::get_PropertyItems méthode. Obtient tous les éléments de propriété (fragments de métadonnées) stockés dans cette image en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/image/get_propertyitems/

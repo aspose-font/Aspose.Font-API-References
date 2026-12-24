@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::AddIssuerSerial méthode"
+title: "Méthode System::Security::Cryptography::Xml::KeyInfoX509Data::AddIssuerSerial"
 linktitle: "AddIssuerSerial"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode AddIssuerSerial de la classe System::Security::Cryptography::Xml::KeyInfoX509Data en C++."

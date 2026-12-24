@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Ceiling méthode"
+title: "Méthode System::Drawing::Point::Ceiling"
 linktitle: "Plafond"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Point::Ceiling méthode. Construit un objet Point à partir de l'objet PointF spécifié en arrondissant les valeurs des coordonnées X et Y de l'objet PointF à l'entier supérieur suivant en C++."
+description: "Méthode System::Drawing::Point::Ceiling. Construit un objet Point à partir de l'objet PointF spécifié en arrondissant les valeurs des coordonnées X et Y de l'objet PointF à l'entier supérieur suivant en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/point/ceiling/
@@ -27,7 +27,6 @@ Un objet [Point](../) construit à partir de **point**
 
 ## Voir aussi
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

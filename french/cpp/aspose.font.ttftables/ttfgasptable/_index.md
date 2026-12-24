@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfGaspTable classe"
+title: "Classe Aspose::Font::TtfTables::TtfGaspTable"
 linktitle: "TtfGaspTable"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable classe. Représente la table \"gasp\" du fichier de police TTF en C++."
+description: "Classe Aspose::Font::TtfTables::TtfGaspTable. Représente la table \\\"gasp\\\" du fichier de police TTF en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.ttftables/ttfgasptable/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfgasptable/
 ## TtfGaspTable class
 
 
-Représente la table "gasp" du fichier TTF [Font](../../aspose.font/font/).
+Représente la table \"gasp\" du fichier [Font](../../aspose.font/font/) TTF.
 
 ```cpp
 class TtfGaspTable : public Aspose::Font::TtfTables::TtfTableBase

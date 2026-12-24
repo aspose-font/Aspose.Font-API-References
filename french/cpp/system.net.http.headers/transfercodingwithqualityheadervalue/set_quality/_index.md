@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality méthode"
+title: "Méthode System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality"
 linktitle: "set_Quality"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality méthode. Définit la valeur de qualité de l'en-tête ''Accept-Encoding'' en C++."
+description: "Méthode System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality. Définit la valeur de qualité de l'en-tête ''Accept-Encoding'' en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/set_quality/

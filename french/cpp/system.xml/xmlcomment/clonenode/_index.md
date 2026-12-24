@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlComment::CloneNode(bool deep) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| profond | bool | **true** pour cloner récursivement le sous-arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑-même. Comme les nœuds de commentaire n'ont pas d'enfants, le nœud cloné inclut toujours le contenu texte, quel que soit le paramètre. |
+| deep | bool | **true** pour cloner récursivement le sous‑arbre sous le nœud spécifié ; **false** pour cloner uniquement le nœud lui‑même. Comme les nœuds de commentaire n'ont pas d'enfants, le nœud cloné inclut toujours le contenu texte, quel que soit le paramètre. |
 
 ### ReturnValue
 

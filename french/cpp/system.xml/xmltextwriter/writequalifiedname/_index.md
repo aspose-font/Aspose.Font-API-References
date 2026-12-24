@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlTextWriter::WriteQualifiedName"
+title: "méthode System::Xml::XmlTextWriter::WriteQualifiedName"
 linktitle: "WriteQualifiedName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlTextWriter::WriteQualifiedName. Écrit le nom qualifié par l'espace de noms. Cette méthode recherche le préfixe qui est en portée pour l'espace de noms donné en C++."
+description: "méthode System::Xml::XmlTextWriter::WriteQualifiedName. Écrit le nom qualifié par l'espace de noms. Cette méthode recherche le préfixe qui est en portée pour l'espace de noms donné en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.xml/xmltextwriter/writequalifiedname/

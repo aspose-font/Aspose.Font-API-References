@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept méthode"
 linktitle: "get_Accept"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept method. Informations RTTI en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Accept méthode. Information RTTI en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_accept/
@@ -23,7 +23,7 @@ Une valeur de l'en-tête 'Accept'.
 ## Remarques
 
 
-Renvoie une valeur de l'en-tête 'Accept'.
+Retourne une valeur de l'en-tête 'Accept'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

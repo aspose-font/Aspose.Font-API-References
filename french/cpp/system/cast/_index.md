@@ -1,10 +1,10 @@
 ---
-title: "System::Cast method"
+title: "System::Cast méthode"
 linktitle: "Cast"
 second_title: "Aspose.Font pour C++"
-description: "System::Cast method. Effectue un transtypage sur les objets SmartPtr en C++."
+description: "System::Cast méthode. Effectue un cast sur les objets SmartPtr en C++."
 type: docs
-weight: 15400
+weight: 16700
 url: /fr/cpp/system/cast/
 ---
 ## System::Cast method
@@ -19,8 +19,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

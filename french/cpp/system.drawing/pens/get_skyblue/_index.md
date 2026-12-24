@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_SkyBlue méthode"
-linktitle: "get_BleuCiel"
+linktitle: "get_SkyBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_SkyBlue méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF87CEEB en C++."
 type: docs

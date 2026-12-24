@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlCharacterData::get_Data"
-linktitle: "obtenir_Données"
+title: "System::Xml::XmlCharacterData::get_Data méthode"
+linktitle: "get_Data"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlCharacterData::get_Data. Retourne les données du nœud en C++."
+description: "System::Xml::XmlCharacterData::get_Data méthode. Retourne les données du nœud en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmlcharacterdata/get_data/

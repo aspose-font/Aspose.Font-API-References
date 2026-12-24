@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVheaTable classe"
+title: "Classe Aspose::Font::TtfTables::TtfVheaTable"
 linktitle: "TtfVheaTable"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable classe. Représente la table \\\"vhea\\\" du fichier de police TTF en C++."
+description: "Classe Aspose::Font::TtfTables::TtfVheaTable. Représente la table \"vhea\" du fichier de police TTF en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/aspose.font.ttftables/ttfvheatable/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfvheatable/
 ## TtfVheaTable class
 
 
-Représente la table \"vhea\" du fichier de [Font](../../aspose.font/font/) TTF.
+Représente la table "vhea" du fichier [Font](../../aspose.font/font/) TTF.
 
 ```cpp
 class TtfVheaTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -20,7 +20,7 @@ class TtfVheaTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Méthode | Description |
 | --- | --- |
-| [get_AdvanceHeightMax](./get_advanceheightmax/)() | Obtient AdvanceHeightMax. La mesure maximale de la hauteur d'avance en FUnits trouvée dans la police. |
+| [get_AdvanceHeightMax](./get_advanceheightmax/)() | Obtient AdvanceHeightMax. La mesure maximale de hauteur d'avance en FUnits trouvée dans la police. |
 | [get_Ascent](./get_ascent/)() | Obtient Ascent. Distance en FUnits de la ligne centrale à la descente de la ligne précédente. |
 | [get_CaretOffset](./get_caretoffset/)() | Obtient CaretOffset. |
 | [get_CaretSlopeRise](./get_caretsloperise/)() | Obtient CaretSlopeRise. |

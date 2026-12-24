@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::StringFormat::StringFormat constructeur"
-linktitle: "FormatDeChaîne"
+linktitle: "StringFormat"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::StringFormat::StringFormat constructeur. Crée une nouvelle instance de la classe StringFormat en C++."
+description: "System::Drawing::StringFormat::StringFormat constructeur. Construit une nouvelle instance de la classe StringFormat en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/stringformat/stringformat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/stringformat/stringformat/
 ## StringFormat::StringFormat() constructor
 
 
-Crée une nouvelle instance de la classe [StringFormat](../).
+Construit une nouvelle instance de la classe [StringFormat](../).
 
 ```cpp
 System::Drawing::StringFormat::StringFormat()
@@ -39,13 +39,12 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringFormat](../)
-* Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringFormat::StringFormat(StringFormatFlags, int32_t) constructor
 
 
-Crée une nouvelle instance de la classe [StringFormat](../) avec les indicateurs de format spécifiés et la langue.
+Construit une nouvelle instance de la classe [StringFormat](../) avec les indicateurs de format spécifiés et la langue.
 
 ```cpp
 System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t language=0)

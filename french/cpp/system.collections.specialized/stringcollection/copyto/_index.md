@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::CopyTo méthode"
 linktitle: "CopyTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::StringCollection::CopyTo méthode. Copie les éléments vers des éléments de tableau existants en C++."
+description: "System::Collections::Specialized::StringCollection::CopyTo méthode. Copie les éléments vers les éléments de tableau existants en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.collections.specialized/stringcollection/copyto/
@@ -20,7 +20,7 @@ void System::Collections::Specialized::StringCollection::CopyTo(const ArrayPtr<S
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | arr | const ArrayPtr\<System::String\>\& | [Array](../../../system/array/) pour copier les données vers. |
-| indice | const int32_t | Indice dans le tableau de destination où commencer la copie des données. |
+| index | const int32_t | [Index](../../../system/index/) dans le tableau de destination pour commencer la copie des données à. |
 
 ## Voir aussi
 

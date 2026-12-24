@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::Accept"
+title: "System::Net::HttpKnownHeaderNames::Accept champ"
 linktitle: "Accept"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::HttpKnownHeaderNames::Accept. Le nom d'en-tête ''Accept'' en C++."
+description: "System::Net::HttpKnownHeaderNames::Accept champ. Le nom d'en-tête ''Accept'' en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/httpknownheadernames/accept/

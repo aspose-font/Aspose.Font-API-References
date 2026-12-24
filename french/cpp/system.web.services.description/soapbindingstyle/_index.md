@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Web::Services::Description::SoapBindingStyle"
+title: "System::Web::Services::Description::SoapBindingStyle enum"
 linktitle: "SoapBindingStyle"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Web::Services::Description::SoapBindingStyle. Spécifie le type d'action dans le service Web XML au niveau de la hiérarchie de classes auquel cette énumération est appliquée en C++."
+description: "System::Web::Services::Description::SoapBindingStyle enum. Spécifie le type d'action dans le service Web XML au niveau de la hiérarchie des classes auquel cette énumération est appliquée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services.description/soapbindingstyle/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services.description/soapbindingstyle/
 ## SoapBindingStyle enum
 
 
-Spécifie le type d'action dans le service XML [Web](../../system.web/) au niveau de la hiérarchie de classes auquel cette énumération est appliquée.
+Spécifie le type d'action dans le service [Web](../../system.web/) XML au niveau de la hiérarchie des classes auquel cette énumération est appliquée.
 
 ```cpp
 enum class SoapBindingStyle

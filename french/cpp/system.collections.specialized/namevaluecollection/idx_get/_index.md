@@ -19,7 +19,7 @@ String System::Collections::Specialized::NameValueCollection::idx_get(const Stri
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | const String\& | nom d'entrée. |
+| nom | const String\& | nom de l'entrée. |
 
 ### ReturnValue
 

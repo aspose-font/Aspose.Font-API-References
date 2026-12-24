@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Net::Sockets::SocketOptionLevel"
+title: "System::Net::Sockets::SocketOptionLevel enum"
 linktitle: "SocketOptionLevel"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Net::Sockets::SocketOptionLevel. Définit les niveaux d'options de socket pour la classe ''Socket'' en C++."
+description: "System::Net::Sockets::SocketOptionLevel enum. Définit les niveaux d'options de socket pour la classe ''Socket'' en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.net.sockets/socketoptionlevel/
@@ -20,7 +20,7 @@ enum class SocketOptionLevel
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Socket | 65535 | Les options de socket spécifiées s'appliquent à toutes les sockets. |
+| Socket | 65535 | Les options de socket spécifiées s'appliquent à tous les sockets. |
 | IP | n/a | Les options de socket spécifiées s'appliquent aux sockets IP. |
 | IPv6 | n/a | Les options de socket spécifiées s'appliquent aux sockets IPv6. |
 | Tcp | n/a | Les options de socket spécifiées s'appliquent aux sockets TCP. |

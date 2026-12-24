@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Runtime::InteropServices::Marshal::FreeHGlobal"
+title: "System::Runtime::InteropServices::Marshal::FreeHGlobal méthode"
 linktitle: "FreeHGlobal"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Runtime::InteropServices::Marshal::FreeHGlobal. Libère la mémoire non gérée en C++."
+description: "Méthode System::Runtime::InteropServices::Marshal::FreeHGlobal. Libère la mémoire non gérée en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.runtime.interopservices/marshal/freehglobal/
@@ -19,7 +19,7 @@ static void System::Runtime::InteropServices::Marshal::FreeHGlobal(IntPtr addres
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | IntPtr | Pointeur vers la mémoire allouée. |
+| address | IntPtr | Pointeur vers la mémoire allouée. |
 
 ## Voir aussi
 

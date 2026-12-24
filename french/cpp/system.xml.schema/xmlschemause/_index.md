@@ -20,7 +20,7 @@ enum class XmlSchemaUse
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| None | 0 | Utilisation de [Attribute](../../system/attribute/) non spécifiée. |
+| None | 0 | [Attribute](../../system/attribute/) utilisation non spécifiée. |
 | Optional | 1 | [Attribute](../../system/attribute/) est facultatif. |
 | Prohibited | 2 | [Attribute](../../system/attribute/) ne peut pas être utilisé. |
 | Required | 3 | [Attribute](../../system/attribute/) doit apparaître une fois. |

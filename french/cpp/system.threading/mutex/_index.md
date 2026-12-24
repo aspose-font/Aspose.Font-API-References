@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::Mutex classe"
+title: "Classe System::Threading::Mutex"
 linktitle: "Mutex"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Mutex class. Implémentation du mutex. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "Classe System::Threading::Mutex. Implémentation du mutex. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des fautes d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu’argument en C++."
 type: docs
-weight: 900
+weight: 1200
 url: /fr/cpp/system.threading/mutex/
 ---
 ## Mutex class
@@ -25,7 +25,7 @@ class Mutex : public System::Threading::WaitHandle
 | [Mutex](./mutex/)(bool, const String\&) | Constructeur. |
 | [ReleaseMutex](./releasemutex/)() | Libère le mutex. |
 | static [Remove](./remove/)(const String\&) | Efface un mutex nommé du système. |
-| virtual [Reset](./reset/)() | Réinitialise l'état du mutex. Non implémenté. |
+| virtual [Reset](./reset/)() | Réinitialise l’état du mutex. Non implémenté. |
 | virtual [Set](./set/)() | Met le mutex en état signalé. Non implémenté. |
 | [WaitOne](./waitone/)() override | Verrouille le mutex. Effectue une attente illimitée si nécessaire. |
 | [WaitOne](./waitone/)(int) override | Verrouille le mutex. Effectue une attente si nécessaire. |
@@ -34,7 +34,7 @@ class Mutex : public System::Threading::WaitHandle
 
 | Champ | Description |
 | --- | --- |
-| static [WaitTimeout](../waithandle/waittimeout/) | Valeur spéciale à renvoyer par la fonction, sinon renvoie l’indice de l’objet signalé dans le tableau, si le délai d’attente dépasse et qu’aucun signal n’est reçu. |
+| static [WaitTimeout](../waithandle/waittimeout/) | Valeur spéciale à renvoyer par la fonction sinon renvoie l'index de l'objet signalé dans le tableau, si le délai d'attente dépasse et rien ne signale. |
 ## Remarques
 
 

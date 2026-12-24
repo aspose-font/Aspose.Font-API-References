@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlWriter::get_Settings"
+title: "System::Xml::XmlWriter::get_Settings méthode"
 linktitle: "get_Settings"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlWriter::get_Settings. Retourne l'objet XmlWriterSettings utilisé pour créer cette instance XmlWriter en C++."
+description: "System::Xml::XmlWriter::get_Settings méthode. Retourne l'objet XmlWriterSettings utilisé pour créer cette instance de XmlWriter en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlwriter/get_settings/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/get_settings/
 ## XmlWriter::get_Settings method
 
 
-Retourne l'objet [XmlWriterSettings](../../xmlwritersettings/) utilisé pour créer cette instance [XmlWriter](../).
+Retourne l'objet [XmlWriterSettings](../../xmlwritersettings/) utilisé pour créer cette instance de [XmlWriter](../).
 
 ```cpp
 virtual SharedPtr<XmlWriterSettings> System::Xml::XmlWriter::get_Settings()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriterSettings> System::Xml::XmlWriter::get_Settings()
 
 ### ReturnValue
 
-L'objet [XmlWriterSettings](../../xmlwritersettings/) utilisé pour créer cette instance du writer. Si ce writer n'a pas été créé à l'aide de la méthode [XmlWriter::Create](../create/), cette méthode renvoie **nullptr**.
+L'objet [XmlWriterSettings](../../xmlwritersettings/) utilisé pour créer cette instance d'écrivain. Si cet écrivain n'a pas été créé à l'aide de la méthode [XmlWriter::Create](../create/), cette méthode retourne **nullptr**.
 
 ## Voir aussi
 

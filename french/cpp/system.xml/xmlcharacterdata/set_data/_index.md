@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlCharacterData::set_Data méthode"
-linktitle: "définir_Données"
+linktitle: "set_Data"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlCharacterData::set_Data méthode. Définit les données du nœud en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::set_Data(String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

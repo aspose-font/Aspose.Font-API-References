@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::GetMonthGenitiveName(int month
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| mois | int | Mois dont le nom doit être obtenu. |
+| mois | int | Mois dont on veut obtenir le nom. |
 
 ### ReturnValue
 

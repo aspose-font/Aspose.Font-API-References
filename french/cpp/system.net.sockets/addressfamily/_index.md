@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::AddressFamily énum"
+title: "énumération System::Net::Sockets::AddressFamily"
 linktitle: "AddressFamily"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::AddressFamily enum. Énumère les familles d’adresses en C++."
+description: "System::Net::Sockets::AddressFamily enum. Énumère les familles d'adresses en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.sockets/addressfamily/
@@ -20,13 +20,13 @@ enum class AddressFamily
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Inconnu | -1 | La famille d’adresses inconnue. |
-| Non spécifié | 0 | La famille d’adresses non spécifiée. |
-| Unix | 1 | La famille d’adresses Unix locale à l’hôte. |
-| InterNetwork | 2 | L’adresse pour IPv4. |
-| ImpLink | 3 | L’adresse ARPANET IMP. |
-| Pup | 4 | L’adresse pour les protocoles PUP. |
-| Chaos | 5 | L’adresse pour les protocoles MIT CHAOS. |
+| Inconnu | -1 | La famille d'adresses inconnue. |
+| Non spécifié | 0 | La famille d'adresses non spécifiée. |
+| Unix | 1 | La famille d'adresses Unix locale à l'hôte. |
+| InterNetwork | 2 | L'adresse pour IPv4. |
+| ImpLink | 3 | L'adresse ARPANET IMP. |
+| Pup | 4 | L'adresse pour les protocoles PUP. |
+| Chaos | 5 | L'adresse pour les protocoles MIT CHAOS. |
 | NS | 6 | L'adresse pour les protocoles Xerox NS. |
 | Ipx | n/a | L'adresse IPX ou SPX. |
 | Iso | 7 | L'adresse pour les protocoles ISO. |
@@ -44,9 +44,9 @@ enum class AddressFamily
 | VoiceView | 18 | L'adresse VoiceView. |
 | FireFox | 19 | L'adresse FireFox. |
 | Banyan | 21 | L'adresse Banyan. |
-| Atm | 22 | L'adresse des services ATM natifs. |
+| Atm | 22 | L'adresse native des services ATM. |
 | InterNetworkV6 | 23 | L'adresse pour IPv6. |
-| Grappe | 24 | L'adresse pour les produits de cluster Microsoft. |
+| Cluster | 24 | L'adresse pour les produits de cluster Microsoft. |
 | Ieee12844 | 25 | L'adresse du groupe de travail IEEE 1284.4. |
 | Irda | 26 | L'adresse IrDA. |
 | NetworkDesigners | 28 | L'adresse pour les protocoles OSI activés par la passerelle Network Designers. |

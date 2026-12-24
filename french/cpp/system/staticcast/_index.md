@@ -2,11 +2,41 @@
 title: "Méthode System::StaticCast"
 linktitle: "StaticCast"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::StaticCast. Effectue un cast statique sur des objets non pointeurs en C++."
+description: "Méthode System::StaticCast. Effectue un cast statique sur les objets Exception en C++."
 type: docs
-weight: 38600
+weight: 40600
 url: /fr/cpp/system/staticcast/
 ---
+## System::StaticCast(const TFrom\&) method
+
+
+Effectue un cast statique sur les objets [Exception](../exception/).
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
+```
+
+
+| Paramètre | Description |
+| --- | --- |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type source [Exception](../exception/). |
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | const TFrom\& | Pointeur source. |
+
+### ReturnValue
+
+Résultat du cast si le cast est autorisé.
+
+## Deprecated
+Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
+
+## Voir aussi
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom\&) method
 
 
@@ -38,36 +68,6 @@ Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
 * Class [String](../string/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
-## System::StaticCast(const TFrom\&) method
-
-
-Effectue un cast statique sur les objets [Exception](../exception/).
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::value &&IsExceptionWrapper<TTo>::value &&(std::is_convertible<TTo, TFrom>::value||std::is_base_of<TTo, TFrom>::value), TTo>::type System::StaticCast(const TFrom &obj)
-```
-
-
-| Paramètre | Description |
-| --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | Type [Exception](../exception/) source. |
-
-| Paramètre | Type | Description |
-| --- | --- | --- |
-| obj | const TFrom\& | Pointeur source. |
-
-### ReturnValue
-
-Résultat du cast si le cast est autorisé.
-
-## Deprecated
-Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
-
-## Voir aussi
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
 ## System::StaticCast(const TFrom *) method
 
 
@@ -76,6 +76,10 @@ Spécialisation pour les types arithmétiques.
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(const TFrom *value)
 ```
+
+
+## Deprecated
+
 
 ## Voir aussi
 
@@ -93,8 +97,8 @@ template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::v
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -115,7 +119,7 @@ Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
 ## System::StaticCast(SmartPtr\<TFrom\>) method
 
 
-Effectue un cast statique sur les Objets vers des objets [Exception](../exception/).
+Effectue un cast statique sur les objets Objects en objets [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::StaticCast(SmartPtr<TFrom> obj) noexcept
@@ -124,8 +128,8 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type [Exception](../exception/) cible. |
-| TFrom | type [Object](../object/). |
+| TTo | Type cible [Exception](../exception/). |
+| TFrom | Type [Object](../object/). |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -147,7 +151,7 @@ Conservé pour la compatibilité ascendante. Utilisez ExplicitCast à la place.
 ## System::StaticCast(std::nullptr_t) method
 
 
-Effectue un cast statique d'objets null.
+Effectue un cast statique d'objets nuls.
 
 ```cpp
 template<typename TTo> CastResult<TTo>::type System::StaticCast(std::nullptr_t)
@@ -156,7 +160,7 @@ template<typename TTo> CastResult<TTo>::type System::StaticCast(std::nullptr_t)
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
+| TTo | Type pointeur cible. |
 
 ### ReturnValue
 
@@ -178,6 +182,10 @@ Spécialisation pour les types arithmétiques.
 template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::value, TTo>::type System::StaticCast(TFrom value)
 ```
 
+
+## Deprecated
+
+
 ## Voir aussi
 
 * Namespace [System](../)
@@ -185,11 +193,15 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_arithmetic<TFrom>::
 ## System::StaticCast(TTo) method
 
 
-Effectuer le cast de [String](../string/) vers [String](../string/).
+Effectue le cast de [String](../string/) vers [String](../string/).
 
 ```cpp
 template<typename TTo> std::enable_if<std::is_same<TTo, System::String>::value, TTo>::type System::StaticCast(TTo value)
 ```
+
+
+## Deprecated
+
 
 ## Voir aussi
 
@@ -208,8 +220,8 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::StaticCast(W
 
 | Paramètre | Description |
 | --- | --- |
-| TTo | Type du pointeur cible. |
-| TFrom | Type du pointeur source. |
+| TTo | Type pointeur cible. |
+| TFrom | Type pointeur source. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightGray méthode"
-linktitle: "obtenir_GrisClair"
+linktitle: "get_LightGray"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightGray méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFD3D3D3 en C++."
 type: docs

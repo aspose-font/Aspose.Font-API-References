@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Group::Group constructeur"
+title: "Constructeur System::Text::RegularExpressions::Group::Group"
 linktitle: "Group"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Group::Group constructeur. Constructeur d'un groupe vide en C++."
+description: "Constructeur System::Text::RegularExpressions::Group::Group. Constructeur d'un groupe vide en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.text.regularexpressions/group/group/
@@ -35,7 +35,7 @@ System::Text::RegularExpressions::Group::Group(const UStringPtr &source, int ind
 | --- | --- | --- |
 | source | const UStringPtr\& | Chaîne source. |
 | indice | int | Index de début de correspondance. |
-| length | int | [Match](../../match/) longueur. |
+| length | int | Longueur de [Match](../../match/). |
 
 ## Voir aussi
 

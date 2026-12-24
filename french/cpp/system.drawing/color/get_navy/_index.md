@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::get_Navy méthode"
-linktitle: "obtenir_Marine"
+linktitle: "get_Navy"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Color::get_Navy méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FF000080 en C++."
 type: docs
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Navy()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

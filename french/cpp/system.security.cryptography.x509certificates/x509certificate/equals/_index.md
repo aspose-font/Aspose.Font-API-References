@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals méthode"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals method"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::Equals method. Compare deux certificats en C++."
@@ -28,7 +28,6 @@ true si le certificat actuel est égal au certificat spécifié.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

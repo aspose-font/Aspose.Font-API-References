@@ -1,8 +1,8 @@
 ---
-title: "System::Net::PathList::idx_get méthode"
+title: "Méthode System::Net::PathList::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::PathList::idx_get méthode. Obtient la collection de cookies par le chemin spécifié en C++."
+description: "Méthode System::Net::PathList::idx_get. Obtient la collection de cookies par le chemin spécifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/pathlist/idx_get/
@@ -19,7 +19,7 @@ System::SharedPtr<CookieCollection> System::Net::PathList::idx_get(String s)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| s | String | Le chemin. |
+| s | Chaîne | Le chemin. |
 
 ### ReturnValue
 

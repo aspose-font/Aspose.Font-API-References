@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::Cancel méthode"
+title: "Méthode Cancel de System::Threading::Tasks::Task"
 linktitle: "Annuler"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::Task::Cancel méthode. Marque la tâche comme annulée et termine la tâche en C++."
+description: "Méthode Cancel de System::Threading::Tasks::Task. Marque la tâche comme annulée et termine la tâche en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading.tasks/task/cancel/

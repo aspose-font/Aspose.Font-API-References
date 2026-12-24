@@ -19,6 +19,5 @@ CompareInfo & System::Globalization::CompareInfo::operator=(const CompareInfo &)
 ## Voir aussi
 
 * Class [CompareInfo](../)
-* Class [CompareInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

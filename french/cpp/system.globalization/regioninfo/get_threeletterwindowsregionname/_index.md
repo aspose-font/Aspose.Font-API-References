@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_ThreeLetterWindowsRegionName méthode"
 linktitle: "get_ThreeLetterWindowsRegionName"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::RegionInfo::get_ThreeLetterWindowsRegionName méthode. Obtient le code de région Windows à 3 lettres en C++."
+description: "System::Globalization::RegionInfo::get_ThreeLetterWindowsRegionName méthode. Obtient le code région Windows à 3 lettres en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/regioninfo/get_threeletterwindowsregionname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/regioninfo/get_threeletterwindowsregionname/
 ## RegionInfo::get_ThreeLetterWindowsRegionName method
 
 
-Obtient le code de région [Windows](../../../system.windows/) à 3 lettres.
+Obtient le code région à 3 lettres [Windows](../../../system.windows/).
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_ThreeLetterWindowsRegionName() const
@@ -19,7 +19,7 @@ virtual String System::Globalization::RegionInfo::get_ThreeLetterWindowsRegionNa
 
 ### ReturnValue
 
-Code de région.
+Code région.
 
 ## Voir aussi
 

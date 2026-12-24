@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlResolver::SupportsType"
-linktitle: "PrendEnChargeType"
+title: "System::Xml::XmlResolver::SupportsType méthode"
+linktitle: "SupportsType"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlResolver::SupportsType. Permet au résolveur de renvoyer des types autres que Stream en C++."
+description: "System::Xml::XmlResolver::SupportsType méthode. Permet au résolveur de retourner des types autres que Stream en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlresolver/supportstype/
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlResolver::SupportsType(SharedPtr<Uri> absoluteUri, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| uriAbsolue | SharedPtr\<Uri\> | L'URI. |
-| type | const TypeInfo\& | Le type à renvoyer. |
+| absoluteUri | SharedPtr\<Uri\> | L'URI. |
+| type | const TypeInfo\& | Le type à retourner. |
 
 ### ReturnValue
 

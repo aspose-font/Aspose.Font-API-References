@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::ReadOnly méthode"
-linktitle: "Lecture seule"
+title: "Méthode System::Globalization::NumberFormatInfo::ReadOnly"
+linktitle: "ReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::NumberFormatInfo::ReadOnly. Obtient une version en lecture seule du formateur en C++."
+description: "Méthode System::Globalization::NumberFormatInfo::ReadOnly. Obtient la version en lecture seule du formateur en C++."
 type: docs
 weight: 6300
 url: /fr/cpp/system.globalization/numberformatinfo/readonly/
@@ -19,7 +19,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(Num
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nfi | PointeurInfoFormatNombre | Formateur pour obtenir une version en lecture seule de. |
+| nfi | NumberFormatInfoPtr | Formateur pour obtenir la version en lecture seule de. |
 
 ### ReturnValue
 

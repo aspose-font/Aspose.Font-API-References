@@ -1,10 +1,10 @@
 ---
-title: "classe System::ValueTuple"
+title: "Classe System::ValueTuple"
 linktitle: "ValueTuple"
 second_title: "Aspose.Font pour C++"
-description: "classe System::ValueTuple. Classe qui représente une structure de données ValueTuple en C++."
+description: "Classe System::ValueTuple. Classe qui représente une structure de données ValueTuple en C++."
 type: docs
-weight: 7100
+weight: 8000
 url: /fr/cpp/system/valuetuple/
 ---
 ## ValueTuple class
@@ -21,14 +21,18 @@ template<typename ...>class ValueTuple : public System::Details::BoxableObjectBa
 | Méthode | Description |
 | --- | --- |
 | [Equals](./equals/)(SharedPtr\<Object\>) | Détermine si l'objet actuel et l'objet spécifié sont identiques. |
-| [Equals](./equals/)(const ValueTuple\&) |  |
+| [Equals](./equals/)(const ValueTuple\&) const |  |
 | [GetHashCode](./gethashcode/)() const |  |
 | [GetType](./gettype/)() const |  |
 | [Item](./item/)() | Obtient la référence à la valeur du composant de l'objet [ValueTuple](./). |
 | [Item](./item/)() const | Obtient la valeur du composant de l'objet [ValueTuple](./). |
+| [operator<](./operator_/)(const ValueTuple\&) const |  |
+| [operator<=](./operator_=/)(const ValueTuple\&) const |  |
 | [operator=](./operator=/)(const ValueTuple\<OtherArgs...\>\&) |  |
-| [operator=](./operator=/)(const SharedPtr\<T\>\&) | Décompose l'objet en ce tuple de valeurs. |
-| [operator==](./operator==/)(const ValueTuple\&) const |  |
+| [operator=](./operator=/)(const SharedPtr\<T\>\&) | Déconstruit l'objet en ce tuple de valeurs. |
+| [operator==](./operator==/)(const ValueTuple\<OtherArgs...\>\&) const |  |
+| [operator>](./operator_/)(const ValueTuple\&) const |  |
+| [operator>=](./operator_=/)(const ValueTuple\&) const |  |
 | [ToString](./tostring/)() const |  |
 | [tuple](./tuple/)() |  |
 | [tuple](./tuple/)() const |  |

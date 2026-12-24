@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction constructeur"
+title: "Constructeur System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction"
 linktitle: "XmlSchemaComplexContentRestriction"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction constructeur. Initialise une nouvelle instance de la classe XmlSchemaComplexContentRestriction en C++."
+description: "Constructeur System::Xml::Schema::XmlSchemaComplexContentRestriction::XmlSchemaComplexContentRestriction. Initialise une nouvelle instance de la classe XmlSchemaComplexContentRestriction en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/xmlschemacomplexcontentrestriction/

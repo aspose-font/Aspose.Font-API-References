@@ -1,10 +1,10 @@
 ---
 title: "méthode System::MakeYieldEnumerator"
-linktitle: "CréerÉnumérateurYield"
+linktitle: "MakeYieldEnumerator"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::MakeYieldEnumerator. Crée un IEnumerator à partir d'une fonction yield en C++."
+description: "Méthode System::MakeYieldEnumerator. Crée un IEnumerator à partir d'une fonction yield en C++."
 type: docs
-weight: 25500
+weight: 27500
 url: /fr/cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method

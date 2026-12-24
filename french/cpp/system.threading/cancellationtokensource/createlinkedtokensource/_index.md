@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/cancellationtokensource/createlinkedtokensource/
 ## CancellationTokenSource::CreateLinkedTokenSource method
 
 
-Crée une source de jeton liée qui s'annule lorsque l'un des jetons fournis est annulé.
+Crée une source de jeton liée qui s’annule lorsque l’un des jetons fournis est annulé.
 
 ```cpp
 static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSource::CreateLinkedTokenSource(const CancellationToken &token1, const CancellationToken &token2)
@@ -34,8 +34,6 @@ La source retournée s'annulera immédiatement si l'un des jetons d'entrée est 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CancellationTokenSource](../)
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_isfixedpitch/
 ## TopDictDataProvider::get_IsFixedPitch method
 
 
-Obtient/Définit la valeur du champ isFixedPitch.
+Obtient/definit la valeur du champ isFixedPitch.
 
 ```cpp
 bool Aspose::Font::CffDataProviders::TopDictDataProvider::get_IsFixedPitch()

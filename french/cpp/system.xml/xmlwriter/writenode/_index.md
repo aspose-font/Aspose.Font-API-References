@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriter::WriteNode méthode"
+title: "Méthode System::Xml::XmlWriter::WriteNode"
 linktitle: "WriteNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriter::WriteNode méthode. Lorsqu'elle est remplacée dans une classe dérivée, copie tout du lecteur vers l'écrivain et déplace le lecteur au début du frère suivant en C++."
+description: "Méthode System::Xml::XmlWriter::WriteNode. Lorsqu’elle est remplacée dans une classe dérivée, copie tout du lecteur vers l’écrivain et déplace le lecteur au début du frère suivant en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.xml/xmlwriter/writenode/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/writenode/
 ## XmlWriter::WriteNode(SharedPtr\<XmlReader\>, bool) method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, copie tout du lecteur vers l'écrivain et déplace le lecteur au début du prochain frère.
+Lorsqu'il est remplacé dans une classe dérivée, copie tout du lecteur vers l'écrivain et déplace le lecteur au début du frère suivant.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool defattr)
@@ -20,7 +20,7 @@ virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | reader | SharedPtr\<XmlReader\> | Le [XmlReader](../../xmlreader/) à lire. |
-| defattr | bool | **true** pour copier les attributs par défaut du [XmlReader](../../xmlreader/); sinon, **false**. |
+| defattr | bool | **true** pour copier les attributs par défaut du [XmlReader](../../xmlreader/) ; sinon, **false**. |
 
 ## Voir aussi
 
@@ -41,7 +41,7 @@ virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XPath::XPathNavigator> 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| navigateur | SharedPtr\<XPath::XPathNavigator\> | Le XPathNavigator à copier. |
+| navigator | SharedPtr\<XPath::XPathNavigator\> | Le XPathNavigator à copier. |
 | defattr | bool | **true** pour copier les attributs par défaut ; sinon, **false**. |
 
 ## Voir aussi

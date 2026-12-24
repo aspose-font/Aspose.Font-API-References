@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteRaw méthode"
+title: "System::Xml::XmlTextWriter::WriteRaw method"
 linktitle: "WriteRaw"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlTextWriter::WriteRaw méthode. Écrit le balisage brut manuellement à partir d'un tampon de caractères en C++."
+description: "System::Xml::XmlTextWriter::WriteRaw method. Écrit du balisage brut manuellement à partir d'un tampon de caractères en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml/xmltextwriter/writeraw/

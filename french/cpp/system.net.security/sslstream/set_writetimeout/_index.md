@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Security::SslStream::set_WriteTimeout"
-linktitle: "définir_WriteTimeout"
+title: "System::Net::Security::SslStream::set_WriteTimeout méthode"
+linktitle: "set_WriteTimeout"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Security::SslStream::set_WriteTimeout. Définit une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera de lire avant d'expirer en C++."
+description: "System::Net::Security::SslStream::set_WriteTimeout méthode. Définit une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera de lire avant d'expirer en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.net.security/sslstream/set_writetimeout/

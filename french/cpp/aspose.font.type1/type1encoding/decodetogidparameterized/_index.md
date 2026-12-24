@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.type1/type1encoding/decodetogidparameterized/
 Méthode de décodage paramétrée. Non prise en charge pour le type [Type1](../../)[Font](../../../aspose.font/font/).
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Non prise en charge pour le type [Type1](../../)[Font](../../../aspose.font/font/). |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Non prise en charge pour le type [Type1](../../)[Font](../../../aspose.font/font/). |
 | charCode | uint32_t | Non prise en charge pour le type [Type1](../../)[Font](../../../aspose.font/font/). |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Thread::set_Name"
+title: "System::Threading::Thread::set_Name method"
 linktitle: "set_Name"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Thread::set_Name. Définit le nom du thread en C++."
+description: "System::Threading::Thread::set_Name method. Définit le nom du thread en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.threading/thread/set_name/

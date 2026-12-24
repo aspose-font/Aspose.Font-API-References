@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::Encoder::SaveFlag champ"
 linktitle: "SaveFlag"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::Encoder::SaveFlag champ. Une instance de la classe Encoder qui représente la catégorie de paramètre de drapeau d'enregistrement en C++."
+description: "System::Drawing::Imaging::Encoder::SaveFlag champ. Une instance de la classe Encoder qui représente la catégorie de paramètre de drapeau de sauvegarde en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing.imaging/encoder/saveflag/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/encoder/saveflag/
 ## SaveFlag field
 
 
-Une instance de la classe [Encoder](../) qui représente la catégorie de paramètre de drapeau d'enregistrement.
+Une instance de la classe [Encoder](../) qui représente la catégorie de paramètre de drapeau de sauvegarde.
 
 ```cpp
 static const EncoderPtr System::Drawing::Imaging::Encoder::SaveFlag

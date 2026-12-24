@@ -19,7 +19,7 @@ static System::SharedPtr<ProductHeaderValue> System::Net::Http::Headers::Product
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Une instance de la classe [ProductHeaderValue](../).
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

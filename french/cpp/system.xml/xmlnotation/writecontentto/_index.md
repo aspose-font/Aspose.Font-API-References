@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlNotation::WriteContentTo"
+title: "System::Xml::XmlNotation::WriteContentTo méthode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNotation::WriteContentTo. Enregistre les enfants du nœud dans le XmlWriter spécifié. Cette méthode n'a aucun effet sur les nœuds XmlNotation en C++."
+description: "System::Xml::XmlNotation::WriteContentTo méthode. Enregistre les enfants du nœud dans le XmlWriter spécifié. Cette méthode n'a aucun effet sur les nœuds XmlNotation en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmlnotation/writecontentto/

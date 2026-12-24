@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::CffIndexProviderType énum"
+title: "Aspose::Font::CffDataProviders::CffIndexProviderType enum"
 linktitle: "CffIndexProviderType"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::CffIndexProviderType enum. Spécifie les structures INDEX prises en charge par la famille d'interfaces du fournisseur d'index en C++."
@@ -20,8 +20,8 @@ enum class CffIndexProviderType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| NameIndex | 0 | Nom INDEX. |
-| StringIndex | 1 | Chaîne INDEX. |
+| NameIndex | 0 | Name INDEX. |
+| StringIndex | 1 | String INDEX. |
 
 ## Voir aussi
 

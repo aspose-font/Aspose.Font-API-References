@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_DerivedBy()
 
 ### ReturnValue
 
-Une des valeurs valides de [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/).
+L’une des valeurs valides de [XmlSchemaDerivationMethod](../../xmlschemaderivationmethod/).
 
 ## Voir aussi
 

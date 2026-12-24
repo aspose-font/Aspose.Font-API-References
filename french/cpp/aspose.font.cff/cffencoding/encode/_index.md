@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::Cff::CffEncoding::Encode"
+title: "Aspose::Font::Cff::CffEncoding::Encode méthode"
 linktitle: "Encode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::Cff::CffEncoding::Encode. Encode le glyphe. Non pris en charge pour les types de police CFF en C++."
+description: "Aspose::Font::Cff::CffEncoding::Encode méthode. Encode le glyphe. Non pris en charge pour les types de police CFF Font en C++."
 type: docs
 weight: 300
 url: /fr/cpp/aspose.font.cff/cffencoding/encode/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlCharacterData::DeleteData"
-linktitle: "SupprimerDonnées"
+title: "System::Xml::XmlCharacterData::DeleteData méthode"
+linktitle: "DeleteData"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlCharacterData::DeleteData. Supprime une plage de caractères du nœud en C++."
+description: "System::Xml::XmlCharacterData::DeleteData méthode. Supprime une plage de caractères du nœud en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlcharacterdata/deletedata/

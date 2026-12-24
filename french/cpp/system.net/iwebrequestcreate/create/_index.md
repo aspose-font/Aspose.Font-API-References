@@ -1,6 +1,6 @@
 ---
-title: "System::Net::IWebRequestCreate::Create méthode"
-linktitle: "Créer"
+title: "Méthode System::Net::IWebRequestCreate::Create"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::IWebRequestCreate::Create méthode. Informations RTTI en C++."
 type: docs
@@ -23,11 +23,11 @@ virtual System::SharedPtr<WebRequest> System::Net::IWebRequestCreate::Create(Sys
 
 ### ReturnValue
 
-Une instance de classe WebRequest nouvellement créée.
+Une nouvelle instance de la classe WebRequest.
 ## Remarques
 
 
-Crée une instance de classe WebRequest pour l'URI de la ressource spécifiée.
+Crée une instance de la classe WebRequest pour l'URI de la ressource spécifiée.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

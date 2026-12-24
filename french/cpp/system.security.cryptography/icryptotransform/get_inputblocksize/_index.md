@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize méthode"
+title: "Méthode get_InputBlockSize de System::Security::Cryptography::ICryptoTransform"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize méthode. Taille du bloc d'entrée en C++."
+description: "Méthode get_InputBlockSize de System::Security::Cryptography::ICryptoTransform. Taille du bloc d'entrée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/icryptotransform/get_inputblocksize/
@@ -19,7 +19,7 @@ virtual int System::Security::Cryptography::ICryptoTransform::get_InputBlockSize
 
 ### ReturnValue
 
-Nombre d'octets dans le bloc d'entrée.
+Nombre d’octets dans le bloc d’entrée.
 
 ## Voir aussi
 

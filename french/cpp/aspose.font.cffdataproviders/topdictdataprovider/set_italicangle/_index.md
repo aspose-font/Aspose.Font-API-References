@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle méthode"
-linktitle: "définir_ItalicAngle"
+linktitle: "set_ItalicAngle"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle méthode. Obtient/definit ItalicAngle en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_italicangle/
 ## TopDictDataProvider::set_ItalicAngle method
 
 
-Obtient/Définit ItalicAngle.
+Obtient/definit ItalicAngle.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::set_ItalicAngle(int32_t value)

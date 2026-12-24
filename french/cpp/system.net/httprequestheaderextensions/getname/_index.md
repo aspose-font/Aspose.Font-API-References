@@ -2,7 +2,7 @@
 title: "System::Net::HttpRequestHeaderExtensions::GetName méthode"
 linktitle: "GetName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpRequestHeaderExtensions::GetName méthode. Retourne la représentation sous forme de chaîne de l'en-tête spécifié en C++."
+description: "Méthode System::Net::HttpRequestHeaderExtensions::GetName. Retourne la représentation sous forme de chaîne de l’en-tête spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/httprequestheaderextensions/getname/
@@ -23,7 +23,7 @@ static String System::Net::HttpRequestHeaderExtensions::GetName(HttpRequestHeade
 
 ### ReturnValue
 
-La représentation sous forme de chaîne de l'en-tête spécifié.
+La représentation sous forme de chaîne de l’en-tête spécifié.
 
 ## Voir aussi
 

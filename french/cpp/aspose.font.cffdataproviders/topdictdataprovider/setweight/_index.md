@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight méthode"
 linktitle: "SetWeight"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight méthode. Définit la valeur chaîne pour le champ Weight et renvoie le SID associé à la chaîne nouvellement définie en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight méthode. Définit la valeur chaîne pour le champ Weight et renvoie le SID associé à la nouvelle valeur chaîne définie en C++."
 type: docs
 weight: 7000
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 Définit la valeur de chaîne pour le champ Weight et renvoie le SID associé à la nouvelle valeur de chaîne définie.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetWeight(const System::String &value)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | System::String | Valeur pour le champ Weight |
+| valeur | const System::String\& | Valeur pour le champ Weight |
 
 ### ReturnValue
 

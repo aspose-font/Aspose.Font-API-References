@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::GetHostByName méthode"
+title: "Méthode System::Net::Dns::GetHostByName"
 linktitle: "GetHostByName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Dns::GetHostByName méthode. Informations RTTI en C++."
+description: "Méthode System::Net::Dns::GetHostByName. Informations RTTI en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net/dns/gethostbyname/
@@ -19,11 +19,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByName(String hos
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hostName | String | Le nom d'hôte. |
+| hostName | Chaîne | Le nom d'hôte. |
 
 ### ReturnValue
 
-Une instance IPHostEntry-class nouvellement créée.
+Une instance de classe IPHostEntry nouvellement créée.
 ## Remarques
 
 

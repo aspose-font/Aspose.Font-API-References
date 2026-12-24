@@ -2,9 +2,9 @@
 title: "Énumération System::Runtime::InteropServices::GCHandleType"
 linktitle: "GCHandleType"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Runtime::InteropServices::GCHandleType. Définit comment le handle est traité par le ramasse-miettes en C++."
+description: "Énumération System::Runtime::InteropServices::GCHandleType. Définit la façon dont le handle est traité par le ramasse-miettes en C++."
 type: docs
-weight: 200
+weight: 500
 url: /fr/cpp/system.runtime.interopservices/gchandletype/
 ---
 ## GCHandleType enum
@@ -20,7 +20,7 @@ enum class GCHandleType
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Faible | 0 | Pointeur faible. |
+| Weak | 0 | Pointeur faible. |
 | WeakTrackResurrection | 1 | Pointeur faible avec résurrection suivie. |
 | Normal | 2 | Pointeur fort. |
 | Épinglé | 3 | Pointeur épinglé (non supprimable). |

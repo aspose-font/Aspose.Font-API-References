@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/get_contenttype/
 ## HttpContentHeaders::get_ContentType method
 
 
-Obtient une valeur de l'en-tête 'Content-Type'.
+Obtient la valeur de l'en-tête 'Content-Type'.
 
 ```cpp
 System::SharedPtr<MediaTypeHeaderValue> System::Net::Http::Headers::HttpContentHeaders::get_ContentType()

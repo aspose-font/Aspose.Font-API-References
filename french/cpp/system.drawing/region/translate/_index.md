@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/region/translate/
 ## Region::Translate(float, float) method
 
 
-Déplace les coordonnées de la région de la valeur spécifiée.
+Déplace les coordonnées de la région de la quantité spécifiée.
 
 ```cpp
 void System::Drawing::Region::Translate(float dx, float dy)
@@ -30,7 +30,7 @@ void System::Drawing::Region::Translate(float dx, float dy)
 ## Region::Translate(int, int) method
 
 
-Déplace les coordonnées de la région de la valeur spécifiée.
+Déplace les coordonnées de la région de la quantité spécifiée.
 
 ```cpp
 void System::Drawing::Region::Translate(int dx, int dy)

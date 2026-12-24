@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Point::operator Size méthode"
+title: "System::Drawing::Point::operator Size method"
 linktitle: "operator Size"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Point::operator Size method. Construit une instance de l'objet Size et initialise ses valeurs de largeur et de hauteur avec les valeurs des coordonnées X et Y représentées par l'objet actuel de manière correspondante en C++."

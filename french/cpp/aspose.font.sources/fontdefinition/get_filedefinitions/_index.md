@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontFileDefinition::get_FileDefinitions method"
+title: "Méthode Aspose::Font::Sources::FontDefinition::get_FileDefinitions"
 linktitle: "get_FileDefinitions"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FileDefinitions method. Obtient la collection de définitions de fichiers en C++."
+description: "Méthode Aspose::Font::Sources::FontDefinition::get_FileDefinitions. Obtient la collection de définitions de fichiers en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.sources/fontdefinition/get_filedefinitions/

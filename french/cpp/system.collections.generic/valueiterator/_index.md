@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Collections::Generic::ValueIterator"
+title: "System::Collections::Generic::ValueIterator classe"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Collections::Generic::ValueIterator. Itérateur de dictionnaire qui fournit l'accès aux valeurs en C++."
+description: "System::Collections::Generic::ValueIterator classe. Itérateur de dictionnaire qui fournit l'accès aux valeurs en C++."
 type: docs
-weight: 4800
+weight: 5300
 url: /fr/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class
@@ -20,7 +20,7 @@ template<typename Dict>class ValueIterator : public System::Details::NativeItera
 
 | Paramètre | Description |
 | --- | --- |
-| Dict | classe [Dictionary](../dictionary/). |
+| Dict | Classe [Dictionary](../dictionary/). |
 ## Méthodes
 
 | Méthode | Description |

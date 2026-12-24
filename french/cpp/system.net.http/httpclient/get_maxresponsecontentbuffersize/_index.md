@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::HttpClient::get_MaxResponseContentBufferSize méthode"
-linktitle: "obtenir_TailleTamponContenuRéponseMax"
+linktitle: "get_MaxResponseContentBufferSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpClient::get_MaxResponseContentBufferSize méthode. Obtient le nombre maximal d'octets du contenu de la réponse en C++."
+description: "Méthode System::Net::Http::HttpClient::get_MaxResponseContentBufferSize. Obtient le nombre maximal d'octets du contenu de la réponse en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.http/httpclient/get_maxresponsecontentbuffersize/

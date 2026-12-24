@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::set_ClientCertificates méthode"
-linktitle: "définir_ClientCertificates"
+linktitle: "set_ClientCertificates"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::set_ClientCertificates méthode. Définit la collection des certificats associés à la requête actuelle en C++."
 type: docs

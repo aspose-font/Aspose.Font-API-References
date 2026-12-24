@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::ToString méthode"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPEndPoint::ToString méthode. Analogue de la méthode C# Object.ToString(). Permet de convertir des objets personnalisés en chaîne de caractères en C++."
+description: "System::Net::IPEndPoint::ToString méthode. Analogue de la méthode Object.ToString() de C#. Permet de convertir des objets personnalisés en chaîne de caractères en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.net/ipendpoint/tostring/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipendpoint/tostring/
 ## IPEndPoint::ToString method
 
 
-Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne.
+Analogue de la méthode C# [Object.ToString()](../../../system/object/tostring/). Permet de convertir des objets personnalisés en chaîne de caractères.
 
 ```cpp
 String System::Net::IPEndPoint::ToString() const override

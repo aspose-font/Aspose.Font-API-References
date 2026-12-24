@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlElement::RemoveAttributeAt"
 linktitle: "RemoveAttributeAt"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlElement::RemoveAttributeAt. Supprime le nœud d'attribut avec l'index spécifié de l'élément. (Si l'attribut supprimé possède une valeur par défaut, elle est immédiatement remplacée) en C++."
+description: "Méthode System::Xml::XmlElement::RemoveAttributeAt. Supprime le nœud d'attribut avec l'index spécifié de l'élément. (Si l'attribut supprimé a une valeur par défaut, elle est immédiatement remplacée) en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml/xmlelement/removeattributeat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlelement/removeattributeat/
 ## XmlElement::RemoveAttributeAt method
 
 
-Supprime le nœud d'attribut avec l'index spécifié de l'élément. (Si l'attribut supprimé a une valeur par défaut, elle est immédiatement remplacée).
+Supprime le nœud d'attribut avec l'index spécifié de l'élément. (Si l'attribut supprimé possède une valeur par défaut, elle est immédiatement remplacée).
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlElement::RemoveAttributeAt(int32_t i)
 
 ### ReturnValue
 
-Le nœud d'attribut supprimé ou **nullptr** s'il n'y a aucun nœud à l'index donné.
+Le nœud d'attribut supprimé ou **nullptr** s'il n'existe aucun nœud à l'index donné.
 
 ## Voir aussi
 

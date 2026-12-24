@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Brushes::get_Purple"
-linktitle: "obtenir_Violet"
+linktitle: "get_Purple"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Brushes::get_Purple. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF800080 en C++."
 type: docs

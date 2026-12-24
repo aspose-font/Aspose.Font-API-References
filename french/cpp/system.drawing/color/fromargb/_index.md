@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Color::FromArgb"
-linktitle: "DepuisArgb"
+linktitle: "FromArgb"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Color::FromArgb. Construit une instance de la classe Color qui représente la couleur spécifiée en C++."
 type: docs
@@ -19,8 +19,8 @@ static Color System::Drawing::Color::FromArgb(int alpha, Color base_color)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| alpha | int | Une valeur du composant alpha de la couleur. |
-| base_color | Color | Une instance de l’objet [Color](../) qui représente les composants rouge, vert et bleu de la couleur à représenter par l’objet créé. |
+| alpha | int | Une valeur du composant alpha de la couleur |
+| base_color | Color | Une instance de l'objet [Color](../) qui représente les composants rouge, vert et bleu de la couleur à représenter par l'objet créé. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Un objet qui représente la couleur spécifiée.
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,7 +43,7 @@ static Color System::Drawing::Color::FromArgb(int alpha, int red, int green, int
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| alpha | int | Une valeur du composant alpha de la couleur. |
+| alpha | int | Une valeur du composant alpha de la couleur |
 | rouge | int | Une valeur du composant rouge de la couleur |
 | vert | int | Une valeur du composant vert de la couleur |
 | bleu | int | Une valeur du composant bleu de la couleur |
@@ -55,7 +54,6 @@ Un objet qui représente la couleur spécifiée.
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,7 +69,7 @@ static Color System::Drawing::Color::FromArgb(int argb)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| argb | int | Une valeur ARGB 32 bits de la couleur à représenter par l'objet en cours de construction |
+| argb | int | Une valeur ARGB de 32 bits de la couleur à représenter par l'objet en cours de construction |
 
 ### ReturnValue
 
@@ -80,13 +78,12 @@ Un objet qui représente la couleur spécifiée.
 ## Voir aussi
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Color::FromArgb(int, int, int) method
 
 
-Construit une instance de la classe [Color](../) qui représente la couleur spécifiée avec le composant alpha réglé à 0xFF.
+Construit une instance de la classe [Color](../) qui représente la couleur spécifiée avec le composant alpha fixé à 0xFF.
 
 ```cpp
 static Color System::Drawing::Color::FromArgb(int red, int green, int blue)
@@ -105,7 +102,6 @@ Un objet qui représente la couleur spécifiée.
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

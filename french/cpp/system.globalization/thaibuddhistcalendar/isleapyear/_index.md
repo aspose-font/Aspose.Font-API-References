@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::ThaiBuddhistCalendar::IsLeapYear"
+title: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear méthode"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::ThaiBuddhistCalendar::IsLeapYear. Vérifie si l'année est bissextile en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear méthode. Vérifie si l'année est bissextile en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/isleapyear/

@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructeur"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructeur. Construit une nouvelle instance en C++."
+description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.web.services/webservicebindingattribute/webservicebindingattribute/
@@ -33,7 +33,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du binding. |
+| nom | Chaîne | Le nom de la liaison. |
 
 ## Voir aussi
 
@@ -53,8 +53,8 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du binding. |
-| ns | String | L'espace de noms associé au binding. |
+| nom | Chaîne | Le nom de la liaison. |
+| ns | Chaîne | L'espace de noms associé à la liaison. |
 
 ## Voir aussi
 
@@ -74,9 +74,9 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du binding. |
-| ns | String | L'espace de noms associé au binding. |
-| location | String | L'emplacement où la liaison est définie. |
+| nom | Chaîne | Le nom de la liaison. |
+| ns | Chaîne | L'espace de noms associé à la liaison. |
+| emplacement | Chaîne | L'emplacement où la liaison est définie. |
 
 ## Voir aussi
 

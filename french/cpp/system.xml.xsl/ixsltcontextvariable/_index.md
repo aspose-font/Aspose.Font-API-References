@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable classe"
+title: "classe System::Xml::Xsl::IXsltContextVariable"
 linktitle: "IXsltContextVariable"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Xsl::IXsltContextVariable classe. Fournit une interface à une variable donnée qui est définie dans la feuille de style pendant l'exécution en C++."
+description: "classe System::Xml::Xsl::IXsltContextVariable. Fournit une interface vers une variable donnée qui est définie dans la feuille de style lors de l'exécution en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.xsl/ixsltcontextvariable/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/ixsltcontextvariable/
 ## IXsltContextVariable class
 
 
-Fournit une interface vers une variable donnée qui est définie dans la feuille de style pendant l'exécution.
+Fournit une interface à une variable donnée qui est définie dans la feuille de style pendant l'exécution.
 
 ```cpp
 class IXsltContextVariable : public virtual System::Object
@@ -23,7 +23,7 @@ class IXsltContextVariable : public virtual System::Object
 | virtual [Evaluate](./evaluate/)(SharedPtr\<XsltContext\>) | Évalue la variable à l'exécution et renvoie un objet qui représente la valeur de la variable. |
 | virtual [get_IsLocal](./get_islocal/)() | Renvoie une valeur indiquant si la variable est locale. |
 | virtual [get_IsParam](./get_isparam/)() | Renvoie une valeur indiquant si la variable est un paramètre Extensible Stylesheet Language Transformations (XSLT). Cela peut être un paramètre d'une feuille de style ou d'un modèle. |
-| virtual [get_VariableType](./get_variabletype/)() | Renvoie le XPathResultType représentant le type du langage de chemin XML ([XPath](../../system.xml.xpath/)) de la variable. |
+| virtual [get_VariableType](./get_variabletype/)() | Renvoie le XPathResultType représentant le type du langage XML Path ([XPath](../../system.xml.xpath/)) de la variable. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

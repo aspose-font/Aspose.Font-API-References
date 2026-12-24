@@ -2,7 +2,7 @@
 title: "System::Globalization::UmAlQuraCalendar::get_MaxSupportedDateTime méthode"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::UmAlQuraCalendar::get_MaxSupportedDateTime méthode. Point temporel maximal qui est supporté par le calendrier en C++."
+description: "System::Globalization::UmAlQuraCalendar::get_MaxSupportedDateTime méthode. Point maximal dans le temps pris en charge par le calendrier en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.globalization/umalquracalendar/get_maxsupporteddatetime/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/umalquracalendar/get_maxsupporteddatetime/
 ## UmAlQuraCalendar::get_MaxSupportedDateTime method
 
 
-Point temporel maximal pris en charge par le calendrier.
+Point maximal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::UmAlQuraCalendar::get_MaxSupportedDateTime() const override

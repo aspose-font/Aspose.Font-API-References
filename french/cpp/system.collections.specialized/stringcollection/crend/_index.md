@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.specialized/stringcollection/crend/
 ## StringCollection::crend method
 
 
-Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère, tenter d'y accéder entraîne un comportement indéfini.
+Renvoie un itérateur inverse vers l'élément suivant le dernier élément du conteneur inversé. Il correspond à l'élément précédant le premier élément du conteneur non inversé. Cet élément sert de repère ; tenter d'y accéder entraîne un comportement indéfini.
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::crend
 
 ### ReturnValue
 
-Un itérateur pointant vers l'élément théorique const-qualifié précédant le premier élément du conteneur.
+Un itérateur pointant vers l'élément théorique const‑qualifié précédant le premier élément du conteneur.
 
 ## Voir aussi
 

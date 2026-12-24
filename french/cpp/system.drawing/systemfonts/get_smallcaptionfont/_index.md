@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::SystemFonts::get_SmallCaptionFont"
+title: "System::Drawing::SystemFonts::get_SmallCaptionFont méthode"
 linktitle: "get_SmallCaptionFont"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::SystemFonts::get_SmallCaptionFont. NON IMPLEMENTÉ en C++."
+description: "Méthode System::Drawing::SystemFonts::get_SmallCaptionFont. NON IMPLEMENTÉE en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.drawing/systemfonts/get_smallcaptionfont/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeChangedEventArgs::get_Node méthode"
 linktitle: "get_Node"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_Node méthode. Retourne le XmlNode qui est ajouté, supprimé ou modifié en C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_Node méthode. Renvoie le XmlNode qui est ajouté, supprimé ou modifié en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml/xmlnodechangedeventargs/get_node/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnodechangedeventargs/get_node/
 ## XmlNodeChangedEventArgs::get_Node method
 
 
-Retourne le [XmlNode](../../xmlnode/) qui est ajouté, supprimé ou modifié.
+Renvoie le [XmlNode](../../xmlnode/) qui est ajouté, supprimé ou modifié.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_Node()
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlNodeChangedEventArgs::get_Node()
 
 ### ReturnValue
 
-Le [XmlNode](../../xmlnode/) qui est ajouté, supprimé ou modifié ; cette méthode ne retourne jamais **nullptr**.
+Le [XmlNode](../../xmlnode/) qui est ajouté, supprimé ou modifié ; cette méthode ne renvoie jamais **nullptr**.
 
 ## Voir aussi
 

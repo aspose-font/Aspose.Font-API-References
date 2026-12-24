@@ -1,10 +1,10 @@
 ---
-title: "Méthode System::operator/"
-linktitle: "opérateur/"
+title: "System::operator/ méthode"
+linktitle: "operator/"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::operator/. Renvoie une nouvelle instance de la classe Decimal qui représente une valeur résultant de la division de la valeur spécifiée et de la valeur représentée par l'objet Decimal spécifié en C++."
+description: "System::operator/ méthode. Renvoie une nouvelle instance de la classe Decimal qui représente une valeur qui est le résultat de la division de la valeur spécifiée et de la valeur représentée par l'objet Decimal spécifié en C++."
 type: docs
-weight: 28600
+weight: 30600
 url: /fr/cpp/system/operator/
 ---
 ## System::operator/ method

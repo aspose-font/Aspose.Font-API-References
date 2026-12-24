@@ -23,7 +23,7 @@ enum class InterpolationMode
 | Invalid | n/a | Équivalent à [QualityMode::Invalid](../qualitymode/). |
 | Default | n/a | Mode par défaut. |
 | Faible | n/a | Basse qualité. |
-| Élevé | n/a | Haute qualité. |
+| Élevée | n/a | Haute qualité. |
 | Bilinéaire | n/a | Interpolation bilinéaire. |
 | Bicubique | n/a | Interpolation bicubique. |
 | NearestNeighbor | n/a | Interpolation du voisin le plus proche. |

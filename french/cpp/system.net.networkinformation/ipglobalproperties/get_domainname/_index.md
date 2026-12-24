@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName méthode"
+title: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName method"
 linktitle: "get_DomainName"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName méthode. Retourne le domaine dans lequel l'ordinateur local est enregistré en C++."
+description: "System::Net::NetworkInformation::IPGlobalProperties::get_DomainName method. Renvoie le domaine dans lequel l'ordinateur local est enregistré en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.networkinformation/ipglobalproperties/get_domainname/

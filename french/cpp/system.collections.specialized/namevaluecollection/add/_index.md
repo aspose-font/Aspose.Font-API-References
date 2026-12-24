@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Add méthode"
-linktitle: "Add"
+title: "Méthode System::Collections::Specialized::NameValueCollection::Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Specialized::NameValueCollection::Add method. Remplace la méthode ICollection - non implémentée en C++."
+description: "Méthode System::Collections::Specialized::NameValueCollection::Add. Remplace la méthode ICollection - non implémentée en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.collections.specialized/namevaluecollection/add/
@@ -40,7 +40,7 @@ virtual void System::Collections::Specialized::NameValueCollection::Add(const St
 ## NameValueCollection::Add(const System::SharedPtr\<NameValueCollection\>\&) method
 
 
-Copie les entrées du [NameValueCollection](../) spécifié vers l'actuel.
+Copie les entrées de la [NameValueCollection](../) spécifiée vers l’actuelle.
 
 ```cpp
 void System::Collections::Specialized::NameValueCollection::Add(const System::SharedPtr<NameValueCollection> &c)
@@ -49,7 +49,6 @@ void System::Collections::Specialized::NameValueCollection::Add(const System::Sh
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

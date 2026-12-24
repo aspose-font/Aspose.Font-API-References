@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http/httpresponsemessage/get_headers/
 ## HttpResponseMessage::get_Headers method
 
 
-Renvoie les en-têtes de contenu HTTP.
+Renvoie les en-têtes du contenu HTTP.
 
 ```cpp
 System::SharedPtr<Headers::HttpResponseHeaders> System::Net::Http::HttpResponseMessage::get_Headers() const

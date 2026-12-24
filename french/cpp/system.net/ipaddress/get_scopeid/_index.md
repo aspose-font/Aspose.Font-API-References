@@ -2,7 +2,7 @@
 title: "Méthode System::Net::IPAddress::get_ScopeId"
 linktitle: "get_ScopeId"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::IPAddress::get_ScopeId. Obtient l'identifiant de portée de l'adresse IPv6 en C++."
+description: "System::Net::IPAddress::get_ScopeId méthode. Obtient l'identifiant de portée de l'adresse IPv6 en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net/ipaddress/get_scopeid/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipaddress/get_scopeid/
 ## IPAddress::get_ScopeId method
 
 
-Obtient l’identifiant de portée de l’adresse IPv6.
+Obtient l'identifiant de portée de l'adresse IPv6.
 
 ```cpp
 int64_t System::Net::IPAddress::get_ScopeId()

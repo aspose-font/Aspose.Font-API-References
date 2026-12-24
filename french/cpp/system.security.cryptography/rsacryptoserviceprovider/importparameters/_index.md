@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::ImportParameters(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| parameters | RSAParameters | [Data](../../../system.data/) structure avec des paramètres CSP. |
+| parameters | RSAParameters | [Data](../../../system.data/) structure avec paramètres CSP. |
 
 ## Voir aussi
 

@@ -4,16 +4,16 @@ linktitle: "FunctionT"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Tasks::Task::FunctionT typedef. Implémentation interne. Pas destiné au code utilisateur en C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /fr/cpp/system.threading.tasks/task/functiont/
 ---
 ## FunctionT typedef
 
 
-Implémentation interne. Pas pour le code utilisateur.
+Implémentation interne. Pas destiné au code utilisateur.
 
 ```cpp
-using System::Threading::Tasks::Task::FunctionT =  std::function<void()>
+using System::Threading::Tasks::Task::FunctionT = std::function<void()>
 ```
 
 ## Remarques

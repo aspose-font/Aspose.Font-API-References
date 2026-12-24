@@ -13,13 +13,13 @@ url: /fr/cpp/aspose.font.ttftables/ttfstattable/addaxisrecord/
 Ajoute une structure Axis Record à la table.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord(System::SharedPtr<TtfStatTable::AxisRecord> axisRecord)
+void Aspose::Font::TtfTables::TtfStatTable::AddAxisRecord(const System::SharedPtr<TtfStatTable::AxisRecord> &axisRecord)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| axisRecord | System::SharedPtr\<TtfStatTable::AxisRecord\> | [AxisRecord](../axisrecord/) structure |
+| axisRecord | const System::SharedPtr\<TtfStatTable::AxisRecord\>\& | [AxisRecord](../axisrecord/) structure |
 
 ## Voir aussi
 

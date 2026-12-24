@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::get_NativeName"
+title: "System::Globalization::CultureInfo::get_NativeName méthode"
 linktitle: "get_NativeName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::get_NativeName. Obtient le nom natif de la culture en C++."
+description: "System::Globalization::CultureInfo::get_NativeName méthode. Obtient le nom natif de la culture en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.globalization/cultureinfo/get_nativename/

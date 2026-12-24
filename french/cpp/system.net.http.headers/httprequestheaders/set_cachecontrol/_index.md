@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_CacheControl méthode"
-linktitle: "définir_CacheControl"
+linktitle: "set_CacheControl"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_CacheControl méthode. Définit une valeur de l'en-tête ''Cache-Control'' en C++."
 type: docs

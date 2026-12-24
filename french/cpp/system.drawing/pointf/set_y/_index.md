@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::set_Y méthode"
+title: "Méthode System::Drawing::PointF::set_Y"
 linktitle: "set_Y"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::PointF::set_Y method. Définit la valeur de la coordonnée Y représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::PointF::set_Y. Définit la valeur de la coordonnée Y représentée par l'objet actuel en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/pointf/set_y/

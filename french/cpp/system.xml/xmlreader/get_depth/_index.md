@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/get_depth/
 ## XmlReader::get_Depth method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient la profondeur du nœud actuel dans le document XML.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient la profondeur du nœud actuel dans le document XML.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::get_Depth()=0

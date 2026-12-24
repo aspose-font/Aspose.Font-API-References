@@ -1,5 +1,5 @@
 ---
-title: "typedef Aspose::Font::WoffExceptions::WoffFormatException"
+title: "Aspose::Font::WoffExceptions::WoffFormatException typedef"
 linktitle: "WoffFormatException"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef Aspose::Font::WoffExceptions::WoffFormatException en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.woffexceptions/woffformatexception/
 
 
 ```cpp
-using Aspose::Font::WoffExceptions::WoffFormatException =  System::ExceptionWrapper<Details_WoffFormatException>
+using Aspose::Font::WoffExceptions::WoffFormatException = System::ExceptionWrapper<Details_WoffFormatException>
 ```
 
 ## Voir aussi

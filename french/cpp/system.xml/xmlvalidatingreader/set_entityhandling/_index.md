@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::set_EntityHandling méthode"
+title: "System::Xml::XmlValidatingReader::set_EntityHandling method"
 linktitle: "set_EntityHandling"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlValidatingReader::set_EntityHandling méthode. Définit une valeur qui spécifie comment le lecteur gère les entités en C++."
+description: "System::Xml::XmlValidatingReader::set_EntityHandling method. Définit une valeur qui spécifie comment le lecteur gère les entités en C++."
 type: docs
 weight: 4800
 url: /fr/cpp/system.xml/xmlvalidatingreader/set_entityhandling/

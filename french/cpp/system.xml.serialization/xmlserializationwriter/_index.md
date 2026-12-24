@@ -1,5 +1,5 @@
 ---
-title: "Classe System::Xml::Serialization::XmlSerializationWriter"
+title: "System::Xml::Serialization::XmlSerializationWriter classe"
 linktitle: "XmlSerializationWriter"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Xml::Serialization::XmlSerializationWriter. Classe de service améliorant l'expérience XmlWriter en C++."

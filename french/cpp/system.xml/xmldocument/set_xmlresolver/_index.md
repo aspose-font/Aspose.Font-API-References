@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocument::set_XmlResolver"
+title: "Méthode set_XmlResolver de System::Xml::XmlDocument"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::set_XmlResolver. Définit le XmlResolver à utiliser pour résoudre les ressources externes en C++."
+description: "Méthode set_XmlResolver de System::Xml::XmlDocument. Définit le XmlResolver à utiliser pour résoudre les ressources externes en C++."
 type: docs
 weight: 4200
 url: /fr/cpp/system.xml/xmldocument/set_xmlresolver/

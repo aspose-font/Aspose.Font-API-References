@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Xsl::XsltMessageEncounteredEventArgs"
+title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs classe"
 linktitle: "XsltMessageEncounteredEventArgs"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Xml::Xsl::XsltMessageEncounteredEventArgs. Fournit des données pour l'événement XsltArgumentList::XsltMessageEncountered en C++."
+description: "System::Xml::Xsl::XsltMessageEncounteredEventArgs classe. Fournit des données pour l'événement XsltArgumentList::XsltMessageEncountered en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml.xsl/xsltmessageencounteredeventargs/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.xsl/xsltmessageencounteredeventargs/
 ## XsltMessageEncounteredEventArgs class
 
 
-Fournit des données pour l'événement **XsltArgumentList::XsltMessageEncountered**.
+Fournit des données pour l'événement [XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/).
 
 ```cpp
 class XsltMessageEncounteredEventArgs : public System::EventArgs
@@ -25,7 +25,7 @@ class XsltMessageEncounteredEventArgs : public System::EventArgs
 
 | Champ | Description |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé "vide" [EventArgs](../../system/eventargs/) (pointeur nul). |
+| static [Empty](../../system/eventargs/empty/) | Un membre statique qui représente un pointeur partagé « vide » [EventArgs](../../system/eventargs/) (pointeur nul). |
 ## Typedefs
 
 | Typedef | Description |

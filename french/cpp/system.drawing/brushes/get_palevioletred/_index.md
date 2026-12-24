@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_PaleVioletRed méthode"
-linktitle: "get_RougeVioletPâle"
+linktitle: "get_PaleVioletRed"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_PaleVioletRed méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFDB7093 en C++."
 type: docs

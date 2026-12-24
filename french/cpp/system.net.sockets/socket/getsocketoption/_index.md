@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/socket/getsocketoption/
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName) method
 
 
-Renvoie la valeur correspondant au nom d'option spécifié.
+Renvoie la valeur qui correspond au nom d'option spécifié.
 
 ```cpp
 System::SharedPtr<Object> System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName)
@@ -29,7 +29,6 @@ La valeur qui correspond au nom d'option spécifié.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Enum [SocketOptionLevel](../../socketoptionlevel/)
 * Enum [SocketOptionName](../../socketoptionname/)
 * Class [Socket](../)
@@ -38,7 +37,7 @@ La valeur qui correspond au nom d'option spécifié.
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName, int32_t) method
 
 
-Renvoie la valeur correspondant au nom d'option spécifié.
+Renvoie la valeur qui correspond au nom d'option spécifié.
 
 ```cpp
 System::ArrayPtr<uint8_t> System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName, int32_t optionLength)
@@ -66,7 +65,7 @@ La valeur qui correspond au nom d'option spécifié.
 ## Socket::GetSocketOption(SocketOptionLevel, SocketOptionName, System::ArrayPtr\<uint8_t\>) method
 
 
-Obtient la valeur correspondant au nom d'option spécifié.
+Obtient la valeur qui correspond au nom d'option spécifié.
 
 ```cpp
 void System::Net::Sockets::Socket::GetSocketOption(SocketOptionLevel optionLevel, SocketOptionName optionName, System::ArrayPtr<uint8_t> optionValue)

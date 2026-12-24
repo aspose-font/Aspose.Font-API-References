@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::DateTimeFormatInfo::set_PMDesignator"
+title: "System::Globalization::DateTimeFormatInfo::set_PMDesignator méthode"
 linktitle: "set_PMDesignator"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::DateTimeFormatInfo::set_PMDesignator. Définit le désignateur PM en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_PMDesignator method. Définit le désignateur PM en C++."
 type: docs
 weight: 5700
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_pmdesignator/

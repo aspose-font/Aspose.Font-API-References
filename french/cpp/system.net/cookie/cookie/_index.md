@@ -33,8 +33,8 @@ System::Net::Cookie::Cookie(String name, String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du cookie. |
-| valeur | String | La valeur du cookie. |
+| nom | Chaîne | Le nom du cookie. |
+| valeur | Chaîne | La valeur du cookie. |
 
 ## Voir aussi
 
@@ -54,9 +54,9 @@ System::Net::Cookie::Cookie(String name, String value, String path)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du cookie. |
-| valeur | String | La valeur du cookie. |
-| chemin | String | La valeur de l'attribut 'Path'. |
+| nom | Chaîne | Le nom du cookie. |
+| valeur | Chaîne | La valeur du cookie. |
+| chemin | Chaîne | La valeur de l'attribut 'Path'. |
 
 ## Voir aussi
 
@@ -76,10 +76,10 @@ System::Net::Cookie::Cookie(String name, String value, String path, String domai
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom du cookie. |
-| valeur | String | La valeur du cookie. |
-| chemin | String | La valeur de l'attribut 'Path'. |
-| domaine | String | La valeur de l'attribut 'Domain'. |
+| nom | Chaîne | Le nom du cookie. |
+| valeur | Chaîne | La valeur du cookie. |
+| chemin | Chaîne | La valeur de l'attribut 'Path'. |
+| domaine | Chaîne | La valeur de l'attribut 'Domain'. |
 
 ## Voir aussi
 

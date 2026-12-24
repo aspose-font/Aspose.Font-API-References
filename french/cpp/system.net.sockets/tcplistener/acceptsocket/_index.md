@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::AcceptSocket méthode"
+title: "Méthode System::Net::Sockets::TcpListener::AcceptSocket"
 linktitle: "AcceptSocket"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::TcpListener::AcceptSocket méthode. Accepte la demande de connexion en attente et renvoie le socket qui est utilisé pour envoyer et recevoir des données en C++."
+description: "Méthode System::Net::Sockets::TcpListener::AcceptSocket. Accepte la demande de connexion en attente et renvoie le socket utilisé pour envoyer et recevoir des données en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.sockets/tcplistener/acceptsocket/
@@ -19,7 +19,7 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::AcceptSocket()
 
 ### ReturnValue
 
-Le socket qui est utilisé pour envoyer et recevoir des données.
+Le socket utilisé pour envoyer et recevoir des données.
 
 ## Voir aussi
 

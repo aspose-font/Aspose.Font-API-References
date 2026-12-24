@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::ReadByte méthode"
+title: "Méthode System::Runtime::InteropServices::Marshal::ReadByte"
 linktitle: "ReadByte"
 second_title: "Aspose.Font pour C++"
-description: "System::Runtime::InteropServices::Marshal::ReadByte méthode. Lit un byte depuis la mémoire en C++."
+description: "Méthode System::Runtime::InteropServices::Marshal::ReadByte. Lit un byte depuis la mémoire en C++."
 type: docs
-weight: 900
+weight: 1000
 url: /fr/cpp/system.runtime.interopservices/marshal/readbyte/
 ---
 ## Marshal::ReadByte method
@@ -19,7 +19,7 @@ static uint8_t System::Runtime::InteropServices::Marshal::ReadByte(IntPtr ptr, i
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| ptr | IntPtr | Tampon mémoire. |
+| ptr | IntPtr | [Memory](../../../system/memory/) tampon. |
 | décalage | int | Décalage vers le tampon mémoire. |
 
 ### ReturnValue

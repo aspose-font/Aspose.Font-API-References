@@ -1,6 +1,6 @@
 ---
-title: "System::Xml::XmlNode::GetPrefixOfNamespace méthode"
-linktitle: "ObtenirPréfixeDeEspaceDeNoms"
+title: "méthode System::Xml::XmlNode::GetPrefixOfNamespace"
+linktitle: "GetPrefixOfNamespace"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNode::GetPrefixOfNamespace méthode. Recherche la déclaration xmlns la plus proche pour l'URI d'espace de noms fourni qui est en portée du nœud actuel et renvoie le préfixe défini dans cette déclaration en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::GetPrefixOfNamespace(String namespaceURI)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| namespaceURI | String | L'URI d'espace de noms dont vous souhaitez trouver le préfixe. |
+| namespaceURI | Chaîne | L'URI d'espace de noms dont vous voulez trouver le préfixe. |
 
 ### ReturnValue
 

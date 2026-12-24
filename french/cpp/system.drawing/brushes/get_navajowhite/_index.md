@@ -1,6 +1,6 @@
 ---
-title: "System::Drawing::Brushes::get_NavajoWhite méthode"
-linktitle: "obtenir_BlancNavajo"
+title: "Méthode System::Drawing::Brushes::get_NavajoWhite"
+linktitle: "get_NavajoWhite"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Brushes::get_NavajoWhite. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFFDEAD en C++."
 type: docs

@@ -19,7 +19,7 @@ int System::Globalization::SortKey::GetHashCode() const override
 
 ### ReturnValue
 
-Un code de hachage entier signé sur 32 bits.
+Un code de hachage entier signé 32 bits.
 
 ## Voir aussi
 

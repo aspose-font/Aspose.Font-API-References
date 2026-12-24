@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameters::EncoderParameters constructeur"
+title: "Constructeur System::Drawing::Imaging::EncoderParameters::EncoderParameters"
 linktitle: "EncoderParameters"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::EncoderParameters::EncoderParameters constructeur. Construit une nouvelle instance de la classe EncoderParameters en C++."
+description: "Constructeur System::Drawing::Imaging::EncoderParameters::EncoderParameters. Crée une nouvelle instance de la classe EncoderParameters en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/encoderparameters/encoderparameters/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/encoderparameters/encoderparameters/
 ## EncoderParameters::EncoderParameters constructor
 
 
-Construit une nouvelle instance de la classe [EncoderParameters](../).
+Crée une nouvelle instance de la classe [EncoderParameters](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameters::EncoderParameters(int count=1)

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor méthode"
-linktitle: "obtenir_ExpansionFactor"
+linktitle: "get_ExpansionFactor"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor méthode. Obtient/définit ExpansionFactor en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_expansionf
 ## PrivateDictDataProvider::get_ExpansionFactor method
 
 
-Obtient/definit ExpansionFactor.
+Obtient/Définit ExpansionFactor.
 
 ```cpp
 double Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_ExpansionFactor()

@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Text::RegularExpressions::MatchPtr"
+title: "System::Text::RegularExpressions::MatchPtr typedef"
 linktitle: "MatchPtr"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::RegularExpressions::MatchPtr typedef. Pointeur de correspondance en C++."

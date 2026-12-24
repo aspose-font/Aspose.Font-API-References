@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_BlockDefault(XmlSchemaDerivationMethod 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | MéthodeDeDérivationXmlSchema | La valeur à définir. |
+| valeur | XmlSchemaDerivationMethod | La valeur à définir. |
 
 ## Voir aussi
 

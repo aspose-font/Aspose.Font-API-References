@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::ECDsa::GenerateKey méthode"
-linktitle: "GénérerClé"
+linktitle: "GenerateKey"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::ECDsa::GenerateKey méthode. Génère une nouvelle paire de clés publique/privée pour la courbe spécifiée en C++."
 type: docs
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::ECDsa::GenerateKey(const ECCurve &c
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| curve | const ECCurve\& | Courbe à utiliser pour générer les clés. |
+| courbe | const ECCurve\& | Courbe à utiliser pour générer les clés. |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_NamespaceHandling méthode"
 linktitle: "set_NamespaceHandling"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriterSettings::set_NamespaceHandling méthode. Définit une valeur qui indique si l'XmlWriter doit supprimer les déclarations d'espaces de noms en double lors de l'écriture du contenu XML. Le comportement par défaut est que l'écrivain émet toutes les déclarations d'espaces de noms présentes dans le résolveur d'espaces de noms de l'écrivain en C++."
+description: "System::Xml::XmlWriterSettings::set_NamespaceHandling méthode. Définit une valeur qui indique si l'XmlWriter doit supprimer les déclarations d'espace de noms en double lors de l'écriture du contenu XML. Le comportement par défaut est que le writer émet toutes les déclarations d'espace de noms qui sont présentes dans le writer''s namespace resolver en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml/xmlwritersettings/set_namespacehandling/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwritersettings/set_namespacehandling/
 ## XmlWriterSettings::set_NamespaceHandling method
 
 
-Définit une valeur qui indique si le [XmlWriter](../../xmlwriter/) doit supprimer les déclarations d'espaces de noms en double lors de l'écriture du contenu XML. Le comportement par défaut est que l'écrivain émet toutes les déclarations d'espaces de noms présentes dans le résolveur d'espaces de noms de l'écrivain.
+Définit une valeur qui indique si le [XmlWriter](../../xmlwriter/) doit supprimer les déclarations d'espace de noms en double lors de l'écriture du contenu XML. Le comportement par défaut est que l'écrivain émet toutes les déclarations d'espace de noms présentes dans le résolveur d'espaces de noms de l'écrivain.
 
 ```cpp
 void System::Xml::XmlWriterSettings::set_NamespaceHandling(System::Xml::NamespaceHandling value)

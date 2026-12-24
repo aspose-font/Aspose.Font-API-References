@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference::LoadXml méthode"
+title: "Méthode System::Security::Cryptography::Xml::Reference::LoadXml"
 linktitle: "LoadXml"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode LoadXml de la classe System::Security::Cryptography::Xml::Reference en C++."

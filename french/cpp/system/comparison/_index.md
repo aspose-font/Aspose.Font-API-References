@@ -2,9 +2,9 @@
 title: "classe System::Comparison"
 linktitle: "Comparison"
 second_title: "Aspose.Font pour C++"
-description: "classe System::Comparison. Représente un pointeur vers la méthode qui compare deux objets du même type. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
+description: "Classe System::Comparison. Représente un pointeur vers la méthode qui compare deux objets du même type. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /fr/cpp/system/comparison/
 ---
 ## Comparison class
@@ -24,7 +24,6 @@ template<typename T>class Comparison : public System::MulticastDelegate<int(T, T
 
 | Méthode | Description |
 | --- | --- |
-| [Comparison](./comparison/)(Y) | Construit une instance du délégué [Comparison](./) qui représente le pointeur vers l'entité invoquable spécifiée. |
 | [operator()](./operator()/)(T, T) | Invoque l'objet invoquable pointé par l'objet actuel. |
 ## Remarques
 

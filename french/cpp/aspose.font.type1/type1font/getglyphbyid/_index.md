@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Type1::Type1Font::GetGlyphById méthode"
-linktitle: "ObtenirGlyphParId"
+title: "Méthode Aspose::Font::Type1::Type1Font::GetGlyphById"
+linktitle: "GetGlyphById"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Type1::Type1Font::GetGlyphById méthode. Retourne le glyphe par identifiant de glyphe. L'identifiant de glyphe est un nombre unique pour un glyphe, qui dépend du type de police. L'identifiant de glyphe Type1Font peut être une instance de la classe (GlyphStringId) ou de la classe (GlyphUInt32Id) en C++."
+description: "Méthode Aspose::Font::Type1::Type1Font::GetGlyphById. Retourne le glyphe par son identifiant. L’identifiant du glyphe est un nombre unique pour un glyphe, dépendant du type de police. L’identifiant du glyphe Type1Font peut être une instance de la classe (GlyphStringId) ou de la classe (GlyphUInt32Id) en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/aspose.font.type1/type1font/getglyphbyid/
 ---
-## Type1Font::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1Font::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
-Retourne le glyphe par identifiant de glyphe. L'identifiant de glyphe est un nombre unique pour un glyphe, qui dépend du type de police. [Type1](../../)[Font](../../../aspose.font/font/) identifiant de glyphe peut être une instance de la classe ([GlyphStringId](../)) ou de la classe ([GlyphUInt32Id](../)).
+Retourne le glyphe par son identifiant. L’identifiant du glyphe est un nombre unique pour un glyphe, dépendant du type de police. L’identifiant du glyphe [Type1](../../)[Font](../../../aspose.font/font/) peut être une instance de la classe ([GlyphStringId](../)) ou de la classe ([GlyphUInt32Id](../)).
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Identifiant du glyphe. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identifiant du glyphe. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glyphe.
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1Font::GetGlyphById(System::String) method
+## Type1Font::GetGlyphById(const System::String\&) method
 
 
-Renvoie le glyphe par identifiant de glyphe.
+Renvoie le glyphe par son identifiant.
 
 ```cpp
-virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(System::String id)
+virtual System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const System::String &id)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| id | System::String | Identifiant du glyphe. |
+| id | const System::String\& | Identifiant du glyphe. |
 
 ### ReturnValue
 
@@ -59,19 +59,19 @@ Glyphe.
 * Class [Type1Font](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1Font::GetGlyphById(uint32_t) method
+## Type1Font::GetGlyphById(const uint32_t\&) method
 
 
-Renvoie le glyphe par identifiant de glyphe.
+Renvoie le glyphe par son identifiant.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(uint32_t id)
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1Font::GetGlyphById(const uint32_t &id)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| id | uint32_t | Identifiant du glyphe. |
+| id | const uint32_t\& | Identifiant du glyphe. |
 
 ### ReturnValue
 

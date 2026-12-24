@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) pour lire les données d'entrée depuis. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) pour lire les données d'entrée à partir de. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) pour lire les données d'entrée depuis. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) pour lire les données d'entrée à partir de. |
 | décalage | int32_t | Indice de début de la tranche du tampon d'entrée. |
 | count | int32_t | Taille de la tranche du tampon d'entrée. |
 
@@ -99,7 +99,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux_d_entrée | const SharedPtr\<IO::Stream\>\& | Flux pour lire les données à signer depuis. |
+| input_stream | const SharedPtr\<IO::Stream\>\& | Flux pour lire les données signées depuis. |
 
 ### ReturnValue
 

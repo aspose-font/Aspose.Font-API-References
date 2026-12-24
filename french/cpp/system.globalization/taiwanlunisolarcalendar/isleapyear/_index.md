@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanLunisolarCalendar::IsLeapYear méthode"
+title: "Méthode System::Globalization::TaiwanLunisolarCalendar::IsLeapYear"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::IsLeapYear méthode. Vérifie si l'année est bissextile en C++."
+description: "Méthode System::Globalization::TaiwanLunisolarCalendar::IsLeapYear. Vérifie si l'année est bissextile en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.globalization/taiwanlunisolarcalendar/isleapyear/

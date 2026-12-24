@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform méthode"
-linktitle: "obtenir_CanReuseTransform"
+title: "méthode System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform"
+linktitle: "get_CanReuseTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform méthode. Obtient une valeur indiquant si la transformation actuelle peut être réutilisée en C++."
+description: "méthode System::Security::Cryptography::ToBase64Transform::get_CanReuseTransform. Obtient une valeur indiquant si la transformation actuelle peut être réutilisée en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/tobase64transform/get_canreusetransform/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::ThreadPoolImpl::~ThreadPoolImpl"
+title: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl méthode"
 linktitle: "~ThreadPoolImpl"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::ThreadPoolImpl::~ThreadPoolImpl. Destructeur. Joint tous les threads s'ils n'ont pas encore été terminés en C++."
+description: "System::Threading::ThreadPoolImpl::~ThreadPoolImpl méthode. Destructeur. Joint tous les threads s'ils n'étaient pas encore terminés en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.threading/threadpoolimpl/~threadpoolimpl/

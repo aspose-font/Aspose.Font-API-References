@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlValidatingReader::XmlValidatingReader constructeur"
-linktitle: "Lecteur de validation XML"
+linktitle: "XmlValidatingReader"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlValidatingReader::XmlValidatingReader constructeur. Initialise une nouvelle instance de la classe XmlValidatingReader avec les valeurs spécifiées en C++."
 type: docs
@@ -21,7 +21,7 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<IO::Stream
 | --- | --- | --- |
 | xmlFragment | const SharedPtr\<IO::Stream\>\& | Le flux contenant le fragment XML à analyser. |
 | fragType | XmlNodeType | Le [XmlNodeType](../../xmlnodetype/) du fragment XML. Cela détermine ce que le fragment peut contenir (voir le tableau ci‑dessus). |
-| context | const SharedPtr\<XmlParserContext\>\& | Le [XmlParserContext](../../xmlparsercontext/) dans lequel le fragment XML doit être analysé. Cela inclut le [XmlNameTable](../../xmlnametable/) à utiliser, l'encodage, la portée de l'espace de noms, le **xml:lang** actuel et la portée **xml:space**. |
+| context | const SharedPtr\<XmlParserContext\>\& | Le [XmlParserContext](../../xmlparsercontext/) dans lequel le fragment XML doit être analysé. Cela inclut le [XmlNameTable](../../xmlnametable/) à utiliser, l'encodage, la portée du namespace, le **xml:lang** actuel et la portée du **xml:space**. |
 ## Remarques
 
 
@@ -29,8 +29,8 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<IO::Stream
 Le tableau suivant répertorie les valeurs valides pour **fragType** et la façon dont le lecteur analyse chacun des différents types de nœuds. |||
 |-|-|
 | XmlNodeType | Le fragment peut contenir |
-| Élément | Tout contenu d'élément valide (par exemple, toute combinaison d'éléments, de commentaires, d'instructions de traitement, de CDATA, de texte et de références d'entité). |
-| Attribut | La valeur d'un attribut (la partie à l'intérieur des guillemets). |
+| Element | Tout contenu d'élément valide (par exemple, toute combinaison d'éléments, de commentaires, d'instructions de traitement, de CDATA, de texte et de références d'entités). |
+| Attribute | La valeur d'un attribut (la partie entre guillemets). |
 | Document | Le contenu d'un document XML complet ; cela impose les règles au niveau du document. |
 
 ## Voir aussi
@@ -45,7 +45,7 @@ Le tableau suivant répertorie les valeurs valides pour **fragType** et la faço
 ## XmlValidatingReader::XmlValidatingReader(const SharedPtr\<XmlReader\>\&) constructor
 
 
-Initialise une nouvelle instance de la classe [XmlValidatingReader](../) qui valide le contenu renvoyé par le [XmlReader](../../xmlreader/) fourni.
+Initialise une nouvelle instance de la classe [XmlValidatingReader](../) qui valide le contenu retourné par le [XmlReader](../../xmlreader/) fourni.
 
 ```cpp
 System::Xml::XmlValidatingReader::XmlValidatingReader(const SharedPtr<XmlReader> &reader)
@@ -76,8 +76,8 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const String &xmlFragment,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | xmlFragment | const String\& | La chaîne contenant le fragment XML à analyser. |
-| fragType | XmlNodeType | Le [XmlNodeType](../../xmlnodetype/) du fragment XML. Cela détermine également ce que la chaîne du fragment peut contenir (voir le tableau ci-dessous). |
-| context | const SharedPtr\<XmlParserContext\>\& | Le [XmlParserContext](../../xmlparsercontext/) dans lequel le fragment XML doit être analysé. Cela inclut le [NameTable](../../nametable/) à utiliser, l'encodage, la portée des espaces de noms, le **xml:lang** actuel et la portée du **xml:space**. |
+| fragType | XmlNodeType | Le [XmlNodeType](../../xmlnodetype/) du fragment XML. Cela détermine également ce que la chaîne du fragment peut contenir (voir le tableau ci‑dessus). |
+| context | const SharedPtr\<XmlParserContext\>\& | Le [XmlParserContext](../../xmlparsercontext/) dans lequel le fragment XML doit être analysé. Cela inclut le [NameTable](../../nametable/) à utiliser, l'encodage, la portée du namespace, le **xml:lang** actuel et la portée du **xml:space**. |
 ## Remarques
 
 
@@ -85,8 +85,8 @@ System::Xml::XmlValidatingReader::XmlValidatingReader(const String &xmlFragment,
 Le tableau suivant répertorie les valeurs valides pour **fragType** et la façon dont le lecteur analyse chacun des différents types de nœuds. |||
 |-|-|
 | XmlNodeType | Le fragment peut contenir |
-| Élément | Tout contenu d'élément valide (par exemple, toute combinaison d'éléments, de commentaires, d'instructions de traitement, de CDATA, de texte et de références d'entité). |
-| Attribut | La valeur d'un attribut (la partie à l'intérieur des guillemets). |
+| Element | Tout contenu d'élément valide (par exemple, toute combinaison d'éléments, de commentaires, d'instructions de traitement, de CDATA, de texte et de références d'entités). |
+| Attribute | La valeur d'un attribut (la partie entre guillemets). |
 | Document | Le contenu d'un document XML complet ; cela impose les règles au niveau du document. |
 
 ## Voir aussi

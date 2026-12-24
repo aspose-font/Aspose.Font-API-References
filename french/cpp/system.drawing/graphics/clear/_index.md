@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::Clear method"
-linktitle: "Clear"
+title: "System::Drawing::Graphics::Clear méthode"
+linktitle: "Effacer"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::Clear method. Efface la surface de dessin représentée par l'objet actuel et la remplit avec la couleur spécifiée en C++."
+description: "System::Drawing::Graphics::Clear méthode. Efface la surface de dessin représentée par l'objet actuel et la remplit avec la couleur spécifiée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/graphics/clear/

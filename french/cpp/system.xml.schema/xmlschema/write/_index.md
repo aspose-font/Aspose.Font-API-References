@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchema::Write méthode"
-linktitle: "Write"
+linktitle: "Écrire"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchema::Write méthode. Écrit le schéma XML dans le flux de données fourni en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschema/write/
 ## XmlSchema::Write(const SharedPtr\<IO::Stream\>\&) method
 
 
-Écrit le [Schema](../../) XML dans le flux de données fourni.
+Écrit le XML [Schema](../../) dans le flux de données fourni.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream)
@@ -31,7 +31,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream)
 ## XmlSchema::Write(const SharedPtr\<IO::Stream\>\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Écrit le [Schema](../../) XML dans le flux fourni en utilisant le [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) spécifié.
+Écrit le XML [Schema](../../) dans le Stream fourni en utilisant le [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) spécifié.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream, const SharedPtr<XmlNamespaceManager> &namespaceManager)
@@ -54,7 +54,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::Stream> &stream, 
 ## XmlSchema::Write(const SharedPtr\<IO::TextWriter\>\&) method
 
 
-Écrit le [Schema](../../) XML dans le [IO::TextWriter](../../../system.io/textwriter/) fourni.
+Écrit le XML [Schema](../../) dans le [IO::TextWriter](../../../system.io/textwriter/) fourni.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writer)
@@ -75,7 +75,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 ## XmlSchema::Write(const SharedPtr\<IO::TextWriter\>\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Écrit le [Schema](../../) XML dans le TextWriter fourni.
+Écrit le XML [Schema](../../) dans le TextWriter fourni.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writer, const SharedPtr<XmlNamespaceManager> &namespaceManager)
@@ -98,7 +98,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<IO::TextWriter> &writ
 ## XmlSchema::Write(const SharedPtr\<XmlWriter\>\&) method
 
 
-Écrit le [Schema](../../) XML dans le [XmlWriter](../../../system.xml/xmlwriter/) fourni.
+Écrit le XML [Schema](../../) dans le [XmlWriter](../../../system.xml/xmlwriter/) fourni.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
@@ -119,7 +119,7 @@ void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer)
 ## XmlSchema::Write(const SharedPtr\<XmlWriter\>\&, const SharedPtr\<XmlNamespaceManager\>\&) method
 
 
-Écrit le [Schema](../../) XML dans le [XmlWriter](../../../system.xml/xmlwriter/) fourni.
+Écrit le XML [Schema](../../) dans le [XmlWriter](../../../system.xml/xmlwriter/) fourni.
 
 ```cpp
 void System::Xml::Schema::XmlSchema::Write(const SharedPtr<XmlWriter> &writer, const SharedPtr<XmlNamespaceManager> &namespaceManager)

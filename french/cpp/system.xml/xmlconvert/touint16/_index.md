@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToUInt16 méthode"
-linktitle: "VersUInt16"
+title: "Méthode System::Xml::XmlConvert::ToUInt16"
+linktitle: "ToUInt16"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::ToUInt16 méthode. Convertit la String en un équivalent UInt16 en C++."
+description: "Méthode System::Xml::XmlConvert::ToUInt16. Convertit le String en un équivalent UInt16 en C++."
 type: docs
 weight: 2600
 url: /fr/cpp/system.xml/xmlconvert/touint16/

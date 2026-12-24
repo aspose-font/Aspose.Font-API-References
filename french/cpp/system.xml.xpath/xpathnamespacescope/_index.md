@@ -1,8 +1,8 @@
 ---
-title: "Enumération System::Xml::XPath::XPathNamespaceScope"
+title: "System::Xml::XPath::XPathNamespaceScope énum"
 linktitle: "XPathNamespaceScope"
 second_title: "Aspose.Font pour C++"
-description: "Enumération System::Xml::XPath::XPathNamespaceScope. Définit la portée des espaces de noms en C++."
+description: "System::Xml::XPath::XPathNamespaceScope énum. Définit la portée des espaces de noms en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.xml.xpath/xpathnamespacescope/
@@ -22,7 +22,7 @@ enum class XPathNamespaceScope
 | --- | --- | --- |
 | Tous | 0 | Renvoie tous les espaces de noms définis dans la portée du nœud actuel. Cela inclut l'espace de noms **xmlns:xml** qui est toujours déclaré implicitement. L'ordre des espaces de noms renvoyés n'est pas défini. |
 | ExcludeXml | 1 | Renvoie tous les espaces de noms définis dans la portée du nœud actuel, à l'exception de l'espace de noms **xmlns:xml**. L'espace de noms **xmlns:xml** est toujours déclaré implicitement. L'ordre des espaces de noms renvoyés n'est pas défini. |
-| Local | 2 | Renvoie tous les espaces de noms définis localement au nœud actuel. |
+| Local | 2 | Renvoie tous les espaces de noms qui sont définis localement au nœud actuel. |
 
 ## Voir aussi
 

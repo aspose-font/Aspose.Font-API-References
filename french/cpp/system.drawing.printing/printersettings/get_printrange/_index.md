@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Printing::PrinterSettings::get_PrintRange"
+title: "System::Drawing::Printing::PrinterSettings::get_PrintRange méthode"
 linktitle: "get_PrintRange"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Printing::PrinterSettings::get_PrintRange. NON IMPLEMENTÉ en C++."
+description: "System::Drawing::Printing::PrinterSettings::get_PrintRange méthode. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.printing/printersettings/get_printrange/

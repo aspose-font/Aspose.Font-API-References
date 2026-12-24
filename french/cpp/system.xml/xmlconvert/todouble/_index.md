@@ -19,7 +19,7 @@ static double System::Xml::XmlConvert::ToDouble(String s)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| s | String | La chaîne à convertir. |
+| s | Chaîne | La chaîne à convertir. |
 
 ### ReturnValue
 

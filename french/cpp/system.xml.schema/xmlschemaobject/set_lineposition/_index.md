@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaObject::set_LinePosition"
-linktitle: "définir_LinePosition"
+title: "System::Xml::Schema::XmlSchemaObject::set_LinePosition method"
+linktitle: "set_LinePosition"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaObject::set_LinePosition. Définit la position de ligne dans le fichier auquel l'élément du schéma fait référence en C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_LinePosition method. Définit la position de ligne dans le fichier auquel l'élément du schéma fait référence en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml.schema/xmlschemaobject/set_lineposition/

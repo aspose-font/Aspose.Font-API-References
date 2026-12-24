@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webheadercollection/idx_get/
 ## WebHeaderCollection::idx_get(HttpRequestHeader) method
 
 
-Obtient la valeur de l'en‑tête en utilisant l'en‑tête de la requête spécifiée.
+Obtient la valeur de l'en-tête en utilisant l'en-tête de la requête spécifiée.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(HttpRequestHeader header)
@@ -35,7 +35,7 @@ La valeur de l'en-tête en utilisant l'en-tête spécifié.
 ## WebHeaderCollection::idx_get(HttpResponseHeader) method
 
 
-Obtient la valeur de l'en‑tête en utilisant l'en‑tête de la réponse spécifiée.
+Obtient la valeur de l'en-tête en utilisant l'en-tête de la réponse spécifiée.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(HttpResponseHeader header)
@@ -60,7 +60,7 @@ La valeur de l'en-tête en utilisant l'en-tête spécifié.
 ## WebHeaderCollection::idx_get(String) method
 
 
-Obtient la valeur de l'en‑tête en utilisant le nom d'en‑tête spécifié.
+Obtient la valeur de l'en-tête en utilisant le nom d'en-tête spécifié.
 
 ```cpp
 String System::Net::WebHeaderCollection::idx_get(String name)
@@ -69,7 +69,7 @@ String System::Net::WebHeaderCollection::idx_get(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
 
 ### ReturnValue
 

@@ -13,7 +13,7 @@ url: /fr/cpp/system.io.compression/gzipstream/
 Un alias pour **Aspose::Zip::GZipStream**.
 
 ```cpp
-using System::IO::Compression::GZipStream =  Aspose::Zip::GZipStream
+using System::IO::Compression::GZipStream = Aspose::Zip::GZipStream
 ```
 
 ## Voir aussi

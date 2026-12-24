@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::Socket::Shutdown méthode"
-linktitle: "Arrêt"
+linktitle: "Shutdown"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::Shutdown méthode. Désactive les opérations d’envoi et de réception du socket en C++."
+description: "System::Net::Sockets::Socket::Shutdown méthode. Désactive les opérations d'envoi et de réception du socket en C++."
 type: docs
 weight: 6300
 url: /fr/cpp/system.net.sockets/socket/shutdown/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Shutdown(SocketShutdown how)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| comment | SocketShutdown | Spécifie l’opération qui ne sera plus autorisée. |
+| comment | SocketShutdown | Spécifie l'opération qui ne sera plus autorisée. |
 
 ## Voir aussi
 

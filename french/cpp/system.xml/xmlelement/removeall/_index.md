@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAll méthode"
+title: "Méthode System::Xml::XmlElement::RemoveAll"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlElement::RemoveAll méthode. Supprime tous les attributs et enfants spécifiés du nœud actuel. Les attributs par défaut ne sont pas supprimés en C++."
+description: "Méthode System::Xml::XmlElement::RemoveAll. Supprime tous les attributs et enfants spécifiés du nœud actuel. Les attributs par défaut ne sont pas supprimés en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.xml/xmlelement/removeall/

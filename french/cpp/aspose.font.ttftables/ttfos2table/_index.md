@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table classe"
+title: "classe Aspose::Font::TtfTables::TtfOs2Table"
 linktitle: "TtfOs2Table"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table class. Représente la table \"OS/2\" du fichier TTF Font en C++."
+description: "classe Aspose::Font::TtfTables::TtfOs2Table. Représente la table \"OS/2\" du fichier de police TTF en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/aspose.font.ttftables/ttfos2table/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttftables/ttfos2table/
 ## TtfOs2Table class
 
 
-Représente la table "OS/2" du fichier TTF [Font](../../aspose.font/font/).
+Représente la table "OS/2" du fichier TTF [Font](../../aspose.font/font/)
 
 ```cpp
 class TtfOs2Table : public Aspose::Font::TtfTables::TtfTableBase
@@ -23,7 +23,7 @@ class TtfOs2Table : public Aspose::Font::TtfTables::TtfTableBase
 | [get_AchVendId](./get_achvendid/)() const | Obtient la valeur AchVendId. |
 | [get_FSSelection](./get_fsselection/)() const | Contient des informations concernant la nature des motifs de police. |
 | [get_FSType](./get_fstype/)() const | Obtient la valeur FSType. |
-| [get_Panose](./get_panose/)() const | Cette série de 10 octets est utilisée pour décrire les caractéristiques visuelles d'une police donnée. Ces caractéristiques sont ensuite utilisées pour associer la police à d'autres polices d'apparence similaire portant des noms différents. |
+| [get_Panose](./get_panose/)() const | Cette série de 10 octets de nombres est utilisée pour décrire les caractéristiques visuelles d'une police donnée. Ces caractéristiques sont ensuite utilisées pour associer la police à d'autres polices d'apparence similaire portant des noms différents. |
 | [get_SCapHeight](./get_scapheight/)() const | Obtient la valeur SCapHeight. |
 | [get_SFamilyClass](./get_sfamilyclass/)() const | Ce paramètre est une classification du design de la famille de polices. La classe de police et la sous‑classe de police sont des valeurs enregistrées attribuées par IBM à chaque famille de polices. Ce paramètre est destiné à être utilisé pour sélectionner une police alternative lorsque la police demandée n'est pas disponible. |
 | [get_STypoAscender](./get_stypoascender/)() const | Obtient la valeur STypoAscender. |
@@ -41,8 +41,8 @@ class TtfOs2Table : public Aspose::Font::TtfTables::TtfTableBase
 | [get_USLowerOpticalPointSize](./get_usloweropticalpointsize/)() const | Obtient la valeur USLowerOpticalPointSize. |
 | [get_USMaxContext](./get_usmaxcontext/)() const | Obtient la valeur USMaxContext. |
 | [get_USUpperOpticalPointSize](./get_usupperopticalpointsize/)() const | Obtient la valeur USUpperOpticalPointSize. |
-| [get_USWeightClass](./get_usweightclass/)() const | Indique le poids visuel (degré de noirceur ou épaisseur des traits) des caractères dans le [Font](../../aspose.font/font/). |
-| [get_USWidthClass](./get_uswidthclass/)() const | Indique une variation relative par rapport au rapport d'aspect normal (rapport largeur/hauteur) tel que spécifié par le concepteur de police pour les glyphes d'un [Font](../../aspose.font/font/). |
+| [get_USWeightClass](./get_usweightclass/)() const | Indique le poids visuel (degré de noirceur ou épaisseur des traits) des caractères dans la [Font](../../aspose.font/font/). |
+| [get_USWidthClass](./get_uswidthclass/)() const | Indique une variation relative par rapport au rapport d'aspect normal (rapport largeur/hauteur) tel que spécifié par le concepteur de police pour les glyphes d'une [Font](../../aspose.font/font/). |
 | [get_USWinAscent](./get_uswinascent/)() const | Obtient la valeur USWinAscent. |
 | [get_USWinDescent](./get_uswindescent/)() const | Obtient la valeur USWinDescent. |
 | [get_Version](./get_version/)() const | Obtient la valeur Version. |

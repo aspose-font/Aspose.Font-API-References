@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::LookupNamespace méthode"
+title: "System::Xml::XmlNamespaceManager::LookupNamespace method"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlNamespaceManager::LookupNamespace. Retourne l'URI d'espace de noms pour le préfixe spécifié en C++."
+description: "System::Xml::XmlNamespaceManager::LookupNamespace method. Retourne l’URI de l’espace de noms pour le préfixe spécifié en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlnamespacemanager/lookupnamespace/
@@ -19,11 +19,11 @@ String System::Xml::XmlNamespaceManager::LookupNamespace(const String &prefix) o
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| prefix | const String\& | Le préfixe dont vous souhaitez résoudre l'URI d'espace de noms. Pour correspondre à l'espace de noms par défaut, passez [String::Empty](../../../system/string/empty/). |
+| prefix | const String\& | Le préfixe dont vous souhaitez résoudre l’URI de l’espace de noms. Pour correspondre à l’espace de noms par défaut, passez [String::Empty](../../../system/string/empty/). |
 
 ### ReturnValue
 
-L'URI d'espace de noms pour **prefix** ou **nullptr** s'il n'existe aucun espace de noms mappé. La chaîne retournée est atomisée. Pour plus d'informations sur les chaînes atomisées, consultez la classe [XmlNameTable](../../xmlnametable/).
+L’URI de l’espace de noms pour **prefix** ou **nullptr** s’il n’existe aucun espace de noms mappé. La chaîne retournée est atomisée. Pour plus d’informations sur les chaînes atomisées, consultez la classe [XmlNameTable](../../xmlnametable/).
 
 ## Voir aussi
 

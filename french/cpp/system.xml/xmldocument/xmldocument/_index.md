@@ -1,6 +1,6 @@
 ---
 title: "Constructeur System::Xml::XmlDocument::XmlDocument"
-linktitle: "Document XML"
+linktitle: "XmlDocument"
 second_title: "Aspose.Font pour C++"
 description: "Constructeur System::Xml::XmlDocument::XmlDocument. Initialise une nouvelle instance de la classe XmlDocument en C++."
 type: docs

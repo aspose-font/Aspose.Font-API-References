@@ -19,19 +19,18 @@ static int32_t System::Net::Http::Headers::ProductInfoHeaderValue::GetProductInf
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| input | String | Une chaîne à analyser. |
+| entrée | Chaîne | Une chaîne à analyser. |
 | startIndex | int32_t | Une position de départ pour l'analyse. |
 | parsedValue | System::SharedPtr\<ProductInfoHeaderValue\>\& | Une instance où un objet analysé sera assigné. |
 
 ### ReturnValue
 
-Renvoie la longueur d'une sous-chaîne analysée, sinon 0.
+Retourne la longueur d'une sous-chaîne analysée, sinon 0.
 
 ## Voir aussi
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductInfoHeaderValue](../)
 * Class [ProductInfoHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

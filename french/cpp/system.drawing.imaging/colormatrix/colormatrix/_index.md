@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::ColorMatrix constructeur"
-linktitle: "MatriceDeCouleur"
+title: "constructeur System::Drawing::Imaging::ColorMatrix::ColorMatrix"
+linktitle: "ColorMatrix"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorMatrix::ColorMatrix constructeur. Construit une nouvelle instance de la classe ColorMatrix et l'initialise avec les valeurs de la matrice identité en C++."
+description: "constructeur System::Drawing::Imaging::ColorMatrix::ColorMatrix. Crée une nouvelle instance de la classe ColorMatrix et l'initialise avec les valeurs de la matrice identité en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/colormatrix/colormatrix/

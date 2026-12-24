@@ -2,7 +2,7 @@
 title: "System::Xml::XmlElement::get_LocalName méthode"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlElement::get_LocalName. Retourne le nom local du nœud actuel en C++."
+description: "System::Xml::XmlElement::get_LocalName méthode. Retourne le nom local du nœud actuel en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.xml/xmlelement/get_localname/
@@ -19,7 +19,7 @@ String System::Xml::XmlElement::get_LocalName() override
 
 ### ReturnValue
 
-Le nom du nœud actuel sans le préfixe. Par exemple, la valeur de **get_LocalName** est **book** pour l'élément **<bk:book>**.
+Le nom du nœud actuel avec le préfixe supprimé. Par exemple, la valeur **get_LocalName** est **book** pour l'élément **<bk:book>**.
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/gregoriancalendar/get_calendartype/
 ## GregorianCalendar::get_CalendarType method
 
 
-Obtient le type du calendrier grégorien.
+Obtient le type de calendrier grégorien.
 
 ```cpp
 virtual GregorianCalendarTypes System::Globalization::GregorianCalendar::get_CalendarType() const

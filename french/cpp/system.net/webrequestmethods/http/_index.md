@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Http classe"
+title: "Classe System::Net::WebRequestMethods::Http"
 linktitle: "Http"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequestMethods::Http classe. Représente les constantes de chaîne de HTTP en C++."
+description: "Classe System::Net::WebRequestMethods::Http. Représente les constantes de chaîne de HTTP en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/webrequestmethods/http/
@@ -25,12 +25,12 @@ class Http
 
 | Champ | Description |
 | --- | --- |
-| static [Connect](./connect/) | La représentation sous forme de chaîne de la méthode 'CONNECT' du HTTP. |
-| static [Get](./get/) | La représentation sous forme de chaîne de la méthode 'GET' du HTTP. |
-| static [Head](./head/) | La représentation sous forme de chaîne de la méthode 'HEAD' du HTTP. |
-| static [MkCol](./mkcol/) | La représentation sous forme de chaîne de la méthode 'MKCOL' du HTTP. |
-| static [Post](./post/) | La représentation sous forme de chaîne de la méthode 'POST' du HTTP. |
-| static [Put](./put/) | La représentation sous forme de chaîne de la méthode 'PUT' du HTTP. |
+| static [Connect](./connect/) | La représentation sous forme de chaîne de la méthode 'CONNECT' de HTTP. |
+| static [Get](./get/) | La représentation sous forme de chaîne de la méthode 'GET' de HTTP. |
+| static [Head](./head/) | La représentation sous forme de chaîne de la méthode 'HEAD' de HTTP. |
+| static [MkCol](./mkcol/) | La représentation sous forme de chaîne de la méthode 'MKCOL' de HTTP. |
+| static [Post](./post/) | La représentation sous forme de chaîne de la méthode 'POST' de HTTP. |
+| static [Put](./put/) | La représentation sous forme de chaîne de la méthode 'PUT' de HTTP. |
 ## Voir aussi
 
 * Class [WebRequestMethods](../)

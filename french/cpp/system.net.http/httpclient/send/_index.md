@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClient::Send méthode"
-linktitle: "Envoyer"
+title: "Méthode System::Net::Http::HttpClient::Send"
+linktitle: "Send"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::HttpClient::Send méthode. Envoie la requête HTTP spécifiée en C++."
+description: "Méthode System::Net::Http::HttpClient::Send. Envoie la requête HTTP spécifiée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.http/httpclient/send/
@@ -20,7 +20,7 @@ System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpClient::Send(Syste
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | requête | System::SharedPtr\<HttpRequestMessage\> | La requête HTTP qui doit être envoyée. |
-| optionComplétion | HttpCompletionOption | La valeur qui indique quand terminer l'opération. |
+| completionOption | HttpCompletionOption | La valeur qui indique quand terminer l'opération. |
 
 ## Voir aussi
 

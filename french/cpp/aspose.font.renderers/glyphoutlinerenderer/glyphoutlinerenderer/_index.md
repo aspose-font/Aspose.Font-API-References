@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructeur"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor"
 linktitle: "GlyphOutlineRenderer"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructeur. Initialise un nouvel objet GlyphOutlineRenderer en C++."
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor. Initialise un nouvel objet GlyphOutlineRenderer en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
@@ -10,16 +10,16 @@ url: /fr/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
 ## GlyphOutlineRenderer::GlyphOutlineRenderer constructor
 
 
-Initialise un nouvel objet [GlyphOutlineRenderer](../).
+Initialise un nouvel objet [GlyphOutlineRenderer](../) object.
 
 ```cpp
-Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(System::SharedPtr<Rendering::IGlyphOutlinePainter> painter)
+Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(const System::SharedPtr<Rendering::IGlyphOutlinePainter> &painter)
 ```
 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| peintre | System::SharedPtr\<Rendering::IGlyphOutlinePainter\> | Peintre de glyphe. |
+| peintre | const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\& | Peintre de glyphe. |
 
 ## Voir aussi
 

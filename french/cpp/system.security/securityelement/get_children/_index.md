@@ -19,12 +19,11 @@ System::Collections::Generic::List<SecurityElement> System::Security::SecurityEl
 
 ### ReturnValue
 
-Liste des éléments enfants.
+Liste d'éléments enfants.
 
 ## Voir aussi
 
 * Class [List](../../../system.collections.generic/list/)
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

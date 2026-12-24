@@ -1,16 +1,16 @@
 ---
-title: "System::Build méthode"
+title: "Méthode System::Build"
 linktitle: "Build"
 second_title: "Aspose.Font pour C++"
-description: "System::Build méthode. Créez un objet avec une possession directe en C++."
+description: "Méthode System::Build. Crée un objet avec une possession directe en C++."
 type: docs
-weight: 15100
+weight: 16400
 url: /fr/cpp/system/build/
 ---
 ## System::Build method
 
 
-Créez un objet avec une possession directe.
+Crée un objet avec une possession directe.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&... args)

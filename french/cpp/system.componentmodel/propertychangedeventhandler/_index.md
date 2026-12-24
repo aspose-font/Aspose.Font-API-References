@@ -1,5 +1,5 @@
 ---
-title: "System::ComponentModel::PropertyChangedEventHandler typedef"
+title: "Typedef System::ComponentModel::PropertyChangedEventHandler"
 linktitle: "PropertyChangedEventHandler"
 second_title: "Aspose.Font pour C++"
 description: "System::ComponentModel::PropertyChangedEventHandler typedef. Type de gestionnaire pour gérer l'événement PropertyChanged en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/system.componentmodel/propertychangedeventhandler/
 Type de gestionnaire pour gérer l'événement PropertyChanged.
 
 ```cpp
-using System::ComponentModel::PropertyChangedEventHandler =  System::EventHandler<System::SharedPtr<PropertyChangedEventArgs>>
+using System::ComponentModel::PropertyChangedEventHandler = System::EventHandler<System::SharedPtr<PropertyChangedEventArgs>>
 ```
 
 ## Voir aussi

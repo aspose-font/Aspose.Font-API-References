@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::IsLeapMonth méthode"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::PersianCalendar::IsLeapMonth méthode. Vérifie si le mois est bissextile en C++."
+description: "System::Globalization::PersianCalendar::IsLeapMonth méthode. Vérifie si le mois est intercalaire en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.globalization/persiancalendar/isleapmonth/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/persiancalendar/isleapmonth/
 ## PersianCalendar::IsLeapMonth(int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) const
@@ -34,7 +34,7 @@ Vrai si le mois spécifié est bissextile, faux sinon.
 ## PersianCalendar::IsLeapMonth(int, int, int) const method
 
 
-Vérifie si le mois est intercalaire.
+Vérifie si le mois est bissextile.
 
 ```cpp
 bool System::Globalization::PersianCalendar::IsLeapMonth(int year, int month, int era) const override

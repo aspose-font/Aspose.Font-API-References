@@ -1,5 +1,5 @@
 ---
-title: "méthode System::Net::SocketAddress::idx_set"
+title: "Méthode System::Net::SocketAddress::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::SocketAddress::idx_set. Définit une valeur du tampon sous-jacent à l'index spécifié en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/socketaddress/idx_set/
 ## SocketAddress::idx_set method
 
 
-Définit une valeur du tampon sous-jacent à l'index spécifié.
+Définit la valeur du tampon sous-jacent à l'index spécifié.
 
 ```cpp
 void System::Net::SocketAddress::idx_set(int32_t offset, uint8_t value)

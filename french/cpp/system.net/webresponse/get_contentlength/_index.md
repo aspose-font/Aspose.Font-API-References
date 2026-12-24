@@ -23,7 +23,7 @@ Le nombre d'octets de la ressource.
 ## Remarques
 
 
-Renvoie le nombre d'octets de la ressource.
+Retourne le nombre d'octets de la ressource.
 ## Voir aussi
 
 * Class [WebResponse](../)

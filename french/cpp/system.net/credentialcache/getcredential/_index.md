@@ -2,7 +2,7 @@
 title: "System::Net::CredentialCache::GetCredential méthode"
 linktitle: "GetCredential"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CredentialCache::GetCredential méthode. Renvoie les informations d'identification pour le nom d'hôte, le port et le type d'authentification spécifiés en C++."
+description: "System::Net::CredentialCache::GetCredential méthode. Retourne les informations d'identification pour le nom d'hôte, le port et le type d'authentification spécifiés en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net/credentialcache/getcredential/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/credentialcache/getcredential/
 ## CredentialCache::GetCredential(String, int32_t, String) method
 
 
-Renvoie les informations d'identification pour le nom d'hôte, le port et le type d'authentification spécifiés.
+Renvoie les informations d’identification pour le nom d’hôte, le port et le type d’authentification spécifiés.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(String host, int32_t port, String authenticationType) override
@@ -19,9 +19,9 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Le nom d'hôte avec lequel les informations d'identification sont associées. |
+| hôte | Chaîne | Le nom d'hôte avec lequel les informations d'identification sont associées. |
 | port | int32_t | Le numéro de port. |
-| authenticationType | String | Le type d’authentification. |
+| authenticationType | Chaîne | Le type d’authentification. |
 
 ## Voir aussi
 
@@ -34,7 +34,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 ## CredentialCache::GetCredential(System::SharedPtr\<Uri\>, String) method
 
 
-Renvoie les informations d'identification pour le préfixe URI spécifié et le type d'authentification.
+Renvoie les informations d'identification pour le préfixe d'URI spécifié et le type d'authentification.
 
 ```cpp
 System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential(System::SharedPtr<Uri> uriPrefix, String authenticationType) override
@@ -44,7 +44,7 @@ System::SharedPtr<NetworkCredential> System::Net::CredentialCache::GetCredential
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | Le préfixe URI. |
-| authenticationType | String | Un type d'authentification. |
+| authenticationType | Chaîne | Un type d'authentification. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::AddGroup méthode"
-linktitle: "AjouterGroupe"
+title: "Méthode System::Text::RegularExpressions::Match::AddGroup"
+linktitle: "AddGroup"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Match::AddGroup méthode. Ajoute un groupe dans match en C++."
+description: "Méthode System::Text::RegularExpressions::Match::AddGroup. Ajoute un groupe à la correspondance en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.text.regularexpressions/match/addgroup/

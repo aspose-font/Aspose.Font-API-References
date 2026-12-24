@@ -2,7 +2,7 @@
 title: "Méthode System::Net::WebRequest::EndGetResponse"
 linktitle: "EndGetResponse"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest::EndGetResponse méthode. Attend jusqu'à ce que la requête asynchrone spécifiée pour la ressource se termine en C++."
+description: "Méthode System::Net::WebRequest::EndGetResponse. Attend jusqu'à ce que la requête asynchrone spécifiée pour la ressource soit terminée en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.net/webrequest/endgetresponse/

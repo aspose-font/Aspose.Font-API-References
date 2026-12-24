@@ -19,7 +19,7 @@ XmlOutputMethod System::Xml::XmlWriterSettings::get_OutputMethod()
 
 ### ReturnValue
 
-Une des valeurs de [XmlOutputMethod](../../xmloutputmethod/). La valeur par défaut est [XmlOutputMethod::Xml](../../xmloutputmethod/).
+L’une des valeurs de [XmlOutputMethod](../../xmloutputmethod/). La valeur par défaut est [XmlOutputMethod::Xml](../../xmloutputmethod/).
 
 ## Voir aussi
 

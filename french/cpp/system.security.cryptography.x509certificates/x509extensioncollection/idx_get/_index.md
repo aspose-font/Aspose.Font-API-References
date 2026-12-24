@@ -19,7 +19,7 @@ SharedPtr<X509Extension> System::Security::Cryptography::X509Certificates::X509E
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | const String\& | Clé pour obtenir l'extension à. |
+| key | const String\& | Clé pour obtenir l'extension. |
 
 ### ReturnValue
 

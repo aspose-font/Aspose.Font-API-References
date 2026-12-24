@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::SystemColors::get_Desktop méthode"
-linktitle: "obtenir_Desktop"
+linktitle: "get_Desktop"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::SystemColors::get_Desktop méthode. Retourne un objet Color qui représente la couleur du bureau en C++."
 type: docs

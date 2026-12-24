@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Windows::Forms::Appearance"
-linktitle: "Apparence"
+title: "Enumération System::Windows::Forms::Appearance"
+linktitle: "Appearance"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Windows::Forms::Appearance. Définit l'apparence du contrôle en C++."
+description: "Enumération System::Windows::Forms::Appearance. Définit l'apparence du contrôle en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.windows.forms/appearance/

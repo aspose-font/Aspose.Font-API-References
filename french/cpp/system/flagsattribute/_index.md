@@ -1,10 +1,10 @@
 ---
-title: "Classe System::FlagsAttribute"
+title: "classe System::FlagsAttribute"
 linktitle: "FlagsAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::FlagsAttribute. Indique qu'une énumération peut être traitée comme un champ de bits ; c'est-à-dire un ensemble de valeurs en C++."
+description: "classe System::FlagsAttribute. Indique qu'une énumération peut être traitée comme un champ de bits ; c'est‑à‑dire, un ensemble en C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /fr/cpp/system/flagsattribute/
 ---
 ## FlagsAttribute class

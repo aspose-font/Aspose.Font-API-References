@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Net::WebRequest::set_ContentLength"
-linktitle: "définir_ContentLength"
+linktitle: "set_ContentLength"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Net::WebRequest::set_ContentLength. Définit le nombre d’octets des données de la requête à envoyer en C++."
 type: docs

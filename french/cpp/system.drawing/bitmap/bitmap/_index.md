@@ -41,7 +41,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, const Size &si
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | original | const SharedPtr\<Image\>\& | L'image existante à partir de laquelle créer l'image bitmap |
-| taille | const Size\& | La taille de la nouvelle image |
+| size | const Size\& | La taille de la nouvelle image |
 
 ## Voir aussi
 
@@ -64,8 +64,8 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<Image> &original, int width, int
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | original | const SharedPtr\<Image\>\& | L'image existante à partir de laquelle créer l'image bitmap |
-| width | int | Largeur de la nouvelle image |
-| height | int | Hauteur de la nouvelle image |
+| largeur | int | Largeur de la nouvelle image |
+| hauteur | int | Hauteur de la nouvelle image |
 
 ## Voir aussi
 
@@ -86,7 +86,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, boo
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| flux | const SharedPtr\<System::IO::Stream\>\& | Un flux qui contient des données d'image |
+| flux | const SharedPtr\<System::IO::Stream\>\& | Un flux contenant des données d'image |
 | useIcm | bool | IGNORED |
 
 ## Voir aussi
@@ -149,9 +149,9 @@ System::Drawing::Bitmap::Bitmap(int width, int height, Imaging::PixelFormat form
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| width | int | La largeur de l'image |
-| height | int | La hauteur de l'image |
-| format | Imagerie::FormatPixel | Le format de pixel de l'image |
+| largeur | int | La largeur de l'image |
+| hauteur | int | La hauteur de l'image |
+| format | Imaging::PixelFormat | Le format de pixel de l'image |
 
 ## Voir aussi
 

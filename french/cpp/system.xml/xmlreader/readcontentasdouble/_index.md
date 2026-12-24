@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readcontentasdouble/
 ## XmlReader::ReadContentAsDouble method
 
 
-Lit le contenu texte à la position actuelle comme un nombre à virgule flottante double précision.
+Lit le contenu texte à la position actuelle en tant que nombre à virgule flottante double précision.
 
 ```cpp
 virtual double System::Xml::XmlReader::ReadContentAsDouble()

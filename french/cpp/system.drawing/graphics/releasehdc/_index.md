@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::ReleaseHdc méthode"
+title: "Méthode System::Drawing::Graphics::ReleaseHdc"
 linktitle: "ReleaseHdc"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::ReleaseHdc méthode. NON IMPLEMENTÉE en C++."
+description: "Méthode System::Drawing::Graphics::ReleaseHdc. NON IMPLEMENTÉ en C++."
 type: docs
 weight: 6700
 url: /fr/cpp/system.drawing/graphics/releasehdc/

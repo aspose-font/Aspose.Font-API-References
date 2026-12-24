@@ -1,5 +1,5 @@
 ---
-title: "Champ System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationUrl"
+title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationUrl champ"
 linktitle: "XmlDsigCanonicalizationUrl"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le champ XmlDsigCanonicalizationUrl de la classe System::Security::Cryptography::Xml::SignedXml en C++."

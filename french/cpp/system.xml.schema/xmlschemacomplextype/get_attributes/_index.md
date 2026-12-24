@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_attributes/
 ## XmlSchemaComplexType::get_Attributes method
 
 
-Retourne la collection d'attributs du type complexe.
+Renvoie la collection d'attributs du type complexe.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaComplexType::get_Attributes()

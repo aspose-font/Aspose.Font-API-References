@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add méthode. Ajoute un élément à la collection en C++."
 type: docs

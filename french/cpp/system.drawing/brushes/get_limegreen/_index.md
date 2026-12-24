@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LimeGreen méthode"
-linktitle: "obtenir_VertCitron"
+linktitle: "get_LimeGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LimeGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF32CD32 en C++."
 type: docs

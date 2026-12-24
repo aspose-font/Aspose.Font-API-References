@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::IPAddress constructeur"
 linktitle: "IPAddress"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPAddress::IPAddress constructeur. Construit une nouvelle instance en C++."
+description: "System::Net::IPAddress::IPAddress constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/ipaddress/ipaddress/
@@ -52,7 +52,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::ArrayPtr\<uint8_t\> | Le tableau d'octets qui contient une adresse IP. |
+| address | System::ArrayPtr\<uint8_t\> | Le tableau d'octets qui contient une adresse IP. |
 
 ## Voir aussi
 
@@ -72,7 +72,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address, int64_t sco
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::ArrayPtr\<uint8_t\> | Le tableau d'octets qui contient une adresse IP. |
+| address | System::ArrayPtr\<uint8_t\> | Le tableau d'octets qui contient une adresse IP. |
 | scopeid | int64_t | L'identifiant de portée. |
 
 ## Voir aussi

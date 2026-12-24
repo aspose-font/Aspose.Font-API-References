@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ParallelOptions::get_TaskScheduler méthode"
 linktitle: "get_TaskScheduler"
 second_title: "Aspose.Font pour C++"
-description: "System::Threading::Tasks::ParallelOptions::get_TaskScheduler méthode. Obtient le TaskScheduler associé à cette instance de ParallelOptions en C++."
+description: "System::Threading::Tasks::ParallelOptions::get_TaskScheduler méthode. Obtient le TaskScheduler associé à cette instance ParallelOptions en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading.tasks/paralleloptions/get_taskscheduler/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/paralleloptions/get_taskscheduler/
 ## ParallelOptions::get_TaskScheduler method
 
 
-Obtient le [TaskScheduler](../../taskscheduler/) associé à cette instance de [ParallelOptions](../).
+Obtient le [TaskScheduler](../../taskscheduler/) associé à cette instance [ParallelOptions](../).
 
 ```cpp
 const SharedPtr<TaskScheduler> & System::Threading::Tasks::ParallelOptions::get_TaskScheduler()

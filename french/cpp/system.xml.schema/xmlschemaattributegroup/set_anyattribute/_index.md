@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute méthode"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute. Définit le composant XmlSchemaAnyAttribute du groupe d’attributs en C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute méthode. Définit le composant XmlSchemaAnyAttribute du groupe d'attributs en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemaattributegroup/set_anyattribute/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaattributegroup/set_anyattribute/
 ## XmlSchemaAttributeGroup::set_AnyAttribute method
 
 
-Définit le composant [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) du groupe d’attributs.
+Définit le composant [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) du groupe d'attributs.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)

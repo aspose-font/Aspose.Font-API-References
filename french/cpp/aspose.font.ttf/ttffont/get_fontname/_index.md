@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Ttf::TtfFont::get_FontName méthode"
-linktitle: "obtenir_NomDePolice"
+linktitle: "get_FontName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Ttf::TtfFont::get_FontName méthode. Obtient ou définit le nom de la police en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/ttffont/get_fontname/
 ## TtfFont::get_FontName method
 
 
-Obtient ou définit le nom de la face de la [Font](../../../aspose.font/font/).
+Obtient ou définit le nom de la face de [Font](../../../aspose.font/font/).
 
 ```cpp
 System::String Aspose::Font::Ttf::TtfFont::get_FontName() override

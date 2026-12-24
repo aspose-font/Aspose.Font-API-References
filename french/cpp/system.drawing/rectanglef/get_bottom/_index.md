@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::RectangleF::get_Bottom"
+title: "System::Drawing::RectangleF::get_Bottom méthode"
 linktitle: "get_Bottom"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::get_Bottom. Retourne la coordonnée y du bord inférieur du rectangle représenté par l'objet actuel en C++."
+description: "System::Drawing::RectangleF::get_Bottom méthode. Retourne la coordonnée y du bord inférieur du rectangle représenté par l'objet actuel en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing/rectanglef/get_bottom/

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::HttpMessageInvoker::Dispose"
+title: "System::Net::Http::HttpMessageInvoker::Dispose méthode"
 linktitle: "Dispose"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpMessageInvoker::Dispose. Libère l'instance actuelle. Cette méthode libère également le gestionnaire si nécessaire en C++."
+description: "System::Net::Http::HttpMessageInvoker::Dispose méthode. Libère l'instance actuelle. Cette méthode libère également le gestionnaire si nécessaire en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.http/httpmessageinvoker/dispose/

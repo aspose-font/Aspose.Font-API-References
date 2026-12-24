@@ -19,7 +19,7 @@ int System::Threading::Semaphore::Release()
 
 ### ReturnValue
 
-Le nombre de verrous juste avant que [Release()](./) ne soit appelé.
+Le nombre de verrous juste avant que [Release()](./) soit appelé.
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ int System::Threading::Semaphore::Release(int releaseCount)
 
 ### ReturnValue
 
-Le nombre de verrous juste avant que [Release()](./) ne soit appelé.
+Le nombre de verrous juste avant que [Release()](./) soit appelé.
 
 ## Voir aussi
 

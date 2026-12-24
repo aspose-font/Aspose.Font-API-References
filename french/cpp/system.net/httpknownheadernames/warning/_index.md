@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Warning champ"
-linktitle: "Avertissement"
+linktitle: "Warning"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Warning champ. Le nom d'en-tête ''Warning'' en C++."
 type: docs

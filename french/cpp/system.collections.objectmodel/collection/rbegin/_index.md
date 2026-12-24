@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::rbegin"
+title: "System::Collections::ObjectModel::Collection::rbegin méthode"
 linktitle: "rbegin"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::ObjectModel::Collection::rbegin. Obtient un itérateur inverse vers le dernier élément de la collection const (premier en sens inverse) en C++."
+description: "System::Collections::ObjectModel::Collection::rbegin méthode. Obtient un itérateur inverse vers le dernier élément de la collection const‑qualifiée (premier en sens inverse) en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.collections.objectmodel/collection/rbegin/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.objectmodel/collection/rbegin/
 ## Collection::rbegin() const method
 
 
-Obtient un itérateur inverse vers le dernier élément de la collection const (premier en sens inverse).
+Obtient un itérateur inverse vers le dernier élément de la collection const-qualified (premier en sens inverse).
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin()
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers le dernier élément de la liste const (premier en sens inverse).
+Un itérateur inverse pointant vers le dernier élément de la liste const‑qualifiée (premier en sens inverse).
 
 ## Voir aussi
 

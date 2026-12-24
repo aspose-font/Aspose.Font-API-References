@@ -20,7 +20,7 @@ enum class STDIOStreamPositionPreference
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Zero | 0 | La position zéro sera définie comme position de lecture et d'écriture. |
+| Zéro | 0 | La position zéro sera définie comme position de lecture et d'écriture. |
 | ReadPosition | 1 | La position gptr sera définie comme position de lecture et d'écriture. |
 | WritePosition | 2 | La position pptr sera définie comme position de lecture et d'écriture. |
 

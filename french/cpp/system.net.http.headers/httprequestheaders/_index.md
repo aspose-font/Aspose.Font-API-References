@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders classe"
+title: "classe System::Net::Http::Headers::HttpRequestHeaders"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders classe. Représente la collection des en-têtes ''Request''. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument en C++."
+description: "classe System::Net::Http::Headers::HttpRequestHeaders. Représente la collection des en-têtes ''Request''. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net.http.headers/httprequestheaders/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httprequestheaders/
 ## HttpRequestHeaders class
 
 
-Représente la collection des en-têtes 'Request'. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour la transmettre aux fonctions en tant qu'argument.
+Représente la collection des en-têtes 'Request'. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans le pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
 
 ```cpp
 class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
@@ -20,7 +20,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 
 | Méthode | Description |
 | --- | --- |
-| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Concatène l'instance HttpHeaders-class spécifiée avec celle actuelle. |
+| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Concatène l'instance de classe HttpHeaders spécifiée avec celle actuelle. |
 | static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Ajoute les en-têtes connus à la collection spécifiée. |
 | [get_Accept](./get_accept/)() | Informations RTTI. |
 | [get_AcceptCharset](./get_acceptcharset/)() | Renvoie une valeur de l'en-tête 'Accept-Charset'. |
@@ -43,7 +43,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [get_MaxForwards](./get_maxforwards/)() | Obtient une valeur de l'en-tête 'Max-Forwards'. |
 | [get_Pragma](./get_pragma/)() | Renvoie une valeur de l'en-tête 'Pragma'. |
 | [get_ProxyAuthorization](./get_proxyauthorization/)() | Obtient une valeur de l'en-tête 'Proxy-Authorization'. |
-| [get_Range](./get_range/)() | Obtient une valeur de l'en-tête 'Range'. |
+| [get_Range](./get_range/)() | Obtient une valeur de l'en-tête '[Range](../../system/range/)'. |
 | [get_Referrer](./get_referrer/)() | Obtient une valeur de l'en-tête 'Referer'. |
 | [get_TE](./get_te/)() | Renvoie une valeur de l'en-tête 'TE'. |
 | [get_Trailer](./get_trailer/)() | Renvoie une valeur de l'en-tête 'Trailer'. |
@@ -66,7 +66,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [set_IfUnmodifiedSince](./set_ifunmodifiedsince/)(Nullable\<DateTimeOffset\>) | Définit une valeur de l'en-tête 'If-Unmodified-Since'. |
 | [set_MaxForwards](./set_maxforwards/)(Nullable\<int32_t\>) | Définit une valeur de l'en-tête 'Max-Forwards'. |
 | [set_ProxyAuthorization](./set_proxyauthorization/)(System::SharedPtr\<AuthenticationHeaderValue\>) | Définit une valeur de l'en-tête 'Proxy-Authorization'. |
-| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | Définit une valeur de l'en-tête 'Range'. |
+| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | Définit une valeur de l'en-tête '[Range](../../system/range/)'. |
 | [set_Referrer](./set_referrer/)(System::SharedPtr\<Uri\>) | Définit une valeur de l'en-tête 'Referer'. |
 | [set_TransferEncodingChunked](./set_transferencodingchunked/)(Nullable\<bool\>) | Définit une valeur qui indique si la valeur de l'en-tête 'Transfer-Encoding' contient 'Chunked'. |
 ## Voir aussi

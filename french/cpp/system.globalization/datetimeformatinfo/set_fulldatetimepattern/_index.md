@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern méthode"
 linktitle: "set_FullDateTimePattern"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern. Définit le modèle complet de date et d'heure en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_FullDateTimePattern method. Définit le modèle complet de date et d'heure en C++."
 type: docs
 weight: 5100
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_fulldatetimepattern/

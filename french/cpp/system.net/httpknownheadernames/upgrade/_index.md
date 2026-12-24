@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Upgrade champ"
-linktitle: "Mise à niveau"
+linktitle: "Upgrade"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Upgrade champ. Le nom d'en-tête ''Upgrade'' en C++."
 type: docs

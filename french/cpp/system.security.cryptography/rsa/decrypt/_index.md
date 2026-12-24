@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::RSA::Decrypt"
-linktitle: "Déchiffrer"
+title: "System::Security::Cryptography::RSA::Decrypt méthode"
+linktitle: "Decrypt"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::RSA::Decrypt. Déchiffre les données d'entrée en utilisant le mode de remplissage spécifié en C++."
+description: "System::Security::Cryptography::RSA::Decrypt méthode. Décrypte les données d'entrée en utilisant le mode de remplissage spécifié en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/rsa/decrypt/
@@ -20,7 +20,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr d
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) tableau à déchiffrer. |
-| padding | SharedPtr\<RSAEncryptionPadding\> | Mode de remplissage. |
+| remplissage | SharedPtr\<RSAEncryptionPadding\> | Mode de remplissage. |
 
 ### ReturnValue
 

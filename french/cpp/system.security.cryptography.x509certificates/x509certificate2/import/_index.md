@@ -1,10 +1,10 @@
 ---
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import méthode"
-linktitle: "Importer"
+linktitle: "Import"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method. Importe les informations à partir des données de certificat spécifiées en C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import méthode. Importe les informations à partir des données de certificat spécifiées en C++."
 type: docs
-weight: 2400
+weight: 1800
 url: /fr/cpp/system.security.cryptography.x509certificates/x509certificate2/import/
 ---
 ## X509Certificate2::Import(const ByteArrayPtr\&) method
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| données | const ByteArrayPtr\& | Le nom du fichier de certificat. |
+| données | const ByteArrayPtr\& | Le nom du fichier du certificat. |
 
 ## Voir aussi
 
@@ -40,7 +40,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Les données du certificat X.509. |
-| password | const SecureStringPtr\& | Le mot de passe requis pour accéder aux données du certificat. |
+| mot de passe | const SecureStringPtr\& | Le mot de passe requis pour accéder aux données du certificat. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Voir aussi
@@ -63,8 +63,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| données | const ByteArrayPtr\& | Le nom du fichier de certificat. |
-| password | const String\& | Le mot de passe requis pour accéder aux données du certificat. |
+| données | const ByteArrayPtr\& | Le nom du fichier du certificat. |
+| mot de passe | const String\& | Le mot de passe requis pour accéder aux données du certificat. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Voir aussi
@@ -87,7 +87,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | const String\& | Le nom du fichier de certificat. |
+| filename | const String\& | Le nom du fichier du certificat. |
 
 ## Voir aussi
 
@@ -107,8 +107,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | const String\& | Le nom du fichier de certificat. |
-| password | const SecureStringPtr\& | Le mot de passe requis pour accéder aux données du certificat. |
+| filename | const String\& | Le nom du fichier du certificat. |
+| mot de passe | const SecureStringPtr\& | Le mot de passe requis pour accéder aux données du certificat. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Voir aussi
@@ -131,8 +131,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| filename | const String\& | Le nom du fichier de certificat. |
-| password | const String\& | Le mot de passe requis pour accéder aux données du certificat. |
+| filename | const String\& | Le nom du fichier du certificat. |
+| mot de passe | const String\& | Le mot de passe requis pour accéder aux données du certificat. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Voir aussi

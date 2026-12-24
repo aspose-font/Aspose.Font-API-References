@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaDatatype> System::Xml::Schema::XmlSchemaType::get_Datatype()
 
 ### ReturnValue
 
-La valeur post‑compilation du schéma [XmlSchemaDatatype](../../xmlschemadatatype/).
+La valeur post‑compilation du [XmlSchemaDatatype](../../xmlschemadatatype/).
 
 ## Voir aussi
 

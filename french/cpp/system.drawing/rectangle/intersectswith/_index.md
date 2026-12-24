@@ -1,8 +1,8 @@
 ---
-title: "méthode IntersectsWith de System::Drawing::Rectangle"
+title: "System::Drawing::Rectangle::IntersectsWith méthode"
 linktitle: "IntersectsWith"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Rectangle::IntersectsWith method. Détermine si les rectangles représentés par l'objet actuel et l'objet spécifié se croisent en C++."
+description: "System::Drawing::Rectangle::IntersectsWith méthode. Détermine si les rectangles représentés par l'objet actuel et les objets spécifiés se croisent en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.drawing/rectangle/intersectswith/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/rectangle/intersectswith/
 ## Rectangle::IntersectsWith method
 
 
-Détermine si les rectangles représentés par l'objet actuel et les objets spécifiés s'intersectent.
+Détermine si les rectangles représentés par les objets actuel et spécifié s'entrecroisent.
 
 ```cpp
 bool System::Drawing::Rectangle::IntersectsWith(const Rectangle &rect)
@@ -27,7 +27,6 @@ Vrai si les rectangles représentés par l'objet actuel et **rect** se croisent,
 
 ## Voir aussi
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

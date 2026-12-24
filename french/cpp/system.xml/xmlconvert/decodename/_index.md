@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlConvert::DecodeName méthode"
-linktitle: "DécoderNom"
+linktitle: "DecodeName"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlConvert::DecodeName méthode. Décode un nom. Cette méthode effectue l'inverse des méthodes XmlConvert::EncodeName(String) et XmlConvert::EncodeLocalName(String) en C++."
 type: docs

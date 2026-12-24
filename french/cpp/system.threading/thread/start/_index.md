@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Thread::Start méthode"
-linktitle: "Démarrer"
+linktitle: "Start"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Thread::Start. Démarre le thread en utilisant un objet argument nul en C++."
+description: "System::Threading::Thread::Start méthode. Démarre le thread en utilisant un objet d'argument nul en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.threading/thread/start/
@@ -33,7 +33,7 @@ void System::Threading::Thread::Start(const System::SharedPtr<System::Object> &o
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| o | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) à passer à la fonction du thread comme argument. |
+| o | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) à passer à la fonction du thread en tant qu'argument. |
 
 ## Voir aussi
 

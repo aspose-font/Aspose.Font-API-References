@@ -1,6 +1,6 @@
 ---
 title: "System::Net::IPEndPoint::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::IPEndPoint::Create méthode. Créez une nouvelle instance de la classe EndPoint en utilisant l'adresse socket spécifiée en C++."
 type: docs

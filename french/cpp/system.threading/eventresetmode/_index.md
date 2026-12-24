@@ -1,10 +1,10 @@
 ---
-title: "énumération System::Threading::EventResetMode"
+title: "System::Threading::EventResetMode énum"
 linktitle: "EventResetMode"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Threading::EventResetMode. Indique comment l'état de l'événement se réinitialise en C++."
+description: "System::Threading::EventResetMode énum. Indique comment l'état de l'événement se réinitialise en C++."
 type: docs
-weight: 1900
+weight: 2200
 url: /fr/cpp/system.threading/eventresetmode/
 ---
 ## EventResetMode enum

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix méthode"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix méthode. Obtient/definit FontMatrix en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix méthode. Obtient/Définit FontMatrix en C++."
 type: docs
 weight: 900
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_fontmatrix/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_fontmatrix/
 ## TopDictDataProvider::get_FontMatrix method
 
 
-Obtient/Définit FontMatrix.
+Obtient/definit FontMatrix.
 
 ```cpp
 System::SharedPtr<TransformationMatrix> Aspose::Font::CffDataProviders::TopDictDataProvider::get_FontMatrix()

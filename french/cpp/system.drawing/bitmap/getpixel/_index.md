@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Bitmap::GetPixel"
+title: "System::Drawing::Bitmap::GetPixel méthode"
 linktitle: "GetPixel"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Bitmap::GetPixel. Retourne la couleur du pixel spécifié en C++."
+description: "System::Drawing::Bitmap::GetPixel méthode. Retourne la couleur du pixel spécifié en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.drawing/bitmap/getpixel/
@@ -19,8 +19,8 @@ Color System::Drawing::Bitmap::GetPixel(int x, int y)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| x | int | La coordonnée X du pixel dont la couleur doit être retournée |
-| y | int | La coordonnée Y du pixel dont la couleur doit être retournée |
+| x | int | La coordonnée X du pixel dont la couleur doit être renvoyée |
+| y | int | La coordonnée Y du pixel dont la couleur doit être renvoyée |
 
 ### ReturnValue
 

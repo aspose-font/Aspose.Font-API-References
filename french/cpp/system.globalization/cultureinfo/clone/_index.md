@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::Clone"
+title: "System::Globalization::CultureInfo::Clone méthode"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::Clone. Clone les informations de culture en C++."
+description: "System::Globalization::CultureInfo::Clone méthode. Clone les informations de culture en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/cultureinfo/clone/
@@ -24,7 +24,6 @@ Objet d'informations de culture nouvellement créé avec les mêmes données que
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

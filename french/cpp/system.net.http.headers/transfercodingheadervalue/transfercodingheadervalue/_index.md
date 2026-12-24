@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue constructeur"
 linktitle: "TransferCodingHeaderValue"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue. Crée une nouvelle instance en C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/transfercodingheadervalue/transfercodingheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur. |
+| valeur | Chaîne | La valeur. |
 
 ## Voir aussi
 

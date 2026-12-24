@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_SpringGreen méthode"
-linktitle: "obtenir_VertPrintemps"
+linktitle: "get_SpringGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_SpringGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF00FF7F en C++."
 type: docs

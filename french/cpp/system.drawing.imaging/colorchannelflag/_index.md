@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorChannelFlag énum"
+title: "System::Drawing::Imaging::ColorChannelFlag enum"
 linktitle: "ColorChannelFlag"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorChannelFlag enum. Spécifie un canal de couleur dans l'espace colorimétrique CMYK en C++."
+description: "System::Drawing::Imaging::ColorChannelFlag enum. Spécifie un canal de couleur dans l'espace colorimétrique CMJN en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing.imaging/colorchannelflag/

@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/cryptostream/setlength/
 ## CryptoStream::SetLength method
 
 
-Positionne la taille du flux. Non pris en charge.
+Recherche la taille du flux. Non pris en charge.
 
 ```cpp
 void System::Security::Cryptography::CryptoStream::SetLength(int64_t value) override

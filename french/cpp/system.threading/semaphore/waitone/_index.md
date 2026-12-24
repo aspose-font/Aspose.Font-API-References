@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Semaphore::WaitOne"
+title: "méthode WaitOne de System::Threading::Semaphore"
 linktitle: "WaitOne"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Semaphore::WaitOne. Verrouille le sémaphore. Effectue une attente illimitée si nécessaire en C++."
+description: "méthode WaitOne de System::Threading::Semaphore. Verrouille le sémaphore. Effectue une attente illimitée si nécessaire en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.threading/semaphore/waitone/
@@ -19,7 +19,7 @@ virtual bool System::Threading::Semaphore::WaitOne() override
 
 ### ReturnValue
 
-Renvoie toujours true car il ne retourne pas tant que le sémaphore n'est pas verrouillé.
+Retourne toujours true car il ne retourne pas tant que le sémaphore n'est pas verrouillé.
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ virtual bool System::Threading::Semaphore::WaitOne(int millisecondsTimeout) over
 
 ### ReturnValue
 
-Renvoie true si le sémaphore a été verrouillé ou false si le délai d'attente est dépassé.
+Renvoie true si le sémaphore était verrouillé ou false si le délai d'attente est dépassé.
 
 ## Voir aussi
 

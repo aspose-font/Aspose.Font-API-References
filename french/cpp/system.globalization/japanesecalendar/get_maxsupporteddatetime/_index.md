@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/japanesecalendar/get_maxsupporteddatetime/
 ## JapaneseCalendar::get_MaxSupportedDateTime method
 
 
-Point temporel maximal pris en charge par le calendrier.
+Point maximal dans le temps pris en charge par le calendrier.
 
 ```cpp
 DateTime System::Globalization::JapaneseCalendar::get_MaxSupportedDateTime() const override

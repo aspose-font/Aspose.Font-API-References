@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize méthode"
-linktitle: "TailleCléValide"
+title: "Méthode System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize"
+linktitle: "ValidKeySize"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize méthode. Vérifie si la taille de la clé est valide en C++."
+description: "Méthode System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize. Vérifie si la taille de la clé est valide en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.security.cryptography/symmetricalgorithm/validkeysize/
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize(int bitLen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| longueurBit | int | Taille de la clé en bits. |
+| bitLength | int | Taille de la clé en bits. |
 
 ### ReturnValue
 

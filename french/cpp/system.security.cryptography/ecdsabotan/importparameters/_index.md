@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/ecdsabotan/importparameters/
 ## ECDsaBotan::ImportParameters method
 
 
-Importe tous les paramètres de la structure de données.
+Importe tous les paramètres depuis la structure de données.
 
 ```cpp
 void System::Security::Cryptography::ECDsaBotan::ImportParameters(const ECParameters &parameters) override

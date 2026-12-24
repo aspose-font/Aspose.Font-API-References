@@ -1,6 +1,6 @@
 ---
 title: "System::Net::ServicePoint::SetTcpKeepAlive méthode"
-linktitle: "DéfinirTcpKeepAlive"
+linktitle: "SetTcpKeepAlive"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::ServicePoint::SetTcpKeepAlive méthode. Définit la valeur qui indique si l'option ''Keep-Alive'' est activée en C++."
 type: docs
@@ -21,7 +21,7 @@ void System::Net::ServicePoint::SetTcpKeepAlive(bool enabled, int32_t keepAliveT
 | --- | --- | --- |
 | activé | bool | Une valeur qui indique si l'option 'Keep-Alive' est activée. |
 | keepAliveTime | int32_t | Un délai d'attente en millisecondes après lequel le premier paquet 'Keep-Alive' sera envoyé. |
-| keepAliveInterval | int32_t | Un délai d'attente en millisecondes entre l'envoi de paquets 'Keep-Alive'. |
+| keepAliveInterval | int32_t | Un délai d'attente en millisecondes entre l'envoi des paquets 'Keep-Alive'. |
 
 ## Voir aussi
 

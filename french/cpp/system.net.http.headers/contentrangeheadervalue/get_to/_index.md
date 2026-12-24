@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_To méthode"
 linktitle: "get_To"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::Headers::ContentRangeHeaderValue::get_To. Obtient une position à laquelle l'envoi de données doit s'arrêter en C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_To méthode. Obtient une position à laquelle l'envoi de données doit s'arrêter en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.http.headers/contentrangeheadervalue/get_to/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/contentrangeheadervalue/get_to/
 ## ContentRangeHeaderValue::get_To method
 
 
-Obtient une position à laquelle l’envoi des données doit s’arrêter.
+Obtient une position à laquelle l'envoi de données doit s'arrêter.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::ContentRangeHeaderValue::get_To()

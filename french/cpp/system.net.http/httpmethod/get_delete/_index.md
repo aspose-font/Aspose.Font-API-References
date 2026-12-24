@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::get_Delete méthode"
-linktitle: "obtenir_Delete"
+linktitle: "get_Delete"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMethod::get_Delete méthode. Retourne la méthode HTTP ''DELETE'' en C++."
 type: docs
@@ -24,7 +24,6 @@ La méthode HTTP 'DELETE'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

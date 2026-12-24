@@ -19,11 +19,11 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, float x, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'ellipse |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de l'ellipse |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | float | La largeur du rectangle qui définit l'ellipse |
-| height | float | La hauteur du rectangle qui définit l'ellipse |
+| largeur | float | La largeur du rectangle qui définit l'ellipse |
+| hauteur | float | La hauteur du rectangle qui définit l'ellipse |
 
 ## Voir aussi
 
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, int x, in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'ellipse |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de l'ellipse |
 | x | int | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | int | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | int | La largeur du rectangle qui définit l'ellipse |
-| height | int | La hauteur du rectangle qui définit l'ellipse |
+| largeur | int | La largeur du rectangle qui définit l'ellipse |
+| hauteur | int | La hauteur du rectangle qui définit l'ellipse |
 
 ## Voir aussi
 
@@ -69,7 +69,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'ellipse |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de l'ellipse |
 | rect | Rectangle | Le rectangle qui définit l'ellipse |
 
 ## Voir aussi
@@ -92,7 +92,7 @@ void System::Drawing::Graphics::DrawEllipse(const SharedPtr<Pen> &pen, Rectangle
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin de l'ellipse |
+| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du tracé de l'ellipse |
 | rect | RectangleF | Le rectangle qui définit l'ellipse |
 
 ## Voir aussi

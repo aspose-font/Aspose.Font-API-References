@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::StringContent::StringContent constructeur"
+title: "constructeur System::Net::Http::StringContent::StringContent"
 linktitle: "StringContent"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::StringContent::StringContent constructeur. Informations RTTI en C++."
+description: "constructeur System::Net::Http::StringContent::StringContent. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http/stringcontent/stringcontent/
@@ -19,7 +19,7 @@ System::Net::Http::StringContent::StringContent(String content)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| contenu | String | Contenu HTTP. |
+| content | Chaîne | Contenu HTTP. |
 ## Remarques
 
 
@@ -42,7 +42,7 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| contenu | String | Contenu HTTP. |
+| content | Chaîne | Contenu HTTP. |
 | encoding | System::SharedPtr\<Text::Encoding\> | L'encodage du contenu HTTP. |
 
 ## Voir aussi
@@ -65,9 +65,9 @@ System::Net::Http::StringContent::StringContent(String content, System::SharedPt
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| contenu | String | Contenu HTTP. |
+| content | Chaîne | Contenu HTTP. |
 | encoding | System::SharedPtr\<Text::Encoding\> | L'encodage du contenu HTTP. |
-| typeMédia | String | Le type MIME. |
+| mediaType | Chaîne | Le type MIME. |
 
 ## Voir aussi
 

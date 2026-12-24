@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimpletypecontent/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr =  SharedPtr<XmlSchemaSimpleTypeContent>
+using System::Xml::Schema::XmlSchemaSimpleTypeContent::Ptr = SharedPtr<XmlSchemaSimpleTypeContent>
 ```
 
 ## Voir aussi

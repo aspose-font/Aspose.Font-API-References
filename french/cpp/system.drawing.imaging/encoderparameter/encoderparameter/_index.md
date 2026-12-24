@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Drawing::Imaging::EncoderParameter::EncoderParameter"
+title: "System::Drawing::Imaging::EncoderParameter::EncoderParameter constructeur"
 linktitle: "EncoderParameter"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::Imaging::EncoderParameter::EncoderParameter. Crée une nouvelle instance de la classe EncoderParameter en C++."
+description: "System::Drawing::Imaging::EncoderParameter::EncoderParameter constructeur. Crée une nouvelle instance de la classe EncoderParameter en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/encoderparameter/encoderparameter/
@@ -33,8 +33,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | const ArrayPtr\\<int16_t\\>\\& | Un tableau de valeurs entières de 16 bits à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | const ArrayPtr\<int16_t\>\& | Un tableau de valeurs entières de 16 bits à représenter par l'objet en cours de création |
 
 ## Voir aussi
 
@@ -56,9 +56,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| numérateur | const ArrayPtr\\<int32_t\\>\\& | Un tableau de numérateurs des fractions à représenter par l'objet créé |
-| dénominateur | const ArrayPtr\\<int32_t\\>\\& | Un tableau de dénominateurs des fractions à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| numérateur | const ArrayPtr\<int32_t\>\& | Un tableau de numérateurs des fractions à représenter par l'objet en cours de création |
+| dénominateur | const ArrayPtr\<int32_t\>\& | Un tableau de dénominateurs des fractions à représenter par l'objet en cours de création |
 
 ## Voir aussi
 
@@ -80,11 +80,11 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| numérateur1 | const ArrayPtr\\<int32_t\\>\\& | Un tableau contenant les numérateurs des plus petites fractions de chaque intervalle |
-| numérateur2 | const ArrayPtr\\<int32_t\\>\\& | Un tableau qui contient les numérateurs des fractions de chaque intervalle |
-| denominator1 | const ArrayPtr\\<int32_t\\>\\& | Un tableau qui contient les dénominateurs des plus petites fractions de chaque intervalle |
-| denominator2 | const ArrayPtr\\<int32_t\\>\\& | Un tableau qui contient les dénominateurs des plus grandes fractions de chaque intervalle |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| numérateur1 | const ArrayPtr\<int32_t\>\& | Un tableau contenant les numérateurs des plus petites fractions de chaque intervalle |
+| numérateur2 | const ArrayPtr\<int32_t\>\& | Un tableau contenant les numérateurs des fractions de chaque intervalle |
+| denominator1 | const ArrayPtr\<int32_t\>\& | Un tableau qui contient les dénominateurs des plus petites fractions de chaque intervalle |
+| denominator2 | const ArrayPtr\<int32_t\>\& | Un tableau qui contient les dénominateurs des plus grandes fractions de chaque intervalle |
 
 ## Voir aussi
 
@@ -97,7 +97,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int64_t\>\&, const ArrayPtr\<int64_t\>\&) constructor
 
 
-Construit une nouvelle instance de la classe [EncoderParameter](../) qui représente un tableau d'intervalles d'entiers.
+Construit une nouvelle instance de la classe [EncoderParameter](../) qui représente un tableau d’intervalles d’entiers.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int64_t> &rangebegin, const ArrayPtr<int64_t> &rangeend)
@@ -106,7 +106,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
 | rangebegin | const ArrayPtr\<int64_t\>\& | Un tableau qui contient les plus petites valeurs de chaque intervalle |
 | rangeend | const ArrayPtr\<int64_t\>\& | Un tableau qui contient les plus grandes valeurs de chaque intervalle |
 
@@ -130,8 +130,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | const ArrayPtr\<int64_t\>\& | Un tableau de valeurs entières 64 bits à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | const ArrayPtr\<int64_t\>\& | Un tableau de valeurs entières de 64 bits à représenter par l’objet créé |
 
 ## Voir aussi
 
@@ -153,9 +153,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | const ArrayPtr\<uint8_t\>\& | Un tableau de valeurs entières 8 bits non signées à représenter par l'objet créé |
-| undefined | bool | Vrai si les valeurs du tableau **value** doivent être traitées comme ayant un type indéfini, sinon - faux |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | const ArrayPtr\<uint8_t\>\& | Un tableau de valeurs entières non signées de 8 bits à représenter par l’objet créé |
+| undefined | bool | Vrai si les valeurs du tableau **value** doivent être traitées comme de type indéfini, sinon - faux |
 
 ## Voir aussi
 
@@ -177,8 +177,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | const String\& | Une chaîne à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | const String\& | Une chaîne à représenter par l’objet créé |
 
 ## Voir aussi
 
@@ -191,7 +191,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int, EncoderParameterValueType, void *) constructor
 
 
-Construit une nouvelle instance de la classe [EncoderParameter](../) qui représente le nombre spécifié de valeurs du type spécifié qui sont lues depuis le tampon spécifié.
+Construit une nouvelle instance de la classe [EncoderParameter](../) qui représente le nombre spécifié de valeurs du type spécifié, lues depuis le tampon spécifié.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int numberValues, EncoderParameterValueType type, void *value)
@@ -200,7 +200,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
 | numberValues | int | Spécifie le nombre de valeurs |
 | type | EncoderParameterValueType | Spécifie le type des valeurs |
 | valeur | void * | Un pointeur vers le tampon à partir duquel lire les valeurs |
@@ -225,8 +225,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | int16_t | Une valeur entière 16 bits à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | int16_t | Une valeur entière de 16 bits à représenter par l’objet créé |
 
 ## Voir aussi
 
@@ -247,9 +247,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| numérateur | int32_t | Un numérateur de la fraction à représenter par l'objet créé |
-| dénominateur | int32_t | Un dénominateur de la fraction à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| numérateur | int32_t | Un numérateur de la fraction à représenter par l’objet créé |
+| dénominateur | int32_t | Un dénominateur de la fraction à représenter par l’objet créé |
 
 ## Voir aussi
 
@@ -270,11 +270,11 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| numérateur1 | int32_t | Un numérateur de la plus petite fraction de la plage |
-| numérateur2 | int32_t | Un numérateur de la plus grande fraction de la plage |
-| demoninator1 | int32_t | Un dénominateur de la plus petite fraction de la plage |
-| demoninator2 | int32_t | Un dénominateur de la plus grande fraction de la plage |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| numérateur1 | int32_t | Un numérateur de la plus petite fraction dans la plage |
+| numérateur2 | int32_t | Un numérateur de la plus grande fraction dans la plage |
+| demoninator1 | int32_t | Un dénominateur de la plus petite fraction dans la plage |
+| demoninator2 | int32_t | Un dénominateur de la plus grande fraction dans la plage |
 
 ## Voir aussi
 
@@ -295,8 +295,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | int32_t | Une valeur entière de 32 bits à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | int32_t | Une valeur entière de 32 bits à représenter par l'objet en cours de création |
 
 ## Voir aussi
 
@@ -317,7 +317,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
 | rangebegin | int64_t | La plus petite valeur de la plage |
 | rangeend | int64_t | La plus grande valeur de la plage |
 
@@ -340,8 +340,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | int64_t | Une valeur entière de 64 bits à représenter par l'objet créé |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | int64_t | Une valeur entière de 64 bits à représenter par l'objet en cours de création |
 
 ## Voir aussi
 
@@ -362,9 +362,9 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| encodeur | const SharedPtr\\<Encoder\\>\\& | Spécifie la catégorie du paramètre |
-| valeur | uint8_t | Une valeur entière non signée de 8 bits à représenter par l'objet créé |
-| undefined | bool | Vrai si la **value** doit être traitée comme ayant un type indéfini, sinon - faux |
+| encodeur | const SharedPtr\<Encoder\>\& | Spécifie la catégorie du paramètre |
+| valeur | uint8_t | Une valeur entière non signée de 8 bits à représenter par l'objet en cours de création |
+| undefined | bool | Vrai si le **value** doit être traité comme ayant un type indéfini, sinon - faux |
 
 ## Voir aussi
 

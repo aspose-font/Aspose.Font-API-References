@@ -33,7 +33,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr:
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| obj | const SharedPtr\<X509Certificate2Collection\>\& | Collection de certificats à pointer. |
+| obj | const SharedPtr\<X509Certificate2Collection\>\& | Collection de certificats vers laquelle pointer. |
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::AllKeys méthode"
 linktitle: "AllKeys"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebHeaderCollection::AllKeys méthode. Retourne une collection de noms d'en-tête stockés dans la collection en C++."
+description: "System::Net::WebHeaderCollection::AllKeys méthode. Retourne une collection des noms d'en-tête stockés dans la collection en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.net/webheadercollection/allkeys/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webheadercollection/allkeys/
 ## WebHeaderCollection::AllKeys method
 
 
-Renvoie une collection des noms d'en‑têtes stockés dans la collection.
+Renvoie une collection de noms d'en-tête stockés dans la collection.
 
 ```cpp
 System::ArrayPtr<String> System::Net::WebHeaderCollection::AllKeys()
@@ -19,7 +19,7 @@ System::ArrayPtr<String> System::Net::WebHeaderCollection::AllKeys()
 
 ### ReturnValue
 
-Une collection de noms d'en-tête stockés dans la collection.
+Une collection de noms d’en-tête qui sont stockés dans la collection.
 
 ## Voir aussi
 

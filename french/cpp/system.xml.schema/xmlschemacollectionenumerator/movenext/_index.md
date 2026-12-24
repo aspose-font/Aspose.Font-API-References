@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext"
 linktitle: "MoveNext"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext. Avance l'énumérateur vers le schéma suivant dans la collection en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacollectionenumerator/movenext/
 ## XmlSchemaCollectionEnumerator::MoveNext method
 
 
-Fait avancer l'énumérateur vers le schéma suivant dans la collection.
+Avance l'énumérateur vers le schéma suivant dans la collection.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCollectionEnumerator::MoveNext() override

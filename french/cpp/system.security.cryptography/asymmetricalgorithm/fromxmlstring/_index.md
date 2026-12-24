@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString(
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| xmlString | String | Chaîne de paramètres au format XML. |
+| xmlString | Chaîne | Chaîne de paramètres au format XML. |
 
 ## Voir aussi
 

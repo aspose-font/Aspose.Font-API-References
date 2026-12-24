@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::Clone méthode"
+title: "Méthode System::Xml::XmlNode::Clone"
 linktitle: "Clone"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::Clone méthode. Crée un duplicata de ce nœud en C++."
+description: "Méthode System::Xml::XmlNode::Clone. Crée un duplicata de ce nœud en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlnode/clone/

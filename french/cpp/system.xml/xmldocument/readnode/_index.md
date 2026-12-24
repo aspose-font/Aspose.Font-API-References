@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ReadNode(SharedPtr<XmlReade
 
 ### ReturnValue
 
-Le nouvel [XmlNode](../../xmlnode/) ou **nullptr** s'il n'existe plus de nœuds.
+Le nouveau [XmlNode](../../xmlnode/) ou **nullptr** si aucun nœud supplémentaire n'existe.
 
 ## Voir aussi
 

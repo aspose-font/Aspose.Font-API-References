@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::ReadOnly méthode"
-linktitle: "Lecture seule"
+linktitle: "ReadOnly"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::ReadOnly méthode. Obtient la version en lecture seule du formateur en C++."
 type: docs
@@ -19,11 +19,11 @@ static DateTimeFormatInfoPtr System::Globalization::DateTimeFormatInfo::ReadOnly
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| info | const DateTimeFormatInfoPtr\& | Formateur pour obtenir une version en lecture seule de. |
+| info | const DateTimeFormatInfoPtr\& | Formateur pour obtenir la version en lecture seule de. |
 
 ### ReturnValue
 
-si **info** est en lecture seule, la renvoie, sinon crée une copie de celle-ci et la marque en lecture seule.
+si **info** est en lecture seule, la renvoie, sinon crée une copie de celle‑ci et la marque en lecture seule.
 
 ## Voir aussi
 

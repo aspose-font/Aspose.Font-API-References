@@ -2,7 +2,7 @@
 title: "System::Net::WebHeaderCollection::idx_set méthode"
 linktitle: "idx_set"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebHeaderCollection::idx_set méthode. Définit la valeur de l’en-tête spécifié dans C++."
+description: "System::Net::WebHeaderCollection::idx_set méthode. Définit la valeur de l’en-tête spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.net/webheadercollection/idx_set/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/webheadercollection/idx_set/
 ## WebHeaderCollection::idx_set(HttpRequestHeader, String) method
 
 
-Définit la valeur de l'en‑tête spécifié.
+Définit la valeur de l'en-tête spécifié.
 
 ```cpp
 void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String value)
@@ -20,7 +20,7 @@ void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | en-tête | HttpRequestHeader | L'en-tête. |
-| valeur | String | La valeur de l’en-tête à définir. |
+| valeur | Chaîne | La valeur de l’en-tête à définir. |
 
 ## Voir aussi
 
@@ -42,7 +42,7 @@ void System::Net::WebHeaderCollection::idx_set(HttpResponseHeader header, String
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | en-tête | HttpResponseHeader | L'en-tête. |
-| valeur | String | La valeur de l’en-tête à définir. |
+| valeur | Chaîne | La valeur de l’en-tête à définir. |
 
 ## Voir aussi
 
@@ -63,8 +63,8 @@ void System::Net::WebHeaderCollection::idx_set(String name, String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur de l’en-tête à définir. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur de l’en-tête à définir. |
 
 ## Voir aussi
 

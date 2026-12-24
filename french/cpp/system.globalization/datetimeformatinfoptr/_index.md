@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Globalization::DateTimeFormatInfoPtr"
-linktitle: "PointeurInfoFormatDateHeure"
+title: "System::Globalization::DateTimeFormatInfoPtr typedef"
+linktitle: "DateTimeFormatInfoPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfoPtr typedef. Pointeur d'informations DateTimeFormatInfo en C++."
+description: "System::Globalization::DateTimeFormatInfoPtr typedef. pointeur d'informations DateTimeFormatInfo en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.globalization/datetimeformatinfoptr/

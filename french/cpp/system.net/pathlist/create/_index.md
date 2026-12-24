@@ -1,8 +1,8 @@
 ---
 title: "System::Net::PathList::Create méthode"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::PathList::Create méthode. Crée une nouvelle instance en C++."
+description: "Méthode System::Net::PathList::Create. Crée une nouvelle instance en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net/pathlist/create/
@@ -24,7 +24,6 @@ Une instance nouvellement créée.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PathList](../)
 * Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

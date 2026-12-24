@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Pens::get_PaleTurquoise"
-linktitle: "obtenir_TurquoisePâle"
+linktitle: "get_PaleTurquoise"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Pens::get_PaleTurquoise. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFAFEEEE en C++."
 type: docs

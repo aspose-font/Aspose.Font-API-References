@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics méthode"
 linktitle: "get_NumOfLongHorMetrics"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics method. Obtient le nombre uint16 numOfLongHorMetrics de largeurs d'avance dans la table des métriques en C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics méthode. Obtient le nombre uint16 numOfLongHorMetrics de largeurs d'avance dans la table des métriques en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/aspose.font.ttftables/ttfhheatable/get_numoflonghormetrics/

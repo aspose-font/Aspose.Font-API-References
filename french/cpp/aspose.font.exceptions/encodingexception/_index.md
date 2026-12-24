@@ -2,7 +2,7 @@
 title: "Aspose::Font::Exceptions::EncodingException typedef"
 linktitle: "EncodingException"
 second_title: "Aspose.Font pour C++"
-description: "Comment utiliser le typedef Aspose::Font::Exceptions::EncodingException en C++."
+description: "Comment utiliser Aspose::Font::Exceptions::EncodingException typedef en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.exceptions/encodingexception/
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.exceptions/encodingexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::EncodingException =  System::ExceptionWrapper<Details_EncodingException>
+using Aspose::Font::Exceptions::EncodingException = System::ExceptionWrapper<Details_EncodingException>
 ```
 
 ## Voir aussi

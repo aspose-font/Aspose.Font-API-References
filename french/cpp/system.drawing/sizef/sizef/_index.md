@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Drawing::SizeF::SizeF"
+title: "System::Drawing::SizeF::SizeF constructeur"
 linktitle: "SizeF"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Drawing::SizeF::SizeF. Construit un nouvel objet SizeF et initialise ses valeurs de largeur et de hauteur à 0 en C++."
+description: "System::Drawing::SizeF::SizeF constructeur. Construit un nouvel objet SizeF et initialise ses valeurs de largeur et de hauteur à 0 en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/sizef/sizef/
@@ -24,7 +24,7 @@ System::Drawing::SizeF::SizeF()
 ## SizeF::SizeF(const PointF\&) constructor
 
 
-Construit un nouvel objet [SizeF](../) et initialise ses valeurs de largeur et de hauteur avec les valeurs des coordonnées X et Y du point spécifié, respectivement.
+Construit un nouvel objet [SizeF](../) et initialise ses valeurs de largeur et de hauteur avec les valeurs des coordonnées X et Y du point spécifié de manière correspondante.
 
 ```cpp
 System::Drawing::SizeF::SizeF(const PointF &point)
@@ -33,7 +33,7 @@ System::Drawing::SizeF::SizeF(const PointF &point)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| point | const PointF\& | Un objet [Point](../../point/) dont les coordonnées X et Y sont utilisées pour initialiser les valeurs de largeur et de hauteur de l'objet [SizeF](../) en cours de création. |
+| point | const PointF\& | Un objet [Point](../../point/) dont les coordonnées X et Y sont utilisées pour initialiser les valeurs de largeur et de hauteur de l'objet [SizeF](../) en cours de création |
 
 ## Voir aussi
 
@@ -53,8 +53,8 @@ System::Drawing::SizeF::SizeF(float width, float height)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| width | float | La valeur de la largeur |
-| height | float | La valeur de la hauteur |
+| largeur | float | La valeur à la largeur |
+| hauteur | float | La valeur de la hauteur |
 
 ## Voir aussi
 

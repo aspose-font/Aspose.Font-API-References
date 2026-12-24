@@ -1,6 +1,6 @@
 ---
 title: "System::Security::SecurityElement::Escape méthode"
-linktitle: "Échapper"
+linktitle: "Échap"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::SecurityElement::Escape méthode. Échappe les caractères dans une chaîne XML en C++."
 type: docs

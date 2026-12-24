@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Receive méthode"
-linktitle: "Recevoir"
+title: "Méthode System::Net::Sockets::Socket::Receive"
+linktitle: "Receive"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::Receive méthode. Reçoit des données du socket et les écrit dans le tableau d'octets spécifié en C++."
+description: "Méthode System::Net::Sockets::Socket::Receive. Reçoit des données du socket et les écrit dans le tableau d'octets spécifié en C++."
 type: docs
 weight: 4300
 url: /fr/cpp/system.net.sockets/socket/receive/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 
 ### ReturnValue
 
@@ -43,9 +43,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -71,11 +71,11 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera affecté lorsque l'opération de réception échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération de réception échoue. |
 
 ### ReturnValue
 
@@ -101,8 +101,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| taille | int32_t | Le nombre d'octets à recevoir. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| size | int32_t | Le nombre d'octets à recevoir. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -128,7 +128,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::ArrayPtr<uint8_t> buffer, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::ArrayPtr\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -154,7 +154,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 
 ### ReturnValue
 
@@ -177,9 +177,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -204,11 +204,11 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera affecté lorsque l'opération de réception échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération de réception échoue. |
 
 ### ReturnValue
 
@@ -233,8 +233,8 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
-| taille | int32_t | Le nombre d'octets à recevoir. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
+| size | int32_t | Le nombre d'octets à recevoir. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -259,7 +259,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::Details::ArrayView<uint8_t
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::ArrayView\<uint8_t\> | Le tableau d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -284,7 +284,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
 
 ### ReturnValue
 
@@ -307,9 +307,9 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -334,11 +334,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
 | décalage | int32_t | Le décalage en octets dans le tableau spécifié. |
-| taille | int32_t | Le nombre d'octets à recevoir qui seront affectés au tableau d'octets spécifié à partir de l'index 'offset'. |
+| size | int32_t | Le nombre d'octets à recevoir qui seront assignés au tableau d'octets spécifié à partir de l'index « offset ». |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera affecté lorsque l'opération de réception échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération de réception échoue. |
 
 ### ReturnValue
 
@@ -363,8 +363,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
-| taille | int32_t | Le nombre d'octets à recevoir. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
+| size | int32_t | Le nombre d'octets à recevoir. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -389,7 +389,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Receive(System::Deta
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront affectées. |
+| tampon | System::Details::StackArray\<uint8_t, N\>\& | Le tableau d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampons | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Les tableaux d'octets où les données reçues seront affectées. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Les tableaux d'octets où les données reçues seront assignées. |
 
 ### ReturnValue
 
@@ -440,7 +440,7 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampons | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Les tableaux d'octets où les données reçues seront affectées. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Les tableaux d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
 
 ### ReturnValue
@@ -468,9 +468,9 @@ int32_t System::Net::Sockets::Socket::Receive(System::SharedPtr<Collections::Gen
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| tampons | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Les tableaux d'octets où les données reçues seront affectées. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Les tableaux d'octets où les données reçues seront assignées. |
 | socketFlags | SocketFlags | Le comportement de réception. |
-| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera affecté lorsque l'opération de réception échoue. |
+| errorCode | SocketError\& | Le paramètre de sortie où le code d'erreur sera assigné lorsque l'opération de réception échoue. |
 
 ### ReturnValue
 

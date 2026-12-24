@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Globalization::SortKey::get_KeyData"
-linktitle: "obtenir_DonnéesClé"
+linktitle: "get_KeyData"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Globalization::SortKey::get_KeyData. Obtient le tableau d'octets représentant l'objet actuel en C++."
 type: docs

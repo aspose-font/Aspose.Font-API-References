@@ -1,16 +1,16 @@
 ---
-title: "Classe System::Net::HttpWebResponse"
+title: "System::Net::HttpWebResponse classe"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::HttpWebResponse. Représente la réponse web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
+description: "System::Net::HttpWebResponse classe. Représente la réponse web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument en C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /fr/cpp/system.net/httpwebresponse/
 ---
 ## HttpWebResponse class
 
 
-Représente la réponse web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en tant qu'argument.
+Représente la réponse web HTTP. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class HttpWebResponse : public System::Net::WebResponse
@@ -28,7 +28,7 @@ class HttpWebResponse : public System::Net::WebResponse
 | [get_Headers](./get_headers/)() override | Renvoie la collection des en‑têtes associées à la réponse actuelle. |
 | virtual [get_Method](./get_method/)() | Renvoie la méthode HTTP. |
 | [get_ResponseUri](./get_responseuri/)() override | Renvoie l'URI de la ressource. |
-| virtual [get_StatusCode](./get_statuscode/)() | Renvoie le code d'état HTTP associé à la réponse Web. |
+| virtual [get_StatusCode](./get_statuscode/)() | Renvoie le code d'état HTTP associé à la réponse web. |
 | virtual [get_StatusDescription](./get_statusdescription/)() | Renvoie la représentation sous forme de chaîne du code d'état. |
 | [get_SupportsHeaders](./get_supportsheaders/)() override | Renvoie une valeur indiquant si la réponse actuelle prend en charge les en‑têtes. |
 | [GetResponseHeader](./getresponseheader/)(String) | Renvoie la valeur correspondante pour le nom d'en‑tête spécifié. |

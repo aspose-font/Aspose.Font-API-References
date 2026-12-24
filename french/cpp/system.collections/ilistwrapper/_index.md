@@ -4,13 +4,13 @@ linktitle: "IListWrapper"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Collections::IListWrapper. Interface pour prendre en charge le cast d'une collection générique vers une collection non générique en C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /fr/cpp/system.collections/ilistwrapper/
 ---
 ## IListWrapper class
 
 
-Interface pour prendre en charge le casting d'une collection générique vers une collection non générique.
+Interface pour prendre en charge le cast d'une collection générique vers une collection non générique.
 
 ```cpp
 class IListWrapper

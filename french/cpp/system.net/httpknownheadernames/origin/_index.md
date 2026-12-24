@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Origin champ"
-linktitle: "Origine"
+linktitle: "Origin"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Origin champ. Le nom d'en-tête ''Origin'' en C++."
 type: docs

@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Timeout(int timeout) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| délai | int | Un délai d’attente à définir. |
+| délai | int | Un délai d'expiration à définir. |
 
 ## Voir aussi
 

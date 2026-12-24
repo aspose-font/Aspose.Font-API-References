@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LavenderBlush méthode"
-linktitle: "obtenir_LavandeRouge"
+linktitle: "get_LavenderBlush"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LavenderBlush méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFF0F5 en C++."
 type: docs

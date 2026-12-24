@@ -1,10 +1,10 @@
 ---
-title: "typedef System::ByteArrayPtr"
+title: "System::ByteArrayPtr typedef"
 linktitle: "ByteArrayPtr"
 second_title: "Aspose.Font pour C++"
-description: "typedef System::ByteArrayPtr. Un alias pour un objet pointeur intelligent qui pointe vers un tableau d'entiers non signés de 8 bits en C++."
+description: "System::ByteArrayPtr typedef. Un alias pour un objet pointeur intelligent qui pointe vers un tableau d'entiers non signés de 8 bits en C++."
 type: docs
-weight: 9900
+weight: 11100
 url: /fr/cpp/system/bytearrayptr/
 ---
 ## ByteArrayPtr typedef

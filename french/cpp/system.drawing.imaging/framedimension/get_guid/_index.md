@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Imaging::FrameDimension::get_Guid"
-linktitle: "obtenir_Guid"
+title: "System::Drawing::Imaging::FrameDimension::get_Guid méthode"
+linktitle: "get_Guid"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Imaging::FrameDimension::get_Guid. Retourne le GUID associé à l'objet actuel en C++."
+description: "System::Drawing::Imaging::FrameDimension::get_Guid méthode. Retourne le GUID associé à l'objet actuel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.drawing.imaging/framedimension/get_guid/

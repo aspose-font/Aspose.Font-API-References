@@ -1,8 +1,8 @@
 ---
-title: "méthode idx_get de System::Collections::ObjectModel::KeyedCollection"
+title: "System::Collections::ObjectModel::KeyedCollection::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "Méthode idx_get de System::Collections::ObjectModel::KeyedCollection. Obtient l'élément à un indice spécifique en C++."
+description: "System::Collections::ObjectModel::KeyedCollection::idx_get méthode. Obtient l'élément à un indice spécifique en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.collections.objectmodel/keyedcollection/idx_get/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.objectmodel/keyedcollection/idx_get/
 ## KeyedCollection::idx_get method
 
 
-Obtient l’élément à un indice spécifique.
+Obtient l'élément à un index spécifique.
 
 ```cpp
 TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TKey key)
@@ -19,11 +19,11 @@ TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TK
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | TKey | Clé à rechercher. |
+| key | TKey | Clé à rechercher. |
 
 ### ReturnValue
 
-Copie de la valeur associée.
+Copie de la valeur clé.
 
 ## Voir aussi
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::TextElementEnumerator::TextElementEnumerator constructor"
+title: "System::Globalization::TextElementEnumerator::TextElementEnumerator constructeur"
 linktitle: "TextElementEnumerator"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le constructeur TextElementEnumerator de la classe System::Globalization::TextElementEnumerator en C++."
@@ -18,7 +18,6 @@ System::Globalization::TextElementEnumerator::TextElementEnumerator(const TextEl
 
 ## Voir aussi
 
-* Class [TextElementEnumerator](../)
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

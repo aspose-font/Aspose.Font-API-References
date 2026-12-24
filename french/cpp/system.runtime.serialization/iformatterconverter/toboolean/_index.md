@@ -1,6 +1,6 @@
 ---
 title: "System::Runtime::Serialization::IFormatterConverter::ToBoolean méthode"
-linktitle: "VersBooléen"
+linktitle: "ToBoolean"
 second_title: "Aspose.Font pour C++"
 description: "System::Runtime::Serialization::IFormatterConverter::ToBoolean méthode. Convertit une valeur en bool en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.runtime.serialization/iformatterconverter/toboolean/
 ## IFormatterConverter::ToBoolean method
 
 
-Convertit une valeur en booléen.
+Convertit une valeur en bool.
 
 ```cpp
 virtual bool System::Runtime::Serialization::IFormatterConverter::ToBoolean(System::SharedPtr<Object> value)=0
@@ -28,7 +28,6 @@ La valeur convertie.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

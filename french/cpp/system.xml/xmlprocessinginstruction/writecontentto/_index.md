@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlprocessinginstruction/writecontentto/
 ## XmlProcessingInstruction::WriteContentTo method
 
 
-Enregistre tous les enfants du nœud dans le [XmlWriter](../../xmlwriter/). Comme les nœuds ProcessingInstruction n'ont pas d'enfants, cette méthode n'a aucun effet.
+Enregistre tous les enfants du nœud dans le [XmlWriter](../../xmlwriter/) spécifié. Comme les nœuds ProcessingInstruction n'ont pas d'enfants, cette méthode n'a aucun effet.
 
 ```cpp
 void System::Xml::XmlProcessingInstruction::WriteContentTo(const SharedPtr<XmlWriter> &w) override

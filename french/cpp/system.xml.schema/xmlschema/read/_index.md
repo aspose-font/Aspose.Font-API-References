@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchema::Read"
-linktitle: "Read"
+title: "System::Xml::Schema::XmlSchema::Read méthode"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchema::Read. Lit un schéma XML à partir du flux fourni en C++."
+description: "System::Xml::Schema::XmlSchema::Read méthode. Lit un schéma XML à partir du flux fourni en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.xml.schema/xmlschema/read/
@@ -24,12 +24,11 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 ### ReturnValue
 
-L'objet [XmlSchema](../) représentant le [Schema](../../) XML.
+L’objet [XmlSchema](../) représentant le [Schema](../../) XML.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [Stream](../../../system.io/stream/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -52,12 +51,11 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 ### ReturnValue
 
-L'objet [XmlSchema](../) représentant le [Schema](../../) XML.
+L’objet [XmlSchema](../) représentant le [Schema](../../) XML.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [TextReader](../../../system.io/textreader/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)
@@ -80,12 +78,11 @@ static SharedPtr<XmlSchema> System::Xml::Schema::XmlSchema::Read(const SharedPtr
 
 ### ReturnValue
 
-L'objet [XmlSchema](../) représentant le [Schema](../../) XML.
+L’objet [XmlSchema](../) représentant le [Schema](../../) XML.
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchema](../)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Typedef [ValidationEventHandler](../../validationeventhandler/)
 * Class [XmlSchema](../)

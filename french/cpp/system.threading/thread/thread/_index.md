@@ -53,11 +53,10 @@ System::Threading::Thread::Thread(Thread &t)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| t | Thread\& | [Thread](../) pour copier les données depuis. |
+| t | Thread\& | [Thread](../) pour copier les données de. |
 
 ## Voir aussi
 
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

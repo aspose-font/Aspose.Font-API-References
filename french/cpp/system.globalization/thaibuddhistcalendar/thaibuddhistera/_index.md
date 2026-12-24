@@ -1,8 +1,8 @@
 ---
-title: "champ System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra"
-linktitle: "ÈreThaïBoudhiste"
+title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra champ"
+linktitle: "ThaiBuddhistEra"
 second_title: "Aspose.Font pour C++"
-description: "champ System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra. Ère bouddhiste thaïlandaise actuelle en C++."
+description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra champ. Ère ThaiBuddhistEra actuelle en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistera/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistera/
 ## ThaiBuddhistEra field
 
 
-Ère bouddhiste thaïlandaise actuelle.
+Ère bouddhiste thaï actuelle.
 
 ```cpp
 static int System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra

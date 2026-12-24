@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorPalette::get_Entries méthode"
 linktitle: "get_Entries"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Imaging::ColorPalette::get_Entries méthode. Retourne un tableau d'objets Color représentés par l'objet actuel en C++."
+description: "System::Drawing::Imaging::ColorPalette::get_Entries méthode. Renvoie un tableau d'objets Color représentés par l'objet actuel en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing.imaging/colorpalette/get_entries/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colorpalette/get_entries/
 ## ColorPalette::get_Entries method
 
 
-Retourne un tableau d'objets [Color](../../../system.drawing/color/) représentés par l'objet actuel.
+Renvoie un tableau d'objets [Color](../../../system.drawing/color/) représentés par l'objet actuel.
 
 ```cpp
 System::ArrayPtr<Color> System::Drawing::Imaging::ColorPalette::get_Entries() const

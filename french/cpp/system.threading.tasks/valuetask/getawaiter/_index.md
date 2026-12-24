@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::Tasks::ValueTask::GetAwaiter"
+title: "méthode System::Threading::Tasks::ValueTask::GetAwaiter"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::Tasks::ValueTask::GetAwaiter. Obtient un awaiter pour cette tâche afin de prendre en charge les expressions await en C++."
+description: "méthode System::Threading::Tasks::ValueTask::GetAwaiter. Obtient un awaiter pour cette tâche afin de prendre en charge les expressions await en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.threading.tasks/valuetask/getawaiter/

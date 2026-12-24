@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::RegionInfo::get_TwoLetterISORegionName"
+title: "System::Globalization::RegionInfo::get_TwoLetterISORegionName méthode"
 linktitle: "get_TwoLetterISORegionName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::RegionInfo::get_TwoLetterISORegionName. Obtient le code de région ISO à deux lettres en C++."
+description: "System::Globalization::RegionInfo::get_TwoLetterISORegionName méthode. Obtient le code ISO de région à deux lettres en C++."
 type: docs
 weight: 1500
 url: /fr/cpp/system.globalization/regioninfo/get_twoletterisoregionname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/regioninfo/get_twoletterisoregionname/
 ## RegionInfo::get_TwoLetterISORegionName method
 
 
-Obtient le code ISO de la région à 2 lettres.
+Obtient le code région ISO à 2 lettres.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_TwoLetterISORegionName() const
@@ -19,7 +19,7 @@ virtual String System::Globalization::RegionInfo::get_TwoLetterISORegionName() c
 
 ### ReturnValue
 
-Code de région.
+Code région.
 
 ## Voir aussi
 

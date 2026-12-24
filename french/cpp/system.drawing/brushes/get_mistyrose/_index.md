@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_MistyRose méthode"
-linktitle: "obtenir_RoseBrumeux"
+linktitle: "get_MistyRose"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_MistyRose méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFFE4E1 en C++."
 type: docs

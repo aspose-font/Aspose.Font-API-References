@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Collections::ObjectModel::Collection::rend"
+title: "System::Collections::ObjectModel::Collection::rend méthode"
 linktitle: "rend"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Collections::ObjectModel::Collection::rend. Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const‑qualifiée en C++."
+description: "System::Collections::ObjectModel::Collection::rend méthode. Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const‑qualifiée en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.collections.objectmodel/collection/rend/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.collections.objectmodel/collection/rend/
 ## Collection::rend() const method
 
 
-Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const.
+Obtient un itérateur inverse pour un élément inexistant avant le début de la collection const-qualified.
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rend() c
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers l'élément théorique précédant le premier élément de la liste const‑qualifiée (dernier en sens inverse).
+Un itérateur inverse pointant vers l'élément théorique précédant le premier élément dans la liste const‑qualifiée (dernier en inverse).
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::ObjectModel::Collection<T>::rend() noexcep
 
 ### ReturnValue
 
-Un itérateur inverse pointant vers l'élément théorique précédant le premier élément de la liste (dernier en sens inverse).
+Un itérateur inverse pointant vers l'élément théorique précédant le premier élément dans la liste (dernier en inverse).
 
 ## Voir aussi
 

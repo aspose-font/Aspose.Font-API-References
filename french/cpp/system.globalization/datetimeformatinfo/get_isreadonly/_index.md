@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/get_isreadonly/
 ## DateTimeFormatInfo::get_IsReadOnly method
 
 
-Vérifie si le formateur est en lecture seule.
+Vérifie si le formatteur est en lecture seule.
 
 ```cpp
 bool System::Globalization::DateTimeFormatInfo::get_IsReadOnly() const

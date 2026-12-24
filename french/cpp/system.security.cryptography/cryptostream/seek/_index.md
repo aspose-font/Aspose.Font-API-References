@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/cryptostream/seek/
 ## CryptoStream::Seek method
 
 
-Positionne le pointeur dans le flux. Non pris en charge.
+Recherche la position dans le flux. Non pris en charge.
 
 ```cpp
 int64_t System::Security::Cryptography::CryptoStream::Seek(int64_t offset, IO::SeekOrigin origin) override

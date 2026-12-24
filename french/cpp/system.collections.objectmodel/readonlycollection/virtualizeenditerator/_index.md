@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndIterator méthode"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndIterator méthode. Obtient l’implémentation de l’itérateur de fin pour le conteneur actuel en C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndIterator méthode. Obtient l’implémentation de l’itérateur end pour le conteneur actuel en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.collections.objectmodel/readonlycollection/virtualizeenditerator/
@@ -19,7 +19,7 @@ System::Details::VirtualizedIteratorBase<T> * System::Collections::ObjectModel::
 
 ### ReturnValue
 
-Pointeur vers l'objet noyau d'itérateur nouvellement créé.
+Pointeur vers l’objet noyau d’itérateur nouvellement créé.
 
 ## Voir aussi
 

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::get_WriteTimeout méthode"
 linktitle: "get_WriteTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::get_WriteTimeout method. Obtient une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera d'écrire avant d'expirer en C++."
+description: "System::Net::Sockets::NetworkStream::get_WriteTimeout méthode. Obtient une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera d'écrire avant d'expirer en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net.sockets/networkstream/get_writetimeout/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/networkstream/get_writetimeout/
 ## NetworkStream::get_WriteTimeout method
 
 
-Obtient une valeur, en millisecondes, qui détermine la durée pendant laquelle le flux tentera d'écrire avant d'expirer.
+Obtient une valeur, en millisecondes, qui détermine pendant combien de temps le flux tentera d'écrire avant d'expirer.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::get_WriteTimeout() const override

@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding méthode"
-linktitle: "obtenir_EstIncrustationInstallable"
+linktitle: "get_IsInstallableEmbedding"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding méthode. Détecte si fsType est une intégration Installable en C++."
+description: "Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding method. Détecte si fsType est un incorporement installable en C++."
 type: docs
 weight: 500
 url: /fr/cpp/aspose.font.ttf/licenseflags/get_isinstallableembedding/
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.ttf/licenseflags/get_isinstallableembedding/
 ## LicenseFlags::get_IsInstallableEmbedding method
 
 
-Détecte si le fsType est une intégration installable.
+Détecte si fsType est une intégration Installable.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsInstallableEmbedding()

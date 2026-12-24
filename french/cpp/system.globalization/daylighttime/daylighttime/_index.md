@@ -1,8 +1,8 @@
 ---
-title: "Constructeur System::Globalization::DaylightTime::DaylightTime"
+title: "System::Globalization::DaylightTime::DaylightTime constructeur"
 linktitle: "DaylightTime"
 second_title: "Aspose.Font pour C++"
-description: "Constructeur System::Globalization::DaylightTime::DaylightTime. Informations RTTI en C++."
+description: "System::Globalization::DaylightTime::DaylightTime constructeur. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/daylighttime/daylighttime/
@@ -19,8 +19,8 @@ System::Globalization::DaylightTime::DaylightTime(DateTime start, DateTime end, 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| début | DateTime | Date et heure auxquelles l'heure d'été commence (doit être en heure locale). |
-| fin | DateTime | Date et heure auxquelles l'heure d'été se termine (doit être en heure locale). |
+| start | DateTime | Date et heure auxquelles l'heure d'été commence (doit être en heure locale). |
+| end | DateTime | Date et heure auxquelles l'heure d'été se termine (doit être en heure locale). |
 | delta | TimeSpan | Différence entre l'heure standard et l'heure d'été. |
 ## Remarques
 

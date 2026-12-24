@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::RotateTransform méthode"
+title: "Méthode System::Drawing::TextureBrush::RotateTransform"
 linktitle: "RotateTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::TextureBrush::RotateTransform méthode. Effectue une rotation de la transformation géométrique locale selon l'angle spécifié dans l'ordre spécifié en C++."
+description: "Méthode System::Drawing::TextureBrush::RotateTransform. Effectue une rotation de la transformation géométrique locale selon l'angle spécifié dans l'ordre spécifié en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.drawing/texturebrush/rotatetransform/

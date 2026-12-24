@@ -1,19 +1,19 @@
 ---
-title: "Typedef System::Converter"
-linktitle: "Converter"
+title: "System::Converter typedef"
+linktitle: "Convertisseur"
 second_title: "Aspose.Font pour C++"
-description: "Typedef System::Converter. Représente un pointeur vers l’entité invoquable qui accepte un seul argument du type TInput et renvoie une valeur du type TOutput en C++."
+description: "System::Converter typedef. Représente un pointeur vers l'entité invoquable qui accepte un seul argument du type TInput et renvoie une valeur du type TOutput en C++."
 type: docs
-weight: 10000
+weight: 11200
 url: /fr/cpp/system/converter/
 ---
 ## Converter typedef
 
 
-Représente un pointeur vers l'entité invoquable qui accepte un seul argument de type **TInput** et renvoie une valeur de type **TOutput**.
+Représente un pointeur vers l'entité invoquable qui accepte un seul argument du type **TInput** et renvoie une valeur du type **TOutput**.
 
 ```cpp
-using System::Converter =  MulticastDelegate<TOutput(TInput)>
+using System::Converter = MulticastDelegate<TOutput(TInput)>
 ```
 
 

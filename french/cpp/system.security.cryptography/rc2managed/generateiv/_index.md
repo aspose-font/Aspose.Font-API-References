@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Security::Cryptography::RC2Managed::GenerateIV"
+title: "System::Security::Cryptography::RC2Managed::GenerateIV méthode"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Security::Cryptography::RC2Managed::GenerateIV. Crée une valeur initiale aléatoire et la stocke dans les internes de l'algorithme en C++."
+description: "System::Security::Cryptography::RC2Managed::GenerateIV méthode. Crée une valeur initiale aléatoire et la stocke dans les internes de l'algorithm en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.security.cryptography/rc2managed/generateiv/

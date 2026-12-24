@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/graphics/fillrectangles/
 ## Graphics::FillRectangles(const SharedPtr\<Brush\>\&, const ArrayPtr\<Rectangle\>\&) method
 
 
-Remplit une série de rectangles en utilisant le pinceau spécifié.
+Remplit une série de rectangles en utilisant la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, const ArrayPtr<Rectangle> &rects)
@@ -34,7 +34,7 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 ## Graphics::FillRectangles(const SharedPtr\<Brush\>\&, const ArrayPtr\<RectangleF\>\&) method
 
 
-Remplit une série de rectangles en utilisant le pinceau spécifié.
+Remplit une série de rectangles en utilisant la brosse spécifiée.
 
 ```cpp
 void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, const ArrayPtr<RectangleF> &rects)

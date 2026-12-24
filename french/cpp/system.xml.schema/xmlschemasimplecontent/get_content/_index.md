@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSimpleContent::get_Content"
+title: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content méthode"
 linktitle: "get_Content"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSimpleContent::get_Content. Retourne l'un des XmlSchemaSimpleContentRestriction ou XmlSchemaSimpleContentExtension en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContent::get_Content méthode. Retourne l'un des XmlSchemaSimpleContentRestriction ou XmlSchemaSimpleContentExtension en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontent/get_content/

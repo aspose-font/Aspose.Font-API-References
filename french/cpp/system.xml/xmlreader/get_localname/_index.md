@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlReader::get_LocalName"
+title: "System::Xml::XmlReader::get_LocalName method"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::get_LocalName. Lorsqu'elle est remplacée dans une classe dérivée, récupère le nom local du nœud actuel en C++."
+description: "System::Xml::XmlReader::get_LocalName method. Lorsqu'il est remplacé dans une classe dérivée, obtient le nom local du nœud actuel en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.xml/xmlreader/get_localname/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/get_localname/
 ## XmlReader::get_LocalName method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, obtient le nom local du nœud actuel.
+Lorsqu'elle est remplacée dans une classe dérivée, obtient le nom local du nœud actuel.
 
 ```cpp
 virtual String System::Xml::XmlReader::get_LocalName()=0

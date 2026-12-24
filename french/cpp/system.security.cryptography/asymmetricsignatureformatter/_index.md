@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Security::Cryptography::AsymmetricSignatureFormatter"
+title: "System::Security::Cryptography::AsymmetricSignatureFormatter classe"
 linktitle: "AsymmetricSignatureFormatter"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::AsymmetricSignatureFormatter class. Classe de base pour les formatteurs de signature asymétrique. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Security::Cryptography::AsymmetricSignatureFormatter. Classe de base pour les formatteurs de signature asymétriques. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject(). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.security.cryptography/asymmetricsignatureformatter/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/asymmetricsignatureformatter/
 ## AsymmetricSignatureFormatter class
 
 
-Classe de base pour les formatteurs de signature asymétrique. Les objets de cette classe doivent être alloués uniquement à l'aide de la fonction [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Classe de base pour les formatteurs de signature asymétriques. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
 
 ```cpp
 class AsymmetricSignatureFormatter : public System::Object

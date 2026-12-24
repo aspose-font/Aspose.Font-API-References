@@ -1,6 +1,6 @@
 ---
-title: "System::Text::RegularExpressions::Match::SetMappedIndexes méthode"
-linktitle: "DéfinirIndicesMappés"
+title: "Méthode System::Text::RegularExpressions::Match::SetMappedIndexes"
+linktitle: "SetMappedIndexes"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode SetMappedIndexes de la classe System::Text::RegularExpressions::Match en C++."
 type: docs

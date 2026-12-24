@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlattribute/set_innerxml/
 ## XmlAttribute::set_InnerXml method
 
 
-Définit la valeur de l’attribut.
+Définit la valeur de l'attribut.
 
 ```cpp
 void System::Xml::XmlAttribute::set_InnerXml(String value) override
@@ -19,7 +19,7 @@ void System::Xml::XmlAttribute::set_InnerXml(String value) override
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur à définir. |
+| valeur | Chaîne | La valeur à définir. |
 
 ## Voir aussi
 

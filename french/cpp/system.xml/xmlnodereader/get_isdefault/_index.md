@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_IsDefault méthode"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::get_IsDefault méthode. Retourne une valeur indiquant si le nœud actuel est un attribut qui a été généré à partir de la valeur par défaut définie dans la définition de type de document (DTD) ou le schéma en C++."
+description: "System::Xml::XmlNodeReader::get_IsDefault méthode. Retourne une valeur indiquant si le nœud actuel est un attribut généré à partir de la valeur par défaut définie dans la définition de type de document (DTD) ou le schéma en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmlnodereader/get_isdefault/

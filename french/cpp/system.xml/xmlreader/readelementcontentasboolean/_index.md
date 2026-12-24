@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsBoolean méthode"
+title: "Méthode System::Xml::XmlReader::ReadElementContentAsBoolean"
 linktitle: "ReadElementContentAsBoolean"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReader::ReadElementContentAsBoolean méthode. Lit l'élément actuel et renvoie le contenu sous forme d'un objet Boolean en C++."
+description: "Méthode System::Xml::XmlReader::ReadElementContentAsBoolean. Lit l'élément actuel et renvoie le contenu sous forme d'objet Boolean en C++."
 type: docs
 weight: 5500
 url: /fr/cpp/system.xml/xmlreader/readelementcontentasboolean/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readelementcontentasboolean/
 ## XmlReader::ReadElementContentAsBoolean() method
 
 
-Lit l'élément actuel et renvoie le contenu sous forme d'un objet [Boolean](../../../system/boolean/).
+Lit l'élément actuel et renvoie le contenu sous forme d'objet [Boolean](../../../system/boolean/).
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean()
@@ -38,8 +38,8 @@ virtual bool System::Xml::XmlReader::ReadElementContentAsBoolean(String localNam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey constructeur"
-linktitle: "CléPublique"
+title: "Constructeur System::Security::Cryptography::X509Certificates::PublicKey::PublicKey"
+linktitle: "PublicKey"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey constructeur. Constructeur en C++."
+description: "Constructeur System::Security::Cryptography::X509Certificates::PublicKey::PublicKey. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography.x509certificates/publickey/publickey/
@@ -20,8 +20,8 @@ System::Security::Cryptography::X509Certificates::PublicKey::PublicKey(const Sha
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | oid | const SharedPtr\<Oid\>\& | Objet d'identifiant qui représente la clé publique. |
-| paramètres | const SharedPtr\<AsnEncodedData\>\& | Paramètres de la clé publique encodés en ASN.1. |
-| key_value | const SharedPtr\\<AsnEncodedData\\> | Valeur de la clé publique encodée en ASN.1. |
+| paramètres | const SharedPtr\<AsnEncodedData\>\& | Paramètres de clé publique encodés en ASN.1. |
+| key_value | const SharedPtr\<AsnEncodedData\> | Valeur de clé publique encodée en ASN.1. |
 
 ## Voir aussi
 

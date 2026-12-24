@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Allow champ"
-linktitle: "Autoriser"
+linktitle: "Allow"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Allow champ. Le nom d'en-tête ''Allow'' en C++."
 type: docs

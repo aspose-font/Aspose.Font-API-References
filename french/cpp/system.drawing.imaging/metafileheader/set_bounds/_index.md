@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::MetafileHeader::set_Bounds méthode"
+title: "System::Drawing::Imaging::MetafileHeader::set_Bounds method"
 linktitle: "set_Bounds"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Imaging::MetafileHeader::set_Bounds method. Définit un rectangle englobant d'un métafichier associé à l'objet actuel en C++."

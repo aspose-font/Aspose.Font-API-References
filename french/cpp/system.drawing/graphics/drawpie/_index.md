@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::Graphics::DrawPie"
 linktitle: "DrawPie"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::DrawPie. Dessine le secteur spécifié en utilisant le stylo spécifié sur la surface représentée par l'objet actuel en C++."
+description: "Méthode System::Drawing::Graphics::DrawPie. Dessine le secteur spécifié en utilisant le crayon spécifié sur la surface représentée par l'objet actuel en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing/graphics/drawpie/
@@ -19,13 +19,13 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, float x, floa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du secteur |
+| stylo | const SharedPtr\<Pen\>\& | Un crayon à utiliser lors du dessin du secteur |
 | x | float | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | float | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | float | La largeur du rectangle qui définit l'ellipse |
-| height | float | La hauteur du rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| largeur | float | La largeur du rectangle qui définit l'ellipse |
+| hauteur | float | La hauteur du rectangle qui définit l'ellipse |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 
@@ -46,13 +46,13 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, int32_t x, in
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du secteur |
+| stylo | const SharedPtr\<Pen\>\& | Un crayon à utiliser lors du dessin du secteur |
 | x | int32_t | La coordonnée X du coin supérieur gauche du rectangle qui définit l'ellipse |
 | y | int32_t | La coordonnée Y du coin supérieur gauche du rectangle qui définit l'ellipse |
-| width | int32_t | La largeur du rectangle qui définit l'ellipse |
-| height | int32_t | La hauteur du rectangle qui définit l'ellipse |
-| angleDépart | int32_t | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | int32_t | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| largeur | int32_t | La largeur du rectangle qui définit l'ellipse |
+| hauteur | int32_t | La hauteur du rectangle qui définit l'ellipse |
+| startAngle | int32_t | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | int32_t | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 
@@ -73,10 +73,10 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, Rectangle rec
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du secteur |
+| stylo | const SharedPtr\<Pen\>\& | Un crayon à utiliser lors du dessin du secteur |
 | rect | Rectangle | Le rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 
@@ -98,10 +98,10 @@ void System::Drawing::Graphics::DrawPie(const SharedPtr<Pen> &pen, RectangleF re
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| stylo | const SharedPtr\<Pen\>\& | Un stylo à utiliser lors du dessin du secteur |
+| stylo | const SharedPtr\<Pen\>\& | Un crayon à utiliser lors du dessin du secteur |
 | rect | RectangleF | Le rectangle qui définit l'ellipse |
-| angleDépart | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
-| angleBalayage | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
+| startAngle | float | Angle en degrés mesuré dans le sens horaire depuis l'axe X jusqu'au point de départ du secteur |
+| sweepAngle | float | Angle en degrés mesuré dans le sens horaire depuis le **startAngle** jusqu'au point final du secteur |
 
 ## Voir aussi
 

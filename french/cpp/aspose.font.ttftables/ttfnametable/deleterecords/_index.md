@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords méthode"
 linktitle: "DeleteRecords"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords method. Supprime tous les enregistrements liés à la plateforme spécifiée en C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords méthode. Supprime tous les enregistrements liés à la plateforme spécifiée en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.ttftables/ttfnametable/deleterecords/
@@ -19,8 +19,8 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idPlateforme | TtfNameTable::PlatformId | Identifiant de plateforme |
-| idSpécifiquePlateforme | uint16_t | Identifiant d'encodage spécifique à la plateforme |
+| platformId | TtfNameTable::PlatformId | Identifiant de plateforme |
+| platformSpecificId | uint16_t | Identifiant d'encodage spécifique à la plateforme |
 
 ## Voir aussi
 
@@ -40,9 +40,9 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idPlateforme | TtfNameTable::PlatformId | Identifiant de plateforme |
-| idSpécifiquePlateforme | uint16_t | Identifiant d'encodage spécifique à la plateforme |
-| nameId | TtfNameTable::NameId | Identifiant de nom, catégorie de chaîne logique, spécifiée par l'énumération [NameId](../nameid/) |
+| platformId | TtfNameTable::PlatformId | Identifiant de plateforme |
+| platformSpecificId | uint16_t | Identifiant d'encodage spécifique à la plateforme |
+| nameId | TtfNameTable::NameId | Identifiant de nom, catégorie de chaîne logique, spécifié par l'énumération [NameId](../nameid/) |
 
 ## Voir aussi
 
@@ -63,9 +63,9 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| idPlateforme | TtfNameTable::PlatformId | Identifiant de plateforme |
-| idSpécifiquePlateforme | uint16_t | Identifiant d'encodage spécifique à la plateforme |
-| nameId | TtfNameTable::NameId | Identifiant de nom, catégorie de chaîne logique, spécifiée par l'énumération [NameId](../nameid/) |
+| platformId | TtfNameTable::PlatformId | Identifiant de plateforme |
+| platformSpecificId | uint16_t | Identifiant d'encodage spécifique à la plateforme |
+| nameId | TtfNameTable::NameId | Identifiant de nom, catégorie de chaîne logique, spécifié par l'énumération [NameId](../nameid/) |
 | languageId | uint16_t | Identifiant de langue |
 
 ## Voir aussi

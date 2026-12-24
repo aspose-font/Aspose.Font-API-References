@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SystemColors::get_GrayText méthode"
-linktitle: "obtenir_GrayText"
+linktitle: "get_GrayText"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::SystemColors::get_GrayText méthode. Retourne un objet Color qui représente la couleur du texte atténué en C++."
+description: "System::Drawing::SystemColors::get_GrayText méthode. Renvoie un objet Color qui représente la couleur du texte atténué en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.drawing/systemcolors/get_graytext/

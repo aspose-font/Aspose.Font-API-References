@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders méthode"
-linktitle: "obtenir_NoCacheHeaders"
+linktitle: "get_NoCacheHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders méthode. Obtient la collection de noms de champs dans la directive ''no-cache'' de l'en-tête ''Cache-Control'' en C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders méthode. Obtient la collection des noms de champs dans la directive ''no-cache'' de l'en-tête ''Cache-Control'' en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.net.http.headers/cachecontrolheadervalue/get_nocacheheaders/

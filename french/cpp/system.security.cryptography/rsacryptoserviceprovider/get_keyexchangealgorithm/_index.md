@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/rsacryptoserviceprovider/get_keyexchan
 ## RSACryptoServiceProvider::get_KeyExchangeAlgorithm method
 
 
-Vérifie l'algorithme d'échange de clés associé à l'objet.
+Vérifie l'algorithme d'échange de clé associé à l'objet.
 
 ```cpp
 String System::Security::Cryptography::RSACryptoServiceProvider::get_KeyExchangeAlgorithm() override

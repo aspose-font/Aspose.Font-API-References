@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::NameToCodeMap class"
+title: "Aspose::Font::NameToCodeMap classe"
 linktitle: "NameToCodeMap"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::NameToCodeMap class. Représente la correspondance nom‑code en C++."
+description: "Classe Aspose::Font::NameToCodeMap. Représente la correspondance nom‑code en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/aspose.font/nametocodemap/
@@ -20,10 +20,10 @@ class NameToCodeMap : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [ContainsKey](./containskey/)(System::String) | Renvoie true si la clé est déjà dans la map. |
+| [ContainsKey](./containskey/)(const System::String\&) | Renvoie true si la clé est déjà présente dans la map. |
 | [get_Count](./get_count/)() | Obtient le nombre de paires nom‑code dans la map. |
 | [get_Keys](./get_keys/)() | Renvoie la collection de noms de chaînes. |
-| [idx_get](./idx_get/)(System::String) | Obtient le code par nom. |
+| [idx_get](./idx_get/)(const System::String\&) | Obtient le code à partir du nom. |
 ## Voir aussi
 
 * Class [Object](../../system/object/)

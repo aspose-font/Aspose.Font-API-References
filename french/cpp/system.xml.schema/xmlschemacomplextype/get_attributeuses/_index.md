@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemacomplextype/get_attributeuses/
 ## XmlSchemaComplexType::get_AttributeUses method
 
 
-Retourne la collection de tous les attributs compilés de ce type complexe et de ses types de base.
+Renvoie la collection de tous les attributs compilés de ce type complexe et de ses types de base.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaComplexType::get_AttributeUses()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaComplexType::get_A
 
 ### ReturnValue
 
-La collection de tous les attributs de ce type complexe et de ses types de base. La valeur post‑compilation **AttributeUses**.
+La collection de tous les attributs de ce type complexe et de ses types de base. La valeur post‑compilation de **AttributeUses**.
 
 ## Voir aussi
 

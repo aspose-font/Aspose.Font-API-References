@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::AuthenticateAsClient méthode"
 linktitle: "AuthenticateAsClient"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Security::SslStream::AuthenticateAsClient method. Authentifie le côté client de la connexion en C++."
+description: "System::Net::Security::SslStream::AuthenticateAsClient méthode. Authentifie le côté client de la connexion en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net.security/sslstream/authenticateasclient/
@@ -19,7 +19,7 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetHost | String | Le nom du serveur qui partage l'instance actuelle. |
+| targetHost | Chaîne | Le nom du serveur qui partage l'instance actuelle. |
 
 ## Voir aussi
 
@@ -39,7 +39,7 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetHost | String | Le nom du serveur qui partage l'instance actuelle. |
+| targetHost | Chaîne | Le nom du serveur qui partage l'instance actuelle. |
 | clientCertificates | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | Les certificats client. |
 | enabledSslProtocols | System::Security::Authentication::SslProtocols | Les protocoles SSL qui sont utilisés pour l'authentification. |
 | checkCertificateRevocation | bool | Une valeur qui indique si la liste de révocation des certificats doit être vérifiée pendant l'authentification. |

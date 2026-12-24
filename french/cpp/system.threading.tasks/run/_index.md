@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Tasks::Run méthode"
-linktitle: "Exécuter"
+linktitle: "Run"
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::Tasks::Run méthode. Met en file d'attente le travail spécifié pour s'exécuter dans le pool de threads et renvoie un handle de Task pour ce travail en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading.tasks/run/
 ## System::Threading::Tasks::Run(const Action<>\&) method
 
 
-Met en file d'attente le travail spécifié pour s'exécuter dans le pool de threads et renvoie un handle de [Task](../task/) pour ce travail.
+Met en file d'attente le travail spécifié pour s'exécuter dans le pool de threads et renvoie un handle [Task](../task/) pour ce travail.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action)
@@ -34,7 +34,7 @@ Un [Task](../task/) qui représente le travail mis en file d'attente pour s'exé
 ## System::Threading::Tasks::Run(const Action<>\&, const CancellationToken\&) method
 
 
-Met en file d'attente le travail spécifié pour s'exécuter dans le pool de threads et renvoie un handle de [Task](../task/) pour ce travail.
+Met en file d'attente le travail spécifié pour s'exécuter dans le pool de threads et renvoie un handle [Task](../task/) pour ce travail.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action, const CancellationToken &cancellationToken)

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueScale méthode"
-linktitle: "obtenir_BlueScale"
+linktitle: "get_BlueScale"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueScale méthode. Obtient/Définit BlueScale en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_bluescale/
 ## PrivateDictDataProvider::get_BlueScale method
 
 
-Obtient/definit BlueScale.
+Obtient/Définit BlueScale.
 
 ```cpp
 double Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueScale()

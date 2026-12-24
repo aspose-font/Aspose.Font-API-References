@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::QualityMode énumération"
+title: "System::Drawing::Drawing2D::QualityMode enum"
 linktitle: "QualityMode"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::QualityMode enum. Spécifie une qualité de rendu globale en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/qualitymode/
 ## QualityMode enum
 
 
-Spécifie une qualité globale de rendu.
+Spécifie la qualité globale du rendu.
 
 ```cpp
 enum class QualityMode
@@ -20,10 +20,10 @@ enum class QualityMode
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Invalide | -1 | Mode de qualité invalide. |
+| Invalid | -1 | Mode de qualité invalide. |
 | Default | 0 | Mode de qualité par défaut. |
-| Faible | 1 | Qualité basse, vitesse plus élevée. |
-| Élevé | 2 | Qualité élevée, vitesse plus faible. |
+| Faible | 1 | Qualité faible, vitesse plus élevée. |
+| Élevée | 2 | Qualité élevée, vitesse plus faible. |
 
 ## Voir aussi
 

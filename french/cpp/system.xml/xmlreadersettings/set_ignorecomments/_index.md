@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_IgnoreComments méthode"
+title: "System::Xml::XmlReaderSettings::set_IgnoreComments method"
 linktitle: "set_IgnoreComments"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::set_IgnoreComments méthode. Définit une valeur indiquant s'il faut ignorer les commentaires en C++."
+description: "System::Xml::XmlReaderSettings::set_IgnoreComments method. Définit une valeur indiquant s'il faut ignorer les commentaires en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.xml/xmlreadersettings/set_ignorecomments/

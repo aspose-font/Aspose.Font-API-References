@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::SortedDictionaryPtr classe"
+title: "System::Collections::Generic::SortedDictionaryPtr class"
 linktitle: "SortedDictionaryPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Collections::Generic::SortedDictionaryPtr classe. Pointeur de dictionnaire trié avec opérateurs d'accès. Ce type est un pointeur pour gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "System::Collections::Generic::SortedDictionaryPtr class. Pointeur de dictionnaire trié avec opérateurs d'accès. Ce type est un pointeur pour gérer la suppression d'autres objets''. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
-weight: 4100
+weight: 4600
 url: /fr/cpp/system.collections.generic/sorteddictionaryptr/
 ---
 ## SortedDictionaryPtr class
 
 
-Pointeur de dictionnaire trié avec opérateurs d'accès. Ce type est un pointeur destiné à gérer la suppression d'un autre objet. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante.
+Pointeur de dictionnaire trié avec opérateurs d'accès. Ce type est un pointeur destiné à gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante.
 
 ```cpp
 template<typename T,typename V>class SortedDictionaryPtr : public System::SmartPtr<T0>

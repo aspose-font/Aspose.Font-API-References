@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::HashAlgorithm::Initialize"
+title: "System::Security::Cryptography::HashAlgorithm::Initialize méthode"
 linktitle: "Initialiser"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::HashAlgorithm::Initialize. Réinitialise le hachage à son état initial en C++."
+description: "System::Security::Cryptography::HashAlgorithm::Initialize méthode. Réinitialise le hasher à son état initial en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security.cryptography/hashalgorithm/initialize/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/hashalgorithm/initialize/
 ## HashAlgorithm::Initialize method
 
 
-Réinitialise le hachage à son état initial.
+Réinitialise le hachageur à son état initial.
 
 ```cpp
 virtual void System::Security::Cryptography::HashAlgorithm::Initialize()

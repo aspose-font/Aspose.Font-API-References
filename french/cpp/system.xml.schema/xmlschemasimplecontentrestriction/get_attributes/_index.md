@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes méthode"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes. Renvoie la collection XmlSchemaAttribute et XmlSchemaAttributeGroupRef des attributs pour le type simple en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes méthode. Renvoie la collection d'XmlSchemaAttribute et d'XmlSchemaAttributeGroupRef d'attributs pour le type simple en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_attributes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_attributes/
 ## XmlSchemaSimpleContentRestriction::get_Attributes method
 
 
-Renvoie la collection [XmlSchemaAttribute](../../xmlschemaattribute/) et [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/) des attributs pour le type simple.
+Renvoie la collection de [XmlSchemaAttribute](../../xmlschemaattribute/) et de [XmlSchemaAttributeGroupRef](../../xmlschemaattributegroupref/) d'attributs pour le type simple.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes()

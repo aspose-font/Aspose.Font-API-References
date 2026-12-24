@@ -22,7 +22,7 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(ByteAr
 | hachage | ByteArrayPtr | Valeur de hachage des données signées. |
 | signature | ByteArrayPtr | Données de signature. |
 | hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. |
-| padding | SharedPtr\<RSASignaturePadding\> | Mode de remplissage. retourne true si la signature est valide, sinon - false. |
+| remplissage | SharedPtr\<RSASignaturePadding\> | Mode de remplissage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -46,11 +46,11 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(const 
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Hachage calculé pour les données reçues. |
 | str | const String\& | Nom de l'algorithme de hachage utilisé. |
-| rgb_signature | const ByteArrayPtr\& | Signature telle que reçue. |
+| rgb_signature | const ByteArrayPtr\& | Signature telle qu'elle a été reçue. |
 
 ### ReturnValue
 
-True si la signature est valide, false sinon.
+Vrai si la signature est valide, faux sinon.
 
 ## Voir aussi
 

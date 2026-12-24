@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_GhostWhite méthode"
-linktitle: "obtenir_BlancFantôme"
+linktitle: "get_GhostWhite"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_GhostWhite méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFF8F8FF en C++."
 type: docs

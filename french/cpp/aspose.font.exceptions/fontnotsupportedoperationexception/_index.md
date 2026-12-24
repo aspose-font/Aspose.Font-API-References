@@ -1,5 +1,5 @@
 ---
-title: "typedef Aspose::Font::Exceptions::FontNotSupportedOperationException"
+title: "Aspose::Font::Exceptions::FontNotSupportedOperationException typedef"
 linktitle: "FontNotSupportedOperationException"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser le typedef Aspose::Font::Exceptions::FontNotSupportedOperationException en C++."
@@ -13,7 +13,7 @@ url: /fr/cpp/aspose.font.exceptions/fontnotsupportedoperationexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontNotSupportedOperationException =  System::ExceptionWrapper<Details_FontNotSupportedOperationException>
+using Aspose::Font::Exceptions::FontNotSupportedOperationException = System::ExceptionWrapper<Details_FontNotSupportedOperationException>
 ```
 
 ## Voir aussi

@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetDayOfMonth méthode"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::GetDayOfMonth méthode. Obtient le jour du mois pour le point dans le temps spécifié en C++."
+description: "System::Globalization::Calendar::GetDayOfMonth méthode. Obtient le jour du mois pour le point temporel spécifié en C++."
 type: docs
 weight: 1900
 url: /fr/cpp/system.globalization/calendar/getdayofmonth/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetDayOfMonth(DateTime time) const
 
 ### ReturnValue
 
-Jour du mois au point temporel fourni.
+Jour du mois dans le point temporel fourni.
 
 ## Voir aussi
 

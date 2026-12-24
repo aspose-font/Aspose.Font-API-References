@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue méthode"
 linktitle: "get_ExpectContinue"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue method. Obtient une valeur qui indique si la valeur de l'en-tête ''Expect'' contient ''Continue'' en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_ExpectContinue méthode. Obtient une valeur qui indique si la valeur de l'en-tête ''Expect'' contient ''Continue'' en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_expectcontinue/

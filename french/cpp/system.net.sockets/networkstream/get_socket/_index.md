@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_Socket méthode"
+title: "Méthode System::Net::Sockets::NetworkStream::get_Socket"
 linktitle: "get_Socket"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::NetworkStream::get_Socket méthode. Obtient le Socket sous-jacent en C++."
+description: "Méthode System::Net::Sockets::NetworkStream::get_Socket. Obtient le Socket sous-jacent en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.net.sockets/networkstream/get_socket/

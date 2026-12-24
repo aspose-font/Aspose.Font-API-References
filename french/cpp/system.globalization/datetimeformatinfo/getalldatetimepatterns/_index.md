@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns méthode"
 linktitle: "GetAllDateTimePatterns"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns méthode. Obtient tous les modèles selon lesquels les valeurs de date et d’heure peuvent être formatées en C++."
+description: "System::Globalization::DateTimeFormatInfo::GetAllDateTimePatterns method. Obtient tous les modèles dans lesquels les valeurs de date et d'heure peuvent être formatées en C++."
 type: docs
 weight: 3200
 url: /fr/cpp/system.globalization/datetimeformatinfo/getalldatetimepatterns/

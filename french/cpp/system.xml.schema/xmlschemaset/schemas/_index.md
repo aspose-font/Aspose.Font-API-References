@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::Schema::XmlSchemaSet::Schemas"
 linktitle: "Schémas"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaSet::Schemas. Retourne une collection de tous les schémas de langage de définition XML Schema (XSD) du XmlSchemaSet en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaSet::Schemas. Retourne une collection de tous les schémas du langage de définition XML Schema (XSD) du XmlSchemaSet en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.xml.schema/xmlschemaset/schemas/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaset/schemas/
 ## XmlSchemaSet::Schemas() method
 
 
-Retourne une collection de tous les schémas de langage de définition XML [Schema](../../) (XSD) du [XmlSchemaSet](../).
+Retourne une collection de tous les schémas du langage de définition [Schema](../../) XML (XSD) du [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas()
@@ -32,7 +32,7 @@ Un objet IList contenant tous les schémas qui ont été ajoutés au [XmlSchemaS
 ## XmlSchemaSet::Schemas(String) method
 
 
-Retourne une collection de tous les schémas de langage de définition XML [Schema](../../) (XSD) du [XmlSchemaSet](../) qui appartiennent à l'espace de noms donné.
+Retourne une collection de tous les schémas du langage de définition [Schema](../../) XML (XSD) du [XmlSchemaSet](../) qui appartiennent à l'espace de noms donné.
 
 ```cpp
 SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas(String targetNamespace)
@@ -41,7 +41,7 @@ SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema:
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| targetNamespace | String | La propriété **targetNamespace** du schéma. |
+| targetNamespace | Chaîne | La propriété **targetNamespace** du schéma. |
 
 ### ReturnValue
 

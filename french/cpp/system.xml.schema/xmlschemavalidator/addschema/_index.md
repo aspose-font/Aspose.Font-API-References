@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaValidator::AddSchema"
+title: "System::Xml::Schema::XmlSchemaValidator::AddSchema méthode"
 linktitle: "AddSchema"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaValidator::AddSchema. Ajoute un schéma du langage de définition de schéma XML (XSD) à l'ensemble des schémas utilisés pour la validation en C++."
+description: "System::Xml::Schema::XmlSchemaValidator::AddSchema méthode. Ajoute un schéma XML Schema Definition Language (XSD) à l'ensemble des schémas utilisés pour la validation en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemavalidator/addschema/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemavalidator/addschema/
 ## XmlSchemaValidator::AddSchema method
 
 
-Ajoute un schéma XML [Schema](../../) de définition (XSD) à l'ensemble des schémas utilisés pour la validation.
+Ajoute un schéma XML [Schema](../../) Definition Language (XSD) à l'ensemble des schémas utilisés pour la validation.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::AddSchema(const SharedPtr<XmlSchema> &schema)

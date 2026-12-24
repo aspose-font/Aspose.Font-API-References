@@ -33,7 +33,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| paramètres | const DSAParameters\& | Paramètres d'algorithme. |
+| paramètres | const DSAParameters\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 
@@ -52,7 +52,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres d'algorithme. |
+| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 
@@ -93,7 +93,7 @@ System::Security::Cryptography::DSACryptoServiceProvider::DSACryptoServiceProvid
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | key_size | int32_t | Taille de la clé en bits. |
-| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres d'algorithme. |
+| paramètres | const SharedPtr\<CspParameters\>\& | Paramètres de l'algorithme. |
 
 ## Voir aussi
 

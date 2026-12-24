@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Brushes::get_MediumSeaGreen méthode"
-linktitle: "obtenir_VertMoyenMer"
+linktitle: "get_MediumSeaGreen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Brushes::get_MediumSeaGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF3CB371 en C++."
+description: "System::Drawing::Brushes::get_MediumSeaGreen méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FF3CB371 en C++."
 type: docs
 weight: 8600
 url: /fr/cpp/system.drawing/brushes/get_mediumseagreen/

@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Serialization::XmlSerializerN
 
 ### ReturnValue
 
-Un tableau de [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) objets utilisés comme noms qualifiés dans un document XML.
+Un tableau d'objets [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) utilisés comme noms qualifiés dans un document XML.
 
 ## Voir aussi
 

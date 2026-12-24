@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_Final méthode"
+title: "System::Xml::Schema::XmlSchemaElement::set_Final method"
 linktitle: "set_Final"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_Final méthode. Définit la valeur Final pour indiquer qu'aucune dérivation supplémentaire n'est autorisée en C++."
+description: "System::Xml::Schema::XmlSchemaElement::set_Final method. Définit la valeur Final pour indiquer qu'aucune dérivation supplémentaire n'est autorisée en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.xml.schema/xmlschemaelement/set_final/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Final(XmlSchemaDerivationMethod 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | MéthodeDeDérivationXmlSchema | La valeur à définir. |
+| valeur | XmlSchemaDerivationMethod | La valeur à définir. |
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName méthode"
-linktitle: "définir_FamilyName"
+linktitle: "set_FamilyName"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName méthode. Obtient/definit FamilyName en C++."
 type: docs
@@ -10,10 +10,10 @@ url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_familyname/
 ## TopDictDataProvider::set_FamilyName method
 
 
-Obtient/Définit FamilyName.
+Obtient/definit FamilyName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FamilyName(const System::String &value)
 ```
 
 ## Voir aussi

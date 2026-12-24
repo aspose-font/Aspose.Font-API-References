@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::HttpClientHandler::get_Credentials"
+title: "System::Net::Http::HttpClientHandler::get_Credentials méthode"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpClientHandler::get_Credentials. Obtient les informations d'authentification en C++."
+description: "System::Net::Http::HttpClientHandler::get_Credentials méthode. Obtient les informations d'authentification en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.http/httpclienthandler/get_credentials/

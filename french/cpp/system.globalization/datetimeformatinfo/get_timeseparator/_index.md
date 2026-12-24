@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator méthode"
-linktitle: "obtenir_SéparateurHeure"
+linktitle: "get_TimeSeparator"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator méthode. Obtient le séparateur de temps en C++."
 type: docs

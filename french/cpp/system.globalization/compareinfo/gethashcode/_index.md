@@ -39,7 +39,7 @@ virtual int System::Globalization::CompareInfo::GetHashCode(const String &value,
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | valeur | const String\& | Chaîne d'entrée. |
-| options | CompareOptions | Options de comparaison de [String](../../../system/string/). |
+| options | CompareOptions | [String](../../../system/string/) options de comparaison. |
 
 ### ReturnValue
 

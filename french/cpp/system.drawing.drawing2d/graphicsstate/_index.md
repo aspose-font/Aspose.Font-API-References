@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsState classe"
+title: "System::Drawing::Drawing2D::GraphicsState class"
 linktitle: "GraphicsState"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Drawing2D::GraphicsState class. Représente l'état d'un objet Graphics. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le passer aux fonctions en argument en C++."
+description: "System::Drawing::Drawing2D::GraphicsState class. Représente l'état d'un objet Graphics. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en argument en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing.drawing2d/graphicsstate/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.drawing2d/graphicsstate/
 ## GraphicsState class
 
 
-Représente l'état d'un objet [Graphics](../../system.drawing/graphics/) . Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le passer aux fonctions en argument.
+Représente l'état d'un [Graphics](../../system.drawing/graphics/) objet. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d'instance de ce type sur la pile ou avec l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des fautes d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en argument.
 
 ```cpp
 class GraphicsState : public System::MarshalByRefObject

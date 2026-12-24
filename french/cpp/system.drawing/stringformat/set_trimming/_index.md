@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_Trimming(StringTrimming value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | RognageDeChaîne | La valeur à définir |
+| valeur | StringTrimming | La valeur à définir |
 
 ## Voir aussi
 

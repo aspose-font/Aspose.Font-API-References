@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::NetworkToHostOrder méthode"
 linktitle: "NetworkToHostOrder"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::IPAddress::NetworkToHostOrder method. Convertit l'ordre des octets réseau spécifié en l'ordre des octets hôte correspondant en C++."
+description: "System::Net::IPAddress::NetworkToHostOrder méthode. Convertit l'ordre des octets réseau spécifié en l'ordre des octets hôte correspondant en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net/ipaddress/networktohostorder/

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::ProxyConnection champ"
-linktitle: "ConnexionProxy"
+linktitle: "ProxyConnection"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::ProxyConnection champ. Le nom d'en-tête ''Proxy-Connection'' en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::RectangleF::operator=="
+title: "System::Drawing::RectangleF::operator== méthode"
 linktitle: "operator=="
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::RectangleF::operator==. Retourne toujours false en C++."
+description: "System::Drawing::RectangleF::operator== méthode. Retourne toujours false en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing/rectanglef/operator==/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/rectanglef/operator==/
 ## RectangleF::operator== method
 
 
-Retourne toujours false.
+Renvoie toujours faux.
 
 ```cpp
 bool System::Drawing::RectangleF::operator==(std::nullptr_t) const

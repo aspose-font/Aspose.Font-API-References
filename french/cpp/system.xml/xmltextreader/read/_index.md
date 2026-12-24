@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::Read méthode"
-linktitle: "Read"
+linktitle: "Lire"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlTextReader::Read méthode. Lit le nœud suivant du flux en C++."
 type: docs

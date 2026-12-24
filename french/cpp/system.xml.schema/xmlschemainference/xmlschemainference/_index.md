@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference constructeur"
+title: "Constructeur System::Xml::Schema::XmlSchemaInference::XmlSchemaInference"
 linktitle: "XmlSchemaInference"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaInference::XmlSchemaInference constructor. Initialise une nouvelle instance de la classe XmlSchemaInference en C++."
+description: "Constructeur System::Xml::Schema::XmlSchemaInference::XmlSchemaInference. Initialise une nouvelle instance de la classe XmlSchemaInference en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml.schema/xmlschemainference/xmlschemainference/

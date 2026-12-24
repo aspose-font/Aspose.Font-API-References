@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlConvert::EncodeNmToken"
+title: "System::Xml::XmlConvert::EncodeNmToken méthode"
 linktitle: "EncodeNmToken"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlConvert::EncodeNmToken. Vérifie que le nom est valide selon la spécification XML en C++."
+description: "System::Xml::XmlConvert::EncodeNmToken méthode. Vérifie que le nom est valide selon la spécification XML en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml/xmlconvert/encodenmtoken/

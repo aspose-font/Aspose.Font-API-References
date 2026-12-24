@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::AppendData méthode"
-linktitle: "AjouterDonnées"
+title: "Méthode System::Xml::XmlCharacterData::AppendData"
+linktitle: "AppendData"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlCharacterData::AppendData méthode. Ajoute la chaîne spécifiée à la fin des données de caractères du nœud en C++."
+description: "Méthode System::Xml::XmlCharacterData::AppendData. Ajoute la chaîne spécifiée à la fin des données de caractères du nœud en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.xml/xmlcharacterdata/appenddata/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::AppendData(String strData)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| strData | String | La chaîne à insérer dans la chaîne existante. |
+| strData | Chaîne | La chaîne à insérer dans la chaîne existante. |
 
 ## Voir aussi
 

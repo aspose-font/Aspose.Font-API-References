@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5 méthode"
-linktitle: "définir_MD5Contenu"
+linktitle: "set_ContentMD5"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5 méthode. Définit une valeur de l'en-tête ''Content-MD5'' en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.http.headers/httpcontentheaders/set_contentmd5/
 ## HttpContentHeaders::set_ContentMD5 method
 
 
-Définit une valeur de l'en-tête 'Content-MD5'.
+Définit une valeur pour l'en-tête 'Content-MD5'.
 
 ```cpp
 void System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5(System::ArrayPtr<uint8_t> value)

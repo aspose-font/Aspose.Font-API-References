@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Type1::Type1MetricFont::get_FontFamily méthode"
-linktitle: "obtenir_FamilleDePolice"
+linktitle: "get_FontFamily"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_FontFamily méthode. Obtient la famille de la police en C++."
+description: "Aspose::Font::Type1::Type1MetricFont::get_FontFamily method. Obtient la famille de polices en C++."
 type: docs
 weight: 200
 url: /fr/cpp/aspose.font.type1/type1metricfont/get_fontfamily/

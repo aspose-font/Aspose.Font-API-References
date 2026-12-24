@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::set_SigningKey méthode"
-linktitle: "definir_CléSignature"
+title: "méthode System::Security::Cryptography::Xml::SignedXml::set_SigningKey"
+linktitle: "set_SigningKey"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_SigningKey de la classe System::Security::Cryptography::Xml::SignedXml en C++."
 type: docs

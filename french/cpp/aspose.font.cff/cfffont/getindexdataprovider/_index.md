@@ -19,7 +19,7 @@ System::SharedPtr<CffDataProviders::ICffIndexDataProvider> Aspose::Font::Cff::Cf
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| indexType | CffDataProviders::CffIndexProviderType | Type de la structure INDEX |
+| indexType | CffDataProviders::CffIndexProviderType | Type de structure INDEX |
 
 ### ReturnValue
 

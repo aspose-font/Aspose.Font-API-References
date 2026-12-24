@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_PreAuthenticate méthode"
+title: "System::Net::WebRequest::Abort méthode. Interrompt la requête en cours en C++."
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebRequest::get_PreAuthenticate méthode. Obtient une valeur indiquant si la requête doit être pré-authentifiée en C++."
+description: "System::Net::WebRequest::CreateDefault méthode"
 type: docs
 weight: 2100
 url: /fr/cpp/system.net/webrequest/get_preauthenticate/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteEndDocument méthode"
 linktitle: "WriteEndDocument"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlWriter::WriteEndDocument méthode. Lorsqu'elle est remplacée dans une classe dérivée, ferme tous les éléments ou attributs ouverts et remet l'écrivain dans l'état Start en C++."
+description: "System::Xml::XmlWriter::WriteEndDocument méthode. Lorsqu'elle est remplacée dans une classe dérivée, elle ferme tous les éléments ou attributs ouverts et remet l'écrivain dans l'état Start en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.xml/xmlwriter/writeenddocument/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/writeenddocument/
 ## XmlWriter::WriteEndDocument method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, ferme tous les éléments ou attributs ouverts et remet l'écrivain dans l'état Start.
+Lorsqu'il est remplacé dans une classe dérivée, ferme tous les éléments ou attributs ouverts et remet l'écrivain à l'état Start.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteEndDocument()=0

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Region::~Region"
+title: "System::Drawing::Region::~Region méthode"
 linktitle: "~Region"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Region::~Region method. Destructeur en C++."
+description: "System::Drawing::Region::~Region méthode. Destructeur en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing/region/~region/

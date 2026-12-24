@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::BasicProfile1_1 champ"
 linktitle: "BasicProfile1_1"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::Soap::BasicProfile1_1 champ. L'URI de réclamation de conformité en C++."
+description: "System::Web::Services::Soap::BasicProfile1_1 champ. L'URI de la revendication de conformité en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services/soap/basicprofile1_1/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.web.services/soap/basicprofile1_1/
 ## BasicProfile1_1 field
 
 
-L'URI de la revendication de conformité.
+L’URI de la revendication de conformité.
 
 ```cpp
 static const String System::Web::Services::Soap::BasicProfile1_1

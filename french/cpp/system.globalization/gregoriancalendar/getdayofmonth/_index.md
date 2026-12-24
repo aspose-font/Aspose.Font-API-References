@@ -23,7 +23,7 @@ int System::Globalization::GregorianCalendar::GetDayOfMonth(DateTime time) const
 
 ### ReturnValue
 
-Jour du mois au point temporel fourni.
+Jour du mois dans le point temporel fourni.
 
 ## Voir aussi
 

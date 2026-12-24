@@ -2,7 +2,7 @@
 title: "System::Drawing::Size::get_IsEmpty méthode"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Size::get_IsEmpty méthode. Détermine si les valeurs de largeur et de hauteur sont toutes deux égales à 0 en C++."
+description: "System::Drawing::Size::get_IsEmpty méthode. Détermine si les valeurs de largeur et de hauteur sont égales à 0 en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.drawing/size/get_isempty/

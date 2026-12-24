@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlReader::ReadToNextSibling"
 linktitle: "ReadToNextSibling"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::ReadToNextSibling. Avance le XmlReader vers l'élément frère suivant avec le nom local et l'URI d'espace de noms spécifiés en C++."
+description: "Méthode System::Xml::XmlReader::ReadToNextSibling. Avance le XmlReader vers l’élément frère suivant avec le nom local et l’URI d’espace de noms spécifiés en C++."
 type: docs
 weight: 7300
 url: /fr/cpp/system.xml/xmlreader/readtonextsibling/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readtonextsibling/
 ## XmlReader::ReadToNextSibling(String, String) method
 
 
-Avance le [XmlReader](../) vers l'élément frère suivant avec le nom local et l'URI d'espace de noms spécifiés.
+Avance le [XmlReader](../) vers l’élément frère suivant avec le nom local et l’URI d’espace de noms spécifiés.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToNextSibling(String localName, String namespaceURI)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToNextSibling(String localName, String 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'élément frère vers lequel vous souhaitez vous déplacer. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément frère vers lequel vous souhaitez vous déplacer. |
+| localName | Chaîne | Le nom local de l’élément frère vers lequel vous souhaitez vous déplacer. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément frère vers lequel vous souhaitez vous déplacer. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToNextSibling(String localName, String 
 ## XmlReader::ReadToNextSibling(String) method
 
 
-Avance le [XmlReader](../) vers l'élément frère suivant avec le nom qualifié spécifié.
+Avance le [XmlReader](../) vers l’élément frère suivant avec le nom qualifié spécifié.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToNextSibling(String name)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToNextSibling(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'élément frère vers lequel vous souhaitez vous déplacer. |
+| nom | Chaîne | Le nom qualifié de l’élément frère vers lequel vous souhaitez vous déplacer. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphIdList::idx_get méthode"
 linktitle: "idx_get"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::idx_get méthode. Retourne l'identifiant de glyphe par l'index en C++."
+description: "Aspose::Font::Glyphs::GlyphIdList::idx_get méthode. Renvoie l'identifiant du glyphe par l'index en C++."
 type: docs
 weight: 400
 url: /fr/cpp/aspose.font.glyphs/glyphidlist/idx_get/

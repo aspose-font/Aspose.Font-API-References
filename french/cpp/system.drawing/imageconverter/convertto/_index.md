@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::ImageConverter::ConvertTo"
 linktitle: "ConvertTo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::ImageConverter::ConvertTo. Convertit l'objet en type spécifique en C++."
+description: "System::Drawing::ImageConverter::ConvertTo method. Convertit l'objet en type spécifique en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing/imageconverter/convertto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/imageconverter/convertto/
 ## ImageConverter::ConvertTo(const System::SharedPtr\<System::ComponentModel::ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-Convertit un objet en type spécifique.
+Convertit l'objet en type spécifique.
 
 ```cpp
 System::SharedPtr<System::Object> System::Drawing::ImageConverter::ConvertTo(const System::SharedPtr<System::ComponentModel::ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType) override
@@ -41,7 +41,7 @@ Objet converti.
 ## ImageConverter::ConvertTo(const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
 
 
-Convertit un objet en type spécifique.
+Convertit l'objet en type spécifique.
 
 ```cpp
 System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertTo(const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType)

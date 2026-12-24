@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::get_MaxCookieSize méthode"
+title: "Méthode System::Net::CookieContainer::get_MaxCookieSize"
 linktitle: "get_MaxCookieSize"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::CookieContainer::get_MaxCookieSize méthode. Obtient la taille maximale du cookie en C++."
+description: "Méthode System::Net::CookieContainer::get_MaxCookieSize. Obtient la taille maximale d'un cookie en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net/cookiecontainer/get_maxcookiesize/
@@ -24,7 +24,7 @@ La taille maximale du cookie.
 
 
 
-Un nouveau cookie sera tronqué lorsque sa taille dépassera la taille maximale du cookie.
+Un nouveau cookie sera tronqué lorsque sa taille dépasse la taille maximale du cookie.
 
 ## Voir aussi
 

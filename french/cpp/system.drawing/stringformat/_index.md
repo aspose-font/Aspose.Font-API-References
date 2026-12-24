@@ -1,8 +1,8 @@
 ---
 title: "Classe System::Drawing::StringFormat"
-linktitle: "FormatDeChaîne"
+linktitle: "StringFormat"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Drawing::StringFormat. Encapsule les informations de mise en page du texte, les manipulations d'affichage et les fonctionnalités OpenType. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction System::MakeObject() . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument en C++."
+description: "Classe System::Drawing::StringFormat. Encapsule les informations de mise en page du texte, les manipulations d’affichage et les fonctionnalités OpenType. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction System::MakeObject(). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur System::SmartPtr et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/system.drawing/stringformat/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/stringformat/
 ## StringFormat class
 
 
-Encapsule les informations de mise en page du texte, les manipulations d'affichage et les fonctionnalités OpenType. Les objets de cette classe ne doivent être alloués qu'en utilisant la fonction [System::MakeObject()](../../system/makeobject/) . Ne créez jamais d'instance de ce type sur la pile ou en utilisant l'opérateur new, car cela entraînera des erreurs d'exécution et/ou des échecs d'assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu'argument.
+Encapsule les informations de mise en page du texte, les manipulations d’affichage et les fonctionnalités OpenType. Les objets de cette classe ne doivent être alloués qu’en utilisant la fonction [System::MakeObject()](../../system/makeobject/). Ne créez jamais d’instance de ce type sur la pile ou avec l’opérateur new, car cela entraînera des erreurs d’exécution et/ou des échecs d’assertion. Enveloppez toujours cette classe dans un pointeur [System::SmartPtr](../../system/smartptr/) et utilisez ce pointeur pour le transmettre aux fonctions en tant qu’argument.
 
 ```cpp
 class StringFormat : public System::Object
@@ -20,11 +20,11 @@ class StringFormat : public System::Object
 
 | Méthode | Description |
 | --- | --- |
-| [Clone](./clone/)() | Renvoie une copie exacte de l'objet actuel. |
-| [get_Alignment](./get_alignment/)() const | Renvoie une valeur qui indique l'alignement horizontal de la chaîne. |
+| [Clone](./clone/)() | Renvoie une copie exacte de l’objet actuel. |
+| [get_Alignment](./get_alignment/)() const | Renvoie une valeur qui indique l’alignement horizontal de la chaîne. |
 | [get_DigitSubstitutionLanguage](./get_digitsubstitutionlanguage/)() const | Renvoie une valeur qui indique la langue utilisée lorsque les chiffres locaux sont remplacés par des chiffres occidentaux. |
 | [get_DigitSubstitutionMethod](./get_digitsubstitutionmethod/)() const | Renvoie la méthode de substitution des chiffres. |
-| [get_FormatFlags](./get_formatflags/)() const | Renvoie une combinaison binaire de [StringFormatFlags](../stringformatflags/) qui spécifie le format de chaîne représenté par l'objet actuel. |
+| [get_FormatFlags](./get_formatflags/)() const | Renvoie une combinaison binaire de [StringFormatFlags](../stringformatflags/) qui spécifie le format de chaîne représenté par l’objet actuel. |
 | static [get_GenericDefault](./get_genericdefault/)() | Renvoie un objet [StringFormat](./) qui représente un format générique par défaut. |
 | static [get_GenericTypographic](./get_generictypographic/)() | Renvoie un objet [StringFormat](./) qui représente un format typographique générique. |
 | [get_HotkeyPrefix](./get_hotkeyprefix/)() const | Renvoie la valeur qui indique comment le préfixe de raccourci clavier est affiché. |

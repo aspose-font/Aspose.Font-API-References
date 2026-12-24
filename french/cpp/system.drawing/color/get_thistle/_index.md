@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Color::get_Thistle méthode"
-linktitle: "obtenir_Thistle"
+linktitle: "get_Thistle"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Color::get_Thistle méthode. Retourne une couleur dont la valeur ARGB en notation hexadécimale est #FFD8BFD8 en C++."
+description: "System::Drawing::Color::get_Thistle méthode. Renvoie une couleur dont la valeur ARGB en notation hexadécimale est #FFD8BFD8 en C++."
 type: docs
 weight: 15300
 url: /fr/cpp/system.drawing/color/get_thistle/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Thistle()
 
 ## Voir aussi
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::JapaneseCalendar::GetMonth"
+title: "System::Globalization::JapaneseCalendar::GetMonth méthode"
 linktitle: "GetMonth"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::JapaneseCalendar::GetMonth. Obtient le mois pour le point temporel spécifié en C++."
+description: "System::Globalization::JapaneseCalendar::GetMonth méthode. Obtient le mois pour le point temporel spécifié en C++."
 type: docs
 weight: 1400
 url: /fr/cpp/system.globalization/japanesecalendar/getmonth/

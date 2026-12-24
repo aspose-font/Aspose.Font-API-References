@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr typedef. Un alias pour un pointeur partagé vers une instance de cette classe en C++."
+description: "System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr typedef. Un alias pour pointeur partagé vers une instance de cette classe en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml.schema/xmlschemaidentityconstraint/ptr/
@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaidentityconstraint/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr =  SharedPtr<XmlSchemaIdentityConstraint>
+using System::Xml::Schema::XmlSchemaIdentityConstraint::Ptr = SharedPtr<XmlSchemaIdentityConstraint>
 ```
 
 ## Voir aussi

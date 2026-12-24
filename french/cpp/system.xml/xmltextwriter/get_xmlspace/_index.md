@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlTextWriter::get_XmlSpace"
+title: "méthode System::Xml::XmlTextWriter::get_XmlSpace"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlTextWriter::get_XmlSpace. Retourne un XmlSpace représentant la portée actuelle de xml:space en C++."
+description: "méthode System::Xml::XmlTextWriter::get_XmlSpace. Retourne un XmlSpace représentant la portée actuelle de xml:space en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.xml/xmltextwriter/get_xmlspace/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmltextwriter/get_xmlspace/
 ## XmlTextWriter::get_XmlSpace method
 
 
-Retourne un [XmlSpace](../../xmlspace/) représentant la portée actuelle de **xml:space**.
+Retourne un [XmlSpace](../../xmlspace/) représentant la portée actuelle du **xml:space**.
 
 ```cpp
 System::Xml::XmlSpace System::Xml::XmlTextWriter::get_XmlSpace() override
@@ -19,14 +19,14 @@ System::Xml::XmlSpace System::Xml::XmlTextWriter::get_XmlSpace() override
 
 ### ReturnValue
 
-Un [XmlSpace](../../xmlspace/) représentant la portée actuelle de **xml:space**.
+Un [XmlSpace](../../xmlspace/) représentant la portée actuelle du **xml:space**.
 
 |||
 |-|-|
 | Valeur | Signification |
-| Aucun | Ceci est la valeur par défaut si aucune portée xml:space n'existe. |
-| Default | La portée actuelle est xml:space="default". |
-| Préserver | La portée actuelle est xml:space="preserve". |
+| None | Ceci est la valeur par défaut si aucun espace xml:space n'existe. |
+| Default | L'espace actuel est xml:space="default". |
+| Preserve | L'espace actuel est xml:space="preserve". |
 
 ## Voir aussi
 

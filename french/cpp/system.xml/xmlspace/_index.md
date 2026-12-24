@@ -1,8 +1,8 @@
 ---
-title: "énumération System::Xml::XmlSpace"
+title: "System::Xml::XmlSpace enum"
 linktitle: "XmlSpace"
 second_title: "Aspose.Font pour C++"
-description: "énumération System::Xml::XmlSpace. Spécifie la portée actuelle de xml:space en C++."
+description: "System::Xml::XmlSpace enum. Spécifie la portée xml:space actuelle en C++."
 type: docs
 weight: 6400
 url: /fr/cpp/system.xml/xmlspace/
@@ -20,9 +20,9 @@ enum class XmlSpace
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Aucun | 0 | Pas de portée **xml:space**. |
+| None | 0 | Aucune portée **xml:space**. |
 | Default | 1 | La portée **xml:space** est égale à **default**. |
-| Préserver | 2 | La portée **xml:space** est égale à **preserve**. |
+| Preserve | 2 | La portée **xml:space** est égale à **preserve**. |
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::IsWhitespaceChar méthode"
+title: "Méthode System::Xml::XmlConvert::IsWhitespaceChar"
 linktitle: "IsWhitespaceChar"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::IsWhitespaceChar méthode. Vérifie si le caractère fourni est un caractère d'espace blanc XML valide en C++."
+description: "Méthode System::Xml::XmlConvert::IsWhitespaceChar. Vérifie si le caractère fourni est un caractère d'espace blanc XML valide en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.xml/xmlconvert/iswhitespacechar/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlconvert/iswhitespacechar/
 ## XmlConvert::IsWhitespaceChar method
 
 
-Vérifie si le caractère fourni est un caractère d'espace blanc XML valide.
+Vérifie si le caractère passé en paramètre est un caractère d'espace blanc XML valide.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsWhitespaceChar(char16_t ch)

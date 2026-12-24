@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Globalization::HebrewCalendar::HebrewEra"
+title: "System::Globalization::HebrewCalendar::HebrewEra champ"
 linktitle: "HebrewEra"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Globalization::HebrewCalendar::HebrewEra. Ère hébraïque actuelle en C++."
+description: "System::Globalization::HebrewCalendar::HebrewEra champ. Ère hébraïque actuelle en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.globalization/hebrewcalendar/hebrewera/

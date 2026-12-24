@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset méthode"
+title: "Méthode System::Xml::Schema::XmlSchemaObjectEnumerator::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Reset méthode. Réinitialise l'énumérateur au début de la collection en C++."
+description: "Méthode System::Xml::Schema::XmlSchemaObjectEnumerator::Reset. Réinitialise l'énumérateur au début de la collection en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemaobjectenumerator/reset/

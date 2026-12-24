@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Security::Cryptography::Xml::Transform::set_Algorithm"
-linktitle: "définir_Algorithm"
+linktitle: "set_Algorithm"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la méthode set_Algorithm de la classe System::Security::Cryptography::Xml::Transform en C++."
 type: docs

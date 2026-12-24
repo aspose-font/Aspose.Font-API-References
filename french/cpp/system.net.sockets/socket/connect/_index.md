@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Connect méthode"
-linktitle: "Connect"
+title: "Méthode System::Net::Sockets::Socket::Connect"
+linktitle: "Connecter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::Connect méthode. Établit une connexion au point de terminaison distant spécifié en C++."
+description: "Méthode System::Net::Sockets::Socket::Connect. Établit une connexion au point de terminaison distant spécifié en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.net.sockets/socket/connect/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::Connect(String host, int32_t port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| hôte | String | Le nom d'hôte distant. |
+| hôte | Chaîne | Le nom d'hôte distant. |
 | port | int32_t | Le numéro de port de l'hôte distant. |
 
 ## Voir aussi
@@ -63,7 +63,7 @@ void System::Net::Sockets::Socket::Connect(System::SharedPtr<EndPoint> remoteEP)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| remoteEP | System::SharedPtr\<EndPoint\> | L'endpoint distant. |
+| remoteEP | System::SharedPtr\<EndPoint\> | L'extrémité distante. |
 
 ## Voir aussi
 
@@ -84,7 +84,7 @@ void System::Net::Sockets::Socket::Connect(System::SharedPtr<IPAddress> address,
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| adresse | System::SharedPtr\<IPAddress\> | L'adresse IP de l'hôte distant. |
+| address | System::SharedPtr\<IPAddress\> | L'adresse IP de l'hôte distant. |
 | port | int32_t | Le numéro de port de l'hôte distant. |
 
 ## Voir aussi

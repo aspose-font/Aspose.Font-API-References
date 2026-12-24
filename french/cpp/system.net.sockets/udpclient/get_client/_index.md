@@ -2,7 +2,7 @@
 title: "Méthode System::Net::Sockets::UdpClient::get_Client"
 linktitle: "get_Client"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::UdpClient::get_Client method. Informations RTTI en C++."
+description: "Méthode System::Net::Sockets::UdpClient::get_Client. Informations RTTI en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.net.sockets/udpclient/get_client/

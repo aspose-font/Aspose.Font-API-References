@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince méthode"
 linktitle: "get_IfUnmodifiedSince"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince method. Obtient la valeur de l'en-tête ''If-Unmodified-Since'' en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfUnmodifiedSince méthode. Obtient une valeur de l'en-tête ''If-Unmodified-Since'' en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.net.http.headers/httprequestheaders/get_ifunmodifiedsince/

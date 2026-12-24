@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpWebRequest::get_ServicePoint méthode"
-linktitle: "obtenir_ServicePoint"
+linktitle: "get_ServicePoint"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::get_ServicePoint méthode. Retourne un point de service qui représente la connexion réseau à la ressource en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Net::Http::HttpContent::TryComputeLength"
+title: "System::Net::Http::HttpContent::TryComputeLength méthode"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::Http::HttpContent::TryComputeLength. Tente de calculer la taille du contenu en C++."
+description: "System::Net::Http::HttpContent::TryComputeLength méthode. Essaie de calculer la taille du contenu en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.net.http/httpcontent/trycomputelength/

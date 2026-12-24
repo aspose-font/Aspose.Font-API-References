@@ -33,7 +33,7 @@ int System::Globalization::HijriCalendar::GetLeapMonth(int year, int era) const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| année | int | Année pour obtenir le mois intercalaire. |
+| année | int | Année pour laquelle obtenir le mois intercalaire. |
 | ère | int | Ère. |
 
 ### ReturnValue

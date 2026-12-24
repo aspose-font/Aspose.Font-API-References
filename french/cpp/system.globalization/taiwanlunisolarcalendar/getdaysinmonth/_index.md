@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth méthode"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth méthode. Récupère le nombre de jours dans le mois spécifique en C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth méthode. Obtient le nombre de jours dans le mois spécifié en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.globalization/taiwanlunisolarcalendar/getdaysinmonth/
@@ -20,11 +20,11 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | année | int | Année. |
-| mois | int | Mois pour obtenir le nombre de jours. |
+| mois | int | Mois pour lequel obtenir le nombre de jours. |
 
 ### ReturnValue
 
-Nombre de jours dans le mois spécifié de l'année spécifiée.
+Nombre de jours dans le mois spécifié d'une année spécifiée.
 
 ## Voir aussi
 
@@ -44,12 +44,12 @@ int System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth(int year, int
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | année | int | Année. |
-| mois | int | Mois pour obtenir le nombre de jours. |
+| mois | int | Mois pour lequel obtenir le nombre de jours. |
 | ère | int | Ère. |
 
 ### ReturnValue
 
-Nombre de jours dans le mois spécifié de l'année spécifiée de l'ère spécifiée.
+Nombre de jours dans le mois spécifié d'une année spécifiée d'une ère spécifiée.
 
 ## Voir aussi
 

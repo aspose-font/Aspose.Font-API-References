@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_LightYellow méthode"
-linktitle: "obtenir_JauneClair"
+title: "Méthode System::Drawing::Pens::get_LightYellow"
+linktitle: "get_LightYellow"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_LightYellow method. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFE0 en C++."
+description: "Méthode System::Drawing::Pens::get_LightYellow. Renvoie un objet Pen d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFE0 en C++."
 type: docs
 weight: 7600
 url: /fr/cpp/system.drawing/pens/get_lightyellow/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_lightyellow/
 ## Pens::get_LightYellow method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFE0.
+Renvoie un objet [Pen](../../pen/) d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFE0.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightYellow()

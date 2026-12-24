@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Ivory méthode"
-linktitle: "obtenir_Ivoire"
+linktitle: "get_Ivory"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Ivory méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFFFF0 en C++."
 type: docs

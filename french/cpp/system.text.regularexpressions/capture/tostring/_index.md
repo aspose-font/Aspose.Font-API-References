@@ -1,5 +1,5 @@
 ---
-title: "System::Text::RegularExpressions::Capture::ToString méthode"
+title: "Méthode System::Text::RegularExpressions::Capture::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font pour C++"
 description: "System::Text::RegularExpressions::Capture::ToString méthode. Obtient la sous-chaîne capturée en C++."

@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Imaging::ImageCodecInfo::get_MimeType"
-linktitle: "obtenir_TypeMime"
+linktitle: "get_MimeType"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Imaging::ImageCodecInfo::get_MimeType. Retourne le type Multipurpose Internet Mail Extensions (MIME) du codec représenté par l'objet actuel en C++."
 type: docs

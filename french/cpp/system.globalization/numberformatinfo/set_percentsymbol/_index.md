@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/numberformatinfo/set_percentsymbol/
 ## NumberFormatInfo::set_PercentSymbol method
 
 
-Définit le symbole du pourcentage.
+Définit le symbole de pourcentage.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PercentSymbol(const String &value)

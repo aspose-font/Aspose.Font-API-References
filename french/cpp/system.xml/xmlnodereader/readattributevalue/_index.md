@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNodeReader::ReadAttributeValue méthode"
-linktitle: "LireValeurAttribut"
+linktitle: "ReadAttributeValue"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::XmlNodeReader::ReadAttributeValue méthode. Analyse la valeur d'attribut en un ou plusieurs nœuds Text, EntityReference ou EndEntity en C++."
 type: docs

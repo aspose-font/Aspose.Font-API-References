@@ -2,15 +2,15 @@
 title: "Méthode System::Is"
 linktitle: "Is"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Is. Fonction de correspondance de niveau supérieur. Applique un modèle à une valeur en C++."
+description: "Méthode System::Is. Fonction de correspondance de haut niveau. Applique un modèle à une valeur en C++."
 type: docs
-weight: 22000
+weight: 23700
 url: /fr/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
 
 
-Fonction de correspondance de niveau supérieur. Applique un modèle à une valeur.
+Fonction de correspondance de haut niveau. Applique un modèle à une valeur.
 
 ```cpp
 template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Pattern, A>::value, bool> System::Is(const E &e, const A &a)
@@ -20,7 +20,7 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 | Paramètre | Description |
 | --- | --- |
 | A | Type de modèle (doit hériter de Details::Pattern). |
-| E | Type de la valeur à correspondre. |
+| E | Type de la valeur à faire correspondre. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 
 ### ReturnValue
 
-Vrai si le modèle correspond à la valeur.
+true si le modèle correspond à la valeur.
 
 ## Voir aussi
 
@@ -77,7 +77,7 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 | --- | --- |
 | PatternT | type à vérifier. |
 | ExpressionT | type d'expression gauche. |
-| ResultT | type de l'expression de résultat. |
+| ResultT | type de l'expression résultat. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |

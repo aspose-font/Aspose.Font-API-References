@@ -1,5 +1,5 @@
 ---
-title: "champ System::Net::Cookie::DiscardAttributeName"
+title: "System::Net::Cookie::DiscardAttributeName champ"
 linktitle: "DiscardAttributeName"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Cookie::DiscardAttributeName champ. Le nom de l'attribut ''Discard'' en C++."

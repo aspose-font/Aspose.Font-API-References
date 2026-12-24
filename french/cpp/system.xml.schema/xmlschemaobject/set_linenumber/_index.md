@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaObject::set_LineNumber"
-linktitle: "définir_LineNumber"
+title: "System::Xml::Schema::XmlSchemaObject::set_LineNumber method"
+linktitle: "set_LineNumber"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaObject::set_LineNumber. Définit le numéro de ligne dans le fichier auquel l'élément du schéma fait référence en C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_LineNumber method. Définit le numéro de ligne dans le fichier auquel l'élément du schéma fait référence en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.xml.schema/xmlschemaobject/set_linenumber/

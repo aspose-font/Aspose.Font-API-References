@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::operator bool méthode"
-linktitle: "opérateur bool"
+title: "Méthode System::Drawing::PointF::operator bool"
+linktitle: "operator bool"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::PointF::operator bool méthode. Renvoie toujours vrai en C++."
+description: "Méthode System::Drawing::PointF::operator bool. Retourne toujours true en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.drawing/pointf/operatorbool/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pointf/operatorbool/
 ## PointF::operator bool method
 
 
-Retourne toujours vrai.
+Renvoie toujours vrai.
 
 ```cpp
 System::Drawing::PointF::operator bool()

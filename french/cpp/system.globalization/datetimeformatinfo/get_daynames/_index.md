@@ -1,5 +1,5 @@
 ---
-title: "Méthode System::Globalization::DateTimeFormatInfo::get_DayNames"
+title: "System::Globalization::DateTimeFormatInfo::get_DayNames méthode"
 linktitle: "get_DayNames"
 second_title: "Aspose.Font pour C++"
 description: "System::Globalization::DateTimeFormatInfo::get_DayNames méthode. Obtient les noms des jours en C++."
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/datetimeformatinfo/get_daynames/
 ## DateTimeFormatInfo::get_DayNames method
 
 
-Obtient les noms de jour.
+Obtient les noms des jours.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_DayNames() const

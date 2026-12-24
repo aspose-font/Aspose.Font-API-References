@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_Blue méthode"
-linktitle: "obtenir_Blue"
+linktitle: "get_Blue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_Blue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF0000FF en C++."
 type: docs

@@ -1,5 +1,5 @@
 ---
-title: "System::Threading::ThreadPool::operator= méthode"
+title: "Méthode System::Threading::ThreadPool::operator= method"
 linktitle: "operator="
 second_title: "Aspose.Font pour C++"
 description: "System::Threading::ThreadPool::operator= méthode. Pas de copie en C++."
@@ -18,7 +18,6 @@ void System::Threading::ThreadPool::operator=(const ThreadPool &)=delete
 
 ## Voir aussi
 
-* Class [ThreadPool](../)
 * Class [ThreadPool](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

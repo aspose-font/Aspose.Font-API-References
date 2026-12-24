@@ -1,6 +1,6 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin méthode. Obtient le xMin de FWord pour toutes les boîtes englobantes des glyphes en C++."
-linktitle: "Obtient le xMin de FWord pour toutes les boîtes englobantes des glyphes en C++."
+title: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin méthode"
+linktitle: "get_XMin"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::TtfTables::TtfHeadTable::get_XMin méthode. Obtient le FWord xMin pour toutes les boîtes englobantes des glyphes en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::TimerQueue::Add"
-linktitle: "Add"
+title: "System::Threading::TimerQueue::Add méthode"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::TimerQueue::Add. Enregistre le minuteur dans la file d'attente en C++."
+description: "System::Threading::TimerQueue::Add méthode. Enregistre le minuteur dans la file d'attente en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading/timerqueue/add/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/timerqueue/add/
 ## TimerQueue::Add method
 
 
-Enregistre la minuterie dans la file d'attente.
+Enregistre le minuteur dans la file d'attente.
 
 ```cpp
 bool System::Threading::TimerQueue::Add(Timer *timer)
@@ -19,11 +19,11 @@ bool System::Threading::TimerQueue::Add(Timer *timer)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| timer | Timer * | [Timer](../../timer/) à enregistrer. |
+| timer | Timer * | [Timer](../../timer/) pour enregistrer. |
 
 ### ReturnValue
 
-Retourne toujours vrai.
+Renvoie toujours vrai.
 
 ## Voir aussi
 

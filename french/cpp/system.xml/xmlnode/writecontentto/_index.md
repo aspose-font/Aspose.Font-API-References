@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::WriteContentTo méthode"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNode::WriteContentTo méthode. Enregistre tous les nœuds enfants du nœud dans le XmlWriter spécifié, lorsqu'elle est remplacée dans une classe dérivée en C++."
+description: "System::Xml::XmlNode::WriteContentTo méthode. Enregistre tous les nœuds enfants du nœud dans le XmlWriter spécifié, lorsqu’elle est remplacée dans une classe dérivée en C++."
 type: docs
 weight: 4500
 url: /fr/cpp/system.xml/xmlnode/writecontentto/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnode/writecontentto/
 ## XmlNode::WriteContentTo method
 
 
-Enregistre tous les nœuds enfants du nœud dans le [XmlWriter](../../xmlwriter/) spécifié, lorsqu'elle est remplacée dans une classe dérivée.
+Enregistre tous les nœuds enfants du nœud dans le [XmlWriter](../../xmlwriter/) spécifié, lorsqu’il est remplacé dans une classe dérivée.
 
 ```cpp
 virtual void System::Xml::XmlNode::WriteContentTo(const SharedPtr<XmlWriter> &w)=0

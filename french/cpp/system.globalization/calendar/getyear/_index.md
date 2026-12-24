@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetYear(DateTime time) const
 
 ### ReturnValue
 
-Année dans le point temporel fourni.
+Année dans le point temporel passé.
 
 ## Voir aussi
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/cookie/set_version/
 ## Cookie::set_Version method
 
 
-Définit la valeur de l'attribut '[Version](../../../system/version/)'
+Définit la valeur de l'attribut '[Version](../../../system/version/)' .
 
 ```cpp
 void System::Net::Cookie::set_Version(int32_t value)

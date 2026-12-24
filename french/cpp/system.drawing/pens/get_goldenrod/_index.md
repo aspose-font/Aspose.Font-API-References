@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_Goldenrod"
-linktitle: "obtenir_VergeDorée"
+title: "System::Drawing::Pens::get_Goldenrod méthode"
+linktitle: "get_Goldenrod"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_Goldenrod. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDAA520 en C++."
+description: "System::Drawing::Pens::get_Goldenrod méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDAA520 en C++."
 type: docs
 weight: 5000
 url: /fr/cpp/system.drawing/pens/get_goldenrod/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_goldenrod/
 ## Pens::get_Goldenrod method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDAA520.
+Renvoie un [Pen](../../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFDAA520.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Goldenrod()

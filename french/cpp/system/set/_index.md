@@ -2,15 +2,15 @@
 title: "Méthode System::Set"
 linktitle: "Set"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Set. Implémente la traduction du modèle ''var'' en C++."
+description: "Méthode System::Set. Implémente la traduction du motif ''var'' en C++."
 type: docs
-weight: 37100
+weight: 39100
 url: /fr/cpp/system/set/
 ---
 ## System::Set method
 
 
-Implémente la traduction du modèle 'var'.
+Implémente la traduction du motif 'var'.
 
 ```cpp
 template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT &value)
@@ -28,7 +28,7 @@ template<class ExpressionT> bool System::Set(ExpressionT &var, const ExpressionT
 
 ### ReturnValue
 
-toujours vrai (ce modèle se déclenche toujours).
+toujours vrai (ce motif se déclenche toujours).
 
 ## Voir aussi
 

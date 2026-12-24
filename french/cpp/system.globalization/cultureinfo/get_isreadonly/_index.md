@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Globalization::CultureInfo::get_IsReadOnly"
+title: "System::Globalization::CultureInfo::get_IsReadOnly méthode"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Globalization::CultureInfo::get_IsReadOnly. Vérifie si l'objet culture est en lecture seule en C++."
+description: "System::Globalization::CultureInfo::get_IsReadOnly méthode. Vérifie si l'objet culture est en lecture seule en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.globalization/cultureinfo/get_isreadonly/

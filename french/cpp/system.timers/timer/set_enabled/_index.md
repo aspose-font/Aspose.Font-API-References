@@ -1,8 +1,8 @@
 ---
 title: "System::Timers::Timer::set_Enabled méthode"
-linktitle: "définir_Enabled"
+linktitle: "set_Enabled"
 second_title: "Aspose.Font pour C++"
-description: "System::Timers::Timer::set_Enabled méthode. Démarre ou arrête le minuteur. Le démarrage du minuteur ne redémarre pas le comptage du temps si le minuteur est déjà en cours d'exécution en C++."
+description: "System::Timers::Timer::set_Enabled method. Démarre ou arrête le minuteur. Démarrer le minuteur ne redémarre pas le comptage du temps si le minuteur est déjà en cours d'exécution en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.timers/timer/set_enabled/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/set_enabled/
 ## Timer::set_Enabled method
 
 
-Démarre ou arrête la minuterie. Démarrer la minuterie ne redémarre pas le comptage du temps si la minuterie est déjà en cours d'exécution.
+Démarre ou arrête le minuteur. Démarrer le minuteur ne redémarre pas le comptage du temps si le minuteur est déjà en cours d'exécution.
 
 ```cpp
 void System::Timers::Timer::set_Enabled(bool value)

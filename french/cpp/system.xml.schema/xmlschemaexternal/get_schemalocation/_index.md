@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation méthode"
-linktitle: "obtenir_SchemaLocation"
+linktitle: "get_SchemaLocation"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation méthode. Retourne l'emplacement de l'Uniform Resource Identifier (URI) pour le schéma, ce qui indique au processeur de schéma où le schéma réside physiquement en C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation méthode. Retourne l'emplacement de l'identifiant de ressource uniforme (URI) pour le schéma, ce qui indique au processeur de schéma où le schéma réside physiquement en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.xml.schema/xmlschemaexternal/get_schemalocation/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaexternal/get_schemalocation/
 ## XmlSchemaExternal::get_SchemaLocation method
 
 
-Renvoie l'emplacement de l'Uniform Resource Identifier (URI) du schéma, qui indique au processeur de schéma où le schéma réside physiquement.
+Renvoie l'emplacement Uniform Resource Identifier (URI) du schéma, qui indique au processeur de schéma où le schéma réside physiquement.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaExternal::get_SchemaLocation()

@@ -1,8 +1,8 @@
 ---
 title: "Méthode System::Net::EndPoint::Create"
-linktitle: "Créer"
+linktitle: "Create"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::EndPoint::Create. Créez une nouvelle instance de la classe EndPoint en utilisant l'adresse socket spécifiée en C++."
+description: "Méthode System::Net::EndPoint::Create. Crée une nouvelle instance de la classe EndPoint en utilisant l'adresse de socket spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/endpoint/create/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/endpoint/create/
 ## EndPoint::Create method
 
 
-Créez une nouvelle instance de la classe [EndPoint](../) en utilisant l'adresse socket spécifiée.
+Crée une nouvelle instance de la classe [EndPoint](../) en utilisant l'adresse de socket spécifiée.
 
 ```cpp
 virtual System::SharedPtr<EndPoint> System::Net::EndPoint::Create(System::SharedPtr<SocketAddress> socketAddress)

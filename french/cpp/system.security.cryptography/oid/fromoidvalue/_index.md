@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::Oid::FromOidValue"
+title: "System::Security::Cryptography::Oid::FromOidValue méthode"
 linktitle: "FromOidValue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::Oid::FromOidValue. Crée un objet OID à partir de la valeur OID spécifiée en C++."
+description: "System::Security::Cryptography::Oid::FromOidValue méthode. Crée un objet OID à partir de la valeur OID spécifiée en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.security.cryptography/oid/fromoidvalue/
@@ -20,12 +20,11 @@ static SharedPtr<Oid> System::Security::Cryptography::Oid::FromOidValue(const St
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | oid_value | const String\& | Valeur OID. |
-| groupe | OidGroup | Groupe OID dans lequel rechercher. |
+| group | OidGroup | Groupe OID dans lequel rechercher. |
 
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [String](../../../system/string/)
 * Enum [OidGroup](../../oidgroup/)
 * Class [Oid](../)

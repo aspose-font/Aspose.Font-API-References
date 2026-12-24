@@ -2,7 +2,7 @@
 title: "Méthode System::Net::IPAddress::HostToNetworkOrder"
 linktitle: "HostToNetworkOrder"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Net::IPAddress::HostToNetworkOrder. Convertit l'ordre des octets hôte spécifié en l'ordre des octets réseau correspondant en C++."
+description: "Méthode System::Net::IPAddress::HostToNetworkOrder. Convertit l'ordre des octets de l'hôte spécifié en l'ordre des octets réseau correspondant en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.net/ipaddress/hosttonetworkorder/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net/ipaddress/hosttonetworkorder/
 ## IPAddress::HostToNetworkOrder(int16_t) method
 
 
-Convertit l’ordre d’octets hôte spécifié en l’ordre d’octets réseau correspondant.
+Convertit l'ordre des octets hôte spécifié en l'ordre des octets réseau correspondant.
 
 ```cpp
 static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
@@ -33,7 +33,7 @@ L'ordre des octets réseau correspondant.
 ## IPAddress::HostToNetworkOrder(int32_t) method
 
 
-Convertit l’ordre d’octets hôte spécifié en l’ordre d’octets réseau correspondant.
+Convertit l'ordre des octets hôte spécifié en l'ordre des octets réseau correspondant.
 
 ```cpp
 static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
@@ -56,7 +56,7 @@ L'ordre des octets réseau correspondant.
 ## IPAddress::HostToNetworkOrder(int64_t) method
 
 
-Convertit l’ordre d’octets hôte spécifié en l’ordre d’octets réseau correspondant.
+Convertit l'ordre des octets hôte spécifié en l'ordre des octets réseau correspondant.
 
 ```cpp
 static int64_t System::Net::IPAddress::HostToNetworkOrder(int64_t host)

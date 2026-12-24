@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlUrlResolver::GetEntity"
+title: "System::Xml::XmlUrlResolver::GetEntity méthode"
 linktitle: "GetEntity"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlUrlResolver::GetEntity. Associe une URI à un objet contenant la ressource réelle en C++."
+description: "System::Xml::XmlUrlResolver::GetEntity méthode. Associe un URI à un objet contenant la ressource réelle en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlurlresolver/getentity/
@@ -19,9 +19,9 @@ SharedPtr<Object> System::Xml::XmlUrlResolver::GetEntity(SharedPtr<Uri> absolute
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| absoluteUri | SharedPtr\<Uri\> | L'URI retournée par l'appel [XmlResolver::ResolveUri(SharedPtr<Uri>, String)](../../xmlresolver/resolveuri/). |
-| rôle | String | Actuellement non utilisé. |
-| ofObjectToReturn | const TypeInfo\& | Le type d'objet à retourner. L'implémentation actuelle ne renvoie que des objets Stream. |
+| absoluteUri | SharedPtr\<Uri\> | L’URI retourné par l’appel à [XmlResolver::ResolveUri(SharedPtr<Uri>, String)](../../xmlresolver/resolveuri/). |
+| role | Chaîne | Actuellement non utilisé. |
+| ofObjectToReturn | const TypeInfo\& | Le type d’objet à retourner. L’implémentation actuelle ne renvoie que des objets Stream. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Un objet stream ou **nullptr** si un type autre que stream est spécifié.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

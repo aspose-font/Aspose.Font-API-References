@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_OldLace méthode"
-linktitle: "obtenir_DentelleAncienne"
+linktitle: "get_OldLace"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_OldLace méthode. Retourne la couleur de remplissage solide dont la valeur hexadécimale est #FFFDF5E6 en C++."
 type: docs

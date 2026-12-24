@@ -24,7 +24,6 @@ float System::Drawing::Font::GetHeight(const SharedPtr<Graphics> &graphics)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

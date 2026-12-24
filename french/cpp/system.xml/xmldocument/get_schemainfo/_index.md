@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlDocument::get_SchemaInfo"
+title: "System::Xml::XmlDocument::get_SchemaInfo méthode"
 linktitle: "get_SchemaInfo"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlDocument::get_SchemaInfo. Retourne le Post-Schema-Validation-Infoset (PSVI) du nœud en C++."
+description: "System::Xml::XmlDocument::get_SchemaInfo méthode. Retourne le Post-Schema-Validation-Infoset (PSVI) du nœud en C++."
 type: docs
 weight: 2900
 url: /fr/cpp/system.xml/xmldocument/get_schemainfo/

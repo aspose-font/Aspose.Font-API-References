@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::GetFormat méthode"
 linktitle: "GetFormat"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::GetFormat méthode. Obtient le formateur d'un type spécifique en C++."
+description: "System::Globalization::DateTimeFormatInfo::GetFormat méthode. Obtient le formateur d’un type spécifique en C++."
 type: docs
 weight: 3600
 url: /fr/cpp/system.globalization/datetimeformatinfo/getformat/
@@ -28,7 +28,6 @@ Formateur ou null si non disponible.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)

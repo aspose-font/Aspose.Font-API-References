@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::MakeTransparent méthode"
+title: "Méthode System::Drawing::Bitmap::MakeTransparent"
 linktitle: "MakeTransparent"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Bitmap::MakeTransparent méthode. Modifie la couleur de tous les pixels avec la couleur spécifiée en transparent en C++."
+description: "Méthode System::Drawing::Bitmap::MakeTransparent. Change la couleur de tous les pixels de la couleur spécifiée en transparent en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.drawing/bitmap/maketransparent/
@@ -19,7 +19,7 @@ void System::Drawing::Bitmap::MakeTransparent(Color transparent_color=Color::get
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| transparent_color | Couleur | La couleur des pixels dont la couleur doit être modifiée |
+| transparent_color | Couleur | La couleur des pixels dont la couleur doit être changée |
 
 ## Voir aussi
 

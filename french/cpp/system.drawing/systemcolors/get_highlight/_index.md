@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::SystemColors::get_Highlight"
+title: "System::Drawing::SystemColors::get_Highlight méthode"
 linktitle: "get_Highlight"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::SystemColors::get_Highlight. Renvoie un objet Color qui représente la couleur d'arrière-plan des éléments sélectionnés en C++."
+description: "System::Drawing::SystemColors::get_Highlight méthode. Retourne un objet Color qui représente la couleur d'arrière-plan des éléments sélectionnés en C++."
 type: docs
 weight: 1800
 url: /fr/cpp/system.drawing/systemcolors/get_highlight/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/systemcolors/get_highlight/
 ## SystemColors::get_Highlight method
 
 
-Renvoie un objet [Color](../../color/) qui représente la couleur d'arrière-plan des éléments sélectionnés.
+Retourne un objet [Color](../../color/) qui représente la couleur d'arrière-plan des éléments sélectionnés.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Highlight()

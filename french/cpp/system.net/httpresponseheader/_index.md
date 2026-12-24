@@ -1,10 +1,10 @@
 ---
-title: "Énumération System::Net::HttpResponseHeader"
+title: "System::Net::HttpResponseHeader enum"
 linktitle: "HttpResponseHeader"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::HttpResponseHeader enum. Énumère les en‑têtes de réponse HTTP en C++."
+description: "System::Net::HttpResponseHeader enum. Énumère les en-têtes de réponse http en C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /fr/cpp/system.net/httpresponseheader/
 ---
 ## HttpResponseHeader enum
@@ -23,33 +23,33 @@ enum class HttpResponseHeader
 | CacheControl | 0 | L'en-tête 'Cache-Control'. |
 | Connection | 1 | L'en-tête 'Connection'. |
 | Date | 2 | L'en-tête 'Date'. |
-| MaintenirEnVie | 3 | L'en-tête 'Keep-Alive'. |
+| GarderEnVie | 3 | L'en-tête 'Keep-Alive'. |
 | Pragma | 4 | L'en-tête 'Pragma'. |
 | Trailer | 5 | L'en-tête 'Trailer'. |
 | TransferEncoding | 6 | L'en-tête 'Transfer-Encoding'. |
-| Mise à niveau | 7 | L'en-tête 'Upgrade'. |
+| Upgrade | 7 | L'en-tête 'Upgrade'. |
 | Via | 8 | L'en-tête 'Via'. |
-| Avertissement | 9 | L'en-tête 'Warning'. |
-| Autoriser | 10 | L'en-tête 'Allow'. |
-| LongueurDuContenu | 11 | L'en-tête 'Content-Length'. |
-| TypeDeContenu | 12 | L'en-tête 'Content-Type'. |
-| EncodageDuContenu | 13 | L'en-tête 'Content-Encoding'. |
-| LangueDuContenu | 14 | L'en-tête 'Content-Language'. |
-| EmplacementDuContenu | 15 | L'en-tête 'Content-Location'. |
-| MD5DuContenu | 16 | L'en-tête 'Content-MD5'. |
-| PlageDeContenu | 17 | L'en-tête 'Content-Range'. |
-| Expiration | 18 | L'en-tête 'Expires'. |
-| DernièreModification | 19 | L'en-tête 'Last-Modified'. |
-| AccepterLesPlages | 20 | L'en-tête 'Accept-Ranges'. |
-| Âge | 21 | L'en-tête 'Age'. |
+| Warning | 9 | L'en-tête 'Warning'. |
+| Allow | 10 | L'en-tête 'Allow'. |
+| ContentLength | 11 | L'en-tête 'Content-Length'. |
+| ContentType | 12 | L'en-tête 'Content-Type'. |
+| ContentEncoding | 13 | L'en-tête 'Content-Encoding'. |
+| ContentLanguage | 14 | L'en-tête 'Content-Language'. |
+| ContentLocation | 15 | L'en-tête 'Content-Location'. |
+| ContentMd5 | 16 | L'en-tête 'Content-MD5'. |
+| ContentRange | 17 | L'en-tête 'Content-Range'. |
+| Expires | 18 | L'en-tête 'Expires'. |
+| LastModified | 19 | L'en-tête 'Last-Modified'. |
+| AcceptRanges | 20 | L'en-tête 'Accept-Ranges'. |
+| Age | 21 | L'en-tête 'Age'. |
 | ETag | 22 | L'en-tête 'ETag'. |
-| Emplacement | 23 | L'en-tête 'Location'. |
-| AuthentifierProxy | 24 | L'en-tête 'Proxy-Authenticate'. |
-| RéessayerAprès | 25 | L'en-tête 'Retry-After'. |
-| Serveur | 26 | L'en-tête 'Server'. |
-| DéfinirCookie | 27 | L'en-tête 'Set-Cookie'. |
-| Varier | 28 | L'en-tête 'Vary'. |
-| AuthentifierWww | 29 | L'en-tête 'WWW-Authenticate'. |
+| Location | 23 | L'en-tête 'Location'. |
+| ProxyAuthenticate | 24 | L'en-tête 'Proxy-Authenticate'. |
+| RetryAfter | 25 | L'en-tête 'Retry-After'. |
+| Server | 26 | L'en-tête 'Server'. |
+| SetCookie | 27 | L'en-tête 'Set-Cookie'. |
+| Vary | 28 | L'en-tête 'Vary'. |
+| WwwAuthenticate | 29 | L'en-tête 'WWW-Authenticate'. |
 
 ## Voir aussi
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_SeaShell méthode"
-linktitle: "get_Coquillage"
+linktitle: "get_SeaShell"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_SeaShell méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFFF5EE en C++."
 type: docs

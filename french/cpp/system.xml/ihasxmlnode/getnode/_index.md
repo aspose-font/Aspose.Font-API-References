@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::IHasXmlNode::GetNode méthode"
-linktitle: "ObtenirNœud"
+linktitle: "GetNode"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::IHasXmlNode::GetNode méthode. Retourne le XmlNode pour la position actuelle en C++."
 type: docs

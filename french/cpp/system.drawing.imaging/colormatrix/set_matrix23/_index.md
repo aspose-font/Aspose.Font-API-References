@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing.imaging/colormatrix/set_matrix23/
 ## ColorMatrix::set_Matrix23 method
 
 
-Définit une valeur dans la 2ème ligne et la 3ème colonne.
+Définit une valeur dans la 2ᵉ ligne et la 3ᵉ colonne.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix23(float value)

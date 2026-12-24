@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.type1/type1font/get_fontdefinition/
 ## Type1Font::get_FontDefinition method
 
 
-Obtient la définition du [Font](../../../aspose.font/font/).
+Obtient la définition de [Font](../../../aspose.font/font/).
 
 ```cpp
 System::SharedPtr<Aspose::Font::Sources::FontDefinition> Aspose::Font::Type1::Type1Font::get_FontDefinition() override

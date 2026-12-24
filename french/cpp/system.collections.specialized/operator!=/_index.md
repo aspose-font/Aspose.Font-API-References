@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Collections::Specialized::operator!="
+title: "Méthode System::Collections::Specialized::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Collections::Specialized::operator!=. Vérifie si deux objets spécifiés ne sont pas égaux en C++."
+description: "Méthode System::Collections::Specialized::operator!=. Vérifie si deux objets spécifiés ne sont pas égaux en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.collections.specialized/operator!=/

@@ -19,7 +19,7 @@ String System::Xml::XmlQualifiedName::ToString() const override
 
 ### ReturnValue
 
-La valeur chaîne du [XmlQualifiedName](../) au format **namespace:localname**. Si l'objet n'a pas d'espace de noms défini, cette méthode retourne uniquement le nom local.
+La valeur chaîne du [XmlQualifiedName](../) au format **namespace:localname**. Si l’objet n’a pas d’espace de noms défini, cette méthode retourne uniquement le nom local.
 
 ## Voir aussi
 
@@ -39,12 +39,12 @@ static String System::Xml::XmlQualifiedName::ToString(const String &name, const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | const String\& | Le nom de l'objet. |
-| ns | const String\& | L'espace de noms de l'objet. |
+| nom | const String\& | Le nom de l’objet. |
+| ns | const String\& | L’espace de noms de l’objet. |
 
 ### ReturnValue
 
-La valeur chaîne du [XmlQualifiedName](../) au format **namespace:localname**. Si l'objet n'a pas d'espace de noms défini, cette méthode retourne uniquement le nom local.
+La valeur chaîne du [XmlQualifiedName](../) au format **namespace:localname**. Si l’objet n’a pas d’espace de noms défini, cette méthode retourne uniquement le nom local.
 
 ## Voir aussi
 

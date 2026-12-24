@@ -13,7 +13,7 @@ url: /fr/cpp/system.xml/xmllinkednode/ptr/
 Un alias pour un pointeur partagé vers une instance de cette classe.
 
 ```cpp
-using System::Xml::XmlLinkedNode::Ptr =  SharedPtr<XmlLinkedNode>
+using System::Xml::XmlLinkedNode::Ptr = SharedPtr<XmlLinkedNode>
 ```
 
 ## Voir aussi

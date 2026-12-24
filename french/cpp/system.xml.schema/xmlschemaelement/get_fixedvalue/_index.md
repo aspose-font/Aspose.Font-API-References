@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaElement::get_FixedValue()
 
 ### ReturnValue
 
-La valeur fixe qui est prédéterminée et immuable. La valeur par défaut est **nullptr**. Optionnel.
+La valeur fixe qui est prédéterminée et immuable. La valeur par défaut est **nullptr**. Facultatif.
 
 ## Voir aussi
 

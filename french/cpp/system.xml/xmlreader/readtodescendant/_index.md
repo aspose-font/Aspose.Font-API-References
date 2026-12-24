@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String n
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'élément vers lequel vous souhaitez vous déplacer. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément vers lequel vous souhaitez vous déplacer. |
+| localName | Chaîne | Le nom local de l'élément vers lequel vous souhaitez vous déplacer. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'élément vers lequel vous souhaitez vous déplacer. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String localName, String n
 ## XmlReader::ReadToDescendant(String) method
 
 
-Avance le [XmlReader](../) vers l'élément descendant suivant avec le nom qualifié spécifié.
+Fait avancer le [XmlReader](../) vers l'élément descendant suivant avec le nom qualifié spécifié.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToDescendant(String name)
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlReader::ReadToDescendant(String name)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom qualifié de l'élément vers lequel vous souhaitez vous déplacer. |
+| nom | Chaîne | Le nom qualifié de l'élément vers lequel vous souhaitez vous déplacer. |
 
 ### ReturnValue
 

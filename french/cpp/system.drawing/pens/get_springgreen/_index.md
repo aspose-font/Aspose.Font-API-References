@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_SpringGreen méthode"
-linktitle: "obtenir_VertPrintemps"
+title: "Méthode System::Drawing::Pens::get_SpringGreen"
+linktitle: "get_SpringGreen"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_SpringGreen method. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF7F en C++."
+description: "Méthode System::Drawing::Pens::get_SpringGreen. Renvoie un objet Pen d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF7F en C++."
 type: docs
 weight: 12800
 url: /fr/cpp/system.drawing/pens/get_springgreen/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_springgreen/
 ## Pens::get_SpringGreen method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF7F.
+Renvoie un objet [Pen](../../pen/) d'une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF00FF7F.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_SpringGreen()

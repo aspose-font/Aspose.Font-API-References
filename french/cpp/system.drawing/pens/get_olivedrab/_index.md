@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_OliveDrab méthode"
-linktitle: "obtenir_OliveTerne"
+linktitle: "get_OliveDrab"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_OliveDrab méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF6B8E23 en C++."
 type: docs

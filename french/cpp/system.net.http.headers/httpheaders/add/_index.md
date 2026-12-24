@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::Add méthode"
-linktitle: "Add"
+linktitle: "Ajouter"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpHeaders::Add méthode. Valide une nouvelle paire nom-valeur et l'ajoute à la collection actuelle en C++."
+description: "System::Net::Http::Headers::HttpHeaders::Add méthode. Valide une nouvelle paire nom‑valeur et l’ajoute à la collection actuelle en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/httpheaders/add/
@@ -19,8 +19,8 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeur | String | La valeur de l'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeur | Chaîne | La valeur de l'en-tête. |
 
 ## Voir aussi
 
@@ -40,8 +40,8 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nom | String | Le nom de l'en-tête. |
-| valeurs | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | Les valeurs d'en-tête. |
+| nom | Chaîne | Le nom de l'en-tête. |
+| valeurs | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | Les valeurs d'en‑tête. |
 
 ## Voir aussi
 

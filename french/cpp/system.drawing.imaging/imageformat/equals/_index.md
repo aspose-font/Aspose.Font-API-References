@@ -2,7 +2,7 @@
 title: "Méthode System::Drawing::Imaging::ImageFormat::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Imaging::ImageFormat::Equals. Détermine si les formats d'image représentés par l'objet actuel et les objets spécifiés sont égaux en C++."
+description: "System::Drawing::Imaging::ImageFormat::Equals méthode. Détermine si les formats d’image représentés par l’objet actuel et l’objet spécifié sont égaux en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.drawing.imaging/imageformat/equals/
@@ -19,11 +19,11 @@ bool System::Drawing::Imaging::ImageFormat::Equals(ImageFormatPtr format) const
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| format | ImageFormatPtr | L'objet de format d'image avec lequel comparer l'objet actuel |
+| format | ImageFormatPtr | L’objet de format d’image à comparer avec l’objet actuel |
 
 ### ReturnValue
 
-Vrai si l'objet actuel et les objets spécifiés représentent le même format d'image, sinon - faux
+Vrai si l’objet actuel et les objets spécifiés représentent le même format d’image, sinon - faux
 
 ## Voir aussi
 

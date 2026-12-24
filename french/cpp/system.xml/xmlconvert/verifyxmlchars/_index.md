@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlConvert::VerifyXmlChars méthode"
-linktitle: "VérifierCaractèresXml"
+linktitle: "VerifyXmlChars"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlConvert::VerifyXmlChars méthode. Retourne la chaîne passée en paramètre si tous les caractères et les caractères de paires de substituts dans l'argument chaîne sont des caractères XML valides, sinon une XmlException est levée avec des informations sur le premier caractère invalide rencontré en C++."
+description: "Méthode System::Xml::XmlConvert::VerifyXmlChars. Retourne la chaîne passée en paramètre si tous les caractères et les caractères de paires de substituts dans l'argument chaîne sont des caractères XML valides, sinon une XmlException est levée avec des informations sur le premier caractère invalide rencontré en C++."
 type: docs
 weight: 3500
 url: /fr/cpp/system.xml/xmlconvert/verifyxmlchars/

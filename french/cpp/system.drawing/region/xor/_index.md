@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Region::Xor"
+title: "System::Drawing::Region::Xor méthode"
 linktitle: "Xor"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Region::Xor. Remplace la région représentée par l'objet actuel par les parties de cette région et de la région définie par le rectangle spécifié qui ne se croisent pas en C++."
+description: "System::Drawing::Region::Xor méthode. Remplace la région représentée par l'objet actuel par les parties de cette région et de la région définie par le rectangle spécifié qui ne s'intersectent pas en C++."
 type: docs
 weight: 2000
 url: /fr/cpp/system.drawing/region/xor/
@@ -85,7 +85,6 @@ void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::MakeReadOnly méthode"
+title: "Méthode System::Security::SecureString::MakeReadOnly"
 linktitle: "MakeReadOnly"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::SecureString::MakeReadOnly méthode. Rend cette chaîne sécurisée en lecture seule en C++."
+description: "Méthode System::Security::SecureString::MakeReadOnly. Rend cette chaîne sécurisée en lecture seule en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.security/securestring/makereadonly/

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64TransformMode énumération"
+title: "Enumération System::Security::Cryptography::FromBase64TransformMode"
 linktitle: "FromBase64TransformMode"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::FromBase64TransformMode enum. Spécifie si les espaces blancs doivent être ignorés dans la transformation base 64 en C++."
+description: "Enumération System::Security::Cryptography::FromBase64TransformMode. Indique si les espaces blancs doivent être ignorés lors de la transformation base 64 en C++."
 type: docs
 weight: 5600
 url: /fr/cpp/system.security.cryptography/frombase64transformmode/

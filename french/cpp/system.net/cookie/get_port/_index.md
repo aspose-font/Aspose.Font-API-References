@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Cookie::get_Port méthode"
+title: "Méthode System::Net::Cookie::get_Port"
 linktitle: "get_Port"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Cookie::get_Port méthode. Obtient la valeur de l'attribut ''Port'' en C++."

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlentity/writecontentto/
 ## XmlEntity::WriteContentTo method
 
 
-Enregistre tous les enfants du nœud dans le [XmlWriter](../../xmlwriter/) spécifié. Pour les nœuds [XmlEntity](../), cette méthode n'a aucun effet.
+Enregistre tous les enfants du nœud dans le [XmlWriter](../../xmlwriter/). Pour les nœuds [XmlEntity](../), cette méthode n'a aucun effet.
 
 ```cpp
 void System::Xml::XmlEntity::WriteContentTo(const SharedPtr<XmlWriter> &w) override

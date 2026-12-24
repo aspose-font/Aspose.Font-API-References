@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlattributecollection/setnameditem/
 ## XmlAttributeCollection::SetNamedItem method
 
 
-Ajoute un [XmlNode](../../xmlnode/) en utilisant le résultat de [XmlNode::get_Name](../../xmlnode/get_name/).
+Ajoute un [XmlNode](../../xmlnode/) en utilisant le résultat de son [XmlNode::get_Name](../../xmlnode/get_name/).
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlAttributeCollection::SetNamedItem(SharedPtr<XmlNode> node) override
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttributeCollection::SetNamedItem(SharedPtr<X
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nœud | SharedPtr\\<XmlNode\\> | Un nœud d'attribut à stocker dans cette collection. Le nœud sera ensuite accessible en utilisant le nom du nœud. Si un nœud portant ce nom est déjà présent dans la collection, il est remplacé par le nouveau ; sinon, le nœud est ajouté à la fin de la collection. |
+| node | SharedPtr\<XmlNode\> | Un nœud d'attribut à stocker dans cette collection. Le nœud sera ensuite accessible en utilisant le nom du nœud. Si un nœud portant ce nom est déjà présent dans la collection, il est remplacé par le nouveau ; sinon, le nœud est ajouté à la fin de la collection. |
 
 ### ReturnValue
 

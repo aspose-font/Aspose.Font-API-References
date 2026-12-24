@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpMethod::get_Get méthode"
-linktitle: "obtenir_Get"
+linktitle: "get_Get"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpMethod::get_Get méthode. Retourne la méthode HTTP ''GET'' en C++."
 type: docs
@@ -24,7 +24,6 @@ La méthode HTTP 'GET'.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

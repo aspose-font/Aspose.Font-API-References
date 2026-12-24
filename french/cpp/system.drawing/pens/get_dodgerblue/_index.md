@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::Pens::get_DodgerBlue"
-linktitle: "obtenir_BleuDodger"
+title: "System::Drawing::Pens::get_DodgerBlue méthode"
+linktitle: "get_DodgerBlue"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Pens::get_DodgerBlue. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF1E90FF en C++."
+description: "System::Drawing::Pens::get_DodgerBlue méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF1E90FF en C++."
 type: docs
 weight: 4200
 url: /fr/cpp/system.drawing/pens/get_dodgerblue/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_dodgerblue/
 ## Pens::get_DodgerBlue method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF1E90FF.
+Renvoie un [Pen](../../pen/) objet avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF1E90FF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DodgerBlue()

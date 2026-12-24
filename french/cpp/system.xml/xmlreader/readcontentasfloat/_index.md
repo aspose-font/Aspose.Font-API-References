@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readcontentasfloat/
 ## XmlReader::ReadContentAsFloat method
 
 
-Lit le contenu texte à la position actuelle comme un nombre à virgule flottante simple précision.
+Lit le contenu texte à la position actuelle en tant que nombre à virgule flottante simple précision.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadContentAsFloat()
@@ -19,7 +19,7 @@ virtual float System::Xml::XmlReader::ReadContentAsFloat()
 
 ### ReturnValue
 
-Le contenu texte à la position actuelle comme un nombre à virgule flottante simple précision.
+Le contenu texte à la position actuelle en tant que nombre à virgule flottante simple précision.
 
 ## Voir aussi
 

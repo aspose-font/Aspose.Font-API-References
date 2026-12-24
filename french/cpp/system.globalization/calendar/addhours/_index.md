@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::Calendar::AddHours méthode"
-linktitle: "AjouterHeures"
+linktitle: "AddHours"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::AddHours méthode. Ajoute des heures à un point dans le temps en C++."
+description: "System::Globalization::Calendar::AddHours méthode. Ajoute des heures au point temporel en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.globalization/calendar/addhours/

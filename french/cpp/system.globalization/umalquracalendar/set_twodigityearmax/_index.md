@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax méthode"
-linktitle: "définir_AnnéeDeuxChiffresMax"
+linktitle: "set_TwoDigitYearMax"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax méthode. Définit la dernière année qui peut être représentée par deux chiffres en C++."
+description: "System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax méthode. Définit la dernière année qui peut être représentée par un nombre à 2 chiffres en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/system.globalization/umalquracalendar/set_twodigityearmax/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.globalization/umalquracalendar/set_twodigityearmax/
 ## UmAlQuraCalendar::set_TwoDigitYearMax method
 
 
-Définit la dernière année qui peut être représentée par un nombre à 2 chiffres.
+Définit la dernière année qui peut être représentée avec 2 chiffres.
 
 ```cpp
 void System::Globalization::UmAlQuraCalendar::set_TwoDigitYearMax(int value) override

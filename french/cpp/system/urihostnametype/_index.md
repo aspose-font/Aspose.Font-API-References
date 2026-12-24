@@ -1,10 +1,10 @@
 ---
-title: "Énumération System::UriHostNameType"
+title: "énumération System::UriHostNameType"
 linktitle: "UriHostNameType"
 second_title: "Aspose.Font pour C++"
 description: "Énumération System::UriHostNameType. Représente le type de nom d'hôte en C++."
 type: docs
-weight: 9100
+weight: 10100
 url: /fr/cpp/system/urihostnametype/
 ---
 ## UriHostNameType enum

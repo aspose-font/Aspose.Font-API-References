@@ -2,7 +2,7 @@
 title: "System::Net::NetworkCredential::get_Domain méthode"
 linktitle: "get_Domain"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::NetworkCredential::get_Domain method. Obtient le domaine qui vérifie les informations d’identification en C++."
+description: "System::Net::NetworkCredential::get_Domain méthode. Obtient le domaine qui vérifie les informations d’identification en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.net/networkcredential/get_domain/

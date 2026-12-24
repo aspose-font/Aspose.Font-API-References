@@ -4,7 +4,7 @@ linktitle: "Delegate< ReturnType(ArgumentTypes...)>"
 second_title: "Aspose.Font pour C++"
 description: "System::Delegate< ReturnType(ArgumentTypes...)> classe. Représente un pointeur vers une fonction, une méthode ou un objet fonction. Ce type doit être alloué sur la pile et passé aux fonctions par valeur ou par référence. N'utilisez jamais la classe System::SmartPtr pour gérer les objets de ce type en C++."
 type: docs
-weight: 2100
+weight: 2300
 url: /fr/cpp/system/delegate_returntype(argumenttypes...)_/
 ---
 ## Delegate< ReturnType(ArgumentTypes...)> class
@@ -19,8 +19,8 @@ template<class ReturnType,class...>class Delegate< ReturnType(ArgumentTypes...)>
 
 | Paramètre | Description |
 | --- | --- |
-| ReturnType | Le type de retour d'une fonction, d'une méthode ou d'un pointeur d'objet fonction qui est représenté par la classe |
-| ArgumentTypes | La liste d'arguments d'une fonction, d'une méthode ou d'un pointeur d'objet fonction qui est représenté par la classe |
+| ReturnType | Le type de retour d'une fonction, d'une méthode ou d'un objet fonction dont le pointeur est représenté par la classe |
+| ArgumentTypes | La liste d'arguments d'une fonction, d'une méthode ou d'un objet fonction dont le pointeur est représenté par la classe |
 ## Méthodes
 
 | Méthode | Description |
@@ -31,15 +31,15 @@ template<class ReturnType,class...>class Delegate< ReturnType(ArgumentTypes...)>
 | [Delegate](./delegate/)(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) | Constructeur. Construit un objet delegate à partir du pointeur spécifié vers une fonction libre ou une méthode statique. |
 | [Delegate](./delegate/)(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) | Constructeur. Construit un delegate à partir du pointeur spécifié vers l'objet fonction généré par std::bind(). |
 | [Delegate](./delegate/)(int, T\&) | Constructeur. Construit un delegate à partir de l'objet fonction spécifié. |
-| [Delegate](./delegate/)(long, T\&&) | Constructeur en déplacement. Construit un delegate à partir de l'objet fonction spécifié. |
+| [Delegate](./delegate/)(long, T\&&) | Constructeur de déplacement. Construit un delegate à partir de l'objet fonction spécifié. |
 | [Delegate](./delegate/)(MemberType ClassType::*, ClassType *) | Constructeur. Construit un delegate qui pointe vers la méthode non statique spécifiée de l'objet spécifié. |
 | [Delegate](./delegate/)(MemberType MemberClass::*, const SharedPtr\<ClassType\>\&) | Constructeur. Construit un delegate qui pointe vers la méthode non statique spécifiée de l'objet spécifié. |
 | [Delegate](./delegate/)(std::function\<R(Args...)>) | Construit un objet delegate qui pointe vers un objet fonction std::function. |
-| [Empty](./empty/)() const | Détermine si l'objet delegate actuel est vide, p. ex. ne pointe vers aucune entité. |
+| [Empty](./empty/)() const | Détermine si l'objet delegate actuel est vide, par ex. ne pointe vers aucune entité. |
 | [operator()](./operator()/)(ArgumentTypes...) const | Invoque une fonction, une méthode ou un objet fonction pointé par l'objet delegate actuel. |
 | [operator=](./operator=/)(const Delegate\&) |  |
-| [operator=](./operator=/)(Delegate\&&) | Opérateur d'affectation en déplacement. Prend la possession d'une entité pointée par le delegate spécifié. |
-| [operator==](./operator==/)(const Delegate\&) const | Compare deux objets delegate pour vérifier s'ils pointent vers la même entité. |
+| [operator=](./operator=/)(Delegate\&&) | Opérateur d'affectation de déplacement. Prend la possession d'une entité pointée par le délégué spécifié. |
+| [operator==](./operator==/)(const Delegate\&) const | Compare deux objets délégués pour vérifier s'ils pointent vers la même entité. |
 ## Remarques
 
 

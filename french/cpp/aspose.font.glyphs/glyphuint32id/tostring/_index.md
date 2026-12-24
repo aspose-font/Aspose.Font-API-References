@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.glyphs/glyphuint32id/tostring/
 ## GlyphUInt32Id::ToString method
 
 
-Obtient ou définit la représentation chaîne de la valeur entière.
+Obtient ou définit la représentation sous forme de chaîne de la valeur entière.
 
 ```cpp
 System::String Aspose::Font::Glyphs::GlyphUInt32Id::ToString() const override

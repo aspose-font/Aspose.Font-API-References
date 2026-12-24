@@ -19,7 +19,7 @@ RSAParameters System::Security::Cryptography::RSACryptoServiceProvider::ExportPa
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| include_private_parameters | bool | Indique s'il faut inclure les paramètres de clé privée dans le blob. |
+| include_private_parameters | bool | Indique s'il faut inclure les paramètres de la clé privée dans le blob. |
 
 ### ReturnValue
 

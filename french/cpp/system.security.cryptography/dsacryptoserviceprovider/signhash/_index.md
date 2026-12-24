@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash méthode"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash method"
 linktitle: "SignHash"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash méthode. Calcule la signature de la valeur d'entrée spécifiée en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::SignHash method. Calcule la signature de la valeur d'entrée spécifiée en C++."
 type: docs
 weight: 1600
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/signhash/

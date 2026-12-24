@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::XmlElement::SetAttributeNode"
+title: "System::Xml::XmlElement::SetAttributeNode méthode"
 linktitle: "SetAttributeNode"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlElement::SetAttributeNode. Ajoute le XmlAttribute spécifié en C++."
+description: "System::Xml::XmlElement::SetAttributeNode méthode. Ajoute le XmlAttribute spécifié en C++."
 type: docs
 weight: 2700
 url: /fr/cpp/system.xml/xmlelement/setattributenode/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(Shared
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| newAttr | SharedPtr\<XmlAttribute\> | Le nœud [XmlAttribute](../../xmlattribute/) à ajouter à la collection d'attributs de cet élément. |
+| newAttr | SharedPtr\<XmlAttribute\> | Le nœud [XmlAttribute](../../xmlattribute/) à ajouter à la collection d'attributs pour cet élément. |
 
 ### ReturnValue
 
-Si l'attribut remplace un attribut existant portant le même nom, l'ancien [XmlAttribute](../../xmlattribute/) est retourné ; sinon, **nullptr** est retourné.
+Si l'attribut remplace un attribut existant portant le même nom, l'ancien [XmlAttribute](../../xmlattribute/) est renvoyé ; sinon, **nullptr** est renvoyé.
 
 ## Voir aussi
 
@@ -44,8 +44,8 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(String
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l'attribut. |
-| namespaceURI | String | L'URI d'espace de noms de l'attribut. |
+| localName | Chaîne | Le nom local de l'attribut. |
+| namespaceURI | Chaîne | L'URI d'espace de noms de l'attribut. |
 
 ### ReturnValue
 

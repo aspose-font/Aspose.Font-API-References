@@ -1,6 +1,6 @@
 ---
 title: "Méthode System::Drawing::Pens::get_MediumSeaGreen"
-linktitle: "obtenir_VertMoyenMer"
+linktitle: "get_MediumSeaGreen"
 second_title: "Aspose.Font pour C++"
 description: "Méthode System::Drawing::Pens::get_MediumSeaGreen. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FF3CB371 en C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateAttribute méthode"
+title: "Méthode System::Xml::XmlDocument::CreateAttribute"
 linktitle: "CreateAttribute"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::CreateAttribute méthode. Crée un XmlAttribute avec le nom spécifié en C++."
+description: "Méthode System::Xml::XmlDocument::CreateAttribute. Crée un XmlAttribute avec le nom spécifié en C++."
 type: docs
 weight: 300
 url: /fr/cpp/system.xml/xmldocument/createattribute/
@@ -19,7 +19,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| name | const String\& | Le nom qualifié de l'attribut. Si le nom contient deux-points, la valeur de [XmlNode::get_Prefix](../../xmlnode/get_prefix/) reflète la partie du nom précédant le premier deux-points et la valeur de [XmlDocument::get_LocalName](../get_localname/) reflète la partie du nom suivant le premier deux-points. La valeur de [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) reste vide sauf si le préfixe est un préfixe intégré reconnu tel que **xmlns**. Dans ce cas, get_NamespaceURI a la valeur [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/). |
+| name | const String\& | Le nom qualifié de l'attribut. Si le nom contient deux-points, la valeur de [XmlNode::get_Prefix](../../xmlnode/get_prefix/) reflète la partie du nom précédant le premier deux-points et la valeur de [XmlDocument::get_LocalName](../get_localname/) reflète la partie du nom suivant le premier deux-points. La valeur de [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) reste vide sauf si le préfixe est un préfixe intégré reconnu tel que **xmlns**. Dans ce cas, get_NamespaceURI a pour valeur [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/). |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ Le nouveau [XmlAttribute](../../xmlattribute/).
 ## XmlDocument::CreateAttribute(const String\&, const String\&) method
 
 
-Crée un [XmlAttribute](../../xmlattribute/) avec le nom qualifié spécifié et [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) spécifié.
+Crée un [XmlAttribute](../../xmlattribute/) avec le nom qualifié spécifié et [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &qualifiedName, const String &namespaceURI)

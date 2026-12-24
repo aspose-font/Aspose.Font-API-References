@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_CadetBlue méthode"
-linktitle: "obtenir_BleuCadet"
+linktitle: "get_CadetBlue"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_CadetBlue méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF5F9EA0 en C++."
 type: docs

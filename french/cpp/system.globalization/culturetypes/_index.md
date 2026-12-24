@@ -1,8 +1,8 @@
 ---
-title: "Énumération System::Globalization::CultureTypes"
+title: "System::Globalization::CultureTypes enum"
 linktitle: "CultureTypes"
 second_title: "Aspose.Font pour C++"
-description: "Énumération System::Globalization::CultureTypes. Entrées du masque de bits des catégories culturelles en C++."
+description: "System::Globalization::CultureTypes enum. Entrées du masque de bits des catégories de culture en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.globalization/culturetypes/
@@ -20,8 +20,8 @@ enum class CultureTypes : int32_t
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| NeutralCultures | 1 | Culture spécifique à une langue mais pas à un pays ou une région. |
-| SpecificCultures | 2 | Spécifique à un pays/région. |
+| NeutralCultures | 1 | Culture spécifique à la langue mais pas au pays ou à la région. |
+| SpecificCultures | 2 | Spécifique au pays/région. |
 | InstalledWin32Cultures | 4 | Cultures installées dans le système d'exploitation. |
 | AllCultures | n/a | Toutes les cultures disponibles. |
 | UserCustomCulture | 8 | Cultures définies par l'utilisateur. |

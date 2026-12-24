@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::FontFamily::GetLineSpacing"
+title: "System::Drawing::FontFamily::GetLineSpacing méthode"
 linktitle: "GetLineSpacing"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::FontFamily::GetLineSpacing. Retourne l'interligne de la famille de polices représentée par l'objet actuel pour le style de police spécifié en C++."
+description: "System::Drawing::FontFamily::GetLineSpacing méthode. Renvoie l'espacement des lignes de la famille de polices représentée par l'objet actuel pour le style de police spécifié en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/system.drawing/fontfamily/getlinespacing/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/fontfamily/getlinespacing/
 ## FontFamily::GetLineSpacing method
 
 
-Renvoie l'espacement des lignes de la famille de polices représentée par l'objet actuel pour le style de police spécifié.
+Renvoie l'interligne de la famille de polices représentée par l'objet actuel pour le style de police spécifié.
 
 ```cpp
 int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)
@@ -19,11 +19,11 @@ int System::Drawing::FontFamily::GetLineSpacing(FontStyle style)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| style | StyleDePolice | Le style de police |
+| style | FontStyle | Le style de police |
 
 ### ReturnValue
 
-L'interligne de la famille de polices représentée par l'objet actuel pour le style de police spécifié.
+L'espacement des lignes de la famille de polices représentée par l'objet actuel pour le style de police spécifié.
 
 ## Voir aussi
 

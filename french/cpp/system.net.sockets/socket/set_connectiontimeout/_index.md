@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::set_ConnectionTimeout méthode"
 linktitle: "set_ConnectionTimeout"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Sockets::Socket::set_ConnectionTimeout méthode. Définit le délai d’attente de connexion en C++."
+description: "System::Net::Sockets::Socket::set_ConnectionTimeout méthode. Définit le délai d'expiration de la connexion en C++."
 type: docs
 weight: 4900
 url: /fr/cpp/system.net.sockets/socket/set_connectiontimeout/

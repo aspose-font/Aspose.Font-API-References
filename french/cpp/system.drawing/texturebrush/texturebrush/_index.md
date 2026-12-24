@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::TextureBrush::TextureBrush constructeur"
+title: "Constructeur System::Drawing::TextureBrush::TextureBrush"
 linktitle: "TextureBrush"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::TextureBrush::TextureBrush constructeur. Crée une nouvelle instance de la classe TextureBrush qui utilise l'image spécifiée en C++."
+description: "Constructeur System::Drawing::TextureBrush::TextureBrush. Construit une nouvelle instance de la classe TextureBrush qui utilise l'image spécifiée en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.drawing/texturebrush/texturebrush/
@@ -21,7 +21,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 | --- | --- | --- |
 | image | const SharedPtr\<Image\>\& | Une image utilisée par le pinceau pour remplir l'intérieur d'une forme |
 | wrap_mode | Drawing2D::WrapMode | Spécifie comment l'objet pinceau est répété |
-| dst_rect | Rectangle | Spécifie le rectangle englobant pour le pinceau |
+| dst_rect | Rectangle | Spécifie le rectangle englobant du pinceau |
 
 ## Voir aussi
 
@@ -46,7 +46,7 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Drawi
 | --- | --- | --- |
 | image | const SharedPtr\<Image\>\& | Une image utilisée par le pinceau pour remplir l'intérieur d'une forme |
 | wrap_mode | Drawing2D::WrapMode | Spécifie comment l'objet pinceau est répété |
-| dst_rect | RectangleF | Spécifie le rectangle englobant pour le pinceau |
+| dst_rect | RectangleF | Spécifie le rectangle englobant du pinceau |
 
 ## Voir aussi
 
@@ -93,8 +93,8 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | image | const SharedPtr\<Image\>\& | Une image utilisée par le pinceau pour remplir l'intérieur d'une forme |
-| dst_rect | Rectangle | Spécifie le rectangle englobant pour le pinceau |
-| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Les attributs d'image |
+| dst_rect | Rectangle | Spécifie le rectangle englobant du pinceau |
+| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Les attributs de l'image |
 
 ## Voir aussi
 
@@ -118,8 +118,8 @@ System::Drawing::TextureBrush::TextureBrush(const SharedPtr<Image> &image, Recta
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | image | const SharedPtr\<Image\>\& | Une image utilisée par le pinceau pour remplir l'intérieur d'une forme |
-| dst_rect | RectangleF | Spécifie le rectangle englobant pour le pinceau |
-| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Les attributs d'image |
+| dst_rect | RectangleF | Spécifie le rectangle englobant du pinceau |
+| image_attrs | const SharedPtr\<Imaging::ImageAttributes\>\& | Les attributs de l'image |
 
 ## Voir aussi
 

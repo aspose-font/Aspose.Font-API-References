@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateNode méthode"
+title: "Méthode System::Xml::XmlDocument::CreateNode"
 linktitle: "CreateNode"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlDocument::CreateNode méthode. Crée un XmlNode avec le type de nœud spécifié, XmlDocument::get_Name et XmlNode::get_NamespaceURI en C++."
+description: "Méthode System::Xml::XmlDocument::CreateNode. Crée un XmlNode avec le type de nœud spécifié, XmlDocument::get_Name et XmlNode::get_NamespaceURI en C++."
 type: docs
 weight: 1100
 url: /fr/cpp/system.xml/xmldocument/createnode/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(const String &no
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| nodeTypeString | const String\& | Version [String](../../../system/string/) du [XmlNodeType](../../xmlnodetype/) du nouveau nœud. Ce paramètre doit être l'une des valeurs listées dans le tableau ci‑dessous. |
+| nodeTypeString | const String\& | Version [String](../../../system/string/) du [XmlNodeType](../../xmlnodetype/) du nouveau nœud. Ce paramètre doit être l’une des valeurs répertoriées dans le tableau ci‑dessous. |
 | name | const String\& | Le nom qualifié du nouveau nœud. Si le nom contient un deux-points, il est analysé en composants [XmlNode::get_Prefix](../../xmlnode/get_prefix/) et [XmlDocument::get_LocalName](../get_localname/). |
 | namespaceURI | const String\& | L'URI d'espace de noms du nouveau nœud. |
 
@@ -30,21 +30,21 @@ Le nouveau [XmlNode](../../xmlnode/).
 
 
 
-Le paramètre **nodeTypeString** est sensible à la casse et doit être l'une des valeurs du tableau suivant : |||
+Le paramètre **nodeTypeString** est sensible à la casse et doit être l’une des valeurs du tableau suivant : |||
 |-|-|
 | nodeTypeString | XmlNodeType |
-| attribut | Attribut |
-| sectionCDATA | CDATA |
-| commentaire | Commentaire |
+| attribute | Attribute |
+| cdatasection | CDATA |
+| comment | Comment |
 | document | Document |
-| documentfragment | Fragment de document |
-| documenttype | Type de document |
-| élément | Élément |
-| référence d'entité | Référence d'entité |
-| instruction de traitement | Instruction de traitement |
-| espace blanc significatif | Espacement significatif |
-| texte | Texte |
-| espace blanc | Espacement |
+| documentfragment | DocumentFragment |
+| documenttype | DocumentType |
+| element | Element |
+| entityreference | EntityReference |
+| processinginstruction | ProcessingInstruction |
+| significantwhitespace | SignificantWhitespace |
+| text | Text |
+| whitespace | Whitespace |
 
 ## Voir aussi
 
@@ -67,7 +67,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | type | XmlNodeType | Le [XmlNodeType](../../xmlnodetype/) du nouveau nœud. |
-| name | const String\& | Le nom qualifié du nouveau nœud. Si le nom contient deux-points, il est analysé en composants [XmlNode::get_Prefix](../../xmlnode/get_prefix/) et [XmlDocument::get_LocalName](../get_localname/). |
+| name | const String\& | Le nom qualifié du nouveau nœud. Si le nom contient deux-points, il est alors analysé en composants [XmlNode::get_Prefix](../../xmlnode/get_prefix/) et [XmlDocument::get_LocalName](../get_localname/). |
 | namespaceURI | const String\& | L'URI d'espace de noms du nouveau nœud. |
 
 ### ReturnValue
@@ -96,7 +96,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::CreateNode(XmlNodeType type
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | type | XmlNodeType | Le [XmlNodeType](../../xmlnodetype/) du nouveau nœud. |
-| préfixe | const String\& | Le préfixe du nouveau nœud. |
+| prefix | const String\& | Le préfixe du nouveau nœud. |
 | nom | const String\& | Le nom local du nouveau nœud. |
 | namespaceURI | const String\& | L'URI d'espace de noms du nouveau nœud. |
 

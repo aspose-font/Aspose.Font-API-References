@@ -1,6 +1,6 @@
 ---
 title: "System::Timers::Timer::get_AutoReset méthode"
-linktitle: "obtenir_AutoReset"
+linktitle: "get_AutoReset"
 second_title: "Aspose.Font pour C++"
 description: "System::Timers::Timer::get_AutoReset méthode. Vérifie si le minuteur est en mode réinitialisation automatique en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.timers/timer/get_autoreset/
 ## Timer::get_AutoReset method
 
 
-Vérifie si la minuterie est en mode réinitialisation automatique.
+Vérifie si le minuteur est en mode réinitialisation automatique.
 
 ```cpp
 bool System::Timers::Timer::get_AutoReset() const

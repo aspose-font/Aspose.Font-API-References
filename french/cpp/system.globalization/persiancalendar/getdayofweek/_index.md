@@ -2,7 +2,7 @@
 title: "System::Globalization::PersianCalendar::GetDayOfWeek méthode"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::PersianCalendar::GetDayOfWeek méthode. Obtient le jour de la semaine pour le point temporel spécifié en C++."
+description: "System::Globalization::PersianCalendar::GetDayOfWeek méthode. Récupère le jour de la semaine pour le point temporel spécifié en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.globalization/persiancalendar/getdayofweek/

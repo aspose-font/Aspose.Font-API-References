@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::HijriCalendar constructeur"
+title: "Constructeur System::Globalization::HijriCalendar::HijriCalendar"
 linktitle: "HijriCalendar"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::HijriCalendar::HijriCalendar constructeur. Constructeur en C++."
+description: "Constructeur System::Globalization::HijriCalendar::HijriCalendar. Constructeur en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.globalization/hijricalendar/hijricalendar/

@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKe
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| clé | System::SharedPtr\<AsymmetricAlgorithm\> | Algorithme dont extraire la clé. |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | Algorithme à partir duquel extraire la clé. |
 
 ## Voir aussi
 

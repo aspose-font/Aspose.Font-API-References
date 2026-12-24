@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Pens::get_DarkGoldenrod méthode"
-linktitle: "obtenir_ChardonDoréFoncé"
+linktitle: "get_DarkGoldenrod"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Pens::get_DarkGoldenrod méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB8860B en C++."
+description: "System::Drawing::Pens::get_DarkGoldenrod méthode. Retourne un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB8860B en C++."
 type: docs
 weight: 2400
 url: /fr/cpp/system.drawing/pens/get_darkgoldenrod/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.drawing/pens/get_darkgoldenrod/
 ## Pens::get_DarkGoldenrod method
 
 
-Renvoie un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB8860B.
+Retourne un objet [Pen](../../pen/) avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFB8860B.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkGoldenrod()

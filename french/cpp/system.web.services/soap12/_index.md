@@ -1,5 +1,5 @@
 ---
-title: "Classe System::Web::Services::Soap12"
+title: "classe System::Web::Services::Soap12"
 linktitle: "Soap12"
 second_title: "Aspose.Font pour C++"
 description: "Classe System::Web::Services::Soap12. Contient les constantes de chaîne de la version 1.2 de SOAP en C++."
@@ -32,7 +32,7 @@ class Soap12
 | --- | --- |
 | static [Encoding](./encoding/) | La valeur de l'attribut 'xmlns:SOAP-ENC'. |
 | static [Namespace](./namespace/) | La valeur de l'attribut 'xmlns:soapenv'. |
-| static [Prefix](./prefix/) | Le préfixe de la version 1.2 de SOAP. |
+| static [Prefix](./prefix/) | Le préfixe SOAP version 1.2. |
 | static [RpcNamespace](./rpcnamespace/) | La valeur de l'attribut 'xmlns:rpc'. |
 ## Voir aussi
 

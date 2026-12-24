@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes méthode"
 linktitle: "set_MemberTypes"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes method. Définit le tableau des noms de membres qualifiés des types de données intégrés ou des éléments simpleType définis dans ce schéma (ou dans un autre schéma indiqué par l'espace de noms spécifié) en C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::set_MemberTypes méthode. Définit le tableau des noms de membres qualifiés des types de données intégrés ou des éléments simpleType définis dans ce schéma (ou dans un autre schéma indiqué par l'espace de noms spécifié) en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.xml.schema/xmlschemasimpletypeunion/set_membertypes/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::set_Data méthode"
-linktitle: "définir_Données"
+title: "Méthode System::Xml::XmlProcessingInstruction::set_Data"
+linktitle: "set_Data"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlProcessingInstruction::set_Data méthode. Définit le contenu de l'instruction de traitement, à l'exclusion de la cible en C++."
+description: "Méthode System::Xml::XmlProcessingInstruction::set_Data. Définit le contenu de l'instruction de traitement, à l'exclusion de la cible en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmlprocessinginstruction/set_data/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlprocessinginstruction/set_data/
 ## XmlProcessingInstruction::set_Data method
 
 
-Définit le contenu de l’instruction de traitement, à l’exclusion de la cible.
+Définit le contenu de l'instruction de traitement, à l'exclusion de la cible.
 
 ```cpp
 void System::Xml::XmlProcessingInstruction::set_Data(const String &value)

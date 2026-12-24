@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup méthode"
-linktitle: "obtenir_Markup"
+linktitle: "get_Markup"
 second_title: "Aspose.Font pour C++"
 description: "System::Xml::Schema::XmlSchemaAppInfo::get_Markup méthode. Renvoie un tableau d'objets XmlNode qui représente les nœuds enfants appinfo en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/xmlschemaappinfo/get_markup/
 ## XmlSchemaAppInfo::get_Markup method
 
 
-Renvoie un tableau d'objets [XmlNode](../../../system.xml/xmlnode/) qui représente les nœuds enfants **appinfo**.
+Renvoie un tableau de [XmlNode](../../../system.xml/xmlnode/) objets qui représente les nœuds enfants **appinfo**.
 
 ```cpp
 ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlNode>> System::Xml::Schema::XmlSchemaAppInfo::get_Markup()
 
 ### ReturnValue
 
-Un tableau d'objets [XmlNode](../../../system.xml/xmlnode/) qui représente les nœuds enfants **appinfo**.
+Un tableau de [XmlNode](../../../system.xml/xmlnode/) objets qui représente les nœuds enfants **appinfo**.
 
 ## Voir aussi
 

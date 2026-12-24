@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Drawing::StringFormat::get_HotkeyPrefix"
+title: "System::Drawing::StringFormat::get_HotkeyPrefix méthode"
 linktitle: "get_HotkeyPrefix"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::StringFormat::get_HotkeyPrefix. Retourne la valeur qui indique comment le préfixe de raccourci clavier est affiché en C++."
+description: "System::Drawing::StringFormat::get_HotkeyPrefix méthode. Retourne la valeur qui indique comment le préfixe de raccourci clavier est affiché en C++."
 type: docs
 weight: 700
 url: /fr/cpp/system.drawing/stringformat/get_hotkeyprefix/

@@ -19,7 +19,7 @@ System::Xml::EntityHandling System::Xml::XmlTextReader::get_EntityHandling()
 
 ### ReturnValue
 
-Une des valeurs de [EntityHandling](../../entityhandling/). Si aucune [EntityHandling](../../entityhandling/) n'est spécifiée, elle revient à [EntityHandling::ExpandCharEntities](../../entityhandling/).
+L'une des valeurs de [EntityHandling](../../entityhandling/). Si aucune [EntityHandling](../../entityhandling/) n'est spécifiée, elle revient à [EntityHandling::ExpandCharEntities](../../entityhandling/).
 
 ## Voir aussi
 

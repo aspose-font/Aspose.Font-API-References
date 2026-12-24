@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontStyle énum"
-linktitle: "StyleDePolice"
+title: "Aspose::Font::FontStyle enum"
+linktitle: "FontStyle"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::FontStyle énum. Spécifie le style de la police en C++."
+description: "Aspose::Font::FontStyle enum. Spécifie le style de la police en C++."
 type: docs
 weight: 3300
 url: /fr/cpp/aspose.font/fontstyle/
@@ -20,7 +20,7 @@ enum class FontStyle
 
 | Nom | Valeur | Description |
 | --- | --- | --- |
-| Regular | n/a | Spécifie le style régulier du [Font](../font/). |
+| Regular | n/a | Spécifie le style normal du [Font](../font/). |
 | Bold | n/a | Spécifie le style gras du [Font](../font/). |
 | Italic | n/a | Spécifie le style italique du [Font](../font/). |
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::PenAlignment énumération"
+title: "System::Drawing::Drawing2D::PenAlignment enum"
 linktitle: "PenAlignment"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Drawing2D::PenAlignment enum. Spécifie l'alignement d'un objet Pen par rapport à une ligne de référence abstraite de largeur 0 en C++."

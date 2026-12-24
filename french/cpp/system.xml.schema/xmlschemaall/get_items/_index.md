@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Xml::Schema::XmlSchemaAll::get_Items"
+title: "System::Xml::Schema::XmlSchemaAll::get_Items méthode"
 linktitle: "get_Items"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::Schema::XmlSchemaAll::get_Items. Retourne la collection d'éléments XmlSchemaElement contenus dans le compositeur all en C++."
+description: "System::Xml::Schema::XmlSchemaAll::get_Items méthode. Retourne la collection d'éléments XmlSchemaElement contenus dans le compositeur all en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml.schema/xmlschemaall/get_items/

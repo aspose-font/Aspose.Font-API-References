@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::TranslateTransform méthode"
+title: "méthode System::Drawing::Graphics::TranslateTransform"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::TranslateTransform méthode. Applique le vecteur de translation spécifié à la matrice de transformation du monde de l'objet Graphics actuel en C++."
+description: "méthode System::Drawing::Graphics::TranslateTransform. Applique le vecteur de translation spécifié à la matrice de transformation du monde de l'objet Graphics actuel en C++."
 type: docs
 weight: 8900
 url: /fr/cpp/system.drawing/graphics/translatetransform/

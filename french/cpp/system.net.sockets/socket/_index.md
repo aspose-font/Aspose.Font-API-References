@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::Sockets::Socket"
+title: "System::Net::Sockets::Socket classe"
 linktitle: "Socket"
 second_title: "Aspose.Font pour C++"
-description: "Classe System::Net::Sockets::Socket. La classe Socket implémente l'interface de sockets Berkeley en C++."
+description: "System::Net::Sockets::Socket classe. La classe Socket implémente l'interface Berkeley sockets en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.net.sockets/socket/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.net.sockets/socket/
 ## Socket class
 
 
-La classe [Socket](./) implémente l'interface de sockets Berkeley.
+La classe [Socket](./) implémente l'interface Berkeley sockets.
 
 ```cpp
 class Socket : public System::IDisposable
@@ -29,7 +29,7 @@ class Socket : public System::IDisposable
 | [BeginSend](./beginsend/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags, AsyncCallback, System::SharedPtr\<Object\>) | Initie une opération d'envoi asynchrone. |
 | [Bind](./bind/)(System::SharedPtr\<EndPoint\>) | Lie le socket à l'extrémité locale spécifiée. |
 | [Close](./close/)() | Ferme la connexion du socket. |
-| [Close](./close/)(int) | Ferme la connexion du socket avec le délai spécifié pour permettre l'envoi des données en file d'attente. |
+| [Close](./close/)(int) | Ferme la connexion du socket avec le délai d'attente spécifié pour permettre l'envoi des données en file d'attente. |
 | [Connect](./connect/)(System::SharedPtr\<EndPoint\>) | Établit une connexion à l'extrémité distante spécifiée. |
 | [Connect](./connect/)(System::SharedPtr\<IPAddress\>, int32_t) | Établit une connexion à l'extrémité distante spécifiée. |
 | [Connect](./connect/)(String, int32_t) | Établit une connexion à l'extrémité distante spécifiée. |
@@ -43,18 +43,18 @@ class Socket : public System::IDisposable
 | [get_AddressFamily](./get_addressfamily/)() | Renvoie la famille d'adresses. |
 | [get_Available](./get_available/)() | Obtient le nombre d'octets reçus du réseau et disponibles pour la lecture. |
 | [get_Blocking](./get_blocking/)() | Obtient une valeur indiquant si le socket est en mode bloquant. |
-| [get_Connected](./get_connected/)() | Renvoie une valeur indiquant si le socket est connecté à l'hôte distant. |
-| [get_DontFragment](./get_dontfragment/)() | Obtient une valeur indiquant si le socket autorise la fragmentation des datagrammes IP. |
-| [get_DualMode](./get_dualmode/)() | Obtient une valeur indiquant si le socket est en mode double. |
-| [get_EnableBroadcast](./get_enablebroadcast/)() | Obtient une valeur indiquant si le socket autorise les paquets broadcast. |
-| [get_ExclusiveAddressUse](./get_exclusiveaddressuse/)() | Obtient une valeur indiquant si un seul processus peut lier le socket à un port. |
-| [get_IsBound](./get_isbound/)() | Renvoie une valeur indiquant si le socket est lié à un port local spécifique. |
-| [get_LingerState](./get_lingerstate/)() | Obtient une valeur indiquant si le socket retardera la fermeture afin d'envoyer toutes les données en attente. |
-| [get_LocalEndPoint](./get_localendpoint/)() | Renvoie l'extrémité locale. |
-| [get_MulticastLoopback](./get_multicastloopback/)() | Obtient une valeur indiquant si le socket reçoit les paquets multicast sortants. |
-| [get_NoDelay](./get_nodelay/)() | Obtient une valeur indiquant si le socket utilise l'algorithme de Nagle. |
-| static [get_OSSupportsIPv4](./get_ossupportsipv4/)() | Renvoie une valeur indiquant si le système d'exploitation et les adaptateurs réseau prennent en charge IPv4. |
-| static [get_OSSupportsIPv6](./get_ossupportsipv6/)() | Renvoie une valeur indiquant si le système d'exploitation et les adaptateurs réseau prennent en charge IPv6. |
+| [get_Connected](./get_connected/)() | Renvoie une valeur qui indique si le socket est connecté à l'hôte distant. |
+| [get_DontFragment](./get_dontfragment/)() | Obtient une valeur qui indique si le socket autorise la fragmentation des datagrammes IP. |
+| [get_DualMode](./get_dualmode/)() | Obtient une valeur qui indique si le socket est en mode dual-mode. |
+| [get_EnableBroadcast](./get_enablebroadcast/)() | Obtient une valeur qui indique si le socket autorise les paquets de diffusion. |
+| [get_ExclusiveAddressUse](./get_exclusiveaddressuse/)() | Obtient une valeur qui indique si un seul processus peut lier le socket à un port. |
+| [get_IsBound](./get_isbound/)() | Renvoie une valeur qui indique si le socket est lié à un port local spécifique. |
+| [get_LingerState](./get_lingerstate/)() | Obtient une valeur qui indique si le socket retardera la fermeture afin d'envoyer toutes les données en attente. |
+| [get_LocalEndPoint](./get_localendpoint/)() | Renvoie le point de terminaison local. |
+| [get_MulticastLoopback](./get_multicastloopback/)() | Obtient une valeur qui indique si le socket reçoit les paquets multicast sortants. |
+| [get_NoDelay](./get_nodelay/)() | Obtient une valeur qui indique si le socket utilise l'algorithme de Nagle. |
+| static [get_OSSupportsIPv4](./get_ossupportsipv4/)() | Renvoie une valeur qui indique si le système d'exploitation et les adaptateurs réseau prennent en charge IPv4. |
+| static [get_OSSupportsIPv6](./get_ossupportsipv6/)() | Renvoie une valeur qui indique si le système d'exploitation et les adaptateurs réseau prennent en charge IPv6. |
 | [get_ProtocolType](./get_protocoltype/)() | Renvoie le type de protocole. |
 | [get_ReceiveBufferSize](./get_receivebuffersize/)() | Obtient la taille du tampon de réception. |
 | [get_ReceiveTimeout](./get_receivetimeout/)() | Obtient une période après laquelle un appel 'Receive' expirera. |
@@ -65,13 +65,13 @@ class Socket : public System::IDisposable
 | static [get_SupportsIPv4](./get_supportsipv4/)() | Informations RTTI. |
 | [get_Ttl](./get_ttl/)() | Obtient la valeur TTL. |
 | [GetImpl](./getimpl/)() const | Renvoie un pointeur vers l'implémentation. |
-| [GetSocketOption](./getsocketoption/)(SocketOptionLevel, SocketOptionName) | Renvoie la valeur correspondant au nom d'option spécifié. |
-| [GetSocketOption](./getsocketoption/)(SocketOptionLevel, SocketOptionName, System::ArrayPtr\<uint8_t\>) | Obtient la valeur correspondant au nom d'option spécifié. |
-| [GetSocketOption](./getsocketoption/)(SocketOptionLevel, SocketOptionName, int32_t) | Renvoie la valeur correspondant au nom d'option spécifié. |
+| [GetSocketOption](./getsocketoption/)(SocketOptionLevel, SocketOptionName) | Renvoie la valeur qui correspond au nom d'option spécifié. |
+| [GetSocketOption](./getsocketoption/)(SocketOptionLevel, SocketOptionName, System::ArrayPtr\<uint8_t\>) | Obtient la valeur qui correspond au nom d'option spécifié. |
+| [GetSocketOption](./getsocketoption/)(SocketOptionLevel, SocketOptionName, int32_t) | Renvoie la valeur qui correspond au nom d'option spécifié. |
 | [IOControl](./iocontrol/)(int32_t, System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) | Définit les modes de fonctionnement bas niveau pour le socket. |
 | [IOControl](./iocontrol/)(IOControlCode, System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) | Définit les modes de fonctionnement bas niveau pour le socket. |
 | [Listen](./listen/)(int32_t) | Modifie l'état du socket en 'listen'. |
-| [Poll](./poll/)(int32_t, SelectMode) | Renvoie l'état du socket basé sur le mode de sondage spécifié. |
+| [Poll](./poll/)(int32_t, SelectMode) | Renvoie l'état du socket en fonction du mode de sondage spécifié. |
 | [Receive](./receive/)(System::ArrayPtr\<uint8_t\>, int32_t, SocketFlags) | Reçoit des données du socket et les écrit dans le tableau d'octets spécifié. |
 | [Receive](./receive/)(System::Details::ArrayView\<uint8_t\>, int32_t, SocketFlags) | Reçoit des données du socket et les écrit dans le tableau d'octets spécifié. |
 | [Receive](./receive/)(System::Details::StackArray\<uint8_t, N\>\&, int32_t, SocketFlags) | Reçoit des données du socket et les écrit dans le tableau d'octets spécifié. |

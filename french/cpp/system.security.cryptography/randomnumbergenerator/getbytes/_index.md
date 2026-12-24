@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetBytes méthode"
+title: "Méthode System::Security::Cryptography::RandomNumberGenerator::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetBytes méthode. Remplit les éléments du tableau existant avec des octets aléatoires en C++."
+description: "Méthode System::Security::Cryptography::RandomNumberGenerator::GetBytes. Remplit les éléments existants du tableau avec des octets aléatoires en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/randomnumbergenerator/getbytes/
 ## RandomNumberGenerator::GetBytes(ArrayPtr\<uint8_t\>) method
 
 
-Remplit les éléments existants du tableau avec des octets aléatoires.
+Remplit les éléments du tableau existant avec des octets aléatoires.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(ArrayPtr<uint8_t> bytes)=0
@@ -30,7 +30,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 ## RandomNumberGenerator::GetBytes(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Remplit la tranche existante du tableau avec des octets aléatoires.
+Remplit la tranche du tableau existant avec des octets aléatoires.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(ArrayPtr<uint8_t> bytes, int offset, int count)
@@ -52,7 +52,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Arr
 ## RandomNumberGenerator::GetBytes(System::Details::ArrayView\<uint8_t\>) method
 
 
-Remplit les éléments de la vue du tableau existante avec des octets aléatoires.
+Remplit les éléments de la vue du tableau existant avec des octets aléatoires.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(System::Details::ArrayView<uint8_t> bytes)
@@ -71,7 +71,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 ## RandomNumberGenerator::GetBytes(System::Details::ArrayView\<uint8_t\>, int, int) method
 
 
-Remplit la tranche de la vue du tableau existante avec des octets aléatoires.
+Remplit la tranche de la vue du tableau existant avec des octets aléatoires.
 
 ```cpp
 virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(System::Details::ArrayView<uint8_t> bytes, int offset, int count)
@@ -80,7 +80,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetBytes(Sys
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | System::Details::ArrayView\<uint8_t\> | Vue du tableau d'octets pour remplir la tranche de. |
+| octets | System::Details::ArrayView\<uint8_t\> | Vue du tableau d'octets dont la tranche doit être remplie. |
 | décalage | int | Indice de début de la tranche. |
 | count | int | Taille de la tranche. |
 
@@ -120,7 +120,7 @@ template<std::size_t> void System::Security::Cryptography::RandomNumberGenerator
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| octets | System::Details::StackArray\<uint8_t, N\>\& | Tableau de pile d'octets pour remplir la tranche de. |
+| octets | System::Details::StackArray\<uint8_t, N\>\& | Tranche du tableau d'octets sur la pile à remplir. |
 | décalage | int | Indice de début de la tranche. |
 | count | int | Taille de la tranche. |
 

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml.schema/validationeventargs/get_exception/
 ## ValidationEventArgs::get_Exception method
 
 
-Retourne le [XmlSchemaException](../../xmlschemaexception/) associé à l'événement de validation.
+Retourne l'[XmlSchemaException](../../xmlschemaexception/) associée à l'événement de validation.
 
 ```cpp
 XmlSchemaException System::Xml::Schema::ValidationEventArgs::get_Exception()
@@ -19,7 +19,7 @@ XmlSchemaException System::Xml::Schema::ValidationEventArgs::get_Exception()
 
 ### ReturnValue
 
-Le [XmlSchemaException](../../xmlschemaexception/) associé à l'événement de validation.
+L'[XmlSchemaException](../../xmlschemaexception/) associée à l'événement de validation.
 
 ## Voir aussi
 

@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::EventWaitHandle::Set"
+title: "System::Threading::EventWaitHandle::Set méthode"
 linktitle: "Set"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::EventWaitHandle::Set. Met l'événement en état signalé en C++."
+description: "System::Threading::EventWaitHandle::Set méthode. Définit l'événement à un état signalant en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.threading/eventwaithandle/set/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.threading/eventwaithandle/set/
 ## EventWaitHandle::Set method
 
 
-Met l'événement à l'état signalé.
+Met l'événement en état signalé.
 
 ```cpp
 virtual bool System::Threading::EventWaitHandle::Set()

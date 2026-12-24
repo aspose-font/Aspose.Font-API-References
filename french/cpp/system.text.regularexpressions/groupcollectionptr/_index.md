@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::GroupCollectionPtr classe"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr class. Pointeur de collection de groupes. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et passé aux fonctions soit par valeur, soit par référence constante en C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr class. Pointeur de collection de groupes. Ce type est un pointeur permettant de gérer la suppression d'autres objets. Il doit être alloué sur la pile et transmis aux fonctions soit par valeur, soit par référence constante en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.text.regularexpressions/groupcollectionptr/

@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::get_Location méthode"
 linktitle: "get_Location"
 second_title: "Aspose.Font pour C++"
-description: "System::Web::Services::WebServiceBindingAttribute::get_Location méthode. Information RTTI en C++."
+description: "System::Web::Services::WebServiceBindingAttribute::get_Location méthode. Informations RTTI en C++."
 type: docs
 weight: 400
 url: /fr/cpp/system.web.services/webservicebindingattribute/get_location/

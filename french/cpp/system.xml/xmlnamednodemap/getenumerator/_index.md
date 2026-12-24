@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlnamednodemap/getenumerator/
 ## XmlNamedNodeMap::GetEnumerator method
 
 
-Fournit un support pour l'itération sur la collection de nœuds du [XmlNamedNodeMap](../).
+Fournit un support pour l'itération sur la collection de nœuds dans le [XmlNamedNodeMap](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::XmlNamedNodeMap::GetEnumerator() override

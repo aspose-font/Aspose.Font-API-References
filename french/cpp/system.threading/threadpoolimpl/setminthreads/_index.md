@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Threading::ThreadPoolImpl::SetMinThreads"
+title: "System::Threading::ThreadPoolImpl::SetMinThreads méthode"
 linktitle: "SetMinThreads"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Threading::ThreadPoolImpl::SetMinThreads. Définit le nombre minimal de threads possédés par le pool en C++."
+description: "System::Threading::ThreadPoolImpl::SetMinThreads méthode. Définit le nombre minimal de threads possédés par le pool en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.threading/threadpoolimpl/setminthreads/
@@ -24,7 +24,7 @@ bool System::Threading::ThreadPoolImpl::SetMinThreads(int wt, int cpt)
 
 ### ReturnValue
 
-Vrai si les paramètres ont été acceptés, faux sinon.
+True si les paramètres ont été acceptés, false sinon.
 
 ## Voir aussi
 

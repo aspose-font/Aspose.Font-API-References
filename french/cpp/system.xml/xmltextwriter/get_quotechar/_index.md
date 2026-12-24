@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Xml::XmlTextWriter::get_QuoteChar"
+title: "Méthode System::Xml::XmlTextWriter::get_QuoteChar"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Xml::XmlTextWriter::get_QuoteChar. Retourne le caractère à utiliser pour citer les valeurs d'attribut en C++."
+description: "Méthode System::Xml::XmlTextWriter::get_QuoteChar. Retourne le caractère à utiliser pour citer les valeurs d’attribut en C++."
 type: docs
 weight: 900
 url: /fr/cpp/system.xml/xmltextwriter/get_quotechar/
@@ -19,7 +19,7 @@ char16_t System::Xml::XmlTextWriter::get_QuoteChar()
 
 ### ReturnValue
 
-Le caractère à utiliser pour citer les valeurs d'attribut. Il doit s'agir d'une apostrophe simple **'** ou d'un guillemet double **\"**. La valeur par défaut est un guillemet double.
+Le caractère à utiliser pour citer les valeurs d’attribut. Il doit s’agir d’une apostrophe simple **'** ou d’un guillemet double **\\\"**. La valeur par défaut est un guillemet double.
 
 ## Voir aussi
 

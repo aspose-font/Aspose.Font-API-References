@@ -1,16 +1,16 @@
 ---
-title: "Méthode System::MakeSharedPtr"
-linktitle: "CréerPtrPartagé"
+title: "méthode System::MakeSharedPtr"
+linktitle: "MakeSharedPtr"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::MakeSharedPtr. Convertit un pointeur brut en pointeur intelligent. Surcharge pour les pointeurs const. Utile, par ex., lors de l’utilisation de la variable ''this'' dans les méthodes C# traduites en const en C++."
+description: "méthode System::MakeSharedPtr. Convertit un pointeur brut en pointeur intelligent. Surcharge pour les pointeurs const. Utile, par ex., lors de l'utilisation de la variable ''this'' dans des méthodes C# traduites en const en C++."
 type: docs
-weight: 24900
+weight: 26700
 url: /fr/cpp/system/makesharedptr/
 ---
 ## System::MakeSharedPtr(const X *) method
 
 
-Convertit un pointeur brut en pointeur intelligent. Surcharge pour les pointeurs const. Utile, par ex., lors de l’utilisation de la variable 'this' dans les méthodes C# traduites en const.
+Convertit un pointeur brut en pointeur intelligent. Surcharge pour les pointeurs const. Utile, par ex., lors de l'utilisation de la variable 'this' dans des méthodes C# traduites en const.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
@@ -19,11 +19,11 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type pointeur. |
+| X | Type pointé. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| p | const X * | Pointeur brut vers l'objet. |
+| p | const X * | Pointeur brut vers un objet. |
 
 ### ReturnValue
 
@@ -46,11 +46,11 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
 
 | Paramètre | Description |
 | --- | --- |
-| X | Type pointeur. |
+| X | Type pointé. |
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| p | X * | Pointeur brut vers l'objet. |
+| p | X * | Pointeur brut vers un objet. |
 
 ### ReturnValue
 

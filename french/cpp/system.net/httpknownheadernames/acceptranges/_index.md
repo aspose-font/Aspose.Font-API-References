@@ -1,8 +1,8 @@
 ---
-title: "Champ System::Net::HttpKnownHeaderNames::AcceptRanges"
-linktitle: "AccepterLesPlages"
+title: "System::Net::HttpKnownHeaderNames::AcceptRanges champ"
+linktitle: "AcceptRanges"
 second_title: "Aspose.Font pour C++"
-description: "Champ System::Net::HttpKnownHeaderNames::AcceptRanges. Le nom d'en-tête ''Accept-Ranges'' en C++."
+description: "System::Net::HttpKnownHeaderNames::AcceptRanges champ. Le nom d'en-tête ''Accept-Ranges'' en C++."
 type: docs
 weight: 600
 url: /fr/cpp/system.net/httpknownheadernames/acceptranges/

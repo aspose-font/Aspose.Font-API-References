@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType méthode"
-linktitle: "definir_MediaType"
+linktitle: "set_MediaType"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType méthode. Définit une valeur de l’en-tête de type média en C++."
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType méthode. Définit une valeur de l’en-tête media-type en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.net.http.headers/mediatypeheadervalue/set_mediatype/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::MediaTypeHeaderValue::set_MediaType(String valu
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| valeur | String | La valeur qui doit être définie. |
+| valeur | Chaîne | La valeur qui doit être définie. |
 
 ## Voir aussi
 

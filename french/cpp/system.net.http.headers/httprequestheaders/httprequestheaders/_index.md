@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders constructeur"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders constructeur. Construit une nouvelle instance en C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::HttpRequestHeaders constructeur. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net.http.headers/httprequestheaders/httprequestheaders/

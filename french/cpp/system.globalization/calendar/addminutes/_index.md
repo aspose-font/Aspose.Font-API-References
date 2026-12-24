@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMinutes méthode"
-linktitle: "AjouterMinutes"
+title: "Méthode System::Globalization::Calendar::AddMinutes"
+linktitle: "AddMinutes"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::Calendar::AddMinutes méthode. Ajoute des minutes à un point dans le temps en C++."
+description: "Méthode System::Globalization::Calendar::AddMinutes. Ajoute des minutes au point temporel en C++."
 type: docs
 weight: 500
 url: /fr/cpp/system.globalization/calendar/addminutes/

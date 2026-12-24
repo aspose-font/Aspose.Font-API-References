@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlineThickness méthode"
 linktitle: "get_UnderlineThickness"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlineThickness méthode. Obtient la valeur FWord underlineThickness en C++."
+description: "Aspose::Font::TtfTables::TtfPostTable::get_UnderlineThickness méthode. Obtient la valeur underlineThickness de type FWord en C++."
 type: docs
 weight: 1200
 url: /fr/cpp/aspose.font.ttftables/ttfposttable/get_underlinethickness/

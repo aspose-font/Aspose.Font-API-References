@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableBase::get_Offset méthode"
-linktitle: "obtenir_Décalage"
+title: "Aspose::Font::TtfTables::TtfTableBase::get_Offset method"
+linktitle: "get_Offset"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfTableBase::get_Offset méthode. Obtient le décalage depuis le début du sfnt en C++."
+description: "Aspose::Font::TtfTables::TtfTableBase::get_Offset method. Obtient le décalage depuis le début du sfnt en C++."
 type: docs
 weight: 100
 url: /fr/cpp/aspose.font.ttftables/ttftablebase/get_offset/

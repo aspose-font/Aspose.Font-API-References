@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode méthode"
-linktitle: "AssurerCodeStatutSuccès"
+linktitle: "EnsureSuccessStatusCode"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::HttpResponseMessage::EnsureSuccessStatusCode méthode. Vérifie le code d'état. HttpRequestException sera levée lorsque le code d'état n'appartient pas à la plage 2xx en C++."
 type: docs
@@ -24,7 +24,6 @@ L'instance actuelle.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpResponseMessage](../)
 * Class [HttpResponseMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

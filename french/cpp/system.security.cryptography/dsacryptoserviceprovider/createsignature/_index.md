@@ -1,8 +1,8 @@
 ---
-title: "méthode System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature"
-linktitle: "CréerSignature"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature méthode"
+linktitle: "CreateSignature"
 second_title: "Aspose.Font pour C++"
-description: "méthode System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature. Crée une signature DSA pour les données spécifiées en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature méthode. Crée une signature [DSA](../../dsa/) pour les données spécifiées en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/createsignature/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/createsignatu
 ## DSACryptoServiceProvider::CreateSignature method
 
 
-Créer une signature [DSA](../../dsa/) pour les données spécifiées.
+Crée une signature [DSA](../../dsa/) pour les données spécifiées.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::CreateSignature(ByteArrayPtr rgb_hash) override

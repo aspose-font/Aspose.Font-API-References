@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DarkOliveGreen méthode"
-linktitle: "obtenir_VertOliveFoncé"
+linktitle: "get_DarkOliveGreen"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DarkOliveGreen méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FF556B2F en C++."
 type: docs

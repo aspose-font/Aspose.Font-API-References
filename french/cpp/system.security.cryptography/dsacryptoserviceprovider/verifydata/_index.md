@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData méthode"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData method"
 linktitle: "VerifyData"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData méthode. Vérifie la signature des données en C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData method. Vérifie la signature des données en C++."
 type: docs
 weight: 1700
 url: /fr/cpp/system.security.cryptography/dsacryptoserviceprovider/verifydata/
@@ -19,12 +19,12 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyData(const 
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) pour vérifier la signature. |
-| signature | const ByteArrayPtr\& | Signature telle que reçue. |
+| buffer | const ByteArrayPtr\& | [Data](../../../system.data/) pour vérifier la signature de. |
+| signature | const ByteArrayPtr\& | Signature telle qu'elle a été reçue. |
 
 ### ReturnValue
 
-True si la signature est valide, false sinon.
+Vrai si la signature est valide, faux sinon.
 
 ## Voir aussi
 
@@ -46,7 +46,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 | --- | --- | --- |
 | données | const ByteArrayPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -70,7 +70,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | décalage | int32_t | Décalage dans **data**. |
 | count | int32_t | Nombre d'octets à hacher. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 
@@ -92,7 +92,7 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 | --- | --- | --- |
 | flux | const StreamPtr\& | Données signées. |
 | signature | const ByteArrayPtr\& | Données de signature. |
-| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie vrai si la signature est valide, sinon - faux. |
+| hash_algorithm | const HashAlgorithmName\& | Algorithme de hachage. renvoie true si la signature est valide, sinon - false. |
 
 ## Voir aussi
 

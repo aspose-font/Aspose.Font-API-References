@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::VerifySignature méthode"
+title: "Méthode System::Security::Cryptography::DSA::VerifySignature"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font pour C++"
-description: "System::Security::Cryptography::DSA::VerifySignature method. Vérifie la signature DSA pour les données spécifiées en C++."
+description: "Méthode System::Security::Cryptography::DSA::VerifySignature. Vérifie la signature DSA pour les données spécifiées en C++."
 type: docs
 weight: 800
 url: /fr/cpp/system.security.cryptography/dsa/verifysignature/

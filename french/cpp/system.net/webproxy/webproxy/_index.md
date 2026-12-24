@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::WebProxy constructeur"
+title: "constructeur System::Net::WebProxy::WebProxy"
 linktitle: "WebProxy"
 second_title: "Aspose.Font pour C++"
-description: "System::Net::WebProxy::WebProxy constructeur. Construit une nouvelle instance en C++."
+description: "constructeur System::Net::WebProxy::WebProxy. Crée une nouvelle instance en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.net/webproxy/webproxy/
@@ -33,7 +33,7 @@ System::Net::WebProxy::WebProxy(String Address)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| Adresse | String | L'adresse du serveur proxy. |
+| Adresse | Chaîne | L'adresse du serveur proxy. |
 
 ## Voir aussi
 
@@ -53,7 +53,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| Adresse | String | L'adresse du serveur proxy. |
+| Adresse | Chaîne | L'adresse du serveur proxy. |
 | BypassOnLocal | bool | Une valeur qui indique si le serveur proxy doit être utilisé pour les adresses locales. |
 
 ## Voir aussi
@@ -74,7 +74,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| Adresse | String | L'adresse du serveur proxy. |
+| Adresse | Chaîne | L'adresse du serveur proxy. |
 | BypassOnLocal | bool | Une valeur qui indique si le serveur proxy doit être utilisé pour les adresses locales. |
 | BypassList | System::ArrayPtr\<String\> | La liste des adresses qui n'utilisent pas le serveur proxy. |
 
@@ -97,7 +97,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| Adresse | String | L'adresse du serveur proxy. |
+| Adresse | Chaîne | L'adresse du serveur proxy. |
 | BypassOnLocal | bool | Une valeur qui indique si le serveur proxy doit être utilisé pour les adresses locales. |
 | BypassList | System::ArrayPtr\<String\> | La liste des adresses qui n'utilisent pas le serveur proxy. |
 | Credentials | System::SharedPtr\<ICredentials\> | Les informations d'identification qui sont envoyées au serveur proxy pour l'authentification. |
@@ -123,7 +123,7 @@ System::Net::WebProxy::WebProxy(String Host, int32_t Port)
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| Host | String | Le nom d'hôte. |
+| Host | Chaîne | Le nom d'hôte. |
 | Port | int32_t | Le numéro de port. |
 
 ## Voir aussi

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_LightCoral méthode"
-linktitle: "obtenir_CorailClair"
+linktitle: "get_LightCoral"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_LightCoral méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFF08080 en C++."
 type: docs

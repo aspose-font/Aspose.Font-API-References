@@ -1,5 +1,5 @@
 ---
-title: "System::Net::HttpWebRequest::get_PreAuthenticate méthode"
+title: "Méthode System::Net::HttpWebRequest::get_PreAuthenticate"
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpWebRequest::get_PreAuthenticate méthode. Obtient une valeur qui indique si la requête doit être pré-authentifiée en C++."

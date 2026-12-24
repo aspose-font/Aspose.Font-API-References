@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/movetofirstattribute/
 ## XmlReader::MoveToFirstAttribute method
 
 
-Lorsqu'elle est remplacée dans une classe dérivée, se déplace vers le premier attribut.
+Lorsqu'il est remplacé dans une classe dérivée, se déplace vers le premier attribut.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToFirstAttribute()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute::get_Value méthode"
+title: "Méthode System::Xml::XmlAttribute::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlAttribute::get_Value méthode. Retourne la valeur du nœud en C++."
+description: "Méthode System::Xml::XmlAttribute::get_Value. Retourne la valeur du nœud en C++."
 type: docs
 weight: 1300
 url: /fr/cpp/system.xml/xmlattribute/get_value/
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_Value() override
 
 ### ReturnValue
 
-La valeur retournée dépend du [XmlNode::get_NodeType](../../xmlnode/get_nodetype/) du nœud. Pour les nœuds [XmlAttribute](../), la valeur de l'attribut est renvoyée.
+La valeur retournée dépend du [XmlNode::get_NodeType](../../xmlnode/get_nodetype/) du nœud. Pour les nœuds [XmlAttribute](../), la valeur de l'attribut est retournée.
 
 ## Voir aussi
 

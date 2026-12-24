@@ -19,7 +19,7 @@ bool System::Collections::ObjectModel::ReadOnlyCollection<T>::get_IsReadOnly() c
 
 ### ReturnValue
 
-true pour une collection en lecture seule.
+vrai pour une collection en lecture seule.
 
 ## Voir aussi
 

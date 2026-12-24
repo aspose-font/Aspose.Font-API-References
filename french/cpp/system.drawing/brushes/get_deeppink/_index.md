@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Brushes::get_DeepPink méthode"
-linktitle: "obtenir_RoseProfond"
+linktitle: "get_DeepPink"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Brushes::get_DeepPink méthode. Renvoie la couleur de remplissage solide dont la valeur hexadécimale est #FFFF1493 en C++."
 type: docs

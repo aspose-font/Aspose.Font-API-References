@@ -25,7 +25,7 @@ Le nombre d'octets de la ressource.
 
 Informations RTTI.
 
-Renvoie le nombre d'octets de la ressource.
+Retourne le nombre d'octets de la ressource.
 ## Voir aussi
 
 * Class [HttpWebResponse](../)

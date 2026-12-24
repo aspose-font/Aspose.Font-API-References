@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Type1::Type1MetricFont::get_Encoding méthode"
-linktitle: "obtenir_Encodage"
+linktitle: "get_Encoding"
 second_title: "Aspose.Font pour C++"
 description: "Aspose::Font::Type1::Type1MetricFont::get_Encoding méthode. L'encodage est défini dans le fichier de métriques. StandardAdobeEncoding : l'encodage est rempli automatiquement en C++."
 type: docs
@@ -10,7 +10,7 @@ url: /fr/cpp/aspose.font.type1/type1metricfont/get_encoding/
 ## Type1MetricFont::get_Encoding method
 
 
-L'encodage est défini dans le fichier de métriques. StandardAdobeEncoding: l'encodage est rempli automatiquement.
+L'encodage est défini dans le fichier de métriques. StandardAdobeEncoding : l'encodage est rempli automatiquement.
 
 ```cpp
 System::SharedPtr<IFontEncoding> Aspose::Font::Type1::Type1MetricFont::get_Encoding() override

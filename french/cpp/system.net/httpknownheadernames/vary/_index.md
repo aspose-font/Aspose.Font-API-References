@@ -1,6 +1,6 @@
 ---
 title: "System::Net::HttpKnownHeaderNames::Vary champ"
-linktitle: "Varier"
+linktitle: "Vary"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::HttpKnownHeaderNames::Vary champ. Le nom d'en-tête ''Vary'' en C++."
 type: docs

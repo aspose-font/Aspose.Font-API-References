@@ -1,8 +1,8 @@
 ---
-title: "Méthode System::Security::Cryptography::AsymmetricSignatureDeformatter::SetHashAlgorithm"
+title: "System::Security::Cryptography::AsymmetricSignatureDeformatter::SetHashAlgorithm méthode"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Security::Cryptography::AsymmetricSignatureDeformatter::SetHashAlgorithm. Informations RTTI en C++."
+description: "System::Security::Cryptography::AsymmetricSignatureDeformatter::SetHashAlgorithm méthode. Informations RTTI en C++."
 type: docs
 weight: 100
 url: /fr/cpp/system.security.cryptography/asymmetricsignaturedeformatter/sethashalgorithm/
@@ -23,7 +23,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 ## Remarques
 
 
-Définit l'algorithme de hachage associé au deformatter.
+Définit l'algorithme de hachage associé au déformateur.
 ## Voir aussi
 
 * Class [String](../../../system/string/)

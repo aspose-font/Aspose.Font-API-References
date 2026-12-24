@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition méthode"
-linktitle: "obtenir_DispositionContenu"
+linktitle: "get_ContentDisposition"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Http::Headers::HttpContentHeaders::get_ContentDisposition méthode. Obtient une valeur de l'en-tête ''Content-Disposition'' en C++."
 type: docs

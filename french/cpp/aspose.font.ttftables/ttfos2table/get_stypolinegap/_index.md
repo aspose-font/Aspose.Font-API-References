@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap method"
+title: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap méthode"
 linktitle: "get_STypoLineGap"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap method. Obtient la valeur STypoLineGap en C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_STypoLineGap méthode. Obtient la valeur STypoLineGap en C++."
 type: docs
 weight: 1000
 url: /fr/cpp/aspose.font.ttftables/ttfos2table/get_stypolinegap/

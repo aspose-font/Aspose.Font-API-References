@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator méthode"
 linktitle: "set_TimeSeparator"
 second_title: "Aspose.Font pour C++"
-description: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator méthode. Définit le séparateur de temps en C++."
+description: "System::Globalization::DateTimeFormatInfo::set_TimeSeparator méthode. Définit le séparateur d'heure en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.globalization/datetimeformatinfo/set_timeseparator/

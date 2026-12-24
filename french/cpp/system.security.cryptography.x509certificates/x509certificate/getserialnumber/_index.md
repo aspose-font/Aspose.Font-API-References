@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber méthode"
-linktitle: "ObtenirNuméroDeSérie"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber method"
+linktitle: "GetSerialNumber"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetSerialNumber method. Obtient le numéro de série du certificat sous forme de tableau d'octets en C++."
 type: docs

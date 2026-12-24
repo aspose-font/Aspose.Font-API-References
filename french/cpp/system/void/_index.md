@@ -4,7 +4,7 @@ linktitle: "Void"
 second_title: "Aspose.Font pour C++"
 description: "Comment utiliser la classe System::Void en C++."
 type: docs
-weight: 7400
+weight: 8300
 url: /fr/cpp/system/void/
 ---
 ## Void class

@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlwriter/writebase64/
 ## XmlWriter::WriteBase64 method
 
 
-Lorsqu'il est remplacé dans une classe dérivée, encode les octets binaires spécifiés en Base64 et écrit le texte résultant.
+Lorsqu'elle est remplacée dans une classe dérivée, encode les octets binaires spécifiés en Base64 et écrit le texte résultant.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteBase64(ArrayPtr<uint8_t> buffer, int32_t index, int32_t count)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteBase64(ArrayPtr<uint8_t> buffer, int32
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) tableau à encoder. |
+| buffer | ArrayPtr\<uint8_t\> | Tableau de [Byte](../../../system/byte/) à encoder. |
 | indice | int32_t | La position dans le tampon indiquant le début des octets à écrire. |
 | count | int32_t | Le nombre d'octets à écrire. |
 

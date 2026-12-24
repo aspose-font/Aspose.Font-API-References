@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::SymmetricAlgorithm::set_Key méthode"
-linktitle: "définir_Key"
+linktitle: "set_Key"
 second_title: "Aspose.Font pour C++"
 description: "System::Security::Cryptography::SymmetricAlgorithm::set_Key méthode. Définit la clé de l'opération cryptographique en C++."
 type: docs

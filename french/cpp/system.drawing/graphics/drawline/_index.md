@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawLine méthode"
+title: "Méthode System::Drawing::Graphics::DrawLine"
 linktitle: "DrawLine"
 second_title: "Aspose.Font pour C++"
-description: "System::Drawing::Graphics::DrawLine méthode. Dessine la ligne spécifiée en utilisant le stylo spécifié en C++."
+description: "Méthode System::Drawing::Graphics::DrawLine. Dessine la ligne spécifiée en utilisant le stylo spécifié en C++."
 type: docs
 weight: 2100
 url: /fr/cpp/system.drawing/graphics/drawline/
@@ -20,10 +20,10 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, float x1, fl
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Un objet [Pen](../../pen/) qui spécifie les propriétés graphiques de la ligne à dessiner |
-| x1 | float | La coordonnée X du premier point définissant la ligne à tracer |
-| y1 | float | La coordonnée Y du premier point définissant la ligne à tracer |
-| x2 | float | La coordonnée X du deuxième point définissant la ligne à tracer |
-| y2 | float | La coordonnée Y du deuxième point définissant la ligne à tracer |
+| x1 | float | La coordonnée X du premier point définissant la ligne à dessiner |
+| y1 | float | La coordonnée Y du premier point définissant la ligne à dessiner |
+| x2 | float | La coordonnée X du deuxième point définissant la ligne à dessiner |
+| y2 | float | La coordonnée Y du deuxième point définissant la ligne à dessiner |
 
 ## Voir aussi
 
@@ -45,10 +45,10 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, int x1, int 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Un objet [Pen](../../pen/) qui spécifie les propriétés graphiques de la ligne à dessiner |
-| x1 | int | La coordonnée X du premier point définissant la ligne à tracer |
-| y1 | int | La coordonnée Y du premier point définissant la ligne à tracer |
-| x2 | int | La coordonnée X du deuxième point définissant la ligne à tracer |
-| y2 | int | La coordonnée Y du deuxième point définissant la ligne à tracer |
+| x1 | int | La coordonnée X du premier point définissant la ligne à dessiner |
+| y1 | int | La coordonnée Y du premier point définissant la ligne à dessiner |
+| x2 | int | La coordonnée X du deuxième point définissant la ligne à dessiner |
+| y2 | int | La coordonnée Y du deuxième point définissant la ligne à dessiner |
 
 ## Voir aussi
 
@@ -70,8 +70,8 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, Point pt1, P
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Un objet [Pen](../../pen/) qui spécifie les propriétés graphiques de la ligne à dessiner |
-| pt1 | Point | Le premier point définissant la ligne à tracer |
-| pt2 | Point | Le deuxième point définissant la ligne à tracer |
+| pt1 | Point | Le premier point définissant la ligne à dessiner |
+| pt2 | Point | Le deuxième point définissant la ligne à dessiner |
 
 ## Voir aussi
 
@@ -94,8 +94,8 @@ void System::Drawing::Graphics::DrawLine(const SharedPtr<Pen> &pen, PointF pt1, 
 | Paramètre | Type | Description |
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Un objet [Pen](../../pen/) qui spécifie les propriétés graphiques de la ligne à dessiner |
-| pt1 | PointF | Le premier point définissant la ligne à tracer |
-| pt2 | PointF | Le deuxième point définissant la ligne à tracer |
+| pt1 | PointF | Le premier point définissant la ligne à dessiner |
+| pt2 | PointF | Le deuxième point définissant la ligne à dessiner |
 
 ## Voir aussi
 

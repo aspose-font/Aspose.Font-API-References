@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Group::AddCapture méthode"
+title: "Méthode System::Text::RegularExpressions::Group::AddCapture"
 linktitle: "AddCapture"
 second_title: "Aspose.Font pour C++"
-description: "System::Text::RegularExpressions::Group::AddCapture méthode. Ajoute une capture dans le groupe en C++."
+description: "Méthode System::Text::RegularExpressions::Group::AddCapture. Ajoute une capture au groupe en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.text.regularexpressions/group/addcapture/

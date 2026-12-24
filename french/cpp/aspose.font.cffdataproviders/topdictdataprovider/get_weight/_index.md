@@ -1,8 +1,8 @@
 ---
-title: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::get_Weight"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Weight méthode"
 linktitle: "get_Weight"
 second_title: "Aspose.Font pour C++"
-description: "Méthode Aspose::Font::CffDataProviders::TopDictDataProvider::get_Weight. Obtient/definit Weight en C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_Weight méthode. Obtient/definit Weight en C++."
 type: docs
 weight: 2500
 url: /fr/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_weight/

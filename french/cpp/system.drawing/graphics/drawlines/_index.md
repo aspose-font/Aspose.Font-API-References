@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawLines méthode"
+title: "méthode System::Drawing::Graphics::DrawLines"
 linktitle: "DrawLines"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Drawing::Graphics::DrawLines. Dessine une série de segments de ligne en utilisant le stylo spécifié en C++."
+description: "méthode System::Drawing::Graphics::DrawLines. Dessine une série de segments de ligne en utilisant le stylo spécifié en C++."
 type: docs
 weight: 2200
 url: /fr/cpp/system.drawing/graphics/drawlines/

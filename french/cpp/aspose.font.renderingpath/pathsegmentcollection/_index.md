@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::PathSegmentCollection classe"
+title: "Aspose::Font::RenderingPath::PathSegmentCollection class"
 linktitle: "PathSegmentCollection"
 second_title: "Aspose.Font pour C++"
-description: "Aspose::Font::RenderingPath::PathSegmentCollection classe. Représente une collection de segments de chemin en C++."
+description: "Aspose::Font::RenderingPath::PathSegmentCollection class. Représente une collection de segments de chemin en C++."
 type: docs
 weight: 600
 url: /fr/cpp/aspose.font.renderingpath/pathsegmentcollection/

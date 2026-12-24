@@ -1,5 +1,5 @@
 ---
-title: "Énumération System::Net::Sockets::ProtocolFamily"
+title: "System::Net::Sockets::ProtocolFamily enum"
 linktitle: "ProtocolFamily"
 second_title: "Aspose.Font pour C++"
 description: "System::Net::Sockets::ProtocolFamily enum. Énumère les familles de protocoles en C++."
@@ -31,7 +31,7 @@ enum class ProtocolFamily
 | Ipx | n/a | Le protocole IPX ou SPX. |
 | Iso | n/a | Le protocole ISO. |
 | Osi | n/a | Le protocole OSI. |
-| Ecma | n/a | Le protocole European Computer Manufacturers Association (ECMA). |
+| Ecma | n/a | Le protocole de l'European Computer Manufacturers Association (ECMA). |
 | DataKit | n/a | Le protocole DataKit. |
 | Ccitt | n/a | Le protocole CCITT, tel que X.25. |
 | Sna | n/a | Le protocole IBM SNA. |
@@ -46,7 +46,7 @@ enum class ProtocolFamily
 | Banyan | n/a | Le protocole Banyan. |
 | Atm | n/a | Le protocole natif des services ATM. |
 | InterNetworkV6 | n/a | IPv6. |
-| Grappe | n/a | Le protocole des produits Microsoft Cluster. |
+| Cluster | n/a | Le protocole des produits Microsoft Cluster. |
 | Ieee12844 | n/a | Le protocole de groupe de travail IEEE 1284.4. |
 | Irda | n/a | Le protocole IrDA. |
 | NetworkDesigners | n/a | Le protocole OSI gateway activé de Network Designers. |

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::définir_Schemas méthode"
-linktitle: "définir_Schemas"
+title: "Méthode System::Xml::XmlReaderSettings::set_Schemas"
+linktitle: "set_Schemas"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlReaderSettings::set_Schemas method. Définit le XmlSchemaSet à utiliser lors de la validation de schéma en C++."
+description: "Méthode System::Xml::XmlReaderSettings::set_Schemas. Définit le XmlSchemaSet à utiliser lors de la validation de schéma en C++."
 type: docs
 weight: 3400
 url: /fr/cpp/system.xml/xmlreadersettings/set_schemas/

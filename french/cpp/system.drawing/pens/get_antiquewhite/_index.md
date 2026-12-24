@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Pens::get_AntiqueWhite méthode"
-linktitle: "obtenir_BlancAntique"
+linktitle: "get_AntiqueWhite"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Pens::get_AntiqueWhite méthode. Renvoie un objet Pen avec une largeur de 1 et dont la couleur ARGB en notation hexadécimale a la valeur #FFFAEBD7 en C++."
 type: docs

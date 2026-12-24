@@ -22,7 +22,7 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateAttribute(con
 | localName | const String\& | Le nom local de l'attribut à valider. |
 | namespaceUri | const String\& | L'URI de l'espace de noms de l'attribut à valider. |
 | attributeValue | const String\& | La valeur de l'attribut à valider. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après la validation réussie de l'attribut. Ce paramètre peut être **nullptr**. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après une validation réussie de l'attribut. Ce paramètre peut être **nullptr**. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ La valeur de l'attribut validé.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)
 * Class [XmlSchemaValidator](../)
@@ -51,8 +50,8 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateAttribute(con
 | --- | --- | --- |
 | localName | const String\& | Le nom local de l'attribut à valider. |
 | namespaceUri | const String\& | L'URI de l'espace de noms de l'attribut à valider. |
-| attributeValue | XmlValueGetter | Un rappel [XmlValueGetter](../../xmlvaluegetter/) utilisé pour transmettre la valeur de l'attribut sous une forme compatible avec le type du langage de définition XML [Schema](../../) (XSD) de l'attribut. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après la validation réussie de l'attribut. Ce paramètre peut être **nullptr**. |
+| attributeValue | XmlValueGetter | Un rappel [XmlValueGetter](../../xmlvaluegetter/) utilisé pour transmettre la valeur de l'attribut sous un type compatible avec le type du langage de définition de schéma XML [Schema](../../) (XSD) de l'attribut. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un objet [XmlSchemaInfo](../../xmlschemainfo/) dont les propriétés sont définies après une validation réussie de l'attribut. Ce paramètre peut également être **nullptr**. |
 
 ### ReturnValue
 
@@ -61,7 +60,6 @@ La valeur de l'attribut validé.
 ## Voir aussi
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Typedef [XmlValueGetter](../../xmlvaluegetter/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)

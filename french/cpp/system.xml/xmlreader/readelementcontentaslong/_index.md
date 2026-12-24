@@ -2,7 +2,7 @@
 title: "Méthode System::Xml::XmlReader::ReadElementContentAsLong"
 linktitle: "ReadElementContentAsLong"
 second_title: "Aspose.Font pour C++"
-description: "Méthode System::Xml::XmlReader::ReadElementContentAsLong. Lit l'élément actuel et renvoie le contenu en tant qu'entier signé de 64 bits en C++."
+description: "Méthode System::Xml::XmlReader::ReadElementContentAsLong. Lit l'élément actuel et renvoie le contenu sous forme d'entier signé sur 64 bits en C++."
 type: docs
 weight: 6100
 url: /fr/cpp/system.xml/xmlreader/readelementcontentaslong/
@@ -10,7 +10,7 @@ url: /fr/cpp/system.xml/xmlreader/readelementcontentaslong/
 ## XmlReader::ReadElementContentAsLong() method
 
 
-Lit l'élément actuel et renvoie le contenu sous forme d'un entier signé de 64 bits.
+Lit l'élément actuel et renvoie le contenu en tant qu'entier signé de 64 bits.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
@@ -19,7 +19,7 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
 
 ### ReturnValue
 
-Le contenu de l'élément en tant qu'entier signé de 64 bits.
+Le contenu de l'élément sous forme d'entier signé sur 64 bits.
 
 ## Voir aussi
 
@@ -29,7 +29,7 @@ Le contenu de l'élément en tant qu'entier signé de 64 bits.
 ## XmlReader::ReadElementContentAsLong(String, String) method
 
 
-Vérifie que le nom local et l'URI d'espace de noms spécifiés correspondent à ceux de l'élément actuel, puis lit l'élément actuel et renvoie le contenu sous forme d'un entier signé de 64 bits.
+Vérifie que le nom local spécifié et l'URI d'espace de noms correspondent à ceux de l'élément actuel, puis lit l'élément actuel et renvoie le contenu en tant qu'entier signé de 64 bits.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localName, String namespaceURI)
@@ -38,12 +38,12 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localNam
 
 | Paramètre | Type | Description |
 | --- | --- | --- |
-| localName | String | Le nom local de l’élément. |
-| namespaceURI | String | L'URI d'espace de noms de l'élément. |
+| localName | Chaîne | Le nom local de l'élément. |
+| namespaceURI | Chaîne | L’URI d’espace de noms de l’élément. |
 
 ### ReturnValue
 
-Le contenu de l'élément en tant qu'entier signé de 64 bits.
+Le contenu de l'élément sous forme d'entier signé sur 64 bits.
 
 ## Voir aussi
 

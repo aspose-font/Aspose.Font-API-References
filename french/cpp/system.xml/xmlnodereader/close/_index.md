@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNodeReader::Close méthode"
-linktitle: "Fermer"
+linktitle: "Close"
 second_title: "Aspose.Font pour C++"
-description: "System::Xml::XmlNodeReader::Close méthode. Modifie XmlNodeReader::get_ReadState en ReadState::Closed en C++."
+description: "System::Xml::XmlNodeReader::Close méthode. Modifie le XmlNodeReader::get_ReadState en ReadState::Closed en C++."
 type: docs
 weight: 200
 url: /fr/cpp/system.xml/xmlnodereader/close/

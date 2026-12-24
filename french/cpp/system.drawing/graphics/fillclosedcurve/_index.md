@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::FillClosedCurve méthode"
-linktitle: "RemplirCourbeFermée"
+linktitle: "FillClosedCurve"
 second_title: "Aspose.Font pour C++"
 description: "System::Drawing::Graphics::FillClosedCurve méthode. Dessine une spline fermée en utilisant le pinceau spécifié en C++."
 type: docs
@@ -21,7 +21,7 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 | --- | --- | --- |
 | brosse | const SharedPtr\<Brush\>\& | Un pinceau à utiliser lors du dessin de la spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) de points qui déterminent la spline |
-| modeRemplissage | Drawing2D::FillMode | IGNORED |
+| fillmode | Drawing2D::FillMode | IGNORED |
 | tension | float | Valeur qui spécifie la tension de la spline |
 
 ## Voir aussi
@@ -48,7 +48,7 @@ void System::Drawing::Graphics::FillClosedCurve(const SharedPtr<Brush> &brush, c
 | --- | --- | --- |
 | brosse | const SharedPtr\<Brush\>\& | Un pinceau à utiliser lors du dessin de la spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) de points qui déterminent la spline |
-| modeRemplissage | Drawing2D::FillMode | IGNORED |
+| fillmode | Drawing2D::FillMode | IGNORED |
 | tension | float | Valeur qui spécifie la tension de la spline |
 
 ## Voir aussi
