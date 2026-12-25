@@ -3,7 +3,7 @@ title: EncodingException
 second_title: Aspose.Font for Java API Reference
 description: Represents encoding exception.
 type: docs
-weight: 30
+weight: 31
 url: /java/com.aspose.font/encodingexception/
 ---
 **Inheritance:**

@@ -3,7 +3,7 @@ title: TtfVheaTable
 second_title: Aspose.Font for Java API Reference
 description: Represents hhea table of the TTF Font file.
 type: docs
-weight: 112
+weight: 123
 url: /java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**

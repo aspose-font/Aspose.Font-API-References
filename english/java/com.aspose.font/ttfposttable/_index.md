@@ -3,7 +3,7 @@ title: TtfPostTable
 second_title: Aspose.Font for Java API Reference
 description: Represents post table of the TTF font file
 type: docs
-weight: 107
+weight: 116
 url: /java/com.aspose.font/ttfposttable/
 ---
 **Inheritance:**
@@ -20,7 +20,7 @@ Represents "post" table of the TTF font file
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | Gets array of glyphs indexes by glyph name |
 | [getClass()](#getClass--) |  |
-| [getFormat()](#getFormat--) | Gets fixed format(version) of this table. |
+| [getFormat()](#getFormat--) | Gets fixed format(\_version) of this table. |
 | [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | Gets glyph index by glyph name. |
 | [getGlyphName(long glyphIndex)](#getGlyphName-long-) | Gets glyph name by glyph index. |
 | [getItalicAngle()](#getItalicAngle--) | Gets fixed italicAngle Italic angle in degrees. |
@@ -29,7 +29,7 @@ Represents "post" table of the TTF font file
 | [getMinMemType1()](#getMinMemType1--) | Gets uint32 minMemType1 Minimum memory usage when a TrueType Font is downloaded as a Type 1 Font. |
 | [getMinMemType42()](#getMinMemType42--) | Gets uint32 minMemType42 Minimum memory usage when a TrueType font is downloaded as a Type 42 Font. |
 | [getOffset()](#getOffset--) | Gets offset from beginning of sfnt. |
-| [getTableFormat()](#getTableFormat--) | Gets fixed format (version) of this table. |
+| [getTableFormat()](#getTableFormat--) | Gets fixed format (\_version) of this table. |
 | [getTag()](#getTag--) | Gets table tag. |
 | [getTtfTables()](#getTtfTables--) | Reference to TTF table repository. |
 | [getUnderlinePosition()](#getUnderlinePosition--) | Gets FWord underlinePosition Underline position. |
@@ -89,10 +89,10 @@ public float getFormat()
 ```
 
 
-Gets fixed format(version) of this table.
+Gets fixed format(\_version) of this table.
 
 **Returns:**
-float - Fixed format(version) of this table.
+float - Fixed format(\_version) of this table.
 ### getGlyphIndex(String glyphName) {#getGlyphIndex-java.lang.String-}
 ```
 public long getGlyphIndex(String glyphName)
@@ -189,10 +189,10 @@ public Version16Dot16 getTableFormat()
 ```
 
 
-Gets fixed format (version) of this table. Use properties MajorNumber and MinorNUmber of object  Version16Dot16  in hexademical notation to detect version used.
+Gets fixed format (\_version) of this table. Use properties MajorNumber and MinorNUmber of object  Version16Dot16  in hexademical notation to detect \_version used.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (version) of this table.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (\_version) of this table.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

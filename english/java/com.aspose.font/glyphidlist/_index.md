@@ -3,7 +3,7 @@ title: GlyphIdList
 second_title: Aspose.Font for Java API Reference
 description: Represents glyph id list.
 type: docs
-weight: 51
+weight: 53
 url: /java/com.aspose.font/glyphidlist/
 ---
 **Inheritance:**

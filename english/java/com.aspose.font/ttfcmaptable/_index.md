@@ -3,7 +3,7 @@ title: TtfCMapTable
 second_title: Aspose.Font for Java API Reference
 description: Represents cmap table of the TTF Font file.
 type: docs
-weight: 89
+weight: 97
 url: /java/com.aspose.font/ttfcmaptable/
 ---
 **Inheritance:**
@@ -19,10 +19,10 @@ Represents "cmap" table of the TTF Font file.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findUnicodeTable()](#findUnicodeTable--) | Searches and returns unicode CMap. |
-| [getAllSubtables()](#getAllSubtables--) | Returns all the subtables from CMap table. |
+| [getAllSubtables()](#getAllSubtables--) | Returns all the \_subtables from CMap table. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | Gets offset from beginning of sfnt. |
-| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Returns CMap subtables for planformId and platformSpecificId. |
+| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | Returns CMap \_subtables for planformId and platformSpecificId. |
 | [getTag()](#getTag--) | Gets table tag. |
 | [getTtfTables()](#getTtfTables--) | Reference to TTF table repository. |
 | [hashCode()](#hashCode--) |  |
@@ -63,7 +63,7 @@ public TtfCMapTable.TtfCMapSubtableDescription[] getAllSubtables()
 ```
 
 
-Returns all the subtables from CMap table.
+Returns all the \_subtables from CMap table.
 
 **Returns:**
 com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - array of  TtfCmapSubtableDescription  objects
@@ -93,7 +93,7 @@ public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSp
 ```
 
 
-Returns CMap subtables for planformId and platformSpecificId.
+Returns CMap \_subtables for planformId and platformSpecificId.
 
 **Parameters:**
 | Parameter | Type | Description |
@@ -102,7 +102,7 @@ Returns CMap subtables for planformId and platformSpecificId.
 | platformSpecificId | int | Platform-specific encoding Id. |
 
 **Returns:**
-com.aspose.font.TtfCMapFormatBaseTable[] - CMap subtables.
+com.aspose.font.TtfCMapFormatBaseTable[] - CMap \_subtables.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

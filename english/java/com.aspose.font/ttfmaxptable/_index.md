@@ -3,7 +3,7 @@ title: TtfMaxpTable
 second_title: Aspose.Font for Java API Reference
 description: Represents maxp table of the TTF font file
 type: docs
-weight: 104
+weight: 113
 url: /java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -34,10 +34,10 @@ Represents "maxp" table of the TTF font file
 | [getMaxZones()](#getMaxZones--) | Gets uint16 maxZones set to 2. |
 | [getNumGlyphs()](#getNumGlyphs--) | Gets uint16 numGlyphs the number of glyphs in the Font. |
 | [getOffset()](#getOffset--) | Gets offset from beginning of sfnt. |
-| [getTableVersion()](#getTableVersion--) | Gets format version. |
+| [getTableVersion()](#getTableVersion--) | Gets format \_version. |
 | [getTag()](#getTag--) | Gets table tag. |
 | [getTtfTables()](#getTtfTables--) | Reference to TTF table repository. |
-| [getVersion()](#getVersion--) | Gets fixed version 0x00010000 if (version 1.0). |
+| [getVersion()](#getVersion--) | Gets fixed \_version 0x00010000 if (\_version 1.0). |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -226,10 +226,10 @@ public Version16Dot16 getTableVersion()
 ```
 
 
-Gets format version. Use properties MajorNumber and MinorNUmber of object  Version16Dot16  in hexademical notation to detect version used.
+Gets format \_version. Use properties MajorNumber and MinorNUmber of object  Version16Dot16  in hexademical notation to detect \_version used.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-Gets fixed version 0x00010000 if (version 1.0). Deprecated, use  TableVersion  property instead.
+Gets fixed \_version 0x00010000 if (\_version 1.0). Deprecated, use  TableVersion  property instead.
 
 **Returns:**
-float - Fixed version 0x00010000 if (version 1.0).
+float - Fixed \_version 0x00010000 if (\_version 1.0).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

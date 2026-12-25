@@ -3,7 +3,7 @@ title: TtfHheaTable
 second_title: Aspose.Font for Java API Reference
 description: Represents hhea table of the TTF Font file.
 type: docs
-weight: 100
+weight: 109
 url: /java/com.aspose.font/ttfhheatable/
 ---
 **Inheritance:**
@@ -33,7 +33,7 @@ Represents "hhea" table of the TTF Font file.
 | [getOffset()](#getOffset--) | Gets offset from beginning of sfnt. |
 | [getTag()](#getTag--) | Gets table tag. |
 | [getTtfTables()](#getTtfTables--) | Reference to TTF table repository. |
-| [getVersion()](#getVersion--) | Gets version. |
+| [getVersion()](#getVersion--) | Gets \_version. |
 | [getXMaxExtent()](#getXMaxExtent--) | Gets the XMaxExtent value. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -213,10 +213,10 @@ public float getVersion()
 ```
 
 
-Gets version.
+Gets \_version.
 
 **Returns:**
-float - Table format version.
+float - Table format \_version.
 ### getXMaxExtent() {#getXMaxExtent--}
 ```
 public short getXMaxExtent()

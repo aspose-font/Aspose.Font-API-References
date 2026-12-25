@@ -26,7 +26,7 @@ Represents Axis value table format 3
 | [getAxisIndex()](#getAxisIndex--) | Gets Zero-base index into the axis record array identifying the axis of design variation to which the axis value table applies. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Gets axis value table flags field. |
-| [getFormat()](#getFormat--) | Gets format identifier (version number). |
+| [getFormat()](#getFormat--) | Gets format identifier (\_version number). |
 | [getLinkedValue()](#getLinkedValue--) | The numeric value for a style-linked mapping from this value. |
 | [getValue()](#getValue--) | The numeric value for this attribute value. |
 | [getValueName()](#getValueName--) | Gets the name from the 'name' table that provide a display string for this attribute value. |
@@ -106,10 +106,10 @@ public int getFormat()
 ```
 
 
-Gets format identifier (version number).
+Gets format identifier (\_version number).
 
 **Returns:**
-int - The format identifier (version number).
+int - The format identifier (\_version number).
 ### getLinkedValue() {#getLinkedValue--}
 ```
 public float getLinkedValue()
