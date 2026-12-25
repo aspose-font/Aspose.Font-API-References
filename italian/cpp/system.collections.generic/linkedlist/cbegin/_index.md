@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/linkedlist/cbegin/
 ## LinkedList::cbegin method
 
 
-Ottiene l'iteratore al primo elemento qualificato come const della collezione.
+Ottiene l'iteratore al primo elemento qualificato const della collezione.
 
 ```cpp
 const_iterator System::Collections::Generic::LinkedList<T>::cbegin() const noexcept

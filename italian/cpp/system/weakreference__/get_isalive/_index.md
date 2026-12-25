@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference<>::get_IsAlive metodo"
+title: "Metodo System::WeakReference<>::get_IsAlive"
 linktitle: "get_IsAlive"
 second_title: "Aspose.Font per C++"
-description: "System::WeakReference<>::get_IsAlive metodo. Ottiene un'indicazione se l'oggetto referenziato dall'oggetto WeakReference corrente è stato eliminato in C++."
+description: "Metodo System::WeakReference<>::get_IsAlive. Ottiene un'indicazione se l'oggetto referenziato dall'oggetto WeakReference corrente è stato eliminato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/weakreference__/get_isalive/
@@ -19,7 +19,7 @@ bool System::WeakReference<>::get_IsAlive() const
 
 ### ReturnValue
 
-True se l'oggetto non è scaduto, false altrimenti.
+Vero se l'oggetto non è scaduto, falso altrimenti.
 
 ## Vedi anche
 

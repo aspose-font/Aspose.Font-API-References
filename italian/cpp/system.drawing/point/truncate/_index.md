@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::Truncate metodo"
 linktitle: "Tronca"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Point::Truncate metodo. Costruisce un oggetto Point dall'oggetto PointF specificato troncando i valori delle coordinate X e Y dell'oggetto PointF al più vicino intero inferiore in C++."
+description: "System::Drawing::Point::Truncate metodo. Costruisce un oggetto Point dall'oggetto PointF specificato troncando i valori delle coordinate X e Y dell'oggetto PointF al valore intero inferiore più vicino in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/point/truncate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/point/truncate/
 ## Point::Truncate method
 
 
-Costruisce un oggetto [Point](../) dall'oggetto [PointF](../../pointf/) specificato troncando i valori delle coordinate X e Y dell'oggetto [PointF](../../pointf/) al più vicino intero inferiore.
+Costruisce un oggetto [Point](../) dall'oggetto [PointF](../../pointf/) specificato troncando i valori delle coordinate X e Y dell'oggetto [PointF](../../pointf/) al valore intero inferiore più vicino.
 
 ```cpp
 static Point System::Drawing::Point::Truncate(const PointF &point)
@@ -27,7 +27,6 @@ Un oggetto [Point](../) costruito da **point**
 
 ## Vedi anche
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

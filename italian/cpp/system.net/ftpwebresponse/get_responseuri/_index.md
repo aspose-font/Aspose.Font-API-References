@@ -1,8 +1,8 @@
 ---
-title: "System::Net::FtpWebResponse::get_ResponseUri metodo"
+title: "System::Net::FtpWebResponse::get_ResponseUri method"
 linktitle: "get_ResponseUri"
 second_title: "Aspose.Font per C++"
-description: "System::Net::FtpWebResponse::get_ResponseUri metodo. Non implementato in C++."
+description: "System::Net::FtpWebResponse::get_ResponseUri method. Non implementato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/ftpwebresponse/get_responseuri/

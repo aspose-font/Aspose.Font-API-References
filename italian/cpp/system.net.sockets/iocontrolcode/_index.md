@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Net::Sockets::IOControlCode"
+title: "System::Net::Sockets::IOControlCode enum"
 linktitle: "IOControlCode"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Net::Sockets::IOControlCode. Elenca i codici di controllo IO in C++."
+description: "System::Net::Sockets::IOControlCode enum. Elenca i codici di controllo IO in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.sockets/iocontrolcode/
@@ -23,11 +23,11 @@ enum class IOControlCode : int64_t
 | AsyncIO | -2147195267 | Abilita o disabilita la modalità I/O asincrona del socket. |
 | NonBlockingIO | -2147195266 | Imposta il socket come non bloccante. |
 | DataToRead | 1074030207 | Restituisce il numero di byte disponibili per la lettura. |
-| OobDataRead | 1074033415 | Restituisce informazioni sui dati fuori banda in attesa di essere ricevuti. |
-| AssociateHandle | -2013265919 | Associa questo socket al gestore specificato di un'interfaccia complementare. |
-| EnableCircularQueuing | 671088642 | Sostituisce il datagramma più vecchio in coda con uno in arrivo quando le code dei messaggi in arrivo sono piene. |
+| OobDataRead | 1074033415 | Restituisce le informazioni sui dati fuori banda in attesa di essere ricevuti. |
+| AssociateHandle | -2013265919 | Associa questo socket al handle specificato di un'interfaccia companion. |
+| EnableCircularQueuing | 671088642 | Sostituisci il datagramma più vecchio in coda con uno in arrivo quando le code dei messaggi in ingresso sono piene. |
 | Flush | 671088644 | Scarta il contenuto attuale della coda di invio associata a questo socket. |
-| GetBroadcastAddress | 1207959557 | Restituisce una struttura SOCKADDR che contiene l'indirizzo di broadcast per la famiglia di indirizzi del socket corrente. |
+| GetBroadcastAddress | 1207959557 | Restituisce una struttura SOCKADDR che contiene l'indirizzo broadcast per la famiglia di indirizzi del socket corrente. |
 | GetExtensionFunctionPointer | -939524090 | Recupera un puntatore alla funzione di estensione specificata supportata dal provider di servizi associato. |
 | GetQos | -939524089 | Recupera la struttura QOS associata al socket. |
 | GetGroupQos | -939524088 | Restituisce gli attributi QOS per il gruppo di socket. |
@@ -35,14 +35,14 @@ enum class IOControlCode : int64_t
 | MulticastScope | -2013265910 | Controlla il numero di volte in cui un pacchetto multicast può essere inoltrato da un router, noto anche come TTL o conteggio dei salti. |
 | SetQos | -2013265909 | Imposta gli attributi QOS per il socket. |
 | SetGroupQos | -2013265908 | Imposta gli attributi QOS per il gruppo di socket. |
-| TranslateHandle | -939524083 | Restituisce un handle per il socket valido nel contesto di un'interfaccia companion. |
-| RoutingInterfaceQuery | -939524076 | Restituisce gli indirizzi delle interfacce che possono essere usati per connettersi all'indirizzo remoto specificato. |
-| RoutingInterfaceChange | -2013265899 | Abilita la ricezione di una notifica quando l'interfaccia locale utilizzata per accedere a un endpoint remoto cambia. |
+| TranslateHandle | -939524083 | Restituisce un handle per il socket valido nel contesto di un'interfaccia complementare. |
+| RoutingInterfaceQuery | -939524076 | Restituisce gli indirizzi dell'interfaccia che possono essere usati per connettersi all'indirizzo remoto specificato. |
+| RoutingInterfaceChange | -2013265899 | Abilita la ricezione di una notifica quando l'interfaccia locale usata per accedere a un endpoint remoto cambia. |
 | AddressListQuery | 1207959574 | Restituisce l'elenco delle interfacce locali a cui il socket può associarsi. |
 | AddressListChange | 671088663 | Abilita la ricezione di una notifica quando l'elenco delle interfacce locali per la famiglia di protocolli del socket cambia. |
 | QueryTargetPnpHandle | 1207959576 | Recupera il handle SOCKET del provider sottostante. |
 | NamespaceChange | -2013265895 | Controlla se il socket riceve notifiche quando una query di namespace diventa non valida. |
-| AddressListSort | -939524071 | Ordina un elenco di indirizzi di destinazione IPv6 e IPv4 per determinare l'indirizzo migliore disponibile per stabilire una connessione. |
+| AddressListSort | -939524071 | Ordina un elenco di indirizzi di destinazione IPv6 e IPv4 per determinare il miglior indirizzo disponibile per stabilire una connessione. |
 | ReceiveAll | -1744830463 | Abilita la ricezione di tutti i pacchetti IPv4 sulla rete. |
 | ReceiveAllMulticast | -1744830462 | Abilita la ricezione di tutti i pacchetti IPv4 multicast sulla rete. |
 | ReceiveAllIgmpMulticast | -1744830461 | Abilita la ricezione di tutti i pacchetti IGMP sulla rete. |

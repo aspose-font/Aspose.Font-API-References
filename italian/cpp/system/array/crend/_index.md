@@ -10,7 +10,7 @@ url: /it/cpp/system/array/crend/
 ## Array::crend method
 
 
-Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente al primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
+Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente il primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
 
 ```cpp
 const_reverse_iterator System::Array<T>::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Array<T>::crend() const noexcept
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico qualificato come const precedente il primo elemento del contenitore.
+Un iteratore che punta all'elemento teorico con qualificatore const precedente il primo elemento del contenitore.
 
 ## Vedi anche
 

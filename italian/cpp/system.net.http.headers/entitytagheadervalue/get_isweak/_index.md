@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak metodo"
 linktitle: "get_IsWeak"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak method. Restituisce un valore che indica se l'istanza corrente è un validatore debole in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak metodo. Restituisce un valore che indica se l'istanza corrente è un validatore debole in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http.headers/entitytagheadervalue/get_isweak/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/entitytagheadervalue/get_isweak/
 ## EntityTagHeaderValue::get_IsWeak method
 
 
-Restituisce un valore che indica se l'istanza corrente è un validatore debole.
+Ottiene un valore che indica se l'istanza corrente è un validatore debole.
 
 ```cpp
 bool System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak()

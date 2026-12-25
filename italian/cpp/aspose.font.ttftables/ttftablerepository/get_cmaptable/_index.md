@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable metodo"
 linktitle: "get_CMapTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable metodo. Recupera la tabella CMap in C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository::get_CMapTable metodo. Ottiene la tabella CMap in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttftablerepository/get_cmaptable/

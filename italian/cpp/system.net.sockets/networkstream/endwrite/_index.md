@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::EndWrite method"
+title: "System::Net::Sockets::NetworkStream::EndWrite metodo"
 linktitle: "EndWrite"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::NetworkStream::EndWrite method. Termina un'operazione di scrittura asincrona. Attende fino al completamento dell'operazione di scrittura asincrona specificata in C++."
+description: "System::Net::Sockets::NetworkStream::EndWrite metodo. Termina un'operazione di scrittura asincrona. Attende fino al completamento dell'operazione di scrittura asincrona specificata in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.sockets/networkstream/endwrite/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/networkstream/endwrite/
 ## NetworkStream::EndWrite method
 
 
-Termina un'operazione di scrittura asincrona. Attende finché l'operazione di scrittura asincrona specificata non è completata.
+Termina un'operazione di scrittura asincrona. Attende fino al completamento dell'operazione di scrittura asincrona specificata.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::EndWrite(System::SharedPtr<IAsyncResult> asyncResult) override

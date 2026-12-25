@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_Y metodo"
+title: "Metodo System::Drawing::Rectangle::set_Y"
 linktitle: "set_Y"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Rectangle::set_Y metodo. Imposta la coordinata Y dell'angolo in alto a sinistra del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Rectangle::set_Y. Imposta la coordinata Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.drawing/rectangle/set_y/

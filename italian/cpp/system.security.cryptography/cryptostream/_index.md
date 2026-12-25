@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CryptoStream classe"
+title: "Classe System::Security::Cryptography::CryptoStream"
 linktitle: "CryptoStream"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CryptoStream classe. Implementazione di stream che avvolge uno stream esistente con una funzione crittografica. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Security::Cryptography::CryptoStream. Implementazione di stream che avvolge uno stream esistente con una funzione crittografica. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security.cryptography/cryptostream/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cryptostream/
 ## CryptoStream class
 
 
-Implementazione di stream che avvolge uno stream esistente con una funzione crittografica. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Implementazione di stream che avvolge uno stream esistente con una funzione crittografica. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class CryptoStream : public System::IO::Stream
@@ -22,7 +22,7 @@ class CryptoStream : public System::IO::Stream
 | --- | --- |
 | [Close](./close/)() override | Chiude la connessione. |
 | [CryptoStream](./cryptostream/)(const SharedPtr\<System::IO::Stream\>\&, const SharedPtr\<ICryptoTransform\>\&, CryptoStreamMode) | Costruttore. |
-| [Flush](./flush/)() override | Svuota il buffer nello stream avvolto. Non fa nulla poiché l'algoritmo di trasformazione può essere ancora in attesa di più dati. |
+| [Flush](./flush/)() override | Svuota il buffer nello stream avvolto. Non fa nulla poiché l'algoritmo di trasformazione può ancora attendere più dati. |
 | [FlushFinalBlock](./flushfinalblock/)() | Scrive i dati ancora presenti nel buffer nello stream. |
 | [get_CanRead](./get_canread/)() const override | Verifica se lo stream è leggibile. |
 | [get_CanSeek](./get_canseek/)() const override | Verifica se lo stream è ricercabile. |
@@ -40,7 +40,7 @@ class CryptoStream : public System::IO::Stream
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Null](../../system.io/stream/null/) | Un flusso senza storage sottostante. |
+| static [Null](../../system.io/stream/null/) | Un flusso senza archiviazione sottostante. |
 ## Vedi anche
 
 * Class [Stream](../../system.io/stream/)

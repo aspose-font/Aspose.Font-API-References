@@ -23,7 +23,7 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath)
 
 ### ReturnValue
 
-Il primo [XmlNode](../) che corrisponde alla query [XPath](../../../system.xml.xpath/) o **nullptr** se non viene trovato alcun nodo corrispondente.
+Il primo [XmlNode](../) che corrisponde all'interrogazione [XPath](../../../system.xml.xpath/) o **nullptr** se non viene trovato alcun nodo corrispondente.
 
 ## Vedi anche
 
@@ -46,11 +46,11 @@ SharedPtr<XmlNode> System::Xml::XmlNode::SelectSingleNode(const String &xpath, c
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | xpath | const String\& | L'espressione [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Un [XmlNamespaceManager](../../xmlnamespacemanager/) da utilizzare per risolvere gli spazi dei nomi dei prefissi nell'espressione [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Un [XmlNamespaceManager](../../xmlnamespacemanager/) da utilizzare per risolvere gli spazi dei nomi per i prefissi nell'espressione [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 
-Il primo [XmlNode](../) che corrisponde alla query [XPath](../../../system.xml.xpath/) o **nullptr** se non viene trovato alcun nodo corrispondente.
+Il primo [XmlNode](../) che corrisponde all'interrogazione [XPath](../../../system.xml.xpath/) o **nullptr** se non viene trovato alcun nodo corrispondente.
 
 ## Vedi anche
 

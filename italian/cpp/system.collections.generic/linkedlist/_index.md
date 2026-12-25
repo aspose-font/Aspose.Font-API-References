@@ -1,10 +1,10 @@
 ---
-title: "classe System::Collections::Generic::LinkedList"
+title: "System::Collections::Generic::LinkedList class"
 linktitle: "LinkedList"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::LinkedList. Dichiarazione forward di LinkedList in C++."
+description: "System::Collections::Generic::LinkedList class. Dichiarazione forward di LinkedList in C++."
 type: docs
-weight: 3100
+weight: 3500
 url: /it/cpp/system.collections.generic/linkedlist/
 ---
 ## LinkedList class
@@ -30,58 +30,58 @@ template<typename T>class LinkedList : public virtual System::Object,
 | Metodo | Descrizione |
 | --- | --- |
 | [Add](./add/)(const T\&) override | Aggiunge **element** alla fine della lista. |
-| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | Aggiunge **element** dopo **node** della lista. |
-| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | Aggiunge **newNode** dopo **node** della lista. |
-| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | Aggiunge **element** prima di **node** della lista. |
-| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | Aggiunge **newNode** prima di **node** della lista. |
+| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | Aggiunge **element** dopo **node** nella lista. |
+| [AddAfter](./addafter/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | Aggiunge **newNode** dopo **node** nella lista. |
+| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) | Aggiunge **element** prima di **node** nella lista. |
+| [AddBefore](./addbefore/)(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) | Aggiunge **newNode** prima di **node** nella lista. |
 | [AddFirst](./addfirst/)(const T\&) | Aggiunge **element** all'inizio della lista. |
 | [AddFirst](./addfirst/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Aggiunge **newNode** all'inizio della lista. |
 | [AddLast](./addlast/)(const T\&) | Aggiunge **element** alla fine della lista. |
 | [AddLast](./addlast/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Aggiunge **newNode** alla fine della lista. |
-| [begin](./begin/)() | Ottiene l'iteratore al primo elemento della raccolta. |
+| [begin](./begin/)() | Restituisce l'iteratore al primo elemento della collezione. |
 | [begin](./begin/)() const | Ottiene l'iteratore al primo elemento della collezione qualificata come const. |
-| [cbegin](./cbegin/)() const | Ottiene l'iteratore al primo elemento qualificato come const della collezione. |
-| [cend](./cend/)() const | Ottiene l'iteratore per un elemento qualificato const inesistente oltre la fine della collezione. |
+| [cbegin](./cbegin/)() const | Ottiene l'iteratore al primo elemento qualificato const della collezione. |
+| [cend](./cend/)() const | Ottiene l'iteratore per un elemento const non esistente oltre la fine della collezione. |
 | [Clear](./clear/)() override | Elimina tutti gli elementi nella lista. |
 | [Contains](./contains/)(const T\&) const override | Verifica se **element** è presente nella lista. |
 | [CopyTo](./copyto/)(ArrayPtr\<T\>, int) override | Copia i dati del contenitore negli elementi dell'array esistente. |
-| [crbegin](./crbegin/)() const | Ottiene un iteratore inverso all'ultimo elemento qualificato const della raccolta (primo in ordine inverso). |
-| [crend](./crend/)() const | Ottiene un iteratore inverso per un elemento qualificato const non esistente prima dell'inizio della raccolta. |
-| [end](./end/)() | Ottiene l'iteratore per un elemento inesistente oltre la fine della collezione. |
-| [end](./end/)() const | Ottiene l'iteratore per un elemento inesistente oltre la fine della collezione qualificata come const. |
+| [crbegin](./crbegin/)() const | Ottiene un iteratore inverso all'ultimo elemento qualificato come const della collezione (primo in ordine inverso). |
+| [crend](./crend/)() const | Ottiene un iteratore inverso per un elemento const non esistente prima dell'inizio della collezione. |
+| [end](./end/)() | Ottiene l'iteratore per un elemento non esistente oltre la fine della collezione. |
+| [end](./end/)() const | Ottiene l'iteratore per un elemento non esistente oltre la fine della collezione qualificata const. |
 | [Find](./find/)(const T\&) const | Esegue la ricerca in direzione forward di un **element** nella lista. |
 | [FindLast](./findlast/)(const T\&) const | Esegue la ricerca in direzione reverse di un **element** nella lista. |
 | [get_Count](./get_count/)() const override | Ottiene il numero di elementi nella lista. |
 | [get_First](./get_first/)() const | Ottiene il puntatore al primo elemento nella lista. |
 | [get_Last](./get_last/)() const | Ottiene il puntatore all'ultimo elemento nella lista. |
-| [GetEnumerator](./getenumerator/)() override | Ottiene l'enumeratore per iterare attraverso l'attuale [LinkedList](./). |
-| [LinkedList](./linkedlist/)() | Crea un [LinkedList](./) vuoto. |
+| [GetEnumerator](./getenumerator/)() override | Ottiene l'enumeratore per iterare attraverso la [LinkedList](./) corrente. |
+| [LinkedList](./linkedlist/)() | Crea una [LinkedList](./) vuota. |
 | [LinkedList](./linkedlist/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Costruttore di copia. |
-| [rbegin](./rbegin/)() | Ottiene un iteratore inverso all'ultimo elemento della raccolta (primo in ordine inverso). |
-| [rbegin](./rbegin/)() const | Ottiene un iteratore inverso all'ultimo elemento della raccolta qualificata const (primo in ordine inverso). |
+| [rbegin](./rbegin/)() | Ottiene un iteratore inverso all'ultimo elemento della collezione (primo in ordine inverso). |
+| [rbegin](./rbegin/)() const | Ottiene un iteratore inverso all'ultimo elemento della collezione qualificata come const (primo in ordine inverso). |
 | [Remove](./remove/)(const T\&) override | Rimuove la prima occorrenza dell'**element** specificato dalla lista. |
 | [Remove](./remove/)(const SharedPtr\<LinkedListNode\<T\>\>\&) | Rimuove il nodo dalla lista. |
 | [RemoveFirst](./removefirst/)() | Rimuove il primo nodo dalla lista. |
 | [RemoveLast](./removelast/)() | Rimuove l'ultimo nodo dalla lista. |
-| [rend](./rend/)() | Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta. |
-| [rend](./rend/)() const | Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta qualificata const. |
+| [rend](./rend/)() | Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione. |
+| [rend](./rend/)() const | Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata come const. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Ottiene l'implementazione dell'iteratore const begin per il contenitore corrente. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Ottiene l'implementazione dell'iteratore begin per il contenitore corrente. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Ottiene l'implementazione dell'iteratore const end per il contenitore corrente. |
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Ottiene l'implementazione dell'iteratore end per il contenitore corrente. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [const_iterator](./const_iterator/) | Tipo di iteratore const. |
 | [const_reverse_iterator](./const_reverse_iterator/) | Tipo di iteratore inverso const. |
 | [iterator](./iterator/) | Tipo di iteratore. |
-| [list_t](./list_t/) | Tipo di dato sottostante. |
+| [list_t](./list_t/) | Tipo di dati sottostante. |
 | [reverse_iterator](./reverse_iterator/) | Tipo di iteratore inverso. |
 ## Osservazioni
 
 
-Contenitore di lista collegata. Implementa un wrapper su std::list. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Contenitore di lista collegata. Implementa un wrapper su std::list. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 
 ```cpp

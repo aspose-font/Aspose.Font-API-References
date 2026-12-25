@@ -4,7 +4,7 @@ linktitle: "Join"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::Join. Unisce un array usando la stringa come separatore in C++."
 type: docs
-weight: 7300
+weight: 7400
 url: /it/cpp/system/string/join/
 ---
 ## String::Join(const String\&, const ArrayPtr\<SharedPtr\<Object\>\>\&) method
@@ -28,10 +28,8 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -58,7 +56,6 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -84,7 +81,6 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Class [String](../)
@@ -113,7 +109,6 @@ static String System::String::Join(const String &separator, const System::Detail
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

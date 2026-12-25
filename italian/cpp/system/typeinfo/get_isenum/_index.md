@@ -2,9 +2,9 @@
 title: "System::TypeInfo::get_IsEnum metodo"
 linktitle: "get_IsEnum"
 second_title: "Aspose.Font per C++"
-description: "System::TypeInfo::get_IsEnum metodo. Ottiene un valore che indica se il Tipo corrente rappresenta un'enumerazione in C++."
+description: "System::TypeInfo::get_IsEnum metodo. Restituisce un valore che indica se il Tipo corrente rappresenta un'enumerazione in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /it/cpp/system/typeinfo/get_isenum/
 ---
 ## TypeInfo::get_IsEnum method

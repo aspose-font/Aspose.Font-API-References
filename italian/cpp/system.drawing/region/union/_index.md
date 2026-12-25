@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Region::Union"
-linktitle: "Unione"
+title: "System::Drawing::Region::Union metodo"
+linktitle: "Union"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Region::Union. Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'unione di questa regione e di una regione definita dal rettangolo specificato in C++."
+description: "System::Drawing::Region::Union metodo. Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'unione di questa regione e di una regione definita dal rettangolo specificato in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/region/union/
@@ -19,7 +19,7 @@ void System::Drawing::Region::Union(const Rectangle &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const Rectangle\& | Un rettangolo che definisce una regione con cui unire questa regione |
+| rect | const Rectangle\& | Un rettangolo che definisce una regione da unire a questa regione |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ void System::Drawing::Region::Union(const RectangleF &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const RectangleF\& | Un rettangolo che definisce una regione con cui unire questa regione |
+| rect | const RectangleF\& | Un rettangolo che definisce una regione da unire a questa regione |
 
 ## Vedi anche
 
@@ -59,7 +59,7 @@ void System::Drawing::Region::Union(const SharedPtr<Drawing2D::GraphicsPath> &pa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un percorso che definisce una regione con cui unire questa regione |
+| percorso | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un percorso che definisce una regione da unire a questa regione |
 
 ## Vedi anche
 
@@ -85,7 +85,6 @@ void System::Drawing::Region::Union(const SharedPtr<Region> &region)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

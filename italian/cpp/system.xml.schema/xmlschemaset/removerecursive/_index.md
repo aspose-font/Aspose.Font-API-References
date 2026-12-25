@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive method"
 linktitle: "RemoveRecursive"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive method. Rimuove lo schema specificato del linguaggio di definizione XML Schema (XSD) e tutti gli schemi che esso importa dall'XmlSchemaSet in C++."
+description: "System::Xml::Schema::XmlSchemaSet::RemoveRecursive method. Rimuove lo schema XML Schema definition language (XSD) specificato e tutti gli schemi che esso importa dall'XmlSchemaSet in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml.schema/xmlschemaset/removerecursive/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/removerecursive/
 ## XmlSchemaSet::RemoveRecursive method
 
 
-Rimuove lo schema specificato del linguaggio di definizione XML [Schema](../../) (XSD) e tutti gli schemi che esso importa dall'[XmlSchemaSet](../).
+Rimuove lo schema XML [Schema](../../) definition language (XSD) specificato e tutti gli schemi che esso importa dal [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::RemoveRecursive(const SharedPtr<XmlSchema> &schemaToRemove)
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaSet::RemoveRecursive(const SharedPtr<XmlSchem
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| schemaToRemove | const SharedPtr\<XmlSchema\>\& | L'oggetto [XmlSchema](../../xmlschema/) da rimuovere dall'[XmlSchemaSet](../). |
+| schemaToRemove | const SharedPtr\<XmlSchema\>\& | L'oggetto [XmlSchema](../../xmlschema/) da rimuovere dal [XmlSchemaSet](../). |
 
 ### ReturnValue
 

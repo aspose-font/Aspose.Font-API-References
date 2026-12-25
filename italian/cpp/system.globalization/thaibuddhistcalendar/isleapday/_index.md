@@ -2,7 +2,7 @@
 title: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapDay"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapDay. Verifica se il giorno è intercalare in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::IsLeapDay. Verifica se il giorno è bisestile in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.globalization/thaibuddhistcalendar/isleapday/

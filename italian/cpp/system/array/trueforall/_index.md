@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Array::TrueForAll"
+title: "System::Array::TrueForAll metodo"
 linktitle: "TrueForAll"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::TrueForAll. Determina se tutti gli elementi nell'array specificato soddisfano le condizioni definite dal predicato specificato in C++."
+description: "System::Array::TrueForAll metodo. Determina se tutti gli elementi nell'array specificato soddisfano le condizioni definite dal predicato specificato in C++."
 type: docs
-weight: 5900
+weight: 6100
 url: /it/cpp/system/array/trueforall/
 ---
 ## Array::TrueForAll method

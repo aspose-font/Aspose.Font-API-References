@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::WebProxy costruttore"
 linktitle: "WebProxy"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::WebProxy costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::WebProxy::WebProxy costruttore. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/webproxy/webproxy/
@@ -76,7 +76,7 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 | --- | --- | --- |
 | Indirizzo | Stringa | L'indirizzo del server proxy. |
 | BypassOnLocal | bool | Un valore che indica se il server proxy deve essere utilizzato per gli indirizzi locali. |
-| BypassList | System::ArrayPtr\<String\> | L'elenco degli indirizzi che non utilizzano il server proxy. |
+| BypassList | System::ArrayPtr\<String\> | L'elenco di indirizzi che non utilizzano il server proxy. |
 
 ## Vedi anche
 
@@ -99,8 +99,8 @@ System::Net::WebProxy::WebProxy(String Address, bool BypassOnLocal, System::Arra
 | --- | --- | --- |
 | Indirizzo | Stringa | L'indirizzo del server proxy. |
 | BypassOnLocal | bool | Un valore che indica se il server proxy deve essere utilizzato per gli indirizzi locali. |
-| BypassList | System::ArrayPtr\<String\> | L'elenco degli indirizzi che non utilizzano il server proxy. |
-| Credenziali | System::SharedPtr\<ICredentials\> | Le credenziali che vengono inviate al server proxy per l'autenticazione. |
+| BypassList | System::ArrayPtr\<String\> | L'elenco di indirizzi che non utilizzano il server proxy. |
+| Credenziali | System::SharedPtr\<ICredentials\> | Le credenziali inviate al server proxy per l'autenticazione. |
 
 ## Vedi anche
 
@@ -124,7 +124,7 @@ System::Net::WebProxy::WebProxy(String Host, int32_t Port)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | Host | Stringa | Il nome host. |
-| Porta | int32_t | Il numero di porta. |
+| Port | int32_t | Il numero di porta. |
 
 ## Vedi anche
 
@@ -189,7 +189,7 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 | --- | --- | --- |
 | Indirizzo | System::SharedPtr\<Uri\> | L'indirizzo del server proxy. |
 | BypassOnLocal | bool | Un valore che indica se il server proxy deve essere utilizzato per gli indirizzi locali. |
-| BypassList | System::ArrayPtr\<String\> | L'elenco degli indirizzi che non utilizzano il server proxy. |
+| BypassList | System::ArrayPtr\<String\> | L'elenco di indirizzi che non utilizzano il server proxy. |
 
 ## Vedi anche
 
@@ -214,8 +214,8 @@ System::Net::WebProxy::WebProxy(System::SharedPtr<Uri> Address, bool BypassOnLoc
 | --- | --- | --- |
 | Indirizzo | System::SharedPtr\<Uri\> | L'indirizzo del server proxy. |
 | BypassOnLocal | bool | Un valore che indica se il server proxy deve essere utilizzato per gli indirizzi locali. |
-| BypassList | System::ArrayPtr\<String\> | L'elenco degli indirizzi che non utilizzano il server proxy. |
-| Credenziali | System::SharedPtr\<ICredentials\> | Le credenziali che vengono inviate al server proxy per l'autenticazione. |
+| BypassList | System::ArrayPtr\<String\> | L'elenco di indirizzi che non utilizzano il server proxy. |
+| Credenziali | System::SharedPtr\<ICredentials\> | Le credenziali inviate al server proxy per l'autenticazione. |
 
 ## Vedi anche
 

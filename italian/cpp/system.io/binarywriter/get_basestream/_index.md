@@ -2,7 +2,7 @@
 title: "System::IO::BinaryWriter::get_BaseStream metodo"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BinaryWriter::get_BaseStream method. Restituisce lo stream di output in C++."
+description: "System::IO::BinaryWriter::get_BaseStream metodo. Restituisce il flusso di output in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/binarywriter/get_basestream/

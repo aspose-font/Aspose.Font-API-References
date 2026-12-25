@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Matrix costruttore"
-linktitle: "Matrix"
+title: "System::Drawing::Drawing2D::Matrix::Matrix constructor"
+linktitle: "Matrice"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::Matrix costruttore. Costruisce una nuova istanza della classe Matrix che rappresenta una matrice identità in C++."
+description: "System::Drawing::Drawing2D::Matrix::Matrix constructor. Costruisce una nuova istanza della classe Matrix che rappresenta una matrice identità in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.drawing2d/matrix/matrix/
@@ -67,12 +67,12 @@ System::Drawing::Drawing2D::Matrix::Matrix(float m11, float m12, float m21, floa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| m11 | float | Il valore della prima riga prima colonna |
-| m12 | float | Il valore della prima riga seconda colonna |
-| m21 | float | Il valore della seconda riga prima colonna |
-| m22 | float | Il valore della seconda riga seconda colonna |
-| dx | float | Il valore della terza riga prima colonna |
-| dy | float | Il valore della terza riga seconda colonna |
+| m11 | float | Il valore della prima riga, prima colonna |
+| m12 | float | Il valore della prima riga, seconda colonna |
+| m21 | float | Il valore della seconda riga, prima colonna |
+| m22 | float | Il valore della seconda riga, seconda colonna |
+| dx | float | Il valore della terza riga, prima colonna |
+| dy | float | Il valore della terza riga, seconda colonna |
 
 ## Vedi anche
 

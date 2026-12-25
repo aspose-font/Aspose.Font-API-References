@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlCharacterData::set_Value"
+title: "System::Xml::XmlCharacterData::set_Value metodo"
 linktitle: "set_Value"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlCharacterData::set_Value. Imposta il valore del nodo in C++."
+description: "System::Xml::XmlCharacterData::set_Value metodo. Imposta il valore del nodo in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlcharacterdata/set_value/

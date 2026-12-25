@@ -25,7 +25,6 @@ I parametri che vengono passati al metodo di servizio XML [Web](../../../system.
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoding::get_IsMailNewsDisplay"
+title: "System::Text::Encoding::get_IsMailNewsDisplay metodo"
 linktitle: "get_IsMailNewsDisplay"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoding::get_IsMailNewsDisplay. Verifica se la codifica può essere usata nel client di posta per visualizzare il contenuto in C++."
+description: "System::Text::Encoding::get_IsMailNewsDisplay metodo. Verifica se la codifica può essere utilizzata nel client di posta per visualizzare il contenuto in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.text/encoding/get_ismailnewsdisplay/
@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsMailNewsDisplay()
 
 ### ReturnValue
 
-Vero se la codifica può essere usata nel client di posta per visualizzare il contenuto, falso altrimenti.
+Vero se la codifica può essere utilizzata nel client di posta per visualizzare il contenuto, falso altrimenti.
 
 ## Vedi anche
 

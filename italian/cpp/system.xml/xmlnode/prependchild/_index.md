@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::PrependChild metodo"
+title: "System::Xml::XmlNode::PrependChild method"
 linktitle: "PrependChild"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::PrependChild metodo. Aggiunge il nodo specificato all'inizio dell'elenco dei nodi figlio per questo nodo in C++."
+description: "System::Xml::XmlNode::PrependChild method. Aggiunge il nodo specificato all'inizio dell'elenco dei nodi figli per questo nodo in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.xml/xmlnode/prependchild/

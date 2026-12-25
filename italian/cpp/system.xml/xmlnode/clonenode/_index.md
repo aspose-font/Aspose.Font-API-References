@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::CloneNode metodo"
 linktitle: "CloneNode"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::CloneNode metodo. Crea una copia duplicata del nodo, quando sovrascritto in una classe derivata in C++."
+description: "System::Xml::XmlNode::CloneNode metodo. Crea un duplicato del nodo, quando sovrascritto in una classe derivata in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlnode/clonenode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnode/clonenode/
 ## XmlNode::CloneNode method
 
 
-Crea un duplicato del nodo, quando sovrascritto in una classe derivata.
+Crea una copia duplicata del nodo, quando sovrascritto in una classe derivata.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::CloneNode(bool deep)=0
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::CloneNode(bool deep)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. |
 
 ### ReturnValue
 

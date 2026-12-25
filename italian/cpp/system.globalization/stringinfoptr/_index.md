@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Globalization::StringInfoPtr"
+title: "System::Globalization::StringInfoPtr typedef"
 linktitle: "StringInfoPtr"
 second_title: "Aspose.Font per C++"
-description: "typedef System::Globalization::StringInfoPtr. Tipo di puntatore StringInfo in C++."
+description: "System::Globalization::StringInfoPtr typedef. Tipo di puntatore StringInfo in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.globalization/stringinfoptr/

@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhheatable/get_linegap/
 ## TtfHheaTable::get_LineGap method
 
 
-Ottiene il lineGap.
+Ottiene lineGap.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_LineGap() const

@@ -20,7 +20,7 @@ enum class ColorMatrixFlag
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 | Sia i colori che i valori in scala di grigi sono regolati. |
+| Default | 0 | Sia i colori che i valori in scala di grigi sono regolati a livello di colore. |
 | SkipGrays | 1 | I valori in scala di grigi non sono regolati a livello di colore. |
 | AltGrays | 2 | Solo i valori in scala di grigi sono regolati a livello di colore. |
 

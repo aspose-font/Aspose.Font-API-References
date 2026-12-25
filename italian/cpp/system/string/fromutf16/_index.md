@@ -2,9 +2,9 @@
 title: "Metodo System::String::FromUtf16"
 linktitle: "FromUtf16"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::FromUtf16. Crea una String da una stringa utf16 in C++."
+description: "Metodo System::String::FromUtf16. Crea una Stringa da una stringa utf16 in C++."
 type: docs
-weight: 6800
+weight: 6900
 url: /it/cpp/system/string/fromutf16/
 ---
 ## String::FromUtf16 method
@@ -27,7 +27,6 @@ static String System::String::FromUtf16(const std::u16string &u16str)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

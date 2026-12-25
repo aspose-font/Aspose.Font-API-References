@@ -28,6 +28,5 @@ Data e ora con offset zero.
 ## Vedi anche
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -28,7 +28,6 @@ Un [Object](../../../system/object/) che rappresenta il valore della variabile. 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Class [IXsltContextVariable](../)
 * Namespace [System::Xml::Xsl](../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::EnumerableExt classe"
+title: "System::Collections::Generic::EnumerableExt class"
 linktitle: "EnumerableExt"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare la classe System::Collections::Generic::EnumerableExt in C++."

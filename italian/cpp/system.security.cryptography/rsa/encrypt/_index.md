@@ -1,8 +1,8 @@
 ---
 title: "System::Security::Cryptography::RSA::Encrypt metodo"
-linktitle: "Encrypt"
+linktitle: "Cifra"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSA::Encrypt metodo. Cripta i dati di input usando la modalità di padding specificata in C++."
+description: "System::Security::Cryptography::RSA::Encrypt metodo. Cifra i dati di input usando la modalità di padding specificata in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/rsa/encrypt/
@@ -19,12 +19,12 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Encrypt(ByteArrayPtr d
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) array da crittografare. |
+| data | ByteArrayPtr | array di [Byte](../../../system/byte/) da cifrare. |
 | padding | SharedPtr\<RSAEncryptionPadding\> | Modalità di padding. |
 
 ### ReturnValue
 
-Dati crittografati in formato array di byte.
+Dati cifrati in formato array di byte.
 
 ## Vedi anche
 

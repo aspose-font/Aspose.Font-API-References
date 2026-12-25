@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoding::GetMaxByteCount"
+title: "System::Text::Encoding::GetMaxByteCount method"
 linktitle: "GetMaxByteCount"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoding::GetMaxByteCount. Ottiene il numero massimo di byte necessari per codificare un determinato numero di caratteri in C++."
+description: "System::Text::Encoding::GetMaxByteCount method. Ottiene il numero massimo di byte necessari per codificare un determinato numero di caratteri in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.text/encoding/getmaxbytecount/
@@ -23,7 +23,7 @@ virtual int System::Text::Encoding::GetMaxByteCount(int char_count)=0
 
 ### ReturnValue
 
-Numero di byte sufficienti per codificare qualsiasi stringa della data lunghezza di caratteri.
+Numero di byte sufficienti per codificare qualsiasi stringa di data lunghezza di caratteri.
 
 ## Vedi anche
 

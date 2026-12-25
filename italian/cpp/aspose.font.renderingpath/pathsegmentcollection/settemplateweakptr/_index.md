@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr metodo. Imposta il n‑esimo argomento del modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole in C++."
+description: "Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr metodo. Imposta l'n-esimo argomento del modello come puntatore debole (anziché condiviso). Consente di cambiare i puntatori nei contenitori in modalità debole in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.renderingpath/pathsegmentcollection/settemplateweakptr/
 ## PathSegmentCollection::SetTemplateWeakPtr method
 
 
-Imposta il n‑esimo argomento del template a un puntatore debole (invece di condiviso). Consente di passare i puntatori nei contenitori alla modalità debole.
+Imposta il n‑esimo argomento del modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole.
 
 ```cpp
 void Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void Aspose::Font::RenderingPath::PathSegmentCollection::SetTemplateWeakPtr(uint
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomento | uint32_t | Indice dell'argomento del template da trattare come puntatore debole. |
+| argomento | uint32_t | Indice dell'argomento del modello da trattare come puntatore debole. |
 
 ## Vedi anche
 

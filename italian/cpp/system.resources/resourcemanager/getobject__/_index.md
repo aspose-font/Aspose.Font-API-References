@@ -2,7 +2,7 @@
 title: "System::Resources::ResourceManager::GetObject__ metodo"
 linktitle: "GetObject__"
 second_title: "Aspose.Font per C++"
-description: "System::Resources::ResourceManager::GetObject__ metodo. Ottiene l'oggetto dalla risorsa. Il nome non è GetObject() per gestire il problema della definizione GetObjectA in C++."
+description: "System::Resources::ResourceManager::GetObject__ metodo. Ottiene l'oggetto dalla risorsa. Il nome non è GetObject() per gestire il problema di definizione GetObjectA in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.resources/resourcemanager/getobject__/
@@ -28,7 +28,6 @@ Risorsa richiesta.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [ResourceManager](../)
 * Namespace [System::Resources](../../)
@@ -55,7 +54,6 @@ Risorsa richiesta.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [ResourceManager](../)

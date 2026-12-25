@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ListPtr::ListPtr costruttore"
+title: "System::Collections::Generic::ListPtr::ListPtr constructor"
 linktitle: "ListPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ListPtr::ListPtr costruttore. Inizializza il puntatore alla lista specificata in C++."
+description: "System::Collections::Generic::ListPtr::ListPtr constructor. Inizializza il puntatore alla lista specificata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/listptr/listptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/listptr/listptr/
 ## ListPtr::ListPtr(const SharedPtr\<List\<T\>\>\&) constructor
 
 
-Inizializza un puntatore alla lista specificata.
+Inizializza il puntatore alla lista specificata.
 
 ```cpp
 System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
@@ -19,7 +19,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) per puntare a. |
+| obj | const SharedPtr\<List\<T\>\>\& | [List](../../list/) a cui puntare. |
 
 ## Vedi anche
 
@@ -31,7 +31,7 @@ System::Collections::Generic::ListPtr<T>::ListPtr(const SharedPtr<List<T>> &obj)
 ## ListPtr::ListPtr(std::nullptr_t) constructor
 
 
-Inizializza un puntatore nullo.
+Inizializza il puntatore nullo.
 
 ```cpp
 System::Collections::Generic::ListPtr<T>::ListPtr(std::nullptr_t=nullptr)

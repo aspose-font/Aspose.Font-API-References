@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_day/
 ## DateTimeOffset::get_Day method
 
 
-Ottiene il giorno del mese dell'oggetto corrente.
+Restituisce il giorno del mese dell'oggetto corrente.
 
 ```cpp
 int System::DateTimeOffset::get_Day() const

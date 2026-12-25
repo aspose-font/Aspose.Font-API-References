@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::Glyphs::GlyphUInt32Id::GetHashCode metodo. Implementazione di GetHashCode in C++."
 type: docs

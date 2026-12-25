@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_ConnectionGroupName method"
+title: "Metodo System::Net::WebRequest::get_ConnectionGroupName"
 linktitle: "get_ConnectionGroupName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::get_ConnectionGroupName method. Ottiene il nome del gruppo di connessione in C++."
+description: "Metodo System::Net::WebRequest::get_ConnectionGroupName. Ottiene il nome del gruppo di connessione in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net/webrequest/get_connectiongroupname/

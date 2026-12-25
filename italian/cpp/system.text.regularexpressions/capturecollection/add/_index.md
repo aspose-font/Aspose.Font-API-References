@@ -1,6 +1,6 @@
 ---
 title: "System::Text::RegularExpressions::CaptureCollection::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Text::RegularExpressions::CaptureCollection::Add metodo. Disabilita la modifica della collezione in C++."
 type: docs

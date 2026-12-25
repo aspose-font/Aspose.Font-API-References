@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Attribute classe"
-linktitle: "Attribute"
+linktitle: "Attributo"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Soap::Attribute classe. Contiene i nomi degli attributi SOAP in C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement metodo"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement method"
 linktitle: "ValidateElement"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement metodo. Convalida l'elemento nel contesto corrente in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement method. Convalida l'elemento nel contesto corrente in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml.schema/xmlschemavalidator/validateelement/
@@ -19,9 +19,9 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'elemento da convalidare. |
-| namespaceUri | const String\& | L'URI dello spazio dei nomi dell'elemento da convalidare. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al completamento con successo della convalida del nome dell'elemento. Questo parametro può essere **nullptr**. |
+| localName | const String\\& | Il nome locale dell'elemento da convalidare. |
+| namespaceUri | const String\\& | L'URI dello spazio dei nomi dell'elemento da convalidare. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate dopo una convalida riuscita del nome dell'elemento. Questo parametro può essere **nullptr**. |
 
 ## Vedi anche
 
@@ -43,13 +43,13 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateElement(const String &loca
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'elemento da convalidare. |
-| namespaceUri | const String\& | L'URI dello spazio dei nomi dell'elemento da convalidare. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al completamento con successo della convalida del nome dell'elemento. Questo parametro può essere **nullptr**. |
-| xsiType | const String\& | Il valore dell'attributo **xsi:Type** dell'elemento. Questo parametro può essere **nullptr**. |
-| xsiNil | const String\& | Il valore dell'attributo **xsi:Nil** dell'elemento. Questo parametro può essere **nullptr**. |
-| xsiSchemaLocation | const String\& | Il valore dell'attributo **xsi:SchemaLocation** dell'elemento. Questo parametro può essere **nullptr**. |
-| xsiNoNamespaceSchemaLocation | const String\& | Il valore dell'attributo **xsi:NoNamespaceSchemaLocation** dell'elemento. Questo parametro può essere **nullptr**. |
+| localName | const String\\& | Il nome locale dell'elemento da convalidare. |
+| namespaceUri | const String\\& | L'URI dello spazio dei nomi dell'elemento da convalidare. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate dopo una convalida riuscita del nome dell'elemento. Questo parametro può essere **nullptr**. |
+| xsiType | const String\\& | Il valore dell'attributo **xsi:Type** dell'elemento. Questo parametro può essere **nullptr**. |
+| xsiNil | const String\\& | Il valore dell'attributo **xsi:Nil** dell'elemento. Questo parametro può essere **nullptr**. |
+| xsiSchemaLocation | const String\\& | Il valore dell'attributo **xsi:SchemaLocation** dell'elemento. Questo parametro può essere **nullptr**. |
+| xsiNoNamespaceSchemaLocation | const String\\& | Il valore dell'attributo **xsi:NoNamespaceSchemaLocation** dell'elemento. Questo parametro può essere **nullptr**. |
 
 ## Vedi anche
 

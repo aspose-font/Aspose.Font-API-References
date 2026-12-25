@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaImport::get_Annotation metodo"
 linktitle: "get_Annotation"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaImport::get_Annotation method. Restituisce il valore dell'annotazione in C++."
+description: "System::Xml::Schema::XmlSchemaImport::get_Annotation metodo. Restituisce il valore dell'annotazione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaimport/get_annotation/

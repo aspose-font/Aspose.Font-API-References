@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::set_Transform"
+title: "System::Drawing::Graphics::set_Transform metodo"
 linktitle: "set_Transform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::set_Transform. Imposta la trasformazione geometrica del mondo per l'oggetto Graphics corrente in C++."
+description: "System::Drawing::Graphics::set_Transform metodo. Imposta la trasformazione geometrica del mondo per l'oggetto Graphics corrente in C++."
 type: docs
 weight: 8500
 url: /it/cpp/system.drawing/graphics/set_transform/

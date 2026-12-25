@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_R metodo"
 linktitle: "get_R"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Color::get_R metodo. Restituisce il valore del componente rosso del colore rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Color::get_R method. Restituisce il valore del componente rosso del colore rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/color/get_r/

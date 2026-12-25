@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CharUnicodeInfo class"
+title: "System::Globalization::CharUnicodeInfo classe"
 linktitle: "CharUnicodeInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CharUnicodeInfo class. Ottiene informazioni sul carattere Unicode in C++."
+description: "System::Globalization::CharUnicodeInfo classe. Ottiene informazioni sul carattere Unicode in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/charunicodeinfo/
@@ -27,7 +27,7 @@ class CharUnicodeInfo
 | static [GetNumericValue](./getnumericvalue/)(char16_t) | Restituisce il valore numerico associato al carattere specificato. |
 | static [GetNumericValue](./getnumericvalue/)(const String\&, int) | Restituisce il valore numerico associato al carattere all'indice specificato della stringa. |
 | static [GetUnicodeCategory](./getunicodecategory/)(char16_t) | Restituisce la categoria Unicode del carattere. |
-| static [GetUnicodeCategory](./getunicodecategory/)(const String\&, int) | Ottiene la categoria Unicode del carattere all'indice specificato della stringa. |
+| static [GetUnicodeCategory](./getunicodecategory/)(const String\&, int) | Restituisce la categoria Unicode del carattere all'indice specificato della stringa. |
 ## Vedi anche
 
 * Namespace [System::Globalization](../)

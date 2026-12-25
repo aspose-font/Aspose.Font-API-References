@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor method"
 linktitle: "set_CenterColor"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor metodo. Imposta un colore che si trova al centro del percorso riempito dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor method. Imposta un colore che si trova al centro del percorso riempito dall'oggetto corrente in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_centercolor/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_centercolor/
 ## PathGradientBrush::set_CenterColor method
 
 
-Imposta un colore che si trova al centro del percorso riempito dall'oggetto corrente.
+Imposta un colore che è al centro del percorso riempito dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor(Color value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::PathGradientBrush::set_CenterColor(Color value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Color | Il valore da impostare |
+| valore | Colore | Il valore da impostare |
 
 ## Vedi anche
 

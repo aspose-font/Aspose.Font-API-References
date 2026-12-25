@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Net::Cookie::CommentUrlAttributeName"
+title: "System::Net::Cookie::CommentUrlAttributeName field"
 linktitle: "CommentUrlAttributeName"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Net::Cookie::CommentUrlAttributeName. Il nome dell'attributo ''CommentURL'' in C++."
+description: "System::Net::Cookie::CommentUrlAttributeName field. Il nome dell'attributo ''CommentURL'' in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.net/cookie/commenturlattributename/

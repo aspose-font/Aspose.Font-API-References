@@ -25,6 +25,5 @@ Il metodo HTTP 'HEAD'.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpMethod](../)
-* Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

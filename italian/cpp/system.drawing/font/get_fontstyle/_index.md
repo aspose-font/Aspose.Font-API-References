@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::get_FontStyle metodo"
 linktitle: "get_FontStyle"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Font::get_FontStyle metodo. Restituisce lo stile del carattere rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Font::get_FontStyle metodo. Restituisce lo stile del carattere del carattere rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing/font/get_fontstyle/

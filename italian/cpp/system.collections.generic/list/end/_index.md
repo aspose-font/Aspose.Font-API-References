@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::List::end"
+title: "System::Collections::Generic::List::end metodo"
 linktitle: "end"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::List::end. Ottiene un iteratore per un elemento inesistente dietro la fine della collezione const in C++."
+description: "System::Collections::Generic::List::end metodo. Ottiene un iteratore per un elemento inesistente dietro la fine della collezione const-qualificata in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.collections.generic/list/end/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/end/
 ## List::end() const method
 
 
-Ottiene l'iteratore per un elemento inesistente oltre la fine della collezione qualificata come const.
+Ottiene l'iteratore per un elemento non esistente oltre la fine della collezione qualificata const.
 
 ```cpp
 const_iterator System::Collections::Generic::List<T>::end() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::List<T>::end() const noexcept
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale nell'istanza const della lista.
+Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale nell'istanza const-qualificata della lista.
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore che punta all'elemento teorico posizionato dopo l'elemento finale n
 ## List::end() method
 
 
-Ottiene l'iteratore per un elemento inesistente oltre la fine della collezione.
+Ottiene l'iteratore per un elemento non esistente oltre la fine della collezione.
 
 ```cpp
 iterator System::Collections::Generic::List<T>::end() noexcept

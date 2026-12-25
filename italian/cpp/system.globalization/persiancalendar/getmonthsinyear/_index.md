@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendar::GetMonthsInYear metodo"
+title: "Metodo System::Globalization::PersianCalendar::GetMonthsInYear"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::PersianCalendar::GetMonthsInYear metodo. Ottiene il numero di mesi nell'anno specificato in C++."
+description: "Metodo System::Globalization::PersianCalendar::GetMonthsInYear. Ottiene il numero di mesi nell'anno specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/persiancalendar/getmonthsinyear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/persiancalendar/getmonthsinyear/
 ## PersianCalendar::GetMonthsInYear(int) const method
 
 
-Restituisce il numero di mesi nell'anno specificato.
+Ottiene il numero di mesi nell'anno specificato.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per ottenere il numero di mesi. |
+| anno | int | Anno per cui ottenere il numero di mesi. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Numero di mesi nell'anno specificato.
 ## PersianCalendar::GetMonthsInYear(int, int) const method
 
 
-Restituisce il numero di mesi nell'anno specificato.
+Ottiene il numero di mesi nell'anno specificato.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) const override
@@ -42,12 +42,12 @@ int System::Globalization::PersianCalendar::GetMonthsInYear(int year, int era) c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per ottenere il numero di mesi. |
+| anno | int | Anno per cui ottenere il numero di mesi. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Numero di mesi nell'anno specificato dell'era specificata.
+Numero di mesi nell'anno specificato di era specificata.
 
 ## Vedi anche
 

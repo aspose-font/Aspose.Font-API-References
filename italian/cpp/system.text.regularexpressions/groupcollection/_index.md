@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollection class"
+title: "System::Text::RegularExpressions::GroupCollection classe"
 linktitle: "GroupCollection"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::RegularExpressions::GroupCollection. Elenco dei gruppi di cattura in una singola corrispondenza. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Text::RegularExpressions::GroupCollection classe. Elenco dei gruppi di cattura in una singola corrispondenza. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text.regularexpressions/groupcollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/groupcollection/
 ## GroupCollection class
 
 
-Elenco dei gruppi di cattura in una singola corrispondenza. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Elenco dei gruppi di cattura in una singola corrispondenza. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class GroupCollection : public System::Collections::Generic::List<GroupPtr>
@@ -35,7 +35,7 @@ class GroupCollection : public System::Collections::Generic::List<GroupPtr>
 | [Remove](./remove/)(const GroupPtr\&) override | Disabilita la rimozione di un elemento dalla collezione. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Base](./base/) | [Base](./base/) classe. |
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::ToUpper metodo"
+title: "System::Globalization::TextInfo::ToUpper method"
 linktitle: "ToUpper"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::TextInfo::ToUpper metodo. Converte il carattere in maiuscolo in C++."
+description: "System::Globalization::TextInfo::ToUpper method. Converte il carattere in maiuscolo in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.globalization/textinfo/toupper/

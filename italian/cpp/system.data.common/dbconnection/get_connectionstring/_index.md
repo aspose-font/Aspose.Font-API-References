@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Data::Common::DbConnection::get_ConnectionString"
+title: "System::Data::Common::DbConnection::get_ConnectionString metodo"
 linktitle: "get_ConnectionString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::Common::DbConnection::get_ConnectionString. Informazioni RTTI in C++."
+description: "System::Data::Common::DbConnection::get_ConnectionString metodo. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data.common/dbconnection/get_connectionstring/

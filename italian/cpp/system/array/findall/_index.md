@@ -1,10 +1,10 @@
 ---
-title: "System::Array::FindAll method"
+title: "System::Array::FindAll metodo"
 linktitle: "FindAll"
 second_title: "Aspose.Font per C++"
-description: "System::Array::FindAll method. Recupera tutti gli elementi che soddisfano le condizioni definite dal predicato specificato in C++."
+description: "System::Array::FindAll metodo. Recupera tutti gli elementi che corrispondono alle condizioni definite dal predicato specificato in C++."
 type: docs
-weight: 5200
+weight: 5400
 url: /it/cpp/system/array/findall/
 ---
 ## Array::FindAll method
@@ -19,12 +19,12 @@ static System::ArrayPtr<T> System::Array<T>::FindAll(System::ArrayPtr<T> arr, Sy
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | [Array](../) per cercare elementi in |
+| arr | System::ArrayPtr\<T\> | [Array](../) per cercare gli elementi |
 | corrispondenza | System::Predicate\<T\> | Un predicato che definisce le condizioni per confrontare gli elementi dell'array |
 
 ### ReturnValue
 
-Un [Array](../) contenente tutti gli elementi che soddisfano le condizioni definite dal predicato specificato, se trovati; altrimenti, un [Array](../) vuoto.
+Un [Array](../) contenente tutti gli elementi che corrispondono alle condizioni definite dal predicato specificato, se trovati; altrimenti, un [Array](../) vuoto.
 
 ## Vedi anche
 

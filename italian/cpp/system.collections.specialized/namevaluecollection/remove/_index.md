@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Remove metodo"
+title: "Metodo System::Collections::Specialized::NameValueCollection::Remove"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::Remove metodo. Rimuove l'elemento specifico in C++."
+description: "Metodo System::Collections::Specialized::NameValueCollection::Remove. Rimuove l'elemento specifico in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.collections.specialized/namevaluecollection/remove/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Specialized::NameValueCollection::Remove(const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const String\& | Elemento da rimuovere. |
+| elemento | const String\\& | Elemento da rimuovere. |
 
 ### ReturnValue
 

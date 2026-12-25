@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::data"
+title: "System::Array::data metodo"
 linktitle: "dati"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::data. Restituisce un riferimento alla struttura dati interna usata per memorizzare gli elementi dell'array in C++."
+description: "System::Array::data metodo. Restituisce un riferimento alla struttura dati interna utilizzata per memorizzare gli elementi dell'array in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system/array/data/

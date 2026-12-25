@@ -10,7 +10,7 @@ url: /it/cpp/system.web/httputility/urlencode/
 ## HttpUtility::UrlEncode(const System::ArrayPtr\<uint8_t\>\&) method
 
 
-Codifica il frammento URI.
+Codifica frammento URI.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t> &bytes)
@@ -35,7 +35,7 @@ Frammento URI codificato.
 ## HttpUtility::UrlEncode(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Codifica il frammento URI.
+Codifica frammento URI.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count)
@@ -46,7 +46,7 @@ static String System::Web::HttpUtility::UrlEncode(const System::ArrayPtr<uint8_t
 | --- | --- | --- |
 | byte | const System::ArrayPtr\<uint8_t\>\& | Frammento URI da codificare. |
 | offset | int32_t | Offset nell'array di byte fornito. |
-| count | int32_t | Numero di byte da leggere. |
+| count | int32_t | Numero di byte da leggere da. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Frammento URI codificato.
 ## HttpUtility::UrlEncode(String) method
 
 
-Codifica il frammento URI.
+Codifica frammento URI.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(String str)
@@ -86,7 +86,7 @@ Frammento URI codificato.
 ## HttpUtility::UrlEncode(String, const System::SharedPtr\<Text::Encoding\>\&) method
 
 
-Codifica il frammento URI.
+Codifica frammento URI.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncode(String str, const System::SharedPtr<Text::Encoding> &e)

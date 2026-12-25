@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::set_Factors method"
+title: "System::Drawing::Drawing2D::Blend::set_Factors metodo"
 linktitle: "set_Factors"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Blend::set_Factors method. Imposta l'array dei fattori di fusione del gradiente in C++."
+description: "System::Drawing::Drawing2D::Blend::set_Factors metodo. Imposta l'array dei fattori di fusione del gradiente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.drawing2d/blend/set_factors/

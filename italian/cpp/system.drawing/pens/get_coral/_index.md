@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Coral metodo"
 linktitle: "get_Coral"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Coral metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF7F50 in C++."
+description: "Metodo System::Drawing::Pens::get_Coral. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF7F50 in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing/pens/get_coral/

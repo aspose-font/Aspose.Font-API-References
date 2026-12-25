@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZone::get_CurrentTimeZone metodo"
+title: "Metodo System::TimeZone::get_CurrentTimeZone"
 linktitle: "get_CurrentTimeZone"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZone::get_CurrentTimeZone metodo. Restituisce una nuova istanza della classe TimeZone che rappresenta il fuso orario corrente in C++."
+description: "Metodo System::TimeZone::get_CurrentTimeZone. Restituisce una nuova istanza della classe TimeZone che rappresenta il fuso orario corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/timezone/get_currenttimezone/

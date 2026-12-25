@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::TryParse metodo"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::TryParse metodo. Prova a convertire una stringa passata in un'istanza della classe ViaHeaderValue in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::TryParse metodo. Tenta di convertire una stringa passata in un'istanza della classe ViaHeaderValue in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.http.headers/viaheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/viaheadervalue/tryparse/
 ## ViaHeaderValue::TryParse method
 
 
-Prova a convertire una stringa passata in un'istanza della classe [ViaHeaderValue](../).
+Tenta di convertire una stringa passata in un'istanza della classe [ViaHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::ViaHeaderValue::TryParse(String input, System::SharedPtr<ViaHeaderValue> &parsedValue)
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ViaHeaderValue](../)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

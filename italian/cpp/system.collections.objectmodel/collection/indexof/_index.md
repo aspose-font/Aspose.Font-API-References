@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/collection/indexof/
 ## Collection::IndexOf method
 
 
-Cerca l'elemento nella raccolta.
+Cerca l'elemento nella collezione.
 
 ```cpp
 int System::Collections::ObjectModel::Collection<T>::IndexOf(const T &item) const override
@@ -23,7 +23,7 @@ int System::Collections::ObjectModel::Collection<T>::IndexOf(const T &item) cons
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento specificato o -1 se non trovato.
+[Index](../../../system/index/) of first occurrence of specified item or -1 if not found.
 
 ## Vedi anche
 

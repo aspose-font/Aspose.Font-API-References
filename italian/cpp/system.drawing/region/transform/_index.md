@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Transform method"
-linktitle: "Trasformazione"
+title: "System::Drawing::Region::Transform metodo"
+linktitle: "Transform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Transform method. Trasforma questa regione mediante la matrice specificata in C++."
+description: "System::Drawing::Region::Transform metodo. Trasforma questa regione mediante la matrice specificata in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing/region/transform/

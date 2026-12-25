@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_Expires method"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_Expires metodo"
 linktitle: "set_Expires"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_Expires method. Imposta un valore dell'intestazione ''Expires'' in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_Expires metodo. Imposta un valore dell'intestazione ''Expires'' in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net.http.headers/httpcontentheaders/set_expires/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_Expires(Nullable<DateTi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Nullable\<DateTimeOffset\> | Il valore che verrà impostato. |
+| valore | Nullable\<DateTimeOffset\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

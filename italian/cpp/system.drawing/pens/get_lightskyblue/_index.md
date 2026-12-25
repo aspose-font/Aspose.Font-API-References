@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_LightSkyBlue metodo"
+title: "Metodo System::Drawing::Pens::get_LightSkyBlue"
 linktitle: "get_LightSkyBlue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_LightSkyBlue metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF87CEFA in C++."
+description: "Metodo System::Drawing::Pens::get_LightSkyBlue. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF87CEFA in C++."
 type: docs
 weight: 7300
 url: /it/cpp/system.drawing/pens/get_lightskyblue/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::set_Prefix metodo"
+title: "System::Xml::XmlNode::set_Prefix method"
 linktitle: "set_Prefix"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::set_Prefix metodo. Imposta il prefisso di spazio dei nomi di questo nodo in C++."
+description: "Metodo System::Xml::XmlNode::set_Prefix. Imposta il prefisso di spazio dei nomi di questo nodo in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.xml/xmlnode/set_prefix/

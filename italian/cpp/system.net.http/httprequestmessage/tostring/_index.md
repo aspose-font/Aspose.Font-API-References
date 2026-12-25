@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::ToString metodo"
+title: "System::Net::Http::HttpRequestMessage::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::ToString metodo. Analogo del metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
+description: "System::Net::Http::HttpRequestMessage::ToString method. Analogo del metodo C# Object.ToString(). Consente di convertire oggetti personalizzati in stringa in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.net.http/httprequestmessage/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httprequestmessage/tostring/
 ## HttpRequestMessage::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::Http::HttpRequestMessage::ToString() const override

@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Security::EncryptionPolicy enumerazione"
+title: "System::Net::Security::EncryptionPolicy enum"
 linktitle: "EncryptionPolicy"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Security::EncryptionPolicy enum. Elenca le politiche di crittografia in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/encryptionpolicy/
 ## EncryptionPolicy enum
 
 
-Enumera le politiche di crittografia.
+Elenca le politiche di crittografia.
 
 ```cpp
 enum class EncryptionPolicy
@@ -20,8 +20,8 @@ enum class EncryptionPolicy
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| RequireEncryption | 0 | Richiedi la crittografia e non permettere mai un cifrario 'Null'. |
-| AllowNoEncryption | 1 | Preferisci usare la crittografia completa ma un cifrario 'Null' può essere usato se il server è d'accordo. |
+| RequireEncryption | 0 | Richiedi la crittografia e non consentire mai un cifrario 'Null'. |
+| AllowNoEncryption | 1 | Preferisci usare la crittografia completa ma è possibile utilizzare un cifrario 'Null' se il server è d'accordo. |
 | NoEncryption | 2 | Consenti nessuna crittografia e richiedi che venga usato un cifrario 'Null' se l'altro endpoint può gestire un cifrario 'Null'. |
 
 ## Vedi anche

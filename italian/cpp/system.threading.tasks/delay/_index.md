@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Threading::Tasks::Delay"
-linktitle: "Ritardo"
+linktitle: "Delay"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Threading::Tasks::Delay. Crea un task che si completa dopo un ritardo temporale in C++."
 type: docs

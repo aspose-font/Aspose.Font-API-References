@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/get_matrix33/
 ## ColorMatrix::get_Matrix33 method
 
 
-Restituisce un valore nella terza riga e nella quarta colonna.
+Restituisce un valore nella riga 3 e nella colonna 3.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix33() const

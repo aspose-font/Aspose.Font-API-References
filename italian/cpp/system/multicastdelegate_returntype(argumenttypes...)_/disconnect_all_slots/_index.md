@@ -10,7 +10,7 @@ url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/disconnect_a
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect_all_slots method
 
 
-Rimuove tutti i delegati dalla collezione di delegati.
+Rimuove tutti i delegati dalla raccolta di delegati.
 
 ```cpp
 MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect_all_slots()

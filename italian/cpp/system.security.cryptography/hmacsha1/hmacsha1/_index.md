@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA1::HMACSHA1 constructor"
+title: "Costruttore System::Security::Cryptography::HMACSHA1::HMACSHA1"
 linktitle: "HMACSHA1"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::HMACSHA1::HMACSHA1 constructor. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::HMACSHA1::HMACSHA1. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/hmacsha1/hmacsha1/
@@ -19,7 +19,7 @@ System::Security::Cryptography::HMACSHA1::HMACSHA1(const System::ArrayPtr<uint8_
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const System::ArrayPtr\<uint8_t\>\& | Chiave dell'hash. |
+| key | const System::ArrayPtr\<uint8_t\>\& | Chiave dell'hash. |
 
 ## Vedi anche
 

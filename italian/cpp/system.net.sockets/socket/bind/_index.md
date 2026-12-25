@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::Socket::Bind metodo"
-linktitle: "Bind"
+linktitle: "Associa"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::Socket::Bind metodo. Associa il socket all'endpoint locale specificato in C++."
 type: docs

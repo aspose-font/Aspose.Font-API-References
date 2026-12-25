@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_Substitut
 
 ### ReturnValue
 
-Il nome qualificato di un elemento che viene sostituito da questo elemento. Facoltativo.
+Il nome qualificato di un elemento che viene sostituito da questo elemento. Opzionale.
 
 ## Vedi anche
 

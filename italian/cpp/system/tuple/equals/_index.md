@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Tuple::Equals"
-linktitle: "Uguali"
+title: "System::Tuple::Equals metodo"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Tuple::Equals. Determina se l'oggetto corrente e quello specificato sono identici in C++."
+description: "System::Tuple::Equals metodo. Determina se gli oggetti corrente e specificato sono identici in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/tuple/equals/
@@ -19,7 +19,7 @@ bool System::Tuple<Args>::Equals(SharedPtr<Object> obj) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | Un oggetto per confrontare l'oggetto corrente con |
+| obj | SharedPtr\<Object\> | Un oggetto con cui confrontare l'oggetto corrente. |
 
 ### ReturnValue
 

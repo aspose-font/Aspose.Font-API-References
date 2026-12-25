@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Drawing::FontFamily"
+title: "System::Drawing::FontFamily classe"
 linktitle: "FontFamily"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Drawing::FontFamily. Rappresenta un gruppo di caratteri tipografici che condividono un design di base simile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::FontFamily class. Rappresenta un gruppo di caratteri tipografici che condividono un design di base simile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/fontfamily/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/fontfamily/
 ## FontFamily class
 
 
-Rappresenta un gruppo di caratteri tipografici che condividono un design di base simile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Rappresenta un gruppo di caratteri tipografici che condividono un design di base simile. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class FontFamily : public System::Object
@@ -31,8 +31,8 @@ class FontFamily : public System::Object
 | static [get_GenericSansSerif](./get_genericsansserif/)() | Restituisce un oggetto [FontFamily](./) che rappresenta una famiglia di caratteri Sans Serif generica. |
 | static [get_GenericSerif](./get_genericserif/)() | Restituisce un oggetto [FontFamily](./) che rappresenta una famiglia di caratteri Serif generica. |
 | [get_Name](./get_name/)() const | Restituisce il nome della famiglia di caratteri rappresentata dall'oggetto corrente. |
-| [GetCellAscent](./getcellascent/)(FontStyle) | Restituisce l'altezza di cella della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato. |
-| [GetCellDescent](./getcelldescent/)(FontStyle) | Restituisce la discesa di cella della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato. |
+| [GetCellAscent](./getcellascent/)(FontStyle) | Restituisce l'altezza della cella della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato. |
+| [GetCellDescent](./getcelldescent/)(FontStyle) | Restituisce la discesa della cella della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato. |
 | [GetEmHeight](./getemheight/)(FontStyle) | Restituisce l'altezza del quadrato em in unità di progettazione del carattere per lo stile specificato. |
 | [GetLineSpacing](./getlinespacing/)(FontStyle) | Restituisce l'interlinea della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato. |
 | [GetName](./getname/)(int) const | Restituisce il nome della famiglia di caratteri rappresentata dall'oggetto corrente. |

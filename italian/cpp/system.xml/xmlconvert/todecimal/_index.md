@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::ToDecimal"
+title: "System::Xml::XmlConvert::ToDecimal metodo"
 linktitle: "ToDecimal"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::ToDecimal. Converte la String in un equivalente Decimal in C++."
+description: "System::Xml::XmlConvert::ToDecimal metodo. Converte la String in un equivalente Decimal in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlconvert/todecimal/
@@ -19,11 +19,11 @@ static Decimal System::Xml::XmlConvert::ToDecimal(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 
-Un equivalente **[Decimal](../../../system/decimal/)** della stringa.
+Un **[Decimal](../../../system/decimal/)** equivalente della stringa.
 
 ## Vedi anche
 

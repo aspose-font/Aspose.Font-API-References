@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::FormatterConverter classe"
+title: "System::Runtime::Serialization::FormatterConverter class"
 linktitle: "FormatterConverter"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::Serialization::FormatterConverter classe. Rappresenta un'implementazione di base dell'interfaccia System::Runtime::Serialization::IFormatterConverter in C++."
+description: "System::Runtime::Serialization::FormatterConverter class. Rappresenta un'implementazione di base dell'interfaccia System::Runtime::Serialization::IFormatterConverter in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.runtime.serialization/formatterconverter/
@@ -21,7 +21,7 @@ class FormatterConverter : public System::Runtime::Serialization::IFormatterConv
 | Metodo | Descrizione |
 | --- | --- |
 | [Convert](./convert/)(System::SharedPtr\<Object\>, const TypeInfo\&) override | Informazioni RTTI. |
-| [Convert](./convert/)(System::SharedPtr\<Object\>, TypeCode) override | Converte un valore al [System::TypeCode](../../system/typecode/) fornito. |
+| [Convert](./convert/)(System::SharedPtr\<Object\>, TypeCode) override | Converte un valore nel [System::TypeCode](../../system/typecode/) fornito. |
 | [ToBoolean](./toboolean/)(System::SharedPtr\<Object\>) override | Converte un valore in un bool. |
 | [ToByte](./tobyte/)(System::SharedPtr\<Object\>) override | Converte un valore in un uint8_t. |
 | [ToChar](./tochar/)(System::SharedPtr\<Object\>) override | Converte un valore in un char16_t. |

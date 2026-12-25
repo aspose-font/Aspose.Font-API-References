@@ -4,7 +4,7 @@ linktitle: "Base64FormattingOptions"
 second_title: "Aspose.Font per C++"
 description: "Enum System::Base64FormattingOptions. Enumerazione contenente valori che rappresentano diversi formati di dati codificati base-64 in C++."
 type: docs
-weight: 7900
+weight: 8800
 url: /it/cpp/system/base64formattingoptions/
 ---
 ## Base64FormattingOptions enum
@@ -20,7 +20,7 @@ enum class Base64FormattingOptions
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Nessuna formattazione. |
+| Nessuno | 0 | Nessuna formattazione. |
 | InsertLineBreaks | 1 | Inserisci interruzioni di riga dopo ogni 76° carattere. |
 
 ## Vedi anche

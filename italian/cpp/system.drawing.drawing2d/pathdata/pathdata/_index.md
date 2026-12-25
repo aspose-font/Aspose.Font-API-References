@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathData::PathData costruttore"
 linktitle: "PathData"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathData::PathData costruttore. Costruisce un oggetto PathData vuoto in C++."
+description: "System::Drawing::Drawing2D::PathData::PathData costruttore. Crea un oggetto PathData vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.drawing2d/pathdata/pathdata/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathdata/pathdata/
 ## PathData::PathData constructor
 
 
-Costruisce un oggetto [PathData](../) vuoto.
+Costruisce un oggetto vuoto [PathData](../).
 
 ```cpp
 System::Drawing::Drawing2D::PathData::PathData()

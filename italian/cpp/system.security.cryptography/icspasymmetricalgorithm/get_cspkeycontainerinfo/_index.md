@@ -19,7 +19,7 @@ virtual SharedPtr<CspKeyContainerInfo> System::Security::Cryptography::ICspAsymm
 ## Osservazioni
 
 
-Ottiene un oggetto [CspKeyContainerInfo](../../cspkeycontainerinfo/) .
+Ottiene un oggetto [CspKeyContainerInfo](../../cspkeycontainerinfo/).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

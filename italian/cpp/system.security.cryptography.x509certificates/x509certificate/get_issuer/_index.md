@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate/get_i
 ## X509Certificate::get_Issuer method
 
 
-Ottiene il nome dell'autorità di certificazione che ha emesso il certificato X-509v3.
+Ottiene il nome dell'autorità di certificazione che ha emesso il certificato X.509v3.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer() const

@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/scaletransform/
 ## Graphics::ScaleTransform method
 
 
-Applica il vettore di scala specificato alla matrice di trasformazione globale dell'oggetto corrente.
+Applica il vettore di scala specificato alla matrice di trasformazione mondiale dell'oggetto corrente.
 
 ```cpp
 void System::Drawing::Graphics::ScaleTransform(float sx, float sy, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::InternalAdd method"
+title: "System::Net::CookieCollection::InternalAdd metodo"
 linktitle: "InternalAdd"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::InternalAdd method. Aggiunge il cookie specificato alla raccolta in C++."
+description: "System::Net::CookieCollection::InternalAdd metodo. Aggiunge il cookie specificato alla collezione in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net/cookiecollection/internaladd/
@@ -20,7 +20,7 @@ int32_t System::Net::CookieCollection::InternalAdd(System::SharedPtr<Cookie> coo
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | cookie | System::SharedPtr\<Cookie\> | Il cookie da aggiungere. |
-| isStrict | bool | True quando il cookie specificato deve sostituire quello vecchio, altrimenti false. |
+| isStrict | bool | Vero quando il cookie specificato deve sostituire quello vecchio, altrimenti falso. |
 
 ### ReturnValue
 

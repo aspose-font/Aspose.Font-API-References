@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::IPEndPoint::get_AddressFamily"
+title: "System::Net::IPEndPoint::get_AddressFamily metodo"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::IPEndPoint::get_AddressFamily. Informazioni RTTI in C++."
+description: "System::Net::IPEndPoint::get_AddressFamily metodo. Informazioni RTTI in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/ipendpoint/get_addressfamily/

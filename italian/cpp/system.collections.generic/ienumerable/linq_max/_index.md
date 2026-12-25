@@ -2,11 +2,30 @@
 title: "System::Collections::Generic::IEnumerable::LINQ_Max metodo"
 linktitle: "LINQ_Max"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il metodo LINQ_Max della classe System::Collections::Generic::IEnumerable in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Max metodo. Restituisce l'elemento massimo della sequenza in C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /it/cpp/system.collections.generic/ienumerable/linq_max/
 ---
+## IEnumerable::LINQ_Max() method
+
+
+Restituisce l'elemento massimo della sequenza.
+
+```cpp
+Source System::Collections::Generic::IEnumerable<Source>::LINQ_Max()
+```
+
+
+### ReturnValue
+
+Il valore massimo nella sequenza.
+
+## Vedi anche
+
+* Class [IEnumerable](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
 ## IEnumerable::LINQ_Max(const Func\<Source, ResultType\>\&) method
 
 
@@ -38,7 +57,7 @@ template<typename ResultType> ResultType System::Collections::Generic::IEnumerab
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| selector | const Func\<T, ResultType\>\& | Una funzione di trasformazione da applicare a ciascun elemento. |
+| selector | const Func\<T, ResultType\>\& | Una funzione di trasformazione da applicare a ogni elemento. |
 
 ### ReturnValue
 

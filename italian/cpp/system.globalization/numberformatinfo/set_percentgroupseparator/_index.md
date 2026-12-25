@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentGroupSeparator(const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Separatore di gruppo nei valori percentuali. |
+| valore | const String\\& | Separatore di gruppo nei valori percentuali. |
 
 ## Vedi anche
 

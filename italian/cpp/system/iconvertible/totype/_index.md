@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::IConvertible::ToType"
+title: "System::IConvertible::ToType metodo"
 linktitle: "ToType"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::IConvertible::ToType. Converte il valore di questa istanza in un System::Object del System::Type specificato che ha un valore equivalente, utilizzando le informazioni di formattazione specifiche della cultura indicate in C++."
@@ -19,8 +19,8 @@ virtual System::SharedPtr<System::Object> System::IConvertible::ToType(const Typ
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| conversionType | const TypeInfo\& | Il System::Type al quale il valore di questa istanza è convertito. |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| conversionType | const TypeInfo\& | Il System::Type in cui viene convertito il valore di questa istanza. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

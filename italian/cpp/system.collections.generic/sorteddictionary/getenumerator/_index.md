@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::GetEnumerator metodo"
+title: "metodo System::Collections::Generic::SortedDictionary::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::GetEnumerator method. Ottiene un enumeratore per iterare attraverso il dizionario corrente in C++."
+description: "metodo System::Collections::Generic::SortedDictionary::GetEnumerator. Restituisce un enumeratore per iterare attraverso il dizionario corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/sorteddictionary/getenumerator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sorteddictionary/getenumerator/
 ## SortedDictionary::GetEnumerator method
 
 
-Ottiene l'enumeratore per iterare attraverso il dizionario corrente.
+Restituisce l'enumeratore per iterare attraverso il dizionario corrente.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::SortedDictionary<TKey, TValue>::GetEnumerator() override
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::SortedDictionary<TKey, TValue>::Get
 
 ### ReturnValue
 
-Puntatore all'enumeratore appena creato.
+Puntatore al nuovo enumeratore creato.
 
 ## Vedi anche
 

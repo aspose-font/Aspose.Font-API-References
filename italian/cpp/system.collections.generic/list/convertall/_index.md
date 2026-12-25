@@ -23,7 +23,7 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| converter | Converter\<T, OutputType\> | [Converter](../../../system/converter/) da utilizzare per la conversione degli elementi. |
+| converter | Converter\<T, OutputType\> | [Convertitore](../../../system/converter/) da usare per la conversione degli elementi. |
 
 ### ReturnValue
 
@@ -32,7 +32,6 @@ Una nuova lista di elementi convertiti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

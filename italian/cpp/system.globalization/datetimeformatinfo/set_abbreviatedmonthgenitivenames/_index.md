@@ -1,8 +1,8 @@
 ---
-title: "metodo set_AbbreviatedMonthGenitiveNames della classe System::Globalization::DateTimeFormatInfo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames"
 linktitle: "set_AbbreviatedMonthGenitiveNames"
 second_title: "Aspose.Font per C++"
-description: "metodo set_AbbreviatedMonthGenitiveNames di System::Globalization::DateTimeFormatInfo. Imposta i nomi dei mesi abbreviati nella forma genitiva in C++."
+description: "Metodo System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames. Imposta i nomi abbreviati dei mesi in forma genitiva in C++."
 type: docs
 weight: 4300
 url: /it/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitivenames/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitiv
 ## DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames method
 
 
-Imposta i nomi abbreviati dei mesi in forma genitiva.
+Imposta i nomi abbreviati dei mesi nella forma genitiva.
 
 ```cpp
 void System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames(const ArrayPtr<String> &value)

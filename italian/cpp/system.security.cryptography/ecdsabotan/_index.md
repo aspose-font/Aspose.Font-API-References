@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan class"
+title: "System::Security::Cryptography::ECDsaBotan classe"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan classe. Algoritmo ECDsa in forma Botan. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::ECDsaBotan classe. Algoritmo ECDsa in forma Botan. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security.cryptography/ecdsabotan/
@@ -20,14 +20,14 @@ class ECDsaBotan : public System::Security::Cryptography::ECDsa
 
 | Metodo | Descrizione |
 | --- | --- |
-| [ECDsaBotan](./ecdsabotan/)() | Costruttore. Usa i parametri predefiniti. |
+| [ECDsaBotan](./ecdsabotan/)() | Costruttore. Utilizza i parametri predefiniti. |
 | [ECDsaBotan](./ecdsabotan/)(const ECParameters\&) | Costruttore. |
 | [ECDsaBotan](./ecdsabotan/)(const ECCurve\&) | Costruttore. |
 | [ECDsaBotan](./ecdsabotan/)(int32_t) | Costruttore. |
 | [ECDsaBotan](./ecdsabotan/)(const Botan::ECDSA_PublicKey\&) | Costruttore. |
 | [ECDsaBotan](./ecdsabotan/)(const Botan::ECDSA_PrivateKey\&) | Costruttore. |
-| [ExportExplicitParameters](./exportexplicitparameters/)(bool) override | Esporta i parametri espliciti. |
-| [ExportParameters](./exportparameters/)(bool) override | Esporta i parametri nominati o espliciti. |
+| [ExportExplicitParameters](./exportexplicitparameters/)(bool) override | Esporta parametri espliciti. |
+| [ExportParameters](./exportparameters/)(bool) override | Esporta parametri nominati o espliciti. |
 | [FromXmlString](./fromxmlstring/)(String) override | Inizializza l'oggetto usando parametri codificati in XML. Non implementato. |
 | [FromXmlString](./fromxmlstring/)(const String\&, ECKeyXmlFormat) | Inizializza l'oggetto usando parametri codificati in XML. Non implementato. |
 | [GenerateKey](./generatekey/)(const ECCurve\&) override | Genera una nuova coppia di chiavi pubblica/privata per la curva specificata. |

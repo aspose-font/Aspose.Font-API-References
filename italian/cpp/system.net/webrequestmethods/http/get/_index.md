@@ -1,6 +1,6 @@
 ---
 title: "System::Net::WebRequestMethods::Http::Get campo"
-linktitle: "Ottieni"
+linktitle: "Get"
 second_title: "Aspose.Font per C++"
 description: "System::Net::WebRequestMethods::Http::Get campo. La rappresentazione stringa del metodo ''GET'' di HTTP in C++."
 type: docs

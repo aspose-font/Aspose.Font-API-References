@@ -19,6 +19,5 @@ static DateTimeOffset System::DateTimeOffset::get_UtcNow()
 ## Vedi anche
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

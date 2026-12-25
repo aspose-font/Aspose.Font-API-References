@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::ToString metodo"
+title: "Metodo System::IO::FileInfo::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::ToString metodo. Restituisce un percorso rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::IO::FileInfo::ToString. Restituisce un percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.io/fileinfo/tostring/

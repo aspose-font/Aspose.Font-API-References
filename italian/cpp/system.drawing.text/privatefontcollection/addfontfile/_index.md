@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::PrivateFontCollection::AddFontFile method"
+title: "System::Drawing::Text::PrivateFontCollection::AddFontFile metodo"
 linktitle: "AddFontFile"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Text::PrivateFontCollection::AddFontFile method. Aggiunge un font dal file specificato alla collezione in C++."
+description: "System::Drawing::Text::PrivateFontCollection::AddFontFile metodo. Aggiunge un font dal file specificato alla collezione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.text/privatefontcollection/addfontfile/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.text/privatefontcollection/addfontfile/
 ## PrivateFontCollection::AddFontFile method
 
 
-Aggiunge un font dal file specificato alla raccolta.
+Aggiunge un carattere dal file specificato alla raccolta.
 
 ```cpp
 void System::Drawing::Text::PrivateFontCollection::AddFontFile(const String &filename)
@@ -19,7 +19,7 @@ void System::Drawing::Text::PrivateFontCollection::AddFontFile(const String &fil
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Un percorso al file contenente il font da aggiungere |
+| filename | const String\\& | Un percorso al file contenente il font da aggiungere |
 
 ## Vedi anche
 

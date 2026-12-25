@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_ExclusiveAddressUse metodo"
 linktitle: "get_ExclusiveAddressUse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::get_ExclusiveAddressUse metodo. Ottiene un valore che indica se un solo processo può associare il socket a una porta in C++."
+description: "System::Net::Sockets::Socket::get_ExclusiveAddressUse metodo. Ottiene un valore che indica se solo un processo può associare il socket a una porta in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.net.sockets/socket/get_exclusiveaddressuse/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_ExclusiveAddressUse()
 
 ### ReturnValue
 
-Un valore che indica se un solo processo può associare il socket a una porta.
+Un valore che indica se solo un processo può associare il socket a una porta.
 
 ## Vedi anche
 

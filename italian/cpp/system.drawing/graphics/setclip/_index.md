@@ -43,7 +43,6 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -51,7 +50,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Graphics> &graphics, Dra
 ## Graphics::SetClip(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) method
 
 
-Imposta la regione di ritaglio della superficie di disegno rappresentata dall'oggetto [Graphics](../) corrente al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la regione specificata.
+Imposta la regione di clipping della superficie di disegno rappresentata dall'oggetto [Graphics](../) corrente al risultato dell'operazione specificata che combina la regione di clipping corrente e la regione specificata.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -66,7 +65,6 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Enum [CombineMode](../../../system.drawing.drawing2d/combinemode/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
@@ -74,7 +72,7 @@ void System::Drawing::Graphics::SetClip(const SharedPtr<Region> &region, Drawing
 ## Graphics::SetClip(Rectangle, Drawing2D::CombineMode) method
 
 
-Imposta la regione di ritaglio della superficie di disegno rappresentata dall'oggetto [Graphics](../) corrente al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la regione specificata.
+Imposta la regione di clipping della superficie di disegno rappresentata dall'oggetto [Graphics](../) corrente al risultato dell'operazione specificata che combina la regione di clipping corrente e la regione specificata.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)
@@ -96,7 +94,7 @@ void System::Drawing::Graphics::SetClip(Rectangle rect, Drawing2D::CombineMode c
 ## Graphics::SetClip(RectangleF, Drawing2D::CombineMode) method
 
 
-Imposta la regione di ritaglio della superficie di disegno rappresentata dall'oggetto [Graphics](../) corrente al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la regione specificata.
+Imposta la regione di clipping della superficie di disegno rappresentata dall'oggetto [Graphics](../) corrente al risultato dell'operazione specificata che combina la regione di clipping corrente e la regione specificata.
 
 ```cpp
 void System::Drawing::Graphics::SetClip(RectangleF rect, Drawing2D::CombineMode combineMode=Drawing2D::CombineMode::Replace)

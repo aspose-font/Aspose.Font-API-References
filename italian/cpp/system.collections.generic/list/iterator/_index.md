@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::iterator typedef"
 linktitle: "iteratore"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::List::iterator typedef. Tipo iteratore in C++."
+description: "System::Collections::Generic::List::iterator typedef. Tipo di iteratore in C++."
 type: docs
 weight: 5700
 url: /it/cpp/system.collections.generic/list/iterator/

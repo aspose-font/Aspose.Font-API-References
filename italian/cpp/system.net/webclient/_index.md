@@ -2,9 +2,9 @@
 title: "System::Net::WebClient classe"
 linktitle: "WebClient"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebClient classe. WebClient fornisce metodi comuni per l'invio e la ricezione dei dati. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "Classe System::Net::WebClient. WebClient fornisce metodi comuni per l'invio e la ricezione dei dati. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3500
+weight: 3600
 url: /it/cpp/system.net/webclient/
 ---
 ## WebClient class
@@ -24,8 +24,8 @@ class WebClient : public System::ComponentModel::Component
 | [DownloadData](./downloaddata/)(const SharedPtr\<Uri\>\&) const | Scarica la risorsa specificata come array di byte. |
 | [DownloadString](./downloadstring/)(const String\&) const | Scarica la risorsa specificata come stringa. |
 | [DownloadString](./downloadstring/)(const SharedPtr\<Uri\>\&) const | Scarica la risorsa specificata come stringa. |
-| [get_Encoding](./get_encoding/)() const | Ottiene la codifica usata per scaricare o caricare stringhe. |
-| [set_Encoding](./set_encoding/)(const SharedPtr\<Text::Encoding\>\&) | Imposta la codifica usata per scaricare o caricare stringhe. |
+| [get_Encoding](./get_encoding/)() const | Ottiene la codifica utilizzata per scaricare o caricare stringhe. |
+| [set_Encoding](./set_encoding/)(const SharedPtr\<Text::Encoding\>\&) | Imposta la codifica utilizzata per scaricare o caricare stringhe. |
 | [set_UseDefaultCredentials](./set_usedefaultcredentials/)(bool) | NON IMPLEMENTATO. |
 | [WebClient](./webclient/)() | Informazioni RTTI. |
 | [~WebClient](./~webclient/)() | Distrugge l'istanza corrente. |

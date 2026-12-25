@@ -1,6 +1,6 @@
 ---
 title: "Campo System::Decimal::One"
-linktitle: "Uno"
+linktitle: "One"
 second_title: "Aspose.Font per C++"
 description: "Campo System::Decimal::One. Rappresenta il numero 1 in C++."
 type: docs

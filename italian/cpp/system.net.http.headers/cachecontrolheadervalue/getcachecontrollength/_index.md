@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength metodo"
 linktitle: "GetCacheControlLength"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength method. Converte una stringa fornita dall'indice specificato in un'istanza della classe CacheControlHeaderValue in C++."
@@ -32,7 +32,6 @@ La lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

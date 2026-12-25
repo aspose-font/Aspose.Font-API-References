@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::ECDsa::ExportExplicitParameters"
+title: "metodo System::Security::Cryptography::ECDsa::ExportExplicitParameters"
 linktitle: "ExportExplicitParameters"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::ECDsa::ExportExplicitParameters. Esporta i parametri espliciti in C++."
+description: "metodo System::Security::Cryptography::ECDsa::ExportExplicitParameters. Esporta i parametri espliciti in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/ecdsa/exportexplicitparameters/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/ecdsa/exportexplicitparameters/
 ## ECDsa::ExportExplicitParameters method
 
 
-Esporta i parametri espliciti.
+Esporta parametri espliciti.
 
 ```cpp
 virtual ECParameters System::Security::Cryptography::ECDsa::ExportExplicitParameters(bool include_private_parameters)
@@ -19,7 +19,7 @@ virtual ECParameters System::Security::Cryptography::ECDsa::ExportExplicitParame
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| include_private_parameters | bool | True per esportare sia i parametri privati che quelli pubblici, false per esportare solo i parametri pubblici. |
+| include_private_parameters | bool | True per esportare sia i parametri privati che pubblici, false per esportare solo i parametri pubblici. |
 
 ### ReturnValue
 

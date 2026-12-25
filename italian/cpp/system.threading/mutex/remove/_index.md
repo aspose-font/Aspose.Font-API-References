@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Mutex::Remove"
+title: "System::Threading::Mutex::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Mutex::Remove. Cancella un mutex nominato dal sistema in C++."
+description: "System::Threading::Mutex::Remove metodo. Cancella un mutex nominato dal sistema in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.threading/mutex/remove/

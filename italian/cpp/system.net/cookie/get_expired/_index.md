@@ -1,5 +1,5 @@
 ---
-title: "metodo System::Net::Cookie::get_Expired"
+title: "System::Net::Cookie::get_Expired metodo"
 linktitle: "get_Expired"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Cookie::get_Expired metodo. Ottiene un valore che indica se il cookie è scaduto in C++."

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Char::ConvertToUtf32"
+title: "System::Char::ConvertToUtf32 metodo"
 linktitle: "ConvertToUtf32"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::ConvertToUtf32. Converte la coppia surrogata UTF-16 specificata in un'unità di codice UTF-32 in C++."
+description: "System::Char::ConvertToUtf32 metodo. Converte la coppia di surrogate UTF-16 specificata in un'unità di codice UTF-32 in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/char/converttoutf32/
@@ -19,8 +19,8 @@ static int System::Char::ConvertToUtf32(char_t highSurrogate, char_t lowSurrogat
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| highSurrogate | char_t | Il surrogato alto della coppia surrogata UTF-16 da convertire |
-| lowSurrogate | char_t | Il surrogato basso della coppia surrogata UTF-16 da convertire |
+| highSurrogate | char_t | Il surrogate alto della coppia di surrogate UTF-16 da convertire |
+| lowSurrogate | char_t | Il surrogate basso della coppia di surrogate UTF-16 da convertire |
 
 ### ReturnValue
 
@@ -43,8 +43,8 @@ static int System::Char::ConvertToUtf32(const String &s, int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | Una stringa che contiene un carattere o una coppia surrogata |
-| indice | int | La posizione indice del carattere o della coppia surrogata nella stringa specificata |
+| s | const String\\& | Una stringa che contiene un carattere o una coppia di surrogate |
+| indice | int | La posizione indice del carattere o della coppia di surrogate nella stringa specificata |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlCharacterData::Substring"
-linktitle: "Substring"
+title: "System::Xml::XmlCharacterData::Substring metodo"
+linktitle: "Sottostringa"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlCharacterData::Substring. Recupera una sottostringa della stringa completa dall'intervallo specificato in C++."
+description: "System::Xml::XmlCharacterData::Substring metodo. Recupera una sottostringa della stringa completa dall'intervallo specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.xml/xmlcharacterdata/substring/

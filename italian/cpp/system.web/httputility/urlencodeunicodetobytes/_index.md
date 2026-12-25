@@ -10,7 +10,7 @@ url: /it/cpp/system.web/httputility/urlencodeunicodetobytes/
 ## HttpUtility::UrlEncodeUnicodeToBytes method
 
 
-Codifica il frammento URI usando Unicode.
+Codifica frammento URI usando Unicode.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeUnicodeToBytes(const String &str)
@@ -19,7 +19,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeUnicodeToByt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Frammento URI da codificare. |
+| str | const String\\& | Frammento URI da codificare. |
 
 ### ReturnValue
 

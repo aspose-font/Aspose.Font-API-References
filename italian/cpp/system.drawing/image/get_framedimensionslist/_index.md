@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Image::get_FrameDimensionsList"
+title: "System::Drawing::Image::get_FrameDimensionsList metodo"
 linktitle: "get_FrameDimensionsList"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Image::get_FrameDimensionsList. Restituisce un array di GUID che rappresentano le dimensioni dei fotogrammi all'interno dell'immagine rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Image::get_FrameDimensionsList method. Restituisce un array di GUID che rappresentano le dimensioni dei fotogrammi all'interno dell'immagine rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/image/get_framedimensionslist/

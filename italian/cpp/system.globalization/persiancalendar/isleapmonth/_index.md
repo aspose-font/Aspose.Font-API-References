@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendar::IsLeapMonth metodo"
+title: "Metodo System::Globalization::PersianCalendar::IsLeapMonth"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::PersianCalendar::IsLeapMonth metodo. Verifica se il mese è bisestile in C++."
+description: "Metodo System::Globalization::PersianCalendar::IsLeapMonth. Verifica se il mese è bisestile in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.globalization/persiancalendar/isleapmonth/

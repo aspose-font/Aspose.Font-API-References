@@ -2,7 +2,7 @@
 title: "System::Threading::Timer::Timer costruttore"
 linktitle: "Timer"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Timer::Timer constructor. Costruttore in C++."
+description: "System::Threading::Timer::Timer costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/timer/timer/
@@ -40,8 +40,8 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | callback | TimerCallback | Funzione da chiamare dal timer. |
-| stato | const System::SharedPtr\<System::Object\>\& | Argomento della funzione di callback. |
-| dueTime | int64_t | [Timeout](../../timeout/) prima della prima invocazione della funzione di callback, in millisecondi; i valori negativi non programmano il timer dopo la creazione, quindi può essere riprogrammato in seguito. |
+| state | const System::SharedPtr\<System::Object\>\& | Argomento della funzione di callback. |
+| dueTime | int64_t | [Timeout](../../timeout/) prima della prima invocazione della funzione di callback, in millisecondi; i valori negativi non programmano il timer dopo la creazione, così può essere riprogrammato in seguito. |
 | period | int64_t | [Timeout](../../timeout/) tra le invocazioni successive della funzione di callback, in millisecondi; i valori non positivi indicano che il timer deve essere eseguito una sola volta. |
 
 ## Vedi anche
@@ -65,7 +65,7 @@ System::Threading::Timer::Timer(TimerCallback callback, const System::SharedPtr<
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | callback | TimerCallback | Funzione da chiamare dal timer. |
-| stato | const System::SharedPtr\<System::Object\>\& | Argomento della funzione di callback. |
+| state | const System::SharedPtr\<System::Object\>\& | Argomento della funzione di callback. |
 | dueTime | System::TimeSpan | [Timeout](../../timeout/) prima della prima invocazione della funzione di callback; i valori negativi non programmano il timer dopo la creazione, quindi può essere riprogrammato in seguito. |
 | period | System::TimeSpan | [Timeout](../../timeout/) tra le invocazioni successive della funzione di callback; i valori non positivi indicano che il timer deve essere eseguito una sola volta. |
 

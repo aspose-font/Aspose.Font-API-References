@@ -1,8 +1,8 @@
 ---
-title: "campo ChrominanceTable di System::Drawing::Imaging::Encoder"
-linktitle: "ChrominanceTable"
+title: "System::Drawing::Imaging::Encoder::ChrominanceTable campo"
+linktitle: "TabellaCrominanza"
 second_title: "Aspose.Font per C++"
-description: "campo ChrominanceTable di System::Drawing::Imaging::Encoder. Un'istanza della classe Encoder che rappresenta la categoria del parametro della tabella di crominanza in C++."
+description: "System::Drawing::Imaging::Encoder::ChrominanceTable campo. Un'istanza della classe Encoder che rappresenta la categoria del parametro della tabella di crominanza in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.imaging/encoder/chrominancetable/

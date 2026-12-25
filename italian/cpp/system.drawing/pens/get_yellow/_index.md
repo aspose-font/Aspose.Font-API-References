@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Yellow metodo"
+title: "Metodo System::Drawing::Pens::get_Yellow"
 linktitle: "get_Yellow"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Yellow metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFF00 in C++."
+description: "Metodo System::Drawing::Pens::get_Yellow. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFF00 in C++."
 type: docs
 weight: 14000
 url: /it/cpp/system.drawing/pens/get_yellow/

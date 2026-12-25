@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::Collection::Collection costruttore"
-linktitle: "Raccolta"
+linktitle: "Collezione"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::ObjectModel::Collection::Collection costruttore. Crea una collezione vuota in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/collection/collection/
 ## Collection::Collection() constructor
 
 
-Crea una raccolta vuota.
+Crea una collezione vuota.
 
 ```cpp
 System::Collections::ObjectModel::Collection<T>::Collection()

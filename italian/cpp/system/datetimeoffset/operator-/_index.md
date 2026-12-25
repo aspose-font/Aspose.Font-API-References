@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::operator- metodo"
+title: "Metodo System::DateTimeOffset::operator-"
 linktitle: "operator-"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::operator- metodo. Restituisce un'istanza della classe TimeSpan che rappresenta l'intervallo di tempo tra i valori di data e ora rappresentati dall'oggetto corrente e da quello specificato in C++."
+description: "Metodo System::DateTimeOffset::operator-. Restituisce un'istanza della classe TimeSpan che rappresenta l'intervallo di tempo tra i valori di data e ora rappresentati dall'oggetto corrente e da quello specificato in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system/datetimeoffset/operator-/
@@ -29,7 +29,6 @@ Un'istanza della classe [TimeSpan](../../timespan/) che rappresenta l'intervallo
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::operator-(TimeSpan) const method
@@ -52,7 +51,6 @@ Una nuova istanza della classe [DateTimeOffset](../) che rappresenta il valore d
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

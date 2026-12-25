@@ -19,7 +19,7 @@ static const System::TypeInfo & System::EnumValuesBase::GetUnderlyingType(const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tipo | const TypeInfo\& | L'enumerazione il cui tipo sottostante sarà recuperato. |
+| tipo | const TypeInfo\& | L'enumerazione il cui tipo sottostante verrà recuperato. |
 
 ### ReturnValue
 

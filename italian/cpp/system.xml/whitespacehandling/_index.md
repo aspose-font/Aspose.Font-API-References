@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/whitespacehandling/
 ## WhitespaceHandling enum
 
 
-Specifica come viene gestito lo spazio bianco.
+Specifica come vengono gestiti gli spazi bianchi.
 
 ```cpp
 enum class WhitespaceHandling
@@ -22,7 +22,7 @@ enum class WhitespaceHandling
 | --- | --- | --- |
 | Tutti | 0 | Restituisce i nodi **Whitespace** e **SignificantWhitespace**. Questo è il valore predefinito. |
 | Significativo | 1 | Restituisce solo i nodi **SignificantWhitespace**. |
-| None | 2 | Non restituisce nodi **Whitespace** né **SignificantWhitespace**. |
+| Nessuno | 2 | Non restituisce nodi **Whitespace** né **SignificantWhitespace**. |
 
 ## Vedi anche
 

@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::operator== metodo"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::operator== metodo. Confronta due coppie chiave-valore usando la semantica ''equals''. Usa l'operatore == o il metodo EqualsTo per entrambe le chiavi e i valori, a seconda di quale sia definito in C++."
+description: "System::Collections::Generic::operator== metodo. Confronta due coppie chiave-valore usando la semantica ''equals''. Utilizza l'operatore == o il metodo EqualsTo per entrambe le chiavi e i valori, a seconda di quanto definito in C++."
 type: docs
-weight: 5600
+weight: 6100
 url: /it/cpp/system.collections.generic/operator==/
 ---
 ## System::Collections::Generic::operator== method
 
 
-Confronta due coppie chiave-valore usando la semantica 'equals'. Usa l'operatore == o il metodo EqualsTo per entrambe le chiavi e i valori, a seconda di quale sia definito.
+Confronta due coppie chiave-valore usando la semantica 'equals'. Utilizza l'operatore == o il metodo EqualsTo per entrambe le chiavi e i valori, a seconda di quanto definito.
 
 ```cpp
 template<typename TKey,typename TValue> bool System::Collections::Generic::operator==(const KeyValuePair<TKey, TValue> &left, const KeyValuePair<TKey, TValue> &right)

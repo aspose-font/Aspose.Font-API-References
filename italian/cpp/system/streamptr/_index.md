@@ -1,10 +1,10 @@
 ---
-title: "System::StreamPtr typedef"
+title: "typedef System::StreamPtr"
 linktitle: "StreamPtr"
 second_title: "Aspose.Font per C++"
-description: "System::StreamPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::IO::Stream in C++."
+description: "typedef System::StreamPtr. Un alias per un puntatore intelligente che punta a un'istanza della classe System::IO::Stream in C++."
 type: docs
-weight: 12900
+weight: 14200
 url: /it/cpp/system/streamptr/
 ---
 ## StreamPtr typedef

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::get_Count method"
+title: "System::Net::CookieCollection::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::get_Count method. Ottiene il numero di elementi nella collezione in C++."
+description: "System::Net::CookieCollection::get_Count metodo. Ottiene il numero di elementi nella collezione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/cookiecollection/get_count/

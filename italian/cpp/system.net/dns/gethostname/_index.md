@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::GetHostName metodo"
+title: "Metodo System::Net::Dns::GetHostName"
 linktitle: "GetHostName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Dns::GetHostName metodo. Restituisce il nome host della macchina locale in C++."
+description: "System::Net::Dns::GetHostName method. Restituisce il nome host della macchina locale in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.net/dns/gethostname/

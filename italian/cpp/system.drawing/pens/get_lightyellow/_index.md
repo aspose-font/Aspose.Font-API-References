@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_LightYellow metodo"
+title: "Metodo System::Drawing::Pens::get_LightYellow"
 linktitle: "get_LightYellow"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_LightYellow metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFFE0 in C++."
+description: "Metodo System::Drawing::Pens::get_LightYellow. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFFE0 in C++."
 type: docs
 weight: 7600
 url: /it/cpp/system.drawing/pens/get_lightyellow/

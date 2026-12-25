@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Sockets::TcpListener::Pending metodo"
-linktitle: "In sospeso"
+linktitle: "Pending"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpListener::Pending metodo. Restituisce un valore che indica se sono presenti richieste di connessione in sospeso in C++."
+description: "System::Net::Sockets::TcpListener::Pending metodo. Restituisce un valore che indica se ci sono richieste di connessione in sospeso in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net.sockets/tcplistener/pending/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::TcpListener::Pending()
 
 ### ReturnValue
 
-Vero quando sono presenti richieste di connessione in sospeso, altrimenti falso.
+True quando le richieste di connessione in sospeso sono presenti, altrimenti false.
 
 ## Vedi anche
 

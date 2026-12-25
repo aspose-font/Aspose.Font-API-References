@@ -1,6 +1,6 @@
 ---
 title: "System::Net::IPAddress::None campo"
-linktitle: "None"
+linktitle: "Nessuno"
 second_title: "Aspose.Font per C++"
 description: "System::Net::IPAddress::None campo. L'indirizzo IPv4 che indica se il server non deve ascoltare alcuna interfaccia di rete in C++."
 type: docs

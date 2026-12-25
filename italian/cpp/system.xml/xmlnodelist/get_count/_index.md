@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNodeList::get_Count"
+title: "System::Xml::XmlNodeList::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNodeList::get_Count. Restituisce il numero di nodi nella XmlNodeList in C++."
+description: "System::Xml::XmlNodeList::get_Count metodo. Restituisce il numero di nodi nella XmlNodeList in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlnodelist/get_count/

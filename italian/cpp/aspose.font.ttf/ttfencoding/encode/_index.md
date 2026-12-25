@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncoding::Encode metodo"
+title: "Aspose::Font::Ttf::TtfEncoding::Encode method"
 linktitle: "Encode"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtfEncoding::Encode metodo. Codifica il glifo. Per i Font TTF il codice carattere è Unicode in C++."
+description: "Aspose::Font::Ttf::TtfEncoding::Encode method. Codifica il glifo. Per i Font TTF il codice carattere è unicode in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttf/ttfencoding/encode/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttfencoding/encode/
 ## TtfEncoding::Encode method
 
 
-Codifica il glifo. Per i font TTF il codice del carattere è Unicode.
+Codifica il glifo. Per i Font TTF il codice del carattere è Unicode.
 
 ```cpp
 void Aspose::Font::Ttf::TtfEncoding::Encode(uint32_t gid, uint32_t charCode) override

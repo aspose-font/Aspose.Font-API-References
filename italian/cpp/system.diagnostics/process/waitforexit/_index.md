@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/process/waitforexit/
 ## Process::WaitForExit() method
 
 
-Attende che il processo termini, non restituisce il controllo finché non è finito.
+Attende che il processo termini, non ritorna finché non è finito.
 
 ```cpp
 void System::Diagnostics::Process::WaitForExit()
@@ -37,7 +37,7 @@ bool System::Diagnostics::Process::WaitForExit(int milliseconds)
 
 ### ReturnValue
 
-Vero se il processo è terminato, falso se il timeout supera.
+Vero se il processo è terminato, falso se il timeout supera il limite.
 
 ## Vedi anche
 

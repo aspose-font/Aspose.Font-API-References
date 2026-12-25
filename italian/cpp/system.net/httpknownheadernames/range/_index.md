@@ -10,7 +10,7 @@ url: /it/cpp/system.net/httpknownheadernames/range/
 ## Range field
 
 
-Il nome dell'intestazione 'Range'.
+Il nome dell'intestazione '[Range](../../../system/range/)'
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Range

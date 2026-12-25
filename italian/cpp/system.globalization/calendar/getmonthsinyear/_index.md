@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/calendar/getmonthsinyear/
 ## Calendar::GetMonthsInYear(int) const method
 
 
-Restituisce il numero di mesi nell'anno specificato.
+Ottiene il numero di mesi nell'anno specificato.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
@@ -19,7 +19,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per ottenere il numero di mesi. |
+| anno | int | Anno per cui ottenere il numero di mesi. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ Numero di mesi nell'anno specificato.
 ## Calendar::GetMonthsInYear(int, int) const method
 
 
-Restituisce il numero di mesi nell'anno specificato.
+Ottiene il numero di mesi nell'anno specificato.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year, int era) const
@@ -42,12 +42,12 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year, int era) 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per ottenere il numero di mesi. |
+| anno | int | Anno per cui ottenere il numero di mesi. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Numero di mesi nell'anno specificato dell'era specificata.
+Numero di mesi nell'anno specificato di era specificata.
 
 ## Vedi anche
 

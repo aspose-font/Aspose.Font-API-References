@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue costruttore"
+title: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue constructor"
 linktitle: "ProductHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue constructor. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/productheadervalue/productheadervalue/

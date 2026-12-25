@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/endread/
 ## SslStream::EndRead method
 
 
-Attende finché l'operazione di lettura asincrona specificata non è completata.
+Attende fino al completamento dell'operazione di lettura asincrona specificata.
 
 ```cpp
 int32_t System::Net::Security::SslStream::EndRead(System::SharedPtr<IAsyncResult> asyncResult) override

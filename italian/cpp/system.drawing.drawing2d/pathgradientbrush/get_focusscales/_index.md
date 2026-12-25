@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_FocusScales metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::get_FocusScales method"
 linktitle: "get_FocusScales"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_FocusScales metodo. Ottiene il punto focale per la diminuzione del gradiente in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_FocusScales method. Ottiene il punto focale per la caduta del gradiente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/get_focusscales/

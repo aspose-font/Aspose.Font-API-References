@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::_KeyList::idx_get"
+title: "System::Collections::Generic::_KeyList::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::_KeyList::idx_get. Ottiene la chiave nella posizione specificata in C++."
+description: "System::Collections::Generic::_KeyList::idx_get method. Ottiene la chiave nella posizione specificata in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/_keylist/idx_get/
@@ -19,7 +19,7 @@ virtual TKey System::Collections::Generic::_KeyList<Dict>::idx_get(int index) co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere la chiave. |
+| index | int | [Index](../../../system/index/) da cui ottenere la chiave. |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ SharedPtr<XPath::XPathNavigator> System::Xml::XmlNode::CreateNavigator() overrid
 
 ### ReturnValue
 
-Un oggetto XPathNavigator utilizzato per navigare il nodo. L'XPathNavigator è posizionato sul nodo da cui è stato chiamato il metodo. Non è posizionato sulla radice del documento.
+Un oggetto XPathNavigator usato per navigare il nodo. L'XPathNavigator è posizionato sul nodo da cui è stato chiamato il metodo. Non è posizionato sulla radice del documento.
 
 ## Vedi anche
 

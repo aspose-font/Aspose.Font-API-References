@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::MemoryStream::get_Position"
+title: "System::IO::MemoryStream::get_Position metodo"
 linktitle: "get_Position"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::MemoryStream::get_Position. Restituisce la posizione corrente dello stream in C++."
+description: "System::IO::MemoryStream::get_Position metodo. Restituisce la posizione corrente del flusso in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/memorystream/get_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/memorystream/get_position/
 ## MemoryStream::get_Position method
 
 
-Restituisce la posizione corrente del flusso.
+Restituisce la posizione corrente dello stream.
 
 ```cpp
 int64_t System::IO::MemoryStream::get_Position() const override

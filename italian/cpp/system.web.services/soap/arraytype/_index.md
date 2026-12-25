@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/soap/arraytype/
 ## ArrayType field
 
 
-La rappresentazione stringa del suffisso '[Array](../../../system/array/)'.
+La rappresentazione stringa del suffisso '[Array](../../../system/array/)' .
 
 ```cpp
 static const String System::Web::Services::Soap::ArrayType

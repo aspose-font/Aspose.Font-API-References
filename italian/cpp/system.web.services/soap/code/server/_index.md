@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Code::Server campo"
+title: "Campo System::Web::Services::Soap::Code::Server"
 linktitle: "Server"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Code::Server field. La rappresentazione stringa del codice SOAP ''Server'' in C++."
+description: "Campo System::Web::Services::Soap::Code::Server. La rappresentazione stringa del codice SOAP ''Server'' in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.web.services/soap/code/server/

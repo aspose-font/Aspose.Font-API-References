@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::ToString method"
+title: "System::IO::DirectoryInfo::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::IO::DirectoryInfo::ToString method. Restituisce una stringa contenente il percorso rappresentato dall'oggetto corrente in C++."
+description: "System::IO::DirectoryInfo::ToString metodo. Restituisce una stringa contenente il percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.io/directoryinfo/tostring/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::get_ManagedThreadId"
+title: "System::Threading::Thread::get_ManagedThreadId metodo"
 linktitle: "get_ManagedThreadId"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::get_ManagedThreadId. Ottiene l'identificatore del thread. Può essere ottenuto dal sistema operativo, ma se l'identificatore del thread del SO supera i limiti di int, gli ID dei thread possono sovrapporsi in C++."
+description: "System::Threading::Thread::get_ManagedThreadId metodo. Ottiene l'identificatore del thread. Può essere ottenuto dal sistema operativo, ma se l'identificatore del thread del SO supera i limiti di int, gli ID dei thread possono sovrapporsi in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.threading/thread/get_managedthreadid/
@@ -19,7 +19,7 @@ int System::Threading::Thread::get_ManagedThreadId() const
 
 ### ReturnValue
 
-Identificatore di thread pseudo-unico.
+Identificatore del thread pseudo-unico.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_FinalResolved metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaElement::get_FinalResolved"
 linktitle: "get_FinalResolved"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_FinalResolved metodo. Restituisce l'interpretazione post-compilazione del valore Final in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaElement::get_FinalResolved. Restituisce l'interpretazione post-compilazione del valore Final in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml.schema/xmlschemaelement/get_finalresolved/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::SignData metodo"
 linktitle: "SignData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSA::SignData. Calcola il valore hash dell'array di dati specificato usando l'algoritmo hash e il padding specificati, e firma il risultato in C++."
+description: "System::Security::Cryptography::RSA::SignData metodo. Calcola il valore hash dell'array di dati specificato usando l'algoritmo di hash e il padding specificati, e firma il risultato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.security.cryptography/rsa/signdata/
@@ -19,8 +19,8 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Array di dati in input. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| dati | const ByteArrayPtr\& | Array di dati in ingresso. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | const SharedPtr\<RSASignaturePadding\>\& | Modalità di padding. restituisce la firma [RSA](../) per i dati di input. |
 
 ## Vedi anche
@@ -43,10 +43,10 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const ByteArrayPtr &d
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Array di dati in input. |
-| offset | int32_t | Scostamento in **data**. |
-| count | int32_t | Numero di byte da utilizzare come dati di input. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| dati | const ByteArrayPtr\& | Array di dati in ingresso. |
+| offset | int32_t | Offset in **data**. |
+| count | int32_t | Numero di byte da utilizzare come dati in ingresso. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | const SharedPtr\<RSASignaturePadding\>\& | Modalità di padding. restituisce la firma [RSA](../) per i dati di input. |
 
 ## Vedi anche
@@ -69,8 +69,8 @@ ByteArrayPtr System::Security::Cryptography::RSA::SignData(const StreamPtr &stre
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const StreamPtr\& | Flusso binario. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| flusso | const StreamPtr\& | Flusso binario. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | const SharedPtr\<RSASignaturePadding\>\& | Modalità di padding. restituisce la firma [RSA](../) per i dati di input. |
 
 ## Vedi anche

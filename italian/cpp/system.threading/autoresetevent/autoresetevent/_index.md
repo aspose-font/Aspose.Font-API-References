@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::AutoResetEvent::AutoResetEvent costruttore"
+title: "Costruttore AutoResetEvent di System::Threading::AutoResetEvent"
 linktitle: "AutoResetEvent"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::AutoResetEvent::AutoResetEvent costruttore. Informazioni RTTI in C++."
+description: "Costruttore AutoResetEvent di System::Threading::AutoResetEvent. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/autoresetevent/autoresetevent/

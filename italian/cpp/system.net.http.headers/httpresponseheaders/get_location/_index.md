@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/get_location/
 ## HttpResponseHeaders::get_Location method
 
 
-Ottiene il valore dell'intestazione 'Location'.
+Ottiene un valore dell'intestazione 'Location'.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Http::Headers::HttpResponseHeaders::get_Location()

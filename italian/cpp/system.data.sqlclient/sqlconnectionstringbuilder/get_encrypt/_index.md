@@ -1,8 +1,8 @@
 ---
-title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Encrypt method"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Encrypt metodo"
 linktitle: "get_Encrypt"
 second_title: "Aspose.Font per C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Encrypt method. Verifica se la crittografia è abilitata nella linea in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_Encrypt metodo. Verifica se la crittografia è abilitata sulla linea in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_encrypt/

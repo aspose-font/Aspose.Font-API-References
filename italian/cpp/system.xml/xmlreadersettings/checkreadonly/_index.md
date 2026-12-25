@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlReaderSettings::CheckReadOnly metodo"
+title: "Metodo System::Xml::XmlReaderSettings::CheckReadOnly"
 linktitle: "CheckReadOnly"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo CheckReadOnly della classe System::Xml::XmlReaderSettings in C++."

@@ -2,15 +2,15 @@
 title: "Classe System::Random"
 linktitle: "Random"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Random. Rappresenta un generatore di numeri pseudo-casuali. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Random. Rappresenta un generatore di numeri pseudo-casuali. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 5200
+weight: 5800
 url: /it/cpp/system/random/
 ---
 ## Random class
 
 
-Rappresenta un generatore di numeri pseudo-casuali. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un generatore di numeri pseudo-casuali. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Random : public System::Object
@@ -26,8 +26,8 @@ class Random : public System::Object
 | virtual [Next](./next/)(int32_t, int32_t) | Restituisce un numero casuale entro l'intervallo specificato. |
 | virtual [NextBytes](./nextbytes/)(const ArrayPtr\<uint8_t\>\&) | Riempie gli elementi dell'array di byte specificato con numeri casuali. |
 | virtual [NextDouble](./nextdouble/)() | Restituisce un numero casuale compreso tra 0.0 e 1.0. |
-| [Random](./random/)() | Inizializza una nuova istanza, utilizzando un valore di seme predefinito dipendente dal tempo. |
-| [Random](./random/)(int32_t) | Inizializza una nuova istanza della classe [System.Random](./), utilizzando il valore di seme specificato. |
+| [Random](./random/)() | Inizializza una nuova istanza, usando un valore di seed predefinito dipendente dal tempo. |
+| [Random](./random/)(int32_t) | Inizializza una nuova istanza della classe [System.Random](./), usando il valore di seed specificato. |
 ## Osservazioni
 
 

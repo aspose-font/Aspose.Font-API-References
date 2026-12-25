@@ -1,5 +1,5 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::set_WorkingDirectory metodo"
+title: "Metodo System::Diagnostics::ProcessStartInfo::set_WorkingDirectory"
 linktitle: "set_WorkingDirectory"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Diagnostics::ProcessStartInfo::set_WorkingDirectory. Imposta la directory di lavoro del processo in C++."
@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_WorkingDirectory(const String &v
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const String\& | [Process](../../process/) percorso della directory di lavoro. |
+| value | const String\& | Percorso della directory di lavoro di [Process](../../process/). |
 
 ## Vedi anche
 

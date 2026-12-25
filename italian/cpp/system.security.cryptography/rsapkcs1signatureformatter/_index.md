@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSAPKCS1SignatureFormatter classe"
 linktitle: "RSAPKCS1SignatureFormatter"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureFormatter classe. Firma i dati con una firma RSA PKCS #1 v1.5. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::RSAPKCS1SignatureFormatter classe. Firma i dati con una firma RSA PKCS #1 v1.5. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.security.cryptography/rsapkcs1signatureformatter/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsapkcs1signatureformatter/
 ## RSAPKCS1SignatureFormatter class
 
 
-Firma i dati con una firma [RSA](../rsa/) PKCS # 1 v1.5. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Firma i dati con una firma [RSA](../rsa/) PKCS #1 v1.5. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class RSAPKCS1SignatureFormatter : public System::Security::Cryptography::AsymmetricSignatureFormatter

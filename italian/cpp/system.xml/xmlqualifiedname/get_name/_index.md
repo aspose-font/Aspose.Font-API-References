@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlQualifiedName::get_Name"
+title: "System::Xml::XmlQualifiedName::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlQualifiedName::get_Name. Restituisce una rappresentazione stringa del nome qualificato del XmlQualifiedName in C++."
+description: "System::Xml::XmlQualifiedName::get_Name metodo. Restituisce una rappresentazione stringa del nome qualificato dello XmlQualifiedName in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlqualifiedname/get_name/
@@ -19,7 +19,7 @@ String System::Xml::XmlQualifiedName::get_Name() const
 
 ### ReturnValue
 
-Una rappresentazione stringa del nome qualificato o di [String::Empty](../../../system/string/empty/) se un nome non è definito per l'oggetto.
+Una rappresentazione stringa del nome qualificato o [String::Empty](../../../system/string/empty/) se un nome non è definito per l'oggetto.
 
 ## Vedi anche
 

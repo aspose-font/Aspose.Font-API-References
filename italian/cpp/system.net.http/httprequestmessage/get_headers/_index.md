@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::get_Headers metodo"
+title: "System::Net::Http::HttpRequestMessage::get_Headers method"
 linktitle: "get_Headers"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::get_Headers metodo. Restituisce le intestazioni del contenuto HTTP in C++."
+description: "System::Net::Http::HttpRequestMessage::get_Headers method. Restituisce le intestazioni del contenuto HTTP in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http/httprequestmessage/get_headers/

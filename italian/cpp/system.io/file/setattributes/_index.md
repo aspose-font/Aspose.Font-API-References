@@ -19,7 +19,7 @@ static void System::IO::File::SetAttributes(const String &path, FileAttributes f
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file su cui impostare gli attributi |
+| percorso | const String\\& | Il percorso del file su cui impostare gli attributi |
 | fileAttributes | FileAttributes | Una combinazione bitwise di valori [FileAttributes](../../fileattributes/) che rappresentano gli attributi da impostare |
 
 ## Vedi anche

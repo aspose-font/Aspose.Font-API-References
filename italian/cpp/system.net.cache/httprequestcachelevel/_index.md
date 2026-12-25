@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCacheLevel enumerazione"
+title: "System::Net::Cache::HttpRequestCacheLevel enum"
 linktitle: "HttpRequestCacheLevel"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cache::HttpRequestCacheLevel enumerazione. L'enumerazione descrive le impostazioni di cache per HTTP in C++."
+description: "System::Net::Cache::HttpRequestCacheLevel enum. L'enum descrive le impostazioni di cache per HTTP in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.cache/httprequestcachelevel/
@@ -20,7 +20,7 @@ enum class HttpRequestCacheLevel
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 | Soddisfa una richiesta per una risorsa utilizzando la copia nella cache della risorsa o inviando una richiesta al server. |
+| Default | 0 | Soddisfa una richiesta per una risorsa usando la copia memorizzata nella cache della risorsa o inviando una richiesta per la risorsa al server. |
 | BypassCache | 1 | Soddisfa una richiesta utilizzando il server. |
 | CacheOnly | 2 | Utilizza sempre la cache client per ottenere una risorsa. |
 | CacheIfAvailable | 3 | Soddisfa una richiesta per una risorsa dalla cache se la risorsa è disponibile, altrimenti invia una richiesta al server. |

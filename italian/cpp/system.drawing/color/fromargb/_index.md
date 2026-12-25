@@ -20,7 +20,7 @@ static Color System::Drawing::Color::FromArgb(int alpha, Color base_color)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | alpha | int | Un valore del componente alfa del colore |
-| base_color | Color | Un'istanza dell'oggetto [Color](../) che rappresenta i componenti rosso, verde e blu del colore da rappresentare dall'oggetto in fase di creazione |
+| base_color | Color | Un'istanza dell'oggetto [Color](../) che rappresenta i componenti rosso, verde e blu del colore da rappresentare dall'oggetto in fase di creazione. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Un oggetto che rappresenta il colore specificato.
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -45,7 +44,7 @@ static Color System::Drawing::Color::FromArgb(int alpha, int red, int green, int
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | alpha | int | Un valore del componente alfa del colore |
-| red | int | Un valore del componente rosso del colore |
+| red | int | Un valore del componente rosso del colore. |
 | verde | int | Un valore del componente verde del colore |
 | blu | int | Un valore del componente blu del colore |
 
@@ -55,7 +54,6 @@ Un oggetto che rappresenta il colore specificato.
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -80,7 +78,6 @@ Un oggetto che rappresenta il colore specificato.
 ## Vedi anche
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Color::FromArgb(int, int, int) method
@@ -95,7 +92,7 @@ static Color System::Drawing::Color::FromArgb(int red, int green, int blue)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| red | int | Un valore del componente rosso del colore |
+| red | int | Un valore del componente rosso del colore. |
 | verde | int | Un valore del componente verde del colore |
 | blu | int | Un valore del componente blu del colore |
 
@@ -105,7 +102,6 @@ Un oggetto che rappresenta il colore specificato.
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

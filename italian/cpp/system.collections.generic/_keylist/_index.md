@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyList classe"
 linktitle: "_KeyList"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_KeyList classe. Implementa l'elenco delle chiavi del dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Collections::Generic::_KeyList classe. Implementa l'elenco delle chiavi del dizionario''. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/_keylist/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/_keylist/
 ## _KeyList class
 
 
-Implementa l'elenco delle chiavi del dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
+Implementa l'elenco delle chiavi del dizionario. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<typename Dict>class _KeyList : public System::Collections::Generic::_KeyCollection<Dict>
@@ -29,7 +29,7 @@ template<typename Dict>class _KeyList : public System::Collections::Generic::_Ke
 | [idx_get](./idx_get/)(int) const override | Ottiene la chiave nella posizione specificata. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [TKey](./tkey/) | Tipo di chiave. |
 

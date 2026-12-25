@@ -10,7 +10,7 @@ url: /it/cpp/system.text/utf7encoding/utf7_code_page/
 ## UTF7_CODE_PAGE field
 
 
-Numero magico usato da [Windows](../../../system.windows/) per l'ID della pagina di codice UTF-7.
+Numero magico usato da [Windows](../../../system.windows/) per l'ID della codepage UTF-7.
 
 ```cpp
 static int System::Text::UTF7Encoding::UTF7_CODE_PAGE

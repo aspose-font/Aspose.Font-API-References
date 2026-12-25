@@ -4,13 +4,13 @@ linktitle: "get_Status"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::Tasks::Task::get_Status metodo. Ottiene lo stato corrente del task in C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /it/cpp/system.threading.tasks/task/get_status/
 ---
 ## Task::get_Status method
 
 
-Ottiene lo stato corrente del task.
+Restituisce lo stato corrente del task.
 
 ```cpp
 TaskStatus System::Threading::Tasks::Task::get_Status() const

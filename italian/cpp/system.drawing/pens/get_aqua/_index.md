@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Aqua metodo"
+title: "Metodo System::Drawing::Pens::get_Aqua"
 linktitle: "get_Aqua"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Aqua metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FFFF in C++."
+description: "Metodo System::Drawing::Pens::get_Aqua. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF00FFFF in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/pens/get_aqua/

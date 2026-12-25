@@ -1,16 +1,16 @@
 ---
-title: "System::IsNegativeInfinity method"
-linktitle: "IsNegativeInfinity"
+title: "Metodo System::IsNegativeInfinity"
+linktitle: "ÈInfinitoNegativo"
 second_title: "Aspose.Font per C++"
-description: "System::IsNegativeInfinity method. Determina se il valore specificato rappresenta meno infinito in C++."
+description: "Metodo System::IsNegativeInfinity. Determina se il valore specificato rappresenta l'infinito negativo in C++."
 type: docs
-weight: 22900
+weight: 24600
 url: /it/cpp/system/isnegativeinfinity/
 ---
 ## System::IsNegativeInfinity method
 
 
-Determina se il valore specificato rappresenta meno infinito.
+Determina se il valore specificato rappresenta l'infinito negativo.
 
 ```cpp
 template<typename T> bool System::IsNegativeInfinity(const T &value)
@@ -27,7 +27,7 @@ template<typename T> bool System::IsNegativeInfinity(const T &value)
 
 ### ReturnValue
 
-Vero se **value** rappresenta meno infinito, altrimenti - false
+Vero se **value** rappresenta l'infinito negativo, altrimenti - false
 
 ## Vedi anche
 

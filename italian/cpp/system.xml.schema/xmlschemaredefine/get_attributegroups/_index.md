@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaredefine/get_attributegroups/
 ## XmlSchemaRedefine::get_AttributeGroups method
 
 
-Restituisce il [XmlSchemaObjectTable](../../xmlschemaobjecttable/) , per tutti gli attributi nello schema, che contiene l'interpretazione post-compilazione del valore **AttributeGroups**.
+Restituisce il [XmlSchemaObjectTable](../../xmlschemaobjecttable/), per tutti gli attributi nello schema, che contiene l'interpretazione post-compilazione del valore **AttributeGroups**.
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaRedefine::get_AttributeGroups()

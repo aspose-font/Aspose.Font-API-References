@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_BaseURI()=0
 
 ### ReturnValue
 
-La posizione da cui è stato caricato il nodo, oppure [String::Empty](../../../system/string/empty/) se non è presente alcun valore.
+La posizione da cui è stato caricato il nodo, o [String::Empty](../../../system/string/empty/) se non è presente alcun valore.
 
 ## Vedi anche
 

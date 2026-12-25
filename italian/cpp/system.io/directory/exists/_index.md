@@ -1,6 +1,6 @@
 ---
 title: "System::IO::Directory::Exists metodo"
-linktitle: "Exists"
+linktitle: "Esiste"
 second_title: "Aspose.Font per C++"
 description: "System::IO::Directory::Exists metodo. Determina se il percorso specificato si riferisce a una directory esistente in C++."
 type: docs
@@ -19,7 +19,7 @@ static bool System::IO::Directory::Exists(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso da verificare |
+| percorso | const String\\& | Il percorso da verificare |
 
 ### ReturnValue
 

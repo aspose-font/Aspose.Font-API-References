@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/clearcacheddata/
 ## CultureInfo::ClearCachedData method
 
 
-Aggiorna le informazioni sulla cultura memorizzate nella cache.
+Aggiorna le informazioni culturali memorizzate nella cache.
 
 ```cpp
 void System::Globalization::CultureInfo::ClearCachedData()

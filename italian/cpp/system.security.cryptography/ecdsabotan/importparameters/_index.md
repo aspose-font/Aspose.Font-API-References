@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ImportParameters metodo"
+title: "Metodo System::Security::Cryptography::ECDsaBotan::ImportParameters"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan::ImportParameters metodo. Importa tutti i parametri dalla struttura dati in C++."
+description: "Metodo System::Security::Cryptography::ECDsaBotan::ImportParameters. Importa tutti i parametri dalla struttura dati in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography/ecdsabotan/importparameters/

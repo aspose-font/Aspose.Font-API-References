@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::ObjectModel::KeyedCollection::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::KeyedCollection::Add metodo. Aggiunge l'elemento alla fine del contenitore in C++."
+description: "System::Collections::ObjectModel::KeyedCollection::Add metodo. Aggiunge un elemento alla fine del contenitore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.objectmodel/keyedcollection/add/

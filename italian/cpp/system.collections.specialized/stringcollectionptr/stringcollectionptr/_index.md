@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/stringcollectionptr/stringcollection
 ## StringCollectionPtr::StringCollectionPtr() constructor
 
 
-Costruisce un puntatore nullo.
+Crea un puntatore nullo.
 
 ```cpp
 System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr()
@@ -24,7 +24,7 @@ System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr()
 ## StringCollectionPtr::StringCollectionPtr(const SharedPtr\<StringCollection\>\&) constructor
 
 
-Costruisce un puntatore a una collezione specifica.
+Crea un puntatore a una collezione specifica.
 
 ```cpp
 System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr(const SharedPtr<StringCollection> &obj)

@@ -1,8 +1,8 @@
 ---
-title: "metodo get_UniversalSortableDateTimePattern della classe System::Globalization::DateTimeFormatInfo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern"
 linktitle: "get_UniversalSortableDateTimePattern"
 second_title: "Aspose.Font per C++"
-description: "metodo get_UniversalSortableDateTimePattern di System::Globalization::DateTimeFormatInfo. Restituisce il modello di data e ora universale ordinabile in C++."
+description: "Metodo System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern. Ottiene il modello di data e ora universale ordinabile in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.globalization/datetimeformatinfo/get_universalsortabledatetimepattern/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/get_universalsortabledateti
 ## DateTimeFormatInfo::get_UniversalSortableDateTimePattern method
 
 
-Ottiene il modello di data e ora ordinabile universale.
+Ottiene il modello di data e ora universalmente ordinabile.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern() const

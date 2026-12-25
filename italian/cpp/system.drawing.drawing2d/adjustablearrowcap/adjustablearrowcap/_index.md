@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap costruttore"
+title: "Costruttore System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap"
 linktitle: "AdjustableArrowCap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap costruttore. Costruisce una nuova istanza di AdjustableArrowCap con la larghezza e l'altezza specificate in C++."
+description: "Costruttore System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap. Costruisce una nuova istanza di AdjustableArrowCap con la larghezza e l'altezza specificate in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/

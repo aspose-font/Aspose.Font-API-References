@@ -1,16 +1,16 @@
 ---
-title: "System::Text::StringBuilder::Replace method"
-linktitle: "Sostituisci"
+title: "System::Text::StringBuilder::Replace metodo"
+linktitle: "Replace"
 second_title: "Aspose.Font per C++"
-description: "System::Text::StringBuilder::Replace method. Sostituisce il carattere nel builder in C++."
+description: "System::Text::StringBuilder::Replace metodo. Sostituisce il carattere nel builder in C++."
 type: docs
-weight: 1500
+weight: 1600
 url: /it/cpp/system.text/stringbuilder/replace/
 ---
 ## StringBuilder::Replace(char_t, char_t) method
 
 
-Sostituisce un carattere tramite il builder.
+Sostituisce il carattere tramite il builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newChar)
@@ -24,18 +24,17 @@ StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newC
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Replace(char_t, char_t, int, int) method
 
 
-Sostituisce un carattere tramite l'intervallo del builder.
+Sostituisce il carattere nell'intervallo del builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newChar, int startIndex, int count)
@@ -46,23 +45,22 @@ StringBuilder * System::Text::StringBuilder::Replace(char_t oldChar, char_t newC
 | --- | --- | --- |
 | oldChar | char_t | Carattere da sostituire. |
 | newChar | char_t | Carattere di sostituzione. |
-| startIndex | int | Posizione iniziale dell'intervallo di sostituzione del builder. |
-| count | int | Lunghezza dell'intervallo di sostituzione del builder. |
+| startIndex | int | Posizione iniziale dell'intervallo di sostituzione del Builder. |
+| count | int | Lunghezza dell'intervallo di sostituzione del Builder. |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Replace(const String\&, const String\&) method
 
 
-Sostituisce una sottostringa tramite il builder.
+Sostituisce la sottostringa tramite il builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, const String &newString)
@@ -72,15 +70,14 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | oldString | const String\& | [String](../../../system/string/) da sostituire. |
-| newString | const String\& | Stringa di sostituzione. |
+| newString | const String\\& | Stringa di sostituzione. |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -88,7 +85,7 @@ Questo puntatore.
 ## StringBuilder::Replace(const String\&, const String\&, int, int) method
 
 
-Sostituisce una sottostringa tramite l'intervallo del builder.
+Sostituisce la sottostringa nell'intervallo del builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, const String &newString, int position, int count)
@@ -98,17 +95,16 @@ StringBuilder * System::Text::StringBuilder::Replace(const String &oldString, co
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | oldString | const String\& | [String](../../../system/string/) da sostituire. |
-| newString | const String\& | Stringa di sostituzione. |
-| posizione | int | Posizione iniziale dell'intervallo di sostituzione del builder. |
-| count | int | Lunghezza dell'intervallo di sostituzione del builder. |
+| newString | const String\\& | Stringa di sostituzione. |
+| posizione | int | Posizione iniziale dell'intervallo di sostituzione del Builder. |
+| count | int | Lunghezza dell'intervallo di sostituzione del Builder. |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

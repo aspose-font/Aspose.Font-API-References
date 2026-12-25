@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::NameValueCollection::Add method"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Specialized::NameValueCollection::Add method. Override del metodo ICollection - non implementato in C++."
 type: docs
@@ -40,7 +40,7 @@ virtual void System::Collections::Specialized::NameValueCollection::Add(const St
 ## NameValueCollection::Add(const System::SharedPtr\<NameValueCollection\>\&) method
 
 
-Copia le voci del [NameValueCollection](../) specificato nella corrente.
+Copia le voci nella [NameValueCollection](../) specificata a quella corrente.
 
 ```cpp
 void System::Collections::Specialized::NameValueCollection::Add(const System::SharedPtr<NameValueCollection> &c)
@@ -49,7 +49,6 @@ void System::Collections::Specialized::NameValueCollection::Add(const System::Sh
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::set_ProhibitDtd metodo"
 linktitle: "set_ProhibitDtd"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::set_ProhibitDtd metodo. Imposta un valore che indica se proibire l'elaborazione della definizione del tipo di documento (DTD) in C++."
+description: "System::Xml::XmlReaderSettings::set_ProhibitDtd metodo. Imposta un valore che indica se proibire l'elaborazione della definizione di tipo di documento (DTD) in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.xml/xmlreadersettings/set_prohibitdtd/

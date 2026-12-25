@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphId::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphId::ToString metodo. Restituisce la rappresentazione stringa dell'ID del glifo in C++."
+description: "Aspose::Font::Glyphs::GlyphId::ToString metodo. Restituisce la rappresentazione stringa dell'id del glifo in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.glyphs/glyphid/tostring/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.glyphs/glyphid/tostring/
 Restituisce la rappresentazione stringa dell'ID del glifo.
 
 ```cpp
-System::String Aspose::Font::Glyphs::GlyphId::ToString() const =0
+System::String Aspose::Font::Glyphs::GlyphId::ToString() const override=0
 ```
 
 

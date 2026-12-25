@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA512::ComputeHash method"
+title: "System::Security::Cryptography::HMACSHA512::ComputeHash metodo"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::HMACSHA512::ComputeHash method. Calcola HMAC in C++."
+description: "System::Security::Cryptography::HMACSHA512::ComputeHash metodo. Calcola HMAC in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/hmacsha512/computehash/

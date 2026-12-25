@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Drawing::StringAlignment"
+title: "System::Drawing::StringAlignment enum"
 linktitle: "StringAlignment"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Drawing::StringAlignment. Specifica l'allineamento della stringa rispetto al suo rettangolo di layout in C++."
+description: "System::Drawing::StringAlignment enum. Specifica l'allineamento della stringa rispetto al suo rettangolo di layout in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.drawing/stringalignment/

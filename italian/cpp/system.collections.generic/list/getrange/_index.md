@@ -19,8 +19,8 @@ ThisPtr System::Collections::Generic::List<T>::GetRange(int index, int count)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice di inizio dell'intervallo. |
-| count | int | Dimensione dell'intervallo. |
+| index | int | [Range](../../../system/range/) indice di inizio. |
+| count | int | [Range](../../../system/range/) dimensione. |
 
 ### ReturnValue
 

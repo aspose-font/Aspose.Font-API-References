@@ -2,7 +2,7 @@
 title: "Metodo System::Net::Http::Headers::HttpHeaderValueCollection::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpHeaderValueCollection::Contains. Verifica se l'elemento è presente nella collezione in C++."
+description: "Metodo System::Net::Http::Headers::HttpHeaderValueCollection::Contains. Verifica se l'elemento è presente nella raccolta in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/httpheadervaluecollection/contains/
@@ -23,7 +23,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<T>::Contains(const T 
 
 ### ReturnValue
 
-Vero se l'elemento è presente, falso altrimenti.
+True se l'elemento è presente, false altrimenti.
 
 ## Vedi anche
 

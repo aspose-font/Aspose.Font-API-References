@@ -1,6 +1,6 @@
 ---
 title: "System::IO::BufferedStream::Seek metodo"
-linktitle: "Cerca"
+linktitle: "Seek"
 second_title: "Aspose.Font per C++"
 description: "System::IO::BufferedStream::Seek metodo. Imposta la posizione dello stream rappresentato dall'oggetto corrente in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/bufferedstream/seek/
 ## BufferedStream::Seek method
 
 
-Imposta la posizione del flusso rappresentato dall'oggetto corrente.
+Imposta la posizione dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 virtual int64_t System::IO::BufferedStream::Seek(int64_t offset, SeekOrigin origin) override
@@ -24,7 +24,7 @@ virtual int64_t System::IO::BufferedStream::Seek(int64_t offset, SeekOrigin orig
 
 ### ReturnValue
 
-La nuova posizione del flusso
+La nuova posizione dello stream
 
 ## Vedi anche
 

@@ -1,10 +1,10 @@
 ---
-title: "enum System::UriHostNameType"
+title: "System::UriHostNameType enum"
 linktitle: "UriHostNameType"
 second_title: "Aspose.Font per C++"
-description: "enum System::UriHostNameType. Rappresenta il tipo di nome host in C++."
+description: "System::UriHostNameType enum. Rappresenta il tipo di nome host in C++."
 type: docs
-weight: 9100
+weight: 10100
 url: /it/cpp/system/urihostnametype/
 ---
 ## UriHostNameType enum

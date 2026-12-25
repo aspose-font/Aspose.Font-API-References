@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::CookieParser::CheckQuoted"
+title: "System::Net::CookieParser::CheckQuoted metodo"
 linktitle: "CheckQuoted"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::CookieParser::CheckQuoted. Verifica se la stringa specificata è racchiusa tra virgolette in C++."
+description: "System::Net::CookieParser::CheckQuoted metodo. Verifica se la stringa specificata è racchiusa tra virgolette in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/cookieparser/checkquoted/

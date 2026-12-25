@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::X509ChainStatus costruttore"
+title: "costruttore System::Security::Cryptography::X509Certificates::X509ChainStatus::X509ChainStatus"
 linktitle: "X509ChainStatus"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore X509ChainStatus della classe System::Security::Cryptography::X509Certificates::X509ChainStatus in C++."

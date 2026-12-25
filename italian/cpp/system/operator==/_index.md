@@ -1,10 +1,10 @@
 ---
-title: "metodo System::operator=="
+title: "System::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator== della classe in C++."
 type: docs
-weight: 32500
+weight: 34500
 url: /it/cpp/system/operator==/
 ---
 ## System::operator==(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -33,11 +33,11 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 | Parametro | Descrizione |
 | --- | --- |
-| Chars | [String](../string/) tipo letterale. |
+| Chars | Tipo letterale [String](../string/). |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| left | Chars\& | [String](../string/) letterale da confrontare. |
+| left | Chars\& | Letterale [String](../string/) da confrontare. |
 | right | const String\& | [String](../string/) da confrontare. |
 
 ### ReturnValue
@@ -103,7 +103,7 @@ Vero se gli URI sono uguali, altrimenti - falso
 ## System::operator==(const SmartPtr\<X\>\&, const SmartPtr\<Y\>\&) method
 
 
-Confronta per uguaglianza due smart pointer.
+Equal confronta due smart pointer.
 
 ```cpp
 template<class X,class Y> bool System::operator==(const SmartPtr<X> &x, const SmartPtr<Y> &y)
@@ -171,7 +171,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore del primo comparando |
+| T1 | Il tipo del primo valore comparato |
 | T2 | Il tipo sottostante dell'oggetto [Nullable](../nullable/) che rappresenta il valore del secondo comparando |
 
 | Parametro | Tipo | Descrizione |
@@ -304,7 +304,7 @@ template<class X> bool System::operator==(std::nullptr_t, SmartPtr<X> const &x)
 
 | Parametro | Descrizione |
 | --- | --- |
-| X | Tipo di oggetto puntato dal puntatore. |
+| X | Tipo di puntato del puntatore. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

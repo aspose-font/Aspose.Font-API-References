@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitOne metodo"
+title: "Metodo System::Threading::WaitHandle::WaitOne"
 linktitle: "WaitOne"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::WaitHandle::WaitOne metodo. Attende che l'handle venga attivato per un periodo illimitato in C++."
+description: "Metodo System::Threading::WaitHandle::WaitOne. Attende che l'handle venga attivato per un periodo illimitato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.threading/waithandle/waitone/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/waithandle/waitone/
 ## WaitHandle::WaitOne() method
 
 
-Attende che l'handle venga attivato per un periodo illimitato.
+Attende che il handle venga attivato per un periodo illimitato.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne()
@@ -19,7 +19,7 @@ virtual bool System::Threading::WaitHandle::WaitOne()
 
 ### ReturnValue
 
-Restituisce sempre vero poiché non si verifica alcun timeout.
+Restituisce sempre true poiché non si verifica alcun timeout.
 
 ## Vedi anche
 
@@ -29,7 +29,7 @@ Restituisce sempre vero poiché non si verifica alcun timeout.
 ## WaitHandle::WaitOne(int) method
 
 
-Attende che l'handle venga attivato.
+Attende che il handle venga attivato.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
@@ -38,11 +38,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| millisecondsTimeout | int | [Timeout](../../timeout/) da attendere, in millisecondi; -1 indica attesa infinita, 0 indica verifica e ritorno, i valori positivi sono timeout. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) da attendere, in millisecondi; -1 indica attesa infinita, 0 indica controllo e ritorno, i valori positivi sono timeout. |
 
 ### ReturnValue
 
-Vero se l'handle è stato attivato, falso se il timeout è scaduto.
+Vero se il handle è stato attivato, falso se il timeout è scaduto.
 
 ## Vedi anche
 
@@ -52,7 +52,7 @@ Vero se l'handle è stato attivato, falso se il timeout è scaduto.
 ## WaitHandle::WaitOne(int, bool) method
 
 
-Attende che l'handle venga attivato.
+Attende che il handle venga attivato.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, bool exitContext)
@@ -61,12 +61,12 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, boo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| millisecondsTimeout | int | [Timeout](../../timeout/) da attendere, in millisecondi; -1 indica attesa infinita, 0 indica verifica e ritorno, i valori positivi sono timeout. |
-| exitContext | bool | Se vero, l'attesa dovrebbe rilasciare il lock sull'handle prima di attendere. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) da attendere, in millisecondi; -1 indica attesa infinita, 0 indica controllo e ritorno, i valori positivi sono timeout. |
+| exitContext | bool | Se vero, l'attesa dovrebbe rilasciare il lock sul handle prima di attendere. |
 
 ### ReturnValue
 
-Vero se l'handle è stato attivato, falso se il timeout è scaduto.
+Vero se il handle è stato attivato, falso se il timeout è scaduto.
 
 ## Vedi anche
 
@@ -76,7 +76,7 @@ Vero se l'handle è stato attivato, falso se il timeout è scaduto.
 ## WaitHandle::WaitOne(TimeSpan) method
 
 
-Attende che l'handle venga attivato.
+Attende che il handle venga attivato.
 
 ```cpp
 virtual bool System::Threading::WaitHandle::WaitOne(TimeSpan timeout)
@@ -85,11 +85,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(TimeSpan timeout)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) che rappresenta il numero di millisecondi da attendere, oppure un [System::TimeSpan](../../../system/timespan/) che rappresenta -1 millisecondi per attendere indefinitamente. |
+| timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) che rappresenta il numero di millisecondi da attendere, o un [System::TimeSpan](../../../system/timespan/) che rappresenta -1 millisecondi per attendere indefinitamente. |
 
 ### ReturnValue
 
-Vero se l'handle è stato attivato, falso se il timeout è scaduto.
+Vero se il handle è stato attivato, falso se il timeout è scaduto.
 
 ## Vedi anche
 

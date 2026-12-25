@@ -1,10 +1,10 @@
 ---
-title: "System::String::operator= metodo"
+title: "Metodo System::String::operator="
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "System::String::operator= metodo. Operatore di assegnazione in C++."
+description: "Metodo System::String::operator=. Operatore di assegnazione in C++."
 type: docs
-weight: 3100
+weight: 3200
 url: /it/cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -28,7 +28,6 @@ Riferimento a se stesso.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator=(String\&&) method
@@ -51,7 +50,6 @@ Riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

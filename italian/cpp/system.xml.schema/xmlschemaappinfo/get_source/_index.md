@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAppInfo::get_Source()
 
 ### ReturnValue
 
-Un riferimento Uniform Resource Identifier (URI). Il valore predefinito è [String::Empty](../../../system/string/empty/). Facoltativo.
+Un riferimento a Uniform Resource Identifier (URI). Il valore predefinito è [String::Empty](../../../system/string/empty/). Opzionale.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_WhiteSmoke method"
+title: "Metodo System::Drawing::Brushes::get_WhiteSmoke"
 linktitle: "get_WhiteSmoke"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_WhiteSmoke method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFF5F5F5 in C++."
+description: "Metodo System::Drawing::Brushes::get_WhiteSmoke. Restituisce il colore di riempimento solido il cui valore esadecimale è #FFF5F5F5 in C++."
 type: docs
 weight: 13900
 url: /it/cpp/system.drawing/brushes/get_whitesmoke/

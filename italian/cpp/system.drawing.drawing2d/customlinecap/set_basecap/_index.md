@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/customlinecap/set_basecap/
 ## CustomLineCap::set_BaseCap method
 
 
-Imposta il valore del cappuccio di linea base per questo cappuccio personalizzato.
+Imposta il valore del cappuccio di linea di base per questo cappuccio personalizzato.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::set_BaseCap(LineCap value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::CustomLineCap::set_BaseCap(LineCap value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | LineCap | Nuovo valore di base del cap della linea |
+| valore | LineCap | Nuovo valore del cap di base della linea |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::ICollection::Contains"
+title: "System::Collections::Generic::ICollection::Contains metodo"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::ICollection::Contains. Verifica se l'elemento è presente nella collezione in C++."
+description: "System::Collections::Generic::ICollection::Contains metodo. Verifica se l'elemento è presente nella collezione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.generic/icollection/contains/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::ICollection<T>::Contains(const T &ite
 
 ### ReturnValue
 
-Vero se l'elemento è presente, falso altrimenti.
+True se l'elemento è presente, false altrimenti.
 
 ## Vedi anche
 

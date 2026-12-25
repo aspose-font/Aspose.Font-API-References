@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_Value metodo"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::get_Value metodo. Quando sovrascritto in una classe derivata, ottiene il valore testuale del nodo corrente in C++."
+description: "System::Xml::XmlReader::get_Value metodo. Quando sovrascritto in una classe derivata, ottiene il valore di testo del nodo corrente in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml/xmlreader/get_value/
@@ -27,7 +27,7 @@ Il valore restituito dipende dal valore [XmlReader::get_NodeType](../get_nodetyp
 La tabella seguente elenca i tipi di nodo che hanno un valore da restituire. Tutti gli altri tipi di nodo restituiscono [String::Empty](../../../system/string/empty/). |||
 |-|-|
 | Tipo di nodo | Valore |
-| Attribute | Il valore dell'attributo. |
+| Attributo | Il valore dell'attributo. |
 | CDATA | Il contenuto della sezione CDATA. |
 | Comment | Il contenuto del commento. |
 | DocumentType | Il sottoinsieme interno. |

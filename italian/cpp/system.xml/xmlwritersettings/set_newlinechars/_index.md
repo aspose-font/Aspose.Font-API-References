@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::set_NewLineChars metodo"
+title: "Metodo System::Xml::XmlWriterSettings::set_NewLineChars"
 linktitle: "set_NewLineChars"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriterSettings::set_NewLineChars metodo. Imposta la stringa di caratteri da utilizzare per le interruzioni di riga in C++."
+description: "Metodo System::Xml::XmlWriterSettings::set_NewLineChars. Imposta la stringa di caratteri da utilizzare per le interruzioni di riga in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.xml/xmlwritersettings/set_newlinechars/
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_NewLineChars(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

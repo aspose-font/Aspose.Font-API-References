@@ -19,12 +19,11 @@ static System::SharedPtr<PathList> System::Net::PathList::Create()
 
 ### ReturnValue
 
-Una nuova istanza creata.
+Un'istanza appena creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PathList](../)
 * Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Linq::Enumerable::Range"
+title: "System::Linq::Enumerable::Range metodo"
 linktitle: "Range"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Linq::Enumerable::Range. Genera una sequenza di numeri interi all'interno di un intervallo specificato in C++."
+description: "System::Linq::Enumerable::Range metodo. Genera una sequenza di numeri interi entro un intervallo specificato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.linq/enumerable/range/

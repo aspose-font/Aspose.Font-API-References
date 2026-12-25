@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkViolet metodo"
+title: "Metodo System::Drawing::Pens::get_DarkViolet"
 linktitle: "get_DarkViolet"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_DarkViolet metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF9400D3 in C++."
+description: "Metodo System::Drawing::Pens::get_DarkViolet. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF9400D3 in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.drawing/pens/get_darkviolet/

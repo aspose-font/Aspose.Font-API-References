@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_Alignment method"
+title: "System::Drawing::Pen::get_Alignment metodo"
 linktitle: "get_Alignment"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::get_Alignment method. Restituisce un valore che indica l'allineamento dell'oggetto Pen corrente in C++."
+description: "System::Drawing::Pen::get_Alignment metodo. Restituisce un valore che indica l'allineamento dell'oggetto Pen corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/pen/get_alignment/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::FontSpecificEncodings classe"
+title: "Classe Aspose::Font::Type1::FontSpecificEncodings"
 linktitle: "FontSpecificEncodings"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Type1::FontSpecificEncodings classe. Rappresenta codifiche specifiche per font consumer-aware in C++."
+description: "Classe Aspose::Font::Type1::FontSpecificEncodings. Rappresenta codifiche specifiche per font consumer-aware in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.type1/fontspecificencodings/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/fontspecificencodings/
 ## FontSpecificEncodings class
 
 
-Rappresenta codifiche specifiche per font orientati al consumatore.
+Rappresenta codifiche specifiche per i font orientati al consumatore.
 
 ```cpp
 class FontSpecificEncodings : public System::Object
@@ -20,7 +20,7 @@ class FontSpecificEncodings : public System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| [RegisterEncoding](./registerencoding/)(System::String, System::ArrayPtr\<System::String\>) | Registra la codifica per font consumer-aware. |
+| [RegisterEncoding](./registerencoding/)(const System::String\&, const System::ArrayPtr\<System::String\>\&) | Registra la codifica per i font consumer-aware. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::ContainsKe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const TKey\& | Chiave da cercare. |
+| key | const TKey\& | Chiave da cercare. |
 
 ### ReturnValue
 

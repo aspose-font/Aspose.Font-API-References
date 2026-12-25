@@ -2,7 +2,7 @@
 title: "Classe System::Collections::BitArray::Reference"
 linktitle: "Reference"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Collections::BitArray::Reference. Classe di riferimento per consentire il trattamento degli elementi BitArray in contesti dove è richiesto un bool in C++."
+description: "Classe System::Collections::BitArray::Reference. Classe di riferimento per consentire il trattamento degli elementi BitArray in contesti in cui è richiesto un bool in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.collections/bitarray/reference/
@@ -20,14 +20,14 @@ class Reference
 
 | Metodo | Descrizione |
 | --- | --- |
-| [operator bool](./operatorbool/)() const | Converte il valore di riferimento in bool. |
+| [operator bool](./operatorbool/)() const | Converte il valore referenziato in bool. |
 | [operator&=](./operator&=/)(bool) | Operatore di assegnazione di fine. |
 | [operator-=](./operator-=/)(bool) | Operatore di sottrazione di assegnazione. |
-| [operator=](./operator=/)(bool) | Imposta il valore del bit di riferimento. |
+| [operator=](./operator=/)(bool) | Imposta il valore del bit referenziato. |
 | [operator=](./operator=/)(const Reference\&) | Copia il valore del bit. |
 | [operator^=](./operator^=/)(bool) | Operatore xor di assegnazione. |
 | [operator | =](./operator_=/)(bool) | Operatore or di assegnazione. |
-| [operator~](./operator~/)() const | Inverte il valore di riferimento. |
+| [operator~](./operator~/)() const | Inverte il valore referenziato. |
 | [~Reference](./~reference/)() | Elimina il riferimento. |
 ## Vedi anche
 

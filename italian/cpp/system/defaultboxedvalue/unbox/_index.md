@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DefaultBoxedValue::unbox"
+title: "System::DefaultBoxedValue::unbox metodo"
 linktitle: "unbox"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DefaultBoxedValue::unbox. Deincapsula il valore incapsulato in C++."
+description: "System::DefaultBoxedValue::unbox metodo. Deincapsula il valore incapsulato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/defaultboxedvalue/unbox/
@@ -10,7 +10,7 @@ url: /it/cpp/system/defaultboxedvalue/unbox/
 ## DefaultBoxedValue::unbox method
 
 
-Estrae il valore boxed.
+Estrae il valore incapsulato.
 
 ```cpp
 const T & System::DefaultBoxedValue<T>::unbox() const

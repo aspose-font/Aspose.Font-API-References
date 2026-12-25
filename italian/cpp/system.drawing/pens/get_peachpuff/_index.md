@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_PeachPuff"
+title: "System::Drawing::Pens::get_PeachPuff metodo"
 linktitle: "get_PeachPuff"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_PeachPuff. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFDAB9 in C++."
+description: "System::Drawing::Pens::get_PeachPuff metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFDAB9 in C++."
 type: docs
 weight: 10800
 url: /it/cpp/system.drawing/pens/get_peachpuff/

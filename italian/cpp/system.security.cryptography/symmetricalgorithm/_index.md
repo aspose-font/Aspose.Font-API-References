@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm classe"
 linktitle: "SymmetricAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm classe. Algoritmo simmetrico che utilizza la stessa chiave per la crittografia e la decrittografia, classe base. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando operator new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm classe. Algoritmo simmetrico che utilizza la stessa chiave per la cifratura e la decifratura, classe base. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 4900
 url: /it/cpp/system.security.cryptography/symmetricalgorithm/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/symmetricalgorithm/
 ## SymmetricAlgorithm class
 
 
-Algoritmo simmetrico che utilizza la stessa chiave per la crittografia e la decrittografia, classe base. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando operator new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Algoritmo simmetrico che utilizza la stessa chiave per la cifratura e la decifratura, classe base. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class SymmetricAlgorithm : public virtual System::Object

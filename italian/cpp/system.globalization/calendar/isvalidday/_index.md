@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::IsValidDay metodo"
 linktitle: "IsValidDay"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::IsValidDay metodo. Verifica i valori di anno, mese, giorno e era in C++."
+description: "Metodo System::Globalization::Calendar::IsValidDay. Controlla i valori di anno, mese, giorno e era in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.globalization/calendar/isvalidday/

@@ -2,7 +2,7 @@
 title: "Metodo System::Globalization::CharUnicodeInfo::GetUnicodeCategory"
 linktitle: "GetUnicodeCategory"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CharUnicodeInfo::GetUnicodeCategory. Ottiene la categoria Unicode del carattere in C++."
+description: "Metodo System::Globalization::CharUnicodeInfo::GetUnicodeCategory. Restituisce la categoria Unicode del carattere in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/charunicodeinfo/getunicodecategory/
@@ -34,7 +34,7 @@ Categoria Unicode.
 ## CharUnicodeInfo::GetUnicodeCategory(const String\&, int) method
 
 
-Ottiene la categoria Unicode del carattere all'indice specificato della stringa.
+Restituisce la categoria Unicode del carattere all'indice specificato della stringa.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(const String &str, int index)
@@ -43,7 +43,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa contenente il carattere Unicode. |
+| str | const String\\& | La stringa contenente il carattere Unicode. |
 | indice | int | L'indice del carattere Unicode. |
 
 ### ReturnValue

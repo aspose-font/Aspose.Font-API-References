@@ -19,7 +19,7 @@ void System::Xml::XmlSignificantWhitespace::WriteTo(const SharedPtr<XmlWriter> &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

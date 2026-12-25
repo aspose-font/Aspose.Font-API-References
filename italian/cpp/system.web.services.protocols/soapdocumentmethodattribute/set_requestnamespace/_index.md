@@ -1,5 +1,5 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace method"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace metodo"
 linktitle: "set_RequestNamespace"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_RequestNamespace method. Imposta lo spazio dei nomi associato alla richiesta SOAP in C++."

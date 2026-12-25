@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapheader/get_encodedrelay/
 ## SoapHeader::get_EncodedRelay method
 
 
-Ottiene una rappresentazione stringa del valore dell'attributo 'relay'.
+Restituisce la rappresentazione stringa del valore dell'attributo 'relay'.
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_EncodedRelay()

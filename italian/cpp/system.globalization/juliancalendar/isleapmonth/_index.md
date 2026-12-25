@@ -2,7 +2,7 @@
 title: "System::Globalization::JulianCalendar::IsLeapMonth metodo"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::JulianCalendar::IsLeapMonth. Verifica se il mese è bisestile in C++."
+description: "System::Globalization::JulianCalendar::IsLeapMonth metodo. Verifica se il mese è bisestile in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.globalization/juliancalendar/isleapmonth/

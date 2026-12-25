@@ -20,8 +20,8 @@ enum class XmlSpace
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Nessun ambito **xml:space**. |
-| Predefinito | 1 | L'ambito **xml:space** è uguale a **default**. |
+| Nessuno | 0 | Nessun ambito **xml:space**. |
+| Default | 1 | L'ambito **xml:space** è uguale a **default**. |
 | Preserve | 2 | L'ambito **xml:space** è uguale a **preserve**. |
 
 ## Vedi anche

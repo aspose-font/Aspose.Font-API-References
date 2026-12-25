@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::Drawing::Region::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Equals metodo. Determina se la regione specificata è identica alla regione rappresentata dall'oggetto corrente sulla superficie di disegno specificata in C++."
+description: "Metodo System::Drawing::Region::Equals. Determina se la regione specificata è identica alla regione rappresentata dall'oggetto corrente sulla superficie di disegno specificata in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/region/equals/
@@ -24,13 +24,11 @@ bool System::Drawing::Region::Equals(const SharedPtr<Region> &r, const SharedPtr
 
 ### ReturnValue
 
-Vero se l'interno della regione specificata è identico all'interno della regione rappresentata dall'oggetto corrente quando viene applicata la trasformazione associata al parametro **g**; altrimenti - falso
+True se l'interno della regione specificata è identico all'interno della regione rappresentata dall'oggetto corrente quando viene applicata la trasformazione associata al parametro **g**; altrimenti - false
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

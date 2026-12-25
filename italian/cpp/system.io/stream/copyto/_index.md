@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::Stream::CopyTo"
+title: "System::IO::Stream::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::Stream::CopyTo. Copia byte nello stream specificato in C++."
+description: "System::IO::Stream::CopyTo method. Copia i byte nello stream specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/stream/copyto/

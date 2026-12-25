@@ -2,7 +2,7 @@
 title: "Metodo System::Decimal::operator-"
 linktitle: "operator-"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::operator-. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultante dalla negazione del valore rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Decimal::operator-. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato dalla negazione del valore rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system/decimal/operator-/
@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/operator-/
 ## Decimal::operator-() const method
 
 
-Restituisce una nuova istanza della classe [Decimal](../) che rappresenta un valore risultante dalla negazione del valore rappresentato dall'oggetto corrente.
+Restituisce una nuova istanza della classe [Decimal](../) che rappresenta un valore che risulta dalla negazione del valore rappresentato dall'oggetto corrente.
 
 ```cpp
 Decimal System::Decimal::operator-() const
@@ -18,7 +18,6 @@ Decimal System::Decimal::operator-() const
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -42,7 +41,6 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore che è i
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

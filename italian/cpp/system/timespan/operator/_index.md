@@ -1,5 +1,5 @@
 ---
-title: "System::TimeSpan::operator/ method"
+title: "Metodo System::TimeSpan::operator/"
 linktitle: "operator/"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator/ della classe System::TimeSpan in C++."
@@ -19,7 +19,6 @@ TimeSpan System::TimeSpan::operator/(double divisor) const
 ## Vedi anche
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TimeSpan::operator/(TimeSpan) const method
@@ -33,7 +32,6 @@ double System::TimeSpan::operator/(TimeSpan value) const
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

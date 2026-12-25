@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::SystemColors::get_ActiveBorder"
+title: "System::Drawing::SystemColors::get_ActiveBorder method"
 linktitle: "get_ActiveBorder"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::SystemColors::get_ActiveBorder. Restituisce un oggetto Color che rappresenta il colore del bordo della finestra attiva in C++."
+description: "System::Drawing::SystemColors::get_ActiveBorder method. Restituisce un oggetto Color che rappresenta il colore del bordo della finestra attiva in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/systemcolors/get_activeborder/

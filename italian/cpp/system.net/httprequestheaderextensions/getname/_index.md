@@ -2,7 +2,7 @@
 title: "System::Net::HttpRequestHeaderExtensions::GetName metodo"
 linktitle: "GetName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpRequestHeaderExtensions::GetName metodo. Restituisce la rappresentazione stringa dell'intestazione specificata in C++."
+description: "System::Net::HttpRequestHeaderExtensions::GetName method. Restituisce la rappresentazione stringa dell'intestazione specificata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/httprequestheaderextensions/getname/
@@ -19,7 +19,7 @@ static String System::Net::HttpRequestHeaderExtensions::GetName(HttpRequestHeade
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| intestazione | HttpRequestHeader | Un'intestazione di cui deve essere restituita la rappresentazione stringa. |
+| intestazione | HttpRequestHeader | Un'intestazione a cui deve essere restituita la rappresentazione stringa. |
 
 ### ReturnValue
 

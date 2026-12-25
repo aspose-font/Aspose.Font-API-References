@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_BaseURI metodo"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute::get_BaseURI metodo. Restituisce l'Uniform Resource Identifier (URI) di base del nodo in C++."
+description: "System::Xml::XmlAttribute::get_BaseURI metodo. Restituisce l'Identificatore Uniforme di Risorsa (URI) di base del nodo in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlattribute/get_baseuri/

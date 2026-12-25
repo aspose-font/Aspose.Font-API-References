@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeSchemaType metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaAttribute::get_AttributeSchemaType"
 linktitle: "get_AttributeSchemaType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_AttributeSchemaType method. Restituisce un oggetto XmlSchemaSimpleType che rappresenta il tipo dell'attributo basato sul valore XmlSchemaAttribute::get_SchemaType o XmlSchemaAttribute::get_SchemaTypeName dell'attributo in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaAttribute::get_AttributeSchemaType. Restituisce un oggetto XmlSchemaSimpleType che rappresenta il tipo dell'attributo basato sul valore XmlSchemaAttribute::get_SchemaType o XmlSchemaAttribute::get_SchemaTypeName dell'attributo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaattribute/get_attributeschematype/

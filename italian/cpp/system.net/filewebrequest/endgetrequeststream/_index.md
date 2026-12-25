@@ -10,7 +10,7 @@ url: /it/cpp/system.net/filewebrequest/endgetrequeststream/
 ## FileWebRequest::EndGetRequestStream method
 
 
-Attende finché l'operazione asincrona specificata per ottenere un flusso non termina.
+Attende fino al completamento dell'operazione asincrona specificata per ottenere lo stream.
 
 ```cpp
 System::SharedPtr<IO::Stream> System::Net::FileWebRequest::EndGetRequestStream(System::SharedPtr<IAsyncResult> asyncResult) override
@@ -23,7 +23,7 @@ System::SharedPtr<IO::Stream> System::Net::FileWebRequest::EndGetRequestStream(S
 
 ### ReturnValue
 
-Lo stream per scrivere dati nella risorsa.
+Lo stream per scrivere dati sulla risorsa.
 
 ## Vedi anche
 

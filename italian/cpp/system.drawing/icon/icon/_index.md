@@ -1,6 +1,6 @@
 ---
 title: "Costruttore System::Drawing::Icon::Icon"
-linktitle: "Icon"
+linktitle: "Icona"
 second_title: "Aspose.Font per C++"
 description: "Costruttore System::Drawing::Icon::Icon. Crea una nuova istanza della classe Icon che rappresenta un'icona dal file specificato in C++."
 type: docs
@@ -19,7 +19,7 @@ System::Drawing::Icon::Icon(const String &filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file da cui caricare l'icona |
+| filename | const String\\& | Il nome del file da cui caricare l'icona |
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_G metodo"
 linktitle: "get_G"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Color::get_G metodo. Restituisce il valore della componente verde del colore rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Color::get_G metodo. Restituisce il valore del componente verde del colore rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing/color/get_g/

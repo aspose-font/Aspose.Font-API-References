@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::WarningHeaderValue::get_Agent"
+title: "System::Net::Http::Headers::WarningHeaderValue::get_Agent metodo"
 linktitle: "get_Agent"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::WarningHeaderValue::get_Agent. Restituisce l'host associato all'avviso in C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::get_Agent metodo. Restituisce l'host associato all'avviso in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http.headers/warningheadervalue/get_agent/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::Remove method"
+title: "System::Net::Http::Headers::HttpHeaders::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::Remove method. Prova a rimuovere un elemento con il nome specificato in C++."
+description: "System::Net::Http::Headers::HttpHeaders::Remove metodo. Prova a rimuovere un elemento per il nome specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net.http.headers/httpheaders/remove/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpheaders/remove/
 ## HttpHeaders::Remove method
 
 
-Tenta di rimuovere un elemento con il nome specificato.
+Tenta di rimuovere un elemento per il nome specificato.
 
 ```cpp
 bool System::Net::Http::Headers::HttpHeaders::Remove(String name)

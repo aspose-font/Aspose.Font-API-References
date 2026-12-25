@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey costruttore"
+title: "Costruttore System::Security::Cryptography::X509Certificates::PublicKey::PublicKey"
 linktitle: "PublicKey"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::PublicKey costruttore. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::X509Certificates::PublicKey::PublicKey. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography.x509certificates/publickey/publickey/

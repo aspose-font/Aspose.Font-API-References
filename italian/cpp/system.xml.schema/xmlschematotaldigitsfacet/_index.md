@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaTotalDigitsFacet classe"
+title: "Classe System::Xml::Schema::XmlSchemaTotalDigitsFacet"
 linktitle: "XmlSchemaTotalDigitsFacet"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet classe. Rappresenta la faccetta totalDigits dello XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe può essere usata per specificare una restrizione sul numero di cifre che possono essere inserite per il valore di un elemento simpleType. Quel valore di totalDigits deve essere un intero positivo in C++."
+description: "Classe System::Xml::Schema::XmlSchemaTotalDigitsFacet. Rappresenta il facet totalDigits da XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe può essere usata per specificare una restrizione sul numero di cifre che possono essere inserite per il valore di un elemento simpleType. Il valore di totalDigits deve essere un intero positivo in C++."
 type: docs
 weight: 6700
 url: /it/cpp/system.xml.schema/xmlschematotaldigitsfacet/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschematotaldigitsfacet/
 ## XmlSchemaTotalDigitsFacet class
 
 
-Rappresenta la faccetta **totalDigits** dello XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe può essere usata per specificare una restrizione sul numero di cifre che possono essere inserite per il valore di un elemento **simpleType**. Quel valore di **totalDigits** deve essere un intero positivo.
+Rappresenta il facet **totalDigits** da XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe può essere usata per specificare una restrizione sul numero di cifre che possono essere inserite per il valore di un elemento **simpleType**. Quel valore di **totalDigits** deve essere un intero positivo.
 
 ```cpp
 class XmlSchemaTotalDigitsFacet : public System::Xml::Schema::XmlSchemaNumericFacet
@@ -23,14 +23,14 @@ class XmlSchemaTotalDigitsFacet : public System::Xml::Schema::XmlSchemaNumericFa
 | [XmlSchemaTotalDigitsFacet](./xmlschematotaldigitsfacet/)() | Inizializza una nuova istanza della classe [XmlSchemaTotalDigitsFacet](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

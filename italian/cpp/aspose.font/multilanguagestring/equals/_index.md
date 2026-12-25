@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::Equals metodo"
-linktitle: "Uguali"
+title: "metodo Aspose::Font::MultiLanguageString::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::MultiLanguageString::Equals metodo. Restituisce true se gli oggetti sono considerati uguali in C++."
+description: "metodo Aspose::Font::MultiLanguageString::Equals. Restituisce true se gli oggetti sono considerati uguali in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font/multilanguagestring/equals/

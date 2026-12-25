@@ -1,6 +1,6 @@
 ---
 title: "System::Net::CookieContainer::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Net::CookieContainer::Add metodo. Aggiunge un cookie alla collezione in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookiecontainer/add/
 ## CookieContainer::Add(System::SharedPtr\<Cookie\>) method
 
 
-Aggiunge un cookie alla raccolta.
+Aggiunge un cookie alla collezione.
 
 ```cpp
 void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie)
@@ -31,7 +31,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie)
 ## CookieContainer::Add(System::SharedPtr\<Cookie\>, bool) method
 
 
-Aggiunge un cookie alla raccolta.
+Aggiunge un cookie alla collezione.
 
 ```cpp
 void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie, bool throwOnError)
@@ -41,7 +41,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie, bool th
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | cookie | System::SharedPtr\<Cookie\> | Il cookie da aggiungere. |
-| throwOnError | bool | Un valore che indica se verrà generata un'eccezione quando si verifica un errore. |
+| throwOnError | bool | Un valore che indica se verrà sollevata un'eccezione quando si verifica un errore. |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie, bool th
 ## CookieContainer::Add(System::SharedPtr\<CookieCollection\>) method
 
 
-Copia i cookie dalla raccolta specificata a quella corrente.
+Copia i cookie dalla collezione specificata a quella corrente.
 
 ```cpp
 void System::Net::CookieContainer::Add(System::SharedPtr<CookieCollection> cookies)
@@ -62,7 +62,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<CookieCollection> cooki
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cookie | System::SharedPtr\<CookieCollection\> | La raccolta da cui verranno copiati i cookie. |
+| cookie | System::SharedPtr\<CookieCollection\> | La raccolta da cui verranno copiate i cookie. |
 
 ## Vedi anche
 
@@ -97,7 +97,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::Share
 ## CookieContainer::Add(System::SharedPtr\<Uri\>, System::SharedPtr\<CookieCollection\>) method
 
 
-Copia i cookie dalla raccolta specificata per l'URI specificato alla raccolta corrente.
+Copia i cookie dalla collezione specificata per l'URI specificato alla collezione corrente.
 
 ```cpp
 void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::SharedPtr<CookieCollection> cookies)

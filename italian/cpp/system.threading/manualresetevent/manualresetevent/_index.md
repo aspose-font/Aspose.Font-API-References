@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ManualResetEvent::ManualResetEvent costruttore"
+title: "Costruttore System::Threading::ManualResetEvent::ManualResetEvent"
 linktitle: "ManualResetEvent"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::ManualResetEvent::ManualResetEvent costruttore. Informazioni RTTI in C++."
+description: "Costruttore System::Threading::ManualResetEvent::ManualResetEvent. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/manualresetevent/manualresetevent/

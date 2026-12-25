@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BufferedStream::Write metodo"
-linktitle: "Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BufferedStream::Write metodo. Scrive il sottointervallo specificato di byte dall'array di byte specificato al flusso sottostante in C++."
+description: "System::IO::BufferedStream::Write metodo. Scrive il sottointervallo specificato di byte dall'array di byte specificato nello stream sottostante in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.io/bufferedstream/write/
@@ -20,7 +20,7 @@ virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | L'array contenente i byte da scrivere |
-| offset | int32_t | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| offset | int32_t | Un indice a base zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di elementi nel sottointervallo da scrivere |
 
 ## Vedi anche
@@ -42,7 +42,7 @@ virtual void System::IO::BufferedStream::Write(const System::Details::ArrayView<
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const System::Details::ArrayView\<uint8_t\>\& | L'array contenente i byte da scrivere |
-| offset | int32_t | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| offset | int32_t | Un indice a base zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di elementi nel sottointervallo da scrivere |
 
 ## Vedi anche

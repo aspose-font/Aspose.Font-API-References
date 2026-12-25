@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::ValidationEventArgs::get_Exception metodo"
+title: "Metodo System::Xml::Schema::ValidationEventArgs::get_Exception"
 linktitle: "get_Exception"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::ValidationEventArgs::get_Exception method. Restituisce l'XmlSchemaException associata all'evento di validazione in C++."
+description: "Metodo System::Xml::Schema::ValidationEventArgs::get_Exception. Restituisce l'XmlSchemaException associata all'evento di validazione in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/validationeventargs/get_exception/

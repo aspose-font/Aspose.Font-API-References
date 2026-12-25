@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::FontFamily::Clone"
-linktitle: "Clona"
+title: "System::Drawing::FontFamily::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::FontFamily::Clone. Restituisce una copia dell'oggetto FontFamily corrente in C++."
+description: "System::Drawing::FontFamily::Clone metodo. Restituisce una copia dell'oggetto FontFamily corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/fontfamily/clone/
@@ -24,7 +24,6 @@ L'oggetto [FontFamily](../) creato
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

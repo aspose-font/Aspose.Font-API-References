@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_SkipSize di System::Security::Cryptography::KeySizes"
+title: "System::Security::Cryptography::KeySizes::get_SkipSize metodo"
 linktitle: "get_SkipSize"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::KeySizes::get_SkipSize method. Ottiene il passo di dimensione chiave valido in C++."
+description: "System::Security::Cryptography::KeySizes::get_SkipSize metodo. Ottiene il passo della dimensione valida della chiave in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/keysizes/get_skipsize/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/keysizes/get_skipsize/
 ## KeySizes::get_SkipSize method
 
 
-Restituisce il passo di dimensione di chiave valida.
+Restituisce il passo della dimensione di chiave valida.
 
 ```cpp
 int System::Security::Cryptography::KeySizes::get_SkipSize() const
@@ -19,7 +19,7 @@ int System::Security::Cryptography::KeySizes::get_SkipSize() const
 
 ### ReturnValue
 
-Passo valido della dimensione della chiave, in bit.
+Passo valido della dimensione della chiave, bit.
 
 ## Vedi anche
 

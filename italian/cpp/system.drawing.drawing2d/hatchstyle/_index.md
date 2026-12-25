@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Drawing::Drawing2D::HatchStyle"
+title: "System::Drawing::Drawing2D::HatchStyle enum"
 linktitle: "HatchStyle"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Drawing::Drawing2D::HatchStyle. Specifica i modelli del pennello HatchBrush in C++."
+description: "System::Drawing::Drawing2D::HatchStyle enum. Specifica i motivi del pennello HatchBrush in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.drawing.drawing2d/hatchstyle/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/hatchstyle/
 ## HatchStyle enum
 
 
-Specifica i modelli del pennello [HatchBrush](../hatchbrush/).
+Specifica i motivi del pennello [HatchBrush](../hatchbrush/).
 
 ```cpp
 enum class HatchStyle
@@ -25,25 +25,25 @@ enum class HatchStyle
 | ForwardDiagonal | 2 | Linee su una diagonale dall'angolo in alto a sinistra a quello in basso a destra. |
 | BackwardDiagonal | 3 | Linee su una diagonale dall'angolo in alto a destra a quello in basso a sinistra. |
 | Croce | 4 | Linee incrociate orizzontali e verticali. |
-| DiagonalCross | 5 | Linee diagonali incrociate. |
-| Percent05 | 6 | Un tratteggio del 5%. Il rapporto di colore primo piano-sfondo è 5:95. |
-| Percent10 | 7 | Un tratteggio del 10%. Il rapporto di colore primo piano-sfondo è 10:90. |
-| Percent20 | 8 | Un tratteggio del 20%. Il rapporto di colore primo piano-sfondo è 20:80. |
-| Percent25 | 9 | Un tratteggio del 25%. Il rapporto di colore primo piano-sfondo è 25:75. |
-| Percent30 | 10 | Un tratteggio del 30%. Il rapporto di colore primo piano-sfondo è 30:70. |
-| Percent40 | 11 | Un tratteggio del 40%. Il rapporto di colore primo piano-sfondo è 40:60. |
-| Percent50 | 12 | Un tratteggio del 50%. Il rapporto di colore primo piano-sfondo è 50:50. |
-| Percent60 | 13 | Un tratteggio del 60%. Il rapporto di colore primo piano-sfondo è 60:40. |
-| Percent70 | 14 | Un tratteggio del 70%. Il rapporto di colore primo piano-sfondo è 70:30. |
-| Percent75 | 15 | Un tratteggio del 75%. Il rapporto di colore primo piano-sfondo è 75:25. |
-| Percent80 | 16 | Un tratteggio del 80%. Il rapporto di colore primo piano-sfondo è 80:20. |
-| Percent90 | 17 | Un tratteggio al 90%. Il rapporto di colore primo piano-sfondo è 90:10. |
-| LightDownwardDiagonal | 18 | Linee diagonali che inclinano verso destra dal punto superiore al punto inferiore e sono distanziate del 50%, non antialiasate. |
-| LightUpwardDiagonal | 19 | Linee diagonali che inclinano verso sinistra dal punto superiore al punto inferiore, non antialiasate. |
-| DarkDownwardDiagonal | 20 | Linee diagonali che inclinano verso destra dal punto superiore al punto inferiore, non antialiasate. |
-| DarkUpwardDiagonal | 21 | Linee diagonali che inclinano verso sinistra dal punto superiore al punto inferiore, non antialiasate. |
-| WideDownwardDiagonal | 22 | Linee diagonali che inclinano verso destra dal punto superiore al punto inferiore, non antialiasate. |
-| WideUpwardDiagonal | 23 | Linee diagonali che inclinano verso destra dal punto superiore al punto inferiore, non antialiasate. |
+| DiagonalCross | 5 | Linee incrociate diagonali. |
+| Percent05 | 6 | Un motivo al 5%. Il rapporto di colore primo piano-sfondo è 5:95. |
+| Percent10 | 7 | Una trama del 10%. Il rapporto di colore primo piano-sfondo è 10:90. |
+| Percent20 | 8 | Una trama del 20%. Il rapporto di colore primo piano-sfondo è 20:80. |
+| Percent25 | 9 | Una trama del 25%. Il rapporto di colore primo piano-sfondo è 25:75. |
+| Percent30 | 10 | Una trama del 30%. Il rapporto di colore primo piano-sfondo è 30:70. |
+| Percent40 | 11 | Una trama del 40%. Il rapporto di colore primo piano-sfondo è 40:60. |
+| Percent50 | 12 | Una trama del 50%. Il rapporto di colore primo piano-sfondo è 50:50. |
+| Percent60 | 13 | Una trama del 60%. Il rapporto di colore primo piano-sfondo è 60:40. |
+| Percent70 | 14 | Una trama del 70%. Il rapporto di colore primo piano-sfondo è 70:30. |
+| Percent75 | 15 | Una trama del 75%. Il rapporto di colore primo piano-sfondo è 75:25. |
+| Percent80 | 16 | Una trama dell'80%. Il rapporto di colore primo piano-sfondo è 80:20. |
+| Percent90 | 17 | Una trama del 90%. Il rapporto di colore primo piano-sfondo è 90:10. |
+| LightDownwardDiagonal | 18 | Linee diagonali che inclinano verso destra dai punti superiori a quelli inferiori e sono distanziate del 50%, non antialiasate. |
+| LightUpwardDiagonal | 19 | Linee diagonali che inclinano verso sinistra dai punti superiori a quelli inferiori, non antialiasate. |
+| DarkDownwardDiagonal | 20 | Linee diagonali che inclinano verso destra dai punti superiori a quelli inferiori, non antialiasate. |
+| DarkUpwardDiagonal | 21 | Linee diagonali che inclinano verso sinistra dai punti superiori a quelli inferiori, non antialiasate. |
+| WideDownwardDiagonal | 22 | Linee diagonali che inclinano verso destra dai punti superiori a quelli inferiori, non antialiasate. |
+| WideUpwardDiagonal | 23 | Linee diagonali che inclinano verso destra dai punti superiori a quelli inferiori, non antialiasate. |
 | LightVertical | 24 | Linee verticali. |
 | LightHorizontal | 25 | Linee orizzontali. |
 | NarrowVertical | 26 | Linee verticali. |
@@ -56,24 +56,24 @@ enum class HatchStyle
 | DashedVertical | 33 | Linee verticali tratteggiate. |
 | SmallConfetti | 34 | Piccoli coriandoli. |
 | LargeConfetti | 35 | Grandi coriandoli. |
-| ZigZag | 36 | Zigzags. |
-| Wave | 37 | Linee ondulate. |
-| DiagonalBrick | 38 | Motivo a mattoni diagonale. |
-| HorizontalBrick | 39 | Motivo a mattoni orizzontale. |
-| Weave | 40 | Intreccio. |
-| Plaid | 41 | Scacchi. |
-| Divot | 42 | Incavo. |
+| ZigZag | 36 | Zigzag. |
+| Onda | 37 | Linee ondulate. |
+| DiagonalBrick | 38 | Modello a mattoni diagonali. |
+| HorizontalBrick | 39 | Modello a mattoni orizzontali. |
+| Intreccio | 40 | Intreccio. |
+| Scacchi | 41 | Scacchi. |
+| Scavatura | 42 | Scavatura. |
 | DottedGrid | 43 | Griglia punteggiata. |
 | DottedDiamond | 44 | Diamante punteggiato. |
-| Shingle | 45 | Scaglie. |
-| Trellis | 46 | Traliccio. |
+| Tegola | 45 | Tegola. |
+| Traliccio | 46 | Traliccio. |
 | Sfera | 47 | Sfera. |
-| PiccolaGriglia | 48 | Griglia piccola. |
-| ScacchieraPiccola | 49 | Scacchiera piccola. |
-| ScacchieraGrande | 50 | Scacchiera grande. |
-| DiamanteContornato | 51 | Diamante contornato. |
-| DiamanteSolido | 52 | Diamante solido. |
-| GrigliaGrande | n/a | Griglia grande. |
+| SmallGrid | 48 | Piccola griglia. |
+| SmallCheckerBoard | 49 | Piccola scacchiera. |
+| LargeCheckerBoard | 50 | Grande scacchiera. |
+| OutlinedDiamond | 51 | Diamante contornato. |
+| SolidDiamond | 52 | Diamante pieno. |
+| LargeGrid | n/a | Griglia grande. |
 | Min | n/a | Il primo membro di questo enum. |
 | Max | n/a | L'ultimo membro di questo enum. |
 

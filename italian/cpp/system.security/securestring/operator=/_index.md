@@ -19,6 +19,5 @@ SecureString & System::Security::SecureString::operator=(const SecureString &)=d
 ## Vedi anche
 
 * Class [SecureString](../)
-* Class [SecureString](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

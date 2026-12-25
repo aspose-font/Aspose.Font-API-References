@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::set_Matrix24 metodo"
 linktitle: "set_Matrix24"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix24 metodo. Imposta un valore nella 2ª riga e nella 4ª colonna in C++."
+description: "System::Drawing::Imaging::ColorMatrix::set_Matrix24 metodo. Imposta un valore nella seconda riga e nella quarta colonna in C++."
 type: docs
 weight: 4300
 url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix24/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix24/
 ## ColorMatrix::set_Matrix24 method
 
 
-Imposta un valore nella riga 2 e nella colonna 4.
+Imposta un valore nella seconda riga e nella quinta colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix24(float value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Send method"
+title: "System::Net::Sockets::Socket::Send metodo"
 linktitle: "Send"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::Send method. Invia i dati specificati al socket in C++."
+description: "System::Net::Sockets::Socket::Send metodo. Invia i dati specificati al socket in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.net.sockets/socket/send/
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Una raccolta di array di byte da cui i dati devono essere inviati. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Una raccolta di array di byte da cui i dati devono essere inviati. |
 
 ### ReturnValue
 
@@ -440,7 +440,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Una raccolta di array di byte da cui i dati devono essere inviati. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Una raccolta di array di byte da cui i dati devono essere inviati. |
 | socketFlags | SocketFlags | Il comportamento di invio. |
 
 ### ReturnValue
@@ -468,7 +468,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Una raccolta di array di byte da cui i dati devono essere inviati. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Una raccolta di array di byte da cui i dati devono essere inviati. |
 | socketFlags | SocketFlags | Il comportamento di invio. |
 | errorCode | SocketError\& | Il parametro di output dove verrà assegnato il codice di errore quando l'operazione di invio fallisce. |
 

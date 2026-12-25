@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Decimal::Equals"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Decimal::Equals. Determina se i valori rappresentati dall'oggetto corrente e dall'oggetto specificato sono uguali in C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Decimal::Equals(const Decimal &d) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| d | const Decimal\& | L'oggetto [Decimal](../) da confrontare con l'oggetto corrente |
+| d | const Decimal\& | L'oggetto [Decimal](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vero se il valore rappresentato dagli oggetti corrente e specificato è uguale, 
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -73,11 +72,10 @@ static bool System::Decimal::Equals(const Decimal &d1, const Decimal &d2)
 
 ### ReturnValue
 
-True se i valori rappresentati da **d1** e **d2** sono uguali, altrimenti - false
+Vero se i valori rappresentati da **d1** e **d2** sono uguali, altrimenti - falso
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

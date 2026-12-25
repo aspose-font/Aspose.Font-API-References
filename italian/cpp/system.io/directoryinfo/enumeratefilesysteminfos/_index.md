@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -36,7 +35,7 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file e delle directory da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file e delle directory da cercare |
 
 ### ReturnValue
 
@@ -45,7 +44,6 @@ La collezione enumerabile di puntatori condivisi a oggetti [FileSystemInfo](../.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -63,7 +61,7 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file e delle directory da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file e delle directory da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory rappresentata dall'oggetto corrente o nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente |
 
 ### ReturnValue
@@ -73,7 +71,6 @@ La collezione enumerabile di puntatori condivisi a oggetti [FileSystemInfo](../.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

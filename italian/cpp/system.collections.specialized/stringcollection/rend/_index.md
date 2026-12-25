@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::rend metodo"
 linktitle: "rend"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::StringCollection::rend method. Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente il primo elemento del contenitore non invertito. Questo elemento funge da segnaposto, tentando di accedervi si ottiene un comportamento indefinito in C++."
+description: "System::Collections::Specialized::StringCollection::rend metodo. Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente il primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.collections.specialized/stringcollection/rend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/stringcollection/rend/
 ## StringCollection::rend() const method
 
 
-Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente al primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
+Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente il primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
 
 ```cpp
 const_reverse_iterator System::Collections::Specialized::StringCollection::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Specialized::StringCollection::rend(
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico precedente il primo elemento del contenitore qualificato come const.
+Un iteratore che punta all'elemento teorico precedente il primo elemento del contenitore con qualificatore const.
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore che punta all'elemento teorico precedente il primo elemento del con
 ## StringCollection::rend() method
 
 
-Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente al primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
+Restituisce un iteratore inverso all'elemento successivo all'ultimo elemento del contenitore invertito. Corrisponde all'elemento precedente il primo elemento del contenitore non invertito. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito.
 
 ```cpp
 reverse_iterator System::Collections::Specialized::StringCollection::rend() noexcept

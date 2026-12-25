@@ -13,7 +13,7 @@ url: /it/cpp/system.drawing.imaging/playrecordcallback/
 Un delegato usato come parametro nell'oggetto funzione EnumerateMetafileProc.
 
 ```cpp
-using System::Drawing::Imaging::PlayRecordCallback =  MulticastDelegate<void(EmfPlusRecordType, int32_t, int32_t, IntPtr)>
+using System::Drawing::Imaging::PlayRecordCallback = MulticastDelegate<void(EmfPlusRecordType, int32_t, int32_t, IntPtr)>
 ```
 
 ## Vedi anche

@@ -19,12 +19,12 @@ virtual bool System::Text::DecoderFallbackBuffer::Fallback(ArrayPtr<uint8_t> byt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) di byte includendo quello che il decoder non riesce a decodificare. |
-| indice | int | Indice del byte che ha generato l'errore. |
+| bytesUnknown | ArrayPtr\<uint8_t\> | [Array](../../../system/array/) di byte, incluso quello che il decoder non riesce a decodificare. |
+| index | int | [Index](../../../system/index/) del byte che ha generato l'errore. |
 
 ### ReturnValue
 
-Vero se il buffer elabora byte sconosciuti, falso se li ignora.
+True se il buffer elabora byte sconosciuti, false se li ignora.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlDocument::ReadNode"
+title: "System::Xml::XmlDocument::ReadNode metodo"
 linktitle: "ReadNode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlDocument::ReadNode. Crea un oggetto XmlNode basato sulle informazioni contenute in XmlReader. Il lettore deve essere posizionato su un nodo o attributo in C++."
+description: "System::Xml::XmlDocument::ReadNode metodo. Crea un oggetto XmlNode basato sulle informazioni nel XmlReader. Il lettore deve essere posizionato su un nodo o attributo in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.xml/xmldocument/readnode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocument/readnode/
 ## XmlDocument::ReadNode method
 
 
-Crea un oggetto [XmlNode](../../xmlnode/) basato sulle informazioni contenute nel [XmlReader](../../xmlreader/). Il lettore deve essere posizionato su un nodo o attributo.
+Crea un oggetto [XmlNode](../../xmlnode/) basato sulle informazioni nel [XmlReader](../../xmlreader/). Il lettore deve essere posizionato su un nodo o attributo.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ReadNode(SharedPtr<XmlReader> reader)
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlDocument::ReadNode(SharedPtr<XmlReade
 
 ### ReturnValue
 
-Il nuovo [XmlNode](../../xmlnode/) o **nullptr** se non esistono più nodi.
+Il nuovo [XmlNode](../../xmlnode/) o **nullptr** se non esistono altri nodi.
 
 ## Vedi anche
 

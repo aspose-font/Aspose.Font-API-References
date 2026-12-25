@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::get_shared metodo"
+title: "Metodo System::SmartPtr::get_shared"
 linktitle: "get_shared"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::get_shared metodo. Ottiene l'oggetto puntato, ma verifica che il puntatore sia in modalità condivisa in C++."
+description: "Metodo System::SmartPtr::get_shared. Ottiene l'oggetto puntato, ma verifica che il puntatore sia in modalità condivisa in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system/smartptr/get_shared/
@@ -10,7 +10,7 @@ url: /it/cpp/system/smartptr/get_shared/
 ## SmartPtr::get_shared method
 
 
-Ottiene l'oggetto puntato, ma verifica che il puntatore sia in modalità condivisa.
+Restituisce l'oggetto puntato, ma verifica che il puntatore sia in modalità condivisa.
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::get_shared() const

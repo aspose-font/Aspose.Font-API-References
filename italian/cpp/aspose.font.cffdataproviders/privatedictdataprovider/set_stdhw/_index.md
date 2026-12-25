@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StdHW metodo"
 linktitle: "set_StdHW"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StdHW metodo. Ottiene/Imposta StdHW in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_StdHW metodo. Ottiene/imposta StdHW in C++."
 type: docs
 weight: 3100
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_stdhw/

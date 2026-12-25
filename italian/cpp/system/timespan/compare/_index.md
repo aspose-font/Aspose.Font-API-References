@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::Compare metodo"
+title: "Metodo System::TimeSpan::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::Compare metodo. Confronta due oggetti TimeSpan in C++."
+description: "Metodo System::TimeSpan::Compare. Confronta due oggetti TimeSpan in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system/timespan/compare/
@@ -28,7 +28,6 @@ static constexpr int System::TimeSpan::Compare(TimeSpan t1, TimeSpan t2)
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

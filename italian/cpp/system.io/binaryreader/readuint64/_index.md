@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadUInt64 metodo"
 linktitle: "ReadUInt64"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BinaryReader::ReadUInt64 metodo. Legge 8 byte dallo stream di input e li restituisce come valore intero senza segno a 64 bit in C++."
+description: "System::IO::BinaryReader::ReadUInt64 metodo. Legge 8 byte dal flusso di input e li restituisce come valore intero senza segno a 64 bit in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.io/binaryreader/readuint64/

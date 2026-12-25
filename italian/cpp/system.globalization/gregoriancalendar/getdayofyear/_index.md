@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::GetDayOfYear metodo"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::GregorianCalendar::GetDayOfYear metodo. Ottiene il giorno dell'anno per il punto temporale specificato in C++."
+description: "System::Globalization::GregorianCalendar::GetDayOfYear metodo. Restituisce il giorno dell'anno per il punto temporale specificato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.globalization/gregoriancalendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/getdayofyear/
 ## GregorianCalendar::GetDayOfYear method
 
 
-Restituisce il giorno dell'anno per il punto temporale specificato.
+Ottiene il giorno dell'anno per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetDayOfYear(DateTime time) const override

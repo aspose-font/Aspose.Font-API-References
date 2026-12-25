@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathitem/get_typedvalue/
 ## XPathItem::get_TypedValue method
 
 
-Quando sovrascritto in una classe derivata, ottiene l'elemento corrente come oggetto boxed del tipo più appropriato in base al suo tipo di schema.
+Quando sovrascritto in una classe derivata, restituisce l'elemento corrente come oggetto incapsulato del tipo più appropriato in base al suo tipo di schema.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathItem::get_TypedValue()=0
@@ -24,7 +24,6 @@ L'elemento corrente come un oggetto boxed del tipo più appropriato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathItem](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

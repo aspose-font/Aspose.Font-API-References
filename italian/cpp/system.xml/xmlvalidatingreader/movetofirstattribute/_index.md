@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::MoveToFirstAttribute metodo"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::MoveToFirstAttribute metodo. Si sposta sul primo attributo in C++."
+description: "System::Xml::XmlValidatingReader::MoveToFirstAttribute metodo. Si sposta al primo attributo in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.xml/xmlvalidatingreader/movetofirstattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/movetofirstattribute/
 ## XmlValidatingReader::MoveToFirstAttribute method
 
 
-Si sposta sul primo attributo.
+Sposta al primo attributo.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToFirstAttribute() override

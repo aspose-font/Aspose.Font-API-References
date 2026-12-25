@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_NameTable metodo"
+title: "Metodo System::Xml::XmlReader::get_NameTable"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::get_NameTable metodo. Quando sovrascritto in una classe derivata, ottiene l'XmlNameTable associato a questa implementazione in C++."
+description: "Metodo System::Xml::XmlReader::get_NameTable. Quando sovrascritto in una classe derivata, ottiene l'XmlNameTable associato a questa implementazione in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml/xmlreader/get_nametable/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNameTable> System::Xml::XmlReader::get_NameTable()=0
 
 ### ReturnValue
 
-La [XmlNameTable](../../xmlnametable/) che consente di ottenere la versione atomizzata di una stringa all'interno del nodo.
+Lo [XmlNameTable](../../xmlnametable/) che consente di ottenere la versione atomizzata di una stringa all'interno del nodo.
 
 ## Vedi anche
 

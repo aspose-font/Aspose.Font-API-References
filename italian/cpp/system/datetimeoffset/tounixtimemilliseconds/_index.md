@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToUnixTimeMilliseconds metodo"
+title: "metodo System::DateTimeOffset::ToUnixTimeMilliseconds"
 linktitle: "ToUnixTimeMilliseconds"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::ToUnixTimeMilliseconds metodo. Restituisce i millisecondi trascorsi dall'inizio dell'epoca Unix in C++."
+description: "metodo System::DateTimeOffset::ToUnixTimeMilliseconds. Restituisce i millisecondi trascorsi dall'inizio dell'epoca Unix in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system/datetimeoffset/tounixtimemilliseconds/

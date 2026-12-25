@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_displayname/
 ## RegionInfo::get_DisplayName method
 
 
-Restituisce il nome completo della regione.
+Ottiene il nome completo della regione.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_DisplayName() const

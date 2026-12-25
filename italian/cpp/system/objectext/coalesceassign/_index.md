@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::ObjectExt::CoalesceAssign"
+title: "System::ObjectExt::CoalesceAssign method"
 linktitle: "CoalesceAssign"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::CoalesceAssign. Implementazione della traduzione dell'operatore ''??='' in C++."
+description: "System::ObjectExt::CoalesceAssign method. Implementazione della traduzione dell'operatore ''??='' in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/objectext/coalesceassign/
@@ -20,7 +20,7 @@ template<typename T0,typename T1> static T0 & System::ObjectExt::CoalesceAssign(
 | Parametro | Descrizione |
 | --- | --- |
 | T0 | Tipo di valore LHS. |
-| T1 | Tipo di lambda che incapsula l'espressione RHS. |
+| T1 | Tipo della lambda che incapsula l'espressione RHS. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

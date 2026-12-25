@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIStreamWrapper::swap metodo"
+title: "metodo swap di System::IO::BasicSystemIStreamWrapper"
 linktitle: "swap"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIStreamWrapper::swap metodo. Chiamata a swap *this e right, se non sono uguali in C++."
+description: "metodo swap di System::IO::BasicSystemIStreamWrapper. Chiama swap su *this e right, se non sono uguali in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/basicsystemistreamwrapper/swap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/basicsystemistreamwrapper/swap/
 ## BasicSystemIStreamWrapper::swap method
 
 
-Chiamata per scambiare *this e **right**, se non sono uguali.
+Chiamata a swap *this e **right**, se non sono uguali.
 
 ```cpp
 void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::swap(BasicSystemIStreamWrapper &right)
@@ -23,7 +23,6 @@ void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::swap(BasicSystemIStrea
 
 ## Vedi anche
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

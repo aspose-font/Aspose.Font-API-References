@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::CheckState enum"
 linktitle: "CheckState"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::CheckState enum. Stato del controllo selezionabile (ad es. casella di controllo) in C++."
+description: "System::Windows::Forms::CheckState enum. Stato di un controllo selezionabile (ad es. casella di controllo) in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.windows.forms/checkstate/

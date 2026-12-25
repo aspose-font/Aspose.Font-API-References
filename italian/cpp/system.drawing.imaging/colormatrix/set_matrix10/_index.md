@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix10/
 ## ColorMatrix::set_Matrix10 method
 
 
-Imposta un valore nella prima riga e nella colonna 0.
+Imposta un valore nella riga 1 e nella colonna 0.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix10(float value)

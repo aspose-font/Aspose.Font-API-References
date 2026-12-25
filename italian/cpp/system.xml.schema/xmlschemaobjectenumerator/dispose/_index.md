@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Dispose metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaObjectEnumerator::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Xml::Schema::XmlSchemaObjectEnumerator::Dispose. Non fa nulla in C++."

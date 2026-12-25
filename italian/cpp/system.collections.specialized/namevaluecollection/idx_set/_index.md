@@ -19,8 +19,8 @@ void System::Collections::Specialized::NameValueCollection::idx_set(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | nome della voce. |
-| valore | const String\& | Valore da impostare al nome. |
+| nome | const String\\& | Nome della voce. |
+| valore | const String\\& | Valore da impostare al nome. |
 
 ## Vedi anche
 

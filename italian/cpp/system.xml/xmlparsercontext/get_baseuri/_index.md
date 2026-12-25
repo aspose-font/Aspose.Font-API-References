@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlParserContext::get_BaseURI metodo"
+title: "System::Xml::XmlParserContext::get_BaseURI method"
 linktitle: "get_BaseURI"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlParserContext::get_BaseURI metodo. Restituisce l'URI di base in C++."
+description: "System::Xml::XmlParserContext::get_BaseURI method. Restituisce l'URI di base in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmlparsercontext/get_baseuri/

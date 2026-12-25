@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::TcpListener costruttore"
 linktitle: "TcpListener"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpListener::TcpListener costruttore. Crea una nuova istanza in C++."
+description: "System::Net::Sockets::TcpListener::TcpListener costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.sockets/tcplistener/tcplistener/

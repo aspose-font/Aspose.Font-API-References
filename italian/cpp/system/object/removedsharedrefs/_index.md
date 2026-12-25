@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Object::RemovedSharedRefs"
+title: "metodo System::Object::RemovedSharedRefs"
 linktitle: "RemovedSharedRefs"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Object::RemovedSharedRefs. Diminuisce il conteggio dei riferimenti condivisi del valore specificato in C++."
+description: "metodo System::Object::RemovedSharedRefs. Diminuisce il conteggio dei riferimenti condivisi del valore specificato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system/object/removedsharedrefs/
@@ -10,7 +10,7 @@ url: /it/cpp/system/object/removedsharedrefs/
 ## Object::RemovedSharedRefs method
 
 
-Decrementa il conteggio dei riferimenti condivisi del valore specificato.
+Diminuisce il contatore di riferimento condiviso del valore specificato.
 
 ```cpp
 int System::Object::RemovedSharedRefs(int count)

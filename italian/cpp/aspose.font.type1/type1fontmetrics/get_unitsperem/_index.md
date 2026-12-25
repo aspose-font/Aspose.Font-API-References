@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/type1fontmetrics/get_unitsperem/
 ## Type1FontMetrics::get_UnitsPerEM method
 
 
-Ottiene il valore di underline UnitsPerEM.
+Ottiene il valore di UnitsPerEM della sottolineatura.
 
 ```cpp
 uint32_t Aspose::Font::Type1::Type1FontMetrics::get_UnitsPerEM() override

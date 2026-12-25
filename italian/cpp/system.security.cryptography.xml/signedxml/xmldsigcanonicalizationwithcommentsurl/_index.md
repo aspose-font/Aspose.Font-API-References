@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl campo"
+title: "campo System::Security::Cryptography::Xml::SignedXml::XmlDsigCanonicalizationWithCommentsUrl"
 linktitle: "XmlDsigCanonicalizationWithCommentsUrl"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il campo XmlDsigCanonicalizationWithCommentsUrl della classe System::Security::Cryptography::Xml::SignedXml in C++."

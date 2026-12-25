@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Dictionary classe"
+title: "System::Collections::Generic::Dictionary class"
 linktitle: "Dictionary"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Dictionary classe. Dichiarazione in avanti della classe Dictionary in C++."
+description: "System::Collections::Generic::Dictionary class. Dichiarazione in avanti della classe Dictionary in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.collections.generic/dictionary/
@@ -38,13 +38,13 @@ template<typename TKey,typename TValue>class Dictionary : public System::Collect
 | [GetEnumerator](./getenumerator/)() override | Crea un oggetto enumeratore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Puntatore all'interfaccia enumerabile. |
 | [IEnumeratorPtr](./ienumeratorptr/) | Puntatore all'enumeratore. |
 | [KeyCollection](./keycollection/) | Informazioni RTTI. |
 | [KVPair](./kvpair/) | Tipo di coppia chiave-valore. |
-| [map_t](./map_t/) | Tipo di dato sottostante. |
+| [map_t](./map_t/) | Tipo di dati sottostante. |
 | [Ptr](./ptr/) | Tipo puntatore. |
 | [ValueCollection](./valuecollection/) | Collezione di valori da estrarre. |
 ## Osservazioni
@@ -65,7 +65,7 @@ int main()
   // Crea l'istanza della classe Dictionary.
   auto dictionary = MakeObject<Dictionary<int, String>>();
 
-  // Riempi il dizionario.
+  // Riempire il dizionario.
   dictionary->Add(0, u"Foo");
   dictionary->Add(1, u"Bar");
   dictionary->Add(2, u"Baz");

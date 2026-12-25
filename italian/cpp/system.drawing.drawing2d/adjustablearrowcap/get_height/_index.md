@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::AdjustableArrowCap::get_Height metodo"
+title: "Metodo System::Drawing::Drawing2D::AdjustableArrowCap::get_Height"
 linktitle: "get_Height"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::get_Height metodo. Restituisce l'altezza della freccia rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Drawing2D::AdjustableArrowCap::get_Height. Restituisce l'altezza della freccia rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.drawing2d/adjustablearrowcap/get_height/

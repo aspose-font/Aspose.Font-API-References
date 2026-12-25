@@ -19,6 +19,5 @@ TextInfo & System::Globalization::TextInfo::operator=(const TextInfo &)=delete
 ## Vedi anche
 
 * Class [TextInfo](../)
-* Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

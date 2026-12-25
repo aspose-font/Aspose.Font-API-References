@@ -1,8 +1,8 @@
 ---
-title: "Classe System::ComponentModel::Container"
+title: "classe System::ComponentModel::Container"
 linktitle: "Contenitore"
 second_title: "Aspose.Font per C++"
-description: "Classe System::ComponentModel::Container. Classe fittizia per far funzionare il codice tradotto che utilizza la classe Container. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::ComponentModel::Container. Classe fittizia per far funzionare il codice tradotto che utilizza la classe Container. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.componentmodel/container/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/container/
 ## Container class
 
 
-Classe fittizia per far funzionare il codice tradotto che utilizza la classe [Container](./). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Classe fittizia per far funzionare il codice tradotto che utilizza la classe [Container](./) . Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class Container : public System::Object
@@ -21,7 +21,7 @@ class Container : public System::Object
 | Metodo | Descrizione |
 | --- | --- |
 | [Dispose](./dispose/)() | Informazioni RTTI. |
-| [Dispose](./dispose/)(bool) | Supporto al pattern Disposable; non fa nulla. |
+| [Dispose](./dispose/)(bool) | Supporto al pattern disposable; non fa nulla. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

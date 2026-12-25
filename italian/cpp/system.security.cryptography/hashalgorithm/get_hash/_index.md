@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm::get_Hash metodo"
 linktitle: "get_Hash"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::HashAlgorithm::get_Hash metodo. Ottiene il valore del codice hash calcolato in C++."
+description: "System::Security::Cryptography::HashAlgorithm::get_Hash method. Ottiene il valore dell'hash calcolato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/hashalgorithm/get_hash/

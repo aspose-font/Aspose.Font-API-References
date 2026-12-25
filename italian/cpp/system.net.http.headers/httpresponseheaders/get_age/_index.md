@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Age"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Age metodo"
 linktitle: "get_Age"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Age. Ottiene un valore dell'intestazione ''Age'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Age metodo. Ottiene un valore dell'intestazione ''Age'' in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/httpresponseheaders/get_age/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/get_age/
 ## HttpResponseHeaders::get_Age method
 
 
-Ottiene il valore dell'intestazione 'Age'.
+Ottiene un valore dell'intestazione 'Age'.
 
 ```cpp
 Nullable<TimeSpan> System::Net::Http::Headers::HttpResponseHeaders::get_Age()

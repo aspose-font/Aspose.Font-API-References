@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::Contains metodo"
+title: "Metodo System::Drawing::Rectangle::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Rectangle::Contains metodo. Determina se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Rectangle::Contains. Determina se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing/rectangle/contains/
@@ -23,7 +23,7 @@ bool System::Drawing::Rectangle::Contains(const Point &point) const
 
 ### ReturnValue
 
-Vero se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - falso
+True se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - false
 
 ## Vedi anche
 
@@ -47,11 +47,10 @@ bool System::Drawing::Rectangle::Contains(const Rectangle &rect) const
 
 ### ReturnValue
 
-Vero se il rettangolo specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - falso
+True se il rettangolo specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - false
 
 ## Vedi anche
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -72,7 +71,7 @@ bool System::Drawing::Rectangle::Contains(int x, int y) const
 
 ### ReturnValue
 
-Vero se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - falso
+True se il punto specificato si trova all'interno del rettangolo rappresentato dall'oggetto corrente, altrimenti - false
 
 ## Vedi anche
 

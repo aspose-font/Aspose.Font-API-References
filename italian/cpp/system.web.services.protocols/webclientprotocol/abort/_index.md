@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Protocols::WebClientProtocol::Abort metodo"
-linktitle: "Abort"
+linktitle: "Interrompi"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Protocols::WebClientProtocol::Abort metodo. Annulla la richiesta in C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::VerifyXmlChars"
+title: "System::Xml::XmlConvert::VerifyXmlChars method"
 linktitle: "VerifyXmlChars"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::VerifyXmlChars. Restituisce la stringa fornita se tutti i caratteri e i caratteri di coppia surrogata nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'XmlException con informazioni sul primo carattere non valido riscontrato in C++."
+description: "Metodo System::Xml::XmlConvert::VerifyXmlChars. Restituisce la stringa fornita se tutti i caratteri e i caratteri di coppie surrogate nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'XmlException con informazioni sul primo carattere non valido riscontrato in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml/xmlconvert/verifyxmlchars/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlconvert/verifyxmlchars/
 ## XmlConvert::VerifyXmlChars method
 
 
-Restituisce la stringa fornita se tutti i caratteri e i caratteri di coppia surrogata nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'[XmlException](../../xmlexception/) con informazioni sul primo carattere non valido riscontrato.
+Restituisce la stringa fornita se tutti i caratteri e i caratteri di coppie surrogate nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'[XmlException](../../xmlexception/) con informazioni sul primo carattere non valido riscontrato.
 
 ```cpp
 static String System::Xml::XmlConvert::VerifyXmlChars(const String &content)
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyXmlChars(const String &content)
 
 ### ReturnValue
 
-La stringa fornita se tutti i caratteri e i caratteri di coppia surrogata nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'[XmlException](../../xmlexception/) con informazioni sul primo carattere non valido riscontrato.
+La stringa fornita se tutti i caratteri e i caratteri di coppie surrogate nell'argomento stringa sono caratteri XML validi, altrimenti viene generata un'[XmlException](../../xmlexception/) con informazioni sul primo carattere non valido riscontrato.
 
 ## Vedi anche
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform::XmlDsigExcC14NTransform costruttore"
+title: "System::Security::Cryptography::Xml::XmlDsigExcC14NTransform costruttore"
 linktitle: "XmlDsigExcC14NTransform"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore XmlDsigExcC14NTransform della classe System::Security::Cryptography::Xml::XmlDsigExcC14NTransform in C++."

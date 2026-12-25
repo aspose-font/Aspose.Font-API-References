@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri metodo"
+title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri method"
 linktitle: "get_SourceUri"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri method. Restituisce la posizione di origine per il file che ha caricato lo schema in C++."

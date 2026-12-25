@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::HatchBrush::get_HatchStyle"
+title: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle metodo"
 linktitle: "get_HatchStyle"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::HatchBrush::get_HatchStyle. Restituisce un valore che indica lo stile di tratteggio di questo pennello in C++."
+description: "System::Drawing::Drawing2D::HatchBrush::get_HatchStyle metodo. Restituisce un valore che indica lo stile a trama di questo pennello in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.drawing2d/hatchbrush/get_hatchstyle/

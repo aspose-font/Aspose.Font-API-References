@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::XmlWriter::WriteChars"
 linktitle: "WriteChars"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteChars. Quando viene sovrascritto in una classe derivata, scrive il testo un buffer alla volta in C++."
+description: "Metodo System::Xml::XmlWriter::WriteChars. Quando sovrascritto in una classe derivata, scrive il testo un buffer alla volta in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml/xmlwriter/writechars/

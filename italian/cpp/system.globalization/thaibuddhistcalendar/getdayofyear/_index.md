@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear metodo"
+title: "Metodo System::Globalization::ThaiBuddhistCalendar::GetDayOfYear"
 linktitle: "GetDayOfYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfYear metodo. Restituisce il giorno dell'anno per il punto temporale specificato in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::GetDayOfYear. Ottiene il giorno dell'anno per il punto temporale specificato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/thaibuddhistcalendar/getdayofyear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/thaibuddhistcalendar/getdayofyear/
 ## ThaiBuddhistCalendar::GetDayOfYear method
 
 
-Restituisce il giorno dell'anno per il punto temporale specificato.
+Ottiene il giorno dell'anno per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDayOfYear(DateTime time) const override

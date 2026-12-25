@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataRelationCollection::GetEnumerator metodo"
+title: "Metodo System::Data::DataRelationCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataRelationCollection::GetEnumerator metodo. Informazioni RTTI in C++."
+description: "Metodo System::Data::DataRelationCollection::GetEnumerator. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/datarelationcollection/getenumerator/

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbConnectionStringBuilder classe"
+title: "classe System::Data::Common::DbConnectionStringBuilder"
 linktitle: "DbConnectionStringBuilder"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Data::Common::DbConnectionStringBuilder. API per costruire la stringa di connessione a partire da campi nominati. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Data::Common::DbConnectionStringBuilder. API per costruire la stringa di connessione a partire da campi nominati. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data.common/dbconnectionstringbuilder/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data.common/dbconnectionstringbuilder/
 ## DbConnectionStringBuilder class
 
 
-API per costruire la stringa di connessione a partire da campi nominati. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+API per costruire la stringa di connessione a partire da campi nominati. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class DbConnectionStringBuilder : public System::Object

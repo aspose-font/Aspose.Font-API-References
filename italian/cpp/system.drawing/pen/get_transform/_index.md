@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::get_Transform metodo"
+title: "Metodo System::Drawing::Pen::get_Transform"
 linktitle: "get_Transform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::get_Transform metodo. Restituisce una copia di un oggetto Matrix che specifica le trasformazioni geometriche per la penna rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::Pen::get_Transform. Restituisce una copia di un oggetto Matrix che specifica le trasformazioni geometriche per la penna rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing/pen/get_transform/

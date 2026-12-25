@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::PerformanceCounter::NextValue"
+title: "System::Diagnostics::PerformanceCounter::NextValue metodo"
 linktitle: "NextValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::PerformanceCounter::NextValue. Restituisce il prossimo valore misurato in C++."
+description: "System::Diagnostics::PerformanceCounter::NextValue metodo. Ottiene il valore misurato successivo in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.diagnostics/performancecounter/nextvalue/

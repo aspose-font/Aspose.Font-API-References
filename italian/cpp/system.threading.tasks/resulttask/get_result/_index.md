@@ -24,7 +24,7 @@ T Il valore del risultato prodotto dal task
 
 
 
-Questo metodo blocca fino al completamento del task, se necessario
+Questo metodo blocca fino al completamento del task se necessario
 
 ## Vedi anche
 

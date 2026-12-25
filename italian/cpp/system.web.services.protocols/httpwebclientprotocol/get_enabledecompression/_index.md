@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/httpwebclientprotocol/get_enabledecom
 ## HttpWebClientProtocol::get_EnableDecompression method
 
 
-Ottiene un valore che indica se la decompressione è abilitata.
+Restituisce un valore che indica se la decompressione è abilitata.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_EnableDecompression()

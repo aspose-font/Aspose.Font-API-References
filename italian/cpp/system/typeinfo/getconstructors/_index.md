@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::TypeInfo::GetConstructors"
+title: "System::TypeInfo::GetConstructors metodo"
 linktitle: "GetConstructors"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::GetConstructors. Restituisce tutti i costruttori pubblici definiti per il Tipo corrente in C++."
+description: "System::TypeInfo::GetConstructors metodo. Restituisce tutti i costruttori pubblici definiti per il Tipo corrente in C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /it/cpp/system/typeinfo/getconstructors/
 ---
 ## TypeInfo::GetConstructors() const method
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetCo
 ## TypeInfo::GetConstructors(System::Reflection::BindingFlags) const method
 
 
-cerca i costruttori definiti per il Tipo corrente, utilizzando i BindingFlags specificati.
+Cerca i costruttori definiti per il Tipo corrente, utilizzando i BindingFlags specificati.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::ConstructorInfo>> System::TypeInfo::GetConstructors(System::Reflection::BindingFlags bindingAttr) const

@@ -19,8 +19,8 @@ System::Xml::XmlSecureResolver::XmlSecureResolver(const SharedPtr<XmlResolver> &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| resolver | const SharedPtr\<XmlResolver\>\& | Il risolutore XML avvolto dal [XmlSecureResolver](../). |
-| securityUrl | const String\& | Attualmente non utilizzato. |
+| resolver | const SharedPtr\<XmlResolver\>\& | Il risolutore XML avvolto da [XmlSecureResolver](../). |
+| securityUrl | const String\\& | Attualmente non utilizzato. |
 
 ## Vedi anche
 

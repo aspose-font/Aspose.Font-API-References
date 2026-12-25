@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadContentAsDateTimeOffset metodo"
 linktitle: "ReadContentAsDateTimeOffset"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadContentAsDateTimeOffset metodo. Legge il contenuto testuale nella posizione corrente come un oggetto DateTimeOffset in C++."
+description: "System::Xml::XmlReader::ReadContentAsDateTimeOffset metodo. Legge il contenuto testuale nella posizione corrente come oggetto DateTimeOffset in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.xml/xmlreader/readcontentasdatetimeoffset/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readcontentasdatetimeoffset/
 ## XmlReader::ReadContentAsDateTimeOffset method
 
 
-Legge il contenuto testuale nella posizione corrente come un oggetto [DateTimeOffset](../../../system/datetimeoffset/).
+Legge il contenuto testuale nella posizione corrente come oggetto [DateTimeOffset](../../../system/datetimeoffset/).
 
 ```cpp
 virtual DateTimeOffset System::Xml::XmlReader::ReadContentAsDateTimeOffset()
@@ -19,7 +19,7 @@ virtual DateTimeOffset System::Xml::XmlReader::ReadContentAsDateTimeOffset()
 
 ### ReturnValue
 
-Il contenuto testuale come un oggetto [DateTimeOffset](../../../system/datetimeoffset/).
+Il contenuto testuale come oggetto [DateTimeOffset](../../../system/datetimeoffset/).
 
 ## Vedi anche
 

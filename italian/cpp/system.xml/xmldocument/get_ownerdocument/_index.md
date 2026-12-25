@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_OwnerDocument metodo"
+title: "Metodo System::Xml::XmlDocument::get_OwnerDocument"
 linktitle: "get_OwnerDocument"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::get_OwnerDocument metodo. Restituisce l'XmlDocument a cui appartiene il nodo corrente in C++."
+description: "Metodo System::Xml::XmlDocument::get_OwnerDocument. Restituisce l'XmlDocument a cui appartiene il nodo corrente in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.xml/xmldocument/get_ownerdocument/
@@ -24,7 +24,6 @@ Per i nodi [XmlDocument](../) ([XmlDocument::get_NodeType](../get_nodetype/) ugu
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlDocument](../)
 * Class [XmlDocument](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

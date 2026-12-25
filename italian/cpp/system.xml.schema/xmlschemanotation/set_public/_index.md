@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaNotation::set_Public metodo"
+title: "System::Xml::Schema::XmlSchemaNotation::set_Public method"
 linktitle: "set_Public"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaNotation::set_Public metodo. Imposta l'identificatore public in C++."
+description: "System::Xml::Schema::XmlSchemaNotation::set_Public method. Imposta l'identificatore pubblico in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemanotation/set_public/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaNotation::set_Public(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

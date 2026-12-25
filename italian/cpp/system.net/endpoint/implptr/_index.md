@@ -1,8 +1,8 @@
 ---
-title: "System::Net::EndPoint::ImplPtr typedef"
+title: "Typedef System::Net::EndPoint::ImplPtr"
 linktitle: "ImplPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Net::EndPoint::ImplPtr typedef. Un puntatore all'implementazione in C++."
+description: "Typedef System::Net::EndPoint::ImplPtr. Un puntatore all'implementazione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net/endpoint/implptr/

@@ -1,8 +1,8 @@
 ---
-title: "classe System::Net::Http::HttpUtilities"
+title: "System::Net::Http::HttpUtilities class"
 linktitle: "HttpUtilities"
 second_title: "Aspose.Font per C++"
-description: "classe System::Net::Http::HttpUtilities. Contiene i metodi di utilità in C++."
+description: "System::Net::Http::HttpUtilities class. Contiene i metodi di utilità in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http/httputilities/

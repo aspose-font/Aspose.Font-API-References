@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem metodo"
+title: "Metodo Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem"
 linktitle: "AddItem"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo AddItem della classe Aspose::Font::CffDataProviders::IStringIndexAdapter in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/istringindexadapter/additem/
 
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem(System::String name)=0
+virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::AddItem(const System::String &name)=0
 ```
 
 ## Vedi anche

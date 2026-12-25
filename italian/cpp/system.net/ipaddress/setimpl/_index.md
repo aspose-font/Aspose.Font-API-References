@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::SetImpl metodo"
+title: "System::Net::IPAddress::SetImpl method"
 linktitle: "SetImpl"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPAddress::SetImpl metodo. Imposta un puntatore all'implementazione in C++."
+description: "System::Net::IPAddress::SetImpl method. Imposta un puntatore all'implementazione in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/ipaddress/setimpl/

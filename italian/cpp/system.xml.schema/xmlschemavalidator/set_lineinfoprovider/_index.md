@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider"
+title: "System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider method"
 linktitle: "set_LineInfoProvider"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Xml::Schema::XmlSchemaValidator::set_LineInfoProvider. Imposta le informazioni sul numero di riga per il nodo XML in fase di convalida in C++."

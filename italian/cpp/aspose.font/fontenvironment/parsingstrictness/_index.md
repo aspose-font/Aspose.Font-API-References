@@ -20,8 +20,8 @@ enum class ParsingStrictness
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Strict | 0 | Specifica il tipo rigoroso. |
-| Tollerante | 1 | Specifica il tipo tollerante. |
+| Strict | 0 | Specifica il tipo strict. |
+| Tolerant | 1 | Specifica il tipo tolerant. |
 
 ## Vedi anche
 

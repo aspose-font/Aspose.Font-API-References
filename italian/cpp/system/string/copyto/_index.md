@@ -10,7 +10,7 @@ url: /it/cpp/system/string/copyto/
 ## String::CopyTo method
 
 
-Copia i caratteri della stringa negli elementi esistenti dell'array. Non viene ridimensionato.
+Copia i caratteri della stringa negli elementi di un array esistente. Non viene effettuato alcun ridimensionamento.
 
 ```cpp
 void System::String::CopyTo(int sourceIndex, const ArrayPtr<char_t> &destination, int destinationIndex, int count) const

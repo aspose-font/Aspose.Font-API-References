@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider costruttore"
+title: "Costruttore System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider"
 linktitle: "RNGCryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider costruttore. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/rngcryptoserviceprovider/rngcryptoserviceprovider/

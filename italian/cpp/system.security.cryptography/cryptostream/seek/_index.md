@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::CryptoStream::Seek metodo"
-linktitle: "Cerca"
+linktitle: "Seek"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::CryptoStream::Seek metodo. Cerca la posizione nello stream. Non supportato in C++."
 type: docs

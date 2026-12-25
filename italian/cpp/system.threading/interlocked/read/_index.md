@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Threading::Interlocked::Read"
-linktitle: "Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Threading::Interlocked::Read. Restituisce un valore a 64 bit, caricato come operazione atomica in C++."
 type: docs

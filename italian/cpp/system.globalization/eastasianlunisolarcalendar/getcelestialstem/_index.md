@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem"
+title: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem metodo"
 linktitle: "GetCelestialStem"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem. Ottiene lo stelo celeste in C++."
+description: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem metodo. Ottiene il fusto celeste in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/eastasianlunisolarcalendar/getcelestialstem/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/eastasianlunisolarcalendar/getcelestialstem/
 ## EastAsianLunisolarCalendar::GetCelestialStem method
 
 
-Restituisce il tronco celeste.
+Ottiene il tronco celeste.
 
 ```cpp
 int System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem(int sexagenary_year) const

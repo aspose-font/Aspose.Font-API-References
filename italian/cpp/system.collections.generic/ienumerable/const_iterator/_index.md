@@ -4,7 +4,7 @@ linktitle: "const_iterator"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IEnumerable::const_iterator typedef. Tipo di iteratore const in C++."
 type: docs
-weight: 3600
+weight: 4400
 url: /it/cpp/system.collections.generic/ienumerable/const_iterator/
 ---
 ## const_iterator typedef
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/ienumerable/const_iterator/
 Tipo di iteratore const.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::const_iterator =  System::Details::VirtualizedConstIterator<T>
+using System::Collections::Generic::IEnumerable< T >::const_iterator = System::Details::VirtualizedConstIterator<T>
 ```
 
 ## Vedi anche

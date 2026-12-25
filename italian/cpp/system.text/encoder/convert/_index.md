@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoder::Convert"
-linktitle: "Convert"
+title: "System::Text::Encoder::Convert metodo"
+linktitle: "Converti"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoder::Convert. Converte i caratteri in byte in C++."
+description: "System::Text::Encoder::Convert metodo. Converte i caratteri in byte in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/encoder/convert/
@@ -25,7 +25,7 @@ virtual void System::Text::Encoder::Convert(ArrayPtr<char_t> chars, int charInde
 | byte | ArrayPtr\<uint8_t\> | Buffer di byte di destinazione. |
 | byteIndex | int | Offset dell'array di destinazione. |
 | byteCount | int | Dimensione dell'array di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 | charsUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei caratteri letti. |
 | bytesUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei byte scritti. |
 | completed | bool\& | Riferimento a una variabile da impostare a true se il buffer di input è stato esaurito e a false altrimenti. |
@@ -52,7 +52,7 @@ virtual void System::Text::Encoder::Convert(const char_t *chars, int charCount, 
 | charCount | int | Dimensione del buffer di input. |
 | byte | uint8_t * | Buffer di byte di destinazione. |
 | byteCount | int | Dimensione dell'array di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 | charsUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei caratteri letti. |
 | bytesUsed | int\& | Riferimento a una variabile per memorizzare il conteggio dei byte scritti. |
 | completed | bool\& | Riferimento a una variabile da impostare a true se il buffer di input è stato esaurito e a false altrimenti. |

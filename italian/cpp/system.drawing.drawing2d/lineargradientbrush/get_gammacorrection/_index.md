@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection metodo"
 linktitle: "get_GammaCorrection"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection. Restituisce un valore che indica se la correzione gamma è abilitata per questo pennello in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_GammaCorrection metodo. Restituisce un valore che indica se la correzione gamma è abilitata per questo pennello in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/get_gammacorrection/

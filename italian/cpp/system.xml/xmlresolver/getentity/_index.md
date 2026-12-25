@@ -21,7 +21,7 @@ virtual SharedPtr<Object> System::Xml::XmlResolver::GetEntity(SharedPtr<Uri> abs
 | --- | --- | --- |
 | absoluteUri | SharedPtr\<Uri\> | L'URI restituito dalla chiamata a [XmlResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
 | ruolo | Stringa | Attualmente non utilizzato. |
-| ofObjectToReturn | const TypeInfo\& | Il tipo di oggetto da restituire. La versione corrente restituisce solo oggetti Stream. |
+| ofObjectToReturn | const TypeInfo\& | Il tipo di oggetto da restituire. L'attuale versione restituisce solo oggetti Stream. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Un oggetto stream o **nullptr** se viene specificato un tipo diverso da stream.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

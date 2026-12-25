@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::get_IsBackground"
+title: "System::Threading::Thread::get_IsBackground metodo"
 linktitle: "get_IsBackground"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::get_IsBackground. Verifica se il thread è in background in C++."
+description: "System::Threading::Thread::get_IsBackground metodo. Verifica se il thread è in background in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.threading/thread/get_isbackground/

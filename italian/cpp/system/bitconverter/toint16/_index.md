@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToInt16 metodo"
+title: "Metodo System::BitConverter::ToInt16"
 linktitle: "ToInt16"
 second_title: "Aspose.Font per C++"
-description: "System::BitConverter::ToInt16 metodo. Converte due byte dall'array specificato a partire dall'indice specificato in un valore intero a 16 bit in C++."
+description: "Metodo System::BitConverter::ToInt16. Converte due byte dall'array specificato a partire dall'indice specificato in un valore intero a 16 bit in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/bitconverter/toint16/
@@ -10,7 +10,7 @@ url: /it/cpp/system/bitconverter/toint16/
 ## BitConverter::ToInt16(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Converte due byte dall'array specificato a partire dall'indice specificato in valore intero a 16 bit.
+Converte due byte dall'array specificato a partire dall'indice specificato in un valore intero a 16 bit.
 
 ```cpp
 static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -19,8 +19,8 @@ static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &va
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Valore intero a 16 bit risultante dalla conversione
 ## BitConverter::ToInt16(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Converte due byte dall'array specificato a partire dall'indice specificato in valore intero a 16 bit.
+Converte due byte dall'array specificato a partire dall'indice specificato in un valore intero a 16 bit.
 
 ```cpp
 static int16_t System::BitConverter::ToInt16(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static int16_t System::BitConverter::ToInt16(const System::Details::ArrayView<ui
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 

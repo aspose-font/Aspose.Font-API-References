@@ -19,7 +19,7 @@ SecurityElement System::Security::SecurityElement::SearchForChildByTag(const Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tag | const String\& | Nome del tag da cercare. |
+| tag | const String\\& | Nome del tag da cercare. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Elemento figlio o null se non trovato.
 
 ## Vedi anche
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

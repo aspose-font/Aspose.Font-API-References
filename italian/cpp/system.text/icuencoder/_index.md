@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Text::ICUEncoder"
+title: "classe System::Text::ICUEncoder"
 linktitle: "ICUEncoder"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::ICUEncoder. Encoder che utilizza ICU per la codifica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Text::ICUEncoder. Codificatore che utilizza ICU per la codifica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 2100
+weight: 2300
 url: /it/cpp/system.text/icuencoder/
 ---
 ## ICUEncoder class
@@ -31,7 +31,7 @@ class ICUEncoder : public System::Text::Encoder
 | [~ICUEncoder](./~icuencoder/)() | Distruttore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Base](./base/) | [Base](./base/) tipo. |
 ## Vedi anche

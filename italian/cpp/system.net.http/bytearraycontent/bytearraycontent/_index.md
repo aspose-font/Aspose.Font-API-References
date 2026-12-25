@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::Http::ByteArrayContent::ByteArrayContent"
+title: "System::Net::Http::ByteArrayContent::ByteArrayContent costruttore"
 linktitle: "ByteArrayContent"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::Http::ByteArrayContent::ByteArrayContent. Informazioni RTTI in C++."
+description: "System::Net::Http::ByteArrayContent::ByteArrayContent costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http/bytearraycontent/bytearraycontent/
@@ -19,7 +19,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| contenuto | System::ArrayPtr\<uint8_t\> | Contenuto usato per inizializzare una nuova istanza. |
+| content | System::ArrayPtr\<uint8_t\> | Contenuto utilizzato per inizializzare una nuova istanza. |
 ## Osservazioni
 
 
@@ -42,7 +42,7 @@ System::Net::Http::ByteArrayContent::ByteArrayContent(System::ArrayPtr<uint8_t> 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| contenuto | System::ArrayPtr\<uint8_t\> | Contenuto usato per inizializzare una nuova istanza. |
+| content | System::ArrayPtr\<uint8_t\> | Contenuto utilizzato per inizializzare una nuova istanza. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
 | count | int32_t | Il numero di byte nell'array specificato a partire dal parametro 'offset'. |
 

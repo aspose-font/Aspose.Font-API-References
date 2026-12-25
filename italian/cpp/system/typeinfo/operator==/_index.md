@@ -4,7 +4,7 @@ linktitle: "operator=="
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::operator==. Determina se gli oggetti TypeInfo corrente e specificato sono uguali in C++."
 type: docs
-weight: 4800
+weight: 5100
 url: /it/cpp/system/typeinfo/operator==/
 ---
 ## TypeInfo::operator==(const TypeInfo\&) const method
@@ -19,22 +19,21 @@ bool System::TypeInfo::operator==(const TypeInfo &info) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| info | const TypeInfo\& | L'oggetto [TypeInfo](../) da confrontare con |
+| info | const TypeInfo\& | L'oggetto [TypeInfo](../) da confrontare |
 
 ### ReturnValue
 
-Vero se gli hash degli oggetti sono uguali, altrimenti - falso
+True se gli hash degli oggetti sono uguali, altrimenti - false
 
 ## Vedi anche
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TypeInfo::operator==(std::nullptr_t) const method
 
 
-Determina se l'oggetto [TypeInfo](../) corrente è un oggetto nullo, cioè non rappresenta alcun tipo.
+Determina se l'oggetto [TypeInfo](../) corrente è un null-object, cioè non rappresenta alcun tipo.
 
 ```cpp
 bool System::TypeInfo::operator==(std::nullptr_t) const
@@ -43,7 +42,7 @@ bool System::TypeInfo::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Vero se l'oggetto [TypeInfo](../) corrente è un oggetto nullo, altrimenti - falso
+Vero se l'oggetto [TypeInfo](../) corrente è un null-object, altrimenti - falso
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TransformationMatrix::set_A"
+title: "Aspose::Font::TransformationMatrix::set_A metodo"
 linktitle: "set_A"
 second_title: "Aspose.Font per C++"
-description: "metodo Aspose::Font::TransformationMatrix::set_A. Imposta il valore A della matrice di trasformazione in C++."
+description: "Aspose::Font::TransformationMatrix::set_A metodo. Imposta il valore della matrice di trasformazione A in C++."
 type: docs
 weight: 1100
 url: /it/cpp/aspose.font/transformationmatrix/set_a/

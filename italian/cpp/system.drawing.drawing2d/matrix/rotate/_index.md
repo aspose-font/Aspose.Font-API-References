@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Rotate method"
-linktitle: "Ruota"
+title: "System::Drawing::Drawing2D::Matrix::Rotate metodo"
+linktitle: "Rotate"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::Rotate method. Ruota la matrice rappresentata dall'oggetto corrente in senso orario dell'angolo specificato in C++."
+description: "System::Drawing::Drawing2D::Matrix::Rotate metodo. Ruota la matrice rappresentata dall'oggetto corrente in senso orario dell'angolo specificato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.drawing.drawing2d/matrix/rotate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/matrix/rotate/
 ## Matrix::Rotate(float) method
 
 
-Ruota la matrice rappresentata dall'oggetto corrente in senso orario dell'angolo specificato.
+Ruota la matrice rappresentata dall'oggetto corrente in senso orario di un angolo specificato.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Rotate(float angle)
@@ -29,7 +29,7 @@ void System::Drawing::Drawing2D::Matrix::Rotate(float angle)
 ## Matrix::Rotate(float, MatrixOrder) method
 
 
-Ruota la matrice rappresentata dall'oggetto corrente in senso orario attorno all'origine dell'angolo specificato.
+Ruota la matrice rappresentata dall'oggetto corrente in senso orario attorno all'origine di un angolo specificato.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Rotate(float angle, MatrixOrder order)

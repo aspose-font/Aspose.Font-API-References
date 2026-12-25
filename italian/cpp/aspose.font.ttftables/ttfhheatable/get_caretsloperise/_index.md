@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise metodo"
 linktitle: "get_CaretSlopeRise"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise metodo. Ottiene il caret slop rise in C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise metodo. Ottiene l'innalzamento dell'inclinazione del cursore in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperise/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhheatable/get_caretsloperise/
 ## TtfHheaTable::get_CaretSlopeRise method
 
 
-Ottiene l'inclinazione verticale del cursore.
+Ottiene caret slop rise.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise() const
@@ -19,7 +19,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_CaretSlopeRise() const
 ## Osservazioni
 
 
-Il caret slop rise.
+L'innalzamento dell'inclinazione del cursore.
 ## Vedi anche
 
 * Class [TtfHheaTable](../)

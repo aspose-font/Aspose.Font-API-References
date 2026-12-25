@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle classe"
+title: "System::Xml::Schema::XmlSchemaParticle class"
 linktitle: "XmlSchemaParticle"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaParticle. Una classe base per quello è la classe base per tutti i tipi di particella (ad esempio XmlSchemaAny) in C++."
+description: "System::Xml::Schema::XmlSchemaParticle class. Una classe base che è la classe base per tutti i tipi di particella (ad esempio XmlSchemaAny) in C++."
 type: docs
 weight: 5400
 url: /it/cpp/system.xml.schema/xmlschemaparticle/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaparticle/
 ## XmlSchemaParticle class
 
 
-Una classe base per quello è la classe base per tutti i tipi di particella (ad esempio [XmlSchemaAny](../xmlschemaany/)).
+Una classe base che è la classe base per tutti i tipi di particella (ad esempio [XmlSchemaAny](../xmlschemaany/)).
 
 ```cpp
 class XmlSchemaParticle : public System::Xml::Schema::XmlSchemaAnnotated
@@ -31,14 +31,14 @@ class XmlSchemaParticle : public System::Xml::Schema::XmlSchemaAnnotated
 | [XmlSchemaParticle](./xmlschemaparticle/)() | Inizializza una nuova istanza della classe [XmlSchemaParticle](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

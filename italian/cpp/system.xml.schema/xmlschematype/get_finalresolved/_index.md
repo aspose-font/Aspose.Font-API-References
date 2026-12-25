@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaType::get_FinalResolved(
 
 ### ReturnValue
 
-L'interpretazione post-compilazione del valore [XmlSchemaType::get_Final](../get_final/). Il valore predefinito è l'attributo **finalDefault** dell'elemento **schema**.
+L'interpretazione post-compilazione del valore [XmlSchemaType::get_Final](../get_final/). Il valore predefinito è il valore dell'attributo **finalDefault** dell'elemento **schema**.
 
 ## Vedi anche
 

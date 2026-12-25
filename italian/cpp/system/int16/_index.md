@@ -1,10 +1,10 @@
 ---
-title: "Classe System::Int16"
+title: "classe System::Int16"
 linktitle: "Int16"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Int16. Contiene metodi per lavorare con l'intero a 16 bit in C++."
+description: "classe System::Int16. Contiene metodi per lavorare con l'intero a 16 bit in C++."
 type: docs
-weight: 4000
+weight: 4400
 url: /it/cpp/system/int16/
 ---
 ## Int16 class

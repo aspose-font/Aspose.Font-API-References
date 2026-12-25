@@ -2,7 +2,7 @@
 title: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding metodo"
 linktitle: "RegisterEncoding"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding metodo. Registra la codifica per Font consapevoli del consumatore in C++."
+description: "Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding metodo. Registra la codifica per i Font consapevoli del consumatore in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
@@ -10,17 +10,17 @@ url: /it/cpp/aspose.font.type1/fontspecificencodings/registerencoding/
 ## FontSpecificEncodings::RegisterEncoding method
 
 
-Registra la codifica per font consumer-aware.
+Registra la codifica per i font consumer-aware.
 
 ```cpp
-void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(System::String fontName, System::ArrayPtr<System::String> encoding)
+void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(const System::String &fontName, const System::ArrayPtr<System::String> &encoding)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) nome. |
-| encoding | System::ArrayPtr\<System::String\> | Codifica. |
+| fontName | const System::String\& | Nome di [Font](../../../aspose.font/font/). |
+| encoding | const System::ArrayPtr\<System::String\>\& | Codifica. |
 
 ## Vedi anche
 

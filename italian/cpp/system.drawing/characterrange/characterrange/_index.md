@@ -2,7 +2,7 @@
 title: "System::Drawing::CharacterRange::CharacterRange costruttore"
 linktitle: "CharacterRange"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::CharacterRange::CharacterRange costruttore. Costruisce una nuova istanza della classe CharacterRange che rappresenta un intervallo vuoto in C++."
+description: "System::Drawing::CharacterRange::CharacterRange costruttore. Crea una nuova istanza della classe CharacterRange che rappresenta un intervallo vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/characterrange/characterrange/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/characterrange/characterrange/
 ## CharacterRange::CharacterRange() constructor
 
 
-Costruisce una nuova istanza della classe [CharacterRange](../) che rappresenta un intervallo vuoto.
+Crea una nuova istanza della classe [CharacterRange](../) che rappresenta un intervallo vuoto.
 
 ```cpp
 System::Drawing::CharacterRange::CharacterRange()
@@ -24,7 +24,7 @@ System::Drawing::CharacterRange::CharacterRange()
 ## CharacterRange::CharacterRange(int32_t, int32_t) constructor
 
 
-Costruisce una nuova istanza della classe [CharacterRange](../) che rappresenta l'intervallo specificato.
+Crea una nuova istanza della classe [CharacterRange](../) che rappresenta l'intervallo specificato.
 
 ```cpp
 System::Drawing::CharacterRange::CharacterRange(int32_t first, int32_t length)

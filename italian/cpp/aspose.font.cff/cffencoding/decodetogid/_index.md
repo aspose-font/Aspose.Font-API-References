@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::DecodeToGid method"
+title: "Aspose::Font::Cff::CffEncoding::DecodeToGid metodo"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Cff::CffEncoding::DecodeToGid method. Ottiene il Gid per il charCode fornito. Questo metodo è progettato per i CFF CIDFonts, dove il charCode deve essere un valore CID valido. L'id del glifo è un numero unico per un glifo, dipendente dal tipo di font. L'id del glifo del Font CFF può essere un'istanza della classe (GlyphStringId) o della classe (GlyphUInt32Id) in C++."
+description: "Aspose::Font::Cff::CffEncoding::DecodeToGid metodo. Ottiene il Gid per il charCode fornito. Questo metodo è progettato per i CIDFonts CFF, dove il charCode deve essere un valore CID valido. L'ID del glifo è un numero univoco per un glifo, dipendente dal tipo di font. L'ID del glifo del Font CFF può essere un'istanza della classe (GlyphStringId) o della classe (GlyphUInt32Id) in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.cff/cffencoding/decodetogid/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.cff/cffencoding/decodetogid/
 ## CffEncoding::DecodeToGid method
 
 
-Ottiene il Gid per il charCode fornito. Questo metodo è progettato per i CFF CIDFonts, dove il charCode deve essere un valore CID valido. L'id del glifo è un numero unico per un glifo, dipendente dal tipo di font. L'id del glifo del CFF [Font](../../../aspose.font/font/) può essere un'istanza della classe ([GlyphStringId](../)) o della classe ([GlyphUInt32Id](../)).
+Ottiene il Gid per il charCode fornito. Questo metodo è progettato per i CIDFonts CFF, dove il charCode deve essere un valore CID valido. L'ID del glifo è un numero univoco per un glifo, dipendente dal tipo di font. L'ID del glifo del [Font](../../../aspose.font/font/) CFF può essere un'istanza della classe ([GlyphStringId](../)) o della classe ([GlyphUInt32Id](../)).
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::DecodeToGid(uint32_t charCode) override

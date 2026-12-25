@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaattributegroup/get_redefinedattributegro
 ## XmlSchemaAttributeGroup::get_RedefinedAttributeGroup method
 
 
-Restituisce la proprietà del gruppo di attributi ridefinito dallo XML [Schema](../../).
+Restituisce la proprietà del gruppo di attributi ridefinito dal XML [Schema](../../).
 
 ```cpp
 SharedPtr<XmlSchemaAttributeGroup> System::Xml::Schema::XmlSchemaAttributeGroup::get_RedefinedAttributeGroup()
@@ -24,7 +24,6 @@ La proprietà del gruppo di attributi ridefinito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSchemaAttributeGroup](../)
 * Class [XmlSchemaAttributeGroup](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

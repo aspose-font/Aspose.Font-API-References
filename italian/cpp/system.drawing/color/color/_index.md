@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::Color costruttore"
-linktitle: "Color"
+linktitle: "Colore"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Color::Color costruttore. Costruisce un'istanza \"vuota\" della classe Color che non rappresenta alcun colore in C++."
 type: docs

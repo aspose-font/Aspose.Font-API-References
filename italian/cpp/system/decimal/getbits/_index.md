@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::GetBits"
+title: "System::Decimal::GetBits metodo"
 linktitle: "GetBits"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::GetBits. Converte l'oggetto Decimal specificato nella rappresentazione binaria del valore che rappresenta in C++."
+description: "System::Decimal::GetBits metodo. Converte l'oggetto Decimal specificato nella rappresentazione binaria del valore che rappresenta in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system/decimal/getbits/
@@ -28,7 +28,6 @@ Un array i cui elementi rappresentano bit distinti della rappresentazione binari
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

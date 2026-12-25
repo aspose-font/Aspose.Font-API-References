@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::MetafileHeader class"
+title: "System::Drawing::Imaging::MetafileHeader classe"
 linktitle: "MetafileHeader"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::MetafileHeader class. Contiene attributi associati a un metafile grafico. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::Imaging::MetafileHeader classe. Contiene attributi associati a un metafile grafico. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing.imaging/metafileheader/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/metafileheader/
 ## MetafileHeader class
 
 
-Contiene attributi associati a un metafile grafico. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Contiene attributi associati a un metafile grafico. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class MetafileHeader : public System::Object

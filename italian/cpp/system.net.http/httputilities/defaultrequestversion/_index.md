@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpUtilities::DefaultRequestVersion campo"
 linktitle: "DefaultRequestVersion"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpUtilities::DefaultRequestVersion campo. Informazioni RTTI in C++."
+description: "System::Net::Http::HttpUtilities::DefaultRequestVersion campo. informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http/httputilities/defaultrequestversion/
@@ -19,7 +19,7 @@ static Version System::Net::Http::HttpUtilities::DefaultRequestVersion
 ## Osservazioni
 
 
-La versione HTTP predefinita per l'invio delle richieste.
+La versione HTTP predefinita per l'invio di richieste.
 ## Vedi anche
 
 * Class [HttpUtilities](../)

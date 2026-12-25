@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/rangeconditionheadervalue/get_entitytag/
 ## RangeConditionHeaderValue::get_EntityTag method
 
 
-Restituisce un valore di intestazione 'ETag'.
+Restituisce un valore dell'intestazione 'ETag'.
 
 ```cpp
 System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag()

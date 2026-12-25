@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookie/get_version/
 ## Cookie::get_Version method
 
 
-Ottiene il valore dell''attributo '[Version](../../../system/version/)'.
+Ottiene il valore dell'attributo '[Version](../../../system/version/)'.
 
 ```cpp
 int32_t System::Net::Cookie::get_Version() const
@@ -19,7 +19,7 @@ int32_t System::Net::Cookie::get_Version() const
 
 ### ReturnValue
 
-Il valore dell''attributo '[Version](../../../system/version/)'.
+Il valore dell'attributo '[Version](../../../system/version/)'.
 
 ## Vedi anche
 

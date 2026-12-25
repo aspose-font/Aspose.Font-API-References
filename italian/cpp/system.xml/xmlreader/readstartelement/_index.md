@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::ReadStartElement"
+title: "System::Xml::XmlReader::ReadStartElement metodo"
 linktitle: "ReadStartElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadStartElement. Verifica che il nodo corrente sia un elemento e avanza il lettore al nodo successivo in C++."
+description: "System::Xml::XmlReader::ReadStartElement metodo. Verifica che il nodo corrente sia un elemento e avanza il lettore al nodo successivo in C++."
 type: docs
 weight: 6800
 url: /it/cpp/system.xml/xmlreader/readstartelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readstartelement/
 ## XmlReader::ReadStartElement() method
 
 
-Verifica che il nodo corrente sia un elemento e avanza il lettore al nodo successivo.
+Verifica che il nodo corrente sia un elemento e sposta il lettore al nodo successivo.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement()

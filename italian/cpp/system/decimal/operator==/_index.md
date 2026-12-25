@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::operator=="
+title: "System::Decimal::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::operator==. Determina se i valori rappresentati dall'oggetto corrente e dall'oggetto specificato sono uguali in C++."
+description: "System::Decimal::operator== method. Determina se i valori rappresentati dall'oggetto corrente e dall'oggetto specificato sono uguali in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system/decimal/operator==/
@@ -19,7 +19,7 @@ bool System::Decimal::operator==(const Decimal &d) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| d | const Decimal\& | L'oggetto [Decimal](../) da confrontare con l'oggetto corrente |
+| d | const Decimal\& | L'oggetto [Decimal](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vero se il valore rappresentato dagli oggetti corrente e specificato è uguale, 
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

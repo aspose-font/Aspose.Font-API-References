@@ -4,7 +4,7 @@ linktitle: "System::Timers"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il namespace System::Timers in C++."
 type: docs
-weight: 7100
+weight: 8300
 url: /it/cpp/system.timers/
 ---
 
@@ -18,6 +18,6 @@ url: /it/cpp/system.timers/
 | [Timer](./timer/) | [Timer](./timer/) che chiama il delegato in un ciclo. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ElapsedEventHandler](./elapsedeventhandler/) | Tipo di delegato per gestire l'evento timer. |

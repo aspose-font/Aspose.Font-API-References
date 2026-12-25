@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_OuterXml metodo"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_OuterXml metodo. Restituisce il markup contenente questo nodo e tutti i suoi nodi figlio in C++."
+description: "System::Xml::XmlNode::get_OuterXml metodo. Restituisce il markup che contiene questo nodo e tutti i suoi nodi figli in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml/xmlnode/get_outerxml/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_OuterXml()
 
 ### ReturnValue
 
-Il markup contenente questo nodo e tutti i suoi nodi figlio, senza includere gli attributi predefiniti.
+Il markup che contiene questo nodo e tutti i suoi nodi figli, senza includere gli attributi predefiniti.
 
 ## Vedi anche
 

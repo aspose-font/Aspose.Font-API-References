@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::Flush metodo"
+title: "Metodo System::Xml::XmlTextWriter::Flush"
 linktitle: "Flush"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::Flush metodo. Svuota tutto ciò che è nel buffer verso i flussi sottostanti e svuota anche il flusso sottostante in C++."
+description: "Metodo System::Xml::XmlTextWriter::Flush. Svuota tutto ciò che è nel buffer verso i flussi sottostanti e anche il flusso sottostante in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmltextwriter/flush/

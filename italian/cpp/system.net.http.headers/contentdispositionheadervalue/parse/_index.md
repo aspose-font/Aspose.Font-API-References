@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse metodo. Converte una stringa fornita in un'istanza della classe ContentDispositionHeaderValue in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::Parse metodo. Converte una stringa passata in un'istanza della classe ContentDispositionHeaderValue in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/parse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/parse/
 ## ContentDispositionHeaderValue::Parse method
 
 
-Converte una stringa fornita in un'istanza della classe [ContentDispositionHeaderValue](../).
+Converte una stringa passata in un'istanza della classe [ContentDispositionHeaderValue](../).
 
 ```cpp
 static System::SharedPtr<ContentDispositionHeaderValue> System::Net::Http::Headers::ContentDispositionHeaderValue::Parse(String input)
@@ -28,7 +28,6 @@ Un'istanza della classe [ContentDispositionHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

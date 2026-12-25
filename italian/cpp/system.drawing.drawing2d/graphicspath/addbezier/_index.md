@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBezier method"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddBezier metodo"
 linktitle: "AddBezier"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddBezier method. Aggiunge la curva cubica di Bezier specificata al percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddBezier metodo. Aggiunge la curva cubica Bezier specificata al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addbezier/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/graphicspath/addbezier/
 ## GraphicsPath::AddBezier(const Point\&, const Point\&, const Point\&, const Point\&) method
 
 
-Aggiunge la curva cubica di Bezier specificata al percorso rappresentato dall'oggetto corrente.
+Aggiunge la curva Bezier cubica specificata al percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const Point &pt2, const Point &pt3, const Point &pt4)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pt1 | const Point\& | Il punto iniziale della curva da aggiungere |
+| pt1 | const Point\& | Il punto di partenza della curva da aggiungere |
 | pt2 | const Point\& | Il primo punto di controllo della curva da aggiungere |
 | pt3 | const Point\& | Il secondo punto di controllo della curva da aggiungere |
 | pt4 | const Point\& | Il punto finale della curva da aggiungere |
@@ -33,7 +33,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const Point &pt1, const
 ## GraphicsPath::AddBezier(const PointF\&, const PointF\&, const PointF\&, const PointF\&) method
 
 
-Aggiunge la curva cubica di Bezier specificata al percorso rappresentato dall'oggetto corrente.
+Aggiunge la curva Bezier cubica specificata al percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, const PointF &pt2, const PointF &pt3, const PointF &pt4)
@@ -42,7 +42,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pt1 | const PointF\& | Il punto iniziale della curva da aggiungere |
+| pt1 | const PointF\& | Il punto di partenza della curva da aggiungere |
 | pt2 | const PointF\& | Il primo punto di controllo della curva da aggiungere |
 | pt3 | const PointF\& | Il secondo punto di controllo della curva da aggiungere |
 | pt4 | const PointF\& | Il punto finale della curva da aggiungere |
@@ -56,7 +56,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(const PointF &pt1, cons
 ## GraphicsPath::AddBezier(float, float, float, float, float, float, float, float) method
 
 
-Aggiunge la curva cubica di Bezier specificata al percorso rappresentato dall'oggetto corrente.
+Aggiunge la curva Bezier cubica specificata al percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, float x2, float y2, float x3, float y3, float x4, float y4)
@@ -82,7 +82,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddBezier(float x1, float y1, flo
 ## GraphicsPath::AddBezier(int, int, int, int, int, int, int, int) method
 
 
-Aggiunge la curva cubica di Bezier specificata al percorso rappresentato dall'oggetto corrente.
+Aggiunge la curva Bezier cubica specificata al percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddBezier(int x1, int y1, int x2, int y2, int x3, int y3, int x4, int y4)

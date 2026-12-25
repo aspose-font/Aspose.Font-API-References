@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::VerifyName(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome da verificare. |
+| nome | const String\\& | Il nome da verificare. |
 
 ### ReturnValue
 

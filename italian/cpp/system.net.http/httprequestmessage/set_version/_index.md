@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::set_Version method"
+title: "System::Net::Http::HttpRequestMessage::set_Version metodo"
 linktitle: "set_Version"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpMessageHandler::set_Version method"
+description: "Metodo System::Net::Http::HttpRequestMessage::set_Version. Imposta la versione HTTP in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.net.http/httprequestmessage/set_version/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpRequestMessage::set_Version(System::Version value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::Net::Http::HttpMessageHandler::set_Version method. Imposta la versione HTTP in C++. | Il valore che verrà impostato. |
+| valore | System::Version | Il valore che sarà impostato. |
 
 ## Vedi anche
 

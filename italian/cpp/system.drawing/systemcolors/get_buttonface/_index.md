@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_ButtonFace metodo"
 linktitle: "get_ButtonFace"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_ButtonFace metodo. Restituisce un oggetto Color che rappresenta il colore di superficie di un elemento tridimensionale in C++."
+description: "System::Drawing::SystemColors::get_ButtonFace metodo. Restituisce un oggetto Color che rappresenta il colore di faccia di un elemento tridimensionale in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing/systemcolors/get_buttonface/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/systemcolors/get_buttonface/
 ## SystemColors::get_ButtonFace method
 
 
-Restituisce un oggetto [Color](../../color/) che rappresenta il colore di superficie di un elemento tridimensionale.
+Restituisce un oggetto [Color](../../color/) che rappresenta il colore di faccia di un elemento tridimensionale.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ButtonFace()

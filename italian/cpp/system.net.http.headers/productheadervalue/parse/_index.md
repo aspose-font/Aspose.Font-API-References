@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::Parse metodo"
+title: "System::Net::Http::Headers::ProductHeaderValue::Parse method"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::Parse metodo. Converte una stringa passata in un'istanza della classe ProductHeaderValue in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::Parse method. Converte una stringa passata in un'istanza della classe ProductHeaderValue in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/productheadervalue/parse/
@@ -28,7 +28,6 @@ Un'istanza della classe [ProductHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

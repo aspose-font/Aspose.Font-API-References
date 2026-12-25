@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readsingle/
 ## BinaryReader::ReadSingle method
 
 
-Legge 4 byte dallo stream di input e li restituisce come valore a virgola mobile a precisione singola.
+Legge 4 byte dal flusso di input e li restituisce come valore a virgola mobile a precisione singola.
 
 ```cpp
 virtual float System::IO::BinaryReader::ReadSingle()

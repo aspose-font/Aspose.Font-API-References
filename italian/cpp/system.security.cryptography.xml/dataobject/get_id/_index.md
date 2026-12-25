@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::DataObject::get_Id metodo"
+title: "metodo System::Security::Cryptography::Xml::DataObject::get_Id"
 linktitle: "get_Id"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Id della classe System::Security::Cryptography::Xml::DataObject in C++."

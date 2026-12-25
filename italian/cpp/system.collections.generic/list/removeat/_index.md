@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::RemoveAt(int index) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui eliminare l'elemento. |
+| index | int | [Index](../../../system/index/) per eliminare l'elemento a. |
 
 ## Vedi anche
 

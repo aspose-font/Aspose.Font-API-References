@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCffTable classe"
 linktitle: "TtfCffTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfCffTable classe. Rappresenta la tabella \"cff\" del file Font TTF in C++."
+description: "Aspose::Font::TtfTables::TtfCffTable classe. Rappresenta la tabella \"cff\" del file TTF Font in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttfcfftable/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfcfftable/
 ## TtfCffTable class
 
 
-Rappresenta la tabella "cff" del file TTF [Font](../../aspose.font/font/).
+Rappresenta la tabella "cff" del file TTF [Font](../../aspose.font/font/)
 
 ```cpp
 class TtfCffTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -20,7 +20,7 @@ class TtfCffTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Metodo | Descrizione |
 | --- | --- |
-| [get_CffSource](./get_cffsource/)() | Byte grezzi per i contorni nella rappresentazione del Formato [Font](../../aspose.font/font/) compatto. |
+| [get_CffSource](./get_cffsource/)() | Byte grezzi per i contorni nella rappresentazione del formato Compact [Font](../../aspose.font/font/) |
 | static [get_Tag](./get_tag/)() | Ottiene il tag della tabella. |
 ## Vedi anche
 

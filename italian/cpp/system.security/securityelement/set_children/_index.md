@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::set_Children"
+title: "System::Security::SecurityElement::set_Children metodo"
 linktitle: "set_Children"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::set_Children. Imposta gli oggetti figlio del tag in C++."
+description: "System::Security::SecurityElement::set_Children metodo. Imposta gli oggetti figlio del tag in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security/securityelement/set_children/
@@ -24,7 +24,6 @@ void System::Security::SecurityElement::set_Children(System::Collections::Generi
 ## Vedi anche
 
 * Class [List](../../../system.collections.generic/list/)
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

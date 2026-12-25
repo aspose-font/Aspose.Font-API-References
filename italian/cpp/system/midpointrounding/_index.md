@@ -2,9 +2,9 @@
 title: "System::MidpointRounding enum"
 linktitle: "MidpointRounding"
 second_title: "Aspose.Font per C++"
-description: "System::MidpointRounding enum. Specifica il comportamento delle funzioni di arrotondamento in C++."
+description: "enum System::MidpointRounding. Specifica il comportamento delle funzioni di arrotondamento in C++."
 type: docs
-weight: 8300
+weight: 9300
 url: /it/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum

@@ -1,8 +1,8 @@
 ---
-title: "System::Span::to_Span metodo"
+title: "Metodo System::Span::to_Span"
 linktitle: "to_Span"
 second_title: "Aspose.Font per C++"
-description: "System::Span::to_Span metodo. Converte un array in uno Span in C++."
+description: "Metodo System::Span::to_Span. Converte un array in uno Span in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/span/to_span/
@@ -10,7 +10,7 @@ url: /it/cpp/system/span/to_span/
 ## Span::to_Span method
 
 
-Converte un array in un [Span](../).
+Converte un array in uno [Span](../).
 
 ```cpp
 static ThisType System::Span<T>::to_Span(const typename BaseType::ArrayPtrT &array)
@@ -27,7 +27,6 @@ Uno span che rappresenta l'array.
 
 ## Vedi anche
 
-* Class [Span](../)
 * Class [Span](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

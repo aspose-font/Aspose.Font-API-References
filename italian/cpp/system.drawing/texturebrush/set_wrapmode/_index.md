@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::set_WrapMode metodo"
 linktitle: "set_WrapMode"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::TextureBrush::set_WrapMode metodo. Imposta un valore che specifica come il pennello rappresentato dall'oggetto corrente è ripetuto in C++."
+description: "System::Drawing::TextureBrush::set_WrapMode method. Imposta un valore che specifica come il pennello rappresentato dall'oggetto corrente è ripetuto in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing/texturebrush/set_wrapmode/

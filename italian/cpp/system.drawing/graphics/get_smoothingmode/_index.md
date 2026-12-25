@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::get_SmoothingMode"
+title: "System::Drawing::Graphics::get_SmoothingMode metodo"
 linktitle: "get_SmoothingMode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::get_SmoothingMode. Restituisce un valore che indica una modalità di smussatura utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Graphics::get_SmoothingMode metodo. Restituisce un valore che indica una modalità di smussatura utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 5400
 url: /it/cpp/system.drawing/graphics/get_smoothingmode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/get_smoothingmode/
 ## Graphics::get_SmoothingMode method
 
 
-Restituisce un valore che indica la modalità di smussatura usata durante il rendering sulla superficie rappresentata dall'oggetto corrente.
+Restituisce un valore che indica una modalità di smorzamento utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente.
 
 ```cpp
 Drawing2D::SmoothingMode System::Drawing::Graphics::get_SmoothingMode()

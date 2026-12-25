@@ -1,5 +1,5 @@
 ---
-title: "metodo get_RFC1123Pattern della classe System::Globalization::DateTimeFormatInfo"
+title: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern metodo"
 linktitle: "get_RFC1123Pattern"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::DateTimeFormatInfo::get_RFC1123Pattern metodo. Ottiene il modello RFC1123 in C++."

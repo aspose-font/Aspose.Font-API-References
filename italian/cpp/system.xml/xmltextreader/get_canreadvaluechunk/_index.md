@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/get_canreadvaluechunk/
 ## XmlTextReader::get_CanReadValueChunk method
 
 
-Restituisce un valore che indica se il [XmlTextReader](../) implementa il metodo [XmlReader::ReadValueChunk](../../xmlreader/readvaluechunk/).
+Restituisce un valore che indica se [XmlTextReader](../) implementa il metodo [XmlReader::ReadValueChunk](../../xmlreader/readvaluechunk/).
 
 ```cpp
 bool System::Xml::XmlTextReader::get_CanReadValueChunk() override

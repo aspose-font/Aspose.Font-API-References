@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/touniversaltime/
 ## DateTimeOffset::ToUniversalTime method
 
 
-Converte l'oggetto corrente in un oggetto che rappresenta l'ora UTC.
+Converte l'oggetto corrente in un oggetto che rappresenta l'ora UTC,.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::ToUniversalTime() const
@@ -23,7 +23,6 @@ Oggetto [DateTimeOffset](../) corrente convertito al tempo UTC.
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

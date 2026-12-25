@@ -24,7 +24,7 @@ System::Threading::Tasks::Task::Task()
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) constructor
 
 
-Costruisce un [Task](../) con un'azione con stato e oggetto di stato.
+Crea un [Task](../) con un'azione con stato e un oggetto di stato.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state)
@@ -33,21 +33,20 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | const Action\<SharedPtr\<Object\>\>\& | L'azione da eseguire (accetta oggetto di stato) |
-| stato | const SharedPtr\<Object\>\& | Oggetto di stato definito dall'utente passato all'azione |
+| azione | const Action\<SharedPtr\<Object\>\>\& | L'azione da eseguire (accetta l'oggetto di stato) |
+| state | const SharedPtr\<Object\>\& | Oggetto di stato definito dall'utente passato all'azione |
 
 ## Vedi anche
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Task::Task(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&, const CancellationToken\&) constructor
 
 
-Costruisce un [Task](../) con un'azione con stato, stato e token di cancellazione.
+Crea un [Task](../) con azione con stato, stato e token di cancellazione.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, const SharedPtr<Object> &state, const CancellationToken &cancellationToken)
@@ -56,15 +55,14 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | const Action\<SharedPtr\<Object\>\>\& | L'azione da eseguire (accetta oggetto di stato) |
-| stato | const SharedPtr\<Object\>\& | Oggetto di stato definito dall'utente passato all'azione |
+| azione | const Action\<SharedPtr\<Object\>\>\& | L'azione da eseguire (accetta l'oggetto di stato) |
+| state | const SharedPtr\<Object\>\& | Oggetto di stato definito dall'utente passato all'azione |
 | cancellationToken | const CancellationToken\& | Token per monitorare le richieste di cancellazione |
 
 ## Vedi anche
 
 * Typedef [Action](../../../system/action/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CancellationToken](../../../system.threading/cancellationtoken/)
 * Class [Task](../)
 * Namespace [System::Threading::Tasks](../../)
@@ -72,7 +70,7 @@ System::Threading::Tasks::Task::Task(const Action<SharedPtr<Object>> &action, co
 ## Task::Task(const Action<>\&) constructor
 
 
-Costruisce un [Task](../) con un'azione da eseguire.
+Crea un [Task](../) con un'azione da eseguire.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<> &action)
@@ -81,7 +79,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | const Action<>\& | L'azione da eseguire in modo asincrono |
+| azione | const Action<>\& | L'azione da eseguire in modo asincrono |
 
 ## Vedi anche
 
@@ -92,7 +90,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action)
 ## Task::Task(const Action<>\&, const CancellationToken\&) constructor
 
 
-Costruisce un [Task](../) con un'azione e token di cancellazione.
+Crea un [Task](../) con un'azione e token di cancellazione.
 
 ```cpp
 System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationToken &cancellationToken)
@@ -101,7 +99,7 @@ System::Threading::Tasks::Task::Task(const Action<> &action, const CancellationT
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | const Action<>\& | L'azione da eseguire in modo asincrono |
+| azione | const Action<>\& | L'azione da eseguire in modo asincrono |
 | cancellationToken | const CancellationToken\& | Token per monitorare le richieste di cancellazione |
 
 ## Vedi anche

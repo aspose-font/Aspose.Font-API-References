@@ -2,7 +2,7 @@
 title: "System::Xml::XmlSecureResolver::ResolveUri metodo"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlSecureResolver::ResolveUri metodo. Risolve l'URI assoluto a partire dagli URI base e relativo chiamando ResolveUri sull'XmlResolver sottostante in C++."
+description: "System::Xml::XmlSecureResolver::ResolveUri metodo. Risolve l'URI assoluto dalla base e dagli URI relativi chiamando ResolveUri sull'XmlResolver sottostante in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlsecureresolver/resolveuri/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlsecureresolver/resolveuri/
 ## XmlSecureResolver::ResolveUri method
 
 
-Risolve l'URI assoluto a partire dagli URI base e relativo chiamando **ResolveUri** sull'[XmlResolver](../../xmlresolver/) sottostante.
+Risolvi l'URI assoluto dalla base e dagli URI relativi chiamando **ResolveUri** sull'[XmlResolver](../../xmlresolver/) sottostante.
 
 ```cpp
 SharedPtr<Uri> System::Xml::XmlSecureResolver::ResolveUri(SharedPtr<Uri> baseUri, String relativeUri) override
@@ -19,7 +19,7 @@ SharedPtr<Uri> System::Xml::XmlSecureResolver::ResolveUri(SharedPtr<Uri> baseUri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| baseUri | SharedPtr\<Uri\> | L'URI base utilizzato per risolvere l'URI relativo. |
+| baseUri | SharedPtr\<Uri\> | L'URI base usato per risolvere l'URI relativo. |
 | relativeUri | Stringa | L'URI da risolvere. L'URI può essere assoluto o relativo. Se è assoluto, questo valore sostituisce effettivamente il valore **baseUri**. Se è relativo, si combina con il **baseUri** per creare un URI assoluto. |
 
 ### ReturnValue

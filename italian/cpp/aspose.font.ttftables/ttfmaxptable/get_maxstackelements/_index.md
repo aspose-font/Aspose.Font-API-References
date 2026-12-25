@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements metodo"
 linktitle: "get_MaxStackElements"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements metodo. Ottiene uint16 maxStackElements la profondità massima dello stack in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements metodo. Ottiene uint16 maxStackElements profondità massima dello stack in C++."
 type: docs
 weight: 1100
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstackelements/

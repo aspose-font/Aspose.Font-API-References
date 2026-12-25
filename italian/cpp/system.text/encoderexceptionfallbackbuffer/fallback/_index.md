@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::EncoderExceptionFallbackBuffer::Fallback"
+title: "System::Text::EncoderExceptionFallbackBuffer::Fallback metodo"
 linktitle: "Fallback"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::EncoderExceptionFallbackBuffer::Fallback. Gestisce il fallimento della codifica in C++."
+description: "System::Text::EncoderExceptionFallbackBuffer::Fallback metodo. Gestisce il fallimento della codifica in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/encoderexceptionfallbackbuffer/fallback/
@@ -24,7 +24,7 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 
 ### ReturnValue
 
-Non restituisce mai realmente, lancia invece un'eccezione.
+Non restituisce mai realmente, lancia invece.
 
 ## Vedi anche
 
@@ -43,13 +43,13 @@ virtual bool System::Text::EncoderExceptionFallbackBuffer::Fallback(char_t charU
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| charUnknownHigh | char_t | Parte alta della coppia surrogata che ha causato l'errore. |
-| charUnknownLow | char_t | Parte bassa della coppia surrogata che ha causato l'errore. |
+| charUnknownHigh | char_t | Parte alta della coppia surrogata che ha generato l'errore. |
+| charUnknownLow | char_t | Parte bassa della coppia surrogata che ha generato l'errore. |
 | indice | int | Offset del carattere sconosciuto; ignorato. |
 
 ### ReturnValue
 
-Non restituisce mai realmente, lancia invece un'eccezione.
+Non restituisce mai realmente, lancia invece.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Concurrent::ConcurrentDictionary classe"
+title: "Classe System::Collections::Concurrent::ConcurrentDictionary"
 linktitle: "ConcurrentDictionary"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Concurrent::ConcurrentDictionary classe. Implementazione di dizionario thread-safe. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Collections::Concurrent::ConcurrentDictionary. Implementazione di dizionario thread-safe. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.concurrent/concurrentdictionary/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.concurrent/concurrentdictionary/
 ## ConcurrentDictionary class
 
 
-Implementazione di dizionario thread-safe. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Implementazione di dizionario thread-safe. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<class TKey,class TValue>class ConcurrentDictionary : public System::Collections::Generic::Dictionary<TKey, TValue>
@@ -25,16 +25,16 @@ template<class TKey,class TValue>class ConcurrentDictionary : public System::Col
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Add](./add/)(const TKey\&, const TValue\&) override | Aggiunge un valore nel dizionario. |
+| [Add](./add/)(const TKey\&, const TValue\&) override | Aggiunge un valore al dizionario. |
 | [Clear](./clear/)() override | Elimina tutti gli elementi nel contenitore. |
-| [CopyTo](./copyto/)(ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\>, int) override | Copia gli elementi del contenitore in elementi di un array esistente. |
+| [CopyTo](./copyto/)(ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\>, int) override | Copia gli elementi del contenitore negli elementi di un array esistente. |
 | [get_KeysInternal](./get_keysinternal/)() const override | Ottiene la collezione wrapper per accedere alle chiavi del dizionario. |
 | [idx_set](./idx_set/)(const TKey\&, TValue) override | Informazioni RTTI. |
 | [Remove](./remove/)(const TKey\&) override | Rimuove l'elemento dal contenitore. |
-| [TryAdd](./tryadd/)(const TKey\&, const TValue\&) | Prova ad aggiungere una coppia chiave/valore nel dizionario. |
+| [TryAdd](./tryadd/)(const TKey\&, const TValue\&) | Prova ad aggiungere una coppia chiave/valore al dizionario. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [BaseType](./basetype/) | Tipo di implementazione. |
 | [ThisType](./thistype/) | Questo tipo. |
@@ -56,7 +56,7 @@ int main()
   // Crea l'istanza della classe ConcurrentDictionary.
   auto concurrentDictionary = MakeObject<ConcurrentDictionary<int, int>>();
 
-  // Riempie il dizionario concorrente.
+  // Riempire il dizionario concorrente.
   for (auto i = 0; i < itemsCount; ++i)
   {
     concurrentDictionary->Add(i, i * i);

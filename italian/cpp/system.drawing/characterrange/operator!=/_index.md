@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/characterrange/operator!=/
 ## CharacterRange::operator!= method
 
 
-Determina se l'oggetto corrente e quello specificato rappresentano intervalli distinti.
+Determina se gli oggetti corrente e specificato rappresentano intervalli distinti.
 
 ```cpp
 bool System::Drawing::CharacterRange::operator!=(const CharacterRange &cr) const
@@ -27,7 +27,6 @@ Vero se **cr** e gli oggetti correnti rappresentano intervalli distinti, altrime
 
 ## Vedi anche
 
-* Class [CharacterRange](../)
 * Class [CharacterRange](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

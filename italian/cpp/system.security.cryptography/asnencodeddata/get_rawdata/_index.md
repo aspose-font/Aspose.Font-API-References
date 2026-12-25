@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::get_RawData metodo"
+title: "System::Security::Cryptography::AsnEncodedData::get_RawData method"
 linktitle: "get_RawData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::AsnEncodedData::get_RawData. Ottiene i dati codificati grezzi in C++."
+description: "System::Security::Cryptography::AsnEncodedData::get_RawData method. Ottiene i dati codificati grezzi in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security.cryptography/asnencodeddata/get_rawdata/

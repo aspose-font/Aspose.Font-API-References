@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::MoveToElement"
+title: "System::Xml::XmlReader::MoveToElement metodo"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::MoveToElement. Quando sovrascritto in una classe derivata, si sposta sull'elemento che contiene il nodo attributo corrente in C++."
+description: "System::Xml::XmlReader::MoveToElement metodo. Quando sovrascritto in una classe derivata, si sposta all'elemento che contiene il nodo attributo corrente in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.xml/xmlreader/movetoelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/movetoelement/
 ## XmlReader::MoveToElement method
 
 
-Quando sovrascritto in una classe derivata, si sposta sull'elemento che contiene il nodo attributo corrente.
+Quando sovrascritto in una classe derivata, si sposta all'elemento che contiene il nodo attributo corrente.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToElement()=0

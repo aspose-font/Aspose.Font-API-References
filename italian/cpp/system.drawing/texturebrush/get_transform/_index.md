@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::TextureBrush::get_Transform"
+title: "System::Drawing::TextureBrush::get_Transform metodo"
 linktitle: "get_Transform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::TextureBrush::get_Transform. Restituisce una copia di un oggetto Matrix che specifica le trasformazioni geometriche per il pennello rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::TextureBrush::get_Transform method. Restituisce una copia di un oggetto Matrix che specifica le trasformazioni geometriche per il pennello rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing/texturebrush/get_transform/

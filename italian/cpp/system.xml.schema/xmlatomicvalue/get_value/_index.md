@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlAtomicValue::get_Value metodo"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_Value metodo. Restituisce il valore String dell'elemento XML convalidato o dell'attributo in C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_Value metodo. Restituisce il valore String dell'elemento o attributo XML convalidato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlatomicvalue/get_value/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlatomicvalue/get_value/
 ## XmlAtomicValue::get_Value method
 
 
-Restituisce il valore [String](../../../system/string/) dell'elemento XML convalidato o dell'attributo.
+Restituisce il valore [String](../../../system/string/) dell'elemento o attributo XML convalidato.
 
 ```cpp
 String System::Xml::Schema::XmlAtomicValue::get_Value() override
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlAtomicValue::get_Value() override
 
 ### ReturnValue
 
-Il valore [String](../../../system/string/) dell'elemento XML convalidato o dell'attributo.
+Il valore [String](../../../system/string/) dell'elemento o attributo XML convalidato.
 
 ## Vedi anche
 

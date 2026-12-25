@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateTextNode method"
+title: "Metodo System::Xml::XmlDocument::CreateTextNode"
 linktitle: "CreateTextNode"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::CreateTextNode method. Crea un XmlText con il testo specificato in C++."
+description: "Metodo System::Xml::XmlDocument::CreateTextNode. Crea un XmlText con il testo specificato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml/xmldocument/createtextnode/

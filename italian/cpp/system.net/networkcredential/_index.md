@@ -2,15 +2,15 @@
 title: "System::Net::NetworkCredential class"
 linktitle: "NetworkCredential"
 second_title: "Aspose.Font per C++"
-description: "System::Net::NetworkCredential class. Fornisce credenziali per gli schemi di autenticazione basati su password. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Net::NetworkCredential class. Fornisce credenziali per gli schemi di autenticazione basati su password. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2900
+weight: 3000
 url: /it/cpp/system.net/networkcredential/
 ---
 ## NetworkCredential class
 
 
-Fornisce credenziali per gli schemi di autenticazione basati su password. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Fornisce credenziali per gli schemi di autenticazione basati su password. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class NetworkCredential : public System::Net::ICredentials,
@@ -26,7 +26,7 @@ class NetworkCredential : public System::Net::ICredentials,
 | [get_Password](./get_password/)() | Ottiene la password. |
 | [get_UserName](./get_username/)() | Informazioni RTTI. |
 | [GetCredential](./getcredential/)(System::SharedPtr\<Uri\>, String) override | Restituisce le credenziali per l'URI specificato e il tipo di autenticazione. |
-| [GetCredential](./getcredential/)(String, int32_t, String) override | Restituisce le credenziali per il nome host specificato, la porta e il tipo di autenticazione. |
+| [GetCredential](./getcredential/)(String, int32_t, String) override | Restituisce le credenziali per il nome host, la porta e il tipo di autenticazione specificati. |
 | [NetworkCredential](./networkcredential/)() | Crea una nuova istanza. |
 | [NetworkCredential](./networkcredential/)(String, String) | Crea una nuova istanza. |
 | [NetworkCredential](./networkcredential/)(String, String, String) | Crea una nuova istanza. |

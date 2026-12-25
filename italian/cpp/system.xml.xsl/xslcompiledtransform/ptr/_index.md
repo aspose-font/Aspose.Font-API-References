@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.xsl/xslcompiledtransform/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Xsl::XslCompiledTransform::Ptr =  SharedPtr<XslCompiledTransform>
+using System::Xml::Xsl::XslCompiledTransform::Ptr = SharedPtr<XslCompiledTransform>
 ```
 
 ## Vedi anche

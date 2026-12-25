@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes metodo"
+title: "Metodo get_LegalKeySizes di System::Security::Cryptography::AsymmetricAlgorithm"
 linktitle: "get_LegalKeySizes"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes metodo. Ottiene un array di dimensioni di chiave consentite in C++."
+description: "Metodo get_LegalKeySizes di System::Security::Cryptography::AsymmetricAlgorithm. Ottiene un array di dimensioni di chiave consentite in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security.cryptography/asymmetricalgorithm/get_legalkeysizes/

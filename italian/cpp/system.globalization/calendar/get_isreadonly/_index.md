@@ -19,7 +19,7 @@ bool System::Globalization::Calendar::get_IsReadOnly() const
 
 ### ReturnValue
 
-Vero se il calendario è di sola lettura, falso altrimenti.
+True se il calendario è di sola lettura, false altrimenti.
 
 ## Vedi anche
 

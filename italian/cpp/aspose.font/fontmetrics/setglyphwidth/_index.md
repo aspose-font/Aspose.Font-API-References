@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font/fontmetrics/setglyphwidth/
 Imposta la larghezza del glifo.
 
 ```cpp
-void Aspose::Font::FontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override=0
+void Aspose::Font::FontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Identificatore del glifo. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identificatore del glifo. |
 | valore | double | Nuova larghezza |
 
 ## Vedi anche

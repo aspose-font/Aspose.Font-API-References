@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::IFontMetrics::GetTypoAscender"
+title: "Aspose::Font::IFontMetrics::GetTypoAscender metodo"
 linktitle: "GetTypoAscender"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::IFontMetrics::GetTypoAscender. Restituisce l'ascendente tipografico per una dimensione specifica del Font in C++."
+description: "Aspose::Font::IFontMetrics::GetTypoAscender metodo. Restituisce l'ascendente tipografico per una dimensione specifica del Font in C++."
 type: docs
 weight: 1600
 url: /it/cpp/aspose.font/ifontmetrics/gettypoascender/
@@ -19,7 +19,7 @@ virtual double Aspose::Font::IFontMetrics::GetTypoAscender(double fontSize)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontSize | double | Dimensione del [Font](../../font/). |
+| fontSize | double | [Font](../../font/) dimensione. |
 
 ### ReturnValue
 

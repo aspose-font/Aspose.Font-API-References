@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::get_ExclusiveAddressUse method"
+title: "Metodo System::Net::Sockets::TcpListener::get_ExclusiveAddressUse"
 linktitle: "get_ExclusiveAddressUse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpListener::get_ExclusiveAddressUse method. Ottiene un valore che indica se l'istanza corrente consente a un solo client di utilizzare una porta in C++."
+description: "Metodo System::Net::Sockets::TcpListener::get_ExclusiveAddressUse. Ottiene un valore che indica se l'istanza corrente consente a un solo client di utilizzare una porta in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.sockets/tcplistener/get_exclusiveaddressuse/

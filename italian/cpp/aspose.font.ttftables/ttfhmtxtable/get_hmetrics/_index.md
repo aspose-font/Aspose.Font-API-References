@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics metodo"
 linktitle: "get_HMetrics"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics method. Ottiene le metriche orizzontali in C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics metodo. Ottiene le metriche orizzontali in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfhmtxtable/get_hmetrics/

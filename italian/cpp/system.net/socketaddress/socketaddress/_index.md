@@ -2,7 +2,7 @@
 title: "System::Net::SocketAddress::SocketAddress costruttore"
 linktitle: "SocketAddress"
 second_title: "Aspose.Font per C++"
-description: "System::Net::SocketAddress::SocketAddress costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::SocketAddress::SocketAddress costruttore. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/socketaddress/socketaddress/

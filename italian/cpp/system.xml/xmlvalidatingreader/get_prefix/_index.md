@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_Prefix metodo"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_Prefix metodo. Restituisce il prefisso del namespace associato al nodo corrente in C++."
+description: "System::Xml::XmlValidatingReader::get_Prefix metodo. Restituisce il prefisso di spazio dei nomi associato al nodo corrente in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.xml/xmlvalidatingreader/get_prefix/
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::get_Prefix() override
 
 ### ReturnValue
 
-Il prefisso di namespace associato al nodo corrente.
+Il prefisso di spazio dei nomi associato al nodo corrente.
 
 ## Vedi anche
 

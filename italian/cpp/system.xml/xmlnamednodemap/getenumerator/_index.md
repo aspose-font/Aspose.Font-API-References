@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::GetEnumerator metodo"
+title: "System::Xml::XmlNamedNodeMap::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamedNodeMap::GetEnumerator metodo. Fornisce supporto per l'iterazione sulla collezione di nodi nella XmlNamedNodeMap in C++."
+description: "System::Xml::XmlNamedNodeMap::GetEnumerator method. Fornisce supporto per l'iterazione sulla collezione di nodi in XmlNamedNodeMap in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlnamednodemap/getenumerator/

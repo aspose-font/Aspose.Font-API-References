@@ -10,7 +10,7 @@ url: /it/cpp/system.security.authentication/cipheralgorithmtype/
 ## CipherAlgorithmType enum
 
 
-Elenca gli algoritmi di cifratura.
+Enumera gli algoritmi di cifratura.
 
 ```cpp
 enum class CipherAlgorithmType
@@ -20,7 +20,7 @@ enum class CipherAlgorithmType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Nessun algoritmo di crittografia è utilizzato. |
+| Nessuno | 0 | Nessun algoritmo di crittografia è utilizzato. |
 | Null | 24576 | Nessun algoritmo di crittografia è utilizzato con un algoritmo di cifratura 'Null'. |
 | Des | 26113 | L'algoritmo DES. |
 | Rc2 | 26114 | L'algoritmo RC2. |

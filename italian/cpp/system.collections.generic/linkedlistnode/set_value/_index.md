@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::set_Value method"
+title: "System::Collections::Generic::LinkedListNode::set_Value metodo"
 linktitle: "set_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedListNode::set_Value method. Imposta il valore memorizzato in C++."
+description: "System::Collections::Generic::LinkedListNode::set_Value metodo. Imposta il valore memorizzato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/linkedlistnode/set_value/

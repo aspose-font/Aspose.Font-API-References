@@ -1,10 +1,10 @@
 ---
-title: "System::TimeSpan class"
+title: "Classe System::TimeSpan"
 linktitle: "TimeSpan"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan class. Rappresenta un intervallo di tempo. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
+description: "Classe System::TimeSpan. Rappresenta un intervallo di tempo. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
-weight: 6100
+weight: 7000
 url: /it/cpp/system/timespan/
 ---
 ## TimeSpan class
@@ -55,7 +55,7 @@ class TimeSpan
 | [operator+=](./operator+=/)(TimeSpan) | Assegna all'oggetto corrente l'intervallo di tempo che è la somma dell'intervallo di tempo rappresentato dall'oggetto corrente e da quello specificato. |
 | [operator-](./operator-/)(TimeSpan) const | Restituisce una nuova istanza della classe [TimeSpan](./) che rappresenta un intervallo di tempo risultato della sottrazione dell'intervallo di tempo rappresentato dall'oggetto specificato da quello rappresentato dall'oggetto corrente. |
 | [operator-](./operator-/)() const | Restituisce una nuova istanza dell'oggetto [TimeSpan](./) che rappresenta il valore negato rappresentato dall'oggetto [TimeSpan](./) corrente. |
-| [operator-=](./operator-=/)(TimeSpan) | Assegna all'oggetto corrente l'intervallo di tempo risultato della sottrazione dell'intervallo di tempo rappresentato dall'oggetto specificato da quello rappresentato dall'oggetto corrente. |
+| [operator-=](./operator-=/)(TimeSpan) | Assegna all'oggetto corrente l'intervallo di tempo che è il risultato della sottrazione dell'intervallo di tempo rappresentato dall'oggetto specificato da quello rappresentato dall'oggetto corrente. |
 | [operator/](./operator//)(double) const |  |
 | [operator/](./operator//)(TimeSpan) const |  |
 | [operator/=](./operator/=/)(double) |  |
@@ -100,19 +100,19 @@ class TimeSpan
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParse](./tryparse/)(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParse](./tryparse/)(const String\&, std::nullptr_t, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando i formati e il provider di formato specificati, e restituisce il risultato della conversione. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando i formati specificati e il provider di formato, e restituisce il risultato della conversione. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando il formato, il provider di formato e gli stili specificati, e restituisce il risultato della conversione. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando il formato specificato, il provider di formato e gli stili, e restituisce il risultato della conversione. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, std::nullptr_t, Globalization::TimeSpanStyles, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando i formati, il provider di formato e gli stili specificati, e restituisce il risultato della conversione. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::TimeSpanStyles, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando i formati specificati, il provider di formato e gli stili, e restituisce il risultato della conversione. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::TimeSpanStyles, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const ArrayPtr\<String\>\&, std::nullptr_t, Globalization::TimeSpanStyles, TimeSpan\&) |  |
-| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando il formato e il provider di formato specificati, e restituisce il risultato della conversione. |
+| static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, TimeSpan\&) | Converte la stringa in un oggetto [TimeSpan](./) equivalente utilizzando il formato specificato e il provider di formato, e restituisce il risultato della conversione. |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::CultureInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, TimeSpan\&) |  |
 | static [TryParseExact](./tryparseexact/)(const String\&, const String\&, std::nullptr_t, TimeSpan\&) |  |

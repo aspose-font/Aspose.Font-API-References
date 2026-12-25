@@ -34,6 +34,5 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransferCodingHeaderValue](../)
-* Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

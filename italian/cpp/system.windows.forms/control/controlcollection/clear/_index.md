@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::Clear metodo"
-linktitle: "Clear"
+title: "Metodo System::Windows::Forms::Control::ControlCollection::Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Control::ControlCollection::Clear metodo. Elimina tutti i controlli dalla collezione in C++."
+description: "Metodo System::Windows::Forms::Control::ControlCollection::Clear. Elimina tutti i controlli dalla collezione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.windows.forms/control/controlcollection/clear/

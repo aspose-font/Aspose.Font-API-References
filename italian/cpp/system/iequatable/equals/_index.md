@@ -1,6 +1,6 @@
 ---
-title: "Metodo System::IEquatable::Equals"
-linktitle: "Uguali"
+title: "Metodo System::IEquatable::Equals."
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::IEquatable::Equals. Determina se l'oggetto corrente e quello specificato sono uguali in C++."
 type: docs

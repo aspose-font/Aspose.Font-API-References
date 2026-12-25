@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::AddFirst metodo"
 linktitle: "AddFirst"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedList::AddFirst metodo. Aggiunge newNode all'inizio della lista in C++."
+description: "System::Collections::Generic::LinkedList::AddFirst metodo. Aggiunge newNode all'inizio dell'elenco in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.generic/linkedlist/addfirst/
@@ -40,7 +40,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddFir
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const T\& | Elemento da aggiungere. |
+| element | const T\& | Elemento da aggiungere. |
 
 ### ReturnValue
 

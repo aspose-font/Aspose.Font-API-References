@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_created/
 ## TtfHeadTable::get_Created method
 
 
-Restituisce longDateTime data internazionale di creazione.
+Ottiene longDateTime data internazionale di creazione.
 
 ```cpp
 System::DateTime Aspose::Font::TtfTables::TtfHeadTable::get_Created() const

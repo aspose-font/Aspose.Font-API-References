@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Cookie::set_CommentUri"
+title: "System::Net::Cookie::set_CommentUri method"
 linktitle: "set_CommentUri"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Cookie::set_CommentUri. Imposta il valore dell'attributo ''CommentURL'' in C++."
+description: "System::Net::Cookie::set_CommentUri method. Imposta il valore dell'attributo ''CommentURL'' in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.net/cookie/set_commenturi/

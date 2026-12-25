@@ -2,7 +2,7 @@
 title: "System::Text::UTF7Encoding::GetByteCount metodo"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::UTF7Encoding::GetByteCount metodo. Ottieni il numero di caratteri necessari per codificare un buffer di caratteri in C++."
+description: "System::Text::UTF7Encoding::GetByteCount metodo. Restituisce il numero di caratteri necessari per codificare un buffer di caratteri in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text/utf7encoding/getbytecount/
@@ -70,7 +70,7 @@ int System::Text::UTF7Encoding::GetByteCount(const char_t *chars, int count) ove
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | const char_t * | Buffer di caratteri. |
-| count | int | Dimensione del [Buffer](../../../system/buffer/). |
+| count | int | [Buffer](../../../system/buffer/) dimensione. |
 
 ### ReturnValue
 
@@ -84,7 +84,7 @@ Dimensione del buffer richiesta.
 ## UTF7Encoding::GetByteCount(const String\&) method
 
 
-Ottieni il numero di caratteri necessari per codificare una stringa.
+Ottiene il numero di caratteri necessari per codificare una stringa.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(const String &s)

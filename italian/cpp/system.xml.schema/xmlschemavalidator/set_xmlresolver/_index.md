@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver metodo"
+title: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver method"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver metodo. Imposta l'oggetto XmlResolver utilizzato per risolvere gli elementi xs:import e xs:include così come gli attributi xsi:schemaLocation e xsi:noNamespaceSchemaLocation in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver method. Imposta l'oggetto XmlResolver utilizzato per risolvere gli elementi xs:import e xs:include così come gli attributi xsi:schemaLocation e xsi:noNamespaceSchemaLocation in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml.schema/xmlschemavalidator/set_xmlresolver/

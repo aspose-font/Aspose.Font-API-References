@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IList::get_IsFixedSize method"
+title: "Metodo System::Collections::IList::get_IsFixedSize"
 linktitle: "get_IsFixedSize"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IList::get_IsFixedSize method. Ottiene un valore che indica se la lista ha una dimensione fissa in C++."
+description: "Metodo System::Collections::IList::get_IsFixedSize. Ottiene un valore che indica se la lista ha una dimensione fissa in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections/ilist/get_isfixedsize/
@@ -19,7 +19,7 @@ virtual bool System::Collections::IList::get_IsFixedSize() const
 
 ### ReturnValue
 
-Vero quando la lista ha una dimensione fissa, altrimenti falso.
+True quando la lista ha una dimensione fissa, altrimenti false.
 
 ## Vedi anche
 

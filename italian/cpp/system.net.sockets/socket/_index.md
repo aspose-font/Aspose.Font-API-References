@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket classe"
+title: "System::Net::Sockets::Socket class"
 linktitle: "Socket"
 second_title: "Aspose.Font per C++"
-description: "classe System::Net::Sockets::Socket. La classe Socket implementa l'interfaccia Berkeley sockets in C++."
+description: "System::Net::Sockets::Socket class. La classe Socket implementa l'interfaccia Berkeley sockets in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.sockets/socket/
@@ -46,21 +46,21 @@ class Socket : public System::IDisposable
 | [get_Connected](./get_connected/)() | Restituisce un valore che indica se il socket è connesso all'host remoto. |
 | [get_DontFragment](./get_dontfragment/)() | Ottiene un valore che indica se il socket consente la frammentazione dei datagrammi IP. |
 | [get_DualMode](./get_dualmode/)() | Ottiene un valore che indica se il socket è in modalità duale. |
-| [get_EnableBroadcast](./get_enablebroadcast/)() | Ottiene un valore che indica se il socket consente i pacchetti broadcast. |
+| [get_EnableBroadcast](./get_enablebroadcast/)() | Ottiene un valore che indica se il socket consente pacchetti broadcast. |
 | [get_ExclusiveAddressUse](./get_exclusiveaddressuse/)() | Ottiene un valore che indica se solo un processo può associare il socket a una porta. |
 | [get_IsBound](./get_isbound/)() | Restituisce un valore che indica se il socket è associato a una porta locale specifica. |
 | [get_LingerState](./get_lingerstate/)() | Ottiene un valore che indica se il socket ritarderà la chiusura nel tentativo di inviare tutti i dati in sospeso. |
-| [get_LocalEndPoint](./get_localendpoint/)() | Restituisce l'endpoint locale. |
+| [get_LocalEndPoint](./get_localendpoint/)() | Restituisce il punto finale locale. |
 | [get_MulticastLoopback](./get_multicastloopback/)() | Ottiene un valore che indica se il socket riceve pacchetti multicast in uscita. |
-| [get_NoDelay](./get_nodelay/)() | Ottiene un valore che indica se il socket sta usando l'algoritmo di Nagle. |
+| [get_NoDelay](./get_nodelay/)() | Ottiene un valore che indica se il socket sta utilizzando l'algoritmo di Nagle. |
 | static [get_OSSupportsIPv4](./get_ossupportsipv4/)() | Restituisce un valore che indica se il sistema operativo e gli adattatori di rete supportano IPv4. |
 | static [get_OSSupportsIPv6](./get_ossupportsipv6/)() | Restituisce un valore che indica se il sistema operativo e gli adattatori di rete supportano IPv6. |
 | [get_ProtocolType](./get_protocoltype/)() | Restituisce il tipo di protocollo. |
 | [get_ReceiveBufferSize](./get_receivebuffersize/)() | Ottiene la dimensione del buffer di ricezione. |
-| [get_ReceiveTimeout](./get_receivetimeout/)() | Ottiene un intervallo dopo il quale una chiamata 'Receive' scadrà. |
+| [get_ReceiveTimeout](./get_receivetimeout/)() | Ottiene un periodo dopo il quale una chiamata 'Receive' scadrà. |
 | [get_RemoteEndPoint](./get_remoteendpoint/)() | Restituisce il punto finale remoto. |
 | [get_SendBufferSize](./get_sendbuffersize/)() | Ottiene la dimensione del buffer di invio. |
-| [get_SendTimeout](./get_sendtimeout/)() | Ottiene un intervallo dopo il quale una chiamata 'Send' scadrà. |
+| [get_SendTimeout](./get_sendtimeout/)() | Ottiene un periodo dopo il quale una chiamata 'Send' scadrà. |
 | [get_SocketType](./get_sockettype/)() | Restituisce il tipo di socket. |
 | static [get_SupportsIPv4](./get_supportsipv4/)() | Informazioni RTTI. |
 | [get_Ttl](./get_ttl/)() | Ottiene il valore TTL. |
@@ -123,27 +123,27 @@ class Socket : public System::IDisposable
 | [Send](./send/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags, SocketError\&) | Invia i dati specificati al socket. |
 | [Send](./send/)(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags, SocketError\&) | Invia i dati specificati al socket. |
 | [Send](./send/)(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags, SocketError\&) | Invia i dati specificati al socket. |
-| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
-| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al punto finale specificato. |
+| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, int32_t, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, int32_t, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, int32_t, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, int32_t, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, SocketFlags, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::ArrayPtr\<uint8_t\>, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::ArrayView\<uint8_t\>, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
+| [SendTo](./sendto/)(System::Details::StackArray\<uint8_t, N\>\&, System::SharedPtr\<EndPoint\>) | Invia i dati specificati al endpoint specificato. |
 | [set_Blocking](./set_blocking/)(bool) | Imposta un valore che indica se il socket è in modalità bloccante. |
-| [set_ConnectionTimeout](./set_connectiontimeout/)(int32_t) | Imposta il timeout di connessione. |
+| [set_ConnectionTimeout](./set_connectiontimeout/)(int32_t) | Imposta il timeout della connessione. |
 | [set_DontFragment](./set_dontfragment/)(bool) | Imposta un valore che indica se il socket consente la frammentazione dei datagrammi IP. |
 | [set_DualMode](./set_dualmode/)(bool) | Imposta un valore che indica se il socket è in modalità duale. |
-| [set_EnableBroadcast](./set_enablebroadcast/)(bool) | Imposta un valore che indica se il socket consente pacchetti broadcast. |
-| [set_ExclusiveAddressUse](./set_exclusiveaddressuse/)(bool) | Imposta un valore che indica se un solo processo può associare il socket a una porta. |
+| [set_EnableBroadcast](./set_enablebroadcast/)(bool) | Imposta un valore che indica se il socket consente i pacchetti broadcast. |
+| [set_ExclusiveAddressUse](./set_exclusiveaddressuse/)(bool) | Imposta un valore che indica se solo un processo può associare il socket a una porta. |
 | [set_LingerState](./set_lingerstate/)(System::SharedPtr\<LingerOption\>) | Imposta un valore che indica se il socket ritarderà la chiusura nel tentativo di inviare tutti i dati in sospeso. |
 | [set_MulticastLoopback](./set_multicastloopback/)(bool) | Imposta un valore che indica se il socket riceve pacchetti multicast in uscita. |
-| [set_NoDelay](./set_nodelay/)(bool) | Imposta un valore che indica se il socket sta usando l'algoritmo di Nagle. |
+| [set_NoDelay](./set_nodelay/)(bool) | Imposta un valore che indica se il socket utilizza l'algoritmo di Nagle. |
 | [set_ReceiveBufferSize](./set_receivebuffersize/)(int32_t) | Imposta la dimensione del buffer di ricezione. |
 | [set_ReceiveTimeout](./set_receivetimeout/)(int32_t) | Imposta un intervallo dopo il quale una chiamata 'Receive' scadrà. |
 | [set_SendBufferSize](./set_sendbuffersize/)(int32_t) | Imposta la dimensione del buffer di invio. |
@@ -159,7 +159,7 @@ class Socket : public System::IDisposable
 | virtual [~Socket](./~socket/)() | Distrugge l'istanza corrente. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ImplPtr](./implptr/) | L'implementazione del socket. |
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Security::Cryptography::CspParameters"
+title: "System::Security::Cryptography::CspParameters classe"
 linktitle: "CspParameters"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::CspParameters. Parametri del Cryptographic Service Provider. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "System::Security::Cryptography::CspParameters class. Parametri del provider di servizi crittografici. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/cspparameters/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/cspparameters/
 ## CspParameters class
 
 
-Parametri del Cryptographic Service Provider. Objects of this class should only be allocated using [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Parametri del provider di servizi crittografici. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class CspParameters : public System::Object
@@ -24,6 +24,14 @@ class CspParameters : public System::Object
 | [CspParameters](./cspparameters/)(int) | Costruttore. |
 | [CspParameters](./cspparameters/)(int, const System::String\&) | Costruttore. |
 | [CspParameters](./cspparameters/)(int, const System::String\&, const System::String\&) | Costruttore. |
+## Campi
+
+| Campo | Descrizione |
+| --- | --- |
+| [KeyContainerName](./keycontainername/) | Informazioni RTTI. |
+| [KeyNumber](./keynumber/) | Specifica se la chiave asimmetrica è una chiave di firma o di scambio. |
+| [ProviderName](./providername/) | Nome CSP. |
+| [ProviderType](./providertype/) | Tipo CSP. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

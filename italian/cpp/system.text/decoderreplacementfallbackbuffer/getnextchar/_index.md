@@ -10,7 +10,7 @@ url: /it/cpp/system.text/decoderreplacementfallbackbuffer/getnextchar/
 ## DecoderReplacementFallbackBuffer::GetNextChar method
 
 
-Ottiene il prossimo carattere disponibile.
+Restituisce il prossimo carattere disponibile.
 
 ```cpp
 virtual char_t System::Text::DecoderReplacementFallbackBuffer::GetNextChar() override

@@ -19,7 +19,7 @@ virtual T System::Collections::Generic::IKVCollection<T>::idx_get(int index) con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere l'elemento. |
+| index | int | [Index](../../../system/index/) da cui ottenere l'elemento. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_Block metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaElement::get_Block"
 linktitle: "get_Block"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_Block metodo. Restituisce una derivazione Block in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaElement::get_Block. Restituisce una derivazione Block in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaelement/get_block/

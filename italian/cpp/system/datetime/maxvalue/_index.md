@@ -1,8 +1,8 @@
 ---
-title: "campo System::DateTime::MaxValue"
+title: "System::DateTime::MaxValue campo"
 linktitle: "MaxValue"
 second_title: "Aspose.Font per C++"
-description: "campo System::DateTime::MaxValue. Un'istanza della classe DateTime che rappresenta il valore data e ora massimo possibile in C++."
+description: "System::DateTime::MaxValue campo. Un'istanza della classe DateTime che rappresenta il valore massimo possibile di data e ora in C++."
 type: docs
 weight: 7300
 url: /it/cpp/system/datetime/maxvalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/maxvalue/
 ## MaxValue field
 
 
-Un'istanza della classe [DateTime](../) che rappresenta il valore data e ora massimo possibile.
+Un'istanza della classe [DateTime](../) che rappresenta il valore massimo possibile di data e ora.
 
 ```cpp
 static const DateTime System::DateTime::MaxValue

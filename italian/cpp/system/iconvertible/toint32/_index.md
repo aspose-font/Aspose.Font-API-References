@@ -2,7 +2,7 @@
 title: "Metodo System::IConvertible::ToInt32"
 linktitle: "ToInt32"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IConvertible::ToInt32. Converte il valore di questa istanza in un intero con segno a 32 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "Metodo System::IConvertible::ToInt32. Converte il valore di questa istanza in un intero con segno a 32 bit equivalente, utilizzando le informazioni di formattazione specifiche della cultura indicate in C++."
 type: docs
 weight: 900
 url: /it/cpp/system/iconvertible/toint32/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/toint32/
 ## IConvertible::ToInt32 method
 
 
-Converte il valore di questa istanza in un intero con segno a 32 bit equivalente usando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un intero con segno a 32 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
 
 ```cpp
 virtual int32_t System::IConvertible::ToInt32(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual int32_t System::IConvertible::ToInt32(System::SharedPtr<System::IFormatP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

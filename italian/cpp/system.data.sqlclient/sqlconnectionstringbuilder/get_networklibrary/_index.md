@@ -2,7 +2,7 @@
 title: "System::Data::SqlClient::SqlConnectionStringBuilder::get_NetworkLibrary metodo"
 linktitle: "get_NetworkLibrary"
 second_title: "Aspose.Font per C++"
-description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_NetworkLibrary metodo. Restituisce il nome della libreria di rete utilizzata in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::get_NetworkLibrary metodo. Ottiene il nome della libreria di rete utilizzata in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_networklibrary/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_networklibrary
 ## SqlConnectionStringBuilder::get_NetworkLibrary method
 
 
-Ottiene il nome della libreria di rete utilizzata.
+Restituisce il nome della libreria di rete utilizzata.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_NetworkLibrary() const

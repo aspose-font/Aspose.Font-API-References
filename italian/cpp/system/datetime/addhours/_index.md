@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DateTime::AddHours"
+title: "System::DateTime::AddHours metodo"
 linktitle: "AddHours"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::AddHours. Restituisce una nuova istanza della classe DateTime che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e del numero specificato di ore in C++."
+description: "System::DateTime::AddHours metodo. Restituisce una nuova istanza della classe DateTime che rappresenta il valore di data e ora che è la somma del valore rappresentato dall'oggetto corrente e del numero specificato di ore in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/datetime/addhours/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/addhours/
 ## DateTime::AddHours method
 
 
-Restituisce una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e del numero specificato di ore.
+Restituisce una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora che è la somma del valore rappresentato dall'oggetto corrente e del numero specificato di ore.
 
 ```cpp
 DateTime System::DateTime::AddHours(double value) const
@@ -23,11 +23,10 @@ DateTime System::DateTime::AddHours(double value) const
 
 ### ReturnValue
 
-Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora risultante dalla somma del valore rappresentato dall'oggetto corrente e **value** ore
+Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora che è la somma del valore rappresentato dall'oggetto corrente e **value** ore
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

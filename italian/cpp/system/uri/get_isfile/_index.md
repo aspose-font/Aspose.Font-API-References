@@ -1,5 +1,5 @@
 ---
-title: "System::Uri::get_IsFile metodo"
+title: "Metodo System::Uri::get_IsFile"
 linktitle: "get_IsFile"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Uri::get_IsFile. Determina se l'URI rappresentato dall'oggetto corrente è un file in C++."

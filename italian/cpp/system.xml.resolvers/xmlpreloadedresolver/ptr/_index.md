@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Xml::Resolvers::XmlPreloadedResolver::Ptr"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "typedef System::Xml::Resolvers::XmlPreloadedResolver::Ptr. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Resolvers::XmlPreloadedResolver::Ptr =  SharedPtr<XmlPreloadedResolver>
+using System::Xml::Resolvers::XmlPreloadedResolver::Ptr = SharedPtr<XmlPreloadedResolver>
 ```
 
 ## Vedi anche

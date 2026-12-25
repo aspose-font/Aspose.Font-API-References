@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::WebRequest::HttpRequestCreator"
+title: "System::Net::WebRequest::HttpRequestCreator classe"
 linktitle: "HttpRequestCreator"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::WebRequest::HttpRequestCreator. Crea le istanze della classe WebRequest. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Net::WebRequest::HttpRequestCreator classe. Crea le istanze della classe WebRequest. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.net/webrequest/httprequestcreator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webrequest/httprequestcreator/
 ## HttpRequestCreator class
 
 
-Crea le istanze della classe WebRequest. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Crea le istanze della classe WebRequest. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpRequestCreator : public System::Net::IWebRequestCreate
@@ -20,7 +20,7 @@ class HttpRequestCreator : public System::Net::IWebRequestCreate
 
 | Metodo | Descrizione |
 | --- | --- |
-| virtual [Create](./create/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza della classe WebRequest utilizzando l'URI specificato. |
+| virtual [Create](./create/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza della classe WebRequest usando l'URI specificato. |
 ## Vedi anche
 
 * Class [IWebRequestCreate](../../iwebrequestcreate/)

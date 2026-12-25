@@ -1,8 +1,8 @@
 ---
-title: "metodo System::IO::StringReader::Read"
-linktitle: "Read"
+title: "Metodo System::IO::StringReader::Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
-description: "metodo System::IO::StringReader::Read. Legge un singolo carattere dallo stream in C++."
+description: "Metodo System::IO::StringReader::Read. Legge un singolo carattere dal flusso in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.io/stringreader/read/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stringreader/read/
 ## StringReader::Read() method
 
 
-Legge un singolo carattere dal flusso.
+Legge un singolo carattere dallo stream.
 
 ```cpp
 virtual int System::IO::StringReader::Read() override
@@ -29,7 +29,7 @@ Un carattere letto o -1 se non è stato letto alcun carattere
 ## StringReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Legge il numero specificato di caratteri dallo stream nell'array di caratteri specificato, a partire dalla posizione specificata.
+Legge il numero specificato di caratteri dal flusso nell'array di caratteri specificato, iniziando dalla posizione specificata.
 
 ```cpp
 virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, int count) override
@@ -38,8 +38,8 @@ virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | L'array di caratteri in cui scrivere i caratteri letti dallo stream |
-| indice | int | Un indice basato su 0 in **buffer** a partire dal quale iniziare a scrivere |
+| buffer | ArrayPtr\<char_t\> | L'array di caratteri in cui scrivere i caratteri letti dal flusso |
+| indice | int | Un indice basato su zero in **buffer** a partire dal quale iniziare la scrittura |
 | count | int | Il numero di caratteri da leggere dal flusso |
 
 ### ReturnValue

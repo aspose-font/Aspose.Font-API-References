@@ -4,7 +4,7 @@ linktitle: "operator/"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::operator/. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato della divisione del valore specificato e del valore rappresentato dall'oggetto Decimal specificato in C++."
 type: docs
-weight: 28600
+weight: 30600
 url: /it/cpp/system/operator/
 ---
 ## System::operator/ method

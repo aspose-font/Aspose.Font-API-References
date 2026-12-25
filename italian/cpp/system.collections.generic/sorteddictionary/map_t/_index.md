@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sorteddictionary/map_t/
 ## map_t typedef
 
 
-Tipo di dato sottostante.
+Tipo di dati sottostante.
 
 ```cpp
 typedef std::map<TKey, TValue, ComparerAdapter<typename BasePointerType<TKey>::type>, ASPOSE_MAP_ALLOCATOR_TYPE(TKey, TValue)> System::Collections::Generic::SortedDictionary< TKey, TValue >::map_t

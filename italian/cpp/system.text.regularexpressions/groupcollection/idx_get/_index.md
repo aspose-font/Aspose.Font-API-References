@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::RegularExpressions::GroupCollection::idx_get"
+title: "System::Text::RegularExpressions::GroupCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::RegularExpressions::GroupCollection::idx_get. Accessore del gruppo in C++."
+description: "System::Text::RegularExpressions::GroupCollection::idx_get metodo. Accessor del gruppo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.text.regularexpressions/groupcollection/idx_get/

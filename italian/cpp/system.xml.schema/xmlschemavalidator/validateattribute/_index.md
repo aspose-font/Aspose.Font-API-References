@@ -19,10 +19,10 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateAttribute(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo da convalidare. |
-| namespaceUri | const String\& | L'URI dello spazio dei nomi dell'attributo da convalidare. |
-| attributeValue | const String\& | Il valore dell'attributo da convalidare. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al termine della convalida riuscita dell'attributo. Questo parametro può essere **nullptr**. |
+| localName | const String\\& | Il nome locale dell'attributo da convalidare. |
+| namespaceUri | const String\\& | L'URI dello spazio dei nomi dell'attributo da convalidare. |
+| attributeValue | const String\\& | Il valore dell'attributo da convalidare. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al termine di una convalida riuscita dell'attributo. Questo parametro può essere **nullptr**. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Il valore dell'attributo convalidato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)
 * Class [XmlSchemaValidator](../)
@@ -49,10 +48,10 @@ SharedPtr<Object> System::Xml::Schema::XmlSchemaValidator::ValidateAttribute(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo da convalidare. |
-| namespaceUri | const String\& | L'URI dello spazio dei nomi dell'attributo da convalidare. |
-| attributeValue | XmlValueGetter | Una callback [XmlValueGetter](../../xmlvaluegetter/) usata per passare il valore dell'attributo come tipo compatibile con il tipo del Linguaggio di Definizione (XSD) dello [Schema](../../) XML dell'attributo. |
-| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al termine della convalida riuscita dell'attributo. Questo parametro può essere **nullptr**. |
+| localName | const String\\& | Il nome locale dell'attributo da convalidare. |
+| namespaceUri | const String\\& | L'URI dello spazio dei nomi dell'attributo da convalidare. |
+| attributeValue | XmlValueGetter | Una callback [XmlValueGetter](../../xmlvaluegetter/) utilizzata per passare il valore dell'attributo come tipo compatibile con il tipo del Linguaggio di Definizione dello [Schema](../../) XML (XSD) dell'attributo. |
+| schemaInfo | const SharedPtr\<XmlSchemaInfo\>\& | Un oggetto [XmlSchemaInfo](../../xmlschemainfo/) le cui proprietà vengono impostate al termine di una convalida riuscita dell'attributo. Questo parametro può essere **nullptr**. |
 
 ### ReturnValue
 
@@ -61,7 +60,6 @@ Il valore dell'attributo convalidato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Typedef [XmlValueGetter](../../xmlvaluegetter/)
 * Class [XmlSchemaInfo](../../xmlschemainfo/)

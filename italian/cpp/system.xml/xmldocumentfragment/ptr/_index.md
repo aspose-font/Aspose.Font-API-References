@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmldocumentfragment/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlDocumentFragment::Ptr =  SharedPtr<XmlDocumentFragment>
+using System::Xml::XmlDocumentFragment::Ptr = SharedPtr<XmlDocumentFragment>
 ```
 
 ## Vedi anche

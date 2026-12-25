@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet costruttore"
+title: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet constructor"
 linktitle: "XmlSchemaFractionDigitsFacet"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet costruttore. Inizializza una nuova istanza della classe XmlSchemaFractionDigitsFacet in C++."
+description: "System::Xml::Schema::XmlSchemaFractionDigitsFacet::XmlSchemaFractionDigitsFacet constructor. Inizializza una nuova istanza della classe XmlSchemaFractionDigitsFacet in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/xmlschemafractiondigitsfacet/xmlschemafractiondigitsfacet/

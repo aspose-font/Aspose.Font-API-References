@@ -44,8 +44,8 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
-| formats | const ArrayPtr\<String\>\& | Un array di formati da cui **s** può essere convertita. Ogni formato in **formats** può essere qualsiasi sottoinsieme della Raccomandazione W3C per il tipo XML dateTime. Per ulteriori informazioni, vedere la sezione [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) dello [Schema](../../../system.xml.schema/) XML. La stringa **s** è convalidata rispetto a uno di questi formati. |
+| s | const String\\& | La stringa da convertire. |
+| formats | const ArrayPtr\<String\>\& | Un array di formati da cui **s** può essere convertito. Ogni formato in **formats** può essere qualsiasi sottoinsieme della Raccomandazione W3C per il tipo XML dateTime. Per ulteriori informazioni, vedere la sezione [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) dello [Schema](../../../system.xml.schema/) XML. La stringa **s** è convalidata rispetto a uno di questi formati. |
 
 ### ReturnValue
 
@@ -71,8 +71,8 @@ static DateTimeOffset System::Xml::XmlConvert::ToDateTimeOffset(const String &s,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
-| format | const String\& | Il formato da cui **s** è convertita. Il parametro format può essere qualsiasi sottoinsieme della Raccomandazione W3C per il tipo XML dateTime. Per ulteriori informazioni, vedere la sezione [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) dello [Schema](../../../system.xml.schema/) XML. La stringa **s** è convalidata rispetto a questo formato. |
+| s | const String\\& | La stringa da convertire. |
+| format | const String\& | Il formato da cui **s** è convertito. Il parametro format può essere qualsiasi sottoinsieme della Raccomandazione W3C per il tipo XML dateTime. Per ulteriori informazioni, vedere la sezione [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) dello [Schema](../../../system.xml.schema/) XML. La stringa **s** è convalidata rispetto a questo formato. |
 
 ### ReturnValue
 

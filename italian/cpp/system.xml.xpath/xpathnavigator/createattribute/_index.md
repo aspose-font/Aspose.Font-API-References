@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::CreateAttribute"
+title: "System::Xml::XPath::XPathNavigator::CreateAttribute metodo"
 linktitle: "CreateAttribute"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::CreateAttribute. Crea un nodo attributo sul nodo elemento corrente utilizzando il prefisso dello spazio dei nomi, il nome locale e l'URI dello spazio dei nomi specificati con il valore indicato in C++."
+description: "System::Xml::XPath::XPathNavigator::CreateAttribute metodo. Crea un nodo attributo sul nodo elemento corrente utilizzando il prefisso dello spazio dei nomi, il nome locale e l'URI dello spazio dei nomi specificati con il valore indicato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.xpath/xpathnavigator/createattribute/

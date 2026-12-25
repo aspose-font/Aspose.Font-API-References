@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::IsBypassed method"
+title: "System::Net::WebProxy::IsBypassed metodo"
 linktitle: "IsBypassed"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::IsBypassed method. Verifica se il server proxy non viene utilizzato per l'URI specificato in C++."
+description: "System::Net::WebProxy::IsBypassed metodo. Verifica se il server proxy non è utilizzato per l'URI specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net/webproxy/isbypassed/
@@ -23,7 +23,7 @@ bool System::Net::WebProxy::IsBypassed(System::SharedPtr<Uri> host)
 
 ### ReturnValue
 
-Vero quando il server proxy non viene utilizzato per l'URI specificato, altrimenti falso.
+Vero quando il server proxy non è utilizzato per l'URI specificato, altrimenti falso.
 
 ## Vedi anche
 

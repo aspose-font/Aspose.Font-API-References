@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Color::IsNull metodo"
-linktitle: "IsNull"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Color::IsNull metodo. Restituisce sempre false in C++."
 type: docs

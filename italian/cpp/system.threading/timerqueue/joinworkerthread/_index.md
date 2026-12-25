@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::TimerQueue::JoinWorkerThread"
+title: "System::Threading::TimerQueue::JoinWorkerThread metodo"
 linktitle: "JoinWorkerThread"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::TimerQueue::JoinWorkerThread. Unisce il thread di lavoro. Attende indefinitamente se necessario in C++."
+description: "System::Threading::TimerQueue::JoinWorkerThread metodo. Unisce il thread di lavoro. Attende indefinitamente se necessario in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/timerqueue/joinworkerthread/

@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadBoolean metodo"
 linktitle: "ReadBoolean"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BinaryReader::ReadBoolean metodo. Legge un singolo byte dal flusso di input e ne restituisce la rappresentazione booleana in C++."
+description: "System::IO::BinaryReader::ReadBoolean metodo. Legge un singolo byte dal flusso di input e restituisce la sua rappresentazione booleana in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/binaryreader/readboolean/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readboolean/
 ## BinaryReader::ReadBoolean method
 
 
-Legge un singolo byte dallo stream di input e restituisce la sua rappresentazione booleana.
+Legge un singolo byte dal flusso di input e restituisce la sua rappresentazione booleana.
 
 ```cpp
 virtual bool System::IO::BinaryReader::ReadBoolean()

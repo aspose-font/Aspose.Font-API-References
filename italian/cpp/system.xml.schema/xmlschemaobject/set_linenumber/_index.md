@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::set_LineNumber metodo"
+title: "System::Xml::Schema::XmlSchemaObject::set_LineNumber method"
 linktitle: "set_LineNumber"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObject::set_LineNumber metodo. Imposta il numero di riga nel file a cui si riferisce l'elemento dello schema in C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_LineNumber method. Imposta il numero di riga nel file a cui si riferisce l'elemento dello schema in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemaobject/set_linenumber/

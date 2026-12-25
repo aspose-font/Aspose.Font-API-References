@@ -1,8 +1,8 @@
 ---
-title: "System::LockContext::unlock metodo"
+title: "Metodo System::LockContext::unlock"
 linktitle: "unlock"
 second_title: "Aspose.Font per C++"
-description: "System::LockContext::unlock metodo. Sblocca l'oggetto in C++."
+description: "Metodo System::LockContext::unlock. Sblocca l'oggetto in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/lockcontext/unlock/

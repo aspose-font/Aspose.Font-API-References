@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Text::EncoderExceptionFallback::EncoderExceptionFallback"
+title: "System::Text::EncoderExceptionFallback::EncoderExceptionFallback costruttore"
 linktitle: "EncoderExceptionFallback"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Text::EncoderExceptionFallback::EncoderExceptionFallback. Costruttore in C++."
+description: "System::Text::EncoderExceptionFallback::EncoderExceptionFallback costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/encoderexceptionfallback/encoderexceptionfallback/

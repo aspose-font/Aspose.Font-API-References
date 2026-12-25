@@ -21,7 +21,7 @@ class TtfTableBase : public virtual System::Object
 | Metodo | Descrizione |
 | --- | --- |
 | [get_Offset](./get_offset/)() const | Ottiene l'offset dall'inizio di sfnt. |
-| [get_TtfTables](./get_ttftables/)() const | Riferimento al repository della tabella TTF. |
+| [get_TtfTables](./get_ttftables/)() const | Riferimento al repository delle tabelle TTF. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

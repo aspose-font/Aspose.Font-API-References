@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::VerifyPublicId metodo"
 linktitle: "VerifyPublicId"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlConvert::VerifyPublicId metodo. Restituisce l'istanza di stringa passata se tutti i caratteri nell'argomento stringa sono caratteri id pubblici validi in C++."
+description: "System::Xml::XmlConvert::VerifyPublicId metodo. Restituisce l'istanza di stringa passata se tutti i caratteri nell'argomento stringa sono caratteri id pubblico validi in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmlconvert/verifypublicid/
@@ -23,7 +23,7 @@ static String System::Xml::XmlConvert::VerifyPublicId(const String &publicId)
 
 ### ReturnValue
 
-La stringa passata se tutti i caratteri nell'argomento sono caratteri id pubblici validi.
+La stringa passata se tutti i caratteri nell'argomento sono caratteri id pubblico validi.
 
 ## Vedi anche
 

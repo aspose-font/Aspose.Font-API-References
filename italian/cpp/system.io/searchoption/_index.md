@@ -10,7 +10,7 @@ url: /it/cpp/system.io/searchoption/
 ## SearchOption enum
 
 
-Specifica che la ricerca deve essere eseguita solo nella directory corrente, o nella directory corrente e in tutte le sue sottodirectory.
+Specifica che la ricerca deve essere eseguita solo nella directory corrente, oppure nella directory corrente e in tutte le sue sottodirectory.
 
 ```cpp
 enum class SearchOption

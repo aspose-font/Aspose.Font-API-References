@@ -2,7 +2,7 @@
 title: "System::Decimal::GetTypeCode metodo"
 linktitle: "GetTypeCode"
 second_title: "Aspose.Font per C++"
-description: "System::Decimal::GetTypeCode metodo. Ottiene il codice tipo dell'oggetto in C++."
+description: "Metodo System::Decimal::GetTypeCode. Ottiene il codice di tipo dell'oggetto in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/decimal/gettypecode/
@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/gettypecode/
 ## Decimal::GetTypeCode method
 
 
-Ottiene il codice del tipo di oggetto.
+Ottiene il codice tipo dell'oggetto.
 
 ```cpp
 TypeCode System::Decimal::GetTypeCode() const

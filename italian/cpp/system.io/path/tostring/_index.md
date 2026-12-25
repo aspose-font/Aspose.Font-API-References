@@ -2,7 +2,7 @@
 title: "System::IO::Path::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Path::ToString metodo. Restituisce una rappresentazione stringa dell'oggetto Boost''s path in C++."
+description: "System::IO::Path::ToString metodo. Restituisce una rappresentazione stringa dell'oggetto path di Boost''s specificato in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.io/path/tostring/

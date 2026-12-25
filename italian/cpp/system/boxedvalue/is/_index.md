@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValue::is metodo"
-linktitle: "è"
+title: "Metodo System::BoxedValue::is"
+linktitle: "is"
 second_title: "Aspose.Font per C++"
-description: "System::BoxedValue::is metodo. Determina se il tipo del valore incapsulato rappresentato dall'oggetto corrente è **V** in C++."
+description: "Metodo System::BoxedValue::is. Determina se il tipo del valore boxed rappresentato dall'oggetto corrente è V in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/boxedvalue/is/
@@ -19,11 +19,11 @@ template<class V> bool System::BoxedValue<T>::is() const
 
 | Parametro | Descrizione |
 | --- | --- |
-| V | Il tipo che viene confrontato con il tipo del valore incapsulato rappresentato dall'oggetto corrente |
+| V | Il tipo che viene confrontato con il tipo del valore boxed rappresentato dall'oggetto corrente |
 
 ### ReturnValue
 
-True se il tipo del valore incapsulato rappresentato dall'oggetto corrente è **V**, altrimenti - false
+Vero se il tipo del valore boxed rappresentato dall'oggetto corrente è **V**, altrimenti - falso
 
 ## Vedi anche
 

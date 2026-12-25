@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::FontFamily::GetLineSpacing"
+title: "System::Drawing::FontFamily::GetLineSpacing method"
 linktitle: "GetLineSpacing"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::FontFamily::GetLineSpacing. Restituisce l'interlinea della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato in C++."
+description: "System::Drawing::FontFamily::GetLineSpacing method. Restituisce l'interlinea della famiglia di caratteri rappresentata dall'oggetto corrente per lo stile di carattere specificato in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/fontfamily/getlinespacing/

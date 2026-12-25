@@ -1,8 +1,8 @@
 ---
 title: "System::IO::BufferedStream::Read metodo"
-linktitle: "Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BufferedStream::Read metodo. Legge il numero specificato di byte dal flusso sottostante e li scrive nell'array di byte specificato in C++."
+description: "System::IO::BufferedStream::Read metodo. Legge il numero specificato di byte dallo stream sottostante e li scrive nell'array di byte specificato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/bufferedstream/read/
@@ -20,7 +20,7 @@ virtual int32_t System::IO::BufferedStream::Read(const ArrayPtr<uint8_t> &buffer
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | L'array di byte in cui scrivere i byte letti |
-| offset | int32_t | Una posizione a base zero in **buffer** da cui iniziare a scrivere |
+| offset | int32_t | Una posizione basata su 0 in **buffer** da cui iniziare a scrivere |
 | count | int32_t | Il numero di byte da leggere |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ virtual int32_t System::IO::BufferedStream::Read(const System::Details::ArrayVie
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const System::Details::ArrayView\<uint8_t\>\& | L'array di byte in cui scrivere i byte letti |
-| offset | int32_t | Una posizione a base zero in **buffer** da cui iniziare a scrivere |
+| offset | int32_t | Una posizione basata su 0 in **buffer** da cui iniziare a scrivere |
 | count | int32_t | Il numero di byte da leggere |
 
 ### ReturnValue

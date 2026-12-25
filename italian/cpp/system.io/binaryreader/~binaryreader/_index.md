@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryReader::~BinaryReader metodo"
+title: "System::IO::BinaryReader::~BinaryReader method"
 linktitle: "~BinaryReader"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BinaryReader::~BinaryReader metodo. Distruttore in C++."
+description: "System::IO::BinaryReader::~BinaryReader method. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/binaryreader/~binaryreader/

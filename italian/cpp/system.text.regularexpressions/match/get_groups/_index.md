@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::get_Groups metodo"
+title: "Metodo System::Text::RegularExpressions::Match::get_Groups"
 linktitle: "get_Groups"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Match::get_Groups metodo. Ottiene l'elenco dei gruppi in C++."
+description: "Metodo System::Text::RegularExpressions::Match::get_Groups. Ottiene l'elenco dei gruppi in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text.regularexpressions/match/get_groups/
@@ -19,7 +19,7 @@ GroupCollectionPtr System::Text::RegularExpressions::Match::get_Groups()
 
 ### ReturnValue
 
-Gruppi posseduti dal match.
+Gruppi posseduti dalla corrispondenza.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebHeaderCollection::GetValues"
+title: "System::Net::WebHeaderCollection::GetValues metodo"
 linktitle: "GetValues"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebHeaderCollection::GetValues. Restituisce la collezione dei valori dell'intestazione in C++."
+description: "System::Net::WebHeaderCollection::GetValues metodo. Restituisce la collezione dei valori dell'intestazione in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/webheadercollection/getvalues/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFontsSettings classe"
+title: "Classe Aspose::Font::Cff::CffFontsSettings"
 linktitle: "CffFontsSettings"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Cff::CffFontsSettings class. Fornisce impostazioni comuni ai font CFF in C++."
+description: "Classe Aspose::Font::Cff::CffFontsSettings. Fornisce impostazioni comuni ai font CFF in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.cff/cfffontssettings/

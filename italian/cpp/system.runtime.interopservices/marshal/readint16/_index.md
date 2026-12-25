@@ -2,9 +2,9 @@
 title: "Metodo System::Runtime::InteropServices::Marshal::ReadInt16"
 linktitle: "ReadInt16"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::InteropServices::Marshal::ReadInt16. Legge un valore short dalla memoria in C++."
+description: "Metodo System::Runtime::InteropServices::Marshal::ReadInt16. Legge un short dalla memoria in C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /it/cpp/system.runtime.interopservices/marshal/readint16/
 ---
 ## Marshal::ReadInt16 method
@@ -19,7 +19,7 @@ static int16_t System::Runtime::InteropServices::Marshal::ReadInt16(IntPtr ptr, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | IntPtr | Buffer di memoria. |
+| ptr | IntPtr | [Memoria](../../../system/memory/) buffer. |
 | offset | int | Offset al buffer di memoria. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::Cancel metodo"
+title: "Metodo Cancel di System::Threading::CancellationTokenSource"
 linktitle: "Annulla"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationTokenSource::Cancel metodo. Comunica una richiesta di annullamento in C++."
+description: "Metodo Cancel di System::Threading::CancellationTokenSource. Comunica una richiesta di annullamento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/cancellationtokensource/cancel/
@@ -20,7 +20,7 @@ void System::Threading::CancellationTokenSource::Cancel()
 
 
 
-Le callback vengono eseguite in modo sincrono durante questa chiamata.
+Le callback vengono eseguite sincronicamente durante questa chiamata.
 
 ## Vedi anche
 

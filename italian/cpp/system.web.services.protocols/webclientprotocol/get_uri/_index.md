@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_Uri metodo"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_Uri method"
 linktitle: "get_Uri"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Uri metodo. Ottiene l'URI del servizio Web XML in C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Uri method. Ottiene l'URI del servizio Web XML in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web.services.protocols/webclientprotocol/get_uri/

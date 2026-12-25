@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::ResolveVariable method"
+title: "System::Xml::Xsl::XsltContext::ResolveVariable metodo"
 linktitle: "ResolveVariable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XsltContext::ResolveVariable method. Quando sovrascritto in una classe derivata, risolve un riferimento a una variabile e restituisce un IXsltContextVariable che rappresenta la variabile in C++."
+description: "System::Xml::Xsl::XsltContext::ResolveVariable metodo. Quando sovrascritto in una classe derivata, risolve un riferimento a una variabile e restituisce un IXsltContextVariable che rappresenta la variabile in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.xsl/xsltcontext/resolvevariable/
@@ -24,7 +24,7 @@ virtual SharedPtr<IXsltContextVariable> System::Xml::Xsl::XsltContext::ResolveVa
 
 ### ReturnValue
 
-Un [IXsltContextVariable](../../ixsltcontextvariable/) che rappresenta la variabile in fase di esecuzione.
+Un [IXsltContextVariable](../../ixsltcontextvariable/) che rappresenta la variabile a runtime.
 
 ## Vedi anche
 

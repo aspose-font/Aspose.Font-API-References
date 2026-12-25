@@ -19,7 +19,7 @@ static SharedPtr<System::Diagnostics::FileVersionInfo> System::Diagnostics::File
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileName | const String\& | Percorso del file per cui ottenere le informazioni. |
+| fileName | const String\\& | Percorso del file per cui ottenere le informazioni. |
 
 ## Vedi anche
 

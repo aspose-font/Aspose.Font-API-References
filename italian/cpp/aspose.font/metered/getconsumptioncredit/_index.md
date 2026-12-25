@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Metered::GetConsumptionCredit"
+title: "Aspose::Font::Metered::GetConsumptionCredit metodo"
 linktitle: "GetConsumptionCredit"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Metered::GetConsumptionCredit. Ottiene il credito di consumo in C++."
+description: "Aspose::Font::Metered::GetConsumptionCredit metodo. Ottiene il credito di consumo in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font/metered/getconsumptioncredit/

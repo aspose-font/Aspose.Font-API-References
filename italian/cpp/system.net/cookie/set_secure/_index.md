@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::set_Secure metodo"
+title: "Metodo System::Net::Cookie::set_Secure"
 linktitle: "set_Secure"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::set_Secure metodo. Imposta il valore dell'attributo ''Secure'' in C++."
+description: "Metodo System::Net::Cookie::set_Secure. Imposta il valore dell'attributo ''Secure'' in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.net/cookie/set_secure/

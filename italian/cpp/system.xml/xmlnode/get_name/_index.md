@@ -27,13 +27,13 @@ Il nome qualificato del nodo.
 Il nome restituito dipende dal [XmlNode::get_NodeType](../get_nodetype/) del nodo: |||
 |-|-|
 | Tipo | Nome |
-| Attribute | Il nome qualificato dell'attributo. |
+| Attributo | Il nome qualificato dell'attributo. |
 | CDATA | #cdata-section |
 | Comment | #comment |
 | Document | #document |
 | DocumentFragment | #document-fragment |
 | DocumentType | Il nome del tipo di documento. |
-| Element | Il nome qualificato dell'elemento. |
+| Elemento | Il nome qualificato dell'elemento. |
 | Entity | Il nome dell'entità. |
 | EntityReference | Il nome dell'entità referenziata. |
 | Notation | Il nome della notazione. |

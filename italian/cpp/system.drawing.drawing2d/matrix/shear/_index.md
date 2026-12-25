@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/matrix/shear/
 ## Matrix::Shear(float, float) method
 
 
-Applica il vettore di shear specificato alla matrice rappresentata dall'oggetto corrente.
+Applica il vettore di taglio specificato alla matrice rappresentata dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
@@ -30,7 +30,7 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY)
 ## Matrix::Shear(float, float, MatrixOrder) method
 
 
-Applica il vettore di shear specificato alla matrice rappresentata dall'oggetto corrente.
+Applica il vettore di taglio specificato alla matrice rappresentata dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY, MatrixOrder order)

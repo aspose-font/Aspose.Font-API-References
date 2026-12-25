@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection classe"
+title: "System::Xml::Schema::XmlSchemaCollection class"
 linktitle: "XmlSchemaCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaCollection classe. Contiene una cache di schemi XML Schema Definition Language (XSD) e XML-Data Reduced (XDR) in C++."
+description: "System::Xml::Schema::XmlSchemaCollection class. Contiene una cache di schemi XML Schema Definition Language (XSD) e XML-Data Reduced (XDR) in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml.schema/xmlschemacollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacollection/
 ## XmlSchemaCollection class
 
 
-Contiene una cache di schemi XML [Schema](../) Definition Language (XSD) e XML-Data Reduced (XDR).
+Contiene una cache di schemi XML [Schema](../) linguaggio di definizione (XSD) e XML-Data Reduced (XDR).
 
 ```cpp
 class XmlSchemaCollection : public System::Collections::Generic::IEnumerable<SharedPtr<System::Xml::Schema::XmlSchema>>
@@ -20,33 +20,38 @@ class XmlSchemaCollection : public System::Collections::Generic::IEnumerable<Sha
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Add](./add/)(const String\&, const String\&) | Aggiunge lo schema individuato dall'URL fornito nella collezione di schemi. |
-| [Add](./add/)(const String\&, const SharedPtr\<XmlReader\>\&) | Aggiunge lo schema contenuto nel [XmlReader](../../system.xml/xmlreader/) alla collezione di schemi. |
-| [Add](./add/)(const String\&, const SharedPtr\<XmlReader\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Aggiunge lo schema contenuto nel [XmlReader](../../system.xml/xmlreader/) alla collezione di schemi. Il [XmlResolver](../../system.xml/xmlresolver/) specificato è usato per risolvere eventuali risorse esterne. |
-| [Add](./add/)(const SharedPtr\<XmlSchema\>\&) | Aggiunge lo [XmlSchema](../xmlschema/) alla collezione. |
-| [Add](./add/)(const SharedPtr\<XmlSchema\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Aggiunge lo [XmlSchema](../xmlschema/) alla collezione. Il [XmlResolver](../../system.xml/xmlresolver/) specificato è usato per risolvere eventuali riferimenti esterni. |
-| [Add](./add/)(const SharedPtr\<XmlSchemaCollection\>\&) | Aggiunge tutti i namespace definiti nella collezione fornita (inclusi i relativi schemi) a questa collezione. |
-| [Contains](./contains/)(const SharedPtr\<XmlSchema\>\&) | Restituisce un valore che indica se il **targetNamespace** del [XmlSchema](../xmlschema/) specificato è nella collezione. |
-| [Contains](./contains/)(const String\&) | Restituisce un valore che indica se uno schema con il namespace specificato è nella collezione. |
-| [CopyTo](./copyto/)(const ArrayPtr\<SharedPtr\<XmlSchema\>\>\&, int32_t) | Copia tutti gli oggetti [XmlSchema](../xmlschema/) da questa collezione nell'array fornito a partire dall'indice specificato. |
-| [get_Count](./get_count/)() | Restituisce il numero di namespace definiti in questa collezione. |
+| [Add](./add/)(const String\&, const String\&) | Aggiunge lo schema individuato dall'URL specificato alla raccolta di schemi. |
+| [Add](./add/)(const String\&, const SharedPtr\<XmlReader\>\&) | Aggiunge lo schema contenuto nel [XmlReader](../../system.xml/xmlreader/) alla raccolta di schemi. |
+| [Add](./add/)(const String\&, const SharedPtr\<XmlReader\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Aggiunge lo schema contenuto nel [XmlReader](../../system.xml/xmlreader/) alla raccolta di schemi. Il [XmlResolver](../../system.xml/xmlresolver/) specificato viene utilizzato per risolvere eventuali risorse esterne. |
+| [Add](./add/)(const SharedPtr\<XmlSchema\>\&) | Aggiunge il [XmlSchema](../xmlschema/) alla raccolta. |
+| [Add](./add/)(const SharedPtr\<XmlSchema\>\&, const SharedPtr\<System::Xml::XmlResolver\>\&) | Aggiunge il [XmlSchema](../xmlschema/) alla raccolta. Il [XmlResolver](../../system.xml/xmlresolver/) specificato viene utilizzato per risolvere eventuali riferimenti esterni. |
+| [Add](./add/)(const SharedPtr\<XmlSchemaCollection\>\&) | Aggiunge tutti gli spazi dei nomi definiti nella raccolta fornita (incluse le relative schemi) a questa raccolta. |
+| [Contains](./contains/)(const SharedPtr\<XmlSchema\>\&) | Restituisce un valore che indica se il **targetNamespace** del [XmlSchema](../xmlschema/) specificato è nella raccolta. |
+| [Contains](./contains/)(const String\&) | Restituisce un valore che indica se uno schema con lo spazio dei nomi specificato è nella raccolta. |
+| [CopyTo](./copyto/)(const ArrayPtr\<SharedPtr\<XmlSchema\>\>\&, int32_t) | Copia tutti gli oggetti [XmlSchema](../xmlschema/) da questa raccolta nell'array fornito a partire dall'indice specificato. |
+| [get_Count](./get_count/)() | Restituisce il numero di spazi dei nomi definiti in questa raccolta. |
 | [get_NameTable](./get_nametable/)() | Restituisce la [XmlNameTable](../../system.xml/xmlnametable/) predefinita utilizzata da [XmlSchemaCollection](./) durante il caricamento di nuovi schemi. |
-| [GetEnumerator](./getenumerator/)() override | Fornisce supporto per l'iterazione sulla collezione di schemi. |
-| [idx_get](./idx_get/)(const String\&) | Restituisce lo [XmlSchema](../xmlschema/) associato all'URI del namespace fornito. |
+| [GetEnumerator](./getenumerator/)() override | Fornisce il supporto per l'iterazione sulla raccolta di schemi. |
+| [idx_get](./idx_get/)(const String\&) | Restituisce il [XmlSchema](../xmlschema/) associato all'URI dello spazio dei nomi fornito. |
 | [XmlSchemaCollection](./xmlschemacollection/)() | Inizializza una nuova istanza della classe [XmlSchemaCollection](./). |
 | [XmlSchemaCollection](./xmlschemacollection/)(const SharedPtr\<XmlNameTable\>\&) | Inizializza una nuova istanza della classe [XmlSchemaCollection](./) con la [XmlNameTable](../../system.xml/xmlnametable/) specificata. La [XmlNameTable](../../system.xml/xmlnametable/) viene utilizzata durante il caricamento degli schemi. |
+## Campi
+
+| Campo | Descrizione |
+| --- | --- |
+| [ValidationEventHandler](./validationeventhandler/) | Imposta un gestore di eventi per ricevere informazioni sugli errori di convalida XDR e XML schema. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 ## Deprecated
-La classe XmlSchemaCollection è obsoleta. Usa XmlSchemaSet al suo posto.
+La classe XmlSchemaCollection è obsoleta. Utilizzare XmlSchemaSet al suo posto.
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

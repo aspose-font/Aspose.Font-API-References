@@ -19,18 +19,17 @@ StringBuilder * System::Text::StringBuilder::AppendLine()
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::AppendLine(const String\&) method
 
 
-Aggiunge una stringa seguita dal carattere di nuova riga al builder.
+Aggiunge la stringa seguita dal carattere di nuova riga al builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::AppendLine(const String &str)
@@ -43,11 +42,10 @@ StringBuilder * System::Text::StringBuilder::AppendLine(const String &str)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

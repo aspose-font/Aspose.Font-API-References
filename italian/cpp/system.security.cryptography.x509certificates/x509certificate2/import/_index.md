@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method"
 linktitle: "Import"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method. Importa le informazioni dai dati del certificato specificato in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::Import method. Importa le informazioni dai dati del certificato specificati in C++."
 type: docs
-weight: 2400
+weight: 1800
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/import/
 ---
 ## X509Certificate2::Import(const ByteArrayPtr\&) method
 
 
-Importa le informazioni dai dati del certificato specificati.
+Importa le informazioni dai dati di certificato specificati.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(const ByteArrayPtr &data) override
@@ -19,7 +19,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Il nome file del certificato. |
+| dati | const ByteArrayPtr\& | Il nome del file del certificato. |
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 ## X509Certificate2::Import(const ByteArrayPtr\&, const SecureStringPtr\&, X509KeyStorageFlags) method
 
 
-Importa le informazioni dai dati del certificato specificati.
+Importa le informazioni dai dati di certificato specificati.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(const ByteArrayPtr &data, const SecureStringPtr &password, X509KeyStorageFlags key_storage_flags) override
@@ -54,7 +54,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 ## X509Certificate2::Import(const ByteArrayPtr\&, const String\&, X509KeyStorageFlags) method
 
 
-Importa le informazioni dai dati del certificato specificati.
+Importa le informazioni dai dati di certificato specificati.
 
 ```cpp
 void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(const ByteArrayPtr &data, const String &password, X509KeyStorageFlags key_storage_flags) override
@@ -63,8 +63,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Il nome file del certificato. |
-| password | const String\& | La password necessaria per accedere ai dati del certificato. |
+| dati | const ByteArrayPtr\& | Il nome del file del certificato. |
+| password | const String\\& | La password necessaria per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Vedi anche
@@ -87,7 +87,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome file del certificato. |
+| filename | const String\\& | Il nome del file del certificato. |
 
 ## Vedi anche
 
@@ -107,7 +107,7 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome file del certificato. |
+| filename | const String\\& | Il nome del file del certificato. |
 | password | const SecureStringPtr\& | La password necessaria per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
@@ -131,8 +131,8 @@ void System::Security::Cryptography::X509Certificates::X509Certificate2::Import(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome file del certificato. |
-| password | const String\& | La password necessaria per accedere ai dati del certificato. |
+| filename | const String\\& | Il nome del file del certificato. |
+| password | const String\\& | La password necessaria per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Vedi anche

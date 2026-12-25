@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::SetConfiguration method"
+title: "System::Net::Http::Headers::HttpHeaders::SetConfiguration metodo"
 linktitle: "SetConfiguration"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo SetConfiguration della classe System::Net::Http::Headers::HttpHeaders in C++."

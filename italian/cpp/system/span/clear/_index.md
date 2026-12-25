@@ -1,8 +1,8 @@
 ---
-title: "System::Span::Clear metodo"
-linktitle: "Clear"
+title: "Metodo System::Span::Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "System::Span::Clear metodo. Cancella il contenuto del span impostando tutti gli elementi al valore predefinito in C++."
+description: "Metodo System::Span::Clear. Cancella il contenuto dello span impostando tutti gli elementi al valore predefinito in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/span/clear/

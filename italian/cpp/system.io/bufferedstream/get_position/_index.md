@@ -10,7 +10,7 @@ url: /it/cpp/system.io/bufferedstream/get_position/
 ## BufferedStream::get_Position method
 
 
-Restituisce la posizione corrente del flusso.
+Restituisce la posizione corrente dello stream.
 
 ```cpp
 virtual int64_t System::IO::BufferedStream::get_Position() const override

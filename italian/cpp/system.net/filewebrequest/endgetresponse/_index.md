@@ -10,7 +10,7 @@ url: /it/cpp/system.net/filewebrequest/endgetresponse/
 ## FileWebRequest::EndGetResponse method
 
 
-Attende finché la richiesta asincrona specificata per la risorsa non termina.
+Attende fino al completamento della richiesta asincrona specificata per la risorsa.
 
 ```cpp
 virtual System::SharedPtr<WebResponse> System::Net::FileWebRequest::EndGetResponse(System::SharedPtr<IAsyncResult> asyncResult) override

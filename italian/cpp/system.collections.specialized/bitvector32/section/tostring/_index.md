@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::ToString metodo"
+title: "Metodo System::Collections::Specialized::BitVector32::Section::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::Section::ToString metodo. Converte il valore rappresentato dall'oggetto corrente in stringa in C++."
+description: "Metodo System::Collections::Specialized::BitVector32::Section::ToString. Converte il valore rappresentato dall'oggetto corrente in una stringa in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.specialized/bitvector32/section/tostring/
@@ -26,7 +26,7 @@ String System::Collections::Specialized::BitVector32::Section::ToString() const
 ## Section::ToString(BitVector32::Section) method
 
 
-Converte il valore rappresentato dal parametro value in stringa.
+Converte il valore rappresentato dal parametro value in una stringa.
 
 ```cpp
 static String System::Collections::Specialized::BitVector32::Section::ToString(BitVector32::Section value)

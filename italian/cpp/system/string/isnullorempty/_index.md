@@ -38,7 +38,7 @@ static bool System::String::IsNullOrEmpty(const String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../) da controllare. |
+| str | const String\& | [String](../) da verificare. |
 
 ### ReturnValue
 
@@ -46,7 +46,6 @@ true se la stringa è null o vuota, false altrimenti.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

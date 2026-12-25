@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XPath::XPathNodeIterator::get_Count()
 
 ### ReturnValue
 
-L'indice dell'ultimo nodo nel set di nodi selezionati, o 0 se non ci sono nodi selezionati.
+L'indice dell'ultimo nodo nel set di nodi selezionato, o 0 se non ci sono nodi selezionati.
 
 ## Vedi anche
 

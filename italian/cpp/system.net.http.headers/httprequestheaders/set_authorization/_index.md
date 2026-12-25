@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization metodo"
 linktitle: "set_Authorization"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization method. Imposta un valore dell'intestazione ''Authorization'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Authorization metodo. Imposta un valore dell'intestazione ''Authorization'' in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system.net.http.headers/httprequestheaders/set_authorization/

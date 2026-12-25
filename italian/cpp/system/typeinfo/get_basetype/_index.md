@@ -4,7 +4,7 @@ linktitle: "get_BaseType"
 second_title: "Aspose.Font per C++"
 description: "System::TypeInfo::get_BaseType metodo. Restituisce il descrittore del tipo base in C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /it/cpp/system/typeinfo/get_basetype/
 ---
 ## TypeInfo::get_BaseType method
@@ -23,7 +23,6 @@ Puntatore al descrittore del tipo base o null se non trovato.
 
 ## Vedi anche
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

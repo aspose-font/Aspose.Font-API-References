@@ -1,5 +1,5 @@
 ---
-title: "System::Net::EndPoint::Create metodo"
+title: "Metodo System::Net::EndPoint::Create"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Net::EndPoint::Create. Crea una nuova istanza della classe EndPoint utilizzando l'indirizzo socket specificato in C++."
@@ -19,7 +19,7 @@ virtual System::SharedPtr<EndPoint> System::Net::EndPoint::Create(System::Shared
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| socketAddress | System::SharedPtr\<SocketAddress\> | L'indirizzo socket che verrà usato per inizializzare una nuova istanza. |
+| socketAddress | System::SharedPtr\<SocketAddress\> | L'indirizzo socket che verrà utilizzato per inizializzare una nuova istanza. |
 
 ### ReturnValue
 

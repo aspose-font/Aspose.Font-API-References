@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_PaleGreen metodo"
+title: "Metodo System::Drawing::Pens::get_PaleGreen"
 linktitle: "get_PaleGreen"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_PaleGreen metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF98FB98 in C++."
+description: "Metodo System::Drawing::Pens::get_PaleGreen. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF98FB98 in C++."
 type: docs
 weight: 10400
 url: /it/cpp/system.drawing/pens/get_palegreen/

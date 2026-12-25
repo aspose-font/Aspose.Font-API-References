@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::ReadElementContentAsDecimal"
+title: "System::Xml::XmlReader::ReadElementContentAsDecimal method"
 linktitle: "ReadElementContentAsDecimal"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadElementContentAsDecimal. Legge l'elemento corrente e restituisce il contenuto come oggetto Decimal in C++."
+description: "System::Xml::XmlReader::ReadElementContentAsDecimal method. Legge l'elemento corrente e restituisce il contenuto come oggetto Decimal in C++."
 type: docs
 weight: 5700
 url: /it/cpp/system.xml/xmlreader/readelementcontentasdecimal/

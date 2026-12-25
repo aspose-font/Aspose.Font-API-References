@@ -19,7 +19,7 @@ void System::Drawing::Region::Intersect(const Rectangle &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const Rectangle\& | Un rettangolo che definisce una regione da intersecare con questa regione |
+| rect | const Rectangle\& | Un rettangolo che definisce una regione con cui intersecare questa regione |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ void System::Drawing::Region::Intersect(const RectangleF &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const RectangleF\& | Un rettangolo che definisce una regione da intersecare con questa regione |
+| rect | const RectangleF\& | Un rettangolo che definisce una regione con cui intersecare questa regione |
 
 ## Vedi anche
 
@@ -59,7 +59,7 @@ void System::Drawing::Region::Intersect(const SharedPtr<Drawing2D::GraphicsPath>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un percorso che definisce una regione da intersecare con questa regione |
+| percorso | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Un percorso che definisce una regione con cui intersecare questa regione |
 
 ## Vedi anche
 
@@ -85,7 +85,6 @@ void System::Drawing::Region::Intersect(const SharedPtr<Region> &region)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

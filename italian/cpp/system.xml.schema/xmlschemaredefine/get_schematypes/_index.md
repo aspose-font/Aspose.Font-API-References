@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaRedefine::get_SchemaTypes"
+title: "System::Xml::Schema::XmlSchemaRedefine::get_SchemaTypes metodo"
 linktitle: "get_SchemaTypes"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Xml::Schema::XmlSchemaRedefine::get_SchemaTypes. Restituisce l'XmlSchemaObjectTable, per tutti i tipi semplici e complessi nello schema, che contiene l'interpretazione post-compilazione del valore SchemaTypes in C++."

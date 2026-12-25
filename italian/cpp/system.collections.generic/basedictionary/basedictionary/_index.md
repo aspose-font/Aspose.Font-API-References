@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Collections::Generic::BaseDictionary::BaseDictionary"
+title: "System::Collections::Generic::BaseDictionary::BaseDictionary costruttore"
 linktitle: "BaseDictionary"
 second_title: "Aspose.Font per C++"
 description: "Costruttore System::Collections::Generic::BaseDictionary::BaseDictionary. Crea una struttura dati vuota in C++."
@@ -58,7 +58,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | src | BaseType * | [Object](../../../system/object/) da cui copiare i dati. |
-| argomenti | const Args\&... | Argomenti da inoltrare al costruttore della mappa sottostante. |
+| args | const Args\&... | Argomenti da inoltrare al costruttore della mappa sottostante. |
 
 ## Vedi anche
 
@@ -69,7 +69,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 ## BaseDictionary::BaseDictionary(int, const Args\&...) constructor
 
 
-Costruttore forwarding per passare gli argomenti al costruttore della mappa sottostante.
+Costruttore di inoltro per passare gli argomenti al costruttore della mappa sottostante.
 
 ```cpp
 template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictionary(int, const Args &... args)
@@ -82,7 +82,7 @@ template<class...> System::Collections::Generic::BaseDictionary<Map>::BaseDictio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | int | Argomenti da inoltrare alla mappa sottostante. |
+| args | int | Argomenti da inoltrare alla mappa sottostante. |
 
 ## Vedi anche
 

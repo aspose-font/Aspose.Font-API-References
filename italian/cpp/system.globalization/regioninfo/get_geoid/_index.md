@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_geoid/
 ## RegionInfo::get_GeoId method
 
 
-Restituisce l'identificatore univoco per una regione.
+Ottiene l'identificatore univoco per una regione.
 
 ```cpp
 virtual int System::Globalization::RegionInfo::get_GeoId() const

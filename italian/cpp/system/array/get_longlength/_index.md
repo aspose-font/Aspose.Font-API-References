@@ -2,7 +2,7 @@
 title: "System::Array::get_LongLength method"
 linktitle: "get_LongLength"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::get_LongLength. Restituisce un intero a 64 bit che rappresenta il numero totale di tutti gli elementi in tutte le dimensioni dell'array in C++."
+description: "System::Array::get_LongLength method. Restituisce un intero a 64 bit che rappresenta il numero totale di tutti gli elementi in tutte le dimensioni dell'array in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system/array/get_longlength/

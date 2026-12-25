@@ -2,7 +2,7 @@
 title: "System::DateTime::operator- metodo"
 linktitle: "operator-"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::operator- metodo. Restituisce un'istanza della classe TimeSpan che rappresenta l'intervallo di tempo tra i valori data e ora rappresentati dall'oggetto corrente e da quello specificato in C++."
+description: "System::DateTime::operator- metodo. Restituisce un'istanza della classe TimeSpan che rappresenta l'intervallo di tempo tra i valori di data e ora rappresentati dall'oggetto corrente e da quello specificato in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system/datetime/operator-/
@@ -29,7 +29,6 @@ Un'istanza della classe [TimeSpan](../../timespan/) che rappresenta l'intervallo
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::operator-(TimeSpan) const method
@@ -48,11 +47,10 @@ DateTime System::DateTime::operator-(TimeSpan value) const
 
 ### ReturnValue
 
-Una nuova istanza della classe [DateTime](../) che rappresenta il valore data e ora risultante dalla sottrazione di **value** dal valore rappresentato dall'oggetto corrente.
+Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data e ora risultante dalla sottrazione di **value** dal valore rappresentato dall'oggetto corrente.
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

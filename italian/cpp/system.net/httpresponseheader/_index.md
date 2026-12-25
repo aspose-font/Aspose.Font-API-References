@@ -1,16 +1,16 @@
 ---
-title: "Enum System::Net::HttpResponseHeader"
+title: "System::Net::HttpResponseHeader enum"
 linktitle: "HttpResponseHeader"
 second_title: "Aspose.Font per C++"
 description: "System::Net::HttpResponseHeader enum. Elenca le intestazioni di risposta http in C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /it/cpp/system.net/httpresponseheader/
 ---
 ## HttpResponseHeader enum
 
 
-Elenca le intestazioni di risposta http.
+Enumera le intestazioni della risposta http.
 
 ```cpp
 enum class HttpResponseHeader

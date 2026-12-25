@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::set_IsEmpty metodo"
+title: "Metodo System::Xml::XmlElement::set_IsEmpty"
 linktitle: "set_IsEmpty"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::set_IsEmpty metodo. Imposta il formato del tag dell'elemento in C++."
+description: "Metodo System::Xml::XmlElement::set_IsEmpty. Imposta il formato del tag dell'elemento in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml/xmlelement/set_isempty/

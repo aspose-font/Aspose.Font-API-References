@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::CreateMask metodo"
+title: "System::Collections::Specialized::BitVector32::CreateMask method"
 linktitle: "CreateMask"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::CreateMask metodo. Crea la prima maschera in una serie in C++."
+description: "System::Collections::Specialized::BitVector32::CreateMask method. Crea la prima maschera in una serie in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.specialized/bitvector32/createmask/

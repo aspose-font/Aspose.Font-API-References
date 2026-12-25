@@ -2,7 +2,7 @@
 title: "Metodo System::ObjectExt::ArrayInitializerCast"
 linktitle: "ArrayInitializerCast"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::ArrayInitializerCast. Converte i valori fondamentali di un array (che C# fa implicitamente ma C++ apparentemente no) in C++."
+description: "Metodo System::ObjectExt::ArrayInitializerCast. Converte i valori fondamentali degli array (che C# fa implicitamente ma C++ apparentemente no) in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/objectext/arrayinitializercast/
@@ -24,7 +24,7 @@ template<typename To,typename ...> static std::enable_if<(std::is_fundamental<To
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | Da ... | Valori da convertire e inserire nell'array di destinazione. |
+| args | Da ... | Valori da convertire e inserire nell'array di destinazione. |
 
 ### ReturnValue
 

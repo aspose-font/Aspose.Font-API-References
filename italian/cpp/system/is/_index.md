@@ -4,7 +4,7 @@ linktitle: "È"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Is. Funzione di corrispondenza di livello superiore. Applica un modello a un valore in C++."
 type: docs
-weight: 22000
+weight: 23700
 url: /it/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
@@ -47,17 +47,17 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 
 | Parametro | Descrizione |
 | --- | --- |
-| ExpressionT | tipo di espressione sinistra. |
+| ExpressionT | tipo di espressione a sinistra. |
 | ConstantT | tipo di espressione costante. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sinistra | const ExpressionT\& | espressione che sarà verificata. |
+| sinistra | const ExpressionT\& | espressione che sarà controllata. |
 | costante | const ConstantT\& | espressione che sarà confrontata con quella di sinistra. |
 
 ### ReturnValue
 
-vero se il controllo del tipo ha esito positivo, falso altrimenti.
+vero se il controllo del tipo ha successo, falso altrimenti.
 
 ## Vedi anche
 
@@ -76,17 +76,17 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 | Parametro | Descrizione |
 | --- | --- |
 | PatternT | tipo da verificare. |
-| ExpressionT | tipo di espressione sinistra. |
+| ExpressionT | tipo di espressione a sinistra. |
 | ResultT | tipo dell'espressione risultato. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sinistra | const ExpressionT\& | espressione che sarà verificata. |
-| risultato | ResultT\& | variabile a cui verrà assegnato il tipo controllato. |
+| sinistra | const ExpressionT\& | espressione che sarà controllata. |
+| risultato | ResultT\& | variabile a cui verrà assegnato il tipo verificato. |
 
 ### ReturnValue
 
-vero se il controllo del tipo ha esito positivo, falso altrimenti.
+vero se il controllo del tipo ha successo, falso altrimenti.
 
 ## Vedi anche
 

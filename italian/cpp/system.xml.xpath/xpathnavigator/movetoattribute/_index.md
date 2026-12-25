@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToAttribute metodo"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToAttribute metodo. Sposta lo XPathNavigator all'attributo con il nome locale e l'URI dello spazio dei nomi corrispondenti in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToAttribute metodo. Sposta lo XPathNavigator sull'attributo con il nome locale e l'URI dello spazio dei nomi corrispondenti in C++."
 type: docs
 weight: 5100
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetoattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/movetoattribute/
 ## XPathNavigator::MoveToAttribute method
 
 
-Sposta il [XPathNavigator](../) all'attributo con il nome locale e l'URI dello spazio dei nomi corrispondenti.
+Sposta il [XPathNavigator](../) sull'attributo con il nome locale e l'URI dello spazio dei nomi corrispondenti.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToAttribute(String localName, String namespaceURI)

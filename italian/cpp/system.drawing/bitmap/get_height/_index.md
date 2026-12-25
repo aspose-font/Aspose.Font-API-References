@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::get_Height metodo"
+title: "System::Drawing::Bitmap::get_Height method"
 linktitle: "get_Height"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::get_Height metodo. Restituisce l'altezza dell'immagine in pixel in C++."
+description: "System::Drawing::Bitmap::get_Height method. Restituisce l'altezza dell'immagine in pixel in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/bitmap/get_height/

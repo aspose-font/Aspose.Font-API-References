@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhheatable/get_version/
 ## TtfHheaTable::get_Version method
 
 
-Ottiene la versione.
+Ottiene version.
 
 ```cpp
 float Aspose::Font::TtfTables::TtfHheaTable::get_Version() const

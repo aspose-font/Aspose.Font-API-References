@@ -19,7 +19,7 @@ TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TK
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | TKey | Chiave da cercare. |
+| key | TKey | Chiave da cercare. |
 
 ### ReturnValue
 

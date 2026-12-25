@@ -25,6 +25,5 @@ Puntatore all'assembly in esecuzione.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Assembly](../)
-* Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Text::UTF7Encoding::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Text::UTF7Encoding::GetHashCode metodo. Ottiene il codice hash della codifica in C++."
 type: docs

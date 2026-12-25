@@ -1,8 +1,8 @@
 ---
-title: "costruttore System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs"
+title: "Costruttore System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs"
 linktitle: "XmlNodeChangedEventArgs"
 second_title: "Aspose.Font per C++"
-description: "costruttore System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs. Inizializza una nuova istanza della classe XmlNodeChangedEventArgs in C++."
+description: "Costruttore System::Xml::XmlNodeChangedEventArgs::XmlNodeChangedEventArgs. Inizializza una nuova istanza della classe XmlNodeChangedEventArgs in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlnodechangedeventargs/xmlnodechangedeventargs/

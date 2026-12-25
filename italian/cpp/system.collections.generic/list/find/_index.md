@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Find method"
-linktitle: "Trova"
+title: "Metodo System::Collections::Generic::List::Find"
+linktitle: "Find"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::List::Find metodo. Cerca un elemento che soddisfa un predicato specifico in C++."
+description: "Metodo System::Collections::Generic::List::Find. Cerca un elemento che soddisfa un predicato specifico in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.collections.generic/list/find/
@@ -19,7 +19,7 @@ T System::Collections::Generic::List<T>::Find(System::Predicate<T> predicate)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| predicate | System::Predicate\<T\> | [Predicato](../../../system/predicate/) per verificare gli elementi. |
+| predicate | System::Predicate\<T\> | [Predicate](../../../system/predicate/) per verificare gli elementi. |
 
 ### ReturnValue
 

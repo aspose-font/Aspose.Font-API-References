@@ -1,13 +1,13 @@
 ---
-title: "Metodo Aspose::Font::Font::Convert"
-linktitle: "Convert"
+title: "Aspose::Font::Font::Convert metodo"
+linktitle: "Converti"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Font::Convert. Converte il Font in un altro formato in C++."
+description: "Aspose::Font::Font::Convert metodo. Converte il Font in un altro formato in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font/font/convert/
 ---
-## Font::Convert method
+## Font::Convert(Aspose::Font::FontType) method
 
 
 Converte il [Font](../) in un altro formato.
@@ -27,13 +27,44 @@ System::SharedPtr<Font> Aspose::Font::Font::Convert(Aspose::Font::FontType fontT
 ## Osservazioni
 
 
-Nota: il tipo [Font](../) TTF è ora supportato solo.
+Nota: i tipi di font TTF e CFF sono ora supportati solo.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontType](../../fonttype/)
+* Class [Font](../)
+* Namespace [Aspose::Font](../../)
+* Library [Aspose.Font for C++](../../../)
+## Font::Convert(Aspose::Font::FontType, System::SharedPtr\<Conversion::ConversionOptions\>) method
+
+
+Converte il font in un altro formato utilizzando le opzioni di conversione specificate.
+
+```cpp
+virtual System::SharedPtr<Conversion::FontConversionResult> Aspose::Font::Font::Convert(Aspose::Font::FontType fontType, System::SharedPtr<Conversion::ConversionOptions> options)
+```
+
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| fontType | Aspose::Font::FontType | Tipo di formato [Font](../) in cui convertire. |
+| options | System::SharedPtr\<Conversion::ConversionOptions\> | Opzioni che controllano il processo di conversione. |
+
+### ReturnValue
+
+Un risultato di conversione contenente il font convertito e informazioni aggiuntive specifiche della conversione, se disponibili.
+## Osservazioni
+
+
+Nota: i tipi di font TTF e CFF sono ora supportati solo.
+
+## Vedi anche
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [FontConversionResult](../../../aspose.font.conversion/fontconversionresult/)
+* Enum [FontType](../../fonttype/)
+* Class [ConversionOptions](../../../aspose.font.conversion/conversionoptions/)
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

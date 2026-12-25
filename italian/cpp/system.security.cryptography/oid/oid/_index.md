@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Security::Cryptography::Oid::Oid"
+title: "System::Security::Cryptography::Oid::Oid costruttore"
 linktitle: "Oid"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Security::Cryptography::Oid::Oid. Informazioni RTTI in C++."
+description: "System::Security::Cryptography::Oid::Oid costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/oid/oid/
@@ -43,7 +43,6 @@ System::Security::Cryptography::Oid::Oid(const SharedPtr<Oid> &oid)
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Oid](../)
-* Class [Oid](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Oid::Oid(const String\&) constructor
@@ -58,7 +57,7 @@ System::Security::Cryptography::Oid::Oid(const String &oid)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oid | const String\& | Valore [String](../../../system/string/) dell'identificatore dell'oggetto. |
+| oid | const String\& | [String](../../../system/string/) valore dell'identificatore dell'oggetto. |
 
 ## Vedi anche
 
@@ -78,8 +77,8 @@ System::Security::Cryptography::Oid::Oid(const String &value, const String &frie
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const String\& | Valore [String](../../../system/string/) dell'identificatore dell'oggetto. |
-| friendly_name | const String\& | Nome leggibile dell'oggetto. |
+| value | const String\& | [String](../../../system/string/) valore dell'identificatore dell'oggetto. |
+| friendly_name | const String\\& | Nome leggibile dell'oggetto. |
 
 ## Vedi anche
 

@@ -2,15 +2,15 @@
 title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName classe"
 linktitle: "X500DistinguishedName"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName classe. Rappresenta il nome distinto del certificato X509. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o utilizzando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName classe. Rappresenta il nome distinto di un certificato X509. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 200
+weight: 500
 url: /it/cpp/system.security.cryptography.x509certificates/x500distinguishedname/
 ---
 ## X500DistinguishedName class
 
 
-Rappresenta il nome distinto del certificato X509. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o utilizzando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta il nome distinto del certificato X509. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class X500DistinguishedName : public System::Security::Cryptography::AsnEncodedData
@@ -20,7 +20,7 @@ class X500DistinguishedName : public System::Security::Cryptography::AsnEncodedD
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Decode](./decode/)(X500DistinguishedNameFlags) const | Decodifica il nome usando i parametri specificati dalle flag. |
+| [Decode](./decode/)(X500DistinguishedNameFlags) const | Decodifica il nome usando i parametri specificati dai flag. |
 | [Format](./format/)(bool) const override | Formatta il nome per la stampa. |
 | [get_Name](./get_name/)() const | Ottiene il nome distinto del certificato. |
 | [X500DistinguishedName](./x500distinguishedname/)(const SharedPtr\<AsnEncodedData\>\&) | Informazioni RTTI. |

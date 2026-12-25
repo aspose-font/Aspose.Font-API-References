@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Sockets::Socket::ReceiveMessageFrom"
+title: "System::Net::Sockets::Socket::ReceiveMessageFrom metodo"
 linktitle: "ReceiveMessageFrom"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Sockets::Socket::ReceiveMessageFrom. Riceve dati dal punto finale specificato e li scrive nell'array di byte specificato in C++."
+description: "System::Net::Sockets::Socket::ReceiveMessageFrom metodo. Riceve i dati dal endpoint specificato e li scrive nell'array di byte specificato in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.net.sockets/socket/receivemessagefrom/
@@ -21,7 +21,7 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::ArrayPtr<uint8_
 | --- | --- | --- |
 | buffer | System::ArrayPtr\<uint8_t\> | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags\& | Il comportamento di ricezione. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint remoto. |
 | ipPacketInformation | IPPacketInformation\& | Il parametro di output dove verranno assegnate le informazioni sul pacchetto. |
@@ -54,7 +54,7 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::Details::ArrayV
 | --- | --- | --- |
 | buffer | System::Details::ArrayView\<uint8_t\> | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags\& | Il comportamento di ricezione. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint remoto. |
 | ipPacketInformation | IPPacketInformation\& | Il parametro di output dove verranno assegnate le informazioni sul pacchetto. |
@@ -86,7 +86,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(S
 | --- | --- | --- |
 | buffer | System::Details::StackArray\<uint8_t, N\>\& | L'array di byte in cui verranno assegnati i dati ricevuti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
-| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato dall'indice 'offset'. |
+| size | int32_t | Il numero di byte da ricevere che verrà assegnato all'array di byte specificato a partire dall'indice 'offset'. |
 | socketFlags | SocketFlags\& | Il comportamento di ricezione. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | L'endpoint remoto. |
 | ipPacketInformation | IPPacketInformation\& | Il parametro di output dove verranno assegnate le informazioni sul pacchetto. |

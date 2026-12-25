@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/font/get_strikeout/
 ## Font::get_Strikeout method
 
 
-Determina se il carattere rappresentato dall'oggetto corrente ha lo stile barrato applicato.
+Determina se il font rappresentato dall'oggetto corrente ha lo stile barrato applicato.
 
 ```cpp
 bool System::Drawing::Font::get_Strikeout()

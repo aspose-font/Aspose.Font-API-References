@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::rbegin metodo"
 linktitle: "rbegin"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::List::rbegin metodo. Restituisce un iteratore inverso all'ultimo elemento della collezione const-qualificata (primo in ordine inverso) in C++."
+description: "System::Collections::Generic::List::rbegin metodo. Ottiene un iteratore inverso all'ultimo elemento della collezione const-qualificata (primo in ordine inverso) in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.collections.generic/list/rbegin/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/rbegin/
 ## List::rbegin() const method
 
 
-Ottiene un iteratore inverso all'ultimo elemento della raccolta qualificata const (primo in ordine inverso).
+Ottiene un iteratore inverso all'ultimo elemento della collezione qualificata come const (primo in ordine inverso).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::rbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::rbegin() const noe
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'ultimo elemento nella lista qualificata come const (primo in ordine inverso).
+Un iteratore inverso che punta all'ultimo elemento nella lista const-qualificata (primo in ordine inverso).
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore inverso che punta all'ultimo elemento nella lista qualificata come 
 ## List::rbegin() method
 
 
-Ottiene un iteratore inverso all'ultimo elemento della raccolta (primo in ordine inverso).
+Ottiene un iteratore inverso all'ultimo elemento della collezione (primo in ordine inverso).
 
 ```cpp
 reverse_iterator System::Collections::Generic::List<T>::rbegin() noexcept

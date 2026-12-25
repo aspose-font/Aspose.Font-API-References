@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::get_CanBeCanceled metodo"
+title: "Metodo System::Threading::CancellationToken::get_CanBeCanceled"
 linktitle: "get_CanBeCanceled"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationToken::get_CanBeCanceled metodo. Restituisce se questo token può trovarsi nello stato annullato in C++."
+description: "Metodo System::Threading::CancellationToken::get_CanBeCanceled. Restituisce se questo token può trovarsi nello stato cancellato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/cancellationtoken/get_canbecanceled/
@@ -19,7 +19,7 @@ bool System::Threading::CancellationToken::get_CanBeCanceled() const
 
 ### ReturnValue
 
-true se questo token può trovarsi nello stato annullato; altrimenti, false.
+true se questo token può trovarsi nello stato cancellato; altrimenti, false.
 ## Osservazioni
 
 

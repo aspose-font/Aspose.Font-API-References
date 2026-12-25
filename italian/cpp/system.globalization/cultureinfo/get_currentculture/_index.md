@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_currentculture/
 ## CultureInfo::get_CurrentCulture method
 
 
-Restituisce la cultura impostata per il thread corrente.
+Ottiene la cultura impostata per il thread corrente.
 
 ```cpp
 static const CultureInfoPtr & System::Globalization::CultureInfo::get_CurrentCulture()
@@ -19,7 +19,7 @@ static const CultureInfoPtr & System::Globalization::CultureInfo::get_CurrentCul
 
 ### ReturnValue
 
-Oggetto cultura.
+Oggetto Culture.
 
 ## Vedi anche
 

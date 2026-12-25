@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/resulttask/complete/
 ## ResultTask::Complete method
 
 
-Imposta il valore di risultato per il task e lo completa.
+Imposta il valore di risultato per l'attività e la completa.
 
 ```cpp
 void System::Threading::Tasks::ResultTask<T>::Complete(const T &result)

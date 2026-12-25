@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Stack::Push"
+title: "System::Collections::Generic::Stack::Push metodo"
 linktitle: "Push"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Stack::Push. Inserisce l'elemento in cima allo stack in C++."
+description: "System::Collections::Generic::Stack::Push metodo. Inserisce l'elemento in cima allo stack in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections.generic/stack/push/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ProductHeaderValue::TryParse metodo"
+title: "System::Net::Http::Headers::ProductHeaderValue::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::TryParse metodo. Tenta di convertire una stringa passata in un'istanza della classe ProductHeaderValue in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::TryParse method. Tenta di convertire una stringa passata in un'istanza della classe ProductHeaderValue in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/productheadervalue/tryparse/
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

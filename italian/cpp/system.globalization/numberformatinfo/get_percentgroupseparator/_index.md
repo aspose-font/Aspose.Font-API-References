@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_percentgroupseparator/
 ## NumberFormatInfo::get_PercentGroupSeparator method
 
 
-Ottiene il separatore di raggruppamento nei valori percentuali.
+Ottiene il separatore di gruppo nei valori percentuali.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_PercentGroupSeparator() const

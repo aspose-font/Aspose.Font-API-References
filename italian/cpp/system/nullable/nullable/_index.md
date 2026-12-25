@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::Nullable costruttore"
+title: "System::Nullable::Nullable constructor"
 linktitle: "Nullable"
 second_title: "Aspose.Font per C++"
-description: "System::Nullable::Nullable costruttore. Crea un'istanza che rappresenta un valore nullo in C++."
+description: "System::Nullable::Nullable constructor. Crea un'istanza che rappresenta un valore nullo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/nullable/nullable/
@@ -10,7 +10,7 @@ url: /it/cpp/system/nullable/nullable/
 ## Nullable::Nullable() constructor
 
 
-Crea un'istanza che rappresenta un valore nullo.
+Costruisce un'istanza che rappresenta un valore nullo.
 
 ```cpp
 System::Nullable<T>::Nullable()
@@ -24,7 +24,7 @@ System::Nullable<T>::Nullable()
 ## Nullable::Nullable(const Nullable\<T1\>\&) constructor
 
 
-Crea un'istanza che rappresenta un valore rappresentato dall'oggetto [Nullable](../) specificato. L'oggetto nullable specificato può rappresentare un valore di tipo diverso rispetto al tipo di base dell'istanza creata, nel qual caso il valore rappresentato viene convertito in un valore di tipo T.
+Costruisce un'istanza che rappresenta un valore rappresentato dall'oggetto [Nullable](../) specificato. L'oggetto nullable specificato può rappresentare un valore di tipo diverso rispetto al tipo di base dell'istanza costruita, nel qual caso il valore rappresentato viene convertito in un valore di tipo T.
 
 ```cpp
 template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
@@ -38,13 +38,12 @@ template<typename T1> System::Nullable<T>::Nullable(const Nullable<T1> &value)
 ## Vedi anche
 
 * Class [Nullable](../)
-* Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Nullable::Nullable(const T1\&) constructor
 
 
-Crea un'istanza della classe [Nullable](../) che rappresenta il valore specificato convertito (se necessario) al valore del tipo di base T.
+Costruisce un'istanza della classe [Nullable](../) che rappresenta il valore specificato convertito (se necessario) al valore del tipo di base T.
 
 ```cpp
 template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
@@ -67,7 +66,7 @@ template<typename T1> System::Nullable<T>::Nullable(const T1 &value)
 ## Nullable::Nullable(std::nullptr_t) constructor
 
 
-Crea un'istanza che rappresenta null.
+Costruisce un'istanza che rappresenta null.
 
 ```cpp
 System::Nullable<T>::Nullable(std::nullptr_t)

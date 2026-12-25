@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddTicks(int64_t ticks) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tick | int64_t | Numero di tick positivo o negativo. |
+| ticks | int64_t | Numero di tick positivo o negativo. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Risultato dell'operazione.
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

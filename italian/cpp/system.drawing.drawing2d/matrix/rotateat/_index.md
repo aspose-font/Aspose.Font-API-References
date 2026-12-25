@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/matrix/rotateat/
 ## Matrix::RotateAt(float, const PointF\&) method
 
 
-Ruota la matrice rappresentata dall'oggetto corrente in senso orario attorno al punto specificato dell'angolo specificato.
+Ruota la matrice rappresentata dall'oggetto corrente in senso orario attorno al punto specificato di un angolo specificato.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &point)
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 ## Matrix::RotateAt(float, const PointF\&, MatrixOrder) method
 
 
-Ruota la matrice rappresentata dall'oggetto corrente in senso orario attorno al punto specificato dell'angolo specificato.
+Ruota la matrice rappresentata dall'oggetto corrente in senso orario attorno al punto specificato di un angolo specificato.
 
 ```cpp
 void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &point, MatrixOrder order)

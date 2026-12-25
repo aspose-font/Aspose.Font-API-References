@@ -23,7 +23,7 @@ La direzione dell'intestazione SOAP.
 ## Osservazioni
 
 
-Recupera la direzione dell'intestazione SOAP.
+Ottiene la direzione dell'intestazione SOAP.
 ## Vedi anche
 
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)

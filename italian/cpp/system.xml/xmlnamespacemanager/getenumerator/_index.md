@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamespaceManager::GetEnumerator metodo. Restituisce un enumeratore da usare per iterare attraverso gli spazi dei nomi nell'XmlNamespaceManager in C++."
+description: "System::Xml::XmlNamespaceManager::GetEnumerator metodo. Restituisce un enumeratore da utilizzare per iterare attraverso gli spazi dei nomi nel XmlNamespaceManager in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlnamespacemanager/getenumerator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnamespacemanager/getenumerator/
 ## XmlNamespaceManager::GetEnumerator method
 
 
-Restituisce un enumeratore da usare per iterare attraverso gli spazi dei nomi nel [XmlNamespaceManager](../).
+Restituisce un enumeratore da utilizzare per iterare attraverso gli spazi dei nomi nel [XmlNamespaceManager](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<String>> System::Xml::XmlNamespaceManager::GetEnumerator() override

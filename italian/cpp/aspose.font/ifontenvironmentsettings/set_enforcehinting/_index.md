@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/ifontenvironmentsettings/set_enforcehinting/
 ## IFontEnvironmentSettings::set_EnforceHinting method
 
 
-Questo flag controlla la logica dell'utilizzo del bytecode hinting. Se è true, il font deve abilitare il bytecode hinting; se è false, il bytecode hinting sarà attivato/disattivato in base alla logica predefinita. Per impostazione predefinita è false.
+Questo flag controlla la logica dell'uso del bytecode hinting. Se è true, il font deve abilitare il bytecode hinting; se è false, il bytecode hinting sarà attivato/disattivato in base alla logica predefinita. Per impostazione predefinita è false.
 
 ```cpp
 virtual void Aspose::Font::IFontEnvironmentSettings::set_EnforceHinting(bool value)=0

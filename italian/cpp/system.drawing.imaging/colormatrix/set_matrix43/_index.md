@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix43/
 ## ColorMatrix::set_Matrix43 method
 
 
-Imposta un valore nella riga 4 e nella colonna 3.
+Imposta un valore nella quarta riga e nella quarta colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix43(float value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_ProxyAuthorization metodo"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_ProxyAuthorization method"
 linktitle: "get_ProxyAuthorization"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_ProxyAuthorization metodo. Ottiene un valore dell'intestazione ''Proxy-Authorization'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_ProxyAuthorization method. Ottiene un valore dell'intestazione ''Proxy-Authorization'' in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_proxyauthorization/

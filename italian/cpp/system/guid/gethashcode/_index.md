@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Guid::GetHashCode"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Guid::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Guid::GetHashCode. Restituisce un codice hash per l'oggetto corrente in C++."
+description: "Metodo System::Guid::GetHashCode. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/guid/gethashcode/

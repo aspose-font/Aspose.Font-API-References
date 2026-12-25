@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours"
+title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours metodo"
 linktitle: "get_MaxContours"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours. Ottiene i contorni maxContours uint16 in glifi non composti in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours metodo. Ottiene uint16 maxContours contorni in glifo non composto in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcontours/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcontours/
 ## TtfMaxpTable::get_MaxContours method
 
 
-Ottiene uint16 maxContours contorni in un glifo non composto.
+Ottiene uint16 maxContours contorni in glifo non composto.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxContours() const

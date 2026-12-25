@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_usmaxcontext/
 ## TtfOs2Table::get_USMaxContext method
 
 
-Ottiene il valore di USMaxContext.
+Ottiene il valore USMaxContext.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USMaxContext() const

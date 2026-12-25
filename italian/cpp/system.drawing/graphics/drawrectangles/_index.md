@@ -19,7 +19,7 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegnano i rettangoli |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare durante il disegno dei rettangoli |
 | rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) di rettangoli da disegnare |
 
 ## Vedi anche
@@ -43,7 +43,7 @@ void System::Drawing::Graphics::DrawRectangles(const SharedPtr<Pen> &pen, const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Una penna da usare quando si disegnano i rettangoli |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare durante il disegno dei rettangoli |
 | rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) di rettangoli da disegnare |
 
 ## Vedi anche

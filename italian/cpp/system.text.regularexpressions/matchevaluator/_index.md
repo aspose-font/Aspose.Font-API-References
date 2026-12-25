@@ -13,7 +13,7 @@ url: /it/cpp/system.text.regularexpressions/matchevaluator/
 Tipo delegate per valutare la corrispondenza.
 
 ```cpp
-using System::Text::RegularExpressions::MatchEvaluator =  System::MulticastDelegate<System::String(MatchPtr)>
+using System::Text::RegularExpressions::MatchEvaluator = System::MulticastDelegate<System::String(MatchPtr)>
 ```
 
 ## Vedi anche

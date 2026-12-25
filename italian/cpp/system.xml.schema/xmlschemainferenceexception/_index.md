@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemainferenceexception/
 
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInferenceException =  System::ExceptionWrapper<Details_XmlSchemaInferenceException>
+using System::Xml::Schema::XmlSchemaInferenceException = System::ExceptionWrapper<Details_XmlSchemaInferenceException>
 ```
 
 ## Vedi anche

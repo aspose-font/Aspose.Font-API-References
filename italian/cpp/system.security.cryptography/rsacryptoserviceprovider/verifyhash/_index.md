@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash metodo"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash. Verifica che la firma dell'hash specificato sia valida in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash metodo. Verifica che la firma dell'hash specificato sia valida in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/verifyhash/
@@ -20,8 +20,8 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(ByteAr
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | hash | ByteArrayPtr | Valore hash dei dati firmati. |
-| signature | ByteArrayPtr | Dati della firma. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| firma | ByteArrayPtr | Dati della firma. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | SharedPtr\<RSASignaturePadding\> | Modalità di padding. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -45,12 +45,12 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyHash(const 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Hash calcolato per i dati ricevuti. |
-| str | const String\& | Nome dell'algoritmo hash utilizzato. |
-| rgb_signature | const ByteArrayPtr\& | Firma così come ricevuta. |
+| str | const String\\& | Nome dell'algoritmo di hash utilizzato. |
+| rgb_signature | const ByteArrayPtr\& | Firma così ricevuta. |
 
 ### ReturnValue
 
-True se la firma è valida, false altrimenti.
+Vero se la firma è valida, falso altrimenti.
 
 ## Vedi anche
 

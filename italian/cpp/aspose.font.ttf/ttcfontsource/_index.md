@@ -20,9 +20,9 @@ class TtcFontSource : public Aspose::Font::IFontSource
 
 | Metodo | Descrizione |
 | --- | --- |
-| [GetFontDefinitions](./getfontdefinitions/)() override | Restituisce l'array di definizione del [Font](../../aspose.font/font/) della sorgente TTC [Font](../../aspose.font/font/). |
-| [TtcFontSource](./ttcfontsource/)(System::SharedPtr\<Sources::StreamSource\>) | Crea una sorgente TTC [Font](../../aspose.font/font/) basata su un oggetto che fornisce lo stream IStreamSource. |
-| [TtcFontSource](./ttcfontsource/)(System::String) | Crea una sorgente TTC [Font](../../aspose.font/font/) basata sul percorso del file della collezione di font ttc. |
+| [GetFontDefinitions](./getfontdefinitions/)() override | Restituisce l'array di definizioni del [Font](../../aspose.font/font/) della sorgente TTC [Font](../../aspose.font/font/). |
+| [TtcFontSource](./ttcfontsource/)(const System::SharedPtr\<Sources::StreamSource\>\&) | Crea una sorgente TTC [Font](../../aspose.font/font/) basata su un oggetto che fornisce lo stream IStreamSource. |
+| [TtcFontSource](./ttcfontsource/)(const System::String\&) | Crea una sorgente TTC [Font](../../aspose.font/font/) basata sul percorso del file della collezione di font ttc. |
 ## Vedi anche
 
 * Class [IFontSource](../../aspose.font/ifontsource/)

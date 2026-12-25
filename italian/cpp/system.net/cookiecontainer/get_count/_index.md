@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::get_Count metodo"
+title: "metodo System::Net::CookieContainer::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieContainer::get_Count metodo. Restituisce il numero degli elementi della collezione in C++."
+description: "metodo System::Net::CookieContainer::get_Count. Restituisce il numero degli elementi della raccolta in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/cookiecontainer/get_count/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookiecontainer/get_count/
 ## CookieContainer::get_Count method
 
 
-Restituisce il numero degli elementi della raccolta.
+Restituisce il numero degli elementi della collezione.
 
 ```cpp
 int32_t System::Net::CookieContainer::get_Count()
@@ -19,7 +19,7 @@ int32_t System::Net::CookieContainer::get_Count()
 
 ### ReturnValue
 
-Il numero degli elementi della collezione.
+Il numero degli elementi della raccolta.
 
 ## Vedi anche
 

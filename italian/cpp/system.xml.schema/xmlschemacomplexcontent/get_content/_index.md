@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaContent> System::Xml::Schema::XmlSchemaComplexContent::get_Co
 
 ### ReturnValue
 
-Una delle due classi [XmlSchemaComplexContentRestriction](../../xmlschemacomplexcontentrestriction/) o [XmlSchemaComplexContentExtension](../../xmlschemacomplexcontentextension/).
+Una delle classi [XmlSchemaComplexContentRestriction](../../xmlschemacomplexcontentrestriction/) o [XmlSchemaComplexContentExtension](../../xmlschemacomplexcontentextension/).
 
 ## Vedi anche
 

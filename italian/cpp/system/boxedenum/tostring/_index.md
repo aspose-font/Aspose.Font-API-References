@@ -10,7 +10,7 @@ url: /it/cpp/system/boxedenum/tostring/
 ## BoxedEnum::ToString method
 
 
-Converte il valore incapsulato rappresentato dall'oggetto corrente in una stringa.
+Converte il valore boxed rappresentato dall'oggetto corrente in una stringa.
 
 ```cpp
 System::String System::BoxedEnum<E, UT>::ToString() const override

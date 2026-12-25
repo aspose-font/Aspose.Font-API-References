@@ -2,7 +2,7 @@
 title: "Classe System::Security::SecurityElement"
 linktitle: "SecurityElement"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::SecurityElement. Modello di oggetto XML per la codifica di oggetti di sicurezza. Non implementato. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Security::SecurityElement. Modello di oggetto XML per la codifica di oggetti di sicurezza. Non implementato. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security/securityelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security/securityelement/
 ## SecurityElement class
 
 
-Modello di oggetto XML per la codifica di oggetti di sicurezza. Non implementato. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
+Modello di oggetto XML per la codifica di oggetti di sicurezza. Non implementato. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class SecurityElement : public System::Object
@@ -22,14 +22,14 @@ class SecurityElement : public System::Object
 | --- | --- |
 | [AddAttribute](./addattribute/)(const String\&, const String\&) | Aggiunge un attributo al tag. |
 | [AddChild](./addchild/)(SecurityElement) | Aggiunge un tag figlio. |
-| [Attribute](./attribute/)(const String\&) | Restituisce il valore dell'attributo. |
+| [Attribute](./attribute/)(const String\&) | Ottiene il valore dell'attributo. |
 | [Copy](./copy/)() | Clona il tag. |
 | [Equal](./equal/)(SecurityElement) | Verifica l'uguaglianza dei parametri. |
-| static [Escape](./escape/)(const String\&) | Escapa i caratteri nella stringa XML. |
+| static [Escape](./escape/)(const String\&) | Esegue l'escape dei caratteri nella stringa XML. |
 | static [FromString](./fromstring/)(const String\&) | Crea un elemento dal codice XML. |
-| [get_Attributes](./get_attributes/)() | Restituisce gli attributi del tag. |
-| [get_Children](./get_children/)() | Restituisce gli oggetti figlio del tag. |
-| [get_Tag](./get_tag/)() | Restituisce il nome del tag. |
+| [get_Attributes](./get_attributes/)() | Ottiene gli attributi del tag. |
+| [get_Children](./get_children/)() | Ottiene gli oggetti figlio del tag. |
+| [get_Tag](./get_tag/)() | Ottiene il nome del tag. |
 | [get_Text](./get_text/)() | Ottiene il testo interno del tag. |
 | static [IsValidAttributeName](./isvalidattributename/)(const String\&) | Verifica se il nome dell'attributo è valido. |
 | static [IsValidAttributeValue](./isvalidattributevalue/)(const String\&) | Verifica se il valore dell'attributo è valido. |

@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Type1::Type1Encoding::UnicodeToGid"
+title: "Aspose::Font::Type1::Type1Encoding::UnicodeToGid metodo"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Type1::Type1Encoding::UnicodeToGid. Restituisce GlyphId per Unicode. O notdef se il font non contiene un glifo per l'Unicode. L'id del glifo è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: l'id di Type1 è un nome di glifo, istanza della classe (GlyphStringId). L'id di TTF è un indice intero, istanza della classe (GlyphUInt32Id) in C++."
+description: "Aspose::Font::Type1::Type1Encoding::UnicodeToGid metodo. Restituisce GlyphId per Unicode. O notdef se il font non contiene un glifo per l'Unicode. L'id del glifo è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: Type1''s id è un nome di glifo, istanza della classe (GlyphStringId). TTF''s id è un indice intero, istanza della classe (GlyphUInt32Id) in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.type1/type1encoding/unicodetogid/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/type1encoding/unicodetogid/
 ## Type1Encoding::UnicodeToGid method
 
 
-Restituisce GlyphId per Unicode. O notdef se il font non contiene un glifo per l'Unicode. L'id del glifo è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: l'id di [Type1](../../) è un nome di glifo, istanza della classe ([GlyphStringId](../)). L'id di TTF è un indice intero, istanza della classe ([GlyphUInt32Id](../)).
+Restituisce GlyphId per Unicode. O notdef se il font non contiene un glifo per l'Unicode. L'id del glifo è un numero unico per un glifo, dipendente dal tipo di font. Per esempio: [Type1](../../)'s id è un nome di glifo, istanza della classe ([GlyphStringId](../)). L'id di TTF è un indice intero, istanza della classe ([GlyphUInt32Id](../)).
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::UnicodeToGid(uint32_t unicode) override
@@ -23,7 +23,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::UnicodeTo
 
 ### ReturnValue
 
-Identificatore del glifo relativo all'Unicode fornito.
+Identificatore del glifo relativo all'unicode fornito.
 
 ## Vedi anche
 

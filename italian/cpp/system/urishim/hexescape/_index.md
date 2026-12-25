@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::UriShim::HexEscape"
+title: "System::UriShim::HexEscape metodo"
 linktitle: "HexEscape"
 second_title: "Aspose.Font per C++"
-description: "System::UriShim::HexEscape method. Converte il carattere nella forma esadecimale escapata in C++."
+description: "System::UriShim::HexEscape metodo. Converte il carattere in una forma esadecimale escapata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/urishim/hexescape/

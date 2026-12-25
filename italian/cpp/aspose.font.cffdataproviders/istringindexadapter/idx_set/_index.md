@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::idx_set metodo"
+title: "Metodo Aspose::Font::CffDataProviders::IStringIndexAdapter::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo idx_set della classe Aspose::Font::CffDataProviders::IStringIndexAdapter in C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::CopyTo metodo"
+title: "System::Collections::Generic::BaseSet::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::CopyTo metodo. Copia il contenuto dell'hash negli elementi di un array esistente in C++."
+description: "System::Collections::Generic::BaseSet::CopyTo method. Copia il contenuto dell'hash negli elementi di un array esistente in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/baseset/copyto/

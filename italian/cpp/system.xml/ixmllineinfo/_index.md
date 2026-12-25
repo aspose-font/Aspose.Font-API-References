@@ -2,7 +2,7 @@
 title: "System::Xml::IXmlLineInfo classe"
 linktitle: "IXmlLineInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::IXmlLineInfo classe. Fornisce un'interfaccia per consentire a una classe di restituire le informazioni di riga e posizione in C++."
+description: "System::Xml::IXmlLineInfo classe. Fornisce un'interfaccia per consentire a una classe di restituire informazioni su riga e posizione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/ixmllineinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/ixmllineinfo/
 ## IXmlLineInfo class
 
 
-Fornisce un'interfaccia per consentire a una classe di restituire informazioni su riga e posizione.
+Fornisce un'interfaccia per consentire a una classe di restituire informazioni di riga e posizione.
 
 ```cpp
 class IXmlLineInfo : public virtual System::Object

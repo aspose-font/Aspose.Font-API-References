@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxSizeOfInstructions metodo"
 linktitle: "get_MaxSizeOfInstructions"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxSizeOfInstructions. Ottiene il conteggio in byte uint16 maxSizeOfInstructions per le istruzioni dei glifi in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxSizeOfInstructions metodo. Ottiene uint16 maxSizeOfInstructions conteggio dei byte per le istruzioni dei glifi in C++."
 type: docs
 weight: 1000
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxsizeofinstructions/

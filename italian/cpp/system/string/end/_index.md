@@ -2,7 +2,7 @@
 title: "System::String::end metodo"
 linktitle: "end"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::end. Restituisce un puntatore alla fine del buffer della stringa effettiva. Non rialloca mai nulla. Non garantisce che il buffer sia terminato con null in C++."
+description: "System::String::end metodo. Restituisce un puntatore alla fine del buffer della stringa reale. Non rialloca mai nulla. Non garantisce che il buffer sia terminato con null in C++."
 type: docs
 weight: 900
 url: /it/cpp/system/string/end/
@@ -10,7 +10,7 @@ url: /it/cpp/system/string/end/
 ## String::end method
 
 
-Restituisce un puntatore alla fine del buffer della stringa reale. Non riassegna mai nulla. Non garantisce che il buffer sia terminato con null.
+Restituisce un puntatore alla fine del buffer della stringa reale. Non rialloca mai nulla. Non garantisce che il buffer sia terminato con null.
 
 ```cpp
 const UChar * System::String::end() const
@@ -19,7 +19,7 @@ const UChar * System::String::end() const
 
 ### ReturnValue
 
-Puntatore al primo elemento dopo il buffer della stringa effettiva, terminato o meno con null.
+Puntatore al primo elemento dopo il buffer della stringa reale, terminato con null o meno.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlEntity::get_InnerText"
+title: "System::Xml::XmlEntity::get_InnerText metodo"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlEntity::get_InnerText. Restituisce i valori concatenati del nodo entità e di tutti i suoi figli in C++."
+description: "System::Xml::XmlEntity::get_InnerText metodo. Restituisce i valori concatenati del nodo entità e di tutti i suoi figli in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlentity/get_innertext/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlentity/get_innertext/
 ## XmlEntity::get_InnerText method
 
 
-Restituisce i valori concatenati del nodo entità e di tutti i suoi figli.
+Restituisce i valori concatenati del nodo di entità e di tutti i suoi figli.
 
 ```cpp
 String System::Xml::XmlEntity::get_InnerText() override

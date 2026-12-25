@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::Seek metodo"
-linktitle: "Cerca"
+title: "Metodo Seek di System::IO::STDIOStreamWrapperBase"
+linktitle: "Seek"
 second_title: "Aspose.Font per C++"
-description: "System::IO::STDIOStreamWrapperBase::Seek metodo. Imposta la posizione dello stream rappresentato dall'oggetto corrente in C++."
+description: "Metodo Seek di System::IO::STDIOStreamWrapperBase. Imposta la posizione del flusso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/stdiostreamwrapperbase/seek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stdiostreamwrapperbase/seek/
 ## STDIOStreamWrapperBase::Seek method
 
 
-Imposta la posizione del flusso rappresentato dall'oggetto corrente.
+Imposta la posizione dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 virtual int64_t System::IO::STDIOStreamWrapperBase<T, typename>::Seek(int64_t offset, SeekOrigin origin) override
@@ -24,7 +24,7 @@ virtual int64_t System::IO::STDIOStreamWrapperBase<T, typename>::Seek(int64_t of
 
 ### ReturnValue
 
-La nuova posizione del flusso
+La nuova posizione dello stream
 
 ## Vedi anche
 

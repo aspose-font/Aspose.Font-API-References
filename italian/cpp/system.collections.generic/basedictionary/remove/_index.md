@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseDictionary::Remove metodo. Rimuove una chiave specifica dal dizionario in C++."
+description: "System::Collections::Generic::BaseDictionary::Remove metodo. Rimuove la chiave specifica dal dizionario in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.collections.generic/basedictionary/remove/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseDictionary<Map>::Remove(const key_t &key)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const key_t\& | Chiave da rimuovere. |
+| key | const key_t\& | Chiave da rimuovere. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.net/httpwebrequest/addrange/
 ## HttpWebRequest::AddRange(int32_t) method
 
 
-Aggiunge l'intestazione 'Range' alla richiesta corrente.
+Aggiunge l'intestazione '[Range](../../../system/range/)' alla richiesta corrente.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
@@ -19,7 +19,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| intervallo | int32_t | L'inizio o la fine dell'intervallo di richiesta. |
+| intervallo | int32_t | L'inizio o la fine dell'intervallo della richiesta. |
 
 ## Vedi anche
 
@@ -29,7 +29,7 @@ virtual void System::Net::HttpWebRequest::AddRange(int32_t range)
 ## HttpWebRequest::AddRange(System::String, int32_t, int32_t) method
 
 
-Aggiunge l'intestazione 'Range' alla richiesta corrente.
+Aggiunge l'intestazione '[Range](../../../system/range/)' alla richiesta corrente.
 
 ```cpp
 virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier, int32_t from, int32_t to)
@@ -39,8 +39,8 @@ virtual void System::Net::HttpWebRequest::AddRange(System::String rangeSpecifier
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | rangeSpecifier | System::String | L'unità in cui vengono specificati gli intervalli. |
-| from | int32_t | L'inizio dell'intervallo di richiesta. |
-| to | int32_t | La fine dell'intervallo di richiesta. |
+| da | int32_t | L'inizio dell'intervallo della richiesta. |
+| a | int32_t | La fine dell'intervallo di richiesta. |
 
 ## Vedi anche
 

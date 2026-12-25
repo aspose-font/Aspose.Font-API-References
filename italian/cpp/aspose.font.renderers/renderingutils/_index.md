@@ -18,17 +18,17 @@ class RenderingUtils
 
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
 | [LineSpacingType](./linespacingtype/) | Tipo di interlinea. Numero di pixel o percentuale dell'altezza del carattere. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) testo in BitMap. Restituisce il risultato in formato PNG come flusso di byte. |
 | [RenderingUtils](./renderingutils/)() |  |
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::DateTimeOffset::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::GetHashCode metodo. Ottiene il codice hash per l'oggetto DateTimeOffset corrente in C++."
+description: "Metodo System::DateTimeOffset::GetHashCode. Ottiene il codice hash per l'oggetto DateTimeOffset corrente in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system/datetimeoffset/gethashcode/

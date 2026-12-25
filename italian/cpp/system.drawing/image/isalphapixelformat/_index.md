@@ -4,7 +4,7 @@ linktitle: "IsAlphaPixelFormat"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Image::IsAlphaPixelFormat metodo. Determina se il formato pixel specificato contiene informazioni alfa in C++."
 type: docs
-weight: 3100
+weight: 3300
 url: /it/cpp/system.drawing/image/isalphapixelformat/
 ---
 ## Image::IsAlphaPixelFormat method

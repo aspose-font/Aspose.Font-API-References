@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontDefinitionParser::Parse metodo"
+title: "Metodo Aspose::Font::IFontDefinitionParser::Parse"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFontDefinitionParser::Parse metodo. Analizza il file di font in C++."
+description: "Metodo Aspose::Font::IFontDefinitionParser::Parse. Analizza il file di font in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font/ifontdefinitionparser/parse/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font/ifontdefinitionparser/parse/
 Analizza il file di font.
 
 ```cpp
-virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(System::SharedPtr<Sources::StreamSource> fontStreamSource)=0
+virtual System::SharedPtr<Sources::FontDefinition> Aspose::Font::IFontDefinitionParser::Parse(const System::SharedPtr<Sources::StreamSource> &fontStreamSource)=0
 ```
 
 ## Vedi anche

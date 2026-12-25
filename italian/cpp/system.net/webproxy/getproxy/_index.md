@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::GetProxy metodo"
+title: "Metodo System::Net::WebProxy::GetProxy"
 linktitle: "GetProxy"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::GetProxy metodo. Restituisce l'URI proxy per una richiesta web in C++."
+description: "Metodo System::Net::WebProxy::GetProxy. Restituisce l'URI proxy per una richiesta web in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/webproxy/getproxy/

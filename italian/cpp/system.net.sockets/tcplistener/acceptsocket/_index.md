@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpListener::AcceptSocket metodo"
+title: "Metodo System::Net::Sockets::TcpListener::AcceptSocket"
 linktitle: "AcceptSocket"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpListener::AcceptSocket metodo. Accetta la richiesta di connessione in sospeso e restituisce il socket utilizzato per inviare e ricevere dati in C++."
+description: "System::Net::Sockets::TcpListener::AcceptSocket method. Accetta la richiesta di connessione in sospeso e restituisce il socket utilizzato per inviare e ricevere dati in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.sockets/tcplistener/acceptsocket/

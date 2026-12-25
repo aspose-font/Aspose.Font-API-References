@@ -1,8 +1,8 @@
 ---
-title: "System::Text::DecoderReplacementFallback::get_DefaultString metodo"
+title: "System::Text::DecoderReplacementFallback::get_DefaultString method"
 linktitle: "get_DefaultString"
 second_title: "Aspose.Font per C++"
-description: "System::Text::DecoderReplacementFallback::get_DefaultString metodo. Ottiene la stringa di sostituzione in C++."
+description: "System::Text::DecoderReplacementFallback::get_DefaultString method. Ottiene la stringa di sostituzione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/decoderreplacementfallback/get_defaultstring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/decoderreplacementfallback/get_defaultstring/
 ## DecoderReplacementFallback::get_DefaultString method
 
 
-Ottiene la stringa di sostituzione.
+Restituisce la stringa di sostituzione.
 
 ```cpp
 const String & System::Text::DecoderReplacementFallback::get_DefaultString() const

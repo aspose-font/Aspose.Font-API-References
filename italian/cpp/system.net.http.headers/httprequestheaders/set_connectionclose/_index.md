@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose metodo"
+title: "Metodo System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose"
 linktitle: "set_ConnectionClose"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose metodo. Imposta un valore che indica se il valore dell'intestazione ''Connection'' contiene ''Close'' in C++."
+description: "Metodo System::Net::Http::Headers::HttpRequestHeaders::set_ConnectionClose. Imposta un valore che indica se il valore dell'intestazione ''Connection'' contiene ''Close'' in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.net.http.headers/httprequestheaders/set_connectionclose/

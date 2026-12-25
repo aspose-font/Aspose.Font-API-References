@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::Dns costruttore"
+title: "Costruttore System::Net::Dns::Dns"
 linktitle: "Dns"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Dns::Dns costruttore. Il costruttore predefinito eliminato in C++."
+description: "System::Net::Dns::Dns constructor. Il costruttore predefinito eliminato in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net/dns/dns/

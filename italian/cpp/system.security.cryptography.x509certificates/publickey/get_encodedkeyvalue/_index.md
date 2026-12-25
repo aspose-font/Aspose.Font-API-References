@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue metodo"
+title: "Metodo System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue"
 linktitle: "get_EncodedKeyValue"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue metodo. Ottiene il valore della chiave pubblica codificato in ASN.1 in C++."
+description: "Metodo System::Security::Cryptography::X509Certificates::PublicKey::get_EncodedKeyValue. Ottiene il valore della chiave pubblica codificato in ASN.1 in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography.x509certificates/publickey/get_encodedkeyvalue/

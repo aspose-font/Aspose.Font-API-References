@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::PersianCalendar::GetDaysInYear metodo"
+title: "Metodo System::Globalization::PersianCalendar::GetDaysInYear"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::PersianCalendar::GetDaysInYear metodo. Ottiene il numero di giorni nell'anno specifico in C++."
+description: "Metodo System::Globalization::PersianCalendar::GetDaysInYear. Ottiene il numero di giorni in un anno specifico in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/persiancalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/persiancalendar/getdaysinyear/
 ## PersianCalendar::GetDaysInYear(int) const method
 
 
-Restituisce il numero di giorni nell'anno specifico.
+Ottiene il numero di giorni in un anno specifico.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ Numero di giorni nell'anno specificato.
 ## PersianCalendar::GetDaysInYear(int, int) const method
 
 
-Restituisce il numero di giorni nell'anno specifico.
+Ottiene il numero di giorni in un anno specifico.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetDaysInYear(int year, int era) const override
@@ -47,7 +47,7 @@ int System::Globalization::PersianCalendar::GetDaysInYear(int year, int era) con
 
 ### ReturnValue
 
-Numero di giorni nell'anno specificato dell'era specificata.
+Numero di giorni nell'anno specificato di era specificata.
 
 ## Vedi anche
 

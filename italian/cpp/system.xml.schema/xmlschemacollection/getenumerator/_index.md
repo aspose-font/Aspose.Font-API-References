@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaCollection::GetEnumerator metodo. Fornisce il supporto per l'iterazione sulla collezione di schemi in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaCollection::GetEnumerator. Fornisce il supporto per l'iterazione sulla collezione di schemi in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemacollection/getenumerator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacollection/getenumerator/
 ## XmlSchemaCollection::GetEnumerator method
 
 
-Fornisce supporto per l'iterazione sulla collezione di schemi.
+Fornisce il supporto per l'iterazione sulla raccolta di schemi.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaCollection::GetEnumerator() override

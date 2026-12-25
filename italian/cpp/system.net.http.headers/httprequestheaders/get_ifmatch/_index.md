@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch method"
+title: "Metodo System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch"
 linktitle: "get_IfMatch"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch method. Restituisce un valore dell'intestazione ''If-Match'' in C++."
+description: "Metodo System::Net::Http::Headers::HttpRequestHeaders::get_IfMatch. Restituisce un valore dell'intestazione ''If-Match'' in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_ifmatch/

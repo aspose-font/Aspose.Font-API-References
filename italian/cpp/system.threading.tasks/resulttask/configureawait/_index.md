@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::ResultTask::ConfigureAwait metodo"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultTask::ConfigureAwait metodo. Configura il comportamento delle attese su questo task di risultato riguardo alla cattura del contesto in C++."
+description: "System::Threading::Tasks::ResultTask::ConfigureAwait metodo. Configura come gli await su questo task di risultato devono comportarsi riguardo alla cattura del contesto in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading.tasks/resulttask/configureawait/
@@ -19,7 +19,7 @@ Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::T
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| continueOnCapturedContext | bool | Indica se continuare sul contesto catturato |
+| continueOnCapturedContext | bool | Se continuare sul contesto catturato |
 
 ### ReturnValue
 

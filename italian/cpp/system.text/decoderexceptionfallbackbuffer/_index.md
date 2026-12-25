@@ -1,10 +1,10 @@
 ---
-title: "System::Text::DecoderExceptionFallbackBuffer class"
+title: "System::Text::DecoderExceptionFallbackBuffer classe"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font per C++"
-description: "System::Text::DecoderExceptionFallbackBuffer class. Buffer per la strategia di fallback di decodifica che lancia eccezioni. Non memorizza nulla effettivamente, ma lancia un'eccezione. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Text::DecoderExceptionFallbackBuffer classe. Buffer per la strategia di fallback di decodifica che lancia eccezioni. Non memorizza effettivamente nulla, ma lancia eccezioni. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o violazioni di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 400
+weight: 500
 url: /it/cpp/system.text/decoderexceptionfallbackbuffer/
 ---
 ## DecoderExceptionFallbackBuffer class
@@ -22,9 +22,9 @@ class DecoderExceptionFallbackBuffer : public System::Text::DecoderFallbackBuffe
 | --- | --- |
 | [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/)() | Costruttore. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | Gestisce il fallimento della decodifica. |
-| [get_Remaining](./get_remaining/)() const override | Restituisce il numero di caratteri rimanenti. |
-| [GetNextChar](./getnextchar/)() override | Ottiene il prossimo carattere disponibile. |
-| [MovePrevious](./moveprevious/)() override | Sposta al carattere precedente. |
+| [get_Remaining](./get_remaining/)() const override | Ottiene il numero di caratteri rimanenti. |
+| [GetNextChar](./getnextchar/)() override | Restituisce il prossimo carattere disponibile. |
+| [MovePrevious](./moveprevious/)() override | Si sposta al carattere precedente. |
 ## Vedi anche
 
 * Class [DecoderFallbackBuffer](../decoderfallbackbuffer/)

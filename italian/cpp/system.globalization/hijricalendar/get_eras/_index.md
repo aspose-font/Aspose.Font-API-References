@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/hijricalendar/get_eras/
 ## HijriCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::HijriCalendar::get_Eras() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator metodo"
+title: "Metodo System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator"
 linktitle: "~EnumeratorWrapperIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator metodo. Distruttore in C++."
+description: "Metodo System::Collections::Generic::EnumeratorWrapperIterator::~EnumeratorWrapperIterator. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/enumeratorwrapperiterator/~enumeratorwrapperiterator/

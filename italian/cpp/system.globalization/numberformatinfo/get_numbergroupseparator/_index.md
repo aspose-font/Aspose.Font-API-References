@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::get_NumberGroupSeparator"
 linktitle: "get_NumberGroupSeparator"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberGroupSeparator metodo. Ottiene il separatore di gruppo dei numeri in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::get_NumberGroupSeparator. Ottiene il separatore di gruppo dei numeri in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.globalization/numberformatinfo/get_numbergroupseparator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/get_numbergroupseparator/
 ## NumberFormatInfo::get_NumberGroupSeparator method
 
 
-Ottiene il separatore di raggruppamento dei numeri.
+Ottiene il separatore di gruppo dei numeri.
 
 ```cpp
 String System::Globalization::NumberFormatInfo::get_NumberGroupSeparator() const

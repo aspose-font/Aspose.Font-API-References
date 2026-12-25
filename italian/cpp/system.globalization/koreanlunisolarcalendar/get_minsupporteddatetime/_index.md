@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanLunisolarCalendar::get_MinSupportedDateTime metodo"
+title: "Metodo System::Globalization::KoreanLunisolarCalendar::get_MinSupportedDateTime"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanLunisolarCalendar::get_MinSupportedDateTime metodo. Punto minimo nel tempo supportato dal calendario in C++."
+description: "Metodo System::Globalization::KoreanLunisolarCalendar::get_MinSupportedDateTime. Punto temporale minimo supportato dal calendario in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.globalization/koreanlunisolarcalendar/get_minsupporteddatetime/

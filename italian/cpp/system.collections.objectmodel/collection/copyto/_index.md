@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/collection/copyto/
 ## Collection::CopyTo method
 
 
-Copia gli elementi della collezione negli elementi di array esistenti.
+Copia gli elementi della collezione negli elementi di un array esistente.
 
 ```cpp
 virtual void System::Collections::ObjectModel::Collection<T>::CopyTo(ArrayPtr<T> arr, int index) override

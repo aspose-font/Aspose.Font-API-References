@@ -4,7 +4,7 @@ linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Array::virtualizeBeginConstIterator. Ottiene l'implementazione dell'iteratore const begin per il contenitore corrente in C++."
 type: docs
-weight: 4200
+weight: 4300
 url: /it/cpp/system/array/virtualizebeginconstiterator/
 ---
 ## Array::virtualizeBeginConstIterator method

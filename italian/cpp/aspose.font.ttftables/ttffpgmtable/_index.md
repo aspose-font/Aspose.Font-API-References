@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfFpgmTable class"
 linktitle: "TtfFpgmTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfFpgmTable class. Rappresenta la tabella \"fpgm\" del file Font TTF in C++."
+description: "Aspose::Font::TtfTables::TtfFpgmTable class. Rappresenta la tabella \"fpgm\" del file TTF in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.ttftables/ttffpgmtable/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_Count di System::Data::DataColumnCollection"
+title: "Metodo System::Data::DataColumnCollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_Count di System::Data::DataColumnCollection. Informazioni RTTI in C++."
+description: "Metodo System::Data::DataColumnCollection::get_Count. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/datacolumncollection/get_count/
@@ -23,7 +23,7 @@ Numero di colonne esistenti.
 ## Osservazioni
 
 
-Ottiene il numero di colonne nella collezione.
+Ottiene il numero di colonne nella raccolta.
 ## Vedi anche
 
 * Class [DataColumnCollection](../)

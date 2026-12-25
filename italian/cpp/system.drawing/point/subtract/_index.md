@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Point::Subtract"
+title: "System::Drawing::Point::Subtract metodo"
 linktitle: "Sottrai"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Point::Subtract. Sottrae i valori di larghezza e altezza dell'oggetto Size specificato dai valori delle coordinate X e Y dell'oggetto Point specificato corrispondentemente in C++."
+description: "System::Drawing::Point::Subtract metodo. Sottrae i valori di larghezza e altezza dell'oggetto Size specificato dai valori delle coordinate X e Y dell'oggetto Point specificato corrispondentemente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/point/subtract/
@@ -28,7 +28,6 @@ Un nuovo oggetto [Point](../) il cui valore della coordinata X è uguale al risu
 
 ## Vedi anche
 
-* Class [Point](../)
 * Class [Size](../../size/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

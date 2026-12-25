@@ -4,7 +4,7 @@ linktitle: "SortedSet"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::SortedSet classe. Dichiarazione in avanti della classe SortedSet in C++."
 type: docs
-weight: 4400
+weight: 4900
 url: /it/cpp/system.collections.generic/sortedset/
 ---
 ## SortedSet class
@@ -27,15 +27,15 @@ template<typename T>class SortedSet : public System::Collections::Generic::BaseS
 | [SortedSet](./sortedset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Crea [SortedSet](./) basato su valori enumerabili. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
-| [BaseType](./basetype/) | Tipo vaso. |
+| [BaseType](./basetype/) | Tipo di vaso. |
 | [ThisPtr](./thisptr/) | Tipo puntatore. |
 | [ThisType](./thistype/) | Tipo self. |
 ## Osservazioni
 
 
-Implementazione di un insieme di oggetti ordinati. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverrà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Implementazione di un insieme di oggetti ordinati. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

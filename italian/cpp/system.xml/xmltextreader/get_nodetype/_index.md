@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlTextReader::get_NodeType"
+title: "System::Xml::XmlTextReader::get_NodeType metodo"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlTextReader::get_NodeType. Restituisce il tipo del nodo corrente in C++."
+description: "System::Xml::XmlTextReader::get_NodeType metodo. Restituisce il tipo del nodo corrente in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.xml/xmltextreader/get_nodetype/
@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlTextReader::get_NodeType() override
 
 ### ReturnValue
 
-Uno dei valori [XmlNodeType](../../xmlnodetype/) che rappresentano il tipo del nodo corrente.
+Uno dei valori di [XmlNodeType](../../xmlnodetype/) che rappresentano il tipo del nodo corrente.
 
 ## Vedi anche
 

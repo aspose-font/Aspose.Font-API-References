@@ -1,19 +1,19 @@
 ---
-title: "System::Predicate typedef"
+title: "typedef System::Predicate"
 linktitle: "Predicate"
 second_title: "Aspose.Font per C++"
-description: "System::Predicate typedef. Rappresenta un puntatore a un predicato - un'entità invocabile che accetta un singolo argomento e restituisce un valore bool in C++."
+description: "typedef di System::Predicate. Rappresenta un puntatore a un predicato - un'entità invocabile che accetta un singolo argomento e restituisce un valore bool in C++."
 type: docs
-weight: 12600
+weight: 13900
 url: /it/cpp/system/predicate/
 ---
 ## Predicate typedef
 
 
-Rappresenta un puntatore a un predicato - un'entità invocabile che accetta un singolo argomento e restituisce un valore bool.
+Rappresenta un puntatore a un predicato - un'entità invocabile che accetta un singolo argomento e restituisce un valore booleano.
 
 ```cpp
-using System::Predicate =  MulticastDelegate<bool(T)>
+using System::Predicate = MulticastDelegate<bool(T)>
 ```
 
 ## Osservazioni

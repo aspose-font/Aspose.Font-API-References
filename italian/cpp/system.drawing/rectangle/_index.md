@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Drawing::Rectangle"
+title: "classe System::Drawing::Rectangle"
 linktitle: "Rectangle"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Drawing::Rectangle. Rappresenta un'area rettangolare di un'immagine definita come coordinate intere X e Y dell'angolo superiore sinistro e la sua larghezza e altezza. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
+description: "classe System::Drawing::Rectangle. Rappresenta un'area rettangolare di un'immagine definita come coordinate intere X e Y dell'angolo superiore sinistro e la sua larghezza e altezza. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/rectangle/
@@ -38,14 +38,14 @@ class Rectangle
 | [get_X](./get_x/)() const | Restituisce la coordinata X dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente. |
 | [get_Y](./get_y/)() const | Restituisce la coordinata Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente. |
 | [GetHashCode](./gethashcode/)() const | Restituisce un codice hash dell'oggetto corrente. |
-| [Inflate](./inflate/)(int, int) | Aumenta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente, mantenendo la posizione del centro geometrico del rettangolo. La larghezza e l'altezza vengono incrementate in entrambe le direzioni degli importi specificati. |
-| [Inflate](./inflate/)(const Size\&) | Aumenta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente, mantenendo la posizione del centro geometrico del rettangolo. La larghezza e l'altezza vengono incrementate in entrambe le direzioni degli importi specificati dai valori di larghezza e altezza dell'oggetto dimensione specificato, corrispondentemente. |
-| static [Inflate](./inflate/)(const Rectangle\&, int, int) | Aumenta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto specificato, mantenendo la posizione del centro geometrico del rettangolo. La larghezza e l'altezza vengono incrementate in entrambe le direzioni degli importi specificati. |
+| [Inflate](./inflate/)(int, int) | Aumenta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente, mantenendo la posizione del centro geometrico del rettangolo. La larghezza e l'altezza vengono aumentate in entrambe le direzioni delle quantità specificate. |
+| [Inflate](./inflate/)(const Size\&) | Aumenta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente, mantenendo la posizione del centro geometrico del rettangolo. La larghezza e l'altezza vengono aumentate in entrambe le direzioni delle quantità specificate dai valori di larghezza e altezza dell'oggetto dimensione specificato, corrispondentemente. |
+| static [Inflate](./inflate/)(const Rectangle\&, int, int) | Aumenta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto specificato, mantenendo la posizione del centro geometrico del rettangolo. La larghezza e l'altezza vengono aumentate in entrambe le direzioni delle quantità specificate. |
 | [Intersect](./intersect/)(const Rectangle\&) | Sostituisce il rettangolo rappresentato dall'oggetto corrente con il rettangolo risultante dalla sua intersezione con il rettangolo rappresentato dall'oggetto specificato. |
 | static [Intersect](./intersect/)(const Rectangle\&, const Rectangle\&) | Restituisce un rettangolo che è il risultato dell'intersezione dei rettangoli specificati. |
-| [IntersectsWith](./intersectswith/)(const Rectangle\&) | Determina se i rettangoli rappresentati dall'oggetto corrente e da quello specificato si intersecano. |
-| [Offset](./offset/)(const Point\&) | Sposta la posizione del rettangolo rappresentato dall'oggetto corrente degli importi specificati. |
-| [Offset](./offset/)(int, int) | Sposta la posizione del rettangolo rappresentato dall'oggetto corrente degli importi specificati. |
+| [IntersectsWith](./intersectswith/)(const Rectangle\&) | Determina se i rettangoli rappresentati dagli oggetti corrente e specificato si intersecano. |
+| [Offset](./offset/)(const Point\&) | Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate. |
+| [Offset](./offset/)(int, int) | Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate. |
 | [operator RectangleF](./operatorrectanglef/)() const | Restituisce un oggetto [RectangleF](../rectanglef/) che rappresenta un rettangolo equivalente al rettangolo rappresentato dall'oggetto corrente. |
 | [operator!=](./operator!=/)(std::nullptr_t) const | Restituisce sempre true. |
 | [operator==](./operator==/)(std::nullptr_t) const | Restituisce sempre false. |

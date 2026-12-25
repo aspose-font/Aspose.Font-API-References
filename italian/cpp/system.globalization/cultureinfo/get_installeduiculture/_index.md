@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_installeduiculture/
 ## CultureInfo::get_InstalledUICulture method
 
 
-Restituisce la cultura installata con il sistema operativo.
+Ottiene la cultura installata con il sistema operativo.
 
 ```cpp
 static const CultureInfoPtr & System::Globalization::CultureInfo::get_InstalledUICulture()
@@ -19,7 +19,7 @@ static const CultureInfoPtr & System::Globalization::CultureInfo::get_InstalledU
 
 ### ReturnValue
 
-Oggetto cultura.
+Oggetto Culture.
 
 ## Vedi anche
 

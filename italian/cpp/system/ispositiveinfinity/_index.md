@@ -1,10 +1,10 @@
 ---
 title: "Metodo System::IsPositiveInfinity"
-linktitle: "IsPositiveInfinity"
+linktitle: "ÈInfinitoPositivo"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::IsPositiveInfinity. Determina se il valore specificato rappresenta l'infinito positivo in C++."
 type: docs
-weight: 23000
+weight: 24800
 url: /it/cpp/system/ispositiveinfinity/
 ---
 ## System::IsPositiveInfinity method
@@ -27,7 +27,7 @@ template<typename T> bool System::IsPositiveInfinity(const T &value)
 
 ### ReturnValue
 
-Vero se **value** rappresenta l'infinito positivo, altrimenti - false
+Vero se **value** rappresenta l'infinito positivo, altrimenti - falso
 
 ## Vedi anche
 

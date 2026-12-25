@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_name/
 ## CultureInfo::get_Name method
 
 
-Restituisce il nome della cultura.
+Ottiene il nome della cultura.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_Name() const

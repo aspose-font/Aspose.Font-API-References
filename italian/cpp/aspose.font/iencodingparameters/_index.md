@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IEncodingParameters classe"
+title: "Classe Aspose::Font::IEncodingParameters"
 linktitle: "IEncodingParameters"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IEncodingParameters classe. Interfaccia comune per supportare i parametri di codifica. Alcuni tipi di Font possono avere più algoritmi/mappe di codifica. Pertanto, questa interfaccia dovrebbe essere usata per creare parametri concreti di codifica del font in C++."
+description: "Classe Aspose::Font::IEncodingParameters. Interfaccia comune per supportare i parametri di codifica. Alcuni tipi di Font possono avere più algoritmi/mappature di codifica. Pertanto, questa interfaccia dovrebbe essere utilizzata per creare parametri concreti di codifica del font in C++."
 type: docs
 weight: 1100
 url: /it/cpp/aspose.font/iencodingparameters/

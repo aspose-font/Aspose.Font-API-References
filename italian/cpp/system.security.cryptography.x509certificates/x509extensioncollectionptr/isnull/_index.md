@@ -1,6 +1,6 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::IsNull method"
-linktitle: "IsNull"
+title: "Metodo System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::IsNull"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo IsNull della classe System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr in C++."
 type: docs

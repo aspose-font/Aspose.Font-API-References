@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name metodo. Restituisce il nome del vincolo di identità in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::get_Name. Restituisce il nome del vincolo di identità in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemaidentityconstraint/get_name/

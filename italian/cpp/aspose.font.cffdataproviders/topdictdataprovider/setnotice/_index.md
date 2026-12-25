@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice metodo"
 linktitle: "SetNotice"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice metodo. Imposta il valore stringa per il campo Notice (operatore) e restituisce il SID associato al valore stringa appena impostato in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice metodo. Imposta il valore stringa per il campo Notice (operatore) e restituisce il SID associato al nuovo valore stringa impostato in C++."
 type: docs
 weight: 6300
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setnotice/
@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setnotice/
 ## TopDictDataProvider::SetNotice method
 
 
-Imposta il valore stringa per il campo Notice (operatore) e restituisce il SID associato al nuovo valore stringa impostato.
+Imposta il valore della stringa per il campo Notice (operator) e restituisce il SID associato al nuovo valore della stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore per il campo Notice (operatore) |
+| valore | const System::String\& | Valore per il campo Notice (operatore) |
 
 ### ReturnValue
 

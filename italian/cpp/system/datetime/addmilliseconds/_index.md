@@ -28,6 +28,5 @@ Una nuova istanza della classe [DateTime](../) che rappresenta il valore di data
 ## Vedi anche
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

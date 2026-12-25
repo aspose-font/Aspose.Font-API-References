@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxPoints"
+title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxPoints metodo"
 linktitle: "get_MaxPoints"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TtfTables::TtfMaxpTable::get_MaxPoints. Ottiene i punti maxPoints uint16 in glifi non composti in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxPoints metodo. Ottiene uint16 maxPoints punti in glifo non composto in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxpoints/

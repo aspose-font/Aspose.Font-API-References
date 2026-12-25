@@ -10,10 +10,10 @@ url: /it/cpp/system.testpredicates.typetraits/anyofdecimal/
 ## AnyOfDecimal typedef
 
 
-Verifica che almeno uno degli argomenti di tipo sia [System::Decimal](../../system/decimal/). In tal caso, imposta il membro value a true, altrimenti è false.
+Verifica che almeno uno degli argomenti di tipo sia [System::Decimal](../../system/decimal/). In tal caso, imposta il membro value su true, altrimenti è false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::AnyOfDecimal =  std::integral_constant<bool, std::is_same<T1, System::Decimal>::value || std::is_same<T2, System::Decimal>::value>
+using System::TestPredicates::TypeTraits::AnyOfDecimal = std::integral_constant<bool, std::is_same<T1, System::Decimal>::value || std::is_same<T2, System::Decimal>::value>
 ```
 
 

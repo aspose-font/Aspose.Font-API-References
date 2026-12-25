@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::ToXmlString metodo"
+title: "Metodo System::Security::Cryptography::ECDsaBotan::ToXmlString"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan::ToXmlString metodo. Esporta tutti i parametri in formato XML. Non implementato in C++."
+description: "Metodo System::Security::Cryptography::ECDsaBotan::ToXmlString. Esporta tutti i parametri in formato XML. Non implementato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.security.cryptography/ecdsabotan/toxmlstring/
@@ -19,11 +19,11 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(bool include_priv
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| include_private_parameters | bool | True per esportare sia i parametri privati che quelli pubblici, false per esportare solo i parametri pubblici. |
+| include_private_parameters | bool | True per esportare sia i parametri privati che pubblici, false per esportare solo i parametri pubblici. |
 
 ### ReturnValue
 
-Parametri codificati in XML.
+Parametri codificati XML.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ String System::Security::Cryptography::ECDsaBotan::ToXmlString(ECKeyXmlFormat fo
 
 ### ReturnValue
 
-Parametri codificati in XML.
+Parametri codificati XML.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaContentModel classe"
 linktitle: "XmlSchemaContentModel"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaContentModel classe. Specifica l'ordine e la struttura degli elementi figlio di un tipo in C++."
+description: "System::Xml::Schema::XmlSchemaContentModel class. Specifica l'ordine e la struttura degli elementi figlio di un tipo in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.xml.schema/xmlschemacontentmodel/
@@ -24,7 +24,7 @@ class XmlSchemaContentModel : public System::Xml::Schema::XmlSchemaAnnotated
 | virtual [set_Content](./set_content/)(SharedPtr\<XmlSchemaContent\>) | Imposta il contenuto del tipo. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

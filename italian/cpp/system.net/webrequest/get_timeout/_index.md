@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebRequest::get_Timeout"
+title: "System::Net::WebRequest::get_Timeout metodo"
 linktitle: "get_Timeout"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebRequest::get_Timeout. Ottiene un intervallo di tempo in millisecondi dopo il quale la richiesta scadrà in C++."
+description: "System::Net::WebRequest::get_Timeout metodo. Ottiene un intervallo di tempo in millisecondi dopo il quale la richiesta scadrà in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.net/webrequest/get_timeout/
@@ -19,7 +19,7 @@ virtual int32_t System::Net::WebRequest::get_Timeout()
 
 ### ReturnValue
 
-Una quantità di tempo in millisecondi dopo la quale la richiesta scadrà.
+Una quantità di tempo in millisecondi dopo il quale la richiesta scadrà.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm method"
 linktitle: "get_SignatureAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm. Ottiene l'algoritmo di firma da utilizzare in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAlgorithm method. Ottiene l'algoritmo di firma da utilizzare in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/get_signaturealgorithm/
@@ -19,7 +19,7 @@ String System::Security::Cryptography::DSACryptoServiceProvider::get_SignatureAl
 
 ### ReturnValue
 
-Nome algoritmo.
+Nome dell'algoritmo.
 
 ## Vedi anche
 

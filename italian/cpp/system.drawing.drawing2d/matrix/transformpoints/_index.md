@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformPoints method"
+title: "System::Drawing::Drawing2D::Matrix::TransformPoints metodo"
 linktitle: "TransformPoints"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformPoints method. Applica la trasformazione geometrica definita dalla matrice rappresentata dall'oggetto corrente ai punti specificati in C++."
+description: "System::Drawing::Drawing2D::Matrix::TransformPoints metodo. Applica la trasformazione geometrica definita dalla matrice rappresentata dall'oggetto corrente ai punti specificati in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing.drawing2d/matrix/transformpoints/
@@ -61,7 +61,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<Point\>\& | Una visualizzazione dell'array contenente i punti da trasformare |
+| pts | const System::Details::ArrayView\<Point\>\& | Una vista di array contenente i punti da trasformare |
 
 ## Vedi anche
 
@@ -81,7 +81,7 @@ void System::Drawing::Drawing2D::Matrix::TransformPoints(const System::Details::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<PointF\>\& | Una visualizzazione dell'array contenente i punti da trasformare |
+| pts | const System::Details::ArrayView\<PointF\>\& | Una vista di array contenente i punti da trasformare |
 
 ## Vedi anche
 

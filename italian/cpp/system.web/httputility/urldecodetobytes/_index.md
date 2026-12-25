@@ -2,7 +2,7 @@
 title: "System::Web::HttpUtility::UrlDecodeToBytes metodo"
 linktitle: "UrlDecodeToBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Web::HttpUtility::UrlDecodeToBytes metodo. Decodifica il frammento URI da stringa di byte in C++."
+description: "System::Web::HttpUtility::UrlDecodeToBytes metodo. Decodifica il frammento URI da una stringa di byte in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.web/httputility/urldecodetobytes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web/httputility/urldecodetobytes/
 ## HttpUtility::UrlDecodeToBytes(const String\&) method
 
 
-Decodifica il frammento URI da una stringa di byte.
+Decodifica frammento URI da stringa di byte.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const String &str)
@@ -19,7 +19,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Frammento URI codificato. |
+| str | const String\\& | Frammento URI codificato. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Frammento URI codificato. |
+| str | const String\\& | Frammento URI codificato. |
 | e | const System::SharedPtr\<Text::Encoding\>\& | Codifica da utilizzare. |
 
 ### ReturnValue
@@ -63,7 +63,7 @@ Frammento URI decodificato.
 ## HttpUtility::UrlDecodeToBytes(const System::ArrayPtr\<uint8_t\>\&) method
 
 
-Decodifica il frammento URI da un array di byte.
+Decodifica frammento URI da array di byte.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const System::ArrayPtr<uint8_t> &bytes)
@@ -87,7 +87,7 @@ Frammento URI decodificato.
 ## HttpUtility::UrlDecodeToBytes(const System::ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Decodifica il frammento URI da un array di byte.
+Decodifica frammento URI da array di byte.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const System::ArrayPtr<uint8_t> &bytes, int32_t offset, int32_t count)
@@ -98,7 +98,7 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 | --- | --- | --- |
 | byte | const System::ArrayPtr\<uint8_t\>\& | Frammento URI codificato. |
 | offset | int32_t | Offset nell'array di byte fornito. |
-| count | int32_t | Numero di byte da leggere. |
+| count | int32_t | Numero di byte da leggere da. |
 
 ### ReturnValue
 

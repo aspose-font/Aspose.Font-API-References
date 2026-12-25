@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::SortedDictionary costruttore"
+title: "costruttore System::Collections::Generic::SortedDictionary::SortedDictionary"
 linktitle: "SortedDictionary"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::SortedDictionary constructor. Costruisce un dizionario vuoto in C++."
+description: "costruttore System::Collections::Generic::SortedDictionary::SortedDictionary. Costruisce un dizionario vuoto in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/sorteddictionary/sorteddictionary/

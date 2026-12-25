@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseEnumerator::MoveNext metodo"
+title: "Metodo System::Collections::Generic::BaseEnumerator::MoveNext"
 linktitle: "MoveNext"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseEnumerator::MoveNext metodo. Incremento in stile enumeratore in C++."
+description: "Metodo System::Collections::Generic::BaseEnumerator::MoveNext. Incremento in stile enumeratore in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/baseenumerator/movenext/
@@ -19,7 +19,7 @@ bool System::Collections::Generic::BaseEnumerator<Container, Element>::MoveNext(
 
 ### ReturnValue
 
-true se l'enumeratore punta a un elemento valido, false se è stato raggiunto la fine del contenitore.
+vero se l'enumeratore punta a un elemento valido, falso se si raggiunge la fine del contenitore.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace metodo"
 linktitle: "MoveToNextNamespace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace metodo. Sposta l'XPathNavigator al nodo namespace successivo in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNextNamespace metodo. Sposta lo XPathNavigator al nodo di namespace successivo in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/movetonextnamespace/
 ## XPathNavigator::MoveToNextNamespace() method
 
 
-Sposta il [XPathNavigator](../) al nodo namespace successivo.
+Sposta il [XPathNavigator](../) al nodo di namespace successivo.
 
 ```cpp
 bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
@@ -29,7 +29,7 @@ bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace()
 ## XPathNavigator::MoveToNextNamespace(XPathNamespaceScope) method
 
 
-Quando sovrascritto in una classe derivata, sposta il [XPathNavigator](../) al nodo namespace successivo che corrisponde allo [XPathNamespaceScope](../../xpathnamespacescope/) specificato.
+Quando sovrascritto in una classe derivata, sposta il [XPathNavigator](../) al nodo di namespace successivo che corrisponde allo [XPathNamespaceScope](../../xpathnamespacescope/) specificato.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamespaceScope namespaceScope)=0
@@ -38,7 +38,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamesp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | Un valore [XPathNamespaceScope](../../xpathnamespacescope/) che descrive l'ambito del namespace. |
+| namespaceScope | XPathNamespaceScope | Un valore [XPathNamespaceScope](../../xpathnamespacescope/) che descrive l'ambito dello spazio dei nomi. |
 
 ### ReturnValue
 

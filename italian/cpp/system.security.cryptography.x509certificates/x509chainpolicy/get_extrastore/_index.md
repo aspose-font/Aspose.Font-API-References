@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_ExtraStore"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_ExtraStore metodo"
 linktitle: "get_ExtraStore"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_ExtraStore della classe System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++."

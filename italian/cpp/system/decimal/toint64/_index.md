@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::ToInt64"
+title: "System::Decimal::ToInt64 metodo"
 linktitle: "ToInt64"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::ToInt64. Converte il valore Decimal in un valore intero a 64 bit con segno in C++."
+description: "System::Decimal::ToInt64 metodo. Converte il valore Decimal in un valore intero a 64 bit con segno in C++."
 type: docs
 weight: 5000
 url: /it/cpp/system/decimal/toint64/
@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/toint64/
 ## Decimal::ToInt64 method
 
 
-Converte il valore [Decimal](../) in un intero a 64 bit con segno.
+Converte il valore [Decimal](../) in un valore intero a 64 bit con segno.
 
 ```cpp
 static int64_t System::Decimal::ToInt64(Decimal value)
@@ -18,7 +18,6 @@ static int64_t System::Decimal::ToInt64(Decimal value)
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

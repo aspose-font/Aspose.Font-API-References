@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_Local method"
+title: "System::TimeZoneInfo::get_Local metodo"
 linktitle: "get_Local"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::get_Local method. Restituisce un'istanza di TimeZoneInfo che rappresenta un fuso orario locale in C++."
+description: "System::TimeZoneInfo::get_Local metodo. Restituisce un'istanza di TimeZoneInfo che rappresenta un fuso orario locale in C++."
 type: docs
 weight: 900
 url: /it/cpp/system/timezoneinfo/get_local/

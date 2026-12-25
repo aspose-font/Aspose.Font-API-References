@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::LinkedList::GetEnumerator. Ottiene l'enumeratore per iterare attraverso la LinkedList corrente in C++."
+description: "System::Collections::Generic::LinkedList::GetEnumerator metodo. Ottiene l'enumeratore per iterare attraverso la LinkedList corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.collections.generic/linkedlist/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<IEnumerator<T>> System::Collections::Generic::LinkedList<T>::GetEnumer
 
 ### ReturnValue
 
-Oggetto enumeratore appena creato.
+Nuovo oggetto enumeratore creato.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Buffer::SetByte metodo"
+title: "Metodo System::Buffer::SetByte"
 linktitle: "SetByte"
 second_title: "Aspose.Font per C++"
-description: "System::Buffer::SetByte metodo. Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore del byte specificato allo offset di byte specificato in C++."
+description: "Metodo System::Buffer::SetByte. Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore del byte specificato all'offset di byte specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/buffer/setbyte/
@@ -10,7 +10,7 @@ url: /it/cpp/system/buffer/setbyte/
 ## Buffer::SetByte(const SharedPtr\<Array\<T\>\>\&, int, uint8_t) method
 
 
-Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore byte specificato allo spostamento di byte specificato.
+Interpreta l'array tipizzato specificato come un array grezzo di byte e imposta il valore del byte specificato all'offset di byte specificato.
 
 ```cpp
 template<typename T> static void System::Buffer::SetByte(const SharedPtr<Array<T>> &array, int index, uint8_t value)
@@ -37,7 +37,7 @@ template<typename T> static void System::Buffer::SetByte(const SharedPtr<Array<T
 ## Buffer::SetByte(const System::Details::ArrayView\<T\>\&, int, uint8_t) method
 
 
-Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore byte specificato allo spostamento di byte specificato.
+Interpreta l'array tipizzato specificato come un array grezzo di byte e imposta il valore del byte specificato all'offset di byte specificato.
 
 ```cpp
 template<typename T> static void System::Buffer::SetByte(const System::Details::ArrayView<T> &array, int index, uint8_t value)
@@ -62,7 +62,7 @@ template<typename T> static void System::Buffer::SetByte(const System::Details::
 ## Buffer::SetByte(const System::Details::StackArray\<T, N\>\&, int, uint8_t) method
 
 
-Interpreta l'array tipizzato specificato come un array di byte grezzo e imposta il valore byte specificato allo spostamento di byte specificato.
+Interpreta l'array tipizzato specificato come un array grezzo di byte e imposta il valore del byte specificato all'offset di byte specificato.
 
 ```cpp
 template<typename T,std::size_t> static void System::Buffer::SetByte(const System::Details::StackArray<T, N> &array, int index, uint8_t value)

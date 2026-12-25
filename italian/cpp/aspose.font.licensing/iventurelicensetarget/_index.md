@@ -21,7 +21,7 @@ class IVentureLicenseTarget : public virtual System::Object
 | Metodo | Descrizione |
 | --- | --- |
 | virtual [GetVentureLicense](./getventurelicense/)() |  |
-| virtual [SetVentureLicense](./setventurelicense/)(System::SharedPtr\<VentureLicense\>) |  |
+| virtual [SetVentureLicense](./setventurelicense/)(const System::SharedPtr\<VentureLicense\>\&) |  |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

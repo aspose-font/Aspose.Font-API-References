@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::UnicodeEncoding::Clone"
-linktitle: "Clona"
+title: "System::Text::UnicodeEncoding::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::UnicodeEncoding::Clone. Clona l'oggetto di codifica in C++."
+description: "System::Text::UnicodeEncoding::Clone metodo. Clona l'oggetto di codifica in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/unicodeencoding/clone/
@@ -24,7 +24,6 @@ SharedPtr<Object> System::Text::UnicodeEncoding::Clone() override
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

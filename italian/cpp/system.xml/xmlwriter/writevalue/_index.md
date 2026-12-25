@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteValue"
+title: "System::Xml::XmlWriter::WriteValue metodo"
 linktitle: "WriteValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteValue. Scrive un valore Boolean in C++."
+description: "System::Xml::XmlWriter::WriteValue metodo. Scrive un valore Booleano in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml/xmlwriter/writevalue/
@@ -199,7 +199,6 @@ virtual void System::Xml::XmlWriter::WriteValue(SharedPtr<Object> value)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlWriter](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

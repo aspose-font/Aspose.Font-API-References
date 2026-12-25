@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebRequest::RegisterPrefix"
+title: "System::Net::WebRequest::RegisterPrefix metodo"
 linktitle: "RegisterPrefix"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebRequest::RegisterPrefix. Registra il discendente WebRequest per l'URI specificato in C++."
+description: "System::Net::WebRequest::RegisterPrefix metodo. Registra il discendente WebRequest per l'URI specificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/webrequest/registerprefix/
@@ -24,7 +24,7 @@ static bool System::Net::WebRequest::RegisterPrefix(String prefix, System::Share
 
 ### ReturnValue
 
-Vero quando il discendente [WebRequest](../) è registrato correttamente per l'URI specificato, altrimenti falso.
+Vero quando il discendente [WebRequest](../) è registrato con successo per l'URI specificato, altrimenti falso.
 
 ## Vedi anche
 

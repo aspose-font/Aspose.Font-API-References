@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_lowestrecppem/
 ## TtfHeadTable::get_LowestRecPPEM method
 
 
-Restituisce uint16 lowestRecPPEM dimensione leggibile più piccola in pixel.
+Ottiene uint16 lowestRecPPEM dimensione leggibile più piccola in pixel.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHeadTable::get_LowestRecPPEM() const

@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CryptoProvider::Crypt metodo"
+title: "Metodo Aspose::Font::CryptoProvider::Crypt"
 linktitle: "Crypt"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo Crypt della classe Aspose::Font::CryptoProvider in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font/cryptoprovider/crypt/
 
 
 ```cpp
-static System::SharedPtr<System::IO::MemoryStream> Aspose::Font::CryptoProvider::Crypt(System::SharedPtr<System::IO::FileStream> fsStream, bool encrypt=true)
+static System::SharedPtr<System::IO::MemoryStream> Aspose::Font::CryptoProvider::Crypt(const System::SharedPtr<System::IO::FileStream> &fsStream, bool encrypt=true)
 ```
 
 ## Vedi anche

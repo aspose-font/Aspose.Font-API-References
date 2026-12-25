@@ -20,13 +20,13 @@ enum class FileAttributes
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Archivio | 32 | L'entità del filesystem è un candidato per la rimozione o il backup. |
-| Compresso | 2048 | L'entità del file system è compressa. |
+| Archive | 32 | L'entità del file system è un candidato per la rimozione o il backup. |
+| Compressed | 2048 | L'entità del file system è compressa. |
 | Dispositivo | 64 | Non utilizzato. |
 | Directory | 16 | L'entità del file system è una directory. |
-| Cifrata | 16384 | L'entità del file system è cifrata. |
-| Nascosta | 2 | L'entità del file system è nascosta. |
-| IntegrityStream | 32768 | L'entità del file system contiene supporto per l'integrità dei dati. |
+| Encrypted | 16384 | L'entità del file system è crittografata. |
+| Hidden | 2 | L'entità del file system è nascosta. |
+| IntegrityStream | 32768 | L'entità del file system contiene il supporto all'integrità dei dati. |
 | Normal | 128 | L'entità del file system è un file che non ha attributi speciali. |
 | NotContentIndexed | 8192 | L'entità del file system non sarà indicizzata dal servizio di indicizzazione dei contenuti. |
 | NoScrubData | 131072 | L'entità del file system non è inclusa nella scansione di integrità dei dati. |
@@ -35,7 +35,7 @@ enum class FileAttributes
 | ReparsePoint | 1024 | L'entità del file system è un file che contiene un punto di reparse. |
 | SparseFile | 512 | L'entità del file system è un file sparso. |
 | System | 4 | L'entità del file system è un file di sistema. |
-| Temporaneo | 256 | L'entità del file system è un file temporaneo. |
+| Temporary | 256 | L'entità del file system è un file temporaneo. |
 | Invalid | 0 | Valore non valido. |
 
 ## Vedi anche

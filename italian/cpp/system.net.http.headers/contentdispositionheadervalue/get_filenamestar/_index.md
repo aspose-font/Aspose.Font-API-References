@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar metodo"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar method"
 linktitle: "get_FileNameStar"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar metodo. Ottiene un valore che determina come costruire i nomi file per memorizzare il payload del messaggio. Viene utilizzato quando le entità sono separate e memorizzate in file distinti in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar method. Ottiene un valore che determina come costruire i nomi file per memorizzare il payload del messaggio. Viene utilizzato quando le entità sono separate e memorizzate in file distinti in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/get_filenamestar/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/get_filenames
 ## ContentDispositionHeaderValue::get_FileNameStar method
 
 
-Restituisce un valore che determina come costruire i nomi dei file per memorizzare il payload del messaggio. Viene utilizzato quando le entità sono separate e memorizzate in file distinti.
+Ottiene un valore che determina come costruire i nomi dei file per memorizzare il payload del messaggio. Viene utilizzato quando le entità sono separate e memorizzate in file distinti.
 
 ```cpp
 String System::Net::Http::Headers::ContentDispositionHeaderValue::get_FileNameStar()

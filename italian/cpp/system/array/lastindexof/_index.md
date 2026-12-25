@@ -1,16 +1,16 @@
 ---
-title: "System::Array::LastIndexOf method"
+title: "System::Array::LastIndexOf metodo"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font per C++"
-description: "System::Array::LastIndexOf method. Determina l'indice dell'ultima occorrenza dell'elemento specificato in un intervallo di elementi dell'array specificato dall'indice di partenza e dal numero di elementi nell'intervallo in C++."
+description: "System::Array::LastIndexOf metodo. Determina l'indice dell'ultima occorrenza dell'elemento specificato in un intervallo di elementi dell'array specificato dall'indice di partenza e dal numero di elementi nell'intervallo in C++."
 type: docs
-weight: 5500
+weight: 5700
 url: /it/cpp/system/array/lastindexof/
 ---
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Determina l'indice dell'ultima occorrenza dell'elemento specificato in un intervallo di elementi dell'array specificato dall'indice di partenza e dal numero di elementi nell'intervallo.
+Determina l'indice dell'ultima occorrenza dell'elemento specificato in un intervallo di elementi dell'array specificato dall'indice di inizio e dal numero di elementi nell'intervallo.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -24,14 +24,14 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) in cui cercare l'elemento specificato |
-| valore | const ValueType\& | Indice dell'elemento di cui determinare |
-| startIndex | int | Indice a partire dal quale inizia la ricerca |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) per cercare l'elemento specificato in |
+| valore | const ValueType\& | Indice dell'elemento da determinare |
+| startIndex | int | [Index](../../index/) all'indice a cui inizia la ricerca |
 | count | int | Numero di elementi dell'intervallo in cui cercare |
 
 ### ReturnValue
 
-Indice dell'ultima occorrenza dell'elemento specificato se trovato, altrimenti -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Vedi anche
 
@@ -57,12 +57,12 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) in cui cercare l'elemento specificato |
-| valore | const ValueType\& | Indice dell'elemento di cui determinare |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) per cercare l'elemento specificato in |
+| valore | const ValueType\& | Indice dell'elemento da determinare |
 
 ### ReturnValue
 
-Indice dell'ultima occorrenza dell'elemento specificato se trovato, altrimenti -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Vedi anche
 
@@ -88,13 +88,13 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) in cui cercare l'elemento specificato |
-| valore | const ValueType\& | Indice dell'elemento di cui determinare |
-| startIndex | int | Indice a partire dal quale inizia la ricerca |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) per cercare l'elemento specificato in |
+| valore | const ValueType\& | Indice dell'elemento da determinare |
+| startIndex | int | [Index](../../index/) all'indice a cui inizia la ricerca |
 
 ### ReturnValue
 
-Indice dell'ultima occorrenza dell'elemento specificato se trovato, altrimenti -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## Vedi anche
 

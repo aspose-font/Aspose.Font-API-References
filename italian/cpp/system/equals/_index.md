@@ -1,10 +1,10 @@
 ---
-title: "System::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Equals metodo. Determina l'uguaglianza di due valori applicando operator==() a essi in C++."
+description: "Metodo System::Equals. Determina l'uguaglianza di due valori applicando operator==() a essi in C++."
 type: docs
-weight: 18300
+weight: 19800
 url: /it/cpp/system/equals/
 ---
 ## System::Equals method

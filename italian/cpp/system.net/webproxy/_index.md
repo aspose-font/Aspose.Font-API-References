@@ -2,15 +2,15 @@
 title: "System::Net::WebProxy classe"
 linktitle: "WebProxy"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy class. Rappresenta un server proxy web http. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::WebProxy classe. Rappresenta un server proxy web http. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3700
+weight: 3800
 url: /it/cpp/system.net/webproxy/
 ---
 ## WebProxy class
 
 
-Rappresenta un server proxy web http. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta un server proxy web http. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class WebProxy : public System::Net::IWebProxy
@@ -30,7 +30,7 @@ class WebProxy : public System::Net::IWebProxy
 | virtual [IsBypassed](./isbypassed/)(System::SharedPtr\<Uri\>) | Verifica se il server proxy non è utilizzato per l'URI specificato. |
 | [set_Address](./set_address/)(System::SharedPtr\<Uri\>) | Imposta l'indirizzo del server proxy corrente. |
 | [set_BypassList](./set_bypasslist/)(System::ArrayPtr\<String\>) | Imposta l'elenco degli indirizzi che non utilizzano il server proxy. |
-| [set_BypassProxyOnLocal](./set_bypassproxyonlocal/)(bool) | Imposta un valore che indica se il server proxy deve essere utilizzato per gli indirizzi locali. |
+| [set_BypassProxyOnLocal](./set_bypassproxyonlocal/)(bool) | Imposta un valore che indica se il server proxy deve essere usato per gli indirizzi locali. |
 | virtual [set_Credentials](./set_credentials/)(System::SharedPtr\<ICredentials\>) | Imposta le credenziali inviate al server proxy per l'autenticazione. |
 | [set_UseDefaultCredentials](./set_usedefaultcredentials/)(bool) | Imposta un valore che indica se le credenziali predefinite devono essere inviate con le richieste. |
 | [WebProxy](./webproxy/)() | Crea una nuova istanza. |

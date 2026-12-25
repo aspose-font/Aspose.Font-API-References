@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_defaultthreadcurrentculture/
 ## CultureInfo::get_DefaultThreadCurrentCulture method
 
 
-Restituisce la cultura predefinita nel dominio dell'applicazione corrente.
+Ottiene la cultura predefinita nel dominio dell'applicazione corrente.
 
 ```cpp
 static CultureInfoPtr System::Globalization::CultureInfo::get_DefaultThreadCurrentCulture()
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::get_DefaultThreadCurre
 
 ### ReturnValue
 
-Oggetto cultura.
+Oggetto Culture.
 
 ## Vedi anche
 

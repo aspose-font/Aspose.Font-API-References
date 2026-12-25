@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::dynamic_pointer_cast metodo"
+title: "Metodo System::SmartPtr::dynamic_pointer_cast"
 linktitle: "dynamic_pointer_cast"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::dynamic_pointer_cast metodo. Converte il puntatore a un tipo diverso usando dynamic_cast sull'oggetto puntato in C++."
+description: "Metodo System::SmartPtr::dynamic_pointer_cast. Converte il puntatore a un tipo diverso usando dynamic_cast sull'oggetto puntato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/smartptr/dynamic_pointer_cast/
@@ -10,7 +10,7 @@ url: /it/cpp/system/smartptr/dynamic_pointer_cast/
 ## SmartPtr::dynamic_pointer_cast method
 
 
-Casta il puntatore a un tipo diverso usando dynamic_cast sull'oggetto puntato.
+Esegue il cast del puntatore a un tipo diverso usando dynamic_cast sull'oggetto puntato.
 
 ```cpp
 template<class Y> SmartPtr<Y> System::SmartPtr<T>::dynamic_pointer_cast() const
@@ -27,7 +27,6 @@ Puntatore di tipo modificato che è sempre in modalità condivisa.
 
 ## Vedi anche
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

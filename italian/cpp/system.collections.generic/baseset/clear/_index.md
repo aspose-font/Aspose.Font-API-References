@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseSet::Clear method"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::BaseSet::Clear method. Elimina tutti gli elementi nel set in C++."
 type: docs

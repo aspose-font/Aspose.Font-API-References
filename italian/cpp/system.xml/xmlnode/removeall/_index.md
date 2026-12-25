@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::RemoveAll metodo"
+title: "Metodo System::Xml::XmlNode::RemoveAll"
 linktitle: "RemoveAll"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::RemoveAll metodo. Rimuove tutti i nodi figlio e/o gli attributi del nodo corrente in C++."
+description: "Metodo System::Xml::XmlNode::RemoveAll. Rimuove tutti i nodi figlio e/o gli attributi del nodo corrente in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml/xmlnode/removeall/

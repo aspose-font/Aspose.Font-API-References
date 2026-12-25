@@ -2,7 +2,7 @@
 title: "Costruttore System::IO::BinaryReader::BinaryReader"
 linktitle: "BinaryReader"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::IO::BinaryReader::BinaryReader. Costruisce un'istanza della classe BinaryReader che legge i dati dal flusso specificato usando la codifica UTF-8 in C++."
+description: "Costruttore System::IO::BinaryReader::BinaryReader. Costruisce un'istanza della classe BinaryReader che legge i dati dallo stream specificato usando la codifica UTF-8 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.io/binaryreader/binaryreader/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/binaryreader/
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&) constructor
 
 
-Costruisce un'istanza della classe [BinaryReader](../) che legge i dati dal flusso specificato usando la codifica UTF-8.
+Costruisce un'istanza della classe [BinaryReader](../) che legge i dati dallo stream specificato usando la codifica UTF-8.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
@@ -31,7 +31,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-Costruisce un'istanza della classe [BinaryReader](../) che legge i dati dal flusso specificato usando la codifica specificata.
+Costruisce un'istanza della classe [BinaryReader](../) che legge i dati dallo stream specificato usando la codifica specificata.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding)
@@ -54,7 +54,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&, bool) constructor
 
 
-Costruisce un'istanza della classe [BinaryReader](../) che legge i dati dal flusso specificato usando la codifica specificata.
+Costruisce un'istanza della classe [BinaryReader](../) che legge i dati dallo stream specificato usando la codifica specificata.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding, bool leaveOpen)
@@ -65,7 +65,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 | --- | --- | --- |
 | input | const SharedPtr\<Stream\>\& | Il flusso di input |
 | encoding | const SharedPtr\<Text::Encoding\>\& | La codifica da utilizzare |
-| leaveOpen | bool | Specifica se il flusso **input** deve rimanere aperto (true) dopo che l'oggetto corrente è stato eliminato o no (false) |
+| leaveOpen | bool | Specifica se lo stream **input** deve rimanere aperto (true) dopo che l'oggetto corrente è stato eliminato o meno (false). |
 
 ## Vedi anche
 

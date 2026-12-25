@@ -2,7 +2,7 @@
 title: "System::Xml::XmlProcessingInstruction::get_Data metodo"
 linktitle: "get_Data"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlProcessingInstruction::get_Data metodo. Restituisce il contenuto dell'istruzione di elaborazione, escludendo il target in C++."
+description: "System::Xml::XmlProcessingInstruction::get_Data metodo. Restituisce il contenuto dell'istruzione di elaborazione, esclusa la destinazione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmlprocessinginstruction/get_data/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlprocessinginstruction/get_data/
 ## XmlProcessingInstruction::get_Data method
 
 
-Restituisce il contenuto dell'istruzione di elaborazione, escludendo il target.
+Restituisce il contenuto dell'istruzione di elaborazione, escluso il target.
 
 ```cpp
 String System::Xml::XmlProcessingInstruction::get_Data()
@@ -19,7 +19,7 @@ String System::Xml::XmlProcessingInstruction::get_Data()
 
 ### ReturnValue
 
-Il contenuto dell'istruzione di elaborazione, escludendo il target.
+Il contenuto dell'istruzione di elaborazione, esclusa la destinazione.
 
 ## Vedi anche
 

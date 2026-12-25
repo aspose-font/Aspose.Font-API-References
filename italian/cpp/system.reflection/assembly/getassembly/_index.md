@@ -19,16 +19,15 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetAssembly(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tipo | const TypeInfo\& | Tipo per cui ottenere l'assembly definente. |
+| tipo | const TypeInfo\& | Tipo per cui ottenere l'assembly che lo definisce. |
 
 ### ReturnValue
 
-Puntatore all'assembly che definisce il tipo specifico.
+Puntatore all'assembly che definisce un tipo specifico.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)

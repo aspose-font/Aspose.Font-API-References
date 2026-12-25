@@ -19,8 +19,8 @@ virtual SharedPtr<XmlProcessingInstruction> System::Xml::XmlDocument::CreateProc
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| target | const String\& | Il nome dell'istruzione di elaborazione. |
-| dati | const String\& | I dati per l'istruzione di elaborazione. |
+| target | const String\\& | Il nome dell'istruzione di elaborazione. |
+| dati | const String\\& | I dati per l'istruzione di elaborazione. |
 
 ### ReturnValue
 

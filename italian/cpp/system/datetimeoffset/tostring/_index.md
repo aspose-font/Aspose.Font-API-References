@@ -39,7 +39,7 @@ String System::DateTimeOffset::ToString(const SharedPtr<IFormatProvider> &provid
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formato. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formattazione. |
 
 ### ReturnValue
 
@@ -65,7 +65,7 @@ String System::DateTimeOffset::ToString(const String &format) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Stringa di formato. |
+| formato | const String\\& | Stringa di formato. |
 
 ### ReturnValue
 
@@ -89,8 +89,8 @@ String System::DateTimeOffset::ToString(const String &format, const SharedPtr<IF
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Stringa di formato. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formato. |
+| formato | const String\\& | Stringa di formato. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formattazione. |
 
 ### ReturnValue
 

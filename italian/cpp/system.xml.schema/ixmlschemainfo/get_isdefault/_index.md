@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault metodo"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault metodo. Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la convalida dello schema XML Schema Definition Language (XSD) in C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_IsDefault metodo. Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la validazione dello schema XML Schema Definition Language (XSD) in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/ixmlschemainfo/get_isdefault/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/ixmlschemainfo/get_isdefault/
 ## IXmlSchemaInfo::get_IsDefault method
 
 
-Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la convalida dello schema XML [Schema](../../) linguaggio di definizione (XSD).
+Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la convalida dello schema XML [Schema](../../) Definition Language (XSD).
 
 ```cpp
 virtual bool System::Xml::Schema::IXmlSchemaInfo::get_IsDefault()=0

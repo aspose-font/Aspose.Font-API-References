@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator= metodo"
+title: "Metodo System::SmartPtr::operator="
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::operator= metodo. Assegna per copia l'oggetto SmartPtr. Esegue le conversioni di tipo necessarie in C++."
+description: "Metodo System::SmartPtr::operator=. Assegna per copia l'oggetto SmartPtr. Esegue le conversioni di tipo necessarie in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system/smartptr/operator=/
@@ -23,7 +23,7 @@ template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Puntatore da assegnare per copia. |
+| x | const SmartPtr\<Q\>\& | Puntatore per assegnazione per copia. |
 
 ### ReturnValue
 
@@ -32,7 +32,6 @@ Riferimento a questo oggetto.
 ## Vedi anche
 
 * Typedef [SmartPtr_](../smartptr_/)
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr_\\& | Puntatore da assegnare per copia. |
+| x | const SmartPtr_\& | Puntatore per assegnazione per copia. |
 
 ### ReturnValue
 
@@ -88,7 +87,7 @@ Riferimento a questo oggetto.
 ## SmartPtr::operator=(SmartPtr_\&&) method
 
 
-Assegna per spostamento l'oggetto [SmartPtr](../). x diventa inutilizzabile.
+Esegue il move-assign dell'oggetto [SmartPtr](../). x diventa inutilizzabile.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
@@ -97,7 +96,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Puntatore da assegnare per spostamento. |
+| x | SmartPtr_\&& | Puntatore per move-assign. |
 
 ### ReturnValue
 

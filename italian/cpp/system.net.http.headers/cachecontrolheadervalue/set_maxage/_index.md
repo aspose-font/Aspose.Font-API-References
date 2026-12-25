@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge metodo"
 linktitle: "set_MaxAge"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge metodo. Imposta il valore dell'età massima in secondi che determina un intervallo di tempo durante il quale il client accetterà una risposta in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxAge method. Imposta il valore dell'età massima in secondi che determina il periodo durante il quale il client accetterà una risposta in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxage/

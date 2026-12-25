@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::ToBoolean metodo"
+title: "Metodo System::BitConverter::ToBoolean"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font per C++"
-description: "System::BitConverter::ToBoolean metodo. Converte un byte dall'array specificato a partire dall'indice specificato in un valore booleano in C++."
+description: "Metodo System::BitConverter::ToBoolean. Converte un byte dall'array specificato a partire dall'indice specificato in un valore booleano in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/bitconverter/toboolean/
@@ -10,7 +10,7 @@ url: /it/cpp/system/bitconverter/toboolean/
 ## BitConverter::ToBoolean(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Converte un byte dall'array specificato a partire dall'indice specificato in valore booleano.
+Converte un byte dall'array specificato a partire dall'indice specificato in un valore booleano.
 
 ```cpp
 static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -19,8 +19,8 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static bool System::BitConverter::ToBoolean(const System::ArrayPtr<uint8_t> &val
 ## BitConverter::ToBoolean(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Converte un byte dall'array specificato a partire dall'indice specificato in valore booleano.
+Converte un byte dall'array specificato a partire dall'indice specificato in un valore booleano.
 
 ```cpp
 static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static bool System::BitConverter::ToBoolean(const System::Details::ArrayView<uin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene byte da convertire |
-| startIndex | int | Indice nell'array a partire dal quale iniziare a prendere i byte per la conversione |
+| valore | const System::Details::ArrayView\<uint8_t\>\& | ArrayView che contiene i byte da convertire |
+| startIndex | int | [Index](../../index/) nell'array da cui iniziare a prelevare i byte per la conversione |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::LinearGradientBrush::Clone method"
-linktitle: "Clona"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Drawing2D::LinearGradientBrush::Clone method. Crea una copia dell'oggetto corrente in C++."
 type: docs
@@ -24,7 +24,6 @@ Un puntatore condiviso alla copia dell'oggetto corrente.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [LinearGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM"
 linktitle: "get_UnitsPerEM"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM metodo. Ottiene l'intervallo uint16 unitsPerEm da 64 a 16384 in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM. Ottiene l'intervallo uint16 unitsPerEm da 64 a 16384 in C++."
 type: docs
 weight: 1300
 url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_unitsperem/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_unitsperem/
 ## TtfHeadTable::get_UnitsPerEM method
 
 
-Restituisce uint16 unitsPerEm intervallo da 64 a 16384.
+Ottiene l'intervallo uint16 unitsPerEm da 64 a 16384.
 
 ```cpp
 uint32_t Aspose::Font::TtfTables::TtfHeadTable::get_UnitsPerEM() const

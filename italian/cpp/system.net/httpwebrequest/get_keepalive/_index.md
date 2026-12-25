@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_KeepAlive metodo"
+title: "System::Net::HttpWebRequest::get_KeepAlive method"
 linktitle: "get_KeepAlive"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_KeepAlive metodo. Ottiene un valore che indica se la richiesta corrente deve contenere l''Keep-Alive'' intestazione in C++."
+description: "System::Net::HttpWebRequest::get_KeepAlive method. Ottiene un valore che indica se la richiesta corrente deve contenere l'intestazione ''Keep-Alive'' in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.net/httpwebrequest/get_keepalive/

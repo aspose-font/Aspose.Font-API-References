@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaCollectionEnumerator::Dispose"
+title: "System::Xml::Schema::XmlSchemaCollectionEnumerator::Dispose metodo"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaCollectionEnumerator::Dispose. Non fa nulla in C++."
+description: "System::Xml::Schema::XmlSchemaCollectionEnumerator::Dispose metodo. Non fa nulla in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemacollectionenumerator/dispose/

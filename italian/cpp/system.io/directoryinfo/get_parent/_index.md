@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::DirectoryInfo::get_Parent"
+title: "System::IO::DirectoryInfo::get_Parent metodo"
 linktitle: "get_Parent"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::DirectoryInfo::get_Parent. Restituisce un puntatore condiviso a un oggetto DirectoryInfo che rappresenta un percorso che fa riferimento alla directory padre della directory rappresentata dall'oggetto corrente in C++."
+description: "System::IO::DirectoryInfo::get_Parent metodo. Restituisce un puntatore condiviso a un oggetto DirectoryInfo che rappresenta un percorso che fa riferimento alla directory padre della directory rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.io/directoryinfo/get_parent/

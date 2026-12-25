@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::HasAttribute metodo"
+title: "Metodo System::Xml::XmlElement::HasAttribute"
 linktitle: "HasAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::HasAttribute metodo. Determina se il nodo corrente possiede un attributo con il nome locale e l'URI dello spazio dei nomi specificati in C++."
+description: "Metodo System::Xml::XmlElement::HasAttribute. Determina se il nodo corrente ha un attributo con il nome locale e l'URI dello spazio dei nomi specificati in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlelement/hasattribute/

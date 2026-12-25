@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/gregoriancalendar/
 ## GregorianCalendar::GregorianCalendar constructor
 
 
-Crea un calendario gregoriano specifico.
+Costruisce un calendario gregoriano specifico.
 
 ```cpp
 System::Globalization::GregorianCalendar::GregorianCalendar(GregorianCalendarTypes type=GregorianCalendarTypes::Localized)

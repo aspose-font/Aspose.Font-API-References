@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/networkstream/endread/
 ## NetworkStream::EndRead method
 
 
-Attende finché l'operazione di lettura asincrona specificata non è completata.
+Attende fino al completamento dell'operazione di lettura asincrona specificata.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::EndRead(System::SharedPtr<IAsyncResult> asyncResult) override

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoding::Equals"
-linktitle: "Uguali"
+title: "System::Text::Encoding::Equals metodo"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoding::Equals. Confronta le codifiche in C++."
+description: "System::Text::Encoding::Equals metodo. Confronta le codifiche in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/encoding/equals/
@@ -28,7 +28,6 @@ Vero se entrambi gli oggetti sono dello stesso tipo di codifica, falso altriment
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

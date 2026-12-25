@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute metodo"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute method. Imposta il componente XmlSchemaAnyAttribute del gruppo di attributi in C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute metodo. Imposta il componente XmlSchemaAnyAttribute del gruppo di attributi in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemaattributegroup/set_anyattribute/

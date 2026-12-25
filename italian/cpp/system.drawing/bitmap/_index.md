@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap class"
+title: "classe System::Drawing::Bitmap"
 linktitle: "Bitmap"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Drawing::Bitmap. Rappresenta un'immagine bitmap GDI+. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Drawing::Bitmap. Rappresenta un'immagine bitmap GDI+. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/bitmap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/bitmap/
 ## Bitmap class
 
 
-Rappresenta un'immagine bitmap GDI+. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un'immagine bitmap GDI+. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Bitmap : public System::Drawing::Image
@@ -47,8 +47,8 @@ class Bitmap : public System::Drawing::Image
 | [LockBits](./lockbits/)(const Rectangle\&, Imaging::ImageLockMode, Imaging::PixelFormat, const Imaging::BitmapDataPtr\&) | Blocca un [Bitmap](./) nella memoria di sistema. |
 | [MakeTransparent](./maketransparent/)(Color) | Cambia il colore di tutti i pixel con il colore specificato in trasparente. |
 | [MEMBER_FUNCTION_MAKE_OBJECT](./member_function_make_object/)(Bitmap, CODEPORTING_ARGS(const SharedPtr\<Image\>\&original, int width, int height), CODEPORTING_ARGS(original, width, height)) |  |
-| [PremultipleColors](./premultiplecolors/)() | Pre-moltiplica i colori dei pixel dell'immagine rappresentata dall'oggetto corrente. |
-| [RotateFlip](./rotateflip/)(RotateFlipType) override | Ruota l'immagine a multipli di 90 gradi e la capovolge. |
+| [PremultipleColors](./premultiplecolors/)() | Premoltiplica i colori dei pixel dell'immagine rappresentata dall'oggetto corrente. |
+| [RotateFlip](./rotateflip/)(RotateFlipType) override | Ruota l'immagine di un multiplo di 90 gradi e la capovolge. |
 | [set_Palette](./set_palette/)(Imaging::ColorPalettePtr) override | Imposta la tavolozza dei colori usata dall'immagine rappresentata dall'oggetto corrente. |
 | [SetPixel](./setpixel/)(int, int, Color) | Imposta il colore del pixel specificato nell'immagine bitmap rappresentata dall'oggetto corrente. |
 | [SetResolution](./setresolution/)(float, float) | Imposta la risoluzione dell'immagine. |

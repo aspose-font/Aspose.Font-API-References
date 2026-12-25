@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_Indentation metodo"
+title: "Metodo System::Xml::XmlTextWriter::get_Indentation"
 linktitle: "get_Indentation"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::get_Indentation metodo. Restituisce quanti IndentChars scrivere per ogni livello nella gerarchia quando XmlTextWriter::set_Formatting è impostato su Formatting::Indented in C++."
+description: "Metodo System::Xml::XmlTextWriter::get_Indentation. Restituisce quanti IndentChars scrivere per ogni livello nella gerarchia quando XmlTextWriter::set_Formatting è impostato su Formatting::Indented in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmltextwriter/get_indentation/

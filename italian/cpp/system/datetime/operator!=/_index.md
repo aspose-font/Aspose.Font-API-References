@@ -23,11 +23,10 @@ bool System::DateTime::operator!=(DateTime other) const
 
 ### ReturnValue
 
-Vero se l'oggetto corrente e l'oggetto specificato rappresentano valori di data e ora distinti, altrimenti - falso
+True se l'oggetto corrente e l'oggetto specificato rappresentano valori di data e ora distinti, altrimenti - false
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

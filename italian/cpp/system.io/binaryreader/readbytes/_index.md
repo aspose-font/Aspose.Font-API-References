@@ -2,7 +2,7 @@
 title: "Metodo System::IO::BinaryReader::ReadBytes"
 linktitle: "ReadBytes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::BinaryReader::ReadBytes. Legge il numero specificato di byte dal flusso di input in C++."
+description: "Metodo System::IO::BinaryReader::ReadBytes. Legge il numero specificato di byte dallo stream di input in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.io/binaryreader/readbytes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readbytes/
 ## BinaryReader::ReadBytes method
 
 
-Legge il numero specificato di byte dallo stream di input.
+Legge il numero specificato di byte dal flusso di input.
 
 ```cpp
 virtual ArrayPtr<uint8_t> System::IO::BinaryReader::ReadBytes(int count)

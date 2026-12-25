@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contentlanguage/
 ## HttpContentHeaders::get_ContentLanguage method
 
 
-Ottiene un valore dell'intestazione 'Content-Language'.
+Ottiene il valore dell'intestazione 'Content-Language'.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::Headers::HttpContentHeaders::get_ContentLanguage()

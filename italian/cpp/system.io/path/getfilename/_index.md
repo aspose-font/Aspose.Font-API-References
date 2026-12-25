@@ -19,7 +19,7 @@ static String System::IO::Path::GetFileName(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso a un file |
+| percorso | const String\\& | Un percorso a un file |
 
 ### ReturnValue
 

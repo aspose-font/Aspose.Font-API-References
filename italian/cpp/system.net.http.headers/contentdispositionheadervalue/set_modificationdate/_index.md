@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_Modification
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Nullable\<DateTimeOffset\> | Il valore che verrà impostato. |
+| valore | Nullable\<DateTimeOffset\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

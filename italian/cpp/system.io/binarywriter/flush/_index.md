@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binarywriter/flush/
 ## BinaryWriter::Flush method
 
 
-Esegue il flush dello stream di output.
+Svuota lo stream di output.
 
 ```cpp
 void System::IO::BinaryWriter::Flush()

@@ -19,15 +19,14 @@ bool System::String::EndsWith(const String &value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di ricerca. |
+| valore | const String\\& | Stringa di ricerca. |
 
 ### ReturnValue
 
-true se la stringa termina con la sottostringa specificata, false altrimenti.
+vero se la stringa termina con la sottostringa specificata, falso altrimenti.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,17 +42,16 @@ bool System::String::EndsWith(const String &value, bool ignoreCase, const Shared
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di ricerca. |
+| valore | const String\\& | Stringa di ricerca. |
 | ignoreCase | bool | Specifica se il confronto è case-insensitive. |
-| cultura | const SharedPtr\<System::Globalization::CultureInfo\>\& | Culture da utilizzare durante il confronto di stringhe. |
+| cultura | const SharedPtr\<System::Globalization::CultureInfo\>\& | Cultura da utilizzare durante il confronto delle stringhe. |
 
 ### ReturnValue
 
-true se la stringa termina con la sottostringa specificata, false altrimenti.
+vero se la stringa termina con la sottostringa specificata, falso altrimenti.
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -71,16 +69,15 @@ bool System::String::EndsWith(const String &value, System::StringComparison comp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di ricerca. |
-| comparisonType | System::StringComparison | Modalità [Comparison](../../comparison/), vedere [System::StringComparison](../../stringcomparison/) per i dettagli. |
+| valore | const String\\& | Stringa di ricerca. |
+| comparisonType | System::StringComparison | Modalità [Confronto](../../comparison/), vedere [System::StringComparison](../../stringcomparison/) per i dettagli. |
 
 ### ReturnValue
 
-true se la stringa termina con la sottostringa specificata, false altrimenti.
+vero se la stringa termina con la sottostringa specificata, falso altrimenti.
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

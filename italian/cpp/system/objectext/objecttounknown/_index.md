@@ -1,25 +1,25 @@
 ---
-title: "System::ObjectExt::ObjectToUnknown method"
+title: "System::ObjectExt::ObjectToUnknown metodo"
 linktitle: "ObjectToUnknown"
 second_title: "Aspose.Font per C++"
-description: "System::ObjectExt::ObjectToUnknown method. Converte Object in un tipo sconosciuto, gestendo sia il tipo smart pointer sia le situazioni di valore boxed in C++."
+description: "System::ObjectExt::ObjectToUnknown metodo. Converte Object in tipo sconosciuto, gestendo sia il tipo smart pointer sia le situazioni di valore incapsulato in C++."
 type: docs
-weight: 1300
+weight: 1400
 url: /it/cpp/system/objectext/objecttounknown/
 ---
 ## ObjectExt::ObjectToUnknown(SmartPtr\<Object\>) method
 
 
-Converte [Object](../../object/) in un tipo sconosciuto, gestendo sia il tipo smart pointer sia le situazioni di valore boxed.
+Converte [Object](../../object/) in tipo sconosciuto, gestendo sia il tipo smart pointer sia le situazioni di valore incapsulato.
 
 ```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value, T>::type System::ObjectExt::ObjectToUnknown(SmartPtr<Object> obj)
+template<typename T> static std::enable_if<!IsSmartPtr<T>::value, T>::type System::ObjectExt::ObjectToUnknown(SmartPtr<Object> obj)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo in cui convertire [Object](../../object/). |
+| T | Tipo a cui convertire [Object](../../object/). |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -39,16 +39,16 @@ Valore non incapsulato o puntatore convertito.
 ## ObjectExt::ObjectToUnknown(SmartPtr\<Object\>) method
 
 
-Converte [Object](../../object/) in un tipo sconosciuto, gestendo sia il tipo smart pointer sia le situazioni di valore boxed.
+Converte [Object](../../object/) in tipo sconosciuto, gestendo sia il tipo smart pointer sia le situazioni di valore bpxed.
 
 ```cpp
-template<typename T> static std::enable_if<!IsSmartPtr<T>::value, T>::type System::ObjectExt::ObjectToUnknown(SmartPtr<Object> obj)
+template<typename T> static std::enable_if<IsSmartPtr<T>::value, T>::type System::ObjectExt::ObjectToUnknown(SmartPtr<Object> obj)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo in cui convertire [Object](../../object/). |
+| T | Tipo a cui convertire [Object](../../object/). |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |

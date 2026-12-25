@@ -23,7 +23,7 @@ bool System::Collections::Generic::EnumeratorWrapperIterator<Element>::IteratorE
 
 ### ReturnValue
 
-Vero se sia questo che l'iteratore **other** puntano allo stesso elemento, falso altrimenti.
+Vero se sia questo che gli iteratori **other** puntano allo stesso elemento, falso altrimenti.
 
 ## Vedi anche
 

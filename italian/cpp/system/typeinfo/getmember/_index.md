@@ -4,7 +4,7 @@ linktitle: "GetMember"
 second_title: "Aspose.Font per C++"
 description: "System::TypeInfo::GetMember metodo. Ottiene l'elenco dei membri con il nome specificato in C++."
 type: docs
-weight: 3800
+weight: 4000
 url: /it/cpp/system/typeinfo/getmember/
 ---
 ## TypeInfo::GetMember method
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<System::Reflection::MemberInfo>> System::TypeInfo::GetMember(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome del membro da ottenere. |
+| nome | const String\\& | Nome del membro da ottenere. |
 
 ### ReturnValue
 

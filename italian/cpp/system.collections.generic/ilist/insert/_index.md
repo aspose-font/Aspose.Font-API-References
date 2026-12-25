@@ -1,16 +1,16 @@
 ---
 title: "System::Collections::Generic::IList::Insert metodo"
-linktitle: "Insert"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::IList::Insert metodo. Inserisce un elemento nella posizione specificata, spostando gli altri elementi in C++."
+description: "System::Collections::Generic::IList::Insert metodo. Inserisce l'elemento nella posizione specificata, spostando gli altri elementi in C++."
 type: docs
-weight: 500
+weight: 600
 url: /it/cpp/system.collections.generic/ilist/insert/
 ---
 ## IList::Insert method
 
 
-Inserisce l'elemento nella posizione specificata, spostando gli altri elementi.
+Inserisce un elemento nella posizione specificata, spostando gli altri elementi.
 
 ```cpp
 virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &item)=0
@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::IList<T>::Insert(int index, const T &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice su cui inserire gli elementi. |
+| index | int | [Index](../../../system/index/) su cui inserire gli elementi. |
 | elemento | const T\& | Elemento da inserire all'indice specificato. |
 
 ## Vedi anche

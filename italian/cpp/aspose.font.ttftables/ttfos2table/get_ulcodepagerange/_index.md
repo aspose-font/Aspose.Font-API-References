@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_ULCodePageRange metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfOs2Table::get_ULCodePageRange"
 linktitle: "get_ULCodePageRange"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_ULCodePageRange metodo. Restituisce il valore ULCodePageRange in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfOs2Table::get_ULCodePageRange. Ottiene il valore ULCodePageRange in C++."
 type: docs
 weight: 1300
 url: /it/cpp/aspose.font.ttftables/ttfos2table/get_ulcodepagerange/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontFileDefinition::get_FileName method"
+title: "Aspose::Font::Sources::FontFileDefinition::get_FileName metodo"
 linktitle: "get_FileName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_FileName method. Ottiene il nome del file Font in C++."
+description: "Aspose::Font::Sources::FontFileDefinition::get_FileName metodo. Ottiene il nome del file Font in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.sources/fontfiledefinition/get_filename/

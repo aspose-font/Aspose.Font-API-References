@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::RpcBadArgumentsSubcode campo"
 linktitle: "RpcBadArgumentsSubcode"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap12::Code::RpcBadArgumentsSubcode campo. La rappresentazione stringa del codice ''BadArguments'' SOAP versione 1.2 in C++."
+description: "System::Web::Services::Soap12::Code::RpcBadArgumentsSubcode campo. La rappresentazione stringa del codice SOAP versione 1.2 ''BadArguments'' in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web.services/soap12/code/rpcbadargumentssubcode/

@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::RSASignaturePadding::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::RSASignaturePadding::GetHashCode metodo. Analogo al metodo C# Object.GetHashCode(). Consente l'hashing di oggetti personalizzati in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsasignaturepadding/gethashcode/
 ## RSASignaturePadding::GetHashCode method
 
 
-Analogo del metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
+Analogo al metodo C# [Object.GetHashCode()](../../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati.
 
 ```cpp
 int System::Security::Cryptography::RSASignaturePadding::GetHashCode() const override

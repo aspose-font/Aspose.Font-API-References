@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::AllowNatTraversal metodo"
 linktitle: "AllowNatTraversal"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpListener::AllowNatTraversal method. Abilita o disabilita il NAT traversal in C++."
+description: "System::Net::Sockets::TcpListener::AllowNatTraversal metodo. Abilita o disabilita il NAT traversal in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.sockets/tcplistener/allownattraversal/

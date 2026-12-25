@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId metodo"
 linktitle: "get_PlatformId"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId metodo. Restituisce l'ID della piattaforma in C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformId metodo. Ottiene l'ID della piattaforma in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_platformid/

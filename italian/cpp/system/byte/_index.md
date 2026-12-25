@@ -1,10 +1,10 @@
 ---
-title: "System::Byte classe"
+title: "System::Byte class"
 linktitle: "Byte"
 second_title: "Aspose.Font per C++"
-description: "System::Byte classe. Contiene metodi per lavorare con l'intero senza segno a 8 bit in C++."
+description: "System::Byte class. Contiene metodi per lavorare con l'intero senza segno a 8 bit in C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /it/cpp/system/byte/
 ---
 ## Byte class

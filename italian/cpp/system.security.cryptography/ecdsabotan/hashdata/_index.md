@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::HashData metodo"
+title: "Metodo System::Security::Cryptography::ECDsaBotan::HashData"
 linktitle: "HashData"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan::HashData metodo. Calcola il valore hash dell'array di dati specificato usando l'algoritmo hash specificato in C++."
+description: "Metodo System::Security::Cryptography::ECDsaBotan::HashData. Calcola il valore hash dell'array di dati specificato utilizzando l'algoritmo hash specificato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/ecdsabotan/hashdata/
@@ -20,9 +20,9 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(ByteArrayPtr d
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Data](../../../system.data/) da hashare. |
-| offset | int32_t | Scostamento in **data**. |
+| offset | int32_t | Offset in **data**. |
 | count | int32_t | Numero di byte da hashare. |
-| hash_algorithm | HashAlgorithmName | Algoritmo hash. |
+| hash_algorithm | HashAlgorithmName | Algoritmo di hash. |
 
 ### ReturnValue
 
@@ -46,8 +46,8 @@ ByteArrayPtr System::Security::Cryptography::ECDsaBotan::HashData(StreamPtr stre
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | StreamPtr | Flusso binario da hashare. |
-| hash_algorithm | HashAlgorithmName | Algoritmo hash. |
+| flusso | StreamPtr | Flusso binario da hashare. |
+| hash_algorithm | HashAlgorithmName | Algoritmo di hash. |
 
 ### ReturnValue
 

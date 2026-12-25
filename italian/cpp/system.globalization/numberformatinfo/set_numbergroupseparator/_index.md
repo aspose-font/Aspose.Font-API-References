@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_NumberGroupSeparator"
+title: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator metodo"
 linktitle: "set_NumberGroupSeparator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_NumberGroupSeparator. Imposta il separatore di gruppo dei numeri in C++."
+description: "System::Globalization::NumberFormatInfo::set_NumberGroupSeparator metodo. Imposta il separatore di gruppo dei numeri in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system.globalization/numberformatinfo/set_numbergroupseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberGroupSeparator(const Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Separatore di gruppo. |
+| valore | const String\\& | Separatore di gruppo. |
 
 ## Vedi anche
 

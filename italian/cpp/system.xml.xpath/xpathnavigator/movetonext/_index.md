@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::MoveToNext"
+title: "System::Xml::XPath::XPathNavigator::MoveToNext metodo"
 linktitle: "MoveToNext"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::MoveToNext. Quando sovrascritto in una classe derivata, sposta l'XPathNavigator al nodo fratello successivo del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToNext method. Quando sovrascritto in una classe derivata, sposta lo XPathNavigator al nodo fratello successivo del nodo corrente in C++."
 type: docs
 weight: 6000
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetonext/

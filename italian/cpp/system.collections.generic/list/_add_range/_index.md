@@ -1,8 +1,8 @@
 ---
-title: "Metodo _add_range di System::Collections::Generic::List"
+title: "Metodo System::Collections::Generic::List::_add_range"
 linktitle: "_add_range"
 second_title: "Aspose.Font per C++"
-description: "Metodo _add_range di System::Collections::Generic::List. Specifico per C++."
+description: "Metodo System::Collections::Generic::List::_add_range. Specifico di C++ in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/list/_add_range/
@@ -13,13 +13,13 @@ url: /it/cpp/system.collections.generic/list/_add_range/
 Specifico per C++.
 
 ```cpp
-void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list)
+void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elenco | std::initializer_list\<T\> | Intervallo da inserire nel contenitore. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) da inserire nel contenitore. |
 
 ## Vedi anche
 

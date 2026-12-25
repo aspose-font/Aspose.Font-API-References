@@ -28,6 +28,5 @@ bool True se le istanze non sono uguali; altrimenti, false.
 ## Vedi anche
 
 * Class [ValueTask](../)
-* Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::DrawLines metodo"
+title: "Metodo System::Drawing::Graphics::DrawLines"
 linktitle: "DrawLines"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Drawing::Graphics::DrawLines. Disegna una serie di segmenti di linea usando la penna specificata in C++."

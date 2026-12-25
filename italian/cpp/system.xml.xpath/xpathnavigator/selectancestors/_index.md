@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::SelectAncestors metodo"
 linktitle: "SelectAncestors"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::SelectAncestors metodo. Seleziona tutti i nodi antenati del nodo corrente che hanno il nome locale e l'URI namespace specificati in C++."
+description: "System::Xml::XPath::XPathNavigator::SelectAncestors metodo. Seleziona tutti i nodi antenati del nodo corrente che hanno il nome locale e l'URI di namespace specificati in C++."
 type: docs
 weight: 7200
 url: /it/cpp/system.xml.xpath/xpathnavigator/selectancestors/
@@ -20,7 +20,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectA
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Il nome locale dei nodi antenati. |
-| namespaceURI | Stringa | L'URI namespace dei nodi antenati. |
+| namespaceURI | Stringa | L'URI di namespace dei nodi antenati. |
 | matchSelf | bool | Per includere il nodo di contesto nella selezione, **true**; altrimenti, **false**. |
 
 ### ReturnValue

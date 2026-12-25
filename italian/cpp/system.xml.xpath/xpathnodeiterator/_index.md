@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XPath::XPathNodeIterator class"
+title: "System::Xml::XPath::XPathNodeIterator classe"
 linktitle: "XPathNodeIterator"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XPath::XPathNodeIterator class. Fornisce un iteratore su un insieme selezionato di nodi in C++."
@@ -20,7 +20,7 @@ class XPathNodeIterator : public System::Collections::Generic::IEnumerable<Share
 
 | Metodo | Descrizione |
 | --- | --- |
-| virtual [Clone](./clone/)() | Quando sovrascritto in una classe derivata, restituisce un clone di questo oggetto [XPathNodeIterator](./). |
+| virtual [Clone](./clone/)() | Quando sovrascritto in una classe derivata, restituisce una copia di questo oggetto [XPathNodeIterator](./). |
 | virtual [get_Count](./get_count/)() | Restituisce l'indice dell'ultimo nodo nell'insieme selezionato di nodi. |
 | virtual [get_Current](./get_current/)() | Quando sovrascritto in una classe derivata, ottiene l'oggetto [XPathNavigator](../xpathnavigator/) per questo [XPathNodeIterator](./), posizionato sul nodo di contesto corrente. |
 | virtual [get_CurrentPosition](./get_currentposition/)() | Quando sovrascritto in una classe derivata, ottiene l'indice della posizione corrente nell'insieme selezionato di nodi. |
@@ -29,7 +29,7 @@ class XPathNodeIterator : public System::Collections::Generic::IEnumerable<Share
 | [XPathNodeIterator](./xpathnodeiterator/)() | Inizializza una nuova istanza della classe [XPathNodeIterator](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

@@ -20,7 +20,7 @@ enum class ColorAdjustType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 | Definisce le informazioni di regolazione del colore utilizzate da tutti gli oggetti che non hanno proprie informazioni di regolazione del colore. |
+| Default | 0 | Definisce le informazioni di regolazione del colore utilizzate da tutti gli oggetti che non hanno proprie informazioni di regolazione del colore. |
 | Bitmap | 1 | Definisce le informazioni di regolazione del colore per gli oggetti [Bitmap](../../system.drawing/bitmap/). |
 | Brush | 2 | Definisce le informazioni di regolazione del colore per gli oggetti [Brush](../../system.drawing/brush/). |
 | Pen | 3 | Definisce le informazioni di regolazione del colore per gli oggetti [Pen](../../system.drawing/pen/). |

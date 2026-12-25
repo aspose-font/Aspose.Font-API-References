@@ -1,8 +1,8 @@
 ---
-title: "System::Int32::MaxValue campo"
+title: "Campo System::Int32::MaxValue"
 linktitle: "MaxValue"
 second_title: "Aspose.Font per C++"
-description: "System::Int32::MaxValue campo. Il valore più grande possibile in C++."
+description: "Campo System::Int32::MaxValue. Il valore più grande possibile in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/int32/maxvalue/

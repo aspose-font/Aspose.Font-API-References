@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1 metodo"
+title: "Metodo System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1"
 linktitle: "get_OaepSHA1"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1 metodo. Ottiene la modalità OAEP con l'algoritmo di hash SHA1 in C++."
+description: "System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1 metodo. Ottiene la modalità OAEP con algoritmo hash SHA1 in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/rsaencryptionpadding/get_oaepsha1/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsaencryptionpadding/get_oaepsha1/
 ## RSAEncryptionPadding::get_OaepSHA1 method
 
 
-Ottiene la modalità OAEP con l'algoritmo di hash [SHA1](../../sha1/).
+Ottiene la modalità OAEP con algoritmo hash [SHA1](../../sha1/).
 
 ```cpp
 static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA1()
@@ -19,7 +19,6 @@ static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryp
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

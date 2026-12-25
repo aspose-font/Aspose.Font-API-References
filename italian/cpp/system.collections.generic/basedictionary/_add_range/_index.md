@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseDictionary<Map>::_add_range(std::initiali
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elenco | std::initializer_list\<typename Map::value_type\> | Intervallo da inserire nel contenitore. |
+| list | std::initializer_list\<typename Map::value_type\> | [Range](../../../system/range/) da inserire nel contenitore. |
 
 ## Vedi anche
 

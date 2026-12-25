@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Attribute::EncodingStyle campo"
 linktitle: "EncodingStyle"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Attribute::EncodingStyle campo. La rappresentazione stringa del nome dell'attributo ''encodingStyle'' in C++."
+description: "System::Web::Services::Soap::Attribute::EncodingStyle field. La rappresentazione stringa del nome dell'attributo ''encodingStyle'' in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.web.services/soap/attribute/encodingstyle/

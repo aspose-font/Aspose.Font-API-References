@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors metodo"
 linktitle: "set_SurroundColors"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors metodo. Imposta i colori che corrispondono ai punti nel percorso riempito da questo PathGradientBrush in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors metodo. Imposta i colori che corrispondono ai punti nel percorso che questo PathGradientBrush riempie in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_surroundcolors/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/set_surroundcolors/
 ## PathGradientBrush::set_SurroundColors method
 
 
-Imposta i colori che corrispondono ai punti nel percorso riempito da questo [PathGradientBrush](../).
+Imposta i colori che corrispondono ai punti nel percorso che questo [PathGradientBrush](../) riempie.
 
 ```cpp
 void System::Drawing::Drawing2D::PathGradientBrush::set_SurroundColors(const ArrayPtr<Color> &value)

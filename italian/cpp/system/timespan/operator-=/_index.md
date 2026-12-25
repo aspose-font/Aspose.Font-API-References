@@ -10,7 +10,7 @@ url: /it/cpp/system/timespan/operator-=/
 ## TimeSpan::operator-= method
 
 
-Assegna all'oggetto corrente l'intervallo di tempo risultato della sottrazione dell'intervallo di tempo rappresentato dall'oggetto specificato da quello rappresentato dall'oggetto corrente.
+Assegna all'oggetto corrente l'intervallo di tempo che è il risultato della sottrazione dell'intervallo di tempo rappresentato dall'oggetto specificato da quello rappresentato dall'oggetto corrente.
 
 ```cpp
 TimeSpan & System::TimeSpan::operator-=(TimeSpan value)
@@ -27,7 +27,6 @@ Un riferimento a se stesso
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

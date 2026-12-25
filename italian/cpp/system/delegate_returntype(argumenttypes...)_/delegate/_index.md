@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Delegate< ReturnType(ArgumentTypes...)>::Delegate"
+title: "metodo System::Delegate< ReturnType(ArgumentTypes...)>::Delegate"
 linktitle: "Delegate"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Delegate< ReturnType(ArgumentTypes...)>::Delegate. Costruttore predefinito. Costruisce l'oggetto delegate che non punta a nulla in C++."
+description: "Metodo System::Delegate< ReturnType(ArgumentTypes...)>::Delegate. Costruttore predefinito. Costruisce l'oggetto delegato che non punta a nulla in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
@@ -47,7 +47,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| o | Delegate\&& | L'oggetto Delegate da cui spostare l'entità puntata |
+| o | Delegate\\&& | L'oggetto Delegate da cui spostare l'entità a cui si punta |
 
 ## Vedi anche
 
@@ -120,7 +120,7 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | membro | MemberType ClassType::* | Un puntatore al metodo non statico a cui il delegato appena creato punterà |
-| obj | ClassType * | Un puntatore a un metodo membro di un oggetto a cui punterà il delegato appena creato |
+| obj | ClassType * | Un puntatore a un metodo membro di un oggetto a cui il delegato appena creato punterà |
 
 ## Vedi anche
 
@@ -145,7 +145,7 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | membro | MemberType MemberClass::* | Un puntatore al metodo non statico a cui il delegato appena creato punterà |
-| obj | const SharedPtr\<ClassType\>\& | Un puntatore condiviso a un metodo membro di un oggetto a cui punterà il delegato appena creato |
+| obj | const SharedPtr\<ClassType\>\& | Un puntatore condiviso a un metodo membro di un oggetto a cui il delegato appena creato punterà |
 
 ## Vedi anche
 
@@ -193,7 +193,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| funzione | T | Puntatore a una "bind expression" - un puntatore a funzione generato da std::bind() - a cui punterà l'istanza Delegate appena creata |
+| funzione | T | Puntatore a una "espressione bind" - un puntatore a funzione generato da std::bind() - a cui l'istanza Delegate appena creata punterà |
 
 ## Vedi anche
 
@@ -203,7 +203,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) method
 
 
-Costruttore. Costruisce un oggetto delegate dal puntatore specificato a una funzione libera o a un metodo statico.
+Costruttore. Costruisce un oggetto delegate dal puntatore specificato a una funzione libera o metodo statico.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<!std::is_bind_expression<T>::value &&std::is_pointer<T>::value &&std::is_function<typename std::remove_pointer<T>::type>::value>::type *=0)
@@ -216,7 +216,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| funzione | T | Puntatore a una funzione o a un metodo statico a cui punterà l'istanza Delegate appena creata |
+| funzione | T | Puntatore a una funzione o a un metodo statico a cui verrà puntato l'istanza Delegate appena creata |
 
 ## Vedi anche
 

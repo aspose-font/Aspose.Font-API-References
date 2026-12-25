@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::JulianCalendar::GetEra"
+title: "System::Globalization::JulianCalendar::GetEra metodo"
 linktitle: "GetEra"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::JulianCalendar::GetEra. Ottiene l'era per il punto temporale specificato in C++."
+description: "System::Globalization::JulianCalendar::GetEra method. Ottiene l'era per il punto temporale specificato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/juliancalendar/getera/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/juliancalendar/getera/
 ## JulianCalendar::GetEra method
 
 
-Restituisce l'era per il punto temporale specificato.
+Ottiene l'era per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetEra(DateTime time) const override

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3 classe"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3 class"
 linktitle: "AxisValueTableFormat3"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3 classe. Rappresenta il formato 3 della tabella dei valori dell'asse in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3 class. Rappresenta il formato 3 della tabella dei valori dell'asse in C++."
 type: docs
 weight: 1800
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/

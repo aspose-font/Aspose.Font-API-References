@@ -12,6 +12,8 @@ url: /it/cpp/aspose.font/font/get_fonttype/
 
 Ottiene il tipo di [Font](../).
 
+.
+
 ```cpp
 Aspose::Font::FontType Aspose::Font::Font::get_FontType() override=0
 ```

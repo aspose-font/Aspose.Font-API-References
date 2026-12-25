@@ -1,8 +1,8 @@
 ---
-title: "System::Object::ptr typedef"
+title: "typedef System::Object::ptr"
 linktitle: "ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Object::ptr typedef. Alias per il tipo di smart pointer in C++."
+description: "typedef System::Object::ptr. Alias per il tipo smart pointer in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system/object/ptr/

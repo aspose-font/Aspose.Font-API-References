@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::SupportsType"
 linktitle: "SupportsType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::SupportsType. Determina se il risolutore supporta altri tipi oltre a Stream in C++."
+description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::SupportsType. Determina se il resolver supporta altri Tipi oltre a Stream in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/supportstype/
 ## XmlPreloadedResolver::SupportsType method
 
 
-Determina se il resolver supporta altri tipi oltre a Stream.
+Determina se il resolver supporta altri Tipi oltre a Stream.
 
 ```cpp
 bool System::Xml::Resolvers::XmlPreloadedResolver::SupportsType(SharedPtr<Uri> absoluteUri, const TypeInfo &type) override

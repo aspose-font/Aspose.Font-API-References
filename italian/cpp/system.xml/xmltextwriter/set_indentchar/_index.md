@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::set_IndentChar metodo"
 linktitle: "set_IndentChar"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::set_IndentChar method. Imposta quale carattere utilizzare per l'indentazione quando XmlTextWriter::set_Formatting è impostato su Formatting::Indented in C++."
+description: "System::Xml::XmlTextWriter::set_IndentChar metodo. Imposta quale carattere utilizzare per l'indentazione quando XmlTextWriter::set_Formatting è impostato su Formatting::Indented in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmltextwriter/set_indentchar/

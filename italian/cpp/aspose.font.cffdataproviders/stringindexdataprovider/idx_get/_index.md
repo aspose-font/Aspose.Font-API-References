@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get method"
+title: "Metodo Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get method. Ottiene/imposta la stringa all'indice specificato in C++."
+description: "Metodo Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get. Ottiene/imposta la stringa all'indice specificato in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_get/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_get/
 ## StringIndexDataProvider::idx_get method
 
 
-Recupera/imposta la stringa all'indice specificato.
+Ottiene/imposta la stringa all'indice specificato.
 
 ```cpp
 virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get(int32_t index)=0

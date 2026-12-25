@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::Load metodo"
+title: "System::Xml::Xsl::XslCompiledTransform::Load method"
 linktitle: "Carica"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XslCompiledTransform::Load metodo. Compila il foglio di stile contenuto nell'oggetto IXPathNavigable in C++."
+description: "System::Xml::Xsl::XslCompiledTransform::Load method. Compila il foglio di stile contenuto nell'oggetto IXPathNavigable in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.xsl/xslcompiledtransform/load/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::X
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un oggetto che implementa l'interfaccia IXPathNavigable. Può essere un [XmlNode](../../../system.xml/xmlnode/) (tipicamente un [XmlDocument](../../../system.xml/xmldocument/)), oppure un XPathDocument contenente il foglio di stile. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un oggetto che implementa l'interfaccia IXPathNavigable. Può essere sia un [XmlNode](../../../system.xml/xmlnode/) (tipicamente un [XmlDocument](../../../system.xml/xmldocument/)), sia un XPathDocument contenente il foglio di stile. |
 
 ## Vedi anche
 
@@ -40,9 +40,9 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<System::Xml::X
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un oggetto che implementa l'interfaccia IXPathNavigable. Può essere un [XmlNode](../../../system.xml/xmlnode/) (tipicamente un [XmlDocument](../../../system.xml/xmldocument/)), oppure un XPathDocument contenente il foglio di stile. |
+| stylesheet | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Un oggetto che implementa l'interfaccia IXPathNavigable. Può essere sia un [XmlNode](../../../system.xml/xmlnode/) (tipicamente un [XmlDocument](../../../system.xml/xmldocument/)), sia un XPathDocument contenente il foglio di stile. |
 | settings | SharedPtr\<XsltSettings\> | Le [XsltSettings](../../xsltsettings/) da applicare al foglio di stile. Se questo è **nullptr**, viene applicata l'impostazione [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | SharedPtr\<XmlResolver\> | Il [XmlResolver](../../../system.xml/xmlresolver/) usato per risolvere tutti i fogli di stile referenziati negli elementi XSLT **import** e **include**. Se questo è **nullptr**, le risorse esterne non vengono risolte. |
+| stylesheetResolver | SharedPtr\<XmlResolver\> | Il [XmlResolver](../../../system.xml/xmlresolver/) utilizzato per risolvere tutti i fogli di stile referenziati negli elementi XSLT **import** e **include**. Se questo è **nullptr**, le risorse esterne non vengono risolte. |
 
 ## Vedi anche
 
@@ -88,7 +88,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const SharedPtr<XmlReader> &st
 | --- | --- | --- |
 | stylesheet | const SharedPtr\<XmlReader\>\& | Il [XmlReader](../../../system.xml/xmlreader/) contenente il foglio di stile. |
 | settings | const SharedPtr\<XsltSettings\>\& | Le [XsltSettings](../../xsltsettings/) da applicare al foglio di stile. Se questo è **nullptr**, viene applicata l'impostazione [XsltSettings::get_Default](../../xsltsettings/get_default/). |
-| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) usato per risolvere tutti i fogli di stile referenziati negli elementi XSLT **import** e **include**. Se questo è **nullptr**, le risorse esterne non vengono risolte. |
+| stylesheetResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) utilizzato per risolvere tutti i fogli di stile referenziati negli elementi XSLT **import** e **include**. Se questo è **nullptr**, le risorse esterne non vengono risolte. |
 
 ## Vedi anche
 
@@ -111,7 +111,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stylesheetUri | const String\& | L'URI del foglio di stile. |
+| stylesheetUri | const String\\& | L'URI del foglio di stile. |
 
 ## Vedi anche
 
@@ -131,7 +131,7 @@ void System::Xml::Xsl::XslCompiledTransform::Load(const String &stylesheetUri, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stylesheetUri | const String\& | L'URI del foglio di stile. |
+| stylesheetUri | const String\\& | L'URI del foglio di stile. |
 | settings | const SharedPtr\<XsltSettings\>\& | Le [XsltSettings](../../xsltsettings/) da applicare al foglio di stile. Se questo è **nullptr**, viene applicata l'impostazione [XsltSettings::get_Default](../../xsltsettings/get_default/). |
 | stylesheetResolver | const SharedPtr\<XmlResolver\>\& | Il [XmlResolver](../../../system.xml/xmlresolver/) utilizzato per risolvere l'URI del foglio di stile e tutti i fogli di stile referenziati negli elementi XSLT **import** e **include**. |
 

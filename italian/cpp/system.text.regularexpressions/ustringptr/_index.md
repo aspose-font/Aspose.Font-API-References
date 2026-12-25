@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/ustringptr/
 ## UStringPtr typedef
 
 
-UnicodeString condivisa per evitare copie.
+UnicodeString condiviso per evitare copie.
 
 ```cpp
 typedef std::shared_ptr<const UnicodeString> System::Text::RegularExpressions::UStringPtr

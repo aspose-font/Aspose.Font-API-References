@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /it/cpp/aspose.font.sources/fontfiledefinition/fontfiledefinition/
 ---
-## FontFileDefinition::FontFileDefinition(System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) constructor
 
 
-Crea una definizione di file utilizzando solo il contenuto del file.
+Crea una definizione del file utilizzando solo il contenuto del file.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | Sorgente di flusso del [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | Sorgente dello stream del [Font](../../../aspose.font/font/). |
 
 ## Vedi anche
 
@@ -28,19 +28,19 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::SharedPtr\<System::IO::FileInfo\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::SharedPtr\<System::IO::FileInfo\>\&) constructor
 
 
 Crea una definizione di file utilizzando il file del font (rappresentato da FileInfo) e il contenuto del file.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<System::IO::FileInfo> fontFile)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::SharedPtr<System::IO::FileInfo> &fontFile)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontFile | System::SharedPtr\<System::IO::FileInfo\> | [Font](../../../aspose.font/font/) oggetto FileInfo. |
+| fontFile | const System::SharedPtr\<System::IO::FileInfo\>\& | [Font](../../../aspose.font/font/) oggetto FileInfo. |
 
 ## Vedi anche
 
@@ -49,20 +49,20 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::SharedPtr<
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) constructor
+## FontFileDefinition::FontFileDefinition(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) constructor
 
 
-Crea una definizione di file utilizzando solo il contenuto del file.
+Crea una definizione del file utilizzando solo il contenuto del file.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) estensione del file. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | Sorgente di flusso del [Font](../../../aspose.font/font/). |
+| fileExtension | const System::String\& | Estensione file di [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | Sorgente dello stream del [Font](../../../aspose.font/font/). |
 
 ## Vedi anche
 
@@ -72,21 +72,21 @@ Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fil
 * Class [FontFileDefinition](../)
 * Namespace [Aspose::Font::Sources](../../)
 * Library [Aspose.Font for C++](../../../)
-## FontFileDefinition::FontFileDefinition(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) constructor
+## FontFileDefinition::FontFileDefinition(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) constructor
 
 
-Crea una definizione di file utilizzando solo il contenuto del file.
+Crea una definizione del file utilizzando solo il contenuto del file.
 
 ```cpp
-Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource, int64_t offset)
+Aspose::Font::Sources::FontFileDefinition::FontFileDefinition(const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource, int64_t offset)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileExtension | System::String | [Font](../../../aspose.font/font/) estensione del file. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | Sorgente di flusso del [Font](../../../aspose.font/font/). |
-| offset | int64_t | Offset ai dati del font nella sorgente stream. |
+| fileExtension | const System::String\& | Estensione file di [Font](../../../aspose.font/font/). |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | Sorgente dello stream del [Font](../../../aspose.font/font/). |
+| offset | int64_t | Offset ai dati del font nella sorgente di flusso. |
 
 ## Vedi anche
 

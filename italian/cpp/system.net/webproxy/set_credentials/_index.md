@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::set_Credentials metodo"
+title: "Metodo System::Net::WebProxy::set_Credentials"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::set_Credentials metodo. Imposta le credenziali che vengono inviate al server proxy per l'autenticazione in C++."
+description: "Metodo System::Net::WebProxy::set_Credentials. Imposta le credenziali che vengono inviate al server proxy per l'autenticazione in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net/webproxy/set_credentials/

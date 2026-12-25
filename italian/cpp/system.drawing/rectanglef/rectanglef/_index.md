@@ -24,7 +24,7 @@ System::Drawing::RectangleF::RectangleF()
 ## RectangleF::RectangleF(const PointF\&, const SizeF\&) constructor
 
 
-Crea una nuova istanza dell'oggetto [RectangleF](../) che rappresenta un rettangolo con le coordinate dell'angolo superiore sinistro specificate come istanza della classe [PointF](../../pointf/) e la sua larghezza e altezza come istanza della classe [SizeF](../../sizef/).
+Crea una nuova istanza dell'oggetto [RectangleF](../) che rappresenta un rettangolo con le coordinate del suo angolo superiore sinistro specificate come istanza della classe [PointF](../../pointf/) e la sua larghezza e altezza come istanza della classe [SizeF](../../sizef/).
 
 ```cpp
 System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &size)
@@ -33,7 +33,7 @@ System::Drawing::RectangleF::RectangleF(const PointF &location, const SizeF &siz
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | const PointF\& | Specifica la posizione dell'angolo superiore sinistro del rettangolo |
+| posizione | const PointF\& | Specifica la posizione dell'angolo superiore sinistro del rettangolo |
 | size | const SizeF\& | Specifica la larghezza e l'altezza del rettangolo |
 
 ## Vedi anche
@@ -66,7 +66,7 @@ System::Drawing::RectangleF::RectangleF(const Rectangle &rect)
 ## RectangleF::RectangleF(float, float, float, float) constructor
 
 
-Crea una nuova istanza dell'oggetto [RectangleF](../) che rappresenta un rettangolo con le coordinate specificate dell'angolo superiore sinistro e la larghezza e l'altezza.
+Crea una nuova istanza dell'oggetto [RectangleF](../) che rappresenta un rettangolo con le coordinate specificate del suo angolo superiore sinistro e la larghezza e l'altezza.
 
 ```cpp
 System::Drawing::RectangleF::RectangleF(float x, float y, float width, float height)

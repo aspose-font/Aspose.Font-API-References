@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_ControlText metodo"
+title: "Metodo System::Drawing::SystemColors::get_ControlText"
 linktitle: "get_ControlText"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_ControlText metodo. Restituisce un oggetto Color che rappresenta il colore del testo in un elemento tridimensionale in C++."
+description: "Metodo System::Drawing::SystemColors::get_ControlText. Restituisce un oggetto Color che rappresenta il colore del testo in un elemento tridimensionale in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/systemcolors/get_controltext/

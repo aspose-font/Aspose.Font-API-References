@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::Dispose metodo"
+title: "Metodo System::Security::SecureString::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "System::Security::SecureString::Dispose metodo. Rilascia tutte le risorse utilizzate dall'oggetto corrente in C++."
+description: "Metodo System::Security::SecureString::Dispose. Rilascia tutte le risorse utilizzate dall'oggetto corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security/securestring/dispose/

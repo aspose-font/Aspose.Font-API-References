@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness metodo"
+title: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness"
 linktitle: "set_UnderlineThickness"
 second_title: "Aspose.Font per C++"
 description: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness. Ottiene/imposta UnderlineThickness in C++."

@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::Stack class"
+title: "Classe System::Collections::Generic::Stack"
 linktitle: "Stack"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Stack class. Dichiarazione in avanti della classe Stack in C++."
+description: "classe System::Collections::Generic::Stack. Dichiarazione anticipata della classe Stack in C++."
 type: docs
-weight: 4600
+weight: 5100
 url: /it/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -19,7 +19,7 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di elemento. |
+| T | Tipo elemento. |
 ## Nested classes
 
 * Class [Enumerator](./enumerator/)
@@ -27,7 +27,7 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AddRange](./addrange/)(IEnumerablePtr) | Inserisce gli elementi nello stack. |
+| [AddRange](./addrange/)(IEnumerablePtr) | Inserisce elementi nello stack. |
 | virtual [Clear](./clear/)() | Elimina tutti gli elementi dallo stack. |
 | virtual [Contains](./contains/)(const T\&) const | Verifica se un elemento specifico è presente nel contenitore; utilizza l'operatore == per il confronto. |
 | [data](./data/)() | Accessor interno alla struttura dati. |
@@ -47,7 +47,7 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Ottiene l'implementazione dell'iteratore end per il contenitore corrente. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Collezione contenente elementi dello stesso tipo. |
 | [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) tipo. |

@@ -20,7 +20,7 @@ class CffPrivateDictDataProvider : public Aspose::Font::CffDataProviders::Privat
 
 | Metodo | Descrizione |
 | --- | --- |
-| [CffPrivateDictDataProvider](./cffprivatedictdataprovider/)(System::SharedPtr\<Cff::Internals::CffCidChildFont\>) |  |
+| [CffPrivateDictDataProvider](./cffprivatedictdataprovider/)(const System::SharedPtr\<Cff::Internals::CffCidChildFont\>\&) |  |
 ## Vedi anche
 
 * Class [PrivateDictDataProvider](../privatedictdataprovider/)

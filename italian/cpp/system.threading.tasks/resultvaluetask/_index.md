@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Threading::Tasks::ResultValueTask"
+title: "System::Threading::Tasks::ResultValueTask classe"
 linktitle: "ResultValueTask"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Threading::Tasks::ResultValueTask. Rappresenta un tipo ibrido simile a un task che può avvolgere sia un valore di risultato diretto sia un ResultTask<T> in C++."
+description: "System::Threading::Tasks::ResultValueTask classe. Rappresenta un tipo ibrido simile a un'attività che può contenere sia un valore di risultato diretto sia un ResultTask<T> in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading.tasks/resultvaluetask/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/resultvaluetask/
 ## ResultValueTask class
 
 
-Rappresenta un tipo ibrido simile a un task che può avvolgere sia un valore di risultato diretto sia un [ResultTask<T>](../resulttask/).
+Rappresenta un tipo ibrido simile a un'attività che può contenere sia un valore di risultato diretto sia un [ResultTask<T>](../resulttask/).
 
 ```cpp
 template<typename T>class ResultValueTask : public System::IEquatable<ResultValueTask<T>>,
@@ -20,7 +20,7 @@ template<typename T>class ResultValueTask : public System::IEquatable<ResultValu
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Il tipo del risultato prodotto dal task. |
+| T | Il tipo del risultato prodotto dall'attività. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -29,10 +29,10 @@ template<typename T>class ResultValueTask : public System::IEquatable<ResultValu
 | [ConfigureAwait](./configureawait/)(bool) const | Configura un awaiter per questo task. |
 | [Equals](./equals/)(ResultValueTask) override | Determina se questa istanza è uguale a un'altra istanza di [ResultValueTask](./). |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Determina se questa istanza è uguale a un altro oggetto. |
-| [get_IsCanceled](./get_iscanceled/)() const | Ottiene un valore che indica se il task è terminato a causa di una cancellazione. |
-| [get_IsCompleted](./get_iscompleted/)() const | Ottiene un valore che indica se il task è completato. |
-| [get_IsCompletedSuccessfully](./get_iscompletedsuccessfully/)() const | Ottiene un valore che indica se il task è completato con successo. |
-| [get_IsFaulted](./get_isfaulted/)() const | Ottiene un valore che indica se il task è terminato a causa di un'eccezione non gestita. |
+| [get_IsCanceled](./get_iscanceled/)() const | Ottiene un valore che indica se il task è stato completato a causa di una cancellazione. |
+| [get_IsCompleted](./get_iscompleted/)() const | Ottiene un valore che indica se il task è stato completato. |
+| [get_IsCompletedSuccessfully](./get_iscompletedsuccessfully/)() const | Ottiene un valore che indica se il task è stato completato con successo. |
+| [get_IsFaulted](./get_isfaulted/)() const | Ottiene un valore che indica se il task è stato completato a causa di un'eccezione non gestita. |
 | [get_Result](./get_result/)() | Ottiene il risultato dell'attività completata. |
 | [GetAwaiter](./getawaiter/)() const | Ottiene un awaiter per questo task per supportare le espressioni await. |
 | [operator!=](./operator!=/)(const ResultValueTask\&) const | Operatore di disuguaglianza per [ResultValueTask](./). |

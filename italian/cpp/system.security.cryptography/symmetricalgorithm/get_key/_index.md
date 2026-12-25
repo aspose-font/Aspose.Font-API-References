@@ -19,7 +19,7 @@ virtual System::ArrayPtr<uint8_t> System::Security::Cryptography::SymmetricAlgor
 
 ### ReturnValue
 
-Copia dell'array di chiavi.
+Copia dell'array della chiave.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlUrlResolver::set_Credentials"
+title: "System::Xml::XmlUrlResolver::set_Credentials metodo"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlUrlResolver::set_Credentials. Imposta le credenziali utilizzate per autenticare le richieste web in C++."
+description: "System::Xml::XmlUrlResolver::set_Credentials metodo. Imposta le credenziali usate per autenticare le richieste web in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlurlresolver/set_credentials/

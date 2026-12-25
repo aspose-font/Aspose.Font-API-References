@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator-= metodo"
+title: "Metodo System::Collections::BitArray::Reference::operator-="
 linktitle: "operator-="
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::Reference::operator-= metodo. Operatore di assegnazione di sottrazione in C++."
+description: "Metodo System::Collections::BitArray::Reference::operator-=. Operatore di assegnazione sottrazione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections/bitarray/reference/operator-=/
@@ -27,7 +27,6 @@ Questo riferimento.
 
 ## Vedi anche
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

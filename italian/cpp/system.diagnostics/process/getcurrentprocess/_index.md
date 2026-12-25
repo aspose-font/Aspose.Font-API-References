@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/process/getcurrentprocess/
 ## Process::GetCurrentProcess method
 
 
-Ottiene informazioni sul processo corrente. [Windows](../../../system.windows/) solo.
+Ottiene informazioni sul processo corrente. Solo [Windows](../../../system.windows/).
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::GetCurrentProcess()

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable::get_Rows metodo"
+title: "System::Data::DataTable::get_Rows method"
 linktitle: "get_Rows"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataTable::get_Rows metodo. Informazioni RTTI in C++."
+description: "System::Data::DataTable::get_Rows method. Informazioni RTTI in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data/datatable/get_rows/
@@ -23,7 +23,7 @@ System::SharedPtr<DataRowCollection> System::Data::DataTable::get_Rows()
 ## Osservazioni
 
 
-Ottiene le righe presenti nella tabella.
+Restituisce le righe presenti nella tabella.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

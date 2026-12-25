@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection costruttore"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection constructor"
 linktitle: "HttpHeaderValueCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::HttpHeaderValueCollection constructor. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/httpheadervaluecollection/httpheadervaluecollection/
@@ -53,7 +53,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
 * Class [HttpHeaderValueCollection](../)
-* Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
 ## HttpHeaderValueCollection::HttpHeaderValueCollection(String, System::SharedPtr\<HttpHeaders\>, T) constructor
@@ -70,7 +69,7 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 | --- | --- | --- |
 | headerName | Stringa | Il nome dell'intestazione. |
 | archivio | System::SharedPtr\<HttpHeaders\> | La raccolta delle intestazioni HTTP. |
-| specialValue | T | Un "valore speciale". |
+| specialValue | T | Un "special value". |
 
 ## Vedi anche
 
@@ -94,7 +93,7 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 | --- | --- | --- |
 | headerName | Stringa | Il nome dell'intestazione. |
 | archivio | System::SharedPtr\<HttpHeaders\> | La raccolta delle intestazioni HTTP. |
-| specialValue | T | Un "valore speciale". |
+| specialValue | T | Un "special value". |
 | validatore | Action\<System::SharedPtr\<HttpHeaderValueCollection\<T\>\>, T\> | Il delegato utilizzato per convalidare gli elementi aggiunti. |
 
 ## Vedi anche
@@ -103,7 +102,6 @@ System::Net::Http::Headers::HttpHeaderValueCollection<T>::HttpHeaderValueCollect
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [HttpHeaders](../../httpheaders/)
 * Typedef [Action](../../../system/action/)
-* Class [HttpHeaderValueCollection](../)
 * Class [HttpHeaderValueCollection](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

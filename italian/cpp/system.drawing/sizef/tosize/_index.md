@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::ToSize metodo"
+title: "Metodo System::Drawing::SizeF::ToSize"
 linktitle: "ToSize"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::ToSize metodo. Costruisce un oggetto Size dall'oggetto SizeF corrente troncando i valori di larghezza e altezza dell'oggetto SizeF al più vicino intero inferiore in C++."
+description: "Metodo System::Drawing::SizeF::ToSize. Costruisce un oggetto Size dall'oggetto SizeF corrente troncando i valori di larghezza e altezza dell'oggetto SizeF al più vicino intero inferiore in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing/sizef/tosize/

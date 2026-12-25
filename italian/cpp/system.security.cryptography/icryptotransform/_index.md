@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICryptoTransform class"
+title: "classe System::Security::Cryptography::ICryptoTransform"
 linktitle: "ICryptoTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ICryptoTransform class. Classe base del trasformatore crittografico. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
+description: "Classe System::Security::Cryptography::ICryptoTransform. Classe base del trasformatore crittografico. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.security.cryptography/icryptotransform/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/icryptotransform/
 ## ICryptoTransform class
 
 
-Classe base del trasformatore crittografico. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
+Classe base del trasformatore crittografico. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class ICryptoTransform : public virtual System::Object

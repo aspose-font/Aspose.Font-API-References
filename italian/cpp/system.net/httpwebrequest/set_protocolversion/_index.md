@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_ProtocolVersion(System::Version version)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| versione | System::Net::Http::HttpMessageHandler::set_Version method. Imposta la versione HTTP in C++. | Una versione di HTTP da impostare. |
+| versione | System::Version | Una versione di HTTP da impostare. |
 ## Osservazioni
 
 

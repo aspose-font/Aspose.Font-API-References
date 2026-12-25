@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsnEncodedData::get_Oid metodo"
+title: "metodo System::Security::Cryptography::AsnEncodedData::get_Oid"
 linktitle: "get_Oid"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::AsnEncodedData::get_Oid metodo. Restituisce l'identificatore dell'oggetto dei dati codificati in C++."
+description: "metodo System::Security::Cryptography::AsnEncodedData::get_Oid. Ottiene l'identificatore dell'oggetto dei dati codificati in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/asnencodeddata/get_oid/

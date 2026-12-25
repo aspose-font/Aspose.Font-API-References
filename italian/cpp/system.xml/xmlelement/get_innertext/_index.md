@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::get_InnerText metodo"
+title: "Metodo System::Xml::XmlElement::get_InnerText"
 linktitle: "get_InnerText"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::get_InnerText metodo. Restituisce i valori concatenati del nodo e di tutti i suoi figli in C++."
+description: "Metodo System::Xml::XmlElement::get_InnerText. Restituisce i valori concatenati del nodo e di tutti i suoi figli in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlelement/get_innertext/

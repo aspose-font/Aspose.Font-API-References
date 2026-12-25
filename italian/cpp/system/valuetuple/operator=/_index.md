@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::ValueTuple::operator="
+title: "System::ValueTuple::operator= metodo"
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ValueTuple::operator=. Decompone l'oggetto in questa tupla di valore in C++."
+description: "System::ValueTuple::operator= metodo. Decompone l'oggetto in questa tupla valore in C++."
 type: docs
-weight: 600
+weight: 800
 url: /it/cpp/system/valuetuple/operator=/
 ---
 ## ValueTuple::operator=(const SharedPtr\<T\>\&) method
 
 
-Decompone l'oggetto in questa tuple di valore.
+Decompone l'oggetto in questa tupla di valore.
 
 ```cpp
 template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const SharedPtr<T> &deconstructiblePtr)
@@ -23,7 +23,6 @@ template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const Shar
 
 ## Vedi anche
 
-* Class [ValueTuple](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
@@ -39,7 +38,6 @@ template<typename ...> ValueTuple & System::ValueTuple<Args>::operator=(const Va
 
 ## Vedi anche
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

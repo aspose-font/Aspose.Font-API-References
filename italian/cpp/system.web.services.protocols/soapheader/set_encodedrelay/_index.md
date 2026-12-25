@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeader::set_EncodedRelay method"
+title: "System::Web::Services::Protocols::SoapHeader::set_EncodedRelay metodo"
 linktitle: "set_EncodedRelay"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHeader::set_EncodedRelay method. Imposta una rappresentazione stringa del valore dell'attributo ''relay'' in C++."
+description: "System::Web::Services::Protocols::SoapHeader::set_EncodedRelay metodo. Imposta una rappresentazione stringa del valore dell'attributo ''relay'' in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.web.services.protocols/soapheader/set_encodedrelay/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapheader/set_encodedrelay/
 ## SoapHeader::set_EncodedRelay method
 
 
-Imposta una rappresentazione stringa del valore dell'attributo 'relay'.
+Imposta la rappresentazione stringa del valore dell'attributo 'relay'.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_EncodedRelay(String value)

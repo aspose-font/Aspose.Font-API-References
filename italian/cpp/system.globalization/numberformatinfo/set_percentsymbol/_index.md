@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_PercentSymbol metodo"
 linktitle: "set_PercentSymbol"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::set_PercentSymbol metodo. Imposta il simbolo della percentuale in C++."
+description: "System::Globalization::NumberFormatInfo::set_PercentSymbol metodo. Imposta il simbolo di percentuale in C++."
 type: docs
 weight: 5600
 url: /it/cpp/system.globalization/numberformatinfo/set_percentsymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentSymbol(const String &va
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Simbolo percentuale. |
+| valore | const String\\& | Simbolo percentuale. |
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_CustomStartCap metodo"
 linktitle: "set_CustomStartCap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::set_CustomStartCap metodo. Imposta il cap di linea iniziale personalizzato in C++."
+description: "System::Drawing::Pen::set_CustomStartCap metodo. Imposta il cappuccio di linea iniziale personalizzato in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.drawing/pen/set_customstartcap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pen/set_customstartcap/
 ## Pen::set_CustomStartCap method
 
 
-Imposta il cap iniziale della linea personalizzato.
+Imposta l'estremità iniziale della linea personalizzata.
 
 ```cpp
 void System::Drawing::Pen::set_CustomStartCap(const SharedPtr<Drawing2D::CustomLineCap> &value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName metodo"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName method"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName metodo. Restituisce il nome del tipo base qualificato in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::get_BaseTypeName method. Restituisce il nome del tipo di base qualificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemasimpletyperestriction/get_basetypename/
@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleTypeRestriction:
 
 ### ReturnValue
 
-Il nome qualificato del tipo base della restrizione di tipo semplice.
+Il nome qualificato del tipo di base della restrizione del tipo semplice.
 
 ## Vedi anche
 

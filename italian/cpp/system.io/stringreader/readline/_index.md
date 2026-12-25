@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::ReadLine metodo"
+title: "Metodo System::IO::StringReader::ReadLine"
 linktitle: "ReadLine"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringReader::ReadLine metodo. Legge i caratteri dallo stream fino alla fine della riga corrente in C++."
+description: "Metodo System::IO::StringReader::ReadLine. Legge i caratteri dal flusso fino alla fine della riga corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.io/stringreader/readline/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stringreader/readline/
 ## StringReader::ReadLine method
 
 
-Legge i caratteri dal flusso fino alla fine della riga corrente.
+Legge i caratteri dallo stream fino alla fine della riga corrente.
 
 ```cpp
 virtual String System::IO::StringReader::ReadLine() override

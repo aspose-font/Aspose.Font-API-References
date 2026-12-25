@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_LightSeaGreen metodo"
 linktitle: "get_LightSeaGreen"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_LightSeaGreen metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF20B2AA in C++."
+description: "Metodo System::Drawing::Pens::get_LightSeaGreen. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF20B2AA in C++."
 type: docs
 weight: 7200
 url: /it/cpp/system.drawing/pens/get_lightseagreen/

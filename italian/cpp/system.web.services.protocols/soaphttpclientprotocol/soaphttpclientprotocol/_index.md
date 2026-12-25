@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol constructor"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol costruttore"
 linktitle: "SoapHttpClientProtocol"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol constructor. Costruisce una nuova istanza in C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::SoapHttpClientProtocol costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services.protocols/soaphttpclientprotocol/soaphttpclientprotocol/

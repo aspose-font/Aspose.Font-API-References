@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNamespaceManager::AddNamespace"
+title: "System::Xml::XmlNamespaceManager::AddNamespace metodo"
 linktitle: "AddNamespace"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNamespaceManager::AddNamespace. Aggiunge il namespace specificato alla collezione in C++."
+description: "System::Xml::XmlNamespaceManager::AddNamespace metodo. Aggiunge lo spazio dei nomi fornito alla collezione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmlnamespacemanager/addnamespace/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlNamespaceManager::AddNamespace(String prefix, Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefix | String | Il prefisso da associare al namespace da aggiungere. Usa [String::Empty](../../../system/string/empty/) per aggiungere un namespace predefinito. Se il [XmlNamespaceManager](../) verrà utilizzato per risolvere i namespace in un'espressione XML Path Language ([XPath](../../../system.xml.xpath/)), è necessario specificare un prefisso. Se un'espressione [XPath](../../../system.xml.xpath/) non include un prefisso, si assume che l'Uniform Resource Identifier (URI) del namespace sia il namespace vuoto. Per ulteriori informazioni sulle espressioni [XPath](../../../system.xml.xpath/) e sul [XmlNamespaceManager](../), consulta i metodi XmlNode::SelectNodes(String) e XPathExpression::SetContext(SharedPtr<XmlNamespaceManager>) metodi. |
-| uri | Stringa | Il namespace da aggiungere. |
+| prefix | String | Il prefisso da associare allo spazio dei nomi da aggiungere. Utilizzare [String::Empty](../../../system/string/empty/) per aggiungere uno spazio dei nomi predefinito. Se il [XmlNamespaceManager](../) verrà utilizzato per risolvere gli spazi dei nomi in un'espressione XML Path Language ([XPath](../../../system.xml.xpath/)), è necessario specificare un prefisso. Se un'espressione [XPath](../../../system.xml.xpath/) non include un prefisso, si presume che l'Uniform Resource Identifier (URI) dello spazio dei nomi sia lo spazio dei nomi vuoto. Per ulteriori informazioni sulle espressioni [XPath](../../../system.xml.xpath/) e sul [XmlNamespaceManager](../), fare riferimento ai metodi XmlNode::SelectNodes(String) e XPathExpression::SetContext(SharedPtr<XmlNamespaceManager>) methods. |
+| uri | Stringa | Lo spazio dei nomi da aggiungere. |
 
 ## Vedi anche
 

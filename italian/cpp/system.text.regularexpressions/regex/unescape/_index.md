@@ -2,7 +2,7 @@
 title: "Metodo System::Text::RegularExpressions::Regex::Unescape"
 linktitle: "Unescape"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::RegularExpressions::Regex::Unescape. Rimuove l'escape dei caratteri speciali nella stringa usata come parte del pattern in C++."
+description: "Metodo System::Text::RegularExpressions::Regex::Unescape. Ripristina i caratteri speciali in una stringa usata come parte del modello in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.text.regularexpressions/regex/unescape/
@@ -19,7 +19,7 @@ static String System::Text::RegularExpressions::Regex::Unescape(const String &st
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) per rimuovere l'escape dei caratteri speciali in. |
+| str | const String\& | [String](../../../system/string/) per ripristinare i caratteri speciali in. |
 
 ### ReturnValue
 

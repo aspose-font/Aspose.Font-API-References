@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_StatusCode metodo"
 linktitle: "get_StatusCode"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpResponseMessage::get_StatusCode metodo. Ottiene il codice di stato HTTP in C++."
+description: "System::Net::Http::HttpResponseMessage::get_StatusCode metodo. Restituisce il codice di stato HTTP in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http/httpresponsemessage/get_statuscode/

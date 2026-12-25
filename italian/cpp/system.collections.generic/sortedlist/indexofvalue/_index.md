@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::IndexOfValue metodo"
 linktitle: "IndexOfValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::SortedList::IndexOfValue. Cerca un valore specifico in C++."
+description: "System::Collections::Generic::SortedList::IndexOfValue metodo. Cerca un valore specifico in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/sortedlist/indexofvalue/
@@ -23,7 +23,7 @@ int System::Collections::Generic::SortedList<TKey, TValue>::IndexOfValue(TValue 
 
 ### ReturnValue
 
-Indice della prima occorrenza del valore specificato o -1 se non trovato.
+[Index](../../../system/index/) of the first occurrence of specified value or -1 if not found.
 
 ## Vedi anche
 

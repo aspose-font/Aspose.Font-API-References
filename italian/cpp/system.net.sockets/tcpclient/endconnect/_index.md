@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::EndConnect method"
+title: "System::Net::Sockets::TcpClient::EndConnect metodo"
 linktitle: "EndConnect"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient::EndConnect method. Attende fino al completamento dell'operazione di connessione asincrona specificata in C++."
+description: "System::Net::Sockets::TcpClient::EndConnect metodo. Attende fino al completamento dell'operazione di connessione asincrona specificata in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.sockets/tcpclient/endconnect/

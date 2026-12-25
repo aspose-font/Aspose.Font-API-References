@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::KeyedCollection class"
+title: "System::Collections::ObjectModel::KeyedCollection classe"
 linktitle: "KeyedCollection"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::KeyedCollection class. Collezione astratta di elementi con chiavi incorporate. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Collections::ObjectModel::KeyedCollection classe. Collezione astratta di elementi con chiavi incorporate. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.objectmodel/keyedcollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/keyedcollection/
 ## KeyedCollection class
 
 
-Collezione astratta di elementi con chiavi incorporate. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Collezione astratta di elementi con chiavi incorporate. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<typename TKey,typename TItem>class KeyedCollection : public System::Collections::ObjectModel::Collection<TItem>
@@ -35,7 +35,11 @@ template<typename TKey,typename TItem>class KeyedCollection : public System::Col
 
 | Campo | Descrizione |
 | --- | --- |
+| [comparer](./comparer/) | Comparatore da usare. |
 | static [defaultThreshold](./defaultthreshold/) | Soglia di creazione del dizionario di ricerca, predefinita. |
+| [dict](./dict/) | Dizionario avvolto. |
+| [keyCount](./keycount/) | Numero di chiavi inserite nella collezione. |
+| [threshold](./threshold/) | Soglia di creazione del dizionario di ricerca, locale. |
 
 ## Vedi anche
 

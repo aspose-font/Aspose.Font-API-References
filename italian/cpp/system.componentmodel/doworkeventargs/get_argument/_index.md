@@ -2,7 +2,7 @@
 title: "Metodo System::ComponentModel::DoWorkEventArgs::get_Argument"
 linktitle: "get_Argument"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ComponentModel::DoWorkEventArgs::get_Argument. Restituisce la proprietà Argument; non implementato in C++."
+description: "Metodo System::ComponentModel::DoWorkEventArgs::get_Argument. Ottiene la proprietà Argument; non implementato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.componentmodel/doworkeventargs/get_argument/

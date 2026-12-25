@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Collections::Generic::IEnumerable::LINQ_Concat"
+title: "System::Collections::Generic::IEnumerable::LINQ_Concat metodo"
 linktitle: "LINQ_Concat"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::IEnumerable::LINQ_Concat. Concatena due sequenze in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Concat metodo. Concatena due sequenze in C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /it/cpp/system.collections.generic/ienumerable/linq_concat/
 ---
 ## IEnumerable::LINQ_Concat method
@@ -19,7 +19,7 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sequenza | SharedPtr\<IEnumerable\<T\>\> | La sequenza sarà concatenata con quella corrente. |
+| sequenza | SharedPtr\<IEnumerable\<T\>\> | La sequenza verrà concatenata con quella corrente. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Globalization::DateTimeFormatInfo::set_YearMonthPattern"
+title: "System::Globalization::DateTimeFormatInfo::set_YearMonthPattern metodo"
 linktitle: "set_YearMonthPattern"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Globalization::DateTimeFormatInfo::set_YearMonthPattern. Imposta il modello anno-mese in C++."
+description: "System::Globalization::DateTimeFormatInfo::set_YearMonthPattern metodo. Imposta il modello anno e mese in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.globalization/datetimeformatinfo/set_yearmonthpattern/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_YearMonthPattern(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Stringa di formato. |
+| valore | const String\\& | Stringa di formato. |
 
 ## Vedi anche
 

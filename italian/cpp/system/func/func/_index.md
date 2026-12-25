@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Func::Func"
+title: "System::Func::Func costruttore"
 linktitle: "Func"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Func::Func. Costruttore predefinito che crea un null-Func in C++."
+description: "System::Func::Func costruttore. Costruttore predefinito che crea un null-Func in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/func/func/
@@ -10,7 +10,7 @@ url: /it/cpp/system/func/func/
 ## Func::Func() constructor
 
 
-Costruttore predefinito che crea null-Func.
+Costruttore predefinito che crea un Func nullo.
 
 ```cpp
 System::Func<Args>::Func()
@@ -38,7 +38,6 @@ System::Func<Args>::Func(const Func &func)
 ## Vedi anche
 
 * Class [Func](../)
-* Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(Func\&&) constructor
@@ -58,13 +57,12 @@ System::Func<Args>::Func(Func &&func) noexcept
 ## Vedi anche
 
 * Class [Func](../)
-* Class [Func](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Func::Func(T\&&) constructor
 
 
-Costruttore che crea un oggetto [Func](../) e gli assegna un valore (sia un callback reale sia nullptr).
+Costruttore che crea l'oggetto [Func](../) e assegna un valore (sia il callback reale sia nullptr) ad esso.
 
 ```cpp
 template<typename T> System::Func<Args>::Func(T &&arg)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Rectangle::get_Size"
+title: "System::Drawing::Rectangle::get_Size metodo"
 linktitle: "get_Size"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Rectangle::get_Size. Restituisce un'istanza della classe Size che specifica la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Rectangle::get_Size metodo. Restituisce un'istanza della classe Size che specifica la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/rectangle/get_size/

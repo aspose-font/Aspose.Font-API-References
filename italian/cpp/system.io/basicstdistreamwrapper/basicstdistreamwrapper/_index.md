@@ -19,7 +19,6 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(const Ba
 ## Vedi anche
 
 * Class [BasicSTDIStreamWrapper](../)
-* Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSTDIStreamWrapper::BasicSTDIStreamWrapper(std::basic_istream\<char_type, traits_type\>\&, STDIOStreamWrappingMode) constructor
@@ -34,8 +33,8 @@ System::IO::BasicSTDIStreamWrapper<T, typename>::BasicSTDIStreamWrapper(std::bas
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | std::basic_istream\<char_type, traits_type\>\& | Il riferimento al flusso |
-| mode | STDIOStreamWrappingMode | Modalità di wrapping |
+| str | std::basic_istream\<char_type, traits_type\>\& | Il riferimento allo stream |
+| modalità | STDIOStreamWrappingMode | Modalità di wrapping |
 
 ## Vedi anche
 

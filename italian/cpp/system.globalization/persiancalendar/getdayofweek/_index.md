@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/persiancalendar/getdayofweek/
 ## PersianCalendar::GetDayOfWeek method
 
 
-Restituisce il giorno della settimana per il punto temporale specificato.
+Ottiene il giorno della settimana per il punto temporale specificato.
 
 ```cpp
 DayOfWeek System::Globalization::PersianCalendar::GetDayOfWeek(DateTime time) const override

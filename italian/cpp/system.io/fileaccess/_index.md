@@ -20,8 +20,8 @@ enum class FileAccess
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Read | 1 | Accesso in sola lettura. |
-| Write | 2 | Accesso in sola scrittura. |
+| Leggi | 1 | Accesso in sola lettura. |
+| Scrivi | 2 | Accesso in sola scrittura. |
 | ReadWrite | n/a | Accesso in lettura e scrittura. |
 
 ## Vedi anche

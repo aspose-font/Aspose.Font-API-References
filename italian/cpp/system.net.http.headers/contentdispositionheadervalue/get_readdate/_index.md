@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/get_readdate/
 ## ContentDispositionHeaderValue::get_ReadDate method
 
 
-Restituisce la data in cui il file è stato letto l'ultima volta.
+Ottiene la data in cui il file è stato letto l'ultima volta.
 
 ```cpp
 Nullable<DateTimeOffset> System::Net::Http::Headers::ContentDispositionHeaderValue::get_ReadDate()

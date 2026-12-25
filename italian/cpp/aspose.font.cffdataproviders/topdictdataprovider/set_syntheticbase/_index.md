@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase metodo"
 linktitle: "set_SyntheticBase"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase metodo. Ottiene/imposta SyntheticBase in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase metodo. Ottiene/Imposta SyntheticBase in C++."
 type: docs
 weight: 4500
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_syntheticbase/

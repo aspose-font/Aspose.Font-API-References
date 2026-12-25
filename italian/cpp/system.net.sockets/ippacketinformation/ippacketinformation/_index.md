@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::IPPacketInformation::IPPacketInformation costruttore"
+title: "System::Net::Sockets::IPPacketInformation::IPPacketInformation constructor"
 linktitle: "IPPacketInformation"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation costruttore. Costruisce una nuova istanza in C++."
+description: "System::Net::Sockets::IPPacketInformation::IPPacketInformation constructor. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.sockets/ippacketinformation/ippacketinformation/
@@ -33,8 +33,8 @@ System::Net::Sockets::IPPacketInformation::IPPacketInformation(System::SharedPtr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo da cui viene ricevuto il pacchetto. |
-| networkInterface | int32_t | Le informazioni sull'interfaccia di rete. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo da cui viene ricevuto il pacchetto. |
+| networkInterface | int32_t | Le informazioni dell'interfaccia di rete. |
 
 ## Vedi anche
 

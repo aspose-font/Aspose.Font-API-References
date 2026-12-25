@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::ValidateText metodo"
 linktitle: "ValidateText"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaValidator::ValidateText metodo. Convalida se la stringa di testo specificata è consentita nel contesto dell'elemento corrente e accumula il testo per la convalida se l'elemento corrente ha contenuto semplice in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateText method. Convalida se la stringa di testo specificata è consentita nel contesto dell'elemento corrente e accumula il testo per la convalida se l'elemento corrente ha contenuto semplice in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.xml.schema/xmlschemavalidator/validatetext/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(const String &element
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elementValue | const String\& | Una **string** di testo da convalidare nel contesto dell'elemento corrente. |
+| elementValue | const String\\& | Una **string** di testo da convalidare nel contesto dell'elemento corrente. |
 
 ## Vedi anche
 
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateText(XmlValueGetter elemen
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | Una callback [XmlValueGetter](../../xmlvaluegetter/) usata per passare il valore di testo come tipo compatibile con il tipo del Linguaggio di Definizione (XSD) dello [Schema](../../) XML dell'attributo. |
+| elementValue | XmlValueGetter | Un callback [XmlValueGetter](../../xmlvaluegetter/) utilizzato per passare il valore di testo come tipo compatibile con il tipo del Linguaggio di Definizione (XSD) dell'XML [Schema](../../) dell'attributo. |
 
 ## Vedi anche
 

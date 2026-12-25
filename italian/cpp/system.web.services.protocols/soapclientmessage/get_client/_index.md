@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapclientmessage/get_client/
 ## SoapClientMessage::get_Client method
 
 
-Restituisce un'istanza della classe proxy del client.
+Restituisce un'istanza della classe proxy client.
 
 ```cpp
 System::SharedPtr<SoapHttpClientProtocol> System::Web::Services::Protocols::SoapClientMessage::get_Client()

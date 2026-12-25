@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteRaw metodo"
+title: "System::Xml::XmlTextWriter::WriteRaw method"
 linktitle: "WriteRaw"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::WriteRaw metodo. Scrive markup grezzo manualmente da un buffer di caratteri in C++."
+description: "System::Xml::XmlTextWriter::WriteRaw method. Scrive markup grezzo manualmente da un buffer di caratteri in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml/xmltextwriter/writeraw/

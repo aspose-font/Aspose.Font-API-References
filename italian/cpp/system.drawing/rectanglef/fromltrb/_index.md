@@ -2,7 +2,7 @@
 title: "Metodo System::Drawing::RectangleF::FromLTRB"
 linktitle: "FromLTRB"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::RectangleF::FromLTRB. Crea un nuovo oggetto RectangleF che rappresenta un rettangolo con le posizioni dei bordi specificate in C++."
+description: "Metodo System::Drawing::RectangleF::FromLTRB. Costruisce un nuovo oggetto RectangleF che rappresenta un rettangolo con le posizioni dei bordi specificate in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.drawing/rectanglef/fromltrb/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/rectanglef/fromltrb/
 ## RectangleF::FromLTRB method
 
 
-Crea un nuovo oggetto [RectangleF](../) che rappresenta un rettangolo con le posizioni dei bordi specificate.
+Costruisce un nuovo oggetto [RectangleF](../) che rappresenta un rettangolo con le posizioni dei bordi specificate.
 
 ```cpp
 static RectangleF System::Drawing::RectangleF::FromLTRB(float left, float top, float right, float bottom)
@@ -20,7 +20,7 @@ static RectangleF System::Drawing::RectangleF::FromLTRB(float left, float top, f
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | sinistra | float | La coordinata X del bordo sinistro del rettangolo |
-| alto | float | La coordinata Y del bordo superiore del rettangolo |
+| superiore | float | La coordinata Y del bordo superiore del rettangolo |
 | destra | float | La coordinata X del bordo destro del rettangolo |
 | inferiore | float | La coordinata Y del bordo inferiore del rettangolo |
 
@@ -30,7 +30,6 @@ Un'istanza della classe [RectangleF](../) che rappresenta il rettangolo specific
 
 ## Vedi anche
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

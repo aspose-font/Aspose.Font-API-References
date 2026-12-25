@@ -1,5 +1,5 @@
 ---
-title: "metodo System::ArraySegment::get_Array"
+title: "System::ArraySegment::get_Array metodo"
 linktitle: "get_Array"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Array della classe System::ArraySegment in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/system/arraysegment/get_array/
 
 
 ```cpp
-System::ArrayPtr<T> System::ArraySegment<T>::get_Array()
+System::ArrayPtr<T> System::ArraySegment<T>::get_Array() const
 ```
 
 ## Vedi anche

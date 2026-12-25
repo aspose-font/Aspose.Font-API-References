@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackFrame::GetMethod metodo"
 linktitle: "GetMethod"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::StackFrame::GetMethod metodo. Ottiene le informazioni del metodo in C++."
+description: "System::Diagnostics::StackFrame::GetMethod metodo. Ottiene le informazioni sul metodo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.diagnostics/stackframe/getmethod/
@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/stackframe/getmethod/
 ## StackFrame::GetMethod method
 
 
-Ottiene informazioni sul metodo.
+Ottiene le informazioni sul metodo.
 
 ```cpp
 System::SharedPtr<System::Reflection::MethodBase> System::Diagnostics::StackFrame::GetMethod()

@@ -19,13 +19,12 @@ static SharedPtr<Oid> System::Security::Cryptography::Oid::FromOidValue(const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oid_value | const String\& | Valore OID. |
-| gruppo | OidGroup | Gruppo OID in cui cercare. |
+| oid_value | const String\\& | Valore OID. |
+| group | OidGroup | Gruppo OID in cui cercare. |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Oid](../)
 * Class [String](../../../system/string/)
 * Enum [OidGroup](../../oidgroup/)
 * Class [Oid](../)

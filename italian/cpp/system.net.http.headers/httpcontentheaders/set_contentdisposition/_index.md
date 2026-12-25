@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentDisposition(Syst
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<ContentDispositionHeaderValue\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<ContentDispositionHeaderValue\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

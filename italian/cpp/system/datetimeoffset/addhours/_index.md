@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::AddHours(double hours) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ore | double | Numero positivo o negativo di ore. |
+| ore | double | Numero di ore positivo o negativo. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Risultato dell'operazione.
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

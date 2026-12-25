@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::AxisValueTableFormat1 constructor"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::AxisValueTableFormat1 costruttore"
 linktitle: "AxisValueTableFormat1"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::AxisValueTableFormat1 constructor. Costruttore in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::AxisValueTableFormat1 costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat1/axisvaluetableformat1/
@@ -20,7 +20,7 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat1::AxisValueTableForm
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | flag | uint16_t | Flag |
-| valueNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore dell'attributo |
+| valueNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo |
 | axisIndex | uint16_t | Spec: indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse. Deve essere inferiore a designAxisCount. |
 | valore | float | Il valore numerico per questo valore di attributo. |
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::SortedListHelper class"
+title: "classe System::Collections::Generic::SortedListHelper"
 linktitle: "SortedListHelper"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedListHelper class. Questa classe di supporto è usata per mascherare le funzioni virtuali get_Keys get_Values che provengono dall'interfaccia IDictionary e sostituirle con funzioni con tipo di ritorno diverso in C++."
+description: "classe System::Collections::Generic::SortedListHelper. Questa classe di supporto è usata per mascherare le funzioni virtuali get_Keys e get_Values che provengono dall'interfaccia IDictionary e sostituirle con funzioni con tipo di ritorno diverso in C++."
 type: docs
-weight: 4300
+weight: 4800
 url: /it/cpp/system.collections.generic/sortedlisthelper/
 ---
 ## SortedListHelper class
 
 
-Questa classe di supporto è usata per mascherare le funzioni virtuali get_Keys get_Values che provengono dall'interfaccia [IDictionary](../idictionary/) e sostituirle con funzioni con tipo di ritorno diverso.
+Questa classe di supporto è usata per mascherare le funzioni virtuali get_Keys e get_Values che provengono dall'interfaccia [IDictionary](../idictionary/) e sostituirle con funzioni con tipo di ritorno diverso.
 
 ```cpp
 template<typename TKey,typename TValue>class SortedListHelper

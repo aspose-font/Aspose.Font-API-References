@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Authentication spazio dei nomi"
+title: "Namespace System::Security::Authentication"
 linktitle: "System::Security::Authentication"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare lo spazio dei nomi System::Security::Authentication in C++."
+description: "Come utilizzare il namespace System::Security::Authentication in C++."
 type: docs
-weight: 5900
+weight: 6400
 url: /it/cpp/system.security.authentication/
 ---
 
@@ -12,8 +12,8 @@ url: /it/cpp/system.security.authentication/
 
 ## Enums
 
-| Enumerazione | Descrizione |
+| Enum | Descrizione |
 | --- | --- |
-| [CipherAlgorithmType](./cipheralgorithmtype/) | Elenca gli algoritmi di cifratura. |
-| [HashAlgorithmType](./hashalgorithmtype/) | Elenca gli algoritmi di hash. |
-| [SslProtocols](./sslprotocols/) | Elenca i protocolli crittografici. |
+| [CipherAlgorithmType](./cipheralgorithmtype/) | Enumera gli algoritmi di cifratura. |
+| [HashAlgorithmType](./hashalgorithmtype/) | Enumera gli algoritmi di hash. |
+| [SslProtocols](./sslprotocols/) | Enumera i protocolli crittografici. |

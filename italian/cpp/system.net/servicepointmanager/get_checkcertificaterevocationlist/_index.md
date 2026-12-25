@@ -10,7 +10,7 @@ url: /it/cpp/system.net/servicepointmanager/get_checkcertificaterevocationlist/
 ## ServicePointManager::get_CheckCertificateRevocationList method
 
 
-Ottiene un valore che indica se il certificato deve essere controllato rispetto all'elenco di revoca dell'autorità di certificazione.
+Ottiene un valore che indica se il certificato deve essere verificato rispetto all'elenco di revoca dell'autorità di certificazione.
 
 ```cpp
 static bool System::Net::ServicePointManager::get_CheckCertificateRevocationList()
@@ -19,7 +19,7 @@ static bool System::Net::ServicePointManager::get_CheckCertificateRevocationList
 
 ### ReturnValue
 
-Un valore che indica se il certificato deve essere verificato rispetto all'elenco di revoca dell'autorità di certificazione.
+Un valore che indica se il certificato deve essere controllato rispetto all'elenco di revoca dell'autorità di certificazione.
 
 ## Vedi anche
 

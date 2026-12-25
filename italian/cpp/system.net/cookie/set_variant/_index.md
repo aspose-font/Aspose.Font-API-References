@@ -1,5 +1,5 @@
 ---
-title: "metodo System::Net::Cookie::set_Variant"
+title: "System::Net::Cookie::set_Variant metodo"
 linktitle: "set_Variant"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Cookie::set_Variant metodo. Imposta la specifica del cookie in C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::LockContext::~LockContext metodo"
+title: "Metodo System::LockContext::~LockContext"
 linktitle: "~LockContext"
 second_title: "Aspose.Font per C++"
-description: "System::LockContext::~LockContext metodo. Sblocca l'oggetto se non è ancora bloccato in C++."
+description: "Metodo System::LockContext::~LockContext. Sblocca l'oggetto se non è già bloccato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/lockcontext/~lockcontext/

@@ -19,7 +19,7 @@ static bool System::Uri::IsWellFormedUriString(const String &uriString, UriKind 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| uriString | const String\& | L'URI da testare |
+| uriString | const String\\& | L'URI da testare |
 | uriKind | UriKind | Il tipo dell'URI specificato |
 
 ### ReturnValue

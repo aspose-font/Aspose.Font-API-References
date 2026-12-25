@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider::ImportCspBlob metodo"
 linktitle: "ImportCspBlob"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::ImportCspBlob metodo. Importa blob con informazioni sulla chiave. Non implementato in C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::ImportCspBlob metodo. Importa un blob con informazioni sulla chiave. Non implementato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/importcspblob/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/importcspblob
 ## DSACryptoServiceProvider::ImportCspBlob method
 
 
-Importa blob con informazioni sulla chiave. Non implementato.
+Importa il blob con informazioni sulla chiave. Non implementato.
 
 ```cpp
 void System::Security::Cryptography::DSACryptoServiceProvider::ImportCspBlob(ByteArrayPtr key_blob) override

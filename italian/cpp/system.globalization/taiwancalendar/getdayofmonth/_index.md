@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/taiwancalendar/getdayofmonth/
 ## TaiwanCalendar::GetDayOfMonth method
 
 
-Restituisce il giorno del mese per il punto temporale specificato.
+Ottiene il giorno del mese per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetDayOfMonth(DateTime time) const override

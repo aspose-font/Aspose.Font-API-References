@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::MultiLanguageString::GetStringForLanguageId"
+title: "Aspose::Font::MultiLanguageString::GetStringForLanguageId metodo"
 linktitle: "GetStringForLanguageId"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::MultiLanguageString::GetStringForLanguageId. Restituisce la stringa relativa all'identificatore di lingua fornito, se trovata. Stringa vuota altrimenti in C++."
+description: "Aspose::Font::MultiLanguageString::GetStringForLanguageId metodo. Restituisce la stringa relativa all'identificatore di lingua fornito, se trovata. Stringa vuota altrimenti in C++."
 type: docs
 weight: 1000
 url: /it/cpp/aspose.font/multilanguagestring/getstringforlanguageid/

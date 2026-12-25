@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::GetAwaiter metodo"
+title: "System::Threading::Tasks::Task::GetAwaiter method"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::Task::GetAwaiter metodo. Ottiene un awaiter per questo task da utilizzare con Await in C++."
+description: "System::Threading::Tasks::Task::GetAwaiter method. Ottiene un awaiter per questo task da utilizzare con Await in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /it/cpp/system.threading.tasks/task/getawaiter/
 ---
 ## Task::GetAwaiter method
 
 
-Ottiene un awaiter per questo task da usare con Await.
+Restituisce un awaiter per questo task da usare con Await.
 
 ```cpp
 Runtime::CompilerServices::TaskAwaiter System::Threading::Tasks::Task::GetAwaiter() const

@@ -2,7 +2,7 @@
 title: "System::Threading::Thread::set_CurrentUICulture metodo"
 linktitle: "set_CurrentUICulture"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::set_CurrentUICulture. Imposta la cultura dell'interfaccia utente usata dal thread in C++."
+description: "System::Threading::Thread::set_CurrentUICulture metodo. Imposta la cultura dell'interfaccia utente utilizzata dal thread in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.threading/thread/set_currentuiculture/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/thread/set_currentuiculture/
 ## Thread::set_CurrentUICulture method
 
 
-Imposta la cultura dell'interfaccia utente usata dal thread.
+Imposta la cultura dell'interfaccia utente utilizzata dal thread.
 
 ```cpp
 void System::Threading::Thread::set_CurrentUICulture(const SharedPtr<Globalization::CultureInfo> &ci)

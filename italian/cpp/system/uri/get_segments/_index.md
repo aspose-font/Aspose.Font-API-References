@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_Segments metodo"
+title: "Metodo System::Uri::get_Segments"
 linktitle: "get_Segments"
 second_title: "Aspose.Font per C++"
-description: "System::Uri::get_Segments metodo. Restituisce un array di stringhe contenente i segmenti di percorso dell'URI rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Uri::get_Segments. Restituisce un array di stringhe contenente i segmenti di percorso dell'URI rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system/uri/get_segments/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_List method"
+title: "System::Collections::Generic::LinkedListNode::get_List metodo"
 linktitle: "get_List"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedListNode::get_List method. Ottiene la lista contenente in C++."
+description: "System::Collections::Generic::LinkedListNode::get_List metodo. Ottiene la lista contenente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/linkedlistnode/get_list/

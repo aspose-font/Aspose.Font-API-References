@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::CultureInfo::get_TextInfo"
+title: "System::Globalization::CultureInfo::get_TextInfo metodo"
 linktitle: "get_TextInfo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CultureInfo::get_TextInfo. Ottiene i parametri di testo utilizzati dalla cultura in C++."
+description: "System::Globalization::CultureInfo::get_TextInfo metodo. Ottiene i parametri di testo usati dalla cultura in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.globalization/cultureinfo/get_textinfo/

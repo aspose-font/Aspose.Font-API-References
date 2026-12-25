@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::get_Capacity metodo"
+title: "Metodo System::Collections::Generic::SortedList::get_Capacity"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::get_Capacity metodo. Ottiene la capacità corrente della lista in C++."
+description: "Metodo System::Collections::Generic::SortedList::get_Capacity. Ottiene la capacità attuale dell'elenco in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.generic/sortedlist/get_capacity/
@@ -19,7 +19,7 @@ int System::Collections::Generic::SortedList<TKey, TValue>::get_Capacity() const
 
 ### ReturnValue
 
-Capacità reale della lista corrente.
+Capacità reale dell'elenco corrente.
 
 ## Vedi anche
 

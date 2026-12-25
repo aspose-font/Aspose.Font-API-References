@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHheaTable classe"
+title: "Aspose::Font::TtfTables::TtfHheaTable class"
 linktitle: "TtfHheaTable"
 second_title: "Aspose.Font per C++"
-description: "Classe Aspose::Font::TtfTables::TtfHheaTable. Rappresenta la tabella \"hhea\" del file Font TTF in C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable class. Rappresenta la tabella \"hhea\" del file TTF Font in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.ttftables/ttfhheatable/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfhheatable/
 ## TtfHheaTable class
 
 
-Rappresenta la tabella "hhea" del file [Font](../../aspose.font/font/) TTF.
+Rappresenta la tabella "hhea" del file TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfHheaTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -22,17 +22,17 @@ class TtfHheaTable : public Aspose::Font::TtfTables::TtfTableBase
 | --- | --- |
 | [get_AdvanceWidthMax](./get_advancewidthmax/)() const | Ottiene uFWord advanceWidthMax deve essere coerente con le metriche orizzontali. |
 | [get_Ascent](./get_ascent/)() const | Ottiene l'ascesa. |
-| [get_CaretOffset](./get_caretoffset/)() const | Ottiene l'offset del cursore. Specifica: la quantità di cui un evidenziatore inclinato su un glifo deve essere spostato per produrre l'aspetto migliore. |
-| [get_CaretSlopeRise](./get_caretsloperise/)() const | Ottiene l'inclinazione verticale del cursore. |
-| [get_CaretSlopeRun](./get_caretsloperun/)() const | Ottiene l'inclinazione orizzontale del cursore. |
+| [get_CaretOffset](./get_caretoffset/)() const | Ottiene caret offset. Specifica: La quantità di cui un evidenziatore inclinato su un glifo deve essere spostato per produrre l'aspetto migliore. |
+| [get_CaretSlopeRise](./get_caretsloperise/)() const | Ottiene caret slop rise. |
+| [get_CaretSlopeRun](./get_caretsloperun/)() const | Ottiene caret slop run. |
 | [get_Descent](./get_descent/)() const | Ottiene la discesa. |
-| [get_LineGap](./get_linegap/)() const | Ottiene il lineGap. |
+| [get_LineGap](./get_linegap/)() const | Ottiene lineGap. |
 | [get_MetricDataFormat](./get_metricdataformat/)() const | Ottiene il formato dei dati metrici. |
 | [get_MinLeftSideBearing](./get_minleftsidebearing/)() const | Ottiene il valore MinLeftSideBearing. |
 | [get_MinRightSideBearing](./get_minrightsidebearing/)() const | Ottiene il valore MinRightSideBearing. |
 | [get_NumOfLongHorMetrics](./get_numoflonghormetrics/)() const | Ottiene uint16 numOfLongHorMetrics numero di larghezze di avanzamento nella tabella delle metriche. |
 | static [get_Tag](./get_tag/)() | Ottiene il tag della tabella. |
-| [get_Version](./get_version/)() const | Ottiene la versione. |
+| [get_Version](./get_version/)() const | Ottiene version. |
 | [get_XMaxExtent](./get_xmaxextent/)() const | Ottiene il valore XMaxExtent. |
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "classe System::Globalization::JapaneseCalendar"
+title: "System::Globalization::JapaneseCalendar classe"
 linktitle: "JapaneseCalendar"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Globalization::JapaneseCalendar. Calendario giapponese. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Globalization::JapaneseCalendar classe. Calendario giapponese. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.globalization/japanesecalendar/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/japanesecalendar/
 ## JapaneseCalendar class
 
 
-Calendario giapponese. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Calendario giapponese. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class JapaneseCalendar : public System::Globalization::Calendar
@@ -21,22 +21,22 @@ class JapaneseCalendar : public System::Globalization::Calendar
 | Metodo | Descrizione |
 | --- | --- |
 | [Clone](./clone/)() override | Informazioni RTTI. |
-| [get_AlgorithmType](./get_algorithmtype/)() const override | Restituisce il tipo di algoritmo. |
-| [get_Eras](./get_eras/)() const override | Restituisce l'elenco delle ere presenti nel calendario. |
+| [get_AlgorithmType](./get_algorithmtype/)() const override | Ottiene il tipo di algoritmo. |
+| [get_Eras](./get_eras/)() const override | Ottiene l'elenco delle ere presenti nel calendario. |
 | [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const override | Punto temporale massimo supportato dal calendario. |
 | [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const override | Punto temporale minimo supportato dal calendario. |
-| [GetDayOfMonth](./getdayofmonth/)(DateTime) const override | Restituisce il giorno del mese per il punto temporale specificato. |
-| [GetDayOfWeek](./getdayofweek/)(DateTime) const override | Restituisce il giorno della settimana per il punto temporale specificato. |
-| [GetDayOfYear](./getdayofyear/)(DateTime) const override | Restituisce il giorno dell'anno per il punto temporale specificato. |
-| [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const override | Restituisce il numero di giorni nel mese specifico. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Restituisce il numero di giorni nel mese specifico. |
-| [GetDaysInYear](./getdaysinyear/)(int, int) const override | Restituisce il numero di giorni nell'anno specifico. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Restituisce il numero di giorni nell'anno specifico. |
-| [GetEra](./getera/)(DateTime) const override | Restituisce l'era per il punto temporale specificato. |
-| [GetLeapMonth](./getleapmonth/)(int, int) const override | Restituisce il mese intercalare per l'anno specificato. |
-| virtual [GetLeapMonth](./getleapmonth/)(int) const | Restituisce il mese intercalare per l'anno specificato. |
-| [GetMonth](./getmonth/)(DateTime) const override | Restituisce il mese per il punto temporale specificato. |
-| [GetMonthsInYear](./getmonthsinyear/)(int, int) const override | Restituisce il numero di mesi nell'anno specificato. |
+| [GetDayOfMonth](./getdayofmonth/)(DateTime) const override | Ottiene il giorno del mese per il punto temporale specificato. |
+| [GetDayOfWeek](./getdayofweek/)(DateTime) const override | Ottiene il giorno della settimana per il punto temporale specificato. |
+| [GetDayOfYear](./getdayofyear/)(DateTime) const override | Ottiene il giorno dell'anno per il punto temporale specificato. |
+| [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const override | Ottiene il numero di giorni in un mese specifico. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Ottiene il numero di giorni in un mese specifico. |
+| [GetDaysInYear](./getdaysinyear/)(int, int) const override | Ottiene il numero di giorni in un anno specifico. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Ottiene il numero di giorni in un anno specifico. |
+| [GetEra](./getera/)(DateTime) const override | Ottiene l'era per il punto temporale specificato. |
+| [GetLeapMonth](./getleapmonth/)(int, int) const override | Ottiene il mese bisestile per l'anno specificato. |
+| virtual [GetLeapMonth](./getleapmonth/)(int) const | Ottiene il mese bisestile per l'anno specificato. |
+| [GetMonth](./getmonth/)(DateTime) const override | Ottiene il mese per il punto temporale specificato. |
+| [GetMonthsInYear](./getmonthsinyear/)(int, int) const override | Ottiene il numero di mesi nell'anno specificato. |
 | virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Informazioni RTTI. |
 | [IsLeapDay](./isleapday/)(int, int, int, int) const override | Verifica se il giorno è bisestile. |
 | virtual [IsLeapDay](./isleapday/)(int, int, int) const | Verifica se il giorno è bisestile. |

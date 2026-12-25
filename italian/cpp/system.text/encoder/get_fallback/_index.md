@@ -2,7 +2,7 @@
 title: "System::Text::Encoder::get_Fallback metodo"
 linktitle: "get_Fallback"
 second_title: "Aspose.Font per C++"
-description: "System::Text::Encoder::get_Fallback metodo. Ottiene il fallback di gestione errori in C++."
+description: "System::Text::Encoder::get_Fallback metodo. Ottiene il fallback di gestione degli errori in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/encoder/get_fallback/

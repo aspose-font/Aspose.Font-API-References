@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::ObjectModel::Collection::crend"
+title: "System::Collections::ObjectModel::Collection::crend metodo"
 linktitle: "crend"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::ObjectModel::Collection::crend. Ottiene un iteratore inverso per un elemento const-qualificato inesistente prima dell'inizio della collezione in C++."
+description: "System::Collections::ObjectModel::Collection::crend metodo. Ottiene un iteratore inverso per un elemento const-qualificato inesistente prima dell'inizio della collezione in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.objectmodel/collection/crend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/collection/crend/
 ## Collection::crend method
 
 
-Ottiene un iteratore inverso per un elemento qualificato const non esistente prima dell'inizio della raccolta.
+Ottiene un iteratore inverso per un elemento const non esistente prima dell'inizio della collezione.
 
 ```cpp
 const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::crend() 
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico const-qualificato precedente il primo elemento nella lista (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento const-qualificato teorico precedente il primo elemento nella lista (ultimo in ordine inverso).
 
 ## Vedi anche
 

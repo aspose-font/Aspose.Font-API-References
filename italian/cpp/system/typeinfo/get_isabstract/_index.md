@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::TypeInfo::get_IsAbstract"
+title: "System::TypeInfo::get_IsAbstract metodo"
 linktitle: "get_IsAbstract"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::get_IsAbstract. Ottiene un valore che indica se il Tipo è astratto e deve essere sovrascritto in C++."
+description: "System::TypeInfo::get_IsAbstract metodo. Restituisce un valore che indica se il Tipo è astratto e deve essere sovrascritto in C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /it/cpp/system/typeinfo/get_isabstract/
 ---
 ## TypeInfo::get_IsAbstract method

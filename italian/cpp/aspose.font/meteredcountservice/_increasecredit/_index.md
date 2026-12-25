@@ -1,5 +1,5 @@
 ---
-title: "Metodo Aspose::Font::MeteredCountService::_IncreaseCredit"
+title: "metodo Aspose::Font::MeteredCountService::_IncreaseCredit"
 linktitle: "_IncreaseCredit"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo _IncreaseCredit della classe Aspose::Font::MeteredCountService in C++."

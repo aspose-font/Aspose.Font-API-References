@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::Equal"
+title: "System::Security::SecurityElement::Equal metodo"
 linktitle: "Equal"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::Equal. Verifica l'uguaglianza dei parametri in C++."
+description: "System::Security::SecurityElement::Equal metodo. Verifica l'uguaglianza dei parametri in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.security/securityelement/equal/
@@ -27,7 +27,6 @@ True se i tag corrispondono, false altrimenti.
 
 ## Vedi anche
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

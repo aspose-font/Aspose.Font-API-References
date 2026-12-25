@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_NumGlyphs metodo"
+title: "Aspose::Font::IFont::get_NumGlyphs method"
 linktitle: "get_NumGlyphs"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFont::get_NumGlyphs metodo. Ottiene il numero di glifi nel Font in C++."
+description: "Aspose::Font::IFont::get_NumGlyphs method. Ottiene il numero di glifi nel Font in C++."
 type: docs
 weight: 1200
 url: /it/cpp/aspose.font/ifont/get_numglyphs/

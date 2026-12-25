@@ -2,7 +2,7 @@
 title: "System::Net::PathList::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Net::PathList::GetEnumerator metodo. Restituisce l'enumeratore per la collezione corrente in C++."
+description: "System::Net::PathList::GetEnumerator metodo. Restituisce l'enumeratore per la raccolta corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net/pathlist/getenumerator/
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyVal
 
 ### ReturnValue
 
-L'enumeratore per la collezione corrente.
+L'enumeratore per la raccolta corrente.
 
 ## Vedi anche
 

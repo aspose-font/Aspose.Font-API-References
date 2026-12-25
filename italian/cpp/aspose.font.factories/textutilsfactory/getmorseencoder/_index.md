@@ -2,7 +2,7 @@
 title: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder metodo"
 linktitle: "GetMorseEncoder"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder metodo. Ottiene l'istanza IMorseEncoder in C++."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetMorseEncoder metodo. Ottiene l'istanza di IMorseEncoder in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.factories/textutilsfactory/getmorseencoder/

@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteBinHex(ArrayPtr<uint8_t> buffer, int32
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | ArrayPtr\<uint8_t\> | [Byte](../../../system/byte/) array da codificare. |
+| buffer | ArrayPtr\<uint8_t\> | Array di [Byte](../../../system/byte/) da codificare. |
 | indice | int32_t | La posizione nel buffer che indica l'inizio dei byte da scrivere. |
 | count | int32_t | Il numero di byte da scrivere. |
 

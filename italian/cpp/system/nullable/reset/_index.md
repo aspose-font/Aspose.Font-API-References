@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::reset metodo"
+title: "Metodo System::Nullable::reset"
 linktitle: "reset"
 second_title: "Aspose.Font per C++"
-description: "System::Nullable::reset metodo. Imposta il valore attualmente rappresentato a null in C++."
+description: "Metodo System::Nullable::reset. Imposta il valore attualmente rappresentato a null in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system/nullable/reset/

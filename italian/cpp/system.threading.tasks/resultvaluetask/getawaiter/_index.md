@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::GetAwaiter metodo"
+title: "System::Threading::Tasks::ResultValueTask::GetAwaiter method"
 linktitle: "GetAwaiter"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultValueTask::GetAwaiter metodo. Ottiene un awaiter per questa attività per supportare le espressioni await in C++."
+description: "System::Threading::Tasks::ResultValueTask::GetAwaiter method. Restituisce un awaiter per questo task per supportare le espressioni await in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.threading.tasks/resultvaluetask/getawaiter/
@@ -19,7 +19,7 @@ Runtime::CompilerServices::ResultValueTaskAwaiter<T> System::Threading::Tasks::R
 
 ### ReturnValue
 
-ResultValueTaskAwaiter<T> Un'istanza awaiter per questa attività.
+ResultValueTaskAwaiter<T> Un'istanza awaiter per questo task.
 ## Osservazioni
 
 

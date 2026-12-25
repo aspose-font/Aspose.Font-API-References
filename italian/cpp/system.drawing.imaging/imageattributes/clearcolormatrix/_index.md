@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearColorMatrix metodo"
+title: "Metodo System::Drawing::Imaging::ImageAttributes::ClearColorMatrix"
 linktitle: "ClearColorMatrix"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearColorMatrix metodo. NON IMPLEMENTATO in C++."
+description: "Metodo System::Drawing::Imaging::ImageAttributes::ClearColorMatrix. NON IMPLEMENTATO in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.imaging/imageattributes/clearcolormatrix/

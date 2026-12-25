@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::AddHeaders metodo"
 linktitle: "AddHeaders"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::AddHeaders metodo. Concatena l'istanza della classe HttpHeaders specificata con quella corrente in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::AddHeaders metodo. Concatenza l'istanza della classe HttpHeaders specificata con quella corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http.headers/httprequestheaders/addheaders/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httprequestheaders/addheaders/
 ## HttpRequestHeaders::AddHeaders method
 
 
-Concatena l'istanza della classe HttpHeaders specificata con quella corrente.
+Concatena l'istanza HttpHeaders-class specificata con quella corrente.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::AddHeaders(System::SharedPtr<HttpHeaders> sourceHeaders) override
@@ -24,7 +24,6 @@ void System::Net::Http::Headers::HttpRequestHeaders::AddHeaders(System::SharedPt
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpHeaders](../../httpheaders/)
 * Class [HttpRequestHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

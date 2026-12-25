@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Target method"
+title: "System::Xml::XmlProcessingInstruction::get_Target metodo"
 linktitle: "get_Target"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlProcessingInstruction::get_Target method. Restituisce il target dell'istruzione di elaborazione in C++."
+description: "System::Xml::XmlProcessingInstruction::get_Target method. Restituisce la destinazione dell'istruzione di elaborazione in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlprocessinginstruction/get_target/

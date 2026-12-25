@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PaperSize::set_Height"
+title: "System::Drawing::Printing::PaperSize::set_Height metodo"
 linktitle: "set_Height"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Printing::PaperSize::set_Height. Imposta l'altezza della carta, in centesimi di pollice, in C++."
+description: "System::Drawing::Printing::PaperSize::set_Height metodo. Imposta l'altezza della carta, in centesimi di pollice in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.printing/papersize/set_height/

@@ -19,7 +19,7 @@ void System::Threading::Tasks::ParallelOptions::set_TaskScheduler(const SharedPt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const SharedPtr\<TaskScheduler\>\& | Il [TaskScheduler](../../taskscheduler/) da utilizzare per la pianificazione delle attività. |
+| value | const SharedPtr\<TaskScheduler\>\& | Il [TaskScheduler](../../taskscheduler/) da utilizzare per la pianificazione dei task. |
 
 ## Vedi anche
 

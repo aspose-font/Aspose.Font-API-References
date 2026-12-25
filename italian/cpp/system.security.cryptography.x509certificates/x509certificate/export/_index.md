@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate/expor
 ## X509Certificate::Export(X509ContentType) const method
 
 
-Esporta l'oggetto corrente in un array di byte usando il formato specificato. NON IMPLEMENTATO.
+Esporta l'oggetto corrente in un array di byte utilizzando il formato specificato. NON IMPLEMENTATO.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type) const
@@ -35,7 +35,7 @@ Un array di byte che rappresenta l'oggetto corrente.
 ## X509Certificate::Export(X509ContentType, const SecureStringPtr\&) const method
 
 
-Esporta l'oggetto corrente in un array di byte usando il formato specificato. NON IMPLEMENTATO.
+Esporta l'oggetto corrente in un array di byte utilizzando il formato specificato. NON IMPLEMENTATO.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type, const SecureStringPtr &password) const
@@ -45,7 +45,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | content_type | X509ContentType | Specifica come formattare i dati di output. |
-| password | const SecureStringPtr\& | La password necessaria per accedere ai dati del certificato. |
+| password | const SecureStringPtr\& | La password richiesta per accedere ai dati del certificato. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Un array di byte che rappresenta l'oggetto corrente.
 ## X509Certificate::Export(X509ContentType, const String\&) const method
 
 
-Esporta l'oggetto corrente in un array di byte usando il formato specificato. NON IMPLEMENTATO.
+Esporta l'oggetto corrente in un array di byte utilizzando il formato specificato. NON IMPLEMENTATO.
 
 ```cpp
 virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certificate::Export(X509ContentType content_type, const String &password) const
@@ -72,7 +72,7 @@ virtual ByteArrayPtr System::Security::Cryptography::X509Certificates::X509Certi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | content_type | X509ContentType | Specifica come formattare i dati di output. |
-| password | const String\& | La password necessaria per accedere ai dati del certificato. |
+| password | const String\\& | La password richiesta per accedere ai dati del certificato. |
 
 ### ReturnValue
 

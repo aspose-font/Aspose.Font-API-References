@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr. Imposta il n‑esimo argomento di modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr metodo. Imposta il n‑esimo argomento template come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/settemplateweakptr/
 ## XmlSchemaObjectCollection::SetTemplateWeakPtr method
 
 
-Imposta il n‑esimo argomento del template a un puntatore debole (invece di condiviso). Consente di passare i puntatori nei contenitori alla modalità debole.
+Imposta il n‑esimo argomento del modello come puntatore debole (anziché condiviso). Consente di passare i puntatori nei contenitori alla modalità debole.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr(uint32_t argument) override
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObjectCollection::SetTemplateWeakPtr(uint32_t
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomento | uint32_t | Indice dell'argomento del template da trattare come puntatore debole. |
+| argument | uint32_t | [Index](../../../system/index/) dell'argomento del modello da trattare come puntatore debole. |
 
 ## Vedi anche
 

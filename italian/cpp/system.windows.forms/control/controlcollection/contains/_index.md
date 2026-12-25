@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Windows::Forms::Control::ControlCollection::Contains"
+title: "System::Windows::Forms::Control::ControlCollection::Contains metodo"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::Contains. Verifica se un controllo specifico è presente nella collezione in C++."
+description: "System::Windows::Forms::Control::ControlCollection::Contains metodo. Verifica se un controllo specifico è presente nella collezione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.windows.forms/control/controlcollection/contains/

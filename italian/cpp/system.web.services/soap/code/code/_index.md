@@ -1,6 +1,6 @@
 ---
 title: "System::Web::Services::Soap::Code::Code costruttore"
-linktitle: "Code"
+linktitle: "Codice"
 second_title: "Aspose.Font per C++"
 description: "System::Web::Services::Soap::Code::Code costruttore. Il costruttore predefinito è eliminato in C++."
 type: docs

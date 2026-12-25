@@ -1,8 +1,8 @@
 ---
-title: "System::Guid::~Guid metodo"
+title: "Metodo System::Guid::~Guid"
 linktitle: "~Guid"
 second_title: "Aspose.Font per C++"
-description: "System::Guid::~Guid metodo. Distruttore in C++."
+description: "Metodo System::Guid::~Guid. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/guid/~guid/

@@ -45,7 +45,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | name | const String\& | [Encoding](../) nome. |
-| encoder_fallback | const EncoderFallbackPtr\& | Fallback da utilizzare per la codifica. |
+| encoder_fallback | const EncoderFallbackPtr\& | Fallback da usare per la codifica. |
 | decoder_fallback | const DecoderFallbackPtr\& | Fallback da utilizzare per la decodifica. |
 
 ### ReturnValue
@@ -64,7 +64,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(const String &name, const
 ## Encoding::GetEncoding(int) method
 
 
-Ottiene la codifica per codepage.
+Ottiene la codifica per pagina di codice.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
@@ -73,7 +73,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| codepage | int | Numero della codepage. |
+| codepage | int | Numero della pagina di codice. |
 
 ### ReturnValue
 
@@ -88,7 +88,7 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage)
 ## Encoding::GetEncoding(int, const EncoderFallbackPtr\&, const DecoderFallbackPtr\&) method
 
 
-Ottiene la codifica per codepage.
+Ottiene la codifica per pagina di codice.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const EncoderFallbackPtr &encoder_fallback, const DecoderFallbackPtr &decoder_fallback)
@@ -97,8 +97,8 @@ static EncodingPtr System::Text::Encoding::GetEncoding(int codepage, const Encod
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| codepage | int | Numero della codepage. |
-| encoder_fallback | const EncoderFallbackPtr\& | Fallback da utilizzare per la codifica. |
+| codepage | int | Numero della pagina di codice. |
+| encoder_fallback | const EncoderFallbackPtr\& | Fallback da usare per la codifica. |
 | decoder_fallback | const DecoderFallbackPtr\& | Fallback da utilizzare per la decodifica. |
 
 ### ReturnValue

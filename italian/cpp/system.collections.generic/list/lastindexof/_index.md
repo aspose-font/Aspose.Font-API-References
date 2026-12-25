@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/lastindexof/
 ## List::LastIndexOf(const T\&) const method
 
 
-Cerca l'oggetto specificato e restituisce l'indice basato su zero dell'ultima occorrenza nell'intera lista.
+Cerca l'oggetto specificato e restituisce l'indice basato su zero dell'ultima occorrenza all'interno dell'intera lista.
 
 ```cpp
 int32_t System::Collections::Generic::List<T>::LastIndexOf(const T &item) const
@@ -33,7 +33,7 @@ L'indice basato su zero dell'ultima occorrenza dell'elemento all'interno dell'in
 ## List::LastIndexOf(const T\&, int32_t) const method
 
 
-Cerca l'oggetto specificato e restituisce l'indice basato su zero dell'ultima occorrenza nell'intervallo di elementi nella [List](../) che si estende dal primo elemento all'indice specificato.
+Cerca l'oggetto specificato e restituisce l'indice basato su zero dell'ultima occorrenza all'interno dell'intervallo di elementi nella [List](../) che si estende dal primo elemento all'indice specificato.
 
 ```cpp
 int32_t System::Collections::Generic::List<T>::LastIndexOf(const T &item, int32_t index) const
@@ -47,7 +47,7 @@ int32_t System::Collections::Generic::List<T>::LastIndexOf(const T &item, int32_
 
 ### ReturnValue
 
-L'indice basato su zero dell'ultima occorrenza dell'elemento nell'intervallo di elementi nella [List](../) che si estende dal primo elemento all'indice, se trovato; altrimenti, -1.
+L'indice basato su zero dell'ultima occorrenza dell'elemento all'interno dell'intervallo di elementi nella [List](../) che si estende dal primo elemento all'indice, se trovato; altrimenti, -1.
 
 ## Vedi anche
 
@@ -57,7 +57,7 @@ L'indice basato su zero dell'ultima occorrenza dell'elemento nell'intervallo di 
 ## List::LastIndexOf(const T\&, int32_t, int32_t) const method
 
 
-Cerca l'oggetto specificato e restituisce l'indice basato su zero dell'ultima occorrenza nell'intervallo di elementi nella [List](../) che contiene il numero specificato di elementi e termina all'indice specificato.
+Cerca l'oggetto specificato e restituisce l'indice basato su zero dell'ultima occorrenza all'interno dell'intervallo di elementi nella [List](../) che contiene il numero specificato di elementi e termina all'indice specificato.
 
 ```cpp
 int32_t System::Collections::Generic::List<T>::LastIndexOf(const T &item, int32_t index, int32_t count) const
@@ -72,7 +72,7 @@ int32_t System::Collections::Generic::List<T>::LastIndexOf(const T &item, int32_
 
 ### ReturnValue
 
-L'indice basato su zero dell'ultima occorrenza dell'elemento nell'intervallo di elementi nella [List](../) che contiene un numero di elementi pari a count e termina all'indice, se trovato; altrimenti, -1.
+L'indice basato su zero dell'ultima occorrenza dell'elemento all'interno dell'intervallo di elementi nella [List](../) che contiene count elementi e termina all'indice, se trovato; altrimenti, -1.
 
 ## Vedi anche
 

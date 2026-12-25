@@ -19,8 +19,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| iteratore | const typename Dict::map_t::const_iterator\\& | Iteratore da tenere. |
-| end | const typename Dict::map_t::const_iterator\\& | Iteratore alla fine del contenitore. |
+| iteratore | const typename Dict::map_t::const_iterator\& | Iteratore da mantenere. |
+| end | const typename Dict::map_t::const_iterator\& | Iteratore alla fine del contenitore. |
 
 ## Vedi anche
 
@@ -39,8 +39,8 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| iteratore | typename Dict::map_t::const_iterator\\&& | Iteratore da tenere. |
-| end | typename Dict::map_t::const_iterator\\&& | Iteratore alla fine del contenitore. |
+| iteratore | typename Dict::map_t::const_iterator\&& | Iteratore da mantenere. |
+| end | typename Dict::map_t::const_iterator\&& | Iteratore alla fine del contenitore. |
 
 ## Vedi anche
 
@@ -59,11 +59,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| altro | ValueIterator\&& | Iteratore da cui spostare i dati. |
+| altro | ValueIterator\&& | Iteratro per spostare i dati da. |
 
 ## Vedi anche
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

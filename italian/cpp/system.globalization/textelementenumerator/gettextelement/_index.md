@@ -1,8 +1,8 @@
 ---
-title: "Metodo GetTextElement di System::Globalization::TextElementEnumerator"
+title: "Metodo System::Globalization::TextElementEnumerator::GetTextElement"
 linktitle: "GetTextElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo GetTextElement di System::Globalization::TextElementEnumerator. Restituisce l'elemento corrente in C++."
+description: "Metodo System::Globalization::TextElementEnumerator::GetTextElement. Restituisce l'elemento corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/textelementenumerator/gettextelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/textelementenumerator/gettextelement/
 ## TextElementEnumerator::GetTextElement method
 
 
-Restituisce l'elemento corrente.
+Ottiene l'elemento corrente.
 
 ```cpp
 String System::Globalization::TextElementEnumerator::GetTextElement() const

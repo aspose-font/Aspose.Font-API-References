@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ASCIIEncoding::GetMaxByteCount metodo"
+title: "Metodo System::Text::ASCIIEncoding::GetMaxByteCount"
 linktitle: "GetMaxByteCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::ASCIIEncoding::GetMaxByteCount metodo. Ottiene il conteggio massimo di byte possibile per contenere una stringa con un numero noto di caratteri in C++."
+description: "Metodo System::Text::ASCIIEncoding::GetMaxByteCount. Ottiene il conteggio massimo di byte possibile per contenere una stringa con un numero noto di caratteri in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/asciiencoding/getmaxbytecount/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/asciiencoding/getmaxbytecount/
 ## ASCIIEncoding::GetMaxByteCount method
 
 
-Restituisce il numero massimo di byte possibile per contenere una stringa con un conteggio di caratteri noto.
+Ottiene il conteggio massimo di byte possibile per contenere una stringa di un dato numero di caratteri.
 
 ```cpp
 int System::Text::ASCIIEncoding::GetMaxByteCount(int char_count) override

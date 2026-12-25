@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_usfirstcharindex/
 ## TtfOs2Table::get_USFirstCharIndex method
 
 
-Ottiene il valore di USFirstCharIndex.
+Ottiene il valore USFirstCharIndex.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USFirstCharIndex() const

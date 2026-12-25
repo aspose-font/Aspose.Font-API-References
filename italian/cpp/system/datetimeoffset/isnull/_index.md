@@ -1,6 +1,6 @@
 ---
-title: "Metodo System::DateTimeOffset::IsNull"
-linktitle: "IsNull"
+title: "System::DateTimeOffset::IsNull metodo"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo IsNull della classe System::DateTimeOffset in C++."
 type: docs

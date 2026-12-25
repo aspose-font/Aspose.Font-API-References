@@ -1,8 +1,8 @@
 ---
-title: "campo System::Uri::SchemeDelimiter"
+title: "System::Uri::SchemeDelimiter field"
 linktitle: "SchemeDelimiter"
 second_title: "Aspose.Font per C++"
-description: "campo System::Uri::SchemeDelimiter. Specifica i caratteri che separano lo schema del protocollo di comunicazione dalla parte dell'indirizzo dell'Uri in C++."
+description: "System::Uri::SchemeDelimiter field. Specifica i caratteri che separano lo schema del protocollo di comunicazione dalla parte dell'indirizzo dell'Uri in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system/uri/schemedelimiter/

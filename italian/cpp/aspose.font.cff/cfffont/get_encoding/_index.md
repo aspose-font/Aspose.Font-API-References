@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Cff::CffFont::get_Encoding"
+title: "Aspose::Font::Cff::CffFont::get_Encoding metodo"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Cff::CffFont::get_Encoding. Ottiene la codifica del Font in C++."
+description: "Aspose::Font::Cff::CffFont::get_Encoding metodo. Ottiene la codifica del Font in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.cff/cfffont/get_encoding/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_LightGray metodo"
+title: "Metodo System::Drawing::Pens::get_LightGray"
 linktitle: "get_LightGray"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_LightGray metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFD3D3D3 in C++."
+description: "Metodo System::Drawing::Pens::get_LightGray. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFD3D3D3 in C++."
 type: docs
 weight: 6800
 url: /it/cpp/system.drawing/pens/get_lightgray/

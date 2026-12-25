@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringWriter::StringWriter costruttore"
+title: "System::IO::StringWriter::StringWriter constructor"
 linktitle: "StringWriter"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringWriter::StringWriter costruttore. Crea una nuova istanza di StringWriter utilizzando IFormatProvider dalla cultura corrente in C++."
+description: "System::IO::StringWriter::StringWriter constructor. Crea una nuova istanza di StringWriter utilizzando IFormatProvider dalla cultura corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.io/stringwriter/stringwriter/
@@ -24,7 +24,7 @@ System::IO::StringWriter::StringWriter()
 ## StringWriter::StringWriter(const IFormatProviderPtr\&) constructor
 
 
-Crea una nuova istanza di [StringWriter](../) utilizzando il [IFormatProvider](../../../system/iformatprovider/) specificato.
+Crea una nuova istanza di [StringWriter](../) utilizzando lo [IFormatProvider](../../../system/iformatprovider/) specificato.
 
 ```cpp
 System::IO::StringWriter::StringWriter(const IFormatProviderPtr &formatProvider)
@@ -44,7 +44,7 @@ System::IO::StringWriter::StringWriter(const IFormatProviderPtr &formatProvider)
 ## StringWriter::StringWriter(const System::SharedPtr\<Text::StringBuilder\>\&) constructor
 
 
-Crea una nuova istanza di [StringWriter](../) utilizzando il StringBuilder specificato e [IFormatProvider](../../../system/iformatprovider/) dalla cultura corrente.
+Crea una nuova istanza di [StringWriter](../) utilizzando lo StringBuilder specificato e [IFormatProvider](../../../system/iformatprovider/) dalla cultura corrente.
 
 ```cpp
 System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuilder> &sb)
@@ -53,7 +53,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sb | const System::SharedPtr\<Text::StringBuilder\>\& | L'oggetto StringBuilder da utilizzare dal [StringWriter](../) in fase di costruzione. |
+| sb | const System::SharedPtr\<Text::StringBuilder\>\& | L'oggetto StringBuilder da utilizzare dal [StringWriter](../) in fase di costruzione |
 
 ## Vedi anche
 
@@ -65,7 +65,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 ## StringWriter::StringWriter(const System::SharedPtr\<Text::StringBuilder\>\&, const IFormatProviderPtr\&) constructor
 
 
-Crea una nuova istanza di [StringWriter](../) utilizzando il StringBuilder specificato e [IFormatProvider](../../../system/iformatprovider/).
+Crea una nuova istanza di [StringWriter](../) utilizzando lo StringBuilder specificato e [IFormatProvider](../../../system/iformatprovider/) specificato.
 
 ```cpp
 System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuilder> &sb, const IFormatProviderPtr &formatProvider)
@@ -74,7 +74,7 @@ System::IO::StringWriter::StringWriter(const System::SharedPtr<Text::StringBuild
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sb | const System::SharedPtr\<Text::StringBuilder\>\& | L'oggetto StringBuilder da utilizzare dal [StringWriter](../) in fase di costruzione. |
+| sb | const System::SharedPtr\<Text::StringBuilder\>\& | L'oggetto StringBuilder da utilizzare dal [StringWriter](../) in fase di costruzione |
 | formatProvider | const IFormatProviderPtr\& | Un oggetto [IFormatProvider](../../../system/iformatprovider/) da utilizzare dall'oggetto in fase di costruzione |
 
 ## Vedi anche

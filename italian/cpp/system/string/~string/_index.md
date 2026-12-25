@@ -1,8 +1,8 @@
 ---
-title: "System::String::~String metodo"
+title: "Metodo System::String::~String"
 linktitle: "~String"
 second_title: "Aspose.Font per C++"
-description: "System::String::~String metodo. Distruttore in C++."
+description: "Metodo System::String::~String. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/string/~string/

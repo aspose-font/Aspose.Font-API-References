@@ -1,6 +1,6 @@
 ---
-title: "System::Collections::Generic::LinkedList::Find metodo"
-linktitle: "Trova"
+title: "System::Collections::Generic::LinkedList::Find method"
+linktitle: "Find"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::LinkedList::Find metodo. Esegue una ricerca in direzione avanti di un elemento nella lista in C++."
 type: docs
@@ -19,7 +19,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::Find(c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const T\& | Elemento da trovare. |
+| element | const T\& | Elemento da trovare. |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ static SharedPtr<SymmetricAlgorithm> System::Security::Cryptography::SymmetricAl
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| algName | const String\& | Deve essere "Rijndael", "TripleDES" o "RC2". |
+| algName | const String\\& | Deve essere "Rijndael", "TripleDES" o "RC2". |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Algoritmo appena creato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [SymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

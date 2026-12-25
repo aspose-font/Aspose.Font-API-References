@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::Clone metodo"
-linktitle: "Clona"
+title: "Metodo System::Globalization::ChineseLunisolarCalendar::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ChineseLunisolarCalendar::Clone metodo. Informazioni RTTI in C++."
+description: "Metodo System::Globalization::ChineseLunisolarCalendar::Clone. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/chineselunisolarcalendar/clone/

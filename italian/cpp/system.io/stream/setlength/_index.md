@@ -2,7 +2,7 @@
 title: "System::IO::Stream::SetLength metodo"
 linktitle: "SetLength"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Stream::SetLength metodo. Imposta la lunghezza del flusso rappresentato dall'oggetto corrente in C++."
+description: "System::IO::Stream::SetLength metodo. Imposta la lunghezza dello stream rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.io/stream/setlength/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/setlength/
 ## Stream::SetLength method
 
 
-Imposta la lunghezza del flusso rappresentato dall'oggetto corrente.
+Imposta la lunghezza dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 virtual void System::IO::Stream::SetLength(int64_t value)=0

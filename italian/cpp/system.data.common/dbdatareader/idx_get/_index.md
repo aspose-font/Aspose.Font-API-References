@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::idx_get metodo"
+title: "Metodo System::Data::Common::DbDataReader::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Data::Common::DbDataReader::idx_get metodo. Ottiene l'elemento per indice in C++."
+description: "Metodo System::Data::Common::DbDataReader::idx_get. Ottiene l'elemento per indice in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data.common/dbdatareader/idx_get/
@@ -28,14 +28,13 @@ Valore dell'elemento incapsulato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DbDataReader::idx_get(String) method
 
 
-Ottiene l'elemento con nome.
+Ottiene l'elemento denominato.
 
 ```cpp
 virtual SharedPtr<Object> System::Data::Common::DbDataReader::idx_get(String name)=0
@@ -53,7 +52,6 @@ Valore dell'elemento incapsulato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [DbDataReader](../)
 * Namespace [System::Data::Common](../../)

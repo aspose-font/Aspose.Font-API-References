@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxFunctionDefs metodo"
 linktitle: "get_MaxFunctionDefs"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxFunctionDefs metodo. Ottiene il numero uint16 maxFunctionDefs di FDEFs in C++."
+description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxFunctionDefs metodo. Ottiene uint16 maxFunctionDefs il numero di FDEF in C++."
 type: docs
 weight: 700
 url: /it/cpp/aspose.font.ttftables/ttfmaxptable/get_maxfunctiondefs/

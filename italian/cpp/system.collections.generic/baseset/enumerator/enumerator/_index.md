@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::BaseSet::Enumerator::Enumerator costruttore"
+title: "System::Collections::Generic::BaseSet::Enumerator::Enumerator constructor"
 linktitle: "Enumerator"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::BaseSet::Enumerator::Enumerator costruttore. Crea un enumeratore che itera attraverso l'oggetto set in C++."
@@ -19,7 +19,7 @@ System::Collections::Generic::BaseSet<T, SET_T>::Enumerator::Enumerator(const Th
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| set | const ThisPtr\& | Set da iterare. |
+| insieme | const ThisPtr\& | Insieme da iterare. |
 
 ## Vedi anche
 

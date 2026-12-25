@@ -10,7 +10,7 @@ url: /it/cpp/system/enumvaluesbase/toobject/
 ## EnumValuesBase::ToObject(const TypeInfo\&, const SharedPtr\<Object\>\&) method
 
 
-Converte l'oggetto specificato con un valore intero in un membro di enumerazione.
+Converte l'oggetto specificato con un valore intero in un membro dell'enumerazione.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, const SharedPtr<Object> &value)
@@ -20,7 +20,7 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | tipo | const TypeInfo\& | Il tipo di enumerazione da restituire. |
-| valore | const SharedPtr\<Object\>\& | Il valore da convertire in un membro di enumerazione. |
+| valore | const SharedPtr\<Object\>\& | Il valore da convertire in un membro dell'enumerazione. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ Un oggetto di enumerazione il cui valore è value.
 ## EnumValuesBase::ToObject(const TypeInfo\&, uint64_t) method
 
 
-Converte il valore intero senza segno a 64 bit specificato in un membro di enumerazione.
+Converte il valore intero senza segno a 64 bit specificato in un membro dell'enumerazione.
 
 ```cpp
 static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, uint64_t value)
@@ -47,11 +47,11 @@ static SharedPtr<Object> System::EnumValuesBase::ToObject(const TypeInfo &type, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | tipo | const TypeInfo\& | Il tipo di enumerazione da restituire. |
-| valore | uint64_t | Il valore da convertire in un membro di enumerazione. |
+| valore | uint64_t | Il valore da convertire in un membro dell'enumerazione. |
 
 ### ReturnValue
 
-Un'istanza dell'enumerazione impostata a value.
+Un'istanza dell'enumerazione impostata su value.
 
 ## Vedi anche
 

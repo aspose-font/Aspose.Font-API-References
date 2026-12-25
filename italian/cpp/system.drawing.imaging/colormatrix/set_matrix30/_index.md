@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::set_Matrix30 metodo"
+title: "Metodo System::Drawing::Imaging::ColorMatrix::set_Matrix30"
 linktitle: "set_Matrix30"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMatrix::set_Matrix30 metodo. Imposta un valore nella 3ª riga e nella 0ª colonna in C++."
+description: "Metodo System::Drawing::Imaging::ColorMatrix::set_Matrix30. Imposta un valore nella terza riga e nella colonna zero in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix30/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix30/
 ## ColorMatrix::set_Matrix30 method
 
 
-Imposta un valore nella riga 3 e nella colonna 0.
+Imposta un valore nella terza riga e nella prima colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix30(float value)

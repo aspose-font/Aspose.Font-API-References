@@ -1,8 +1,8 @@
 ---
 title: "System::Net::HttpStatusDescription::Get metodo"
-linktitle: "Ottieni"
+linktitle: "Get"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpStatusDescription::Get metodo. Informazioni RTTI in C++."
+description: "Metodo System::Net::HttpStatusDescription::Get. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/httpstatusdescription/get/

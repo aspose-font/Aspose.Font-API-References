@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::TtfCommon spazio dei nomi"
+title: "Namespace Aspose::Font::TtfCommon"
 linktitle: "Aspose::Font::TtfCommon"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare lo spazio dei nomi Aspose::Font::TtfCommon in C++."
+description: "Come utilizzare il namespace Aspose::Font::TtfCommon in C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /it/cpp/aspose.font.ttfcommon/
 ---
 

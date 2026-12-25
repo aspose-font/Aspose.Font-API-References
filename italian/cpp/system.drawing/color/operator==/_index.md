@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::operator== metodo"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Color::operator== metodo. Determina se l'oggetto Color corrente e quello specificato rappresentano lo stesso colore in C++."
+description: "System::Drawing::Color::operator== metodo. Determina se gli oggetti Color corrente e specificato rappresentano lo stesso colore in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.drawing/color/operator==/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/color/operator==/
 ## Color::operator==(const Color\&) const method
 
 
-Determina se l'oggetto [Color](../) corrente e quello specificato rappresentano lo stesso colore.
+Determina se gli oggetti [Color](../) corrente e specificato rappresentano lo stesso colore.
 
 ```cpp
 bool System::Drawing::Color::operator==(const Color &r) const
@@ -23,11 +23,10 @@ bool System::Drawing::Color::operator==(const Color &r) const
 
 ### ReturnValue
 
-Vero se sia l'oggetto corrente sia quello specificato rappresentano lo stesso colore, altrimenti - falso
+True se sia l'oggetto corrente sia quello specificato rappresentano lo stesso colore, altrimenti - false
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,10 +1,10 @@
 ---
-title: "System::ForceStaticCast metodo"
-linktitle: "ForzaCastStatico"
+title: "Metodo System::ForceStaticCast"
+linktitle: "ForceStaticCast"
 second_title: "Aspose.Font per C++"
-description: "System::ForceStaticCast metodo. Esegue un cast statico reale su oggetti SmartPtr in C++."
+description: "Metodo System::ForceStaticCast. Esegue un cast statico reale su oggetti SmartPtr in C++."
 type: docs
-weight: 20500
+weight: 22000
 url: /it/cpp/system/forcestaticcast/
 ---
 ## System::ForceStaticCast method

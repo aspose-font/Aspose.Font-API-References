@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces costruttore"
+title: "Costruttore System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces"
 linktitle: "XmlSerializerNamespaces"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces costruttore. Inizializza una nuova istanza della classe Serialization::XmlSerializerNamespaces in C++."
+description: "Costruttore System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces. Inizializza una nuova istanza della classe Serialization::XmlSerializerNamespaces in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.serialization/xmlserializernamespaces/xmlserializernamespaces/
@@ -46,7 +46,7 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 ## XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr\<XmlSerializerNamespaces\>\&) constructor
 
 
-Inizializza una nuova istanza della classe [Serialization::XmlSerializerNamespaces](../), utilizzando l'istanza specificata di **[XmlSerializerNamespaces](../)** contenente la collezione di coppie di prefisso e namespace.
+Inizializza una nuova istanza della classe [Serialization::XmlSerializerNamespaces](../), utilizzando l'istanza specificata di **[XmlSerializerNamespaces](../)** contenente la collezione di coppie prefisso e namespace.
 
 ```cpp
 System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(const SharedPtr<XmlSerializerNamespaces> &namespaces)
@@ -60,7 +60,6 @@ System::Xml::Serialization::XmlSerializerNamespaces::XmlSerializerNamespaces(con
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlSerializerNamespaces](../)
 * Class [XmlSerializerNamespaces](../)
 * Namespace [System::Xml::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Color::get_SpringGreen"
+title: "System::Drawing::Color::get_SpringGreen metodo"
 linktitle: "get_SpringGreen"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Color::get_SpringGreen. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF00FF7F in C++."
+description: "System::Drawing::Color::get_SpringGreen metodo. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF00FF7F in C++."
 type: docs
 weight: 14900
 url: /it/cpp/system.drawing/color/get_springgreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SpringGreen()
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

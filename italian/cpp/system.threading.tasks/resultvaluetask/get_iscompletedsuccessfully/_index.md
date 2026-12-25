@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully"
+title: "System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully metodo"
 linktitle: "get_IsCompletedSuccessfully"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully. Restituisce un valore che indica se l'attività è stata completata con successo in C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsCompletedSuccessfully metodo. Ottiene un valore che indica se il task è stato completato con successo in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.threading.tasks/resultvaluetask/get_iscompletedsuccessfully/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/resultvaluetask/get_iscompletedsuccessfully/
 ## ResultValueTask::get_IsCompletedSuccessfully method
 
 
-Ottiene un valore che indica se il task è completato con successo.
+Ottiene un valore che indica se il task è stato completato con successo.
 
 ```cpp
 bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompletedSuccessfully() const
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompletedSuccessfully()
 
 ### ReturnValue
 
-bool Vero se l'attività è terminata con successo o contiene un risultato diretto; altrimenti, falso.
+bool True se il task è stato completato o contiene un risultato diretto; altrimenti, false.
 
 ## Vedi anche
 

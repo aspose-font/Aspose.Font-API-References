@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::WeakReference< T >::WeakReference"
+title: "Metodo WeakReference di System::WeakReference< T >"
 linktitle: "WeakReference"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::WeakReference< T >::WeakReference. Costruttore predefinito in C++."
+description: "Metodo WeakReference di System::WeakReference< T >. Costruttore predefinito in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/weakreference_t_/weakreference/

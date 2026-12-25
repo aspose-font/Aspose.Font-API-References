@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaGroup::get_QualifiedName"
+title: "System::Xml::Schema::XmlSchemaGroup::get_QualifiedName method"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaGroup::get_QualifiedName. Restituisce il nome qualificato del gruppo di schema in C++."
+description: "System::Xml::Schema::XmlSchemaGroup::get_QualifiedName method. Restituisce il nome qualificato del gruppo di schema in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemagroup/get_qualifiedname/

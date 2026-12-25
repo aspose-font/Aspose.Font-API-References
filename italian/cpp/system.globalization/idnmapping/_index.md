@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping class"
 linktitle: "IdnMapping"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::IdnMapping class. IdnMapping è usato per mappare i nomi in Punycode. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Globalization::IdnMapping class. IdnMapping è usato per mappare i nomi in Punycode. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.globalization/idnmapping/

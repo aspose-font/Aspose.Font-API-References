@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection::GetChildIndex metodo"
+title: "Metodo System::Windows::Forms::Control::ControlCollection::GetChildIndex"
 linktitle: "GetChildIndex"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Control::ControlCollection::GetChildIndex metodo. Cerca un controllo specifico in C++."
+description: "Metodo System::Windows::Forms::Control::ControlCollection::GetChildIndex. Cerca un controllo specifico in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.windows.forms/control/controlcollection/getchildindex/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IListImplRefType::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::IListImplRefType::Add metodo. Aggiunge l'elemento alla fine della lista in C++."
 type: docs

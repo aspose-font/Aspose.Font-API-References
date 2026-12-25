@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Code classe"
-linktitle: "Code"
+title: "classe System::Web::Services::Soap::Code"
+linktitle: "Codice"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Code classe. Contiene i nomi dei codici SOAP in C++."
+description: "classe System::Web::Services::Soap::Code. Contiene i nomi dei codici SOAP in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.web.services/soap/code/

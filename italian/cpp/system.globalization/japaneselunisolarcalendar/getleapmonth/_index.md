@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth metodo"
+title: "Metodo System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth metodo. Informazioni RTTI in C++."
+description: "Metodo System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth. Informazioni RTTI in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.globalization/japaneselunisolarcalendar/getleapmonth/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## JapaneseLunisolarCalendar::GetLeapMonth(int, int) const method
 
 
-Restituisce il mese intercalare per l'anno specificato.
+Ottiene il mese bisestile per l'anno specificato.
 
 ```cpp
 int System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth(int year, int era) const override
@@ -33,12 +33,12 @@ int System::Globalization::JapaneseLunisolarCalendar::GetLeapMonth(int year, int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per cui ottenere il mese bisestile. |
+| anno | int | Anno per cui ottenere il mese intercalare. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Mese bisestile dell'anno specificato dell'era specificata o zero se l'anno non ha un mese bisestile.
+Mese intercalare dell'anno specificato dell'era specificata o zero se l'anno non ha un mese intercalare.
 
 ## Vedi anche
 

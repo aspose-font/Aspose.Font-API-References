@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectTable::get_Count metodo"
+title: "System::Xml::Schema::XmlSchemaObjectTable::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::get_Count metodo. Restituisce il numero di elementi contenuti nella XmlSchemaObjectTable in C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::get_Count method. Restituisce il numero di elementi contenuti nella XmlSchemaObjectTable in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaobjecttable/get_count/

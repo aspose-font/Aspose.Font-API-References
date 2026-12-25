@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::ProductHeaderValue::GetProductLength"
+title: "System::Net::Http::Headers::ProductHeaderValue::GetProductLength metodo"
 linktitle: "GetProductLength"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::ProductHeaderValue::GetProductLength. Converte una stringa fornita dall'indice specificato in un'istanza della classe ProductHeaderValue in C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::GetProductLength method. Converte una stringa passata dall'indice specificato in un'istanza della classe ProductHeaderValue in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http.headers/productheadervalue/getproductlength/
@@ -31,7 +31,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

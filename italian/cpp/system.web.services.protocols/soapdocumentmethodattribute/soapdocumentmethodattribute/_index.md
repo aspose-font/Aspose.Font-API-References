@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute costruttore"
 linktitle: "SoapDocumentMethodAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute costruttore. Crea una nuova istanza in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMethodAttribute constructor. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/soapdocumentmethodattribute/
@@ -33,7 +33,7 @@ System::Web::Services::Protocols::SoapDocumentMethodAttribute::SoapDocumentMetho
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | Stringa | Un valore dell'attributo 'SOAPAction'. |
+| azione | Stringa | Un valore dell'attributo 'SOAPAction'. |
 
 ## Vedi anche
 

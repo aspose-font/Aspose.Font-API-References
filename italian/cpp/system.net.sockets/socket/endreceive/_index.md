@@ -23,7 +23,7 @@ int32_t System::Net::Sockets::Socket::EndReceive(System::SharedPtr<IAsyncResult>
 
 ### ReturnValue
 
-Il numero di byte che vengono ricevuti.
+Il numero di byte che sono ricevuti.
 
 ## Vedi anche
 

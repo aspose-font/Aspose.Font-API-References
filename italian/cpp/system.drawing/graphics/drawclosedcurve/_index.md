@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::DrawClosedCurve"
+title: "System::Drawing::Graphics::DrawClosedCurve metodo"
 linktitle: "DrawClosedCurve"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::DrawClosedCurve. Disegna una spline chiusa usando la penna specificata in C++."
+description: "System::Drawing::Graphics::DrawClosedCurve metodo. Disegna una spline chiusa usando la penna specificata in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/graphics/drawclosedcurve/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Un pen da usare quando si disegna la spline |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare la spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) di punti che determinano la spline |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 | fillmode | Drawing2D::FillMode | IGNORED |
 
 ## Vedi anche
@@ -46,9 +46,9 @@ void System::Drawing::Graphics::DrawClosedCurve(const SharedPtr<Pen> &pen, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Un pen da usare quando si disegna la spline |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare la spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) di punti che determinano la spline |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 | fillmode | Drawing2D::FillMode | IGNORED |
 
 ## Vedi anche

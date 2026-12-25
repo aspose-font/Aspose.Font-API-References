@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::ReadAttributeValue metodo"
+title: "System::Xml::XmlNodeReader::ReadAttributeValue method"
 linktitle: "ReadAttributeValue"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::ReadAttributeValue metodo. Analizza il valore dell'attributo in uno o più nodi Text, EntityReference o EndEntity in C++."
+description: "System::Xml::XmlNodeReader::ReadAttributeValue method. Analizza il valore dell'attributo in uno o più nodi Text, EntityReference o EndEntity in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.xml/xmlnodereader/readattributevalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/readattributevalue/
 ## XmlNodeReader::ReadAttributeValue method
 
 
-Analizza il valore dell'attributo in uno o più **[Text](../../../system.text/)**, **EntityReference**, o **EndEntity** nodi.
+Analizza il valore dell'attributo in uno o più nodi **[Text](../../../system.text/)**, **EntityReference** o **EndEntity**.
 
 ```cpp
 bool System::Xml::XmlNodeReader::ReadAttributeValue() override

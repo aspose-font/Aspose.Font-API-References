@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Security::Cryptography::Xml::Transform::get_Algorithm"
+title: "System::Security::Cryptography::Xml::Transform::get_Algorithm metodo"
 linktitle: "get_Algorithm"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Algorithm della classe System::Security::Cryptography::Xml::Transform in C++."

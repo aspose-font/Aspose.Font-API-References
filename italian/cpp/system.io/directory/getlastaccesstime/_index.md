@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetLastAccessTime metodo"
+title: "System::IO::Directory::GetLastAccessTime method"
 linktitle: "GetLastAccessTime"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Directory::GetLastAccessTime metodo. Restituisce l'ora dell'ultimo accesso dell'entità specificata come ora locale in C++."
+description: "System::IO::Directory::GetLastAccessTime method. Restituisce l'ultimo orario di accesso dell'entità specificata come ora locale in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.io/directory/getlastaccesstime/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/directory/getlastaccesstime/
 ## Directory::GetLastAccessTime method
 
 
-Restituisce l'ultima ora di accesso dell'entità specificata in ora locale.
+Restituisce l'ultimo orario di accesso dell'entità specificata in ora locale.
 
 ```cpp
 static DateTime System::IO::Directory::GetLastAccessTime(const String &path)
@@ -19,7 +19,7 @@ static DateTime System::IO::Directory::GetLastAccessTime(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui recuperare l'ora dell'ultimo accesso |
+| percorso | const String\\& | L'entità di cui recuperare l'ora dell'ultimo accesso |
 
 ### ReturnValue
 

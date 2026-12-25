@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_IsBrowserDisplay metodo"
 linktitle: "get_IsBrowserDisplay"
 second_title: "Aspose.Font per C++"
-description: "System::Text::Encoding::get_IsBrowserDisplay metodo. Verifica se la codifica può essere usata nel browser per visualizzare il contenuto in C++."
+description: "System::Text::Encoding::get_IsBrowserDisplay metodo. Verifica se la codifica può essere usata nel browser per visualizzare contenuti in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.text/encoding/get_isbrowserdisplay/
@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsBrowserDisplay()
 
 ### ReturnValue
 
-True se la codifica può essere usata nel browser per visualizzare il contenuto, false altrimenti.
+Vero se la codifica può essere usata nel browser per visualizzare il contenuto, falso altrimenti.
 
 ## Vedi anche
 

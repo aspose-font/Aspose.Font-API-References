@@ -2,7 +2,7 @@
 title: "System::Xml::XmlResolver::SupportsType metodo"
 linktitle: "SupportsType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlResolver::SupportsType metodo. Consente al resolver di restituire tipi diversi da Stream in C++."
+description: "System::Xml::XmlResolver::SupportsType metodo. Consente al risolutore di restituire tipi diversi da Stream in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlresolver/supportstype/

@@ -1,10 +1,10 @@
 ---
-title: "metodo System::With"
+title: "Metodo System::With"
 linktitle: "With"
 second_title: "Aspose.Font per C++"
-description: "metodo System::With. Clona il record di riferimento e applica il functor di inizializzazione ad esso in C++."
+description: "Metodo System::With. Clona il record di riferimento e applica il functor di inizializzazione ad esso in C++."
 type: docs
-weight: 40200
+weight: 42200
 url: /it/cpp/system/with/
 ---
 ## System::With(const SharedPtr\<T\>\&, const A\&) method
@@ -25,7 +25,7 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | record | const SharedPtr\<T\>\& | Puntatore condiviso all'oggetto da clonare e inizializzare. |
-| inizializzatore | const A\& | Functore di inizializzazione applicato alla clonazione del record. |
+| inizializzatore | const A\& | Functor di inizializzazione applicato al clone del record. |
 
 ### ReturnValue
 
@@ -39,7 +39,7 @@ Puntatore condiviso al record clonato.
 ## System::With(const T\&, const A\&) method
 
 
-Copia il record struct e applica il functore di inizializzazione.
+Copia il record struct e applica il functor di inizializzazione ad esso.
 
 ```cpp
 template<typename T,typename A> T System::With(const T &record, const A &initializer)

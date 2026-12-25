@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::HashAlgorithm::TransformFinalBlock"
+title: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock metodo"
 linktitle: "TransformFinalBlock"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::HashAlgorithm::TransformFinalBlock. Elabora l'ultimo blocco di dati e calcola l'hash in C++."
+description: "System::Security::Cryptography::HashAlgorithm::TransformFinalBlock metodo. Elabora l'ultimo blocco di dati e calcola l'hash in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.security.cryptography/hashalgorithm/transformfinalblock/

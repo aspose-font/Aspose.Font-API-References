@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_CompareInfo di System::Globalization::CultureInfo"
+title: "System::Globalization::CultureInfo::get_CompareInfo metodo"
 linktitle: "get_CompareInfo"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_CompareInfo di System::Globalization::CultureInfo. Ottiene il comparatore di stringhe che aderisce alle regole culturali in C++."
+description: "System::Globalization::CultureInfo::get_CompareInfo metodo. Ottiene il comparatore di stringhe che aderisce alle regole culturali in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.globalization/cultureinfo/get_compareinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_compareinfo/
 ## CultureInfo::get_CompareInfo method
 
 
-Restituisce il comparatore di stringhe che aderisce alle regole della cultura.
+Ottiene il comparatore di stringhe che aderisce alle regole della cultura.
 
 ```cpp
 virtual CompareInfoPtr System::Globalization::CultureInfo::get_CompareInfo() const

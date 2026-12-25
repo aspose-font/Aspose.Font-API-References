@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::get_Count method"
+title: "System::Collections::Generic::Stack::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Stack::get_Count. Ottiene il numero di elementi nello stack in C++."
+description: "System::Collections::Generic::Stack::get_Count metodo. Ottiene il numero di elementi nello stack in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/stack/get_count/

@@ -19,7 +19,7 @@ virtual bool System::IO::FileSystemInfo::get_Exists()=0
 
 ### ReturnValue
 
-Vero se l'entità a cui si riferisce il percorso rappresentato dall'oggetto corrente esiste, altrimenti - falso
+True se l'entità a cui fa riferimento il percorso rappresentato dall'oggetto corrente esiste, altrimenti - false
 
 ## Vedi anche
 

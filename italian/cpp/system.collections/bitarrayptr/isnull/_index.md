@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArrayPtr::IsNull metodo"
-linktitle: "IsNull"
+title: "Metodo System::Collections::BitArrayPtr::IsNull"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArrayPtr::IsNull metodo. Verifica se un valore specifico è nullo in C++."
+description: "Metodo System::Collections::BitArrayPtr::IsNull. Verifica se un valore specifico è nullo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections/bitarrayptr/isnull/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/bitarrayptr/isnull/
 ## BitArrayPtr::IsNull method
 
 
-Verifica se il valore specifico è nullo.
+Verifica se un valore specifico è nullo.
 
 ```cpp
 bool System::Collections::BitArrayPtr::IsNull() const

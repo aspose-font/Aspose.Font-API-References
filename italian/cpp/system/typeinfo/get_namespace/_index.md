@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::TypeInfo::get_Namespace"
+title: "System::TypeInfo::get_Namespace metodo"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::get_Namespace. Ottiene lo spazio dei nomi del Tipo in C++."
+description: "System::TypeInfo::get_Namespace metodo. Restituisce lo spazio dei nomi del Tipo in C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /it/cpp/system/typeinfo/get_namespace/
 ---
 ## TypeInfo::get_Namespace method
 
 
-Ottiene lo spazio dei nomi del Tipo.
+Restituisce lo spazio dei nomi del Tipo.
 
 ```cpp
 String System::TypeInfo::get_Namespace() const

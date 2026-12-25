@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel"
+title: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel metodo"
 linktitle: "get_MaximumConcurrencyLevel"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel. Indica il livello massimo di concorrenza che questo TaskScheduler può supportare in C++."
+description: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel metodo. Indica il livello massimo di concorrenza che questo TaskScheduler è in grado di supportare in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading.tasks/taskscheduler/get_maximumconcurrencylevel/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/taskscheduler/get_maximumconcurrencylevel/
 ## TaskScheduler::get_MaximumConcurrencyLevel method
 
 
-Indica il livello massimo di concorrenza che questo [TaskScheduler](../) può supportare.
+Indica il livello massimo di concorrenza che questo [TaskScheduler](../) è in grado di supportare.
 
 ```cpp
 virtual int32_t System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel() const

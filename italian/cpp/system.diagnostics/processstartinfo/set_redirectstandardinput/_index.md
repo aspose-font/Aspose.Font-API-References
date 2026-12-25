@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::set_RedirectStandardInput metodo"
 linktitle: "set_RedirectStandardInput"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::ProcessStartInfo::set_RedirectStandardInput metodo. Imposta la proprietà RedirectStandardInput in C++."
+description: "Metodo System::Diagnostics::ProcessStartInfo::set_RedirectStandardInput. Imposta la proprietà RedirectStandardInput in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.diagnostics/processstartinfo/set_redirectstandardinput/

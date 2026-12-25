@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::ToString metodo"
+title: "System::Text::RegularExpressions::Regex::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Regex::ToString metodo. Converte la regex in stringa in C++."
+description: "System::Text::RegularExpressions::Regex::ToString method. Converte la regex in stringa in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.text.regularexpressions/regex/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/regex/tostring/
 ## Regex::ToString method
 
 
-Converte regex in stringa.
+Converte l'espressione regolare in stringa.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::ToString() const override

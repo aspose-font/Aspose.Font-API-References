@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamedNodeMap::get_Count metodo"
+title: "System::Xml::XmlNamedNodeMap::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamedNodeMap::get_Count metodo. Restituisce il numero di nodi nella XmlNamedNodeMap in C++."
+description: "System::Xml::XmlNamedNodeMap::get_Count method. Restituisce il numero di nodi in XmlNamedNodeMap in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlnamednodemap/get_count/

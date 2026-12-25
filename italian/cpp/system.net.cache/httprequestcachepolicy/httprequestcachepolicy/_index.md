@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy costruttore"
+title: "costruttore System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy"
 linktitle: "HttpRequestCachePolicy"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy costruttore. Crea una nuova istanza in C++."
+description: "costruttore System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.cache/httprequestcachepolicy/httprequestcachepolicy/
@@ -33,7 +33,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(DateTime cach
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cacheSyncDate | DateTime | Il tempo in cui le risorse memorizzate nella cache devono essere rivalutate. |
+| cacheSyncDate | DateTime | Il momento in cui le risorse memorizzate nella cache devono essere rivalutate. |
 
 ## Vedi anche
 
@@ -101,7 +101,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpCacheAgeC
 | cacheAgeControl | HttpCacheAgeControl | Controlla il comportamento di caching per le risorse. |
 | maxAge | TimeSpan | L'età massima consentita per le risorse. |
 | freshOrStale | TimeSpan | Una quantità di tempo. |
-| cacheSyncDate | DateTime | Il tempo in cui le risorse memorizzate nella cache devono essere rivalutate. |
+| cacheSyncDate | DateTime | Il momento in cui le risorse memorizzate nella cache devono essere rivalutate. |
 
 ## Vedi anche
 
@@ -123,7 +123,7 @@ System::Net::Cache::HttpRequestCachePolicy::HttpRequestCachePolicy(HttpRequestCa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| livello | HttpRequestCacheLevel | Il comportamento di caching per le risorse. |
+| level | HttpRequestCacheLevel | Il comportamento di caching per le risorse. |
 
 ## Vedi anche
 

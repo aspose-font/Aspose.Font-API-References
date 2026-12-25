@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize metodo"
+title: "Metodo get_InputBlockSize di System::Security::Cryptography::ICryptoTransform"
 linktitle: "get_InputBlockSize"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize metodo. Dimensione del blocco di input in C++."
+description: "System::Security::Cryptography::ICryptoTransform::get_InputBlockSize method. Dimensione del blocco di input in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/icryptotransform/get_inputblocksize/

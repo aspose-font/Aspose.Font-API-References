@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::EncoderParameter::EncoderParameter costruttore"
 linktitle: "EncoderParameter"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::EncoderParameter::EncoderParameter costruttore. Crea una nuova istanza della classe EncoderParameter in C++."
+description: "System::Drawing::Imaging::EncoderParameter::EncoderParameter costruttore. Costruisce una nuova istanza della classe EncoderParameter in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.imaging/encoderparameter/encoderparameter/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/encoderparameter/encoderparameter/
 ## EncoderParameter::EncoderParameter() constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../).
+Costruisce una nuova istanza della classe [EncoderParameter](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter()
@@ -24,7 +24,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter()
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int16_t\>\&) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di valori.
+Costruisce una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di valori.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int16_t> &value)
@@ -34,7 +34,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| valore | const ArrayPtr\<int16_t\>\& | Un array di valori interi a 16 bit da rappresentare dall'oggetto in fase di creazione. |
+| valore | const ArrayPtr\<int16_t\>\& | Un array di valori interi a 16 bit da rappresentare nell'oggetto creato. |
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di frazioni.
+Costruisce una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di frazioni.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int32_t> &numerator, const ArrayPtr<int32_t> &denominator)
@@ -57,8 +57,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| numeratore | const ArrayPtr\<int32_t\>\& | Un array di numeratori delle frazioni da rappresentare dall'oggetto in creazione. |
-| denominatore | const ArrayPtr\<int32_t\>\& | Un array di denominatori delle frazioni da rappresentare dall'oggetto in creazione. |
+| numeratore | const ArrayPtr\<int32_t\>\& | Un array di numeratori delle frazioni da rappresentare nell'oggetto creato |
+| denominatore | const ArrayPtr\<int32_t\>\& | Un array di denominatori delle frazioni da rappresentare nell'oggetto creato |
 
 ## Vedi anche
 
@@ -71,7 +71,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&, const ArrayPtr\<int32_t\>\&) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di intervalli di frazioni.
+Costruisce una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di intervalli di frazioni.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int32_t> &numerator1, const ArrayPtr<int32_t> &denominator1, const ArrayPtr<int32_t> &numerator2, const ArrayPtr<int32_t> &denominator2)
@@ -81,10 +81,10 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| numeratore1 | const ArrayPtr\<int32_t\>\& | Un array che contiene i numeratori delle frazioni più piccole di ciascun intervallo. |
-| numeratore2 | const ArrayPtr\<int32_t\>\& | Un array che contiene i numeratori delle frazioni frazioni di ciascuna gamma |
-| denominator1 | const ArrayPtr\<int32_t\>\& | Un array che contiene i denominatori delle frazioni più piccole di ciascuna gamma |
-| denominator2 | const ArrayPtr\<int32_t\>\& | Un array che contiene i denominatori delle frazioni più grandi di ciascuna gamma |
+| numeratore1 | const ArrayPtr\<int32_t\>\& | Un array che contiene i numeratori delle frazioni più piccole di ciascun intervallo |
+| numeratore2 | const ArrayPtr\<int32_t\>\& | Un array che contiene i numeratori delle frazioni di ciascun intervallo |
+| denominator1 | const ArrayPtr\<int32_t\>\& | Un array che contiene i denominatori delle frazioni più piccole di ciascun intervallo |
+| denominator2 | const ArrayPtr\<int32_t\>\& | Un array che contiene i denominatori delle frazioni più grandi di ciascun intervallo |
 
 ## Vedi anche
 
@@ -107,8 +107,8 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| rangebegin | const ArrayPtr\<int64_t\>\& | Un array che contiene i valori più piccoli di ciascuna gamma |
-| rangeend | const ArrayPtr\<int64_t\>\& | Un arry che contiene i valori più grandi di ciascuna gamma |
+| rangebegin | const ArrayPtr\<int64_t\>\& | Un array che contiene i valori più piccoli di ciascun intervallo |
+| rangeend | const ArrayPtr\<int64_t\>\& | Un array che contiene i valori più grandi di ciascun intervallo |
 
 ## Vedi anche
 
@@ -121,7 +121,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<int64_t\>\&) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di valori.
+Costruisce una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di valori.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<int64_t> &value)
@@ -131,7 +131,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| valore | const ArrayPtr\<int64_t\>\& | Un array di valori interi a 64-bit da rappresentare dall'oggetto in fase di creazione |
+| valore | const ArrayPtr\<int64_t\>\& | Un array di valori interi a 64 bit da rappresentare dall'oggetto in fase di creazione |
 
 ## Vedi anche
 
@@ -144,7 +144,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const ArrayPtr\<uint8_t\>\&, bool) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di valori.
+Costruisce una nuova istanza della classe [EncoderParameter](../) che rappresenta un array di valori.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const ArrayPtr<uint8_t> &value, bool undefined=false)
@@ -154,7 +154,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| valore | const ArrayPtr\<uint8_t\>\& | Un array di valori interi a 8-bit non firmati da rappresentare dall'oggetto in fase di creazione |
+| valore | const ArrayPtr\<uint8_t\>\& | Un array di valori interi a 8 bit non firmati da rappresentare dall'oggetto in fase di creazione |
 | undefined | bool | Vero se i valori nell'array **value** devono essere trattati come di tipo indefinito, altrimenti - falso |
 
 ## Vedi anche
@@ -168,7 +168,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, const String\&) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../).
+Costruisce una nuova istanza della classe [EncoderParameter](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, const String &value)
@@ -178,7 +178,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| valore | const String\& | Una stringa da rappresentare dall'oggetto in fase di creazione |
+| valore | const String\\& | Una stringa da rappresentare dall'oggetto in fase di creazione |
 
 ## Vedi anche
 
@@ -216,7 +216,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int16_t) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../).
+Costruisce una nuova istanza della classe [EncoderParameter](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int16_t value)
@@ -226,7 +226,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | encoder | const SharedPtr\<Encoder\>\& | Specifica la categoria del parametro |
-| valore | int16_t | Un valore intero a 16-bit da rappresentare dall'oggetto in fase di creazione |
+| valore | int16_t | Un valore intero a 16 bit da rappresentare dall'oggetto in fase di creazione |
 
 ## Vedi anche
 
@@ -286,7 +286,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int32_t) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../).
+Costruisce una nuova istanza della classe [EncoderParameter](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int32_t value)
@@ -308,7 +308,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int64_t, int64_t) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../) che rappresenta un intervallo di valori interi.
+Costruisce una nuova istanza della classe [EncoderParameter](../) che rappresenta un intervallo di valori interi.
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int64_t rangebegin, int64_t rangeend)
@@ -331,7 +331,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, int64_t) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../).
+Costruisce una nuova istanza della classe [EncoderParameter](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, int64_t value)
@@ -353,7 +353,7 @@ System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Enc
 ## EncoderParameter::EncoderParameter(const SharedPtr\<Encoder\>\&, uint8_t, bool) constructor
 
 
-Crea una nuova istanza della classe [EncoderParameter](../).
+Costruisce una nuova istanza della classe [EncoderParameter](../).
 
 ```cpp
 System::Drawing::Imaging::EncoderParameter::EncoderParameter(const SharedPtr<Encoder> &encoder, uint8_t value, bool undefined=false)

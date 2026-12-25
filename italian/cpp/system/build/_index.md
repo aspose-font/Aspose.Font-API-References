@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Build"
+title: "metodo System::Build"
 linktitle: "Build"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Build. Crea un oggetto con proprietà diretta in C++."
+description: "metodo System::Build. Crea un oggetto con proprietà diretta in C++."
 type: docs
-weight: 15100
+weight: 16400
 url: /it/cpp/system/build/
 ---
 ## System::Build method
@@ -19,12 +19,12 @@ template<typename T,typename...> Details::ObjectBuilder<T> System::Build(Args &&
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di oggetto da costruire |
+| T | Tipo di oggetto da creare |
 | Argomenti | Tipi di argomento per la costruzione dell'oggetto |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | Args\&&... | Argomenti da inoltrare al costruttore dell'oggetto |
+| args | Args\&&... | Argomenti da inoltrare al costruttore dell'oggetto |
 
 ### ReturnValue
 

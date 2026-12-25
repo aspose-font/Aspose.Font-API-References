@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameters::get_Param metodo"
+title: "Metodo System::Drawing::Imaging::EncoderParameters::get_Param"
 linktitle: "get_Param"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::EncoderParameters::get_Param metodo. Restituisce un array di oggetti EncoderParameter rappresentati dall'oggetto EncoderParameters corrente in C++."
+description: "Metodo System::Drawing::Imaging::EncoderParameters::get_Param. Restituisce un array di oggetti EncoderParameter rappresentato dall'oggetto EncoderParameters corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.imaging/encoderparameters/get_param/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/encoderparameters/get_param/
 ## EncoderParameters::get_Param method
 
 
-Restituisce un array di oggetti [EncoderParameter](../../encoderparameter/) rappresentati dall'oggetto [EncoderParameters](../) corrente.
+Restituisce un array di oggetti [EncoderParameter](../../encoderparameter/) rappresentato dall'oggetto [EncoderParameters](../) corrente.
 
 ```cpp
 System::ArrayPtr<EncoderParameterPtr> System::Drawing::Imaging::EncoderParameters::get_Param() const

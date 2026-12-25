@@ -28,6 +28,5 @@ Un'implementazione 'singleton'. Restituisce sempre la stessa istanza di questa c
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [CookieComparer](../)
-* Class [CookieComparer](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

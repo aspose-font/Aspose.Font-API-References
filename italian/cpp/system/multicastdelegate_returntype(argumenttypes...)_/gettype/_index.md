@@ -1,5 +1,5 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::GetType method"
+title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::GetType metodo"
 linktitle: "GetType"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo GetType della classe System::MulticastDelegate< ReturnType(ArgumentTypes...)> in C++."

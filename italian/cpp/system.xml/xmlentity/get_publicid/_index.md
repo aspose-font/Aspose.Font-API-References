@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Xml::XmlEntity::get_PublicId"
+title: "System::Xml::XmlEntity::get_PublicId metodo"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlEntity::get_PublicId metodo. Restituisce il valore dell'identificatore pubblico nella dichiarazione dell'entità in C++."
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_PublicId()
 
 ### ReturnValue
 
-L'identificatore pubblico sull'entità. Se non esiste un identificatore pubblico, viene restituito **nullptr**.
+L'identificatore pubblico sull'entità. Se non esiste alcun identificatore pubblico, viene restituito **nullptr**.
 
 ## Vedi anche
 

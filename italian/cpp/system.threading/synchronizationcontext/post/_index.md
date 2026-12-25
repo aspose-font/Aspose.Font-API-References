@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::SynchronizationContext::Post"
+title: "System::Threading::SynchronizationContext::Post metodo"
 linktitle: "Post"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::SynchronizationContext::Post. Esegue il callback in modo asincrono in C++."
+description: "System::Threading::SynchronizationContext::Post metodo. Esegue il callback in modo asincrono in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading/synchronizationcontext/post/
@@ -26,7 +26,6 @@ virtual void System::Threading::SynchronizationContext::Post(SendOrPostCallback 
 
 * Typedef [SendOrPostCallback](../../sendorpostcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

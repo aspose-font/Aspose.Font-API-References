@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Drawing::Drawing2D::PenType"
+title: "System::Drawing::Drawing2D::PenType enum"
 linktitle: "PenType"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Drawing::Drawing2D::PenType. Specifica un tipo di riempimento che l'oggetto Pen utilizza in C++."
+description: "System::Drawing::Drawing2D::PenType enum. Specifica un tipo di riempimento che l'oggetto Pen utilizza in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.drawing.drawing2d/pentype/

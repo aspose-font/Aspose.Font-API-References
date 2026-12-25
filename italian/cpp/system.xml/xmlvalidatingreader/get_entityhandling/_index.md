@@ -19,7 +19,7 @@ System::Xml::EntityHandling System::Xml::XmlValidatingReader::get_EntityHandling
 
 ### ReturnValue
 
-Uno dei valori di [EntityHandling](../../entityhandling/). Se non è specificato alcun [EntityHandling](../../entityhandling/), il valore predefinito è [EntityHandling::ExpandEntities](../../entityhandling/).
+Uno dei valori di [EntityHandling](../../entityhandling/). Se non viene specificato alcun [EntityHandling](../../entityhandling/), il valore predefinito è [EntityHandling::ExpandEntities](../../entityhandling/).
 
 ## Vedi anche
 

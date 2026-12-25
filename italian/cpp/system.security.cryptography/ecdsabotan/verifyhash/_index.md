@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::VerifyHash metodo"
+title: "Metodo System::Security::Cryptography::ECDsaBotan::VerifyHash"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsaBotan::VerifyHash metodo. Verifica la firma dei dati in C++."
+description: "Metodo System::Security::Cryptography::ECDsaBotan::VerifyHash. Verifica la firma dei dati in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.security.cryptography/ecdsabotan/verifyhash/
@@ -20,11 +20,11 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyHash(ByteArrayPtr hash, B
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | hash | ByteArrayPtr | Hash calcolato per i dati ricevuti. |
-| signature | ByteArrayPtr | Firma così come ricevuta. |
+| firma | ByteArrayPtr | Firma così ricevuta. |
 
 ### ReturnValue
 
-True se la firma è valida, false altrimenti.
+Vero se la firma è valida, falso altrimenti.
 
 ## Vedi anche
 

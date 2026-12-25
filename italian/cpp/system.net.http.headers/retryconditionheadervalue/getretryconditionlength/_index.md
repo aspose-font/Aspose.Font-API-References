@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/retryconditionheadervalue/getretrycondition
 ## RetryConditionHeaderValue::GetRetryConditionLength method
 
 
-Converte una stringa fornita dall'indice specificato in un'istanza della classe [RetryConditionHeaderValue](../).
+Converte una stringa passata dall'indice specificato in un'istanza della classe [RetryConditionHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::RetryConditionHeaderValue::GetRetryConditionLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -31,7 +31,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RetryConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

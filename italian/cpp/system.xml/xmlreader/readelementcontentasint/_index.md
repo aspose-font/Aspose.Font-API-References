@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsInt metodo"
+title: "Metodo System::Xml::XmlReader::ReadElementContentAsInt"
 linktitle: "ReadElementContentAsInt"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadElementContentAsInt metodo. Legge l'elemento corrente e restituisce il contenuto come intero con segno a 32 bit in C++."
+description: "Metodo System::Xml::XmlReader::ReadElementContentAsInt. Legge l'elemento corrente e restituisce il contenuto come intero con segno a 32 bit in C++."
 type: docs
 weight: 6000
 url: /it/cpp/system.xml/xmlreader/readelementcontentasint/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readelementcontentasint/
 ## XmlReader::ReadElementContentAsInt() method
 
 
-Legge l'elemento corrente e restituisce il contenuto come un intero con segno a 32 bit.
+Legge l'elemento corrente e restituisce il contenuto come intero con segno a 32 bit.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
@@ -29,7 +29,7 @@ Il contenuto dell'elemento come intero con segno a 32 bit.
 ## XmlReader::ReadElementContentAsInt(String, String) method
 
 
-Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come un intero con segno a 32 bit.
+Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come intero con segno a 32 bit.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName, String namespaceURI)

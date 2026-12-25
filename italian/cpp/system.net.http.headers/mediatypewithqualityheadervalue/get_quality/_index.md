@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality"
+title: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality metodo"
 linktitle: "get_Quality"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality. Informazioni RTTI in C++."
+description: "System::Net::Http::Headers::MediaTypeWithQualityHeaderValue::get_Quality metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http.headers/mediatypewithqualityheadervalue/get_quality/

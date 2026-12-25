@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section class"
-linktitle: "Section"
+title: "System::Collections::Specialized::BitVector32::Section classe"
+linktitle: "Sezione"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::Section class. Rappresenta una sezione del vettore che può contenere un numero intero in C++."
+description: "System::Collections::Specialized::BitVector32::Section classe. Rappresenta una sezione del vettore che può contenere un numero intero in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections.specialized/bitvector32/section/
@@ -26,7 +26,7 @@ class Section
 | [GetHashCode](./gethashcode/)() const | Restituisce un codice hash per l'oggetto corrente. |
 | [Section](./section/)() | Crea un oggetto vuoto. |
 | [Section](./section/)(int16_t, int16_t) | Crea un oggetto [Section](./) con maschera e offset specificati. |
-| static [ToString](./tostring/)(BitVector32::Section) | Converte il valore rappresentato dal parametro value in stringa. |
+| static [ToString](./tostring/)(BitVector32::Section) | Converte il valore rappresentato dal parametro value in una stringa. |
 | [ToString](./tostring/)() const | Converte il valore rappresentato dall'oggetto corrente in stringa. |
 ## Vedi anche
 

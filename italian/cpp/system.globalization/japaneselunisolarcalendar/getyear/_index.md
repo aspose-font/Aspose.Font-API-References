@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::GetYear metodo"
 linktitle: "GetYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::GetYear metodo. Ottiene l'anno per il punto temporale specificato in C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::GetYear metodo. Restituisce l'anno per il punto temporale specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/japaneselunisolarcalendar/getyear/

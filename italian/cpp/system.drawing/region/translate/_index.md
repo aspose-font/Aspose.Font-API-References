@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::Translate method"
-linktitle: "Trasla"
+title: "Metodo System::Drawing::Region::Translate"
+linktitle: "Translate"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::Translate method. Sposta le coordinate della regione dell'importo specificato in C++."
+description: "Metodo System::Drawing::Region::Translate. Sposta le coordinate della regione dell'importo specificato in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/region/translate/
@@ -19,8 +19,8 @@ void System::Drawing::Region::Translate(float dx, float dy)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dx | float | Specifica la quantità di spostamento della regione in orizzontale |
-| dy | float | Specifica la quantità di spostamento della regione in verticale |
+| dx | float | Specifica l'importo di spostamento orizzontale della regione. |
+| dy | float | Specifica l'importo di spostamento verticale della regione. |
 
 ## Vedi anche
 
@@ -39,8 +39,8 @@ void System::Drawing::Region::Translate(int dx, int dy)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dx | int | Specifica la quantità di spostamento della regione in orizzontale |
-| dy | int | Specifica la quantità di spostamento della regione in verticale |
+| dx | int | Specifica l'importo di spostamento orizzontale della regione. |
+| dy | int | Specifica l'importo di spostamento verticale della regione. |
 
 ## Vedi anche
 

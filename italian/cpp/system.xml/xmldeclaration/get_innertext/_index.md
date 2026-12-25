@@ -19,7 +19,7 @@ String System::Xml::XmlDeclaration::get_InnerText() override
 
 ### ReturnValue
 
-I valori concatenati del [XmlDeclaration](../) (cioè, tutto ciò che si trova tra **<?xml** e **?>**).
+I valori concatenati di [XmlDeclaration](../) (cioè tutto ciò che si trova tra **<?xml** e **?>**).
 
 ## Vedi anche
 

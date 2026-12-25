@@ -10,7 +10,7 @@ url: /it/cpp/system.net/iphostentry/get_addresslist/
 ## IPHostEntry::get_AddressList method
 
 
-Ottiene la raccolta di indirizzi IP dell'host.
+Ottiene la collezione degli indirizzi IP dell'host.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::IPHostEntry::get_AddressList()

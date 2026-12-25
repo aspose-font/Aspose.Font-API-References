@@ -2,7 +2,7 @@
 title: "Aspose::Font::Cff::CffFont::set_FontFamily metodo"
 linktitle: "set_FontFamily"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Cff::CffFont::set_FontFamily metodo. Ottiene la famiglia del carattere. Il setter della famiglia del carattere non è ancora implementato in C++."
+description: "Aspose::Font::Cff::CffFont::set_FontFamily metodo. Ottiene la famiglia del Font. Il setter della famiglia del Font non è ancora implementato in C++."
 type: docs
 weight: 2100
 url: /it/cpp/aspose.font.cff/cfffont/set_fontfamily/

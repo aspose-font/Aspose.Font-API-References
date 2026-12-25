@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_date/
 ## DateTimeOffset::get_Date method
 
 
-Ottiene la componente data dell'oggetto corrente.
+Restituisce la componente data dell'oggetto corrente.
 
 ```cpp
 DateTime System::DateTimeOffset::get_Date() const

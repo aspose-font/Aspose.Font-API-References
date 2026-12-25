@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Security::Cryptography::X509Certificates::X509ChainPolicy::X509ChainPolicy"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::X509ChainPolicy costruttore"
 linktitle: "X509ChainPolicy"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore X509ChainPolicy della classe System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++."

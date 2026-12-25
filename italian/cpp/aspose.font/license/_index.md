@@ -23,8 +23,8 @@ class License : public System::Object
 | [get_Embedded](./get_embedded/)() const | Il numero di [License](./) è stato aggiunto come risorsa incorporata. |
 | [License](./license/)() | Inizializza una nuova istanza di questa classe. |
 | [set_Embedded](./set_embedded/)(bool) | Il numero di [License](./) è stato aggiunto come risorsa incorporata. |
-| [SetLicense](./setlicense/)(System::String) | Licenzia il componente. |
-| [SetLicense](./setlicense/)(System::SharedPtr\<System::IO::Stream\>) | Licenzia il componente. |
+| [SetLicense](./setlicense/)(const System::String\&) | Licenzia il componente. |
+| [SetLicense](./setlicense/)(const System::SharedPtr\<System::IO::Stream\>\&) | Licenzia il componente. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

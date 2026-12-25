@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator metodo"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator method. Ottiene l'implementazione dell'iteratore const di fine per il contenitore corrente in C++."
+description: "System::Collections::Specialized::NameValueCollection::virtualizeEndConstIterator metodo. Ottiene l'implementazione dell'iteratore const di fine per il contenitore corrente in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.collections.specialized/namevaluecollection/virtualizeendconstiterator/

@@ -25,7 +25,6 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -94,7 +93,7 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| family_name | const String\& | Il nome della famiglia di caratteri del nuovo font |
+| family_name | const String\\& | Il nome della famiglia di caratteri del nuovo font |
 | em_size | float | La dimensione em del nuovo font nelle unità specificate dal parametro **unit** |
 | stile | FontStyle | Lo stile del nuovo font |
 | unit | GraphicsUnit | Le unità di misura del nuovo font |
@@ -121,7 +120,7 @@ System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUn
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| family_name | const String\& | Il nome della famiglia di caratteri del nuovo font |
+| family_name | const String\\& | Il nome della famiglia di caratteri del nuovo font |
 | em_size | float | La dimensione em del nuovo font nelle unità specificate dal parametro **unit** |
 | unit | GraphicsUnit | Le unità di misura del nuovo font |
 

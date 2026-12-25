@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::BitVector32 constructor"
+title: "System::Collections::Specialized::BitVector32::BitVector32 costruttore"
 linktitle: "BitVector32"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::BitVector32 constructor. Inizializza una nuova istanza vuota di BitVector32 in C++."
+description: "System::Collections::Specialized::BitVector32::BitVector32 costruttore. Inizializza una nuova istanza vuota di BitVector32 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.specialized/bitvector32/bitvector32/
@@ -37,7 +37,6 @@ System::Collections::Specialized::BitVector32::BitVector32(const BitVector32 &va
 
 ## Vedi anche
 
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

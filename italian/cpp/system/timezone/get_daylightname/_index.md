@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZone::get_DaylightName metodo"
+title: "Metodo System::TimeZone::get_DaylightName"
 linktitle: "get_DaylightName"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZone::get_DaylightName metodo. Restituisce un nome per l'ora legale del fuso orario rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::TimeZone::get_DaylightName. Restituisce un nome per l'ora legale del fuso orario rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/timezone/get_daylightname/

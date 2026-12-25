@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlEntityReference::CloneNode(bool deep) overrid
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi [XmlEntityReference](../), questo metodo restituisce sempre un nodo di riferimento di entità senza figli. Il testo di sostituzione viene impostato quando il nodo viene inserito in un genitore. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi [XmlEntityReference](../), questo metodo restituisce sempre un nodo di riferimento entità senza figli. Il testo di sostituzione viene impostato quando il nodo viene inserito in un genitore. |
 
 ### ReturnValue
 

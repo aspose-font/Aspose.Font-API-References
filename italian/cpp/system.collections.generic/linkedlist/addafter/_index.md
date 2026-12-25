@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/linkedlist/addafter/
 ## LinkedList::AddAfter(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) method
 
 
-Aggiunge **newNode** dopo **node** della lista.
+Aggiunge **newNode** dopo **node** nella lista.
 
 ```cpp
 void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<LinkedListNode<T>> &node, const SharedPtr<LinkedListNode<T>> &newNode)
@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<Linke
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodo | const SharedPtr\<LinkedListNode\<T\>\>\& | Nodo dopo il quale inserire |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | Nodo dopo il quale inserire |
 | newNode | const SharedPtr\<LinkedListNode\<T\>\>\& | Nuovo nodo da aggiungere |
 
 ## Vedi anche
@@ -32,7 +32,7 @@ void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<Linke
 ## LinkedList::AddAfter(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) method
 
 
-Aggiunge **element** dopo **node** della lista.
+Aggiunge **element** dopo **node** nella lista.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<LinkedListNode<T>> &node, const T &element)
@@ -41,8 +41,8 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddAft
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodo | const SharedPtr\<LinkedListNode\<T\>\>\& | Nodo dopo il quale inserire |
-| elemento | const T\& | Elemento da aggiungere |
+| node | const SharedPtr\<LinkedListNode\<T\>\>\& | Nodo dopo il quale inserire |
+| element | const T\& | Elemento da aggiungere |
 
 ### ReturnValue
 

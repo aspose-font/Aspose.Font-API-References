@@ -19,7 +19,7 @@ typedef Detail::BitsetType System::Collections::BitArray::bitset
 ## Osservazioni
 
 
-Tipo di dato sottostante.
+Tipo di dati sottostante.
 ## Vedi anche
 
 * Class [BitArray](../)

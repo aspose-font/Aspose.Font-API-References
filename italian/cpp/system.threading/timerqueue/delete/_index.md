@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::TimerQueue::Delete"
+title: "System::Threading::TimerQueue::Delete metodo"
 linktitle: "Elimina"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::TimerQueue::Delete. Elimina il timer dalla coda in C++."
+description: "System::Threading::TimerQueue::Delete metodo. Elimina il timer dalla coda in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading/timerqueue/delete/
@@ -19,7 +19,7 @@ bool System::Threading::TimerQueue::Delete(Timer *timer)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| timer | Timer * | [Timer](../../timer/) da eliminare. |
+| timer | Timer * | [Timer](../../timer/) per eliminare. |
 
 ### ReturnValue
 

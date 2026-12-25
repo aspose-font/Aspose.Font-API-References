@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Drawing::Pens::get_FloralWhite"
+title: "Metodo System::Drawing::Pens::get_FloralWhite"
 linktitle: "get_FloralWhite"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Drawing::Pens::get_FloralWhite. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFAF0 in C++."
+description: "Metodo System::Drawing::Pens::get_FloralWhite. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFFAF0 in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.drawing/pens/get_floralwhite/

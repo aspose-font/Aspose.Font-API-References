@@ -4,7 +4,7 @@ linktitle: "ProcessWindowStyle"
 second_title: "Aspose.Font per C++"
 description: "System::Diagnostics::ProcessWindowStyle enum. Stile della finestra del processo in C++."
 type: docs
-weight: 900
+weight: 1000
 url: /it/cpp/system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum
@@ -21,9 +21,9 @@ enum class ProcessWindowStyle
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Normal | 0 | Finestra normale. |
-| Nascosta | 1 | Finestra nascosta. |
-| Minimizzata | 2 | Finestra minimizzata. |
-| Massimizzata | 3 | Finestra massimizzata. |
+| Hidden | 1 | Finestra nascosta. |
+| Minimized | 2 | Finestra ridotta. |
+| Maximized | 3 | Finestra massimizzata. |
 
 ## Vedi anche
 

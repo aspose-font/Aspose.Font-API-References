@@ -1,44 +1,16 @@
 ---
 title: "Metodo System::MakeObject"
-linktitle: "MakeObject"
+linktitle: "CreaOggetto"
 second_title: "Aspose.Font per C++"
-description: "System::MakeObject metodo. Crea un oggetto sull'heap e restituisce un puntatore condiviso a esso in C++."
+description: "Metodo System::MakeObject. Crea un oggetto sull'heap e restituisce un puntatore condiviso ad esso in C++."
 type: docs
-weight: 24600
+weight: 26400
 url: /it/cpp/system/makeobject/
 ---
 ## System::MakeObject(Args\&&...) method
 
 
-Crea un oggetto sull'heap e restituisce un puntatore condiviso a esso.
-
-```cpp
-template<class T,class ...> std::enable_if<!IsSmartPtr<T>::value, SmartPtr<T>>::type System::MakeObject(Args &&... args)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | Classe da istanziare. |
-| Argomenti | Tipi degli argomenti del costruttore. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| argomenti | Args\&&... | Argomenti del costruttore. |
-
-### ReturnValue
-
-[SmartPtr](../smartptr/) to newly created object, always in shared mode.
-
-## Vedi anche
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::MakeObject(Args\&&...) method
-
-
-Crea un oggetto sull'heap e restituisce un puntatore condiviso a esso.
+Crea un oggetto sull'heap e restituisce un puntatore condiviso ad esso.
 
 ```cpp
 template<class T,class ...> std::enable_if<IsSmartPtr<T>::value, T>::type System::MakeObject(Args &&... args)
@@ -52,7 +24,7 @@ template<class T,class ...> std::enable_if<IsSmartPtr<T>::value, T>::type System
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | Args\&&... | Argomenti del costruttore. |
+| args | Args\&&... | Argomenti del costruttore. |
 
 ### ReturnValue
 
@@ -60,5 +32,33 @@ template<class T,class ...> std::enable_if<IsSmartPtr<T>::value, T>::type System
 
 ## Vedi anche
 
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::MakeObject(Args\&&...) method
+
+
+Crea un oggetto sull'heap e restituisce un puntatore condiviso ad esso.
+
+```cpp
+template<class T,class ...> std::enable_if<!IsSmartPtr<T>::value, SmartPtr<T>>::type System::MakeObject(Args &&... args)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Classe da istanziare. |
+| Argomenti | Tipi degli argomenti del costruttore. |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| args | Args\&&... | Argomenti del costruttore. |
+
+### ReturnValue
+
+[SmartPtr](../smartptr/) to newly created object, always in shared mode.
+
+## Vedi anche
+
+* Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

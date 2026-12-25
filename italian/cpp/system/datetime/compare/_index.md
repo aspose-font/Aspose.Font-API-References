@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::Compare metodo"
+title: "Metodo System::DateTime::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::Compare metodo. Confronta due valori rappresentati dalle istanze specificate della classe DateTime e restituisce il valore che indica le posizioni relative dei valori sulla linea temporale in C++."
+description: "Metodo System::DateTime::Compare. Confronta due valori rappresentati dalle istanze specificate della classe DateTime e restituisce il valore che indica le posizioni relative dei valori sulla linea temporale in C++."
 type: docs
 weight: 5500
 url: /it/cpp/system/datetime/compare/
@@ -28,7 +28,6 @@ Un valore inferiore a 0 se **t1** è precedente a **t2**; 0 se **t1** è uguale 
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

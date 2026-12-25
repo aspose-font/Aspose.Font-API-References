@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::ICallbackOperationParams class"
+title: "classe Aspose::Font::ICallbackOperationParams"
 linktitle: "ICallbackOperationParams"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::ICallbackOperationParams class. Progettata per contenere diversi parametri per scenari in cui l'interfaccia ICallbackStartEndOperations è utilizzata in C++."
+description: "classe Aspose::Font::ICallbackOperationParams. Progettata per contenere diversi parametri per scenari in cui l'interfaccia ICallbackStartEndOperations è utilizzata in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font/icallbackoperationparams/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/icallbackoperationparams/
 ## ICallbackOperationParams class
 
 
-Progettato per contenere diversi parametri per scenari in cui viene utilizzata l'interfaccia [ICallbackStartEndOperations](../icallbackstartendoperations/).
+Progettata per contenere diversi parametri per scenari in cui l'interfaccia [ICallbackStartEndOperations](../icallbackstartendoperations/) è utilizzata.
 
 ```cpp
 class ICallbackOperationParams : public System::Object

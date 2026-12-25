@@ -19,11 +19,11 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::EncryptValue(ByteArray
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rgb | ByteArrayPtr | [Byte](../../../system/byte/) array da crittografare. |
+| rgb | ByteArrayPtr | array di [Byte](../../../system/byte/) da cifrare. |
 
 ### ReturnValue
 
-Dati crittografati in formato array di byte.
+Dati cifrati in formato array di byte.
 
 ## Vedi anche
 

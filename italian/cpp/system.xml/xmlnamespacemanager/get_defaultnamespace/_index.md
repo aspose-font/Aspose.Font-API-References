@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnamespacemanager/get_defaultnamespace/
 ## XmlNamespaceManager::get_DefaultNamespace method
 
 
-Restituisce l'URI dello spazio dei nomi per lo spazio dei nomi predefinito.
+Restituisce l'URI dello spazio dei nomi predefinito.
 
 ```cpp
 virtual String System::Xml::XmlNamespaceManager::get_DefaultNamespace()

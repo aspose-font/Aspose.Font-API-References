@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::TransformVectors method"
+title: "System::Drawing::Drawing2D::Matrix::TransformVectors metodo"
 linktitle: "TransformVectors"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::TransformVectors method. Applica solo i componenti di scala e rotazione della matrice rappresentata dall'oggetto corrente ai punti specificati in C++."
+description: "System::Drawing::Drawing2D::Matrix::TransformVectors metodo. Applica solo i componenti di scala e rotazione della matrice rappresentata dall'oggetto corrente ai punti specificati in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing.drawing2d/matrix/transformvectors/
@@ -61,7 +61,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<Point\>\& | Una visualizzazione dell'array contenente i punti da trasformare |
+| pts | const System::Details::ArrayView\<Point\>\& | Una vista di array contenente i punti da trasformare |
 
 ## Vedi anche
 
@@ -81,7 +81,7 @@ void System::Drawing::Drawing2D::Matrix::TransformVectors(const System::Details:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<PointF\>\& | Una visualizzazione dell'array contenente i punti da trasformare |
+| pts | const System::Details::ArrayView\<PointF\>\& | Una vista di array contenente i punti da trasformare |
 
 ## Vedi anche
 

@@ -19,7 +19,7 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const SharedPtr<Uri> &address)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | const SharedPtr\<Uri\>\& | L'URI della risorsa. |
+| address | const SharedPtr\<Uri\>\& | L'URI della risorsa. |
 
 ### ReturnValue
 
@@ -45,7 +45,7 @@ ByteArrayPtr System::Net::WebClient::DownloadData(const String &address) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | const String\& | L'URI della risorsa. |
+| address | const String\\& | L'URI della risorsa. |
 
 ### ReturnValue
 

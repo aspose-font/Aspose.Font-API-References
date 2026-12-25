@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpcontentheaders/get_contentlength/
 ## HttpContentHeaders::get_ContentLength method
 
 
-Ottiene un valore dell'intestazione 'Content-Length'.
+Ottiene il valore dell'intestazione 'Content-Length'.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::HttpContentHeaders::get_ContentLength()

@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::TypeInfo::reset"
+title: "System::TypeInfo::reset metodo"
 linktitle: "reset"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::reset. Imposta TypeInfo a null in C++."
+description: "System::TypeInfo::reset metodo. Imposta TypeInfo a null in C++."
 type: docs
-weight: 4900
+weight: 5200
 url: /it/cpp/system/typeinfo/reset/
 ---
 ## TypeInfo::reset method

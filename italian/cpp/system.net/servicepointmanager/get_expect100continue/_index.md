@@ -19,7 +19,7 @@ static bool System::Net::ServicePointManager::get_Expect100Continue()
 
 ### ReturnValue
 
-Un valore che indica se le istanze della classe ServicePoint utilizzano il comportamento 100-Continue.
+Un valore che indica se le istanze della classe ServicePoint-class usano il comportamento 100-Continue.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::DaylightTime::get_Delta metodo"
 linktitle: "get_Delta"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::DaylightTime::get_Delta. Ottiene la differenza tra l'ora standard e l'ora legale in C++."
+description: "System::Globalization::DaylightTime::get_Delta metodo. Ottiene la differenza tra l'ora standard e l'ora legale in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/daylighttime/get_delta/

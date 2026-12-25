@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadToFollowing metodo"
+title: "System::Xml::XmlReader::ReadToFollowing method"
 linktitle: "ReadToFollowing"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadToFollowing metodo. Legge fino a quando non viene trovato un elemento con il nome locale e l'URI dello spazio dei nomi specificati in C++."
+description: "System::Xml::XmlReader::ReadToFollowing method. Legge fino a quando non viene trovato un elemento con il nome locale e l'URI dello spazio dei nomi specificati in C++."
 type: docs
 weight: 7200
 url: /it/cpp/system.xml/xmlreader/readtofollowing/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readtofollowing/
 ## XmlReader::ReadToFollowing(String, String) method
 
 
-Legge fino a quando non viene trovato un elemento con il nome locale e l'URI dello spazio dei nomi specificati.
+Legge fino a quando viene trovato un elemento con il nome locale e l'URI dello spazio dei nomi specificati.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String namespaceURI)
@@ -35,7 +35,7 @@ virtual bool System::Xml::XmlReader::ReadToFollowing(String localName, String na
 ## XmlReader::ReadToFollowing(String) method
 
 
-Legge fino a quando non viene trovato un elemento con il nome qualificato specificato.
+Legge fino a quando viene trovato un elemento con il nome qualificato specificato.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadToFollowing(String name)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator"
+title: "System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator method"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator. Sposta l'iteratore di un passo in avanti. Deve aggiornare m_is_end e m_pointer in C++."
+description: "System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator method. Sposta l'iteratore di un passo in avanti. Deve aggiornare m_is_end e m_pointer in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.generic/enumeratorwrapperiterator/incrementiterator/

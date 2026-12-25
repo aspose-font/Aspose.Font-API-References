@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource metodo"
 linktitle: "get_StreamSource"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource metodo. Ottiene la sorgente del flusso in C++."
+description: "Aspose::Font::Sources::FontFileDefinition::get_StreamSource metodo. Ottiene la sorgente dello stream in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.sources/fontfiledefinition/get_streamsource/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.sources/fontfiledefinition/get_streamsource/
 ## FontFileDefinition::get_StreamSource method
 
 
-Ottiene la sorgente del flusso.
+Ottiene la sorgente dello stream.
 
 ```cpp
 System::SharedPtr<Aspose::Font::Sources::StreamSource> Aspose::Font::Sources::FontFileDefinition::get_StreamSource() const

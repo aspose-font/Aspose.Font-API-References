@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName metodo. Restituisce il nome qualificato del vincolo di identità, che contiene l'interpretazione post-compilazione del valore QualifiedName in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::get_QualifiedName. Restituisce il nome qualificato del vincolo di identità, che contiene l'interpretazione post-compilazione del valore QualifiedName in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemaidentityconstraint/get_qualifiedname/

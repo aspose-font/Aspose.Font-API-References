@@ -28,7 +28,7 @@ class MeteredBillingService : public System::Object
 | static [GetMeteredState](./getmeteredstate/)() | Ottiene lo stato a consumo. |
 | [MeteredBillingService](./meteredbillingservice/)() |  |
 | static [ResetMeteredKey](./resetmeteredkey/)() |  |
-| [Setkey](./setkey/)(System::String, System::String) | Imposta la chiave pubblica e privata dell'abbonamento. |
+| [Setkey](./setkey/)(const System::String\&, const System::String\&) | Imposta la chiave pubblica e privata dell'abbonamento. |
 | [UploadCustomerData](./uploadcustomerdata/)() | Carica i dati di consumo del cliente. |
 ## Campi
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.net/servicepointmanager/set_servercertificatevalidationcallb
 ## ServicePointManager::set_ServerCertificateValidationCallback method
 
 
-Imposta la callback utilizzata per convalidare un certificato server.
+Imposta la callback utilizzata per convalidare un certificato del server.
 
 ```cpp
 static void System::Net::ServicePointManager::set_ServerCertificateValidationCallback(Security::RemoteCertificateValidationCallback value)

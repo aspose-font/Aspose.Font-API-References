@@ -1,5 +1,5 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke metodo"
+title: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke"
 linktitle: "BeginInvoke"
 second_title: "Aspose.Font per C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::BeginInvoke metodo. NON IMPLEMENTATO in C++."

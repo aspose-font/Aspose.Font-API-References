@@ -1,6 +1,6 @@
 ---
-title: "System::Collections::Generic::List::Insert method"
-linktitle: "Insert"
+title: "System::Collections::Generic::List::Insert metodo"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::List::Insert metodo. Inserisce l'elemento nella posizione specificata in C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::Insert(int index, const T &item) ove
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice in cui inserire l'elemento. |
+| index | int | [Index](../../../system/index/) in cui inserire l'elemento. |
 | elemento | const T\& | Elemento da inserire. |
 
 ## Vedi anche

@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PaperSize::PaperSize costruttore"
 linktitle: "PaperSize"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Printing::PaperSize::PaperSize costruttore. Inizializza una nuova istanza della classe System::Drawing::Printing::PaperSize in C++."
+description: "System::Drawing::Printing::PaperSize::PaperSize constructor. Inizializza una nuova istanza della classe System::Drawing::Printing::PaperSize in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.printing/papersize/papersize/

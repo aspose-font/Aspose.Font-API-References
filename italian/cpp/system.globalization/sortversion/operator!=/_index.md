@@ -28,6 +28,5 @@ true se gli oggetti rappresentano versioni diverse, altrimenti - false.
 ## Vedi anche
 
 * Class [SortVersion](../)
-* Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

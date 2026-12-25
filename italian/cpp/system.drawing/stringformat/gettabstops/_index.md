@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::GetTabStops metodo"
+title: "Metodo System::Drawing::StringFormat::GetTabStops"
 linktitle: "GetTabStops"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::GetTabStops metodo. Restituisce le tabulazioni per l'oggetto StringFormat corrente in C++."
+description: "System::Drawing::StringFormat::GetTabStops method. Restituisce le tabulazioni per l'oggetto StringFormat corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing/stringformat/gettabstops/
@@ -23,7 +23,7 @@ ArrayPtr<float> System::Drawing::StringFormat::GetTabStops(float &first_tab_offs
 
 ### ReturnValue
 
-Un array contenente valori che sono i numeri di spazi tra le tabulazioni
+Un array contenente valori che rappresentano il numero di spazi tra le tabulazioni
 
 ## Vedi anche
 

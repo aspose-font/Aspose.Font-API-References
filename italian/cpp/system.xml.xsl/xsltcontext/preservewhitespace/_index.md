@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::PreserveWhitespace method"
+title: "Metodo System::Xml::Xsl::XsltContext::PreserveWhitespace"
 linktitle: "PreserveWhitespace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XsltContext::PreserveWhitespace method. Quando sovrascritto in una classe derivata, valuta se preservare i nodi di spazio bianco o rimuoverli per il contesto fornito in C++."
+description: "Metodo System::Xml::Xsl::XsltContext::PreserveWhitespace. Quando sovrascritto in una classe derivata, valuta se preservare i nodi di spazio bianco o rimuoverli per il contesto fornito in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.xsl/xsltcontext/preservewhitespace/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xsl/xsltcontext/preservewhitespace/
 ## XsltContext::PreserveWhitespace method
 
 
-Quando sovrascritto in una classe derivata, valuta se preservare i nodi di spazio bianco o rimuoverli per il contesto dato.
+Quando sovrascritto in una classe derivata, valuta se preservare i nodi di spazio bianco o rimuoverli per il contesto fornito.
 
 ```cpp
 virtual bool System::Xml::Xsl::XsltContext::PreserveWhitespace(SharedPtr<System::Xml::XPath::XPathNavigator> node)=0
@@ -19,7 +19,7 @@ virtual bool System::Xml::Xsl::XsltContext::PreserveWhitespace(SharedPtr<System:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nodo | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Il nodo di spazio bianco da preservare o rimuovere nel contesto corrente. |
+| node | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Il nodo di spazio bianco che deve essere conservato o rimosso nel contesto corrente. |
 
 ### ReturnValue
 

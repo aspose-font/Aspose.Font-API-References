@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::Contains metodo"
+title: "Metodo Contains di Aspose::Font::Glyphs::GlyphIdList"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::Contains metodo. Restituisce true nel caso in cui l'ID del glifo sia nella lista in C++."
+description: "Metodo Contains di Aspose::Font::Glyphs::GlyphIdList. Restituisce true se l'ID del glifo è nella lista in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.glyphs/glyphidlist/contains/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyphidlist/contains/
 ## GlyphIdList::Contains method
 
 
-Restituisce true se l'ID del glifo è presente nell'elenco.
+Restituisce true se l'ID del glifo è nell'elenco.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphIdList::Contains(const System::SharedPtr<GlyphId> &glyphId) const override
@@ -23,7 +23,7 @@ bool Aspose::Font::Glyphs::GlyphIdList::Contains(const System::SharedPtr<GlyphId
 
 ### ReturnValue
 
-true nel caso in cui l'ID del glifo sia nella lista, altrimenti false
+true se l'ID del glifo è nella lista, altrimenti false
 
 ## Vedi anche
 

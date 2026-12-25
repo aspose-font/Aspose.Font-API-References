@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::KeyIterator classe"
+title: "System::Collections::Generic::KeyIterator class"
 linktitle: "KeyIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::KeyIterator classe. Iteratore del dizionario che fornisce l'accesso alle chiavi in C++."
+description: "System::Collections::Generic::KeyIterator class. Iteratore di dizionario che fornisce l'accesso alle chiavi in C++."
 type: docs
-weight: 2800
+weight: 3200
 url: /it/cpp/system.collections.generic/keyiterator/
 ---
 ## KeyIterator class

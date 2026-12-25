@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readint32/
 ## BinaryReader::ReadInt32 method
 
 
-Legge 4 byte dallo stream di input e li restituisce come valore intero a 32 bit.
+Legge 4 byte dal flusso di input e li restituisce come valore intero a 32 bit.
 
 ```cpp
 virtual int System::IO::BinaryReader::ReadInt32()

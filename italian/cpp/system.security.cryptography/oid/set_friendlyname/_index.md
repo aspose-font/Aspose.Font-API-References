@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::Oid::set_FriendlyName"
+title: "System::Security::Cryptography::Oid::set_FriendlyName metodo"
 linktitle: "set_FriendlyName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::Oid::set_FriendlyName. Imposta il nome leggibile dell'oggetto in C++."
+description: "System::Security::Cryptography::Oid::set_FriendlyName metodo. Imposta il nome amichevole dell'oggetto in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/oid/set_friendlyname/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::Oid::set_FriendlyName(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Nome leggibile dell'oggetto. |
+| valore | const String\\& | Nome leggibile dell'oggetto. |
 
 ## Vedi anche
 

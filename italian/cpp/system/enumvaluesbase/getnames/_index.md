@@ -1,8 +1,8 @@
 ---
-title: "System::EnumValuesBase::GetNames metodo"
+title: "Metodo System::EnumValuesBase::GetNames"
 linktitle: "GetNames"
 second_title: "Aspose.Font per C++"
-description: "System::EnumValuesBase::GetNames metodo. Recupera un array dei nomi delle costanti in una enumerazione specificata in C++."
+description: "Metodo System::EnumValuesBase::GetNames. Recupera un array dei nomi delle costanti in una enumerazione specificata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/enumvaluesbase/getnames/

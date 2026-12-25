@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToSingle metodo"
+title: "Metodo System::Runtime::Serialization::IFormatterConverter::ToSingle"
 linktitle: "ToSingle"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToSingle metodo. Converte un valore in un float in C++."
+description: "Metodo System::Runtime::Serialization::IFormatterConverter::ToSingle. Converte un valore in un float in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.runtime.serialization/iformatterconverter/tosingle/
@@ -28,7 +28,6 @@ Il valore convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

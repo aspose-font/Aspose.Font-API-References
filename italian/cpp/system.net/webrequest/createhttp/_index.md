@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::CreateHttp metodo"
+title: "Metodo System::Net::WebRequest::CreateHttp"
 linktitle: "CreateHttp"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::CreateHttp metodo. Crea una nuova istanza della classe WebRequest utilizzando l'URI specificato in C++."
+description: "Metodo System::Net::WebRequest::CreateHttp. Crea una nuova istanza della classe WebRequest utilizzando l'URI specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net/webrequest/createhttp/
@@ -19,7 +19,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| requestUriString | String | L'URI utilizzato per creare una nuova istanza della classe [WebRequest](../). |
+| requestUriString | String | L'URI che viene usato per creare una nuova istanza della classe [WebRequest](../). |
 
 ### ReturnValue
 
@@ -50,7 +50,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | L'URI utilizzato per creare una nuova istanza della classe [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | L'URI che viene usato per creare una nuova istanza della classe [WebRequest](../). |
 
 ### ReturnValue
 

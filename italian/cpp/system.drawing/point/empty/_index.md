@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Point::Campo vuoto"
+title: "System::Drawing::Point::Empty campo"
 linktitle: "Vuoto"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Point::Campo vuoto. Un'istanza vuota della classe Point i cui valori delle coordinate X e Y sono 0 in C++."
+description: "System::Drawing::Point::Empty campo. Un'istanza vuota della classe Point i cui valori delle coordinate X e Y sono 0 in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.drawing/point/empty/

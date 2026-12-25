@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName"
+title: "System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName metodo"
 linktitle: "get_ThreeLetterISOLanguageName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName. Ottiene il codice lingua ISO 639-2 a tre lettere in C++."
+description: "System::Globalization::CultureInfo::get_ThreeLetterISOLanguageName metodo. Ottiene il codice lingua ISO 639-2 a tre lettere in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.globalization/cultureinfo/get_threeletterisolanguagename/

@@ -46,7 +46,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::RemoveNamedItem(String 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | String | Il nome qualificato del nodo da rimuovere. Il nome è confrontato con il valore [XmlNode::get_Name](../../xmlnode/get_name/) del nodo corrispondente. |
+| name | String | Il nome qualificato del nodo da rimuovere. Il nome è confrontato con il valore di [XmlNode::get_Name](../../xmlnode/get_name/) del nodo corrispondente. |
 
 ### ReturnValue
 

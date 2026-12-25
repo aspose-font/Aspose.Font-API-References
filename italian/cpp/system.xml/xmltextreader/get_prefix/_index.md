@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::get_Prefix() override
 
 ### ReturnValue
 
-Il prefisso di namespace associato al nodo corrente.
+Il prefisso di spazio dei nomi associato al nodo corrente.
 
 ## Vedi anche
 

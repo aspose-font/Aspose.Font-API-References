@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMap::get_NewColor metodo"
 linktitle: "get_NewColor"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMap::get_NewColor metodo. Restituisce il nuovo oggetto Color che rappresenta il colore a cui convertire in C++."
+description: "System::Drawing::Imaging::ColorMap::get_NewColor metodo. Restituisce l'oggetto Color nuovo che rappresenta il colore a cui convertire in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.imaging/colormap/get_newcolor/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormap/get_newcolor/
 ## ColorMap::get_NewColor method
 
 
-Restituisce il nuovo oggetto [Color](../../../system.drawing/color/) che rappresenta il colore a cui convertire.
+Restituisce l'oggetto [Color](../../../system.drawing/color/) nuovo che rappresenta il colore a cui convertire.
 
 ```cpp
 Color System::Drawing::Imaging::ColorMap::get_NewColor() const

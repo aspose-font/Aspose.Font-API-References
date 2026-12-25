@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::Schema::XmlSchemaObjectEnumerator::CloneIterator"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaObjectEnumerator::CloneIterator. Clona l'iteratore corrente in C++."
+description: "System::Xml::Schema::XmlSchemaObjectEnumerator::CloneIterator method. Clona l'iteratore corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/xmlschemaobjectenumerator/cloneiterator/

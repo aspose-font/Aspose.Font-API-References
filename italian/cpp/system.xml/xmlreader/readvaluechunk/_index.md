@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadValueChunk metodo"
+title: "Metodo System::Xml::XmlReader::ReadValueChunk"
 linktitle: "ReadValueChunk"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadValueChunk metodo. Legge grandi flussi di testo incorporati in un documento XML in C++."
+description: "Metodo System::Xml::XmlReader::ReadValueChunk. Legge grandi flussi di testo incorporati in un documento XML in C++."
 type: docs
 weight: 7400
 url: /it/cpp/system.xml/xmlreader/readvaluechunk/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlReader::ReadValueChunk(ArrayPtr<char16_t> buffer
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | L'array di caratteri che funge da buffer su cui vengono scritti i contenuti di testo. Questo valore non può essere **nullptr**. |
+| buffer | ArrayPtr\<char16_t\> | L'array di caratteri che funge da buffer a cui vengono scritti i contenuti di testo. Questo valore non può essere **nullptr**. |
 | index | int32_t | L'offset all'interno del buffer dove il [XmlReader](../) può iniziare a copiare i risultati. |
 | count | int32_t | Il numero massimo di caratteri da copiare nel buffer. Il numero effettivo di caratteri copiati viene restituito da questo metodo. |
 

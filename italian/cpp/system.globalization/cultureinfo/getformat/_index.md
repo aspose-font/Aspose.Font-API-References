@@ -28,7 +28,6 @@ Oggetto di informazioni di formato o null se non trovato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

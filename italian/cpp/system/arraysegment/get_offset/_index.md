@@ -1,5 +1,5 @@
 ---
-title: "metodo System::ArraySegment::get_Offset"
+title: "System::ArraySegment::get_Offset metodo"
 linktitle: "get_Offset"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Offset della classe System::ArraySegment in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/system/arraysegment/get_offset/
 
 
 ```cpp
-int32_t System::ArraySegment<T>::get_Offset()
+int32_t System::ArraySegment<T>::get_Offset() const
 ```
 
 ## Vedi anche

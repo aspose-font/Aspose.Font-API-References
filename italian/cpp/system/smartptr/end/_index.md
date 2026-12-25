@@ -19,7 +19,7 @@ template<typename Q> decltype(std::declval<Q>().end()) System::SmartPtr<T>::end(
 
 ### ReturnValue
 
-iteratore alla fine della collezione
+Iteratore alla fine della collezione
 
 ## Vedi anche
 
@@ -38,7 +38,7 @@ template<typename Q> decltype(std::declval<const Q>().end()) System::SmartPtr<T>
 
 ### ReturnValue
 
-iteratore alla fine della collezione
+Iteratore alla fine della collezione
 
 ## Vedi anche
 

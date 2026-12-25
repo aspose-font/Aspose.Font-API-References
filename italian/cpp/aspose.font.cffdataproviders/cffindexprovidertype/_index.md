@@ -20,8 +20,8 @@ enum class CffIndexProviderType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| NameIndex | 0 | Nome INDEX. |
-| StringIndex | 1 | Stringa INDEX. |
+| NameIndex | 0 | Name INDEX. |
+| StringIndex | 1 | String INDEX. |
 
 ## Vedi anche
 

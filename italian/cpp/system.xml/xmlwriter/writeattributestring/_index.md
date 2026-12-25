@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteAttributeString"
+title: "System::Xml::XmlWriter::WriteAttributeString metodo"
 linktitle: "WriteAttributeString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteAttributeString. Quando sovrascritto in una classe derivata, scrive un attributo con il nome locale specificato, l'URI dello spazio dei nomi e il valore in C++."
+description: "System::Xml::XmlWriter::WriteAttributeString metodo. Quando viene sovrascritto in una classe derivata, scrive un attributo con il nome locale specificato, l'URI dello spazio dei nomi e il valore in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmlwriter/writeattributestring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwriter/writeattributestring/
 ## XmlWriter::WriteAttributeString(const String\&, const String\&, const String\&) method
 
 
-Quando sovrascritto in una classe derivata, scrive un attributo con il nome locale specificato, l'URI dello spazio dei nomi e il valore.
+Quando sovrascritto in una classe derivata, scrive un attributo con il nome locale specificato, l'URI del namespace e il valore.
 
 ```cpp
 void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const String &ns, const String &value)
@@ -19,9 +19,9 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo. |
-| ns | const String\& | L'URI dello spazio dei nomi da associare all'attributo. |
-| valore | const String\& | Il valore dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| ns | const String\\& | L'URI dello spazio dei nomi da associare all'attributo. |
+| valore | const String\\& | Il valore dell'attributo. |
 
 ## Vedi anche
 
@@ -41,8 +41,8 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo. |
-| valore | const String\& | Il valore dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| valore | const String\\& | Il valore dell'attributo. |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &localName, const
 ## XmlWriter::WriteAttributeString(const String\&, const String\&, const String\&, const String\&) method
 
 
-Quando sovrascritto in una classe derivata, scrive l'attributo con il prefisso, il nome locale, l'URI dello spazio dei nomi e il valore specificati.
+Quando sovrascritto in una classe derivata, scrive l'attributo con il prefisso, il nome locale, l'URI del namespace e il valore specificati.
 
 ```cpp
 void System::Xml::XmlWriter::WriteAttributeString(const String &prefix, const String &localName, const String &ns, const String &value)
@@ -62,10 +62,10 @@ void System::Xml::XmlWriter::WriteAttributeString(const String &prefix, const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso dello spazio dei nomi dell'attributo. |
-| localName | const String\& | Il nome locale dell'attributo. |
-| ns | const String\& | L'URI dello spazio dei nomi dell'attributo. |
-| valore | const String\& | Il valore dell'attributo. |
+| prefisso | const String\\& | Il prefisso dello spazio dei nomi dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| ns | const String\\& | L'URI di namespace dell'attributo. |
+| valore | const String\\& | Il valore dell'attributo. |
 
 ## Vedi anche
 

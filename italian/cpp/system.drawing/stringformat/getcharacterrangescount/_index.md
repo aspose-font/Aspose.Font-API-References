@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::GetCharacterRangesCount metodo"
+title: "System::Drawing::StringFormat::GetCharacterRangesCount method"
 linktitle: "GetCharacterRangesCount"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::GetCharacterRangesCount metodo. Ottiene la dimensione dell'array CharacterRange in C++."
+description: "System::Drawing::StringFormat::GetCharacterRangesCount method. Ottiene la dimensione dell'array CharacterRange in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/stringformat/getcharacterrangescount/

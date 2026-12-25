@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Array::ConstrainedCopy"
+title: "System::Array::ConstrainedCopy metodo"
 linktitle: "ConstrainedCopy"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::ConstrainedCopy. Copia un intervallo di elementi da un System.Array a partire dalla sorgente specificata in C++."
+description: "System::Array::ConstrainedCopy metodo. Copia un intervallo di elementi da un System.Array a partire dalla sorgente specificata in C++."
 type: docs
-weight: 4700
+weight: 4900
 url: /it/cpp/system/array/constrainedcopy/
 ---
 ## Array::ConstrainedCopy method
@@ -20,19 +20,19 @@ template<typename SrcType,typename DstType> static void System::Array<T>::Constr
 | Parametro | Descrizione |
 | --- | --- |
 | SrcType | Tipo degli elementi nell'array di origine |
-| DstType | Tipo degli elementi nell'array di destinazione |
+| DstType | Tipo di elementi nell'array di destinazione |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | srcArray | const ArrayPtr\<SrcType\>\& | Array di origine |
-| srcIndex | int64_t | Indice nell'array di origine che indica l'inizio dell'intervallo di elementi da copiare |
+| srcIndex | int64_t | [Index](../../index/) nell'array di origine che indica l'inizio dell'intervallo di elementi da copiare |
 | dstArray | const ArrayPtr\<DstType\>\& | Array di destinazione |
-| dstIndex | int64_t | Indice nell'array di destinazione dove iniziare a inserire gli elementi copiati |
+| dstIndex | int64_t | [Index](../../index/) nell'array di destinazione per iniziare a inserire gli elementi copiati |
 | count | int64_t | Il numero di elementi da copiare |
 ## Osservazioni
 
 
-IMPLEMENTAZIONE RAW TEMPORANEA SENZA NESSUNA ANNULLAZIONE!
+IMPLEMENTAZIONE RAW TEMPORANEA SENZA NESSUN ANNULLAMENTO!
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::StackPtr::StackPtr costruttore"
+title: "System::Collections::Generic::StackPtr::StackPtr constructor"
 linktitle: "StackPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::StackPtr::StackPtr costruttore. Costruisce un puntatore nullo in C++."
+description: "System::Collections::Generic::StackPtr::StackPtr constructor. Costruisce un puntatore nullo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/stackptr/stackptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/stackptr/stackptr/
 ## StackPtr::StackPtr() constructor
 
 
-Costruisce un puntatore nullo.
+Crea un puntatore nullo.
 
 ```cpp
 System::Collections::Generic::StackPtr<T>::StackPtr()

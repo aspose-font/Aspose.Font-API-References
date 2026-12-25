@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteNmToken(const String &name) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome da scrivere. |
+| nome | const String\\& | Nome da scrivere. |
 
 ## Vedi anche
 

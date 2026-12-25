@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::BeginPixelProcessing metodo"
+title: "Metodo System::Drawing::Bitmap::BeginPixelProcessing"
 linktitle: "BeginPixelProcessing"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::BeginPixelProcessing metodo. Abilita la modalità di elaborazione dei pixel in C++."
+description: "Metodo System::Drawing::Bitmap::BeginPixelProcessing. Abilita la modalità di elaborazione dei pixel in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing/bitmap/beginpixelprocessing/

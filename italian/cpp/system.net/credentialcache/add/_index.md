@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::CredentialCache::Add"
-linktitle: "Add"
+title: "System::Net::CredentialCache::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::CredentialCache::Add. Aggiunge le credenziali di rete specificate alla cache in C++."
+description: "System::Net::CredentialCache::Add metodo. Aggiunge le credenziali di rete specificate alla cache in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net/credentialcache/add/

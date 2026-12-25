@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Reverse method"
+title: "Metodo System::Array::Reverse"
 linktitle: "Reverse"
 second_title: "Aspose.Font per C++"
-description: "System::Array::Reverse method. Inverte gli elementi nell'array specificato in C++."
+description: "Metodo System::Array::Reverse. Inverte gli elementi nell'array specificato in C++."
 type: docs
-weight: 5700
+weight: 5900
 url: /it/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -40,7 +40,7 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Array di destinazione |
-| startIndex | int | Indice nell'array in cui inizia l'intervallo da invertire |
+| startIndex | int | [Index](../../index/) nell'array in cui inizia l'intervallo da invertire |
 | count | int | La dimensione dell'intervallo da invertire |
 
 ## Vedi anche

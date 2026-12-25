@@ -1,5 +1,5 @@
 ---
-title: "metodo System::Net::Cookie::get_DomainKey"
+title: "System::Net::Cookie::get_DomainKey metodo"
 linktitle: "get_DomainKey"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Cookie::get_DomainKey metodo. Restituisce la chiave di dominio in C++."

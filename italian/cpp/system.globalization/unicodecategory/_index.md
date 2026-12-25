@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/unicodecategory/
 ## UnicodeCategory enum
 
 
-Categoria di carattere Unicode.
+Categoria del carattere Unicode.
 
 ```cpp
 enum class UnicodeCategory
@@ -22,31 +22,31 @@ enum class UnicodeCategory
 | --- | --- | --- |
 | UppercaseLetter | 0 | Lettera maiuscola. |
 | LowercaseLetter | 1 | Lettera minuscola. |
-| TitlecaseLetter | 2 | Lettera in stile titolo. |
+| TitlecaseLetter | 2 | Lettera titolo. |
 | ModifierLetter | 3 | Modificatore di lettera. |
 | OtherLetter | 4 | Altra lettera. |
 | NonSpacingMark | 5 | Carattere di marcatura. |
 | SpacingCombiningMark | 6 | Segno di spaziatura. |
-| EnclosingMark | 7 | Segno di delimitazione. |
+| EnclosingMark | 7 | Segno di chiusura. |
 | DecimalDigitNumber | 8 | [Decimal](../../system/decimal/) cifra. |
-| NumeroLettera | 9 | Numero di lettera. |
-| AltroNumero | 10 | Altro numero. |
-| SeparatoreSpazio | 11 | Spazio. |
-| SeparatoreLinea | 12 | Separatore di linea. |
-| SeparatoreParagrafo | 13 | Separatore di paragrafo. |
-| Controllo | 14 | Carattere di controllo. |
-| Formato | 15 | Carattere di formato. |
-| Sostituto | 16 | Carattere sostituto. |
-| UsoPrivato | 17 | Carattere per uso privato. |
-| PunteggiaturaConnettore | 18 | Segno di punteggiatura connettore. |
-| PunteggiaturaTrattino | 19 | Segno di punteggiatura trattino. |
-| PunteggiaturaApertura | 20 | Segno di punteggiatura di apertura. |
-| PunteggiaturaChiusura | 21 | Segno di punteggiatura di chiusura. |
+| LetterNumber | 9 | Numero di lettera. |
+| OtherNumber | 10 | Altro numero. |
+| SpaceSeparator | 11 | Spazio. |
+| LineSeparator | 12 | Separatore di riga. |
+| ParagraphSeparator | 13 | Separatore di paragrafo. |
+| Control | 14 | Carattere di controllo. |
+| Format | 15 | Carattere di formato. |
+| Surrogate | 16 | Carattere surrogato. |
+| PrivateUse | 17 | Carattere per uso privato. |
+| ConnectorPunctuation | 18 | Segno di punteggiatura di collegamento. |
+| DashPunctuation | 19 | Segno di punteggiatura di trattino. |
+| OpenPunctuation | 20 | Segno di punteggiatura di apertura. |
+| ClosePunctuation | 21 | Segno di punteggiatura di chiusura. |
 | InitialQuotePunctuation | 22 | Segno di punteggiatura di virgolette iniziali. |
 | FinalQuotePunctuation | 23 | Segno di punteggiatura di virgolette finali. |
 | OtherPunctuation | 24 | Altro segno di punteggiatura. |
 | MathSymbol | 25 | [Math](../../system/math/) simbolo. |
-| CurrencySymbol | 26 | Simbolo di valuta. |
+| CurrencySymbol | 26 | Simbolo della valuta. |
 | ModifierSymbol | 27 | Simbolo modificatore. |
 | OtherSymbol | 28 | Altro simbolo. |
 | OtherNotAssigned | 29 | Non assegnato o altro. |

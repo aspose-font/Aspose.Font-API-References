@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Range method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Range metodo"
 linktitle: "set_Range"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range method. Imposta un valore dell'intestazione ''Range'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_Range metodo. Imposta un valore dell'intestazione ''Range'' in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.net.http.headers/httprequestheaders/set_range/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httprequestheaders/set_range/
 ## HttpRequestHeaders::set_Range method
 
 
-Imposta un valore dell'intestazione 'Range'.
+Imposta un valore dell'intestazione '[Range](../../../system/range/)'.
 
 ```cpp
 void System::Net::Http::Headers::HttpRequestHeaders::set_Range(System::SharedPtr<RangeHeaderValue> value)

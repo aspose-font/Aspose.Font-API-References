@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::JulianCalendar::GetMonthsInYear"
+title: "System::Globalization::JulianCalendar::GetMonthsInYear metodo"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::JulianCalendar::GetMonthsInYear. Informazioni RTTI in C++."
+description: "System::Globalization::JulianCalendar::GetMonthsInYear metodo. Informazioni RTTI in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/juliancalendar/getmonthsinyear/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## JulianCalendar::GetMonthsInYear(int, int) const method
 
 
-Restituisce il numero di mesi nell'anno specificato.
+Ottiene il numero di mesi nell'anno specificato.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetMonthsInYear(int year, int era) const override
@@ -33,12 +33,12 @@ int System::Globalization::JulianCalendar::GetMonthsInYear(int year, int era) co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per ottenere il numero di mesi. |
+| anno | int | Anno per cui ottenere il numero di mesi. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Numero di mesi nell'anno specificato dell'era specificata.
+Numero di mesi nell'anno specificato di era specificata.
 
 ## Vedi anche
 

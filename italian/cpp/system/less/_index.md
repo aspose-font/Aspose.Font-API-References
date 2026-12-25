@@ -1,10 +1,10 @@
 ---
-title: "metodo System::Less"
-linktitle: "Less"
+title: "Metodo System::Less"
+linktitle: "Minore"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Less. Implementa la traduzione del pattern relativo ''<'' in C++."
+description: "Metodo System::Less. Implementa la traduzione del pattern relativo ''<'' in C++."
 type: docs
-weight: 24000
+weight: 25800
 url: /it/cpp/system/less/
 ---
 ## System::Less method
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::Less(const ExpressionT 
 
 | Parametro | Descrizione |
 | --- | --- |
-| ExpressionT | tipo di espressione sinistra. |
+| ExpressionT | tipo di espressione a sinistra. |
 | ConstantT | tipo di espressione costante. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sinistra | const ExpressionT\& | espressione che sarà verificata. |
+| sinistra | const ExpressionT\& | espressione che sarà controllata. |
 | costante | const ConstantT\& | espressione che sarà confrontata con quella di sinistra. |
 
 ### ReturnValue
 
-vero se il controllo del tipo ha esito positivo, falso altrimenti.
+vero se il controllo del tipo ha successo, falso altrimenti.
 
 ## Vedi anche
 

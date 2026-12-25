@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute costruttore"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute constructor"
 linktitle: "XmlSchemaAnyAttribute"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaAnyAttribute::XmlSchemaAnyAttribute costruttore. Inizializza una nuova istanza della classe XmlSchemaAnyAttribute in C++."

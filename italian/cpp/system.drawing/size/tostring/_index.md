@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Size::ToString"
+title: "System::Drawing::Size::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Size::ToString. Restituisce la rappresentazione stringa della coppia di valori di larghezza e altezza rappresentati dall'oggetto corrente in C++."
+description: "System::Drawing::Size::ToString metodo. Restituisce la rappresentazione stringa della coppia di valori di larghezza e altezza rappresentati dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing/size/tostring/

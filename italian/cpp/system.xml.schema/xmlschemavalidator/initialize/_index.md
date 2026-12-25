@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaValidator::Initialize"
+title: "System::Xml::Schema::XmlSchemaValidator::Initialize metodo"
 linktitle: "Inizializza"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaValidator::Initialize. Inizializza lo stato dell'oggetto XmlSchemaValidator in C++."
+description: "System::Xml::Schema::XmlSchemaValidator::Initialize metodo. Inizializza lo stato dell'oggetto XmlSchemaValidator in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml.schema/xmlschemavalidator/initialize/

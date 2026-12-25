@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::GetLeftPart"
+title: "System::Uri::GetLeftPart metodo"
 linktitle: "GetLeftPart"
 second_title: "Aspose.Font per C++"
-description: "System::Uri::GetLeftPart metodo. Restituisce la parte specificata dell'URI rappresentata dall'oggetto corrente in C++."
+description: "System::Uri::GetLeftPart metodo. Restituisce la porzione specificata dell'URI rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system/uri/getleftpart/
@@ -23,7 +23,7 @@ String System::Uri::GetLeftPart(UriPartial part)
 
 ### ReturnValue
 
-La parte specificata dell'URI rappresentata dall'oggetto corrente
+La parte specificata dell'URI rappresentato dall'oggetto corrente
 
 ## Vedi anche
 

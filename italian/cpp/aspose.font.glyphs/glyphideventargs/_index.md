@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdEventArgs classe"
+title: "classe Aspose::Font::Glyphs::GlyphIdEventArgs"
 linktitle: "GlyphIdEventArgs"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare la classe Aspose::Font::Glyphs::GlyphIdEventArgs in C++."
@@ -20,12 +20,13 @@ class GlyphIdEventArgs : public System::EventArgs
 
 | Metodo | Descrizione |
 | --- | --- |
-| [GlyphIdEventArgs](./glyphideventargs/)(System::SharedPtr\<Aspose::Font::Glyphs::GlyphId\>) |  |
+| [GlyphIdEventArgs](./glyphideventargs/)(const System::SharedPtr\<Aspose::Font::Glyphs::GlyphId\>\&) |  |
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "empty" [EventArgs](../../system/eventargs/) (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "vuoto" [EventArgs](../../system/eventargs/) (null-pointer). |
+| [GlyphId](./glyphid/) |  |
 ## Vedi anche
 
 * Class [EventArgs](../../system/eventargs/)

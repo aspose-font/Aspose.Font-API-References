@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::get_Keys metodo"
+title: "Metodo System::Collections::Generic::SortedList::get_Keys"
 linktitle: "get_Keys"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::get_Keys metodo. Accede alla collezione delle chiavi in C++."
+description: "Metodo System::Collections::Generic::SortedList::get_Keys. Accede alla collezione delle chiavi in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.generic/sortedlist/get_keys/

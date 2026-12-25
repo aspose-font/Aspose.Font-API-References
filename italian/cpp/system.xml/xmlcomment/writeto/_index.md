@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlComment::WriteTo"
+title: "System::Xml::XmlComment::WriteTo metodo"
 linktitle: "WriteTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlComment::WriteTo. Salva il nodo nello XmlWriter specificato in C++."
+description: "System::Xml::XmlComment::WriteTo metodo. Salva il nodo nello XmlWriter specificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlcomment/writeto/
@@ -19,7 +19,7 @@ void System::Xml::XmlComment::WriteTo(const SharedPtr<XmlWriter> &w) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

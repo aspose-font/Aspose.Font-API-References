@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::set_Size metodo"
+title: "Metodo System::Drawing::RectangleF::set_Size"
 linktitle: "set_Size"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::set_Size metodo. Imposta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::RectangleF::set_Size. Imposta la larghezza e l'altezza del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.drawing/rectanglef/set_size/

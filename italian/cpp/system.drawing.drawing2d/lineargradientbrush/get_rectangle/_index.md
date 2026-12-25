@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle metodo"
 linktitle: "get_Rectangle"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle. Restituisce un rettangolo di delimitazione in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::get_Rectangle metodo. Restituisce un rettangolo di delimitazione in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/get_rectangle/

@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsAsciiWhiteSpace method"
+title: "System::Char::IsAsciiWhiteSpace metodo"
 linktitle: "IsAsciiWhiteSpace"
 second_title: "Aspose.Font per C++"
-description: "System::Char::IsAsciiWhiteSpace method. Determina se il carattere specificato è classificato come un carattere di spazio bianco ASCII in C++."
+description: "System::Char::IsAsciiWhiteSpace metodo. Determina se il carattere specificato è classificato come carattere di spazio bianco ASCII in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/char/isasciiwhitespace/
@@ -23,7 +23,7 @@ static constexpr bool System::Char::IsAsciiWhiteSpace(char_t c)
 
 ### ReturnValue
 
-Vero se il carattere specificato è un carattere di spazio bianco ASCII, altrimenti - false
+True se il carattere specificato è un carattere di spazio bianco ASCII, altrimenti - false
 
 ## Vedi anche
 

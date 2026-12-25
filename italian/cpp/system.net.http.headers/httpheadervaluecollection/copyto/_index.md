@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo metodo"
+title: "Metodo System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo. Copia tutti gli elementi della collezione negli elementi di un array esistente in C++."
+description: "Metodo System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo. Copia tutti gli elementi della raccolta negli elementi di un array esistente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.http.headers/httpheadervaluecollection/copyto/

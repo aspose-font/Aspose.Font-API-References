@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::BinaryReader::ReadDecimal"
+title: "System::IO::BinaryReader::ReadDecimal method"
 linktitle: "ReadDecimal"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::BinaryReader::ReadDecimal. NON IMPLEMENTATO in C++."
+description: "System::IO::BinaryReader::ReadDecimal method. NON IMPLEMENTATO in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.io/binaryreader/readdecimal/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::get_Root metodo"
+title: "Metodo System::IO::DirectoryInfo::get_Root"
 linktitle: "get_Root"
 second_title: "Aspose.Font per C++"
-description: "System::IO::DirectoryInfo::get_Root metodo. Restituisce un puntatore condiviso a un oggetto DirectoryInfo che rappresenta un percorso che fa riferimento alla directory radice della directory rappresentata dall'oggetto corrente in C++."
+description: "System::IO::DirectoryInfo::get_Root method. Restituisce un puntatore condiviso a un oggetto DirectoryInfo che rappresenta un percorso che fa riferimento alla directory radice della directory rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.io/directoryinfo/get_root/

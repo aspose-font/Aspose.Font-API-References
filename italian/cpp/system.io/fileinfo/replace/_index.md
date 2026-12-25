@@ -1,8 +1,8 @@
 ---
 title: "System::IO::FileInfo::Replace metodo"
-linktitle: "Sostituisci"
+linktitle: "Replace"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::Replace metodo. Sostituisce il contenuto di un file di destinazione specificato con il file rappresentato dall'oggetto FileInfo corrente e crea un backup del file sostituito in C++."
+description: "System::IO::FileInfo::Replace metodo. Sostituisce il contenuto di un file di destinazione specificato con il file rappresentato dall'oggetto FileInfo corrente e crea una copia di backup del file sostituito in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.io/fileinfo/replace/
@@ -19,8 +19,8 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| destinationFileName | const String\& | Un nome del file da sostituire |
-| destinationBackupFileName | const String\& | Un nome del file di backup |
+| destinationFileName | const String\\& | Un nome del file da sostituire |
+| destinationBackupFileName | const String\\& | Un nome del file di backup |
 
 ### ReturnValue
 
@@ -45,9 +45,9 @@ FileInfoPtr System::IO::FileInfo::Replace(const String &destinationFileName, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| destinationFileName | const String\& | Un nome del file da sostituire |
-| destinationBackupFileName | const String\& | Un nome del file di backup |
-| ignoreMetadataErrors | bool | Specifica se gli errori di unione dal file sostituito al file di sostituzione devono essere ignorati (true) o meno (false) |
+| destinationFileName | const String\\& | Un nome del file da sostituire |
+| destinationBackupFileName | const String\\& | Un nome del file di backup |
+| ignoreMetadataErrors | bool | Specifica se gli errori di unione dal file sostituito al file di sostituzione devono essere ignorati (true) o no (false) |
 
 ### ReturnValue
 

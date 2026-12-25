@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::_add_range metodo"
+title: "System::Collections::Generic::BaseSet::_add_range method"
 linktitle: "_add_range"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::_add_range metodo. Specifico di C++ in C++."
+description: "Metodo System::Collections::Generic::BaseSet::_add_range. Specifico di C++ in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/baseset/_add_range/
@@ -19,7 +19,7 @@ void System::Collections::Generic::BaseSet<T, SET_T>::_add_range(std::initialize
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elenco | std::initializer_list\<T\> | Intervallo da inserire nel contenitore. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) da inserire nel contenitore. |
 
 ## Vedi anche
 

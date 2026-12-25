@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsa::VerifyHash metodo"
+title: "metodo System::Security::Cryptography::ECDsa::VerifyHash"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECDsa::VerifyHash metodo. Verifica la firma dei dati in C++."
+description: "metodo System::Security::Cryptography::ECDsa::VerifyHash. Verifica la firma dei dati in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.security.cryptography/ecdsa/verifyhash/
@@ -20,11 +20,11 @@ virtual bool System::Security::Cryptography::ECDsa::VerifyHash(ByteArrayPtr hash
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | hash | ByteArrayPtr | Hash calcolato per i dati ricevuti. |
-| signature | ByteArrayPtr | Firma così come ricevuta. |
+| firma | ByteArrayPtr | Firma così ricevuta. |
 
 ### ReturnValue
 
-True se la firma è valida, false altrimenti.
+Vero se la firma è valida, falso altrimenti.
 
 ## Vedi anche
 

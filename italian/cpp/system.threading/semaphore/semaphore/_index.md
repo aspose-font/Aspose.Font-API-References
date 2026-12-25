@@ -1,8 +1,8 @@
 ---
-title: "costruttore System::Threading::Semaphore::Semaphore"
-linktitle: "Semaforo"
+title: "System::Threading::Semaphore::Semaphore costruttore"
+linktitle: "Semaphore"
 second_title: "Aspose.Font per C++"
-description: "costruttore System::Threading::Semaphore::Semaphore. Informazioni RTTI in C++."
+description: "System::Threading::Semaphore::Semaphore costruttore. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/semaphore/semaphore/
@@ -33,7 +33,7 @@ Crea un semaforo senza nome.
 ## Semaphore::Semaphore(int, int, const String\&) constructor
 
 
-Crea un semaforo con nome.
+Crea un semaforo nominato.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name)
@@ -55,7 +55,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 ## Semaphore::Semaphore(int, int, const String\&, bool\&) constructor
 
 
-Crea un semaforo con nome.
+Crea un semaforo nominato.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name, bool &createdNew)
@@ -67,7 +67,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | initialCount | int | Conteggio iniziale delle voci attive. |
 | maximumCount | int | Conteggio massimo delle voci consentite. |
 | name | const String\& | [Semaphore](../) nome. |
-| createdNew | bool\& | Riferimento a una variabile impostata a true se il semaforo è stato creato e a false se è stato riutilizzato uno esistente con lo stesso nome |
+| createdNew | bool\& | Riferimento alla variabile che è impostata a true se il semaforo è stato creato e a false se è stato riutilizzato uno esistente con lo stesso nome |
 
 ## Vedi anche
 

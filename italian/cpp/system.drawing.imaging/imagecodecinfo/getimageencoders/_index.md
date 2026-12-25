@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageCodecInfo::GetImageEncoders metodo"
 linktitle: "GetImageEncoders"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageCodecInfo::GetImageEncoders method. Restituisce un array di oggetti ImageCodecInfo che rappresentano i codificatori di immagini supportati in C++."
+description: "System::Drawing::Imaging::ImageCodecInfo::GetImageEncoders metodo. Restituisce un array di oggetti ImageCodecInfo che rappresentano i codificatori di immagini supportati in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.imaging/imagecodecinfo/getimageencoders/

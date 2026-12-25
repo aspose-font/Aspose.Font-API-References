@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/movetofirstattribute/
 ## XmlNodeReader::MoveToFirstAttribute method
 
 
-Si sposta sul primo attributo.
+Sposta al primo attributo.
 
 ```cpp
 bool System::Xml::XmlNodeReader::MoveToFirstAttribute() override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::ValidationEventArgs::get_Message metodo"
+title: "Metodo System::Xml::Schema::ValidationEventArgs::get_Message"
 linktitle: "get_Message"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::ValidationEventArgs::get_Message method. Restituisce la descrizione testuale corrispondente all'evento di validazione in C++."
+description: "Metodo System::Xml::Schema::ValidationEventArgs::get_Message. Restituisce la descrizione testuale corrispondente all'evento di validazione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/validationeventargs/get_message/
@@ -19,7 +19,7 @@ String System::Xml::Schema::ValidationEventArgs::get_Message()
 
 ### ReturnValue
 
-La descrizione del testo.
+La descrizione testuale.
 
 ## Vedi anche
 

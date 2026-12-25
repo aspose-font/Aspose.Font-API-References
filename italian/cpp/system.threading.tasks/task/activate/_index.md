@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::Activate metodo"
+title: "System::Threading::Tasks::Task::Activate method"
 linktitle: "Attiva"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::Task::Activate metodo. Attiva il task per l'esecuzione su uno scheduler in C++."
+description: "System::Threading::Tasks::Task::Activate method. Attiva il task per l'esecuzione su uno scheduler in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading.tasks/task/activate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/task/activate/
 ## Task::Activate method
 
 
-Attiva l'attività per l'esecuzione su uno scheduler.
+Attiva il task per l'esecuzione su uno scheduler.
 
 ```cpp
 void System::Threading::Tasks::Task::Activate(const SharedPtr<TaskScheduler> &scheduler=nullptr)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::set_PersistKeyInCsp metodo"
+title: "Metodo System::Security::Cryptography::DSACryptoServiceProvider::set_PersistKeyInCsp"
 linktitle: "set_PersistKeyInCsp"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::set_PersistKeyInCsp metodo. Definisce se la chiave è persistita nell'oggetto CSP in C++."
+description: "Metodo System::Security::Cryptography::DSACryptoServiceProvider::set_PersistKeyInCsp. Definisce se la chiave è persistita nell'oggetto CSP in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/set_persistkeyincsp/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::DSACryptoServiceProvider::set_PersistKeyInC
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | bool | Vero per persistere la chiave, falso altrimenti. |
+| valore | bool | True per persistere la chiave, false altrimenti. |
 
 ## Vedi anche
 

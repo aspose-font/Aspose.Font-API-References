@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::ISet::ExceptWith method"
+title: "Metodo System::Collections::Generic::ISet::ExceptWith"
 linktitle: "ExceptWith"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::ISet::ExceptWith method. Rimuove un gruppo di elementi in C++."

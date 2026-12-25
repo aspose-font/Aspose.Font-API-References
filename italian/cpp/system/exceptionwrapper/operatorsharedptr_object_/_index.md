@@ -1,5 +1,5 @@
 ---
-title: "System::ExceptionWrapper::operator SharedPtr< Object > metodo"
+title: "Metodo System::ExceptionWrapper::operator SharedPtr< Object >"
 linktitle: "operator SharedPtr< Object >"
 second_title: "Aspose.Font per C++"
 description: "System::ExceptionWrapper::operator SharedPtr< Object > metodo. Operatore di cast implicito a SharedPtr<Object> in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system/exceptionwrapper/operatorsharedptr_object_/
 ## ExceptionWrapper::operator SharedPtr< Object > method
 
 
-Operatore di cast implicito a [SharedPtr<Object>](../../sharedptr/)
+Operatore di cast implicito a [SharedPtr<Object>](../../sharedptr/).
 
 ```cpp
 System::ExceptionWrapper<T>::operator SharedPtr<Object>()

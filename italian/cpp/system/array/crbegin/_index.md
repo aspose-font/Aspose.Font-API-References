@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::crbegin"
+title: "System::Array::crbegin metodo"
 linktitle: "crbegin"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::crbegin. Restituisce un iteratore inverso al primo elemento del contenitore invertito. Corrisponde all'ultimo elemento del contenitore non invertito. Se il contenitore è vuoto, l'iteratore restituito è uguale a crend() in C++."
+description: "System::Array::crbegin metodo. Restituisce un iteratore inverso al primo elemento del contenitore invertito. Corrisponde all'ultimo elemento del contenitore non invertito. Se il contenitore è vuoto, l'iteratore restituito è uguale a crend() in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/array/crbegin/

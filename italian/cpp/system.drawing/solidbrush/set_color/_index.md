@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SolidBrush::set_Color metodo"
+title: "Metodo System::Drawing::SolidBrush::set_Color"
 linktitle: "set_Color"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SolidBrush::set_Color metodo. Imposta il colore di questo brush in C++."
+description: "System::Drawing::SolidBrush::set_Color method. Imposta il colore di questo pennello in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/solidbrush/set_color/
@@ -19,7 +19,7 @@ void System::Drawing::SolidBrush::set_Color(Color color)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| color | Color | Un colore da impostare |
+| colore | Colore | Un colore da impostare |
 
 ## Vedi anche
 

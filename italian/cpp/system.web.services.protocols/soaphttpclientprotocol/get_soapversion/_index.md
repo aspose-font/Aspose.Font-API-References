@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion method"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion metodo"
 linktitle: "get_SoapVersion"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion method. Ottiene la versione SOAP in C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::get_SoapVersion metodo. Ottiene la versione SOAP in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services.protocols/soaphttpclientprotocol/get_soapversion/

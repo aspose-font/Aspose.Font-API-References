@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetNameValueWithParametersLength method"
+title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetNameValueWithParametersLength metodo"
 linktitle: "GetNameValueWithParametersLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetNameValueWithParametersLength method. Converte una stringa fornita dall'indice specificato in un'istanza della classe NameValueWithParametersHeaderValue in C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetNameValueWithParametersLength metodo. Converte una stringa fornita a partire dall'indice specificato in un'istanza della classe NameValueWithParametersHeaderValue in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/getnamevaluewithparameterslength/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/namevaluewithparametersheadervalue/getnamev
 ## NameValueWithParametersHeaderValue::GetNameValueWithParametersLength method
 
 
-Converte una stringa fornita dall'indice specificato in un'istanza della classe [NameValueWithParametersHeaderValue](../).
+Converte una stringa fornita a partire dall'indice specificato in un'istanza della classe [NameValueWithParametersHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::NameValueWithParametersHeaderValue::GetNameValueWithParametersLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -31,7 +31,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

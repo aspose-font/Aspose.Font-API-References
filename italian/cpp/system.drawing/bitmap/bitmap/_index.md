@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Drawing::Bitmap::Bitmap"
+title: "System::Drawing::Bitmap::Bitmap costruttore"
 linktitle: "Bitmap"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Drawing::Bitmap::Bitmap. Costruisce un nuovo oggetto Bitmap dall'immagine esistente specificata in C++."
+description: "System::Drawing::Bitmap::Bitmap costruttore. Costruisce un nuovo oggetto Bitmap dall'immagine esistente specificata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/bitmap/bitmap/
@@ -86,7 +86,7 @@ System::Drawing::Bitmap::Bitmap(const SharedPtr<System::IO::Stream> &stream, boo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<System::IO::Stream\>\& | Un flusso che contiene dati immagine |
+| flusso | const SharedPtr\<System::IO::Stream\>\& | Un flusso che contiene dati immagine |
 | useIcm | bool | IGNORED |
 
 ## Vedi anche
@@ -108,7 +108,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file che contiene i dati dell'immagine |
+| filename | const String\\& | Il nome del file che contiene i dati dell'immagine |
 
 ## Vedi anche
 
@@ -128,7 +128,7 @@ System::Drawing::Bitmap::Bitmap(const String &filename, bool useIcm)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file che contiene i dati dell'immagine |
+| filename | const String\\& | Il nome del file che contiene i dati dell'immagine |
 | useIcm | bool | IGNORED |
 
 ## Vedi anche

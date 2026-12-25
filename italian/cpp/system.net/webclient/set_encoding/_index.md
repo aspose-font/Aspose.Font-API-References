@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webclient/set_encoding/
 ## WebClient::set_Encoding method
 
 
-Imposta la codifica usata per scaricare o caricare stringhe.
+Imposta la codifica utilizzata per scaricare o caricare stringhe.
 
 ```cpp
 void System::Net::WebClient::set_Encoding(const SharedPtr<Text::Encoding> &encoding)

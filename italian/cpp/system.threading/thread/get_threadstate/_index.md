@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::get_ThreadState"
+title: "System::Threading::Thread::get_ThreadState metodo"
 linktitle: "get_ThreadState"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::get_ThreadState. Ottiene lo stato del thread in C++."
+description: "System::Threading::Thread::get_ThreadState metodo. Ottiene lo stato del thread in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.threading/thread/get_threadstate/

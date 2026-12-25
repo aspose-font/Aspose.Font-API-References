@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphId::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphId::Equals metodo. Restituisce true se due ID glifo non sono uguali in C++."
+description: "Aspose::Font::Glyphs::GlyphId::Equals metodo. Restituisce true se due id di glifo non sono uguali in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.glyphs/glyphid/equals/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyphid/equals/
 ## GlyphId::Equals method
 
 
-Restituisce true se due ID di glifo non sono uguali.
+Restituisce true se due ID glifo non sono uguali.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphId::Equals(System::SharedPtr<System::Object> obj) override

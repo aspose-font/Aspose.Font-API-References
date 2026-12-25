@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource metodo"
+title: "Metodo CreateLinkedTokenSource di System::Threading::CancellationTokenSource"
 linktitle: "CreateLinkedTokenSource"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationTokenSource::CreateLinkedTokenSource metodo. Crea una sorgente di token collegata che si annulla quando uno qualsiasi dei token forniti si annulla in C++."
+description: "Metodo CreateLinkedTokenSource di System::Threading::CancellationTokenSource. Crea una sorgente di token collegata che si annulla quando uno qualsiasi dei token forniti si annulla in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.threading/cancellationtokensource/createlinkedtokensource/
@@ -19,8 +19,8 @@ static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| token1 | const CancellationToken\& | Primo token di cancellazione da monitorare. |
-| token2 | const CancellationToken\& | Secondo token di cancellazione da monitorare. |
+| token1 | const CancellationToken\& | Primo token di annullamento da monitorare. |
+| token2 | const CancellationToken\& | Secondo token di annullamento da monitorare. |
 
 ### ReturnValue
 
@@ -34,8 +34,6 @@ La sorgente restituita si annullerà immediatamente se uno dei token di input è
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CancellationTokenSource](../)
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

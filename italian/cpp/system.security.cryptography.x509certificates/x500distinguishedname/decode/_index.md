@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode metodo"
-linktitle: "Decodifica"
+title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method"
+linktitle: "Decode"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode metodo. Decodifica il nome usando i parametri specificati dalle flag in C++."
+description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode method. Decodifica il nome usando i parametri specificati dalle flag in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography.x509certificates/x500distinguishedname/decode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x500distinguishedname
 ## X500DistinguishedName::Decode method
 
 
-Decodifica il nome usando i parametri specificati dalle flag.
+Decodifica il nome usando i parametri specificati dai flag.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X500DistinguishedName::Decode(X500DistinguishedNameFlags flags) const
@@ -19,7 +19,7 @@ String System::Security::Cryptography::X509Certificates::X500DistinguishedName::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| flag | X500DistinguishedNameFlags | Giunzione bitwise di flag da utilizzare. |
+| flag | X500DistinguishedNameFlags | Giunzione bitwise delle flag da usare. |
 
 ### ReturnValue
 

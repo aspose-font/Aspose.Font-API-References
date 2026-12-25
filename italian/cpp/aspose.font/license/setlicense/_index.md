@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::License::SetLicense metodo"
+title: "Metodo Aspose::Font::License::SetLicense"
 linktitle: "SetLicense"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::License::SetLicense metodo. Concede la licenza al componente in C++."
+description: "Metodo Aspose::Font::License::SetLicense. Attiva la licenza del componente in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font/license/setlicense/
 ---
-## License::SetLicense(System::SharedPtr\<System::IO::Stream\>) method
+## License::SetLicense(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Licenzia il componente.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Font::License::SetLicense(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | Uno stream che contiene la licenza. |
+| flusso | const System::SharedPtr\<System::IO::Stream\>\& | Uno stream che contiene la licenza. |
 ## Osservazioni
 
 
@@ -34,19 +34,19 @@ Utilizza questo metodo per caricare una licenza da uno stream.
 * Class [License](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## License::SetLicense(System::String) method
+## License::SetLicense(const System::String\&) method
 
 
 Licenzia il componente.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::String licenseName)
+void Aspose::Font::License::SetLicense(const System::String &licenseName)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| licenseName | System::String | Può essere un nome file completo o breve<ms> o il nome di una risorsa incorporata</ms>. Usa una stringa vuota per passare alla modalità di valutazione. |
+| licenseName | const System::String\& | Può essere un nome file completo o breve<ms> o il nome di una risorsa incorporata</ms>. Usa una stringa vuota per passare alla modalità di valutazione. |
 ## Osservazioni
 
 

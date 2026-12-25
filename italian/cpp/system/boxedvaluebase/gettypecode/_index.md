@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::GetTypeCode metodo"
+title: "Metodo System::BoxedValueBase::GetTypeCode"
 linktitle: "GetTypeCode"
 second_title: "Aspose.Font per C++"
-description: "System::BoxedValueBase::GetTypeCode metodo. Restituisce il valore che rappresenta il tipo del valore boxed rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::BoxedValueBase::GetTypeCode. Restituisce il valore che rappresenta il tipo del valore boxed rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/boxedvaluebase/gettypecode/

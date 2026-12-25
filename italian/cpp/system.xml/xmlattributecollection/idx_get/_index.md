@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::idx_get method"
+title: "System::Xml::XmlAttributeCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttributeCollection::idx_get method. Restituisce l'attributo con il nome locale e lo spazio dei nomi Uniform Resource Identifier (URI) specificati in C++."
+description: "System::Xml::XmlAttributeCollection::idx_get metodo. Restituisce l'attributo con il nome locale e lo spazio dei nomi Uniform Resource Identifier (URI) specificati in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlattributecollection/idx_get/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattributecollection/idx_get/
 ## XmlAttributeCollection::idx_get(const String\&, const String\&) method
 
 
-Restituisce l'attributo con il nome locale e lo spazio dei nomi Uniform Resource Identifier (URI) specificati.
+Restituisce l'attributo con il nome locale e l'Uniform Resource Identifier (URI) dello spazio dei nomi specificati.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const String &localName, const String &namespaceURI)
@@ -19,8 +19,8 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo. |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| namespaceURI | const String\\& | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::idx_get(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome qualificato dell'attributo. |
+| nome | const String\\& | Il nome qualificato dell'attributo. |
 
 ### ReturnValue
 

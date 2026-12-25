@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/bitarray/and/
 ## BitArray::And method
 
 
-Calcola il bitwise 'and' tra due BitSet.
+Calcola l'operazione bitwise 'and' tra due BitSet.
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength method"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength metodo"
 linktitle: "GetStringWithQualityLength"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength. Converte una stringa fornita dall'indice specificato in un'istanza della classe StringWithQualityHeaderValue in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength metodo. Converte una stringa passata dall'indice specificato in un'istanza della classe StringWithQualityHeaderValue in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http.headers/stringwithqualityheadervalue/getstringwithqualitylength/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/stringwithqualityheadervalue/getstringwithq
 ## StringWithQualityHeaderValue::GetStringWithQualityLength method
 
 
-Converte una stringa fornita dall'indice specificato in un'istanza della classe [StringWithQualityHeaderValue](../).
+Converte una stringa passata dall'indice specificato in un'istanza della classe [StringWithQualityHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -31,7 +31,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLtshTable::get_Version method"
+title: "Aspose::Font::TtfTables::TtfLtshTable::get_Version metodo"
 linktitle: "get_Version"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfLtshTable::get_Version method. Versione della tabella in C++."
+description: "Aspose::Font::TtfTables::TtfLtshTable::get_Version metodo. Versione della tabella in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfltshtable/get_version/

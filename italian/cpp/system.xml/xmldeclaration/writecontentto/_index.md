@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDeclaration::WriteContentTo metodo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDeclaration::WriteContentTo metodo. Salva i figli del nodo nello XmlWriter specificato. Poiché i nodi XmlDeclaration non hanno figli, questo metodo non ha alcun effetto in C++."
+description: "System::Xml::XmlDeclaration::WriteContentTo metodo. Salva i figli del nodo nello XmlWriter specificato. Poiché i nodi XmlDeclaration non hanno figli, questo metodo non ha effetto in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml/xmldeclaration/writecontentto/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldeclaration/writecontentto/
 ## XmlDeclaration::WriteContentTo method
 
 
-Salva i figli del nodo nello [XmlWriter](../../xmlwriter/) specificato. Poiché i nodi [XmlDeclaration](../) non hanno figli, questo metodo non ha alcun effetto.
+Salva i figli del nodo nello [XmlWriter](../../xmlwriter/) specificato. Poiché i nodi [XmlDeclaration](../) non hanno figli, questo metodo non ha effetto.
 
 ```cpp
 void System::Xml::XmlDeclaration::WriteContentTo(const SharedPtr<XmlWriter> &w) override
@@ -19,7 +19,7 @@ void System::Xml::XmlDeclaration::WriteContentTo(const SharedPtr<XmlWriter> &w) 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

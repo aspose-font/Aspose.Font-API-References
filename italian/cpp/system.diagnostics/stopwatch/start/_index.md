@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::Stopwatch::Start"
-linktitle: "Start"
+title: "System::Diagnostics::Stopwatch::Start metodo"
+linktitle: "Inizio"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::Stopwatch::Start. Avvia la misurazione del tempo in C++."
+description: "System::Diagnostics::Stopwatch::Start metodo. Avvia la misurazione del tempo in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.diagnostics/stopwatch/start/

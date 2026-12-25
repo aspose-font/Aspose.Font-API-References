@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlWhitespace::CloneNode(bool deep) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi di spazio bianco, il nodo clonato include sempre il valore dei dati, indipendentemente dall'impostazione del parametro. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi di spazio bianco, il nodo clonato include sempre il valore dei dati, indipendentemente dall'impostazione del parametro. |
 
 ### ReturnValue
 

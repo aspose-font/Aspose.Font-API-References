@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::Stack::Pop method"
+title: "System::Collections::Generic::Stack::Pop metodo"
 linktitle: "Pop"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Stack::Pop method. Ottiene l'elemento dalla cima dello stack in C++."
+description: "System::Collections::Generic::Stack::Pop metodo. Ottiene l'elemento dalla cima dello stack in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/stack/pop/

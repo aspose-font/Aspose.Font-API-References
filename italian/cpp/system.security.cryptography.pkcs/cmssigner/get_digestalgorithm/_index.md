@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm"
+title: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm metodo"
 linktitle: "get_DigestAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm. Ottiene l'algoritmo di hash utilizzato con la firma in C++."
+description: "System::Security::Cryptography::Pkcs::CmsSigner::get_DigestAlgorithm metodo. Restituisce l'algoritmo di hash utilizzato con la firma in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography.pkcs/cmssigner/get_digestalgorithm/

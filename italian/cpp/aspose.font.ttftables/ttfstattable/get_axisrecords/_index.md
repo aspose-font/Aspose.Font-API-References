@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::get_AxisRecords metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfStatTable::get_AxisRecords"
 linktitle: "get_AxisRecords"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_AxisRecords metodo. Restituisce l'array degli assi di design. L'array degli assi è un array di strutture di tipo Axis Record. Specifica: il record dell'asse fornisce informazioni su un singolo asse di design in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfStatTable::get_AxisRecords. Restituisce l'array degli assi di design. L'array degli assi è un array di strutture di tipo Axis Record. Specifica: il record dell'asse fornisce informazioni su un singolo asse di design in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.ttftables/ttfstattable/get_axisrecords/

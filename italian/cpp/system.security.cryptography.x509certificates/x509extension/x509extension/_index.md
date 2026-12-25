@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension costruttore"
+title: "costruttore System::Security::Cryptography::X509Certificates::X509Extension::X509Extension"
 linktitle: "X509Extension"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension costruttore. Informazioni RTTI in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension constructor. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography.x509certificates/x509extension/x509extension/
@@ -28,7 +28,6 @@ Costruttore.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,7 +43,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) identificatore associato all'estensione. |
+| oid | const SharedPtr\<Oid\>\& | identificatore [Object](../../../system/object/) associato all'estensione. |
 | raw_data | const ByteArrayPtr\& | Dati grezzi associati al certificato. |
 | critico | bool | Segno di criticità. |
 
@@ -68,7 +67,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| oid | const String\& | [Object](../../../system/object/) identificatore associato all'estensione. |
+| oid | const String\& | identificatore [Object](../../../system/object/) associato all'estensione. |
 | raw_data | const ByteArrayPtr\& | Dati grezzi associati al certificato. |
 | critico | bool | Segno di criticità. |
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PaperSize::get_PaperName"
+title: "System::Drawing::Printing::PaperSize::get_PaperName metodo"
 linktitle: "get_PaperName"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Printing::PaperSize::get_PaperName method. Ottiene il nome del tipo di carta in C++."
+description: "System::Drawing::Printing::PaperSize::get_PaperName metodo. Restituisce il nome del tipo di carta in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.printing/papersize/get_papername/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.printing/papersize/get_papername/
 ## PaperSize::get_PaperName method
 
 
-Restituisce il nome del tipo di carta.
+Ottiene il nome del tipo di carta.
 
 ```cpp
 System::String System::Drawing::Printing::PaperSize::get_PaperName() const

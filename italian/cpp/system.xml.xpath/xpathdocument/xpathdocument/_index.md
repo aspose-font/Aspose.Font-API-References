@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathDocument::XPathDocument constructor"
+title: "System::Xml::XPath::XPathDocument::XPathDocument costruttore"
 linktitle: "XPathDocument"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathDocument::XPathDocument constructor. Inizializza una nuova istanza della classe XPathDocument dai dati XML nell'oggetto Stream specificato in C++."
+description: "System::Xml::XPath::XPathDocument::XPathDocument costruttore. Inizializza una nuova istanza della classe XPathDocument dai dati XML nell'oggetto Stream specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.xpath/xpathdocument/xpathdocument/
@@ -19,7 +19,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &st
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<IO::Stream\>\& | L'oggetto Stream che contiene i dati XML. |
+| flusso | const SharedPtr\<IO::Stream\>\& | L'oggetto Stream che contiene i dati XML. |
 
 ## Vedi anche
 
@@ -40,7 +40,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader>
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| textReader | const SharedPtr\<IO::TextReader\>\& | L'oggetto TextReader che contiene i dati XML. |
+| textReader | const SharedPtr\\<IO::TextReader\\>\\& | L'oggetto TextReader che contiene i dati XML. |
 
 ## Vedi anche
 
@@ -73,7 +73,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&, XmlSpace) constructor
 
 
-Inizializza una nuova istanza della classe [XPathDocument](../) dai dati XML contenuti nell'oggetto [XmlReader](../../../system.xml/xmlreader/) specificato, con la gestione degli spazi bianchi specificata.
+Inizializza una nuova istanza della classe [XPathDocument](../) dai dati XML contenuti nell'oggetto [XmlReader](../../../system.xml/xmlreader/) specificato con la gestione degli spazi bianchi specificata.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader, XmlSpace space)
@@ -105,7 +105,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| uri | const String\& | Il percorso del file che contiene i dati XML. |
+| uri | const String\\& | Il percorso del file che contiene i dati XML. |
 
 ## Vedi anche
 
@@ -116,7 +116,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri)
 ## XPathDocument::XPathDocument(const String\&, XmlSpace) constructor
 
 
-Inizializza una nuova istanza della classe [XPathDocument](../) dai dati XML nel file specificato, con la gestione degli spazi bianchi specificata.
+Inizializza una nuova istanza della classe [XPathDocument](../) dai dati XML nel file specificato con la gestione degli spazi bianchi specificata.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const String &uri, XmlSpace space)
@@ -125,7 +125,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const String &uri, XmlSpace spa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| uri | const String\& | Il percorso del file che contiene i dati XML. |
+| uri | const String\\& | Il percorso del file che contiene i dati XML. |
 | space | XmlSpace | Un oggetto [XmlSpace](../../../system.xml/xmlspace/). |
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_SendBufferSize metodo"
+title: "Metodo System::Net::Sockets::TcpClient::get_SendBufferSize"
 linktitle: "get_SendBufferSize"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpClient::get_SendBufferSize metodo. Ottiene la dimensione del buffer utilizzato per l'invio dei dati in C++."
+description: "Metodo System::Net::Sockets::TcpClient::get_SendBufferSize. Ottiene la dimensione del buffer utilizzato per l'invio dei dati in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net.sockets/tcpclient/get_sendbuffersize/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/tcpclient/get_sendbuffersize/
 ## TcpClient::get_SendBufferSize method
 
 
-Ottiene la dimensione del buffer utilizzato per l'invio dei dati.
+Ottiene la dimensione del buffer utilizzato per inviare i dati.
 
 ```cpp
 int32_t System::Net::Sockets::TcpClient::get_SendBufferSize()

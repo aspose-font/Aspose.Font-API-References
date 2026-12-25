@@ -20,12 +20,12 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash(const 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Hash calcolato per i dati ricevuti. |
-| str | const String\& | Nome dell'algoritmo hash utilizzato. |
-| rgb_signature | const ByteArrayPtr\& | Firma così come ricevuta. |
+| str | const String\\& | Nome dell'algoritmo di hash utilizzato. |
+| rgb_signature | const ByteArrayPtr\& | Firma così ricevuta. |
 
 ### ReturnValue
 
-True se la firma è valida, false altrimenti.
+Vero se la firma è valida, falso altrimenti.
 
 ## Vedi anche
 

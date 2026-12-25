@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob"
+title: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob metodo"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob. Esporta un blob con le informazioni della chiave in C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob metodo. Esporta il blob con le informazioni della chiave in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/icspasymmetricalgorithm/exportcspblob/

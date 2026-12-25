@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpRequestMessage::set_Content metodo"
+title: "System::Net::Http::HttpRequestMessage::set_Content method"
 linktitle: "set_Content"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::set_Content metodo. Imposta il contenuto della richiesta HTTP in C++."
+description: "System::Net::Http::HttpRequestMessage::set_Content method. Imposta il contenuto della richiesta HTTP in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http/httprequestmessage/set_content/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpRequestMessage::set_Content(System::SharedPtr<HttpCo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<HttpContent\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<HttpContent\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

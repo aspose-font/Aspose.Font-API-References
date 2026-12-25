@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Honeydew metodo"
 linktitle: "get_Honeydew"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_Honeydew. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF0FFF0 in C++."
+description: "System::Drawing::Pens::get_Honeydew metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF0FFF0 in C++."
 type: docs
 weight: 5400
 url: /it/cpp/system.drawing/pens/get_honeydew/

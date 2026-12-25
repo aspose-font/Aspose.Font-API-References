@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaNotation::get_System metodo"
+title: "System::Xml::Schema::XmlSchemaNotation::get_System method"
 linktitle: "get_System"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaNotation::get_System metodo. Restituisce l'identificatore system in C++."
+description: "System::Xml::Schema::XmlSchemaNotation::get_System method. Restituisce l'identificatore di sistema in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemanotation/get_system/

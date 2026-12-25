@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/endwrite/
 ## SslStream::EndWrite method
 
 
-Termina un'operazione di scrittura asincrona. Attende finché l'operazione di scrittura asincrona specificata non è completata.
+Termina un'operazione di scrittura asincrona. Attende fino al completamento dell'operazione di scrittura asincrona specificata.
 
 ```cpp
 void System::Net::Security::SslStream::EndWrite(System::SharedPtr<IAsyncResult> asyncResult) override

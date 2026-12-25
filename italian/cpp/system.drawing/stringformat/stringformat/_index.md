@@ -39,13 +39,12 @@ System::Drawing::StringFormat::StringFormat(const SharedPtr<StringFormat> &forma
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringFormat](../)
-* Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringFormat::StringFormat(StringFormatFlags, int32_t) constructor
 
 
-Crea una nuova istanza della classe [StringFormat](../) con i flag di formato specificati e la lingua.
+Crea una nuova istanza della classe [StringFormat](../) con i flag di formato e la lingua specificati.
 
 ```cpp
 System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t language=0)
@@ -54,7 +53,7 @@ System::Drawing::StringFormat::StringFormat(StringFormatFlags options, int32_t l
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| options | StringFormatFlags | Una combinazione bitwise del valore enum [StringFormatFlags](../../stringformatflags/) che specifica il formato stringa da rappresentare nell'oggetto in fase di creazione |
+| options | StringFormatFlags | Una combinazione bitwise di valore enum [StringFormatFlags](../../stringformatflags/) che specifica il formato della stringa da rappresentare nell'oggetto in fase di creazione |
 | lingua | int32_t | Una lingua del testo |
 
 ## Vedi anche

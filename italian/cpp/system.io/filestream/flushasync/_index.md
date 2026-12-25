@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::FlushAsync method"
+title: "Metodo System::IO::FileStream::FlushAsync"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileStream::FlushAsync metodo. Cancella in modo asincrono tutti i buffer per questo stream, provoca la scrittura di tutti i dati bufferizzati sul dispositivo sottostante e monitora le richieste di annullamento in C++."
+description: "Metodo System::IO::FileStream::FlushAsync. Cancella in modo asincrono tutti i buffer per questo stream, fa sì che i dati bufferizzati vengano scritti sul dispositivo sottostante e monitora le richieste di cancellazione in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.io/filestream/flushasync/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filestream/flushasync/
 ## FileStream::FlushAsync method
 
 
-Cancella in modo asincrono tutti i buffer per questo stream, fa sì che i dati bufferizzati vengano scritti sul dispositivo sottostante e monitora le richieste di annullamento.
+Pulizia asincrona di tutti i buffer per questo stream, provoca la scrittura di tutti i dati bufferizzati sul dispositivo sottostante e monitora le richieste di annullamento.
 
 ```cpp
 TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &cancellationToken) override
@@ -19,7 +19,7 @@ TaskPtr System::IO::FileStream::FlushAsync(const Threading::CancellationToken &c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cancellationToken | const Threading::CancellationToken\& | Il token da monitorare per le richieste di cancellazione. |
+| cancellationToken | const Threading::CancellationToken\& | Il token da monitorare per le richieste di annullamento. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::SocketOptionName enum"
 linktitle: "SocketOptionName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::SocketOptionName enum. Definisce i nomi delle opzioni di socket per la classe Socket in C++."
+description: "System::Net::Sockets::SocketOptionName enum. Definisce i nomi delle opzioni socket per la classe Socket in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net.sockets/socketoptionname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/socketoptionname/
 ## SocketOptionName enum
 
 
-Definisce i nomi delle opzioni di socket per la classe [Socket](../socket/).
+Definisce i nomi delle opzioni socket per la classe [Socket](../socket/).
 
 ```cpp
 enum class SocketOptionName
@@ -24,9 +24,9 @@ enum class SocketOptionName
 | AcceptConnection | 2 | Indica se un socket è in ascolto per una connessione in ingresso. |
 | ReuseAddress | 4 | Indica se un socket può essere associato all'indirizzo già in uso. |
 | KeepAlive | 8 | Abilita i pacchetti 'Keep-Alive' per una connessione socket. |
-| DontRoute | 16 | Indica se un pacchetto è inviato direttamente agli indirizzi dell'interfaccia. |
+| DontRoute | 16 | Indica se un pacchetto viene inviato direttamente agli indirizzi dell'interfaccia. |
 | Broadcast | 32 | Indica se un socket può inviare i messaggi broadcast. |
-| UseLoopback | 64 | Ignora l'hardware quando possibile. |
+| UseLoopback | 64 | Aggira l'hardware quando possibile. |
 | Linger | 128 | Il sistema bloccherà il processo al tentativo di chiusura finché non sarà in grado di trasmettere i dati. |
 | OutOfBandInline | 256 | Riceve dati out-of-band nel flusso di dati normale. |
 | DontLinger | n/a | Indica se un socket verrà chiuso senza linger. |
@@ -43,26 +43,26 @@ enum class SocketOptionName
 | MaxConnections | 2147483647 | Questa opzione non è supportata. Veniva usata per specificare la lunghezza massima della coda per l'ascolto. |
 | IPOptions | 1 | Specifica l'opzione IP che deve essere inserita nei datagrammi in uscita. |
 | HeaderIncluded | 2 | L'intestazione è inclusa nei datagrammi in uscita. |
-| TypeOfService | 3 | Modifica il tipo di intestazione IP del campo servizio. |
+| TypeOfService | 3 | Modifica il tipo di campo servizio dell'intestazione IP. |
 | IpTimeToLive | 4 | Il tempo di vita (TTL) IP. |
 | MulticastInterface | 9 | Imposta l'interfaccia per i pacchetti multicast in uscita. |
-| MulticastTimeToLive | 10 | Il tempo di vita (TTL) multicast IP. |
-| MulticastLoopback | 11 | Il loopback multicast IP. |
-| AddMembership | 12 | Aggiungi un'appartenenza a un gruppo IP. |
-| DropMembership | 13 | Rimuovi un'appartenenza a un gruppo IP. |
+| MulticastTimeToLive | 10 | Il tempo di vita (TTL) del multicast IP. |
+| MulticastLoopback | 11 | Il loopback del multicast IP. |
+| AddMembership | 12 | Aggiunge un'appartenenza a un gruppo IP. |
+| DropMembership | 13 | Rimuove un'appartenenza a un gruppo IP. |
 | DontFragment | 14 | Non frammentare i datagrammi IP. |
 | AddSourceMembership | 15 | Unisciti al gruppo/fonte IP. |
-| DropSourceMembership | 16 | Rimuovi il gruppo/fonte IP. |
-| BlockSource | 17 | Blocca il gruppo/fonte IP. |
-| UnblockSource | 18 | Sblocca il gruppo/source IP. |
+| DropSourceMembership | 16 | Elimina il gruppo IP/source. |
+| BlockSource | 17 | Blocca il gruppo IP/source. |
+| UnblockSource | 18 | Sblocca il gruppo IP/source. |
 | PacketInformation | 19 | Ricevi le informazioni sul pacchetto per IPv4. |
 | HopLimit | 21 | Restituisce un intero contenente il conteggio HOP del pacchetto. |
-| IPProtectionLevel | 23 | Consente la restrizione di un socket IPv6 all'ambito specificato. |
+| IPProtectionLevel | 23 | Abilita la restrizione di un socket IPv6 all'ambito specificato. |
 | IPv6Only | 27 | Il socket è limitato a inviare e ricevere solo pacchetti IPv6. |
 | NoDelay | 1 | Disabilita l'algoritmo di Nagle per la coalescenza dei pacchetti inviati. |
-| BsdUrgent | 2 | Usa i dati urgenti come definiti nella RFC-1222. |
-| Expedited | 2 | Usa i dati accelerati come definiti nella RFC-1222. |
-| NoChecksum | 1 | Invia i datagrammi UDP con un checksum impostato a zero. |
+| BsdUrgent | 2 | Usa i dati urgenti come definito in RFC-1222. |
+| Expedited | 2 | Usa i dati accelerati come definito in RFC-1222. |
+| NoChecksum | 1 | Invia i datagrammi UDP con il checksum impostato a zero. |
 | ChecksumCoverage | 20 | Imposta o ottieni la copertura del checksum UDP. |
 | UpdateAcceptContext | 28683 | Aggiorna un socket client con le stesse proprietà di un socket in ascolto. |
 | UpdateConnectContext | 28688 | Aggiorna un socket client con le stesse proprietà di un socket in ascolto. |

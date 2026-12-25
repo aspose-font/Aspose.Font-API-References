@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding metodo"
 linktitle: "get_TransferEncoding"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding. Restituisce un valore dell'intestazione ''Transfer-Encoding'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_TransferEncoding metodo. Restituisce un valore dell'intestazione ''Transfer-Encoding'' in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net.http.headers/httpresponseheaders/get_transferencoding/

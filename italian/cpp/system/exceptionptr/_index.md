@@ -1,19 +1,19 @@
 ---
-title: "System::ExceptionPtr typedef"
+title: "typedef System::ExceptionPtr"
 linktitle: "ExceptionPtr"
 second_title: "Aspose.Font per C++"
-description: "System::ExceptionPtr typedef. Alias di tipo usato dai wrapper di eccezioni in C++."
+description: "System::ExceptionPtr typedef. Alias di tipo usato dai wrapper di eccezione in C++."
 type: docs
-weight: 11700
+weight: 12900
 url: /it/cpp/system/exceptionptr/
 ---
 ## ExceptionPtr typedef
 
 
-Alias di tipo usato dai wrapper di eccezioni.
+Alias di tipo usato dai wrapper di eccezione.
 
 ```cpp
-using System::ExceptionPtr =  System::SmartPtr<Details_Exception>
+using System::ExceptionPtr = System::SmartPtr<Details_Exception>
 ```
 
 ## Vedi anche

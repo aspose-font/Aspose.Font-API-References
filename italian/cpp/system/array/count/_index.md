@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Count method"
+title: "System::Array::Count metodo"
 linktitle: "Conteggio"
 second_title: "Aspose.Font per C++"
-description: "System::Array::Count method. Restituisce un numero che rappresenta il totale di tutti gli elementi in tutte le dimensioni dell'array in C++."
+description: "System::Array::Count metodo. Restituisce un numero che rappresenta il totale di tutti gli elementi in tutte le dimensioni dell'array in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system/array/count/
@@ -10,7 +10,7 @@ url: /it/cpp/system/array/count/
 ## Array::Count method
 
 
-Restituisce un numero che rappresenta il numero totale di tutti gli elementi in tutte le dimensioni dell'array.
+Restituisce un numero che rappresenta il totale di tutti gli elementi in tutte le dimensioni dell'array.
 
 ```cpp
 int System::Array<T>::Count() const

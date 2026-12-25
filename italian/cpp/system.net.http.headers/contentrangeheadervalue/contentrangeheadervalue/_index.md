@@ -19,8 +19,8 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| from | int64_t | Una posizione in cui l'invio dei dati deve iniziare. |
-| to | int64_t | Una posizione in cui l'invio dei dati deve s |
+| da | int64_t | Una posizione in cui l'invio dei dati deve iniziare. |
+| a | int64_t | Una posizione in cui l'invio dei dati deve s |
 
 ## Vedi anche
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ContentRangeHeaderValue::ContentRangeHeaderValue(int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| from | int64_t | Una posizione in cui l'invio dei dati deve iniziare. |
-| to | int64_t | Una posizione in cui l'invio dei dati deve fermarsi. |
+| da | int64_t | Una posizione in cui l'invio dei dati deve iniziare. |
+| a | int64_t | Una posizione in cui l'invio dei dati deve fermarsi. |
 | lunghezza | int64_t | La lunghezza di un corpo di entità. |
 
 ## Vedi anche

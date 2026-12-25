@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints method"
+title: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints metodo"
 linktitle: "VectorTransformPoints"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints method. Moltiplica ogni vettore in un array per la matrice rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::Matrix::VectorTransformPoints metodo. Moltiplica ogni vettore in un array per la matrice rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing.drawing2d/matrix/vectortransformpoints/
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::Matrix::VectorTransformPoints(const System::Det
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pts | const System::Details::ArrayView\<Point\>\& | Una visualizzazione dell'array contenente i punti da trasformare |
+| pts | const System::Details::ArrayView\<Point\>\& | Una vista di array contenente i punti da trasformare |
 
 ## Vedi anche
 

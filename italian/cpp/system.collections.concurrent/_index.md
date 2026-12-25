@@ -1,10 +1,10 @@
 ---
-title: "Spazio dei nomi System::Collections::Concurrent"
+title: "System::Collections::Concurrent namespace"
 linktitle: "System::Collections::Concurrent"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare lo spazio dei nomi System::Collections::Concurrent in C++."
 type: docs
-weight: 2700
+weight: 3100
 url: /it/cpp/system.collections.concurrent/
 ---
 
@@ -14,4 +14,4 @@ url: /it/cpp/system.collections.concurrent/
 
 | Classe | Descrizione |
 | --- | --- |
-| [ConcurrentDictionary](./concurrentdictionary/) | Implementazione di un dizionario thread‑safe. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../system/smartptr/) e utilizza tale puntatore per passarlo alle funzioni come argomento. |
+| [ConcurrentDictionary](./concurrentdictionary/) | Implementazione di un dizionario thread-safe. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento. |

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::WriteAllBytes metodo"
+title: "Metodo System::IO::File::WriteAllBytes"
 linktitle: "WriteAllBytes"
 second_title: "Aspose.Font per C++"
-description: "System::IO::File::WriteAllBytes metodo. Sovrascrive il file binario specificato e scrive i byte specificati al suo interno in C++."
+description: "Metodo System::IO::File::WriteAllBytes. Sovrascrive il file binario specificato e scrive i byte specificati al suo interno in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.io/file/writeallbytes/
@@ -19,7 +19,7 @@ static void System::IO::File::WriteAllBytes(const String &path, const ArrayPtr<u
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il file su cui scrivere |
+| percorso | const String\\& | Il file su cui scrivere |
 | byte | const ArrayPtr\<uint8_t\>\& | L'array di byte contenente i byte da scrivere nel file specificato |
 
 ## Vedi anche

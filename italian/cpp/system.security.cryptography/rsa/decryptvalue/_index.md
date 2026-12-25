@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSA::DecryptValue metodo"
 linktitle: "DecryptValue"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSA::DecryptValue metodo. Decifra il valore usando la chiave privata in C++."
+description: "System::Security::Cryptography::RSA::DecryptValue metodo. Decripta il valore usando la chiave privata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/rsa/decryptvalue/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::DecryptValue(ByteArray
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rgb | ByteArrayPtr | [Byte](../../../system/byte/) array da decrittare. |
+| rgb | ByteArrayPtr | array di [Byte](../../../system/byte/) da decrittare. |
 
 ### ReturnValue
 

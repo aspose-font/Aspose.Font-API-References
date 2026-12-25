@@ -23,7 +23,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(Shared
 
 ### ReturnValue
 
-Se l'attributo sostituisce un attributo esistente con lo stesso nome, viene restituito il vecchio [XmlAttribute](../../xmlattribute/); altrimenti, viene restituito **nullptr**.
+Se l'attributo sostituisce un attributo esistente con lo stesso nome, il vecchio [XmlAttribute](../../xmlattribute/) viene restituito; altrimenti, viene restituito **nullptr**.
 
 ## Vedi anche
 
@@ -45,7 +45,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(String
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

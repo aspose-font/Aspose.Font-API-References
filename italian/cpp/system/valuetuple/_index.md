@@ -4,7 +4,7 @@ linktitle: "ValueTuple"
 second_title: "Aspose.Font per C++"
 description: "Classe System::ValueTuple. Classe che rappresenta una struttura dati ValueTuple in C++."
 type: docs
-weight: 7100
+weight: 8000
 url: /it/cpp/system/valuetuple/
 ---
 ## ValueTuple class
@@ -21,18 +21,22 @@ template<typename ...>class ValueTuple : public System::Details::BoxableObjectBa
 | Metodo | Descrizione |
 | --- | --- |
 | [Equals](./equals/)(SharedPtr\<Object\>) | Determina se l'oggetto corrente e quello specificato sono identici. |
-| [Equals](./equals/)(const ValueTuple\&) |  |
+| [Equals](./equals/)(const ValueTuple\&) const |  |
 | [GetHashCode](./gethashcode/)() const |  |
 | [GetType](./gettype/)() const |  |
 | [Item](./item/)() | Ottiene il riferimento al valore del componente dell'oggetto [ValueTuple](./). |
 | [Item](./item/)() const | Ottiene il valore del componente dell'oggetto [ValueTuple](./). |
+| [operator<](./operator_/)(const ValueTuple\&) const |  |
+| [operator<=](./operator_=/)(const ValueTuple\&) const |  |
 | [operator=](./operator=/)(const ValueTuple\<OtherArgs...\>\&) |  |
-| [operator=](./operator=/)(const SharedPtr\<T\>\&) | Decompone l'oggetto in questa tuple di valore. |
-| [operator==](./operator==/)(const ValueTuple\&) const |  |
+| [operator=](./operator=/)(const SharedPtr\<T\>\&) | Decompone l'oggetto in questa tupla di valore. |
+| [operator==](./operator==/)(const ValueTuple\<OtherArgs...\>\&) const |  |
+| [operator>](./operator_/)(const ValueTuple\&) const |  |
+| [operator>=](./operator_=/)(const ValueTuple\&) const |  |
 | [ToString](./tostring/)() const |  |
 | [tuple](./tuple/)() |  |
 | [tuple](./tuple/)() const |  |
-| static [Type](./type/)() | Restituisce un riferimento all'oggetto [TypeInfo](../typeinfo/) che rappresenta le informazioni sul tipo della classe [ValueTuple](./). |
+| static [Type](./type/)() | Restituisce un riferimento all'oggetto [TypeInfo](../typeinfo/) che rappresenta le informazioni di tipo della classe [ValueTuple](./). |
 | [ValueTuple](./valuetuple/)() |  |
 | [ValueTuple](./valuetuple/)(Args...) | Costruisce un oggetto tuple. |
 ## Vedi anche

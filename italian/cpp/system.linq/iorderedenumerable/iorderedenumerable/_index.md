@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Linq::IOrderedEnumerable::IOrderedEnumerable"
+title: "System::Linq::IOrderedEnumerable::IOrderedEnumerable costruttore"
 linktitle: "IOrderedEnumerable"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore IOrderedEnumerable della classe System::Linq::IOrderedEnumerable in C++."

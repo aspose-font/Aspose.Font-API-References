@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Section::get_Offset metodo"
+title: "Metodo System::Collections::Specialized::BitVector32::Section::get_Offset"
 linktitle: "get_Offset"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::BitVector32::Section::get_Offset metodo. Ottiene l'offset di questa sezione dall'inizio del BitVector32 in C++."
+description: "Metodo System::Collections::Specialized::BitVector32::Section::get_Offset. Ottiene l'offset di questa sezione dall'inizio del BitVector32 in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.specialized/bitvector32/section/get_offset/

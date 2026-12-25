@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawPolygon metodo"
+title: "System::Drawing::Graphics::DrawPolygon method"
 linktitle: "DrawPolygon"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::DrawPolygon metodo. Disegna un poligono usando la penna specificata in C++."
+description: "System::Drawing::Graphics::DrawPolygon method. Disegna un poligono utilizzando la penna specificata in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.drawing/graphics/drawpolygon/

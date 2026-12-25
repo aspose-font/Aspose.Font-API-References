@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::HttpClient::set_Timeout"
+title: "System::Net::Http::HttpClient::set_Timeout metodo"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpClient::set_Timeout. Imposta l'intervallo di tempo da attendere prima che la richiesta scada in C++."
+description: "System::Net::Http::HttpClient::set_Timeout metodo. Imposta l'intervallo di tempo da attendere prima che la richiesta scada in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http/httpclient/set_timeout/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClient::set_Timeout(TimeSpan value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | TimeSpan | Il valore che verrà impostato. |
+| valore | TimeSpan | Il valore che sarà impostato. |
 
 ## Vedi anche
 

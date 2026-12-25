@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/ienumerable/cbegin/
 ## IEnumerable::cbegin method
 
 
-Restituisce un iteratore che punta al primo elemento qualificato come const (se presente) della collezione.
+Restituisce l'iteratore che punta al primo elemento qualificato come const (se presente) della collezione.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::cbegin() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Byte::MinValue campo"
+title: "Campo System::Byte::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font per C++"
-description: "System::Byte::MinValue campo. Il valore più piccolo possibile in C++."
+description: "Campo System::Byte::MinValue. Il valore più piccolo possibile in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/byte/minvalue/

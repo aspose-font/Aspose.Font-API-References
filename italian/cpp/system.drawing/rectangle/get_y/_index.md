@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Rectangle::get_Y"
+title: "System::Drawing::Rectangle::get_Y metodo"
 linktitle: "get_Y"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Rectangle::get_Y. Restituisce la coordinata Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Rectangle::get_Y metodo. Restituisce la coordinata Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.drawing/rectangle/get_y/

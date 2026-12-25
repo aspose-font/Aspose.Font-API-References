@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkGoldenrod metodo"
+title: "Metodo System::Drawing::Pens::get_DarkGoldenrod"
 linktitle: "get_DarkGoldenrod"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_DarkGoldenrod metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFB8860B in C++."
+description: "Metodo System::Drawing::Pens::get_DarkGoldenrod. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFB8860B in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.drawing/pens/get_darkgoldenrod/

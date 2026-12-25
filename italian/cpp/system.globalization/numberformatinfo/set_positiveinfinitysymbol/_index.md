@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol"
 linktitle: "set_PositiveInfinitySymbol"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol metodo. Imposta il simbolo di infinito positivo in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol. Imposta il simbolo di infinito positivo in C++."
 type: docs
 weight: 5800
 url: /it/cpp/system.globalization/numberformatinfo/set_positiveinfinitysymbol/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/set_positiveinfinitysymbol/
 ## NumberFormatInfo::set_PositiveInfinitySymbol method
 
 
-Imposta il simbolo di infinito positivo.
+Imposta il simbolo dell'infinito positivo.
 
 ```cpp
 void System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol(const String &value)
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol(const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Simbolo di infinito positivo. |
+| valore | const String\\& | Simbolo di infinito positivo. |
 
 ## Vedi anche
 

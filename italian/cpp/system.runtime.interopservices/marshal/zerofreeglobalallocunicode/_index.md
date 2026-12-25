@@ -1,10 +1,10 @@
 ---
-title: "metodo System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode"
+title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode metodo"
 linktitle: "ZeroFreeGlobalAllocUnicode"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode. Libera il puntatore a stringa non gestita che è stato allocato usando il metodo SecureStringToGlobalAllocUnicode in C++."
+description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode metodo. Libera il puntatore a stringa non gestita che è stato allocato usando il metodo SecureStringToGlobalAllocUnicode in C++."
 type: docs
-weight: 2200
+weight: 2500
 url: /it/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocunicode/
 ---
 ## Marshal::ZeroFreeGlobalAllocUnicode method

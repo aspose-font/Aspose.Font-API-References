@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_MemoryBmp metodo"
+title: "System::Drawing::Imaging::ImageFormat::get_MemoryBmp method"
 linktitle: "get_MemoryBmp"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageFormat::get_MemoryBmp metodo. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato di un bitmap in memoria in C++."
+description: "System::Drawing::Imaging::ImageFormat::get_MemoryBmp method. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato di un bitmap in memoria in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing.imaging/imageformat/get_memorybmp/

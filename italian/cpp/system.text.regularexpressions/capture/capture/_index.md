@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Capture::Capture constructor"
+title: "Costruttore System::Text::RegularExpressions::Capture::Capture"
 linktitle: "Capture"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Capture::Capture constructor. Costruttore in C++."
+description: "Costruttore System::Text::RegularExpressions::Capture::Capture. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text.regularexpressions/capture/capture/

@@ -1,8 +1,8 @@
 ---
-title: "classe System::Net::Http::Headers::StringWithQualityHeaderValue"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue classe"
 linktitle: "StringWithQualityHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "classe System::Net::Http::Headers::StringWithQualityHeaderValue. Rappresenta un valore con una qualità aggiuntiva di un'intestazione stringa. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue classe. Rappresenta un valore con una qualità aggiuntiva di un'intestazione stringa. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.net.http.headers/stringwithqualityheadervalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/stringwithqualityheadervalue/
 ## StringWithQualityHeaderValue class
 
 
-Rappresenta un valore con una qualità aggiuntiva di un'intestazione stringa. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un valore con una qualità aggiuntiva di un'intestazione stringa. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class StringWithQualityHeaderValue : public System::ICloneable
@@ -24,12 +24,12 @@ class StringWithQualityHeaderValue : public System::ICloneable
 | [get_Quality](./get_quality/)() | Restituisce una qualità. |
 | [get_Value](./get_value/)() | Informazioni RTTI. |
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
-| static [GetStringWithQualityLength](./getstringwithqualitylength/)(String, int32_t, System::SharedPtr\<Object\>\&) | Converte una stringa fornita dall'indice specificato in un'istanza della classe [StringWithQualityHeaderValue](./). |
-| static [Parse](./parse/)(String) | Converte una stringa fornita in un'istanza della classe [StringWithQualityHeaderValue](./). |
+| static [GetStringWithQualityLength](./getstringwithqualitylength/)(String, int32_t, System::SharedPtr\<Object\>\&) | Converte una stringa passata dall'indice specificato in un'istanza della classe [StringWithQualityHeaderValue](./). |
+| static [Parse](./parse/)(String) | Converte una stringa passata in un'istanza della classe [StringWithQualityHeaderValue](./). |
 | [StringWithQualityHeaderValue](./stringwithqualityheadervalue/)(String) | Crea una nuova istanza. |
 | [StringWithQualityHeaderValue](./stringwithqualityheadervalue/)(String, double) | Crea una nuova istanza. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
-| static [TryParse](./tryparse/)(String, System::SharedPtr\<StringWithQualityHeaderValue\>\&) | Tenta di convertire una stringa fornita in un'istanza della classe [StringWithQualityHeaderValue](./). |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
+| static [TryParse](./tryparse/)(String, System::SharedPtr\<StringWithQualityHeaderValue\>\&) | Tenta di convertire una stringa passata in un'istanza della classe [StringWithQualityHeaderValue](./). |
 ## Vedi anche
 
 * Class [ICloneable](../../system/icloneable/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbProviderFactory::CreateCommand metodo"
+title: "Metodo System::Data::Common::DbProviderFactory::CreateCommand"
 linktitle: "CreateCommand"
 second_title: "Aspose.Font per C++"
-description: "System::Data::Common::DbProviderFactory::CreateCommand metodo. Informazioni RTTI in C++."
+description: "Metodo System::Data::Common::DbProviderFactory::CreateCommand. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data.common/dbproviderfactory/createcommand/
@@ -19,7 +19,7 @@ virtual SharedPtr<DbCommand> System::Data::Common::DbProviderFactory::CreateComm
 
 ### ReturnValue
 
-Comando vuoto per il database coperto da questo provider.
+Comando vuoto al database coperto da questo provider.
 ## Osservazioni
 
 

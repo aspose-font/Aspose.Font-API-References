@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/emftype/
 ## EmfType enum
 
 
-Specifica i tipi di record che vengono inseriti in un file EMF.
+Specifica i tipi di record che sono inseriti in un file EMF.
 
 ```cpp
 enum class EmfType
@@ -20,9 +20,9 @@ enum class EmfType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| EmfOnly | n/a | [Windows](../../system.windows/) metafile avanzato. Contiene comandi GDI. I metafile di questo tipo sono chiamati file EMF. |
-| EmfPlusOnly | n/a | [Windows](../../system.windows/) metafile avanzato plus. Contiene comandi GDI+. I metafile di questo tipo sono chiamati file EMF+. |
-| EmfPlusDual | n/a | Dual [Windows](../../system.windows/) metafile avanzato. Contiene comandi GDI e GDI+ equivalenti. I metafile di questo tipo sono chiamati file EMF+. |
+| EmfOnly | n/a | [Windows](../../system.windows/) metafile avanzato. Contiene comandi GDI. I metafile di questo tipo sono indicati come file EMF. |
+| EmfPlusOnly | n/a | [Windows](../../system.windows/) metafile avanzato plus. Contiene comandi GDI+. I metafile di questo tipo sono indicati come file EMF+. |
+| EmfPlusDual | n/a | Dual [Windows](../../system.windows/) metafile avanzato. Contiene comandi equivalenti GDI e GDI+. I metafile di questo tipo sono indicati come file EMF+. |
 
 ## Vedi anche
 

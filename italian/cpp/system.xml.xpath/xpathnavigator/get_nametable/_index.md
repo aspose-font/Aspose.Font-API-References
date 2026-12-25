@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_NameTable metodo"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::get_NameTable metodo. Quando sovrascritto in una classe derivata, ottiene l'XmlNameTable dell'XPathNavigator in C++."
+description: "System::Xml::XPath::XPathNavigator::get_NameTable metodo. Quando sovrascritto in una classe derivata, ottiene l'XmlNameTable del XPathNavigator in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_nametable/

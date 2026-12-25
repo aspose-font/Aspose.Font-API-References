@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Cookie::get_Plain"
+title: "System::Net::Cookie::get_Plain method"
 linktitle: "get_Plain"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Cookie::get_Plain. Restituisce un valore che indica se la specifica del cookie è ''Plain'' in C++."
+description: "System::Net::Cookie::get_Plain method. Restituisce un valore che indica se la specifica del cookie è ''Plain'' in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net/cookie/get_plain/

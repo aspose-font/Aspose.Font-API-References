@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation method"
+title: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation metodo"
 linktitle: "set_ContentLocation"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation method. Imposta un valore dell'intestazione ''Content-Location'' in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation metodo. Imposta un valore dell'intestazione ''Content-Location'' in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net.http.headers/httpcontentheaders/set_contentlocation/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentLocation(System:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<Uri\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<Uri\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

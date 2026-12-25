@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Interlocked::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::Interlocked::Add metodo. Incrementa il valore in modo atomico in C++."
 type: docs
@@ -19,12 +19,12 @@ static int32_t System::Threading::Interlocked::Add(int32_t &location1, int32_t v
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location1 | int32_t\& | Riferimento variabile da aumentare. |
+| location1 | int32_t\& | Riferimento variabile da incrementare. |
 | valore | int32_t | Valore da aggiungere a **location1**. |
 
 ### ReturnValue
 
-Valore della variabile subito dopo che è stato aumentato.
+Valore della variabile subito dopo che è stato incrementato.
 
 ## Vedi anche
 
@@ -43,12 +43,12 @@ static int64_t System::Threading::Interlocked::Add(int64_t &location1, int64_t v
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location1 | int64_t\& | Riferimento variabile da aumentare. |
+| location1 | int64_t\& | Riferimento variabile da incrementare. |
 | valore | int64_t | Valore da aggiungere a **location1**. |
 
 ### ReturnValue
 
-Valore della variabile subito dopo che è stato aumentato.
+Valore della variabile subito dopo che è stato incrementato.
 
 ## Vedi anche
 

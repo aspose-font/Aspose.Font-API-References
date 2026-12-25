@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/type1fontmetrics/get_descender/
 ## Type1FontMetrics::get_Descender method
 
 
-Restituisce il valore discendente.
+Ottiene il valore del discendente.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_Descender() override

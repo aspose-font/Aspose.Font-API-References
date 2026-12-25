@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Runtime::Serialization::FormatterConverter::ToUInt64"
+title: "System::Runtime::Serialization::FormatterConverter::ToUInt64 metodo"
 linktitle: "ToUInt64"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::Serialization::FormatterConverter::ToUInt64. Converte un valore in uint64_t in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToUInt64 metodo. Converte un valore in un uint64_t in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.runtime.serialization/formatterconverter/touint64/
@@ -28,7 +28,6 @@ Il valore convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

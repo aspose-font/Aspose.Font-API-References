@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::get_Description method"
+title: "System::Web::Services::WebServiceAttribute::get_Description metodo"
 linktitle: "get_Description"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceAttribute::get_Description method. Ottiene un messaggio che contiene la descrizione del servizio XML Web in C++."
+description: "System::Web::Services::WebServiceAttribute::get_Description metodo. Ottiene un messaggio che contiene la descrizione del servizio Web XML in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services/webserviceattribute/get_description/

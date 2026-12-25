@@ -1,8 +1,8 @@
 ---
-title: "System::Array::GetLowerBound method"
+title: "Metodo System::Array::GetLowerBound"
 linktitle: "GetLowerBound"
 second_title: "Aspose.Font per C++"
-description: "System::Array::GetLowerBound method. Restituisce il limite inferiore della dimensione specificata in C++."
+description: "Metodo System::Array::GetLowerBound. Restituisce il limite inferiore della dimensione specificata in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system/array/getlowerbound/

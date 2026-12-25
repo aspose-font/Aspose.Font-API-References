@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_Groups metodo"
 linktitle: "get_Groups"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::get_Groups metodo. Restituisce il valore post-compilazione di tutti i gruppi nello schema in C++."
+description: "System::Xml::Schema::XmlSchema::get_Groups metodo. Restituisce il valore post‑compilazione dello schema di tutti i gruppi nello schema in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml.schema/xmlschema/get_groups/

@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::Tasks::Task::Wait method"
+title: "System::Threading::Tasks::Task::Wait metodo"
 linktitle: "Attendi"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::Task::Wait method. Attende che l'attività sia completata in C++."
+description: "System::Threading::Tasks::Task::Wait metodo. Attende il completamento del task in C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /it/cpp/system.threading.tasks/task/wait/
 ---
 ## Task::Wait() method
 
 
-Attende che l'attività sia completata.
+Attende che il task si completi.
 
 ```cpp
 void System::Threading::Tasks::Task::Wait()
@@ -25,7 +25,7 @@ void System::Threading::Tasks::Task::Wait()
 ## Task::Wait(const CancellationToken\&) method
 
 
-Attende che l'attività sia completata con supporto per la cancellazione.
+Attende che il task si completi con supporto alla cancellazione.
 
 ```cpp
 void System::Threading::Tasks::Task::Wait(const CancellationToken &cancellationToken)
@@ -34,7 +34,7 @@ void System::Threading::Tasks::Task::Wait(const CancellationToken &cancellationT
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cancellationToken | const CancellationToken\& | Token per monitorare l'annullamento durante l'attesa |
+| cancellationToken | const CancellationToken\& | Token da monitorare per l'annullamento durante l'attesa |
 
 ## Vedi anche
 

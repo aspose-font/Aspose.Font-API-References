@@ -4,7 +4,7 @@ linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IList::idx_set metodo. Imposta l'elemento all'indice specificato in C++."
 type: docs
-weight: 300
+weight: 400
 url: /it/cpp/system.collections.generic/ilist/idx_set/
 ---
 ## IList::idx_set method
@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IList<T>::idx_set(int index, T value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice dell'elemento da impostare. |
-| valore | T | Valore da impostare sull'elemento selezionato. |
+| index | int | [Index](../../../system/index/) dell'elemento da impostare. |
+| valore | T | Valore da impostare all'elemento selezionato. |
 
 ## Vedi anche
 

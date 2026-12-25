@@ -1,16 +1,16 @@
 ---
-title: "System::MakeSharedPtr method"
-linktitle: "MakeSharedPtr"
+title: "metodo System::MakeSharedPtr"
+linktitle: "CreaPtrCondiviso"
 second_title: "Aspose.Font per C++"
-description: "System::MakeSharedPtr method. Converte un puntatore grezzo in un puntatore intelligente. Sovraccarico per puntatori const. Utile, ad es., quando si utilizza la variabile ''this'' nei metodi C# tradotti come const in C++."
+description: "metodo System::MakeSharedPtr. Converte un puntatore grezzo in smart pointer. Sovraccarico per puntatori const. Utile, per esempio, quando si utilizza la variabile ''this'' nei metodi C# tradotti come const in C++."
 type: docs
-weight: 24900
+weight: 26700
 url: /it/cpp/system/makesharedptr/
 ---
 ## System::MakeSharedPtr(const X *) method
 
 
-Converte un puntatore grezzo in un puntatore intelligente. Sovraccarico per puntatori const. Utile, ad es., quando si utilizza la variabile 'this' nei metodi C# tradotti come const.
+Converte un puntatore grezzo in smart pointer. Sovraccarico per puntatori const. Utile, per esempio, quando si utilizza la variabile 'this' nei metodi C# tradotti come const.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
@@ -27,7 +27,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(const X *p)
 
 ### ReturnValue
 
-Puntatore intelligente condiviso a oggetto.
+Smart pointer condiviso all'oggetto.
 
 ## Vedi anche
 
@@ -37,7 +37,7 @@ Puntatore intelligente condiviso a oggetto.
 ## System::MakeSharedPtr(X *) method
 
 
-Converte un puntatore grezzo in un puntatore intelligente.
+Converte un puntatore grezzo in smart pointer.
 
 ```cpp
 template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
@@ -54,7 +54,7 @@ template<class X> SmartPtr<X> System::MakeSharedPtr(X *p)
 
 ### ReturnValue
 
-Puntatore intelligente condiviso a oggetto.
+Smart pointer condiviso all'oggetto.
 
 ## Vedi anche
 

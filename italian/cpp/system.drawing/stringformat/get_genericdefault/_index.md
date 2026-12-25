@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::get_GenericDefault metodo"
+title: "Metodo System::Drawing::StringFormat::get_GenericDefault"
 linktitle: "get_GenericDefault"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::get_GenericDefault metodo. Restituisce un oggetto StringFormat che rappresenta un formato predefinito generico in C++."
+description: "Metodo System::Drawing::StringFormat::get_GenericDefault. Restituisce un oggetto StringFormat che rappresenta un formato predefinito generico in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.drawing/stringformat/get_genericdefault/
@@ -19,7 +19,6 @@ static SharedPtr<StringFormat> System::Drawing::StringFormat::get_GenericDefault
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringFormat](../)
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

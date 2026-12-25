@@ -2,7 +2,7 @@
 title: "Metodo System::DateTime::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::CompareTo. Confronta due valori di data e ora rappresentati dall'oggetto corrente e dall'istanza specificata della classe DateTime e restituisce il valore che indica le posizioni relative dei valori sulla linea temporale in C++."
+description: "Metodo System::DateTime::CompareTo. Confronta due valori data e ora rappresentati dall'oggetto corrente e dall'istanza specificata della classe DateTime e restituisce il valore che indica le posizioni relative dei valori sulla linea temporale in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/datetime/compareto/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/compareto/
 ## DateTime::CompareTo method
 
 
-Confronta due valori di data e ora rappresentati dall'oggetto corrente e dall'istanza specificata della classe [DateTime](../) e restituisce il valore che indica le posizioni relative dei valori sulla linea temporale.
+Confronta due valori data e ora rappresentati dall'oggetto corrente e dall'istanza specificata della classe [DateTime](../) e restituisce il valore che indica le posizioni relative dei valori sulla linea temporale.
 
 ```cpp
 int System::DateTime::CompareTo(DateTime value) const
@@ -27,7 +27,6 @@ Un valore inferiore a 0 se l'oggetto corrente rappresenta un valore precedente a
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

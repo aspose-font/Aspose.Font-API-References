@@ -24,7 +24,6 @@ bool System::Drawing::Region::IsEmpty(const SharedPtr<Graphics> &g) const
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

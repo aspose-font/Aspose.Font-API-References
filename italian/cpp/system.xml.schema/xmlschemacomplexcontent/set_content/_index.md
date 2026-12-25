@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::set_Content metodo"
+title: "System::Xml::Schema::XmlSchemaComplexContent::set_Content method"
 linktitle: "set_Content"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaComplexContent::set_Content metodo. Imposta il contenuto in C++."

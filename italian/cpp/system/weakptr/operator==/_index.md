@@ -19,7 +19,7 @@ bool System::WeakPtr<T>::operator==(std::nullptr_t) const
 
 ### ReturnValue
 
-Vero se il puntatore debole è nullo, altrimenti falso.
+Vero se il puntatore debole è nullo, falso altrimenti.
 
 ## Vedi anche
 

@@ -19,7 +19,7 @@ Reference System::Collections::BitArray::operator[](int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del bit da accedere. |
+| index | int | [Index](../../../system/index/) del bit da accedere. |
 
 ### ReturnValue
 

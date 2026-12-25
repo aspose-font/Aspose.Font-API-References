@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstale/
 ## CacheControlHeaderValue::get_MaxStale method
 
 
-Restituisce il valore che determina se il client accetterà le risposte scadute.
+Ottiene il valore che determina se il client accetterà le risposte scadute.
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStale()

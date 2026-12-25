@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth metodo"
 linktitle: "get_XAvgCharWidth"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth method. Ottiene il parametro Larghezza media dei caratteri in C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth metodo. Ottiene il parametro Larghezza media dei caratteri in C++."
 type: docs
 weight: 2700
 url: /it/cpp/aspose.font.ttftables/ttfos2table/get_xavgcharwidth/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_xavgcharwidth/
 ## TtfOs2Table::get_XAvgCharWidth method
 
 
-Ottiene il parametro Larghezza Media del Carattere.
+Ottiene il parametro Average Character Width.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_XAvgCharWidth() const

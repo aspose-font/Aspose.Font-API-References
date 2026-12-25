@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::HexEscape"
+title: "System::Uri::HexEscape metodo"
 linktitle: "HexEscape"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::HexEscape. Restituisce l'equivalente esadecimale del carattere specificato in C++."
+description: "System::Uri::HexEscape metodo. Restituisce l'equivalente esadecimale del carattere specificato in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system/uri/hexescape/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Size metodo"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Size method"
 linktitle: "set_Size"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Size metodo. Imposta una dimensione approssimativa del file in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_Size method. Imposta una dimensione approssimativa del file in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/set_size/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_Size(Nullabl
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | Nullable\<int64_t\> | Il valore che verrà impostato. |
+| valore | Nullable\<int64_t\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

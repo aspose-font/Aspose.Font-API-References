@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MinValue campo"
+title: "Campo System::DateTimeOffset::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::MinValue campo. Ottiene il valore più antico di DateTimeOffset in C++."
+description: "Campo System::DateTimeOffset::MinValue. Ottiene il valore più antico di DateTimeOffset in C++."
 type: docs
 weight: 6300
 url: /it/cpp/system/datetimeoffset/minvalue/

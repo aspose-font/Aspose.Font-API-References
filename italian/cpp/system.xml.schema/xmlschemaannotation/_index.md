@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnnotation classe"
+title: "System::Xml::Schema::XmlSchemaAnnotation class"
 linktitle: "XmlSchemaAnnotation"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaAnnotation. Rappresenta l'elemento di annotazione del World Wide Web Consortium (W3C) in C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation class. Rappresenta l'elemento di annotazione del World Wide Web Consortium (W3C) in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemaannotation/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaannotation/
 ## XmlSchemaAnnotation class
 
 
-Rappresenta il World Wide [Web](../../system.web/) Consortium (W3C) **annotation** elemento.
+Rappresenta l'elemento **annotation** del World Wide [Web](../../system.web/) Consortium (W3C).
 
 ```cpp
 class XmlSchemaAnnotation : public System::Xml::Schema::XmlSchemaObject
@@ -28,14 +28,14 @@ class XmlSchemaAnnotation : public System::Xml::Schema::XmlSchemaObject
 | [XmlSchemaAnnotation](./xmlschemaannotation/)() | Inizializza una nuova istanza della classe [XmlSchemaAnnotation](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

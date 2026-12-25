@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.ttf/ttfencoding/decodetogidparameterized/
 La versione parametrizzata consente di utilizzare una tabella CMap specifica (non Unicode).
 
 ```cpp
-System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(System::SharedPtr<IEncodingParameters> parameters, uint32_t charCode) override
+System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Ttf::TtfEncoding::DecodeToGidParameterized(const System::SharedPtr<IEncodingParameters> &parameters, uint32_t charCode) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| parameters | System::SharedPtr\<IEncodingParameters\> | Implementazione dell'interfaccia [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
+| parameters | const System::SharedPtr\<IEncodingParameters\>\& | Implementazione dell'interfaccia [IEncodingParameters](../../../aspose.font/iencodingparameters/). |
 | charCode | uint32_t | Codice carattere per cui ottenere l'identificatore del glifo. |
 
 ### ReturnValue

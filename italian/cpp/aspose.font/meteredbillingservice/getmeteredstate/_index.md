@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredBillingService::GetMeteredState metodo"
 linktitle: "GetMeteredState"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::MeteredBillingService::GetMeteredState metodo. Ottiene lo stato a consumo in C++."
+description: "Aspose::Font::MeteredBillingService::GetMeteredState metodo. Ottiene lo stato misurato in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font/meteredbillingservice/getmeteredstate/
@@ -19,7 +19,7 @@ static MeteredState Aspose::Font::MeteredBillingService::GetMeteredState()
 
 ### ReturnValue
 
-stato a consumo
+stato misurato
 
 ## Vedi anche
 

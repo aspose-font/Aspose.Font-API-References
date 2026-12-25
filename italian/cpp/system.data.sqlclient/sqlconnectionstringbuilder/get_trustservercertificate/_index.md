@@ -10,7 +10,7 @@ url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_trustservercer
 ## SqlConnectionStringBuilder::get_TrustServerCertificate method
 
 
-Verifica se la connessione è protetta usando il certificato di fiducia del server.
+Verifica se la connessione è protetta usando il certificato trust server.
 
 ```cpp
 bool System::Data::SqlClient::SqlConnectionStringBuilder::get_TrustServerCertificate() const

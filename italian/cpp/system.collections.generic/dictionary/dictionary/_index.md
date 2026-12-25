@@ -74,7 +74,7 @@ System::Collections::Generic::Dictionary<TKey, TValue>::Dictionary(const SharedP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | Dizionario sorgente. |
+| src | const SharedPtr\<IDictionary\<TKey, TValue\>\>\& | Dizionario di origine. |
 | comparer | const SharedPtr\<IEqualityComparer\<TKey\>\>\& | [Comparer](../../comparer/) oggetto da utilizzare. |
 
 ## Vedi anche

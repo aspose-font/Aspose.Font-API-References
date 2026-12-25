@@ -1,10 +1,10 @@
 ---
 title: "Metodo System::DynamicCast"
-linktitle: "CastDinamico"
+linktitle: "DynamicCast"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::DynamicCast. Esegue il cast dinamico su oggetti Exception in C++."
 type: docs
-weight: 17000
+weight: 18500
 url: /it/cpp/system/dynamiccast/
 ---
 ## System::DynamicCast(const TFrom\&) method
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> std::enable_if<IsExceptionWrapper<TFrom>::
 
 ### ReturnValue
 
-Risultato del cast se il cast è consentito.
+Esegui il cast del risultato se il cast è consentito.
 
 ## Deprecated
 Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
@@ -40,7 +40,7 @@ Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
 ## System::DynamicCast(SmartPtr\<TFrom\> const\&) method
 
 
-Esegue cast dinamico su oggetti [SmartPtr](../smartptr/).
+Esegue il cast dinamico su oggetti [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &&!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::DynamicCast(SmartPtr<TFrom> const &obj)
@@ -58,7 +58,7 @@ template<typename TTo,typename TFrom> std::enable_if<!std::is_enum<TTo>::value &
 
 ### ReturnValue
 
-Risultato del cast se il cast è consentito.
+Esegui il cast del risultato se il cast è consentito.
 
 ## Deprecated
 Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
@@ -71,38 +71,7 @@ Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
 ## System::DynamicCast(SmartPtr\<TFrom\>) method
 
 
-Estrae l'enumerazione incapsulata tramite cast.
-
-```cpp
-template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| TTo | Tipo di enumerazione di destinazione. |
-| TFrom | Tipo di puntatore di origine. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| obj | SmartPtr\<TFrom\> | Puntatore all'oggetto da cui estrarre i dati. |
-
-### ReturnValue
-
-Valore enum non incapsulato.
-
-## Deprecated
-Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
-
-## Vedi anche
-
-* Class [SmartPtr](../smartptr/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::DynamicCast(SmartPtr\<TFrom\>) method
-
-
-Esegue cast dinamico su oggetti verso oggetti [Exception](../exception/).
+Esegue il cast dinamico su oggetti verso oggetti [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
@@ -120,7 +89,7 @@ template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object
 
 ### ReturnValue
 
-Risultato del cast se il cast è consentito.
+Esegui il cast del risultato se il cast è consentito.
 
 ## Deprecated
 Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
@@ -128,6 +97,37 @@ Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
 ## Vedi anche
 
 * Class [Object](../object/)
+* Class [SmartPtr](../smartptr/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::DynamicCast(SmartPtr\<TFrom\>) method
+
+
+Estrae l'enumerazione boxed tramite cast.
+
+```cpp
+template<typename TTo,typename TFrom> std::enable_if<std::is_enum<TTo>::value, TTo>::type System::DynamicCast(SmartPtr<TFrom> obj)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| TTo | Tipo enum di destinazione. |
+| TFrom | Tipo di puntatore di origine. |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| obj | SmartPtr\<TFrom\> | Puntatore all'oggetto da cui estrarre i dati. |
+
+### ReturnValue
+
+Valore enum estratto.
+
+## Deprecated
+Mantenuto per compatibilità retroattiva. Usa ExplicitCast invece.
+
+## Vedi anche
+
 * Class [SmartPtr](../smartptr/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)

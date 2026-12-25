@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision"
 linktitle: "get_FontRevision"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision metodo. Ottiene il valore fisso fontRevision impostato dal produttore del font in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision. Ottiene il valore fisso fontRevision impostato dal produttore del font in C++."
 type: docs
 weight: 600
 url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_fontrevision/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_fontrevision/
 ## TtfHeadTable::get_FontRevision method
 
 
-Restituisce fixed fontRevision impostato dal produttore del font.
+Ottiene fixed fontRevision impostato dal produttore del font.
 
 ```cpp
 float Aspose::Font::TtfTables::TtfHeadTable::get_FontRevision() const

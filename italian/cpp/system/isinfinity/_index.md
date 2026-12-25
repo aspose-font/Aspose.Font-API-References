@@ -1,10 +1,10 @@
 ---
 title: "Metodo System::IsInfinity"
-linktitle: "IsInfinity"
+linktitle: "ÈInfinito"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::IsInfinity. Determina se il valore specificato rappresenta l'infinito in C++."
 type: docs
-weight: 22700
+weight: 24400
 url: /it/cpp/system/isinfinity/
 ---
 ## System::IsInfinity method

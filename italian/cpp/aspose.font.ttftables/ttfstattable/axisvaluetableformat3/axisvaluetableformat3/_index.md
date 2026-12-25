@@ -20,7 +20,7 @@ Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::AxisValueTableForm
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | flag | uint16_t | Flag |
-| valueNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore dell'attributo |
+| valueNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo |
 | axisIndex | uint16_t | Spec: indice a base zero nell'array dei record degli assi che identifica l'asse di variazione di design a cui si applica la tabella dei valori dell'asse. Deve essere inferiore a designAxisCount. |
 | valore | float | Il valore numerico per questo valore di attributo. |
 | linkedValue | float | Il valore numerico per una mappatura collegata allo stile da questo valore. |

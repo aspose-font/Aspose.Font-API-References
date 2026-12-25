@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/basedictionary/containsvalue/
 ## BaseDictionary::ContainsValue method
 
 
-Verifica se il valore è presente nel dizionario. Usa l'operatore == per confrontare i valori.
+Verifica se il valore è presente nel dizionario. Utilizza l'operatore == per confrontare i valori.
 
 ```cpp
 bool System::Collections::Generic::BaseDictionary<Map>::ContainsValue(const mapped_t &value)

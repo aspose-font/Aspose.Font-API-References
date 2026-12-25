@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed()
 
 ### ReturnValue
 
-Se questo valore è **true**, i dati di carattere sono consentiti tra gli elementi figli del tipo complesso (modello di contenuto misto). Il valore predefinito è **false**. Opzionale.
+Se questo valore è **true**, i dati carattere sono consentiti tra gli elementi figli del tipo complesso (modello di contenuto misto). Il valore predefinito è **false**. Opzionale.
 
 ## Vedi anche
 

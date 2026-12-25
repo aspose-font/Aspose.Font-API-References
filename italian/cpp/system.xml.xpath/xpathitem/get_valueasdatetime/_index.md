@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime method"
+title: "System::Xml::XPath::XPathItem::get_ValueAsDateTime metodo"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime method. Quando viene sovrascritto in una classe derivata, restituisce il valore dell'elemento come DateTime in C++."
+description: "System::Xml::XPath::XPathItem::get_ValueAsDateTime metodo. Quando sovrascritto in una classe derivata, ottiene il valore dell''elemento come DateTime in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathitem/get_valueasdatetime/
 ## XPathItem::get_ValueAsDateTime method
 
 
-Quando viene sovrascritto in una classe derivata, restituisce il valore dell'elemento come un [DateTime](../../../system/datetime/).
+Quando sovrascritto in una classe derivata, ottiene il valore dell'elemento come un [DateTime](../../../system/datetime/).
 
 ```cpp
 virtual DateTime System::Xml::XPath::XPathItem::get_ValueAsDateTime()=0

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoding::GetChars"
+title: "System::Text::Encoding::GetChars metodo"
 linktitle: "GetChars"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoding::GetChars. Ottiene i caratteri risultanti dalla decodifica di un buffer di byte in C++."
+description: "System::Text::Encoding::GetChars metodo. Ottiene i caratteri risultanti dalla decodifica di un buffer di byte in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.text/encoding/getchars/

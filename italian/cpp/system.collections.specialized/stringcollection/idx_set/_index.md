@@ -19,7 +19,7 @@ void System::Collections::Specialized::StringCollection::idx_set(int index, cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice in cui impostare la stringa. |
+| index | int | [Index](../../../system/index/) per impostare la stringa a. |
 | value | const System::String\& | [String](../../../system/string/) valore da impostare all'indice specificato. |
 
 ## Vedi anche

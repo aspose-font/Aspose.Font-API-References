@@ -25,6 +25,5 @@ Il proxy che utilizza le impostazioni non dinamiche di Internet Explorer.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [WebProxy](../)
-* Class [WebProxy](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

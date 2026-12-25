@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDeclaration::get_NodeType metodo"
+title: "Metodo System::Xml::XmlDeclaration::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDeclaration::get_NodeType metodo. Restituisce il tipo del nodo corrente in C++."
+description: "Metodo System::Xml::XmlDeclaration::get_NodeType. Restituisce il tipo del nodo corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmldeclaration/get_nodetype/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Sockets::Socket::Connect"
+title: "System::Net::Sockets::Socket::Connect metodo"
 linktitle: "Connect"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Sockets::Socket::Connect. Stabilisce una connessione al endpoint remoto specificato in C++."
+description: "System::Net::Sockets::Socket::Connect metodo. Stabilisce una connessione al punto finale remoto specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net.sockets/socket/connect/
@@ -40,7 +40,7 @@ void System::Net::Sockets::Socket::Connect(System::ArrayPtr<System::SharedPtr<IP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| addresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Gli indirizzi IP dell'host remoto. |
+| indirizzi | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Gli indirizzi IP dell'host remoto. |
 | porta | int32_t | Il numero di porta dell'host remoto. |
 
 ## Vedi anche
@@ -84,7 +84,7 @@ void System::Net::Sockets::Socket::Connect(System::SharedPtr<IPAddress> address,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo IP dell'host remoto. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo IP dell'host remoto. |
 | porta | int32_t | Il numero di porta dell'host remoto. |
 
 ## Vedi anche

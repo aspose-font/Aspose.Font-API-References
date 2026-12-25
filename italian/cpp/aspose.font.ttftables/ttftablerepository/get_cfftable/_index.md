@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_CffTable metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfTableRepository::get_CffTable"
 linktitle: "get_CffTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_CffTable metodo. Ottiene la tabella cff in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfTableRepository::get_CffTable. Ottiene la tabella cff in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttftablerepository/get_cfftable/

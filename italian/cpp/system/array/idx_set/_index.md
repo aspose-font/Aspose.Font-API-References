@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::idx_set"
+title: "System::Array::idx_set metodo"
 linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::idx_set. Imposta il valore specificato come elemento dell'array all'indice specificato in C++."
+description: "System::Array::idx_set metodo. Imposta il valore specificato come elemento dell'array all'indice specificato in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system/array/idx_set/
@@ -19,7 +19,7 @@ virtual void System::Array<T>::idx_set(int index, T value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice dove impostare il valore |
+| index | int | [Index](../../index/) per impostare il valore a |
 | valore | T | Valore da impostare all'indice specificato |
 
 ## Vedi anche

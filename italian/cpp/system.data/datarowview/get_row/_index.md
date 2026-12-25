@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataRowView::get_Row metodo"
+title: "Metodo System::Data::DataRowView::get_Row"
 linktitle: "get_Row"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataRowView::get_Row metodo. Informazioni RTTI in C++."
+description: "Metodo System::Data::DataRowView::get_Row. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/datarowview/get_row/
@@ -23,7 +23,7 @@ System::SharedPtr<System::Data::DataRow> System::Data::DataRowView::get_Row()
 ## Osservazioni
 
 
-Ottiene la riga disponibile attraverso la vista.
+Ottiene la riga disponibile tramite la visualizzazione.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

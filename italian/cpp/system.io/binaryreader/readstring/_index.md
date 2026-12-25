@@ -10,7 +10,7 @@ url: /it/cpp/system.io/binaryreader/readstring/
 ## BinaryReader::ReadString method
 
 
-Legge una stringa dal flusso corrente. La stringa è preceduta dalla lunghezza, codificata come un intero a sette bit alla volta.
+Legge una stringa dal flusso corrente. La stringa è preceduta dalla lunghezza, codificata come intero a sette bit alla volta.
 
 ```cpp
 virtual String System::IO::BinaryReader::ReadString()

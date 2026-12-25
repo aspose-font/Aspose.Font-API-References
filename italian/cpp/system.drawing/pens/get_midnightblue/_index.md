@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MidnightBlue metodo"
+title: "Metodo System::Drawing::Pens::get_MidnightBlue"
 linktitle: "get_MidnightBlue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_MidnightBlue metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF191970 in C++."
+description: "Metodo System::Drawing::Pens::get_MidnightBlue. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF191970 in C++."
 type: docs
 weight: 9100
 url: /it/cpp/system.drawing/pens/get_midnightblue/

@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() metodo"
+title: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font per C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() metodo. Invoca tutti i delegati attualmente presenti nella collezione di delegati. I delegati sono invocati nello stesso ordine in cui sono stati aggiunti alla collezione. L'operatore blocca l'esecuzione finché i delegati sono eseguiti in C++."
+description: "Metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator(). Invoca tutti i delegati attualmente presenti nella collezione di delegati. I delegati vengono invocati nello stesso ordine in cui sono stati aggiunti alla collezione. L'operatore blocca l'esecuzione finché i delegati non sono eseguiti in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /it/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator()/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-Invoca tutti i delegati attualmente presenti nella collezione dei delegati. I delegati sono invocati nello stesso ordine in cui sono stati aggiunti alla collezione. L'operatore blocca l'esecuzione finché i delegati non sono eseguiti.
+Invoca tutti i delegati attualmente presenti nella raccolta di delegati. I delegati sono invocati nello stesso ordine in cui sono stati aggiunti alla raccolta. L'operatore blocca l'esecuzione finché i delegati non sono eseguiti.
 
 ```cpp
 ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const
@@ -19,7 +19,7 @@ ReturnType System::MulticastDelegate<ReturnType(ArgumentTypes...)>::operator()(A
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | ArgumentTypes... | Argomenti da passare ai delegati da invocare |
+| args | ArgumentTypes... | Argomenti da passare ai delegati da invocare |
 
 ### ReturnValue
 

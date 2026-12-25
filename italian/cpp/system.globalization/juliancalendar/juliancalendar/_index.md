@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Globalization::JulianCalendar::JulianCalendar"
+title: "System::Globalization::JulianCalendar::JulianCalendar costruttore"
 linktitle: "JulianCalendar"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Globalization::JulianCalendar::JulianCalendar. Costruttore in C++."
+description: "System::Globalization::JulianCalendar::JulianCalendar costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.globalization/juliancalendar/juliancalendar/

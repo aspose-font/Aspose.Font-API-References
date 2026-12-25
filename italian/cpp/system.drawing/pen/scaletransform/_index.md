@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::ScaleTransform"
+title: "System::Drawing::Pen::ScaleTransform metodo"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::ScaleTransform. Scala la trasformazione geometrica locale dei fattori specificati nell'ordine specificato in C++."
+description: "System::Drawing::Pen::ScaleTransform metodo. Scala la trasformazione geometrica locale dei fattori specificati nell'ordine specificato in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.drawing/pen/scaletransform/

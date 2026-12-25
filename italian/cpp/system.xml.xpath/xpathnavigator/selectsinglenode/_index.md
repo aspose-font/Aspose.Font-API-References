@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::SelectSingleNode"
+title: "System::Xml::XPath::XPathNavigator::SelectSingleNode method"
 linktitle: "SelectSingleNode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::SelectSingleNode. Seleziona un singolo nodo nel XPathNavigator utilizzando l'oggetto XPathExpression specificato in C++."
+description: "System::Xml::XPath::XPathNavigator::SelectSingleNode method. Seleziona un singolo nodo nello XPathNavigator usando l'oggetto XPathExpression specificato in C++."
 type: docs
 weight: 7500
 url: /it/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/selectsinglenode/
 ## XPathNavigator::SelectSingleNode(SharedPtr\<XPathExpression\>) method
 
 
-Seleziona un singolo nodo nel [XPathNavigator](../) utilizzando l'oggetto [XPathExpression](../../xpathexpression/) specificato.
+Seleziona un singolo nodo nel [XPathNavigator](../) usando l'oggetto [XPathExpression](../../xpathexpression/) specificato.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(SharedPtr<XPathExpression> expression)
@@ -62,7 +62,7 @@ Un oggetto [XPathNavigator](../) che contiene il primo nodo corrispondente per l
 ## XPathNavigator::SelectSingleNode(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Seleziona un singolo nodo nell'oggetto [XPathNavigator](../) utilizzando la query [XPath](../../) specificata con l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indicato per risolvere i prefissi dei namespace.
+Seleziona un singolo nodo nell'oggetto [XPathNavigator](../) utilizzando la query [XPath](../../) specificata con l'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) indicato per risolvere i prefissi di spazio dei nomi.
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSingleNode(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -72,7 +72,7 @@ virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::SelectSing
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | xpath | String | Una [String](../../../system/string/) che rappresenta un'espressione [XPath](../../). |
-| resolver | SharedPtr\<IXmlNamespaceResolver\> | L'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilizzato per risolvere i prefissi dei namespace nella query [XPath](../../). |
+| resolver | SharedPtr\<IXmlNamespaceResolver\> | L'oggetto [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) utilizzato per risolvere i prefissi di spazio dei nomi nella query [XPath](../../). |
 
 ### ReturnValue
 

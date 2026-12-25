@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::CreateCustomTimeZone method"
+title: "System::TimeZoneInfo::CreateCustomTimeZone metodo"
 linktitle: "CreateCustomTimeZone"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TimeZoneInfo::CreateCustomTimeZone. Crea un fuso orario personalizzato in C++."
+description: "System::TimeZoneInfo::CreateCustomTimeZone metodo. Crea un fuso orario personalizzato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/timezoneinfo/createcustomtimezone/
@@ -19,10 +19,10 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| id | const String\& | Identificatore del fuso orario. |
+| id | const String\\& | Identificatore del fuso orario. |
 | base_utc_offset | TimeSpan | Intervallo di tempo tra l'ora standard del fuso orario corrente e l'ora UTC. |
-| display_name | const String\& | Nome visualizzato. |
-| standard_display_name | const String\& | Nome dell'ora standard. |
+| display_name | const String\\& | Nome visualizzato. |
+| standard_display_name | const String\\& | Nome dell'ora standard. |
 
 ### ReturnValue
 
@@ -48,11 +48,11 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| id | const String\& | Identificatore del fuso orario. |
+| id | const String\\& | Identificatore del fuso orario. |
 | base_utc_offset | TimeSpan | Intervallo di tempo tra l'ora standard del fuso orario corrente e l'ora UTC. |
-| display_name | const String\& | Nome visualizzato. |
-| standard_display_name | const String\& | Nome dell'ora standard. |
-| daylight_display_name | const String\& | Nome dell'ora legale. |
+| display_name | const String\\& | Nome visualizzato. |
+| standard_display_name | const String\\& | Nome dell'ora standard. |
+| daylight_display_name | const String\\& | Nome dell'ora legale. |
 | adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) di regole di adeguamento. |
 
 ### ReturnValue
@@ -81,11 +81,11 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| id | const String\& | Identificatore del fuso orario. |
+| id | const String\\& | Identificatore del fuso orario. |
 | base_utc_offset | TimeSpan | Intervallo di tempo tra l'ora standard del fuso orario corrente e l'ora UTC. |
-| display_name | const String\& | Nome visualizzato. |
-| standard_display_name | const String\& | Nome dell'ora standard. |
-| daylight_display_name | const String\& | Nome dell'ora legale. |
+| display_name | const String\\& | Nome visualizzato. |
+| standard_display_name | const String\\& | Nome dell'ora standard. |
+| daylight_display_name | const String\\& | Nome dell'ora legale. |
 | adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) di regole di adeguamento. |
 | disable_daylight_saving_time | bool | True per scartare qualsiasi informazione sull'ora legale presente in adjustment_rules. |
 

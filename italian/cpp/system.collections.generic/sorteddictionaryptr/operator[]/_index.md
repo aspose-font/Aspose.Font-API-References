@@ -19,11 +19,11 @@ V & System::Collections::Generic::SortedDictionaryPtr<T, V>::operator[](const T 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const T\& | Chiave per accedere all'elemento a. |
+| key | const T\& | Chiave per accedere all'elemento a. |
 
 ### ReturnValue
 
-Riferimento all'elemento alla chiave specificata.
+Riferimento all'elemento nella chiave specificata.
 
 ## Vedi anche
 

@@ -2,9 +2,9 @@
 title: "System::Net::HttpStatusDescription classe"
 linktitle: "HttpStatusDescription"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpStatusDescription class. Contiene i metodi di utilità per ottenere la rappresentazione testuale dello stato HTTP in C++."
+description: "System::Net::HttpStatusDescription classe. Contiene i metodi di utilità per ottenere la rappresentazione stringa dello stato HTTP in C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /it/cpp/system.net/httpstatusdescription/
 ---
 ## HttpStatusDescription class

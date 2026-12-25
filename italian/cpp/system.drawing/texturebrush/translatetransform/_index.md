@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::TranslateTransform metodo"
 linktitle: "TranslateTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::TextureBrush::TranslateTransform metodo. Trasla la trasformazione geometrica locale per le dimensioni specificate nell'ordine specificato in C++."
+description: "System::Drawing::TextureBrush::TranslateTransform metodo. Trasla la trasformazione geometrica locale delle dimensioni specificate nell'ordine specificato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/texturebrush/translatetransform/

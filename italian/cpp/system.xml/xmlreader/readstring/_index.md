@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadString metodo"
+title: "System::Xml::XmlReader::ReadString method"
 linktitle: "ReadString"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadString metodo. Quando viene sovrascritto in una classe derivata, legge il contenuto di un elemento o di un nodo di testo come stringa. Tuttavia, si consiglia di utilizzare invece il metodo XmlReader::ReadElementContentAsString, perché offre un modo più semplice per gestire questa operazione in C++."
+description: "System::Xml::XmlReader::ReadString method. Quando sovrascritto in una classe derivata, legge il contenuto di un elemento o di un nodo di testo come stringa. Tuttavia, si consiglia di utilizzare il metodo XmlReader::ReadElementContentAsString, poiché offre un modo più semplice per gestire questa operazione in C++."
 type: docs
 weight: 6900
 url: /it/cpp/system.xml/xmlreader/readstring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readstring/
 ## XmlReader::ReadString method
 
 
-Quando viene sovrascritto in una classe derivata, legge il contenuto di un elemento o di un nodo di testo come stringa. Tuttavia, si consiglia di utilizzare invece il metodo [XmlReader::ReadElementContentAsString](../readelementcontentasstring/), perché offre un modo più semplice per gestire questa operazione.
+Quando viene sovrascritto in una classe derivata, legge il contenuto di un elemento o di un nodo di testo come stringa. Tuttavia, si consiglia di utilizzare invece il metodo [XmlReader::ReadElementContentAsString](../readelementcontentasstring/), poiché fornisce un modo più semplice per gestire questa operazione.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadString()

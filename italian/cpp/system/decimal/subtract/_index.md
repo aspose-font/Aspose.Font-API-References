@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::Subtract"
+title: "System::Decimal::Subtract metodo"
 linktitle: "Sottrai"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::Subtract. Sottrae un valore Decimal specificato da un altro in C++."
+description: "System::Decimal::Subtract metodo. Sottrae un valore Decimal specificato da un altro in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system/decimal/subtract/
@@ -28,7 +28,6 @@ Il risultato della sottrazione di **d2** da **d1**.
 
 ## Vedi anche
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

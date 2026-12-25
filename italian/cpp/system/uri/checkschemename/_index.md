@@ -19,7 +19,7 @@ static bool System::Uri::CheckSchemeName(const String &schemeName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| schemeName | const String\& | Il nome dello schema da testare |
+| schemeName | const String\\& | Il nome dello schema da testare |
 
 ### ReturnValue
 

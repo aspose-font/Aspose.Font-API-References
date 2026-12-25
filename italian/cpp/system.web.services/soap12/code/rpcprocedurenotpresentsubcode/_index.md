@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::RpcProcedureNotPresentSubcode campo"
 linktitle: "RpcProcedureNotPresentSubcode"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap12::Code::RpcProcedureNotPresentSubcode campo. La rappresentazione stringa del codice ''ProcedureNotPresent'' SOAP versione 1.2 in C++."
+description: "System::Web::Services::Soap12::Code::RpcProcedureNotPresentSubcode campo. La rappresentazione stringa del codice SOAP versione 1.2 ''ProcedureNotPresent'' in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.web.services/soap12/code/rpcprocedurenotpresentsubcode/

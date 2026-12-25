@@ -10,7 +10,7 @@ url: /it/cpp/system.net/ipendpoint/get_port/
 ## IPEndPoint::get_Port method
 
 
-Ottiene il numero della porta.
+Ottiene il numero di porta.
 
 ```cpp
 int32_t System::Net::IPEndPoint::get_Port()

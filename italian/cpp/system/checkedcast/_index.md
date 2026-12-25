@@ -2,9 +2,9 @@
 title: "Metodo System::CheckedCast"
 linktitle: "CheckedCast"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::CheckedCast. Determina se il valore specificato rientra nell'intervallo di valori del tipo TTo e, in tal caso, lo converte al tipo TTo in C++."
+description: "Metodo System::CheckedCast. Determina se il valore specificato rientra nell'intervallo di valori del tipo **TTo** e, in tal caso, lo converte al tipo **TTo** in C++."
 type: docs
-weight: 15800
+weight: 17200
 url: /it/cpp/system/checkedcast/
 ---
 ## System::CheckedCast method
@@ -19,7 +19,7 @@ template<typename TTo,typename TFrom> TTo System::CheckedCast(TFrom value)
 
 | Parametro | Descrizione |
 | --- | --- |
-| TTo | Il tipo al quale il valore specificato deve essere convertito |
+| TTo | Il tipo a cui il valore specificato deve essere convertito |
 | TFrom | Il tipo del valore specificato |
 
 | Parametro | Tipo | Descrizione |
@@ -28,7 +28,7 @@ template<typename TTo,typename TFrom> TTo System::CheckedCast(TFrom value)
 
 ### ReturnValue
 
-Il valore del tipo **TTo** equivalente a **value**
+Il valore di tipo **TTo** equivalente a **value**
 
 ## Vedi anche
 

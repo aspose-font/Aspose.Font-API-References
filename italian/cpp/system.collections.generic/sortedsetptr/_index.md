@@ -2,15 +2,15 @@
 title: "System::Collections::Generic::SortedSetPtr classe"
 linktitle: "SortedSetPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedSetPtr classe. Puntatore per mantenere i riferimenti SortedSet. Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
+description: "System::Collections::Generic::SortedSetPtr class. Puntatore per mantenere riferimenti a SortedSet. Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Dovrebbe essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
 type: docs
-weight: 4500
+weight: 5000
 url: /it/cpp/system.collections.generic/sortedsetptr/
 ---
 ## SortedSetPtr class
 
 
-Puntatore per mantenere i riferimenti a [SortedSet](../sortedset/). Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante.
+Puntatore per mantenere riferimenti a [SortedSet](../sortedset/). Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Dovrebbe essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante.
 
 ```cpp
 template<typename T>class SortedSetPtr : public System::SmartPtr<T0>

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Text::EncoderFallbackBuffer::Fallback"
+title: "System::Text::EncoderFallbackBuffer::Fallback metodo"
 linktitle: "Fallback"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Text::EncoderFallbackBuffer::Fallback. Implementa la procedura di fallback reale in C++."
+description: "System::Text::EncoderFallbackBuffer::Fallback metodo. Implementa la procedura di fallback effettiva in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/encoderfallbackbuffer/fallback/
@@ -20,11 +20,11 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknown, i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | charUnknown | char_t | Il codificatore di caratteri non riesce a codificare. |
-| indice | int | Indice del carattere che ha causato l'errore. |
+| index | int | [Indice](../../../system/index/) del carattere che ha generato l'errore. |
 
 ### ReturnValue
 
-Vero se il buffer elabora i caratteri sconosciuti, falso se li ignora.
+True se il buffer elabora i caratteri sconosciuti, false se li ignora.
 
 ## Vedi anche
 
@@ -43,13 +43,13 @@ virtual bool System::Text::EncoderFallbackBuffer::Fallback(char_t charUnknownHig
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| charUnknownHigh | char_t | Parte alta della coppia surrogata che ha causato l'errore. |
-| charUnknownLow | char_t | Parte bassa della coppia surrogata che ha causato l'errore. |
-| indice | int | Indice del carattere che ha causato l'errore. |
+| charUnknownHigh | char_t | Parte alta della coppia surrogata che ha generato l'errore. |
+| charUnknownLow | char_t | Parte bassa della coppia surrogata che ha generato l'errore. |
+| index | int | [Indice](../../../system/index/) del carattere che ha generato l'errore. |
 
 ### ReturnValue
 
-Vero se il buffer elabora i caratteri sconosciuti, falso se li ignora.
+True se il buffer elabora i caratteri sconosciuti, false se li ignora.
 
 ## Vedi anche
 

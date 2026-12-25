@@ -27,7 +27,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
@@ -35,7 +34,7 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input)
 ## DateTimeOffset::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Converte la stringa specificata in oggetto [DateTimeOffset](../) utilizzando il provider di formato e lo stile di formattazione specificati.
+Converte la stringa specificata in un oggetto [DateTimeOffset](../) utilizzando il provider di formato e lo stile di formattazione specificati.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -45,8 +44,8 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) da convertire. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formato. |
-| stili | Globalization::DateTimeStyles | Stili di formattazione di data e ora. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formattazione. |
+| styles | Globalization::DateTimeStyles | Stili di formattazione di data e ora. |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ static DateTimeOffset System::DateTimeOffset::Parse(const String &input, const S
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

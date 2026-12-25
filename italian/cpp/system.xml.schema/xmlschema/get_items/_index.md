@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchema::get_Items metodo"
 linktitle: "get_Items"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::get_Items metodo. Restituisce la collezione di elementi dello schema e viene usata per aggiungere nuovi tipi di elemento a livello di elemento dello schema in C++."
+description: "System::Xml::Schema::XmlSchema::get_Items metodo. Restituisce la raccolta di elementi dello schema nello schema e viene usato per aggiungere nuovi tipi di elemento a livello di elemento dello schema in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml.schema/xmlschema/get_items/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschema/get_items/
 ## XmlSchema::get_Items method
 
 
-Restituisce la raccolta di elementi dello schema nello schema ed è usata per aggiungere nuovi tipi di elemento a livello dell'elemento **schema**.
+Restituisce la collezione di elementi dello schema nello schema ed è usato per aggiungere nuovi tipi di elemento a livello dell'elemento **schema**.
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchema::get_Items()

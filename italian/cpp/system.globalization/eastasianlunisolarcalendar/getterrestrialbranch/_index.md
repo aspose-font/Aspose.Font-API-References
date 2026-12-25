@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/eastasianlunisolarcalendar/getterrestrialbranc
 ## EastAsianLunisolarCalendar::GetTerrestrialBranch method
 
 
-Restituisce il ramo terrestre.
+Ottiene il ramo terrestre.
 
 ```cpp
 int System::Globalization::EastAsianLunisolarCalendar::GetTerrestrialBranch(int sexagenary_year) const

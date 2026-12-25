@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemasimpletypelist/xmlschemasimpletypelist/
 ## XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList constructor
 
 
-Inizializza una nuova istanza della classe [XmlSchemaSimpleTypeList](../) class.
+Inizializza una nuova istanza della classe [XmlSchemaSimpleTypeList](../).
 
 ```cpp
 System::Xml::Schema::XmlSchemaSimpleTypeList::XmlSchemaSimpleTypeList()

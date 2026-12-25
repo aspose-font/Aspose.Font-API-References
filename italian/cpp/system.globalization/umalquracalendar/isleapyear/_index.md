@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::UmAlQuraCalendar::IsLeapYear"
+title: "System::Globalization::UmAlQuraCalendar::IsLeapYear method"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::UmAlQuraCalendar::IsLeapYear. Verifica se l'anno è bisestile in C++."
+description: "System::Globalization::UmAlQuraCalendar::IsLeapYear method. Verifica se l'anno è bisestile in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/umalquracalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ bool System::Globalization::UmAlQuraCalendar::IsLeapYear(int year, int era) cons
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 

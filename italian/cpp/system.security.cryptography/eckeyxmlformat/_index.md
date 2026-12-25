@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECKeyXmlFormat enum"
 linktitle: "ECKeyXmlFormat"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::ECKeyXmlFormat enum. Formato XML per le chiavi a curva ellittica in C++."
+description: "System::Security::Cryptography::ECKeyXmlFormat enum. Formato XML per chiavi a curva ellittica in C++."
 type: docs
 weight: 5500
 url: /it/cpp/system.security.cryptography/eckeyxmlformat/
@@ -20,7 +20,7 @@ enum class ECKeyXmlFormat
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Rfc4050 | 0 | Formato RFC-4050. |
+| Rfc4050 | 0 | RFC-4050 formato. |
 
 ## Vedi anche
 

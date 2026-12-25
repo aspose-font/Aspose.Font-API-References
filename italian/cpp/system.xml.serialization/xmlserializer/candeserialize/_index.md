@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.serialization/xmlserializer/candeserialize/
 ## XmlSerializer::CanDeserialize method
 
 
-Verifica se il lettore specifico è in uno stato deserializzabile.
+Verifica se un lettore specifico è in uno stato deserializzabile.
 
 ```cpp
 virtual bool System::Xml::Serialization::XmlSerializer::CanDeserialize(System::SharedPtr<XmlReader> xmlReader)

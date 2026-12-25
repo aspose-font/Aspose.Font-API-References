@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SolidBrush::get_Color metodo"
+title: "Metodo System::Drawing::SolidBrush::get_Color"
 linktitle: "get_Color"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SolidBrush::get_Color metodo. Restituisce il colore di questo brush in C++."
+description: "Metodo System::Drawing::SolidBrush::get_Color. Restituisce il colore di questo pennello in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/solidbrush/get_color/

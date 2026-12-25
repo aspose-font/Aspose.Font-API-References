@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Reader metodo"
+title: "System::Xml::XmlValidatingReader::get_Reader method"
 linktitle: "get_Reader"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_Reader metodo. Restituisce lo XmlReader usato per costruire questo XmlValidatingReader in C++."
+description: "System::Xml::XmlValidatingReader::get_Reader method. Restituisce lo XmlReader usato per costruire questo XmlValidatingReader in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml/xmlvalidatingreader/get_reader/

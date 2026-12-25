@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::CopyTo"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::CopyTo metodo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::CopyTo. Copia tutti gli XmlSchemaObject dalla collezione nell'array fornito, iniziando dall'indice specificato in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::CopyTo metodo. Copia tutti gli XmlSchemaObject dalla collezione nell'array fornito, a partire dall'indice specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/copyto/

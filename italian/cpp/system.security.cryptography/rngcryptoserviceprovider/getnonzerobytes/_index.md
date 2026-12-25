@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes method"
+title: "Metodo System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes"
 linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes method. Riempie gli elementi dell'array esistente con byte casuali diversi da zero in C++."
+description: "Metodo System::Security::Cryptography::RNGCryptoServiceProvider::GetNonZeroBytes. Riempie gli elementi dell'array esistente con byte casuali non zero in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/rngcryptoserviceprovider/getnonzerobytes/

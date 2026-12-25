@@ -1,8 +1,8 @@
 ---
-title: "classe System::ComponentModel::ProgressChangedEventArgs"
+title: "Classe System::ComponentModel::ProgressChangedEventArgs"
 linktitle: "ProgressChangedEventArgs"
 second_title: "Aspose.Font per C++"
-description: "Classe System::ComponentModel::ProgressChangedEventArgs. Un'istanza di questa classe viene passata come argomento al delegato ProgressChangedEventHandler. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "Classe System::ComponentModel::ProgressChangedEventArgs. Un'istanza di questa classe viene passata come argomento al delegato ProgressChangedEventHandler. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.componentmodel/progresschangedeventargs/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/progresschangedeventargs/
 ## ProgressChangedEventArgs class
 
 
-Un'istanza di questa classe viene passata come argomento al delegato ProgressChangedEventHandler. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Un'istanza di questa classe viene passata come argomento al delegato ProgressChangedEventHandler. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class ProgressChangedEventArgs : public System::EventArgs
@@ -27,7 +27,7 @@ class ProgressChangedEventArgs : public System::EventArgs
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "empty" [EventArgs](../../system/eventargs/) (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "vuoto" [EventArgs](../../system/eventargs/) (null-pointer). |
 ## Vedi anche
 
 * Class [EventArgs](../../system/eventargs/)

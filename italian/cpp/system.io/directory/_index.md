@@ -2,7 +2,7 @@
 title: "classe System::IO::Directory"
 linktitle: "Directory"
 second_title: "Aspose.Font per C++"
-description: "classe System::IO::Directory. Contiene metodi per manipolare le directory. È un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso in alcun modo in C++."
+description: "classe System::IO::Directory. Contiene metodi per manipolare le directory. Questo è un tipo statico senza servizi di istanza. Non dovresti mai creare istanze di esso in alcun modo in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.io/directory/
@@ -20,7 +20,7 @@ class Directory
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [CreateDirectory_](./createdirectory_/)(const String\&) | Crea tutte le directory nel percorso specificato se non esistono. |
+| static [CreateDirectory_](./createdirectory_/)(const String\&) | Crea tutte le directory nel percorso specificato se queste non esistono. |
 | static [Delete](./delete/)(const String\&, bool) | Rimuove il file o la directory specificati. Non genera eccezioni. |
 | static [EnumerateDirectories](./enumeratedirectories/)(const String\&, const String\&, SearchOption) | Cerca le directory che soddisfano i criteri di ricerca specificati, sia nella directory specificata sia nell'intero albero di directory radicato nella directory specificata. |
 | static [EnumerateFiles](./enumeratefiles/)(const String\&, const String\&, SearchOption) | Cerca i file che soddisfano i criteri di ricerca specificati, sia nella directory specificata sia nell'intero albero di directory radicato nella directory specificata. |
@@ -33,23 +33,23 @@ class Directory
 | static [GetDirectoryRoot](./getdirectoryroot/)(const String\&) | Restituisce la directory radice del percorso specificato. |
 | static [GetFiles](./getfiles/)(const String\&, const String\&, SearchOption) | Cerca i file che soddisfano i criteri di ricerca specificati, sia nella directory specificata sia nell'intero albero di directory radicato nella directory specificata. |
 | static [GetFileSystemEntries](./getfilesystementries/)(const String\&, const String\&, SearchOption) | Cerca i file e le directory che soddisfano i criteri di ricerca specificati, sia nella directory specificata sia nell'intero albero di directory radicato nella directory specificata. |
-| static [GetLastAccessTime](./getlastaccesstime/)(const String\&) | Restituisce l'ultima ora di accesso dell'entità specificata in ora locale. |
-| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Restituisce l'ultima ora di accesso dell'entità specificata in ora UTC. |
-| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Restituisce l'ora dell'ultima scrittura dell'entità specificata come ora locale. |
-| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Restituisce l'ora dell'ultima scrittura dell'entità specificata come ora UTC. |
+| static [GetLastAccessTime](./getlastaccesstime/)(const String\&) | Restituisce l'ultimo orario di accesso dell'entità specificata in ora locale. |
+| static [GetLastAccessTimeUtc](./getlastaccesstimeutc/)(const String\&) | Restituisce l'ultimo orario di accesso dell'entità specificata in ora UTC. |
+| static [GetLastWriteTime](./getlastwritetime/)(const String\&) | Restituisce l'ultimo orario di scrittura dell'entità specificata in ora locale. |
+| static [GetLastWriteTimeUtc](./getlastwritetimeutc/)(const String\&) | Restituisce l'ultimo orario di scrittura dell'entità specificata in ora UTC. |
 | static [GetLogicalDrives](./getlogicaldrives/)() | NON IMPLEMENTATO. |
-| static [GetParent](./getparent/)(const String\&) | Restituisce un puntatore condiviso all'oggetto [DirectoryInfo](../directoryinfo/) che rappresenta la directory padre dell'entità specificata. |
+| static [GetParent](./getparent/)(const String\&) | Restituisce un puntatore condiviso a un oggetto [DirectoryInfo](../directoryinfo/) che rappresenta la directory padre dell'entità specificata. |
 | static [Move](./move/)(const String\&, const String\&) | Sposta l'entità specificata nella nuova posizione. Se l'entità da spostare è una directory, viene spostata con tutto il suo contenuto. |
 | static [SetCreationTime](./setcreationtime/)(const String\&, DateTime) | Imposta l'ora di creazione dell'entità specificata come ora locale. |
 | static [SetCreationTimeUtc](./setcreationtimeutc/)(const String\&, DateTime) | Imposta l'ora di creazione dell'entità specificata come ora UTC. |
 | static [SetCurrentDirectory](./setcurrentdirectory/)(const String\&) | Imposta la directory corrente. |
 | static [SetLastAccessTime](./setlastaccesstime/)(const String\&, DateTime) | Imposta l'ora dell'ultimo accesso dell'entità specificata come ora locale. |
 | static [SetLastAccessTimeUtc](./setlastaccesstimeutc/)(const String\&, DateTime) | Imposta l'ora dell'ultimo accesso dell'entità specificata come ora UTC. |
-| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Imposta l'ora dell'ultima scrittura dell'entità specificata come ora locale. |
-| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Imposta l'ora dell'ultima scrittura dell'entità specificata come ora UTC. |
+| static [SetLastWriteTime](./setlastwritetime/)(const String\&, DateTime) | Imposta l'ora di ultima scrittura dell'entità specificata come ora locale. |
+| static [SetLastWriteTimeUtc](./setlastwritetimeutc/)(const String\&, DateTime) | Imposta l'ora di ultima scrittura dell'entità specificata come ora UTC. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [StringEnumerablePtr](./stringenumerableptr/) | Un alias per un puntatore condiviso a un oggetto IEnumerable che enumera un insieme di oggetti [String](../../system/string/). |
 ## Osservazioni

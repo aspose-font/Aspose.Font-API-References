@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::get_BaseStream metodo"
+title: "Metodo System::IO::StreamWriter::get_BaseStream"
 linktitle: "get_BaseStream"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamWriter::get_BaseStream metodo. Restituisce un puntatore condiviso a un oggetto che rappresenta lo stream sottostante in C++."
+description: "Metodo System::IO::StreamWriter::get_BaseStream. Restituisce un puntatore condiviso a un oggetto che rappresenta lo stream sottostante in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.io/streamwriter/get_basestream/

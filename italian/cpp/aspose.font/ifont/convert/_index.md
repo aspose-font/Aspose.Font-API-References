@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::IFont::Convert metodo"
-linktitle: "Convert"
+linktitle: "Converti"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::IFont::Convert metodo. Converte il Font in un altro formato in C++."
 type: docs

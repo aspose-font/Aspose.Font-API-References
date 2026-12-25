@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::Add"
-linktitle: "Add"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::Add. Aggiunge un XmlSchemaObject alla XmlSchemaObjectCollection in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Add metodo. Aggiunge un XmlSchemaObject alla XmlSchemaObjectCollection in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/add/

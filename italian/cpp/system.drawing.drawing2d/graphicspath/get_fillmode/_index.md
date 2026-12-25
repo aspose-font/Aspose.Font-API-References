@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::GraphicsPath::get_FillMode"
+title: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode metodo"
 linktitle: "get_FillMode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::GraphicsPath::get_FillMode. Restituisce la modalità di riempimento dell'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_FillMode metodo. Restituisce la modalità di riempimento dell'oggetto corrente in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.drawing.drawing2d/graphicspath/get_fillmode/

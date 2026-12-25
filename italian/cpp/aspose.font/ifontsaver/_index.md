@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSaver classe"
+title: "Classe Aspose::Font::IFontSaver"
 linktitle: "IFontSaver"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFontSaver classe. Definisce un'interfaccia per la funzionalità di salvataggio del Font in C++."
+description: "Classe Aspose::Font::IFontSaver. Definisce un'interfaccia per la funzionalità di salvataggio del Font in C++."
 type: docs
 weight: 1800
 url: /it/cpp/aspose.font/ifontsaver/
@@ -20,9 +20,9 @@ class IFontSaver : public virtual System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| virtual [Save](./save/)(System::SharedPtr\<System::IO::Stream\>) | Salva il [Font](../font/) nel formato originale. |
-| virtual [Save](./save/)(System::String) | Salva il [Font](../font/) nel formato originale. |
-| virtual [SaveToFormat](./savetoformat/)(System::SharedPtr\<System::IO::Stream\>, FontSavingFormats) | Salva il [Font](../font/) nel formato specificato. |
+| virtual [Save](./save/)(const System::SharedPtr\<System::IO::Stream\>\&) | Salva il [Font](../font/) nel formato originale. |
+| virtual [Save](./save/)(const System::String\&) | Salva il [Font](../font/) nel formato originale. |
+| virtual [SaveToFormat](./savetoformat/)(const System::SharedPtr\<System::IO::Stream\>\&, FontSavingFormats) | Salva il [Font](../font/) nel formato specificato. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

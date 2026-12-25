@@ -21,7 +21,7 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 | --- | --- | --- |
 | input | Stringa | Una stringa da analizzare. |
 | startIndex | int32_t | Una posizione iniziale per l'analisi. |
-| nameValueCreator | HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\> | Una funzione utilizzata per creare nuove istanze della classe [NameValueHeaderValue](../). |
+| nameValueCreator | HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\> | Una funzione che viene utilizzata per creare nuove istanze della classe [NameValueHeaderValue](../). |
 | parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | Un'istanza in cui verrà assegnato un oggetto analizzato. |
 
 ### ReturnValue
@@ -33,7 +33,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -61,7 +60,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

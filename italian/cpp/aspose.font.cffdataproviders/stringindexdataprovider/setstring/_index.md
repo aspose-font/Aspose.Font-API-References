@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString method"
+title: "Metodo Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString"
 linktitle: "SetString"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString method. Imposta la stringa nella struttura CFF String Index all'indice specificato in C++."
+description: "Metodo Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString. Imposta la stringa nella struttura CFF String Index all'indice specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.cffdataproviders/stringindexdataprovider/setstring/
 Imposta la stringa nella struttura CFF String Index all'indice specificato.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(System::String value, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::SetString(const System::String &value, int32_t index)=0
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore stringa |
+| valore | const System::String\& | Valore stringa |
 | indice | int32_t | Indice della stringa, l'indice indica il numero ordinale nella struttura CFF INDEX, non SID |
 
 ## Vedi anche

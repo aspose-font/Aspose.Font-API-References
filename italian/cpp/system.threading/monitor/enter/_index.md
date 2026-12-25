@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Monitor::Enter metodo"
-linktitle: "Enter"
+linktitle: "Invio"
 second_title: "Aspose.Font per C++"
 description: "System::Threading::Monitor::Enter metodo. Acquisisce un lock esclusivo su un oggetto specificato in C++."
 type: docs
@@ -19,12 +19,11 @@ static void System::Threading::Monitor::Enter(const SharedPtr<Object> &obj)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | L'oggetto su cui acquisire il lock del monitor. |
+| obj | const SharedPtr\<Object\>\& | L''oggetto su cui acquisire il lock del monitor. |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,6 @@ static void System::Threading::Monitor::Enter(const System::SharedPtr<Object> &o
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

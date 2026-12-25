@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_Transform method"
+title: "System::Drawing::Pen::set_Transform metodo"
 linktitle: "set_Transform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::set_Transform method. Imposta un oggetto Matrix che specifica le trasformazioni geometriche per la penna rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Pen::set_Transform metodo. Imposta un oggetto Matrix che specifica le trasformazioni geometriche per la penna rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.drawing/pen/set_transform/

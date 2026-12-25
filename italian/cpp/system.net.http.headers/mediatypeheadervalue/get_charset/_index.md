@@ -19,11 +19,11 @@ String System::Net::Http::Headers::MediaTypeHeaderValue::get_CharSet()
 
 ### ReturnValue
 
-Un insieme di caratteri.
+Un set di caratteri.
 ## Osservazioni
 
 
-Ottiene un insieme di caratteri.
+Ottiene un set di caratteri.
 ## Vedi anche
 
 * Class [String](../../../system/string/)

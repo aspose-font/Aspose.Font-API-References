@@ -19,7 +19,7 @@ void System::SmartPtr<T>::SetContainedTemplateWeakPtr(uint32_t argument) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomento | uint32_t | Argomento del metodo SetTemplateWeakPtr chiamato sull'oggetto di riferimento. |
+| argomento | uint32_t | Argomento del metodo SetTemplateWeakPtr chiamato sull'oggetto referenziato. |
 ## Osservazioni
 
 

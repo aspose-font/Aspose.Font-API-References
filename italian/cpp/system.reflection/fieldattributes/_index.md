@@ -4,13 +4,13 @@ linktitle: "FieldAttributes"
 second_title: "Aspose.Font per C++"
 description: "System::Reflection::FieldAttributes enum. Attributi di campo riflessi in C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /it/cpp/system.reflection/fieldattributes/
 ---
 ## FieldAttributes enum
 
 
-Attributi del campo riflesso.
+Attributi del campo riflessi.
 
 ```cpp
 enum class FieldAttributes
@@ -25,15 +25,15 @@ enum class FieldAttributes
 | Private | 1 | Membri privati. |
 | FamANDAssem | 2 | Membri privati e a livello di assembly. |
 | Assembly | 3 | Membri a livello di assembly. |
-| Family | 4 | Membri accessibili per tipo e sottotipi. |
-| FamORAssem | 5 | Membri accessibili per tipo, sottotipi e assembly. |
+| Family | 4 | Membri accessibili dal tipo e dai sottotipi. |
+| FamORAssem | 5 | Membri accessibili dal tipo, dai sottotipi e dall'assembly. |
 | Public | 6 | Membri accessibili da chiunque. |
 | Static | 16 | Membri statici in opposizione ai membri di istanza. |
-| InitOnly | 32 | Membri const che possono solo essere inizializzati ma non modificati. |
-| Literal | 64 | Membri costanti a tempo di compilazione. |
+| InitOnly | 32 | Membri const che possono essere solo inizializzati ma non modificati. |
+| Literal | 64 | Compile time constant members. |
 | NotSerialized | 128 | Membri non serializzati. |
 | SpecialName | 512 | Campo speciale di uno dei nomi seguenti. |
-| PinvokeImpl | 8192 | Implementazione inoltrata di Interop. |
+| PinvokeImpl | 8192 | Implementazione interop inoltrata. |
 | ReservedMask | 38144 | Flag riservati solo per l'uso a runtime. |
 | RTSpecialName | 1024 | Il runtime dovrebbe verificare la codifica del nome. |
 | HasFieldMarshal | 4096 | Le informazioni di marshalling sono presenti. |

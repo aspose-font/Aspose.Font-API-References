@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebHeaderCollection::Add"
-linktitle: "Add"
+title: "System::Net::WebHeaderCollection::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebHeaderCollection::Add. Aggiunge la coppia specificata di intestazione e valore dell'intestazione alla collezione in C++."
+description: "System::Net::WebHeaderCollection::Add metodo. Aggiunge la coppia specificata di intestazione e valore dell'intestazione alla collezione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/webheadercollection/add/

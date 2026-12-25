@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings metodo"
+title: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings method"
 linktitle: "get_OutputSettings"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings metodo. Restituisce un oggetto XmlWriterSettings che contiene le informazioni di output derivanti dall'elemento xsl:output del foglio di stile in C++."
+description: "System::Xml::Xsl::XslCompiledTransform::get_OutputSettings method. Restituisce un oggetto XmlWriterSettings che contiene le informazioni di output derivanti dall'elemento xsl:output del foglio di stile in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.xsl/xslcompiledtransform/get_outputsettings/
@@ -19,7 +19,7 @@ SharedPtr<XmlWriterSettings> System::Xml::Xsl::XslCompiledTransform::get_OutputS
 
 ### ReturnValue
 
-Un oggetto [XmlWriterSettings](../../../system.xml/xmlwritersettings/) di sola lettura che contiene le informazioni di output derivanti dall'elemento **xsl:output** del foglio di stile. Questo valore può essere **nullptr**.
+Un oggetto [XmlWriterSettings](../../../system.xml/xmlwritersettings/) di sola lettura che contiene le informazioni di output derivate dall'elemento **xsl:output** del foglio di stile. Questo valore può essere **nullptr**.
 
 ## Vedi anche
 

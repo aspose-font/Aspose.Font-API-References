@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Capture::ToString method"
+title: "Metodo System::Text::RegularExpressions::Capture::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Capture::ToString method. Ottiene la sottostringa catturata in C++."
+description: "Metodo System::Text::RegularExpressions::Capture::ToString. Ottiene la sottostringa catturata in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.text.regularexpressions/capture/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/capture/tostring/
 ## Capture::ToString method
 
 
-Ottiene la sottostringa catturata.
+Restituisce la sottostringa catturata.
 
 ```cpp
 String System::Text::RegularExpressions::Capture::ToString() const override
