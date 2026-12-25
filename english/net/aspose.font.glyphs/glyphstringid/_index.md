@@ -3,7 +3,7 @@ title: Class GlyphStringId
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Glyphs.GlyphStringId class. Represents string glyph id
 type: docs
-weight: 440
+weight: 480
 url: /net/aspose.font.glyphs/glyphstringid/
 ---
 ## GlyphStringId class

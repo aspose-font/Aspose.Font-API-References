@@ -1,0 +1,51 @@
+---
+title: "System::Xml::XPath::XPathExpression::SetContext طريقة"
+linktitle: "SetContext"
+second_title: "Aspose.Font لـ C++"
+description: "System::Xml::XPath::XPathExpression::SetContext طريقة. عندما يتم تجاوزها في فئة مشتقة، تحدد كائن IXmlNamespaceResolver لاستخدامه في حل المسافات الاسمية في C++."
+type: docs
+weight: 500
+url: /ar/cpp/system.xml.xpath/xpathexpression/setcontext/
+---
+## XPathExpression::SetContext(SharedPtr\<IXmlNamespaceResolver\>) method
+
+
+عند تجاوزها في فئة مشتقة، تحدد كائن [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) لاستخدامه في حل المسافات الاسمية.
+
+```cpp
+virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<IXmlNamespaceResolver> nsResolver)=0
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| nsResolver | SharedPtr\<IXmlNamespaceResolver\> | كائن ينفّذ واجهة [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) للاستخدام في حل المسافات الاسمية. |
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
+* Class [XPathExpression](../)
+* Namespace [System::Xml::XPath](../../)
+* Library [Aspose.Font for C++](../../../)
+## XPathExpression::SetContext(SharedPtr\<XmlNamespaceManager\>) method
+
+
+عند تجاوزها في فئة مشتقة، تحدد كائن [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) لاستخدامه في حل المسافات الاسمية.
+
+```cpp
+virtual void System::Xml::XPath::XPathExpression::SetContext(SharedPtr<XmlNamespaceManager> nsManager)=0
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| nsManager | SharedPtr\<XmlNamespaceManager\> | كائن [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/) للاستخدام في حل المسافات الاسمية. |
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XmlNamespaceManager](../../../system.xml/xmlnamespacemanager/)
+* Class [XPathExpression](../)
+* Namespace [System::Xml::XPath](../../)
+* Library [Aspose.Font for C++](../../../)

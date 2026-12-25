@@ -1,0 +1,30 @@
+---
+title: "طريقة System::Net::WebClient::get_Encoding"
+linktitle: "get_Encoding"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Net::WebClient::get_Encoding. يحصل على الترميز المستخدم لتنزيل أو رفع السلاسل في C++."
+type: docs
+weight: 500
+url: /ar/cpp/system.net/webclient/get_encoding/
+---
+## WebClient::get_Encoding method
+
+
+يحصل على الترميز المستخدم لتنزيل أو رفع السلاسل.
+
+```cpp
+SharedPtr<Text::Encoding> System::Net::WebClient::get_Encoding() const
+```
+
+
+### ReturnValue
+
+الترميز المستخدم لتنزيل أو رفع السلاسل.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Encoding](../../../system.text/encoding/)
+* Class [WebClient](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

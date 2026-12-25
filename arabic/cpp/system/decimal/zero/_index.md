@@ -1,0 +1,23 @@
+---
+title: "حقل System::Decimal::Zero"
+linktitle: "صفر"
+second_title: "Aspose.Font لـ C++"
+description: "حقل System::Decimal::Zero. يمثل الرقم 0 في C++."
+type: docs
+weight: 6400
+url: /ar/cpp/system/decimal/zero/
+---
+## Zero field
+
+
+يمثل العدد 0.
+
+```cpp
+static const Decimal System::Decimal::Zero
+```
+
+## انظر أيضًا
+
+* Class [Decimal](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

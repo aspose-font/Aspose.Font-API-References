@@ -1,0 +1,23 @@
+---
+title: "System::Array::EnumerablePtr typedef"
+linktitle: "EnumerablePtr"
+second_title: "Aspose.Font لـ C++"
+description: "System::Array::EnumerablePtr typedef. اسم مستعار لنوع المؤشر المشترك الذي يشير إلى كائن IEnumerable يحتوي على عناصر من النوع T في C++."
+type: docs
+weight: 6400
+url: /ar/cpp/system/array/enumerableptr/
+---
+## EnumerablePtr typedef
+
+
+اسم مستعار لنوع المؤشر المشترك الذي يشير إلى كائن IEnumerable يحتوي على عناصر من النوع **T**.
+
+```cpp
+typedef SharedPtr<Collections::Generic::IEnumerable<T> > System::Array< T >::EnumerablePtr
+```
+
+## انظر أيضًا
+
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

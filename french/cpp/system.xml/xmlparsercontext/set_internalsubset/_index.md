@@ -1,0 +1,29 @@
+---
+title: "Méthode System::Xml::XmlParserContext::set_InternalSubset"
+linktitle: "set_InternalSubset"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Xml::XmlParserContext::set_InternalSubset. Définit le sous-ensemble DTD interne en C++."
+type: docs
+weight: 1500
+url: /fr/cpp/system.xml/xmlparsercontext/set_internalsubset/
+---
+## XmlParserContext::set_InternalSubset method
+
+
+Définit le sous-ensemble DTD interne.
+
+```cpp
+void System::Xml::XmlParserContext::set_InternalSubset(const String &value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | const String\& | La valeur à définir. |
+
+## Voir aussi
+
+* Class [String](../../../system/string/)
+* Class [XmlParserContext](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

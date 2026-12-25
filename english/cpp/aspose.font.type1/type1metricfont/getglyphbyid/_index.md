@@ -7,19 +7,19 @@ type: docs
 weight: 800
 url: /cpp/aspose.font.type1/type1metricfont/getglyphbyid/
 ---
-## Type1MetricFont::GetGlyphById(System::SharedPtr\<Glyphs::GlyphId\>) method
+## Type1MetricFont::GetGlyphById(const System::SharedPtr\<Glyphs::GlyphId\>\&) method
 
 
 Returns glyph by glyph id. Not supported for [Type1MetricFont](../) type.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Glyph identifier. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph identifier. |
 
 ### ReturnValue
 
@@ -33,19 +33,19 @@ Glyph.
 * Class [Type1MetricFont](../)
 * Namespace [Aspose::Font::Type1](../../)
 * Library [Aspose.Font for C++](../../../)
-## Type1MetricFont::GetGlyphById(System::String) method
+## Type1MetricFont::GetGlyphById(const System::String\&) method
 
 
 Returns glyph by glyph id. Not supported for [Type1MetricFont](../) type.
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(System::String id) override
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Type1::Type1MetricFont::GetGlyphById(const System::String &id) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| id | System::String | Glyph identifier. |
+| id | const System::String\& | Glyph identifier. |
 
 ### ReturnValue
 

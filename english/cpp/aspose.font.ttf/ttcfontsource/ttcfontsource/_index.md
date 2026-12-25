@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.font.ttf/ttcfontsource/ttcfontsource/
 ---
-## TtcFontSource::TtcFontSource(System::SharedPtr\<Sources::StreamSource\>) constructor
+## TtcFontSource::TtcFontSource(const System::SharedPtr\<Sources::StreamSource\>\&) constructor
 
 
 Creates TTC [Font](../../../aspose.font/font/) source based on IStreamSource stream providing object.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::StreamSource> source)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::SharedPtr<Sources::StreamSource> &source)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| source | System::SharedPtr\<Sources::StreamSource\> | Source stream to extract TTC [Font](../../../aspose.font/font/) collection data from. |
+| source | const System::SharedPtr\<Sources::StreamSource\>\& | Source stream to extract TTC [Font](../../../aspose.font/font/) collection data from. |
 
 ## See Also
 
@@ -28,19 +28,19 @@ Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::SharedPtr<Sources::Strea
 * Class [TtcFontSource](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtcFontSource::TtcFontSource(System::String) constructor
+## TtcFontSource::TtcFontSource(const System::String\&) constructor
 
 
 Creates TTC [Font](../../../aspose.font/font/) source based on ttc font collection file path.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontSource::TtcFontSource(System::String filePath)
+Aspose::Font::Ttf::TtcFontSource::TtcFontSource(const System::String &filePath)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| filePath | System::String | [Font](../../../aspose.font/font/) collection file. |
+| filePath | const System::String\& | [Font](../../../aspose.font/font/) collection file. |
 
 ## See Also
 

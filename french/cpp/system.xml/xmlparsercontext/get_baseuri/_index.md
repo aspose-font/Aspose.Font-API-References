@@ -1,0 +1,29 @@
+---
+title: "Méthode System::Xml::XmlParserContext::get_BaseURI"
+linktitle: "get_BaseURI"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Xml::XmlParserContext::get_BaseURI. Retourne l'URI de base en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.xml/xmlparsercontext/get_baseuri/
+---
+## XmlParserContext::get_BaseURI method
+
+
+Renvoie l'URI de base.
+
+```cpp
+String System::Xml::XmlParserContext::get_BaseURI()
+```
+
+
+### ReturnValue
+
+L'URI de base à utiliser pour résoudre le fichier DTD.
+
+## Voir aussi
+
+* Class [String](../../../system/string/)
+* Class [XmlParserContext](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

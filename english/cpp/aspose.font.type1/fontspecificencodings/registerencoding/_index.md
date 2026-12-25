@@ -13,14 +13,14 @@ url: /cpp/aspose.font.type1/fontspecificencodings/registerencoding/
 Register encoding for consumer-aware Fonts.
 
 ```cpp
-void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(System::String fontName, System::ArrayPtr<System::String> encoding)
+void Aspose::Font::Type1::FontSpecificEncodings::RegisterEncoding(const System::String &fontName, const System::ArrayPtr<System::String> &encoding)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fontName | System::String | [Font](../../../aspose.font/font/) name. |
-| encoding | System::ArrayPtr\<System::String\> | Encoding. |
+| fontName | const System::String\& | [Font](../../../aspose.font/font/) name. |
+| encoding | const System::ArrayPtr\<System::String\>\& | Encoding. |
 
 ## See Also
 

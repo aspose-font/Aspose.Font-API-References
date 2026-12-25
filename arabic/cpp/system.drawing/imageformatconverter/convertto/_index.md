@@ -1,0 +1,96 @@
+---
+title: "طريقة System::Drawing::ImageFormatConverter::ConvertTo"
+linktitle: "ConvertTo"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Drawing::ImageFormatConverter::ConvertTo. يحول الكائن إلى نوع محدد في C++."
+type: docs
+weight: 300
+url: /ar/cpp/system.drawing/imageformatconverter/convertto/
+---
+## ImageFormatConverter::ConvertTo(const SharedPtr\<ComponentModel::ITypeDescriptorContext\>\&, const SharedPtr\<Globalization::CultureInfo\>\&, const SharedPtr\<Object\>\&, const TypeInfo\&) method
+
+
+يقوم بتحويل الكائن إلى نوع محدد.
+
+```cpp
+SharedPtr<Object> System::Drawing::ImageFormatConverter::ConvertTo(const SharedPtr<ComponentModel::ITypeDescriptorContext> &context, const SharedPtr<Globalization::CultureInfo> &culture, const SharedPtr<Object> &value, const TypeInfo &destinationType) override
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| context | const SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
+| الثقافة | const SharedPtr\<Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات. |
+| value | const SharedPtr\<Object\>\& | [Object](../../../system/object/) للتحويل. |
+| destinationType | const TypeInfo\& | نوع للتحويل إليه. |
+
+### ReturnValue
+
+الكائن المحوَّل.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [ITypeDescriptorContext](../../../system.componentmodel/itypedescriptorcontext/)
+* Class [CultureInfo](../../../system.globalization/cultureinfo/)
+* Class [TypeInfo](../../../system/typeinfo/)
+* Class [ImageFormatConverter](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)
+## ImageFormatConverter::ConvertTo(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
+
+
+يقوم بتحويل الكائن إلى نوع محدد.
+
+```cpp
+virtual System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertTo(const System::SharedPtr<ITypeDescriptorContext> &context, const System::SharedPtr<System::Globalization::CultureInfo> &culture, const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) معلومات سياق التحويل. |
+| الثقافة | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | الثقافة التي تُستخدم عند تحويل الكائنات. |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) للتحويل. |
+| destinationType | const System::TypeInfo\& | نوع للتحويل إليه. |
+
+### ReturnValue
+
+الكائن المحوَّل.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Object](../../../system/object/)
+* Class [CultureInfo](../../../system.globalization/cultureinfo/)
+* Class [TypeInfo](../../../system/typeinfo/)
+* Class [ImageFormatConverter](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)
+## ImageFormatConverter::ConvertTo(const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) method
+
+
+يقوم بتحويل الكائن إلى نوع محدد.
+
+```cpp
+System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::ConvertTo(const System::SharedPtr<System::Object> &value, const System::TypeInfo &destinationType)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| value | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) للتحويل. |
+| destinationType | const System::TypeInfo\& | نوع للتحويل إليه. |
+
+### ReturnValue
+
+الكائن المحوَّل.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Object](../../../system/object/)
+* Class [TypeInfo](../../../system/typeinfo/)
+* Class [ImageFormatConverter](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

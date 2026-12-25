@@ -1,0 +1,61 @@
+---
+title: "System::Globalization::CompareInfo::GetSortKey method"
+linktitle: "GetSortKey"
+second_title: "Aspose.Font لـ C++"
+description: "System::Globalization::CompareInfo::GetSortKey method. يحصل على كائن SortKey للسلسلة المحددة في C++."
+type: docs
+weight: 800
+url: /ar/cpp/system.globalization/compareinfo/getsortkey/
+---
+## CompareInfo::GetSortKey(const String\&) const method
+
+
+يحصل على كائن [SortKey](../../sortkey/) للسلسلة المحددة.
+
+```cpp
+virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &value) const
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | const String\& | السلسلة المدخلة. |
+
+### ReturnValue
+
+[SortKey](../../sortkey/) object.
+
+## انظر أيضًا
+
+* Typedef [SortKeyPtr](../../sortkeyptr/)
+* Class [String](../../../system/string/)
+* Class [CompareInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)
+## CompareInfo::GetSortKey(const String\&, CompareOptions) const method
+
+
+يحصل على كائن [SortKey](../../sortkey/) للسلسلة المحددة باستخدام خيارات المقارنة المحددة.
+
+```cpp
+virtual SortKeyPtr System::Globalization::CompareInfo::GetSortKey(const String &value, CompareOptions options) const
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | const String\& | السلسلة المدخلة. |
+| خيارات | CompareOptions | خيارات المقارنة. |
+
+### ReturnValue
+
+[SortKey](../../sortkey/) object.
+
+## انظر أيضًا
+
+* Typedef [SortKeyPtr](../../sortkeyptr/)
+* Class [String](../../../system/string/)
+* Enum [CompareOptions](../../compareoptions/)
+* Class [CompareInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

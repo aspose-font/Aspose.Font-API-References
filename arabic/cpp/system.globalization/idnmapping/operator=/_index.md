@@ -1,0 +1,23 @@
+---
+title: "طريقة System::Globalization::IdnMapping::operator="
+linktitle: "operator="
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة operator= لفئة System::Globalization::IdnMapping في C++."
+type: docs
+weight: 800
+url: /ar/cpp/system.globalization/idnmapping/operator=/
+---
+## IdnMapping::operator= method
+
+
+
+
+```cpp
+IdnMapping & System::Globalization::IdnMapping::operator=(const IdnMapping &)=delete
+```
+
+## انظر أيضًا
+
+* Class [IdnMapping](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

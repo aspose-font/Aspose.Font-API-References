@@ -20,8 +20,8 @@ class IMorseEncoder : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [Encode](./encode/)(System::String, MorseAlphabets, char16_t, char16_t) | Encodes text by Morse code. |
-| virtual [Encode](./encode/)(System::String, char16_t, char16_t) | Encodes text by Morse code. Heuristic analysis is used to calculate the alphabet of the input text. The alphabet is selected by the first word. |
+| virtual [Encode](./encode/)(const System::String\&, MorseAlphabets, char16_t, char16_t) | Encodes text by Morse code. |
+| virtual [Encode](./encode/)(const System::String\&, char16_t, char16_t) | Encodes text by Morse code. Heuristic analysis is used to calculate the alphabet of the input text. The alphabet is selected by the first word. |
 ## See Also
 
 * Class [Object](../../system/object/)

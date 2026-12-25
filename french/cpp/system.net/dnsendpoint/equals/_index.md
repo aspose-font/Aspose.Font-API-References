@@ -1,0 +1,33 @@
+---
+title: "méthode System::Net::DnsEndPoint::Equals"
+linktitle: "Equals"
+second_title: "Aspose.Font pour C++"
+description: "méthode System::Net::DnsEndPoint::Equals. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.net/dnsendpoint/equals/
+---
+## DnsEndPoint::Equals method
+
+
+Compare les objets en utilisant la sémantique C# [Object.Equals](../../../system/object/equals/).
+
+```cpp
+bool System::Net::DnsEndPoint::Equals(System::SharedPtr<Object> comparand) override
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) pour comparer à l'actuel. |
+
+### ReturnValue
+
+Vrai si les objets sont considérés comme égaux et faux sinon.
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [DnsEndPoint](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

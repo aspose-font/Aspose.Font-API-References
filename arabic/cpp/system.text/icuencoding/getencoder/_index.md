@@ -1,0 +1,29 @@
+---
+title: "System::Text::ICUEncoding::GetEncoder طريقة"
+linktitle: "GetEncoder"
+second_title: "Aspose.Font لـ C++"
+description: "System::Text::ICUEncoding::GetEncoder طريقة. احصل على مشفر يوجه الطلبات إلى هذا الكائن في C++."
+type: docs
+weight: 700
+url: /ar/cpp/system.text/icuencoding/getencoder/
+---
+## ICUEncoding::GetEncoder method
+
+
+احصل على مشفر يوجه الطلبات إلى هذا الكائن.
+
+```cpp
+EncoderPtr System::Text::ICUEncoding::GetEncoder() override
+```
+
+
+### ReturnValue
+
+المشفر الذي تم إنشاؤه حديثًا.
+
+## انظر أيضًا
+
+* Typedef [EncoderPtr](../../../system/encoderptr/)
+* Class [ICUEncoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)

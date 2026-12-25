@@ -33,10 +33,10 @@ class Type1FontMetrics : public Aspose::Font::FontMetrics
 | [get_UnitsPerEM](./get_unitsperem/)() override | Gets underline UnitsPerEM value. |
 | [get_Weight](./get_weight/)() const | Gets weight. |
 | [get_XHeight](./get_xheight/)() const | Gets XHeight value. |
-| [GetGlyphWidth](./getglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>) override | Returns glyph width. May be ovridden by specific font encoding inheritors. |
-| [MeasureString](./measurestring/)(System::String, double) override | Measures string and returns string width. |
+| [GetGlyphWidth](./getglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&) override | Returns glyph width. May be ovridden by specific font encoding inheritors. |
+| [MeasureString](./measurestring/)(const System::String\&, double) override | Measures string and returns string width. |
 | [set_UnitsPerEM](./set_unitsperem/)(uint32_t) override | Gets underline UnitsPerEM value. |
-| [SetGlyphWidth](./setglyphwidth/)(System::SharedPtr\<Glyphs::GlyphId\>, double) override | Sets glyph width. |
+| [SetGlyphWidth](./setglyphwidth/)(const System::SharedPtr\<Glyphs::GlyphId\>\&, double) override | Sets glyph width. Not currently supported. |
 ## See Also
 
 * Class [FontMetrics](../../aspose.font/fontmetrics/)

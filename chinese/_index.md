@@ -2,6 +2,9 @@
 title: Aspose.Font 产品系列
 additionalTitle: Aspose API 参考
 type: docs
+layout: family
+family: font
+family_translated: [net, cpp, java, javascript-cpp, nodejs-cpp]
 url: /zh/
 keywords: "Font, Aspose.Font Features, documentation"
 description: "面向 .NET、Java 和 C++ 开发人员的 Aspose.Font API，构建酷炫的字体处理应用程序。"

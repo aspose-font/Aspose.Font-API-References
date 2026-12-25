@@ -1,0 +1,33 @@
+---
+title: "Méthode System::Threading::CancellationToken::get_None"
+linktitle: "get_None"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Threading::CancellationToken::get_None. Retourne une valeur System::Threading::CancellationToken vide en C++."
+type: docs
+weight: 600
+url: /fr/cpp/system.threading/cancellationtoken/get_none/
+---
+## CancellationToken::get_None method
+
+
+Retourne une valeur [System::Threading::CancellationToken](../) vide.
+
+```cpp
+static CancellationToken System::Threading::CancellationToken::get_None()
+```
+
+
+### ReturnValue
+
+Un jeton d'annulation vide qui ne peut pas être annulé.
+## Remarques
+
+
+
+Le jeton retourné ne passera jamais à l'état annulé.
+
+## Voir aussi
+
+* Class [CancellationToken](../)
+* Namespace [System::Threading](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,24 @@
+---
+title: "طريقة System::Drawing::StringFormat::Clone"
+linktitle: "Clone"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Drawing::StringFormat::Clone. تُرجع نسخة مطابقة تمامًا من الكائن الحالي في C++."
+type: docs
+weight: 200
+url: /ar/cpp/system.drawing/stringformat/clone/
+---
+## StringFormat::Clone method
+
+
+يرجع نسخة مطابقة من الكائن الحالي.
+
+```cpp
+SharedPtr<StringFormat> System::Drawing::StringFormat::Clone()
+```
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [StringFormat](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

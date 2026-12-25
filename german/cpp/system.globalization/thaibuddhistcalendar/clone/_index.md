@@ -1,0 +1,28 @@
+---
+title: "System::Globalization::ThaiBuddhistCalendar::Clone-Methode"
+linktitle: "Clone"
+second_title: "Aspose.Font für C++"
+description: "System::Globalization::ThaiBuddhistCalendar::Clone-Methode. RTTI-Informationen in C++."
+type: docs
+weight: 200
+url: /de/cpp/system.globalization/thaibuddhistcalendar/clone/
+---
+## ThaiBuddhistCalendar::Clone method
+
+
+RTTI-Informationen.
+
+```cpp
+SharedPtr<Object> System::Globalization::ThaiBuddhistCalendar::Clone() override
+```
+
+## Hinweise
+
+
+Erstellt eine Kopie des aktuellen Objekts und gibt einen Shared Pointer darauf zurück.
+## Siehe auch
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [ThaiBuddhistCalendar](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

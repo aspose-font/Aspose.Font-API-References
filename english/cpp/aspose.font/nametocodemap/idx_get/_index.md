@@ -13,13 +13,13 @@ url: /cpp/aspose.font/nametocodemap/idx_get/
 Gets code by name.
 
 ```cpp
-int32_t Aspose::Font::NameToCodeMap::idx_get(System::String name)
+int32_t Aspose::Font::NameToCodeMap::idx_get(const System::String &name)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | Glyph name. |
+| name | const System::String\& | Glyph name. |
 
 ## See Also
 

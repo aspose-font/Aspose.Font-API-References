@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/setnotice/
 Sets string value for the Notice field(operator) and returns SID associated with the newly set string value.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | Value for the Notice field(operator) |
+| value | const System::String\& | Value for the Notice field(operator) |
 
 ### ReturnValue
 

@@ -13,13 +13,13 @@ url: /cpp/aspose.font/ifontmetrics/setglyphwidth/
 Sets glyph width.
 
 ```cpp
-virtual void Aspose::Font::IFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value)=0
+virtual void Aspose::Font::IFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph identifier. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph identifier. |
 | value | double | New width |
 
 ## See Also

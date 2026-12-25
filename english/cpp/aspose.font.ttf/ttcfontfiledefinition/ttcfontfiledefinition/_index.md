@@ -13,15 +13,15 @@ url: /cpp/aspose.font.ttf/ttcfontfiledefinition/ttcfontfiledefinition/
 Creates a file definition using file content only.
 
 ```cpp
-Aspose::Font::Ttf::TtcFontFileDefinition::TtcFontFileDefinition(int32_t fontIndex, System::String fileExtension, System::SharedPtr<Aspose::Font::Sources::StreamSource> streamSource, int64_t offset)
+Aspose::Font::Ttf::TtcFontFileDefinition::TtcFontFileDefinition(int32_t fontIndex, const System::String &fileExtension, const System::SharedPtr<Aspose::Font::Sources::StreamSource> &streamSource, int64_t offset)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
 | fontIndex | int32_t | Index of font inside TTC font collection. |
-| fileExtension | System::String | Extension of font file collection. |
-| streamSource | System::SharedPtr\<Aspose::Font::Sources::StreamSource\> | Source of font file collection. |
+| fileExtension | const System::String\& | Extension of font file collection. |
+| streamSource | const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\& | Source of font file collection. |
 | offset | int64_t | Offset to font data in font file collection, see TTC Header, Offset Table in OpenType [Font](../../../aspose.font/font/) File specification. |
 
 ## See Also

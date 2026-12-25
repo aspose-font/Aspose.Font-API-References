@@ -1,0 +1,23 @@
+---
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix24 طريقة"
+linktitle: "get_Matrix24"
+second_title: "Aspose.Font لـ C++"
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix24 طريقة. يعيد قيمة في الصف الثاني والعمود الرابع في C++."
+type: docs
+weight: 1600
+url: /ar/cpp/system.drawing.imaging/colormatrix/get_matrix24/
+---
+## ColorMatrix::get_Matrix24 method
+
+
+يعيد قيمة في الصف 2 والعمود 4.
+
+```cpp
+float System::Drawing::Imaging::ColorMatrix::get_Matrix24() const
+```
+
+## انظر أيضًا
+
+* Class [ColorMatrix](../)
+* Namespace [System::Drawing::Imaging](../../)
+* Library [Aspose.Font for C++](../../../)

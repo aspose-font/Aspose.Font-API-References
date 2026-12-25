@@ -1,0 +1,28 @@
+---
+title: "System::Net::HttpWebRequest::set_ContinueTimeout طريقة"
+linktitle: "set_ContinueTimeout"
+second_title: "Aspose.Font لـ C++"
+description: "System::Net::HttpWebRequest::set_ContinueTimeout طريقة. يحدد مهلة للانتظار حتى يتم استلام رمز الحالة 100-Continue في C++."
+type: docs
+weight: 4400
+url: /ar/cpp/system.net/httpwebrequest/set_continuetimeout/
+---
+## HttpWebRequest::set_ContinueTimeout method
+
+
+يضبط مهلة الانتظار حتى يتم استلام رمز الحالة 100-Continue.
+
+```cpp
+void System::Net::HttpWebRequest::set_ContinueTimeout(int32_t value)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | int32_t | القيمة التي يجب تعيينها. |
+
+## انظر أيضًا
+
+* Class [HttpWebRequest](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

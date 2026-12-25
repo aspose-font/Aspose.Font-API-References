@@ -1,0 +1,29 @@
+---
+title: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes method"
+linktitle: "set_CurrencyGroupSizes"
+second_title: "Aspose.Font لـ C++"
+description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes method. يحدد عدد أرقام الفاصلة العشرية للعملة في كل مجموعة في C++."
+type: docs
+weight: 3600
+url: /ar/cpp/system.globalization/numberformatinfo/set_currencygroupsizes/
+---
+## NumberFormatInfo::set_CurrencyGroupSizes method
+
+
+يضبط عدد الأرقام العشرية للعملة لكل مجموعة.
+
+```cpp
+void System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes(const ArrayPtr<int> &value)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | const ArrayPtr\<int\>\& | عدد أرقام الفاصلة العشرية للعملة في كل مجموعة. |
+
+## انظر أيضًا
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [NumberFormatInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

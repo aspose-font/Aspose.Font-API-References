@@ -13,14 +13,14 @@ url: /cpp/aspose.font/meteredbillingservice/setkey/
 Sets the subscription public and private key.
 
 ```cpp
-bool Aspose::Font::MeteredBillingService::Setkey(System::String subscriptionPublicKey, System::String subscriptionPrivateKey)
+bool Aspose::Font::MeteredBillingService::Setkey(const System::String &subscriptionPublicKey, const System::String &subscriptionPrivateKey)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| subscriptionPublicKey | System::String | subscription public key |
-| subscriptionPrivateKey | System::String | subscription private key |
+| subscriptionPublicKey | const System::String\& | subscription public key |
+| subscriptionPrivateKey | const System::String\& | subscription private key |
 
 ### ReturnValue
 

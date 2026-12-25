@@ -3,7 +3,7 @@ title: Class Font
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Font class. Represents base Font class
 type: docs
-weight: 270
+weight: 310
 url: /net/aspose.font/font/
 ---
 ## Font class
@@ -41,7 +41,8 @@ public abstract class Font : IFont, IFontSaver, IGlyphAccessor
 | static [Open](../../aspose.font/font/open/#open_1)(FontType, byte[]) | Opens a font, using font type and font data byte array. |
 | static [Open](../../aspose.font/font/open/#open)(FontType, StreamSource) | Opens a font, using font type and stream source. |
 | static [Open](../../aspose.font/font/open/#open_2)(FontType, string) | Opens a font, using font type and font file name. |
-| abstract [Convert](../../aspose.font/font/convert/)(FontType) | Converts the Font into another format. |
+| abstract [Convert](../../aspose.font/font/convert/#convert_1)(FontType) | Converts the Font into another format. |
+| virtual [Convert](../../aspose.font/font/convert/#convert)(FontType, ConversionOptions) | Converts the font into another format using the specified conversion options. |
 | abstract [GetAllGlyphIds](../../aspose.font/font/getallglyphids/)() | Returns all glyph ids, available in the Font. Glyph id is a unique number for a glyph, which is font type dependent. For example: Type1's id is a glyph name, instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class. TTF's id is an int index, instance of ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
 | abstract [GetGlyphById](../../aspose.font/font/getglyphbyid/)(GlyphId) | Returns glyph by glyph id. Glyph id is a unique number for a glyph, which is font type dependent. GlyphId - derived object. For example: Type1's id is a glyph name, instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class. TTF's id is an int index, instance of ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. |
 | virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | Gets glyphs representation for text. |

@@ -1,0 +1,23 @@
+---
+title: "System::DateTimeOffset::get_DayOfYear méthode"
+linktitle: "get_DayOfYear"
+second_title: "Aspose.Font pour C++"
+description: "System::DateTimeOffset::get_DayOfYear méthode. Obtient le jour de l'année de l'objet actuel en C++."
+type: docs
+weight: 1800
+url: /fr/cpp/system/datetimeoffset/get_dayofyear/
+---
+## DateTimeOffset::get_DayOfYear method
+
+
+Obtient le jour de l'année de l'objet actuel.
+
+```cpp
+int System::DateTimeOffset::get_DayOfYear() const
+```
+
+## Voir aussi
+
+* Class [DateTimeOffset](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

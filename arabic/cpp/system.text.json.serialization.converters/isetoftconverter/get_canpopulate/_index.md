@@ -1,0 +1,23 @@
+---
+title: "System::Text::Json::Serialization::Converters::ISetOfTConverter::get_CanPopulate طريقة"
+linktitle: "get_CanPopulate"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة get_CanPopulate من الفئة System::Text::Json::Serialization::Converters::ISetOfTConverter في C++."
+type: docs
+weight: 200
+url: /ar/cpp/system.text.json.serialization.converters/isetoftconverter/get_canpopulate/
+---
+## ISetOfTConverter::get_CanPopulate method
+
+
+
+
+```cpp
+bool System::Text::Json::Serialization::Converters::ISetOfTConverter<TCollection, TElement>::get_CanPopulate() override
+```
+
+## انظر أيضًا
+
+* Class [ISetOfTConverter](../)
+* Namespace [System::Text::Json::Serialization::Converters](../../)
+* Library [Aspose.Font for C++](../../../)

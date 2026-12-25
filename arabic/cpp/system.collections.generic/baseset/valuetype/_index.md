@@ -1,0 +1,23 @@
+---
+title: "typedef System::Collections::Generic::BaseSet::ValueType"
+linktitle: "ValueType"
+second_title: "Aspose.Font لـ C++"
+description: "typedef System::Collections::Generic::BaseSet::ValueType. نوع القيمة في C++."
+type: docs
+weight: 2800
+url: /ar/cpp/system.collections.generic/baseset/valuetype/
+---
+## ValueType typedef
+
+
+نوع القيمة.
+
+```cpp
+using System::Collections::Generic::BaseSet< T, SET_T >::ValueType = T
+```
+
+## انظر أيضًا
+
+* Class [BaseSet](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -3,7 +3,7 @@ title: Class CompositeGlyphComponentList
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Glyphs.CompositeGlyphComponentList class. Represents composite glyph components list
 type: docs
-weight: 380
+weight: 420
 url: /net/aspose.font.glyphs/compositeglyphcomponentlist/
 ---
 ## CompositeGlyphComponentList class

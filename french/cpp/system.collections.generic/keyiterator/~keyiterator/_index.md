@@ -1,0 +1,23 @@
+---
+title: "Méthode System::Collections::Generic::KeyIterator::~KeyIterator"
+linktitle: "~KeyIterator"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Collections::Generic::KeyIterator::~KeyIterator. Destructeur en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.collections.generic/keyiterator/~keyiterator/
+---
+## KeyIterator::~KeyIterator method
+
+
+Destructeur.
+
+```cpp
+virtual System::Collections::Generic::KeyIterator<Dict>::~KeyIterator()=default
+```
+
+## Voir aussi
+
+* Class [KeyIterator](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

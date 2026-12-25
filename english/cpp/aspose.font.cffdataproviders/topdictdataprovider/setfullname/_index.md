@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/setfullname/
 Sets string value for the FullName field and returns SID associated with the newly set string value.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFullName(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | Value for FullName field |
+| value | const System::String\& | Value for FullName field |
 
 ### ReturnValue
 

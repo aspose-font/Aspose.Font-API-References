@@ -1,0 +1,23 @@
+---
+title: "System::Security::Cryptography::Xml::KeyInfo::get_Count طريقة"
+linktitle: "get_Count"
+second_title: "Aspose.Font لـ C++"
+description: "كيفية استخدام طريقة get_Count من فئة System::Security::Cryptography::Xml::KeyInfo في C++."
+type: docs
+weight: 300
+url: /ar/cpp/system.security.cryptography.xml/keyinfo/get_count/
+---
+## KeyInfo::get_Count method
+
+
+
+
+```cpp
+int32_t System::Security::Cryptography::Xml::KeyInfo::get_Count()
+```
+
+## انظر أيضًا
+
+* Class [KeyInfo](../)
+* Namespace [System::Security::Cryptography::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

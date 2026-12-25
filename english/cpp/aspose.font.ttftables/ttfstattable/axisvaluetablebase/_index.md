@@ -21,7 +21,7 @@ class AxisValueTableBase : public System::Object
 | Method | Description |
 | --- | --- |
 | [get_Flags](./get_flags/)() const | Gets axis value table flags field. |
-| [get_Format](./get_format/)() const | Gets format identifier (version number) |
+| [get_Format](./get_format/)() const | Gets format identifier (version number). |
 | [get_ValueName](./get_valuename/)() | Gets the name from the 'name' table that provide a display string for this attribute value. |
 | [get_ValueNameId](./get_valuenameid/)() const | Gets the name ID for entries in the 'name' table that provide a display string for this attribute value. |
 ## See Also

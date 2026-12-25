@@ -1,0 +1,35 @@
+---
+title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse طريقة"
+linktitle: "TryParse"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse. تحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة TransferCodingWithQualityHeaderValue في C++."
+type: docs
+weight: 500
+url: /ar/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/tryparse/
+---
+## TransferCodingWithQualityHeaderValue::TryParse method
+
+
+تحاول تحويل سلسلة مُمرَّرة إلى نسخة من فئة [TransferCodingWithQualityHeaderValue](../).
+
+```cpp
+static bool System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::TryParse(String input, System::SharedPtr<TransferCodingWithQualityHeaderValue> &parsedValue)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| الإدخال | سلسلة | سلسلة للتحليل. |
+| parsedValue | System::SharedPtr\<TransferCodingWithQualityHeaderValue\>\& | نسخة حيث سيتم تعيين كائن تم تحليله. |
+
+### ReturnValue
+
+صحيح عندما يتم التحليل بنجاح، وإلا خطأ.
+
+## انظر أيضًا
+
+* Class [String](../../../system/string/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [TransferCodingWithQualityHeaderValue](../)
+* Namespace [System::Net::Http::Headers](../../)
+* Library [Aspose.Font for C++](../../../)

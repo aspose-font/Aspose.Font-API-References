@@ -1,0 +1,33 @@
+---
+title: "Méthode System::Collections::Generic::ISet::IsSupersetOf"
+linktitle: "IsSupersetOf"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Collections::Generic::ISet::IsSupersetOf. Vérifie si l'ensemble actuel est un sur-ensemble d'un autre conteneur en C++."
+type: docs
+weight: 700
+url: /fr/cpp/system.collections.generic/iset/issupersetof/
+---
+## ISet::IsSupersetOf method
+
+
+Vérifie si l'ensemble actuel est un surensemble d'un autre conteneur.
+
+```cpp
+virtual bool System::Collections::Generic::ISet<T>::IsSupersetOf(IEnumerablePtr other)=0
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| autre | IEnumerablePtr | Sous-ensemble à comparer. |
+
+### ReturnValue
+
+Vrai si tous les éléments dans **other** sont présents dans l'ensemble, faux sinon.
+
+## Voir aussi
+
+* Typedef [IEnumerablePtr](../ienumerableptr/)
+* Class [ISet](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

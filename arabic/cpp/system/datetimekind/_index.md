@@ -1,0 +1,30 @@
+---
+title: "تعداد System::DateTimeKind"
+linktitle: "DateTimeKind"
+second_title: "Aspose.Font لـ C++"
+description: "تعداد System::DateTimeKind. قيم التعداد تمثل أنواع التاريخ والوقت في C++."
+type: docs
+weight: 8900
+url: /ar/cpp/system/datetimekind/
+---
+## DateTimeKind enum
+
+
+قيم التعداد التي تمثل أنواع التاريخ والوقت.
+
+```cpp
+enum class DateTimeKind
+```
+
+### القيم
+
+| الاسم | القيمة | الوصف |
+| --- | --- | --- |
+| غير محدد | 0 | نوع غير محدد. |
+| Utc | 1 | وقت UTC. |
+| Local | 2 | الوقت المحلي. |
+
+## انظر أيضًا
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)

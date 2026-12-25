@@ -13,13 +13,13 @@ url: /cpp/aspose.font.ttf/ttffontmetrics/setglyphwidth/
 Sets glyph width.
 
 ```cpp
-void Aspose::Font::Ttf::TtfFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override
+void Aspose::Font::Ttf::TtfFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Glyph identifier. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Glyph identifier. |
 | value | double | New width |
 
 ## See Also

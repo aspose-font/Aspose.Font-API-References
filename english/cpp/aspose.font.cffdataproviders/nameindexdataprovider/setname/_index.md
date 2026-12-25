@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
 Sets font name at the specified index.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(System::String name, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(const System::String &name, int32_t index)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| name | System::String | [Font](../../../aspose.font/font/) name |
+| name | const System::String\& | [Font](../../../aspose.font/font/) name |
 | index | int32_t | [Font](../../../aspose.font/font/) index |
 
 ## See Also

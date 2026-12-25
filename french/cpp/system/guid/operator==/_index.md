@@ -1,0 +1,32 @@
+---
+title: "méthode System::Guid::operator=="
+linktitle: "operator=="
+second_title: "Aspose.Font pour C++"
+description: "méthode System::Guid::operator==. Détermine si les GUID représentés par les objets actuel et spécifié sont égaux en C++."
+type: docs
+weight: 800
+url: /fr/cpp/system/guid/operator==/
+---
+## Guid::operator== method
+
+
+Détermine si les GUID représentés par les objets actuel et spécifié sont égaux.
+
+```cpp
+bool System::Guid::operator==(const Guid &b) const
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| b | const Guid\& | Le comparand |
+
+### ReturnValue
+
+Vrai si les GUID représentés par les objets actuel et spécifié sont égaux, sinon - faux
+
+## Voir aussi
+
+* Class [Guid](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

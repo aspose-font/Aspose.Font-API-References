@@ -13,13 +13,13 @@ url: /cpp/aspose.font.renderingpath/moveto/transform/
 Transforms coordinates with the transformation matrix.
 
 ```cpp
-void Aspose::Font::RenderingPath::MoveTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::MoveTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| matrix | System::SharedPtr\<TransformationMatrix\> | Transformation matrix. |
+| matrix | const System::SharedPtr\<TransformationMatrix\>\& | Transformation matrix. |
 
 ## See Also
 

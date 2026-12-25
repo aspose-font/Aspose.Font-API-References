@@ -1,0 +1,28 @@
+---
+title: "System::Globalization::UmAlQuraCalendar::Clone Methode"
+linktitle: "Clone"
+second_title: "Aspose.Font für C++"
+description: "System::Globalization::UmAlQuraCalendar::Clone Methode. RTTI-Informationen in C++."
+type: docs
+weight: 200
+url: /de/cpp/system.globalization/umalquracalendar/clone/
+---
+## UmAlQuraCalendar::Clone method
+
+
+RTTI-Informationen.
+
+```cpp
+SharedPtr<Object> System::Globalization::UmAlQuraCalendar::Clone() override
+```
+
+## Hinweise
+
+
+Erstellt eine Kopie des aktuellen Objekts und gibt einen Shared Pointer darauf zurück.
+## Siehe auch
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [UmAlQuraCalendar](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,23 @@
+---
+title: "typedef System::Collections::Generic::BaseSet::IEnumeratorPtr"
+linktitle: "IEnumeratorPtr"
+second_title: "Aspose.Font لـ C++"
+description: "typedef System::Collections::Generic::BaseSet::IEnumeratorPtr. مؤشر عداد في C++."
+type: docs
+weight: 2300
+url: /ar/cpp/system.collections.generic/baseset/ienumeratorptr/
+---
+## IEnumeratorPtr typedef
+
+
+[Enumerator](../enumerator/) pointer.
+
+```cpp
+using System::Collections::Generic::BaseSet< T, SET_T >::IEnumeratorPtr = SharedPtr<IEnumerator<T>>
+```
+
+## انظر أيضًا
+
+* Class [BaseSet](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

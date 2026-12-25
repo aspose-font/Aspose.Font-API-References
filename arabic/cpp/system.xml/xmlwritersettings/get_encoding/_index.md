@@ -1,0 +1,30 @@
+---
+title: "طريقة System::Xml::XmlWriterSettings::get_Encoding"
+linktitle: "get_Encoding"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Xml::XmlWriterSettings::get_Encoding. تُرجع نوع ترميز النص لاستخدامه في C++."
+type: docs
+weight: 700
+url: /ar/cpp/system.xml/xmlwritersettings/get_encoding/
+---
+## XmlWriterSettings::get_Encoding method
+
+
+يرجع نوع ترميز النص لاستخدامه.
+
+```cpp
+SharedPtr<System::Text::Encoding> System::Xml::XmlWriterSettings::get_Encoding()
+```
+
+
+### ReturnValue
+
+ترميز النص لاستخدامه. الافتراضي هو Encoding::get_UTF8.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Encoding](../../../system.text/encoding/)
+* Class [XmlWriterSettings](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

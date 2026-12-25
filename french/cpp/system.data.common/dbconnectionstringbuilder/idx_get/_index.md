@@ -1,0 +1,37 @@
+---
+title: "System::Data::Common::DbConnectionStringBuilder::idx_get méthode"
+linktitle: "idx_get"
+second_title: "Aspose.Font pour C++"
+description: "System::Data::Common::DbConnectionStringBuilder::idx_get méthode. Informations RTTI en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.data.common/dbconnectionstringbuilder/idx_get/
+---
+## DbConnectionStringBuilder::idx_get method
+
+
+Informations RTTI.
+
+```cpp
+virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_get(String keyword)=0
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| mot-clé | Chaîne | Nom de la propriété. |
+
+### ReturnValue
+
+Valeur encapsulée de la propriété nommée.
+## Remarques
+
+
+Obtient la valeur nommée.
+## Voir aussi
+
+* Typedef [ptr](../../../system/object/ptr/)
+* Class [String](../../../system/string/)
+* Class [DbConnectionStringBuilder](../)
+* Namespace [System::Data::Common](../../)
+* Library [Aspose.Font for C++](../../../)

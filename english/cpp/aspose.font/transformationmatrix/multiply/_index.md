@@ -29,6 +29,5 @@ New [TransformationMatrix](../) object.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TransformationMatrix](../)
-* Class [TransformationMatrix](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

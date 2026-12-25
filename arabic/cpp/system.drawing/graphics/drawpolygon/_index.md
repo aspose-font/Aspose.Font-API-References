@@ -1,0 +1,57 @@
+---
+title: "System::Drawing::Graphics::DrawPolygon method"
+linktitle: "DrawPolygon"
+second_title: "Aspose.Font لـ C++"
+description: "System::Drawing::Graphics::DrawPolygon method. يرسم مضلعًا باستخدام القلم المحدد في C++."
+type: docs
+weight: 2500
+url: /ar/cpp/system.drawing/graphics/drawpolygon/
+---
+## Graphics::DrawPolygon(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) method
+
+
+يرسم مضلعًا باستخدام القلم المحدد.
+
+```cpp
+void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const ArrayPtr<Point> &points)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المضلع |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) من الرؤوس التي تحدد المضلع |
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Pen](../../pen/)
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [Point](../../point/)
+* Class [Graphics](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)
+## Graphics::DrawPolygon(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) method
+
+
+يرسم مضلعًا باستخدام القلم المحدد.
+
+```cpp
+void System::Drawing::Graphics::DrawPolygon(const SharedPtr<Pen> &pen, const ArrayPtr<PointF> &points)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| قلم | const SharedPtr\<Pen\>\& | قلم لاستخدامه عند رسم المضلع |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) من الرؤوس التي تحدد المضلع |
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Pen](../../pen/)
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [PointF](../../pointf/)
+* Class [Graphics](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

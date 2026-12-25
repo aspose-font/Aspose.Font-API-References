@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.font/ifontsaver/save/
 ---
-## IFontSaver::Save(System::SharedPtr\<System::IO::Stream\>) method
+## IFontSaver::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Saves the [Font](../../font/) into original format.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::Save(System::SharedPtr<System::IO::Stream> stream)=0
+virtual void Aspose::Font::IFontSaver::Save(const System::SharedPtr<System::IO::Stream> &stream)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | stream to save font |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | stream to save font |
 
 ## See Also
 
@@ -28,19 +28,19 @@ virtual void Aspose::Font::IFontSaver::Save(System::SharedPtr<System::IO::Stream
 * Class [IFontSaver](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## IFontSaver::Save(System::String) method
+## IFontSaver::Save(const System::String\&) method
 
 
 Saves the [Font](../../font/) into original format.
 
 ```cpp
-virtual void Aspose::Font::IFontSaver::Save(System::String fileName)=0
+virtual void Aspose::Font::IFontSaver::Save(const System::String &fileName)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | System::String | file to save font |
+| fileName | const System::String\& | file to save font |
 
 ## See Also
 

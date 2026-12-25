@@ -1,0 +1,29 @@
+---
+title: "System::Xml::XmlValidatingReader::get_SchemaType méthode"
+linktitle: "get_SchemaType"
+second_title: "Aspose.Font pour C++"
+description: "System::Xml::XmlValidatingReader::get_SchemaType méthode. Retourne un objet de type schéma en C++."
+type: docs
+weight: 2700
+url: /fr/cpp/system.xml/xmlvalidatingreader/get_schematype/
+---
+## XmlValidatingReader::get_SchemaType method
+
+
+Renvoie un objet de type schéma.
+
+```cpp
+SharedPtr<Object> System::Xml::XmlValidatingReader::get_SchemaType()
+```
+
+
+### ReturnValue
+
+XmlSchemaDatatype, XmlSchemaSimpleType ou XmlSchemaComplexType selon que la valeur du nœud est un type de langage de définition (XSD) XML intégré [Schema](../../../system.xml.schema/) ou un simpleType ou complexType défini par l'utilisateur ; **nullptr** si le nœud actuel n'a pas de type de schéma.
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XmlValidatingReader](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,29 @@
+---
+title: "منشئ System::Security::Cryptography::HMACSHA1::HMACSHA1"
+linktitle: "HMACSHA1"
+second_title: "Aspose.Font لـ C++"
+description: "منشئ System::Security::Cryptography::HMACSHA1::HMACSHA1. المنشئ في C++."
+type: docs
+weight: 100
+url: /ar/cpp/system.security.cryptography/hmacsha1/hmacsha1/
+---
+## HMACSHA1::HMACSHA1 constructor
+
+
+منشئ.
+
+```cpp
+System::Security::Cryptography::HMACSHA1::HMACSHA1(const System::ArrayPtr<uint8_t> &key)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| key | const System::ArrayPtr\<uint8_t\>\& | مفتاح الهاشر. |
+
+## انظر أيضًا
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [HMACSHA1](../)
+* Namespace [System::Security::Cryptography](../../)
+* Library [Aspose.Font for C++](../../../)

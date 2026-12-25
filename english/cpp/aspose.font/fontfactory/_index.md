@@ -21,10 +21,10 @@ class FontFactory : public Aspose::Font::Licensing::IVentureLicenseTarget
 | Method | Description |
 | --- | --- |
 | [FontFactory](./fontfactory/)() | Constructor. |
-| [Open](./open/)(System::SharedPtr\<Sources::FontDefinition\>) | Opens a font, using FontDefinition object. |
-| [Open](./open/)(FontType, System::SharedPtr\<Sources::StreamSource\>) | Opens a font, using font type and stream source. |
-| [Open](./open/)(FontType, System::String) | Opens a font, using font type and font file name. |
-| [Open](./open/)(FontType, System::ArrayPtr\<uint8_t\>) | Opens a font, using font type and font data byte array. |
+| [Open](./open/)(const System::SharedPtr\<Sources::FontDefinition\>\&) | Opens a font, using FontDefinition object. |
+| [Open](./open/)(FontType, const System::SharedPtr\<Sources::StreamSource\>\&) | Opens a font, using font type and stream source. |
+| [Open](./open/)(FontType, const System::String\&) | Opens a font, using font type and font file name. |
+| [Open](./open/)(FontType, const System::ArrayPtr\<uint8_t\>\&) | Opens a font, using font type and font data byte array. |
 ## See Also
 
 * Class [IVentureLicenseTarget](../../aspose.font.licensing/iventurelicensetarget/)

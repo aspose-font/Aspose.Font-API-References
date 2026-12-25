@@ -1,0 +1,23 @@
+---
+title: "System::Drawing::Color::get_MediumTurquoise Methode"
+linktitle: "get_MediumTurquoise"
+second_title: "Aspose.Font für C++"
+description: "System::Drawing::Color::get_MediumTurquoise Methode. Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Notation #FF48D1CC ist in C++."
+type: docs
+weight: 11000
+url: /de/cpp/system.drawing/color/get_mediumturquoise/
+---
+## Color::get_MediumTurquoise method
+
+
+Gibt eine Farbe zurück, deren ARGB-Wert in hexadezimaler Schreibweise #FF48D1CC ist.
+
+```cpp
+static Color System::Drawing::Color::get_MediumTurquoise()
+```
+
+## Siehe auch
+
+* Class [Color](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,29 @@
+---
+title: "System::Collections::Specialized::NameValueCollection::virtualizeBeginConstIterator طريقة"
+linktitle: "virtualizeBeginConstIterator"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Collections::Specialized::NameValueCollection::virtualizeBeginConstIterator. يحصل على تنفيذ المكرر الثابت البداية للحاوية الحالية في C++."
+type: docs
+weight: 1700
+url: /ar/cpp/system.collections.specialized/namevaluecollection/virtualizebeginconstiterator/
+---
+## NameValueCollection::virtualizeBeginConstIterator method
+
+
+يحصل على تنفيذ begin const iterator للحاوية الحالية.
+
+```cpp
+System::Details::VirtualizedIteratorBase<System::String> * System::Collections::Specialized::NameValueCollection::virtualizeBeginConstIterator() const override
+```
+
+
+### ReturnValue
+
+مؤشر إلى كائن نواة المكرّر (iterator) الذي تم إنشاؤه حديثًا.
+
+## انظر أيضًا
+
+* Class [String](../../../system/string/)
+* Class [NameValueCollection](../)
+* Namespace [System::Collections::Specialized](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -13,13 +13,13 @@ url: /cpp/aspose.font/multilanguagestring/containsstring/
 Returns true if the string is present inside all the language strings.
 
 ```cpp
-bool Aspose::Font::MultiLanguageString::ContainsString(System::String str)
+bool Aspose::Font::MultiLanguageString::ContainsString(const System::String &str)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| str | System::String | String to check. |
+| str | const System::String\& | String to check. |
 
 ### ReturnValue
 

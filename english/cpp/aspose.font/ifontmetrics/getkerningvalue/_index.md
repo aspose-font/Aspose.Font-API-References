@@ -13,14 +13,14 @@ url: /cpp/aspose.font/ifontmetrics/getkerningvalue/
 Returns kerning value for the glyph pair.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetKerningValue(System::SharedPtr<Glyphs::GlyphId> prevGlyphId, System::SharedPtr<Glyphs::GlyphId> nextGlyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetKerningValue(const System::SharedPtr<Glyphs::GlyphId> &prevGlyphId, const System::SharedPtr<Glyphs::GlyphId> &nextGlyphId)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| prevGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | First glyph in pair. |
-| nextGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | [Font](../../font/) size. |
+| prevGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | First glyph in pair. |
+| nextGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../font/) size. |
 
 ### ReturnValue
 

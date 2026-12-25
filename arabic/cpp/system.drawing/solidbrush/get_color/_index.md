@@ -1,0 +1,24 @@
+---
+title: "System::Drawing::SolidBrush::get_Color طريقة"
+linktitle: "get_Color"
+second_title: "Aspose.Font لـ C++"
+description: "System::Drawing::SolidBrush::get_Color طريقة. تُرجع لون هذه الفرشاة في C++."
+type: docs
+weight: 300
+url: /ar/cpp/system.drawing/solidbrush/get_color/
+---
+## SolidBrush::get_Color method
+
+
+يعيد لون هذه الفرشاة.
+
+```cpp
+Color System::Drawing::SolidBrush::get_Color() const
+```
+
+## انظر أيضًا
+
+* Class [Color](../../color/)
+* Class [SolidBrush](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

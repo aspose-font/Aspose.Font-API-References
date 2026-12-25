@@ -1,0 +1,29 @@
+---
+title: "Méthode System::Globalization::TextInfo::set_ListSeparator"
+linktitle: "set_ListSeparator"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Globalization::TextInfo::set_ListSeparator. Définit le séparateur de liste en C++."
+type: docs
+weight: 1500
+url: /fr/cpp/system.globalization/textinfo/set_listseparator/
+---
+## TextInfo::set_ListSeparator method
+
+
+Définit le séparateur de liste.
+
+```cpp
+virtual void System::Globalization::TextInfo::set_ListSeparator(String value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | Chaîne | Séparateur de liste. |
+
+## Voir aussi
+
+* Class [String](../../../system/string/)
+* Class [TextInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

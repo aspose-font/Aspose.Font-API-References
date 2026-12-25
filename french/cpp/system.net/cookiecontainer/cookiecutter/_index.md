@@ -1,0 +1,27 @@
+---
+title: "Méthode System::Net::CookieContainer::CookieCutter"
+linktitle: "CookieCutter"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Net::CookieContainer::CookieCutter. Copie les cookies depuis l'en-tête HTTP spécifié pour l'URI spécifié en C++."
+type: docs
+weight: 300
+url: /fr/cpp/system.net/cookiecontainer/cookiecutter/
+---
+## CookieContainer::CookieCutter method
+
+
+Copie les cookies de l'en-tête HTTP spécifié pour l'URI spécifiée.
+
+```cpp
+System::SharedPtr<CookieCollection> System::Net::CookieContainer::CookieCutter(System::SharedPtr<Uri> uri, String headerName, String setCookieHeader, bool isThrow)
+```
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [CookieCollection](../../cookiecollection/)
+* Class [Uri](../../../system/uri/)
+* Class [String](../../../system/string/)
+* Class [CookieContainer](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

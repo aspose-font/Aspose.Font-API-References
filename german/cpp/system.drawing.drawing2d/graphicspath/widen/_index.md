@@ -1,0 +1,53 @@
+---
+title: "System::Drawing::Drawing2D::GraphicsPath::Widen Methode"
+linktitle: "Widen"
+second_title: "Aspose.Font für C++"
+description: "System::Drawing::Drawing2D::GraphicsPath::Widen Methode. Ersetzt diesen Pfad durch eine Kontur um den ursprünglichen Pfad in C++."
+type: docs
+weight: 3800
+url: /de/cpp/system.drawing.drawing2d/graphicspath/widen/
+---
+## GraphicsPath::Widen(const SharedPtr\<Pen\>\&) method
+
+
+Ersetzt diesen Pfad durch eine Kontur um den ursprünglichen Pfad.
+
+```cpp
+void System::Drawing::Drawing2D::GraphicsPath::Widen(const SharedPtr<Pen> &pen)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| pen | const SharedPtr\<Pen\>\& | Ein [Pen](../../../system.drawing/pen/) Objekt, das die Breite zwischen dem ursprünglichen und dem neuen Umriss angibt |
+
+## Siehe auch
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Pen](../../../system.drawing/pen/)
+* Class [GraphicsPath](../)
+* Namespace [System::Drawing::Drawing2D](../../)
+* Library [Aspose.Font for C++](../../../)
+## GraphicsPath::Widen(const SharedPtr\<Pen\>\&, const MatrixPtr\&) method
+
+
+Ersetzt diesen Pfad durch eine Kontur um den ursprünglichen Pfad und wendet anschließend die angegebene Transformationsmatrix darauf an.
+
+```cpp
+void System::Drawing::Drawing2D::GraphicsPath::Widen(const SharedPtr<Pen> &pen, const MatrixPtr &matrix)
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| pen | const SharedPtr\<Pen\>\& | Ein [Pen](../../../system.drawing/pen/) Objekt, das die Breite zwischen dem ursprünglichen und dem neuen Umriss angibt |
+| Matrix | const MatrixPtr\& | Die Transformationsmatrix, die nach dem Verbreitern auf den Pfad angewendet wird; falls null, wird keine Transformation angewendet |
+
+## Siehe auch
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Pen](../../../system.drawing/pen/)
+* Typedef [MatrixPtr](../../matrixptr/)
+* Class [GraphicsPath](../)
+* Namespace [System::Drawing::Drawing2D](../../)
+* Library [Aspose.Font for C++](../../../)

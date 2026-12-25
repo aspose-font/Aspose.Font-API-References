@@ -1,0 +1,28 @@
+---
+title: "طريقة System::Net::WebProxy::set_UseDefaultCredentials"
+linktitle: "set_UseDefaultCredentials"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Net::WebProxy::set_UseDefaultCredentials. يحدد قيمة تشير إلى ما إذا كان يجب إرسال بيانات الاعتماد الافتراضية مع الطلبات في C++."
+type: docs
+weight: 1300
+url: /ar/cpp/system.net/webproxy/set_usedefaultcredentials/
+---
+## WebProxy::set_UseDefaultCredentials method
+
+
+يضبط قيمة تشير إلى ما إذا كان يجب إرسال بيانات الاعتماد الافتراضية مع الطلبات.
+
+```cpp
+void System::Net::WebProxy::set_UseDefaultCredentials(bool value)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| القيمة | bool | قيمة لتعيينها. |
+
+## انظر أيضًا
+
+* Class [WebProxy](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

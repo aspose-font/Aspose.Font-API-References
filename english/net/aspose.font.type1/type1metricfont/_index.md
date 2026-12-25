@@ -3,7 +3,7 @@ title: Class Type1MetricFont
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Type1.Type1MetricFont class. Type1 metric font implementation. This type1 font is created using metrics only. Glyphs retrieval functions and some other that require real font are not allowed not allowed functions throw exception Type1NotSupportedException. Other properties FontName Weight Metrics and Encoding are used from metrics file
 type: docs
-weight: 1480
+weight: 1520
 url: /net/aspose.font.type1/type1metricfont/
 ---
 ## Type1MetricFont class
@@ -38,6 +38,7 @@ public class Type1MetricFont : Type1Font
 | Name | Description |
 | --- | --- |
 | override [Convert](../../aspose.font.type1/type1font/convert/)(FontType) | Converts the Font into another format. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | Converts the font into another format using the specified conversion options. |
 | override [GetAllGlyphIds](../../aspose.font.type1/type1metricfont/getallglyphids/)() | Returns all glyph ids, available in the Font. Not supported for `Type1MetricFont` type. |
 | override [GetGlyphById](../../aspose.font.type1/type1metricfont/getglyphbyid/#getglyphbyid)(GlyphId) | Returns glyph by glyph id. Not supported for `Type1MetricFont` type. |
 | override [GetGlyphById](../../aspose.font.type1/type1metricfont/getglyphbyid/#getglyphbyid_1)(string) | Returns glyph by glyph id. Not supported for `Type1MetricFont` type. |

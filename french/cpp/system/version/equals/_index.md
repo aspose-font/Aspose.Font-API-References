@@ -1,0 +1,32 @@
+---
+title: "Méthode System::Version::Equals"
+linktitle: "Equals"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Version::Equals. Détermine si les numéros de version représentés par l'objet actuel et l'objet spécifié sont égaux en C++."
+type: docs
+weight: 300
+url: /fr/cpp/system/version/equals/
+---
+## Version::Equals method
+
+
+Détermine si les numéros de version représentés par l'objet actuel et l'objet spécifié sont égaux.
+
+```cpp
+bool System::Version::Equals(const Version &ver) const
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| ver | const Version\& | Un objet [Version](../) à comparer avec l'objet actuel |
+
+### ReturnValue
+
+Vrai si les numéros de version représentés par l'objet actuel et l'objet spécifié sont égaux, sinon - faux
+
+## Voir aussi
+
+* Class [Version](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

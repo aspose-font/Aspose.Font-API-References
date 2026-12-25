@@ -1,0 +1,30 @@
+---
+title: "System::Globalization::CultureInfo::get_OptionalCalendars طريقة"
+linktitle: "get_OptionalCalendars"
+second_title: "Aspose.Font لـ C++"
+description: "System::Globalization::CultureInfo::get_OptionalCalendars طريقة. قائمة بالتقويمات التي يمكن استخدامها مع الثقافة في C++."
+type: docs
+weight: 1900
+url: /ar/cpp/system.globalization/cultureinfo/get_optionalcalendars/
+---
+## CultureInfo::get_OptionalCalendars method
+
+
+قائمة التقويمات التي يمكن استخدامها مع الثقافة.
+
+```cpp
+virtual ArrayPtr<CalendarPtr> System::Globalization::CultureInfo::get_OptionalCalendars() const
+```
+
+
+### ReturnValue
+
+[Calendar](../../calendar/) array.
+
+## انظر أيضًا
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Typedef [CalendarPtr](../../calendarptr/)
+* Class [CultureInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

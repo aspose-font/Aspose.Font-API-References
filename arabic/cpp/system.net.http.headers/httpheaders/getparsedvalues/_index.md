@@ -1,0 +1,34 @@
+---
+title: "System::Net::Http::Headers::HttpHeaders::GetParsedValues method"
+linktitle: "GetParsedValues"
+second_title: "Aspose.Font لـ C++"
+description: "System::Net::Http::Headers::HttpHeaders::GetParsedValues method. يُرجع القيم المُحللة حسب اسم الرأس المحدد في C++."
+type: docs
+weight: 1000
+url: /ar/cpp/system.net.http.headers/httpheaders/getparsedvalues/
+---
+## HttpHeaders::GetParsedValues method
+
+
+يعيد القيم المُحلَّلة حسب اسم الرأس المحدد.
+
+```cpp
+System::SharedPtr<Object> System::Net::Http::Headers::HttpHeaders::GetParsedValues(String name)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| name | سلسلة | اسم الرأس. |
+
+### ReturnValue
+
+قيم رأس مُحللة إذا وجدت، وإلا nullptr.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [String](../../../system/string/)
+* Class [HttpHeaders](../)
+* Namespace [System::Net::Http::Headers](../../)
+* Library [Aspose.Font for C++](../../../)

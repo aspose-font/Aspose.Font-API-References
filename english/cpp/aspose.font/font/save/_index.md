@@ -7,19 +7,19 @@ type: docs
 weight: 1900
 url: /cpp/aspose.font/font/save/
 ---
-## Font::Save(System::SharedPtr\<System::IO::Stream\>) method
+## Font::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Saves the [Font](../) into original format.
 
 ```cpp
-void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) override
+void Aspose::Font::Font::Save(const System::SharedPtr<System::IO::Stream> &stream) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | Stream to save font. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | Stream to save font. |
 ## Remarks
 
 
@@ -32,19 +32,19 @@ Note: following [Font](../) types are supported for saving: New TTF Fonts; TTF [
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Save(System::String) method
+## Font::Save(const System::String\&) method
 
 
 Saves the [Font](../) into original format.
 
 ```cpp
-void Aspose::Font::Font::Save(System::String fileName) override
+void Aspose::Font::Font::Save(const System::String &fileName) override
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | System::String | File to save font. |
+| fileName | const System::String\& | File to save font. |
 ## Remarks
 
 

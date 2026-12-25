@@ -1,0 +1,25 @@
+---
+title: "System::Drawing::Brushes::get_DarkGray طريقة."
+linktitle: "get_DarkGray"
+second_title: "Aspose.Font لـ C++"
+description: "System::Drawing::Brushes::get_DarkGray طريقة. تُرجع لون التعبئة الصلب الذي قيمته السداسية عشرية #FFA9A9A9 في C++."
+type: docs
+weight: 2500
+url: /ar/cpp/system.drawing/brushes/get_darkgray/
+---
+## Brushes::get_DarkGray method
+
+
+يعيد لون التعبئة الصلب الذي قيمته الست عشرية هو #FFA9A9A9.
+
+```cpp
+static SharedPtr<Brush> System::Drawing::Brushes::get_DarkGray()
+```
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Brush](../../brush/)
+* Class [Brushes](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,24 @@
+---
+title: "Méthode System::TimeZone::get_DaylightName"
+linktitle: "get_DaylightName"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::TimeZone::get_DaylightName. Renvoie un nom pour l'heure d'été du fuseau horaire représenté par l'objet actuel en C++."
+type: docs
+weight: 100
+url: /fr/cpp/system/timezone/get_daylightname/
+---
+## TimeZone::get_DaylightName method
+
+
+Renvoie un nom pour l'heure d'été du fuseau horaire représenté par l'objet actuel.
+
+```cpp
+virtual String System::TimeZone::get_DaylightName() const =0
+```
+
+## Voir aussi
+
+* Class [String](../../string/)
+* Class [TimeZone](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

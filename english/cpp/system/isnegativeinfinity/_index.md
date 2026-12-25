@@ -4,7 +4,7 @@ linktitle: IsNegativeInfinity
 second_title: Aspose.Font for C++
 description: 'System::IsNegativeInfinity method. Determines if the specified value represents negative infinity in C++.'
 type: docs
-weight: 22900
+weight: 24600
 url: /cpp/system/isnegativeinfinity/
 ---
 ## System::IsNegativeInfinity method

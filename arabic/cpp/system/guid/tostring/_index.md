@@ -1,0 +1,75 @@
+---
+title: "System::Guid::ToString طريقة"
+linktitle: "ToString"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Guid::ToString. تُحوِّل GUID التي يمثلها الكائن الحالي إلى تمثيلها النصي في C++."
+type: docs
+weight: 1000
+url: /ar/cpp/system/guid/tostring/
+---
+## Guid::ToString() const method
+
+
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى تمثيله كسلسلة.
+
+```cpp
+String System::Guid::ToString() const
+```
+
+## انظر أيضًا
+
+* Class [String](../../string/)
+* Class [Guid](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Guid::ToString(const String\&) const method
+
+
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى تمثيله كسلسلة باستخدام تنسيق السلسلة المحدد.
+
+```cpp
+String System::Guid::ToString(const String &format) const
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| صيغة | const String\& | الصيغة المراد استخدامها |
+
+### ReturnValue
+
+التمثيل النصي لقيمة GUID التي يمثلها الكائن الحالي
+
+## انظر أيضًا
+
+* Class [String](../../string/)
+* Class [Guid](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## Guid::ToString(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const method
+
+
+يحوّل GUID الممثل بواسطة الكائن الحالي إلى تمثيله كسلسلة باستخدام تنسيق السلسلة المحدد والثقافة.
+
+```cpp
+String System::Guid::ToString(const String &format, const SharedPtr<Globalization::CultureInfo> &culture) const
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| صيغة | const String\& | الصيغة المراد استخدامها |
+| الثقافة | const SharedPtr\<Globalization::CultureInfo\>\& | الثقافة المراد استخدامها |
+
+### ReturnValue
+
+التمثيل النصي لقيمة GUID التي يمثلها الكائن الحالي
+
+## انظر أيضًا
+
+* Class [String](../../string/)
+* Typedef [SharedPtr](../../sharedptr/)
+* Class [CultureInfo](../../../system.globalization/cultureinfo/)
+* Class [Guid](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

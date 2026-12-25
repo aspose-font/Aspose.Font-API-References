@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/stringindexdataprovider/addstring/
 Adds string into CFF String INDEX structure.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(System::String value)=0
+virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::AddString(const System::String &value)=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | String value |
+| value | const System::String\& | String value |
 
 ## See Also
 

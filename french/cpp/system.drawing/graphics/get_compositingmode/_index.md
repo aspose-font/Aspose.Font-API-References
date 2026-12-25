@@ -1,0 +1,24 @@
+---
+title: "méthode System::Drawing::Graphics::get_CompositingMode"
+linktitle: "get_CompositingMode"
+second_title: "Aspose.Font pour C++"
+description: "méthode System::Drawing::Graphics::get_CompositingMode. Retourne une valeur indiquant comment les images composites sont dessinées sur la surface représentée par l'objet actuel en C++."
+type: docs
+weight: 4300
+url: /fr/cpp/system.drawing/graphics/get_compositingmode/
+---
+## Graphics::get_CompositingMode method
+
+
+Renvoie une valeur indiquant comment les images composites sont dessinées sur la surface représentée par l'objet actuel.
+
+```cpp
+Drawing2D::CompositingMode System::Drawing::Graphics::get_CompositingMode()
+```
+
+## Voir aussi
+
+* Enum [CompositingMode](../../../system.drawing.drawing2d/compositingmode/)
+* Class [Graphics](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

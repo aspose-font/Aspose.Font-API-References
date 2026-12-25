@@ -13,13 +13,13 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/setpostscript/
 Sets string value for the PostScript field and returns SID associated with the newly set string value.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript(const System::String &value)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| value | System::String | Value for PostScript field |
+| value | const System::String\& | Value for PostScript field |
 
 ### ReturnValue
 

@@ -4,7 +4,7 @@ linktitle: MakeScopeGuard
 second_title: Aspose.Font for C++
 description: 'System::MakeScopeGuard method. A factory function that creates instances of ScopedGuard class in C++.'
 type: docs
-weight: 24800
+weight: 26600
 url: /cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method

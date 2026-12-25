@@ -13,14 +13,14 @@ url: /cpp/aspose.font/metered/setmeteredkey/
 Sets metered public and private key.
 
 ```cpp
-void Aspose::Font::Metered::SetMeteredKey(System::String publicKey, System::String privateKey)
+void Aspose::Font::Metered::SetMeteredKey(const System::String &publicKey, const System::String &privateKey)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| publicKey | System::String | public key |
-| privateKey | System::String | private key |
+| publicKey | const System::String\& | public key |
+| privateKey | const System::String\& | private key |
 
 ## See Also
 

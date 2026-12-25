@@ -13,13 +13,13 @@ url: /cpp/aspose.font.rijndael/rijndaelcryptoprovider/encrypt/
 Encrypts a stream.
 
 ```cpp
-System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(System::SharedPtr<System::IO::Stream> input)
+System::ArrayPtr<uint8_t> Aspose::Font::Rijndael::RijndaelCryptoProvider::Encrypt(const System::SharedPtr<System::IO::Stream> &input)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| input | System::SharedPtr\<System::IO::Stream\> | The input stream to encrypt. |
+| input | const System::SharedPtr\<System::IO::Stream\>\& | The input stream to encrypt. |
 
 ### ReturnValue
 

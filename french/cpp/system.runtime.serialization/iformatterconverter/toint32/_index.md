@@ -1,0 +1,33 @@
+---
+title: "System::Runtime::Serialization::IFormatterConverter::ToInt32 méthode"
+linktitle: "ToInt32"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Runtime::Serialization::IFormatterConverter::ToInt32. Convertit une valeur en int32_t en C++."
+type: docs
+weight: 900
+url: /fr/cpp/system.runtime.serialization/iformatterconverter/toint32/
+---
+## IFormatterConverter::ToInt32 method
+
+
+Convertit une valeur en int32_t.
+
+```cpp
+virtual int32_t System::Runtime::Serialization::IFormatterConverter::ToInt32(System::SharedPtr<Object> value)=0
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | System::SharedPtr\<Object\> | L'objet à convertir. |
+
+### ReturnValue
+
+La valeur convertie.
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [IFormatterConverter](../)
+* Namespace [System::Runtime::Serialization](../../)
+* Library [Aspose.Font for C++](../../../)

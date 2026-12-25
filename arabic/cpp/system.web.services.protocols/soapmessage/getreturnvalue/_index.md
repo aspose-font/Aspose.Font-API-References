@@ -1,0 +1,29 @@
+---
+title: "طريقة System::Web::Services::Protocols::SoapMessage::GetReturnValue"
+linktitle: "GetReturnValue"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Web::Services::Protocols::SoapMessage::GetReturnValue. يحصل على قيمة الإرجاع لطريقة خدمة الويب XML في C++."
+type: docs
+weight: 1800
+url: /ar/cpp/system.web.services.protocols/soapmessage/getreturnvalue/
+---
+## SoapMessage::GetReturnValue method
+
+
+يحصل على قيمة الإرجاع لطريقة خدمة [Web](../../../system.web/) XML.
+
+```cpp
+System::SharedPtr<Object> System::Web::Services::Protocols::SoapMessage::GetReturnValue()
+```
+
+
+### ReturnValue
+
+قيمة الإرجاع لطريقة خدمة [Web](../../../system.web/) XML.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [SoapMessage](../)
+* Namespace [System::Web::Services::Protocols](../../)
+* Library [Aspose.Font for C++](../../../)

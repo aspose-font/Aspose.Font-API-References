@@ -1,0 +1,29 @@
+---
+title: "طريقة System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern"
+linktitle: "get_UniversalSortableDateTimePattern"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern. يحصل على نمط التاريخ والوقت القابل للفرز عالميًا في C++."
+type: docs
+weight: 2700
+url: /ar/cpp/system.globalization/datetimeformatinfo/get_universalsortabledatetimepattern/
+---
+## DateTimeFormatInfo::get_UniversalSortableDateTimePattern method
+
+
+يحصل على نمط التاريخ والوقت القابل للفرز عالميًا.
+
+```cpp
+String System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern() const
+```
+
+
+### ReturnValue
+
+سلسلة التنسيق.
+
+## انظر أيضًا
+
+* Class [String](../../../system/string/)
+* Class [DateTimeFormatInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

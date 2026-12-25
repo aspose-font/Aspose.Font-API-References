@@ -1,0 +1,92 @@
+---
+title: "System::TimeSpan::operator< Methode"
+linktitle: "operator<"
+second_title: "Aspose.Font für C++"
+description: "Wie man die operator< Methode der System::TimeSpan Klasse in C++ verwendet."
+type: docs
+weight: 2700
+url: /de/cpp/system/timespan/operator_/
+---
+## TimeSpan::operator<(std::nullptr_t) const method
+
+
+
+
+```cpp
+bool System::TimeSpan::operator<(std::nullptr_t) const
+```
+
+## Siehe auch
+
+* Class [TimeSpan](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## TimeSpan::operator<(TimeSpan) const method
+
+
+Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall kürzer ist als das vom angegebenen Objekt dargestellte Zeitintervall.
+
+```cpp
+bool System::TimeSpan::operator<(TimeSpan value) const
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| value | TimeSpan | Das [TimeSpan](../)-Objekt, mit dem das aktuelle Objekt verglichen wird |
+
+### ReturnValue
+
+Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall kürzer ist als das vom **value** dargestellte Zeitintervall, sonst - falsch
+
+## Siehe auch
+
+* Class [TimeSpan](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+---
+Titel: System::TimeSpan::operator> Methode
+Linktitel: operator>
+second_title: Aspose.Font für C++
+Beschreibung: 'Wie man die operator> Methode der System::TimeSpan Klasse in C++ verwendet.'
+type: docs
+Gewicht: 3100
+URL: /cpp/system/timespan/operator_/
+---
+## TimeSpan::operator>(std::nullptr_t) const method
+
+
+
+
+```cpp
+bool System::TimeSpan::operator>(std::nullptr_t) const
+```
+
+## Siehe auch
+
+* Class [TimeSpan](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## TimeSpan::operator>(TimeSpan) const method
+
+
+Bestimmt, ob das vom aktuellen Objekt dargestellte Zeitintervall länger ist als das vom angegebenen Objekt dargestellte Zeitintervall.
+
+```cpp
+bool System::TimeSpan::operator>(TimeSpan value) const
+```
+
+
+| Parameter | Typ | Beschreibung |
+| --- | --- | --- |
+| value | TimeSpan | Das [TimeSpan](../)-Objekt, mit dem das aktuelle Objekt verglichen wird |
+
+### ReturnValue
+
+Wahr, wenn das vom aktuellen Objekt dargestellte Zeitintervall länger ist als das vom **value** dargestellte Zeitintervall, sonst - falsch
+
+## Siehe auch
+
+* Class [TimeSpan](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

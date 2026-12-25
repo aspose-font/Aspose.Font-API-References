@@ -1,0 +1,33 @@
+---
+title: "System::Net::Http::Headers::ViaHeaderValue::Equals méthode"
+linktitle: "Equals"
+second_title: "Aspose.Font pour C++"
+description: "System::Net::Http::Headers::ViaHeaderValue::Equals méthode. Compare les objets en utilisant la sémantique C# Object.Equals en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.net.http.headers/viaheadervalue/equals/
+---
+## ViaHeaderValue::Equals method
+
+
+Compare les objets en utilisant la sémantique C# [Object.Equals](../../../system/object/equals/).
+
+```cpp
+bool System::Net::Http::Headers::ViaHeaderValue::Equals(System::SharedPtr<Object> obj) override
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) pour comparer à l'actuel. |
+
+### ReturnValue
+
+Vrai si les objets sont considérés comme égaux et faux sinon.
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [ViaHeaderValue](../)
+* Namespace [System::Net::Http::Headers](../../)
+* Library [Aspose.Font for C++](../../../)

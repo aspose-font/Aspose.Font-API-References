@@ -1,0 +1,24 @@
+---
+title: "méthode System::Uri::get_AbsoluteUri"
+linktitle: "get_AbsoluteUri"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Uri::get_AbsoluteUri. Retourne l'URI absolu en C++."
+type: docs
+weight: 400
+url: /fr/cpp/system/uri/get_absoluteuri/
+---
+## Uri::get_AbsoluteUri method
+
+
+Renvoie l'URI absolu.
+
+```cpp
+String System::Uri::get_AbsoluteUri() const
+```
+
+## Voir aussi
+
+* Class [String](../../string/)
+* Class [Uri](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

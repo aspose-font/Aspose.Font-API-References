@@ -1,0 +1,29 @@
+---
+title: "System::Drawing::Bitmap::ComputeHash méthode"
+linktitle: "ComputeHash"
+second_title: "Aspose.Font pour C++"
+description: "System::Drawing::Bitmap::ComputeHash méthode. Calcule la valeur de hachage SHA1 en C++."
+type: docs
+weight: 400
+url: /fr/cpp/system.drawing/bitmap/computehash/
+---
+## Bitmap::ComputeHash method
+
+
+Calcule la valeur de hachage SHA1.
+
+```cpp
+ArrayPtr<uint8_t> System::Drawing::Bitmap::ComputeHash()
+```
+
+
+### ReturnValue
+
+Le code de hachage calculé.
+
+## Voir aussi
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [Bitmap](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

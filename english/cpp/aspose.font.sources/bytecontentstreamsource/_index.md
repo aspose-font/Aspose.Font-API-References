@@ -20,7 +20,7 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | Method | Description |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | Initializes new [ByteContentStreamSource](./) object. |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | Initializes new [ByteContentStreamSource](./) object. |
 | [Clone](./clone/)() override | Clones the [ByteContentStreamSource](./) object. |
 | [GetFontStream](./getfontstream/)() override | Returns font file stream. Don't forget to close the stream after use. |
 ## See Also

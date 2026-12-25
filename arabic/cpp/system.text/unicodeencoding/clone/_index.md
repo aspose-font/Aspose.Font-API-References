@@ -1,0 +1,29 @@
+---
+title: "System::Text::UnicodeEncoding::Clone طريقة"
+linktitle: "Clone"
+second_title: "Aspose.Font لـ C++"
+description: "System::Text::UnicodeEncoding::Clone طريقة. تنسخ كائن الترميز في C++."
+type: docs
+weight: 200
+url: /ar/cpp/system.text/unicodeencoding/clone/
+---
+## UnicodeEncoding::Clone method
+
+
+ينسخ كائن الترميز.
+
+```cpp
+SharedPtr<Object> System::Text::UnicodeEncoding::Clone() override
+```
+
+
+### ReturnValue
+
+[Encoding](../../encoding/) object clone.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [UnicodeEncoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)

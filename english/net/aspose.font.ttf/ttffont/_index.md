@@ -3,7 +3,7 @@ title: Class TtfFont
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Ttf.TtfFont class. Represents TrueType Font TTF
 type: docs
-weight: 870
+weight: 910
 url: /net/aspose.font.ttf/ttffont/
 ---
 ## TtfFont class
@@ -40,8 +40,10 @@ public class TtfFont : Font
 
 | Name | Description |
 | --- | --- |
-| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert)(FontType) | Converts the Font into another format. |
-| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_1)(FontType, ICollection&lt;uint&gt;) | Converts the Font into another format with limiting character set |
+| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert_2)(FontType) | Converts the Font into another format. |
+| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert)(FontType, ConversionOptions) | Converts the font into another format using the specified conversion options. |
+| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_3)(FontType, ICollection&lt;uint&gt;) | Converts the Font into another format with limiting character set |
+| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_1)(FontType, ICollection&lt;uint&gt;, ConversionOptions) | Converts the font into another format with limiting character set using the specified conversion options. |
 | override [GetAllGlyphIds](../../aspose.font.ttf/ttffont/getallglyphids/)() | Returns array of all glyph ids, available in the Font. Glyph id is a unique number for a glyph, which is font type dependent. TTF Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class or ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. Name (string) glyph addressing is supported for TTF Fonts via Post table mapping. In case CFF Font inside, the CFF structures are used to address glyphs by name. |
 | override [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid)(GlyphId) | Returns glyph by glyph id. Glyph id is a unique number for a glyph, which is font type dependent. TTF Font glyph id can be instance of ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) class or ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) class. Name (string) glyph addressing is supported for TTF Fonts via Post table mapping. In case CFF Font inside, the CFF structures are used to address glyphs by name. |
 | [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_1)(string) | Returns glyph by glyph name. Name (string) glyph addressing is supported for TTF fonts via Post table mapping. In case CFF Font inside, the CFF structures are used to address glyphs by name. |

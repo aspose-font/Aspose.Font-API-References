@@ -3,7 +3,7 @@ title: Class CompressionUtils
 second_title: Aspose.Font for .NET API Reference
 description: Aspose.Font.Utils.CompressionUtils class. Provides utility methods for compression and decompression
 type: docs
-weight: 1490
+weight: 1530
 url: /net/aspose.font.utils/compressionutils/
 ---
 ## CompressionUtils class

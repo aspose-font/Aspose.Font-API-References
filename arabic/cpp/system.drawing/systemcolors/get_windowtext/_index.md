@@ -1,0 +1,24 @@
+---
+title: "System::Drawing::SystemColors::get_WindowText طريقة"
+linktitle: "get_WindowText"
+second_title: "Aspose.Font لـ C++"
+description: "System::Drawing::SystemColors::get_WindowText طريقة. تُرجع كائن Color يمثل لون النص في منطقة العميل للنافذة في C++."
+type: docs
+weight: 3300
+url: /ar/cpp/system.drawing/systemcolors/get_windowtext/
+---
+## SystemColors::get_WindowText method
+
+
+تُرجع كائن [Color](../../color/) يمثل لون النص في منطقة العميل للنافذة.
+
+```cpp
+static Color System::Drawing::SystemColors::get_WindowText()
+```
+
+## انظر أيضًا
+
+* Class [Color](../../color/)
+* Class [SystemColors](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

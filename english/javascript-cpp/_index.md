@@ -31,6 +31,16 @@ is_root: true
 | -------- | ----------- |
 | [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Get info (metadata) from a Font-file. |
 | [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Set info (metadata) in a Font-file. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Returns basic font properties: family name, style, and font type. |
+
+
+## Glyph Font functions
+
+| Function | Description |
+| -------- | ----------- |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Get glyph count of font. |
+| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Get metrics of font. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Get glyph names of font. |
 
 
 ## Core Functions
@@ -48,6 +58,7 @@ is_root: true
 | [AsposeFontAbout](./misc/asposefontabout/) | Get info about Product. |
 | [DownloadFile](./misc/downloadfile/) | Make a link in HTML to download the file. |
 | [DownloadFileAuto](./misc/downloadfileauto)| Make a link in HTML to download the file and start download after 2 seconds. |
+
 
 ## Enumerations
 

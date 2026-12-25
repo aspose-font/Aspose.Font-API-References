@@ -1,14 +1,14 @@
 ---
 title: Type1FontMetrics.SetGlyphWidth
 second_title: Aspose.Font for .NET API Reference
-description: Type1FontMetrics method. Sets glyph width
+description: Type1FontMetrics method. Sets glyph width. Not currently supported
 type: docs
 weight: 160
 url: /net/aspose.font.type1/type1fontmetrics/setglyphwidth/
 ---
 ## Type1FontMetrics.SetGlyphWidth method
 
-Sets glyph width.
+Sets glyph width. Not currently supported.
 
 ```csharp
 public override void SetGlyphWidth(GlyphId glyphId, double value)

@@ -7,19 +7,19 @@ type: docs
 weight: 400
 url: /cpp/aspose.font/license/setlicense/
 ---
-## License::SetLicense(System::SharedPtr\<System::IO::Stream\>) method
+## License::SetLicense(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Licenses the component.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::SharedPtr<System::IO::Stream> stream)
+void Aspose::Font::License::SetLicense(const System::SharedPtr<System::IO::Stream> &stream)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| stream | System::SharedPtr\<System::IO::Stream\> | A stream that contains the license. |
+| stream | const System::SharedPtr\<System::IO::Stream\>\& | A stream that contains the license. |
 ## Remarks
 
 
@@ -34,19 +34,19 @@ Use this method to load a license from a stream.
 * Class [License](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## License::SetLicense(System::String) method
+## License::SetLicense(const System::String\&) method
 
 
 Licenses the component.
 
 ```cpp
-void Aspose::Font::License::SetLicense(System::String licenseName)
+void Aspose::Font::License::SetLicense(const System::String &licenseName)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| licenseName | System::String | Can be a full or short file name<ms> or name of an embedded resource</ms>. Use an empty string to switch to evaluation mode. |
+| licenseName | const System::String\& | Can be a full or short file name<ms> or name of an embedded resource</ms>. Use an empty string to switch to evaluation mode. |
 ## Remarks
 
 

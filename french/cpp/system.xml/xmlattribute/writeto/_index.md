@@ -1,0 +1,30 @@
+---
+title: "Méthode System::Xml::XmlAttribute::WriteTo"
+linktitle: "WriteTo"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Xml::XmlAttribute::WriteTo. Enregistre le nœud dans le XmlWriter spécifié en C++."
+type: docs
+weight: 2400
+url: /fr/cpp/system.xml/xmlattribute/writeto/
+---
+## XmlAttribute::WriteTo method
+
+
+Enregistre le nœud dans le [XmlWriter](../../xmlwriter/) spécifié.
+
+```cpp
+void System::Xml::XmlAttribute::WriteTo(const SharedPtr<XmlWriter> &w) override
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| w | const SharedPtr\<XmlWriter\>\& | Le [XmlWriter](../../xmlwriter/) dans lequel vous souhaitez enregistrer. |
+
+## Voir aussi
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XmlWriter](../../xmlwriter/)
+* Class [XmlAttribute](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,29 @@
+---
+title: "طريقة System::Xml::XPath::XPathNavigator::get_TypedValue"
+linktitle: "get_TypedValue"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Xml::XPath::XPathNavigator::get_TypedValue. تُرجع العقدة الحالية ككائن معبأ من النوع الأنسب في C++."
+type: docs
+weight: 2800
+url: /ar/cpp/system.xml.xpath/xpathnavigator/get_typedvalue/
+---
+## XPathNavigator::get_TypedValue method
+
+
+يرجع العقدة الحالية ككائن مغلق من النوع الأنسب.
+
+```cpp
+SharedPtr<Object> System::Xml::XPath::XPathNavigator::get_TypedValue() override
+```
+
+
+### ReturnValue
+
+العقدة الحالية ككائن معبأ من النوع الأنسب.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XPathNavigator](../)
+* Namespace [System::Xml::XPath](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -4,7 +4,7 @@ linktitle: System::Xml::Resolvers
 second_title: Aspose.Font for C++
 description: 'How to use System::Xml::Resolvers namespace in C++.'
 type: docs
-weight: 7900
+weight: 9100
 url: /cpp/system.xml.resolvers/
 ---
 

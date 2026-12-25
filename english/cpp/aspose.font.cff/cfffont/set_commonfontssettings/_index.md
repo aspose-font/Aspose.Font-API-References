@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cff/cfffont/set_commonfontssettings/
 Gets/sets settings common to CFF fonts. These settings are used in different scenarios and can be changed for each individual font.
 
 ```cpp
-void Aspose::Font::Cff::CffFont::set_CommonFontsSettings(System::SharedPtr<CffFontsSettings> value)
+void Aspose::Font::Cff::CffFont::set_CommonFontsSettings(const System::SharedPtr<CffFontsSettings> &value)
 ```
 
 ## See Also

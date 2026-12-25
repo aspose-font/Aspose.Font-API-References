@@ -1,0 +1,28 @@
+---
+title: "System::Xml::XmlWriterSettings::get_Indent méthode"
+linktitle: "get_Indent"
+second_title: "Aspose.Font pour C++"
+description: "System::Xml::XmlWriterSettings::get_Indent méthode. Retourne une valeur indiquant s'il faut indenter les éléments en C++."
+type: docs
+weight: 800
+url: /fr/cpp/system.xml/xmlwritersettings/get_indent/
+---
+## XmlWriterSettings::get_Indent method
+
+
+Renvoie une valeur indiquant s'il faut indenter les éléments.
+
+```cpp
+bool System::Xml::XmlWriterSettings::get_Indent()
+```
+
+
+### ReturnValue
+
+**true** to write individual elements on new lines and indent; otherwise, **false**. The default is **false**.
+
+## Voir aussi
+
+* Class [XmlWriterSettings](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -4,7 +4,7 @@ linktitle: Aspose::Font::Utils
 second_title: Aspose.Font for C++
 description: 'How to use Aspose::Font::Utils namespace in C++.'
 type: docs
-weight: 2300
+weight: 2500
 url: /cpp/aspose.font.utils/
 ---
 

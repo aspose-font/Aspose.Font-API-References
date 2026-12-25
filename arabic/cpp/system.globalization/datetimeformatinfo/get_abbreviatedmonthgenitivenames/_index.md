@@ -1,0 +1,30 @@
+---
+title: "طريقة System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames"
+linktitle: "get_AbbreviatedMonthGenitiveNames"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames. يحصل على أسماء الأشهر المختصرة في صيغة المضاف في C++."
+type: docs
+weight: 400
+url: /ar/cpp/system.globalization/datetimeformatinfo/get_abbreviatedmonthgenitivenames/
+---
+## DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames method
+
+
+يحصل على أسماء الأشهر المختصرة في صيغة المجرور.
+
+```cpp
+ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_AbbreviatedMonthGenitiveNames() const
+```
+
+
+### ReturnValue
+
+[Array](../../../system/array/) of abbreviated month names, starting with January.
+
+## انظر أيضًا
+
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [String](../../../system/string/)
+* Class [DateTimeFormatInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

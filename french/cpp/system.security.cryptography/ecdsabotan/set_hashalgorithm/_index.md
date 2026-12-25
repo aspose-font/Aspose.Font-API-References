@@ -1,0 +1,28 @@
+---
+title: "System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm méthode"
+linktitle: "set_HashAlgorithm"
+second_title: "Aspose.Font pour C++"
+description: "System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm méthode. Définit l'algorithme de hachage en C++."
+type: docs
+weight: 900
+url: /fr/cpp/system.security.cryptography/ecdsabotan/set_hashalgorithm/
+---
+## ECDsaBotan::set_HashAlgorithm method
+
+
+Définit l'algorithme de hachage.
+
+```cpp
+void System::Security::Cryptography::ECDsaBotan::set_HashAlgorithm(const HashAlgorithmName &value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | const HashAlgorithmName\& | Nom de l'algorithme de hachage. |
+
+## Voir aussi
+
+* Class [ECDsaBotan](../)
+* Namespace [System::Security::Cryptography](../../)
+* Library [Aspose.Font for C++](../../../)

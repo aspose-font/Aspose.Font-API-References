@@ -7,19 +7,19 @@ type: docs
 weight: 100
 url: /cpp/aspose.font.textutils/imorseencoder/encode/
 ---
-## IMorseEncoder::Encode(System::String, char16_t, char16_t) method
+## IMorseEncoder::Encode(const System::String\&, char16_t, char16_t) method
 
 
 Encodes text by Morse code. Heuristic analysis is used to calculate the alphabet of the input text. The alphabet is selected by the first word.
 
 ```cpp
-virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(System::String text, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(const System::String &text, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | Text to encode by Morse code |
+| text | const System::String\& | Text to encode by Morse code |
 | inputSeparator | char16_t | Symbol used to separate words in input text |
 | outputSeparator | char16_t | Symbol used to separate words in encoded text |
 
@@ -33,19 +33,19 @@ Encoded text, ie "... --- ..." for the input text "SOS"
 * Class [IMorseEncoder](../)
 * Namespace [Aspose::Font::TextUtils](../../)
 * Library [Aspose.Font for C++](../../../)
-## IMorseEncoder::Encode(System::String, MorseAlphabets, char16_t, char16_t) method
+## IMorseEncoder::Encode(const System::String\&, MorseAlphabets, char16_t, char16_t) method
 
 
 Encodes text by Morse code.
 
 ```cpp
-virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(System::String text, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
+virtual System::String Aspose::Font::TextUtils::IMorseEncoder::Encode(const System::String &text, MorseAlphabets alphabet, char16_t inputSeparator=u' ', char16_t outputSeparator=u'/')=0
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| text | System::String | Text to encode by Morse code |
+| text | const System::String\& | Text to encode by Morse code |
 | alphabet | MorseAlphabets | Alphabet of Morse code |
 | inputSeparator | char16_t | Symbol used to separate words in input text |
 | outputSeparator | char16_t | Symbol used to separate words in encoded text |

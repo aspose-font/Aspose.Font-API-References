@@ -13,7 +13,7 @@ url: /cpp/aspose.font.cffdataproviders/topdictdataprovider/set_xuid/
 Gets/sets XUID.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(System::ArrayPtr<double> value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Xuid(const System::ArrayPtr<double> &value)
 ```
 
 ## See Also

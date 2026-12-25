@@ -13,13 +13,13 @@ url: /cpp/aspose.font.sources/filesystemstreamsource/filesystemstreamsource/
 Initializes new [FileSystemStreamSource](../) object.
 
 ```cpp
-Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource(System::String fileName)
+Aspose::Font::Sources::FileSystemStreamSource::FileSystemStreamSource(const System::String &fileName)
 ```
 
 
 | Parameter | Type | Description |
 | --- | --- | --- |
-| fileName | System::String | File name. |
+| fileName | const System::String\& | File name. |
 
 ## See Also
 

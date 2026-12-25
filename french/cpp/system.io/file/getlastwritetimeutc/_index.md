@@ -1,0 +1,34 @@
+---
+title: "System::IO::File::GetLastWriteTimeUtc méthode"
+linktitle: "GetLastWriteTimeUtc"
+second_title: "Aspose.Font pour C++"
+description: "System::IO::File::GetLastWriteTimeUtc method. Retourne la date et l'heure de la dernière écriture de l'entité spécifiée en temps UTC en C++."
+type: docs
+weight: 1700
+url: /fr/cpp/system.io/file/getlastwritetimeutc/
+---
+## File::GetLastWriteTimeUtc method
+
+
+Renvoie la dernière heure d'écriture de l'entité spécifiée en heure UTC.
+
+```cpp
+static DateTime System::IO::File::GetLastWriteTimeUtc(const String &path)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| chemin | const String\& | L'entité dont la date de dernière écriture doit être récupérée |
+
+### ReturnValue
+
+Un objet [DateTime](../../../system/datetime/) représentant la date de dernière écriture de l'entité spécifiée en temps UTC
+
+## Voir aussi
+
+* Class [DateTime](../../../system/datetime/)
+* Class [String](../../../system/string/)
+* Class [File](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)

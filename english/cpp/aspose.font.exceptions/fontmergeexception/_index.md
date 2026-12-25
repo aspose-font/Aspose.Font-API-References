@@ -13,7 +13,7 @@ url: /cpp/aspose.font.exceptions/fontmergeexception/
 
 
 ```cpp
-using Aspose::Font::Exceptions::FontMergeException =  System::ExceptionWrapper<Details_FontMergeException>
+using Aspose::Font::Exceptions::FontMergeException = System::ExceptionWrapper<Details_FontMergeException>
 ```
 
 ## See Also

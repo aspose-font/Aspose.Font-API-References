@@ -1,0 +1,23 @@
+---
+title: "System::Net::HttpKnownHeaderNames::Accept champ"
+linktitle: "Accept"
+second_title: "Aspose.Font pour C++"
+description: "System::Net::HttpKnownHeaderNames::Accept champ. Le nom d'en-tête ''Accept'' en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.net/httpknownheadernames/accept/
+---
+## Accept field
+
+
+Le nom d'en-tête 'Accept'.
+
+```cpp
+static const String System::Net::HttpKnownHeaderNames::Accept
+```
+
+## Voir aussi
+
+* Class [HttpKnownHeaderNames](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

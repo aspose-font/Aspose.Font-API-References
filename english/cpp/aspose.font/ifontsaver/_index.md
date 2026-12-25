@@ -20,9 +20,9 @@ class IFontSaver : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [Save](./save/)(System::SharedPtr\<System::IO::Stream\>) | Saves the [Font](../font/) into original format. |
-| virtual [Save](./save/)(System::String) | Saves the [Font](../font/) into original format. |
-| virtual [SaveToFormat](./savetoformat/)(System::SharedPtr\<System::IO::Stream\>, FontSavingFormats) | Saves the [Font](../font/) into format specified. |
+| virtual [Save](./save/)(const System::SharedPtr\<System::IO::Stream\>\&) | Saves the [Font](../font/) into original format. |
+| virtual [Save](./save/)(const System::String\&) | Saves the [Font](../font/) into original format. |
+| virtual [SaveToFormat](./savetoformat/)(const System::SharedPtr\<System::IO::Stream\>\&, FontSavingFormats) | Saves the [Font](../font/) into format specified. |
 ## See Also
 
 * Class [Object](../../system/object/)

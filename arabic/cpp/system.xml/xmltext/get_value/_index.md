@@ -1,0 +1,29 @@
+---
+title: "طريقة System::Xml::XmlText::get_Value"
+linktitle: "get_Value"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Xml::XmlText::get_Value. تُرجع قيمة العقدة في C++."
+type: docs
+weight: 600
+url: /ar/cpp/system.xml/xmltext/get_value/
+---
+## XmlText::get_Value method
+
+
+يعيد قيمة العقدة.
+
+```cpp
+String System::Xml::XmlText::get_Value() override
+```
+
+
+### ReturnValue
+
+محتوى عقدة النص.
+
+## انظر أيضًا
+
+* Class [String](../../../system/string/)
+* Class [XmlText](../)
+* Namespace [System::Xml](../../)
+* Library [Aspose.Font for C++](../../../)

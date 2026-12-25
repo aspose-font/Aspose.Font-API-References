@@ -1,0 +1,28 @@
+---
+title: "Méthode System::IO::BinaryReader::ReadBoolean"
+linktitle: "ReadBoolean"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::IO::BinaryReader::ReadBoolean. Lit un octet unique depuis le flux d'entrée et renvoie sa représentation booléenne en C++."
+type: docs
+weight: 800
+url: /fr/cpp/system.io/binaryreader/readboolean/
+---
+## BinaryReader::ReadBoolean method
+
+
+Lit un seul octet du flux d'entrée et renvoie sa représentation booléenne.
+
+```cpp
+virtual bool System::IO::BinaryReader::ReadBoolean()
+```
+
+
+### ReturnValue
+
+Vrai si l'octet lu n'est pas égal à 0, sinon - faux
+
+## Voir aussi
+
+* Class [BinaryReader](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)

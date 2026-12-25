@@ -1,0 +1,24 @@
+---
+title: "Méthode Aspose::Font::TtfTables::TtfLocaTable::get_Tag"
+linktitle: "get_Tag"
+second_title: "Aspose.Font pour C++"
+description: "Méthode Aspose::Font::TtfTables::TtfLocaTable::get_Tag. Obtient le tag de la table en C++."
+type: docs
+weight: 100
+url: /fr/cpp/aspose.font.ttftables/ttflocatable/get_tag/
+---
+## TtfLocaTable::get_Tag method
+
+
+Obtient le tag de la table.
+
+```cpp
+static System::String Aspose::Font::TtfTables::TtfLocaTable::get_Tag()
+```
+
+## Voir aussi
+
+* Class [String](../../../system/string/)
+* Class [TtfLocaTable](../)
+* Namespace [Aspose::Font::TtfTables](../../)
+* Library [Aspose.Font for C++](../../../)

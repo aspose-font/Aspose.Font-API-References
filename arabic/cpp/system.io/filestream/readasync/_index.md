@@ -1,0 +1,38 @@
+---
+title: "طريقة System::IO::FileStream::ReadAsync"
+linktitle: "ReadAsync"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::IO::FileStream::ReadAsync. تقرأ بشكل غير متزامن تسلسل من البايتات من المجرى الحالي، وتُحرك الموضع داخل المجرى بعدد البايتات المقروءة، وتراقب طلبات الإلغاء في C++."
+type: docs
+weight: 1400
+url: /ar/cpp/system.io/filestream/readasync/
+---
+## FileStream::ReadAsync method
+
+
+يقرأ بشكل غير متزامن تسلسلًا من البايتات من الدفق الحالي، ويُحَرّك الموضع داخل الدفق بعدد البايتات المقروءة، ويراقب طلبات الإلغاء.
+
+```cpp
+RTaskPtr<int32_t> System::IO::FileStream::ReadAsync(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count, const Threading::CancellationToken &cancellationToken) override
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| الذاكرة المؤقتة | const ArrayPtr\<uint8_t\>\& | مصفوفة البايتات لكتابة البايتات المقروءة إليها. |
+| الإزاحة | int32_t | موضع يبدأ من الصفر في **buffer** للبدء بالكتابة. |
+| عدد | int32_t | عدد البايتات التي سيتم قراءتها. |
+| cancellationToken | const Threading::CancellationToken\& | الرمز لمراقبة طلبات الإلغاء. |
+
+### ReturnValue
+
+مهمة تمثل عملية القراءة غير المتزامنة. يحتوي قيمة معامل TResult على إجمالي عدد البايتات المقروءة إلى المصفوفة. قد تكون قيمة النتيجة أقل من عدد البايتات المطلوبة إذا كان عدد البايتات المتاحة حالياً أقل من العدد المطلوب، أو قد تكون 0 (صفر) إذا تم الوصول إلى نهاية التدفق.
+
+## انظر أيضًا
+
+* Typedef [RTaskPtr](../../../system/rtaskptr/)
+* Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [CancellationToken](../../../system.threading/cancellationtoken/)
+* Class [FileStream](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)

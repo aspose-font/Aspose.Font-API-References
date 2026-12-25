@@ -1,0 +1,47 @@
+---
+title: "System::Collections::Generic::ICollection::operator= méthode"
+linktitle: "operator="
+second_title: "Aspose.Font pour C++"
+description: "System::Collections::Generic::ICollection::operator= méthode. Opérateur d'affectation de déplacement en C++."
+type: docs
+weight: 1000
+url: /fr/cpp/system.collections.generic/icollection/operator=/
+---
+## ICollection::operator=(const ICollection\&) method
+
+
+Opérateur d'affectation par déplacement.
+
+```cpp
+ICollection & System::Collections::Generic::ICollection<T>::operator=(const ICollection &)
+```
+
+
+### ReturnValue
+
+Référence à ceci.
+
+## Voir aussi
+
+* Class [ICollection](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)
+## ICollection::operator=(ICollection\&&) method
+
+
+Opérateur d'affectation par déplacement.
+
+```cpp
+ICollection & System::Collections::Generic::ICollection<T>::operator=(ICollection &&) noexcept
+```
+
+
+### ReturnValue
+
+Référence à ceci.
+
+## Voir aussi
+
+* Class [ICollection](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,23 @@
+---
+title: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf طريقة"
+linktitle: "~BasicSystemIOStreamBuf"
+second_title: "Aspose.Font لـ C++"
+description: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf طريقة. المُدمّر في C++."
+type: docs
+weight: 200
+url: /ar/cpp/system.io/basicsystemiostreambuf/~basicsystemiostreambuf/
+---
+## BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf method
+
+
+المدمر.
+
+```cpp
+virtual System::IO::BasicSystemIOStreamBuf<Elem, Traits>::~BasicSystemIOStreamBuf() override
+```
+
+## انظر أيضًا
+
+* Class [BasicSystemIOStreamBuf](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)

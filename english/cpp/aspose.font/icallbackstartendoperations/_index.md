@@ -20,8 +20,8 @@ class ICallbackStartEndOperations : public virtual System::Object
 
 | Method | Description |
 | --- | --- |
-| virtual [EndCallbackOperation](./endcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
-| virtual [StartCallbackOperation](./startcallbackoperation/)(System::SharedPtr\<ICallbackOperationParams\>) |  |
+| virtual [EndCallbackOperation](./endcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
+| virtual [StartCallbackOperation](./startcallbackoperation/)(const System::SharedPtr\<ICallbackOperationParams\>\&) |  |
 ## See Also
 
 * Class [Object](../../system/object/)

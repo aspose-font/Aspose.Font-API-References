@@ -1,0 +1,23 @@
+---
+title: "System::Decimal::ToSByte méthode"
+linktitle: "ToSByte"
+second_title: "Aspose.Font pour C++"
+description: "System::Decimal::ToSByte méthode. Convertit la valeur Decimal en entier signé de 8 bits en C++."
+type: docs
+weight: 5200
+url: /fr/cpp/system/decimal/tosbyte/
+---
+## Decimal::ToSByte method
+
+
+Convertit la valeur [Decimal](../) en entier signé de 8 bits.
+
+```cpp
+static int8_t System::Decimal::ToSByte(Decimal value)
+```
+
+## Voir aussi
+
+* Class [Decimal](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,28 @@
+---
+title: "طريقة System::Net::Sockets::TcpClient::get_SendBufferSize"
+linktitle: "get_SendBufferSize"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Net::Sockets::TcpClient::get_SendBufferSize. تحصل على حجم المخزن المؤقت المستخدم لإرسال البيانات في C++."
+type: docs
+weight: 1500
+url: /ar/cpp/system.net.sockets/tcpclient/get_sendbuffersize/
+---
+## TcpClient::get_SendBufferSize method
+
+
+يحصل على حجم المخزن المؤقت المستخدم لإرسال البيانات.
+
+```cpp
+int32_t System::Net::Sockets::TcpClient::get_SendBufferSize()
+```
+
+
+### ReturnValue
+
+حجم المخزن المؤقت المستخدم لإرسال البيانات.
+
+## انظر أيضًا
+
+* Class [TcpClient](../)
+* Namespace [System::Net::Sockets](../../)
+* Library [Aspose.Font for C++](../../../)

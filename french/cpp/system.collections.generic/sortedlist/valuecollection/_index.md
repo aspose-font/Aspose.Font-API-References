@@ -1,0 +1,23 @@
+---
+title: "Typedef System::Collections::Generic::SortedList::ValueCollection"
+linktitle: "ValueCollection"
+second_title: "Aspose.Font pour C++"
+description: "Typedef System::Collections::Generic::SortedList::ValueCollection. Type de collection de valeurs en C++."
+type: docs
+weight: 2500
+url: /fr/cpp/system.collections.generic/sortedlist/valuecollection/
+---
+## ValueCollection typedef
+
+
+Type de collection de valeurs.
+
+```cpp
+typedef ICollection<TValue> System::Collections::Generic::SortedList< TKey, TValue >::ValueCollection
+```
+
+## Voir aussi
+
+* Class [SortedList](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

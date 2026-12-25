@@ -1,0 +1,33 @@
+---
+title: "Méthode System::Collections::Generic::_KeyCollection::Contains"
+linktitle: "Contains"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Collections::Generic::_KeyCollection::Contains. Vérifie si l'élément est présent dans le conteneur en C++."
+type: docs
+weight: 200
+url: /fr/cpp/system.collections.generic/_keycollection/contains/
+---
+## _KeyCollection::Contains method
+
+
+Vérifie si l'élément est présent dans le conteneur.
+
+```cpp
+bool System::Collections::Generic::_KeyCollection<Dict>::Contains(const TKey &item) const override
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| élément | const TKey\& | Élément à rechercher. |
+
+### ReturnValue
+
+Vrai si l'élément est trouvé, faux sinon.
+
+## Voir aussi
+
+* Typedef [TKey](../tkey/)
+* Class [_KeyCollection](../)
+* Namespace [System::Collections::Generic](../../)
+* Library [Aspose.Font for C++](../../../)

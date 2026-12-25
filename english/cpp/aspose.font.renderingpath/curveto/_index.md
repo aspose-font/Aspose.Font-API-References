@@ -31,7 +31,7 @@ class CurveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y2](./get_y2/)() const | Gets coordinate y2. |
 | [get_Y3](./get_y3/)() const | Gets coordinate y3. |
 | [Shift](./shift/)(double, double) override | Performs shift by x and y coordinates. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Transforms coordinates with the transformation matrix. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Transforms coordinates with the transformation matrix. |
 ## See Also
 
 * Class [IPathSegment](../ipathsegment/)

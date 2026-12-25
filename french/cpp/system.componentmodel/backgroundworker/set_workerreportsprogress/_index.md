@@ -1,0 +1,28 @@
+---
+title: "Méthode System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress"
+linktitle: "set_WorkerReportsProgress"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress. Définit une valeur indiquant si le System::ComponentModel::BackgroundWorker peut signaler des mises à jour de progression en C++."
+type: docs
+weight: 600
+url: /fr/cpp/system.componentmodel/backgroundworker/set_workerreportsprogress/
+---
+## BackgroundWorker::set_WorkerReportsProgress method
+
+
+Définit une valeur indiquant si le [System::ComponentModel::BackgroundWorker](../) peut signaler des mises à jour de progression.
+
+```cpp
+void System::ComponentModel::BackgroundWorker::set_WorkerReportsProgress(bool value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | bool | Le vrai ou le faux. |
+
+## Voir aussi
+
+* Class [BackgroundWorker](../)
+* Namespace [System::ComponentModel](../../)
+* Library [Aspose.Font for C++](../../../)

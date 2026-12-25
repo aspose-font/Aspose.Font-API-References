@@ -1,0 +1,30 @@
+---
+title: "طريقة System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag"
+linktitle: "get_EntityTag"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag. تُعيد قيمة رأس ''ETag'' في C++."
+type: docs
+weight: 400
+url: /ar/cpp/system.net.http.headers/rangeconditionheadervalue/get_entitytag/
+---
+## RangeConditionHeaderValue::get_EntityTag method
+
+
+يعيد قيمة رأس 'ETag'.
+
+```cpp
+System::SharedPtr<EntityTagHeaderValue> System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag()
+```
+
+
+### ReturnValue
+
+قيمة رأس 'ETag'.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [EntityTagHeaderValue](../../entitytagheadervalue/)
+* Class [RangeConditionHeaderValue](../)
+* Namespace [System::Net::Http::Headers](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,34 @@
+---
+title: "System::Net::WebProxy::GetProxy طريقة"
+linktitle: "GetProxy"
+second_title: "Aspose.Font لـ C++"
+description: "System::Net::WebProxy::GetProxy طريقة. يرجع عنوان URI الموكَّل لطلب ويب في C++."
+type: docs
+weight: 700
+url: /ar/cpp/system.net/webproxy/getproxy/
+---
+## WebProxy::GetProxy method
+
+
+يرجع عنوان URI الموكَّل لطلب ويب.
+
+```cpp
+System::SharedPtr<Uri> System::Net::WebProxy::GetProxy(System::SharedPtr<Uri> destination)
+```
+
+
+| معامل | نوع | الوصف |
+| --- | --- | --- |
+| الوجهة | System::SharedPtr\<Uri\> | معرف URI للمورد. |
+
+### ReturnValue
+
+عنوان URI الموكَّل.
+
+## انظر أيضًا
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Uri](../../../system/uri/)
+* Class [WebProxy](../)
+* Namespace [System::Net](../../)
+* Library [Aspose.Font for C++](../../../)

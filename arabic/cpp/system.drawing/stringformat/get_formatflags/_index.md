@@ -1,0 +1,24 @@
+---
+title: "طريقة System::Drawing::StringFormat::get_FormatFlags"
+linktitle: "get_FormatFlags"
+second_title: "Aspose.Font لـ C++"
+description: "طريقة System::Drawing::StringFormat::get_FormatFlags. تُرجع مجموعة بتية من StringFormatFlags التي تحدد تنسيق السلسلة الممثل بواسطة الكائن الحالي في C++."
+type: docs
+weight: 600
+url: /ar/cpp/system.drawing/stringformat/get_formatflags/
+---
+## StringFormat::get_FormatFlags method
+
+
+تُرجع مجموعة بتية من [StringFormatFlags](../../stringformatflags/) التي تحدد تنسيق السلسلة الممثل بواسطة الكائن الحالي.
+
+```cpp
+StringFormatFlags System::Drawing::StringFormat::get_FormatFlags() const
+```
+
+## انظر أيضًا
+
+* Enum [StringFormatFlags](../../stringformatflags/)
+* Class [StringFormat](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

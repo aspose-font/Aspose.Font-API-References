@@ -4,7 +4,7 @@ linktitle: System::Threading::Tasks
 second_title: Aspose.Font for C++
 description: 'How to use System::Threading::Tasks namespace in C++.'
 type: docs
-weight: 7000
+weight: 8200
 url: /cpp/system.threading.tasks/
 ---
 

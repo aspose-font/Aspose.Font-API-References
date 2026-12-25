@@ -1,0 +1,28 @@
+---
+title: "Méthode System::Net::Sockets::Socket::set_Ttl"
+linktitle: "set_Ttl"
+second_title: "Aspose.Font pour C++"
+description: "Méthode System::Net::Sockets::Socket::set_Ttl. Définit la valeur TTL en C++."
+type: docs
+weight: 6100
+url: /fr/cpp/system.net.sockets/socket/set_ttl/
+---
+## Socket::set_Ttl method
+
+
+Définit la valeur TTL.
+
+```cpp
+void System::Net::Sockets::Socket::set_Ttl(int16_t value)
+```
+
+
+| Paramètre | Type | Description |
+| --- | --- | --- |
+| valeur | int16_t | La valeur qui doit être définie. |
+
+## Voir aussi
+
+* Class [Socket](../)
+* Namespace [System::Net::Sockets](../../)
+* Library [Aspose.Font for C++](../../../)
