@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_XmlLang(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

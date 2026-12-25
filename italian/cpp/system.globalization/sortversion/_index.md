@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Globalization::SortVersion"
+title: "classe System::Globalization::SortVersion"
 linktitle: "SortVersion"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Globalization::SortVersion. Fornisce informazioni sulla versione Unicode utilizzata per confrontare e ordinare le stringhe. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "classe System::Globalization::SortVersion. Fornisce informazioni sulla versione Unicode utilizzata per confrontare e ordinare le stringhe. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system.globalization/sortversion/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/sortversion/
 ## SortVersion class
 
 
-Fornisce informazioni sulla versione Unicode utilizzata per confrontare e ordinare le stringhe. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Fornisce informazioni sulla versione Unicode utilizzata per confrontare e ordinare le stringhe. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class SortVersion : public System::IEquatable<SharedPtr<SortVersion>>

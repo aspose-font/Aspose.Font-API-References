@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::Schema::XmlSchemaSet::Add method"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaSet::Add method. Aggiunge lo XmlSchema fornito all'XmlSchemaSet in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/add/
 ## XmlSchemaSet::Add(const SharedPtr\<XmlSchema\>\&) method
 
 
-Aggiunge lo [XmlSchema](../../xmlschema/) fornito all'[XmlSchemaSet](../).
+Aggiunge lo [XmlSchema](../../xmlschema/) fornito al [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchema> &schema)
@@ -19,11 +19,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlS
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| schema | const SharedPtr\<XmlSchema\>\& | L'oggetto [XmlSchema](../../xmlschema/) da aggiungere all'[XmlSchemaSet](../). |
+| schema | const SharedPtr\<XmlSchema\>\& | L'oggetto [XmlSchema](../../xmlschema/) da aggiungere al [XmlSchemaSet](../). |
 
 ### ReturnValue
 
-Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), allora viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene generata un'[XmlSchemaException](../../xmlschemaexception/).
+Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), allora viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene generata un' [XmlSchemaException](../../xmlschemaexception/).
 
 ## Vedi anche
 
@@ -35,7 +35,7 @@ Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema no
 ## XmlSchemaSet::Add(const SharedPtr\<XmlSchemaSet\>\&) method
 
 
-Aggiunge tutti gli schemi del linguaggio di definizione XML [Schema](../../) (XSD) nel [XmlSchemaSet](../) fornito all'[XmlSchemaSet](../).
+Aggiunge tutti gli schemi XML [Schema](../../) definition language (XSD) presenti nel [XmlSchemaSet](../) fornito al [XmlSchemaSet](../).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schemas)
@@ -50,13 +50,12 @@ void System::Xml::Schema::XmlSchemaSet::Add(const SharedPtr<XmlSchemaSet> &schem
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [XmlSchemaSet](../)
-* Class [XmlSchemaSet](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)
 ## XmlSchemaSet::Add(String, const SharedPtr\<XmlReader\>\&) method
 
 
-Aggiunge lo schema XML [Schema](../../) linguaggio di definizione (XSD) contenuto nel [XmlReader](../../../system.xml/xmlreader/) al [XmlSchemaSet](../).
+Aggiunge lo schema XML [Schema](../../) definition language (XSD) contenuto nel [XmlReader](../../../system.xml/xmlreader/) al [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespace, const SharedPtr<XmlReader> &schemaDocument)
@@ -65,12 +64,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| targetNamespace | Stringa | Il valore **targetNamespace** dello schema, o **nullptr** per utilizzare il **targetNamespace** specificato nello schema. |
+| targetNamespace | Stringa | Il valore **targetNamespace** dello schema, oppure **nullptr** per utilizzare il **targetNamespace** specificato nello schema. |
 | schemaDocument | const SharedPtr\<XmlReader\>\& | L'oggetto [XmlReader](../../../system.xml/xmlreader/). |
 
 ### ReturnValue
 
-Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), allora viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene generata un'[XmlSchemaException](../../xmlschemaexception/).
+Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), allora viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene generata un' [XmlSchemaException](../../xmlschemaexception/).
 
 ## Vedi anche
 
@@ -84,7 +83,7 @@ Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema no
 ## XmlSchemaSet::Add(String, const String\&) method
 
 
-Aggiunge lo schema XML [Schema](../../) linguaggio di definizione (XSD) all'URL specificato al [XmlSchemaSet](../).
+Aggiunge lo schema del linguaggio di definizione XML [Schema](../../) (XSD) all'URL specificato al [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespace, const String &schemaUri)
@@ -93,12 +92,12 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Add(String targetNamespa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| targetNamespace | Stringa | Il valore **targetNamespace** dello schema, o **nullptr** per utilizzare il **targetNamespace** specificato nello schema. |
-| schemaUri | const String\& | L'URL che specifica lo schema da caricare. |
+| targetNamespace | Stringa | Il valore **targetNamespace** dello schema, oppure **nullptr** per utilizzare il **targetNamespace** specificato nello schema. |
+| schemaUri | const String\\& | L'URL che specifica lo schema da caricare. |
 
 ### ReturnValue
 
-Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), allora viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene generata un'[XmlSchemaException](../../xmlschemaexception/).
+Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), allora viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene generata un' [XmlSchemaException](../../xmlschemaexception/).
 
 ## Vedi anche
 

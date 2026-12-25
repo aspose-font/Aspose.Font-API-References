@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSubset::get_SubsetName metodo"
+title: "metodo Aspose::Font::IFontSubset::get_SubsetName"
 linktitle: "get_SubsetName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFontSubset::get_SubsetName metodo. Nome del sottoinsieme. Se impostato, sostituisce il nome del font originale. Altrimenti, il nome del font originale verrà usato come nome del sottoinsieme in C++."
+description: "metodo Aspose::Font::IFontSubset::get_SubsetName. Nome del sottoinsieme. Se impostato, sostituisce il nome del font originale. Altrimenti, il nome del font originale verrà usato come nome del sottoinsieme in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font/ifontsubset/get_subsetname/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/ifontsubset/get_subsetname/
 ## IFontSubset::get_SubsetName method
 
 
-Nome del sottoinsieme. Se impostato, sostituisce il nome del font originale. Altrimenti, il nome del font originale verrà usato come nome del sottoinsieme.
+Nome del sottoinsieme. Se impostato, sostituisce il nome del font originale. Altrimenti, il nome del font originale sarà usato come nome del sottoinsieme.
 
 ```cpp
 virtual System::String Aspose::Font::IFontSubset::get_SubsetName()=0

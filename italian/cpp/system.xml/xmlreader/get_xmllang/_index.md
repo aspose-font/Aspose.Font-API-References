@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::get_XmlLang"
+title: "System::Xml::XmlReader::get_XmlLang metodo"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::get_XmlLang. Quando sovrascritto in una classe derivata, ottiene l'ambito xml:lang corrente in C++."
+description: "System::Xml::XmlReader::get_XmlLang metodo. Quando sovrascritto in una classe derivata, ottiene l'ambito xml:lang corrente in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.xml/xmlreader/get_xmllang/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::get_XmlLang()
 
 ### ReturnValue
 
-L'ambito corrente **xml:lang**.
+L'ambito **xml:lang** corrente.
 
 ## Vedi anche
 

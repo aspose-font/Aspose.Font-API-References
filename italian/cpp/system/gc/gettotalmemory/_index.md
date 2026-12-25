@@ -23,7 +23,7 @@ static int64_t System::GC::GetTotalMemory(bool force_full_collection)
 
 ### ReturnValue
 
-Il numero di byte di memoria privata attualmente allocata dal processo corrente.
+Il numero di byte di memoria privata attualmente allocati dal processo corrente.
 
 ## Vedi anche
 

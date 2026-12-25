@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::ToLower metodo"
+title: "Metodo System::Globalization::TextInfo::ToLower"
 linktitle: "ToLower"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::TextInfo::ToLower metodo. Converte il carattere in minuscolo in C++."
+description: "Metodo System::Globalization::TextInfo::ToLower. Converte il carattere in minuscolo in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.globalization/textinfo/tolower/

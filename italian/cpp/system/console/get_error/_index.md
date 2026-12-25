@@ -1,5 +1,5 @@
 ---
-title: "System::Console::get_Error metodo"
+title: "Metodo System::Console::get_Error"
 linktitle: "get_Error"
 second_title: "Aspose.Font per C++"
 description: "System::Console::get_Error metodo. Restituisce un puntatore condiviso che punta all'oggetto che rappresenta lo stream di errore standard in C++."

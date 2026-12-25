@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::AdjustmentRule classe"
 linktitle: "AdjustmentRule"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::AdjustmentRule classe. Fornisce informazioni su una regolazione del fuso orario. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo nello stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::TimeZoneInfo::AdjustmentRule class. Fornisce informazioni su una regolazione del fuso orario. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system/timezoneinfo/adjustmentrule/
@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/adjustmentrule/
 ## AdjustmentRule class
 
 
-Fornisce informazioni su una regolazione del fuso orario. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../makeobject/). Non creare mai un'istanza di questo tipo nello stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Fornisce informazioni su una regolazione del fuso orario. Objects of this class should only be allocated using [System::MakeObject()](../../makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../smartptr/) pointer and use this pointer to pass it to functions as argument.
 
 ```cpp
 class AdjustmentRule : public System::IEquatable<AdjustmentRulePtr>

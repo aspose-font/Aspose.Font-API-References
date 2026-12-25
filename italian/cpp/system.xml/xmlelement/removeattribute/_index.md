@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::RemoveAttribute metodo"
+title: "Metodo System::Xml::XmlElement::RemoveAttribute"
 linktitle: "RemoveAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::RemoveAttribute metodo. Rimuove un attributo con il nome locale e l'URI dello spazio dei nomi specificati. (Se l'attributo rimosso ha un valore predefinito, viene immediatamente sostituito) in C++."
+description: "Metodo System::Xml::XmlElement::RemoveAttribute. Rimuove un attributo con il nome locale e l'URI di namespace specificati. (Se l'attributo rimosso ha un valore predefinito, viene immediatamente sostituito) in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml/xmlelement/removeattribute/
@@ -20,7 +20,7 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String localName, String n
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo da rimuovere. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo da rimuovere. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo da rimuovere. |
 
 ## Vedi anche
 
@@ -40,7 +40,7 @@ virtual void System::Xml::XmlElement::RemoveAttribute(String name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | Stringa | Il nome dell'attributo da rimuovere. Questo è un nome qualificato. Viene confrontato con il valore **get_Name** del nodo corrispondente. |
+| nome | Stringa | Il nome dell'attributo da rimuovere. Si tratta di un nome qualificato. Viene confrontato con il valore **get_Name** del nodo corrispondente. |
 
 ## Vedi anche
 

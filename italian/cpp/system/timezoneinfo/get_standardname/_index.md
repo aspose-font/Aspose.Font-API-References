@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_StandardName metodo"
+title: "Metodo System::TimeZoneInfo::get_StandardName"
 linktitle: "get_StandardName"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::get_StandardName metodo. Ottiene il nome per l'ora standard del fuso orario corrente in C++."
+description: "Metodo System::TimeZoneInfo::get_StandardName. Ottiene il nome per l'ora standard del fuso orario corrente in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system/timezoneinfo/get_standardname/
@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/get_standardname/
 ## TimeZoneInfo::get_StandardName method
 
 
-Ottiene il nome per l'ora standard del fuso orario corrente.
+Ottiene il nome dell'ora standard del fuso orario corrente.
 
 ```cpp
 String System::TimeZoneInfo::get_StandardName() const

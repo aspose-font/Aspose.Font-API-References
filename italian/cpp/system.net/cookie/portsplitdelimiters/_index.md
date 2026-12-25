@@ -1,5 +1,5 @@
 ---
-title: "campo System::Net::Cookie::PortSplitDelimiters"
+title: "System::Net::Cookie::PortSplitDelimiters campo"
 linktitle: "PortSplitDelimiters"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Cookie::PortSplitDelimiters campo. L'array che contiene i delimitatori per i valori dell'attributo ''Port'' in C++."

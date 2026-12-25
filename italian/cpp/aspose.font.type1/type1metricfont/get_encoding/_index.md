@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::get_Encoding metodo"
+title: "Aspose::Font::Type1::Type1MetricFont::get_Encoding method"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::Type1::Type1MetricFont::get_Encoding method. La codifica è definita nel file di metriche. StandardAdobeEncoding: la codifica è popolata automaticamente in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/type1metricfont/get_encoding/
 ## Type1MetricFont::get_Encoding method
 
 
-La codifica è definita nel file di metriche. StandardAdobeEncoding: la codifica viene popolata automaticamente.
+La codifica è definita nel file delle metriche. StandardAdobeEncoding: la codifica è popolata automaticamente.
 
 ```cpp
 System::SharedPtr<IFontEncoding> Aspose::Font::Type1::Type1MetricFont::get_Encoding() override

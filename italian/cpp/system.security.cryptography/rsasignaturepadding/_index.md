@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSASignaturePadding classe"
+title: "Classe System::Security::Cryptography::RSASignaturePadding"
 linktitle: "RSASignaturePadding"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSASignaturePadding classe. Modalità di padding e parametri per la creazione o verifica di firme RSA in C++."
+description: "Classe System::Security::Cryptography::RSASignaturePadding. Modalità di padding e parametri per la creazione o verifica di firme RSA in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.security.cryptography/rsasignaturepadding/
@@ -26,7 +26,7 @@ class RSASignaturePadding : public System::IEquatable<SharedPtr<RSASignaturePadd
 | static [get_Pkcs1](./get_pkcs1/)() | Informazioni RTTI. |
 | static [get_Pss](./get_pss/)() | Restituisce la modalità PSS. |
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
 ## Vedi anche
 
 * Class [IEquatable](../../system/iequatable/)

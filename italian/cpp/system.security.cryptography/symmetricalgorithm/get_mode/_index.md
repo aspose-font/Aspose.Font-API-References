@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::SymmetricAlgorithm::get_Mode"
+title: "System::Security::Cryptography::SymmetricAlgorithm::get_Mode method"
 linktitle: "get_Mode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::SymmetricAlgorithm::get_Mode. Ottiene la modalità dell'operazione crittografica in C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::get_Mode method. Ottiene la modalità dell'operazione crittografica in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.security.cryptography/symmetricalgorithm/get_mode/

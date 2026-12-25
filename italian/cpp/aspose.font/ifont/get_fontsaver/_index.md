@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IFont::get_FontSaver metodo"
+title: "Metodo Aspose::Font::IFont::get_FontSaver"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font per C++"
 description: "Metodo Aspose::Font::IFont::get_FontSaver. Ottiene la funzionalità di salvataggio del Font in C++."

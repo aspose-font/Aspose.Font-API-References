@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/compareinfo/tostring/
 ## CompareInfo::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Globalization::CompareInfo::ToString() const override

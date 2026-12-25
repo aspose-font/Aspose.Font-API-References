@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved metodo"
+title: "System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved method"
 linktitle: "get_BlockResolved"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved metodo. Restituisce il valore dopo che il tipo è stato compilato nel set di informazioni post-validazione dello schema (infoset). Questo valore indica come il tipo è applicato quando xsi:type è usato nel documento di istanza in C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved method. Restituisce il valore dopo che il tipo è stato compilato nel set di informazioni post-validazione dello schema (infoset). Questo valore indica come il tipo è applicato quando xsi:type è usato nel documento di istanza in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml.schema/xmlschemacomplextype/get_blockresolved/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacomplextype/get_blockresolved/
 ## XmlSchemaComplexType::get_BlockResolved method
 
 
-Restituisce il valore dopo che il tipo è stato compilato nel set di informazioni post-validazione dello schema (infoset). Questo valore indica come il tipo viene applicato quando **xsi:type** è usato nel documento di istanza.
+Restituisce il valore dopo che il tipo è stato compilato nel set di informazioni post-validazione dello schema (infoset). Questo valore indica come il tipo è applicato quando **xsi:type** è usato nel documento di istanza.
 
 ```cpp
 XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaComplexType::get_BlockResolved()

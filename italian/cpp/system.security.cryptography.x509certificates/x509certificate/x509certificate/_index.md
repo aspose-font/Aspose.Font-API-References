@@ -123,7 +123,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Sequenza di byte che rappresenta il certificato codificato. |
-| password | const String\& | Password utilizzata per accedere ai dati del certificato. |
+| password | const String\\& | Password utilizzata per accedere ai dati del certificato. |
 
 ## Vedi anche
 
@@ -145,7 +145,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Sequenza di byte che rappresenta il certificato codificato. |
-| password | const String\& | Password utilizzata per accedere ai dati del certificato. |
+| password | const String\\& | Password utilizzata per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags | Flag che indicano come memorizzare la chiave. |
 
 ## Vedi anche
@@ -168,12 +168,11 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cert | const SharedPtr\<X509Certificate\>\& | Un certificato usato per inizializzare questo oggetto. |
+| cert | const SharedPtr\<X509Certificate\>\& | Un certificato utilizzato per inizializzare questo oggetto. |
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -189,7 +188,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
 
 ## Vedi anche
 
@@ -209,7 +208,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
 | password | const SecureStringPtr\& | Password utilizzata per accedere ai dati del certificato. |
 
 ## Vedi anche
@@ -231,7 +230,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
 | password | const SecureStringPtr\& | Password utilizzata per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags | Flag che indicano come memorizzare la chiave. |
 
@@ -255,8 +254,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
-| password | const String\& | Password utilizzata per accedere ai dati del certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
+| password | const String\\& | Password utilizzata per accedere ai dati del certificato. |
 
 ## Vedi anche
 
@@ -276,8 +275,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | File da cui caricare il certificato. |
-| password | const String\& | Password utilizzata per accedere ai dati del certificato. |
+| filename | const String\\& | File da cui caricare il certificato. |
+| password | const String\\& | Password utilizzata per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags | Flag che indicano come memorizzare la chiave. |
 
 ## Vedi anche
@@ -298,7 +297,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 ## Vedi anche
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

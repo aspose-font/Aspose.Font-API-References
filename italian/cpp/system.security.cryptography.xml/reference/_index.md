@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference classe"
+title: "System::Security::Cryptography::Xml::Reference class"
 linktitle: "Reference"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::Xml::Reference classe. Facilita la creazione delle firme XML. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::Xml::Reference class. Facilita la creazione delle firme XML. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography.xml/reference/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.xml/reference/
 ## Reference class
 
 
-Facilita la creazione delle firme XML. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Facilita la creazione delle firme XML. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Reference : public System::Object

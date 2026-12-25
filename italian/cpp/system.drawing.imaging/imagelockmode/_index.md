@@ -20,10 +20,10 @@ enum class ImageLockMode
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| ReadOnly | 1 | La regione è bloccata solo per la lettura. |
-| WriteOnly | 2 | La regione è bloccata solo per la scrittura. |
-| ReadWrite | n/a | La regione è bloccata sia per la lettura che per la scrittura. |
-| UserInputBuffer | 4 | L'immagine risiede in un buffer di input utente, il cui accesso è controllato dall'utente. |
+| ReadOnly | 1 | La regione è bloccata solo per lettura. |
+| WriteOnly | 2 | La regione è bloccata solo per scrittura. |
+| ReadWrite | n/a | La regione è bloccata sia per lettura che per scrittura. |
+| UserInputBuffer | 4 | L'immagine risiede in un buffer di input dell'utente, il cui accesso è controllato dall'utente. |
 
 ## Vedi anche
 

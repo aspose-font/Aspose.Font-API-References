@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Exif metodo"
+title: "System::Drawing::Imaging::ImageFormat::get_Exif method"
 linktitle: "get_Exif"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Exif metodo. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato Exchangeable Image File (Exif) in C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Exif method. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato Exchangeable Image File (Exif) in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.imaging/imageformat/get_exif/

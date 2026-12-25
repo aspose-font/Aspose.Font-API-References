@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyph/get_isempty/
 ## Glyph::get_IsEmpty method
 
 
-True se il glifo non contiene istruzioni di disegno.
+Vero se il glifo non contiene istruzioni di disegno.
 
 ```cpp
 bool Aspose::Font::Glyphs::Glyph::get_IsEmpty()

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::MD5::Create method"
+title: "Metodo System::Security::Cryptography::MD5::Create"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::MD5::Create method. Crea l'algoritmo MD5 in C++."
+description: "Metodo System::Security::Cryptography::MD5::Create. Crea l'algoritmo MD5 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/md5/create/
@@ -25,7 +25,6 @@ Oggetto algoritmo appena creato.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MD5](../)
-* Class [MD5](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## MD5::Create(const String\&) method
@@ -40,7 +39,7 @@ static SharedPtr<MD5> System::Security::Cryptography::MD5::Create(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| algName | const String\& | Dovrebbe essere "System.Security.Cryptography.MD5". |
+| algName | const String\\& | Dovrebbe essere "System.Security.Cryptography.MD5". |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ Oggetto algoritmo appena creato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MD5](../)
 * Class [String](../../../system/string/)
 * Class [MD5](../)
 * Namespace [System::Security::Cryptography](../../)

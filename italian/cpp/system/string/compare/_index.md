@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::String::Compare"
+title: "System::String::Compare metodo"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::Compare. Confronta due stringhe in C++ con operazioni minore-uguale-maggiore."
+description: "System::String::Compare metodo. Confronta due stringhe in C++ con operatori minore, uguale, maggiore."
 type: docs
-weight: 6200
+weight: 6300
 url: /it/cpp/system/string/compare/
 ---
 ## String::Compare(const String\&, const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) method
 
 
-Less-equal-greater confronta due stringhe.
+Confronta due stringhe con operatore minore-uguale-maggiore.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &ci)
@@ -19,8 +19,8 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strA | const String\& | Prima stringa da confrontare. |
-| strB | const String\& | Seconda stringa da confrontare. |
+| strA | const String\\& | Prima stringa da confrontare. |
+| strB | const String\\& | Seconda stringa da confrontare. |
 | ignoreCase | bool | Specifica se il confronto è case-insensitive. |
 | ci | const SharedPtr\<System::Globalization::CultureInfo\>\& | Culture da utilizzare per il confronto. |
 
@@ -30,7 +30,6 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -39,7 +38,7 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 ## String::Compare(const String\&, const String\&, bool) method
 
 
-Less-equal-greater confronta due stringhe.
+Confronta due stringhe con operatore minore-uguale-maggiore.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, bool ignoreCase=false)
@@ -48,8 +47,8 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strA | const String\& | Prima stringa da confrontare. |
-| strB | const String\& | Seconda stringa da confrontare. |
+| strA | const String\\& | Prima stringa da confrontare. |
+| strB | const String\\& | Seconda stringa da confrontare. |
 | ignoreCase | bool | Specifica se il confronto è case-insensitive. |
 
 ### ReturnValue
@@ -59,13 +58,12 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Compare(const String\&, const String\&, System::StringComparison) method
 
 
-Less-equal-greater confronta due stringhe.
+Confronta due stringhe con operatore minore-uguale-maggiore.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, System::StringComparison comparison_type)
@@ -74,8 +72,8 @@ static int System::String::Compare(const String &strA, const String &strB, Syste
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strA | const String\& | Prima stringa da confrontare. |
-| strB | const String\& | Seconda stringa da confrontare. |
+| strA | const String\\& | Prima stringa da confrontare. |
+| strB | const String\\& | Seconda stringa da confrontare. |
 | comparison_type | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
 ### ReturnValue
@@ -84,7 +82,6 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -92,7 +89,7 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 ## String::Compare(const String\&, int, const String\&, int, int, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) method
 
 
-Less-equal-greater confronta due sottostringhe.
+Confronta due sottostringhe con operatore minore-uguale-maggiore.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &ci)
@@ -101,10 +98,10 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strA | const String\& | Prima stringa da confrontare. |
-| indexA | int | Inizio della sottostringa della prima stringa. |
-| strB | const String\& | Seconda stringa da confrontare. |
-| indexB | int | Inizio della sottostringa della seconda stringa. |
+| strA | const String\\& | Prima stringa da confrontare. |
+| indexA | int | Inizio della prima sottostringa. |
+| strB | const String\\& | Seconda stringa da confrontare. |
+| indexB | int | Inizio della seconda sottostringa. |
 | lunghezza | int | Numero di caratteri da confrontare. |
 | ignoreCase | bool | Specifica se il confronto è case-insensitive. |
 | ci | const SharedPtr\<System::Globalization::CultureInfo\>\& | Culture da utilizzare per il confronto. |
@@ -115,7 +112,6 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -124,7 +120,7 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 ## String::Compare(const String\&, int, const String\&, int, int, bool) method
 
 
-Less-equal-greater confronta due sottostringhe.
+Confronta due sottostringhe con operatore minore-uguale-maggiore.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, bool ignoreCase=false)
@@ -133,10 +129,10 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strA | const String\& | Prima stringa da confrontare. |
-| indexA | int | Inizio della sottostringa della prima stringa. |
-| strB | const String\& | Seconda stringa da confrontare. |
-| indexB | int | Inizio della sottostringa della seconda stringa. |
+| strA | const String\\& | Prima stringa da confrontare. |
+| indexA | int | Inizio della prima sottostringa. |
+| strB | const String\\& | Seconda stringa da confrontare. |
+| indexB | int | Inizio della seconda sottostringa. |
 | lunghezza | int | Numero di caratteri da confrontare. |
 | ignoreCase | bool | Specifica se il confronto è case-insensitive. |
 
@@ -147,13 +143,12 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Compare(const String\&, int, const String\&, int, int, System::StringComparison) method
 
 
-Less-equal-greater confronta due stringhe.
+Confronta due stringhe con operatore minore-uguale-maggiore.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, System::StringComparison comparison_type)
@@ -162,10 +157,10 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| strA | const String\& | Prima stringa da confrontare. |
-| indexA | int | Inizio della sottostringa della prima stringa. |
-| strB | const String\& | Seconda stringa da confrontare. |
-| indexB | int | Inizio della sottostringa della seconda stringa. |
+| strA | const String\\& | Prima stringa da confrontare. |
+| indexA | int | Inizio della prima sottostringa. |
+| strB | const String\\& | Seconda stringa da confrontare. |
+| indexB | int | Inizio della seconda sottostringa. |
 | lunghezza | int | Numero di caratteri da confrontare. |
 | comparison_type | System::StringComparison | Modalità [Comparison](../../comparison/). |
 
@@ -175,7 +170,6 @@ Valore negativo se la prima sottostringa è minore della seconda, zero se corris
 
 ## Vedi anche
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

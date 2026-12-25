@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::get_UseDefaultCredentials method"
+title: "System::Net::WebProxy::get_UseDefaultCredentials metodo"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::get_UseDefaultCredentials method. Ottiene un valore che indica se le credenziali predefinite devono essere inviate con le richieste in C++."
+description: "System::Net::WebProxy::get_UseDefaultCredentials metodo. Ottiene un valore che indica se le credenziali predefinite devono essere inviate con le richieste in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/webproxy/get_usedefaultcredentials/

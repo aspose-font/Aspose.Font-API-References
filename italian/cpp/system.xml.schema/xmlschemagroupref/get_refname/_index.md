@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaGroupRef::get_RefName"
+title: "System::Xml::Schema::XmlSchemaGroupRef::get_RefName method"
 linktitle: "get_RefName"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::Schema::XmlSchemaGroupRef::get_RefName method. Restituisce il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato) in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemagroupref/get_refname/
 ## XmlSchemaGroupRef::get_RefName method
 
 
-Restituisce il nome di un gruppo definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato).
+Restituisce il nome di un group definito in questo schema (o in un altro schema indicato dallo spazio dei nomi specificato).
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaGroupRef::get_RefName()

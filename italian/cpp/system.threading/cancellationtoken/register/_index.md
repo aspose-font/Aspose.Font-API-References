@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::CancellationToken::Register"
-linktitle: "Registra"
+title: "System::Threading::CancellationToken::Register metodo"
+linktitle: "Register"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::CancellationToken::Register metodo. Registra una callback che verrà invocata quando viene richiesto l'annullamento in C++."
+description: "System::Threading::CancellationToken::Register metodo. Registra una callback che verrà invocata quando viene richiesta la cancellazione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading/cancellationtoken/register/
@@ -19,16 +19,16 @@ CancellationTokenRegistration System::Threading::CancellationToken::Register(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| callback | const Action<>\& | L'[Action<>](../../../system/action/) da eseguire quando viene richiesto l'annullamento. |
+| callback | const Action<>\& | L'[Action<>](../../../system/action/) da eseguire quando viene richiesta la cancellazione. |
 
 ### ReturnValue
 
-Un oggetto [CancellationTokenRegistration](../../cancellationtokenregistration/) che può essere usato per deregistrare la callback.
+Un oggetto [CancellationTokenRegistration](../../cancellationtokenregistration/) che può essere usato per deregistrare il callback.
 ## Osservazioni
 
 
 
-Se l'annullamento è già stato richiesto, la callback verrà invocata immediatamente.
+Se la cancellazione è già stata richiesta, il callback verrà invocato immediatamente.
 
 ## Vedi anche
 

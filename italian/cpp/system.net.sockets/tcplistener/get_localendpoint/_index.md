@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::get_LocalEndpoint metodo"
 linktitle: "get_LocalEndpoint"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::TcpListener::get_LocalEndpoint metodo. Restituisce l'endpoint sottostante in C++."
+description: "System::Net::Sockets::TcpListener::get_LocalEndpoint metodo. Restituisce il punto finale sottostante in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.sockets/tcplistener/get_localendpoint/

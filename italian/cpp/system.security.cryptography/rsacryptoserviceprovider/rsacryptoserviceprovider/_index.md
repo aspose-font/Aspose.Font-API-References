@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider costruttore"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider costruttore. Informazioni RTTI in C++."
+description: "Costruttore System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/rsacryptoserviceprovider/
@@ -19,7 +19,7 @@ System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvid
 ## Osservazioni
 
 
-Costruttore. Usa i parametri predefiniti.
+Costruttore. Utilizza i parametri predefiniti.
 ## Vedi anche
 
 * Class [RSACryptoServiceProvider](../)

@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/thaibuddhistcalendar/getdayofmonth/
 ## ThaiBuddhistCalendar::GetDayOfMonth method
 
 
-Restituisce il giorno del mese per il punto temporale specificato.
+Ottiene il giorno del mese per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth(DateTime time) const override

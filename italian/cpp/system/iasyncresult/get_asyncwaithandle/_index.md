@@ -2,7 +2,7 @@
 title: "System::IAsyncResult::get_AsyncWaitHandle metodo"
 linktitle: "get_AsyncWaitHandle"
 second_title: "Aspose.Font per C++"
-description: "System::IAsyncResult::get_AsyncWaitHandle metodo. Restituisce un'istanza di WaitHandle che può essere usata per attendere il completamento dell'operazione asincrona in C++."
+description: "Metodo System::IAsyncResult::get_AsyncWaitHandle. Restituisce un'istanza di WaitHandle che può essere usata per attendere il completamento dell'operazione asincrona in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/iasyncresult/get_asyncwaithandle/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iasyncresult/get_asyncwaithandle/
 ## IAsyncResult::get_AsyncWaitHandle method
 
 
-Restituisce un'istanza di WaitHandle che può essere utilizzata per attendere il completamento dell'operazione asincrona.
+Restituisce un'istanza di WaitHandle che può essere usata per attendere il completamento dell'operazione asincrona.
 
 ```cpp
 virtual SharedPtr<System::Threading::WaitHandle> System::IAsyncResult::get_AsyncWaitHandle()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::PropertyItem::get_Value metodo"
+title: "Metodo System::Drawing::Imaging::PropertyItem::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::PropertyItem::get_Value metodo. Restituisce il valore della proprietà rappresentata dall'oggetto corrente in byte in C++."
+description: "Metodo System::Drawing::Imaging::PropertyItem::get_Value. Restituisce il valore della proprietà rappresentata dall'oggetto corrente in byte in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.imaging/propertyitem/get_value/

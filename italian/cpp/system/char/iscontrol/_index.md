@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsControl method"
+title: "System::Char::IsControl metodo"
 linktitle: "IsControl"
 second_title: "Aspose.Font per C++"
-description: "System::Char::IsControl method. Determina se il carattere specificato è classificato come un carattere di controllo Unicode in C++."
+description: "System::Char::IsControl metodo. Determina se il carattere specificato è classificato come carattere di controllo Unicode in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/char/iscontrol/
@@ -23,7 +23,7 @@ static bool System::Char::IsControl(char_t c)
 
 ### ReturnValue
 
-Vero se il carattere specificato è un carattere di controllo Unicode, altrimenti - false
+True se il carattere specificato è un carattere di controllo Unicode, altrimenti - false
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ static bool System::Char::IsControl(const char_t *str, int idx)
 
 ### ReturnValue
 
-Vero se il carattere all'indice specificato è un carattere di controllo Unicode, altrimenti - false
+True se il carattere all'indice specificato è un carattere di controllo Unicode, altrimenti - false
 
 ## Vedi anche
 

@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | const Action<>\& | Il lavoro da eseguire in modo asincrono. |
+| azione | const Action<>\& | Il lavoro da eseguire in modo asincrono. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| action | const Action<>\& | Il lavoro da eseguire in modo asincrono. |
+| azione | const Action<>\& | Il lavoro da eseguire in modo asincrono. |
 | cancellationToken | const CancellationToken\& | Un token di cancellazione che può essere usato per annullare il lavoro se non è ancora iniziato. |
 
 ### ReturnValue

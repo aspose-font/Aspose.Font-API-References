@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_AttributeCount metodo"
 linktitle: "get_AttributeCount"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_AttributeCount metodo. Restituisce il numero di attributi sul nodo corrente in C++."
+description: "Metodo System::Xml::XmlValidatingReader::get_AttributeCount. Restituisce il numero di attributi sul nodo corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlvalidatingreader/get_attributecount/

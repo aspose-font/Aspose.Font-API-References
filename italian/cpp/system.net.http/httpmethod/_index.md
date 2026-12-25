@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::Http::HttpMethod"
+title: "System::Net::Http::HttpMethod class"
 linktitle: "HttpMethod"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::Http::HttpMethod. Rappresenta un metodo HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::HttpMethod class. Rappresenta un metodo HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.http/httpmethod/
@@ -32,7 +32,7 @@ class HttpMethod : public System::IEquatable<System::SharedPtr<System::Net::Http
 | static [get_Trace](./get_trace/)() | Restituisce il metodo HTTP 'TRACE'. |
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
 | [HttpMethod](./httpmethod/)(String) | Crea una nuova istanza. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
 ## Vedi anche
 
 * Class [IEquatable](../../system/iequatable/)

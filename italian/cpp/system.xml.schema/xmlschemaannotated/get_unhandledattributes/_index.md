@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes metodo"
 linktitle: "get_UnhandledAttributes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes metodo. Restituisce gli attributi qualificati che non appartengono al namespace di destinazione dello schema corrente in C++."
+description: "System::Xml::Schema::XmlSchemaAnnotated::get_UnhandledAttributes metodo. Restituisce gli attributi qualificati che non appartengono allo spazio dei nomi di destinazione dello schema corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemaannotated/get_unhandledattributes/
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlAttribute>> System::Xml::Schema::XmlSchemaAnnotated::get_U
 
 ### ReturnValue
 
-Un array di oggetti [XmlAttribute](../../../system.xml/xmlattribute/) qualificati che non appartengono al namespace di destinazione dello schema.
+Un array di oggetti [XmlAttribute](../../../system.xml/xmlattribute/) qualificati che non appartengono allo spazio dei nomi di destinazione dello schema.
 
 ## Vedi anche
 

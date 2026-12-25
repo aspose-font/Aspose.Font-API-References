@@ -2,7 +2,7 @@
 title: "Classe System::Text::ASCIIEncoding"
 linktitle: "ASCIIEncoding"
 second_title: "Aspose.Font per C++"
-description: "System::Text::ASCIIEncoding class. Rappresenta la codifica ASCII. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Text::ASCIIEncoding. Rappresenta la codifica ASCII. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/asciiencoding/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/asciiencoding/
 ## ASCIIEncoding class
 
 
-Rappresenta la codifica ASCII. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Rappresenta la codifica ASCII. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class ASCIIEncoding : public System::Text::ICUEncoding
@@ -21,7 +21,7 @@ class ASCIIEncoding : public System::Text::ICUEncoding
 | Metodo | Descrizione |
 | --- | --- |
 | [ASCIIEncoding](./asciiencoding/)() | Costruttore. |
-| [GetMaxByteCount](./getmaxbytecount/)(int) override | Restituisce il numero massimo di byte possibile per contenere una stringa con un conteggio di caratteri noto. |
+| [GetMaxByteCount](./getmaxbytecount/)(int) override | Ottiene il conteggio massimo di byte possibile per contenere una stringa di un dato numero di caratteri. |
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Restituisce il numero massimo di caratteri necessari per decodificare un numero specificato di byte. |
 ## Campi
 

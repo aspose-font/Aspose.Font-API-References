@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/writefullendelement/
 ## XmlTextWriter::WriteFullEndElement method
 
 
-Chiude un elemento e rimuove l'ambito namespace corrispondente.
+Chiude un elemento e rimuove lo scope del namespace corrispondente.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteFullEndElement() override

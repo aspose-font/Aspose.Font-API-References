@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xmldatatype/
 ## XmlDataType enum
 
 
-Specifica il tipo di dato utilizzato per determinare l'ordine di ordinamento.
+Specifica il tipo di dati utilizzato per determinare l'ordine di ordinamento.
 
 ```cpp
 enum class XmlDataType

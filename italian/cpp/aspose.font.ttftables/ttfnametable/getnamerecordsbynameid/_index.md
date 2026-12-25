@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId method"
 linktitle: "GetNameRecordsByNameId"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId. Restituisce tutte le strutture NameRecord il cui campo NameId è uguale al valore nameId passato. Se non vengono trovati record, verrà restituito un array vuoto in C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetNameRecordsByNameId method. Restituisce tutte le strutture NameRecord il cui campo NameId è uguale al valore nameId passato. Se non vengono trovati record, verrà restituito un array vuoto in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.ttftables/ttfnametable/getnamerecordsbynameid/

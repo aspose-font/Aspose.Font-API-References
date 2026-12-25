@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_Pink"
+title: "System::Drawing::Pens::get_Pink metodo"
 linktitle: "get_Pink"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_Pink. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFC0CB in C++."
+description: "System::Drawing::Pens::get_Pink metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFC0CB in C++."
 type: docs
 weight: 11000
 url: /it/cpp/system.drawing/pens/get_pink/

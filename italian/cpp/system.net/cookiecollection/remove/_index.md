@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::Remove method"
+title: "System::Net::CookieCollection::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::Remove method. Rimuove il cookie specificato dalla collezione in C++."
+description: "System::Net::CookieCollection::Remove metodo. Rimuove il cookie specificato dalla raccolta in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net/cookiecollection/remove/

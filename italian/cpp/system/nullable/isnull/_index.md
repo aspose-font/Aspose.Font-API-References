@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Nullable::IsNull"
-linktitle: "IsNull"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Nullable::IsNull. Determina se l'oggetto corrente rappresenta un valore nullo in C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Nullable<T>::IsNull() const
 
 ### ReturnValue
 
-True se l'oggetto corrente rappresenta un valore nullo, altrimenti - false
+Vero se l'oggetto corrente rappresenta un valore nullo, altrimenti - falso
 
 ## Vedi anche
 

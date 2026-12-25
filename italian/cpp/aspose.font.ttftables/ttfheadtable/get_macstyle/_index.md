@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_macstyle/
 ## TtfHeadTable::get_MacStyle method
 
 
-Restituisce uint16 macStyle.
+Ottiene uint16 macStyle.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfHeadTable::get_MacStyle() const

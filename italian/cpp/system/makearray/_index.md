@@ -1,16 +1,16 @@
 ---
-title: "System::MakeArray metodo"
-linktitle: "MakeArray"
+title: "metodo System::MakeArray"
+linktitle: "CreaArray"
 second_title: "Aspose.Font per C++"
-description: "System::MakeArray metodo. Una funzione factory che costruisce un nuovo oggetto Array passando gli argomenti specificati al suo costruttore in C++."
+description: "metodo System::MakeArray. Una funzione di fabbrica che costruisce un nuovo oggetto Array passando gli argomenti specificati al suo costruttore in C++."
 type: docs
-weight: 24100
+weight: 25900
 url: /it/cpp/system/makearray/
 ---
 ## System::MakeArray(Args\&&...) method
 
 
-Una funzione factory che costruisce un nuovo oggetto [Array](../array/) passando gli argomenti specificati al suo costruttore.
+Una funzione di fabbrica che costruisce un nuovo oggetto [Array](../array/) passando gli argomenti specificati al suo costruttore.
 
 ```cpp
 template<class T,class...> ArrayPtr<T> System::MakeArray(Args &&... args)
@@ -27,7 +27,7 @@ template<class T,class...> ArrayPtr<T> System::MakeArray(Args &&... args)
 
 ### ReturnValue
 
-Un puntatore smart che punta all'oggetto [Array](../array/) costruito
+Un puntatore intelligente che punta all'oggetto [Array](../array/) costruito
 
 ## Vedi anche
 
@@ -37,7 +37,7 @@ Un puntatore smart che punta all'oggetto [Array](../array/) costruito
 ## System::MakeArray(Integral, Args\&&...) method
 
 
-Una funzione factory che costruisce un nuovo oggetto [Array](../array/) passando gli argomenti specificati al suo costruttore.
+Una funzione di fabbrica che costruisce un nuovo oggetto [Array](../array/) passando gli argomenti specificati al suo costruttore.
 
 ```cpp
 template<class T,class Integral,class...> std::enable_if<std::is_integral<Integral>::value, ArrayPtr<T>>::type System::MakeArray(Integral size, Args &&... args)
@@ -47,16 +47,16 @@ template<class T,class Integral,class...> std::enable_if<std::is_integral<Integr
 | Parametro | Descrizione |
 | --- | --- |
 | T | Il tipo degli elementi dell'oggetto [Array](../array/) che la funzione costruisce |
-| Integral | Tipo della dimensione dell'array. |
+| Integrale | Tipo della dimensione dell'array. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| size | Integral | Dimensione dell'array in fase di creazione. |
+| size | Integrale | Dimensione dell'array in fase di creazione. |
 | args | Args\&&... | Gli argomenti che vengono passati al costruttore dell'oggetto [Array](../array/) in fase di costruzione |
 
 ### ReturnValue
 
-Un puntatore smart che punta all'oggetto [Array](../array/) costruito
+Un puntatore intelligente che punta all'oggetto [Array](../array/) costruito
 
 ## Vedi anche
 
@@ -66,7 +66,7 @@ Un puntatore smart che punta all'oggetto [Array](../array/) costruito
 ## System::MakeArray(std::initializer_list\<T\>) method
 
 
-Una funzione factory che costruisce un nuovo oggetto [Array](../array/), lo riempie con gli elementi della lista di inizializzazione specificata e restituisce un puntatore smart che punta all'oggetto [Array](../array/).
+Una funzione di fabbrica che costruisce un nuovo oggetto [Array](../array/), lo riempie con gli elementi della lista di inizializzazione specificata e restituisce un puntatore intelligente che punta all'oggetto [Array](../array/).
 
 ```cpp
 template<typename T> ArrayPtr<T> System::MakeArray(std::initializer_list<T> init)
@@ -83,7 +83,7 @@ template<typename T> ArrayPtr<T> System::MakeArray(std::initializer_list<T> init
 
 ### ReturnValue
 
-Un puntatore smart che punta all'oggetto [Array](../array/) costruito
+Un puntatore intelligente che punta all'oggetto [Array](../array/) costruito
 
 ## Vedi anche
 

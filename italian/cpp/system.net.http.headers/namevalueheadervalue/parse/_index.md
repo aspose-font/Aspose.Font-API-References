@@ -28,7 +28,6 @@ Un'istanza della classe [NameValueHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

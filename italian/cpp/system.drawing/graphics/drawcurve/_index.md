@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawCurve metodo"
+title: "System::Drawing::Graphics::DrawCurve method"
 linktitle: "DrawCurve"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::DrawCurve metodo. Disegna una spline usando il pen specificato in C++."
+description: "System::Drawing::Graphics::DrawCurve method. Disegna una spline usando la penna specificata in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.drawing/graphics/drawcurve/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Un pen da usare quando si disegna la spline |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare la spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) di punti che determinano la spline |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 
 ## Vedi anche
 
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Un pen da usare quando si disegna la spline |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare la spline |
 | points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) di punti che determinano la spline |
 | offset | int32_t | Offset dal primo elemento nell'array **points** |
 | numberOfSegments | int32_t | Numero di segmenti da includere nella curva |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 
 ## Vedi anche
 
@@ -71,9 +71,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Un pen da usare quando si disegna la spline |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare la spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) di punti che determinano la spline |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 
 ## Vedi anche
 
@@ -96,11 +96,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| penna | const SharedPtr\<Pen\>\& | Un pen da usare quando si disegna la spline |
+| penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare la spline |
 | points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) di punti che determinano la spline |
 | offset | int32_t | Offset dal primo elemento nell'array **points** |
 | numberOfSegments | int32_t | Numero di segmenti da includere nella curva |
-| tension | float | Valore che specifica la tensione della spline |
+| tensione | float | Valore che specifica la tensione della spline |
 
 ## Vedi anche
 

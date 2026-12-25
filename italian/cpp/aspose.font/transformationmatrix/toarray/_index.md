@@ -1,8 +1,8 @@
 ---
-title: "metodo Aspose::Font::TransformationMatrix::ToArray"
+title: "Aspose::Font::TransformationMatrix::ToArray metodo"
 linktitle: "ToArray"
 second_title: "Aspose.Font per C++"
-description: "metodo Aspose::Font::TransformationMatrix::ToArray. Alloca un nuovo array, copia la matrice di trasformazione e la restituisce in C++."
+description: "Aspose::Font::TransformationMatrix::ToArray metodo. Alloca un nuovo array, copia la matrice di trasformazione e la restituisce in C++."
 type: docs
 weight: 1700
 url: /it/cpp/aspose.font/transformationmatrix/toarray/

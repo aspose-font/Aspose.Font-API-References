@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Appearance enumerazione"
+title: "System::Windows::Forms::Appearance enum"
 linktitle: "Appearance"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Appearance enumerazione. Definisce l'aspetto del controllo in C++."
+description: "System::Windows::Forms::Appearance enum. Definisce l'aspetto del controllo in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.windows.forms/appearance/
@@ -20,7 +20,7 @@ enum class Appearance
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Normal | 0 | L'aspetto predefinito definito dalla classe del controllo. |
+| Normal | 0 | L'aspetto predefinito definito dalla classe di controllo. |
 | Button | 1 | L'aspetto di un pulsante [Windows](../../system.windows/). |
 
 ## Vedi anche

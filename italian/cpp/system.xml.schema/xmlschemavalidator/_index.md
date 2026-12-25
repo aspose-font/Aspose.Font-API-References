@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaValidator"
+title: "classe System::Xml::Schema::XmlSchemaValidator"
 linktitle: "XmlSchemaValidator"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaValidator. Rappresenta un motore di convalida di schema per il Linguaggio di Definizione di Schema XML (XSD). La classe XmlSchemaValidator non può essere ereditata in C++."
+description: "classe System::Xml::Schema::XmlSchemaValidator. Rappresenta un motore di convalida di schema per il Linguaggio di Definizione di Schema XML (XSD). La classe XmlSchemaValidator non può essere ereditata in C++."
 type: docs
 weight: 7000
 url: /it/cpp/system.xml.schema/xmlschemavalidator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemavalidator/
 ## XmlSchemaValidator class
 
 
-Rappresenta un motore di convalida del Linguaggio di Definizione XML (XSD) [Schema](../) [Schema](../). La classe [XmlSchemaValidator](./) non può essere ereditata.
+Rappresenta un motore di convalida per il Linguaggio di Definizione di [Schema](../) XML (XSD) [Schema](../). La classe [XmlSchemaValidator](./) non può essere ereditata.
 
 ```cpp
 class XmlSchemaValidator : public System::Object
@@ -20,13 +20,13 @@ class XmlSchemaValidator : public System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AddSchema](./addschema/)(const SharedPtr\<XmlSchema\>\&) | Aggiunge uno schema XML [Schema](../) Definition Language (XSD) al set di schemi usati per la convalida. |
+| [AddSchema](./addschema/)(const SharedPtr\<XmlSchema\>\&) | Aggiunge uno schema XML [Schema](../) Definition Language (XSD) all'insieme di schemi usati per la convalida. |
 | [EndValidation](./endvalidation/)() | Termina la convalida e verifica i vincoli di identità per l'intero documento XML. |
 | [get_LineInfoProvider](./get_lineinfoprovider/)() | Restituisce le informazioni sul numero di riga per il nodo XML in fase di convalida. |
 | [get_SourceUri](./get_sourceuri/)() | Restituisce l'URI di origine per il nodo XML in fase di convalida. |
-| [get_ValidationEventSender](./get_validationeventsender/)() | Restituisce l'oggetto inviato come oggetto mittente di un evento di convalida. |
-| [GetExpectedAttributes](./getexpectedattributes/)() | Restituisce gli attributi attesi per il contesto dell'elemento corrente. |
-| [GetExpectedParticles](./getexpectedparticles/)() | Restituisce le particelle attese nel contesto dell'elemento corrente. |
+| [get_ValidationEventSender](./get_validationeventsender/)() | Restituisce l'oggetto inviato come mittente di un evento di convalida. |
+| [GetExpectedAttributes](./getexpectedattributes/)() | Restituisce gli attributi previsti per il contesto dell'elemento corrente. |
+| [GetExpectedParticles](./getexpectedparticles/)() | Restituisce le particelle previste nel contesto dell'elemento corrente. |
 | [GetUnspecifiedDefaultAttributes](./getunspecifieddefaultattributes/)(const SharedPtr\<Collections::Generic::List\<SharedPtr\<Object\>\>\>\&) | Convalida i vincoli di identità sugli attributi predefiniti e popola la List specificata con oggetti [XmlSchemaAttribute](../xmlschemaattribute/) per tutti gli attributi con valori predefiniti che non sono stati precedentemente convalidati utilizzando il metodo [XmlSchemaValidator::ValidateAttribute](./validateattribute/) nel contesto dell'elemento. |
 | [Initialize](./initialize/)() | Inizializza lo stato dell'oggetto [XmlSchemaValidator](./). |
 | [Initialize](./initialize/)(const SharedPtr\<XmlSchemaObject\>\&) | Inizializza lo stato dell'oggetto [XmlSchemaValidator](./) utilizzando il [XmlSchemaObject](../xmlschemaobject/) specificato per la convalida parziale. |
@@ -39,24 +39,29 @@ class XmlSchemaValidator : public System::Object
 | [ValidateAttribute](./validateattribute/)(const String\&, const String\&, XmlValueGetter, const SharedPtr\<XmlSchemaInfo\>\&) | Convalida il nome dell'attributo, l'URI dello spazio dei nomi e il valore nel contesto dell'elemento corrente. |
 | [ValidateElement](./validateelement/)(const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&) | Convalida l'elemento nel contesto corrente. |
 | [ValidateElement](./validateelement/)(const String\&, const String\&, const SharedPtr\<XmlSchemaInfo\>\&, const String\&, const String\&, const String\&, const String\&) | Convalida l'elemento nel contesto corrente con i valori degli attributi **xsi:Type**, **xsi:Nil**, **xsi:SchemaLocation** e **xsi:NoNamespaceSchemaLocation** specificati. |
-| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&) | Verifica se il contenuto testuale dell'elemento è valido in base al suo tipo di dati per gli elementi con contenuto semplice, e verifica se il contenuto dell'elemento corrente è completo per gli elementi con contenuto complesso. |
-| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&, const SharedPtr\<Object\>\&) | Verifica se il contenuto testuale dell'elemento specificato è valido in base al suo tipo di dati. |
+| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&) | Verifica se il contenuto testuale dell'elemento è valido secondo il suo tipo di dati per gli elementi con contenuto semplice, e verifica se il contenuto dell'elemento corrente è completo per gli elementi con contenuto complesso. |
+| [ValidateEndElement](./validateendelement/)(const SharedPtr\<XmlSchemaInfo\>\&, const SharedPtr\<Object\>\&) | Verifica se il contenuto testuale dell'elemento specificato è valido secondo il suo tipo di dati. |
 | [ValidateEndOfAttributes](./validateendofattributes/)(const SharedPtr\<XmlSchemaInfo\>\&) | Verifica se tutti gli attributi richiesti nel contesto dell'elemento sono presenti e prepara l'oggetto [XmlSchemaValidator](./) per convalidare il contenuto figlio dell'elemento. |
 | [ValidateText](./validatetext/)(const String\&) | Convalida se la **string** di testo specificata è consentita nel contesto dell'elemento corrente e accumula il testo per la convalida se l'elemento corrente ha contenuto semplice. |
 | [ValidateText](./validatetext/)(XmlValueGetter) | Convalida se il testo restituito dall'oggetto [XmlValueGetter](../xmlvaluegetter/) specificato è consentito nel contesto dell'elemento corrente e accumula il testo per la convalida se l'elemento corrente ha contenuto semplice. |
 | [ValidateWhitespace](./validatewhitespace/)(const String\&) | Convalida se lo spazio bianco nella **string** specificata è consentito nel contesto dell'elemento corrente e accumula lo spazio bianco per la convalida se l'elemento corrente ha contenuto semplice. |
 | [ValidateWhitespace](./validatewhitespace/)(XmlValueGetter) | Convalida se lo spazio bianco restituito dall'oggetto [XmlValueGetter](../xmlvaluegetter/) specificato è consentito nel contesto dell'elemento corrente e accumula lo spazio bianco per la convalida se l'elemento corrente ha contenuto semplice. |
 | [XmlSchemaValidator](./xmlschemavalidator/)(const SharedPtr\<XmlNameTable\>\&, const SharedPtr\<XmlSchemaSet\>\&, const SharedPtr\<IXmlNamespaceResolver\>\&, XmlSchemaValidationFlags) | Inizializza una nuova istanza della classe [XmlSchemaValidator](./). |
+## Campi
+
+| Campo | Descrizione |
+| --- | --- |
+| [ValidationEventHandler](./validationeventhandler/) | Il ValidationEventHandler che riceve avvisi e errori di convalida dello schema riscontrati durante la convalida dello schema. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

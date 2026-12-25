@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator metodo"
+title: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator metodo. Ottiene l'implementazione dell'iteratore const end per il contenitore corrente in C++."
+description: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::virtualizeEndConstIterator. Ottiene l'implementazione dell'iteratore const end per il contenitore corrente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections.objectmodel/readonlycollection/virtualizeendconstiterator/

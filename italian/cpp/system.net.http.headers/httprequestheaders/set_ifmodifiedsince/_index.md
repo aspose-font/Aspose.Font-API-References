@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince metodo"
 linktitle: "set_IfModifiedSince"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince method. Imposta un valore dell'intestazione ''If-Modified-Since'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfModifiedSince metodo. Imposta un valore dell'intestazione ''If-Modified-Since'' in C++."
 type: docs
 weight: 4100
 url: /it/cpp/system.net.http.headers/httprequestheaders/set_ifmodifiedsince/

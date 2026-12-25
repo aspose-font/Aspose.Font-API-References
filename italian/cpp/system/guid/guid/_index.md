@@ -1,5 +1,5 @@
 ---
-title: "Costruttore System::Guid::Guid"
+title: "System::Guid::Guid costruttore"
 linktitle: "Guid"
 second_title: "Aspose.Font per C++"
 description: "Costruttore System::Guid::Guid. Costruisce un oggetto che rappresenta un GUID composto interamente da zero in C++."
@@ -58,7 +58,6 @@ System::Guid::Guid(const Guid &guid)
 ## Vedi anche
 
 * Class [Guid](../)
-* Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Guid::Guid(const String\&) constructor
@@ -73,7 +72,7 @@ System::Guid::Guid(const String &g)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| g | const String\& | La rappresentazione stringa di un GUID da rappresentare nell'oggetto in fase di costruzione |
+| g | const String\\& | La rappresentazione stringa di un GUID da rappresentare dall'oggetto in fase di costruzione |
 
 ## Vedi anche
 
@@ -148,7 +147,7 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, const System::Details::Array
 ## Guid::Guid(int32_t, int16_t, int16_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t) constructor
 
 
-Costruisce un'istanza della classe [Guid](../) dagli interi senza segno e dai byte specificati.
+Costruisce un'istanza della classe [Guid](../) dai interi senza segno e byte specificati.
 
 ```cpp
 System::Guid::Guid(int32_t a, int16_t b, int16_t c, uint8_t d, uint8_t e, uint8_t f, uint8_t g, uint8_t h, uint8_t i, uint8_t j, uint8_t k)
@@ -177,7 +176,7 @@ System::Guid::Guid(int32_t a, int16_t b, int16_t c, uint8_t d, uint8_t e, uint8_
 ## Guid::Guid(uint32_t, uint16_t, uint16_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t, uint8_t) constructor
 
 
-Costruisce un'istanza della classe [Guid](../) dagli interi senza segno e dai byte specificati.
+Costruisce un'istanza della classe [Guid](../) dai interi senza segno e byte specificati.
 
 ```cpp
 System::Guid::Guid(uint32_t a, uint16_t b, uint16_t c, uint8_t d, uint8_t e, uint8_t f, uint8_t g, uint8_t h, uint8_t i, uint8_t j, uint8_t k)

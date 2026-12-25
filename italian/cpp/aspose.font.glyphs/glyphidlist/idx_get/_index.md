@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdList::idx_get metodo"
+title: "Metodo idx_get di Aspose::Font::Glyphs::GlyphIdList"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphIdList::idx_get metodo. Restituisce l'ID glifo per indice in C++."
+description: "Metodo idx_get di Aspose::Font::Glyphs::GlyphIdList. Restituisce l'ID del glifo in base all'indice in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.glyphs/glyphidlist/idx_get/
@@ -19,7 +19,7 @@ System::SharedPtr<GlyphId> Aspose::Font::Glyphs::GlyphIdList::idx_get(int32_t in
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int32_t | indice del glifo nell'elenco |
+| indice | int32_t | indice del glifo nella lista |
 
 ## Vedi anche
 

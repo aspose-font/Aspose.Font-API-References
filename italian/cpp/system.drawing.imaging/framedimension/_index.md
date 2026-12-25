@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::FrameDimension classe"
+title: "classe System::Drawing::Imaging::FrameDimension"
 linktitle: "FrameDimension"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::FrameDimension classe. Fornisce proprietà che ottengono le dimensioni dei fotogrammi di un'immagine. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Drawing::Imaging::FrameDimension. Fornisce proprietà che ottengono le dimensioni dei fotogrammi di un'immagine. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing.imaging/framedimension/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/framedimension/
 ## FrameDimension class
 
 
-Fornisce proprietà che ottengono le dimensioni dei fotogrammi di un'immagine. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Fornisce proprietà che ottengono le dimensioni dei fotogrammi di un'immagine. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class FrameDimension : public System::Object

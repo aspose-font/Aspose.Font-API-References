@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Drawing::SolidBrush::SolidBrush"
+title: "System::Drawing::SolidBrush::SolidBrush constructor"
 linktitle: "SolidBrush"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SolidBrush::SolidBrush costruttore. Crea un nuovo oggetto SolidBrush e lo inizializza con il colore specificato in C++."
+description: "System::Drawing::SolidBrush::SolidBrush constructor. Crea un nuovo oggetto SolidBrush e lo inizializza con il colore specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing/solidbrush/solidbrush/
@@ -19,7 +19,7 @@ System::Drawing::SolidBrush::SolidBrush(const Color &color)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| color | const Color\& | Il colore del pennello |
+| colore | const Color\& | Il colore del pennello |
 
 ## Vedi anche
 

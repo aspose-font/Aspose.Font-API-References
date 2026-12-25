@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator metodo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::get_TimeSeparator"
 linktitle: "get_TimeSeparator"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator metodo. Ottiene il separatore di tempo in C++."
+description: "Metodo System::Globalization::DateTimeFormatInfo::get_TimeSeparator. Ottiene il separatore di ora in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.globalization/datetimeformatinfo/get_timeseparator/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/datetimeformatinfo/get_timeseparator/
 ## DateTimeFormatInfo::get_TimeSeparator method
 
 
-Ottiene il separatore dell'ora.
+Ottiene il separatore di ora.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_TimeSeparator() const
@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::get_TimeSeparator() const
 
 ### ReturnValue
 
-Carattere separatore dei componenti di tempo.
+Carattere separatore dei componenti dell'ora.
 
 ## Vedi anche
 

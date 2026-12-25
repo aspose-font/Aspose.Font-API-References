@@ -19,7 +19,6 @@ System::SharedPtr<TtfLocaTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfLocaTable](../../ttflocatable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

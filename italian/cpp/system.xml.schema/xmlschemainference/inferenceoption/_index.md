@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Xml::Schema::XmlSchemaInference::InferenceOption"
+title: "System::Xml::Schema::XmlSchemaInference::InferenceOption enumerazione"
 linktitle: "InferenceOption"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Xml::Schema::XmlSchemaInference::InferenceOption. Influenza le informazioni di occorrenza e tipo inferite dalla classe XmlSchemaInference per gli elementi e gli attributi in un documento XML in C++."
+description: "Enumerazione System::Xml::Schema::XmlSchemaInference::InferenceOption. Influisce sulle informazioni di occorrenza e di tipo inferite dalla classe XmlSchemaInference per gli elementi e gli attributi in un documento XML in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml.schema/xmlschemainference/inferenceoption/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemainference/inferenceoption/
 ## InferenceOption enum
 
 
-Influenza le informazioni di occorrenza e tipo inferite dalla classe [XmlSchemaInference](../) per gli elementi e gli attributi in un documento XML.
+Influisce sulle informazioni di occorrenza e di tipo inferite dalla classe [XmlSchemaInference](../) per gli elementi e gli attributi in un documento XML.
 
 ```cpp
 enum class InferenceOption
@@ -20,8 +20,8 @@ enum class InferenceOption
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Restricted | 0 | Indica che dovrebbe essere inferita una dichiarazione di schema più restrittiva per un determinato elemento o attributo. |
-| Relaxed | 1 | Indica che dovrebbe essere inferita una dichiarazione di schema meno restrittiva per un determinato elemento o attributo. |
+| Restrittivo | 0 | Indica che dovrebbe essere inferita una dichiarazione di schema più restrittiva per un determinato elemento o attributo. |
+| Rilassato | 1 | Indica che dovrebbe essere inferita una dichiarazione di schema meno restrittiva per un determinato elemento o attributo. |
 
 ## Vedi anche
 

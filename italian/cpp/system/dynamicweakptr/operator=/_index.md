@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DynamicWeakPtr::operator=."
+title: "System::DynamicWeakPtr::operator= metodo"
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DynamicWeakPtr::operator=. Assegna per copia il puntatore intelligente in C++."
+description: "System::DynamicWeakPtr::operator= metodo. Copia-assegna il puntatore intelligente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/dynamicweakptr/operator=/
@@ -10,7 +10,7 @@ url: /it/cpp/system/dynamicweakptr/operator=/
 ## DynamicWeakPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-Copia-assegna lo smart pointer.
+Copia-assegna smart pointer.
 
 ```cpp
 template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr<Q> &x)
@@ -23,7 +23,7 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Puntatore da cui copiare il valore da assegnare. |
+| x | const SmartPtr\<Q\>\& | Puntatore da cui copiare-assegnare il valore. |
 
 ### ReturnValue
 
@@ -32,14 +32,13 @@ Riferimento a se stesso.
 ## Vedi anche
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::operator=(const SmartPtr_\&) method
 
 
-Copia-assegna lo smart pointer.
+Copia-assegna smart pointer.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr_\\& | Puntatore da cui copiare il valore da assegnare. |
+| x | const SmartPtr_\& | Puntatore da cui copiare-assegnare il valore. |
 
 ### ReturnValue
 
@@ -73,7 +72,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Puntatore da cui spostare il valore da assegnare. |
+| x | SmartPtr_\&& | Puntatore da cui spostare-assegnare il valore. |
 
 ### ReturnValue
 
@@ -89,7 +88,7 @@ Riferimento a se stesso.
 ## DynamicWeakPtr::operator=(std::nullptr_t) method
 
 
-Imposta lo smart pointer a null.
+Imposta smart pointer a null.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std::nullptr_t)
@@ -109,7 +108,7 @@ Riferimento a se stesso.
 ## DynamicWeakPtr::operator=(typename SmartPtr_::Pointee_ *) method
 
 
-Assegna lo smart pointer.
+Assegna smart pointer.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typename SmartPtr_::Pointee_ *p)
@@ -118,7 +117,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typ
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| p | typename SmartPtr_::Pointee_ * | Valore puntatore. |
+| p | typename SmartPtr_::Pointee_ * | valore puntatore. |
 
 ### ReturnValue
 

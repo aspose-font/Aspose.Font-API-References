@@ -10,7 +10,7 @@ url: /it/cpp/system.io/seekorigin/
 ## SeekOrigin enum
 
 
-Specifica la posizione di riferimento nello stream rispetto alla quale viene specificata la posizione da cercare.
+Specifica la posizione di riferimento nello stream rispetto alla quale viene indicata la posizione da cercare.
 
 ```cpp
 enum class SeekOrigin

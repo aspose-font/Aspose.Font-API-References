@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::VerifySignature metodo"
+title: "Metodo System::Security::Cryptography::DSA::VerifySignature"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSA::VerifySignature metodo. Verifica la firma DSA per i dati specificati in C++."
+description: "Metodo System::Security::Cryptography::DSA::VerifySignature. Verifica la firma DSA per i dati specificati in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.security.cryptography/dsa/verifysignature/
@@ -19,12 +19,12 @@ virtual bool System::Security::Cryptography::DSA::VerifySignature(ByteArrayPtr r
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rgb_hash | ByteArrayPtr | [Data](../../../system.data/) firmato con **rgb_signature**. |
+| rgb_hash | ByteArrayPtr | [Data](../../../system.data/) firmati con **rgb_signature**. |
 | rgb_signature | ByteArrayPtr | Firma [DSA](../). |
 
 ### ReturnValue
 
-vero - se **rgb_signature** corrisponde alla firma [DSA](../) calcolata su **rgb_hash**, altrimenti - falso.
+true - se **rgb_signature** corrisponde alla firma [DSA](../) calcolata su **rgb_hash**, altrimenti - false.
 
 ## Vedi anche
 

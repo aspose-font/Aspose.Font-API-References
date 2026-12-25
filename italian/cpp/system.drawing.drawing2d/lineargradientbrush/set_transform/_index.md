@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::set_Transform"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::set_Transform metodo"
 linktitle: "set_Transform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::set_Transform. Imposta un oggetto Matrix che specifica le trasformazioni geometriche per il pennello rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::set_Transform metodo. Imposta un oggetto Matrix che specifica le trasformazioni geometriche per il pennello rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/set_transform/

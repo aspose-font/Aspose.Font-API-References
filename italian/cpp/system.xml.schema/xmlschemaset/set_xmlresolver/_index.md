@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver metodo"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver metodo. Imposta l'XmlResolver utilizzato per risolvere i namespace o le posizioni referenziate negli elementi include e import di uno schema in C++."
+description: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver metodo. Imposta l'XmlResolver usato per risolvere gli spazi dei nomi o le posizioni referenziate negli elementi include e import di uno schema in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.xml.schema/xmlschemaset/set_xmlresolver/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/set_xmlresolver/
 ## XmlSchemaSet::set_XmlResolver method
 
 
-Imposta il [XmlResolver](../../../system.xml/xmlresolver/) utilizzato per risolvere i namespace o le posizioni referenziate negli elementi include e import di uno schema.
+Imposta il [XmlResolver](../../../system.xml/xmlresolver/) usato per risolvere gli spazi dei nomi o le posizioni referenziate negli elementi include e import di uno schema.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSet::set_XmlResolver(const SharedPtr<System::Xml::XmlResolver> &value)

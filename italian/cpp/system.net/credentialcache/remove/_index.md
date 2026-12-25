@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CredentialCache::Remove method"
+title: "System::Net::CredentialCache::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CredentialCache::Remove method. Rimuove le credenziali di rete per il nome host, la porta e il tipo di autenticazione specificati in C++."
+description: "System::Net::CredentialCache::Remove metodo. Rimuove le credenziali di rete per il nome host, la porta e il tipo di autenticazione specificati in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/credentialcache/remove/

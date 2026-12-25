@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_NameTable metodo"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::get_NameTable metodo. Restituisce l'XmlNameTable associato a questa implementazione in C++."
+description: "System::Xml::XmlNodeReader::get_NameTable metodo. Restituisce lo XmlNameTable associato a questa implementazione in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlnodereader/get_nametable/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/get_nametable/
 ## XmlNodeReader::get_NameTable method
 
 
-Restituisce il [XmlNameTable](../../xmlnametable/) associato a questa implementazione.
+Restituisce lo [XmlNameTable](../../xmlnametable/) associato a questa implementazione.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlNodeReader::get_NameTable() override
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlNodeReader::get_NameTable() override
 
 ### ReturnValue
 
-La [XmlNameTable](../../xmlnametable/) che consente di ottenere la versione atomizzata di una stringa all'interno del nodo.
+Lo [XmlNameTable](../../xmlnametable/) che consente di ottenere la versione atomizzata di una stringa all'interno del nodo.
 
 ## Vedi anche
 

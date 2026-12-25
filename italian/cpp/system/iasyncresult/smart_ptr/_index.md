@@ -2,7 +2,7 @@
 title: "System::IAsyncResult::smart_ptr typedef"
 linktitle: "smart_ptr"
 second_title: "Aspose.Font per C++"
-description: "System::IAsyncResult::smart_ptr typedef. Puntatore condiviso a IAsyncResult in C++."
+description: "typedef System::IAsyncResult::smart_ptr. Puntatore condiviso a IAsyncResult in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/iasyncresult/smart_ptr/

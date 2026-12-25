@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Char::IsHighSurrogate"
+title: "System::Char::IsHighSurrogate metodo"
 linktitle: "IsHighSurrogate"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::IsHighSurrogate. Determina se il carattere specificato è un surrogato alto in C++."
+description: "System::Char::IsHighSurrogate metodo. Determina se il carattere specificato è un high surrogate in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/char/ishighsurrogate/
@@ -10,7 +10,7 @@ url: /it/cpp/system/char/ishighsurrogate/
 ## Char::IsHighSurrogate(char_t) method
 
 
-Determina se il carattere specificato è un high surrogate.
+Determina se il carattere specificato è una surrogata alta.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsHighSurrogate(char_t c)
 
 ### ReturnValue
 
-True se il carattere specificato è un surrogato alto, altrimenti - false
+True se il carattere specificato è un high surrogate, altrimenti - false
 
 ## Vedi anche
 
@@ -33,7 +33,7 @@ True se il carattere specificato è un surrogato alto, altrimenti - false
 ## Char::IsHighSurrogate(const char_t *, int) method
 
 
-Determina se il carattere all'indice specificato nel buffer di caratteri specificato è un high surrogate.
+Determina se il carattere all'indice specificato nel buffer di caratteri specificato è una surrogata alta.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsHighSurrogate(const char_t *str, int idx)
 
 ### ReturnValue
 
-True se il carattere all'indice specificato è un surrogato alto, altrimenti - false
+True se il carattere all'indice specificato è un high surrogate, altrimenti - false
 
 ## Vedi anche
 
@@ -57,7 +57,7 @@ True se il carattere all'indice specificato è un surrogato alto, altrimenti - f
 ## Char::IsHighSurrogate(const String\&, int) method
 
 
-Determina se il carattere all'indice specificato nella stringa specificata è una unità di codice surrogate alto UTF-16.
+Determina se il carattere all'indice specificato nella stringa specificata è un'unità di codice surrogata alta UTF-16.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(const String &s, int index)
@@ -66,12 +66,12 @@ static bool System::Char::IsHighSurrogate(const String &s, int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | Una stringa |
+| s | const String\\& | Una stringa |
 | indice | int | L'indice nella stringa specificata del carattere da testare |
 
 ### ReturnValue
 
-Vero se il carattere all'indice specificato è un'unità di codice surrogate alto UTF-16, altrimenti - false
+True se il carattere all'indice specificato è un'unità di codice high surrogate UTF-16, altrimenti - false
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::GetElementsByTagName metodo"
+title: "Metodo System::Xml::XmlDocument::GetElementsByTagName"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::GetElementsByTagName metodo. Restituisce un XmlNodeList contenente un elenco di tutti gli elementi discendenti che corrispondono a XmlDocument::get_LocalName e XmlNode::get_NamespaceURI specificati in C++."
+description: "Metodo System::Xml::XmlDocument::GetElementsByTagName. Restituisce un XmlNodeList contenente un elenco di tutti gli elementi discendenti che corrispondono a XmlDocument::get_LocalName e XmlNode::get_NamespaceURI specificati in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmldocument/getelementsbytagname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocument/getelementsbytagname/
 ## XmlDocument::GetElementsByTagName(String, String) method
 
 
-Restituisce un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti gli elementi discendenti che corrispondono a [XmlDocument::get_LocalName](../get_localname/) e [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Restituisce un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti gli elementi discendenti che corrispondono a [XmlDocument::get_LocalName](../get_localname/) e [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) specificati.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(String localName, String namespaceURI)
@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | Stringa | Il LocalName da corrispondere. Il valore speciale **"*"** corrisponde a tutti i tag. |
-| namespaceURI | Stringa | NamespaceURI da corrispondere. |
+| localName | Stringa | Il LocalName da confrontare. Il valore speciale **\"*\"** corrisponde a tutti i tag. |
+| namespaceURI | Stringa | NamespaceURI da confrontare. |
 
 ### ReturnValue
 
-Un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti i nodi corrispondenti. Se nessun nodo corrisponde al **localName** e al **namespaceURI** specificati, la collezione restituita sarà vuota.
+Un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti i nodi corrispondenti. Se nessun nodo corrisponde al **localName** e **namespaceURI** specificati, la collezione restituita sarà vuota.
 
 ## Vedi anche
 

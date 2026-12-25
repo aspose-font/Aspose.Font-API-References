@@ -19,11 +19,11 @@ static ArrayPtr<Object::ptr> System::Attribute::GetCustomAttributes(const TypeIn
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tipo | const TypeInfo\& | Attributi del tipo da recuperare |
+| tipo | const TypeInfo\& | Attributi del tipo da recuperare. |
 
 ### ReturnValue
 
-Un array che contiene gli attributi applicati al tipo specificato
+Un array che contiene gli attributi applicati al tipo specificato.
 
 ## Vedi anche
 

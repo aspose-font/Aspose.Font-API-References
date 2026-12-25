@@ -52,7 +52,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::ArrayPtr\<uint8_t\> | L'array di byte che contiene un indirizzo IP. |
+| address | System::ArrayPtr\<uint8_t\> | L'array di byte che contiene un indirizzo IP. |
 
 ## Vedi anche
 
@@ -72,7 +72,7 @@ System::Net::IPAddress::IPAddress(System::ArrayPtr<uint8_t> address, int64_t sco
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::ArrayPtr\<uint8_t\> | L'array di byte che contiene un indirizzo IP. |
+| address | System::ArrayPtr\<uint8_t\> | L'array di byte che contiene un indirizzo IP. |
 | scopeid | int64_t | L'identificatore di ambito. |
 
 ## Vedi anche

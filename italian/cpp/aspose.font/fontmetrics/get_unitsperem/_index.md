@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/fontmetrics/get_unitsperem/
 ## FontMetrics::get_UnitsPerEM method
 
 
-Restituisce il valore UnitsPerEM.
+Ottiene il valore UnitsPerEM.
 
 ```cpp
 uint32_t Aspose::Font::FontMetrics::get_UnitsPerEM() override

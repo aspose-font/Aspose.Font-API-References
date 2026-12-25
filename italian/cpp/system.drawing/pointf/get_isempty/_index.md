@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::get_IsEmpty metodo"
+title: "System::Drawing::PointF::get_IsEmpty method"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::PointF::get_IsEmpty metodo. Determina se i valori delle coordinate X e Y sono uguali a 0 in C++."
+description: "System::Drawing::PointF::get_IsEmpty method. Determina se i valori delle coordinate X e Y sono entrambi uguali a 0 in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/pointf/get_isempty/
@@ -19,7 +19,7 @@ bool System::Drawing::PointF::get_IsEmpty() const
 
 ### ReturnValue
 
-True se entrambi i valori delle coordinate X e Y rappresentati dall'oggetto corrente sono 0; altrimenti - false
+True se entrambe le coordinate X e Y rappresentate dall'oggetto corrente sono 0; altrimenti - false
 
 ## Vedi anche
 

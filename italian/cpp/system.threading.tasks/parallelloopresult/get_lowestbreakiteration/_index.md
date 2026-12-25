@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration"
+title: "System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration metodo"
 linktitle: "get_LowestBreakIteration"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration metodo. Ottiene l'indice di iterazione più basso al quale si è verificata una interruzione in C++."
+description: "System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration metodo. Ottiene l'indice di iterazione più basso al quale si è verificato un break in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading.tasks/parallelloopresult/get_lowestbreakiteration/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/parallelloopresult/get_lowestbreakiteration/
 ## ParallelLoopResult::get_LowestBreakIteration method
 
 
-Ottiene l'indice di iterazione più basso al quale si è verificata una interruzione.
+Restituisce l'indice di iterazione più basso al quale si è verificata una interruzione.
 
 ```cpp
 Nullable<int64_t> System::Threading::Tasks::ParallelLoopResult::get_LowestBreakIteration()
@@ -19,7 +19,7 @@ Nullable<int64_t> System::Threading::Tasks::ParallelLoopResult::get_LowestBreakI
 
 ### ReturnValue
 
-L'indice di iterazione più basso dove è stata chiamata Break, o null se non si è verificata alcuna interruzione.
+L'indice di iterazione più basso dove è stato chiamato Break, o null se non si è verificato alcun break.
 
 ## Vedi anche
 

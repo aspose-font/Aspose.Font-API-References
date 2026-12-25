@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds metodo"
+title: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds method"
 linktitle: "GetAllGlyphIds"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::Type1::Type1MetricFont::GetAllGlyphIds method. Restituisce tutti gli ID dei glifi, disponibili nel Font. Non supportato per il tipo Type1MetricFont in C++."
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Type1::Type1M
 
 ### ReturnValue
 
-Tutti gli identificatori dei glifi disponibili nel [Font](../../../aspose.font/font/).
+Tutti gli identificatori dei glifi, disponibili nel [Font](../../../aspose.font/font/).
 
 ## Vedi anche
 

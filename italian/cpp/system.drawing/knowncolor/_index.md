@@ -24,7 +24,7 @@ enum class KnownColor
 | ActiveCaption | 2 | Il colore dello sfondo della barra del titolo della finestra attiva. |
 | ActiveCaptionText | 3 | Il colore del testo nella barra del titolo della finestra attiva. |
 | AppWorkspace | 4 | Il colore dell'area di lavoro dell'applicazione. |
-| Controllo | 5 | Il colore della faccia di un elemento tridimensionale. |
+| Control | 5 | Il colore della faccia di un elemento tridimensionale. |
 | ControlDark | 6 | Il colore dell'ombra di un elemento tridimensionale. |
 | ControlDarkDark | 7 | Il colore dell'ombra scura di un elemento tridimensionale. |
 | ControlLight | 8 | Il colore della luce di un elemento tridimensionale. |
@@ -36,15 +36,15 @@ enum class KnownColor
 | HighlightText | 14 | Il colore del testo degli elementi selezionati. |
 | HotTrack | 15 | Il colore di un elemento hot-tracked. |
 | InactiveBorder | 16 | Il colore del bordo di una finestra inattiva. |
-| InactiveCaption | 17 | Il colore di sfondo della barra del titolo di una finestra inattiva. |
+| InactiveCaption | 17 | Il colore dello sfondo della barra del titolo di una finestra inattiva. |
 | InactiveCaptionText | 18 | Il colore del testo nella barra del titolo di una finestra inattiva. |
-| Info | 19 | Il colore di sfondo del ToolTip. |
+| Info | 19 | Il colore dello sfondo del ToolTip. |
 | InfoText | 20 | Il colore del testo di un ToolTip. |
-| Menu | 21 | Il colore di sfondo di un menu. |
+| Menu | 21 | Il colore dello sfondo di un menu. |
 | MenuText | 22 | Il colore del testo in un menu. |
-| ScrollBar | 23 | Il colore di sfondo di una barra di scorrimento. |
+| ScrollBar | 23 | Il colore dello sfondo di una barra di scorrimento. |
 | Window | 24 | Il colore dello sfondo nell'area client di una finestra. |
-| WindowFrame | 25 | Il colore di una cornice della finestra. |
+| WindowFrame | 25 | Il colore di una cornice di finestra. |
 | WindowText | 26 | Il colore del testo nell'area client di una finestra. |
 | Trasparente | 27 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #00FFFFFF. |
 | AliceBlue | 28 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF0F8FF. |
@@ -56,19 +56,19 @@ enum class KnownColor
 | Bisque | 34 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFE4C4. |
 | Black | 35 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF000000. |
 | BlanchedAlmond | 36 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFEBCD. |
-| Blu | 37 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF0000FF. |
-| Blu violetto | 38 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF8A2BE2. |
-| Marrone | 39 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFA52A2A. |
-| Legno robusto | 40 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDEB887. |
-| Blu cadetto | 41 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF5F9EA0. |
+| Blue | 37 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF0000FF. |
+| BlueViolet | 38 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF8A2BE2. |
+| Brown | 39 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFA52A2A. |
+| BurlyWood | 40 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDEB887. |
+| CadetBlue | 41 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF5F9EA0. |
 | Chartreuse | 42 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF7FFF00. |
-| Cioccolato | 43 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFD2691E. |
-| Corallo | 44 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF7F50. |
-| Blu fiordaliso | 45 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF6495ED. |
-| Seta di mais | 46 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFF8DC. |
-| Cremisi | 47 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDC143C. |
-| Ciano | 48 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00FFFF. |
-| Blu scuro | 49 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00008B. |
+| Chocolate | 43 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFD2691E. |
+| Coral | 44 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF7F50. |
+| CornflowerBlue | 45 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF6495ED. |
+| Cornsilk | 46 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFF8DC. |
+| Crimson | 47 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDC143C. |
+| Cyan | 48 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00FFFF. |
+| DarkBlue | 49 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00008B. |
 | DarkCyan | 50 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF008B8B. |
 | DarkGoldenrod | 51 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFB8860B. |
 | DarkGray | 52 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFA9A9A9. |
@@ -92,15 +92,15 @@ enum class KnownColor
 | Firebrick | 70 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFB22222. |
 | FloralWhite | 71 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFFAF0. |
 | ForestGreen | 72 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF228B22. |
-| Fuchsia | 73 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF00FF. |
+| Fucsia | 73 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF00FF. |
 | Gainsboro | 74 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDCDCDC. |
-| GhostWhite | 75 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF8F8FF. |
-| Gold | 76 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFD700. |
-| Goldenrod | 77 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDAA520. |
-| Gray | 78 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF808080. |
-| Green | 79 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF008000. |
-| GreenYellow | 80 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFADFF2F. |
-| Honeydew | 81 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF0FFF0. |
+| BiancoFantasma | 75 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF8F8FF. |
+| Oro | 76 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFD700. |
+| Giallo dorato | 77 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDAA520. |
+| Grigio | 78 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF808080. |
+| Verde | 79 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF008000. |
+| VerdeGiallo | 80 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFADFF2F. |
+| Miele | 81 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF0FFF0. |
 | HotPink | 82 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF69B4. |
 | IndianRed | 83 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFCD5C5C. |
 | Indigo | 84 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF4B0082. |
@@ -127,14 +127,14 @@ enum class KnownColor
 | LimeGreen | 105 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF32CD32. |
 | Linen | 106 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFAF0E6. |
 | Magenta | 107 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF00FF. |
-| Marrone scuro | 108 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF800000. |
-| Acquamarina medio | 109 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF66CDAA. |
-| Blu medio | 110 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF0000CD. |
-| Orchidea medio | 111 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFBA55D3. |
-| Porpora medio | 112 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF9370DB. |
-| Verde mare medio | 113 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF3CB371. |
-| Blu ardesia medio | 114 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF7B68EE. |
-| Verde primavera medio | 115 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00FA9A. |
+| Maroon | 108 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF800000. |
+| MediumAquamarine | 109 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF66CDAA. |
+| MediumBlue | 110 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF0000CD. |
+| MediumOrchid | 111 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFBA55D3. |
+| MediumPurple | 112 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF9370DB. |
+| MediumSeaGreen | 113 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF3CB371. |
+| MediumSlateBlue | 114 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF7B68EE. |
+| MediumSpringGreen | 115 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00FA9A. |
 | MediumTurquoise | 116 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF48D1CC. |
 | MediumVioletRed | 117 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFC71585. |
 | MidnightBlue | 118 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF191970. |
@@ -160,39 +160,39 @@ enum class KnownColor
 | Plum | 138 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFDDA0DD. |
 | PowderBlue | 139 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFB0E0E6. |
 | Purple | 140 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF800080. |
-| Red | 141 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF0000. |
-| RosyBrown | 142 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFBC8F8F. |
-| RoyalBlue | 143 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF4169E1. |
-| SaddleBrown | 144 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF8B4513. |
-| Salmon | 145 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFA8072. |
-| SandyBrown | 146 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF4A460. |
+| Rosso | 141 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF0000. |
+| Marrone rosato | 142 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFBC8F8F. |
+| Blu reale | 143 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF4169E1. |
+| Marrone sella | 144 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF8B4513. |
+| Salmone | 145 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFA8072. |
+| Marrone sabbioso | 146 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF4A460. |
 | Verde mare | 147 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF2E8B57. |
 | Conchiglia | 148 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFF5EE. |
-| Terra di Siena | 149 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFA0522D. |
-| Argento | 150 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFC0C0C0. |
-| Azzurro cielo | 151 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF87CEEB. |
-| Blu ardesia | 152 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF6A5ACD. |
-| Grigio ardesia | 153 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF708090. |
-| Neve | 154 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFFAFA. |
-| Verde primavera | 155 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00FF7F. |
-| Blu acciaio | 156 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF4682B4. |
-| Marrone chiaro | 157 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFD2B48C. |
+| Sienna | 149 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFA0522D. |
+| Silver | 150 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFC0C0C0. |
+| SkyBlue | 151 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF87CEEB. |
+| SlateBlue | 152 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF6A5ACD. |
+| SlateGray | 153 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF708090. |
+| Snow | 154 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFFAFA. |
+| SpringGreen | 155 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF00FF7F. |
+| SteelBlue | 156 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF4682B4. |
+| Sabbia | 157 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFD2B48C. |
 | Verde acqua | 158 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF008080. |
 | Cardo | 159 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFD8BFD8. |
-| Pomodoro | 160 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF6347. |
+| Rosso pomodoro | 160 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFF6347. |
 | Turchese | 161 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF40E0D0. |
 | Viola | 162 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFEE82EE. |
 | Grano | 163 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF5DEB3. |
 | Bianco | 164 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFFFFF. |
-| WhiteSmoke | 165 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF5F5F5. |
-| Yellow | 166 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFFF00. |
-| YellowGreen | 167 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF9ACD32. |
-| ButtonFace | 168 | Il colore di faccia di un elemento tridimensionale. |
+| Fumo bianco | 165 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFF5F5F5. |
+| Giallo | 166 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FFFFFF00. |
+| Verde Giallastro | 167 | Il colore definito dal sistema il cui valore ARGB in notazione esadecimale è #FF9ACD32. |
+| ButtonFace | 168 | Il colore di superficie di un elemento tridimensionale. |
 | ButtonHighlight | 169 | Il colore di evidenziazione di un elemento tridimensionale. |
 | ButtonShadow | 170 | Il colore dell'ombra di un elemento tridimensionale. |
 | GradientActiveCaption | 171 | Il colore più chiaro nella sfumatura di colore della barra del titolo di una finestra attiva. |
 | GradientInactiveCaption | 172 | Il colore più chiaro nella sfumatura di colore della barra del titolo di una finestra inattiva. |
-| MenuBar | 173 | Il colore di sfondo della barra dei menu. |
+| MenuBar | 173 | Il colore dello sfondo della barra dei menu. |
 | MenuHighlight | 174 | Il colore usato per evidenziare le voci del menu quando il menu appare come un menu piatto. |
 
 ## Vedi anche

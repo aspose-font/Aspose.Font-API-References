@@ -1,8 +1,8 @@
 ---
-title: "System::Array::cend metodo"
+title: "Metodo System::Array::cend"
 linktitle: "cend"
 second_title: "Aspose.Font per C++"
-description: "System::Array::cend metodo. Restituisce un iteratore all'elemento che segue l'ultimo elemento del contenitore. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
+description: "Metodo System::Array::cend. Restituisce un iteratore all'elemento che segue l'ultimo elemento del contenitore. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/array/cend/

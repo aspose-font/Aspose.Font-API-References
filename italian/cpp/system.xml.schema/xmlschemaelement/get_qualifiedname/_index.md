@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_QualifiedName metodo"
 linktitle: "get_QualifiedName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_QualifiedName metodo. Restituisce il nome qualificato effettivo per l'elemento specificato in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaElement::get_QualifiedName. Restituisce il nome qualificato effettivo per l'elemento specificato in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml.schema/xmlschemaelement/get_qualifiedname/

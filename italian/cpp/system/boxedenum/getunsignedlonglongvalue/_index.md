@@ -10,7 +10,7 @@ url: /it/cpp/system/boxedenum/getunsignedlonglongvalue/
 ## BoxedEnum::GetUnsignedLongLongValue method
 
 
-Converte il valore della costante di enumerazione incapsulata in un valore intero a 64 bit.
+Converte il valore della costante di enumerazione boxed in un valore intero a 64 bit.
 
 ```cpp
 uint64_t System::BoxedEnum<E, UT>::GetUnsignedLongLongValue() const override

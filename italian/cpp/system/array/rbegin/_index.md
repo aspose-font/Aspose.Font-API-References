@@ -4,7 +4,7 @@ linktitle: "rbegin"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Array::rbegin. Restituisce un iteratore inverso al primo elemento del contenitore invertito. Corrisponde all'ultimo elemento del contenitore non invertito. Se il contenitore è vuoto, l'iteratore restituito è uguale a rend() in C++."
 type: docs
-weight: 3600
+weight: 3700
 url: /it/cpp/system/array/rbegin/
 ---
 ## Array::rbegin() const method

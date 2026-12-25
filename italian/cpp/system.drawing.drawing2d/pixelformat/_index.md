@@ -20,7 +20,7 @@ enum class PixelFormat
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Format32bppRgb | 2498570 | Specifica che il formato pixel è a 32 bit per pixel con 8 bit per ciascuno dei componenti rosso, verde e blu e gli 8 bit rimanenti non sono utilizzati. |
+| Format32bppRgb | 2498570 | Specifica che il formato pixel è a 32 bit per pixel con 8 bit per ciascuna delle componenti rosso, verde e blu e gli 8 bit rimanenti non sono usati. |
 
 ## Vedi anche
 

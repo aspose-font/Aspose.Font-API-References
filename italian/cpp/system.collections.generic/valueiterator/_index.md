@@ -1,10 +1,10 @@
 ---
-title: "classe System::Collections::Generic::ValueIterator"
+title: "System::Collections::Generic::ValueIterator class"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::ValueIterator. Iteratore del dizionario che fornisce l'accesso ai valori in C++."
+description: "System::Collections::Generic::ValueIterator class. Iteratore di dizionario che fornisce l'accesso ai valori in C++."
 type: docs
-weight: 4800
+weight: 5300
 url: /it/cpp/system.collections.generic/valueiterator/
 ---
 ## ValueIterator class

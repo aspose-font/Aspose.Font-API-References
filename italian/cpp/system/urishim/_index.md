@@ -4,7 +4,7 @@ linktitle: "UriShim"
 second_title: "Aspose.Font per C++"
 description: "classe System::UriShim. Classe di servizio in C++."
 type: docs
-weight: 7000
+weight: 7900
 url: /it/cpp/system/urishim/
 ---
 ## UriShim class

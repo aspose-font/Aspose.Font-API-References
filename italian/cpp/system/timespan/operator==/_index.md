@@ -33,15 +33,14 @@ bool System::TimeSpan::operator==(TimeSpan value) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | TimeSpan | L'oggetto [TimeSpan](../) da confrontare con l'oggetto corrente |
+| value | TimeSpan | L'oggetto [TimeSpan](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
-True se l'oggetto corrente e l'oggetto specificato rappresentano lo stesso intervallo di tempo, altrimenti - false
+Vero se l'oggetto corrente e l'oggetto specificato rappresentano lo stesso intervallo di tempo, altrimenti - falso
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

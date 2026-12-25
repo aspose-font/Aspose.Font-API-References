@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Buffer::GetByte"
+title: "metodo System::Buffer::GetByte"
 linktitle: "GetByte"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Buffer::GetByte. Interpreta l'array tipizzato specificato come un array di byte grezzo e recupera il valore del byte all'offset di byte specificato in C++."
+description: "metodo System::Buffer::GetByte. Interpreta l'array tipizzato specificato come un array di byte grezzo e recupera il valore byte all'offset specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/buffer/getbyte/
@@ -10,7 +10,7 @@ url: /it/cpp/system/buffer/getbyte/
 ## Buffer::GetByte(const SharedPtr\<Array\<T\>\>\&, int) method
 
 
-Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore byte allo offset di byte specificato.
+Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore del byte all'offset di byte specificato.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Array<T>> &array, int index)
@@ -28,7 +28,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Arra
 
 ### ReturnValue
 
-Il valore del byte all'indice specificato
+Il valore byte all'indice specificato
 
 ## Vedi anche
 
@@ -40,7 +40,7 @@ Il valore del byte all'indice specificato
 ## Buffer::GetByte(const System::Details::ArrayView\<T\>\&, int) method
 
 
-Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore byte allo offset di byte specificato.
+Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore del byte all'offset di byte specificato.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const System::Details::ArrayView<T> &array, int index)
@@ -58,7 +58,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const System::Detail
 
 ### ReturnValue
 
-Il valore del byte all'indice specificato
+Il valore byte all'indice specificato
 
 ## Vedi anche
 
@@ -68,7 +68,7 @@ Il valore del byte all'indice specificato
 ## Buffer::GetByte(const System::Details::StackArray\<T, N\>\&, int) method
 
 
-Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore byte allo offset di byte specificato.
+Interpreta l'array tipizzato specificato come un array grezzo di byte e recupera il valore del byte all'offset di byte specificato.
 
 ```cpp
 template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const System::Details::StackArray<T, N> &array, int index)
@@ -77,7 +77,7 @@ template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const Sy
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Il tipo di elementi dell'array stack |
+| T | Il tipo di elementi dell'array di stack |
 | N | La dimensione dell'array di stack |
 
 | Parametro | Tipo | Descrizione |
@@ -87,7 +87,7 @@ template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const Sy
 
 ### ReturnValue
 
-Il valore del byte all'indice specificato
+Il valore byte all'indice specificato
 
 ## Vedi anche
 

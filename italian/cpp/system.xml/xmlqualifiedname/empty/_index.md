@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Xml::XmlQualifiedName::Empty"
+title: "System::Xml::XmlQualifiedName::Empty campo"
 linktitle: "Vuoto"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Xml::XmlQualifiedName::Empty. Fornisce un XmlQualifiedName vuoto in C++."
+description: "System::Xml::XmlQualifiedName::Empty campo. Fornisce un XmlQualifiedName vuoto in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.xml/xmlqualifiedname/empty/

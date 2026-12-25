@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::get_Id metodo"
 linktitle: "get_Id"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaExternal::get_Id method. Restituisce l'ID stringa in C++."
+description: "System::Xml::Schema::XmlSchemaExternal::get_Id metodo. Restituisce l'ID stringa in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaexternal/get_id/
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaExternal::get_Id()
 
 ### ReturnValue
 
-L'ID stringa. Il valore predefinito è [String::Empty](../../../system/string/empty/). Opzionale.
+L'ID stringa. Il valore predefinito è [String::Empty](../../../system/string/empty/). Facoltativo.
 
 ## Vedi anche
 

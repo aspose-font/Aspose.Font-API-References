@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RijndaelManaged::GenerateKey metodo"
+title: "Metodo GenerateKey di System::Security::Cryptography::RijndaelManaged"
 linktitle: "GenerateKey"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RijndaelManaged::GenerateKey metodo. Crea una chiave casuale e la memorizza negli interni dell'algoritmo in C++."
+description: "System::Security::Cryptography::RijndaelManaged::GenerateKey method. Crea una chiave casuale e la memorizza negli interni dell'algoritmo in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography/rijndaelmanaged/generatekey/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rijndaelmanaged/generatekey/
 ## RijndaelManaged::GenerateKey method
 
 
-Crea una chiave casuale e la memorizza negli internali dell'algoritmo.
+Crea una chiave casuale e la memorizza negli interni dell'algoritmo.
 
 ```cpp
 void System::Security::Cryptography::RijndaelManaged::GenerateKey() override

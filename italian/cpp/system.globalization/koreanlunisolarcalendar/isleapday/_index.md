@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanLunisolarCalendar::IsLeapDay metodo"
+title: "Metodo System::Globalization::KoreanLunisolarCalendar::IsLeapDay"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanLunisolarCalendar::IsLeapDay metodo. Verifica se il giorno è bisestile in C++."
+description: "Metodo System::Globalization::KoreanLunisolarCalendar::IsLeapDay. Verifica se il giorno è bisestile in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.globalization/koreanlunisolarcalendar/isleapday/

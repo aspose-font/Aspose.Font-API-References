@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::crbegin metodo"
 linktitle: "crbegin"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::StringCollection::crbegin metodo. Restituisce un iteratore reverse al primo elemento del contenitore invertito. Corrisponde all'ultimo elemento del contenitore non invertito. Se il contenitore è vuoto, l'iteratore restituito è uguale a crend() in C++."
+description: "System::Collections::Specialized::StringCollection::crbegin metodo. Restituisce un iteratore inverso al primo elemento del contenitore invertito. Corrisponde all'ultimo elemento del contenitore non invertito. Se il contenitore è vuoto, l'iteratore restituito è uguale a crend() in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections.specialized/stringcollection/crbegin/

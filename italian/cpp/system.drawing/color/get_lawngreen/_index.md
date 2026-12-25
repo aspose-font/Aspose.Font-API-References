@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Color::get_LawnGreen metodo"
+title: "System::Drawing::Color::get_LawnGreen method"
 linktitle: "get_LawnGreen"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Color::get_LawnGreen metodo. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF7CFC00 in C++."
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LawnGreen()
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

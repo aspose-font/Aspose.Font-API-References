@@ -1,6 +1,6 @@
 ---
 title: "System::Security::SecurityElement::Attribute metodo"
-linktitle: "Attribute"
+linktitle: "Attributo"
 second_title: "Aspose.Font per C++"
 description: "System::Security::SecurityElement::Attribute metodo. Ottiene il valore dell'attributo in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.security/securityelement/attribute/
 ## SecurityElement::Attribute method
 
 
-Restituisce il valore dell'attributo.
+Ottiene il valore dell'attributo.
 
 ```cpp
 String System::Security::SecurityElement::Attribute(const String &name)

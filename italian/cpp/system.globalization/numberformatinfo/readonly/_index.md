@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::ReadOnly metodo"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::ReadOnly method. Ottiene la versione di sola lettura del formattatore in C++."
+description: "System::Globalization::NumberFormatInfo::ReadOnly metodo. Ottiene la versione di sola lettura del formattatore in C++."
 type: docs
 weight: 6300
 url: /it/cpp/system.globalization/numberformatinfo/readonly/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/numberformatinfo/readonly/
 ## NumberFormatInfo::ReadOnly method
 
 
-Restituisce la versione di sola lettura del formattatore.
+Ottiene la versione di sola lettura del formattatore.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(NumberFormatInfoPtr nfi)
@@ -23,7 +23,7 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(Num
 
 ### ReturnValue
 
-se **nfi** è di sola lettura, lo restituisce, altrimenti crea una copia di esso e la segna come di sola lettura.
+se **nfi** è di sola lettura, lo restituisce, altrimenti ne crea una copia e la segna come di sola lettura.
 
 ## Vedi anche
 

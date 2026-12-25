@@ -28,7 +28,6 @@ Un'istanza della classe [IPAddress](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [String](../../../system/string/)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)

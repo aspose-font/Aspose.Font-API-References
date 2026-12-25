@@ -82,7 +82,7 @@ System::DateTimeOffset::DateTimeOffset(int year, int month, int day, int hour, i
 | minuto | int | Minuto (da 0 a 59). |
 | secondo | int | Secondo (da 0 a 59). |
 | millisecondo | int | Millisecondo (da 0 a 999). |
-| calendario | const SharedPtr\<Globalization::Calendar\>\& | Calendario usato per interpretare anno, mese e giorno. |
+| calendario | const SharedPtr\<Globalization::Calendar\>\& | Calendario utilizzato per interpretare anno, mese e giorno. |
 | offset | TimeSpan | Scostamento temporale da UTC. |
 
 ## Vedi anche
@@ -158,7 +158,7 @@ System::DateTimeOffset::DateTimeOffset(int64_t ticks, TimeSpan offset)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tick | int64_t | Numero di tick. |
+| ticks | int64_t | Numero di tick. |
 | offset | TimeSpan | Scostamento temporale da UTC. |
 
 ## Vedi anche

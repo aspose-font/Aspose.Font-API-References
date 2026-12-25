@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::GetEra metodo"
+title: "Metodo System::Globalization::ThaiBuddhistCalendar::GetEra"
 linktitle: "GetEra"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetEra metodo. Restituisce l'era per il punto temporale specificato in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::GetEra. Ottiene l'era per il punto temporale specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.globalization/thaibuddhistcalendar/getera/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/thaibuddhistcalendar/getera/
 ## ThaiBuddhistCalendar::GetEra method
 
 
-Restituisce l'era per il punto temporale specificato.
+Ottiene l'era per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetEra(DateTime time) const override

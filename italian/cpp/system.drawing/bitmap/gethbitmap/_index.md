@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::GetHbitmap metodo"
+title: "System::Drawing::Bitmap::GetHbitmap method"
 linktitle: "GetHbitmap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::GetHbitmap metodo. Crea un oggetto bitmap GDI dal bitmap rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Bitmap::GetHbitmap method. Crea un oggetto bitmap GDI dal bitmap rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing/bitmap/gethbitmap/

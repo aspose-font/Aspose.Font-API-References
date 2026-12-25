@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::set_Height metodo"
+title: "Metodo System::Drawing::RectangleF::set_Height"
 linktitle: "set_Height"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::RectangleF::set_Height metodo. Imposta l'altezza del rettangolo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::RectangleF::set_Height. Imposta l'altezza del rettangolo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.drawing/rectanglef/set_height/

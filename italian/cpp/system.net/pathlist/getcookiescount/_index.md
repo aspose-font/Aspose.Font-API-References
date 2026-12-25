@@ -2,7 +2,7 @@
 title: "System::Net::PathList::GetCookiesCount metodo"
 linktitle: "GetCookiesCount"
 second_title: "Aspose.Font per C++"
-description: "System::Net::PathList::GetCookiesCount metodo. Restituisce il numero di cookie di tutti gli elementi della collezione in C++."
+description: "System::Net::PathList::GetCookiesCount metodo. Restituisce il numero di cookie di tutti gli elementi della raccolta in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net/pathlist/getcookiescount/
@@ -19,7 +19,7 @@ int32_t System::Net::PathList::GetCookiesCount()
 
 ### ReturnValue
 
-Il numero di cookie di tutti gli elementi della collezione.
+Il numero di cookie di tutti gli elementi della raccolta.
 
 ## Vedi anche
 

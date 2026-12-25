@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::GetDayOfWeek metodo"
+title: "Metodo System::Globalization::JapaneseCalendar::GetDayOfWeek"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseCalendar::GetDayOfWeek metodo. Ottiene il giorno della settimana per il punto temporale specificato in C++."
+description: "Metodo System::Globalization::JapaneseCalendar::GetDayOfWeek. Ottiene il giorno della settimana per il punto temporale specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/japanesecalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/japanesecalendar/getdayofweek/
 ## JapaneseCalendar::GetDayOfWeek method
 
 
-Restituisce il giorno della settimana per il punto temporale specificato.
+Ottiene il giorno della settimana per il punto temporale specificato.
 
 ```cpp
 DayOfWeek System::Globalization::JapaneseCalendar::GetDayOfWeek(DateTime time) const override

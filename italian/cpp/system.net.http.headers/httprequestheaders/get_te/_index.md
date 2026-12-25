@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_TE method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_TE metodo"
 linktitle: "get_TE"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_TE method. Restituisce un valore dell'intestazione ''TE'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_TE metodo. Restituisce un valore dell'intestazione ''TE'' in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_te/

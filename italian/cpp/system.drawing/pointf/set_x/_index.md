@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::set_X metodo"
+title: "Metodo System::Drawing::PointF::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::PointF::set_X metodo. Imposta il valore della coordinata X rappresentata dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::PointF::set_X. Imposta il valore della coordinata X rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/pointf/set_x/

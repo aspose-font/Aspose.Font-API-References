@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate::Import"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::Import metodo"
 linktitle: "Import"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::X509Certificates::X509Certificate::Import. Importa informazioni dai dati del certificato specificato. NON IMPLEMENTATO in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::Import metodo. Importa le informazioni dai dati del certificato specificato. NON IMPLEMENTATO in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate/import/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Il nome file del certificato. |
+| dati | const ByteArrayPtr\& | Il nome del file del certificato. |
 
 ## Vedi anche
 
@@ -63,8 +63,8 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| dati | const ByteArrayPtr\& | Il nome file del certificato. |
-| password | const String\& | La password necessaria per accedere ai dati del certificato. |
+| dati | const ByteArrayPtr\& | Il nome del file del certificato. |
+| password | const String\\& | La password necessaria per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Vedi anche
@@ -87,7 +87,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome file del certificato. |
+| filename | const String\\& | Il nome del file del certificato. |
 
 ## Vedi anche
 
@@ -107,7 +107,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome file del certificato. |
+| filename | const String\\& | Il nome del file del certificato. |
 | password | const SecureStringPtr\& | La password necessaria per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
@@ -131,8 +131,8 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome file del certificato. |
-| password | const String\& | La password necessaria per accedere ai dati del certificato. |
+| filename | const String\\& | Il nome del file del certificato. |
+| password | const String\\& | La password necessaria per accedere ai dati del certificato. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## Vedi anche

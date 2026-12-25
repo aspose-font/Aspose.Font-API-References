@@ -2,7 +2,7 @@
 title: "Classe System::Xml::Schema::XmlSchemaComplexContentExtension"
 linktitle: "XmlSchemaComplexContentExtension"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaComplexContentExtension. Rappresenta l'elemento extension dallo XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe è per tipi complessi con modello di contenuto complesso derivato per estensione. Estende il tipo complesso aggiungendo attributi o elementi in C++."
+description: "Classe System::Xml::Schema::XmlSchemaComplexContentExtension. Rappresenta l'elemento extension da XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe è per tipi complessi con modello di contenuto complesso derivato per estensione. Estende il tipo complesso aggiungendo attributi o elementi in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml.schema/xmlschemacomplexcontentextension/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacomplexcontentextension/
 ## XmlSchemaComplexContentExtension class
 
 
-Rappresenta l'elemento **extension** dallo XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe è per tipi complessi con modello di contenuto complesso derivato per estensione. Estende il tipo complesso aggiungendo attributi o elementi.
+Rappresenta l'elemento **extension** da XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe è per tipi complessi con modello di contenuto complesso derivato per estensione. Estende il tipo complesso aggiungendo attributi o elementi.
 
 ```cpp
 class XmlSchemaComplexContentExtension : public System::Xml::Schema::XmlSchemaContent
@@ -30,14 +30,14 @@ class XmlSchemaComplexContentExtension : public System::Xml::Schema::XmlSchemaCo
 | [XmlSchemaComplexContentExtension](./xmlschemacomplexcontentextension/)() | Inizializza una nuova istanza della classe [XmlSchemaComplexContentExtension](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

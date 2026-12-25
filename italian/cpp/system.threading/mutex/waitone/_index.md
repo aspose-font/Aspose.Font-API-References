@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Mutex::WaitOne metodo"
+title: "Metodo System::Threading::Mutex::WaitOne"
 linktitle: "WaitOne"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Mutex::WaitOne. Blocca il mutex. Esegue un'attesa illimitata se necessario in C++."
+description: "Metodo System::Threading::Mutex::WaitOne. Blocca il mutex. Esegue attesa illimitata se necessario in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading/mutex/waitone/
@@ -61,7 +61,7 @@ virtual bool System::Threading::Mutex::WaitOne(TimeSpan timeout) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) che rappresenta il numero di millisecondi da attendere, oppure un [System::TimeSpan](../../../system/timespan/) che rappresenta -1 millisecondi per attendere indefinitamente. |
+| timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) che rappresenta il numero di millisecondi da attendere, o un [System::TimeSpan](../../../system/timespan/) che rappresenta -1 millisecondi per attendere indefinitamente. |
 
 ### ReturnValue
 

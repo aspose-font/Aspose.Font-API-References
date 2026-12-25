@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/stringinfo/gettextelementenumerator/
 ## StringInfo::GetTextElementEnumerator(const String\&) method
 
 
-Crea un enumeratore per iterare attraverso i caratteri della stringa.
+Crea enumeratore per iterare attraverso i caratteri della stringa.
 
 ```cpp
 static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTextElementEnumerator(const String &str)
@@ -19,7 +19,7 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) per iterare. |
+| str | const String\& | [String](../../../system/string/) da iterare. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Enumeratore appena creato.
 ## StringInfo::GetTextElementEnumerator(const String\&, int) method
 
 
-Crea un enumeratore per iterare attraverso i caratteri della stringa a partire dall'indice specificato.
+Crea enumeratore per iterare attraverso i caratteri della stringa a partire dall'indice specificato.
 
 ```cpp
 static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTextElementEnumerator(const String &str, int index)
@@ -45,8 +45,8 @@ static SharedPtr<TextElementEnumerator> System::Globalization::StringInfo::GetTe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) per iterare. |
-| indice | int | Indice di inizio. |
+| str | const String\& | [String](../../../system/string/) da iterare. |
+| indice | int | Indice di partenza. |
 
 ### ReturnValue
 

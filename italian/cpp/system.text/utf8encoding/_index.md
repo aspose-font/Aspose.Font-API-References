@@ -1,16 +1,16 @@
 ---
-title: "System::Text::UTF8Encoding classe"
+title: "classe System::Text::UTF8Encoding"
 linktitle: "UTF8Encoding"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::UTF8Encoding. Codifica UTF-8. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "Classe System::Text::UTF8Encoding. Codifica UTF-8. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2800
+weight: 3000
 url: /it/cpp/system.text/utf8encoding/
 ---
 ## UTF8Encoding class
 
 
-Codifica UTF-8. Objects of this class should only be allocated using [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Codifica UTF-8. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class UTF8Encoding : public System::Text::ICUEncoding
@@ -25,7 +25,7 @@ class UTF8Encoding : public System::Text::ICUEncoding
 | [GetHashCode](./gethashcode/)() const override | Ottiene il codice hash della codifica. |
 | [GetMaxByteCount](./getmaxbytecount/)(int) override | Restituisce il numero massimo di byte necessari per codificare un numero specificato di caratteri. |
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Restituisce il numero massimo di caratteri necessari per decodificare un numero specificato di byte. |
-| [GetPreamble](./getpreamble/)() override | Ottiene il preambolo della pagina di codice. |
+| [GetPreamble](./getpreamble/)() override | Ottieni il preambolo della pagina di codice. |
 | [operator==](./operator==/)(const UTF8Encoding\&) const | Confronta i parametri delle codifiche. |
 | [UTF8Encoding](./utf8encoding/)() | Costruttore. |
 | [UTF8Encoding](./utf8encoding/)(bool) | Costruttore. |

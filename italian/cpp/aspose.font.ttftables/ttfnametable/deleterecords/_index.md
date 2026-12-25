@@ -20,7 +20,7 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | platformId | TtfNameTable::PlatformId | Identificatore della piattaforma |
-| platformSpecificId | uint16_t | Identificatore di codifica specifico della piattaforma |
+| platformSpecificId | uint16_t | Identificatore di codifica specifico per la piattaforma |
 
 ## Vedi anche
 
@@ -41,8 +41,8 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | platformId | TtfNameTable::PlatformId | Identificatore della piattaforma |
-| platformSpecificId | uint16_t | Identificatore di codifica specifico della piattaforma |
-| nameId | TtfNameTable::NameId | Identificatore del nome, categoria di stringa logica, specificata dall'enumerazione [NameId](../nameid/) |
+| platformSpecificId | uint16_t | Identificatore di codifica specifico per la piattaforma |
+| nameId | TtfNameTable::NameId | Identificatore del nome, categoria di stringa logica, specificata dall'enumerazione [NameId](../nameid/). |
 
 ## Vedi anche
 
@@ -64,8 +64,8 @@ void Aspose::Font::TtfTables::TtfNameTable::DeleteRecords(TtfNameTable::Platform
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | platformId | TtfNameTable::PlatformId | Identificatore della piattaforma |
-| platformSpecificId | uint16_t | Identificatore di codifica specifico della piattaforma |
-| nameId | TtfNameTable::NameId | Identificatore del nome, categoria di stringa logica, specificata dall'enumerazione [NameId](../nameid/) |
+| platformSpecificId | uint16_t | Identificatore di codifica specifico per la piattaforma |
+| nameId | TtfNameTable::NameId | Identificatore del nome, categoria di stringa logica, specificata dall'enumerazione [NameId](../nameid/). |
 | languageId | uint16_t | Identificatore della lingua |
 
 ## Vedi anche

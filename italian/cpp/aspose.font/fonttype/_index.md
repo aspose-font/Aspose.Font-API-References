@@ -21,7 +21,7 @@ enum class FontType
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | TTF | 0 | Tipo TTF (TrueType) [Font](../font/) e correlati. |
-| Type1 | 1 | [Type1](../../aspose.font.type1/)[Font](../font/) tipo. |
+| Type1 | 1 | Tipo [Type1](../../aspose.font.type1/)[Font](../font/). |
 | CFF | 2 | Tipo CFF (Compact font format) [Font](../font/). |
 | OTF | 3 | OpenType [Font](../font/). Il formato OpenType [Font](../font/) è un'estensione del formato TrueType [Font](../font/), aggiungendo il supporto per i dati PostScript [Font](../font/). |
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::DefaultNonPersistentConnectionLimit campo"
+title: "Campo System::Net::ServicePointManager::DefaultNonPersistentConnectionLimit"
 linktitle: "DefaultNonPersistentConnectionLimit"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePointManager::DefaultNonPersistentConnectionLimit campo. Informazioni RTTI in C++."
+description: "Campo System::Net::ServicePointManager::DefaultNonPersistentConnectionLimit. Informazioni RTTI in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.net/servicepointmanager/defaultnonpersistentconnectionlimit/

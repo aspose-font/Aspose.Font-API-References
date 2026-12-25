@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::ToString method"
+title: "Metodo System::TimeSpan::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::ToString method. Restituisce la rappresentazione stringa dell'intervallo di tempo rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::TimeSpan::ToString. Restituisce la rappresentazione stringa dell'intervallo di tempo rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 3400
 url: /it/cpp/system/timespan/tostring/

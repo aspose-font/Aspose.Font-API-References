@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::HijriCalendar::get_MaxSupportedDateTime metodo"
+title: "Metodo System::Globalization::HijriCalendar::get_MaxSupportedDateTime"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::HijriCalendar::get_MaxSupportedDateTime metodo. Punto temporale massimo supportato dal calendario in C++."
+description: "Metodo System::Globalization::HijriCalendar::get_MaxSupportedDateTime. Punto temporale massimo supportato dal calendario in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.globalization/hijricalendar/get_maxsupporteddatetime/

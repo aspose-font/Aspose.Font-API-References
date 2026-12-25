@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::Oid::get_FriendlyName"
+title: "System::Security::Cryptography::Oid::get_FriendlyName method"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::Oid::get_FriendlyName. Restituisce il nome leggibile dell'oggetto in C++."
+description: "System::Security::Cryptography::Oid::get_FriendlyName method. Ottiene il nome leggibile dall'utente dell'oggetto in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/oid/get_friendlyname/

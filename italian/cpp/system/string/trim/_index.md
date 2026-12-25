@@ -4,7 +4,7 @@ linktitle: "Trim"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::Trim. Rimuove tutti i caratteri di spazio sia dall'inizio che dalla fine della stringa in C++."
 type: docs
-weight: 5800
+weight: 5900
 url: /it/cpp/system/string/trim/
 ---
 ## String::Trim() const method
@@ -23,7 +23,6 @@ String System::String::Trim() const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Risultato della rimozione.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Trim(const ArrayPtr\<char_t\>\&) const method
@@ -71,7 +69,6 @@ String System::String::Trim(const ArrayPtr<char_t> &anyOf) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -96,7 +93,6 @@ String System::String::Trim(const String &anyOf) const
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

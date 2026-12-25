@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType metodo"
 linktitle: "set_ItemType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType. Imposta l'elemento simpleType che è derivato dal tipo specificato dal valore base in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType method. Imposta l'elemento simpleType che è derivato dal tipo specificato dal valore base in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtype/
 ## XmlSchemaSimpleTypeList::set_ItemType method
 
 
-Imposta l'elemento **simpleType** che è derivato dal tipo specificato dal valore base.
+Imposta l'elemento **simpleType** derivato dal tipo specificato dal valore base.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType(const SharedPtr<XmlSchemaSimpleType> &value)

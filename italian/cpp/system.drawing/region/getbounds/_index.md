@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::GetBounds metodo"
+title: "Metodo System::Drawing::Region::GetBounds"
 linktitle: "GetBounds"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::GetBounds metodo. Ottiene una struttura RectangleF che rappresenta un rettangolo che delimita questa Region sulla superficie di disegno di un oggetto Graphics in C++."
+description: "Metodo System::Drawing::Region::GetBounds. Ottiene una struttura RectangleF che rappresenta un rettangolo che delimita questa Region sulla superficie di disegno di un oggetto Graphics in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing/region/getbounds/
@@ -25,7 +25,6 @@ RectangleF System::Drawing::Region::GetBounds(const SharedPtr<Graphics> &graphic
 
 * Class [RectangleF](../../rectanglef/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

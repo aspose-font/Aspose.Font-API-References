@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::XmlWriter::WriteQualifiedName"
 linktitle: "WriteQualifiedName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteQualifiedName. Quando viene sovrascritto in una classe derivata, scrive il nome qualificato dallo spazio dei nomi. Questo metodo ricerca il prefisso che è in ambito per lo spazio dei nomi fornito in C++."
+description: "Metodo System::Xml::XmlWriter::WriteQualifiedName. Quando sovrascritto in una classe derivata, scrive il nome qualificato per namespace. Questo metodo ricerca il prefisso che è in ambito per il namespace fornito in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmlwriter/writequalifiedname/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteQualifiedName(const String &localName,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale da scrivere. |
-| ns | const String\& | L'URI dello spazio dei nomi per il nome. |
+| localName | const String\\& | Il nome locale da scrivere. |
+| ns | const String\\& | L'URI del namespace per il nome. |
 
 ## Vedi anche
 

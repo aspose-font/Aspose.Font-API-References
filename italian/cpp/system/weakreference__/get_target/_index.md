@@ -1,8 +1,8 @@
 ---
-title: "System::WeakReference<>::get_Target metodo"
+title: "Metodo System::WeakReference<>::get_Target"
 linktitle: "get_Target"
 second_title: "Aspose.Font per C++"
-description: "System::WeakReference<>::get_Target metodo. Ottiene l'oggetto (il target) referenziato dall'oggetto WeakReference corrente in C++."
+description: "Metodo System::WeakReference<>::get_Target. Ottiene l'oggetto (il target) referenziato dall'oggetto WeakReference corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/weakreference__/get_target/

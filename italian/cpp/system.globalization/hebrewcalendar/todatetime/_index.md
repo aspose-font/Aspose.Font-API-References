@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::HebrewCalendar::ToDateTime"
+title: "System::Globalization::HebrewCalendar::ToDateTime metodo"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::HebrewCalendar::ToDateTime. Costruisce un oggetto DateTime dai componenti in C++."
+description: "System::Globalization::HebrewCalendar::ToDateTime metodo. Costruisce un oggetto DateTime dai componenti in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.globalization/hebrewcalendar/todatetime/

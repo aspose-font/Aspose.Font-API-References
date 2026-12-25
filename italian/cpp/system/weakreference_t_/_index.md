@@ -1,10 +1,10 @@
 ---
-title: "Classe System::WeakReference< T >"
+title: "System::WeakReference< T > classe"
 linktitle: "WeakReference< T >"
 second_title: "Aspose.Font per C++"
-description: "Classe System::WeakReference< T >. Rappresenta un riferimento debole, che fa riferimento a un oggetto consentendo comunque la sua eliminazione in C++."
+description: "System::WeakReference< T > classe. Rappresenta un riferimento debole, che fa riferimento a un oggetto consentendo comunque che l'oggetto venga eliminato in C++."
 type: docs
-weight: 7700
+weight: 8600
 url: /it/cpp/system/weakreference_t_/
 ---
 ## WeakReference< T > class
@@ -30,7 +30,7 @@ template<typename T>class WeakReference< T > : public System::Object
 | [operator==](./operator==/)(const WeakReference\<T\>\&) const | Confronta l'oggetto referenziato con un'altra istanza della classe [WeakReference](../weakreference/). |
 | [reset](./reset/)() |  |
 | [SetTarget](./settarget/)(const SmartPtr\<T\>\&) | Imposta l'oggetto (il target) referenziato dall'oggetto [WeakReference](../weakreference/) corrente. |
-| [TryGetTarget](./trygettarget/)(const SmartPtr\<T\>\&) const | Restituisce l'oggetto (il target) referenziato dall'oggetto [WeakReference](../weakreference/) corrente. |
+| [TryGetTarget](./trygettarget/)(SmartPtr\<T\>\&) const | Restituisce l'oggetto (il target) referenziato dall'oggetto [WeakReference](../weakreference/) corrente. |
 | [WeakReference](./weakreference/)() | Costruttore predefinito. |
 | [WeakReference](./weakreference/)(std::nullptr_t) | Costruttore da nullptr. |
 | [WeakReference](./weakreference/)(const SmartPtr\<T\>\&) | Inizializza una nuova istanza della classe [WeakReference](../weakreference/), referenziando l'oggetto specificato. |

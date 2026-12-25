@@ -4,7 +4,7 @@ linktitle: "Tipo"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::ValueTuple::Type. Restituisce un riferimento all'oggetto TypeInfo che rappresenta le informazioni di tipo della classe ValueTuple in C++."
 type: docs
-weight: 1000
+weight: 1400
 url: /it/cpp/system/valuetuple/type/
 ---
 ## ValueTuple::Type method

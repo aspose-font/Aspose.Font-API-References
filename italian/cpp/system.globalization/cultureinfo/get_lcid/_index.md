@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_lcid/
 ## CultureInfo::get_LCID method
 
 
-Restituisce l'identificatore della cultura.
+Ottiene l'identificatore della cultura.
 
 ```cpp
 virtual int System::Globalization::CultureInfo::get_LCID() const

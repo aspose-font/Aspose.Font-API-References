@@ -28,7 +28,6 @@ Un nuovo oggetto [DateTime](../) che rappresenta lo stesso numero di tick di **v
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Enum [DateTimeKind](../../datetimekind/)
 * Class [DateTime](../)
 * Namespace [System](../../)

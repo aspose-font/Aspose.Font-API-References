@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeHeaderValue::TryParse metodo"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::TryParse metodo. Prova a convertire una stringa passata in un'istanza della classe RangeHeaderValue in C++."
+description: "System::Net::Http::Headers::RangeHeaderValue::TryParse metodo. Prova a convertire una stringa fornita in un'istanza della classe RangeHeaderValue in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/rangeheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/rangeheadervalue/tryparse/
 ## RangeHeaderValue::TryParse method
 
 
-Prova a convertire una stringa passata in un'istanza della classe [RangeHeaderValue](../).
+Prova a convertire una stringa fornita in un'istanza della classe [RangeHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::RangeHeaderValue::TryParse(String input, System::SharedPtr<RangeHeaderValue> &parsedValue)
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeHeaderValue](../)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

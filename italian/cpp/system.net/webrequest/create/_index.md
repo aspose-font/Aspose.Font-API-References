@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebRequest::Create"
+title: "System::Net::WebRequest::Create metodo"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebRequest::Create. Crea una nuova istanza della classe WebRequest utilizzando l'URI specificato in C++."
+description: "System::Net::WebRequest::Create metodo. Crea una nuova istanza della classe WebRequest utilizzando l'URI specificato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/webrequest/create/
@@ -19,7 +19,7 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(String requ
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| requestUriString | String | L'URI utilizzato per creare una nuova istanza della classe [WebRequest](../). |
+| requestUriString | String | L'URI che viene usato per creare una nuova istanza della classe [WebRequest](../). |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ Una nuova istanza della classe WebRequest.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [String](../../../system/string/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)
@@ -45,7 +44,7 @@ static System::SharedPtr<WebRequest> System::Net::WebRequest::Create(System::Sha
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | L'URI utilizzato per creare una nuova istanza della classe [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | L'URI che viene usato per creare una nuova istanza della classe [WebRequest](../). |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ Una nuova istanza della classe WebRequest.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebRequest](../)
 * Class [Uri](../../../system/uri/)
 * Class [WebRequest](../)
 * Namespace [System::Net](../../)

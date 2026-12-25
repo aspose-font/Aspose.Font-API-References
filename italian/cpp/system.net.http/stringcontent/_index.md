@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::Http::StringContent"
+title: "System::Net::Http::StringContent classe"
 linktitle: "StringContent"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::Http::StringContent. Rappresenta il contenuto HTTP come stringa. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::StringContent class. Rappresenta il contenuto HTTP come una stringa. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.http/stringcontent/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/stringcontent/
 ## StringContent class
 
 
-Rappresenta il contenuto HTTP come stringa. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta il contenuto HTTP come una stringa. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class StringContent : public System::Net::Http::ByteArrayContent

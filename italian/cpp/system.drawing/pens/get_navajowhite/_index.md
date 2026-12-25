@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_NavajoWhite"
+title: "System::Drawing::Pens::get_NavajoWhite metodo"
 linktitle: "get_NavajoWhite"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_NavajoWhite. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFDEAD in C++."
+description: "System::Drawing::Pens::get_NavajoWhite metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFDEAD in C++."
 type: docs
 weight: 9500
 url: /it/cpp/system.drawing/pens/get_navajowhite/

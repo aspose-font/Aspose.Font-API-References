@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::Copy metodo"
-linktitle: "Copy"
+title: "Metodo System::Security::SecureString::Copy"
+linktitle: "Copia"
 second_title: "Aspose.Font per C++"
-description: "System::Security::SecureString::Copy metodo. Crea una copia duplicata di questa stringa sicura in C++."
+description: "Metodo System::Security::SecureString::Copy. Crea un duplicato di questa stringa sicura in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.security/securestring/copy/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security/securestring/copy/
 ## SecureString::Copy method
 
 
-Crea un duplicato di questa stringa sicura.
+Crea un duplicato di questa SecureString.
 
 ```cpp
 SecureStringPtr System::Security::SecureString::Copy() const

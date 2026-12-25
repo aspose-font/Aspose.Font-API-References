@@ -2,7 +2,7 @@
 title: "Metodo System::String::FastToAscii"
 linktitle: "FastToAscii"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::FastToAscii. Prova a convertire una String in una stringa ASCII in C++."
+description: "Metodo System::String::FastToAscii. Tenta di convertire una String in una stringa ASCII in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system/string/fasttoascii/
@@ -10,7 +10,7 @@ url: /it/cpp/system/string/fasttoascii/
 ## String::FastToAscii method
 
 
-Prova a convertire una [String](../) in una stringa ASCII.
+Tenta di convertire un [String](../) in una stringa ASCII.
 
 ```cpp
 int System::String::FastToAscii(char buffer[], int buffer_size) const
@@ -20,11 +20,11 @@ int System::String::FastToAscii(char buffer[], int buffer_size) const
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | char | Un buffer per memorizzare la stringa risultante. |
-| buffer_size | int | Dimensione di [Buffer](../../buffer/). |
+| buffer_size | int | [Buffer](../../buffer/) dimensione. |
 
 ### ReturnValue
 
-La lunghezza della stringa risultante o -1 se una [String](../) non è una stringa ASCII.
+La lunghezza della stringa risultante o -1 se un [String](../) non è una stringa ASCII.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType metodo"
 linktitle: "get_ItemType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType metodo. Restituisce l'elemento simpleType che è derivato dal tipo specificato dal valore base in C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType metodo. Restituisce l'elemento simpleType derivato dal tipo specificato dal valore base in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemasimpletypelist/get_itemtype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemasimpletypelist/get_itemtype/
 ## XmlSchemaSimpleTypeList::get_ItemType method
 
 
-Restituisce l'elemento **simpleType** che è derivato dal tipo specificato dal valore base.
+Restituisce l'elemento **simpleType** derivato dal tipo specificato dal valore base.
 
 ```cpp
 SharedPtr<XmlSchemaSimpleType> System::Xml::Schema::XmlSchemaSimpleTypeList::get_ItemType()

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_Public metodo"
 linktitle: "get_Public"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Public metodo. Ottiene il valore che determina se una risposta HTTP può essere memorizzata nella cache da qualsiasi cache in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_Public metodo. Restituisce il valore che determina se una risposta HTTP può essere memorizzata nella cache da qualsiasi cache in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_public/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_public/
 ## CacheControlHeaderValue::get_Public method
 
 
-Ottiene il valore che determina se una risposta HTTP può essere memorizzata da qualsiasi cache.
+Ottiene il valore che determina se una risposta HTTP può essere memorizzata nella cache da qualsiasi cache.
 
 ```cpp
 bool System::Net::Http::Headers::CacheControlHeaderValue::get_Public()

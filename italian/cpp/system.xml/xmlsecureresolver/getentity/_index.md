@@ -21,7 +21,7 @@ SharedPtr<Object> System::Xml::XmlSecureResolver::GetEntity(SharedPtr<Uri> absol
 | --- | --- | --- |
 | absoluteUri | SharedPtr\<Uri\> | L'URI restituito dalla chiamata a [XmlSecureResolver::ResolveUri(SharedPtr<Uri>, String)](../resolveuri/). |
 | ruolo | Stringa | Attualmente non utilizzato. |
-| ofObjectToReturn | const TypeInfo\& | Il tipo di oggetto da restituire. La versione corrente restituisce solo oggetti Stream. |
+| ofObjectToReturn | const TypeInfo\& | Il tipo di oggetto da restituire. L'attuale versione restituisce solo oggetti Stream. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ Il flusso restituito chiamando **GetEntity** sul [XmlResolver](../../xmlresolver
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmldocument/createnavigator/
 ## XmlDocument::CreateNavigator method
 
 
-Crea un nuovo oggetto XPathNavigator per navigare questo documento.
+Crea un nuovo oggetto XPathNavigator per navigare in questo documento.
 
 ```cpp
 SharedPtr<XPath::XPathNavigator> System::Xml::XmlDocument::CreateNavigator() override

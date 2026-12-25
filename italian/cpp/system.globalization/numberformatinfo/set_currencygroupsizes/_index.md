@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes"
+title: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes metodo"
 linktitle: "set_CurrencyGroupSizes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes. Imposta il numero di cifre decimali della valuta per gruppo in C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSizes metodo. Imposta il numero di cifre decimali della valuta per gruppo in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.globalization/numberformatinfo/set_currencygroupsizes/

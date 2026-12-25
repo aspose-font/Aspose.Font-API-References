@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::get_CloseOutput metodo"
 linktitle: "get_CloseOutput"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriterSettings::get_CloseOutput metodo. Restituisce un valore che indica se l'XmlWriter deve anche chiudere lo stream o TextWriter sottostante quando viene chiamato il metodo XmlWriter::Close in C++."
+description: "System::Xml::XmlWriterSettings::get_CloseOutput metodo. Restituisce un valore che indica se l'XmlWriter deve anche chiudere lo stream sottostante o il TextWriter quando viene chiamato il metodo XmlWriter::Close in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlwritersettings/get_closeoutput/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlwritersettings/get_closeoutput/
 ## XmlWriterSettings::get_CloseOutput method
 
 
-Restituisce un valore che indica se il [XmlWriter](../../xmlwriter/) deve anche chiudere lo stream o TextWriter sottostante quando viene chiamato il metodo [XmlWriter::Close](../../xmlwriter/close/).
+Restituisce un valore che indica se il [XmlWriter](../../xmlwriter/) deve anche chiudere lo stream sottostante o il TextWriter quando viene chiamato il metodo [XmlWriter::Close](../../xmlwriter/close/).
 
 ```cpp
 bool System::Xml::XmlWriterSettings::get_CloseOutput()

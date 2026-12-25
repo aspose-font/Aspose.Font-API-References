@@ -20,7 +20,7 @@ static StringComparerPtr System::Globalization::GlobalizationExtensions::GetStri
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | compare_info | const CompareInfoPtr\& | [CompareInfo](../../compareinfo/) oggetto. |
-| options | CompareOptions | Opzioni di confronto di [String](../../../system/string/). |
+| options | CompareOptions | [String](../../../system/string/) opzioni di confronto. |
 
 ### ReturnValue
 

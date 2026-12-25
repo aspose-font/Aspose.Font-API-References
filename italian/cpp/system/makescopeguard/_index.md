@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::MakeScopeGuard"
-linktitle: "MakeScopeGuard"
+title: "metodo System::MakeScopeGuard"
+linktitle: "CreaGuardiaAmbito"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::MakeScopeGuard. Una funzione factory che crea istanze della classe ScopedGuard in C++."
 type: docs
-weight: 24800
+weight: 26600
 url: /it/cpp/system/makescopeguard/
 ---
 ## System::MakeScopeGuard method

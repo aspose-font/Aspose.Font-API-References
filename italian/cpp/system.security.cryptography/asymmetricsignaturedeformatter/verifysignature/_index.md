@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature"
+title: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature metodo"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature. Verifica la firma sui dati in C++."
+description: "System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature metodo. Verifica la firma sui dati in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/asymmetricsignaturedeformatter/verifysignature/
@@ -19,7 +19,7 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) firmata con **rgbSignature**. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) firmato con **rgbSignature**. |
 | rgbSignature | System::ArrayPtr\<uint8_t\> | Firma da verificare per i dati. |
 
 ### ReturnValue
@@ -35,7 +35,7 @@ Vero se il controllo della firma ha successo, falso altrimenti.
 ## AsymmetricSignatureDeformatter::VerifySignature(System::SharedPtr\<HashAlgorithm\>, System::ArrayPtr\<uint8_t\>) method
 
 
-Verifica la firma sui dati. Non implementato.
+Verifica la firma sui dati. Not implemented.
 
 ```cpp
 virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::VerifySignature(System::SharedPtr<HashAlgorithm> hash, System::ArrayPtr<uint8_t> rgbSignature)

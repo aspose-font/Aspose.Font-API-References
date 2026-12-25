@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals metodo. Restituisce true se gli ID sono uguali in C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id::Equals metodo. Restituisce true se gli Id sono uguali in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.glyphs/glyphuint32id/equals/

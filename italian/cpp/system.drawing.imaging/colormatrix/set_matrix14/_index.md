@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/set_matrix14/
 ## ColorMatrix::set_Matrix14 method
 
 
-Imposta un valore nella riga 1 e nella colonna 4.
+Imposta un valore nella prima riga e nella quarta colonna.
 
 ```cpp
 void System::Drawing::Imaging::ColorMatrix::set_Matrix14(float value)

@@ -2,7 +2,7 @@
 title: "Metodo System::Security::Cryptography::DSA::FromXmlString"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::DSA::FromXmlString. Inizializza l'oggetto utilizzando parametri codificati in XML in C++."
+description: "Metodo System::Security::Cryptography::DSA::FromXmlString. Inizializza l'oggetto usando parametri codificati in XML in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/dsa/fromxmlstring/

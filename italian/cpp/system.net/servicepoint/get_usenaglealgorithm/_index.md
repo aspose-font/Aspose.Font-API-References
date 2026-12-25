@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::ServicePoint::get_UseNagleAlgorithm"
+title: "System::Net::ServicePoint::get_UseNagleAlgorithm method"
 linktitle: "get_UseNagleAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::ServicePoint::get_UseNagleAlgorithm. Ottiene un valore che indica se l'algoritmo Nagle è utilizzato dalle connessioni gestite dall'istanza corrente in C++."
+description: "System::Net::ServicePoint::get_UseNagleAlgorithm method. Ottiene un valore che indica se l'algoritmo Nagle è utilizzato dalle connessioni gestite dall'istanza corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/servicepoint/get_usenaglealgorithm/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Sockets::Socket::Poll"
+title: "System::Net::Sockets::Socket::Poll metodo"
 linktitle: "Poll"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Sockets::Socket::Poll. Restituisce lo stato del socket in base alla modalità di polling specificata in C++."
+description: "System::Net::Sockets::Socket::Poll metodo. Restituisce lo stato del socket in base alla modalità di polling specificata in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.net.sockets/socket/poll/
@@ -20,11 +20,11 @@ bool System::Net::Sockets::Socket::Poll(int32_t microSeconds, SelectMode mode)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | microSeconds | int32_t | La quantità di tempo in millisecondi da attendere per una risposta. |
-| mode | SelectMode | La modalità di polling. |
+| modalità | SelectMode | La modalità di polling. |
 
 ### ReturnValue
 
-Lo stato del socket basato sulla modalità di polling specificata.
+Lo stato del socket in base alla modalità di polling specificata.
 
 ## Vedi anche
 

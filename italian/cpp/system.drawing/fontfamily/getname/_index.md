@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::FontFamily::GetName"
+title: "System::Drawing::FontFamily::GetName metodo"
 linktitle: "GetName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::FontFamily::GetName. Restituisce il nome della famiglia di caratteri rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::FontFamily::GetName metodo. Restituisce il nome della famiglia di caratteri rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing/fontfamily/getname/

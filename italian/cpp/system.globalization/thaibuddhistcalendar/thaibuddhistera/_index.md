@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra campo"
+title: "Campo System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra"
 linktitle: "ThaiBuddhistEra"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra campo. Era buddista tailandese corrente in C++."
+description: "Campo System::Globalization::ThaiBuddhistCalendar::ThaiBuddhistEra. Era buddista tailandese corrente in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.globalization/thaibuddhistcalendar/thaibuddhistera/

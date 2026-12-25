@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::IFontMetrics::get_FontBBox"
+title: "Aspose::Font::IFontMetrics::get_FontBBox metodo"
 linktitle: "get_FontBBox"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::IFontMetrics::get_FontBBox. Ottiene il riquadro di delimitazione del Font in C++."
+description: "Aspose::Font::IFontMetrics::get_FontBBox metodo. Ottiene il riquadro di delimitazione del Font in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font/ifontmetrics/get_fontbbox/

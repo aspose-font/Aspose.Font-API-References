@@ -4,7 +4,7 @@ linktitle: "X509IncludeOption"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::X509Certificates::X509IncludeOption enum. Specifica quali certificati nella catena includere in C++."
 type: docs
-weight: 2000
+weight: 2300
 url: /it/cpp/system.security.cryptography.x509certificates/x509includeoption/
 ---
 ## X509IncludeOption enum
@@ -20,7 +20,7 @@ enum class X509IncludeOption
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Solo informazioni sulla catena. |
+| Nessuno | 0 | Solo informazioni sulla catena. |
 | ExcludeRoot | 1 | Catena completa escludendo il certificato radice. |
 | EndCertOnly | 2 | Catena completa escludendo il certificato finale. |
 | WholeChain | 3 | Catena completa. |

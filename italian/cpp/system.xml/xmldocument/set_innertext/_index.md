@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::set_InnerText metodo"
+title: "Metodo System::Xml::XmlDocument::set_InnerText"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::set_InnerText metodo. Genera un'InvalidOperationException in tutti i casi in C++."
+description: "Metodo System::Xml::XmlDocument::set_InnerText. Genera un'InvalidOperationException in tutti i casi in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.xml/xmldocument/set_innertext/

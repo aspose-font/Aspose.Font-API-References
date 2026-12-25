@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieCollection::idx_get method"
+title: "System::Net::CookieCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieCollection::idx_get method. Restituisce un cookie dalla collezione di cookie all'indice specificato in C++."
+description: "System::Net::CookieCollection::idx_get metodo. Restituisce un cookie dalla raccolta di cookie all'indice specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net/cookiecollection/idx_get/
@@ -48,7 +48,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
 
 ### ReturnValue
 
-Un cookie dalla collezione di cookie per nome specificato se trovato, altrimenti nullptr.
+Un cookie dalla raccolta di cookie per nome specificato quando viene trovato, altrimenti nullptr.
 
 ## Vedi anche
 

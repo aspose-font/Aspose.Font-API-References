@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSubset::get_UsedGlyphs metodo"
+title: "metodo Aspose::Font::IFontSubset::get_UsedGlyphs"
 linktitle: "get_UsedGlyphs"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFontSubset::get_UsedGlyphs metodo. Ottiene l'elenco degli ID dei glifi usati in C++."
+description: "metodo Aspose::Font::IFontSubset::get_UsedGlyphs. Ottiene l'elenco degli ID dei glifi utilizzati in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font/ifontsubset/get_usedglyphs/

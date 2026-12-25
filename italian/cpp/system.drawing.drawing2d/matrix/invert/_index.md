@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Matrix::Invert method"
-linktitle: "Inverti"
+title: "System::Drawing::Drawing2D::Matrix::Invert metodo"
+linktitle: "Invert"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::Invert method. Inverte la matrice rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::Matrix::Invert metodo. Inverte la matrice rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing.drawing2d/matrix/invert/

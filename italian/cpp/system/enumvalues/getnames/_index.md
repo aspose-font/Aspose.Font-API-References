@@ -1,8 +1,8 @@
 ---
-title: "System::EnumValues::GetNames metodo"
+title: "System::EnumValues::GetNames method"
 linktitle: "GetNames"
 second_title: "Aspose.Font per C++"
-description: "System::EnumValues::GetNames metodo. Restituisce un array contenente tutti i nomi dell'enumerazione E in C++."
+description: "System::EnumValues::GetNames method. Restituisce un array contenente tutti i nomi dell'enumerazione E in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/enumvalues/getnames/

@@ -19,7 +19,7 @@ static int32_t System::Threading::Interlocked::Decrement(int32_t &location)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | int32_t\& | Riferimento variabile da decrementare. |
+| posizione | int32_t\& | Riferimento della variabile da decrementare. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ static int64_t System::Threading::Interlocked::Decrement(int64_t &location)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | int64_t\& | Riferimento variabile da decrementare. |
+| posizione | int64_t\& | Riferimento della variabile da decrementare. |
 
 ### ReturnValue
 

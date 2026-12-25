@@ -4,7 +4,7 @@ linktitle: "u_str"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::u_str. Restituisce un buffer terminato da null in stile ICU. Può riallocare la stringa in C++."
 type: docs
-weight: 6100
+weight: 6200
 url: /it/cpp/system/string/u_str/
 ---
 ## String::u_str method
@@ -19,7 +19,7 @@ const UChar * System::String::u_str() const
 
 ### ReturnValue
 
-Puntatore a buffer di stringa terminata con null.
+Puntatore a buffer di stringa terminato da null.
 
 ## Vedi anche
 

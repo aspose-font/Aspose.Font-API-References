@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_Prefix()
 
 ### ReturnValue
 
-Il prefisso di spazio dei nomi di questo nodo. Per esempio, **Prefix** è **bk** per l'elemento **<bk:book>**. Se non c'è prefisso, questo metodo restituisce [String::Empty](../../../system/string/empty/).
+Il prefisso di spazio dei nomi di questo nodo. Per esempio, **Prefix** è **bk** per l'elemento **<bk:book>**. Se non c'è alcun prefisso, questo metodo restituisce [String::Empty](../../../system/string/empty/).
 
 ## Vedi anche
 

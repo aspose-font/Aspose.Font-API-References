@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::WaitHandle::WaitAll metodo"
+title: "Metodo System::Threading::WaitHandle::WaitAll"
 linktitle: "WaitAll"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::WaitHandle::WaitAll metodo. Attende che tutti gli handle vengano attivati in C++."
+description: "Metodo System::Threading::WaitHandle::WaitAll. Attende che tutti gli handle vengano attivati in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading/waithandle/waitall/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/waithandle/waitall/
 ## WaitHandle::WaitAll(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&) method
 
 
-Attende che tutti gli handle vengano attivati.
+Attende che tutti i handle vengano attivati.
 
 ```cpp
 static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles)
@@ -23,13 +23,12 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 
 ### ReturnValue
 
-Vero quando ogni elemento in waitHandles ha ricevuto un segnale; altrimenti il metodo non ritorna mai.
+True quando ogni elemento in waitHandles ha ricevuto un segnale; altrimenti il metodo non ritorna mai.
 
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,27 +45,26 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Handle da attendere. |
-| millisecondsTimeout | int | [Timeout](../../timeout/) da attendere, in millisecondi; -1 indica attesa infinita, 0 indica verifica e ritorno, i valori positivi sono timeout. |
+| millisecondsTimeout | int | [Timeout](../../timeout/) da attendere, in millisecondi; -1 indica attesa infinita, 0 indica controllo e ritorno, i valori positivi sono timeout. |
 
 ### ReturnValue
 
-Vero se tutti gli handle sono stati attivati, falso se il timeout è scaduto.
+True se tutti gli handle sono stati attivati, false se il timeout è stato superato.
 ## Osservazioni
 
 
-Attende che tutti gli handle vengano attivati.
+Attende che tutti i handle vengano attivati.
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WaitHandle::WaitAll(const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\&, TimeSpan) method
 
 
-Attende che tutti gli handle vengano attivati.
+Attende che tutti i handle vengano attivati.
 
 ```cpp
 static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System::SharedPtr<WaitHandle>> &waitHandles, TimeSpan timeout)
@@ -76,17 +74,16 @@ static bool System::Threading::WaitHandle::WaitAll(const System::ArrayPtr<System
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | waitHandles | const System::ArrayPtr\<System::SharedPtr\<WaitHandle\>\>\& | Handle da attendere. |
-| timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) che rappresenta il numero di millisecondi da attendere, oppure un [System::TimeSpan](../../../system/timespan/) che rappresenta -1 millisecondi per attendere indefinitamente. |
+| timeout | TimeSpan | Un [System::TimeSpan](../../../system/timespan/) che rappresenta il numero di millisecondi da attendere, o un [System::TimeSpan](../../../system/timespan/) che rappresenta -1 millisecondi per attendere indefinitamente. |
 
 ### ReturnValue
 
-Vero se tutti gli handle sono stati attivati, falso se il timeout è scaduto.
+True se tutti gli handle sono stati attivati, false se il timeout è stato superato.
 
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WaitHandle](../)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [WaitHandle](../)
 * Namespace [System::Threading](../../)

@@ -13,7 +13,7 @@ url: /it/cpp/system.io/stdistreamwrapper/
 Specializzazioni di [BasicSTDIStreamWrapper](../basicstdistreamwrapper/) per i tipi di carattere char.
 
 ```cpp
-using System::IO::STDIStreamWrapper =  BasicSTDIStreamWrapper<std::istream>
+using System::IO::STDIStreamWrapper = BasicSTDIStreamWrapper<std::istream>
 ```
 
 ## Vedi anche

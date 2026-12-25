@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::set_PrefixList method"
+title: "Metodo System::Net::WebRequest::set_PrefixList"
 linktitle: "set_PrefixList"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::set_PrefixList method. Imposta l'elenco dei prefissi in C++."
+description: "Metodo System::Net::WebRequest::set_PrefixList. Imposta l'elenco dei prefissi in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net/webrequest/set_prefixlist/

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray class"
+title: "classe System::Collections::BitArray"
 linktitle: "BitArray"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray class. Array di bit che può essere indicizzato. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::Collections::BitArray. Array di bit indicizzabili. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections/bitarray/
@@ -26,7 +26,7 @@ class BitArray : public virtual System::Object,
 | Metodo | Descrizione |
 | --- | --- |
 | [Add](./add/)(const bool\&) override | Aggiunge un valore alla fine del contenitore. |
-| [And](./and/)(const BitArrayPtr\&) | Calcola il bitwise 'and' tra due BitSet. |
+| [And](./and/)(const BitArrayPtr\&) | Calcola l'operazione bitwise 'and' tra due BitSet. |
 | [BitArray](./bitarray/)(const bitset\&) | Costruttore di copia. |
 | [BitArray](./bitarray/)(const BitArray\&) | Costruttore di copia. |
 | [BitArray](./bitarray/)(const BitArrayPtr\&) | Costruttore di copia. |
@@ -39,21 +39,21 @@ class BitArray : public virtual System::Object,
 | [CopyTo](./copyto/)(System::ArrayPtr\<bool\>, int) override | Copia i dati negli elementi esistenti dell'array. |
 | [data](./data/)() | Accesso alla struttura dati sottostante. |
 | [data](./data/)() const | Accesso alla struttura dati sottostante. |
-| [Get](./get/)(int) const | Ottiene l'elemento [BitArray](./). |
+| [Get](./get/)(int) const | Ottiene l'elemento di [BitArray](./). |
 | [get_Count](./get_count/)() const override | Ottiene la dimensione del contenitore. |
 | [get_Length](./get_length/)() const | Ottiene la dimensione del contenitore. |
 | [GetEnumerator](./getenumerator/)() override | Crea un oggetto enumeratore. |
 | [idx_get](./idx_get/)(int) const | Funzione getter. |
 | [idx_set](./idx_set/)(int, bool) | Funzione setter. |
-| [Not](./not/)() | Negazione di BitSet. |
+| [Not](./not/)() | Nega BitSet. |
 | [operator!=](./operator!=/)(const BitArray\&) const | Operatore di confronto bitwise. |
 | [operator==](./operator==/)(const BitArray\&) const | Operatore di confronto bitwise. |
 | [operator[]](./operator[]/)(int) | Funzione di accesso. |
-| [Or](./or/)(const BitArrayPtr\&) | Calcola il bitwise 'or' tra due BitSet. |
+| [Or](./or/)(const BitArrayPtr\&) | Calcola l'operazione bitwise 'or' tra due BitSet. |
 | [Remove](./remove/)(const bool\&) override | Restituisce la prima occorrenza del valore specificato. Non implementato. |
-| [Set](./set/)(int, bool) | Imposta l'elemento [BitArray](./). |
+| [Set](./set/)(int, bool) | Imposta l'elemento di [BitArray](./). |
 | [SetAll](./setall/)(bool) | Imposta tutti gli elementi a un valore specifico. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Implementazione formale del meccanismo di argomenti deboli dei template; non applicabile a questa classe. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Implementazione formale del meccanismo di argomenti di template deboli; non applicabile a questa classe. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Ottiene l'implementazione dell'iteratore const begin per il contenitore corrente. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Ottiene l'implementazione dell'iteratore begin per il contenitore corrente. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Ottiene l'implementazione dell'iteratore const end per il contenitore corrente. |
@@ -61,7 +61,7 @@ class BitArray : public virtual System::Object,
 | [Xor](./xor/)(const BitArrayPtr\&) | Calcola l'operazione bitwise 'xor' tra due BitSet. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [bitset](./bitset/) | Informazioni RTTI. |
 ## Osservazioni
@@ -86,7 +86,7 @@ void Print(const System::SmartPtr<System::Collections::Generic::IEnumerable<bool
 
 int main()
 {
-  // Crea una nuova istanza della classe BitArray.
+  // Costruisce una nuova istanza della classe BitArray.
   auto bitArray = MakeObject<System::Collections::BitArray>(3);
 
   // Stampa i valori.

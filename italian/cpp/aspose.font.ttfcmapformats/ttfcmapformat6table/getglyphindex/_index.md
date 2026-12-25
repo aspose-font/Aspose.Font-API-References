@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table::GetGlyphIndex metodo"
+title: "Metodo GetGlyphIndex di Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table"
 linktitle: "GetGlyphIndex"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table::GetGlyphIndex metodo. Ottiene un indice di glifo per un dato codice carattere in C++."
+description: "Metodo GetGlyphIndex di Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table. Ottiene un indice del glifo per un determinato codice carattere in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttfcmapformats/ttfcmapformat6table/getglyphindex/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttfcmapformats/ttfcmapformat6table/getglyphindex/
 ## TtfCMapFormat6Table::GetGlyphIndex method
 
 
-Ottiene un indice di glifo per un codice carattere dato.
+Ottiene l'indice del glifo per un dato codice carattere.
 
 ```cpp
 uint32_t Aspose::Font::TtfCMapFormats::TtfCMapFormat6Table::GetGlyphIndex(uint32_t charCode) override

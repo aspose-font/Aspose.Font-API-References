@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::SortVersion::get_FullVersion metodo"
+title: "Metodo System::Globalization::SortVersion::get_FullVersion"
 linktitle: "get_FullVersion"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::SortVersion::get_FullVersion metodo. Ottiene il numero di versione completo in C++."

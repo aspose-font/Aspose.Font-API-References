@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::UdpClient classe"
 linktitle: "UdpClient"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::Sockets::UdpClient. Fornisce servizi di rete User Datagram Protocol (UDP). Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Sockets::UdpClient classe. Fornisce servizi di rete User Datagram Protocol (UDP). Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net.sockets/udpclient/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/udpclient/
 ## UdpClient class
 
 
-Fornisce servizi di rete User Datagram Protocol (UDP). Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Fornisce servizi di rete User Datagram Protocol (UDP). Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class UdpClient : public System::IDisposable
@@ -35,7 +35,7 @@ class UdpClient : public System::IDisposable
 | [UdpClient](./udpclient/)(AddressFamily) | Inizializza una nuova istanza della classe [UdpClient](./). |
 | [UdpClient](./udpclient/)(int32_t) | Inizializza una nuova istanza della classe [UdpClient](./). |
 | [UdpClient](./udpclient/)(int32_t, AddressFamily) | Inizializza una nuova istanza della classe [UdpClient](./). |
-| [UdpClient](./udpclient/)(System::SharedPtr\<IPEndPoint\>) | Inizializza una nuova istanza della classe [UdpClient](./). param local EP l'endpoint locale a cui si associa la connessione UDP. |
+| [UdpClient](./udpclient/)(System::SharedPtr\<IPEndPoint\>) | Inizializza una nuova istanza della classe [UdpClient](./). param local EP l'endpoint locale a cui associare la connessione UDP. |
 | [UdpClient](./udpclient/)(String, int32_t) | Crea una nuova istanza della classe [UdpClient](./) e si connette all'host remoto specificato sulla porta specificata. |
 ## Vedi anche
 

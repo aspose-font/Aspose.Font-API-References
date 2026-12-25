@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse metodo"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse metodo. Prova a convertire una stringa passata in un'istanza della classe ContentDispositionHeaderValue in C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse method. Tenta di convertire una stringa fornita in un'istanza della classe ContentDispositionHeaderValue in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/contentdispositionheadervalue/tryparse/
 ## ContentDispositionHeaderValue::TryParse method
 
 
-Prova a convertire una stringa passata in un'istanza della classe [ContentDispositionHeaderValue](../) .
+Tenta di convertire una stringa fornita in un'istanza della classe [ContentDispositionHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse(String input, System::SharedPtr<ContentDispositionHeaderValue> &parsedValue)
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

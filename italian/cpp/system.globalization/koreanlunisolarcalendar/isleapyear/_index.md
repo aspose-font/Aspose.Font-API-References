@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::KoreanLunisolarCalendar::IsLeapYear metodo"
+title: "Metodo System::Globalization::KoreanLunisolarCalendar::IsLeapYear"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanLunisolarCalendar::IsLeapYear metodo. Verifica se l'anno è bisestile in C++."
+description: "Metodo System::Globalization::KoreanLunisolarCalendar::IsLeapYear. Verifica se l'anno è bisestile in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.globalization/koreanlunisolarcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ bool System::Globalization::KoreanLunisolarCalendar::IsLeapYear(int year, int er
 
 ### ReturnValue
 
-Vero se l'anno specificato è bisestile, falso altrimenti.
+True se l'anno specificato è bisestile, false altrimenti.
 
 ## Vedi anche
 

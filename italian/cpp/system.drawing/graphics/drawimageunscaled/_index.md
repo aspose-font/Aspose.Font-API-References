@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| point | const Point\& | La struttura [Point](../../point/) che specifica l'angolo in alto a sinistra dell'immagine disegnata. |
+| point | const Point\& | La struttura [Point](../../point/) che specifica l'angolo superiore sinistro dell'immagine disegnata. |
 
 ## Vedi anche
 
@@ -43,7 +43,7 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| rect | const Rectangle\& | Il rettangolo che specifica l'angolo in alto a sinistra dell'immagine disegnata. Le proprietà X e Y del rettangolo specificano l'angolo in alto a sinistra. I valori di larghezza e altezza sono ignorati. |
+| rect | const Rectangle\& | Il rettangolo che specifica l'angolo superiore sinistro dell'immagine disegnata. Le proprietà X e Y del rettangolo specificano l'angolo superiore sinistro. I valori di larghezza e altezza sono ignorati. |
 
 ## Vedi anche
 
@@ -66,8 +66,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| x | int | La coordinata X dell'angolo in alto a sinistra dell'immagine disegnata |
-| y | int | La coordinata Y dell'angolo in alto a sinistra dell'immagine disegnata |
+| x | int | La coordinata X dell'angolo superiore sinistro dell'immagine disegnata |
+| y | int | La coordinata Y dell'angolo superiore sinistro dell'immagine disegnata |
 
 ## Vedi anche
 
@@ -89,8 +89,8 @@ void System::Drawing::Graphics::DrawImageUnscaled(const SharedPtr<Image> &image,
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| x | int | La coordinata X dell'angolo in alto a sinistra dell'immagine disegnata |
-| y | int | La coordinata Y dell'angolo in alto a sinistra dell'immagine disegnata |
+| x | int | La coordinata X dell'angolo superiore sinistro dell'immagine disegnata |
+| y | int | La coordinata Y dell'angolo superiore sinistro dell'immagine disegnata |
 | larghezza | int | Non utilizzato |
 | altezza | int | Non utilizzato |
 

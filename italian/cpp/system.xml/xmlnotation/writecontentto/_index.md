@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNotation::WriteContentTo metodo"
+title: "Metodo System::Xml::XmlNotation::WriteContentTo"
 linktitle: "WriteContentTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNotation::WriteContentTo metodo. Salva i figli del nodo nello XmlWriter specificato. Questo metodo non ha effetto sui nodi XmlNotation in C++."
+description: "Metodo System::Xml::XmlNotation::WriteContentTo. Salva i figli del nodo nello XmlWriter specificato. Questo metodo non ha effetto sui nodi XmlNotation in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.xml/xmlnotation/writecontentto/
@@ -19,7 +19,7 @@ void System::Xml::XmlNotation::WriteContentTo(const SharedPtr<XmlWriter> &w) ove
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Il [XmlWriter](../../xmlwriter/) a cui vuoi salvare. |
+| w | const SharedPtr\<XmlWriter\>\& | Lo [XmlWriter](../../xmlwriter/) in cui desideri salvare. |
 
 ## Vedi anche
 

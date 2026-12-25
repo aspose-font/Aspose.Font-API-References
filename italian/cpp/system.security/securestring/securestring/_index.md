@@ -1,5 +1,5 @@
 ---
-title: "System::Security::SecureString::SecureString constructor"
+title: "System::Security::SecureString::SecureString costruttore"
 linktitle: "SecureString"
 second_title: "Aspose.Font per C++"
 description: "System::Security::SecureString::SecureString constructor. Informazioni RTTI in C++."
@@ -56,7 +56,6 @@ System::Security::SecureString::SecureString(const SecureString &)=delete
 
 ## Vedi anche
 
-* Class [SecureString](../)
 * Class [SecureString](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

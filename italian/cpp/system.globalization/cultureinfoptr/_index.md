@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfoPtr typedef"
 linktitle: "CultureInfoPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CultureInfoPtr typedef. Tipo di puntatore CultureInfo in C++."
+description: "System::Globalization::CultureInfoPtr typedef. Tipo puntatore CultureInfo in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.globalization/cultureinfoptr/

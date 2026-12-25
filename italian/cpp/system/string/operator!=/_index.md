@@ -1,10 +1,10 @@
 ---
-title: "System::String::operator!= metodo"
+title: "Metodo System::String::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "System::String::operator!= metodo. Operatore di confronto di non uguaglianza in C++."
+description: "Metodo System::String::operator!=. Operatore di confronto di non uguaglianza in C++."
 type: docs
-weight: 2700
+weight: 2800
 url: /it/cpp/system/string/operator!=/
 ---
 ## String::operator!=(const String\&) const method
@@ -19,7 +19,7 @@ bool System::String::operator!=(const String &str) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../) per confrontare quella corrente. |
+| str | const String\& | [String](../) da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ false se entrambe le stringhe sono null o entrambe non sono null e corrispondono
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

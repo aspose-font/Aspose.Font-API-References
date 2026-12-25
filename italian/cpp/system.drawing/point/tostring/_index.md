@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/point/tostring/
 ## Point::ToString method
 
 
-Restituisce la rappresentazione stringa della coppia di valori delle coordinate X e Y rappresentata dall'oggetto corrente.
+Restituisce la rappresentazione stringa della coppia di valori delle coordinate X e Y rappresentati dall'oggetto corrente.
 
 ```cpp
 String System::Drawing::Point::ToString() const

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::GetHeaderString metodo"
+title: "System::Net::Http::Headers::HttpHeaders::GetHeaderString method"
 linktitle: "GetHeaderString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpHeaders::GetHeaderString. Restituisce una rappresentazione stringa dei valori per il nome dell'intestazione specificato in C++."
+description: "System::Net::Http::Headers::HttpHeaders::GetHeaderString method. Restituisce una rappresentazione stringa dei valori per il nome dell'intestazione specificato in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/httpheaders/getheaderstring/
@@ -54,7 +54,6 @@ Una rappresentazione stringa dei valori per il nome dell'intestazione specificat
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

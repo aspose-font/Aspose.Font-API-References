@@ -2,7 +2,7 @@
 title: "Classe System::Security::Cryptography::SHA1"
 linktitle: "SHA1"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::SHA1. Calcola l'hash SHA1 per i dati di input. In C++ SHA1 non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Security::Cryptography::SHA1. Calcola l'hash SHA1 per i dati di input. In C++ SHA1 non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 4000
 url: /it/cpp/system.security.cryptography/sha1/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/sha1/
 ## SHA1 class
 
 
-Calcola l'hash [SHA1](./) per i dati di input. In C++ [SHA1](./) non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarlo alle funzioni come argomento.
+Calcola l'hash [SHA1](./) per i dati di input. In C++ [SHA1](./) non è una classe astratta. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class SHA1 : public System::Security::Cryptography::HashAlgorithm

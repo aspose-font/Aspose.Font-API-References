@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::SynchronizationContext::Send"
+title: "System::Threading::SynchronizationContext::Send metodo"
 linktitle: "Send"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::SynchronizationContext::Send. Esegue il callback in modo sincrono in C++."
+description: "System::Threading::SynchronizationContext::Send metodo. Esegue il callback in modo sincrono in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading/synchronizationcontext/send/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/synchronizationcontext/send/
 ## SynchronizationContext::Send method
 
 
-Esegue il callback in modo sincrono.
+Esegue la callback in modo sincrono.
 
 ```cpp
 virtual void System::Threading::SynchronizationContext::Send(SendOrPostCallback d, SharedPtr<Object> state)
@@ -31,7 +31,6 @@ Non implementato.
 
 * Typedef [SendOrPostCallback](../../sendorpostcallback/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

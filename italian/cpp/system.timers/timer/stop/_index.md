@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Timers::Timer::Stop"
-linktitle: "Stop"
+linktitle: "Arresta"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Timers::Timer::Stop. Ferma il timer in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.timers/timer/stop/
 ## Timer::Stop method
 
 
-Ferma il timer.
+Arresta il timer.
 
 ```cpp
 void System::Timers::Timer::Stop()

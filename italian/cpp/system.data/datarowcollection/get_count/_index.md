@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::DataRowCollection::get_Count"
+title: "System::Data::DataRowCollection::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::DataRowCollection::get_Count. Ottiene il numero di righe nella collezione in C++."
+description: "System::Data::DataRowCollection::get_Count metodo. Ottiene il numero di righe nella collezione in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/datarowcollection/get_count/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data/datarowcollection/get_count/
 ## DataRowCollection::get_Count method
 
 
-Ottiene il numero di righe nella collezione.
+Ottiene il numero di righe nella raccolta.
 
 ```cpp
 int32_t System::Data::DataRowCollection::get_Count()

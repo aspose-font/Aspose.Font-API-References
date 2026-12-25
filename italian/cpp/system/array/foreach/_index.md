@@ -1,10 +1,10 @@
 ---
-title: "System::Array::ForEach metodo"
+title: "System::Array::ForEach method"
 linktitle: "ForEach"
 second_title: "Aspose.Font per C++"
-description: "System::Array::ForEach metodo. Esegue l'azione specificata su ogni elemento dell'array specificato in C++."
+description: "System::Array::ForEach method. Esegue l'azione specificata su ogni elemento dell'array specificato in C++."
 type: docs
-weight: 5400
+weight: 5600
 url: /it/cpp/system/array/foreach/
 ---
 ## Array::ForEach method
@@ -20,7 +20,7 @@ static void System::Array<T>::ForEach(const ArrayPtr<T> &arr, System::Action<T> 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | arr | const ArrayPtr\<T\>\& | Array di destinazione |
-| action | System::Action\<T\> | L'azione da eseguire su ogni elemento dell'array |
+| azione | System::Action\<T\> | L'azione da eseguire su ogni elemento dell'array |
 
 ## Vedi anche
 

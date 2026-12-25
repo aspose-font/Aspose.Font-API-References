@@ -1,5 +1,5 @@
 ---
-title: "metodo System::Net::Cookie::set_HttpOnly"
+title: "System::Net::Cookie::set_HttpOnly metodo"
 linktitle: "set_HttpOnly"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Cookie::set_HttpOnly metodo. Imposta il valore dell'attributo ''HttpOnly'' in C++."

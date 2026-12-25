@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlSignificantWhitespace::get_NodeType metodo"
+title: "Metodo System::Xml::XmlSignificantWhitespace::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlSignificantWhitespace::get_NodeType metodo. Restituisce il tipo del nodo corrente in C++."

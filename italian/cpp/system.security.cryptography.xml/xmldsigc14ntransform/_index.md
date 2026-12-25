@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Security::Cryptography::Xml::XmlDsigC14NTransform"
+title: "classe System::Security::Cryptography::Xml::XmlDsigC14NTransform"
 linktitle: "XmlDsigC14NTransform"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::Xml::XmlDsigC14NTransform. Rappresenta la trasformazione di canonicalizzazione XML C14N per una firma digitale senza commenti. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::Security::Cryptography::Xml::XmlDsigC14NTransform. Rappresenta la trasformazione di canonicalizzazione XML C14N per una firma digitale senza commenti. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.security.cryptography.xml/xmldsigc14ntransform/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.xml/xmldsigc14ntransform/
 ## XmlDsigC14NTransform class
 
 
-Rappresenta la trasformazione di canonicalizzazione XML C14N per una firma digitale senza commenti. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Rappresenta la trasformazione di canonicalizzazione XML C14N per una firma digitale senza commenti. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class XmlDsigC14NTransform : public System::Security::Cryptography::Xml::Transform

@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::GetAttribute(int32_t attributeIndex) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| attributeIndex | int32_t | L'indice dell'attributo. L'indice parte da zero. (Il primo attributo ha indice 0.) |
+| attributeIndex | int32_t | L'indice dell'attributo. L'indice è basato su zero. (Il primo attributo ha indice 0.) |
 
 ### ReturnValue
 
@@ -68,7 +68,7 @@ String System::Xml::XmlNodeReader::GetAttribute(String name, String namespaceURI
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

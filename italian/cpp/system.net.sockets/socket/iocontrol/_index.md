@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::IOControl metodo"
 linktitle: "IOControl"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::IOControl metodo. Imposta modalità operative a basso livello per il socket in C++."
+description: "System::Net::Sockets::Socket::IOControl metodo. Imposta le modalità operative a basso livello per il socket in C++."
 type: docs
 weight: 4000
 url: /it/cpp/system.net.sockets/socket/iocontrol/

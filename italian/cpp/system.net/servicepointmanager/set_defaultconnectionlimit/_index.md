@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::set_DefaultConnectionLimit metodo"
 linktitle: "set_DefaultConnectionLimit"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePointManager::set_DefaultConnectionLimit metodo. Imposta il numero massimo di connessioni concorrenti consentite dalle istanze della classe ServicePoint in C++."
+description: "System::Net::ServicePointManager::set_DefaultConnectionLimit metodo. Imposta il numero massimo di connessioni concorrenti consentite dalle istanze della ServicePoint-class in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/servicepointmanager/set_defaultconnectionlimit/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/servicepointmanager/set_defaultconnectionlimit/
 ## ServicePointManager::set_DefaultConnectionLimit method
 
 
-Imposta il numero massimo di connessioni concorrenti consentite dalle istanze di ServicePoint-class.
+Imposta il numero massimo di connessioni concorrenti consentite dalle istanze della classe ServicePoint-class.
 
 ```cpp
 static void System::Net::ServicePointManager::set_DefaultConnectionLimit(int32_t value)

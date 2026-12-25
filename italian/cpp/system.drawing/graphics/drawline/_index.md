@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawLine metodo"
 linktitle: "DrawLine"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::DrawLine. Disegna la linea specificata utilizzando la penna specificata in C++."
+description: "System::Drawing::Graphics::DrawLine metodo. Disegna la linea specificata usando la penna specificata in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing/graphics/drawline/

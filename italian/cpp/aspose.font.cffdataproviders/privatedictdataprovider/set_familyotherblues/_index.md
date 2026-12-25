@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyothe
 Ottiene/imposta FamilyOtherBlues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyOtherBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Vedi anche

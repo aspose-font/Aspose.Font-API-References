@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CredentialCache::get_DefaultCredentials method"
+title: "System::Net::CredentialCache::get_DefaultCredentials metodo"
 linktitle: "get_DefaultCredentials"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CredentialCache::get_DefaultCredentials method. Informazioni RTTI in C++."
+description: "System::Net::CredentialCache::get_DefaultCredentials metodo. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/credentialcache/get_defaultcredentials/

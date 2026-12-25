@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemafacet/get_isfixed/
 ## XmlSchemaFacet::get_IsFixed method
 
 
-Restituisce informazioni che indicano che questa facet è fissa.
+Restituisce informazioni che indicano che questo facet è fisso.
 
 ```cpp
 virtual bool System::Xml::Schema::XmlSchemaFacet::get_IsFixed()

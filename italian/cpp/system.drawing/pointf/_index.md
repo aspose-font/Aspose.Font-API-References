@@ -2,7 +2,7 @@
 title: "System::Drawing::PointF classe"
 linktitle: "PointF"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::PointF classe. Rappresenta una coppia di coordinate X e Y a precisione singola di un punto su un piano bidimensionale. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
+description: "System::Drawing::PointF classe. Rappresenta una coppia di coordinate X e Y a virgola mobile a precisione singola di un punto su un piano bidimensionale. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/pointf/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pointf/
 ## PointF class
 
 
-Rappresenta una coppia di coordinate X e Y a precisione singola di un punto su un piano bidimensionale. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe [System::SmartPtr](../../system/smartptr/) per gestire oggetti di questo tipo.
+Rappresenta una coppia di coordinate X e Y a virgola mobile a precisione singola di un punto su un piano bidimensionale. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe [System::SmartPtr](../../system/smartptr/) per gestire oggetti di questo tipo.
 
 ```cpp
 class PointF
@@ -29,14 +29,14 @@ class PointF
 | [GetHashCode](./gethashcode/)() const | Restituisce un codice hash per l'oggetto corrente. |
 | [IsNull](./isnull/)() const | Restituisce sempre false. |
 | explicit [operator bool](./operatorbool/)() | Restituisce sempre true. |
-| [PointF](./pointf/)() | Crea un nuovo oggetto [PointF](./) e inizializza i suoi valori delle coordinate X e Y a 0. |
+| [PointF](./pointf/)() | Crea un nuovo oggetto [PointF](./) e inizializza i valori delle sue coordinate X e Y a 0. |
 | [PointF](./pointf/)(float, float) | Crea un nuovo oggetto [PointF](./) e lo inizializza con i valori specificati. |
-| [PointF](./pointf/)(const SizeF\&) | Crea un nuovo oggetto [PointF](./) e inizializza i valori delle sue coordinate X e Y con i valori di larghezza e altezza dell'oggetto [SizeF](../sizef/) specificato, rispettivamente. |
+| [PointF](./pointf/)(const SizeF\&) | Crea un nuovo oggetto [PointF](./) e inizializza i valori delle sue coordinate X e Y con i valori di larghezza e altezza dell'oggetto [SizeF](../sizef/) specificato corrispondentemente. |
 | [set_X](./set_x/)(float) | Imposta il valore della coordinata X rappresentata dall'oggetto corrente. |
 | [set_Y](./set_y/)(float) | Imposta il valore della coordinata Y rappresentata dall'oggetto corrente. |
-| static [Subtract](./subtract/)(const PointF\&, const SizeF\&) | Sottrae i valori di larghezza e altezza dell'oggetto [SizeF](../sizef/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](./) specificato, rispettivamente. |
-| static [Subtract](./subtract/)(const PointF\&, const Size\&) | Sottrae i valori di larghezza e altezza dell'oggetto [Size](../size/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](./) specificato, rispettivamente. |
-| [ToString](./tostring/)() const | Restituisce la rappresentazione stringa della coppia di valori delle coordinate X e Y rappresentata dall'oggetto corrente. |
+| static [Subtract](./subtract/)(const PointF\&, const SizeF\&) | Sottrae i valori di larghezza e altezza dell'oggetto [SizeF](../sizef/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](./) specificato corrispondentemente. |
+| static [Subtract](./subtract/)(const PointF\&, const Size\&) | Sottrae i valori di larghezza e altezza dell'oggetto [Size](../size/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](./) specificato, corrispondentemente. |
+| [ToString](./tostring/)() const | Restituisce la rappresentazione stringa della coppia di valori delle coordinate X e Y rappresentati dall'oggetto corrente. |
 ## Campi
 
 | Campo | Descrizione |

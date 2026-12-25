@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemamininclusivefacet/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr =  SharedPtr<XmlSchemaMinInclusiveFacet>
+using System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr = SharedPtr<XmlSchemaMinInclusiveFacet>
 ```
 
 ## Vedi anche

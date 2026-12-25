@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::virtualizeEndIterator metodo"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::StringCollection::virtualizeEndIterator method. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
+description: "System::Collections::Specialized::StringCollection::virtualizeEndIterator metodo. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.collections.specialized/stringcollection/virtualizeenditerator/

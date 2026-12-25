@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr typedef. Un alias per puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemamaxlengthfacet/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemamaxlengthfacet/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr =  SharedPtr<XmlSchemaMaxLengthFacet>
+using System::Xml::Schema::XmlSchemaMaxLengthFacet::Ptr = SharedPtr<XmlSchemaMaxLengthFacet>
 ```
 
 ## Vedi anche

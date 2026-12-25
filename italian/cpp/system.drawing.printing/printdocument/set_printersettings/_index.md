@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PrintDocument::set_PrinterSettings"
+title: "System::Drawing::Printing::PrintDocument::set_PrinterSettings metodo"
 linktitle: "set_PrinterSettings"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Printing::PrintDocument::set_PrinterSettings. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Printing::PrintDocument::set_PrinterSettings metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.printing/printdocument/set_printersettings/

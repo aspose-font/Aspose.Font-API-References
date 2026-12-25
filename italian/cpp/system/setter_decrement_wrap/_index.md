@@ -1,16 +1,16 @@
 ---
-title: "metodo System::setter_decrement_wrap"
+title: "System::setter_decrement_wrap metodo"
 linktitle: "setter_decrement_wrap"
 second_title: "Aspose.Font per C++"
-description: "metodo System::setter_decrement_wrap. Il traduttore traduce le espressioni di pre‑decremento di C#''s che mirano alla proprietà dell'istanza'' con setter e getter definiti, in una chiamata a questa funzione (sovraccarico per getter const) in C++."
+description: "System::setter_decrement_wrap metodo. Il traduttore traduce le espressioni di pre-decremento di C# che hanno come bersaglio la proprietà di un'istanza con setter e getter definiti, in una chiamata a questa funzione (sovraccarico per getter const) in C++."
 type: docs
-weight: 37200
+weight: 39200
 url: /it/cpp/system/setter_decrement_wrap/
 ---
 ## System::setter_decrement_wrap(Host *const, T(HostConstGet::*)() const, void(HostSet::*)(T)) method
 
 
-Il traduttore traduce le espressioni di pre‑decremento di C#'s che mirano alla proprietà dell'istanza' con setter e getter definiti, in una chiamata a questa funzione (sovraccarico per getter const).
+Il traduttore traduce le espressioni di pre-decremento di C# che hanno come bersaglio la proprietà di un'istanza con setter e getter definiti, in una chiamata a questa funzione (sovraccarico per getter const).
 
 ```cpp
 template<typename T,typename Host,typename HostConstGet,typename HostSet> std::enable_if<std::is_base_of<HostConstGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_decrement_wrap(Host *const host, T(HostConstGet::*pGetter)() const, void(HostSet::*pSetter)(T))
@@ -26,7 +26,7 @@ template<typename T,typename Host,typename HostConstGet,typename HostSet> std::e
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| host | Host *const | Istanza per la quale chiamare i getter e i setter. |
+| host | Host *const | Istanza per cui chiamare i getter e i setter. |
 | pGetter | T(HostConstGet::*)() const | Puntatore a funzione che punta alla funzione getter della proprietà |
 | pSetter | void(HostSet::*)(T) | Puntatore a funzione che punta alla funzione setter della proprietà |
 
@@ -36,13 +36,12 @@ Il valore della proprietà prima dell'incremento
 
 ## Vedi anche
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_decrement_wrap(Host *const, T(HostGet::*)(), void(HostSet::*)(T)) method
 
 
-Il traduttore traduce le espressioni di pre-decremento di C# che mirano alla proprietà dell'istanza con setter e getter definiti, in una chiamata a questa funzione (sovraccarico per getter non const).
+Il traduttore traduce le espressioni di pre-decremento di C# che hanno come bersaglio la proprietà di un'istanza con setter e getter definiti, in una chiamata a questa funzione (sovraccarico per getter non const).
 
 ```cpp
 template<typename T,typename Host,typename HostGet,typename HostSet> std::enable_if<std::is_base_of<HostGet, Host>::value &&std::is_base_of<HostSet, Host>::value, T>::type System::setter_decrement_wrap(Host *const host, T(HostGet::*pGetter)(), void(HostSet::*pSetter)(T))
@@ -58,7 +57,7 @@ template<typename T,typename Host,typename HostGet,typename HostSet> std::enable
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| host | Host *const | Istanza per la quale chiamare i getter e i setter. |
+| host | Host *const | Istanza per cui chiamare i getter e i setter. |
 | pGetter | T(HostGet::*)() | Puntatore a funzione che punta alla funzione getter della proprietà |
 | pSetter | void(HostSet::*)(T) | Puntatore a funzione che punta alla funzione setter della proprietà |
 
@@ -68,13 +67,12 @@ Il valore della proprietà prima dell'incremento
 
 ## Vedi anche
 
-* Enum [UriComponents](../uricomponents/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::setter_decrement_wrap(T(*)(), void(*)(T)) method
 
 
-Il traduttore traduce le espressioni di pre-decremento di C# che mirano alla proprietà della classe con setter e getter definiti, in una chiamata a questa funzione.
+Il traduttore traduce le espressioni di pre-decremento di C# che hanno come bersaglio la proprietà di una classe con setter e getter definiti, in una chiamata a questa funzione.
 
 ```cpp
 template<typename T> T System::setter_decrement_wrap(T(*pGetter)(), void(*pSetter)(T))

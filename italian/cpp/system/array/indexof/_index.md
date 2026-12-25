@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::IndexOf"
+title: "System::Array::IndexOf metodo"
 linktitle: "IndexOf"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::IndexOf. Determina l'indice della prima occorrenza dell'elemento specificato nell'array in C++."
+description: "System::Array::IndexOf metodo. Determina l'indice della prima occorrenza dell'elemento specificato nell'array in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system/array/indexof/
@@ -19,11 +19,11 @@ virtual int System::Array<T>::IndexOf(const T &item) const override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const T\& | Indice dell'elemento di cui determinare |
+| elemento | const T\& | Indice dell'elemento da determinare |
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento specificato se l'elemento è trovato, altrimenti -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Vedi anche
 
@@ -47,12 +47,12 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) in cui cercare l'elemento specificato |
-| valore | const ValueType\& | Indice dell'elemento di cui determinare |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) per cercare l'elemento specificato in |
+| valore | const ValueType\& | Indice dell'elemento da determinare |
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento specificato se l'elemento è trovato, altrimenti -1
+[Index](../../index/) of the first occurrence specified item if the item is found, otherwise -1
 
 ## Vedi anche
 
@@ -78,13 +78,13 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) in cui cercare l'elemento specificato |
-| valore | const ValueType\& | Indice dell'elemento di cui determinare |
-| startIndex | int | Indice a partire dal quale inizia la ricerca |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) per cercare l'elemento specificato in |
+| valore | const ValueType\& | Indice dell'elemento da determinare |
+| startIndex | int | [Index](../../index/) all'indice a cui inizia la ricerca |
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento specificato se l'elemento è trovato, altrimenti -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Vedi anche
 
@@ -96,7 +96,7 @@ Indice della prima occorrenza dell'elemento specificato se l'elemento è trovato
 ## Array::IndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Determina l'indice della prima occorrenza dell'elemento specificato in un intervallo di elementi dell'array specificato dall'indice di partenza e dal numero di elementi nell'intervallo.
+Determina l'indice della prima occorrenza dell'elemento specificato in un intervallo di elementi dell'array specificato dall'indice di inizio e dal numero di elementi nell'intervallo.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::IndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -110,14 +110,14 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) in cui cercare l'elemento specificato |
-| valore | const ValueType\& | Indice dell'elemento di cui determinare |
-| startIndex | int | Indice a partire dal quale inizia la ricerca |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) per cercare l'elemento specificato in |
+| valore | const ValueType\& | Indice dell'elemento da determinare |
+| startIndex | int | [Index](../../index/) all'indice a cui inizia la ricerca |
 | count | int | Numero di elementi dell'intervallo in cui cercare |
 
 ### ReturnValue
 
-Indice della prima occorrenza dell'elemento specificato se l'elemento è trovato, altrimenti -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## Vedi anche
 

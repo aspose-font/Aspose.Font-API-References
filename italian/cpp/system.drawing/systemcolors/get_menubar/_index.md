@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_MenuBar metodo"
 linktitle: "get_MenuBar"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SystemColors::get_MenuBar metodo. Restituisce un oggetto Color che rappresenta il colore di sfondo della barra dei menu in C++."
+description: "System::Drawing::SystemColors::get_MenuBar metodo. Restituisce un oggetto Color che rappresenta il colore dello sfondo della barra del menu in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.drawing/systemcolors/get_menubar/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/systemcolors/get_menubar/
 ## SystemColors::get_MenuBar method
 
 
-Restituisce un oggetto [Color](../../color/) che rappresenta il colore di sfondo della barra dei menu.
+Restituisce un oggetto [Color](../../color/) che rappresenta il colore dello sfondo della barra dei menu.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_MenuBar()

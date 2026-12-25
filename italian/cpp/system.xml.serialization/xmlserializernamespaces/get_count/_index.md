@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerNamespaces::get_Count metodo"
+title: "Metodo System::Xml::Serialization::XmlSerializerNamespaces::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Serialization::XmlSerializerNamespaces::get_Count metodo. Restituisce il numero di coppie prefisso e namespace nella collezione in C++."
+description: "Metodo System::Xml::Serialization::XmlSerializerNamespaces::get_Count. Restituisce il numero di coppie prefisso e namespace nella collezione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.serialization/xmlserializernamespaces/get_count/

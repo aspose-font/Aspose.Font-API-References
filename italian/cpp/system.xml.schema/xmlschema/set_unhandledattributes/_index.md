@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes metodo"
+title: "Metodo System::Xml::Schema::XmlSchema::set_UnhandledAttributes"
 linktitle: "set_UnhandledAttributes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::set_UnhandledAttributes metodo. Imposta gli attributi qualificati che non appartengono allo spazio dei nomi di destinazione dello schema in C++."
+description: "Metodo System::Xml::Schema::XmlSchema::set_UnhandledAttributes. Imposta gli attributi qualificati che non appartengono allo spazio dei nomi di destinazione dello schema in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.xml.schema/xmlschema/set_unhandledattributes/

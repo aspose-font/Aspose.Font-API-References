@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical metodo"
+title: "metodo System::Security::Cryptography::X509Certificates::X509Extension::set_Critical"
 linktitle: "set_Critical"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical metodo. Definisce se l'estensione è critica in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Extension::set_Critical method. Definisce se l'estensione è critica in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.security.cryptography.x509certificates/x509extension/set_critical/

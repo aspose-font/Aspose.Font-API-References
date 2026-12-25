@@ -55,14 +55,14 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
-| stili | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione testuale di un numero. |
+| valore | const String\\& | La stringa da convertire. |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione stringa di un numero. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 | risultato | int64_t\& | Il riferimento a una variabile intera con segno a 64 bit dove viene inserito il risultato della conversione. |
 
 ### ReturnValue
 
-Vero se la conversione ha avuto successo, altrimenti - falso.
+True se la conversione è riuscita, altrimenti - false.
 
 ## Vedi anche
 
@@ -101,12 +101,12 @@ static bool System::Int64::TryParse(const String &value, int64_t &result)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 | risultato | int64_t\& | Il riferimento a una variabile intera con segno a 64 bit dove viene inserito il risultato della conversione. |
 
 ### ReturnValue
 
-Vero se la conversione ha avuto successo, altrimenti - falso.
+True se la conversione è riuscita, altrimenti - false.
 
 ## Vedi anche
 

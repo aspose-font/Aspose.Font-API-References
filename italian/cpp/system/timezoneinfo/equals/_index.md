@@ -1,6 +1,6 @@
 ---
 title: "System::TimeZoneInfo::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo Equals della classe System::TimeZoneInfo in C++."
 type: docs

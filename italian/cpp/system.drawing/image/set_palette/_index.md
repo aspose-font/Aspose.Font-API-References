@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Drawing::Image::set_Palette"
+title: "System::Drawing::Image::set_Palette method"
 linktitle: "set_Palette"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Image::set_Palette. Imposta la tavolozza dei colori usata dall'immagine rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Image::set_Palette method. Imposta la tavolozza dei colori usata dall'immagine rappresentata dall'oggetto corrente in C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /it/cpp/system.drawing/image/set_palette/
 ---
 ## Image::set_Palette method

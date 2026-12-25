@@ -4,7 +4,7 @@ linktitle: "TieTuple"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TieTuple. Crea una tupla legata a alcuni valori in C++."
 type: docs
-weight: 40100
+weight: 42100
 url: /it/cpp/system/tietuple/
 ---
 ## System::TieTuple method
@@ -23,7 +23,7 @@ template<typename...> ValueTuple<Args...> System::TieTuple(Args &&... args)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| args | Args\&&... | Valori di [Tuple](../tuple/) da associare. |
+| args | Args\&&... | Valori di [Tuple](../tuple/) da legare. |
 
 ### ReturnValue
 

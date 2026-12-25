@@ -28,8 +28,8 @@ class WarningHeaderValue : public System::ICloneable
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
 | static [GetWarningLength](./getwarninglength/)(String, int32_t, System::SharedPtr\<Object\>\&) | Converte una stringa passata dall'indice specificato in un'istanza della classe [WarningHeaderValue](./). |
 | static [Parse](./parse/)(String) | Converte una stringa passata in un'istanza della classe [WarningHeaderValue](./). |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
-| static [TryParse](./tryparse/)(String, System::SharedPtr\<WarningHeaderValue\>\&) | Tenta di convertire una stringa passata in un'istanza della classe [WarningHeaderValue](./). |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
+| static [TryParse](./tryparse/)(String, System::SharedPtr\<WarningHeaderValue\>\&) | Prova a convertire una stringa passata in un'istanza della classe [WarningHeaderValue](./). |
 | [WarningHeaderValue](./warningheadervalue/)(int32_t, String, String) | Crea una nuova istanza. |
 | [WarningHeaderValue](./warningheadervalue/)(int32_t, String, String, DateTimeOffset) | Crea una nuova istanza. |
 ## Vedi anche

@@ -13,7 +13,7 @@ url: /it/cpp/system.testpredicates.typetraits/botharrayorlist/
 Verifica se entrambi gli argomenti di tipo sono array o liste. In tal caso, il membro value è impostato su true, altrimenti è impostato su false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::BothArrayOrList =  std::integral_constant<bool, (IsArray<T1>::value || IsList<T1>::value) && (IsArray<T2>::value || IsList<T2>::value)>
+using System::TestPredicates::TypeTraits::BothArrayOrList = std::integral_constant<bool, (IsArray<T1>::value || IsList<T1>::value) && (IsArray<T2>::value || IsList<T2>::value)>
 ```
 
 

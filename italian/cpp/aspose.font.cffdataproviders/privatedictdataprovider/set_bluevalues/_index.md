@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_bluevalues
 Ottiene/imposta BlueValues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_BlueValues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Vedi anche

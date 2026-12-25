@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Ptr typedef"
+title: "Typedef System::Xml::Schema::XmlSchemaObjectEnumerator::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Ptr typedef. Un alias per puntatore condiviso a un'istanza di questa classe in C++."
+description: "Typedef System::Xml::Schema::XmlSchemaObjectEnumerator::Ptr. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemaobjectenumerator/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemaobjectenumerator/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaObjectEnumerator::Ptr =  SharedPtr<XmlSchemaObjectEnumerator>
+using System::Xml::Schema::XmlSchemaObjectEnumerator::Ptr = SharedPtr<XmlSchemaObjectEnumerator>
 ```
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringFormat::set_LineAlignment metodo"
+title: "System::Drawing::StringFormat::set_LineAlignment method"
 linktitle: "set_LineAlignment"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::StringFormat::set_LineAlignment metodo. Imposta l'allineamento verticale della stringa in C++."
+description: "System::Drawing::StringFormat::set_LineAlignment method. Imposta l'allineamento verticale della stringa in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.drawing/stringformat/set_linealignment/

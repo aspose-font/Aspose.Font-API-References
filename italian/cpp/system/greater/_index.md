@@ -4,7 +4,7 @@ linktitle: "Maggiore"
 second_title: "Aspose.Font per C++"
 description: "System::Greater method. Implementa la traduzione del modello relativo ''>'' in C++."
 type: docs
-weight: 21800
+weight: 23500
 url: /it/cpp/system/greater/
 ---
 ## System::Greater method
@@ -19,17 +19,17 @@ template<class ExpressionT,class ConstantT> bool System::Greater(const Expressio
 
 | Parametro | Descrizione |
 | --- | --- |
-| ExpressionT | tipo di espressione sinistra. |
+| ExpressionT | tipo di espressione a sinistra. |
 | ConstantT | tipo di espressione costante. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sinistra | const ExpressionT\& | espressione che sarà verificata. |
+| sinistra | const ExpressionT\& | espressione che sarà controllata. |
 | costante | const ConstantT\& | espressione che sarà confrontata con quella di sinistra. |
 
 ### ReturnValue
 
-vero se il controllo del tipo ha esito positivo, falso altrimenti.
+vero se il controllo del tipo ha successo, falso altrimenti.
 
 ## Vedi anche
 

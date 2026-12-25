@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_RevocationFlag"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_RevocationFlag metodo"
 linktitle: "get_RevocationFlag"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_RevocationFlag della classe System::Security::Cryptography::X509Certificates::X509ChainPolicy in C++."

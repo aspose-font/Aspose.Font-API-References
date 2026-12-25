@@ -21,7 +21,7 @@ enum class DigitShapes : int32_t
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Context | 0 | La forma della cifra dipende dal testo precedente. |
-| None | 1 | La forma della cifra non viene modificata. |
+| Nessuno | 1 | La forma della cifra non viene modificata. |
 | NativeNational | 2 | Cifre ASCII 0..9 sostituite da cifre nazionali native. |
 
 ## Vedi anche

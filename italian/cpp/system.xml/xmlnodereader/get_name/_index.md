@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNodeReader::get_Name"
+title: "System::Xml::XmlNodeReader::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNodeReader::get_Name. Restituisce il nome qualificato del nodo corrente in C++."
+description: "System::Xml::XmlNodeReader::get_Name metodo. Restituisce il nome qualificato del nodo corrente in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.xml/xmlnodereader/get_name/
@@ -27,9 +27,9 @@ Il nome qualificato del nodo corrente. Per esempio, **Name** è **bk:book** per 
 Il nome restituito dipende dal valore [XmlNodeReader::get_NodeType](../get_nodetype/) del nodo. I seguenti tipi di nodo restituiscono i valori elencati. Tutti gli altri tipi di nodo restituiscono una stringa vuota. |||
 |-|-|
 | Tipo di nodo | Nome |
-| Attribute | Il nome dell'attributo. |
+| Attributo | Il nome dell'attributo. |
 | DocumentType | Il nome del tipo di documento. |
-| Element | Il nome del tag. |
+| Elemento | Il nome del tag. |
 | EntityReference | Il nome dell'entità referenziata. |
 | ProcessingInstruction | Il target dell'istruzione di elaborazione. |
 | XmlDeclaration | La stringa letterale xml. |

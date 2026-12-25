@@ -44,7 +44,7 @@ System::Net::Http::HttpMessageInvoker::HttpMessageInvoker(System::SharedPtr<Http
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | gestore | System::SharedPtr\<HttpMessageHandler\> | Il gestore HTTP utilizzato per inviare le richieste. |
-| disposeHandler | bool | Il valore che indica se il handler deve essere eliminato quando questa istanza viene eliminata. |
+| disposeHandler | bool | Il valore che indica se il gestore deve essere eliminato quando questa istanza viene eliminata. |
 
 ## Vedi anche
 

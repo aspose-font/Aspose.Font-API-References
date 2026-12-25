@@ -10,7 +10,7 @@ url: /it/cpp/system.net/ipaddress/hosttonetworkorder/
 ## IPAddress::HostToNetworkOrder(int16_t) method
 
 
-Converte l'ordine dei byte dell'host specificato nell'ordine dei byte di rete corrispondente.
+Converte l'ordine dei byte host specificato nell'ordine dei byte di rete corrispondente.
 
 ```cpp
 static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
@@ -33,7 +33,7 @@ L'ordine dei byte di rete corrispondente.
 ## IPAddress::HostToNetworkOrder(int32_t) method
 
 
-Converte l'ordine dei byte dell'host specificato nell'ordine dei byte di rete corrispondente.
+Converte l'ordine dei byte host specificato nell'ordine dei byte di rete corrispondente.
 
 ```cpp
 static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
@@ -56,7 +56,7 @@ L'ordine dei byte di rete corrispondente.
 ## IPAddress::HostToNetworkOrder(int64_t) method
 
 
-Converte l'ordine dei byte dell'host specificato nell'ordine dei byte di rete corrispondente.
+Converte l'ordine dei byte host specificato nell'ordine dei byte di rete corrispondente.
 
 ```cpp
 static int64_t System::Net::IPAddress::HostToNetworkOrder(int64_t host)

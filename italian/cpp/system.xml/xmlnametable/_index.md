@@ -22,11 +22,11 @@ class XmlNameTable : public System::Object
 | --- | --- |
 | virtual [Add](./add/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | Quando sovrascritto in una classe derivata, atomizza la stringa specificata e la aggiunge al [XmlNameTable](./). |
 | virtual [Add](./add/)(const String\&) | Quando sovrascritto in una classe derivata, atomizza la stringa specificata e la aggiunge al [XmlNameTable](./). |
-| virtual [Get](./get/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | Quando sovrascritto in una classe derivata, ottiene la stringa atomizzata contenente gli stessi caratteri dell'intervallo di caratteri specificato nell'array fornito. |
-| virtual [Get](./get/)(const String\&) | Quando sovrascritto in una classe derivata, ottiene la stringa atomizzata contenente lo stesso valore della stringa specificata. |
+| virtual [Get](./get/)(const ArrayPtr\<char16_t\>\&, int32_t, int32_t) | Quando sovrascritto in una classe derivata, restituisce la stringa atomizzata contenente gli stessi caratteri dell'intervallo di caratteri specificato nell'array fornito. |
+| virtual [Get](./get/)(const String\&) | Quando sovrascritto in una classe derivata, restituisce la stringa atomizzata contenente lo stesso valore della stringa specificata. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

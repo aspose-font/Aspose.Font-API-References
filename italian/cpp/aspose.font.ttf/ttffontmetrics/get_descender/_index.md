@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttffontmetrics/get_descender/
 ## TtfFontMetrics::get_Descender method
 
 
-Restituisce il valore discendente.
+Ottiene il valore del discendente.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_Descender() override

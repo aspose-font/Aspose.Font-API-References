@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved metodo"
 linktitle: "get_BlockResolved"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved metodo. Restituisce l'interpretazione post-compilazione del valore Block in C++."
+description: "System::Xml::Schema::XmlSchemaElement::get_BlockResolved metodo. Restituisce l'interpretazione post-compilazione del valore **Block** in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemaelement/get_blockresolved/

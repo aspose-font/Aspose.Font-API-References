@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RijndaelManaged::CreateEncryptor metodo"
+title: "Metodo CreateEncryptor di System::Security::Cryptography::RijndaelManaged"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RijndaelManaged::CreateEncryptor metodo. Crea un oggetto encryptor con i parametri definiti dall'oggetto algoritmo in C++."
+description: "System::Security::Cryptography::RijndaelManaged::CreateEncryptor method. Crea un oggetto encryptor con i parametri definiti dall'oggetto algoritmo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/rijndaelmanaged/createencryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::Cre
 
 ### ReturnValue
 
-Oggetto encryptor appena creato.
+Nuovo oggetto encryptor creato.
 
 ## Vedi anche
 

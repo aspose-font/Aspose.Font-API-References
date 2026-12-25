@@ -22,19 +22,19 @@ class XmlSchemaObjectEnumerator : public System::Collections::Generic::IEnumerat
 | --- | --- |
 | [CloneIterator](./cloneiterator/)() const override | Clona l'iteratore corrente. |
 | [Dispose](./dispose/)() override | Non fa nulla. |
-| [get_Current](./get_current/)() const override | Restituisce l'attuale [XmlSchemaObject](../xmlschemaobject/) nella collezione. |
-| [MoveNext](./movenext/)() override | Si sposta all'elemento successivo nella collezione. |
-| [Reset](./reset/)() override | Reimposta l'enumeratore all'inizio della collezione. |
+| [get_Current](./get_current/)() const override | Restituisce l'attuale [XmlSchemaObject](../xmlschemaobject/) nella raccolta. |
+| [MoveNext](./movenext/)() override | Passa all'elemento successivo nella raccolta. |
+| [Reset](./reset/)() override | Reimposta l'enumeratore all'inizio della raccolta. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

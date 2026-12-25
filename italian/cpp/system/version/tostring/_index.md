@@ -1,8 +1,8 @@
 ---
-title: "System::Version::ToString metodo"
+title: "System::Version::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Version::ToString metodo. Restituisce la rappresentazione stringa del numero di versione rappresentato dall'oggetto corrente in C++."
+description: "System::Version::ToString method. Restituisce la rappresentazione stringa del numero di versione rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/version/tostring/

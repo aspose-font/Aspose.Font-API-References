@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingHeaderValue classe"
+title: "classe System::Net::Http::Headers::TransferCodingHeaderValue"
 linktitle: "TransferCodingHeaderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue classe. Rappresenta un valore dell'intestazione ''Accept-Encoding''. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
+description: "classe System::Net::Http::Headers::TransferCodingHeaderValue. Rappresenta un valore dell'intestazione ''Accept-Encoding''. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.net.http.headers/transfercodingheadervalue/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/transfercodingheadervalue/
 ## TransferCodingHeaderValue class
 
 
-Rappresenta un valore dell'intestazione 'Accept-Encoding'. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
+Rappresenta un valore dell'intestazione 'Accept-Encoding'. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class TransferCodingHeaderValue : public virtual System::ICloneable
@@ -26,10 +26,10 @@ class TransferCodingHeaderValue : public virtual System::ICloneable
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
 | static [GetTransferCodingLength](./gettransfercodinglength/)(String, int32_t, const HeaderFunc\<System::SharedPtr\<TransferCodingHeaderValue\>\>\&, System::SharedPtr\<TransferCodingHeaderValue\>\&) | Converte una stringa passata dall'indice specificato in un'istanza della classe [TransferCodingHeaderValue](./). |
 | static [Parse](./parse/)(String) | Converte una stringa passata in un'istanza della classe [TransferCodingHeaderValue](./). |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
 | [TransferCodingHeaderValue](./transfercodingheadervalue/)() | Crea una nuova istanza. |
 | [TransferCodingHeaderValue](./transfercodingheadervalue/)(String) | Crea una nuova istanza. |
-| static [TryParse](./tryparse/)(String, System::SharedPtr\<TransferCodingHeaderValue\>\&) | Tenta di convertire una stringa passata in un'istanza della classe [TransferCodingHeaderValue](./). |
+| static [TryParse](./tryparse/)(String, System::SharedPtr\<TransferCodingHeaderValue\>\&) | Prova a convertire una stringa passata in un'istanza della classe [TransferCodingHeaderValue](./). |
 ## Vedi anche
 
 * Class [ICloneable](../../system/icloneable/)

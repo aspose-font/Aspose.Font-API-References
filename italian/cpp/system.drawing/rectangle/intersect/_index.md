@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Rectangle::Intersect"
+title: "System::Drawing::Rectangle::Intersect metodo"
 linktitle: "Intersect"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Rectangle::Intersect. Sostituisce il rettangolo rappresentato dall'oggetto corrente con il rettangolo risultante dalla sua intersezione con il rettangolo rappresentato dall'oggetto specificato in C++."
+description: "System::Drawing::Rectangle::Intersect metodo. Sostituisce il rettangolo rappresentato dall'oggetto corrente con il rettangolo risultante dalla sua intersezione con il rettangolo rappresentato dall'oggetto specificato in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.drawing/rectangle/intersect/
@@ -19,11 +19,10 @@ void System::Drawing::Rectangle::Intersect(const Rectangle &rect)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rect | const Rectangle\& | L'oggetto [Rectangle](../) che rappresenta il rettangolo da intersecare con il rettangolo rappresentato dall'oggetto corrente |
+| rect | const Rectangle\& | L'oggetto [Rectangle](../) che rappresenta il rettangolo con cui intersecare il rettangolo rappresentato dall'oggetto corrente |
 
 ## Vedi anche
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,7 +47,6 @@ Il risultato dell'intersezione di **a** con **b**
 
 ## Vedi anche
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

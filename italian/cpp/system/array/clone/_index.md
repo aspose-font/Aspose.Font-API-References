@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Clone method"
-linktitle: "Clona"
+title: "Metodo System::Array::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "System::Array::Clone method. Clona l'array in C++."
+description: "Metodo System::Array::Clone. Clona l'array in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/array/clone/
@@ -19,7 +19,7 @@ ArrayPtr<T> System::Array<T>::Clone()
 
 ### ReturnValue
 
-Un puntatore a un nuovo oggetto array contenente gli elementi che sono copie degli elementi dell'array rappresentato dall'oggetto corrente.
+Un puntatore a un nuovo oggetto array contenente elementi che sono copie degli elementi dell'array rappresentato dall'oggetto corrente.
 
 ## Vedi anche
 

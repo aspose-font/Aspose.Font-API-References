@@ -1,5 +1,5 @@
 ---
-title: "Metodo operator= di System::Globalization::TextElementEnumerator"
+title: "System::Globalization::TextElementEnumerator::operator= metodo"
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator= della classe System::Globalization::TextElementEnumerator in C++."
@@ -18,7 +18,6 @@ TextElementEnumerator & System::Globalization::TextElementEnumerator::operator=(
 
 ## Vedi anche
 
-* Class [TextElementEnumerator](../)
 * Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Intervallo di tempo che corrisponde alla stringa.
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
@@ -43,7 +42,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -61,7 +59,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -71,7 +68,7 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<Glo
 ## TimeSpan::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Converte una stringa in un oggetto [TimeSpan](../) equivalente utilizzando il provider di formattazione specificato.
+Converte una stringa in un oggetto [TimeSpan](../) equivalente utilizzando il provider di formato specificato.
 
 ```cpp
 static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFormatProvider> &provider)
@@ -80,8 +77,8 @@ static TimeSpan System::TimeSpan::Parse(const String &input, const SharedPtr<IFo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formattazione che fornisce informazioni di formattazione specifiche per la cultura. |
+| input | const String\\& | Stringa di input. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Provider di formato che fornisce informazioni di formattazione specifiche per la cultura. |
 
 ### ReturnValue
 
@@ -89,7 +86,6 @@ Intervallo di tempo che corrisponde alla stringa.
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -107,7 +103,6 @@ static TimeSpan System::TimeSpan::Parse(const String &input, std::nullptr_t)
 
 ## Vedi anche
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Class [TimeSpan](../)
 * Namespace [System](../../)

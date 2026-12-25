@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_Count metodo. Ottiene il conteggio degli elementi del contenitore in C++."
+description: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::get_Count. Ottiene il conteggio degli elementi del contenitore in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.objectmodel/readonlycollection/get_count/

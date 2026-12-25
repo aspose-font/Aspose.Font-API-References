@@ -1,16 +1,16 @@
 ---
-title: "System::Net::PathList classe"
+title: "Classe System::Net::PathList"
 linktitle: "PathList"
 second_title: "Aspose.Font per C++"
-description: "System::Net::PathList classe. Rappresenta l'elenco delle istanze della classe CookieCollection. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::PathList. Rappresenta l'elenco delle istanze della classe CookieCollection. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3000
+weight: 3100
 url: /it/cpp/system.net/pathlist/
 ---
 ## PathList class
 
 
-Rappresenta l'elenco delle istanze della classe [CookieCollection](../cookiecollection/). Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta l'elenco delle istanze della classe [CookieCollection](../cookiecollection/). Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class PathList : public System::Object

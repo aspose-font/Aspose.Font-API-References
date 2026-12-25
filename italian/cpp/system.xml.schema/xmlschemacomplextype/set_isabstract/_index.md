@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract metodo"
+title: "System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract method"
 linktitle: "set_IsAbstract"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract metodo. Imposta le informazioni che determinano se l'elemento complexType può essere utilizzato nel documento di istanza in C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::set_IsAbstract method. Imposta le informazioni che determinano se l'elemento complexType può essere usato nel documento di istanza in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml.schema/xmlschemacomplextype/set_isabstract/

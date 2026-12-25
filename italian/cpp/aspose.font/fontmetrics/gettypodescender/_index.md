@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::GetTypoDescender metodo"
+title: "Metodo Aspose::Font::FontMetrics::GetTypoDescender"
 linktitle: "GetTypoDescender"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::FontMetrics::GetTypoDescender metodo. Restituisce il discendente per una dimensione specifica del Font in C++."
+description: "Metodo Aspose::Font::FontMetrics::GetTypoDescender. Restituisce il discendente per una dimensione specifica del Font in C++."
 type: docs
 weight: 1700
 url: /it/cpp/aspose.font/fontmetrics/gettypodescender/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/fontmetrics/gettypodescender/
 ## FontMetrics::GetTypoDescender method
 
 
-Restituisce il discendente per una dimensione specifica del [Font](../../font/).
+Restituisce il discendente per una dimensione specifica del [Font](../../font/) .
 
 ```cpp
 double Aspose::Font::FontMetrics::GetTypoDescender(double fontSize) override
@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetTypoDescender(double fontSize) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontSize | double | Dimensione del [Font](../../font/). |
+| fontSize | double | [Font](../../font/) dimensione. |
 
 ### ReturnValue
 

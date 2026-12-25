@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::ResultValueTask::ConfigureAwait"
+title: "System::Threading::Tasks::ResultValueTask::ConfigureAwait metodo"
 linktitle: "ConfigureAwait"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::ResultValueTask::ConfigureAwait. Configura un awaiter per questa attività in C++."
+description: "System::Threading::Tasks::ResultValueTask::ConfigureAwait metodo. Configura un awaiter per questo task in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.threading.tasks/resultvaluetask/configureawait/
@@ -23,7 +23,7 @@ Runtime::CompilerServices::ConfiguredResultValueTaskAwaitable<T> System::Threadi
 
 ### ReturnValue
 
-ConfiguredResultValueTaskAwaitable<T> Un oggetto che configura il comportamento degli awaiter per questa attività.
+ConfiguredResultValueTaskAwaitable<T> Un oggetto che configura il comportamento degli awaiter per questo task.
 
 ## Vedi anche
 

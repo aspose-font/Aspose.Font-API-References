@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::HttpClientHandler::set_UseCookies"
+title: "System::Net::Http::HttpClientHandler::set_UseCookies metodo"
 linktitle: "set_UseCookies"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpClientHandler::set_UseCookies. Imposta il valore che indica se l'istanza corrente utilizza il contenitore dei cookie per memorizzare i cookie del server e se l'istanza utilizza i cookie del server quando invia richieste in C++."
+description: "System::Net::Http::HttpClientHandler::set_UseCookies metodo. Imposta il valore che indica se l'istanza corrente utilizza il contenitore dei cookie per memorizzare i cookie del server e se l'istanza utilizza i cookie del server durante l'invio delle richieste in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http/httpclienthandler/set_usecookies/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_UseCookies(bool value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | bool | Il valore che verrà impostato. |
+| valore | bool | Il valore che sarà impostato. |
 
 ## Vedi anche
 

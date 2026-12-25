@@ -34,7 +34,7 @@ System::Net::HeaderVariantInfo::HeaderVariantInfo(String name, CookieVariant var
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Il nome del cookie. |
-| variant | CookieVariant | La specifica del cookie. |
+| variant | CookieVariant | La specifica del cookie''s. |
 
 ## Vedi anche
 

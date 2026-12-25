@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/cultureinfo/get_displayname/
 ## CultureInfo::get_DisplayName method
 
 
-Restituisce il nome visualizzato della cultura.
+Ottiene il nome visualizzato della cultura.
 
 ```cpp
 virtual String System::Globalization::CultureInfo::get_DisplayName() const

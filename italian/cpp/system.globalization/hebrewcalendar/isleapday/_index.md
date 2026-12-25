@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::HebrewCalendar::IsLeapDay"
+title: "System::Globalization::HebrewCalendar::IsLeapDay metodo"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::HebrewCalendar::IsLeapDay. Verifica se il giorno è bisestile in C++."
+description: "System::Globalization::HebrewCalendar::IsLeapDay metodo. Verifica se il giorno è bisestile in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.globalization/hebrewcalendar/isleapday/

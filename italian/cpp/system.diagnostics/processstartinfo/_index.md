@@ -1,8 +1,8 @@
 ---
-title: "classe System::Diagnostics::ProcessStartInfo"
+title: "System::Diagnostics::ProcessStartInfo classe"
 linktitle: "ProcessStartInfo"
 second_title: "Aspose.Font per C++"
-description: "classe System::Diagnostics::ProcessStartInfo. Descrive i parametri di avvio del processo. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò può causare errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Diagnostics::ProcessStartInfo classe. Descrive i parametri di avvio del processo. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.diagnostics/processstartinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.diagnostics/processstartinfo/
 ## ProcessStartInfo class
 
 
-Descrive i parametri di avvio del processo. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò può causare errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Descrive i parametri di avvio del processo. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class ProcessStartInfo : public System::Object

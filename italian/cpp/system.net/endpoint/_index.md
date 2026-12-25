@@ -1,16 +1,16 @@
 ---
-title: "System::Net::EndPoint classe"
+title: "Classe System::Net::EndPoint"
 linktitle: "EndPoint"
 second_title: "Aspose.Font per C++"
-description: "System::Net::EndPoint classe. La classe astratta contiene un indirizzo di rete. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::EndPoint. La classe astratta contiene un indirizzo di rete. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 900
+weight: 1000
 url: /it/cpp/system.net/endpoint/
 ---
 ## EndPoint class
 
 
-La classe astratta contiene un indirizzo di rete. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarlo alle funzioni come argomento.
+La classe astratta contiene un indirizzo di rete. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class EndPoint : public System::Object
@@ -25,7 +25,7 @@ class EndPoint : public System::Object
 | virtual [GetImpl](./getimpl/)() const | Restituisce un puntatore all'implementazione. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ImplPtr](./implptr/) | Un puntatore all'implementazione. |
 ## Vedi anche

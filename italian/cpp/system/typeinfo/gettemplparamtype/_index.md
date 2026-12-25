@@ -4,13 +4,13 @@ linktitle: "GetTemplParamType"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::GetTemplParamType. Ottiene il descrittore del tipo del parametro di modello in C++."
 type: docs
-weight: 4100
+weight: 4400
 url: /it/cpp/system/typeinfo/gettemplparamtype/
 ---
 ## TypeInfo::GetTemplParamType method
 
 
-Ottiene il descrittore del tipo del parametro del modello.
+Restituisce il descrittore del tipo del parametro del modello.
 
 ```cpp
 TypeInfo System::TypeInfo::GetTemplParamType() const
@@ -18,7 +18,6 @@ TypeInfo System::TypeInfo::GetTemplParamType() const
 
 ## Vedi anche
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

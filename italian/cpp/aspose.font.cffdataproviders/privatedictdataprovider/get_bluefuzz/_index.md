@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueFuzz metodo"
 linktitle: "get_BlueFuzz"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueFuzz metodo. Ottiene/Imposta BlueFuzz in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_BlueFuzz metodo. Ottiene/imposta BlueFuzz in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_bluefuzz/

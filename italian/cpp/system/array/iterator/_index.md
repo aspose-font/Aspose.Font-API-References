@@ -1,10 +1,10 @@
 ---
-title: "Typedef System::Array::iterator"
+title: "typedef System::Array::iterator"
 linktitle: "iteratore"
 second_title: "Aspose.Font per C++"
-description: "Typedef System::Array::iterator. Tipo di iteratore in C++."
+description: "typedef System::Array::iterator. Tipo di iteratore in C++."
 type: docs
-weight: 6400
+weight: 6600
 url: /it/cpp/system/array/iterator/
 ---
 ## iterator typedef

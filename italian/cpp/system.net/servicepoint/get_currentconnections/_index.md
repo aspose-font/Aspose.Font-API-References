@@ -2,7 +2,7 @@
 title: "System::Net::ServicePoint::get_CurrentConnections metodo"
 linktitle: "get_CurrentConnections"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePoint::get_CurrentConnections metodo. Restituisce un numero di connessioni aperte in C++."
+description: "System::Net::ServicePoint::get_CurrentConnections method. Restituisce un numero di connessioni aperte in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net/servicepoint/get_currentconnections/

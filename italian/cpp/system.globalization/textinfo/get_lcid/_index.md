@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/textinfo/get_lcid/
 ## TextInfo::get_LCID method
 
 
-Ottiene l'ID della locale.
+Ottiene l'ID locale.
 
 ```cpp
 int System::Globalization::TextInfo::get_LCID() const

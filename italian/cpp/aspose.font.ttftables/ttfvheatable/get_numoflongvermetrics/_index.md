@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVheaTable::get_NumOfLongVerMetrics metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfVheaTable::get_NumOfLongVerMetrics"
 linktitle: "get_NumOfLongVerMetrics"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_NumOfLongVerMetrics metodo. Ottiene MetricDataFormat. Numero di altezze di avanzamento nella tabella delle metriche verticali in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfVheaTable::get_NumOfLongVerMetrics. Restituisce MetricDataFormat. Numero di altezze di avanzamento nella tabella delle metriche verticali in C++."
 type: docs
 weight: 1200
 url: /it/cpp/aspose.font.ttftables/ttfvheatable/get_numoflongvermetrics/

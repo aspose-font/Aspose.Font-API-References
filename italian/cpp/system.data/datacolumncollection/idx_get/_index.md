@@ -1,8 +1,8 @@
 ---
-title: "Metodo idx_get di System::Data::DataColumnCollection"
+title: "Metodo System::Data::DataColumnCollection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo idx_get di System::Data::DataColumnCollection. Ottiene la colonna per indice in C++."
+description: "Metodo System::Data::DataColumnCollection::idx_get. Ottiene la colonna per indice in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/datacolumncollection/idx_get/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data/datacolumncollection/idx_get/
 ## DataColumnCollection::idx_get method
 
 
-Restituisce la colonna per indice.
+Ottiene la colonna per indice.
 
 ```cpp
 System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const int32_t index)
@@ -19,11 +19,11 @@ System::SharedPtr<DataColumn> System::Data::DataColumnCollection::idx_get(const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | const int32_t | Indice della colonna da recuperare. |
+| index | const int32_t | [Index](../../../system/index/) della colonna da recuperare. |
 
 ### ReturnValue
 
-Colonna dell'indice specificato.
+Colonna con indice specificato.
 
 ## Vedi anche
 

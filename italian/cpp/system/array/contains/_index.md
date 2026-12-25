@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Array::Contains"
+title: "System::Array::Contains metodo"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::Contains. Determina se l'elemento specificato è presente nell'array in C++."
+description: "System::Array::Contains metodo. Determina se l'elemento specificato è presente nell'array in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/array/contains/

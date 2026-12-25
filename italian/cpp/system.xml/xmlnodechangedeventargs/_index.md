@@ -1,8 +1,8 @@
 ---
-title: "classe System::Xml::XmlNodeChangedEventArgs"
+title: "System::Xml::XmlNodeChangedEventArgs class"
 linktitle: "XmlNodeChangedEventArgs"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::XmlNodeChangedEventArgs. Fornisce dati per gli eventi XmlDocument::NodeChanged, XmlDocument::NodeChanging, XmlDocument::NodeInserted, XmlDocument::NodeInserting, XmlDocument::NodeRemoved e XmlDocument::NodeRemoving in C++."
+description: "System::Xml::XmlNodeChangedEventArgs class. Fornisce dati per gli eventi XmlDocument::NodeChanged, XmlDocument::NodeChanging, XmlDocument::NodeInserted, XmlDocument::NodeInserting, XmlDocument::NodeRemoved e XmlDocument::NodeRemoving in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system.xml/xmlnodechangedeventargs/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodechangedeventargs/
 ## XmlNodeChangedEventArgs class
 
 
-Fornisce dati per gli eventi **XmlDocument::NodeChanged**, **XmlDocument::NodeChanging**, **XmlDocument::NodeInserted**, **XmlDocument::NodeInserting**, **XmlDocument::NodeRemoved** e **XmlDocument::NodeRemoving**.
+Fornisce dati per gli eventi [XmlDocument::NodeChanged](../xmldocument/nodechanged/), [XmlDocument::NodeChanging](../xmldocument/nodechanging/), [XmlDocument::NodeInserted](../xmldocument/nodeinserted/), [XmlDocument::NodeInserting](../xmldocument/nodeinserting/), [XmlDocument::NodeRemoved](../xmldocument/noderemoved/) e [XmlDocument::NodeRemoving](../xmldocument/noderemoving/).
 
 ```cpp
 class XmlNodeChangedEventArgs : public System::EventArgs
@@ -31,17 +31,17 @@ class XmlNodeChangedEventArgs : public System::EventArgs
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "empty" [EventArgs](../../system/eventargs/) (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "vuoto" [EventArgs](../../system/eventargs/) (null-pointer). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

@@ -1,10 +1,10 @@
 ---
-title: "metodo System::operator*"
+title: "System::operator* metodo"
 linktitle: "operator*"
 second_title: "Aspose.Font per C++"
-description: "metodo System::operator*. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato della moltiplicazione del valore specificato e del valore rappresentato dall'oggetto Decimal specificato in C++."
+description: "System::operator* metodo. Restituisce una nuova istanza della classe Decimal che rappresenta un valore risultato della moltiplicazione del valore specificato e del valore rappresentato dall'oggetto Decimal specificato in C++."
 type: docs
-weight: 27500
+weight: 29500
 url: /it/cpp/system/operator_/
 ---
 ## System::operator* method
@@ -32,12 +32,12 @@ Una nuova istanza della classe [Decimal](../decimal/) che rappresenta un valore 
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-titolo: metodo System::operator<
-titolo collegamento: operator<
-second_title: Aspose.Font for C++
-description: 'System::operator< method. Determina se il valore specificato è minore del valore rappresentato dall'oggetto Nullable specificato applicando operator<() a questi valori in C++.'
-type: docs
-peso: 28700
+title: System::operator< metodo
+linktitle: operator<
+secondo_titolo: Aspose.Font per C++
+description: 'System::operator< metodo. Determina se il valore specificato è minore del valore rappresentato dall'oggetto Nullable specificato applicando operator<() a questi valori in C++.'
+tipo: docs
+weight: 30700
 url: /cpp/system/operator_/
 ---
 ## System::operator<(const T1\&, const Nullable\<T2\>\&) method
@@ -52,7 +52,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore del primo comparando |
+| T1 | Il tipo del primo valore comparato |
 | T2 | Il tipo sottostante dell'oggetto [Nullable](../nullable/) che rappresenta il valore del secondo comparando |
 
 | Parametro | Tipo | Descrizione |
@@ -126,12 +126,12 @@ bool System::operator<(std::nullptr_t, TimeSpan)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-titolo: System::operator> method
-titoloLink: operator>
-second_title: Aspose.Font for C++
-description: 'System::operator> method. Determina se il valore specificato è maggiore del valore rappresentato dall'oggetto Nullable specificato applicando operator>() a questi valori in C++.'
-type: docs
-peso: 34200
+title: System::operator> metodo
+linktitle: operator>
+secondo_titolo: Aspose.Font per C++
+description: 'System::operator> metodo. Determina se il valore specificato è maggiore del valore rappresentato dall'oggetto Nullable specificato applicando operator>() a questi valori in C++.'
+tipo: docs
+weight: 36200
 url: /cpp/system/operator_/
 ---
 ## System::operator>(const T1\&, const Nullable\<T2\>\&) method
@@ -146,7 +146,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore del primo comparando |
+| T1 | Il tipo del primo valore comparato |
 | T2 | Il tipo sottostante dell'oggetto [Nullable](../nullable/) che rappresenta il valore del secondo comparando |
 
 | Parametro | Tipo | Descrizione |

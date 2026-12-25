@@ -1,8 +1,8 @@
 ---
-title: "Enum System::Web::Services::Description::SoapBindingStyle"
+title: "System::Web::Services::Description::SoapBindingStyle enum"
 linktitle: "SoapBindingStyle"
 second_title: "Aspose.Font per C++"
-description: "Enum System::Web::Services::Description::SoapBindingStyle. Specifica il tipo di azione nel servizio Web XML a livello della gerarchia di classi a cui questa enumerazione è applicata in C++."
+description: "System::Web::Services::Description::SoapBindingStyle enum. Specifica il tipo di azione nel servizio Web XML a livello della gerarchia di classi a cui questa enumerazione è applicata in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services.description/soapbindingstyle/
@@ -20,8 +20,8 @@ enum class SoapBindingStyle
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Predefinito | 0 | Il tipo di azione predefinito. |
-| Document | 1 | Il messaggio è orientato al documento. |
+| Default | 0 | Il tipo di azione predefinito. |
+| Document | 1 | Il messaggio è orientato ai documenti. |
 | Rpc | 2 | Il messaggio contiene i parametri per chiamare una procedura o i valori di ritorno di quella procedura. |
 
 ## Vedi anche

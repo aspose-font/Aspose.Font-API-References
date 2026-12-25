@@ -1,10 +1,10 @@
 ---
-title: "classe System::DefaultBoxedValue"
+title: "Classe System::DefaultBoxedValue"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font per C++"
-description: "classe System::DefaultBoxedValue. Implementazione della classe BoxedValue. Consente di dichiarare specializzazioni di BoxingValue senza duplicare il codice comune. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "Classe System::DefaultBoxedValue. Implementazione della classe BoxedValue. Consente alle specializzazioni di BoxingValue di essere dichiarate senza duplicare il codice comune. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /it/cpp/system/defaultboxedvalue/
 ---
 ## DefaultBoxedValue class
@@ -20,13 +20,13 @@ template<class T>class DefaultBoxedValue : public System::Object
 
 | Metodo | Descrizione |
 | --- | --- |
-| [DefaultBoxedValue](./defaultboxedvalue/)(const T\&) | Costruisce una nuova istanza della classe [DefaultBoxedValue](./) che rappresenta il valore specificato. |
+| [DefaultBoxedValue](./defaultboxedvalue/)(const T\&) | Crea una nuova istanza della classe [DefaultBoxedValue](./) che rappresenta il valore specificato. |
 | [Equals](./equals/)(ptr) override | Determina l'uguaglianza dei valori incapsulati rappresentati dall'oggetto corrente e da quello specificato. |
 | [GetHashCode](./gethashcode/)() const override | Restituisce un codice hash per l'oggetto corrente. |
 | [GetType](./gettype/)() const override | Ottiene il tipo reale dell'oggetto. |
 | [is](./is/)() const | Determina se il tipo del valore incapsulato rappresentato dall'oggetto corrente è **V**. |
-| [ToString](./tostring/)() const override | Restituisce la rappresentazione stringa del valore boxed. |
-| [unbox](./unbox/)() const | Estrae il valore boxed. |
+| [ToString](./tostring/)() const override | Restituisce la rappresentazione stringa del valore incapsulato. |
+| [unbox](./unbox/)() const | Estrae il valore incapsulato. |
 ## Vedi anche
 
 * Class [Object](../object/)

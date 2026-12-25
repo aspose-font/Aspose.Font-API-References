@@ -1,8 +1,8 @@
 ---
-title: "Classe System::ComponentModel::EnumConverter"
+title: "System::ComponentModel::EnumConverter classe"
 linktitle: "EnumConverter"
 second_title: "Aspose.Font per C++"
-description: "Classe System::ComponentModel::EnumConverter. Classe fittizia per far compilare il codice tradotto che utilizza EnumConverter. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::ComponentModel::EnumConverter class. Classe fittizia per il codice tradotto che utilizza EnumConverter da compilare. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.componentmodel/enumconverter/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/enumconverter/
 ## EnumConverter class
 
 
-Classe fittizia per far compilare il codice tradotto che utilizza EnumConverter. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Classe fittizia per il codice tradotto che utilizza EnumConverter da compilare. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class EnumConverter : public System::ComponentModel::TypeConverter
@@ -22,8 +22,8 @@ class EnumConverter : public System::ComponentModel::TypeConverter
 | --- | --- |
 | [CanConvertFrom](./canconvertfrom/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::TypeInfo\&) | Verifica se i tipi sono convertibili; non implementato. |
 | [CanConvertTo](./canconvertto/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::TypeInfo\&) | Verifica se i tipi sono convertibili; non implementato. |
-| [ConvertFrom](./convertfrom/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&) override | Esegue la conversione reale del tipo; non implementato. |
-| [ConvertTo](./convertto/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) override | Esegue la conversione reale del tipo; non implementato. |
+| [ConvertFrom](./convertfrom/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&) override | Esegue la conversione effettiva del tipo; non implementato. |
+| [ConvertTo](./convertto/)(const System::SharedPtr\<ITypeDescriptorContext\>\&, const System::SharedPtr\<System::Globalization::CultureInfo\>\&, const System::SharedPtr\<System::Object\>\&, const System::TypeInfo\&) override | Esegue la conversione effettiva del tipo; non implementato. |
 | [EnumConverter](./enumconverter/)(const System::TypeInfo\&) | Informazioni RTTI. |
 | [get_EnumType](./get_enumtype/)() | Ottiene il tipo enum con cui lavora [EnumConverter](./); non implementato. |
 ## Vedi anche

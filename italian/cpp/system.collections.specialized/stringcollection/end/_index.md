@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::end metodo"
 linktitle: "end"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::StringCollection::end metodo. Restituisce un iteratore all'elemento successivo all'ultimo elemento del contenitore qualificato const. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
+description: "System::Collections::Specialized::StringCollection::end metodo. Restituisce un iteratore all'elemento successivo all'ultimo elemento del contenitore qualificato come const. Questo elemento funge da segnaposto; tentare di accedervi provoca un comportamento indefinito in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.collections.specialized/stringcollection/end/
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::end() const n
 
 ### ReturnValue
 
-Un iteratore che punta all'elemento teorico posizionato dopo l'ultimo elemento del contenitore qualificato const.
+Un iteratore che punta all'elemento teorico posizionato dopo l'ultimo elemento del contenitore qualificato come const.
 
 ## Vedi anche
 

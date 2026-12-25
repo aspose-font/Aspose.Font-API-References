@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmltext/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlText::Ptr =  SharedPtr<XmlText>
+using System::Xml::XmlText::Ptr = SharedPtr<XmlText>
 ```
 
 ## Vedi anche

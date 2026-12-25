@@ -57,12 +57,12 @@ enum class EmfPlusRecordType
 | EmfRestoreDC | 34 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfSetWorldTransform | 35 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfModifyWorldTransform | 36 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfSelezionaOggetto | 37 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfCreaPenna | 38 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfCreaPennelloIndiretto | 39 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfEliminaOggetto | 40 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfArcoAngolo | 41 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfEllisse | 42 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfSelectObject | 37 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfCreatePen | 38 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfCreateBrushIndirect | 39 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfDeleteObject | 40 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfAngleArc | 41 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfEllipse | 42 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfRettangolo | 43 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfRettangoloArrotondato | 44 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfArcoArrotondato | 45 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
@@ -76,43 +76,43 @@ enum class EmfPlusRecordType
 | EmfRiempimentoEsteso | 53 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfLineaA | 54 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfArcoA | 55 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPoligonoDisegna | 56 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfDisegnoPoligonale | 56 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfImpostaDirezioneArco | 57 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfImpostaLimiteMiter | 58 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfIniziaPercorso | 59 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfFinePercorso | 60 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfIniziaTracciato | 59 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfFineTracciato | 60 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfChiudiFigura | 61 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfRiempimentoTracciato | 62 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfTracciaERiempimentoTracciato | 63 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfRiempiTracciato | 62 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfTracciaERiempiTracciato | 63 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfTracciaTracciato | 64 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfAppiattisciTracciato | 65 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfAllargaTracciato | 66 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfSelezionaClipTracciato | 67 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfInterrompiTracciato | 68 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfSelezionaTracciatoClip | 67 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfInterrompiPercorso | 68 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfRiservato069 | 69 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfCommentoGDI | 70 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfRiempimentoRegione | 71 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfCorniceRegione | 72 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfInvertiRegione | 73 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfDipingiRegione | 74 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfEstendiSelezionaClipRegione | 75 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfCommentoGdi | 70 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfRiempimentoRgn | 71 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfCorniceRgn | 72 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfInversioneRgn | 73 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfDipingiRgn | 74 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfSelezionaClipRgnEsteso | 75 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfBitBlt | 76 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfStretchBlt | 77 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfMaskBlt | 78 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfPlgBlt | 79 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfImpostaDIBitsSuDispositivo | 80 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfAllungaDIBits | 81 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfCreaFontIndirettoEsteso | 82 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfEstendiTestoUscitaA | 83 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfEstendiTestoUscitaW | 84 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfCreaFontIndirectEsteso | 82 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfEstesoTestoOutA | 83 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfEstesoTestoOutW | 84 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfPoliBezier16 | 85 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfPoligono16 | 86 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPolyline16 | 87 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPolyBezierTo16 | 88 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPolylineTo16 | 89 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPolyPolyline16 | 90 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPolyPolygon16 | 91 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
-| EmfPolyDraw16 | 92 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfPolilinea16 | 87 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfPoliBezierA16 | 88 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfPolilineaA16 | 89 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfPoliPolilinea16 | 90 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfPoliPoligono16 | 91 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
+| EmfPoliDisegno16 | 92 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfCreateMonoBrush | 93 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfCreateDibPatternBrushPt | 94 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | EmfExtCreatePen | 95 | Fare riferimento a "Enhanced-Format Metafiles" nella sezione GDI della libreria MSDN. |
@@ -155,26 +155,26 @@ enum class EmfPlusRecordType
 | MultiFormatSection | 16390 | Segna una sezione a più formati. |
 | MultiFormatEnd | 16391 | Segna la fine di una sezione a più formati. |
 | Object | 16392 | Segna un oggetto. |
-| Clear | 16393 | Fare riferimento a [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
-| FillRects | 16394 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/). |
-| DrawRects | 16395 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/). |
-| FillPolygon | 16396 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/). |
-| DrawLines | 16397 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/). |
-| FillEllipse | 16398 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/). |
-| DrawEllipse | 16399 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/). |
-| FillPie | 16400 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/). |
-| DrawPie | 16401 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/). |
-| DrawArc | 16402 | Fare riferimento ai metodi Overload:System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/). |
-| FillRegion | 16403 | Fare riferimento a System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
-| FillPath | 16404 | Fare riferimento a System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
-| DrawPath | 16405 | Fare riferimento a System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
-| FillClosedCurve | 16406 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/) metodi. |
-| DrawClosedCurve | 16407 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/) metodi. |
-| DrawCurve | 16408 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::DrawCurve](../../system.drawing/graphics/drawcurve/) metodi. |
-| DrawBeziers | 16409 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::DrawBeziers](../../system.drawing/graphics/drawbeziers/) metodi. |
-| DrawImage | 16410 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) metodi. |
-| DrawImagePoints | 16411 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) metodi. |
-| DrawString | 16412 | Fare riferimento al sovraccarico:System::[Drawing::Graphics::DrawString](../../system.drawing/graphics/drawstring/) metodi. |
+| Clear | 16393 | Fai riferimento a [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
+| FillRects | 16394 | Fai riferimento al sovraccarico System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/) metodi. |
+| DrawRects | 16395 | Fai riferimento al sovraccarico System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/) metodi. |
+| FillPolygon | 16396 | Fai riferimento al sovraccarico System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/) metodi. |
+| DrawLines | 16397 | Fai riferimento al sovraccarico System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/) metodi. |
+| FillEllipse | 16398 | Fai riferimento al sovraccarico System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/) metodi. |
+| DrawEllipse | 16399 | Fai riferimento al sovraccarico System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/) metodi. |
+| FillPie | 16400 | Fai riferimento al sovraccarico System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/) metodi. |
+| DrawPie | 16401 | Fai riferimento al sovraccarico System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/) metodi. |
+| DrawArc | 16402 | Fai riferimento al sovraccarico System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/) metodi. |
+| FillRegion | 16403 | Fai riferimento a System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
+| FillPath | 16404 | Fai riferimento a System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
+| DrawPath | 16405 | Fai riferimento a System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
+| FillClosedCurve | 16406 | Fai riferimento al sovraccarico System::[Drawing::Graphics::FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/) metodi. |
+| DrawClosedCurve | 16407 | Fai riferimento al sovraccarico System::[Drawing::Graphics::DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/) metodi. |
+| DrawCurve | 16408 | Fare riferimento a Overload:System::[Drawing::Graphics::DrawCurve](../../system.drawing/graphics/drawcurve/) metodi. |
+| DrawBeziers | 16409 | Fare riferimento a Overload:System::[Drawing::Graphics::DrawBeziers](../../system.drawing/graphics/drawbeziers/) metodi. |
+| DrawImage | 16410 | Fare riferimento a Overload:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) metodi. |
+| DrawImagePoints | 16411 | Fare riferimento a Overload:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) metodi. |
+| DrawString | 16412 | Fare riferimento a Overload:System::[Drawing::Graphics::DrawString](../../system.drawing/graphics/drawstring/) metodi. |
 | SetRenderingOrigin | 16413 | Fare riferimento a System::Drawing::Graphics::RenderingOrigin. |
 | SetAntiAliasMode | 16414 | Fare riferimento a System::Drawing::Graphics::SmoothingMode. |
 | SetTextRenderingHint | 16415 | Fare riferimento a System::Drawing::Graphics::TextRenderingHint. |
@@ -202,7 +202,7 @@ enum class EmfPlusRecordType
 | OffsetClip | 16437 | Fare riferimento a Overload:System::[Drawing::Graphics::TranslateClip](../../system.drawing/graphics/translateclip/) metodi. |
 | DrawDriverString | 16438 | Specifica una stringa di caratteri, una posizione e informazioni di formattazione. |
 | Max | 16438 | Il valore massimo per questa enumerazione. |
-| Totale | 16439 | Utilizzato internamente. |
+| Totale | 16439 | Usato internamente. |
 | WmfRecordBase | 65536 | Fare riferimento a "Windows-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | WmfSaveDC | 65566 | Fare riferimento a "Windows-Format Metafiles" nella sezione GDI della libreria MSDN. |
 | WmfRealizePalette | 65589 | Fare riferimento a "Windows-Format Metafiles" nella sezione GDI della libreria MSDN. |

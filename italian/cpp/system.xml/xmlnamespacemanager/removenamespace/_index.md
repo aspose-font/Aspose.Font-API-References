@@ -20,7 +20,7 @@ virtual void System::Xml::XmlNamespaceManager::RemoveNamespace(String prefix, St
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | prefisso | Stringa | Il prefisso per lo spazio dei nomi. |
-| uri | Stringa | Lo spazio dei nomi da rimuovere per il prefisso fornito. Lo spazio dei nomi rimosso proviene dall'ambito corrente degli spazi dei nomi. Gli spazi dei nomi al di fuori dell'ambito corrente sono ignorati. |
+| uri | Stringa | Lo spazio dei nomi da rimuovere per il prefisso fornito. Lo spazio dei nomi rimosso proviene dall'ambito corrente dello spazio dei nomi. Gli spazi dei nomi al di fuori dell'ambito corrente sono ignorati. |
 
 ## Vedi anche
 

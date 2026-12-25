@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::Common::DbConnection::Open"
+title: "System::Data::Common::DbConnection::Open metodo"
 linktitle: "Open"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::Common::DbConnection::Open. Apre la connessione al database in C++."
+description: "System::Data::Common::DbConnection::Open metodo. Apre la connessione al database in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data.common/dbconnection/open/

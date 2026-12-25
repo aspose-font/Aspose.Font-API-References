@@ -4,7 +4,7 @@ linktitle: "set_Tag"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Image::set_Tag metodo. Imposta un oggetto che fornisce dati aggiuntivi sull'immagine in C++."
 type: docs
-weight: 2600
+weight: 2700
 url: /it/cpp/system.drawing/image/set_tag/
 ---
 ## Image::set_Tag method

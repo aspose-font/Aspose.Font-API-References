@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto metodo"
+title: "Metodo System::Runtime::InteropServices::Marshal::PtrToStringAuto"
 linktitle: "PtrToStringAuto"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto metodo. Crea una String gestita da una stringa non gestita terminata con zero in C++."
+description: "Metodo System::Runtime::InteropServices::Marshal::PtrToStringAuto. Crea una String gestita da una stringa non gestita terminata da zero in C++."
 type: docs
-weight: 600
+weight: 700
 url: /it/cpp/system.runtime.interopservices/marshal/ptrtostringauto/
 ---
 ## Marshal::PtrToStringAuto(IntPtr) method
 
 
-Crea una [String](../../../system/string/) gestita da una stringa non gestita terminata con zero.
+Crea una [String](../../../system/string/) gestita da una stringa non gestita terminata da zero.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr)

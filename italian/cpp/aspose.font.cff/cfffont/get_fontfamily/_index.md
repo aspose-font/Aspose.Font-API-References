@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Cff::CffFont::get_FontFamily"
+title: "Aspose::Font::Cff::CffFont::get_FontFamily metodo"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Cff::CffFont::get_FontFamily. Ottiene la famiglia del Font. Il setter della famiglia del Font non è ancora implementato in C++."
+description: "Aspose::Font::Cff::CffFont::get_FontFamily metodo. Ottiene la famiglia del font. Il setter della famiglia del font non è ancora implementato in C++."
 type: docs
 weight: 500
 url: /it/cpp/aspose.font.cff/cfffont/get_fontfamily/

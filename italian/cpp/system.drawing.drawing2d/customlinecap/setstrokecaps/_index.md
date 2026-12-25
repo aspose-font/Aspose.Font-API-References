@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps metodo"
+title: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps method"
 linktitle: "SetStrokeCaps"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps metodo. Imposta i cap di linea iniziali e finali del cap personalizzato rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps method. Imposta i cap di linea iniziali e finali del cap personalizzato rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/

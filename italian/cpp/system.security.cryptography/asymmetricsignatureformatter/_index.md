@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::AsymmetricSignatureFormatter classe"
+title: "Classe System::Security::Cryptography::AsymmetricSignatureFormatter"
 linktitle: "AsymmetricSignatureFormatter"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::AsymmetricSignatureFormatter class. Classe base per formattatori di firme asimmetriche. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."

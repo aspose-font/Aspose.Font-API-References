@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_LineNumber method"
+title: "Metodo System::Xml::Schema::XmlSchemaObject::get_LineNumber"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_LineNumber method. Restituisce il numero di riga nel file a cui si riferisce l'elemento dello schema in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaObject::get_LineNumber. Restituisce il numero di riga nel file a cui si riferisce l'elemento dello schema in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschemaobject/get_linenumber/

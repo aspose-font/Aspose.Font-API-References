@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::WarningHeaderValue::GetWarningLength"
+title: "System::Net::Http::Headers::WarningHeaderValue::GetWarningLength metodo"
 linktitle: "GetWarningLength"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::WarningHeaderValue::GetWarningLength. Converte una stringa fornita dall'indice specificato in un'istanza della classe WarningHeaderValue in C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::GetWarningLength metodo. Converte una stringa fornita dall'indice specificato in un'istanza della classe WarningHeaderValue in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/warningheadervalue/getwarninglength/
@@ -31,7 +31,6 @@ Restituisce la lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

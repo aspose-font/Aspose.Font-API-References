@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::SynchronizationContext::get_Current"
+title: "System::Threading::SynchronizationContext::get_Current metodo"
 linktitle: "get_Current"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::SynchronizationContext::get_Current. Ottiene il contesto di sincronizzazione per il thread corrente in C++."
+description: "System::Threading::SynchronizationContext::get_Current metodo. Ottiene il contesto di sincronizzazione per il thread corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading/synchronizationcontext/get_current/
@@ -29,7 +29,6 @@ Restituisce null se non è stato impostato alcun contesto di sincronizzazione pe
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SynchronizationContext](../)
 * Class [SynchronizationContext](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

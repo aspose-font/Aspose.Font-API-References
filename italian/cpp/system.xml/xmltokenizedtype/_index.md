@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTokenizedType enumerazione"
+title: "System::Xml::XmlTokenizedType enum"
 linktitle: "XmlTokenizedType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTokenizedType enumerazione. Rappresenta il tipo XML per la stringa. Questo consente alla stringa di essere letta come un tipo XML specifico, ad esempio un tipo di sezione CDATA in C++."
+description: "System::Xml::XmlTokenizedType enum. Rappresenta il tipo XML per la stringa. Questo consente alla stringa di essere letta come un tipo XML particolare, ad esempio un tipo di sezione CDATA in C++."
 type: docs
 weight: 6600
 url: /it/cpp/system.xml/xmltokenizedtype/
@@ -28,11 +28,11 @@ enum class XmlTokenizedType
 | ENTITIES | 5 | Tipo ENTITIES. |
 | NMTOKEN | 6 | Tipo NMTOKEN. |
 | NMTOKENS | 7 | Tipo NMTOKENS. |
-| NOTAZIONE | 8 | Tipo NOTAZIONE. |
-| ENUMERAZIONE | 9 | Tipo ENUMERAZIONE. |
+| NOTATION | 8 | Tipo NOTATION. |
+| ENUMERATION | 9 | Tipo ENUMERATION. |
 | QName | 10 | Tipo QName. |
 | NCName | 11 | Tipo NCName. |
-| None | 12 | Nessun tipo. |
+| Nessuno | 12 | Nessun tipo. |
 
 ## Vedi anche
 

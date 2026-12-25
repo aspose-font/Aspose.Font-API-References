@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::GetSkBitmap metodo"
+title: "System::Drawing::Bitmap::GetSkBitmap method"
 linktitle: "GetSkBitmap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::GetSkBitmap metodo. Restituisce un puntatore grezzo all'oggetto SkBitmap sottostante in C++."
+description: "System::Drawing::Bitmap::GetSkBitmap method. Restituisce un puntatore grezzo all'oggetto SkBitmap sottostante in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/bitmap/getskbitmap/

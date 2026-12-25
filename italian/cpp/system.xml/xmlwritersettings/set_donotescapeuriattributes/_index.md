@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes metodo"
 linktitle: "set_DoNotEscapeUriAttributes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes metodo. Imposta un valore che indica se l'XmlWriter non esegue l'escape degli attributi URI in C++."
+description: "System::Xml::XmlWriterSettings::set_DoNotEscapeUriAttributes metodo. Imposta un valore che indica se XmlWriter non esegue l'escape degli attributi URI in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.xml/xmlwritersettings/set_donotescapeuriattributes/

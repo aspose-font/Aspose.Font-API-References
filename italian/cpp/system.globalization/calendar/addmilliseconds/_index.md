@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMilliseconds metodo"
+title: "Metodo System::Globalization::Calendar::AddMilliseconds"
 linktitle: "AddMilliseconds"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::AddMilliseconds metodo. Aggiunge i millisecondi al punto temporale in C++."
+description: "Metodo System::Globalization::Calendar::AddMilliseconds. Aggiunge millisecondi al punto temporale in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/calendar/addmilliseconds/
@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddMilliseconds(DateTime time,
 
 ### ReturnValue
 
-Punto temporale dopo il completamento del calcolo.
+Punto temporale dopo che il calcolo è stato eseguito.
 
 ## Vedi anche
 

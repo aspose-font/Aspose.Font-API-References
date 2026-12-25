@@ -4,7 +4,7 @@ linktitle: "FileStreamPtr"
 second_title: "Aspose.Font per C++"
 description: "System::FileStreamPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::IO::FileStream in C++."
 type: docs
-weight: 11900
+weight: 13100
 url: /it/cpp/system/filestreamptr/
 ---
 ## FileStreamPtr typedef

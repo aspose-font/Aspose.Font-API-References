@@ -2,7 +2,7 @@
 title: "Metodo System::Char::IsSurrogate"
 linktitle: "IsSurrogate"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::IsSurrogate. Determina se il carattere specificato è un'unità di codice surrogato UTF-16 in C++."
+description: "Metodo System::Char::IsSurrogate. Determina se il carattere specificato è un'unità di codice surrogate UTF-16 in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system/char/issurrogate/
@@ -10,7 +10,7 @@ url: /it/cpp/system/char/issurrogate/
 ## Char::IsSurrogate(char_t) method
 
 
-Determina se il carattere specificato è un'unità di codice surrogate UTF-16.
+Determina se il carattere specificato è un'unità di codice surrogata UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsSurrogate(char_t c)
 
 ### ReturnValue
 
-True se il carattere specificato è un'unità di codice surrogato UTF-16, altrimenti - false
+True se il carattere specificato è un'unità di codice surrogate UTF-16, altrimenti - false
 
 ## Vedi anche
 
@@ -33,7 +33,7 @@ True se il carattere specificato è un'unità di codice surrogato UTF-16, altrim
 ## Char::IsSurrogate(const String\&, int) method
 
 
-Determina se il carattere all'indice specificato nella stringa specificata è un'unità di codice surrogate UTF-16.
+Determina se il carattere all'indice specificato nella stringa specificata è un'unità di codice surrogata UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogate(const String &s, int index)
@@ -42,12 +42,12 @@ static bool System::Char::IsSurrogate(const String &s, int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | Una stringa |
+| s | const String\\& | Una stringa |
 | indice | int | L'indice del carattere nella stringa specificata |
 
 ### ReturnValue
 
-True se il carattere all'indice specificato è un'unità di codice surrogato UTF-16, altrimenti - false
+True se il carattere all'indice specificato è un'unità di codice surrogate UTF-16, altrimenti - false
 
 ## Vedi anche
 

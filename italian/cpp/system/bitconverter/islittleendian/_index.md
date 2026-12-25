@@ -1,8 +1,8 @@
 ---
-title: "System::BitConverter::IsLittleEndian campo"
+title: "Campo System::BitConverter::IsLittleEndian"
 linktitle: "IsLittleEndian"
 second_title: "Aspose.Font per C++"
-description: "System::BitConverter::IsLittleEndian campo. Indica l'endianness dell'architettura corrente. true se l'architettura è little endian, false altrimenti in C++."
+description: "Campo System::BitConverter::IsLittleEndian. Indica l'endianness dell'architettura corrente. true se l'architettura è little endian, false altrimenti in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system/bitconverter/islittleendian/

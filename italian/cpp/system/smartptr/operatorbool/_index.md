@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator bool metodo"
+title: "Metodo System::SmartPtr::operator bool"
 linktitle: "operator bool"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::operator bool metodo. Verifica se il puntatore non è nullo in C++."
+description: "Metodo System::SmartPtr::operator bool. Verifica se il puntatore non è nullo in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system/smartptr/operatorbool/

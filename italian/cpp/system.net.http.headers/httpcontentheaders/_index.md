@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpContentHeaders classe"
 linktitle: "HttpContentHeaders"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpContentHeaders classe. Rappresenta la raccolta delle intestazioni ''Content''. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::Headers::HttpContentHeaders classe. Rappresenta la raccolta delle intestazioni ''Content''. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http.headers/httpcontentheaders/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpcontentheaders/
 ## HttpContentHeaders class
 
 
-Rappresenta la raccolta delle intestazioni 'Content'. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta la raccolta delle intestazioni 'Content'. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpContentHeaders : public System::Net::Http::Headers::HttpHeaders
@@ -20,15 +20,15 @@ class HttpContentHeaders : public System::Net::Http::Headers::HttpHeaders
 
 | Metodo | Descrizione |
 | --- | --- |
-| static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Aggiunge le intestazioni conosciute alla raccolta specificata. |
+| static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Aggiunge le intestazioni note alla collezione specificata. |
 | [get_Allow](./get_allow/)() | Informazioni RTTI. |
-| [get_ContentDisposition](./get_contentdisposition/)() | Ottiene un valore dell'intestazione 'Content-Disposition'. |
-| [get_ContentEncoding](./get_contentencoding/)() | Ottiene un valore dell'intestazione 'Content-Encoding'. |
-| [get_ContentLanguage](./get_contentlanguage/)() | Ottiene un valore dell'intestazione 'Content-Language'. |
-| [get_ContentLength](./get_contentlength/)() | Ottiene un valore dell'intestazione 'Content-Length'. |
-| [get_ContentLocation](./get_contentlocation/)() | Ottiene un valore dell'intestazione 'Content-Location'. |
-| [get_ContentMD5](./get_contentmd5/)() | Ottiene un valore dell'intestazione 'Content-MD5'. |
-| [get_ContentRange](./get_contentrange/)() | Ottiene un valore dell'intestazione 'Content-Range'. |
+| [get_ContentDisposition](./get_contentdisposition/)() | Ottiene il valore dell'intestazione 'Content-Disposition'. |
+| [get_ContentEncoding](./get_contentencoding/)() | Ottiene il valore dell'intestazione 'Content-Encoding'. |
+| [get_ContentLanguage](./get_contentlanguage/)() | Ottiene il valore dell'intestazione 'Content-Language'. |
+| [get_ContentLength](./get_contentlength/)() | Ottiene il valore dell'intestazione 'Content-Length'. |
+| [get_ContentLocation](./get_contentlocation/)() | Ottiene il valore dell'intestazione 'Content-Location'. |
+| [get_ContentMD5](./get_contentmd5/)() | Ottiene il valore dell'intestazione 'Content-MD5'. |
+| [get_ContentRange](./get_contentrange/)() | Ottiene il valore dell'intestazione 'Content-Range'. |
 | [get_ContentType](./get_contenttype/)() | Ottiene un valore dell'intestazione 'Content-Type'. |
 | [get_Expires](./get_expires/)() | Ottiene un valore dell'intestazione 'Expires'. |
 | [get_LastModified](./get_lastmodified/)() | Ottiene un valore dell'intestazione 'Last-Modified'. |

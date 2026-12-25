@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Wheat metodo"
+title: "Metodo System::Drawing::Pens::get_Wheat"
 linktitle: "get_Wheat"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_Wheat metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF5DEB3 in C++."
+description: "Metodo System::Drawing::Pens::get_Wheat. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFF5DEB3 in C++."
 type: docs
 weight: 13700
 url: /it/cpp/system.drawing/pens/get_wheat/

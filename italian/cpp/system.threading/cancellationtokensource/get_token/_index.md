@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::CancellationTokenSource::get_Token"
+title: "System::Threading::CancellationTokenSource::get_Token metodo"
 linktitle: "get_Token"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::CancellationTokenSource::get_Token. Ottiene il token di cancellazione associato a questa sorgente in C++."
+description: "System::Threading::CancellationTokenSource::get_Token metodo. Ottiene il token di cancellazione associato a questa sorgente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.threading/cancellationtokensource/get_token/
@@ -23,7 +23,6 @@ Un token di cancellazione che può essere passato a operazioni annullabili.
 
 ## Vedi anche
 
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

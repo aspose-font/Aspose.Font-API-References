@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::WeakReference< T >::operator!="
+title: "Metodo operator!= di System::WeakReference< T >"
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::WeakReference< T >::operator!=. Confronta l'oggetto referenziato con un'altra istanza della classe WeakReference in C++."
+description: "Metodo operator!= di System::WeakReference< T >. Confronta l'oggetto referenziato con un'altra istanza della classe WeakReference in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/weakreference_t_/operator!=/
@@ -19,7 +19,7 @@ bool System::WeakReference<T>::operator!=(const WeakReference<T> &other) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | const WeakReference\<T\>\& | [Object](../../object/) da confrontare con. |
+| other | const WeakReference\<T\>\& | [Object](../../object/) confronta a. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vero se gli oggetti confrontati referenziano oggetti diversi, falso se gli ogget
 
 ## Vedi anche
 
-* Class [WeakReference](../../weakreference/)
 * Class [WeakReference< T >](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

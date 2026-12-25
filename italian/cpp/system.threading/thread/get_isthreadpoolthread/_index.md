@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::get_IsThreadPoolThread"
+title: "System::Threading::Thread::get_IsThreadPoolThread metodo"
 linktitle: "get_IsThreadPoolThread"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::get_IsThreadPoolThread. Verifica se il thread è posseduto da un pool di thread in C++."
+description: "System::Threading::Thread::get_IsThreadPoolThread metodo. Verifica se il thread è posseduto da un pool di thread in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.threading/thread/get_isthreadpoolthread/

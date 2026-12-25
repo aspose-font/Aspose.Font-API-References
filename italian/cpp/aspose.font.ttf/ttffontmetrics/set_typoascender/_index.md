@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttffontmetrics/set_typoascender/
 ## TtfFontMetrics::set_TypoAscender method
 
 
-Restituisce il valore TypoAscender.
+Ottiene il valore TypoAscender.
 
 ```cpp
 void Aspose::Font::Ttf::TtfFontMetrics::set_TypoAscender(double value) override

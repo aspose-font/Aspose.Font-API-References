@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/glyphuint32id/
 ## GlyphUInt32Id class
 
 
-Rappresenta l'ID del glifo intero.
+Rappresenta l'ID del glifo come intero.
 
 ```cpp
 class GlyphUInt32Id : public Aspose::Font::Glyphs::GlyphId
@@ -23,10 +23,10 @@ class GlyphUInt32Id : public Aspose::Font::Glyphs::GlyphId
 | [CompareTo](./compareto/)(System::SharedPtr\<GlyphId\>) override |  |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Restituisce true se gli ID sono uguali. |
 | static [get_NotDefId](./get_notdefid/)() | Ottiene valore non predefinito. |
-| [get_Value](./get_value/)() const | Ottiene il valore int dell'ID. |
+| [get_Value](./get_value/)() const | Ottiene valore intero dell'ID. |
 | [GetHashCode](./gethashcode/)() const override | Implementazione di GetHashCode. |
 | [GlyphUInt32Id](./glyphuint32id/)(uint32_t) | Inizializza un nuovo oggetto [GlyphUInt32Id](./). |
-| [set_Value](./set_value/)(uint32_t) | Imposta il valore int dell'ID. |
+| [set_Value](./set_value/)(uint32_t) | Imposta il valore intero dell'ID. |
 | [ToGlyphUInt32Id](./toglyphuint32id/)() override | Converti [GlyphId](../glyphid/) in [GlyphUInt32Id](./). |
 | [ToString](./tostring/)() const override | Ottiene o imposta la rappresentazione stringa del valore intero. |
 ## Vedi anche

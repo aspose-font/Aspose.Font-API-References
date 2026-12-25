@@ -1,5 +1,5 @@
 ---
-title: "System::Resources::ResourceManager::ResourceManager costruttore"
+title: "Costruttore System::Resources::ResourceManager::ResourceManager"
 linktitle: "ResourceManager"
 second_title: "Aspose.Font per C++"
 description: "System::Resources::ResourceManager::ResourceManager costruttore. Informazioni RTTI in C++."
@@ -19,7 +19,7 @@ System::Resources::ResourceManager::ResourceManager(const String &baseName, cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| baseName | const String\& | Nome radice del file di risorse. |
+| baseName | const String\\& | Nome radice del file di risorse. |
 | assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly che possiede le risorse. |
 ## Osservazioni
 

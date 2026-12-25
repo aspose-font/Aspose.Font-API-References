@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName costruttore"
+title: "Costruttore System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName"
 linktitle: "X500DistinguishedName"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName costruttore. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography.x509certificates/x500distinguishedname/x500distinguishedname/
@@ -47,7 +47,6 @@ Costruttore.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,7 +68,6 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [X500DistinguishedName](../)
-* Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
 ## X500DistinguishedName::X500DistinguishedName(const String\&) constructor
@@ -84,7 +82,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| distinguished_name | const String\& | Nome distinto. |
+| distinguished_name | const String\\& | Nome distinto. |
 
 ## Vedi anche
 
@@ -104,7 +102,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| distinguished_name | const String\& | Nome distinto. |
+| distinguished_name | const String\\& | Nome distinto. |
 | flag | X500DistinguishedNameFlags | Flag combinati bitwise che specificano le proprietà di costruzione del nome. |
 
 ## Vedi anche

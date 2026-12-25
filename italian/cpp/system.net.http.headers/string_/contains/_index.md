@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains metodo"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::metodo Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains metodo. Verifica se l'elemento è presente nella collezione in C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains method. Verifica se l'elemento è presente nella collezione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/string_/contains/
@@ -19,11 +19,11 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Cont
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const String\& | Elemento da cercare. |
+| elemento | const String\\& | Elemento da cercare. |
 
 ### ReturnValue
 
-Vero se l'elemento è presente, falso altrimenti.
+True se l'elemento è presente, false altrimenti.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::GetHdc"
+title: "System::Drawing::Graphics::GetHdc metodo"
 linktitle: "GetHdc"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::GetHdc. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Graphics::GetHdc metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 5900
 url: /it/cpp/system.drawing/graphics/gethdc/

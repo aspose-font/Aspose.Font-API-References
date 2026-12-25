@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataView::get_Table metodo"
+title: "Metodo System::Data::DataView::get_Table"
 linktitle: "get_Table"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataView::get_Table metodo. Ottiene la tabella a cui appartiene la vista in C++."
+description: "Metodo System::Data::DataView::get_Table. Ottiene la tabella a cui appartiene la visualizzazione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.data/dataview/get_table/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataView::get_Table()
 
 ### ReturnValue
 
-Oggetto Table.
+Oggetto tabella.
 
 ## Vedi anche
 

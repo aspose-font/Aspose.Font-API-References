@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Reprocess metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaSet::Reprocess"
 linktitle: "Riprocessa"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSet::Reprocess metodo. Riprocessa uno schema XML Schema definition language (XSD) che esiste già nel XmlSchemaSet in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaSet::Reprocess. Riprocessa uno schema del linguaggio di definizione XML Schema (XSD) che esiste già nell'XmlSchemaSet in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml.schema/xmlschemaset/reprocess/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/reprocess/
 ## XmlSchemaSet::Reprocess method
 
 
-Riprocessa uno schema XML [Schema](../../) definition language (XSD) che esiste già nel [XmlSchemaSet](../).
+Riprocessa uno schema del linguaggio di definizione XML [Schema](../../) (XSD) che esiste già nel [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlSchema> schema)
@@ -19,11 +19,11 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaSet::Reprocess(SharedPtr<XmlS
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| schema | SharedPtr\<XmlSchema\> | Lo schema da riprocessare. |
+| schema | SharedPtr\\<XmlSchema\\> | Lo schema da riprocessare. |
 
 ### ReturnValue
 
-Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), viene restituito **nullptr** e viene sollevato l'evento di validazione appropriato. Altrimenti, viene lanciata un' [XmlSchemaException](../../xmlschemaexception/).
+Un oggetto [XmlSchema](../../xmlschema/) se lo schema è valido. Se lo schema non è valido e viene specificato un [ValidationEventHandler](../../validationeventhandler/), viene restituito **nullptr** e viene sollevato l'evento di convalida appropriato. Altrimenti, viene generata un'eccezione [XmlSchemaException](../../xmlschemaexception/).
 
 ## Vedi anche
 

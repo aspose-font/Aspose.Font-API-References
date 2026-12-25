@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::ReadOnly metodo"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::ReadOnly metodo. Ottiene la versione di sola lettura del calendario in C++."
+description: "System::Globalization::Calendar::ReadOnly metodo. Restituisce la versione di sola lettura del calendario in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.globalization/calendar/readonly/
@@ -23,7 +23,7 @@ static CalendarPtr System::Globalization::Calendar::ReadOnly(const CalendarPtr &
 
 ### ReturnValue
 
-Stesso calendario se è di sola lettura o una copia di esso con il flag di sola lettura impostato.
+Stesso calendario se è di sola lettura o una sua copia con il flag di sola lettura impostato.
 
 ## Vedi anche
 

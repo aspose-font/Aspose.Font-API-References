@@ -1,10 +1,10 @@
 ---
-title: "System::String::IsNullOrWhiteSpace metodo"
+title: "Metodo System::String::IsNullOrWhiteSpace"
 linktitle: "IsNullOrWhiteSpace"
 second_title: "Aspose.Font per C++"
-description: "System::String::IsNullOrWhiteSpace metodo. Indica se una stringa specificata è null, vuota o è composta solo da caratteri di spazio bianco in C++."
+description: "Metodo System::String::IsNullOrWhiteSpace. Indica se una stringa specificata è null, vuota o composta solo da caratteri di spazio bianco in C++."
 type: docs
-weight: 7200
+weight: 7300
 url: /it/cpp/system/string/isnullorwhitespace/
 ---
 ## String::IsNullOrWhiteSpace method
@@ -19,7 +19,7 @@ static bool System::String::IsNullOrWhiteSpace(const String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | [String](../) da controllare. |
+| str | const String\& | [String](../) da verificare. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ true se la stringa è null o vuota o è composta esclusivamente da caratteri di 
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

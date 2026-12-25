@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables"
 linktitle: "GetPlatformTables"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables metodo. Restituisce le sottotabelle CMap per planformId e platformSpecificId in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables. Restituisce le sottotabelle CMap per planformId e platformSpecificId in C++."
 type: docs
 weight: 400
 url: /it/cpp/aspose.font.ttftables/ttfcmaptable/getplatformtables/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfcmaptable/getplatformtables/
 ## TtfCMapTable::GetPlatformTables method
 
 
-Restituisce le sotto-tabelle CMap per planformId e platformSpecificId.
+Restituisce le sottotabelle CMap per planformId e platformSpecificId.
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<TtfCMapFormats::TtfCMapFormatBaseTable>> Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables(uint16_t platformId, uint16_t platformSpecificId)

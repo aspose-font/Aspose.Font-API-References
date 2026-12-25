@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_LightGreen"
+title: "System::Drawing::Pens::get_LightGreen metodo"
 linktitle: "get_LightGreen"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_LightGreen. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF90EE90 in C++."
+description: "System::Drawing::Pens::get_LightGreen metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF90EE90 in C++."
 type: docs
 weight: 6900
 url: /it/cpp/system.drawing/pens/get_lightgreen/

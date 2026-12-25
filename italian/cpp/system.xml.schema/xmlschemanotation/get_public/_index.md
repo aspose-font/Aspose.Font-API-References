@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaNotation::get_Public metodo"
+title: "System::Xml::Schema::XmlSchemaNotation::get_Public method"
 linktitle: "get_Public"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaNotation::get_Public metodo. Restituisce l'identificatore public in C++."
+description: "System::Xml::Schema::XmlSchemaNotation::get_Public method. Restituisce l'identificatore pubblico in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemanotation/get_public/

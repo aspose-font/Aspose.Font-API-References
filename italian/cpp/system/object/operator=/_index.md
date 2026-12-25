@@ -1,8 +1,8 @@
 ---
-title: "System::Object::operator= metodo"
+title: "Metodo System::Object::operator= "
 linktitle: "operator="
 second_title: "Aspose.Font per C++"
-description: "System::Object::operator= metodo. Operatore di assegnazione. Non copia nulla, in realtà, inizializza solo un nuovo oggetto e consente la costruzione di copie delle sottoclassi in C++."
+description: "Metodo System::Object::operator=. Operatore di assegnazione. Non copia nulla, davvero, ma inizializza il nuovo oggetto e consente la costruzione di copie delle sottoclassi in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/object/operator=/
@@ -10,7 +10,7 @@ url: /it/cpp/system/object/operator=/
 ## Object::operator= method
 
 
-Operatore di assegnazione. Non copia nulla, in realtà, inizializza solo un nuovo oggetto e consente la costruzione di copie delle sottoclassi.
+Operatore di assegnazione. Non copia nulla, in realtà, si limita a inizializzare un nuovo oggetto e consente la costruzione per copia delle sottoclassi.
 
 ```cpp
 Object & System::Object::operator=(Object const &x)
@@ -23,7 +23,6 @@ Object & System::Object::operator=(Object const &x)
 
 ## Vedi anche
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -20,11 +20,11 @@ enum class CipherMode
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| CBC | 1 | Cipher block chaining che combina il blocco corrente con quello precedente per migliorare la cifratura. |
-| ECB | 2 | Modalità Electronic codebook senza influenze inter-blocco; produce una cifratura più debole. |
-| OFB | 3 | Modalità Output feedback che gestisce grandi blocchi di input in piccoli pezzi. |
-| CFB | 4 | Modalità Cipher feedback che gestisce blocchi di input grandi in piccoli pezzi. Le regole di manipolazione differiscono da quelle di OFB. |
-| CTS | 5 | Modalità Cipher text stealing, si comporta come CBC per tutti tranne gli ultimi due blocchi di testo. |
+| CBC | 1 | Catena di blocchi di cifratura che combina il blocco corrente con quello precedente per migliorare la cifratura. |
+| ECB | 2 | Modalità Electronic Codebook senza influenze inter-blocco; produce una cifratura più debole. |
+| OFB | 3 | Modalità di feedback di output che gestisce grandi blocchi di input in piccoli pezzi. |
+| CFB | 4 | Modalità Cipher feedback che gestisce blocchi di input di grandi dimensioni in piccoli pezzi. Le regole di manipolazione differiscono da quelle di OFB. |
+| CTS | 5 | Modalità Cipher text stealing, si comporta come CBC per tutti i blocchi di testo tranne gli ultimi due. |
 
 ## Vedi anche
 

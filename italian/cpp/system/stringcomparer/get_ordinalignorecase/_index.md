@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::StringComparer::get_OrdinalIgnoreCase"
+title: "System::StringComparer::get_OrdinalIgnoreCase method"
 linktitle: "get_OrdinalIgnoreCase"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::StringComparer::get_OrdinalIgnoreCase. Singleton del comparatore ordinal che ignora le differenze di maiuscole/minuscole in C++."
+description: "System::StringComparer::get_OrdinalIgnoreCase method. Comparatore ordinal che ignora il case singleton in C++."
 type: docs
 weight: 700
 url: /it/cpp/system/stringcomparer/get_ordinalignorecase/
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_OrdinalIgnoreCase()
 
 ### ReturnValue
 
-Puntatore al comparatore ordinal che ignora le differenze di maiuscole/minuscole.
+Puntatore al comparatore ordinal che ignora il case.
 
 ## Vedi anche
 

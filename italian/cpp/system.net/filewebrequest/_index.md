@@ -1,10 +1,10 @@
 ---
-title: "classe System::Net::FileWebRequest"
+title: "System::Net::FileWebRequest classe"
 linktitle: "FileWebRequest"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::FileWebRequest. Fornisce l'implementazione della classe astratta WebRequest per lavorare con il file system. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Net::FileWebRequest classe. Fornisce un'implementazione della classe astratta WebRequest per lavorare con il file system. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /it/cpp/system.net/filewebrequest/
 ---
 ## FileWebRequest class
@@ -21,10 +21,10 @@ class FileWebRequest : public System::Net::WebRequest
 | Metodo | Descrizione |
 | --- | --- |
 | [Abort](./abort/)() override | Interrompe la richiesta corrente. |
-| [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) override | Avvia un'operazione asincrona per ottenere un flusso per scrivere dati nella risorsa. |
+| [BeginGetRequestStream](./begingetrequeststream/)(AsyncCallback, System::SharedPtr\<Object\>) override | Avvia un'operazione asincrona per ottenere uno stream per scrivere dati sulla risorsa. |
 | [BeginGetResponse](./begingetresponse/)(AsyncCallback, System::SharedPtr\<Object\>) override | Avvia una richiesta asincrona per la risorsa. |
-| [EndGetRequestStream](./endgetrequeststream/)(System::SharedPtr\<IAsyncResult\>) override | Attende finché l'operazione asincrona specificata per ottenere un flusso non termina. |
-| [EndGetResponse](./endgetresponse/)(System::SharedPtr\<IAsyncResult\>) override | Attende finché la richiesta asincrona specificata per la risorsa non termina. |
+| [EndGetRequestStream](./endgetrequeststream/)(System::SharedPtr\<IAsyncResult\>) override | Attende fino al completamento dell'operazione asincrona specificata per ottenere lo stream. |
+| [EndGetResponse](./endgetresponse/)(System::SharedPtr\<IAsyncResult\>) override | Attende fino al completamento della richiesta asincrona specificata per la risorsa. |
 | [FileWebRequest](./filewebrequest/)(System::SharedPtr\<Uri\>) | Crea una nuova istanza. |
 | [get_ContentType](./get_contenttype/)() override | Ottiene il tipo MIME della richiesta. |
 | [get_Headers](./get_headers/)() override | Ottiene la raccolta delle intestazioni HTTP. |

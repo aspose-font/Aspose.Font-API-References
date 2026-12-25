@@ -1,6 +1,6 @@
 ---
-title: "Metodo System::UriShim::EscapeAsciiChar"
-linktitle: "EscapeAsciiChar"
+title: "Metodo System::UriShim::EscapeAsciiChar."
+linktitle: "EscapeAsciiChar."
 second_title: "Aspose.Font per C++"
 description: "Metodo System::UriShim::EscapeAsciiChar. Converte un carattere nella forma esadecimale escapata in C++."
 type: docs
@@ -20,7 +20,7 @@ static void System::UriShim::EscapeAsciiChar(char16_t ch, const System::ArrayPtr
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | ch | char16_t | Carattere da convertire. |
-| to | const System::ArrayPtr\<char16_t\>\& | Buffer di output. |
+| a | const System::ArrayPtr\<char16_t\>\& | Buffer di output. |
 | pos | int32_t\& | Posizione nel buffer di output; avanza dopo la codifica. |
 
 ## Vedi anche

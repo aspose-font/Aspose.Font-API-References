@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::get_BaseFontName"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_BaseFontName metodo"
 linktitle: "get_BaseFontName"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::get_BaseFontName. Ottiene/imposta BaseFontName in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_BaseFontName metodo. Ottiene/imposta BaseFontName in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_basefontname/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpHeaders::Add"
-linktitle: "Add"
+title: "System::Net::Http::Headers::HttpHeaders::Add method"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpHeaders::Add. Convalida una nuova coppia nome-valore e la aggiunge alla collezione corrente in C++."
+description: "System::Net::Http::Headers::HttpHeaders::Add method. Convalida una nuova coppia nome-valore e la aggiunge alla collezione corrente in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http.headers/httpheaders/add/

@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::get_Headers metodo"
 linktitle: "get_Headers"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebResponse::get_Headers metodo. Restituisce la raccolta degli header associati alla risposta corrente in C++."
+description: "System::Net::WebResponse::get_Headers metodo. Restituisce la collezione delle intestazioni associate alla risposta corrente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/webresponse/get_headers/

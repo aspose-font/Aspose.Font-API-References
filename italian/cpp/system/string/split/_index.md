@@ -1,16 +1,16 @@
 ---
-title: "System::String::Split metodo"
-linktitle: "Split"
+title: "Metodo System::String::Split"
+linktitle: "Dividi"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::Split. Divide la stringa per carattere in C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /it/cpp/system/string/split/
 ---
 ## String::Split(char_t, int32_t, StringSplitOptions) const method
 
 
-Dividi la stringa per carattere.
+Divide la stringa per carattere.
 
 ```cpp
 ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -19,7 +19,7 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| separatore | char_t | Carattere con cui dividere la stringa. |
+| separator | char_t | Carattere con cui dividere la stringa. |
 | count | int32_t | Il numero massimo di sottostringhe da restituire. |
 | opt | StringSplitOptions | Opzioni di divisione. |
 
@@ -30,7 +30,6 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -38,7 +37,7 @@ ArrayPtr<String> System::String::Split(char_t separator, int32_t count, StringSp
 ## String::Split(char_t, StringSplitOptions) const method
 
 
-Dividi la stringa per carattere.
+Divide la stringa per carattere.
 
 ```cpp
 ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions opt=StringSplitOptions::None) const
@@ -47,7 +46,7 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| separatore | char_t | Carattere con cui dividere la stringa. |
+| separator | char_t | Carattere con cui dividere la stringa. |
 | opt | StringSplitOptions | Opzioni di divisione. |
 
 ### ReturnValue
@@ -57,7 +56,6 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -65,7 +63,7 @@ ArrayPtr<String> System::String::Split(char_t separator=u' ', StringSplitOptions
 ## String::Split(char_t, char_t, StringSplitOptions) const method
 
 
-Dividi la stringa per uno dei due caratteri.
+Divide la stringa per uno dei due caratteri.
 
 ```cpp
 ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, StringSplitOptions opt=StringSplitOptions::None) const
@@ -85,7 +83,6 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -93,7 +90,7 @@ ArrayPtr<String> System::String::Split(char_t separatorA, char_t separatorB, Str
 ## String::Split(const ArrayPtr\<char_t\>\&, int32_t, StringSplitOptions) const method
 
 
-Dividi la stringa per uno dei caratteri specificati.
+Divide la stringa per uno dei caratteri specificati.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32_t count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -113,7 +110,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -121,7 +117,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, int32
 ## String::Split(const ArrayPtr\<char_t\>\&, StringSplitOptions) const method
 
 
-Dividi la stringa per uno dei caratteri specificati.
+Divide la stringa per uno dei caratteri specificati.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, StringSplitOptions opt=StringSplitOptions::None) const
@@ -140,7 +136,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<char_t> &separators, Strin
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -157,7 +152,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| separators | const ArrayPtr\<String\>\& | [Array](../../array/) di stringhe separatrici. Se vuoto, non viene effettuata alcuna divisione. |
+| separators | const ArrayPtr\<String\>\& | [Array](../../array/) di stringhe separatrici. Se vuoto, non viene eseguita alcuna divisione. |
 | count | int | Numero massimo di elementi nell'array delle divisioni. |
 | opt | StringSplitOptions | Opzioni di divisione. |
 
@@ -168,7 +163,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -176,7 +170,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, int c
 ## String::Split(const ArrayPtr\<String\>\&, StringSplitOptions) const method
 
 
-Dividi la stringa per sottostringa.
+Divide la stringa per sottostringa.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, StringSplitOptions opt=StringSplitOptions::None) const
@@ -185,7 +179,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| separators | const ArrayPtr\<String\>\& | [Array](../../array/) di stringhe separatrici. Se vuoto, non viene effettuata alcuna divisione. |
+| separators | const ArrayPtr\<String\>\& | [Array](../../array/) di stringhe separatrici. Se vuoto, non viene eseguita alcuna divisione. |
 | opt | StringSplitOptions | Opzioni di divisione. |
 
 ### ReturnValue
@@ -195,7 +189,6 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -203,7 +196,7 @@ ArrayPtr<String> System::String::Split(const ArrayPtr<String> &separators, Strin
 ## String::Split(const String\&, int, StringSplitOptions) const method
 
 
-Dividi la stringa per sottostringa.
+Divide la stringa per sottostringa.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const String &separator, int count, StringSplitOptions opt=StringSplitOptions::None) const
@@ -212,7 +205,7 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| separatore | const String\& | Sottostringa che funge da separatore. Se vuota, il carattere di spazio agisce da separatore. |
+| separator | const String\\& | Sottostringa usata come separatore. Se vuota, il carattere di spazio agisce da separatore. |
 | count | int | Numero massimo di elementi nell'array delle divisioni. |
 | opt | StringSplitOptions | Opzioni di divisione. |
 
@@ -223,7 +216,6 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -231,7 +223,7 @@ ArrayPtr<String> System::String::Split(const String &separator, int count, Strin
 ## String::Split(const String\&, StringSplitOptions) const method
 
 
-Dividi la stringa per sottostringa.
+Divide la stringa per sottostringa.
 
 ```cpp
 ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptions opt=StringSplitOptions::None) const
@@ -240,7 +232,7 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| separatore | const String\& | Sottostringa che funge da separatore. Se vuota, il carattere di spazio agisce da separatore. |
+| separator | const String\\& | Sottostringa usata come separatore. Se vuota, il carattere di spazio agisce da separatore. |
 | opt | StringSplitOptions | Opzioni di divisione. |
 
 ### ReturnValue
@@ -250,7 +242,6 @@ ArrayPtr<String> System::String::Split(const String &separator, StringSplitOptio
 ## Vedi anche
 
 * Typedef [ArrayPtr](../../arrayptr/)
-* Class [String](../)
 * Enum [StringSplitOptions](../../stringsplitoptions/)
 * Class [String](../)
 * Namespace [System](../../)

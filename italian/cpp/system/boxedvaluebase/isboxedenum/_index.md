@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::IsBoxedEnum metodo"
+title: "Metodo System::BoxedValueBase::IsBoxedEnum"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font per C++"
-description: "System::BoxedValueBase::IsBoxedEnum metodo. Determina se l'oggetto corrente rappresenta un valore boxed di tipo enum in C++."
+description: "Metodo System::BoxedValueBase::IsBoxedEnum. Determina se l'oggetto corrente rappresenta un valore boxed di tipo enum in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/boxedvaluebase/isboxedenum/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddPie metodo"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddPie method"
 linktitle: "AddPie"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddPie metodo. Aggiunge il contorno specificato della forma a torta al percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddPie method. Aggiunge il contorno specificato della forma a torta al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addpie/
@@ -43,8 +43,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(float x, float y, float wi
 | --- | --- | --- |
 | x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
-| larghezza | float | La larghezza del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
-| altezza | float | L'altezza del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
+| larghezza | float | La larghezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
+| altezza | float | L'altezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
 | startAngle | float | Specifica l'angolo iniziale della torta in gradi, misurato in senso orario dall'asse X |
 | sweepAngle | float | Specifica l'angolo tra l'angolo iniziale e la fine della torta |
 
@@ -67,8 +67,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPie(int x, int y, int width, i
 | --- | --- | --- |
 | x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
 | y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
-| larghezza | int | La larghezza del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
-| altezza | int | L'altezza del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
+| larghezza | int | La larghezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
+| altezza | int | L'altezza dell'angolo in alto a sinistra del rettangolo che delimita l'ellisse da cui viene disegnata la torta |
 | startAngle | float | Specifica l'angolo iniziale della torta in gradi, misurato in senso orario dall'asse X |
 | sweepAngle | float | Specifica l'angolo tra l'angolo iniziale e la fine della torta |
 

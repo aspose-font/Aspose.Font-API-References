@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_TimeSeparator(const String &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Carattere separatore dei componenti di tempo. |
+| valore | const String\\& | Carattere separatore dei componenti dell'ora. |
 
 ## Vedi anche
 

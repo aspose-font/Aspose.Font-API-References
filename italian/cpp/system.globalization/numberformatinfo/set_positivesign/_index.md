@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_PositiveSign"
+title: "System::Globalization::NumberFormatInfo::set_PositiveSign method"
 linktitle: "set_PositiveSign"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_PositiveSign. Imposta il segno positivo in C++."
+description: "System::Globalization::NumberFormatInfo::set_PositiveSign method. Imposta il segno positivo in C++."
 type: docs
 weight: 5900
 url: /it/cpp/system.globalization/numberformatinfo/set_positivesign/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PositiveSign(const String &val
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Segno positivo. |
+| valore | const String\\& | Segno positivo. |
 
 ## Vedi anche
 

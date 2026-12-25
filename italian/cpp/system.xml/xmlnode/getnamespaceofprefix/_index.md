@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::GetNamespaceOfPrefix metodo"
 linktitle: "GetNamespaceOfPrefix"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNode::GetNamespaceOfPrefix. Cerca la dichiarazione xmlns più vicina per il prefisso fornito che è nel contesto del nodo corrente e restituisce l'URI dello spazio dei nomi nella dichiarazione in C++."
+description: "System::Xml::XmlNode::GetNamespaceOfPrefix metodo. Cerca la dichiarazione xmlns più vicina per il prefisso fornito che è in ambito per il nodo corrente e restituisce l'URI dello spazio dei nomi nella dichiarazione in C++."
 type: docs
 weight: 2800
 url: /it/cpp/system.xml/xmlnode/getnamespaceofprefix/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::GetNamespaceOfPrefix(String prefix)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | Stringa | Il prefisso il cui URI dello spazio dei nomi si desidera trovare. |
+| prefisso | Stringa | Il prefisso il cui URI dello spazio dei nomi vuoi trovare. |
 
 ### ReturnValue
 

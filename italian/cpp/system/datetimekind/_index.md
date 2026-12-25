@@ -4,7 +4,7 @@ linktitle: "DateTimeKind"
 second_title: "Aspose.Font per C++"
 description: "enum System::DateTimeKind. I valori di enumerazione rappresentano i tipi di data e ora in C++."
 type: docs
-weight: 8000
+weight: 8900
 url: /it/cpp/system/datetimekind/
 ---
 ## DateTimeKind enum

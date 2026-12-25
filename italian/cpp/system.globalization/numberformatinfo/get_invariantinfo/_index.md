@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::NumberFormatInfo::get_InvariantInfo metodo"
+title: "Metodo get_InvariantInfo di System::Globalization::NumberFormatInfo"
 linktitle: "get_InvariantInfo"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::NumberFormatInfo::get_InvariantInfo metodo. Ottiene le informazioni sul formato numerico definite dalla cultura invariata in C++."

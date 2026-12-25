@@ -1,10 +1,10 @@
 ---
-title: "metodo System::DynamicCast_noexcept"
-linktitle: "CastDinamico_noexcept"
+title: "System::DynamicCast_noexcept method"
+linktitle: "DynamicCast_noexcept"
 second_title: "Aspose.Font per C++"
-description: "metodo System::DynamicCast_noexcept. Cast obsoleti vecchi. Verrà rimosso nelle versioni future di C++."
+description: "System::DynamicCast_noexcept method. Vecchi cast obsoleti. Verranno rimossi nelle versioni future in C++."
 type: docs
-weight: 17700
+weight: 19200
 url: /it/cpp/system/dynamiccast_noexcept/
 ---
 ## System::DynamicCast_noexcept(const TFrom\&) method
@@ -32,7 +32,7 @@ Risultato del cast se il cast è consentito o nullptr altrimenti.
 ## Osservazioni
 
 
-Esegue cast dinamico su oggetti [Exception](../exception/). ## Deprecated
+Esegue il cast dinamico su oggetti [Exception](../exception/). ## Deprecated
 Mantenuto per compatibilità retroattiva. Usa AsCast invece.
 
 ## Vedi anche
@@ -42,7 +42,7 @@ Mantenuto per compatibilità retroattiva. Usa AsCast invece.
 ## System::DynamicCast_noexcept(SmartPtr\<TFrom\> const\&) method
 
 
-Esegue cast dinamico su oggetti [SmartPtr](../smartptr/).
+Esegue il cast dinamico su oggetti [SmartPtr](../smartptr/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<!IsExceptionWrapper<TTo>::value, typenameCastResult<TTo>::type>::type System::DynamicCast_noexcept(SmartPtr<TFrom> const &obj) noexcept
@@ -73,7 +73,7 @@ Mantenuto per compatibilità retroattiva. Usa AsCast invece.
 ## System::DynamicCast_noexcept(SmartPtr\<TFrom\>) method
 
 
-Esegue cast dinamico su oggetti verso oggetti [Exception](../exception/).
+Esegue il cast dinamico su oggetti verso oggetti [Exception](../exception/).
 
 ```cpp
 template<typename TTo,typename TFrom> std::enable_if<std::is_same<System::Object, TFrom>::value &&IsExceptionWrapper<TTo>::value, TTo>::type System::DynamicCast_noexcept(SmartPtr<TFrom> obj) noexcept

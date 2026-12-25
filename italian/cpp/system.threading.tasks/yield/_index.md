@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::Yield"
+title: "System::Threading::Tasks::Yield metodo"
 linktitle: "Yield"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::Yield. Crea un task attendibile che restituisce in modo asincrono il controllo al contesto corrente quando viene atteso in C++."
+description: "System::Threading::Tasks::Yield metodo. Crea un'attività attendibile che restituisce in modo asincrono al contesto corrente quando viene attesa in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.threading.tasks/yield/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/yield/
 ## System::Threading::Tasks::Yield method
 
 
-Crea un task attendibile che restituisce in modo asincrono il controllo al contesto corrente quando viene atteso.
+Crea un'attività attendibile che restituisce in modo asincrono al contesto corrente quando viene attesa.
 
 ```cpp
 Runtime::CompilerServices::YieldAwaitable System::Threading::Tasks::Yield()

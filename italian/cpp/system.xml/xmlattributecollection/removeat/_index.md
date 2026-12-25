@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::RemoveAt method"
+title: "System::Xml::XmlAttributeCollection::RemoveAt metodo"
 linktitle: "RemoveAt"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttributeCollection::RemoveAt method. Rimuove l'attributo corrispondente all'indice specificato dalla raccolta in C++."
+description: "System::Xml::XmlAttributeCollection::RemoveAt metodo. Rimuove l'attributo corrispondente all'indice specificato dalla raccolta in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml/xmlattributecollection/removeat/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlattributecollection/removeat/
 ## XmlAttributeCollection::RemoveAt method
 
 
-Rimuove l'attributo corrispondente all'indice specificato dalla raccolta.
+Rimuove l'attributo corrispondente all'indice specificato dalla collezione.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::RemoveAt(int32_t i)

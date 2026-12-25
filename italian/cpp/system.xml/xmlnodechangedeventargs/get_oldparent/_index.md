@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeChangedEventArgs::get_OldParent metodo"
+title: "System::Xml::XmlNodeChangedEventArgs::get_OldParent method"
 linktitle: "get_OldParent"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeChangedEventArgs::get_OldParent metodo. Restituisce il valore di XmlNode::get_ParentNode prima dell'inizio dell'operazione in C++."
+description: "System::Xml::XmlNodeChangedEventArgs::get_OldParent method. Restituisce il valore di XmlNode::get_ParentNode prima dell'inizio dell'operazione in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlnodechangedeventargs/get_oldparent/

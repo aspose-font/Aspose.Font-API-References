@@ -2,15 +2,15 @@
 title: "System::Drawing::Image::RotateFlip metodo"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Image::RotateFlip metodo. Ruota l'immagine a multipli di 90 gradi e la capovolge in C++."
+description: "System::Drawing::Image::RotateFlip metodo. Ruota l'immagine di un multiplo di 90 gradi e la capovolge in C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /it/cpp/system.drawing/image/rotateflip/
 ---
 ## Image::RotateFlip method
 
 
-Ruota l'immagine di un multiplo di 90 gradi e capovolge.
+Ruota l'immagine a un multiplo di 90 gradi e capovolge.
 
 ```cpp
 virtual void System::Drawing::Image::RotateFlip(RotateFlipType rotate_flip_type)

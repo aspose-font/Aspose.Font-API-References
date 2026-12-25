@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Decimal::Zero"
+title: "System::Decimal::Zero campo"
 linktitle: "Zero"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Decimal::Zero. Rappresenta il numero 0 in C++."
+description: "System::Decimal::Zero campo. Rappresenta il numero 0 in C++."
 type: docs
 weight: 6400
 url: /it/cpp/system/decimal/zero/

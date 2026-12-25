@@ -28,6 +28,5 @@ Il più piccolo valore intero che è maggiore o uguale a **d**
 ## Vedi anche
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

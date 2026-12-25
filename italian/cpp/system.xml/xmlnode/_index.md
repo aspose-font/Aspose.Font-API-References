@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XmlNode"
+title: "System::Xml::XmlNode class"
 linktitle: "XmlNode"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::XmlNode. Rappresenta un singolo nodo nel documento XML in C++."
+description: "System::Xml::XmlNode class. Rappresenta un singolo nodo nel documento XML in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.xml/xmlnode/
@@ -23,7 +23,7 @@ class XmlNode : public System::Collections::Generic::IEnumerable<SharedPtr<Syste
 | --- | --- |
 | virtual [AppendChild](./appendchild/)(SharedPtr\<XmlNode\>) | Aggiunge il nodo specificato alla fine dell'elenco dei nodi figlio di questo nodo. |
 | virtual [Clone](./clone/)() | Crea un duplicato di questo nodo. |
-| virtual [CloneNode](./clonenode/)(bool) | Crea un duplicato del nodo, quando sovrascritto in una classe derivata. |
+| virtual [CloneNode](./clonenode/)(bool) | Crea una copia duplicata del nodo, quando sovrascritto in una classe derivata. |
 | [CreateNavigator](./createnavigator/)() override | Crea un XPathNavigator per navigare questo oggetto. |
 | virtual [get_Attributes](./get_attributes/)() | Restituisce una [XmlAttributeCollection](../xmlattributecollection/) contenente gli attributi di questo nodo. |
 | virtual [get_BaseURI](./get_baseuri/)() | Restituisce l'URI di base del nodo corrente. |
@@ -45,16 +45,16 @@ class XmlNode : public System::Collections::Generic::IEnumerable<SharedPtr<Syste
 | virtual [get_Prefix](./get_prefix/)() | Restituisce il prefisso dello spazio dei nomi di questo nodo. |
 | virtual [get_PreviousSibling](./get_previoussibling/)() | Restituisce il nodo immediatamente precedente a questo nodo. |
 | virtual [get_PreviousText](./get_previoustext/)() | Restituisce il nodo di testo che precede immediatamente questo nodo. |
-| virtual [get_SchemaInfo](./get_schemainfo/)() | Restituisce l'infoset post-validazione dello schema che è stato assegnato a questo nodo a seguito della validazione dello schema. |
+| virtual [get_SchemaInfo](./get_schemainfo/)() | Restituisce l'infoset di post-validazione dello schema che è stato assegnato a questo nodo come risultato della validazione dello schema. |
 | virtual [get_Value](./get_value/)() | Restituisce il valore del nodo. |
 | [GetEnumerator](./getenumerator/)() override | Restituisce un enumeratore che itera attraverso i nodi figlio nel nodo corrente. |
 | virtual [GetNamespaceOfPrefix](./getnamespaceofprefix/)(String) | Cerca la dichiarazione **xmlns** più vicina per il prefisso fornito che è in ambito per il nodo corrente e restituisce l'URI dello spazio dei nomi nella dichiarazione. |
 | virtual [GetPrefixOfNamespace](./getprefixofnamespace/)(String) | Cerca la dichiarazione **xmlns** più vicina per l'URI dello spazio dei nomi fornito che è in ambito per il nodo corrente e restituisce il prefisso definito in quella dichiarazione. |
 | virtual [idx_get](./idx_get/)(String) | Restituisce il primo elemento figlio con il [XmlNode::get_Name](./get_name/) specificato. |
-| virtual [idx_get](./idx_get/)(String, String) | Restituisce il primo elemento figlio con i valori [XmlNode::get_LocalName](./get_localname/) e [XmlNode::get_NamespaceURI](./get_namespaceuri/) specificati. |
+| virtual [idx_get](./idx_get/)(String, String) | Restituisce il primo elemento figlio con i valori specificati di [XmlNode::get_LocalName](./get_localname/) e [XmlNode::get_NamespaceURI](./get_namespaceuri/). |
 | virtual [InsertAfter](./insertafter/)(SharedPtr\<XmlNode\>, SharedPtr\<XmlNode\>) | Inserisce il nodo specificato immediatamente dopo il nodo di riferimento specificato. |
 | virtual [InsertBefore](./insertbefore/)(SharedPtr\<XmlNode\>, SharedPtr\<XmlNode\>) | Inserisce il nodo specificato immediatamente prima del nodo di riferimento specificato. |
-| virtual [Normalize](./normalize/)() | Colloca tutti i nodi [XmlText](../xmltext/) nella profondità completa del sotto-albero sotto questo [XmlNode](./) in una forma "normale" dove solo il markup (cioè tag, commenti, istruzioni di elaborazione, sezioni CDATA e riferimenti a entità) separa i nodi [XmlText](../xmltext/), ovvero non ci sono nodi [XmlText](../xmltext/) adiacenti. |
+| virtual [Normalize](./normalize/)() | Trasforma tutti i nodi [XmlText](../xmltext/) nella profondità completa del sotto-albero sotto questo [XmlNode](./) in una forma "normale" dove solo il markup (cioè tag, commenti, istruzioni di elaborazione, sezioni CDATA e riferimenti a entità) separa i nodi [XmlText](../xmltext/), ovvero non ci sono nodi [XmlText](../xmltext/) adiacenti. |
 | virtual [PrependChild](./prependchild/)(SharedPtr\<XmlNode\>) | Aggiunge il nodo specificato all'inizio dell'elenco dei nodi figlio per questo nodo. |
 | virtual [RemoveAll](./removeall/)() | Rimuove tutti i nodi figlio e/o gli attributi del nodo corrente. |
 | virtual [RemoveChild](./removechild/)(SharedPtr\<XmlNode\>) | Rimuove il nodo figlio specificato. |
@@ -67,12 +67,12 @@ class XmlNode : public System::Collections::Generic::IEnumerable<SharedPtr<Syste
 | virtual [set_InnerXml](./set_innerxml/)(String) | Imposta il markup che rappresenta solo i nodi figlio di questo nodo. |
 | virtual [set_Prefix](./set_prefix/)(String) | Imposta il prefisso dello spazio dei nomi di questo nodo. |
 | virtual [set_Value](./set_value/)(String) | Imposta il valore del nodo. |
-| virtual [Supports](./supports/)(String, String) | Verifica se l'implementazione DOM implementa una funzionalità specifica. |
-| virtual [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) | Salva tutti i nodi figlio del nodo nello [XmlWriter](../xmlwriter/) specificato, quando sovrascritto in una classe derivata. |
-| virtual [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) | Salva il nodo corrente nello [XmlWriter](../xmlwriter/) specificato, quando sovrascritto in una classe derivata. |
+| virtual [Supports](./supports/)(String, String) | Verifica se l'implementazione DOM supporta una funzionalità specifica. |
+| virtual [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) | Salva tutti i nodi figlio del nodo nel [XmlWriter](../xmlwriter/) specificato, quando sovrascritto in una classe derivata. |
+| virtual [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) | Salva il nodo corrente nel [XmlWriter](../xmlwriter/) specificato, quando sovrascritto in una classe derivata. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Vedi anche

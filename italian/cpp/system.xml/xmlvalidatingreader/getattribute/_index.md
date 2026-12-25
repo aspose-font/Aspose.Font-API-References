@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::GetAttribute metodo"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::GetAttribute metodo. Restituisce il valore dell'attributo con l'indice specificato in C++."
+description: "Metodo System::Xml::XmlValidatingReader::GetAttribute. Restituisce il valore dell'attributo con l'indice specificato in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmlvalidatingreader/getattribute/
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::GetAttribute(int32_t i) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | int32_t | L'indice dell'attributo. L'indice parte da zero. (Il primo attributo ha indice 0.) |
+| i | int32_t | L'indice dell'attributo. L'indice è basato su zero. (Il primo attributo ha indice 0.) |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ String System::Xml::XmlValidatingReader::GetAttribute(String localName, String n
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse method"
+title: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse method. Converte una stringa fornita in un'istanza della classe StringWithQualityHeaderValue in C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::Parse metodo. Converte una stringa fornita in un'istanza della classe StringWithQualityHeaderValue in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/stringwithqualityheadervalue/parse/
@@ -28,7 +28,6 @@ Un'istanza della classe [RangeHeaderValue](../../rangeheadervalue/).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

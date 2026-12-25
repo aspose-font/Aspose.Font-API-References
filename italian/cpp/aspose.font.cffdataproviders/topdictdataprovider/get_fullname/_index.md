@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FullName metodo"
 linktitle: "get_FullName"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FullName metodo. Ottiene/Imposta FullName in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_FullName metodo. Ottiene/imposta FullName in C++."
 type: docs
 weight: 1100
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_fullname/

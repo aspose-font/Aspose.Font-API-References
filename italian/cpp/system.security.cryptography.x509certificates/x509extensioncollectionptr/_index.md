@@ -2,9 +2,9 @@
 title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr class"
 linktitle: "X509ExtensionCollectionPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr class. Puntatore a una collezione di estensioni X509. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Dovrebbe essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr class. Puntatore a una collezione di estensioni X509. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento const in C++."
 type: docs
-weight: 1400
+weight: 1700
 url: /it/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/
 ---
 ## X509ExtensionCollectionPtr class

@@ -19,11 +19,11 @@ static bool System::UriParser::IsKnownScheme(const String &schemeName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| schemeName | const String\& | Il nome dello schema da verificare |
+| schemeName | const String\\& | Il nome dello schema da verificare |
 
 ### ReturnValue
 
-True se **schemeName** è stato registrato; altrimenti, false
+Vero se **schemeName** è stato registrato; altrimenti, falso
 
 ## Vedi anche
 

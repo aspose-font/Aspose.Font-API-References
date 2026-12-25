@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform method"
 linktitle: "ResetTransform"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform method. Reimposta la matrice di trasformazione dell'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::ResetTransform method. Ripristina la matrice di trasformazione dell'oggetto corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/resettransform/

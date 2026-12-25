@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Text::RegularExpressions::GroupCollection::Add"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Text::RegularExpressions::GroupCollection::Add. Disabilita l'aggiunta di elementi nella collezione in C++."
 type: docs

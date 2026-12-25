@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Console::get_Out"
+title: "System::Console::get_Out metodo"
 linktitle: "get_Out"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Console::get_Out. Restituisce un puntatore condiviso che punta all'oggetto che rappresenta lo stream di output standard in C++."
+description: "System::Console::get_Out metodo. Restituisce un puntatore condiviso che punta all'oggetto che rappresenta lo stream di output standard in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/console/get_out/

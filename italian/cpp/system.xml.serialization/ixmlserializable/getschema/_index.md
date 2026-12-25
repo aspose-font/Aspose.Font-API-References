@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.serialization/ixmlserializable/getschema/
 ## IXmlSerializable::GetSchema method
 
 
-Un oggetto XmlSchema che descrive la rappresentazione XML dell'oggetto restituita dal metodo [WriteXml()](../writexml/) e accettata dal metodo [ReadXml()](../readxml/).
+Un oggetto XmlSchema che descrive la rappresentazione XML dell'oggetto restituito dal metodo [WriteXml()](../writexml/) e accettato dal metodo [ReadXml()](../readxml/).
 
 ```cpp
 virtual System::SharedPtr<System::Xml::Schema::XmlSchema> System::Xml::Serialization::IXmlSerializable::GetSchema()=0

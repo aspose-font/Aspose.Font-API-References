@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA256Managed::SHA256Managed costruttore"
+title: "Costruttore System::Security::Cryptography::SHA256Managed::SHA256Managed"
 linktitle: "SHA256Managed"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SHA256Managed::SHA256Managed costruttore. Costruttore in C++."
+description: "Costruttore System::Security::Cryptography::SHA256Managed::SHA256Managed. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.security.cryptography/sha256managed/sha256managed/

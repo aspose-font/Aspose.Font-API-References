@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::ContainsParsedValue method"
+title: "System::Net::Http::Headers::HttpHeaders::ContainsParsedValue metodo"
 linktitle: "ContainsParsedValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::ContainsParsedValue method. Verifica se l'intestazione contiene il valore specificato in C++."
+description: "System::Net::Http::Headers::HttpHeaders::ContainsParsedValue metodo. Verifica se l'intestazione contiene il valore specificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http.headers/httpheaders/containsparsedvalue/
@@ -24,13 +24,12 @@ bool System::Net::Http::Headers::HttpHeaders::ContainsParsedValue(String name, S
 
 ### ReturnValue
 
-Vero se l'intestazione contiene il valore specificato, altrimenti falso.
+True se l'intestazione contiene il valore specificato, altrimenti false.
 
 ## Vedi anche
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

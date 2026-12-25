@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlTextReader::get_LineNumber"
+title: "System::Xml::XmlTextReader::get_LineNumber metodo"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlTextReader::get_LineNumber. Restituisce il numero di riga corrente in C++."
+description: "System::Xml::XmlTextReader::get_LineNumber metodo. Restituisce il numero di riga corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmltextreader/get_linenumber/

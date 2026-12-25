@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Version::get_Major"
+title: "System::Version::get_Major metodo"
 linktitle: "get_Major"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Version::get_Major. Restituisce la versione principale in C++."
+description: "System::Version::get_Major metodo. Restituisce la versione maggiore in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/version/get_major/

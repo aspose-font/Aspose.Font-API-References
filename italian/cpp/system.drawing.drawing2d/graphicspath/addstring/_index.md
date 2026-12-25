@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddString metodo"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddString method"
 linktitle: "AddString"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddString metodo. Aggiunge una stringa di testo al percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddString method. Aggiunge una stringa di testo al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addstring/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | const String\& | Il testo da aggiungere |
+| testo | const String\\& | Il testo da aggiungere |
 | famiglia | const SharedPtr\<FontFamily\>\& | La famiglia di caratteri utilizzata per disegnare il testo |
 | style | int | Un valore di enumerazione [FontStyle](../../../system.drawing/fontstyle/) che specifica lo stile del carattere da utilizzare |
 | emSize | float | L'altezza della casella quadrata em che delimita ogni carattere della stringa |
@@ -48,7 +48,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | const String\& | Il testo da aggiungere |
+| testo | const String\\& | Il testo da aggiungere |
 | famiglia | const SharedPtr\<FontFamily\>\& | La famiglia di caratteri utilizzata per disegnare il testo |
 | style | int | Un valore di enumerazione [FontStyle](../../../system.drawing/fontstyle/) che specifica lo stile del carattere da utilizzare |
 | emSize | float | L'altezza della casella quadrata em che delimita ogni carattere della stringa |
@@ -77,7 +77,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | const String\& | Il testo da aggiungere |
+| testo | const String\\& | Il testo da aggiungere |
 | famiglia | const SharedPtr\<FontFamily\>\& | La famiglia di caratteri utilizzata per disegnare il testo |
 | style | int | Un valore di enumerazione [FontStyle](../../../system.drawing/fontstyle/) che specifica lo stile del carattere da utilizzare |
 | emSize | float | L'altezza della casella quadrata em che delimita ogni carattere della stringa |
@@ -106,7 +106,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| testo | const String\& | Il testo da aggiungere |
+| testo | const String\\& | Il testo da aggiungere |
 | famiglia | const SharedPtr\<FontFamily\>\& | La famiglia di caratteri utilizzata per disegnare il testo |
 | style | int | Un valore di enumerazione [FontStyle](../../../system.drawing/fontstyle/) che specifica lo stile del carattere da utilizzare |
 | emSize | float | L'altezza della casella quadrata em che delimita ogni carattere della stringa |

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Printing::PaperSize::set_PaperName"
+title: "System::Drawing::Printing::PaperSize::set_PaperName metodo"
 linktitle: "set_PaperName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Printing::PaperSize::set_PaperName. Imposta il nome del tipo di carta in C++."
+description: "System::Drawing::Printing::PaperSize::set_PaperName metodo. Imposta il nome del tipo di carta in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing.printing/papersize/set_papername/

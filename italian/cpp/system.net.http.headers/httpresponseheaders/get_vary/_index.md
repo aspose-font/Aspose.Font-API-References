@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary metodo"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary method"
 linktitle: "get_Vary"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary metodo. Restituisce un valore dell'intestazione ''Vary'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Vary method. Restituisce un valore dell'intestazione ''Vary'' in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.net.http.headers/httpresponseheaders/get_vary/

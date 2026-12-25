@@ -4,7 +4,7 @@ linktitle: "get_Assembly"
 second_title: "Aspose.Font per C++"
 description: "System::TypeInfo::get_Assembly metodo. NON IMPLEMENTATO. Restituisce un puntatore all'assembly in cui è dichiarato il tipo rappresentato dall'oggetto corrente in C++."
 type: docs
-weight: 900
+weight: 1000
 url: /it/cpp/system/typeinfo/get_assembly/
 ---
 ## TypeInfo::get_Assembly method

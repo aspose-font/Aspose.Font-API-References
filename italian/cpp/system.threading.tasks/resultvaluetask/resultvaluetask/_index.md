@@ -2,7 +2,7 @@
 title: "Costruttore System::Threading::Tasks::ResultValueTask::ResultValueTask"
 linktitle: "ResultValueTask"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Threading::Tasks::ResultValueTask::ResultValueTask. Costruisce un ResultValueTask vuoto e non inizializzato in C++."
+description: "Costruttore System::Threading::Tasks::ResultValueTask::ResultValueTask. Crea un ResultValueTask vuoto e non inizializzato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
 ## ResultValueTask::ResultValueTask() constructor
 
 
-Costruisce un [ResultValueTask](../) vuoto e non inizializzato.
+Crea un [ResultValueTask](../) vuoto e non inizializzato.
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
@@ -39,7 +39,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| task | const RTaskPtr\<T\>\& | L'attività da avvolgere. Può essere null per un'attività vuota. |
+| attività | const RTaskPtr\<T\>\& | L'attività da avvolgere. Può essere null per un'attività vuota. |
 ## Osservazioni
 
 

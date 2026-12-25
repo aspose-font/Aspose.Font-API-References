@@ -1,8 +1,8 @@
 ---
-title: "classe System::Web::Services::Soap12"
+title: "System::Web::Services::Soap12 classe"
 linktitle: "Soap12"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Web::Services::Soap12. Contiene le costanti stringa della versione 1.2 di SOAP in C++."
+description: "System::Web::Services::Soap12 classe. Contiene le costanti stringa della versione 1.2 di SOAP in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services/soap12/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services/soap12/
 ## Soap12 class
 
 
-Contiene le costanti stringa di SOAP versione 1.2.
+Contiene le costanti stringa della versione 1.2 di SOAP.
 
 ```cpp
 class Soap12

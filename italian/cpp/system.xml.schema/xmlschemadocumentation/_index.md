@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaDocumentation classe"
 linktitle: "XmlSchemaDocumentation"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation classe. Rappresenta l'elemento di documentazione dello XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe specifica le informazioni da leggere o utilizzare da parte degli esseri umani all'interno di un'annotazione in C++."
+description: "System::Xml::Schema::XmlSchemaDocumentation classe. Rappresenta l'elemento documentation dello XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe specifica le informazioni da leggere o utilizzare da parte degli esseri umani all'interno di un'annotazione in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.xml.schema/xmlschemadocumentation/
@@ -28,14 +28,14 @@ class XmlSchemaDocumentation : public System::Xml::Schema::XmlSchemaObject
 | [set_Source](./set_source/)(const String\&) | Imposta la sorgente Uniform Resource Identifier (URI) delle informazioni. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

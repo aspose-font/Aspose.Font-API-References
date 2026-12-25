@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName metodo"
 linktitle: "get_UniqueKeyContainerName"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName metodo. Restituisce un nome di contenitore unico in C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_UniqueKeyContainerName metodo. Ottiene un nome contenitore unico in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.security.cryptography/cspkeycontainerinfo/get_uniquekeycontainername/

@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerator class"
+title: "classe System::Collections::Generic::IEnumerator"
 linktitle: "IEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::IEnumerator class. Interfaccia di enumeratore che può essere usata per iterare attraverso alcuni elementi. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Collections::Generic::IEnumerator. Interfaccia dell'enumeratore che può essere usata per iterare attraverso alcuni elementi. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /it/cpp/system.collections.generic/ienumerator/
 ---
 ## IEnumerator class
 
 
-Interfaccia dell'enumeratore che può essere usata per iterare attraverso alcuni elementi. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarlo alle funzioni come argomento.
+Interfaccia dell'enumeratore che può essere usata per iterare attraverso alcuni elementi. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 template<typename T>class IEnumerator : public virtual System::IDisposable,
@@ -21,15 +21,15 @@ template<typename T>class IEnumerator : public virtual System::IDisposable,
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo di elemento. |
+| T | Tipo elemento. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [AsVirtualizedIterator](./asvirtualizediterator/)() | Prepara l'iteratore per essere usato dalla classe VirtualizedIterator. |
 | [CloneIterator](./cloneiterator/)() const override | Clona l'iteratore corrente. |
-| virtual [Current](./current/)() const | Restituisce l'elemento corrente. |
-| virtual [get_Current](./get_current/)() const | Restituisce l'elemento corrente. |
+| virtual [Current](./current/)() const | Ottiene l'elemento corrente. |
+| virtual [get_Current](./get_current/)() const | Ottiene l'elemento corrente. |
 | [IEnumerator](./ienumerator/)() |  |
 | [IncrementIterator](./incrementiterator/)() override | Sposta l'iteratore avanti di un passo. |
 | [InitializeIterator](./initializeiterator/)() override | Esegue la prima chiamata a [MoveNext()](./movenext/) e prepara l'oggetto enumeratore per essere usato da VirtualizedIterator. |
@@ -39,7 +39,7 @@ template<typename T>class IEnumerator : public virtual System::IDisposable,
 | virtual [~IEnumerator](./~ienumerator/)() |  |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ValueType](./valuetype/) | Tipo valore. |
 ## Osservazioni
@@ -58,7 +58,7 @@ int main()
   // Crea l'istanza della classe List.
   auto collection = MakeObject<List<int>>();
 
-  // Riempi la lista.
+  // Riempie la lista.
   collection->Add(1);
   collection->Add(2);
   collection->Add(3);

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::Decrypt"
+title: "System::Security::Cryptography::RSACryptoServiceProvider::Decrypt metodo"
 linktitle: "Decrypt"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSACryptoServiceProvider::Decrypt. Decifra i dati di input usando la modalità di padding specificata in C++."
+description: "System::Security::Cryptography::RSACryptoServiceProvider::Decrypt metodo. Decripta i dati di input usando la modalità di padding specificata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/rsacryptoserviceprovider/decrypt/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(B
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) array da decrittare. |
+| data | ByteArrayPtr | array di [Byte](../../../system/byte/) da decrittare. |
 | padding | SharedPtr\<RSAEncryptionPadding\> | Modalità di padding. |
 
 ### ReturnValue
@@ -46,12 +46,12 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| rgb | const ByteArrayPtr\& | [Data](../../../system.data/) da decifrare. |
+| rgb | const ByteArrayPtr\& | [Data](../../../system.data/) da decrittare. |
 | use_oaep | bool | True per usare il padding OAEP, false per usare il padding PKCS#1 v1.5. |
 
 ### ReturnValue
 
-Array di dati decifrati.
+Array di dati decrittati.
 
 ## Vedi anche
 

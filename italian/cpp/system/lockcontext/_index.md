@@ -4,13 +4,13 @@ linktitle: "LockContext"
 second_title: "Aspose.Font per C++"
 description: "System::LockContext class. Oggetto guardia che implementa l'istruzione lock() di C# in C++."
 type: docs
-weight: 4300
+weight: 4700
 url: /it/cpp/system/lockcontext/
 ---
 ## LockContext class
 
 
-Oggetto di guardia che implementa l'istruzione lock() di C#.
+Oggetto guardia che implementa l'istruzione lock() di C#.
 
 ```cpp
 class LockContext

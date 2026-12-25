@@ -1,8 +1,8 @@
 ---
-title: "System::EnumValues::~EnumValues metodo"
+title: "System::EnumValues::~EnumValues method"
 linktitle: "~EnumValues"
 second_title: "Aspose.Font per C++"
-description: "System::EnumValues::~EnumValues metodo. Distruttore in C++."
+description: "System::EnumValues::~EnumValues method. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/enumvalues/~enumvalues/

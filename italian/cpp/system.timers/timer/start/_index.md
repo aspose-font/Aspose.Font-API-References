@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Timers::Timer::Start"
-linktitle: "Start"
+linktitle: "Inizio"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Timers::Timer::Start. Avvia il timer. Non riavvia il conteggio del tempo se il timer è già in esecuzione in C++."
 type: docs

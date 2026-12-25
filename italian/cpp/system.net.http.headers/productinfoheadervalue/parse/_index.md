@@ -28,7 +28,6 @@ Un'istanza della classe [ProductInfoHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductInfoHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ProductInfoHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

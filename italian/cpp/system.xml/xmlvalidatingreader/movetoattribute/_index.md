@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::MoveToAttribute metodo"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::MoveToAttribute metodo. Si sposta sull'attributo con l'indice specificato in C++."
+description: "System::Xml::XmlValidatingReader::MoveToAttribute metodo. Si sposta all'attributo con l'indice specificato in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml/xmlvalidatingreader/movetoattribute/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/movetoattribute/
 ## XmlValidatingReader::MoveToAttribute(int32_t) method
 
 
-Si sposta sull'attributo con l'indice specificato.
+Sposta al attributo con l'indice specificato.
 
 ```cpp
 void System::Xml::XmlValidatingReader::MoveToAttribute(int32_t i) override
@@ -29,7 +29,7 @@ void System::Xml::XmlValidatingReader::MoveToAttribute(int32_t i) override
 ## XmlValidatingReader::MoveToAttribute(String, String) method
 
 
-Si sposta sull'attributo con il nome locale e l'Uniform Resource Identifier (URI) dello spazio dei nomi specificati.
+Si sposta all'attributo con il nome locale e lo spazio dei nomi Uniform Resource Identifier (URI) specificati.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String namespaceURI) override
@@ -39,7 +39,7 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 
@@ -54,7 +54,7 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String 
 ## XmlValidatingReader::MoveToAttribute(String) method
 
 
-Si sposta sull'attributo con il nome specificato.
+Sposta al attributo con il nome specificato.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToAttribute(String name) override

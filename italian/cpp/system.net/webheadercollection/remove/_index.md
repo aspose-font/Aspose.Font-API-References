@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebHeaderCollection::Remove"
+title: "System::Net::WebHeaderCollection::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebHeaderCollection::Remove. Rimuove l'intestazione della richiesta specificata in C++."
+description: "System::Net::WebHeaderCollection::Remove metodo. Rimuove l'intestazione della richiesta specificata in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net/webheadercollection/remove/

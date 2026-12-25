@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Name method"
+title: "System::Xml::XmlProcessingInstruction::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlProcessingInstruction::get_Name method. Restituisce il nome qualificato del nodo in C++."
+description: "System::Xml::XmlProcessingInstruction::get_Name metodo. Restituisce il nome qualificato del nodo in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlprocessinginstruction/get_name/

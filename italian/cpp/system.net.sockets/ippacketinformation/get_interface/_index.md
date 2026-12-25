@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::IPPacketInformation::get_Interface metodo"
 linktitle: "get_Interface"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::IPPacketInformation::get_Interface metodo. Restituisce le informazioni sull'interfaccia di rete in C++."
+description: "System::Net::Sockets::IPPacketInformation::get_Interface metodo. Restituisce le informazioni dell'interfaccia di rete in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.sockets/ippacketinformation/get_interface/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::IPPacketInformation::get_Interface()
 
 ### ReturnValue
 
-Le informazioni sull'interfaccia di rete.
+Le informazioni dell'interfaccia di rete.
 
 ## Vedi anche
 

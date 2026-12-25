@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::GetMonthsInYear method"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::KoreanCalendar::GetMonthsInYear method. Informazioni RTTI in C++."
+description: "Metodo System::Globalization::KoreanCalendar::GetMonthsInYear. Informazioni RTTI in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.globalization/koreancalendar/getmonthsinyear/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## KoreanCalendar::GetMonthsInYear(int, int) const method
 
 
-Restituisce il numero di mesi nell'anno specificato.
+Ottiene il numero di mesi nell'anno specificato.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetMonthsInYear(int year, int era) const override
@@ -33,12 +33,12 @@ int System::Globalization::KoreanCalendar::GetMonthsInYear(int year, int era) co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anno | int | Anno per ottenere il numero di mesi. |
+| anno | int | Anno per cui ottenere il numero di mesi. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Numero di mesi nell'anno specificato dell'era specificata.
+Numero di mesi nell'anno specificato di era specificata.
 
 ## Vedi anche
 

@@ -1,16 +1,16 @@
 ---
-title: "System::Reflection::PropertyInfo classe"
+title: "classe System::Reflection::PropertyInfo"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::PropertyInfo classe. Rappresenta le informazioni sulla proprietà in C++."
+description: "classe System::Reflection::PropertyInfo. Rappresenta le informazioni sulla proprietà in C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /it/cpp/system.reflection/propertyinfo/
 ---
 ## PropertyInfo class
 
 
-Rappresenta informazioni sulla proprietà.
+Rappresenta le informazioni della proprietà.
 
 ```cpp
 class PropertyInfo : public System::Reflection::MemberInfo
@@ -35,9 +35,9 @@ class PropertyInfo : public System::Reflection::MemberInfo
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)()) | Costruisce le informazioni sulla proprietà [Decimal](../../system/decimal/). |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) | Costruisce le informazioni sulla proprietà [Decimal](../../system/decimal/) da una classe con getter const. |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)()) | Costruisce le informazioni sulla proprietà booleana. |
-| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)() const) | Costruisce informazioni sulla proprietà booleana dalla classe con getter const. |
-| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) | Costruisce informazioni sulla proprietà int64_t. |
-| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) | Costruisce informazioni sulla proprietà int64_t dalla classe con getter const. |
+| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)() const) | Costruisce le informazioni sulla proprietà booleana da una classe con getter const. |
+| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) | Costruisce le informazioni sulla proprietà int64_t. |
+| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) | Costruisce le informazioni della proprietà int64_t dalla classe con getter const. |
 | [set_PropertyType](./set_propertytype/)(const TypeInfo\&) | Imposta il tipo di questa proprietà. |
 | [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>) | Imposta il valore della proprietà su un oggetto specifico. |
 | [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) | Imposta il valore della proprietà su un oggetto specifico. |

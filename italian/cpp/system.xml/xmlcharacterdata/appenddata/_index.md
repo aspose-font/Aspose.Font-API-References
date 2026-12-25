@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlCharacterData::AppendData"
+title: "System::Xml::XmlCharacterData::AppendData metodo"
 linktitle: "AppendData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlCharacterData::AppendData. Aggiunge la stringa specificata alla fine dei dati di carattere del nodo in C++."
+description: "System::Xml::XmlCharacterData::AppendData metodo. Aggiunge la stringa specificata alla fine dei dati di carattere del nodo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlcharacterdata/appenddata/

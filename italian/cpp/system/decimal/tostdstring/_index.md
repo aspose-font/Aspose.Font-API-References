@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Decimal::ToStdString"
+title: "System::Decimal::ToStdString metodo"
 linktitle: "ToStdString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Decimal::ToStdString. Restituisce un'istanza di std::string che contiene la rappresentazione testuale del valore rappresentato dall'oggetto in C++."
+description: "System::Decimal::ToStdString metodo. Restituisce un'istanza di std::string che contiene la rappresentazione testuale del valore rappresentato dall'oggetto in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system/decimal/tostdstring/
@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/tostdstring/
 ## Decimal::ToStdString method
 
 
-Restituisce un'istanza di std::string che contiene la rappresentazione stringa del valore rappresentato dall'oggetto.
+Restituisce un'istanza di std::string che contiene la rappresentazione testuale del valore rappresentato dall'oggetto.
 
 ```cpp
 std::string System::Decimal::ToStdString() const

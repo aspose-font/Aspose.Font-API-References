@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name"
 linktitle: "set_Name"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name metodo. Imposta il nome del vincolo di identità in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name. Imposta il nome del vincolo di identità in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemaidentityconstraint/set_name/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Name(const String &va
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

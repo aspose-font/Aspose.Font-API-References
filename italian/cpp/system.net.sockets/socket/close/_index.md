@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Close method"
+title: "System::Net::Sockets::Socket::Close metodo"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::Close method. Chiude la connessione del socket in C++."
+description: "System::Net::Sockets::Socket::Close metodo. Chiude la connessione socket in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.sockets/socket/close/

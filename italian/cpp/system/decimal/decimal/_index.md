@@ -2,7 +2,7 @@
 title: "Costruttore System::Decimal::Decimal"
 linktitle: "Decimal"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Decimal::Decimal. Crea un'istanza che rappresenta 0 in C++."
+description: "Costruttore System::Decimal::Decimal. Costruisce un'istanza che rappresenta 0 in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/decimal/decimal/
@@ -10,7 +10,7 @@ url: /it/cpp/system/decimal/decimal/
 ## Decimal::Decimal() constructor
 
 
-Costruisce un'istanza che rappresenta 0.
+Crea un'istanza che rappresenta 0.
 
 ```cpp
 System::Decimal::Decimal()
@@ -24,7 +24,7 @@ System::Decimal::Decimal()
 ## Decimal::Decimal(const ArrayPtr\<int32_t\>\&) constructor
 
 
-Crea un'istanza della classe [Decimal](../) da un array di interi contenente una rappresentazione binaria.
+Costruisce un'istanza della classe [Decimal](../) da un array di interi contenente una rappresentazione binaria.
 
 ```cpp
 System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
@@ -44,7 +44,7 @@ System::Decimal::Decimal(const ArrayPtr<int32_t> &bits)
 ## Decimal::Decimal(const Decimal\&) constructor
 
 
-Crea un'istanza della classe [Decimal](../) che rappresenta lo stesso numero dell'oggetto [Decimal](../) specificato.
+Costruisce un'istanza della classe [Decimal](../) che rappresenta lo stesso numero dell'oggetto [Decimal](../) specificato.
 
 ```cpp
 System::Decimal::Decimal(const Decimal &d)
@@ -58,13 +58,12 @@ System::Decimal::Decimal(const Decimal &d)
 ## Vedi anche
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Decimal::Decimal(const number_type\&) constructor
 
 
-Crea un'istanza della classe [Decimal](../) che rappresenta il valore specificato.
+Costruisce un'istanza della classe [Decimal](../) che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(const number_type &value)
@@ -84,7 +83,7 @@ System::Decimal::Decimal(const number_type &value)
 ## Decimal::Decimal(const std::string\&) constructor
 
 
-Costruisce un'istanza che rappresenta un valore la cui rappresentazione stringa è specificata come un'istanza della classe std::string.
+Crea un'istanza che rappresenta un valore la cui rappresentazione stringa è specificata come un'istanza della classe std::string.
 
 ```cpp
 System::Decimal::Decimal(const std::string &str)
@@ -98,7 +97,7 @@ System::Decimal::Decimal(const std::string &str)
 ## Decimal::Decimal(double) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(double d)
@@ -117,7 +116,7 @@ System::Decimal::Decimal(double d)
 ## Decimal::Decimal(float) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(float f)
@@ -126,7 +125,7 @@ System::Decimal::Decimal(float f)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| f | float | Il valore a virgola mobile a precisione singola da rappresentare dall'oggetto [Decimal](../) in costruzione |
+| f | float | Il valore a virgola mobile a singola precisione da rappresentare dall'oggetto [Decimal](../) in costruzione |
 
 ## Vedi anche
 
@@ -136,7 +135,7 @@ System::Decimal::Decimal(float f)
 ## Decimal::Decimal(int32_t, int32_t, int32_t, bool, uint8_t) constructor
 
 
-Crea un oggetto [Decimal](../) a partire dai componenti specificati.
+Costruisce un oggetto [Decimal](../) dai componenti specificati.
 
 ```cpp
 System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, uint8_t scale)
@@ -147,7 +146,7 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 | --- | --- | --- |
 | lo | int32_t | I 32 bit più bassi del valore |
 | mid | int32_t | I 32 bit centrali del valore |
-| ciao | int32_t | I 32 bit più alti del valore |
+| hi | int32_t | I 32 bit più alti del valore |
 | isNegative | bool | Specifica se il valore è negativo |
 | scala | uint8_t | Una potenza di 10 compresa tra 0 e 28 |
 
@@ -159,7 +158,7 @@ System::Decimal::Decimal(int32_t lo, int32_t mid, int32_t hi, bool isNegative, u
 ## Decimal::Decimal(std::int16_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::int16_t i)
@@ -168,7 +167,7 @@ System::Decimal::Decimal(std::int16_t i)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | std::int16_t | Valore intero a 16 bit da rappresentare dall'oggetto [Decimal](../) in fase di costruzione |
+| i | std::int16_t | Valore intero a 16 bit da rappresentare dall'oggetto [Decimal](../) in costruzione |
 
 ## Vedi anche
 
@@ -178,7 +177,7 @@ System::Decimal::Decimal(std::int16_t i)
 ## Decimal::Decimal(std::int32_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::int32_t i)
@@ -187,7 +186,7 @@ System::Decimal::Decimal(std::int32_t i)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | std::int32_t | Valore intero a 32 bit da rappresentare dall'oggetto [Decimal](../) in fase di costruzione |
+| i | std::int32_t | Valore intero a 32 bit da rappresentare dall'oggetto [Decimal](../) in costruzione |
 
 ## Vedi anche
 
@@ -197,7 +196,7 @@ System::Decimal::Decimal(std::int32_t i)
 ## Decimal::Decimal(std::int64_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::int64_t i)
@@ -216,7 +215,7 @@ System::Decimal::Decimal(std::int64_t i)
 ## Decimal::Decimal(std::int8_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::int8_t i)
@@ -249,7 +248,7 @@ System::Decimal::Decimal(std::nullptr_t bits)
 ## Decimal::Decimal(std::uint16_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::uint16_t i)
@@ -268,7 +267,7 @@ System::Decimal::Decimal(std::uint16_t i)
 ## Decimal::Decimal(std::uint32_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::uint32_t i)
@@ -287,7 +286,7 @@ System::Decimal::Decimal(std::uint32_t i)
 ## Decimal::Decimal(std::uint64_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::uint64_t i)
@@ -306,7 +305,7 @@ System::Decimal::Decimal(std::uint64_t i)
 ## Decimal::Decimal(std::uint8_t) constructor
 
 
-Costruisce un'istanza che rappresenta il valore specificato.
+Crea un'istanza che rappresenta il valore specificato.
 
 ```cpp
 System::Decimal::Decimal(std::uint8_t i)

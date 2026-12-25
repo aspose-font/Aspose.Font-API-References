@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/fontmetrics/set_typodescender/
 ## FontMetrics::set_TypoDescender method
 
 
-Restituisce il valore TypoDescender.
+Ottiene il valore TypoDescender.
 
 ```cpp
 void Aspose::Font::FontMetrics::set_TypoDescender(double value) override

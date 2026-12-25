@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaInference::get_Occurrence"
+title: "System::Xml::Schema::XmlSchemaInference::get_Occurrence metodo"
 linktitle: "get_Occurrence"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Xml::Schema::XmlSchemaInference::get_Occurrence. Restituisce il valore XmlSchemaInference::InferenceOption che influisce sulle dichiarazioni di occorrenza dello schema inferite dal documento XML in C++."

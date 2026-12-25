@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::ManualResetEvent classe"
+title: "classe System::Threading::ManualResetEvent"
 linktitle: "ManualResetEvent"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::ManualResetEvent classe. Evento per notificare il thread in attesa che non si resetta automaticamente. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Threading::ManualResetEvent. Evento per notificare il thread in attesa che non si resetta automaticamente. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 700
+weight: 900
 url: /it/cpp/system.threading/manualresetevent/
 ---
 ## ManualResetEvent class

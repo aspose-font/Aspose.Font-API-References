@@ -25,6 +25,5 @@ L'indirizzo IPv6 corrispondente.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IPAddress](../)
-* Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

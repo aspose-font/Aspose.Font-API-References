@@ -2,7 +2,7 @@
 title: "System::Drawing::SizeF::get_Height metodo"
 linktitle: "get_Height"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::get_Height metodo. Restituisce il valore di altezza rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::SizeF::get_Height metodo. Restituisce il valore dell'altezza rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing/sizef/get_height/

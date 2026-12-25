@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.glyphs/glyphstringid/set_value/
 Imposta valore della stringa.
 
 ```cpp
-void Aspose::Font::Glyphs::GlyphStringId::set_Value(System::String value)
+void Aspose::Font::Glyphs::GlyphStringId::set_Value(const System::String &value)
 ```
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::CompareInfo::IndexOf"
+title: "System::Globalization::CompareInfo::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CompareInfo::IndexOf. Cerca il carattere specificato in C++."
+description: "System::Globalization::CompareInfo::IndexOf method. Cerca il carattere specificato in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/compareinfo/indexof/
@@ -19,12 +19,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
+| origine | const String\\& | Stringa di origine. |
 | valore | char16_t | Carattere. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -44,13 +44,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
+| origine | const String\\& | Stringa di origine. |
 | valore | char16_t | Carattere. |
-| opzioni | CompareOptions | Opzioni di ricerca. |
+| options | CompareOptions | Opzioni di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -71,13 +71,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
+| origine | const String\\& | Stringa di origine. |
 | valore | char16_t | Carattere. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -97,14 +97,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
+| origine | const String\\& | Stringa di origine. |
 | valore | char16_t | Carattere. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
-| opzioni | CompareOptions | Opzioni di ricerca. |
+| options | CompareOptions | Opzioni di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -125,14 +125,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
+| origine | const String\\& | Stringa di origine. |
 | valore | char16_t | Carattere. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
 | count | int | Numero di caratteri nella stringa di origine. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -152,15 +152,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
+| origine | const String\\& | Stringa di origine. |
 | valore | char16_t | Carattere. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
 | count | int | Numero di caratteri nella stringa di origine. |
-| opzioni | CompareOptions | Opzioni di ricerca. |
+| options | CompareOptions | Opzioni di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -181,12 +181,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| valore | const String\& | Valore di ricerca. |
+| origine | const String\\& | Stringa di origine. |
+| valore | const String\\& | Valore di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -197,7 +197,7 @@ Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
 ## CompareInfo::IndexOf(const String\&, const String\&, CompareOptions) const method
 
 
-Cerca la sottostringa. È supportata solo la modalità Ordinale.
+Cerca la sottostringa. È supportata solo la modalità Ordinal.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, CompareOptions options) const
@@ -206,13 +206,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| valore | const String\& | Valore di ricerca. |
-| opzioni | CompareOptions | Opzioni di ricerca. |
+| origine | const String\\& | Stringa di origine. |
+| valore | const String\\& | Valore di ricerca. |
+| options | CompareOptions | Opzioni di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -233,13 +233,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| valore | const String\& | Valore di ricerca. |
+| origine | const String\\& | Stringa di origine. |
+| valore | const String\\& | Valore di ricerca. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -250,7 +250,7 @@ Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
 ## CompareInfo::IndexOf(const String\&, const String\&, int, CompareOptions) const method
 
 
-Cerca la sottostringa. È supportata solo la modalità Ordinale.
+Cerca la sottostringa. È supportata solo la modalità Ordinal.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, int start_index, CompareOptions options) const
@@ -259,14 +259,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| valore | const String\& | Valore di ricerca. |
+| origine | const String\\& | Stringa di origine. |
+| valore | const String\\& | Valore di ricerca. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
-| opzioni | CompareOptions | Opzioni di ricerca. |
+| options | CompareOptions | Opzioni di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -287,14 +287,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| valore | const String\& | Valore di ricerca. |
+| origine | const String\\& | Stringa di origine. |
+| valore | const String\\& | Valore di ricerca. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
 | count | int | Numero di caratteri nella stringa di origine. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 
@@ -305,7 +305,7 @@ Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
 ## CompareInfo::IndexOf(const String\&, const String\&, int, int, CompareOptions) const method
 
 
-Cerca la sottostringa. È supportata solo la modalità Ordinale.
+Cerca la sottostringa. È supportata solo la modalità Ordinal.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::IndexOf(const String &source, const String &value, int start_index, int count, CompareOptions options) const
@@ -314,15 +314,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| valore | const String\& | Valore di ricerca. |
+| origine | const String\\& | Stringa di origine. |
+| valore | const String\\& | Valore di ricerca. |
 | start_index | int | Indice di inizio della ricerca nella stringa di origine. |
 | count | int | Numero di caratteri nella stringa di origine. |
-| opzioni | CompareOptions | Opzioni di ricerca. |
+| options | CompareOptions | Opzioni di ricerca. |
 
 ### ReturnValue
 
-Indice del valore di ricerca nella stringa di origine o -1 se non trovato.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## Vedi anche
 

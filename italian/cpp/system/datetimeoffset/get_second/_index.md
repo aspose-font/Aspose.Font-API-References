@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::get_Second metodo"
+title: "Metodo System::DateTimeOffset::get_Second"
 linktitle: "get_Second"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::get_Second metodo. Ottiene il componente dei secondi dell'oggetto corrente in C++."
+description: "Metodo System::DateTimeOffset::get_Second. Ottiene il componente dei secondi dell'oggetto corrente in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system/datetimeoffset/get_second/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_second/
 ## DateTimeOffset::get_Second method
 
 
-Ottiene la componente secondo dell'oggetto corrente.
+Restituisce la componente secondo dell'oggetto corrente.
 
 ```cpp
 int System::DateTimeOffset::get_Second() const

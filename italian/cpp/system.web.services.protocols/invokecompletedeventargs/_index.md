@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Web::Services::Protocols::InvokeCompletedEventArgs"
+title: "System::Web::Services::Protocols::InvokeCompletedEventArgs classe"
 linktitle: "InvokeCompletedEventArgs"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Web::Services::Protocols::InvokeCompletedEventArgs. Un'istanza di questa classe viene passata come argomento al delegato InvokeCompletedEventHandler. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Web::Services::Protocols::InvokeCompletedEventArgs classe. Un'istanza di questa classe viene passata come argomento al delegato InvokeCompletedEventHandler. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services.protocols/invokecompletedeventargs/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/invokecompletedeventargs/
 ## InvokeCompletedEventArgs class
 
 
-Un'istanza di questa classe viene passata come argomento al delegato InvokeCompletedEventHandler. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Un'istanza di questa classe viene passata come argomento al delegato InvokeCompletedEventHandler. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEventArgs
@@ -26,7 +26,7 @@ class InvokeCompletedEventArgs : public System::ComponentModel::AsyncCompletedEv
 
 | Campo | Descrizione |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "empty" [EventArgs](../../system/eventargs/) (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Un membro statico che rappresenta un puntatore condiviso "vuoto" [EventArgs](../../system/eventargs/) (null-pointer). |
 ## Vedi anche
 
 * Class [AsyncCompletedEventArgs](../../system.componentmodel/asynccompletedeventargs/)

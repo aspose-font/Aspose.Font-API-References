@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Point::IsNull method"
-linktitle: "IsNull"
+linktitle: "ÈNull"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Point::IsNull method. Restituisce sempre false in C++."
 type: docs

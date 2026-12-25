@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::get_Encoding metodo"
+title: "Metodo System::Xml::XmlWriterSettings::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriterSettings::get_Encoding metodo. Restituisce il tipo di codifica del testo da utilizzare in C++."
+description: "Metodo System::Xml::XmlWriterSettings::get_Encoding. Restituisce il tipo di codifica del testo da utilizzare in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlwritersettings/get_encoding/

@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Net::IPEndPoint::MaxPort"
+title: "System::Net::IPEndPoint::MaxPort campo"
 linktitle: "MaxPort"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Net::IPEndPoint::MaxPort. Il numero di porta massimo in C++."
+description: "System::Net::IPEndPoint::MaxPort campo. Il numero di porta massimo in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.net/ipendpoint/maxport/

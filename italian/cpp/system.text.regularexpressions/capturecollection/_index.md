@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollection classe"
 linktitle: "CaptureCollection"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::RegularExpressions::CaptureCollection. Elenco delle catture effettuate da un singolo gruppo di cattura. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Text::RegularExpressions::CaptureCollection classe. Elenco di catture effettuate da un singolo gruppo di cattura. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text.regularexpressions/capturecollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.text.regularexpressions/capturecollection/
 ## CaptureCollection class
 
 
-Elenco delle catture effettuate da un singolo gruppo di cattura. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Elenco di catture effettuate da un singolo gruppo di cattura. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class CaptureCollection : public System::Collections::Generic::List<CapturePtr>
@@ -32,7 +32,7 @@ class CaptureCollection : public System::Collections::Generic::List<CapturePtr>
 | [Remove](./remove/)(const CapturePtr\&) override | Disabilita la modifica della collezione. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Base](./base/) | [Base](./base/) tipo. |
 ## Vedi anche

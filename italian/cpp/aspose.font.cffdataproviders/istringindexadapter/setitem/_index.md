@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::CffDataProviders::IStringIndexAdapter::SetItem metodo"
+title: "Metodo Aspose::Font::CffDataProviders::IStringIndexAdapter::SetItem"
 linktitle: "SetItem"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo SetItem della classe Aspose::Font::CffDataProviders::IStringIndexAdapter in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/istringindexadapter/setitem/
 
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::SetItem(System::String name, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::SetItem(const System::String &name, int32_t index)=0
 ```
 
 ## Vedi anche

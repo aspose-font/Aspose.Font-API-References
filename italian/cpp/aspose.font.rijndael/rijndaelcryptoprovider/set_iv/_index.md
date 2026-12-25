@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_iv/
 Imposta il valore del vettore.
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV(System::ArrayPtr<uint8_t> value)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV(const System::ArrayPtr<uint8_t> &value)
 ```
 
 ## Vedi anche

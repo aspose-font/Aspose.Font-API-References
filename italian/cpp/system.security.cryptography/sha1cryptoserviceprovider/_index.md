@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SHA1CryptoServiceProvider class"
+title: "System::Security::Cryptography::SHA1CryptoServiceProvider classe"
 linktitle: "SHA1CryptoServiceProvider"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::SHA1CryptoServiceProvider class. Implementazione CSP SHA1. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::SHA1CryptoServiceProvider classe. Implementazione CSP SHA1. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 4100
 url: /it/cpp/system.security.cryptography/sha1cryptoserviceprovider/

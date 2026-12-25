@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Match method"
+title: "Metodo System::Text::RegularExpressions::Regex::Match"
 linktitle: "Match"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Regex::Match method. Confronta l'espressione regolare con la stringa in C++."
+description: "Metodo System::Text::RegularExpressions::Regex::Match. Confronta l'espressione regolare con la stringa in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.text.regularexpressions/regex/match/
@@ -19,7 +19,7 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di destinazione. |
+| input | const String\\& | Stringa di destinazione. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ MatchPtr System::Text::RegularExpressions::Regex::Match(const String &input, int
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di destinazione. |
-| startat | int | Indice iniziale. |
+| input | const String\\& | Stringa di destinazione. |
+| startat | int | Indice di inizio. |
 | lunghezza | int | Numero di caratteri da esaminare (0 per esaminare l'intera stringa). |
 
 ### ReturnValue
@@ -71,9 +71,9 @@ static MatchPtr System::Text::RegularExpressions::Regex::Match(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| pattern | const String\& | Pattern Regexp. |
-| opzioni | RegexOptions | Opzioni di matching. |
+| input | const String\\& | Stringa di input. |
+| modello | const String\\& | Modello Regexp. |
+| options | RegexOptions | Opzioni di corrispondenza. |
 | matchTimeout | TimeSpan | Timeout. |
 | startat | int | [Match](../../match/) posizione iniziale. |
 | lunghezza | int | Numero di caratteri da esaminare (0 disabilita il limite). |

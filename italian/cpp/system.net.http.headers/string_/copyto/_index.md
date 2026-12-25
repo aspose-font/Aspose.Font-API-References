@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::CopyTo metodo"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::metodo CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo CopyTo della classe System::Net::Http::Headers::HttpHeaderValueCollection< System::String > in C++."

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::NetworkCredential constructor"
+title: "System::Net::NetworkCredential::NetworkCredential costruttore"
 linktitle: "NetworkCredential"
 second_title: "Aspose.Font per C++"
-description: "System::Net::NetworkCredential::NetworkCredential constructor. Crea una nuova istanza in C++."
+description: "System::Net::NetworkCredential::NetworkCredential costruttore. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/networkcredential/networkcredential/

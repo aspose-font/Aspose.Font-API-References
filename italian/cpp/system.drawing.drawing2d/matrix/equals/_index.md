@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::Matrix::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Drawing2D::Matrix::Equals metodo. Verifica se l'oggetto specificato è una Matrix e è identico a questo oggetto in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/matrix/equals/
 ## Matrix::Equals method
 
 
-Verifica se l'oggetto specificato è una [Matrix](../) e è identico a questo oggetto.
+Verifica se l'oggetto specificato è una [Matrix](../) ed è identico a questo oggetto.
 
 ```cpp
 bool System::Drawing::Drawing2D::Matrix::Equals(ptr obj) override

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_IsEmpty metodo"
+title: "Metodo System::Drawing::Rectangle::get_IsEmpty"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Rectangle::get_IsEmpty metodo. Determina se le coordinate X e Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente, così come la sua larghezza e altezza, hanno valore 0 in C++."
+description: "Metodo System::Drawing::Rectangle::get_IsEmpty. Determina se le coordinate X e Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente, così come la sua larghezza e altezza, hanno valori pari a 0 in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/rectangle/get_isempty/
@@ -19,7 +19,7 @@ bool System::Drawing::Rectangle::get_IsEmpty() const
 
 ### ReturnValue
 
-True se le coordinate X e Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente, così come la sua larghezza e altezza, hanno valore 0, altrimenti - false
+True se le coordinate X e Y dell'angolo superiore sinistro del rettangolo rappresentato dall'oggetto corrente, così come la sua larghezza e altezza, hanno valori pari a 0, altrimenti - false
 
 ## Vedi anche
 

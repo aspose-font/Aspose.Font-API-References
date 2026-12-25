@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::ResultValueTask::get_Result"
+title: "System::Threading::Tasks::ResultValueTask::get_Result metodo"
 linktitle: "get_Result"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::ResultValueTask::get_Result. Restituisce il risultato dell'attività completata in C++."
+description: "Metodo System::Threading::Tasks::ResultValueTask::get_Result. Ottiene il risultato dell'attività completata in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.threading.tasks/resultvaluetask/get_result/
@@ -24,7 +24,7 @@ T Il valore del risultato.
 
 
 
-Se l'attività è supportata da un [ResultTask<T>](../../resulttask/), questo metodo attenderà il risultato e lo memorizzerà nella cache. Le chiamate successive restituiranno il valore memorizzato senza attendere.
+Se l'attività è supportata da un [ResultTask<T>](../../resulttask/), questo metodo attenderà il risultato e lo memorizzerà nella cache. Le chiamate successive restituiranno il valore memorizzato nella cache senza attendere.
 
 ## Vedi anche
 

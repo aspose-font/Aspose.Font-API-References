@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation method"
+title: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation metodo"
 linktitle: "TryAddWithoutValidation"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation method. Tenta di aggiungere una nuova coppia nome‑valore alla collezione corrente in C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryAddWithoutValidation metodo. Prova ad aggiungere una nuova coppia nome-valore alla collezione corrente in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.net.http.headers/httpheaders/tryaddwithoutvalidation/

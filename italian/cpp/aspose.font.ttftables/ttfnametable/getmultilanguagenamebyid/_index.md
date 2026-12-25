@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfnametable/getmultilanguagenamebyid/
 ## TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId) method
 
 
-Restituisce un nome per nameId.
+Restituisce un nome tramite nameId.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId nameId)
@@ -19,7 +19,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | ID Nome. |
+| nameId | TtfNameTable::NameId | ID nome. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Nome.
 ## TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId, TtfNameTable::PlatformId) method
 
 
-Restituisce un nome per nameId utilizzando l'identificatore di piattaforma passato.
+Restituisce un nome tramite nameId utilizzando l'identificatore di piattaforma fornito.
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById(TtfNameTable::NameId nameId, TtfNameTable::PlatformId platformId)
@@ -45,7 +45,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | ID Nome. |
+| nameId | TtfNameTable::NameId | ID nome. |
 | platformId | TtfNameTable::PlatformId | ID piattaforma. |
 
 ### ReturnValue
@@ -73,7 +73,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nameId | TtfNameTable::NameId | ID Nome. |
+| nameId | TtfNameTable::NameId | ID nome. |
 | platformId | TtfNameTable::PlatformId | ID piattaforma. |
 | platformSpecificId | uint16_t | ID specifico della piattaforma. |
 

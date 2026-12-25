@@ -4,7 +4,7 @@ linktitle: "TimeZoneInfoPtr"
 second_title: "Aspose.Font per C++"
 description: "System::TimeZoneInfoPtr typedef. Alias per puntatore condiviso a un'istanza della classe TimeZoneInfo in C++."
 type: docs
-weight: 13400
+weight: 14700
 url: /it/cpp/system/timezoneinfoptr/
 ---
 ## TimeZoneInfoPtr typedef

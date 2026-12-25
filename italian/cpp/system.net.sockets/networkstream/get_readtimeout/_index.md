@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_ReadTimeout metodo"
+title: "Metodo System::Net::Sockets::NetworkStream::get_ReadTimeout"
 linktitle: "get_ReadTimeout"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::NetworkStream::get_ReadTimeout metodo. Ottiene un valore, in millisecondi, che determina per quanto tempo lo stream tenterà di leggere prima di scadere in C++."
+description: "Metodo System::Net::Sockets::NetworkStream::get_ReadTimeout. Ottiene un valore, in millisecondi, che determina per quanto tempo lo stream tenterà di leggere prima di scadere in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net.sockets/networkstream/get_readtimeout/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/networkstream/get_readtimeout/
 ## NetworkStream::get_ReadTimeout method
 
 
-Ottiene un valore, in millisecondi, che determina per quanto tempo il flusso tenterà di leggere prima di scadere.
+Ottiene un valore, in millisecondi, che determina per quanto tempo lo stream tenterà di leggere prima di scadere.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::get_ReadTimeout() const override

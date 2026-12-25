@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::AsTask metodo"
+title: "System::Threading::Tasks::ResultValueTask::AsTask method"
 linktitle: "AsTask"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultValueTask::AsTask metodo. Converte questo ResultValueTask in un puntatore condiviso a ResultTask<T> in C++."
+description: "System::Threading::Tasks::ResultValueTask::AsTask method. Converte questo ResultValueTask in un puntatore condiviso a ResultTask<T> in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.threading.tasks/resultvaluetask/astask/
@@ -24,7 +24,7 @@ RTaskPtr<T> System::Threading::Tasks::ResultValueTask<T>::AsTask() const
 
 
 
-Se il [ResultValueTask](../) contiene un risultato diretto, crea un'attività completata con quel risultato. Se contiene un'attività, restituisce un puntatore condiviso a quell'attività.
+Se il [ResultValueTask](../) contiene un risultato diretto, crea un task completato con quel risultato. Se contiene un task, restituisce un puntatore condiviso a quel task.
 
 ## Vedi anche
 

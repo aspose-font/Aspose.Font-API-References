@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::get_SecurityProtocol metodo"
+title: "Metodo System::Net::ServicePointManager::get_SecurityProtocol"
 linktitle: "get_SecurityProtocol"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePointManager::get_SecurityProtocol metodo. Ottiene il tipo di protocollo di sicurezza utilizzato dalle istanze della classe ServicePoint gestite dall'istanza corrente in C++."
+description: "Metodo System::Net::ServicePointManager::get_SecurityProtocol. Ottiene il tipo di protocollo di sicurezza utilizzato dalle istanze della classe ServicePoint-class gestite dall'istanza corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net/servicepointmanager/get_securityprotocol/
@@ -19,7 +19,7 @@ static SecurityProtocolType System::Net::ServicePointManager::get_SecurityProtoc
 
 ### ReturnValue
 
-Il tipo di protocollo di sicurezza utilizzato dalle istanze della classe ServicePoint gestite dall'istanza corrente.
+Il tipo di protocollo di sicurezza utilizzato dalle istanze della classe ServicePoint-class gestite dall'istanza corrente.
 
 ## Vedi anche
 

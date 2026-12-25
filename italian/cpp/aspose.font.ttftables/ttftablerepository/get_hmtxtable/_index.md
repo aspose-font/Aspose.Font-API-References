@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository::get_HmtxTable metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfTableRepository::get_HmtxTable"
 linktitle: "get_HmtxTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository::get_HmtxTable metodo. Ottiene la tabella hmtx in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfTableRepository::get_HmtxTable. Ottiene la tabella hmtx in C++."
 type: docs
 weight: 900
 url: /it/cpp/aspose.font.ttftables/ttftablerepository/get_hmtxtable/
@@ -19,7 +19,6 @@ System::SharedPtr<TtfHmtxTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfHmtxTable](../../ttfhmtxtable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

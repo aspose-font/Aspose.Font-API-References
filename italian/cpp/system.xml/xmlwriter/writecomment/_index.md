@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteComment"
+title: "System::Xml::XmlWriter::WriteComment metodo"
 linktitle: "WriteComment"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteComment. Quando viene sovrascritto in una classe derivata, scrive un commento contenente il testo specificato in C++."
+description: "System::Xml::XmlWriter::WriteComment metodo. Quando sovrascritto in una classe derivata, scrive un commento contenente il testo specificato in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.xml/xmlwriter/writecomment/

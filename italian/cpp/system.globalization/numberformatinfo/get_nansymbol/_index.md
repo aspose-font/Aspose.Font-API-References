@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::get_NaNSymbol"
+title: "System::Globalization::NumberFormatInfo::get_NaNSymbol metodo"
 linktitle: "get_NaNSymbol"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::NumberFormatInfo::get_NaNSymbol metodo. Ottiene il simbolo Not-a-Number in C++."

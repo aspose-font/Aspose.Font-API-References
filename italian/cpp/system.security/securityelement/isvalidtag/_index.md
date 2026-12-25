@@ -19,7 +19,7 @@ static bool System::Security::SecurityElement::IsValidTag(const String &tag)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tag | const String\& | Tag da testare. |
+| tag | const String\\& | Tag da testare. |
 
 ### ReturnValue
 

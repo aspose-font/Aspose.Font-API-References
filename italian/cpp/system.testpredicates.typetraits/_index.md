@@ -1,10 +1,10 @@
 ---
-title: "System::TestPredicates::TypeTraits spazio dei nomi"
+title: "Namespace System::TestPredicates::TypeTraits"
 linktitle: "System::TestPredicates::TypeTraits"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare lo spazio dei nomi System::TestPredicates::TypeTraits in C++."
+description: "Come utilizzare il namespace System::TestPredicates::TypeTraits in C++."
 type: docs
-weight: 6600
+weight: 7100
 url: /it/cpp/system.testpredicates.typetraits/
 ---
 
@@ -12,7 +12,7 @@ url: /it/cpp/system.testpredicates.typetraits/
 
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [AnyOfDecimal](./anyofdecimal/) | Verifica che almeno uno degli argomenti di tipo sia [System::Decimal](../system/decimal/). In tal caso, imposta il membro value su true, altrimenti è false. |
 | [AreFPandArithmetic](./arefpandarithmetic/) | Verifica che **T1** sia aritmetico e **T2** sia a virgola mobile, o viceversa. In tal caso, imposta il membro value su true, altrimenti è false. |

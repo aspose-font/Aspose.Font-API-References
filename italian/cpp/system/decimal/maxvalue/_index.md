@@ -1,5 +1,5 @@
 ---
-title: "Campo System::Decimal::MaxValue"
+title: "System::Decimal::MaxValue campo"
 linktitle: "MaxValue"
 second_title: "Aspose.Font per C++"
 description: "Campo System::Decimal::MaxValue. Rappresenta il numero più grande che può essere rappresentato dalla classe Decimal in C++."

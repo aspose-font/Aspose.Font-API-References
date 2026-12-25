@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::GetAttribute metodo"
+title: "Metodo System::Xml::XmlElement::GetAttribute"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::GetAttribute metodo. Restituisce il valore dell'attributo con il nome locale e l'URI dello spazio dei nomi specificati in C++."
+description: "Metodo System::Xml::XmlElement::GetAttribute. Restituisce il valore dell'attributo con il nome locale e l'URI dello spazio dei nomi specificati in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.xml/xmlelement/getattribute/

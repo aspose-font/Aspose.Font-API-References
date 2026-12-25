@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::JulianCalendar::get_Eras"
+title: "System::Globalization::JulianCalendar::get_Eras metodo"
 linktitle: "get_Eras"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::JulianCalendar::get_Eras. Ottiene l'elenco delle ere esistenti nel calendario in C++."
+description: "System::Globalization::JulianCalendar::get_Eras metodo. Ottiene l'elenco delle ere esistenti nel calendario in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.globalization/juliancalendar/get_eras/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/juliancalendar/get_eras/
 ## JulianCalendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 ArrayPtr<int> System::Globalization::JulianCalendar::get_Eras() const override

@@ -13,7 +13,7 @@ url: /it/cpp/system.drawing.printing/printeventhandler/
 Un tipo di oggetto funzione che gestisce gli eventi BeginPrint e EndPrint.
 
 ```cpp
-using System::Drawing::Printing::PrintEventHandler =  System::EventHandler<System::SharedPtr<PrintEventArgs>>
+using System::Drawing::Printing::PrintEventHandler = System::EventHandler<System::SharedPtr<PrintEventArgs>>
 ```
 
 ## Vedi anche

@@ -2,7 +2,7 @@
 title: "System::Net::IPAddress::get_ScopeId metodo"
 linktitle: "get_ScopeId"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPAddress::get_ScopeId metodo. Ottiene l'identificatore di ambito dell'indirizzo IPv6 in C++."
+description: "Metodo System::Net::IPAddress::get_ScopeId. Ottiene l'identificatore di ambito dell'indirizzo IPv6 in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net/ipaddress/get_scopeid/

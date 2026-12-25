@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::WarningHeaderValue::Parse"
+title: "System::Net::Http::Headers::WarningHeaderValue::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::WarningHeaderValue::Parse. Converte una stringa fornita in un'istanza della classe WarningHeaderValue in C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::Parse metodo. Converte una stringa fornita in un'istanza della classe WarningHeaderValue in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/warningheadervalue/parse/
@@ -28,7 +28,6 @@ Un'istanza della classe [WarningHeaderValue](../).
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WarningHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

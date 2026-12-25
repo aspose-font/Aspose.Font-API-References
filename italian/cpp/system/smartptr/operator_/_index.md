@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator* method"
+title: "Metodo System::SmartPtr::operator*"
 linktitle: "operator*"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::operator* method. Ottiene un riferimento all'oggetto puntato. Verifica che il puntatore non sia nullo in C++."
+description: "System::SmartPtr::operator* method. Ottiene un riferimento all'oggetto puntato. Afferma che il puntatore non è nullo in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system/smartptr/operator_/
@@ -29,10 +29,10 @@ Riferimento all'oggetto puntato.
 * Library [Aspose.Font for C++](../../../)
 ---
 titolo: System::SmartPtr::operator< method
-titolo collegamento: operator<
-second_title: Aspose.Font for C++
-descrizione: 'System::SmartPtr::operator< method. Fornisce la semantica di confronto minore per la classe SmartPtr in C++.'
-type: docs
+linktitle: operator<
+secondo_titolo: Aspose.Font per C++
+descrizione: 'System::SmartPtr::operator< method. Fornisce una semantica di confronto minore per la classe SmartPtr in C++.'
+tipo: docs
 peso: 2700
 url: /cpp/system/smartptr/operator_/
 ---
@@ -48,11 +48,11 @@ template<class Y> bool System::SmartPtr<T>::operator<(SmartPtr<Y> const &x) cons
 
 | Parametro | Descrizione |
 | --- | --- |
-| Y | Tipo di puntatore con cui confrontare quello corrente. |
+| Y | Tipo di puntatore da confrontare con quello corrente. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | SmartPtr\<Y\> const\& | Puntatore con cui confrontare quello corrente. |
+| x | SmartPtr\<Y\> const\& | Puntatore da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -60,7 +60,6 @@ Vero se l'oggetto referenziato da [SmartPtr](../) è 'minore' di x e falso altri
 
 ## Vedi anche
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -76,11 +75,11 @@ template<class Y> bool System::SmartPtr<T>::operator<(Y *p) const
 
 | Parametro | Descrizione |
 | --- | --- |
-| Y | Tipo di puntatore con cui confrontare quello corrente. |
+| Y | Tipo di puntatore da confrontare con quello corrente. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| p | Y * | Puntatore con cui confrontare quello corrente. |
+| p | Y * | Puntatore da confrontare con quello corrente. |
 
 ### ReturnValue
 

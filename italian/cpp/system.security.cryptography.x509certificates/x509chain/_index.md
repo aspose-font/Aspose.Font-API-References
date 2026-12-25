@@ -4,7 +4,7 @@ linktitle: "X509Chain"
 second_title: "Aspose.Font per C++"
 description: "System::Security::Cryptography::X509Certificates::X509Chain class. Rappresenta la catena di certificati X509. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 900
+weight: 1200
 url: /it/cpp/system.security.cryptography.x509certificates/x509chain/
 ---
 ## X509Chain class

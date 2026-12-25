@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::String::IndexOfAny"
+title: "System::String::IndexOfAny metodo"
 linktitle: "IndexOfAny"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::IndexOfAny. Ricerca in avanti del carattere in C++."
+description: "System::String::IndexOfAny metodo. Ricerca in avanti dei caratteri in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system/string/indexofany/
@@ -10,7 +10,7 @@ url: /it/cpp/system/string/indexofany/
 ## String::IndexOfAny(char_t, int) const method
 
 
-Ricerca in avanti del carattere.
+Ricerca in avanti di carattere.
 
 ```cpp
 int System::String::IndexOfAny(char_t c, int startIndex=0) const
@@ -20,11 +20,11 @@ int System::String::IndexOfAny(char_t c, int startIndex=0) const
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | c | char_t | Carattere da cercare. |
-| startIndex | int | Indice da cui iniziare la ricerca. |
+| startIndex | int | [Index](../../index/) da cui avviare la ricerca. |
 
 ### ReturnValue
 
-Indice della prima posizione del carattere a partire da startIndex o -1 se non trovato.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## Vedi anche
 
@@ -43,11 +43,11 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non importa. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non è importante. |
 
 ### ReturnValue
 
-Indice del primo carattere corrispondente o -1 se non trovato.
+[Index](../../index/) of the first matching character or -1 if not found.
 
 ## Vedi anche
 
@@ -67,12 +67,12 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non importa. |
-| startindex | int32_t | Indice da cui iniziare la ricerca. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non è importante. |
+| startindex | int32_t | [Index](../../index/) da cui iniziare la ricerca. |
 
 ### ReturnValue
 
-Indice del primo carattere corrispondente o -1 se non trovato.
+[Index](../../index/) of the first matching character or -1 if not found.
 
 ## Vedi anche
 
@@ -92,13 +92,13 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non importa. |
-| startindex | int32_t | Indice da cui iniziare la ricerca. |
+| anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) di caratteri da cercare. L'ordine non è importante. |
+| startindex | int32_t | [Index](../../index/) da cui iniziare la ricerca. |
 | count | int32_t | Numero di caratteri da esaminare. |
 
 ### ReturnValue
 
-Indice del primo carattere corrispondente o -1 se non trovato.
+[Index](../../index/) of the first matching character or -1 if not found.
 
 ## Vedi anche
 
@@ -123,11 +123,10 @@ int System::String::IndexOfAny(const String &str, int startIndex=0) const
 
 ### ReturnValue
 
-Indice del primo carattere trovato o -1 se non ne è stato trovato alcuno.
+[Index](../../index/) of first found character or -1 if none is found.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Rectangle::Union metodo"
-linktitle: "Unione"
+linktitle: "Union"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Rectangle::Union metodo. Restituisce un rettangolo che è il risultato dell'unione dei rettangoli specificati in C++."
 type: docs
@@ -28,7 +28,6 @@ Il risultato dell'unione di **a** con **b**
 
 ## Vedi anche
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

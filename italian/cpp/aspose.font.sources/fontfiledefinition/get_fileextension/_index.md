@@ -2,7 +2,7 @@
 title: "Aspose::Font::Sources::FontFileDefinition::get_FileExtension metodo"
 linktitle: "get_FileExtension"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_FileExtension metodo. Ottiene l'estensione del file Font in C++."
+description: "Aspose::Font::Sources::FontFileDefinition::get_FileExtension method. Ottiene l'estensione del file Font in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.sources/fontfiledefinition/get_fileextension/

@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::ObjectExt::ToString"
+title: "System::ObjectExt::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::ObjectExt::ToString. Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++ in C++."
+description: "System::ObjectExt::ToString metodo. Sostituzione per il metodo ToString di C# per funzionare su qualsiasi tipo C++ in C++."
 type: docs
-weight: 1400
+weight: 1500
 url: /it/cpp/system/objectext/tostring/
 ---
 ## ObjectExt::ToString(const char_t *) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
 static String System::ObjectExt::ToString(const char_t *obj)
@@ -34,7 +34,7 @@ static String System::ObjectExt::ToString(const char_t *obj)
 ## ObjectExt::ToString(const Nullable\<T\>\&) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
 template<typename T> static String System::ObjectExt::ToString(const Nullable<T> &obj)
@@ -63,63 +63,7 @@ template<typename T> static String System::ObjectExt::ToString(const Nullable<T>
 ## ObjectExt::ToString(const T\&) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
-
-```cpp
-template<typename T> static std::enable_if<std::is_enum<T>::value, String>::type System::ObjectExt::ToString(const T &obj)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | tipo [Enum](../../enum/). |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| obj | const T\& | valore [Enum](../../enum/) da convertire in stringa. |
-
-### ReturnValue
-
-[String](../../string/) representation of **obj**.
-
-## Vedi anche
-
-* Class [String](../../string/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::ToString(const T\&) method
-
-
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
-
-```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value, String>::type System::ObjectExt::ToString(const T &obj)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | tipo smart pointer. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| obj | const T\& | valore [SmartPtr](../../smartptr/) da convertire in stringa. |
-
-### ReturnValue
-
-[String](../../string/) representation of **obj**.
-
-## Vedi anche
-
-* Class [String](../../string/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::ToString(const T\&) method
-
-
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&!std::is_scalar<T>::value &&!IsNullable<T>::value, String>::type System::ObjectExt::ToString(const T &obj)
@@ -128,11 +72,11 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&!std::is_scal
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo struttura. |
+| T | Tipo struttura. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const T\& | valore struttura da convertire in stringa. |
+| obj | const T\& | Valore di struttura da convertire in stringa. |
 
 ### ReturnValue
 
@@ -144,23 +88,51 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&!std::is_scal
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::ToString(T\&&) method
+## ObjectExt::ToString(const T\&) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
-template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value &&!std::is_enum<T>::value, String>::type System::ObjectExt::ToString(T &&obj)
+template<typename T> static std::enable_if<IsSmartPtr<T>::value, String>::type System::ObjectExt::ToString(const T &obj)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo scalare. |
+| T | Tipo smart pointer. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | T\&& | valore scalare da convertire in stringa. |
+| obj | const T\& | Valore [SmartPtr](../../smartptr/) da convertire in stringa. |
+
+### ReturnValue
+
+[String](../../string/) representation of **obj**.
+
+## Vedi anche
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::ToString(const T\&) method
+
+
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
+
+```cpp
+template<typename T> static std::enable_if<std::is_enum<T>::value, String>::type System::ObjectExt::ToString(const T &obj)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Tipo [Enum](../../enum/). |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| obj | const T\& | Valore [Enum](../../enum/) da convertire in stringa. |
 
 ### ReturnValue
 
@@ -175,7 +147,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scala
 ## ObjectExt::ToString(T\&&) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&!std::is_scalar<T>::value &&!IsNullable<T>::value &&!std::is_reference<T>::value, String>::type System::ObjectExt::ToString(T &&obj)
@@ -184,11 +156,11 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&!std::is_scal
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo scalare. |
+| T | Tipo scalare. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | T\&& | valore scalare da convertire in stringa. |
+| obj | T\&& | Valore scalare da convertire in stringa. |
 
 ### ReturnValue
 
@@ -200,23 +172,23 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&!std::is_scal
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::ToString(T\&) method
+## ObjectExt::ToString(T\&&) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
-template<typename T> static std::enable_if<IsSmartPtr<T>::value||std::is_pointer<T>::value||IsExceptionWrapper<T>::value, String>::type System::ObjectExt::ToString(T &obj)
+template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value &&!std::is_enum<T>::value, String>::type System::ObjectExt::ToString(T &&obj)
 ```
 
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo smart pointer o [ExceptionWrapper](../../exceptionwrapper/). |
+| T | Tipo scalare. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | T\& | smart pointer o [ExceptionWrapper](../../exceptionwrapper/) da convertire in stringa. |
+| obj | T\&& | Valore scalare da convertire in stringa. |
 
 ### ReturnValue
 
@@ -231,35 +203,7 @@ template<typename T> static std::enable_if<IsSmartPtr<T>::value||std::is_pointer
 ## ObjectExt::ToString(T\&) method
 
 
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
-
-```cpp
-template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value &&!std::is_enum<T>::value, String>::type System::ObjectExt::ToString(T &obj)
-```
-
-
-| Parametro | Descrizione |
-| --- | --- |
-| T | tipo scalare. |
-
-| Parametro | Tipo | Descrizione |
-| --- | --- | --- |
-| obj | T\& | valore scalare da convertire in stringa. |
-
-### ReturnValue
-
-[String](../../string/) representation of **obj**.
-
-## Vedi anche
-
-* Class [String](../../string/)
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::ToString(T\&) method
-
-
-Sostituzione del metodo ToString di C# per funzionare su qualsiasi tipo C++.
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
 
 ```cpp
 template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSmartPtr<T>::value &&!std::is_scalar<T>::value &&!IsNullable<T>::value, String>::type System::ObjectExt::ToString(T &obj)
@@ -268,11 +212,67 @@ template<typename T> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSm
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | tipo struttura. |
+| T | Tipo struttura. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | T\& | valore struttura da convertire in stringa. |
+| obj | T\& | Valore di struttura da convertire in stringa. |
+
+### ReturnValue
+
+[String](../../string/) representation of **obj**.
+
+## Vedi anche
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::ToString(T\&) method
+
+
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
+
+```cpp
+template<typename T> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value &&!std::is_enum<T>::value, String>::type System::ObjectExt::ToString(T &obj)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Tipo scalare. |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| obj | T\& | Valore scalare da convertire in stringa. |
+
+### ReturnValue
+
+[String](../../string/) representation of **obj**.
+
+## Vedi anche
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::ToString(T\&) method
+
+
+Sostituzione del metodo C# ToString per funzionare su qualsiasi tipo C++.
+
+```cpp
+template<typename T> static std::enable_if<IsSmartPtr<T>::value||std::is_pointer<T>::value||IsExceptionWrapper<T>::value, String>::type System::ObjectExt::ToString(T &obj)
+```
+
+
+| Parametro | Descrizione |
+| --- | --- |
+| T | Tipo smart pointer o [ExceptionWrapper](../../exceptionwrapper/). |
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| obj | T\& | Smart pointer o [ExceptionWrapper](../../exceptionwrapper/) da convertire in stringa. |
 
 ### ReturnValue
 

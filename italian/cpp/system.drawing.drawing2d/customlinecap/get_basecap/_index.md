@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap metodo"
+title: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap method"
 linktitle: "get_BaseCap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap metodo. Restituisce il cap di linea base da cui è creato questo cap personalizzato in C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::get_BaseCap method. Restituisce il cap di linea base da cui è creato questo cap personalizzato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.drawing2d/customlinecap/get_basecap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/customlinecap/get_basecap/
 ## CustomLineCap::get_BaseCap method
 
 
-Restituisce il cappuccio di linea base da cui è stato creato questo cappuccio personalizzato.
+Restituisce il cappuccio di linea di base da cui è stato creato questo cappuccio personalizzato.
 
 ```cpp
 LineCap System::Drawing::Drawing2D::CustomLineCap::get_BaseCap() const

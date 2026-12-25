@@ -2,7 +2,7 @@
 title: "System::Drawing::PointF::Subtract metodo"
 linktitle: "Sottrai"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::PointF::Subtract metodo. Sottrae i valori di larghezza e altezza dell'oggetto Size specificato dai valori delle coordinate X e Y dell'oggetto PointF specificato, rispettivamente, in C++."
+description: "System::Drawing::PointF::Subtract metodo. Sottrae i valori di larghezza e altezza dell'oggetto Size specificato dai valori delle coordinate X e Y dell'oggetto PointF specificato corrispondentemente in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.drawing/pointf/subtract/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pointf/subtract/
 ## PointF::Subtract(const PointF\&, const Size\&) method
 
 
-Sottrae i valori di larghezza e altezza dell'oggetto [Size](../../size/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](../) specificato, rispettivamente.
+Sottrae i valori di larghezza e altezza dell'oggetto [Size](../../size/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](../) specificato corrispondentemente.
 
 ```cpp
 static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size &size)
@@ -24,11 +24,10 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const Size 
 
 ### ReturnValue
 
-Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale al risultato della sottrazione del valore di larghezza di **size** dal valore della coordinata X di **point** e il valore della coordinata Y è uguale al risultato della sottrazione del valore di altezza di **size** dal valore della coordinata Y di **point**
+Un nuovo oggetto [PointF](../) il cui valore della coordinata X è pari al risultato della sottrazione del valore di larghezza di **size** dal valore della coordinata X di **point** e il valore della coordinata Y è pari al risultato della sottrazione del valore di altezza di **size** dal valore della coordinata Y di **point**
 
 ## Vedi anche
 
-* Class [PointF](../)
 * Class [Size](../../size/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)
@@ -36,7 +35,7 @@ Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale al ris
 ## PointF::Subtract(const PointF\&, const SizeF\&) method
 
 
-Sottrae i valori di larghezza e altezza dell'oggetto [SizeF](../../sizef/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](../) specificato, rispettivamente.
+Sottrae i valori di larghezza e altezza dell'oggetto [SizeF](../../sizef/) specificato dai valori delle coordinate X e Y dell'oggetto [PointF](../) specificato corrispondentemente.
 
 ```cpp
 static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF &size)
@@ -50,11 +49,10 @@ static PointF System::Drawing::PointF::Subtract(const PointF &point, const SizeF
 
 ### ReturnValue
 
-Un nuovo oggetto [PointF](../) il cui valore della coordinata X è uguale al risultato della sottrazione del valore di larghezza di **size** dal valore della coordinata X di **point** e il valore della coordinata Y è uguale al risultato della sottrazione del valore di altezza di **size** dal valore della coordinata Y di **point**
+Un nuovo oggetto [PointF](../) il cui valore della coordinata X è pari al risultato della sottrazione del valore di larghezza di **size** dal valore della coordinata X di **point** e il valore della coordinata Y è pari al risultato della sottrazione del valore di altezza di **size** dal valore della coordinata Y di **point**
 
 ## Vedi anche
 
-* Class [PointF](../)
 * Class [SizeF](../../sizef/)
 * Class [PointF](../)
 * Namespace [System::Drawing](../../)

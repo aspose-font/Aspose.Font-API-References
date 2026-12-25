@@ -2,15 +2,15 @@
 title: "Classe System::Net::IPAddress"
 linktitle: "IPAddress"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::IPAddress. Rappresenta l'indirizzo IP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Net::IPAddress. Rappresenta l'indirizzo IP. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 2400
+weight: 2500
 url: /it/cpp/system.net/ipaddress/
 ---
 ## IPAddress class
 
 
-Rappresenta l'indirizzo IP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Rappresenta l'indirizzo IP. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class IPAddress : public System::Object
@@ -22,7 +22,7 @@ class IPAddress : public System::Object
 | --- | --- |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override | Confronta gli oggetti usando la semantica di C# [Object.Equals](../../system/object/equals/). |
 | [get_AddressFamily](./get_addressfamily/)() | Restituisce la famiglia di indirizzi. |
-| [get_IsIPv4MappedToIPv6](./get_isipv4mappedtoipv6/)() | Restituisce un valore che indica se l'indirizzo è un indirizzo IPv4 e viene mappato a un indirizzo IPv6. |
+| [get_IsIPv4MappedToIPv6](./get_isipv4mappedtoipv6/)() | Restituisce un valore che indica se l'indirizzo è un indirizzo IPv4 ed è mappato a un indirizzo IPv6. |
 | [get_IsIPv6LinkLocal](./get_isipv6linklocal/)() | Restituisce un valore che indica se l'indirizzo è un indirizzo link-local IPv6. |
 | [get_IsIPv6Multicast](./get_isipv6multicast/)() | Restituisce un valore che indica se l'indirizzo è un indirizzo multicast IPv6 globale. |
 | [get_IsIPv6SiteLocal](./get_isipv6sitelocal/)() | Restituisce un valore che indica se l'indirizzo è un indirizzo site-local IPv6. |
@@ -31,9 +31,9 @@ class IPAddress : public System::Object
 | [GetAddressBytes](./getaddressbytes/)() | Restituisce un array di byte dell'indirizzo IP. |
 | [GetHashCode](./gethashcode/)() const override | Analogo del metodo C# [Object.GetHashCode()](../../system/object/gethashcode/). Consente l'hashing di oggetti personalizzati. |
 | [GetImpl](./getimpl/)() const | Restituisce un puntatore all'implementazione. |
-| static [HostToNetworkOrder](./hosttonetworkorder/)(int64_t) | Converte l'ordine dei byte dell'host specificato nell'ordine dei byte di rete corrispondente. |
-| static [HostToNetworkOrder](./hosttonetworkorder/)(int32_t) | Converte l'ordine dei byte dell'host specificato nell'ordine dei byte di rete corrispondente. |
-| static [HostToNetworkOrder](./hosttonetworkorder/)(int16_t) | Converte l'ordine dei byte dell'host specificato nell'ordine dei byte di rete corrispondente. |
+| static [HostToNetworkOrder](./hosttonetworkorder/)(int64_t) | Converte l'ordine dei byte host specificato nell'ordine dei byte di rete corrispondente. |
+| static [HostToNetworkOrder](./hosttonetworkorder/)(int32_t) | Converte l'ordine dei byte host specificato nell'ordine dei byte di rete corrispondente. |
+| static [HostToNetworkOrder](./hosttonetworkorder/)(int16_t) | Converte l'ordine dei byte host specificato nell'ordine dei byte di rete corrispondente. |
 | [IPAddress](./ipaddress/)(int64_t) | Crea una nuova istanza. |
 | [IPAddress](./ipaddress/)(System::ArrayPtr\<uint8_t\>, int64_t) | Crea una nuova istanza. |
 | [IPAddress](./ipaddress/)(System::ArrayPtr\<uint8_t\>) | Crea una nuova istanza. |
@@ -41,13 +41,13 @@ class IPAddress : public System::Object
 | static [IsLoopback](./isloopback/)(System::SharedPtr\<IPAddress\>) | Restituisce un valore che indica se l'indirizzo specificato è un indirizzo di loopback. |
 | [MapToIPv4](./maptoipv4/)() | Mappa l'indirizzo all'indirizzo IPv4. |
 | [MapToIPv6](./maptoipv6/)() | Mappa l'indirizzo all'indirizzo IPv6. |
-| static [NetworkToHostOrder](./networktohostorder/)(int64_t) | Converte l'ordine dei byte di rete specificato nell'ordine dei byte dell'host corrispondente. |
-| static [NetworkToHostOrder](./networktohostorder/)(int32_t) | Converte l'ordine dei byte di rete specificato nell'ordine dei byte dell'host corrispondente. |
-| static [NetworkToHostOrder](./networktohostorder/)(int16_t) | Converte l'ordine dei byte di rete specificato nell'ordine dei byte dell'host corrispondente. |
+| static [NetworkToHostOrder](./networktohostorder/)(int64_t) | Converte l'ordine dei byte di rete specificato nell'ordine dei byte host corrispondente. |
+| static [NetworkToHostOrder](./networktohostorder/)(int32_t) | Converte l'ordine dei byte di rete specificato nell'ordine dei byte host corrispondente. |
+| static [NetworkToHostOrder](./networktohostorder/)(int16_t) | Converte l'ordine dei byte di rete specificato nell'ordine dei byte host corrispondente. |
 | static [Parse](./parse/)(String) | Converte una stringa passata in un'istanza della classe [IPAddress](./). |
 | [set_ScopeId](./set_scopeid/)(int64_t) | Imposta l'identificatore di ambito dell'indirizzo IPv6. |
 | [SetImpl](./setimpl/)(ImplPtr) | Imposta un puntatore all'implementazione. |
-| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa. |
+| [ToString](./tostring/)() const override | Analogo del metodo C# [Object.ToString()](../../system/object/tostring/). Consente di convertire oggetti personalizzati in stringa. |
 | static [TryParse](./tryparse/)(String, System::SharedPtr\<IPAddress\>\&) | Prova a convertire una stringa passata in un'istanza della classe [IPAddress](./). |
 ## Campi
 
@@ -62,7 +62,7 @@ class IPAddress : public System::Object
 | static [None](./none/) | L'indirizzo IPv4 che indica se il server non deve ascoltare alcuna interfaccia di rete. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [ImplPtr](./implptr/) | Un puntatore al tipo di implementazione. |
 ## Vedi anche

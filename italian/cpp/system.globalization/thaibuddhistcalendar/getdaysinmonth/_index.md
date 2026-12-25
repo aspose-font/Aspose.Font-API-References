@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth metodo"
+title: "Metodo System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth metodo. Restituisce il numero di giorni nel mese specifico in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth. Ottiene il numero di giorni in un mese specifico in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.globalization/thaibuddhistcalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/thaibuddhistcalendar/getdaysinmonth/
 ## ThaiBuddhistCalendar::GetDaysInMonth(int, int) const method
 
 
-Restituisce il numero di giorni nel mese specifico.
+Ottiene il numero di giorni in un mese specifico.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -20,11 +20,11 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | anno | int | Anno. |
-| mese | int | Mese per ottenere il numero di giorni. |
+| mese | int | Mese per cui ottenere il numero di giorni. |
 
 ### ReturnValue
 
-Numero di giorni nel mese specificato dell'anno specificato.
+Numero di giorni nel mese specificato di un anno specificato.
 
 ## Vedi anche
 
@@ -34,7 +34,7 @@ Numero di giorni nel mese specificato dell'anno specificato.
 ## ThaiBuddhistCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Restituisce il numero di giorni nel mese specifico.
+Ottiene il numero di giorni in un mese specifico.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -44,12 +44,12 @@ int System::Globalization::ThaiBuddhistCalendar::GetDaysInMonth(int year, int mo
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | anno | int | Anno. |
-| mese | int | Mese per ottenere il numero di giorni. |
+| mese | int | Mese per cui ottenere il numero di giorni. |
 | era | int | Era. |
 
 ### ReturnValue
 
-Numero di giorni nel mese specificato dell'anno specificato dell'era specificata.
+Numero di giorni nel mese specificato di un anno specificato di un'era specificata.
 
 ## Vedi anche
 

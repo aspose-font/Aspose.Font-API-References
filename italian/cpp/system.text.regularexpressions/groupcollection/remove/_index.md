@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::RegularExpressions::GroupCollection::Remove"
+title: "System::Text::RegularExpressions::GroupCollection::Remove metodo"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::RegularExpressions::GroupCollection::Remove. Disabilita la rimozione di elementi dalla collezione in C++."
+description: "System::Text::RegularExpressions::GroupCollection::Remove metodo. Disabilita la rimozione di elementi dalla collezione in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.text.regularexpressions/groupcollection/remove/

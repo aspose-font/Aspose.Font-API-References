@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataView::idx_get metodo"
+title: "Metodo System::Data::DataView::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataView::idx_get metodo. Ottiene le visualizzazioni delle righe in C++."
+description: "Metodo System::Data::DataView::idx_get. Ottiene le viste di riga in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data/dataview/idx_get/

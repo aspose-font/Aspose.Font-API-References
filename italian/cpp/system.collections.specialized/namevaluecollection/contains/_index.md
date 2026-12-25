@@ -19,7 +19,7 @@ virtual bool System::Collections::Specialized::NameValueCollection::Contains(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const String\& | da cercare. |
+| elemento | const String\\& | da cercare. |
 
 ### ReturnValue
 

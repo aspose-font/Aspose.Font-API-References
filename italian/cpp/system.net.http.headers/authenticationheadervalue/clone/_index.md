@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::AuthenticationHeaderValue::Clone"
-linktitle: "Clona"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::Clone metodo"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::AuthenticationHeaderValue::Clone. Informazioni RTTI in C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::Clone metodo. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http.headers/authenticationheadervalue/clone/
@@ -23,7 +23,6 @@ Crea una copia dell'oggetto corrente e restituisce un puntatore condiviso a esso
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [AuthenticationHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

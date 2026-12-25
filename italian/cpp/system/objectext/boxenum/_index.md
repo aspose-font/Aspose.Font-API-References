@@ -1,8 +1,8 @@
 ---
-title: "System::ObjectExt::BoxEnum method"
+title: "Metodo System::ObjectExt::BoxEnum"
 linktitle: "BoxEnum"
 second_title: "Aspose.Font per C++"
-description: "System::ObjectExt::BoxEnum method. Incapsula i tipi enum per essere propagati come Object in C++."
+description: "Metodo System::ObjectExt::BoxEnum. Incapsula i tipi enum per essere propagati come Object in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/objectext/boxenum/
@@ -19,11 +19,11 @@ template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo [Enum](../../enum/) da incapsulare. |
+| T | [Enum](../../enum/) tipo da incapsulare. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| enumValue | T | Valore [Enum](../../enum/) da incapsulare. |
+| enumValue | T | [Enum](../../enum/) valore da incapsulare. |
 
 ### ReturnValue
 

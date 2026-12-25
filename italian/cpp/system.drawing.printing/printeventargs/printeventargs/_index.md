@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs costruttore"
 linktitle: "PrintEventArgs"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Drawing::Printing::PrintEventArgs::PrintEventArgs. Crea una nuova istanza dell'oggetto PrintEventArgs in C++."
+description: "System::Drawing::Printing::PrintEventArgs::PrintEventArgs costruttore. Crea una nuova istanza dell'oggetto PrintEventArgs in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.printing/printeventargs/printeventargs/

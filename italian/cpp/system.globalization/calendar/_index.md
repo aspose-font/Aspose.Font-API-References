@@ -1,8 +1,8 @@
 ---
-title: "classe System::Globalization::Calendar"
+title: "System::Globalization::Calendar classe"
 linktitle: "Calendar"
 second_title: "Aspose.Font per C++"
-description: "classe System::Globalization::Calendar. Calendario che definisce come le date sono gestite, calcolate, formattate, ecc. Le operazioni di impostazione sono abilitate solo su oggetti non di sola lettura. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Globalization::Calendar classe. Calendario che definisce come le date sono gestite, calcolate, formattate, ecc. Le operazioni di impostazione sono abilitate solo su oggetti non di sola lettura. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.globalization/calendar/
@@ -29,31 +29,31 @@ class Calendar : public System::ICloneable
 | virtual [AddWeeks](./addweeks/)(DateTime, int) const | Aggiunge settimane al punto temporale. |
 | virtual [AddYears](./addyears/)(DateTime, int) const | Aggiunge anni al punto temporale. |
 | [Calendar](./calendar/)(const Calendar\&) | Informazioni RTTI. |
-| virtual [get_AlgorithmType](./get_algorithmtype/)() const | Restituisce il tipo di algoritmo. |
+| virtual [get_AlgorithmType](./get_algorithmtype/)() const | Ottiene il tipo di algoritmo. |
 | [get_CurrentEra](./get_currentera/)() const | Ottiene l'indice dell'era corrente. |
 | [get_CurrentEraValue](./get_currenteravalue/)() const | Ottiene il valore dell'era corrente. |
-| virtual [get_Eras](./get_eras/)() const | Restituisce l'elenco delle ere presenti nel calendario. |
+| virtual [get_Eras](./get_eras/)() const | Ottiene l'elenco delle ere presenti nel calendario. |
 | virtual [get_ID](./get_id/)() const | Ottiene l'identificatore del calendario. |
 | [get_IsReadOnly](./get_isreadonly/)() const | Verifica se il calendario è di sola lettura. |
 | virtual [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const | Punto temporale massimo supportato dal calendario. |
 | virtual [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const | Punto temporale minimo supportato dal calendario. |
 | virtual [get_TwoDigitYearMax](./get_twodigityearmax/)() const | Ottiene l'ultimo anno che può essere rappresentato con 2 cifre. |
-| virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | Restituisce il giorno del mese per il punto temporale specificato. |
-| virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | Restituisce il giorno della settimana per il punto temporale specificato. |
-| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | Restituisce il giorno dell'anno per il punto temporale specificato. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Restituisce il numero di giorni nel mese specifico. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | Restituisce il numero di giorni nel mese specifico. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Restituisce il numero di giorni nell'anno specifico. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int, int) const | Restituisce il numero di giorni nell'anno specifico. |
-| virtual [GetEra](./getera/)(DateTime) const | Restituisce l'era per il punto temporale specificato. |
+| virtual [GetDayOfMonth](./getdayofmonth/)(DateTime) const | Ottiene il giorno del mese per il punto temporale specificato. |
+| virtual [GetDayOfWeek](./getdayofweek/)(DateTime) const | Ottiene il giorno della settimana per il punto temporale specificato. |
+| virtual [GetDayOfYear](./getdayofyear/)(DateTime) const | Ottiene il giorno dell'anno per il punto temporale specificato. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Ottiene il numero di giorni in un mese specifico. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const | Ottiene il numero di giorni in un mese specifico. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Ottiene il numero di giorni in un anno specifico. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int, int) const | Ottiene il numero di giorni in un anno specifico. |
+| virtual [GetEra](./getera/)(DateTime) const | Ottiene l'era per il punto temporale specificato. |
 | virtual [GetHour](./gethour/)(DateTime) const | Ottiene le ore per il punto temporale specificato. |
-| virtual [GetLeapMonth](./getleapmonth/)(int) const | Restituisce il mese intercalare per l'anno specificato. |
-| virtual [GetLeapMonth](./getleapmonth/)(int, int) const | Restituisce il mese intercalare per l'anno specificato. |
+| virtual [GetLeapMonth](./getleapmonth/)(int) const | Ottiene il mese bisestile per l'anno specificato. |
+| virtual [GetLeapMonth](./getleapmonth/)(int, int) const | Ottiene il mese bisestile per l'anno specificato. |
 | virtual [GetMilliseconds](./getmilliseconds/)(DateTime) const | Ottiene i millisecondi per il punto temporale specificato. |
 | virtual [GetMinute](./getminute/)(DateTime) const | Ottiene i minuti per il punto temporale specificato. |
-| virtual [GetMonth](./getmonth/)(DateTime) const | Restituisce il mese per il punto temporale specificato. |
-| virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Restituisce il numero di mesi nell'anno specificato. |
-| virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | Restituisce il numero di mesi nell'anno specificato. |
+| virtual [GetMonth](./getmonth/)(DateTime) const | Ottiene il mese per il punto temporale specificato. |
+| virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Ottiene il numero di mesi nell'anno specificato. |
+| virtual [GetMonthsInYear](./getmonthsinyear/)(int, int) const | Ottiene il numero di mesi nell'anno specificato. |
 | virtual [GetSecond](./getsecond/)(DateTime) const | Ottiene i secondi per il punto temporale specificato. |
 | virtual [GetWeekOfYear](./getweekofyear/)(DateTime, CalendarWeekRule, DayOfWeek) const | Ottiene la settimana dell'anno per il punto temporale specificato. |
 | virtual [GetYear](./getyear/)(DateTime) const | Restituisce l'anno per il punto temporale specificato. |

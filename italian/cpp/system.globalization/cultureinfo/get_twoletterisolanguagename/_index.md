@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::Globalization::CultureInfo::get_TwoLetterISOLanguageName"
+title: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName metodo"
 linktitle: "get_TwoLetterISOLanguageName"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName metodo. Ottiene il nome della lingua ISO a due lettere associato alla cultura in C++."

@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::TypeInfo::get_Name"
+title: "System::TypeInfo::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TypeInfo::get_Name. Restituisce il nome del tipo rappresentato dall'oggetto corrente in C++."
+description: "System::TypeInfo::get_Name metodo. Restituisce il nome del tipo rappresentato dall'oggetto corrente in C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /it/cpp/system/typeinfo/get_name/
 ---
 ## TypeInfo::get_Name method

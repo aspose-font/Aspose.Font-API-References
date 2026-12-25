@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_MediumPurple metodo"
+title: "Metodo System::Drawing::Pens::get_MediumPurple"
 linktitle: "get_MediumPurple"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_MediumPurple metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF9370DB in C++."
+description: "Metodo System::Drawing::Pens::get_MediumPurple. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF9370DB in C++."
 type: docs
 weight: 8500
 url: /it/cpp/system.drawing/pens/get_mediumpurple/

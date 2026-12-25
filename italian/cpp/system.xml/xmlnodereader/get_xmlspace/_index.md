@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/get_xmlspace/
 ## XmlNodeReader::get_XmlSpace method
 
 
-Restituisce l'ambito **xml:space** corrente.
+Restituisce l'ambito corrente di **xml:space**.
 
 ```cpp
 System::Xml::XmlSpace System::Xml::XmlNodeReader::get_XmlSpace() override

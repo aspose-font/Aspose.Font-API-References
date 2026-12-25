@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::get_GlobalElements method"
 linktitle: "get_GlobalElements"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_GlobalElements method. Restituisce tutti gli elementi globali in tutti gli schemi del linguaggio di definizione XML Schema (XSD) presenti nell'XmlSchemaSet in C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_GlobalElements method. Restituisce tutti gli elementi globali in tutti gli schemi XML Schema definition language (XSD) presenti nell'XmlSchemaSet in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml.schema/xmlschemaset/get_globalelements/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/get_globalelements/
 ## XmlSchemaSet::get_GlobalElements method
 
 
-Restituisce tutti gli elementi globali in tutti gli schemi del linguaggio di definizione XML [Schema](../../) (XSD) nell'[XmlSchemaSet](../).
+Restituisce tutti gli elementi globali in tutti gli schemi XML [Schema](../../) definition language (XSD) presenti nel [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaSet::get_GlobalElements()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaSet::get_GlobalEle
 
 ### ReturnValue
 
-La raccolta di elementi globali.
+La collezione di elementi globali.
 
 ## Vedi anche
 

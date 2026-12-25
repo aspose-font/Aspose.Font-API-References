@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_XmlSpace metodo"
+title: "System::Xml::XmlValidatingReader::get_XmlSpace method"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_XmlSpace metodo. Restituisce l'ambito xml:space corrente in C++."
+description: "System::Xml::XmlValidatingReader::get_XmlSpace method. Restituisce l'ambito xml:space corrente in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.xml/xmlvalidatingreader/get_xmlspace/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/get_xmlspace/
 ## XmlValidatingReader::get_XmlSpace method
 
 
-Restituisce l'ambito **xml:space** corrente.
+Restituisce l'ambito corrente di **xml:space**.
 
 ```cpp
 System::Xml::XmlSpace System::Xml::XmlValidatingReader::get_XmlSpace() override

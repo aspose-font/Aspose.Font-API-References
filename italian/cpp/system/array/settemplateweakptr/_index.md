@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Array::SetTemplateWeakPtr"
+title: "System::Array::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::SetTemplateWeakPtr. Fa sì che l'array tratti i puntatori memorizzati come deboli (se applicabile) in C++."
+description: "System::Array::SetTemplateWeakPtr metodo. Fa sì che l'array tratti i puntatori memorizzati come deboli (se applicabile) in C++."
 type: docs
-weight: 4000
+weight: 4100
 url: /it/cpp/system/array/settemplateweakptr/
 ---
 ## Array::SetTemplateWeakPtr method

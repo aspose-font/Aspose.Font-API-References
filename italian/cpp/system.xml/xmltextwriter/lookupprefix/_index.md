@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextwriter/lookupprefix/
 ## XmlTextWriter::LookupPrefix method
 
 
-Restituisce il prefisso più vicino definito nell'ambito namespace corrente per l'URI del namespace.
+Restituisce il prefisso più vicino definito nell'ambito di namespace corrente per l'URI del namespace.
 
 ```cpp
 String System::Xml::XmlTextWriter::LookupPrefix(String ns) override

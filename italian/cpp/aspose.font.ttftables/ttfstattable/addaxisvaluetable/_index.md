@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable metodo"
 linktitle: "AddAxisValueTable"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable method. Aggiunge una struttura della tabella dei valori dell'asse alla tabella in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable metodo. Aggiunge una struttura della tabella dei valori dell'asse alla tabella in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.ttftables/ttfstattable/addaxisvaluetable/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/addaxisvaluetable/
 Aggiunge una struttura Axis Value Table alla tabella.
 
 ```cpp
-void Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable(System::SharedPtr<TtfStatTable::AxisValueTableBase> axisValueTable)
+void Aspose::Font::TtfTables::TtfStatTable::AddAxisValueTable(const System::SharedPtr<TtfStatTable::AxisValueTableBase> &axisValueTable)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| axisValueTable | System::SharedPtr\<TtfStatTable::AxisValueTableBase\> | Struttura della tabella dei valori dell'asse |
+| axisValueTable | const System::SharedPtr\<TtfStatTable::AxisValueTableBase\>\& | Struttura della tabella dei valori dell'asse |
 
 ## Vedi anche
 

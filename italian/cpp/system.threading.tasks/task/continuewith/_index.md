@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::Task::ContinueWith metodo"
+title: "System::Threading::Tasks::Task::ContinueWith method"
 linktitle: "ContinueWith"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::Task::ContinueWith metodo. Crea una continuazione che viene eseguita quando il task è completato in C++."
+description: "System::Threading::Tasks::Task::ContinueWith method. Crea una continuazione che viene eseguita quando il task termina in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.threading.tasks/task/continuewith/
@@ -10,7 +10,7 @@ url: /it/cpp/system.threading.tasks/task/continuewith/
 ## Task::ContinueWith(const Action\<TaskPtr\>\&) method
 
 
-Crea una continuazione che viene eseguita quando il task completa.
+Crea una continuazione che viene eseguita quando il task si completa.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &continuationAction)
@@ -35,7 +35,7 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 ## Task::ContinueWith(const Func\<TaskPtr, TResult\>\&) method
 
 
-Crea una continuazione che viene eseguita quando il task completa.
+Crea una continuazione che viene eseguita quando il task si completa.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::ContinueWith(const Func<TaskPtr, TResult> &continuationFunction)

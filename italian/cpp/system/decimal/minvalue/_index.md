@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Decimal::MinValue"
+title: "System::Decimal::MinValue campo"
 linktitle: "MinValue"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Decimal::MinValue. Rappresenta il numero più piccolo che può essere rappresentato dalla classe Decimal in C++."
+description: "System::Decimal::MinValue campo. Rappresenta il numero più piccolo che può essere rappresentato dalla classe Decimal in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system/decimal/minvalue/

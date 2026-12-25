@@ -19,7 +19,7 @@ void System::UriBuilder::set_Scheme(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La rappresentazione stringa dello schema da impostare |
+| valore | const String\\& | La rappresentazione stringa dello schema da impostare |
 
 ## Vedi anche
 

@@ -1,21 +1,25 @@
 ---
-title: "System::Security::Cryptography::DSASignatureDeformatter::SetHashAlgorithm metodo"
+title: "Metodo SetHashAlgorithm di System::Security::Cryptography::DSASignatureDeformatter"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSASignatureDeformatter::SetHashAlgorithm metodo. NON IMPLEMENTATO in C++."
+description: "System::Security::Cryptography::DSASignatureDeformatter::SetHashAlgorithm method. Imposta l'algoritmo hash da utilizzare in C++."
 type: docs
-weight: 100
+weight: 200
 url: /it/cpp/system.security.cryptography/dsasignaturedeformatter/sethashalgorithm/
 ---
 ## DSASignatureDeformatter::SetHashAlgorithm method
 
 
-NON IMPLEMENTATO.
+Imposta l'algoritmo hash da utilizzare.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureDeformatter::SetHashAlgorithm(String strName) override
 ```
 
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| strName | Stringa | Nome dell'algoritmo hash. Deve essere "SHA1", "SHA256", "SHA384" o "SHA512". |
 
 ## Vedi anche
 

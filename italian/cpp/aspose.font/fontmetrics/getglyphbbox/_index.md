@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font/fontmetrics/getglyphbbox/
 Restituisce il BBox del glifo. Restituisce [FontBBox](../../fontbbox/) se il BBox non era definito per il glifo. Può essere sovrascritto da eredi di codifica del font specifici.
 
 ```cpp
-System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::FontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Identificatore del glifo. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identificatore del glifo. |
 
 ### ReturnValue
 

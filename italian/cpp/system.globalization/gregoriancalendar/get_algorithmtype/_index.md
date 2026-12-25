@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/get_algorithmtype/
 ## GregorianCalendar::get_AlgorithmType method
 
 
-Restituisce il tipo di algoritmo.
+Ottiene il tipo di algoritmo.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::GregorianCalendar::get_AlgorithmType() const override

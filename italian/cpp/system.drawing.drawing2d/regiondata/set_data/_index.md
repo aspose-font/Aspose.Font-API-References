@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/regiondata/set_data/
 ## RegionData::set_Data method
 
 
-Imposta i dati di una regione per l'oggetto corrente.
+Imposta i dati della regione per l'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::RegionData::set_Data(const ArrayPtr<uint8_t> &value)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteName"
+title: "System::Xml::XmlWriter::WriteName metodo"
 linktitle: "WriteName"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteName. Quando viene sovrascritto in una classe derivata, scrive il nome specificato, assicurandosi che sia un nome valido secondo la raccomandazione W3C XML 1.0 () in C++."
+description: "System::Xml::XmlWriter::WriteName metodo. Quando viene sovrascritto in una classe derivata, scrive il nome specificato, assicurandosi che sia un nome valido secondo la raccomandazione W3C XML 1.0 () in C++."
 type: docs
 weight: 2400
 url: /it/cpp/system.xml/xmlwriter/writename/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteName(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome da scrivere. |
+| nome | const String\\& | Il nome da scrivere. |
 
 ## Vedi anche
 

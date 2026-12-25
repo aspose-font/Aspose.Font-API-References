@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlurlresolver/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlUrlResolver::Ptr =  SharedPtr<XmlUrlResolver>
+using System::Xml::XmlUrlResolver::Ptr = SharedPtr<XmlUrlResolver>
 ```
 
 ## Vedi anche

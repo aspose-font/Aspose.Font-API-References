@@ -2,7 +2,7 @@
 title: "Metodo System::Drawing::RectangleF::Offset"
 linktitle: "Offset"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::RectangleF::Offset. Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate in C++."
+description: "Metodo System::Drawing::RectangleF::Offset. Sposta la posizione del rettangolo rappresentato dall'oggetto corrente di una quantità specificata in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/rectanglef/offset/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/rectanglef/offset/
 ## RectangleF::Offset(const PointF\&) method
 
 
-Sposta la posizione del rettangolo rappresentato dall'oggetto corrente degli importi specificati.
+Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate.
 
 ```cpp
 void System::Drawing::RectangleF::Offset(const PointF &pos)
@@ -30,7 +30,7 @@ void System::Drawing::RectangleF::Offset(const PointF &pos)
 ## RectangleF::Offset(float, float) method
 
 
-Sposta la posizione del rettangolo rappresentato dall'oggetto corrente degli importi specificati.
+Sposta la posizione del rettangolo rappresentato dall'oggetto corrente delle quantità specificate.
 
 ```cpp
 void System::Drawing::RectangleF::Offset(float x, float y)

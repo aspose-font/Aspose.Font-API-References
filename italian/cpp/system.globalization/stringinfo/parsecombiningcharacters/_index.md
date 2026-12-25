@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::StringInfo::ParseCombiningCharacters"
+title: "System::Globalization::StringInfo::ParseCombiningCharacters metodo"
 linktitle: "ParseCombiningCharacters"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::StringInfo::ParseCombiningCharacters. Ottiene gli indici dei caratteri base, dei surrogati alti e dei caratteri di controllo in C++."
+description: "System::Globalization::StringInfo::ParseCombiningCharacters metodo. Ottiene gli indici dei caratteri base, dei surrogati alti e dei caratteri di controllo in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/stringinfo/parsecombiningcharacters/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/stringinfo/parsecombiningcharacters/
 ## StringInfo::ParseCombiningCharacters method
 
 
-Ottiene gli indici dei caratteri base, dei surrogati alti e dei caratteri di controllo.
+Ottiene gli indici dei caratteri base, dei surrogate alti e dei caratteri di controllo.
 
 ```cpp
 static ArrayPtr<int> System::Globalization::StringInfo::ParseCombiningCharacters(const String &str)
@@ -19,7 +19,7 @@ static ArrayPtr<int> System::Globalization::StringInfo::ParseCombiningCharacters
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Stringa di input. |
+| str | const String\\& | Stringa di input. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfFont::set_FontFamily metodo"
+title: "Metodo Aspose::Font::Ttf::TtfFont::set_FontFamily"
 linktitle: "set_FontFamily"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtfFont::set_FontFamily metodo. Ottiene o imposta la famiglia del Font in C++."
+description: "Metodo Aspose::Font::Ttf::TtfFont::set_FontFamily. Ottiene o imposta la famiglia del Font in C++."
 type: docs
 weight: 2100
 url: /it/cpp/aspose.font.ttf/ttffont/set_fontfamily/

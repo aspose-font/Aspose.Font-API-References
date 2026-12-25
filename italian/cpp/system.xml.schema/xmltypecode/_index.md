@@ -20,54 +20,54 @@ enum class XmlTypeCode
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Nessuna informazione sul tipo. |
-| Item | 1 | Un elemento come un nodo o un valore atomico. |
-| Node | 2 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
+| Nessuno | 0 | Nessuna informazione sul tipo. |
+| Elemento | 1 | Un elemento come un nodo o un valore atomico. |
+| Nodo | 2 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
 | Document | 3 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
-| Element | 4 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
-| Attribute | 5 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
+| Elemento | 4 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
+| Attributo | 5 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
 | Spazio dei nomi | 6 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
 | ProcessingInstruction | 7 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
 | Comment | 8 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
 | Text | 9 | Questo valore è usato per scopi interni e non è destinato ad essere utilizzato direttamente dal tuo codice. |
 | AnyAtomicType | 10 | Qualsiasi valore atomico di un'unione. |
 | UntypedAtomic | 11 | Un valore atomico non tipizzato. |
-| String | 12 | Un tipo **xs:string** di [Schema](../) XML W3C. |
-| Boolean | 13 | Un tipo **xs:boolean** di [Schema](../) XML W3C. |
-| Decimal | 14 | Un tipo **xs:decimal** di [Schema](../) XML W3C. |
-| Float | 15 | Un tipo **xs:float** di [Schema](../) XML W3C. |
-| Double | 16 | Un tipo **xs:double** di [Schema](../) XML W3C. |
-| Duration | 17 | Un tipo **xs:Duration** di [Schema](../) XML W3C. |
-| DateTime | 18 | Un tipo **xs:dateTime** di [Schema](../) XML W3C. |
-| Time | 19 | Un tipo **xs:time** di [Schema](../) XML W3C. |
-| Date | 20 | Un tipo **xs:date** di [Schema](../) XML W3C. |
-| GYearMonth | 21 | Un tipo **xs:gYearMonth** di [Schema](../) XML W3C. |
-| GYear | 22 | Un tipo **xs:gYear** di [Schema](../) XML W3C. |
-| GMonthDay | 23 | Un tipo **xs:gMonthDay** di [Schema](../) XML W3C. |
-| GDay | 24 | Un tipo **xs:gDay** di [Schema](../) XML W3C. |
-| GMonth | 25 | Un tipo **xs:gMonth** di [Schema](../) XML W3C. |
-| HexBinary | 26 | Un tipo **xs:hexBinary** di [Schema](../) XML W3C. |
-| Base64Binary | 27 | Un tipo **xs:base64Binary** di [Schema](../) XML W3C. |
-| AnyUri | 28 | Un tipo **xs:anyURI** di [Schema](../) XML W3C. |
-| QName | 29 | Un tipo **xs:QName** di [Schema](../) XML W3C. |
-| Notation | 30 | Un tipo **xs:NOTATION** di [Schema](../) XML W3C. |
-| NormalizedString | 31 | Un tipo **xs:normalizedString** di [Schema](../) XML W3C. |
-| Token | 32 | Un tipo **xs:token** di [Schema](../) XML W3C. |
-| Language | 33 | Un tipo **xs:language** di [Schema](../) XML W3C. |
-| NmToken | 34 | Un tipo **xs:NMTOKEN** di [Schema](../) XML W3C. |
-| Name | 35 | Un tipo **xs:Name** di [Schema](../) XML W3C. |
-| NCName | 36 | Un tipo **xs:NCName** di [Schema](../) XML W3C. |
-| Id | 37 | Un tipo **xs:ID** di [Schema](../) XML W3C. |
-| Idref | 38 | Un tipo **xs:IDREF** di [Schema](../) XML W3C. |
-| Entity | 39 | Un tipo **xs:ENTITY** di [Schema](../) XML W3C. |
-| Integer | 40 | Un tipo **xs:integer** di [Schema](../) XML W3C. |
-| NonPositiveInteger | 41 | Un tipo **xs:nonPositiveInteger** di [Schema](../) XML W3C. |
-| NegativeInteger | 42 | Un tipo **xs:negativeInteger** di [Schema](../) XML W3C. |
-| Long | 43 | Un tipo **xs:long** di [Schema](../) XML W3C. |
-| Int | 44 | Un tipo **xs:int** di [Schema](../) XML W3C. |
-| Short | 45 | Un tipo **xs:short** di [Schema](../) XML W3C. |
-| Byte | 46 | Un tipo **xs:byte** di [Schema](../) XML W3C. |
-| NonNegativeInteger | 47 | Un tipo **xs:nonNegativeInteger** di [Schema](../) XML W3C. |
+| String | 12 | Un tipo **xs:string** del W3C XML [Schema](../). |
+| Boolean | 13 | Un tipo **xs:boolean** del W3C XML [Schema](../). |
+| Decimal | 14 | Un tipo **xs:decimal** del W3C XML [Schema](../). |
+| Float | 15 | Un tipo **xs:float** del W3C XML [Schema](../). |
+| Double | 16 | Un tipo **xs:double** del W3C XML [Schema](../). |
+| Duration | 17 | Un tipo **xs:Duration** del W3C XML [Schema](../). |
+| DateTime | 18 | Un tipo **xs:dateTime** del W3C XML [Schema](../). |
+| Time | 19 | Un tipo **xs:time** del W3C XML [Schema](../). |
+| Date | 20 | Un tipo **xs:date** del W3C XML [Schema](../). |
+| GYearMonth | 21 | Un tipo **xs:gYearMonth** del W3C XML [Schema](../). |
+| GYear | 22 | Un tipo **xs:gYear** del W3C XML [Schema](../). |
+| GMonthDay | 23 | Un W3C XML [Schema](../)**xs:gMonthDay** tipo. |
+| GDay | 24 | Un W3C XML [Schema](../)**xs:gDay** tipo. |
+| GMonth | 25 | Un W3C XML [Schema](../)**xs:gMonth** tipo. |
+| HexBinary | 26 | Un W3C XML [Schema](../)**xs:hexBinary** tipo. |
+| Base64Binary | 27 | Un W3C XML [Schema](../)**xs:base64Binary** tipo. |
+| AnyUri | 28 | Un W3C XML [Schema](../)**xs:anyURI** tipo. |
+| QName | 29 | Un W3C XML [Schema](../)**xs:QName** tipo. |
+| Notation | 30 | Un W3C XML [Schema](../)**xs:NOTATION** tipo. |
+| NormalizedString | 31 | Un W3C XML [Schema](../)**xs:normalizedString** tipo. |
+| Token | 32 | Un W3C XML [Schema](../)**xs:token** tipo. |
+| Language | 33 | Un W3C XML [Schema](../)**xs:language** tipo. |
+| NmToken | 34 | Un W3C XML [Schema](../)**xs:NMTOKEN** tipo. |
+| Name | 35 | Un W3C XML [Schema](../)**xs:Name** tipo. |
+| NCName | 36 | Un W3C XML [Schema](../)**xs:NCName** tipo. |
+| Id | 37 | Un W3C XML [Schema](../)**xs:ID** tipo. |
+| Idref | 38 | Un W3C XML [Schema](../)**xs:IDREF** tipo. |
+| Entity | 39 | Un W3C XML [Schema](../)**xs:ENTITY** tipo. |
+| Integer | 40 | Un W3C XML [Schema](../)**xs:integer** tipo. |
+| NonPositiveInteger | 41 | Un W3C XML [Schema](../)**xs:nonPositiveInteger** tipo. |
+| NegativeInteger | 42 | Un W3C XML [Schema](../)**xs:negativeInteger** tipo. |
+| Long | 43 | Un W3C XML [Schema](../)**xs:long** tipo. |
+| Int | 44 | Un W3C XML [Schema](../)**xs:int** tipo. |
+| Short | 45 | Un W3C XML [Schema](../)**xs:short** tipo. |
+| Byte | 46 | Un W3C XML [Schema](../)**xs:byte** tipo. |
+| NonNegativeInteger | 47 | Un W3C XML [Schema](../)**xs:nonNegativeInteger** tipo. |
 | UnsignedLong | 48 | Un tipo **xs:unsignedLong** di [Schema](../) XML W3C. |
 | UnsignedInt | 49 | Un tipo **xs:unsignedInt** di [Schema](../) XML W3C. |
 | UnsignedShort | 50 | Un tipo **xs:unsignedShort** di [Schema](../) XML W3C. |

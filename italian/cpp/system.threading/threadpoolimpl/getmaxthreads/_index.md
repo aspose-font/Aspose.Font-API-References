@@ -19,8 +19,8 @@ void System::Threading::ThreadPoolImpl::GetMaxThreads(int &wt, int &cpt)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| wt | int\& | Riferimento alla variabile per memorizzare il numero massimo di thread worker disponibili. |
-| cpt | int\& | Riferimento alla variabile per memorizzare il numero massimo di thread [IO](../../../system.io/) disponibili. |
+| wt | int\& | Riferimento a una variabile per memorizzare il numero massimo di thread worker disponibili. |
+| cpt | int\& | Riferimento a una variabile per memorizzare il numero massimo di thread [IO](../../../system.io/) disponibili. |
 
 ## Vedi anche
 

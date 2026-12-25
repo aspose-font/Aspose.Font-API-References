@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigExcC14NWithCommentsTransformUrl campo"
+title: "campo System::Security::Cryptography::Xml::SignedXml::XmlDsigExcC14NWithCommentsTransformUrl"
 linktitle: "XmlDsigExcC14NWithCommentsTransformUrl"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il campo XmlDsigExcC14NWithCommentsTransformUrl della classe System::Security::Cryptography::Xml::SignedXml in C++."

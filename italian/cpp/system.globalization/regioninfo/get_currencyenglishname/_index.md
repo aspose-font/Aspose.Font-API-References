@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_currencyenglishname/
 ## RegionInfo::get_CurrencyEnglishName method
 
 
-Restituisce il nome inglese della valuta.
+Ottiene il nome inglese della valuta.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_CurrencyEnglishName() const

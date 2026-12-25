@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colormatrix/get_matrix44/
 ## ColorMatrix::get_Matrix44 method
 
 
-Restituisce un valore nella quarta riga e nella quinta colonna.
+Restituisce un valore nella riga 4 e nella colonna 4.
 
 ```cpp
 float System::Drawing::Imaging::ColorMatrix::get_Matrix44() const

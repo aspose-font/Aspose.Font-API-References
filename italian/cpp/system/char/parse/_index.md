@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Char::Parse"
+title: "System::Char::Parse metodo"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Char::Parse. Converte il primo e unico carattere della stringa specificata in un valore char_t in C++."
+description: "System::Char::Parse metodo. Converte il primo e unico carattere della stringa specificata in un valore char_t in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system/char/parse/
@@ -19,7 +19,7 @@ static char_t System::Char::Parse(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 

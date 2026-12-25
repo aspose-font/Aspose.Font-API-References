@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/hijricalendar/get_hijriadjustment/
 ## HijriCalendar::get_HijriAdjustment method
 
 
-Ottiene la correzione Hijri.
+Ottiene la regolazione hijri.
 
 ```cpp
 int System::Globalization::HijriCalendar::get_HijriAdjustment() const

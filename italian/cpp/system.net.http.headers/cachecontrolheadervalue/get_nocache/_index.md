@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache metodo"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache method"
 linktitle: "get_NoCache"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache metodo. Informazioni RTTI in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCache method. Informazioni RTTI in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_nocache/

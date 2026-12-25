@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Sockets::NetworkStream::Seek"
-linktitle: "Cerca"
+title: "System::Net::Sockets::NetworkStream::Seek method"
+linktitle: "Seek"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::NetworkStream::Seek method. Imposta la posizione del flusso rappresentato dall'oggetto corrente in C++."
+description: "System::Net::Sockets::NetworkStream::Seek method. Imposta la posizione dello stream rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.net.sockets/networkstream/seek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/networkstream/seek/
 ## NetworkStream::Seek method
 
 
-Imposta la posizione del flusso rappresentato dall'oggetto corrente.
+Imposta la posizione dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 int64_t System::Net::Sockets::NetworkStream::Seek(int64_t offset, IO::SeekOrigin origin) override
@@ -24,7 +24,7 @@ int64_t System::Net::Sockets::NetworkStream::Seek(int64_t offset, IO::SeekOrigin
 
 ### ReturnValue
 
-La nuova posizione del flusso
+La nuova posizione dello stream
 
 ## Vedi anche
 

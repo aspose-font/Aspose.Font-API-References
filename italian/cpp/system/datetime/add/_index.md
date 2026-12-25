@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DateTime::Add"
-linktitle: "Add"
+title: "System::DateTime::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::Add. Restituisce una nuova istanza della classe DateTime che rappresenta un valore di data e ora risultante dall'aggiunta dell'intervallo di tempo specificato al valore di data e ora rappresentato dall'oggetto corrente in C++."
+description: "System::DateTime::Add metodo. Restituisce una nuova istanza della classe DateTime che rappresenta un valore di data e ora risultante dall'aggiunta dell'intervallo di tempo specificato al valore di data e ora rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/datetime/add/
@@ -27,7 +27,6 @@ Una nuova istanza della classe [DateTime](../) che rappresenta un valore di data
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

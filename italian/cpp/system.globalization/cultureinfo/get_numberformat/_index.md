@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::CultureInfo::get_NumberFormat"
+title: "System::Globalization::CultureInfo::get_NumberFormat metodo"
 linktitle: "get_NumberFormat"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CultureInfo::get_NumberFormat. Ottiene le informazioni sul formato numerico in C++."
+description: "System::Globalization::CultureInfo::get_NumberFormat metodo. Ottiene le informazioni sul formato numerico in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.globalization/cultureinfo/get_numberformat/

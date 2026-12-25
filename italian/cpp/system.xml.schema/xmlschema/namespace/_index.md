@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschema/namespace/
 ## Namespace field
 
 
-Lo spazio dei nomi XML schema. Questo campo è costante.
+Lo spazio dei nomi dello schema XML. Questo campo è costante.
 
 ```cpp
 static const String System::Xml::Schema::XmlSchema::Namespace

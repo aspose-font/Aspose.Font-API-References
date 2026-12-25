@@ -1,10 +1,10 @@
 ---
 title: "System::String::Substring metodo"
-linktitle: "Substring"
+linktitle: "Sottostringa"
 second_title: "Aspose.Font per C++"
 description: "System::String::Substring metodo. Estrae una sottostringa in C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /it/cpp/system/string/substring/
 ---
 ## String::Substring(int32_t) const method
@@ -27,7 +27,6 @@ Sottostringa estratta.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,7 +51,6 @@ Sottostringa estratta.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

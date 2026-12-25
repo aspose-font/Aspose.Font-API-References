@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::HasSameRules method"
+title: "System::TimeZoneInfo::HasSameRules metodo"
 linktitle: "HasSameRules"
 second_title: "Aspose.Font per C++"
-description: "System::TimeZoneInfo::HasSameRules method. Verifica se il fuso orario corrente e un altro fuso orario hanno le stesse regole di adeguamento in C++."
+description: "System::TimeZoneInfo::HasSameRules metodo. Verifica se il fuso orario corrente e un altro fuso orario hanno le stesse regole di adeguamento in C++."
 type: docs
 weight: 2600
 url: /it/cpp/system/timezoneinfo/hassamerules/
@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/hassamerules/
 ## TimeZoneInfo::HasSameRules method
 
 
-Verifica se il fuso orario corrente e un altro fuso orario hanno le stesse regole di adeguamento.
+Verifica se il fuso orario corrente e un altro fuso orario hanno le stesse regole di aggiustamento.
 
 ```cpp
 bool System::TimeZoneInfo::HasSameRules(const TimeZoneInfoPtr &other) const

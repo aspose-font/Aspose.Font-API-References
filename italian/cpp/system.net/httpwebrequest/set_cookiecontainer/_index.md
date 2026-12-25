@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_CookieContainer metodo"
+title: "System::Net::HttpWebRequest::set_CookieContainer method"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::set_CookieContainer metodo. Imposta un contenitore di cookie associato alla richiesta web corrente in C++."
+description: "System::Net::HttpWebRequest::set_CookieContainer method. Imposta un contenitore di cookie associato alla richiesta web corrente in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.net/httpwebrequest/set_cookiecontainer/

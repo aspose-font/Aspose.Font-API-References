@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::HttpClientHandler::Dispose"
+title: "System::Net::Http::HttpClientHandler::Dispose metodo"
 linktitle: "Dispose"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpClientHandler::Dispose. Non fa nulla in C++."
+description: "System::Net::Http::HttpClientHandler::Dispose metodo. Non fa nulla in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.http/httpclienthandler/dispose/

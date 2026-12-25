@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_BlanchedAlmond"
+title: "System::Drawing::Pens::get_BlanchedAlmond metodo"
 linktitle: "get_BlanchedAlmond"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_BlanchedAlmond. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFEBCD in C++."
+description: "System::Drawing::Pens::get_BlanchedAlmond metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFEBCD in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing/pens/get_blanchedalmond/

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Web::Services::Protocols::SoapHttpClientProtocol"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol classe"
 linktitle: "SoapHttpClientProtocol"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Web::Services::Protocols::SoapHttpClientProtocol. I servizi proxy client devono ereditare questa classe quando si utilizza SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol classe. I servizi proxy client devono ereditare questa classe quando si utilizza SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.web.services.protocols/soaphttpclientprotocol/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soaphttpclientprotocol/
 ## SoapHttpClientProtocol class
 
 
-I servizi proxy client devono ereditare questa classe quando si utilizza SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+I servizi proxy client devono ereditare questa classe quando si utilizza SOAP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class SoapHttpClientProtocol : public System::Web::Services::Protocols::HttpWebClientProtocol
@@ -25,6 +25,11 @@ class SoapHttpClientProtocol : public System::Web::Services::Protocols::HttpWebC
 | [InitializeSerializers](./initializeserializers/)(const System::TypeInfo\&, System::SharedPtr\<System::Xml::Serialization::XmlSerializerImplementation\>, String) | Inizializza i campi interni. |
 | [set_SoapVersion](./set_soapversion/)(SoapProtocolVersion) | Imposta la versione SOAP. |
 | [SoapHttpClientProtocol](./soaphttpclientprotocol/)() | Crea una nuova istanza. |
+## Campi
+
+| Campo | Descrizione |
+| --- | --- |
+| [uri](../webclientprotocol/uri/) | L'URI del servizio XML [Web](../../system.web/). |
 ## Vedi anche
 
 * Class [HttpWebClientProtocol](../httpwebclientprotocol/)

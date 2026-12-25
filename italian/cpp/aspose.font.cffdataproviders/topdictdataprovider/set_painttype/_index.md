@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType method"
+title: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType"
 linktitle: "set_PaintType"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType method. Ottiene/imposta PaintType in C++."
+description: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::set_PaintType. Ottiene/imposta PaintType in C++."
 type: docs
 weight: 4200
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_painttype/

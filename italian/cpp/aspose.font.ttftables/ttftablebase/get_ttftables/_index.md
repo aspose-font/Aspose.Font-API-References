@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables method"
+title: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables metodo"
 linktitle: "get_TtfTables"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables method. Riferimento al repository delle tabelle TTF in C++."
+description: "Aspose::Font::TtfTables::TtfTableBase::get_TtfTables metodo. Riferimento al repository della tabella TTF in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttftablebase/get_ttftables/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttftablebase/get_ttftables/
 ## TtfTableBase::get_TtfTables method
 
 
-Riferimento al repository della tabella TTF.
+Riferimento al repository delle tabelle TTF.
 
 ```cpp
 System::SharedPtr<TtfTableRepository> Aspose::Font::TtfTables::TtfTableBase::get_TtfTables() const

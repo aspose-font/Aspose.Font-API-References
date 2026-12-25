@@ -1,10 +1,10 @@
 ---
-title: "System::Array::virtualizeEndIterator method"
+title: "System::Array::virtualizeEndIterator metodo"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Array::virtualizeEndIterator method. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
+description: "System::Array::virtualizeEndIterator metodo. Ottiene l'implementazione dell'iteratore di fine per il contenitore corrente in C++."
 type: docs
-weight: 4500
+weight: 4600
 url: /it/cpp/system/array/virtualizeenditerator/
 ---
 ## Array::virtualizeEndIterator method

@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::Schema::XmlSchemaImport"
+title: "System::Xml::Schema::XmlSchemaImport classe"
 linktitle: "XmlSchemaImport"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::Schema::XmlSchemaImport. Rappresenta l'elemento import dello XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe è usata per importare componenti di schema da altri schemi in C++."
+description: "System::Xml::Schema::XmlSchemaImport classe. Rappresenta l'elemento import dal XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe è utilizzata per importare componenti di schema da altri schemi in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.xml.schema/xmlschemaimport/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaimport/
 ## XmlSchemaImport class
 
 
-Rappresenta l'elemento **import** dallo XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe è usata per importare componenti di schema da altri schemi.
+Rappresenta l'elemento **import** da XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe è utilizzata per importare componenti di schema da altri schemi.
 
 ```cpp
 class XmlSchemaImport : public System::Xml::Schema::XmlSchemaExternal
@@ -27,14 +27,14 @@ class XmlSchemaImport : public System::Xml::Schema::XmlSchemaExternal
 | [XmlSchemaImport](./xmlschemaimport/)() | Inizializza una nuova istanza della classe [XmlSchemaImport](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

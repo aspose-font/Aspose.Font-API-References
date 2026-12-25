@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore metodo"
 linktitle: "get_NoStore"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore metodo. Ottiene il valore che determina se una cache non deve memorizzare alcuna parte di una richiesta o risposta HTTP in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoStore metodo. Restituisce il valore che determina se una cache non deve memorizzare alcuna parte di una richiesta o risposta HTTP in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_nostore/

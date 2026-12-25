@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectEnumerator::MoveNext metodo"
+title: "Metodo System::Xml::Schema::XmlSchemaObjectEnumerator::MoveNext"
 linktitle: "MoveNext"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObjectEnumerator::MoveNext metodo. Si sposta all'elemento successivo nella collezione in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaObjectEnumerator::MoveNext. Si sposta all'elemento successivo nella collezione in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemaobjectenumerator/movenext/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaobjectenumerator/movenext/
 ## XmlSchemaObjectEnumerator::MoveNext method
 
 
-Si sposta all'elemento successivo nella collezione.
+Passa all'elemento successivo nella raccolta.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaObjectEnumerator::MoveNext() override

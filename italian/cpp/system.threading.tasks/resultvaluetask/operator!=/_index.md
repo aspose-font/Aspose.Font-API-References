@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ResultValueTask::operator!= metodo"
+title: "System::Threading::Tasks::ResultValueTask::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "System::Threading::Tasks::ResultValueTask::operator!= metodo. Operatore di disuguaglianza per ResultValueTask in C++."
+description: "System::Threading::Tasks::ResultValueTask::operator!= method. Operatore di disuguaglianza per ResultValueTask in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.threading.tasks/resultvaluetask/operator!=/
@@ -27,7 +27,6 @@ bool True se le istanze non sono uguali; altrimenti, false.
 
 ## Vedi anche
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

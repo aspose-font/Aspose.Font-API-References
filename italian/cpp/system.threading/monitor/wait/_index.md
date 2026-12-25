@@ -10,7 +10,7 @@ url: /it/cpp/system.threading/monitor/wait/
 ## Monitor::Wait(const SharedPtr\<Object\>\&) method
 
 
-Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Non implementato.
+Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Non implementato.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj)
@@ -20,14 +20,13 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::Wait(const SharedPtr\<Object\>\&, int32_t) method
 
 
-Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Non implementato.
+Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Non implementato.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32_t millisecondsTimeout)
@@ -37,14 +36,13 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::Wait(const SharedPtr\<Object\>\&, int32_t, bool) method
 
 
-Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Opzionalmente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato.
+Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Facoltativamente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32_t millisecondsTimeout, bool exitContext)
@@ -54,14 +52,13 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, int32
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Monitor::Wait(const SharedPtr\<Object\>\&, TimeSpan) method
 
 
-Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Non implementato.
+Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Non implementato.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeSpan timeout)
@@ -71,7 +68,6 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeS
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
@@ -79,7 +75,7 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeS
 ## Monitor::Wait(const SharedPtr\<Object\>\&, TimeSpan, bool) method
 
 
-Rilascia il lock su un oggetto e blocca il thread corrente fino a quando non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda di pronto. Opzionalmente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato.
+Rilascia il lock su un oggetto e blocca il thread corrente finché non riacquista il lock. Se l'intervallo di timeout specificato scade, il thread entra nella coda pronta. Facoltativamente esce dal dominio di sincronizzazione per il contesto sincronizzato prima dell'attesa e riacquista il dominio successivamente. Non implementato.
 
 ```cpp
 static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeSpan timeout, bool exitContext)
@@ -89,7 +85,6 @@ static bool System::Threading::Monitor::Wait(const SharedPtr<Object> &obj, TimeS
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TimeSpan](../../../system/timespan/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)

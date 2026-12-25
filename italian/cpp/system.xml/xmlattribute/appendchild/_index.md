@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::AppendChild metodo"
 linktitle: "AppendChild"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute::AppendChild method. Aggiunge il nodo specificato alla fine dell'elenco dei nodi figlio di questo nodo in C++."
+description: "System::Xml::XmlAttribute::AppendChild metodo. Aggiunge il nodo specificato alla fine dell'elenco dei nodi figlio di questo nodo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlattribute/appendchild/

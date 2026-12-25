@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpUtilities::DefaultResponseVersion campo"
 linktitle: "DefaultResponseVersion"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpUtilities::DefaultResponseVersion campo. La versione HTTP predefinita per ricevere risposte in C++."
+description: "System::Net::Http::HttpUtilities::DefaultResponseVersion field. La versione HTTP predefinita per la ricezione delle risposte in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net.http/httputilities/defaultresponseversion/

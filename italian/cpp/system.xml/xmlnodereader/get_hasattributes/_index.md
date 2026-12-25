@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeReader::get_HasAttributes metodo"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::get_HasAttributes metodo. Restituisce un valore che indica se il nodo corrente ha degli attributi in C++."
+description: "System::Xml::XmlNodeReader::get_HasAttributes metodo. Restituisce un valore che indica se il nodo corrente ha attributi in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.xml/xmlnodereader/get_hasattributes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/get_hasattributes/
 ## XmlNodeReader::get_HasAttributes method
 
 
-Restituisce un valore che indica se il nodo corrente ha attributi.
+Restituisce un valore che indica se il nodo corrente ha degli attributi.
 
 ```cpp
 bool System::Xml::XmlNodeReader::get_HasAttributes() override

@@ -10,7 +10,7 @@ url: /it/cpp/system/object/getcounter/
 ## Object::GetCounter method
 
 
-Ottiene la struttura dati del contatore di riferimenti associata all'oggetto.
+Ottiene la struttura dati del contatore di riferimento associata all'oggetto.
 
 ```cpp
 Detail::SmartPtrCounter * System::Object::GetCounter()

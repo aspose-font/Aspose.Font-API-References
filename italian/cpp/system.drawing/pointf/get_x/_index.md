@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::get_X metodo"
+title: "Metodo System::Drawing::PointF::get_X"
 linktitle: "get_X"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::PointF::get_X metodo. Restituisce il valore della coordinata X rappresentato dall'oggetto corrente in C++."
+description: "Metodo System::Drawing::PointF::get_X. Restituisce il valore della coordinata X rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/pointf/get_x/

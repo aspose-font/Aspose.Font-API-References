@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::Remove metodo"
+title: "Metodo System::Collections::ObjectModel::Collection::Remove"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::Collection::Remove metodo. Rimuove un elemento specifico in C++."
+description: "Metodo System::Collections::ObjectModel::Collection::Remove. Rimuove un elemento specifico in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.collections.objectmodel/collection/remove/

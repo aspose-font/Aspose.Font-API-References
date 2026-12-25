@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyph classe"
+title: "classe Aspose::Font::Glyphs::CompositeGlyph"
 linktitle: "CompositeGlyph"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Glyphs::CompositeGlyph classe. Rappresenta un glifo composito di font in C++."
+description: "classe Aspose::Font::Glyphs::CompositeGlyph. Rappresenta un glifo composito del font in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.glyphs/compositeglyph/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.glyphs/compositeglyph/
 ## CompositeGlyph class
 
 
-Rappresenta un glifo composito del font.
+Rappresenta un glifo composito di font.
 
 ```cpp
 class CompositeGlyph : public Aspose::Font::Glyphs::Glyph

@@ -19,7 +19,7 @@ static bool System::Xml::XmlReader::IsNameToken(const String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Il token di nome da convalidare. |
+| str | const String\\& | Il token di nome da convalidare. |
 
 ### ReturnValue
 

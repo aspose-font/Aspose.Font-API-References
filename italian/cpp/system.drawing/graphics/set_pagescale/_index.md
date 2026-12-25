@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_PageScale metodo"
 linktitle: "set_PageScale"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::set_PageScale metodo. Imposta la scala tra le unità del mondo e le unità di pagina per l'oggetto Graphics corrente in C++."
+description: "System::Drawing::Graphics::set_PageScale metodo. Imposta la scala tra le unità del mondo e le unità della pagina per l'oggetto Graphics corrente in C++."
 type: docs
 weight: 7800
 url: /it/cpp/system.drawing/graphics/set_pagescale/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/set_pagescale/
 ## Graphics::set_PageScale method
 
 
-Imposta la scala tra le unità del mondo e le unità di pagina per l'oggetto [Graphics](../) corrente.
+Imposta la scala tra le unità del mondo e le unità della pagina per l'oggetto [Graphics](../) corrente.
 
 ```cpp
 void System::Drawing::Graphics::set_PageScale(float scale)

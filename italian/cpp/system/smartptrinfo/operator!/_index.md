@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtrInfo::operator! method"
+title: "System::SmartPtrInfo::operator! metodo"
 linktitle: "operator!"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtrInfo::operator! method. Verifica se l'oggetto informativo non punta a un puntatore non nullo in C++."
+description: "System::SmartPtrInfo::operator! metodo. Verifica se l'oggetto info non punta a un puntatore non nullo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system/smartptrinfo/operator!/
@@ -19,7 +19,7 @@ bool System::SmartPtrInfo::operator!() const
 
 ### ReturnValue
 
-Falso se l'oggetto informativo non punta a nessun puntatore o se il puntatore referenziato è nullo, vero altrimenti.
+Falso se l'oggetto info non punta a nessun puntatore o se il puntatore referenziato è nullo, vero altrimenti.
 
 ## Vedi anche
 

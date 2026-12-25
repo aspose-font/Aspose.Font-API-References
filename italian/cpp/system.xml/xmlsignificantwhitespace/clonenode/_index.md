@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlSignificantWhitespace::CloneNode metodo"
+title: "Metodo System::Xml::XmlSignificantWhitespace::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlSignificantWhitespace::CloneNode metodo. Crea un duplicato di questo nodo in C++."
+description: "Metodo System::Xml::XmlSignificantWhitespace::CloneNode. Crea un duplicato di questo nodo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlsignificantwhitespace/clonenode/
@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlSignificantWhitespace::CloneNode(bool deep) o
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi di spazio bianco significativo, il nodo clonato include sempre il valore dei dati, indipendentemente dall'impostazione del parametro. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. Per i nodi di spazio bianco significativo, il nodo clonato include sempre il valore dei dati, indipendentemente dall'impostazione del parametro. |
 
 ### ReturnValue
 

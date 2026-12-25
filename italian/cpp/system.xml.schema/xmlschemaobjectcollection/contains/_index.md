@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::Contains metodo"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::Contains metodo. Indica se l'XmlSchemaObject specificato è nella XmlSchemaObjectCollection in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::Contains method. Indica se l'XmlSchemaObject specificato è presente nella XmlSchemaObjectCollection in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/contains/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/contains/
 ## XmlSchemaObjectCollection::Contains method
 
 
-Indica se il [XmlSchemaObject](../../xmlschemaobject/) è nella [XmlSchemaObjectCollection](../).
+Indica se l'[XmlSchemaObject](../../xmlschemaobject/) è presente nella [XmlSchemaObjectCollection](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaObjectCollection::Contains(const SharedPtr<XmlSchemaObject> &item)

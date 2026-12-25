@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::TryParse"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::TryParse metodo"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::TryParse. Tenta di convertire una stringa fornita in un'istanza della classe EntityTagHeaderValue in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::TryParse metodo. Tenta di convertire una stringa fornita in un'istanza della classe EntityTagHeaderValue in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/entitytagheadervalue/tryparse/
@@ -30,7 +30,6 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

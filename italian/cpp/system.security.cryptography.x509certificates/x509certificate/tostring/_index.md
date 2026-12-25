@@ -39,7 +39,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| verboso | bool | true per visualizzare informazioni aggiuntive sul certificato. |
+| verbose | bool | true per visualizzare informazioni aggiuntive sul certificato. |
 
 ### ReturnValue
 

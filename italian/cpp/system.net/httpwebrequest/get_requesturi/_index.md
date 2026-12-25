@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_RequestUri metodo"
+title: "Metodo System::Net::HttpWebRequest::get_RequestUri"
 linktitle: "get_RequestUri"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::get_RequestUri metodo. Restituisce l'URI della richiesta in C++."
+description: "Metodo System::Net::HttpWebRequest::get_RequestUri. Restituisce l'URI della richiesta in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.net/httpwebrequest/get_requesturi/

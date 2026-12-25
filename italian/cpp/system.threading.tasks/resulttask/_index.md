@@ -24,12 +24,12 @@ template<typename T>class ResultTask : public System::Threading::Tasks::Task
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Complete](./complete/)(const T\&) | Imposta il valore di risultato per il task e lo completa. |
+| [Complete](./complete/)(const T\&) | Imposta il valore di risultato per l'attività e la completa. |
 | [ConfigureAwait](./configureawait/)(bool) const | Configura come gli await su questo task di risultato devono comportarsi riguardo alla cattura del contesto. |
-| [ContinueWith](./continuewith/)(const Action\<RTaskPtr\<T\>\>\&) | Crea una continuazione che viene eseguita quando il task di risultato completa. |
-| [ContinueWith](./continuewith/)(const Func\<RTaskPtr\<T\>, TNewResult\>\&) | Crea una continuazione che viene eseguita quando il task di risultato completa. |
-| [ContinueWith](./continuewith/)(const Action\<TaskPtr\>\&) | Crea una continuazione che viene eseguita quando il task completa. |
-| [ContinueWith](./continuewith/)(const Func\<TaskPtr, TResult\>\&) | Crea una continuazione che viene eseguita quando il task completa. |
+| [ContinueWith](./continuewith/)(const Action\<RTaskPtr\<T\>\>\&) | Crea una continuazione che viene eseguita quando il task di risultato si completa. |
+| [ContinueWith](./continuewith/)(const Func\<RTaskPtr\<T\>, TNewResult\>\&) | Crea una continuazione che viene eseguita quando il task di risultato si completa. |
+| [ContinueWith](./continuewith/)(const Action\<TaskPtr\>\&) | Crea una continuazione che viene eseguita quando il task si completa. |
+| [ContinueWith](./continuewith/)(const Func\<TaskPtr, TResult\>\&) | Crea una continuazione che viene eseguita quando il task si completa. |
 | [get_Result](./get_result/)() | Ottiene il risultato dell'operazione asincrona. |
 | [GetAwaiter](./getawaiter/)() const | Ottiene un awaiter per questo task di risultato da utilizzare con Await. |
 | [ResultTask](./resulttask/)(const Func\<T\>\&) | Costruisce un [ResultTask](./) con una funzione che restituisce un valore. |

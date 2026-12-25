@@ -29,6 +29,5 @@ L'oggetto [SizeF](../) che è il risultato della sottrazione di **size2** da **s
 ## Vedi anche
 
 * Class [SizeF](../)
-* Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::UdpClient::UdpClient costruttore"
+title: "System::Net::Sockets::UdpClient::UdpClient constructor"
 linktitle: "UdpClient"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::UdpClient::UdpClient costruttore. Inizializza una nuova istanza della classe UdpClient in C++."
+description: "System::Net::Sockets::UdpClient::UdpClient constructor. Inizializza una nuova istanza della classe UdpClient in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.sockets/udpclient/udpclient/
@@ -93,7 +93,7 @@ System::Net::Sockets::UdpClient::UdpClient(String hostname, int32_t port)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome host | Stringa | Il nome dell'host DNS remoto a cui si intende connettersi. |
+| hostname | Stringa | Il nome dell'host DNS remoto a cui si intende connettersi. |
 | porta | int32_t | Il numero di porta locale da cui si intende comunicare. |
 
 ## Vedi anche
@@ -105,7 +105,7 @@ System::Net::Sockets::UdpClient::UdpClient(String hostname, int32_t port)
 ## UdpClient::UdpClient(System::SharedPtr\<IPEndPoint\>) constructor
 
 
-Inizializza una nuova istanza della classe [UdpClient](../). param local EP l'endpoint locale a cui si associa la connessione UDP.
+Inizializza una nuova istanza della classe [UdpClient](../). param local EP il punto finale locale a cui associare la connessione UDP.
 
 ```cpp
 System::Net::Sockets::UdpClient::UdpClient(System::SharedPtr<IPEndPoint> localEP)

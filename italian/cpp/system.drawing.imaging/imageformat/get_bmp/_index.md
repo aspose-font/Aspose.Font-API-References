@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Bmp metodo"
+title: "System::Drawing::Imaging::ImageFormat::get_Bmp method"
 linktitle: "get_Bmp"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Bmp metodo. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato immagine bitmap in C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Bmp method. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato immagine bitmap in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.imaging/imageformat/get_bmp/

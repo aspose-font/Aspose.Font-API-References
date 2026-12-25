@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Tasks::Parallel::ForEach"
+title: "System::Threading::Tasks::Parallel::ForEach metodo"
 linktitle: "ForEach"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Tasks::Parallel::ForEach. Esegue un'operazione foreach su un IEnumerable in cui le iterazioni possono essere eseguite in parallelo in C++."
+description: "System::Threading::Tasks::Parallel::ForEach method. Esegue un'operazione foreach su un IEnumerable in cui le iterazioni possono essere eseguite in parallelo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.threading.tasks/parallel/foreach/
@@ -23,7 +23,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Una fonte di dati enumerabile. |
+| origine | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Una sorgente dati enumerabile. |
 | body | const Action\<TSource\>\& | Il delegato che viene invocato una volta per iterazione. |
 
 ### ReturnValue
@@ -59,7 +59,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Una fonte di dati enumerabile. |
+| origine | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Una sorgente dati enumerabile. |
 | parallelOptions | const SharedPtr\<ParallelOptions\>\& | Un oggetto che configura il comportamento di questa operazione. |
 | body | const Action\<TSource\>\& | Il delegato che viene invocato una volta per iterazione. |
 
@@ -70,7 +70,7 @@ Una struttura [ParallelLoopResult](../../parallelloopresult/) che contiene infor
 
 
 
-Questo metodo partiziona l'enumerabile sorgente ed esegue il delegato body su più thread contemporaneamente.
+Questo metodo partiziona l'enumerabile di origine e esegue il delegato body su più thread contemporaneamente.
 ## Vedi anche
 
 * Class [ParallelLoopResult](../../parallelloopresult/)

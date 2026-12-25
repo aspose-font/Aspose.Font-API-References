@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::KeyNumber enum"
+title: "System::Security::Cryptography::KeyNumber enumerazione"
 linktitle: "KeyNumber"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::KeyNumber enum. Tipo di chiave in C++."
+description: "System::Security::Cryptography::KeyNumber enumerazione. Tipo di chiave in C++."
 type: docs
 weight: 5700
 url: /it/cpp/system.security.cryptography/keynumber/
@@ -21,7 +21,7 @@ enum class KeyNumber
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Exchange | 1 | Chiave di scambio asimmetrica. |
-| Firma | 2 | Chiave di scambio asimmetrica. |
+| Signature | 2 | Chiave di scambio asimmetrica. |
 
 ## Vedi anche
 

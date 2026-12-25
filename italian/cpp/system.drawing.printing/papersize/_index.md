@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PaperSize class"
+title: "System::Drawing::Printing::PaperSize classe"
 linktitle: "PaperSize"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Printing::PaperSize class. Specifica le dimensioni di un foglio di carta in C++."
+description: "System::Drawing::Printing::PaperSize classe. Specifica le dimensioni di un foglio di carta in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.printing/papersize/
@@ -21,10 +21,10 @@ class PaperSize : public System::Object
 | Metodo | Descrizione |
 | --- | --- |
 | [get_Height](./get_height/)() const | Restituisce l'altezza della carta, in centesimi di pollice. |
-| [get_Kind](./get_kind/)() const | Restituisce il tipo di carta. |
-| [get_PaperName](./get_papername/)() const | Restituisce il nome del tipo di carta. |
-| [get_RawKind](./get_rawkind/)() const | Restituisce un intero che rappresenta uno dei valori di [System::Drawing::Printing::PaperSize](./) o un valore personalizzato. |
-| [get_Width](./get_width/)() const | Restituisce la larghezza della carta, in centesimi di pollice. |
+| [get_Kind](./get_kind/)() const | Ottiene il tipo di carta. |
+| [get_PaperName](./get_papername/)() const | Ottiene il nome del tipo di carta. |
+| [get_RawKind](./get_rawkind/)() const | Ottiene un intero che rappresenta uno dei valori di [System::Drawing::Printing::PaperSize](./) o un valore personalizzato. |
+| [get_Width](./get_width/)() const | Ottiene la larghezza della carta, in centesimi di pollice. |
 | [PaperSize](./papersize/)() | Inizializza una nuova istanza della classe [System::Drawing::Printing::PaperSize](./). |
 | [PaperSize](./papersize/)(PaperKind, System::String, int32_t, int32_t) | Inizializza una nuova istanza della classe [System::Drawing::Printing::PaperSize](./). |
 | [PaperSize](./papersize/)(System::String, int32_t, int32_t) | Inizializza una nuova istanza della classe [System::Drawing::Printing::PaperSize](./). |

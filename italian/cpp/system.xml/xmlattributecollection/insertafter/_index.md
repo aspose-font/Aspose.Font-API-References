@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::InsertAfter metodo"
+title: "System::Xml::XmlAttributeCollection::InsertAfter method"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttributeCollection::InsertAfter metodo. Inserisce l'attributo specificato immediatamente dopo l'attributo di riferimento specificato in C++."
+description: "System::Xml::XmlAttributeCollection::InsertAfter method. Inserisce l'attributo specificato immediatamente dopo l'attributo di riferimento specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlattributecollection/insertafter/
@@ -24,7 +24,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertAfter(const S
 
 ### ReturnValue
 
-Il [XmlAttribute](../../xmlattribute/) da inserire nella raccolta.
+Il [XmlAttribute](../../xmlattribute/) da inserire nella collezione.
 
 ## Vedi anche
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_DashStyle metodo"
 linktitle: "set_DashStyle"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::set_DashStyle metodo. Imposta un valore che specifica lo stile di tratteggio dell'oggetto Pen corrente in C++."
+description: "System::Drawing::Pen::set_DashStyle metodo. Imposta un valore che specifica lo stile tratteggiato dell'oggetto Pen corrente in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.drawing/pen/set_dashstyle/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pen/set_dashstyle/
 ## Pen::set_DashStyle method
 
 
-Imposta un valore che specifica lo stile di tratteggio dell'oggetto [Pen](../) corrente.
+Imposta un valore che specifica lo stile tratteggiato dell'oggetto [Pen](../) corrente.
 
 ```cpp
 void System::Drawing::Pen::set_DashStyle(Drawing2D::DashStyle value)

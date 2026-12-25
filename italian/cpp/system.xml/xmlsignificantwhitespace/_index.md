@@ -2,7 +2,7 @@
 title: "Classe System::Xml::XmlSignificantWhitespace"
 linktitle: "XmlSignificantWhitespace"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::XmlSignificantWhitespace. Rappresenta lo spazio bianco tra markup in un nodo a contenuto misto o lo spazio bianco all'interno di un ambito xml:space=''preserve''. Questo è anche indicato come spazio bianco significativo in C++."
+description: "Classe System::Xml::XmlSignificantWhitespace. Rappresenta spazi bianchi tra markup in un nodo a contenuto misto o spazi bianchi all'interno di un ambito xml:space=''preserve''. È anche definito come spazio bianco significativo in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.xml/xmlsignificantwhitespace/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlsignificantwhitespace/
 ## XmlSignificantWhitespace class
 
 
-Rappresenta spazi bianchi tra markup in un nodo a contenuto misto o spazi bianchi all'interno di un ambito **xml:space='preserve'**. Questo è anche indicato come spazi bianchi significativi.
+Rappresenta gli spazi bianchi tra i markup in un nodo a contenuto misto o gli spazi bianchi all'interno di un ambito **xml:space='preserve'**. Questo è anche indicato come spazi bianchi significativi.
 
 ```cpp
 class XmlSignificantWhitespace : public System::Xml::XmlCharacterData
@@ -31,14 +31,14 @@ class XmlSignificantWhitespace : public System::Xml::XmlCharacterData
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Salva il nodo nello [XmlWriter](../xmlwriter/) specificato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

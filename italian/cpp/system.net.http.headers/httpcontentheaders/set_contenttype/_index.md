@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentType(System::Sha
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<MediaTypeHeaderValue\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<MediaTypeHeaderValue\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

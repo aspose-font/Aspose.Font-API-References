@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschemamaxexclusivefacet/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr =  SharedPtr<XmlSchemaMaxExclusiveFacet>
+using System::Xml::Schema::XmlSchemaMaxExclusiveFacet::Ptr = SharedPtr<XmlSchemaMaxExclusiveFacet>
 ```
 
 ## Vedi anche

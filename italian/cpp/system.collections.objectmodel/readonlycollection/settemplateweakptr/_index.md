@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::ReadOnlyCollection::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::SetTemplateWeakPtr metodo. Non fa nulla poiché la collezione di sola lettura avvolge solo i dati e non memorizza nulla in C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::SetTemplateWeakPtr metodo. Non fa nulla poiché la collezione read-only avvolge solo i dati e non memorizza nulla in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.objectmodel/readonlycollection/settemplateweakptr/

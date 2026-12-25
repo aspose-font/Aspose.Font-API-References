@@ -1,5 +1,5 @@
 ---
-title: "System::Byte::TryParse metodo"
+title: "Metodo System::Byte::TryParse"
 linktitle: "TryParse"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo TryParse della classe System::Byte in C++."
@@ -55,14 +55,14 @@ static bool System::Byte::TryParse(const String &value, Globalization::NumberSty
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
-| stili | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione testuale di un numero. |
+| valore | const String\\& | La stringa da convertire. |
+| styles | Globalization::NumberStyles | Una combinazione bitwise dei valori dell'enumerazione NumberStyles che specifica lo stile consentito della rappresentazione stringa di un numero. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un puntatore a un oggetto che contiene le informazioni sul formato della stringa. |
 | risultato | uint8_t\& | Il riferimento a una variabile intero senza segno a 8 bit dove viene inserito il risultato della conversione. |
 
 ### ReturnValue
 
-Vero se la conversione ha avuto successo, altrimenti - falso.
+True se la conversione è riuscita, altrimenti - false.
 
 ## Vedi anche
 
@@ -101,12 +101,12 @@ static bool System::Byte::TryParse(const String &value, uint8_t &result)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da convertire. |
+| valore | const String\\& | La stringa da convertire. |
 | risultato | uint8_t\& | Il riferimento a una variabile intero senza segno a 8 bit dove viene inserito il risultato della conversione. |
 
 ### ReturnValue
 
-Vero se la conversione ha avuto successo, altrimenti - falso.
+True se la conversione è riuscita, altrimenti - false.
 
 ## Vedi anche
 

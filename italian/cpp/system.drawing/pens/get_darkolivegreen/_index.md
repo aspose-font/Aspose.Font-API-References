@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_DarkOliveGreen"
+title: "System::Drawing::Pens::get_DarkOliveGreen metodo"
 linktitle: "get_DarkOliveGreen"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_DarkOliveGreen. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF556B2F in C++."
+description: "System::Drawing::Pens::get_DarkOliveGreen metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF556B2F in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.drawing/pens/get_darkolivegreen/

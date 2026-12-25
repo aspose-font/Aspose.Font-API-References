@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::idx_get metodo"
+title: "System::Text::RegularExpressions::CaptureCollection::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::CaptureCollection::idx_get metodo. Accessor della cattura in C++."
+description: "System::Text::RegularExpressions::CaptureCollection::idx_get method. Accessore di cattura in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.text.regularexpressions/capturecollection/idx_get/

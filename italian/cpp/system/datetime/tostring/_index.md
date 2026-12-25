@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DateTime::ToString"
+title: "System::DateTime::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::ToString. Restituisce la rappresentazione stringa del valore data e ora rappresentato dall'oggetto corrente utilizzando le convenzioni di formattazione definite dalla cultura corrente in C++."
+description: "System::DateTime::ToString metodo. Restituisce la rappresentazione stringa del valore di data e ora rappresentato dall’oggetto corrente utilizzando le convenzioni di formattazione definite dalla cultura corrente in C++."
 type: docs
 weight: 5200
 url: /it/cpp/system/datetime/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/tostring/
 ## DateTime::ToString() const method
 
 
-Restituisce la rappresentazione stringa del valore di data e ora rappresentato dall'oggetto corrente utilizzando le convenzioni di formattazione definite dalla cultura corrente.
+Restituisce la rappresentazione stringa del valore data e ora rappresentato dall'oggetto corrente utilizzando le convenzioni di formattazione definite dalla cultura corrente.
 
 ```cpp
 String System::DateTime::ToString() const
@@ -19,7 +19,7 @@ String System::DateTime::ToString() const
 
 ### ReturnValue
 
-La rappresentazione stringa del valore rappresentato dall'oggetto corrente
+La rappresentazione stringa del valore rappresentato dall’oggetto corrente
 
 ## Vedi anche
 
@@ -64,7 +64,7 @@ String System::DateTime::ToString(const SharedPtr<Globalization::DateTimeFormatI
 ## DateTime::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Restituisce una rappresentazione stringa del valore di data e ora rappresentato dall'oggetto corrente utilizzando le informazioni di formato specificate.
+Restituisce una rappresentazione stringa del valore data e ora rappresentato dall'oggetto corrente utilizzando le informazioni di formato specificate.
 
 ```cpp
 String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) const
@@ -77,7 +77,7 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 
 ### ReturnValue
 
-La rappresentazione stringa del valore rappresentato dall'oggetto corrente formattata secondo le informazioni di formattazione fornite da **formatProvider**.
+La rappresentazione stringa del valore rappresentato dall’oggetto corrente formattata secondo le informazioni di formattazione fornite da **formatProvider**.
 
 ## Vedi anche
 
@@ -90,7 +90,7 @@ La rappresentazione stringa del valore rappresentato dall'oggetto corrente forma
 ## DateTime::ToString(const String\&) const method
 
 
-Restituisce una rappresentazione stringa del valore di data e ora rappresentato dall'oggetto corrente utilizzando il formato specificato e le convenzioni di formattazione definite dalla cultura corrente.
+Restituisce una rappresentazione stringa del valore data e ora rappresentato dall'oggetto corrente utilizzando il formato specificato e le convenzioni di formattazione definite dalla cultura corrente.
 
 ```cpp
 String System::DateTime::ToString(const String &format) const
@@ -99,11 +99,11 @@ String System::DateTime::ToString(const String &format) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Una stringa di formato |
+| formato | const String\\& | Una stringa di formato |
 
 ### ReturnValue
 
-La rappresentazione stringa del valore rappresentato dall'oggetto corrente formattata secondo il formato definito da **format** e la cultura corrente.
+La rappresentazione stringa del valore rappresentato dall’oggetto corrente formattata secondo il formato definito da **format** e la cultura corrente.
 
 ## Vedi anche
 
@@ -148,7 +148,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<Globaliz
 ## DateTime::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Restituisce una rappresentazione stringa del valore di data e ora rappresentato dall'oggetto corrente utilizzando le informazioni di formato specificate.
+Restituisce una rappresentazione stringa del valore data e ora rappresentato dall'oggetto corrente utilizzando le informazioni di formato specificate.
 
 ```cpp
 String System::DateTime::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -157,12 +157,12 @@ String System::DateTime::ToString(const String &format, const SharedPtr<IFormatP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Una stringa di formato |
+| formato | const String\\& | Una stringa di formato |
 | provider | const SharedPtr\<IFormatProvider\>\& | Un oggetto che rappresenta le informazioni di formattazione |
 
 ### ReturnValue
 
-La rappresentazione stringa del valore rappresentato dall'oggetto corrente formattata secondo le informazioni di formattazione fornite da **provider** e la stringa di formato **format**.
+La rappresentazione stringa del valore rappresentato dall’oggetto corrente formattata secondo le informazioni di formattazione fornite da **provider** e la stringa di formato **format**.
 
 ## Vedi anche
 

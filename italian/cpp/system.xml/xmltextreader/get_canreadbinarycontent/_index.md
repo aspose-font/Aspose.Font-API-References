@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/get_canreadbinarycontent/
 ## XmlTextReader::get_CanReadBinaryContent method
 
 
-Restituisce un valore che indica se il [XmlTextReader](../) implementa i metodi di lettura del contenuto binario.
+Restituisce un valore che indica se [XmlTextReader](../) implementa i metodi di lettura del contenuto binario.
 
 ```cpp
 bool System::Xml::XmlTextReader::get_CanReadBinaryContent() override

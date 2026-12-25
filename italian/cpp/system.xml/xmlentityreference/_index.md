@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Xml::XmlEntityReference"
+title: "System::Xml::XmlEntityReference class"
 linktitle: "XmlEntityReference"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Xml::XmlEntityReference. Rappresenta un nodo di riferimento a un'entità in C++."
+description: "System::Xml::XmlEntityReference class. Rappresenta un nodo di riferimento a entità in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml/xmlentityreference/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlentityreference/
 ## XmlEntityReference class
 
 
-Rappresenta un nodo di riferimento di entità.
+Rappresenta un nodo di riferimento a un'entità.
 
 ```cpp
 class XmlEntityReference : public System::Xml::XmlLinkedNode
@@ -32,14 +32,14 @@ class XmlEntityReference : public System::Xml::XmlLinkedNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Salva il nodo nello [XmlWriter](../xmlwriter/) specificato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

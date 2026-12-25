@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rsaencryptionpadding/get_oaepsha512/
 ## RSAEncryptionPadding::get_OaepSHA512 method
 
 
-Ottiene la modalità OAEP con algoritmo di hash [SHA512](../../sha512/).
+Ottiene la modalità OAEP con l'algoritmo di hash [SHA512](../../sha512/).
 
 ```cpp
 static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryptionPadding::get_OaepSHA512()
@@ -19,7 +19,6 @@ static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryp
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RSAEncryptionPadding](../)
 * Class [RSAEncryptionPadding](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

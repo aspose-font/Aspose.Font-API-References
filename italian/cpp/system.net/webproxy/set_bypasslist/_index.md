@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::set_BypassList method"
+title: "System::Net::WebProxy::set_BypassList metodo"
 linktitle: "set_BypassList"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebProxy::set_BypassList method. Imposta l'elenco degli indirizzi che non utilizzano il server proxy in C++."
+description: "System::Net::WebProxy::set_BypassList metodo. Imposta l'elenco degli indirizzi che non utilizzano il server proxy in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net/webproxy/set_bypasslist/

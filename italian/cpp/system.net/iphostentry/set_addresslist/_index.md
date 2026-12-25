@@ -10,7 +10,7 @@ url: /it/cpp/system.net/iphostentry/set_addresslist/
 ## IPHostEntry::set_AddressList method
 
 
-Imposta una raccolta di indirizzi IP dell'host.
+Imposta una collezione di indirizzi IP dell'host.
 
 ```cpp
 void System::Net::IPHostEntry::set_AddressList(System::ArrayPtr<System::SharedPtr<IPAddress>> value)

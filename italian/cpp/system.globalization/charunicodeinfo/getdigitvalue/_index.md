@@ -2,7 +2,7 @@
 title: "Metodo System::Globalization::CharUnicodeInfo::GetDigitValue"
 linktitle: "GetDigitValue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::CharUnicodeInfo::GetDigitValue. Ottiene il valore numerico del carattere specificato in C++."
+description: "Metodo System::Globalization::CharUnicodeInfo::GetDigitValue. Restituisce il valore della cifra del carattere specificato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/charunicodeinfo/getdigitvalue/
@@ -23,7 +23,7 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(char16_t ch)
 
 ### ReturnValue
 
-Il valore numerico o -1 se il carattere specificato non è un numero.
+Il valore della cifra o -1 se il carattere specificato non è una cifra.
 
 ## Vedi anche
 
@@ -42,12 +42,12 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(const String &s
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | La stringa contenente il carattere Unicode. |
+| str | const String\\& | La stringa contenente il carattere Unicode. |
 | indice | int | L'indice del carattere Unicode. |
 
 ### ReturnValue
 
-Il valore numerico o -1 se il carattere specificato non è un numero.
+Il valore della cifra o -1 se il carattere specificato non è una cifra.
 
 ## Vedi anche
 

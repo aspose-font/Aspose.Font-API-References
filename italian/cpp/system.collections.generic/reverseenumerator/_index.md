@@ -2,9 +2,9 @@
 title: "classe System::Collections::Generic::ReverseEnumerator"
 linktitle: "ReverseEnumerator"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::ReverseEnumerator. Enumeratore che itera in ordine inverso attraverso il contenitore. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Collections::Generic::ReverseEnumerator. Enumeratore che itera in ordine inverso attraverso il contenitore. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3800
+weight: 4300
 url: /it/cpp/system.collections.generic/reverseenumerator/
 ---
 ## ReverseEnumerator class
@@ -20,13 +20,13 @@ template<typename Container,typename Element>class ReverseEnumerator : public Sy
 | Parametro | Descrizione |
 | --- | --- |
 | Contenitore | Contenitore da iterare. |
-| Element | Tipo di elemento. |
+| Elemento | Tipo elemento. |
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [get_Current](./get_current/)() const override | Ottiene l'elemento 'corrente'. |
-| [IsValid](./isvalid/)() const | Verifica se [MoveNext()](./movenext/) è stata chiamata e la fine non è stata raggiunta. |
+| [IsValid](./isvalid/)() const | Verifica se [MoveNext()](./movenext/) è stato chiamato e la fine non è stata raggiunta. |
 | [MoveNext](./movenext/)() override | Incremento in stile enumeratore. |
 | [Reset](./reset/)() override | Reimposta l'enumeratore per consentire la ri-iterazione degli elementi. |
 | [ReverseEnumerator](./reverseenumerator/)(const Object::ptr\&, Container\&) | Inizializza l'iteratore. |

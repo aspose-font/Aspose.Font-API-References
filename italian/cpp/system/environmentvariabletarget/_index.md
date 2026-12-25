@@ -1,10 +1,10 @@
 ---
-title: "enum System::EnvironmentVariableTarget"
+title: "Enum System::EnvironmentVariableTarget"
 linktitle: "EnvironmentVariableTarget"
 second_title: "Aspose.Font per C++"
-description: "enum System::EnvironmentVariableTarget. Specifica la posizione della variabile d'ambiente in C++."
+description: "Enum System::EnvironmentVariableTarget. Specifica la posizione della variabile d'ambiente in C++."
 type: docs
-weight: 8200
+weight: 9100
 url: /it/cpp/system/environmentvariabletarget/
 ---
 ## EnvironmentVariableTarget enum
@@ -21,8 +21,8 @@ enum class EnvironmentVariableTarget
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Process | 0 | Blocco [Environment](../environment/) associato al processo corrente. |
-| User | 1 | Chiave di registro HKEY_CURRENT_USER\\[Environment](../environment/). |
-| Machine | 2 | Chiave di registro HKEY_LOCAL_MACHINE\\[System](../)\\CurrentControlSet\\Control\\Session Manager\\[Environment](../environment/). |
+| User | 1 | Chiave di registro HKEY_CURRENT_USER\[Environment](../environment/). |
+| Machine | 2 | Chiave di registro HKEY_LOCAL_MACHINE\[System](../)\CurrentControlSet\Control\Session Manager\[Environment](../environment/). |
 
 ## Vedi anche
 

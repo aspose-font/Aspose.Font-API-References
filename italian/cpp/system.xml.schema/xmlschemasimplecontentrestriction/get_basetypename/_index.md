@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method"
+title: "Metodo System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method. Restituisce il nome del tipo di dati incorporato o del tipo semplice da cui questo tipo è derivato in C++."
+description: "Metodo System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName. Restituisce il nome del tipo di dato incorporato o del tipo semplice da cui questo tipo è derivato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetypename/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetypenam
 ## XmlSchemaSimpleContentRestriction::get_BaseTypeName method
 
 
-Restituisce il nome del tipo di dato integrato o del tipo semplice da cui questo tipo è derivato.
+Restituisce il nome del tipo di dato incorporato o del tipo semplice da cui questo tipo è derivato.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName()

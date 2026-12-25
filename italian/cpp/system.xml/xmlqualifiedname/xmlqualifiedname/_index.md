@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Xml::XmlQualifiedName::XmlQualifiedName"
+title: "System::Xml::XmlQualifiedName::XmlQualifiedName costruttore"
 linktitle: "XmlQualifiedName"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Xml::XmlQualifiedName::XmlQualifiedName. Inizializza una nuova istanza della classe XmlQualifiedName in C++."
+description: "System::Xml::XmlQualifiedName::XmlQualifiedName costruttore. Inizializza una nuova istanza della classe XmlQualifiedName in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlqualifiedname/xmlqualifiedname/
@@ -33,7 +33,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | const String\& | Il nome locale da utilizzare come nome dell'oggetto [XmlQualifiedName](../). |
+| name | const String\& | Il nome locale da usare come nome dell'oggetto [XmlQualifiedName](../). |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ System::Xml::XmlQualifiedName::XmlQualifiedName(const String &name, const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| name | const String\& | Il nome locale da utilizzare come nome dell'oggetto [XmlQualifiedName](../). |
+| name | const String\& | Il nome locale da usare come nome dell'oggetto [XmlQualifiedName](../). |
 | ns | const String\& | Lo spazio dei nomi per l'oggetto [XmlQualifiedName](../). |
 
 ## Vedi anche

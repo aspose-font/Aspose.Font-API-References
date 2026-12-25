@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Icon::ToBitmap metodo"
+title: "Metodo System::Drawing::Icon::ToBitmap"
 linktitle: "ToBitmap"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Drawing::Icon::ToBitmap. Converte l'oggetto corrente in un oggetto Bitmap in C++."

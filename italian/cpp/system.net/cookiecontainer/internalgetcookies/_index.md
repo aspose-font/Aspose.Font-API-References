@@ -10,7 +10,7 @@ url: /it/cpp/system.net/cookiecontainer/internalgetcookies/
 ## CookieContainer::InternalGetCookies method
 
 
-Restituisce una raccolta di cookie associati all'URI specificato.
+Restituisce una collezione di cookie associati all'URI specificato.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::CookieContainer::InternalGetCookies(System::SharedPtr<Uri> uri)

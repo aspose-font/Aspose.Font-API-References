@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::Create metodo"
+title: "System::StringComparer::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "System::StringComparer::Create metodo. Crea un comparatore specifico per la cultura in C++."
+description: "System::StringComparer::Create method. Crea un comparatore specifico per la cultura in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/stringcomparer/create/
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::Create(const System::SharedPtr<
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cultura | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Cultura per cui creare il comparatore. |
+| cultura | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Cultura per la quale creare il comparatore. |
 | ignoreCase | bool | Indica se il comparatore deve ignorare il case. |
 
 ### ReturnValue

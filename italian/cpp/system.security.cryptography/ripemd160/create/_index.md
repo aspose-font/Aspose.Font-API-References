@@ -19,12 +19,11 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create()
 
 ### ReturnValue
 
-Istanza dell'hash appena creata.
+Nuova istanza dell'hash creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RIPEMD160](../)
 * Class [RIPEMD160](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,16 +39,15 @@ static SharedPtr<RIPEMD160> System::Security::Cryptography::RIPEMD160::Create(co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| algName | const String\& | Deve essere "System.Security.Cryptography.RIPEMD160". |
+| algName | const String\\& | Deve essere "System.Security.Cryptography.RIPEMD160". |
 
 ### ReturnValue
 
-Istanza dell'hash appena creata.
+Nuova istanza dell'hash creata.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RIPEMD160](../)
 * Class [String](../../../system/string/)
 * Class [RIPEMD160](../)
 * Namespace [System::Security::Cryptography](../../)

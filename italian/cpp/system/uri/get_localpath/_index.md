@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::get_LocalPath"
+title: "System::Uri::get_LocalPath metodo"
 linktitle: "get_LocalPath"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::get_LocalPath. Restituisce la rappresentazione del sistema operativo del nome file a cui fa riferimento l'URI rappresentato dall'oggetto corrente in C++."
+description: "System::Uri::get_LocalPath metodo. Restituisce la rappresentazione del sistema operativo del nome file a cui fa riferimento l'URI rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system/uri/get_localpath/

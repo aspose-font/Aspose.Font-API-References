@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_Prefix metodo"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute::get_Prefix metodo. Restituisce il prefisso dello spazio dei nomi di questo nodo in C++."
+description: "Metodo System::Xml::XmlAttribute::get_Prefix. Restituisce il prefisso di spazio dei nomi di questo nodo in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmlattribute/get_prefix/

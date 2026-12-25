@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_NumberGroupSizes"
+title: "System::Globalization::NumberFormatInfo::set_NumberGroupSizes metodo"
 linktitle: "set_NumberGroupSizes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_NumberGroupSizes. Imposta il numero di cifre per gruppo in C++."
+description: "System::Globalization::NumberFormatInfo::set_NumberGroupSizes metodo. Imposta il numero di cifre per gruppo in C++."
 type: docs
 weight: 4800
 url: /it/cpp/system.globalization/numberformatinfo/set_numbergroupsizes/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberGroupSizes(const ArrayPt
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) di cifre per gruppo, da sinistra a destra; ogni elemento deve essere da 1 a 9, l'ultimo può essere 0 che significa "combina tutti"; l'ultimo elemento si ripete. |
+| value | const ArrayPtr\<int\>\& | [Array](../../../system/array/) di cifre per gruppo, da sinistra a destra; ogni elemento deve essere da 1 a 9, l'ultimo può essere 0 che significa "combina tutto"; l'ultimo elemento si ripete. |
 
 ## Vedi anche
 

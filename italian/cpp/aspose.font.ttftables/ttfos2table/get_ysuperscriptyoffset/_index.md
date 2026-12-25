@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_ysuperscriptyoffset/
 ## TtfOs2Table::get_YSuperscriptYOffset method
 
 
-Ottiene il valore di YSuperscriptYOffset.
+Ottiene il valore YSuperscriptYOffset.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfOs2Table::get_YSuperscriptYOffset() const

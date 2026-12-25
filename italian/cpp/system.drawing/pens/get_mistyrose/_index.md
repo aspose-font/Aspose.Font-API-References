@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Drawing::Pens::get_MistyRose"
+title: "Metodo System::Drawing::Pens::get_MistyRose"
 linktitle: "get_MistyRose"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Drawing::Pens::get_MistyRose. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4E1 in C++."
+description: "Metodo System::Drawing::Pens::get_MistyRose. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFE4E1 in C++."
 type: docs
 weight: 9300
 url: /it/cpp/system.drawing/pens/get_mistyrose/

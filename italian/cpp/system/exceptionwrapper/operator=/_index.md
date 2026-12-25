@@ -28,7 +28,6 @@ Istanza con nuovo valore assegnato.
 ## Vedi anche
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::operator=(ExceptionWrapper\&&) method
@@ -51,7 +50,6 @@ Istanza con nuovo valore spostato.
 
 ## Vedi anche
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

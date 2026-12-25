@@ -10,16 +10,16 @@ url: /it/cpp/aspose.font/fontmetrics/getglyphwidth/
 ## FontMetrics::GetGlyphWidth method
 
 
-Restituisce la larghezza del glifo. Può essere sovrascritto da eredi di codifica del font specifici.
+Restituisce la larghezza del glifo. Può essere sovrascritto da eredi di codifiche di font specifiche.
 
 ```cpp
-double Aspose::Font::FontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId) override
+double Aspose::Font::FontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Identificatore del glifo. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Identificatore del glifo. |
 
 ### ReturnValue
 

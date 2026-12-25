@@ -4,7 +4,7 @@ linktitle: "ToString"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::TypeInfo::ToString. Restituisce una stringa contenente il nome del tipo rappresentato dall'oggetto corrente in C++."
 type: docs
-weight: 5300
+weight: 5700
 url: /it/cpp/system/typeinfo/tostring/
 ---
 ## TypeInfo::ToString method

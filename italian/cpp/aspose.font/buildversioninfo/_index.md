@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::BuildVersionInfo classe"
+title: "Classe Aspose::Font::BuildVersionInfo"
 linktitle: "BuildVersionInfo"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::BuildVersionInfo classe. Fornisce informazioni sul nome e sulla versione attuali del prodotto in C++."
+description: "Classe Aspose::Font::BuildVersionInfo. Fornisce informazioni sul nome e sulla versione attuale del prodotto in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font/buildversioninfo/
@@ -21,8 +21,8 @@ class BuildVersionInfo
 | Metodo | Descrizione |
 | --- | --- |
 | [BuildVersionInfo](./buildversioninfo/)() |  |
-| static [get_Product](./get_product/)() | Ottiene il nome completo del prodotto. |
-| static [get_Version](./get_version/)() | Ottiene la versione del prodotto. |
+| static [get_Product](./get_product/)() | Restituisce il nome completo del prodotto. |
+| static [get_Version](./get_version/)() | Restituisce la versione del prodotto. |
 ## Vedi anche
 
 * Namespace [Aspose::Font](../)

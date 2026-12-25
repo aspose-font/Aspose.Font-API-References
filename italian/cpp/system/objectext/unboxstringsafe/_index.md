@@ -4,7 +4,7 @@ linktitle: "UnboxStringSafe"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::ObjectExt::UnboxStringSafe. Estrae la stringa da un valore incapsulato in C++."
 type: docs
-weight: 1600
+weight: 1700
 url: /it/cpp/system/objectext/unboxstringsafe/
 ---
 ## ObjectExt::UnboxStringSafe method
@@ -23,7 +23,7 @@ static String System::ObjectExt::UnboxStringSafe(const SmartPtr<Object> &obj)
 
 ### ReturnValue
 
-Se **obj** è una stringa incapsulata, restituisce il valore non incapsulato, altrimenti restituisce una stringa vuota.
+Se **obj** è una stringa incapsulata, restituisce il valore estratto, altrimenti restituisce una stringa vuota.
 
 ## Vedi anche
 

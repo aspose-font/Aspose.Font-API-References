@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddYears(DateTime time, int ye
 
 ### ReturnValue
 
-Punto temporale dopo il completamento del calcolo.
+Punto temporale dopo che il calcolo è stato eseguito.
 
 ## Vedi anche
 

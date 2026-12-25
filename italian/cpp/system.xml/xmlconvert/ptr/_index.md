@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlconvert/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlConvert::Ptr =  SharedPtr<XmlConvert>
+using System::Xml::XmlConvert::Ptr = SharedPtr<XmlConvert>
 ```
 
 ## Vedi anche

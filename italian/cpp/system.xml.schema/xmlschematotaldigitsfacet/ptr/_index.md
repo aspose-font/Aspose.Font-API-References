@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr typedef. Un alias per puntatore condiviso a un'istanza di questa classe in C++."
+description: "System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr typedef. Un alias per un puntatore condiviso a un'istanza di questa classe in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.schema/xmlschematotaldigitsfacet/ptr/
@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.schema/xmlschematotaldigitsfacet/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr =  SharedPtr<XmlSchemaTotalDigitsFacet>
+using System::Xml::Schema::XmlSchemaTotalDigitsFacet::Ptr = SharedPtr<XmlSchemaTotalDigitsFacet>
 ```
 
 ## Vedi anche

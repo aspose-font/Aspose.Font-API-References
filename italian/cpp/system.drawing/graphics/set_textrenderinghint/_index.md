@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::set_TextRenderingHint"
+title: "System::Drawing::Graphics::set_TextRenderingHint method"
 linktitle: "set_TextRenderingHint"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::set_TextRenderingHint. Imposta un valore che specifica la qualità del rendering del testo in C++."
+description: "System::Drawing::Graphics::set_TextRenderingHint method. Imposta un valore che specifica la qualità del rendering del testo in C++."
 type: docs
 weight: 8400
 url: /it/cpp/system.drawing/graphics/set_textrenderinghint/

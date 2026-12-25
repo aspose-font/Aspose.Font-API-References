@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/rectangle/rectangle/
 ## Rectangle::Rectangle() constructor
 
 
-Crea una nuova istanza dell'oggetto [Rectangle](../) che rappresenta un rettangolo con coordinate X e Y e valori di larghezza e altezza impostati a 0.
+Costruisce una nuova istanza dell'oggetto [Rectangle](../) che rappresenta un rettangolo con coordinate X e Y e valori di larghezza e altezza impostati a 0.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle()
@@ -24,7 +24,7 @@ System::Drawing::Rectangle::Rectangle()
 ## Rectangle::Rectangle(const Point\&, const Size\&) constructor
 
 
-Crea una nuova istanza dell'oggetto [Rectangle](../) che rappresenta un rettangolo con le coordinate dell'angolo superiore sinistro specificate come istanza della classe [Point](../../point/) e la sua larghezza e altezza come istanza della classe [Size](../../size/).
+Costruisce una nuova istanza dell'oggetto [Rectangle](../) che rappresenta un rettangolo con le coordinate dell'angolo superiore sinistro specificate come istanza della classe [Point](../../point/) e la sua larghezza e altezza come istanza della classe [Size](../../size/).
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
@@ -33,7 +33,7 @@ System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| location | const Point\& | Specifica la posizione dell'angolo superiore sinistro del rettangolo |
+| posizione | const Point\& | Specifica la posizione dell'angolo superiore sinistro del rettangolo |
 | size | const Size\& | Specifica la larghezza e l'altezza del rettangolo |
 
 ## Vedi anche
@@ -46,7 +46,7 @@ System::Drawing::Rectangle::Rectangle(const Point &location, const Size &size)
 ## Rectangle::Rectangle(const System::Windows::Forms::Screen::Rectangle_\&) constructor
 
 
-Crea una nuova istanza dell'oggetto [Rectangle](../) che rappresenta il rettangolo equivalente a quello specificato.
+Costruisce una nuova istanza dell'oggetto [Rectangle](../) che rappresenta il rettangolo equivalente a quello specificato.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rectangle_ &rect)
@@ -66,7 +66,7 @@ System::Drawing::Rectangle::Rectangle(const System::Windows::Forms::Screen::Rect
 ## Rectangle::Rectangle(int, int, int, int) constructor
 
 
-Crea una nuova istanza dell'oggetto [Rectangle](../) che rappresenta un rettangolo con le coordinate specificate dell'angolo superiore sinistro e la larghezza e l'altezza.
+Costruisce una nuova istanza dell'oggetto [Rectangle](../) che rappresenta un rettangolo con le coordinate specificate dell'angolo superiore sinistro e la larghezza e l'altezza.
 
 ```cpp
 System::Drawing::Rectangle::Rectangle(int x, int y, int width, int height)

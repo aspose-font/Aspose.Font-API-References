@@ -4,7 +4,7 @@ linktitle: "reset"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::reset. Imposta la stringa a null. È analogo a ''string_variable_name = null'' in C# in C++."
 type: docs
-weight: 4100
+weight: 4200
 url: /it/cpp/system/string/reset/
 ---
 ## String::reset method
@@ -23,7 +23,6 @@ Riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

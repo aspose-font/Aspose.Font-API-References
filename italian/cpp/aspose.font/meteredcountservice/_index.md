@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredCountService class"
+title: "classe Aspose::Font::MeteredCountService"
 linktitle: "MeteredCountService"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::MeteredCountService class. Questa classe interna è utilizzata per gestire i dati di consumo del cliente, l'unità è MB in C++."
+description: "classe Aspose::Font::MeteredCountService. Questa classe interna è usata per gestire i dati di consumo del cliente, l'unità è MB in C++."
 type: docs
 weight: 2700
 url: /it/cpp/aspose.font/meteredcountservice/
@@ -34,9 +34,14 @@ class MeteredCountService : public System::Object
 
 | Campo | Descrizione |
 | --- | --- |
+| [LastServerInternalErrorTime](./lastserverinternalerrortime/) |  |
+| [LastUploadFailTime](./lastuploadfailtime/) |  |
 | static [MAX_SERVER_INTERNAL_ERROR_TIME_INTERVAL](./max_server_internal_error_time_interval/) |  |
 | static [MAX_UPLOAD_FAIL_RESET_NUMBER](./max_upload_fail_reset_number/) |  |
 | static [MAX_UPLOAD_FAIL_RESET_TIME_INTERVAL](./max_upload_fail_reset_time_interval/) |  |
+| [ServerInternalErrorLock](./serverinternalerrorlock/) |  |
+| [UploadFailLock](./uploadfaillock/) |  |
+| [UploadFailNumber](./uploadfailnumber/) |  |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

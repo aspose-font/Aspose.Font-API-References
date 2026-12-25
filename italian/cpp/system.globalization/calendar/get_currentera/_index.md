@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_CurrentEra metodo"
 linktitle: "get_CurrentEra"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::get_CurrentEra metodo. Ottiene l'indice dell'era corrente in C++."
+description: "System::Globalization::Calendar::get_CurrentEra metodo. Restituisce l'indice dell'era corrente in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/calendar/get_currentera/

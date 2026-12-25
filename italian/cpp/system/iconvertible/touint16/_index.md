@@ -2,7 +2,7 @@
 title: "Metodo System::IConvertible::ToUInt16"
 linktitle: "ToUInt16"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IConvertible::ToUInt16. Converte il valore di questa istanza in un intero uint32_teger a 16 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "Metodo System::IConvertible::ToUInt16. Converte il valore di questa istanza in un uint32_teger a 16 bit equivalente, utilizzando le informazioni di formattazione specifiche della cultura indicate in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system/iconvertible/touint16/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/touint16/
 ## IConvertible::ToUInt16 method
 
 
-Converte il valore di questa istanza in un uint32_teger a 16 bit equivalente, utilizzando le informazioni di formattazione specifiche della cultura.
+Converte il valore di questa istanza in un uint32_teger a 16 bit equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
 
 ```cpp
 virtual uint16_t System::IConvertible::ToUInt16(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,7 +19,7 @@ virtual uint16_t System::IConvertible::ToUInt16(System::SharedPtr<System::IForma
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 

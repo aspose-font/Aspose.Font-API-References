@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/pathpointtype/
 ## PathPointType enum
 
 
-Specifica il tipo di un punto del percorso.
+Specifica il tipo di punto di percorso.
 
 ```cpp
 enum class PathPointType
@@ -20,14 +20,14 @@ enum class PathPointType
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Start | 0 | Il punto di partenza. |
-| Linea | 1 | Un segmento di linea. |
-| Bezier | 3 | Curva Bézier. |
+| Inizio | 0 | Il punto di partenza. |
+| Line | 1 | Un segmento di linea. |
+| Bezier | 3 | Curva Bezier. |
 | PathTypeMask | 7 | Un punto di maschera di tipo. |
 | DashMode | 16 | Specifica che un segmento è tratteggiato. |
-| PathMarker | 32 | Un marcatore di percorso. |
-| CloseSubpath | 128 | Il punto finale di un sotto-percorso. |
-| Bezier3 | 3 | Curva di Bézier cubica. |
+| PathMarker | 32 | Un indicatore di percorso. |
+| CloseSubpath | 128 | Il punto finale di un sottotracciato. |
+| Bezier3 | 3 | Curva Bézier cubica. |
 
 ## Vedi anche
 

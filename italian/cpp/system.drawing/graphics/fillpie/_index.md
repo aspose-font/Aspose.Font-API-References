@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillPie metodo"
+title: "System::Drawing::Graphics::FillPie method"
 linktitle: "FillPie"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::FillPie metodo. Riempie la torta specificata usando il brush specificato sulla superficie rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Graphics::FillPie method. Riempie il settore specificato usando il pennello specificato sulla superficie rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system.drawing/graphics/fillpie/
@@ -19,13 +19,13 @@ void System::Drawing::Graphics::FillPie(const SharedPtr<Brush> &brush, float x, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un brush da usare per riempire la torta |
+| brush | const SharedPtr\<Brush\>\& | Un pennello da usare per riempire il settore |
 | x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | float | La larghezza del rettangolo che definisce l'ellisse |
 | altezza | float | L'altezza del rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 
@@ -46,13 +46,13 @@ void System::Drawing::Graphics::FillPie(const SharedPtr<Brush> &brush, int x, in
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un brush da usare per riempire la torta |
+| brush | const SharedPtr\<Brush\>\& | Un pennello da usare per riempire il settore |
 | x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo che definisce l'ellisse |
 | larghezza | int | La larghezza del rettangolo che definisce l'ellisse |
 | altezza | int | L'altezza del rettangolo che definisce l'ellisse |
-| startAngle | int | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | int | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | int | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | int | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 
@@ -73,10 +73,10 @@ void System::Drawing::Graphics::FillPie(const SharedPtr<Brush> &brush, Rectangle
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Un brush da usare per riempire la torta |
+| brush | const SharedPtr\<Brush\>\& | Un pennello da usare per riempire il settore |
 | rect | Rectangle | Il rettangolo che definisce l'ellisse |
-| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza della torta |
-| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale della torta |
+| startAngle | float | Angolo in gradi misurato in senso orario dall'asse X al punto di partenza del settore |
+| sweepAngle | float | Angolo in gradi misurato in senso orario dal **startAngle** al punto finale del settore |
 
 ## Vedi anche
 

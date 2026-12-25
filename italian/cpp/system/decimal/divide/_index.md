@@ -29,6 +29,5 @@ Il risultato della divisione di **d1** per **d2**.
 ## Vedi anche
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

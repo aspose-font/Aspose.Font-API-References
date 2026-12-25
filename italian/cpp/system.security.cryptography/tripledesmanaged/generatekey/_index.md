@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/tripledesmanaged/generatekey/
 ## TripleDESManaged::GenerateKey method
 
 
-Crea una chiave casuale e la memorizza negli internali dell'algoritmo.
+Crea una chiave casuale e la memorizza negli interni dell'algoritmo.
 
 ```cpp
 void System::Security::Cryptography::TripleDESManaged::GenerateKey() override

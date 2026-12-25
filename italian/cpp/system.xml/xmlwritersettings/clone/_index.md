@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlWriterSettings::Clone metodo"
-linktitle: "Clona"
+title: "Metodo System::Xml::XmlWriterSettings::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlWriterSettings::Clone metodo. Crea una copia dell'istanza XmlWriterSettings in C++."
+description: "Metodo System::Xml::XmlWriterSettings::Clone. Crea una copia dell'istanza XmlWriterSettings in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml/xmlwritersettings/clone/
@@ -24,7 +24,6 @@ L'oggetto [XmlWriterSettings](../) clonato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlWriterSettings](../)
 * Class [XmlWriterSettings](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

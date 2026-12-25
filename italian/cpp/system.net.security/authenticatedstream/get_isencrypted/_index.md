@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::AuthenticatedStream::get_IsEncrypted metodo"
+title: "metodo System::Net::Security::AuthenticatedStream::get_IsEncrypted"
 linktitle: "get_IsEncrypted"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Security::AuthenticatedStream::get_IsEncrypted metodo. Restituisce un valore che indica se i dati inviati tramite questo stream sono crittografati in C++."
+description: "metodo System::Net::Security::AuthenticatedStream::get_IsEncrypted. Restituisce un valore che indica se i dati inviati tramite questo stream sono crittografati in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.security/authenticatedstream/get_isencrypted/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/authenticatedstream/get_isencrypted/
 ## AuthenticatedStream::get_IsEncrypted method
 
 
-Restituisce un valore che indica se i dati inviati tramite questo stream sono crittografati.
+Restituisce un valore che indica se i dati inviati tramite questo flusso sono crittografati.
 
 ```cpp
 virtual bool System::Net::Security::AuthenticatedStream::get_IsEncrypted() const =0

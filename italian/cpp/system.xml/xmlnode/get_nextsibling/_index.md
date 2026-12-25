@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_NextSibling method"
+title: "System::Xml::XmlNode::get_NextSibling metodo"
 linktitle: "get_NextSibling"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_NextSibling method. Restituisce il nodo immediatamente successivo a questo nodo in C++."
+description: "System::Xml::XmlNode::get_NextSibling metodo. Restituisce il nodo immediatamente successivo a questo nodo in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml/xmlnode/get_nextsibling/

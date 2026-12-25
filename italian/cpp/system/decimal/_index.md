@@ -4,7 +4,7 @@ linktitle: "Decimal"
 second_title: "Aspose.Font per C++"
 description: "System::Decimal classe. Rappresenta un numero decimale. Questo tipo dovrebbe essere allocato sullo stack e passato alle funzioni per valore o per riferimento. Non utilizzare mai la classe System::SmartPtr per gestire oggetti di questo tipo in C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /it/cpp/system/decimal/
 ---
 ## Decimal class
@@ -24,18 +24,18 @@ class Decimal
 | static [Ceiling](./ceiling/)(const Decimal\&) | Restituisce il più piccolo valore intero maggiore o uguale al valore specificato. |
 | static [Compare](./compare/)(const Decimal\&, const Decimal\&) | Determina se il valore rappresentato dal primo oggetto [Decimal](./) è minore, uguale o maggiore del valore rappresentato dal secondo oggetto [Decimal](./). |
 | [CompareTo](./compareto/)(const Decimal\&) const | Determina se il valore rappresentato dall'oggetto corrente è minore, uguale o maggiore del valore rappresentato dall'oggetto specificato. |
-| [Decimal](./decimal/)() | Costruisce un'istanza che rappresenta 0. |
-| [Decimal](./decimal/)(std::int8_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::int16_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::int32_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::int64_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::uint8_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::uint16_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::uint32_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(std::uint64_t) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(float) | Costruisce un'istanza che rappresenta il valore specificato. |
-| [Decimal](./decimal/)(double) | Costruisce un'istanza che rappresenta il valore specificato. |
-| explicit [Decimal](./decimal/)(const std::string\&) | Costruisce un'istanza che rappresenta un valore la cui rappresentazione stringa è specificata come un'istanza della classe std::string. |
+| [Decimal](./decimal/)() | Crea un'istanza che rappresenta 0. |
+| [Decimal](./decimal/)(std::int8_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::int16_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::int32_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::int64_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::uint8_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::uint16_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::uint32_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(std::uint64_t) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(float) | Crea un'istanza che rappresenta il valore specificato. |
+| [Decimal](./decimal/)(double) | Crea un'istanza che rappresenta il valore specificato. |
+| explicit [Decimal](./decimal/)(const std::string\&) | Crea un'istanza che rappresenta un valore la cui rappresentazione stringa è specificata come un'istanza della classe std::string. |
 | [Decimal](./decimal/)(int32_t, int32_t, int32_t, bool, uint8_t) | Costruisce un oggetto [Decimal](./) dai componenti specificati. |
 | [Decimal](./decimal/)(const Decimal\&) | Costruisce un'istanza della classe [Decimal](./) che rappresenta lo stesso numero dell'oggetto [Decimal](./) specificato. |
 | [Decimal](./decimal/)(const ArrayPtr\<int32_t\>\&) | Costruisce un'istanza della classe [Decimal](./) da un array di interi contenente una rappresentazione binaria. |
@@ -46,11 +46,11 @@ class Decimal
 | [Equals](./equals/)(const SharedPtr\<Object\>\&) const | Determina se i valori rappresentati dall'oggetto corrente e dall'oggetto specificato sono uguali. |
 | static [Equals](./equals/)(const Decimal\&, const Decimal\&) | Determina se i valori rappresentati dagli oggetti specificati sono uguali. |
 | static [Floor](./floor/)(const Decimal\&) | Restituisce il più grande valore intero minore o uguale al valore specificato. |
-| static [FromOACurrency](./fromoacurrency/)(int64_t) | [Convert](../convert/) il valore di valuta OLE specificato nel valore [Decimal](./) equivalente. NOT IMPLEMENTED. |
+| static [FromOACurrency](./fromoacurrency/)(int64_t) | [Convert](../convert/) il valore di valuta OLE specificato nel valore [Decimal](./) equivalente. NON IMPLEMENTATO. |
 | static [GetBits](./getbits/)(const Decimal\&) | Converte l'oggetto [Decimal](./) specificato nella rappresentazione binaria del valore che rappresenta. |
 | static [GetBytes](./getbytes/)(const Decimal\&, const System::ArrayPtr\<uint8_t\>\&) | [Convert](../convert/) il valore [Decimal](./) specificato in un array di byte. |
 | [GetHashCode](./gethashcode/)() const | Restituisce un codice hash per l'oggetto corrente. |
-| [GetTypeCode](./gettypecode/)() const | Ottiene il codice del tipo di oggetto. |
+| [GetTypeCode](./gettypecode/)() const | Ottiene il codice tipo dell'oggetto. |
 | static [Multiply](./multiply/)(const Decimal\&, const Decimal\&) | Moltiplica due valori [Decimal](./) specificati. |
 | static [Negate](./negate/)(const Decimal\&) | Restituisce una nuova istanza della classe [Decimal](./) che rappresenta un valore risultante dalla negazione del valore rappresentato dall'oggetto specificato. |
 | explicit [operator bool](./operatorbool/)() const | Converte il valore rappresentato dall'oggetto corrente in un valore booleano. |
@@ -72,7 +72,7 @@ class Decimal
 | [operator/](./operator//)(const Decimal\&) const | Restituisce una nuova istanza della classe [Decimal](./) che rappresenta un valore risultato della divisione del valore rappresentato dall'oggetto corrente per il valore rappresentato dall'oggetto specificato. |
 | [operator/=](./operator/=/)(const Decimal\&) | Assegna all'oggetto corrente un nuovo valore che è il risultato della divisione del valore rappresentato dall'oggetto corrente per il valore rappresentato dall'oggetto specificato. |
 | [operator<](./operator_/)(const Decimal\&) const | Determina se il valore rappresentato dall'oggetto corrente è inferiore al valore rappresentato dall'oggetto specificato. |
-| [operator<=](./operator_=/)(const Decimal\&) const | Determina se il valore rappresentato dall'oggetto corrente è inferiore o uguale al valore rappresentato dall'oggetto specificato. |
+| [operator<=](./operator_=/)(const Decimal\&) const | Determina se il valore rappresentato dall'oggetto corrente è minore o uguale al valore rappresentato dall'oggetto specificato. |
 | [operator=](./operator=/)(const Decimal\&) | Assegna il valore rappresentato dall'oggetto specificato all'oggetto corrente. |
 | [operator==](./operator==/)(const Decimal\&) const | Determina se i valori rappresentati dall'oggetto corrente e dall'oggetto specificato sono uguali. |
 | [operator==](./operator==/)(std::nullptr_t) const | Determina se il valore rappresentato dall'oggetto corrente è 0. |
@@ -94,23 +94,23 @@ class Decimal
 | static [ToOACurrency](./tooacurrency/)(const Decimal\&) | [Convert](../convert/) il valore [Decimal](./) specificato nel valore di valuta OLE equivalente. NON IMPLEMENTATO. |
 | static [ToSByte](./tosbyte/)(Decimal) | Converte il valore [Decimal](./) in un valore intero con segno a 8 bit. |
 | static [ToSingle](./tosingle/)(Decimal) | Converte il valore [Decimal](./) in un numero a virgola mobile a precisione singola. |
-| [ToStdString](./tostdstring/)() const | Restituisce un'istanza di std::string che contiene la rappresentazione stringa del valore rappresentato dall'oggetto. |
-| [ToString](./tostring/)() const | Restituisce la rappresentazione stringa del valore rappresentato dall'oggetto. |
-| [ToString](./tostring/)(const SharedPtr\<IFormatProvider\>\&) const | Converte l'oggetto corrente in stringa utilizzando le informazioni di formattazione specifiche della cultura. |
+| [ToStdString](./tostdstring/)() const | Restituisce un'istanza di std::string che contiene la rappresentazione testuale del valore rappresentato dall'oggetto. |
+| [ToString](./tostring/)() const | Restituisce la rappresentazione testuale del valore rappresentato dall'oggetto. |
+| [ToString](./tostring/)(const SharedPtr\<IFormatProvider\>\&) const | Converte l'oggetto corrente in una stringa usando le informazioni di formattazione specifiche della cultura. |
 | [ToString](./tostring/)(const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
 | [ToString](./tostring/)(const SharedPtr\<Globalization::NumberFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const Decimal\&, std::nullptr_t) const |  |
-| [ToString](./tostring/)(const String\&, const SharedPtr\<IFormatProvider\>\&) const | Converte l'oggetto corrente alla sua rappresentazione stringa utilizzando il formato stringa specificato e le informazioni di formattazione specifiche della cultura fornite dall'oggetto [IFormatProvider](../iformatprovider/) specificato. |
+| [ToString](./tostring/)(const String\&, const SharedPtr\<IFormatProvider\>\&) const | Converte l'oggetto corrente nella sua rappresentazione testuale usando il formato stringa specificato e le informazioni di formattazione specifiche della cultura fornite dall'oggetto [IFormatProvider](../iformatprovider/) specificato. |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::CultureInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, const SharedPtr\<Globalization::NumberFormatInfo\>\&) const |  |
 | [ToString](./tostring/)(const String\&, std::nullptr_t) const |  |
-| [ToStringInternal](./tostringinternal/)() const | Restituisce la rappresentazione stringa del valore rappresentato dall'oggetto. Per uso interno. |
+| [ToStringInternal](./tostringinternal/)() const | Restituisce la rappresentazione testuale del valore rappresentato dall'oggetto. Per uso interno. |
 | static [ToUInt16](./touint16/)(Decimal) | Converte il valore [Decimal](./) in un valore intero senza segno a 16 bit. |
 | static [ToUInt32](./touint32/)(Decimal) | Converte il valore [Decimal](./) in un valore intero senza segno a 32 bit. |
 | static [ToUInt64](./touint64/)(Decimal) | Converte il valore [Decimal](./) in un valore intero senza segno a 64 bit. |
-| static [Truncate](./truncate/)(const Decimal\&) | Restituisce l'oggetto [Decimal](./) che rappresenta un valore la cui parte intera è uguale a quella del valore rappresentato dall'oggetto [Decimal](./) specificato, con tutte le cifre frazionarie scartate. |
-| static [TryParse](./tryparse/)(const String\&, Decimal\&) | Converte la stringa specificata contenente la rappresentazione stringa di un numero nel valore [Decimal](./) equivalente. |
-| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, Decimal\&) | Converte la stringa specificata contenente la rappresentazione stringa di un numero nel valore [Decimal](./) equivalente utilizzando le informazioni di formattazione e lo stile numerico forniti. |
+| static [Truncate](./truncate/)(const Decimal\&) | Restituisce l'oggetto [Decimal](./) che rappresenta un valore il cui parte intera è uguale a quella del valore rappresentato dall'oggetto [Decimal](./) specificato, con tutte le cifre frazionarie scartate. |
+| static [TryParse](./tryparse/)(const String\&, Decimal\&) | Converte la stringa specificata contenente la rappresentazione testuale di un numero nel valore [Decimal](./) equivalente. |
+| static [TryParse](./tryparse/)(const String\&, Globalization::NumberStyles, const SharedPtr\<IFormatProvider\>\&, Decimal\&) | Converte la stringa specificata contenente la rappresentazione testuale di un numero nel valore [Decimal](./) equivalente usando le informazioni di formattazione e lo stile numerico forniti. |
 | static [Type](./type/)() | Restituisce un riferimento all'oggetto [TypeInfo](../typeinfo/) che rappresenta le informazioni di tipo della classe [Decimal](./). |
 | [~Decimal](./~decimal/)() | Distruttore. |
 ## Campi
@@ -124,7 +124,7 @@ class Decimal
 | static [Zero](./zero/) | Rappresenta il numero 0. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [number_type](./number_type/) | Un alias per Detail::decimal_number_type. |
 ## Osservazioni

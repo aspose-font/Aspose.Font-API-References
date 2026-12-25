@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice metodo"
 linktitle: "set_Notice"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice. Ottiene/imposta Notice in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice metodo. Ottiene/Imposta Notice in C++."
 type: docs
 weight: 4100
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_notice/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_notice/
 Ottiene/imposta Notice.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Notice(const System::String &value)
 ```
 
 ## Vedi anche

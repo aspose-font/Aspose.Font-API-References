@@ -1,10 +1,10 @@
 ---
-title: "Classe System::WeakReference<>"
+title: "System::WeakReference<> classe"
 linktitle: "WeakReference<>"
 second_title: "Aspose.Font per C++"
 description: "System::WeakReference<> class. Rappresenta un riferimento debole, che fa riferimento a un oggetto consentendo comunque che quell'oggetto venga eliminato in C++."
 type: docs
-weight: 7800
+weight: 8700
 url: /it/cpp/system/weakreference__/
 ---
 ## WeakReference<> class

@@ -1,8 +1,8 @@
 ---
-title: "Metodo CreateEncryptor di System::Security::Cryptography::TripleDESManaged"
+title: "System::Security::Cryptography::TripleDESManaged::CreateEncryptor metodo"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font per C++"
-description: "Metodo CreateEncryptor di System::Security::Cryptography::TripleDESManaged. Crea un oggetto encryptor con i parametri definiti dall'oggetto algoritmo in C++."
+description: "System::Security::Cryptography::TripleDESManaged::CreateEncryptor metodo. Crea un oggetto encryptor con i parametri definiti dall'oggetto algoritmo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/tripledesmanaged/createencryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::TripleDESManaged::Cr
 
 ### ReturnValue
 
-Oggetto encryptor appena creato.
+Nuovo oggetto encryptor creato.
 
 ## Vedi anche
 

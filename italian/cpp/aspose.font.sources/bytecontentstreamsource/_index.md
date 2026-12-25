@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource classe"
+title: "Classe Aspose::Font::Sources::ByteContentStreamSource"
 linktitle: "ByteContentStreamSource"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource classe. Rappresenta una sorgente di flusso basata su un flusso di contenuto in C++."
+description: "Classe Aspose::Font::Sources::ByteContentStreamSource. Rappresenta una sorgente di flusso basata su un flusso di contenuto in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.sources/bytecontentstreamsource/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.sources/bytecontentstreamsource/
 ## ByteContentStreamSource class
 
 
-Rappresenta una sorgente di flusso basata sul flusso di contenuto.
+Rappresenta una sorgente di flusso basata su un flusso di contenuto.
 
 ```cpp
 class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
@@ -20,9 +20,9 @@ class ByteContentStreamSource : public Aspose::Font::Sources::StreamSource
 
 | Metodo | Descrizione |
 | --- | --- |
-| [ByteContentStreamSource](./bytecontentstreamsource/)(System::ArrayPtr\<uint8_t\>) | Inizializza un nuovo oggetto [ByteContentStreamSource](./). |
+| [ByteContentStreamSource](./bytecontentstreamsource/)(const System::ArrayPtr\<uint8_t\>\&) | Inizializza un nuovo oggetto [ByteContentStreamSource](./). |
 | [Clone](./clone/)() override | Clona l'oggetto [ByteContentStreamSource](./). |
-| [GetFontStream](./getfontstream/)() override | Restituisce il flusso del file font. Non dimenticare di chiudere il flusso dopo l'uso. |
+| [GetFontStream](./getfontstream/)() override | Restituisce il flusso del file del font. Non dimenticare di chiudere il flusso dopo l'uso. |
 ## Vedi anche
 
 * Class [StreamSource](../streamsource/)

@@ -20,8 +20,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, float x
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare il rettangolo |
-| x | float | La coordinata X dell'angolo in alto a sinistra del rettangolo da disegnare |
-| y | float | La coordinata Y dell'angolo in alto a sinistra del rettangolo da disegnare |
+| x | float | La coordinata X dell'angolo superiore sinistro del rettangolo da disegnare |
+| y | float | La coordinata Y dell'angolo superiore sinistro del rettangolo da disegnare |
 | larghezza | float | La larghezza del rettangolo da disegnare |
 | altezza | float | L'altezza del rettangolo da disegnare |
 
@@ -45,8 +45,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, int x, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | penna | const SharedPtr\<Pen\>\& | Una penna da usare per disegnare il rettangolo |
-| x | int | La coordinata X dell'angolo in alto a sinistra del rettangolo da disegnare |
-| y | int | La coordinata Y dell'angolo in alto a sinistra del rettangolo da disegnare |
+| x | int | La coordinata X dell'angolo superiore sinistro del rettangolo da disegnare |
+| y | int | La coordinata Y dell'angolo superiore sinistro del rettangolo da disegnare |
 | larghezza | int | La larghezza del rettangolo da disegnare |
 | altezza | int | L'altezza del rettangolo da disegnare |
 

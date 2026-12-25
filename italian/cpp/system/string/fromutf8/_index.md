@@ -4,7 +4,7 @@ linktitle: "FromUtf8"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::FromUtf8. Crea una String da una stringa utf8 in C++."
 type: docs
-weight: 7000
+weight: 7100
 url: /it/cpp/system/string/fromutf8/
 ---
 ## String::FromUtf8(const char *) method
@@ -19,7 +19,7 @@ static String System::String::FromUtf8(const char *utf8)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| utf8 | const char * | Puntatore a una stringa terminata con null codificata usando la pagina di codice utf8. |
+| utf8 | const char * | Puntatore a una stringa terminata con null codificata usando la codepage utf8. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromUtf8(const char *utf8)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ static String System::String::FromUtf8(const char *utf8, int len)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| utf8 | const char * | Puntatore a una stringa codificata usando la pagina di codice utf8. |
+| utf8 | const char * | Puntatore a una stringa codificata usando la codepage utf8. |
 | len | int | Numero di caratteri da gestire. |
 
 ### ReturnValue
@@ -52,7 +51,6 @@ static String System::String::FromUtf8(const char *utf8, int len)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,7 +66,7 @@ static String System::String::FromUtf8(const std::string &utf8)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| utf8 | const std::string\& | Puntatore a una stringa codificata usando la pagina di codice utf8. |
+| utf8 | const std::string\& | Puntatore a una stringa codificata usando la codepage utf8. |
 
 ### ReturnValue
 
@@ -76,7 +74,6 @@ static String System::String::FromUtf8(const std::string &utf8)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -92,7 +89,7 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| utf8 | const uint8_t * | Puntatore a una stringa terminata con null codificata usando la pagina di codice utf8. |
+| utf8 | const uint8_t * | Puntatore a una stringa terminata con null codificata usando la codepage utf8. |
 
 ### ReturnValue
 
@@ -100,7 +97,6 @@ static String System::String::FromUtf8(const uint8_t *utf8)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_DateSeparator metodo"
+title: "Metodo System::Globalization::DateTimeFormatInfo::get_DateSeparator"
 linktitle: "get_DateSeparator"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DateTimeFormatInfo::get_DateSeparator metodo. Ottiene il separatore di data in C++."
+description: "Metodo System::Globalization::DateTimeFormatInfo::get_DateSeparator. Ottiene il separatore di data in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.globalization/datetimeformatinfo/get_dateseparator/
@@ -19,7 +19,7 @@ String System::Globalization::DateTimeFormatInfo::get_DateSeparator() const
 
 ### ReturnValue
 
-Carattere separatore dei componenti di data.
+Carattere separatore dei componenti della data.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::Close method"
+title: "System::Net::Sockets::NetworkStream::Close metodo"
 linktitle: "Close"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::NetworkStream::Close method. Chiude l'istanza corrente dopo che il tempo specificato è scaduto in C++."
+description: "System::Net::Sockets::NetworkStream::Close metodo. Chiude l'istanza corrente dopo che il tempo specificato è scaduto in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.sockets/networkstream/close/

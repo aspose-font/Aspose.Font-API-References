@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags metodo"
+title: "Metodo Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags"
 linktitle: "GetLicenseFlags"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags metodo. Restituisce una flag incorporata (fsType) nella rappresentazione dell'oggetto in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfOs2Table::GetLicenseFlags. Ottiene un flag incorporato (fsType) nella rappresentazione dell'oggetto in C++."
 type: docs
 weight: 3800
 url: /it/cpp/aspose.font.ttftables/ttfos2table/getlicenseflags/
@@ -19,7 +19,7 @@ System::SharedPtr<Aspose::Font::Ttf::LicenseFlags> Aspose::Font::TtfTables::TtfO
 
 ### ReturnValue
 
-Flag incorporate.
+Flag incorporati.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::GraphicsPath::get_PathTypes"
+title: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes metodo"
 linktitle: "get_PathTypes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::GraphicsPath::get_PathTypes. Restituisce un array che contiene valori che indicano i tipi dei punti che compongono un percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PathTypes metodo. Restituisce un array che contiene valori che indicano i tipi dei punti che compongono un percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.drawing.drawing2d/graphicspath/get_pathtypes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/graphicspath/get_pathtypes/
 ## GraphicsPath::get_PathTypes method
 
 
-Restituisce un array che contiene valori che indicano i tipi dei punti che compongono un percorso rappresentato dall'oggetto corrente.
+Restituisce un array che contiene i valori che indicano i tipi dei punti che compongono un percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 ArrayPtr<uint8_t> System::Drawing::Drawing2D::GraphicsPath::get_PathTypes() const

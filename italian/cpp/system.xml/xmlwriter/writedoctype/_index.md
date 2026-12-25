@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteDocType"
+title: "System::Xml::XmlWriter::WriteDocType metodo"
 linktitle: "WriteDocType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteDocType. Quando viene sovrascritto in una classe derivata, scrive la dichiarazione DOCTYPE con il nome specificato e gli attributi opzionali in C++."
+description: "System::Xml::XmlWriter::WriteDocType metodo. Quando viene sovrascritto in una classe derivata, scrive la dichiarazione DOCTYPE con il nome specificato e gli attributi opzionali in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml/xmlwriter/writedoctype/
@@ -19,10 +19,10 @@ virtual void System::Xml::XmlWriter::WriteDocType(const String &name, const Stri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Il nome del DOCTYPE. Deve essere non vuoto. |
-| pubid | const String\& | Se non è nullo, scrive anche PUBLIC \"pubid\" \"sysid\" dove **pubid** e **sysid** sono sostituiti con il valore degli argomenti forniti. |
-| sysid | const String\& | Se **pubid** è **nullptr** e **sysid** non è nullo, scrive SYSTEM "sysid" dove **sysid** è sostituito con il valore di questo argomento. |
-| subset | const String\& | Se non è nullo scrive [subset] dove subset è sostituito con il valore di questo argomento. |
+| nome | const String\\& | Il nome del DOCTYPE. Deve essere non vuoto. |
+| pubid | const String\\& | Se non è nullo scrive anche PUBLIC "pubid" "sysid" dove **pubid** e **sysid** sono sostituiti con il valore degli argomenti forniti. |
+| sysid | const String\\& | Se **pubid** è **nullptr** e **sysid** è non nullo, scrive SYSTEM \"sysid\" dove **sysid** è sostituito con il valore di questo argomento. |
+| subset | const String\\& | Se non è nullo scrive [subset] dove subset è sostituito con il valore di questo argomento. |
 
 ## Vedi anche
 

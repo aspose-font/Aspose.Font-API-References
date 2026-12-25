@@ -19,7 +19,7 @@ static uint64_t System::Xml::XmlConvert::ToUInt64(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 

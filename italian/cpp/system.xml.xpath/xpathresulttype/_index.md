@@ -23,10 +23,10 @@ enum class XPathResultType
 | Numero | 0 | Un valore numerico. |
 | String | 1 | Un valore [String](../../system/string/). |
 | Boolean | 2 | Un valore [Boolean](../../system/boolean/)**true** o **false**. |
-| NodeSet | 3 | Una raccolta di nodi. |
+| NodeSet | 3 | Una collezione di nodi. |
 | Navigator | n/a | Un frammento di albero. |
 | Any | 5 | Qualsiasi dei tipi di nodo [XPath](../). |
-| Error | 6 | L'espressione non valuta al tipo corretto di [XPath](../). |
+| Error | 6 | L'espressione non valuta al tipo [XPath](../) corretto. |
 
 ## Vedi anche
 

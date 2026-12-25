@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::DataRelation::get_ChildTable"
+title: "System::Data::DataRelation::get_ChildTable metodo"
 linktitle: "get_ChildTable"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::DataRelation::get_ChildTable. Ottiene le informazioni della tabella figlia in C++."
+description: "System::Data::DataRelation::get_ChildTable metodo. Ottiene le informazioni della tabella figlia in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/datarelation/get_childtable/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Child
 
 ### ReturnValue
 
-Oggetto Table.
+Oggetto tabella.
 
 ## Vedi anche
 

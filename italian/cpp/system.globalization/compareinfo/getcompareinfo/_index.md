@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::GetCompareInfo method"
+title: "Metodo System::Globalization::CompareInfo::GetCompareInfo"
 linktitle: "GetCompareInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CompareInfo::GetCompareInfo method. Ottiene il CompareInfo associato alla cultura specificata in C++."
+description: "Metodo System::Globalization::CompareInfo::GetCompareInfo. Ottiene il CompareInfo associato alla cultura specificata in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.globalization/compareinfo/getcompareinfo/
@@ -19,7 +19,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome della cultura. |
+| nome | const String\\& | Nome della cultura. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 ## CompareInfo::GetCompareInfo(const String\&, const SharedPtr\<Reflection::Assembly\>\&) method
 
 
-Ottiene [CompareInfo](../) associato alla cultura specificata e utilizza i metodi di confronto di stringhe nell'assembly specificato.
+Ottiene [CompareInfo](../) associato alla cultura specificata e utilizza i metodi di confronto stringa nell'assembly specificato.
 
 ```cpp
 static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const String &name, const SharedPtr<Reflection::Assembly> &assembly)
@@ -44,8 +44,8 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Nome della cultura. |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly che contiene i metodi di confronto delle stringhe. |
+| nome | const String\\& | Nome della cultura. |
+| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly che contiene i metodi di confronto stringa. |
 
 ### ReturnValue
 
@@ -87,7 +87,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 ## CompareInfo::GetCompareInfo(int, const SharedPtr\<Reflection::Assembly\>\&) method
 
 
-Ottiene [CompareInfo](../) associato alla cultura specificata e utilizza i metodi di confronto di stringhe nell'assembly specificato.
+Ottiene [CompareInfo](../) associato alla cultura specificata e utilizza i metodi di confronto stringa nell'assembly specificato.
 
 ```cpp
 static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int culture, const SharedPtr<Reflection::Assembly> &assembly)
@@ -97,7 +97,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | cultura | int | Identificatore di cultura (LCID). |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly che contiene i metodi di confronto delle stringhe. |
+| assembly | const SharedPtr\<Reflection::Assembly\>\& | Assembly che contiene i metodi di confronto stringa. |
 
 ### ReturnValue
 

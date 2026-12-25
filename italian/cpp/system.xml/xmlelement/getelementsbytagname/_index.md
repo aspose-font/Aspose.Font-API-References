@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement::GetElementsByTagName metodo"
+title: "Metodo System::Xml::XmlElement::GetElementsByTagName"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlElement::GetElementsByTagName metodo. Restituisce un XmlNodeList contenente un elenco di tutti gli elementi discendenti che corrispondono ai valori specificati di XmlElement::get_LocalName e XmlElement::get_NamespaceURI in C++."
+description: "Metodo System::Xml::XmlElement::GetElementsByTagName. Restituisce un XmlNodeList contenente un elenco di tutti gli elementi discendenti che corrispondono ai valori specificati XmlElement::get_LocalName e XmlElement::get_NamespaceURI in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.xml/xmlelement/getelementsbytagname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlelement/getelementsbytagname/
 ## XmlElement::GetElementsByTagName(String, String) method
 
 
-Restituisce un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti gli elementi discendenti che corrispondono ai valori specificati di [XmlElement::get_LocalName](../get_localname/) e [XmlElement::get_NamespaceURI](../get_namespaceuri/).
+Restituisce un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti gli elementi discendenti che corrispondono ai valori specificati [XmlElement::get_LocalName](../get_localname/) e [XmlElement::get_NamespaceURI](../get_namespaceuri/).
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(String localName, String namespaceURI)
@@ -37,7 +37,7 @@ Un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti i nodi corris
 ## XmlElement::GetElementsByTagName(String) method
 
 
-Restituisce un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti gli elementi discendenti che corrispondono al valore specificato di [XmlElement::get_Name](../get_name/).
+Restituisce un [XmlNodeList](../../xmlnodelist/) contenente un elenco di tutti gli elementi discendenti che corrispondono al [XmlElement::get_Name](../get_name/) specificato.
 
 ```cpp
 virtual SharedPtr<XmlNodeList> System::Xml::XmlElement::GetElementsByTagName(String name)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::RSA::VerifyData"
+title: "System::Security::Cryptography::RSA::VerifyData metodo"
 linktitle: "VerifyData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::RSA::VerifyData. Verifica che la firma dei dati specificati sia valida in C++."
+description: "System::Security::Cryptography::RSA::VerifyData metodo. Verifica che la firma dei dati specificati sia valida in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.security.cryptography/rsa/verifydata/
@@ -20,8 +20,8 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, c
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | dati | const ByteArrayPtr\& | Dati firmati. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | const SharedPtr\<RSASignaturePadding\>\& | Modalità di padding. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -45,10 +45,10 @@ bool System::Security::Cryptography::RSA::VerifyData(const ByteArrayPtr &data, i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | dati | const ByteArrayPtr\& | Dati firmati. |
-| offset | int32_t | Scostamento in **data**. |
+| offset | int32_t | Offset in **data**. |
 | count | int32_t | Numero di byte da hashare. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | const SharedPtr\<RSASignaturePadding\>\& | Modalità di padding. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche
@@ -71,9 +71,9 @@ bool System::Security::Cryptography::RSA::VerifyData(const StreamPtr &stream, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const StreamPtr\& | Dati firmati. |
-| signature | const ByteArrayPtr\& | Dati della firma. |
-| hash_algorithm | const HashAlgorithmName\& | Algoritmo hash. |
+| flusso | const StreamPtr\& | Dati firmati. |
+| firma | const ByteArrayPtr\& | Dati della firma. |
+| hash_algorithm | const HashAlgorithmName\& | Algoritmo di hash. |
 | padding | const SharedPtr\<RSASignaturePadding\>\& | Modalità di padding. restituisce true se la firma è valida, altrimenti - false. |
 
 ## Vedi anche

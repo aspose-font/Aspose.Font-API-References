@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceAttribute::WebServiceAttribute constructor"
+title: "System::Web::Services::WebServiceAttribute::WebServiceAttribute costruttore"
 linktitle: "WebServiceAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceAttribute::WebServiceAttribute constructor. Crea una nuova istanza in C++."
+description: "System::Web::Services::WebServiceAttribute::WebServiceAttribute costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services/webserviceattribute/webserviceattribute/

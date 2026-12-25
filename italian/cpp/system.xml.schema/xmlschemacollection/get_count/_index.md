@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaCollection::get_Count"
+title: "System::Xml::Schema::XmlSchemaCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaCollection::get_Count. Restituisce il numero di spazi dei nomi definiti in questa collezione in C++."
+description: "System::Xml::Schema::XmlSchemaCollection::get_Count method. Restituisce il numero di spazi dei nomi definiti in questa raccolta in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemacollection/get_count/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacollection/get_count/
 ## XmlSchemaCollection::get_Count method
 
 
-Restituisce il numero di namespace definiti in questa collezione.
+Restituisce il numero di spazi dei nomi definiti in questa raccolta.
 
 ```cpp
 int32_t System::Xml::Schema::XmlSchemaCollection::get_Count()
@@ -19,7 +19,7 @@ int32_t System::Xml::Schema::XmlSchemaCollection::get_Count()
 
 ### ReturnValue
 
-Il numero di spazi dei nomi definiti in questa collezione.
+Il numero di spazi dei nomi definiti in questa raccolta.
 
 ## Vedi anche
 

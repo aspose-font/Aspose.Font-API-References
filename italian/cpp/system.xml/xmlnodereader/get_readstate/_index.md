@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_ReadState metodo"
+title: "System::Xml::XmlNodeReader::get_ReadState method"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::get_ReadState metodo. Restituisce lo stato del lettore in C++."
+description: "System::Xml::XmlNodeReader::get_ReadState method. Restituisce lo stato del lettore in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml/xmlnodereader/get_readstate/

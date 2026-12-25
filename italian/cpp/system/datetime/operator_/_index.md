@@ -28,7 +28,6 @@ Vero se il valore di data e ora rappresentato dall'oggetto corrente è precedent
 ## Vedi anche
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::operator<(std::nullptr_t) const method
@@ -46,11 +45,11 @@ bool System::DateTime::operator<(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::DateTime::operator> metodo
-titoloLink: operator>
-second_title: Aspose.Font for C++
-description: 'System::DateTime::operator> metodo. Determina se l'oggetto corrente rappresenta il valore di data e ora che è successivo al valore rappresentato dall'oggetto DateTime specificato in C++.'
-type: docs
+titolo: System::DateTime::operator> metodo
+linktitle: operator>
+secondo_titolo: Aspose.Font per C++
+description: 'System::DateTime::operator> method. Determina se l'oggetto corrente rappresenta il valore di data e ora che è successivo al valore rappresentato dall'oggetto DateTime specificato in C++.'
+tipo: docs
 peso: 4000
 url: /cpp/system/datetime/operator_/
 ---
@@ -74,7 +73,6 @@ Vero se il valore di data e ora rappresentato dall'oggetto corrente è successiv
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

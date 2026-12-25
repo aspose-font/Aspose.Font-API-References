@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.objectmodel/readonlycollection/contains/
 ## ReadOnlyCollection::Contains method
 
 
-Verifica se il contenitore contiene un elemento specifico.
+Verifica se il contenitore contiene l'elemento specifico.
 
 ```cpp
 virtual bool System::Collections::ObjectModel::ReadOnlyCollection<T>::Contains(const T &item) const override

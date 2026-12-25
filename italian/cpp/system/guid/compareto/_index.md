@@ -10,7 +10,7 @@ url: /it/cpp/system/guid/compareto/
 ## Guid::CompareTo method
 
 
-Esegue il confronto aritmetico dei GUID rappresentati dall'oggetto corrente e da quello specificato.
+Esegue il confronto aritmetico dei GUID rappresentati dagli oggetti corrente e specificato.
 
 ```cpp
 int System::Guid::CompareTo(const Guid &g) const
@@ -27,7 +27,6 @@ int System::Guid::CompareTo(const Guid &g) const
 
 ## Vedi anche
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -20,7 +20,7 @@ enum class XmlCaseOrder
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Ignora il caso. |
+| Nessuno | 0 | Ignora le maiuscole/minuscole. |
 | UpperFirst | 1 | Le lettere maiuscole sono ordinate prima delle lettere minuscole. |
 | LowerFirst | 2 | Le lettere minuscole sono ordinate prima delle lettere maiuscole. |
 

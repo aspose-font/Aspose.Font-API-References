@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemListLength metodo"
 linktitle: "GetRangeItemListLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemListLength metodo. Converte una stringa passata dalla posizione specificata nella collezione di istanze della classe RangeItemHeaderValue in C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemListLength metodo. Converte una stringa passata dalla posizione specificata nella raccolta di istanze della classe RangeItemHeaderValue in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/rangeitemheadervalue/getrangeitemlistlength/
@@ -32,7 +32,6 @@ La lunghezza di una sottostringa analizzata, altrimenti 0.
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [RangeItemHeaderValue](../)
 * Class [RangeItemHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

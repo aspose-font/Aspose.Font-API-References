@@ -1,10 +1,10 @@
 ---
 title: "Classe System::Threading::Semaphore"
-linktitle: "Semaforo"
+linktitle: "Semaphore"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Threading::Semaphore. Implementazione del semaforo. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Threading::Semaphore. Implementazione del semaforo. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando operator new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 1000
+weight: 1300
 url: /it/cpp/system.threading/semaphore/
 ---
 ## Semaphore class
@@ -22,10 +22,10 @@ class Semaphore : public System::Threading::WaitHandle
 | --- | --- |
 | [Release](./release/)() | Rilascia il lock sul semaforo. |
 | [Release](./release/)(int) | Rilascia più lock sul semaforo. |
-| virtual [Reset](./reset/)() | Imposta il semaforo nello stato non segnalato. Non supportato. |
+| virtual [Reset](./reset/)() | Imposta il semaforo in stato non segnalato. Non supportato. |
 | [Semaphore](./semaphore/)(int, int) | Informazioni RTTI. |
-| [Semaphore](./semaphore/)(int, int, const String\&) | Crea un semaforo con nome. |
-| [Semaphore](./semaphore/)(int, int, const String\&, bool\&) | Crea un semaforo con nome. |
+| [Semaphore](./semaphore/)(int, int, const String\&) | Crea un semaforo nominato. |
+| [Semaphore](./semaphore/)(int, int, const String\&, bool\&) | Crea un semaforo nominato. |
 | virtual [Set](./set/)() | Imposta il semaforo nello stato segnalato. Non supportato. |
 | [WaitOne](./waitone/)() override | Blocca il semaforo. Esegue attesa illimitata se necessario. |
 | [WaitOne](./waitone/)(int) override | Blocca il semaforo. Esegue attesa se necessario. |

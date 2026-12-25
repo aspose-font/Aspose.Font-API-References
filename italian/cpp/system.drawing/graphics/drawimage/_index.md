@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawImage metodo"
+title: "System::Drawing::Graphics::DrawImage method"
 linktitle: "DrawImage"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::DrawImage. NON IMPLEMENTATO in C++."
+description: "System::Drawing::Graphics::DrawImage metodo. NON IMPLEMENTATO in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/graphics/drawimage/
@@ -41,10 +41,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const A
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| destPoints | const ArrayPtr\<Point\>\& | Un array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno dove disegnare l'immagine |
+| destPoints | const ArrayPtr\<Point\>\& | Un array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno su cui disegnare l'immagine |
 | srcRect | Rectangle | Un rettangolo che definisce la regione dell'immagine specificata da disegnare |
 | srcUnit | GraphicsUnit | Le unità di misura utilizzate dal parametro **srcRect** |
 | imageAttr | const SharedPtr\<Imaging::ImageAttributes\>\& | Specifica le informazioni di colorazione e gamma per l'immagine |
+## Osservazioni
+
+
+
+Attualmente, vengono applicate solo le impostazioni di chiave colore Default e [Bitmap](../../bitmap/).
 
 ## Vedi anche
 
@@ -181,10 +186,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| destPoints | const System::ArrayPtr\<PointF\>\& | Un array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno dove disegnare l'immagine |
+| destPoints | const System::ArrayPtr\<PointF\>\& | Un array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno su cui disegnare l'immagine |
 | srcRect | const RectangleF\& | Un rettangolo che definisce la regione dell'immagine specificata da disegnare |
 | srcUnit | GraphicsUnit | Le unità di misura utilizzate dal parametro **srcRect** |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Specifica le informazioni di colorazione e gamma per l'immagine |
+## Osservazioni
+
+
+
+Attualmente, vengono applicate solo le impostazioni di chiave colore Default e [Bitmap](../../bitmap/).
 
 ## Vedi anche
 
@@ -211,10 +221,15 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, const S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| destPoints | const System::Details::ArrayView\<PointF\>\& | Una vista di array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno dove disegnare l'immagine |
+| destPoints | const System::Details::ArrayView\<PointF\>\& | Una vista di array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno su cui disegnare l'immagine |
 | srcRect | const RectangleF\& | Un rettangolo che definisce la regione dell'immagine specificata da disegnare |
 | srcUnit | GraphicsUnit | Le unità di misura utilizzate dal parametro **srcRect** |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Specifica le informazioni di colorazione e gamma per l'immagine |
+## Osservazioni
+
+
+
+Attualmente, vengono applicate solo le impostazioni di chiave colore Default e [Bitmap](../../bitmap/).
 
 ## Vedi anche
 
@@ -240,10 +255,15 @@ template<std::size_t> void System::Drawing::Graphics::DrawImage(const SharedPtr<
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| destPoints | const System::Details::StackArray\<PointF, N\>\& | Un array stack contenente tre punti che definiscono un parallelogramma sulla superficie di disegno dove disegnare l'immagine |
+| destPoints | const System::Details::StackArray\<PointF, N\>\& | Un stack array contenente tre punti che definiscono un parallelogramma sulla superficie di disegno su cui disegnare l'immagine |
 | srcRect | const RectangleF\& | Un rettangolo che definisce la regione dell'immagine specificata da disegnare |
 | srcUnit | GraphicsUnit | Le unità di misura utilizzate dal parametro **srcRect** |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Specifica le informazioni di colorazione e gamma per l'immagine |
+## Osservazioni
+
+
+
+Attualmente, vengono applicate solo le impostazioni di chiave colore Default e [Bitmap](../../bitmap/).
 
 ## Vedi anche
 
@@ -269,8 +289,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| x | float | La coordinata X dell'angolo in alto a sinistra dell'immagine disegnata |
-| y | float | La coordinata Y dell'angolo in alto a sinistra dell'immagine disegnata |
+| x | float | La coordinata X dell'angolo superiore sinistro dell'immagine disegnata |
+| y | float | La coordinata Y dell'angolo superiore sinistro dell'immagine disegnata |
 
 ## Vedi anche
 
@@ -294,8 +314,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, float x
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
 | x | float | La coordinata X dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
 | y | float | La coordinata Y dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
-| larghezza | float | La larghezza del rettangolo su cui disegnare l'immagine |
-| altezza | float | L'altezza del rettangolo su cui disegnare l'immagine |
+| larghezza | float | La larghezza dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
+| altezza | float | L'altezza dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
 
 ## Vedi anche
 
@@ -344,8 +364,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
-| x | int | La coordinata X dell'angolo in alto a sinistra dell'immagine disegnata |
-| y | int | La coordinata Y dell'angolo in alto a sinistra dell'immagine disegnata |
+| x | int | La coordinata X dell'angolo superiore sinistro dell'immagine disegnata |
+| y | int | La coordinata Y dell'angolo superiore sinistro dell'immagine disegnata |
 
 ## Vedi anche
 
@@ -369,8 +389,8 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, int x, 
 | immagine | const SharedPtr\<Image\>\& | L'immagine da disegnare |
 | x | int | La coordinata X dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
 | y | int | La coordinata Y dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
-| larghezza | int | La larghezza del rettangolo su cui disegnare l'immagine |
-| altezza | int | L'altezza del rettangolo su cui disegnare l'immagine |
+| larghezza | int | La larghezza dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
+| altezza | int | L'altezza dell'angolo superiore sinistro del rettangolo su cui disegnare l'immagine |
 
 ## Vedi anche
 
@@ -501,6 +521,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | srcHeight | float | L'altezza dell'angolo superiore sinistro del rettangolo che specifica la porzione dell'immagine da disegnare |
 | srcUnit | GraphicsUnit | Le unità di misura in cui sono specificati i parametri **srcX**, **srcY**, **srcWidth** e **srcHeight** |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Specifica le informazioni di colorazione e gamma per l'immagine |
+## Osservazioni
+
+
+
+Attualmente, vengono applicate solo le impostazioni di chiave colore Default e [Bitmap](../../bitmap/).
 
 ## Vedi anche
 
@@ -603,6 +628,11 @@ void System::Drawing::Graphics::DrawImage(const SharedPtr<Image> &image, Rectang
 | srcHeight | int | L'altezza dell'angolo superiore sinistro del rettangolo che specifica la porzione dell'immagine da disegnare |
 | srcUnit | GraphicsUnit | Le unità di misura in cui sono specificati i parametri **srcX**, **srcY**, **srcWidth** e **srcHeight** |
 | imgAttributes | const Imaging::ImageAttributesPtr\& | Specifica le informazioni di colorazione e gamma per l'immagine |
+## Osservazioni
+
+
+
+Attualmente, vengono applicate solo le impostazioni di chiave colore Default e [Bitmap](../../bitmap/).
 
 ## Vedi anche
 

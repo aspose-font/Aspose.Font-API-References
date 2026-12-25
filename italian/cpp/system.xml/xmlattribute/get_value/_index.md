@@ -2,7 +2,7 @@
 title: "System::Xml::XmlAttribute::get_Value metodo"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlAttribute::get_Value metodo. Restituisce il valore del nodo in C++."
+description: "Metodo System::Xml::XmlAttribute::get_Value. Restituisce il valore del nodo in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.xml/xmlattribute/get_value/

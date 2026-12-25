@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::GetEnumerator metodo"
+title: "Metodo System::Collections::Specialized::NameValueCollection::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::NameValueCollection::GetEnumerator metodo. Ottiene l'enumeratore per iterare attraverso la collezione in C++."
+description: "Metodo System::Collections::Specialized::NameValueCollection::GetEnumerator. Ottiene l'enumeratore per iterare attraverso la collezione in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections.specialized/namevaluecollection/getenumerator/
@@ -19,7 +19,7 @@ System::SharedPtr<Generic::IEnumerator<String>> System::Collections::Specialized
 
 ### ReturnValue
 
-Enumeratore creato che itera attraverso la collezione corrente.
+Enumeratore creato per iterare attraverso la collezione corrente.
 
 ## Vedi anche
 

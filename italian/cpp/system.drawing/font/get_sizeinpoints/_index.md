@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/font/get_sizeinpoints/
 ## Font::get_SizeInPoints method
 
 
-Restituisce la dimensione em del carattere rappresentato dall'oggetto corrente in punti.
+Restituisce la dimensione em del font rappresentato dall'oggetto corrente in punti.
 
 ```cpp
 float System::Drawing::Font::get_SizeInPoints()

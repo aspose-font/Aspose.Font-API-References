@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseCalendar::IsLeapDay metodo"
 linktitle: "IsLeapDay"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::JapaneseCalendar::IsLeapDay method. Verifica se il giorno è bisestile in C++."
+description: "System::Globalization::JapaneseCalendar::IsLeapDay metodo. Verifica se il giorno è bisestile in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.globalization/japanesecalendar/isleapday/

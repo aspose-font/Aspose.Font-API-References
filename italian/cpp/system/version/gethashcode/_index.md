@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Version::GetHashCode"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Version::GetHashCode. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs

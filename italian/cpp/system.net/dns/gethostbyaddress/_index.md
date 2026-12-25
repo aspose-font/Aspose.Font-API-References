@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::GetHostByAddress metodo"
+title: "Metodo System::Net::Dns::GetHostByAddress"
 linktitle: "GetHostByAddress"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Dns::GetHostByAddress metodo. Crea una nuova istanza della classe IPHostEntry utilizzando la rappresentazione stringa specificata di un indirizzo IP in C++."
+description: "System::Net::Dns::GetHostByAddress method. Crea una nuova istanza della classe IPHostEntry utilizzando la rappresentazione stringa specificata di un indirizzo IP in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net/dns/gethostbyaddress/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/dns/gethostbyaddress/
 ## Dns::GetHostByAddress(String) method
 
 
-Crea una nuova istanza della classe IPHostEntry utilizzando la rappresentazione stringa dell'indirizzo IP specificato.
+Crea una nuova istanza IPHostEntry-class utilizzando la rappresentazione stringa specificata di un indirizzo IP.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String address)
@@ -19,7 +19,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(String 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | Stringa | La rappresentazione stringa di un indirizzo IP. |
+| address | Stringa | La rappresentazione stringa di un indirizzo IP. |
 
 ### ReturnValue
 
@@ -36,7 +36,7 @@ Una nuova istanza della classe IPHostEntry.
 ## Dns::GetHostByAddress(System::SharedPtr\<IPAddress\>) method
 
 
-Crea una nuova istanza della classe IPHostEntry utilizzando l'indirizzo IP specificato.
+Crea una nuova istanza IPHostEntry-class utilizzando l'indirizzo IP specificato.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System::SharedPtr<IPAddress> address)
@@ -45,7 +45,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostByAddress(System:
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo IP. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo IP. |
 
 ### ReturnValue
 

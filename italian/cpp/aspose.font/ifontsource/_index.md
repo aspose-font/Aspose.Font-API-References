@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontSource classe"
+title: "classe Aspose::Font::IFontSource"
 linktitle: "IFontSource"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFontSource classe. rappresenta una sorgente di font, spesso è una collezione di font, ad esempio: file ttc, cartelle ecc in C++."
+description: "classe Aspose::Font::IFontSource. rappresenta una sorgente di font, spesso è una collezione di font, ad esempio file ttc, cartelle, ecc. in C++."
 type: docs
 weight: 1900
 url: /it/cpp/aspose.font/ifontsource/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/ifontsource/
 ## IFontSource class
 
 
-Rappresenta una sorgente di font, spesso è una collezione di font, ad esempio file ttc, cartelle, ecc.
+rappresenta una sorgente di font, spesso è una collezione di font, ad esempio file ttc, cartelle, ecc.
 
 ```cpp
 class IFontSource : public System::Object

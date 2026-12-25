@@ -29,6 +29,5 @@ Vero se l'URI rappresentato dall'oggetto [Uri](../) corrente è una base dell'UR
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../)
-* Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebRequest::get_Proxy"
+title: "System::Net::WebRequest::get_Proxy metodo"
 linktitle: "get_Proxy"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebRequest::get_Proxy. Ottiene il proxy HTTP in C++."
+description: "System::Net::WebRequest::get_Proxy metodo. Ottiene il proxy HTTP in C++."
 type: docs
 weight: 2200
 url: /it/cpp/system.net/webrequest/get_proxy/

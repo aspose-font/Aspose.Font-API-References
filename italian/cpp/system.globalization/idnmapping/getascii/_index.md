@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::GetAscii metodo"
+title: "Metodo GetAscii di System::Globalization::IdnMapping"
 linktitle: "GetAscii"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::IdnMapping::GetAscii metodo. Converte il nome di dominio Unicode in equivalente ASCII in C++."
+description: "Metodo GetAscii di System::Globalization::IdnMapping. Converte il nome di dominio Unicode in equivalente ASCII in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.globalization/idnmapping/getascii/

@@ -1,8 +1,8 @@
 ---
-title: "metodo System::Security::Cryptography::DSACryptoServiceProvider::SignData"
+title: "Metodo System::Security::Cryptography::DSACryptoServiceProvider::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font per C++"
-description: "metodo System::Security::Cryptography::DSACryptoServiceProvider::SignData. Calcola la firma del valore di input specificato in C++."
+description: "Metodo System::Security::Cryptography::DSACryptoServiceProvider::SignData. Calcola la firma del valore di input specificato in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/signdata/
@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) da cui leggere i dati di input. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) per leggere i dati di input da. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignData(
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) da cui leggere i dati di input. |
+| buffer | const ByteArrayPtr\& | [Buffer](../../../system/buffer/) per leggere i dati di input da. |
 | offset | int32_t | Indice di inizio della porzione del buffer di input. |
 | count | int32_t | Dimensione della porzione del buffer di input. |
 

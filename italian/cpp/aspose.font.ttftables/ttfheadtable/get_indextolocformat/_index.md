@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_indextolocformat/
 ## TtfHeadTable::get_IndexToLocFormat method
 
 
-Restituisce int16 indexToLocFormat 0 per offset brevi, 1 per lunghi.
+Ottiene int16 indexToLocFormat 0 per offset brevi, 1 per lunghi.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_IndexToLocFormat() const

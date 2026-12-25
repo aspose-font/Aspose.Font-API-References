@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_Host method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_Host metodo"
 linktitle: "set_Host"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::HttpRequestHeaders::set_Host method. Imposta un valore dell'intestazione ''Host'' in C++."

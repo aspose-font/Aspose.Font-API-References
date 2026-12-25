@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::Thread::get_IsAlive"
+title: "System::Threading::Thread::get_IsAlive metodo"
 linktitle: "get_IsAlive"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::Thread::get_IsAlive. Verifica se il thread è attivo in C++."
+description: "System::Threading::Thread::get_IsAlive metodo. Verifica se il thread è attivo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.threading/thread/get_isalive/
@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsAlive()
 
 ### ReturnValue
 
-Vero se il thread è in esecuzione o si sta unendo, falso altrimenti.
+True se il thread è in esecuzione o in fase di join, false altrimenti.
 
 ## Vedi anche
 

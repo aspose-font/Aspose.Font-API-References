@@ -1,5 +1,5 @@
 ---
-title: "metodo System::Net::Http::operator!=."
+title: "System::Net::Http::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo operator!= della classe in C++."

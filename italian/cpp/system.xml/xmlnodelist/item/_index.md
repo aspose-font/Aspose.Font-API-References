@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNodeList::Item"
-linktitle: "Item"
+title: "System::Xml::XmlNodeList::Item metodo"
+linktitle: "Elemento"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeList::Item method. Recupera un nodo all'indice specificato in C++."
+description: "System::Xml::XmlNodeList::Item metodo. Recupera un nodo all'indice specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml/xmlnodelist/item/
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::Item(int32_t index)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int32_t | L'indice basato su zero nella lista di nodi. |
+| indice | int32_t | L'indice basato su zero nella lista dei nodi. |
 
 ### ReturnValue
 
-Il [XmlNode](../../xmlnode/) con l'indice specificato nella collezione. Se **index** è maggiore o uguale al numero di nodi nella lista, questo restituisce **nullptr**.
+Il [XmlNode](../../xmlnode/) con l'indice specificato nella collezione. Se **indice** è maggiore o uguale al numero di nodi nella lista, questo restituisce **nullptr**.
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_NotAfter method
 
 
-Ottiene la data e l'ora locali dopo le quali un certificato non è più valido.
+Restituisce la data e l'ora locali dopo le quali un certificato non è più valido.
 
 ```cpp
 DateTime System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter() const

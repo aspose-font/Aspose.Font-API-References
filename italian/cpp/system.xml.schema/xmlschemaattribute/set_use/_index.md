@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaattribute/set_use/
 ## XmlSchemaAttribute::set_Use method
 
 
-Imposta le informazioni su come viene utilizzato l'attributo.
+Imposta informazioni su come viene utilizzato l'attributo.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAttribute::set_Use(XmlSchemaUse value)

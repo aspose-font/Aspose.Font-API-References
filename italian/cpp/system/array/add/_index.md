@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Add metodo"
-linktitle: "Add"
+title: "System::Array::Add method"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Array::Add metodo. Non supportato perché l'array rappresentato dall'oggetto corrente è di sola lettura in C++."
+description: "System::Array::Add method. Non supportato perché l'array rappresentato dall'oggetto corrente è di sola lettura in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/array/add/

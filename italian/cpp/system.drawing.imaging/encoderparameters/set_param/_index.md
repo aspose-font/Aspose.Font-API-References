@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameters::set_Param metodo"
+title: "Metodo System::Drawing::Imaging::EncoderParameters::set_Param"
 linktitle: "set_Param"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::EncoderParameters::set_Param metodo. Assegna un array di oggetti EncoderParameter all'oggetto EncoderParameters corrente in C++."
+description: "Metodo System::Drawing::Imaging::EncoderParameters::set_Param. Assegna un array di oggetti EncoderParameter all'oggetto EncoderParameters corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.drawing.imaging/encoderparameters/set_param/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::EncoderParameters::set_Param(const System::ArrayP
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const System::ArrayPtr\<EncoderParameterPtr\>\& | Un array da assegnare |
+| valore | const System::ArrayPtr\\<EncoderParameterPtr\\>\\& | Un array da assegnare |
 
 ## Vedi anche
 

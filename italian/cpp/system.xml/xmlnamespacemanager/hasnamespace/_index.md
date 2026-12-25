@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNamespaceManager::HasNamespace metodo"
 linktitle: "HasNamespace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNamespaceManager::HasNamespace metodo. Restituisce un valore che indica se il prefisso fornito ha uno spazio dei nomi definito per l'ambito corrente spinto in C++."
+description: "System::Xml::XmlNamespaceManager::HasNamespace metodo. Restituisce un valore che indica se il prefisso fornito ha uno spazio dei nomi definito per l'ambito attualmente spinto in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlnamespacemanager/hasnamespace/

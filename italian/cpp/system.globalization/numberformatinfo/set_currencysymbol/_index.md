@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::NumberFormatInfo::set_CurrencySymbol metodo"
+title: "Metodo System::Globalization::NumberFormatInfo::set_CurrencySymbol"
 linktitle: "set_CurrencySymbol"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencySymbol metodo. Imposta il simbolo della valuta in C++."
+description: "Metodo System::Globalization::NumberFormatInfo::set_CurrencySymbol. Imposta il simbolo della valuta in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.globalization/numberformatinfo/set_currencysymbol/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencySymbol(const String &v
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Simbolo di valuta. |
+| valore | const String\\& | Simbolo della valuta. |
 
 ## Vedi anche
 

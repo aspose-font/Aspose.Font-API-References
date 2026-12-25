@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits"
+title: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits method"
 linktitle: "set_CurrencyDecimalDigits"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits. Imposta il numero di cifre decimali della valuta in C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalDigits method. Imposta il numero di cifre decimali della valuta in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.globalization/numberformatinfo/set_currencydecimaldigits/

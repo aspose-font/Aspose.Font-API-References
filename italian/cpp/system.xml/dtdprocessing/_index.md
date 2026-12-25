@@ -20,9 +20,9 @@ enum class DtdProcessing
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Prohibit | 0 | Specifica che quando viene incontrato un DTD, viene generata un'[XmlException](../xmlexception/) con un messaggio che indica che i DTD sono proibiti. Questo è il comportamento predefinito. |
-| Ignora | 1 | Provoca l'ignorare dell'elemento DOCTYPE. Non avviene alcuna elaborazione dei DTD e il DTD/DOCTYPE viene perso in output. |
-| Analizza | 2 | Utilizzato per l'analisi dei DTD. |
+| Prohibit | 0 | Specifica che quando viene incontrato un DTD, viene lanciata una [XmlException](../xmlexception/) con un messaggio che indica che i DTD sono proibiti. Questo è il comportamento predefinito. |
+| Ignora | 1 | Fa sì che l'elemento DOCTYPE venga ignorato. Non avviene alcuna elaborazione dei DTD e il DTD/DOCTYPE viene perso in output. |
+| Analizza | 2 | Usato per l'analisi dei DTD. |
 
 ## Vedi anche
 

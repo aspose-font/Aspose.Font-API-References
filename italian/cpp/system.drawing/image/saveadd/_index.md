@@ -1,16 +1,16 @@
 ---
-title: "Metodo System::Drawing::Image::SaveAdd"
+title: "System::Drawing::Image::SaveAdd method"
 linktitle: "SaveAdd"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Image::SaveAdd. Aggiunge un fotogramma al file o allo stream specificato in una chiamata precedente al metodo Save() in C++."
+description: "System::Drawing::Image::SaveAdd method. Aggiunge un fotogramma al file o al flusso specificato in una chiamata precedente al metodo Save() in C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /it/cpp/system.drawing/image/saveadd/
 ---
 ## Image::SaveAdd(const Imaging::EncoderParametersPtr\&) method
 
 
-Aggiunge un fotogramma al file o allo stream specificato in una chiamata precedente al metodo [Save()](../save/).
+Aggiunge un fotogramma al file o al flusso specificato in una chiamata precedente al metodo [Save()](../save/).
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encoder_params)
@@ -19,7 +19,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri dell'encoder da utilizzare |
+| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri del codificatore da utilizzare |
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 ## Image::SaveAdd(const SharedPtr\<Image\>\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Aggiunge un fotogramma al file o allo stream specificato in una chiamata precedente al metodo [Save()](../save/).
+Aggiunge un fotogramma al file o al flusso specificato in una chiamata precedente al metodo [Save()](../save/).
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imaging::EncoderParametersPtr &encoder_params)
@@ -40,7 +40,7 @@ void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imagin
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | image | const SharedPtr\<Image\>\& | Un oggetto [Image](../) che contiene il fotogramma da aggiungere |
-| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri dell'encoder da utilizzare |
+| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri del codificatore da utilizzare |
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/colorchannelflag/
 ## ColorChannelFlag enum
 
 
-Specifica un canale colore nello spazio colore CMYK.
+Specifica un canale di colore nello spazio colore CMYK.
 
 ```cpp
 enum class ColorChannelFlag

@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute costruttore"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute costruttore. Crea una nuova istanza in C++."
+description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.web.services/webservicebindingattribute/webservicebindingattribute/
@@ -76,7 +76,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 | --- | --- | --- |
 | nome | Stringa | Il nome del binding. |
 | ns | Stringa | Lo spazio dei nomi associato al binding. |
-| location | Stringa | La posizione in cui è definito il binding. |
+| posizione | Stringa | La posizione in cui è definito il binding. |
 
 ## Vedi anche
 

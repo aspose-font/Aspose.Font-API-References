@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaCollection::get_NameTable"
+title: "System::Xml::Schema::XmlSchemaCollection::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaCollection::get_NameTable. Restituisce la XmlNameTable predefinita usata da XmlSchemaCollection durante il caricamento di nuovi schemi in C++."
+description: "System::Xml::Schema::XmlSchemaCollection::get_NameTable method. Restituisce il XmlNameTable predefinito utilizzato da XmlSchemaCollection durante il caricamento di nuovi schemi in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemacollection/get_nametable/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemacollection/get_nametable/
 ## XmlSchemaCollection::get_NameTable method
 
 
-Restituisce la [XmlNameTable](../../../system.xml/xmlnametable/) predefinita usata dalla [XmlSchemaCollection](../) durante il caricamento di nuovi schemi.
+Restituisce il [XmlNameTable](../../../system.xml/xmlnametable/) predefinito utilizzato dalla [XmlSchemaCollection](../) durante il caricamento di nuovi schemi.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaCollection::get_NameTable()
@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaCollection::get_NameTable(
 
 ### ReturnValue
 
-Una [XmlNameTable](../../../system.xml/xmlnametable/).
+Un [XmlNameTable](../../../system.xml/xmlnametable/).
 
 ## Vedi anche
 

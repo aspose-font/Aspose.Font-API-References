@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PerMilleSymbol(const String &v
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Simbolo per mille. |
+| valore | const String\\& | Simbolo per mille. |
 
 ## Vedi anche
 

@@ -1,5 +1,5 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::ToString metodo"
+title: "metodo System::MulticastDelegate< ReturnType(ArgumentTypes...)>::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo ToString della classe System::MulticastDelegate< ReturnType(ArgumentTypes...)> in C++."

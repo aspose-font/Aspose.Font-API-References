@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_CurrentRegion metodo"
 linktitle: "get_CurrentRegion"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::RegionInfo::get_CurrentRegion metodo. Restituisce la regione impostata nel sistema in C++."
+description: "System::Globalization::RegionInfo::get_CurrentRegion metodo. Ottiene la regione impostata nel sistema in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.globalization/regioninfo/get_currentregion/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_currentregion/
 ## RegionInfo::get_CurrentRegion method
 
 
-Restituisce la regione impostata nel sistema.
+Ottiene la regione impostata nel sistema.
 
 ```cpp
 static RegionInfoPtr System::Globalization::RegionInfo::get_CurrentRegion()

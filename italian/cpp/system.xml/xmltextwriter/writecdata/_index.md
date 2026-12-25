@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteCData metodo"
 linktitle: "WriteCData"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlTextWriter::WriteCData. Scrive un blocco ... contenente il testo specificato in C++."
+description: "System::Xml::XmlTextWriter::WriteCData metodo. Scrive un blocco ... contenente il testo specificato in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.xml/xmltextwriter/writecdata/

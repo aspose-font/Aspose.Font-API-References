@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfPostTable::get_TableFormat method"
+title: "Metodo Aspose::Font::TtfTables::TtfPostTable::get_TableFormat"
 linktitle: "get_TableFormat"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfPostTable::get_TableFormat method. Ottiene il formato fisso (versione) di questa tabella. Usa le proprietà MajorNumber e MinorNUmber dell'oggetto Version16Dot16 in notazione esadecimale per rilevare la versione utilizzata in C++."
+description: "Metodo Aspose::Font::TtfTables::TtfPostTable::get_TableFormat. Ottiene il formato fisso (versione) di questa tabella. Utilizzare le proprietà MajorNumber e MinorNUmber dell'oggetto Version16Dot16 in notazione esadecimale per rilevare la versione utilizzata in C++."
 type: docs
 weight: 1000
 url: /it/cpp/aspose.font.ttftables/ttfposttable/get_tableformat/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfposttable/get_tableformat/
 ## TtfPostTable::get_TableFormat method
 
 
-Ottiene il formato fisso (versione) di questa tabella. Utilizzare le proprietà MajorNumber e MinorNUmber dell'oggetto [Version16Dot16](../) in notazione esadecimale per rilevare la versione utilizzata.
+Ottiene il formato fisso (versione) di questa tabella. Usa le proprietà MajorNumber e MinorNUmber dell'oggetto [Version16Dot16](../) in notazione esadecimale per rilevare la versione utilizzata.
 
 ```cpp
 System::SharedPtr<TtfCommon::Version16Dot16> Aspose::Font::TtfTables::TtfPostTable::get_TableFormat()

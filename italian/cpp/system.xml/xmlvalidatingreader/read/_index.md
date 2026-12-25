@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlValidatingReader::Read metodo"
-linktitle: "Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlValidatingReader::Read metodo. Legge il nodo successivo dallo stream in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/read/
 ## XmlValidatingReader::Read method
 
 
-Legge il nodo successivo dallo stream.
+Legge il nodo successivo dal flusso.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::Read() override

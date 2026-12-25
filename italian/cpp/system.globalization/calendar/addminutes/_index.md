@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::Calendar::AddMinutes metodo"
+title: "Metodo System::Globalization::Calendar::AddMinutes"
 linktitle: "AddMinutes"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::AddMinutes metodo. Aggiunge minuti al punto temporale in C++."
+description: "Metodo System::Globalization::Calendar::AddMinutes. Aggiunge minuti al punto temporale in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.globalization/calendar/addminutes/
@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddMinutes(DateTime time, int 
 
 ### ReturnValue
 
-Punto temporale dopo il completamento del calcolo.
+Punto temporale dopo che il calcolo è stato eseguito.
 
 ## Vedi anche
 

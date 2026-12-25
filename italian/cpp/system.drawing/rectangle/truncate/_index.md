@@ -2,7 +2,7 @@
 title: "System::Drawing::Rectangle::Truncate metodo"
 linktitle: "Tronca"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Rectangle::Truncate metodo. Costruisce un oggetto Rectangle dal rettangolo RectangleF specificato troncando i valori di posizione e dimensione dell'oggetto RectangleF al più vicino intero inferiore in C++."
+description: "System::Drawing::Rectangle::Truncate metodo. Costruisce un oggetto Rectangle dall'oggetto RectangleF specificato troncando i valori di posizione e dimensione dell'oggetto RectangleF al valore intero più basso successivo in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.drawing/rectangle/truncate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/rectangle/truncate/
 ## Rectangle::Truncate method
 
 
-Costruisce un oggetto [Rectangle](../) dal rettangolo [RectangleF](../../rectanglef/) specificato troncando i valori di posizione e dimensione dell'oggetto [RectangleF](../../rectanglef/) al più vicino intero inferiore.
+Costruisce un oggetto [Rectangle](../) dall'oggetto [RectangleF](../../rectanglef/) specificato troncando i valori di posizione e dimensione dell'oggetto [RectangleF](../../rectanglef/) al valore intero più basso successivo.
 
 ```cpp
 static Rectangle System::Drawing::Rectangle::Truncate(const RectangleF &rect)
@@ -27,8 +27,6 @@ L'oggetto [Rectangle](../) costruito da **rect**
 
 ## Vedi anche
 
-* Class [Rectangle](../)
-* Class [RectangleF](../../rectanglef/)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

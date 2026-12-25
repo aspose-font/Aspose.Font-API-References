@@ -36,7 +36,7 @@ Il nuovo [XmlAttribute](../../xmlattribute/).
 ## XmlDocument::CreateAttribute(const String\&, const String\&, const String\&) method
 
 
-Crea un [XmlAttribute](../../xmlattribute/) con il [XmlNode::get_Prefix](../../xmlnode/get_prefix/) specificato, il [XmlDocument::get_LocalName](../get_localname/) specificato e il [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) specificato.
+Crea un [XmlAttribute](../../xmlattribute/) con il [XmlNode::get_Prefix](../../xmlnode/get_prefix/), il [XmlDocument::get_LocalName](../get_localname/) e il [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) specificati.
 
 ```cpp
 virtual SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &prefix, const String &localName, const String &namespaceURI)
@@ -46,8 +46,8 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | prefix | const String\& | Il prefisso dell'attributo (se presente). [String::Empty](../../../system/string/empty/) e **nullptr** sono equivalenti. |
-| localName | const String\& | Il nome locale dell'attributo. |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi dell'attributo (se presente). [String::Empty](../../../system/string/empty/) e **nullptr** sono equivalenti. Se **prefix** è **xmlns**, questo parametro deve essere [http://www.w3.org/2000/xmlns/;](http://www.w3.org/2000/xmlns/;) altrimenti viene generata un'eccezione. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| namespaceURI | const String\& | Il URI dello spazio dei nomi dell'attributo (se presente). [String::Empty](../../../system/string/empty/) e **nullptr** sono equivalenti. Se **prefix** è **xmlns**, allora questo parametro deve essere [http://www.w3.org/2000/xmlns/;](http://www.w3.org/2000/xmlns/;) altrimenti viene sollevata un'eccezione. |
 
 ### ReturnValue
 
@@ -64,7 +64,7 @@ Il nuovo [XmlAttribute](../../xmlattribute/).
 ## XmlDocument::CreateAttribute(const String\&, const String\&) method
 
 
-Crea un [XmlAttribute](../../xmlattribute/) con il nome qualificato specificato e [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/).
+Crea un [XmlAttribute](../../xmlattribute/) con il nome qualificato specificato e [XmlNode::get_NamespaceURI](../../xmlnode/get_namespaceuri/) specificato.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &qualifiedName, const String &namespaceURI)
@@ -74,7 +74,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlDocument::CreateAttribute(const String &
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | qualifiedName | const String\& | Il nome qualificato dell'attributo. Se il nome contiene due punti, il valore di [XmlNode::get_Prefix](../../xmlnode/get_prefix/) rifletterà la parte del nome precedente i due punti e il valore di [XmlDocument::get_LocalName](../get_localname/) rifletterà la parte del nome successiva ai due punti. |
-| namespaceURI | const String\& | L'namespaceURI dell'attributo. Se il nome qualificato include un prefisso **xmlns**, questo parametro deve essere [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/). |
+| namespaceURI | const String\& | Il namespaceURI dell'attributo. Se il nome qualificato include un prefisso **xmlns**, allora questo parametro deve essere [http://www.w3.org/2000/xmlns/](http://www.w3.org/2000/xmlns/). |
 
 ### ReturnValue
 

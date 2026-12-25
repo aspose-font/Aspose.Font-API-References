@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::FromString"
+title: "System::Security::SecurityElement::FromString metodo"
 linktitle: "FromString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::FromString. Crea un elemento dal codice XML in C++."
+description: "System::Security::SecurityElement::FromString metodo. Crea un elemento dal codice XML in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.security/securityelement/fromstring/
@@ -19,7 +19,7 @@ static SecurityElement System::Security::SecurityElement::FromString(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| xml | const String\& | Codice XML. |
+| xml | const String\\& | Codice XML. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Elemento appena creato.
 
 ## Vedi anche
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

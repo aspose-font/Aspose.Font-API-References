@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_otherblues
 Ottiene/imposta OtherBlues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_OtherBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_OtherBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Vedi anche

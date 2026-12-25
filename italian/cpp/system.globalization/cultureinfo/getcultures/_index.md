@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::GetCultures metodo"
+title: "System::Globalization::CultureInfo::GetCultures method"
 linktitle: "GetCultures"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CultureInfo::GetCultures metodo. Ottiene le culture che rientrano nei tipi specificati in C++."
+description: "System::Globalization::CultureInfo::GetCultures method. Ottiene le culture che rientrano nei tipi specificati in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.globalization/cultureinfo/getcultures/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::ObjectModel::Collection::get_Items"
+title: "System::Collections::ObjectModel::Collection::get_Items metodo"
 linktitle: "get_Items"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::ObjectModel::Collection::get_Items. Accessore della struttura dati interna in C++."
+description: "System::Collections::ObjectModel::Collection::get_Items metodo. Accessore della struttura dati interna in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.objectmodel/collection/get_items/

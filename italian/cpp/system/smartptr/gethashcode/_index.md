@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "System::SmartPtr::GetHashCode method"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::GetHashCode metodo. Chiama GetHashCode() sull'oggetto puntato in C++."
+description: "System::SmartPtr::GetHashCode method. Chiama GetHashCode() sull'oggetto puntato in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system/smartptr/gethashcode/
@@ -19,7 +19,7 @@ int System::SmartPtr<T>::GetHashCode() const
 
 ### ReturnValue
 
-Risultato della chiamata [GetHashCode()](./) sull'oggetto di riferimento (se presente) o 0.
+Risultato della chiamata a [GetHashCode()](./) sull'oggetto di riferimento (se presente) o 0.
 
 ## Vedi anche
 

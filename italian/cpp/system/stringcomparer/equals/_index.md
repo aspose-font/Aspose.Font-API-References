@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::StringComparer::Equals"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::StringComparer::Equals. Verifica se due stringhe sono uguali usando le impostazioni correnti in C++."
 type: docs

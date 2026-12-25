@@ -2,7 +2,7 @@
 title: "System::Xml::XmlValidatingReader::get_EOF metodo"
 linktitle: "get_EOF"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::get_EOF metodo. Restituisce un valore che indica se il lettore è posizionato alla fine del flusso in C++."
+description: "System::Xml::XmlValidatingReader::get_EOF metodo. Restituisce un valore che indica se il lettore è posizionato alla fine dello stream in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmlvalidatingreader/get_eof/

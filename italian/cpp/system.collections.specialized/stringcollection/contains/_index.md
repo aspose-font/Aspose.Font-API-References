@@ -23,7 +23,7 @@ bool System::Collections::Specialized::StringCollection::Contains(const System::
 
 ### ReturnValue
 
-Vero se la stringa è trovata, falso altrimenti.
+True se la stringa è trovata, false altrimenti.
 
 ## Vedi anche
 

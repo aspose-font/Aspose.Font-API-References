@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::ReadContentAsBase64 method"
+title: "System::Xml::XmlNodeReader::ReadContentAsBase64 metodo"
 linktitle: "ReadContentAsBase64"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNodeReader::ReadContentAsBase64 method. Legge il contenuto e restituisce i byte binari decodificati Base64 in C++."
+description: "System::Xml::XmlNodeReader::ReadContentAsBase64 metodo. Legge il contenuto e restituisce i byte binari decodificati Base64 in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmlnodereader/readcontentasbase64/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnodereader/readcontentasbase64/
 ## XmlNodeReader::ReadContentAsBase64 method
 
 
-Legge il contenuto e restituisce i byte binari decodificati in Base64.
+Legge il contenuto e restituisce i byte binari decodificati Base64.
 
 ```cpp
 int32_t System::Xml::XmlNodeReader::ReadContentAsBase64(ArrayPtr<uint8_t> buffer, int32_t index, int32_t count) override
@@ -21,7 +21,7 @@ int32_t System::Xml::XmlNodeReader::ReadContentAsBase64(ArrayPtr<uint8_t> buffer
 | --- | --- | --- |
 | buffer | ArrayPtr\<uint8_t\> | Il buffer in cui copiare il testo risultante. Questo valore non può essere **nullptr**. |
 | indice | int32_t | L'offset nel buffer da cui iniziare a copiare il risultato. |
-| count | int32_t | Il numero massimo di byte da copiare nel buffer. Il numero effettivo di byte copiati viene restituito da questo metodo. |
+| count | int32_t | Il numero massimo di byte da copiare nel buffer. Il numero effettivo di byte copiati è restituito da questo metodo. |
 
 ### ReturnValue
 

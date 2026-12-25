@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::idx_get"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Schema::XmlSchemaObjectCollection::idx_get. Restituisce l'XmlSchemaObject all'indice specificato in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_get metodo. Restituisce l'XmlSchemaObject all'indice specificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/idx_get/

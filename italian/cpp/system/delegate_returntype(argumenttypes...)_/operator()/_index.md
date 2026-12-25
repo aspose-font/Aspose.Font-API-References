@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Delegate< ReturnType(ArgumentTypes...)>::operator()"
+title: "metodo System::Delegate< ReturnType(ArgumentTypes...)>::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Delegate< ReturnType(ArgumentTypes...)>::operator(). Invoca una funzione, un metodo o un oggetto funzione a cui punta l'oggetto delegate corrente in C++."
+description: "metodo System::Delegate< ReturnType(ArgumentTypes...)>::operator(). Invoca una funzione, un metodo o un oggetto funzione a cui punta l'oggetto delegate corrente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /it/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
 ## Delegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-Invoca una funzione, un metodo o un oggetto funzione a cui punta l'oggetto delegate corrente.
+Invoca una funzione, metodo o oggetto funzione a cui punta l'oggetto delegate corrente.
 
 ```cpp
 ReturnType System::Delegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const
@@ -19,7 +19,7 @@ ReturnType System::Delegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTy
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| argomenti | ArgumentTypes... | Argomenti da passare all'entità invocata |
+| args | ArgumentTypes... | Argomenti da passare all'entità invocata |
 
 ### ReturnValue
 

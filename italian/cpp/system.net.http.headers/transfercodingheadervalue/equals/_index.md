@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::TransferCodingHeaderValue::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Http::Headers::TransferCodingHeaderValue::Equals metodo. Confronta gli oggetti usando la semantica di C# Object.Equals in C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::TransferCodingHeaderValue::Equals(System::Share
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) a cui confrontare quello corrente. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ True se gli oggetti sono considerati uguali e false altrimenti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

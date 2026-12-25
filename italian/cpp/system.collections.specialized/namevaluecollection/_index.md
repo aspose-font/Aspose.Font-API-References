@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.specialized/namevaluecollection/
 ## NameValueCollection class
 
 
-Collezione di chiavi [String](../../system/string/) associate e valori [String](../../system/string/) che possono essere accessi sia con la chiave sia con l'indice.
+Collezione di chiavi [String](../../system/string/) associate e valori [String](../../system/string/) che possono essere accessi sia tramite la chiave sia tramite l'indice.
 
 ```cpp
 class NameValueCollection : public System::Collections::Generic::ICollection<System::String>
@@ -21,11 +21,11 @@ class NameValueCollection : public System::Collections::Generic::ICollection<Sys
 | Metodo | Descrizione |
 | --- | --- |
 | [Add](./add/)(const String\&) override | Sovrascrivi il metodo [ICollection](../../system.collections/icollection/) - non implementato. |
-| [Add](./add/)(const System::SharedPtr\<NameValueCollection\>\&) | Copia le voci della [NameValueCollection](./) specificata in quella corrente. |
+| [Add](./add/)(const System::SharedPtr\<NameValueCollection\>\&) | Copia le voci nella [NameValueCollection](./) specificata nella corrente. |
 | virtual [Add](./add/)(const String\&, const String\&) | Aggiunge una voce con il nome e il valore specificati. |
 | [Clear](./clear/)() override | Elimina tutti gli elementi. |
 | [Contains](./contains/)(const String\&) const override | Verifica se l'elemento è presente nella collezione. |
-| [CopyTo](./copyto/)(System::ArrayPtr\<String\>, int32_t) override | Copia gli elementi della collezione negli elementi di array esistenti. |
+| [CopyTo](./copyto/)(System::ArrayPtr\<String\>, int32_t) override | Copia gli elementi della collezione negli elementi di un array esistente. |
 | virtual [Get](./get/)(const String\&) | Ottiene i valori associati alla chiave specificata. |
 | virtual [get_AllKeys](./get_allkeys/)() | Ottiene tutte le chiavi. |
 | [get_Count](./get_count/)() const override | Ottiene il numero di coppie chiave/valore. |
@@ -35,7 +35,7 @@ class NameValueCollection : public System::Collections::Generic::ICollection<Sys
 | [HasKeys](./haskeys/)() | Ottiene un valore che indica se la [NameValueCollection](./) contiene chiavi non nulle. |
 | [idx_get](./idx_get/)(const String\&) | Ottiene il valore all'indice specificato. |
 | [idx_set](./idx_set/)(const String\&, const String\&) | Imposta il valore di una voce. |
-| [NameValueCollection](./namevaluecollection/)() | Inizializza una nuova istanza della classe [NameValueCollection](./) che è vuota. |
+| [NameValueCollection](./namevaluecollection/)() | Inizializza una nuova istanza della classe [NameValueCollection](./) vuota. |
 | [NameValueCollection](./namevaluecollection/)(const System::SharedPtr\<NameValueCollection\>\&) | Copia le voci dalla [NameValueCollection](./) specificata a una nuova [NameValueCollection](./). |
 | [Remove](./remove/)(const String\&) override | Rimuove l'elemento specifico. |
 | virtual [Set](./set/)(const String\&, const String\&) | Imposta il valore di una voce. |

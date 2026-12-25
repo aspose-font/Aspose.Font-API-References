@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::ToString method"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::ToString method. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::ToString metodo. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
 type: docs
 weight: 3300
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/tostring/
 ## CacheControlHeaderValue::ToString method
 
 
-Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/) . Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../../system/object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
 
 ```cpp
 String System::Net::Http::Headers::CacheControlHeaderValue::ToString() const override

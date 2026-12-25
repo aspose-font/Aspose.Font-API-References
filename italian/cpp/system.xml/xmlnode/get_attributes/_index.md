@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::get_Attributes metodo"
+title: "Metodo System::Xml::XmlNode::get_Attributes"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_Attributes metodo. Restituisce una XmlAttributeCollection contenente gli attributi di questo nodo in C++."
+description: "Metodo System::Xml::XmlNode::get_Attributes. Restituisce una XmlAttributeCollection contenente gli attributi di questo nodo in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml/xmlnode/get_attributes/

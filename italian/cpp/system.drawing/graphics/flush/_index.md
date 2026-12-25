@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::Flush"
+title: "System::Drawing::Graphics::Flush metodo"
 linktitle: "Flush"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::Flush. Avvia l'esecuzione immediata di tutte le operazioni di disegno in sospeso in C++."
+description: "System::Drawing::Graphics::Flush metodo. Avvia l'esecuzione immediata di tutte le operazioni di disegno in sospeso in C++."
 type: docs
 weight: 4000
 url: /it/cpp/system.drawing/graphics/flush/

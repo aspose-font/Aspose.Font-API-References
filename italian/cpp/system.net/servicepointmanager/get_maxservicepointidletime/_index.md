@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_MaxServicePointIdleTime metodo"
 linktitle: "get_MaxServicePointIdleTime"
 second_title: "Aspose.Font per C++"
-description: "System::Net::ServicePointManager::get_MaxServicePointIdleTime metodo. Restituisce il tempo di inattività massimo delle istanze della classe ServicePoint in C++."
+description: "System::Net::ServicePointManager::get_MaxServicePointIdleTime metodo. Restituisce il tempo di inattività massimo delle istanze della ServicePoint-class in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net/servicepointmanager/get_maxservicepointidletime/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/servicepointmanager/get_maxservicepointidletime/
 ## ServicePointManager::get_MaxServicePointIdleTime method
 
 
-Ottiene il tempo di inattività massimo delle istanze della classe ServicePoint-class.
+Ottiene il tempo massimo di inattività delle istanze della classe ServicePoint-class.
 
 ```cpp
 static int32_t System::Net::ServicePointManager::get_MaxServicePointIdleTime()
@@ -19,7 +19,7 @@ static int32_t System::Net::ServicePointManager::get_MaxServicePointIdleTime()
 
 ### ReturnValue
 
-Il tempo di inattività massimo delle istanze della classe ServicePoint.
+Il tempo di inattività massimo delle istanze della ServicePoint-class.
 
 ## Vedi anche
 

@@ -4,7 +4,7 @@ linktitle: "operator<="
 second_title: "Aspose.Font per C++"
 description: "Metodo System::operator<=. Determina se il valore specificato è minore o uguale al valore rappresentato dall'oggetto Nullable specificato applicando operator<=() a questi valori in C++."
 type: docs
-weight: 32000
+weight: 34000
 url: /it/cpp/system/operator_=/
 ---
 ## System::operator<=(const T1\&, const Nullable\<T2\>\&) method
@@ -19,7 +19,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore del primo comparando |
+| T1 | Il tipo del primo valore comparato |
 | T2 | Il tipo sottostante dell'oggetto [Nullable](../nullable/) che rappresenta il valore del secondo comparando |
 
 | Parametro | Tipo | Descrizione |
@@ -93,12 +93,12 @@ bool System::operator<=(std::nullptr_t, TimeSpan)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: Metodo System::operator>=
-linktitle: operator>=
-second_title: Aspose.Font for C++
-description: 'Metodo System::operator>=. Determina se il valore specificato è maggiore o uguale al valore rappresentato dall'oggetto Nullable specificato applicando operator>=() a questi valori in C++.'
-type: docs
-weight: 34700
+titolo: System::operator>= method
+titolo collegamento: operator>=
+secondo_titolo: Aspose.Font per C++
+descrizione: 'System::operator>= method. Determina se il valore specificato è maggiore o uguale al valore rappresentato dall'oggetto Nullable specificato applicando operator>=() a questi valori in C++.'
+tipo: docs
+peso: 36700
 url: /cpp/system/operator_=/
 ---
 ## System::operator>=(const T1\&, const Nullable\<T2\>\&) method
@@ -113,7 +113,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Parametro | Descrizione |
 | --- | --- |
-| T1 | Il tipo del valore del primo comparando |
+| T1 | Il tipo del primo valore comparato |
 | T2 | Il tipo sottostante dell'oggetto [Nullable](../nullable/) che rappresenta il valore del secondo comparando |
 
 | Parametro | Tipo | Descrizione |

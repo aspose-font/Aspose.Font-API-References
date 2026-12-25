@@ -1,16 +1,16 @@
 ---
 title: "System::Drawing::Image::Save metodo"
-linktitle: "Save"
+linktitle: "Salva"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Image::Save metodo. Salva l'immagine rappresentata dall'oggetto corrente nello stream specificato utilizzando l'encoder e i parametri dell'encoder specificati in C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /it/cpp/system.drawing/image/save/
 ---
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Salva l'immagine rappresentata dall'oggetto corrente nello stream specificato utilizzando l'encoder e i parametri dell'encoder specificati.
+Salva l'immagine rappresentata dall'oggetto corrente nello stream specificato usando il codificatore e i parametri del codificatore specificati.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageCodecInfoPtr &encoder, const Imaging::EncoderParametersPtr &encoder_params)
@@ -19,9 +19,9 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<System::IO::Stream\>\& | Uno stream per salvare l'immagine |
-| encoder | const Imaging::ImageCodecInfoPtr\& | L'encoder da utilizzare |
-| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri dell'encoder da utilizzare |
+| flusso | const SharedPtr\<System::IO::Stream\>\& | Uno stream su cui salvare l'immagine |
+| encoder | const Imaging::ImageCodecInfoPtr\& | Il codificatore da utilizzare |
+| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri del codificatore da utilizzare |
 
 ## Vedi anche
 
@@ -44,7 +44,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<System::IO::Stream\>\& | Uno stream per salvare l'immagine |
+| flusso | const SharedPtr\<System::IO::Stream\>\& | Uno stream su cui salvare l'immagine |
 | formato | const Imaging::ImageFormatPtr\& | Un formato in cui salvare l'immagine |
 
 ## Vedi anche
@@ -67,7 +67,7 @@ void System::Drawing::Image::Save(const String &filename)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file in cui salvare l'immagine |
+| filename | const String\\& | Il nome del file in cui salvare l'immagine |
 
 ## Vedi anche
 
@@ -87,9 +87,9 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file in cui salvare l'immagine |
-| encoder | const Imaging::ImageCodecInfoPtr\& | L'encoder da utilizzare |
-| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri dell'encoder da utilizzare |
+| filename | const String\\& | Il nome del file in cui salvare l'immagine |
+| encoder | const Imaging::ImageCodecInfoPtr\& | Il codificatore da utilizzare |
+| encoder_params | const Imaging::EncoderParametersPtr\& | I parametri del codificatore da utilizzare |
 
 ## Vedi anche
 
@@ -111,7 +111,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file in cui salvare l'immagine |
+| filename | const String\\& | Il nome del file in cui salvare l'immagine |
 | formato | const Imaging::ImageFormatPtr\& | Un formato in cui salvare l'immagine |
 
 ## Vedi anche

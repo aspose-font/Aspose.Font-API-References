@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Uri::get_IsAbsoluteUri"
+title: "System::Uri::get_IsAbsoluteUri metodo"
 linktitle: "get_IsAbsoluteUri"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Uri::get_IsAbsoluteUri. Determina se l'URI rappresentato dall'oggetto corrente è assoluto in C++."
+description: "System::Uri::get_IsAbsoluteUri metodo. Determina se l'URI rappresentato dall'oggetto corrente è assoluto in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system/uri/get_isabsoluteuri/

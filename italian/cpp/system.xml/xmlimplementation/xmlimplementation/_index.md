@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlImplementation::XmlImplementation constructor"
+title: "System::Xml::XmlImplementation::XmlImplementation costruttore"
 linktitle: "XmlImplementation"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlImplementation::XmlImplementation constructor. Inizializza una nuova istanza della classe XmlImplementation in C++."
+description: "System::Xml::XmlImplementation::XmlImplementation costruttore. Inizializza una nuova istanza della classe XmlImplementation in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlimplementation/xmlimplementation/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues metodo"
 linktitle: "set_FamilyBlues"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues metodo. Ottiene/Imposta FamilyBlues in C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues metodo. Ottiene/imposta FamilyBlues in C++."
 type: docs
 weight: 2400
 url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyblues/
@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyblue
 Ottiene/imposta FamilyBlues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## Vedi anche

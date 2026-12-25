@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::MoveToElement metodo"
+title: "System::Xml::XmlValidatingReader::MoveToElement method"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlValidatingReader::MoveToElement metodo. Si sposta all'elemento che contiene il nodo attributo corrente in C++."
+description: "System::Xml::XmlValidatingReader::MoveToElement method. Si sposta sull'elemento che contiene il nodo attributo corrente in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.xml/xmlvalidatingreader/movetoelement/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlvalidatingreader/movetoelement/
 ## XmlValidatingReader::MoveToElement method
 
 
-Si sposta sull'elemento che contiene il nodo attributo corrente.
+Sposta all'elemento che contiene il nodo attributo corrente.
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToElement() override

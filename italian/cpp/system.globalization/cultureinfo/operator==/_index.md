@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CultureInfo::operator== metodo"
+title: "System::Globalization::CultureInfo::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CultureInfo::operator== metodo. Confronta i parametri della cultura in C++."
+description: "System::Globalization::CultureInfo::operator== method. Confronta i parametri della cultura in C++."
 type: docs
 weight: 3100
 url: /it/cpp/system.globalization/cultureinfo/operator==/
@@ -27,7 +27,6 @@ Vero se i parametri della cultura corrispondono, falso altrimenti.
 
 ## Vedi anche
 
-* Class [CultureInfo](../)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

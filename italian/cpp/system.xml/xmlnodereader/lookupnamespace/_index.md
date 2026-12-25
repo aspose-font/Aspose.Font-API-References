@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNodeReader::LookupNamespace"
+title: "System::Xml::XmlNodeReader::LookupNamespace metodo"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNodeReader::LookupNamespace. Risolve un prefisso di namespace nell'ambito dell'elemento corrente in C++."
+description: "System::Xml::XmlNodeReader::LookupNamespace metodo. Risolve un prefisso di namespace nell'ambito dell'elemento corrente in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.xml/xmlnodereader/lookupnamespace/
@@ -19,11 +19,11 @@ String System::Xml::XmlNodeReader::LookupNamespace(const String &prefix) overrid
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso il cui URI di spazio dei nomi si desidera risolvere. Per corrispondere allo spazio dei nomi predefinito, passare una stringa vuota. Questa stringa non deve essere atomizzata. |
+| prefisso | const String\\& | Il prefisso il cui URI di namespace vuoi risolvere. Per corrispondere al namespace predefinito, passa una stringa vuota. Questa stringa non deve essere atomizzata. |
 
 ### ReturnValue
 
-L'URI di spazio dei nomi a cui il prefisso è associato o **nullptr** se non viene trovato alcun prefisso corrispondente.
+L'URI del namespace a cui il prefisso è mappato o **nullptr** se non viene trovato alcun prefisso corrispondente.
 
 ## Vedi anche
 

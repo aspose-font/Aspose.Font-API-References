@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadElementContentAsLong metodo"
+title: "Metodo System::Xml::XmlReader::ReadElementContentAsLong"
 linktitle: "ReadElementContentAsLong"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::ReadElementContentAsLong metodo. Legge l'elemento corrente e restituisce il contenuto come un intero con segno a 64 bit in C++."
+description: "Metodo System::Xml::XmlReader::ReadElementContentAsLong. Legge l'elemento corrente e restituisce il contenuto come un intero con segno a 64 bit in C++."
 type: docs
 weight: 6100
 url: /it/cpp/system.xml/xmlreader/readelementcontentaslong/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readelementcontentaslong/
 ## XmlReader::ReadElementContentAsLong() method
 
 
-Legge l'elemento corrente e restituisce il contenuto come un intero con segno a 64 bit.
+Legge l'elemento corrente e restituisce il contenuto come intero con segno a 64 bit.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
@@ -29,7 +29,7 @@ Il contenuto dell'elemento come un intero con segno a 64 bit.
 ## XmlReader::ReadElementContentAsLong(String, String) method
 
 
-Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come un intero con segno a 64 bit.
+Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come intero con segno a 64 bit.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localName, String namespaceURI)

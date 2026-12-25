@@ -19,7 +19,7 @@ String System::Xml::XmlTextReader::ReadString() override
 
 ### ReturnValue
 
-Il contenuto dell'elemento o del nodo di testo. Questo può essere una stringa vuota se il lettore è posizionato su qualcosa di diverso da un elemento o nodo di testo, o se non c'è più contenuto testuale da restituire nel contesto corrente. **Note:** Il nodo di testo può essere sia un elemento sia un nodo di testo attributo.
+Il contenuto dell'elemento o del nodo di testo. Può essere una stringa vuota se il lettore è posizionato su qualcosa di diverso da un elemento o nodo di testo, oppure se non c'è più contenuto testuale da restituire nel contesto corrente. **Note:** Il nodo di testo può essere sia un elemento sia un nodo di testo attributo.
 
 ## Vedi anche
 

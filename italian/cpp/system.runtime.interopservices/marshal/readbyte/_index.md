@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::ReadByte metodo"
+title: "Metodo System::Runtime::InteropServices::Marshal::ReadByte"
 linktitle: "ReadByte"
 second_title: "Aspose.Font per C++"
-description: "System::Runtime::InteropServices::Marshal::ReadByte metodo. Legge un byte dalla memoria in C++."
+description: "Metodo System::Runtime::InteropServices::Marshal::ReadByte. Legge un byte dalla memoria in C++."
 type: docs
-weight: 900
+weight: 1000
 url: /it/cpp/system.runtime.interopservices/marshal/readbyte/
 ---
 ## Marshal::ReadByte method
@@ -19,7 +19,7 @@ static uint8_t System::Runtime::InteropServices::Marshal::ReadByte(IntPtr ptr, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | IntPtr | Buffer di memoria. |
+| ptr | IntPtr | [Memoria](../../../system/memory/) buffer. |
 | offset | int | Offset al buffer di memoria. |
 
 ### ReturnValue

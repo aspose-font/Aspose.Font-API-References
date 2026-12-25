@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue method"
+title: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue metodo"
 linktitle: "TryParseAndAddValue"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue method. Tenta di analizzare il valore specificato e aggiungerlo ai valori dell'intestazione in C++."
+description: "System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue metodo. Prova a analizzare il valore specificato e ad aggiungerlo ai valori dell'intestazione in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.net.http.headers/httpheaders/tryparseandaddvalue/
@@ -24,7 +24,7 @@ bool System::Net::Http::Headers::HttpHeaders::TryParseAndAddValue(String name, S
 
 ### ReturnValue
 
-Vero quando il valore è stato analizzato e aggiunto con successo, altrimenti falso.
+True quando il valore è stato analizzato e aggiunto con successo, altrimenti false.
 
 ## Vedi anche
 

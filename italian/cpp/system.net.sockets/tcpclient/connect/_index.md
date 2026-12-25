@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::Connect(String hostname, int32_t port)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome host | Stringa | Un nome host remoto a cui connettersi. |
+| hostname | Stringa | Un nome host remoto a cui connettersi. |
 | porta | int32_t | Una porta dell'host remoto a cui connettersi. |
 
 ## Vedi anche
@@ -40,7 +40,7 @@ void System::Net::Sockets::TcpClient::Connect(System::ArrayPtr<System::SharedPtr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzi IP | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Gli indirizzi IP di un host remoto. |
+| ipAddresses | System::ArrayPtr\<System::SharedPtr\<IPAddress\>\> | Gli indirizzi IP di un host remoto. |
 | porta | int32_t | Una porta dell'host remoto a cui connettersi. |
 
 ## Vedi anche
@@ -63,7 +63,7 @@ void System::Net::Sockets::TcpClient::Connect(System::SharedPtr<IPAddress> addre
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo IP di un host remoto. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo IP di un host remoto. |
 | porta | int32_t | Una porta dell'host remoto a cui connettersi. |
 
 ## Vedi anche

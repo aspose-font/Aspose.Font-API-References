@@ -2,9 +2,9 @@
 title: "System::String::FromUtf32 metodo"
 linktitle: "FromUtf32"
 second_title: "Aspose.Font per C++"
-description: "System::String::FromUtf32 metodo. Crea una String da una stringa utf32 in C++."
+description: "System::String::FromUtf32 metodo. Crea String da una stringa utf32 in C++."
 type: docs
-weight: 6900
+weight: 7000
 url: /it/cpp/system/string/fromutf32/
 ---
 ## String::FromUtf32 method
@@ -28,7 +28,6 @@ static String System::String::FromUtf32(const uint32_t *utf32, int32_t length)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/rc2managed/generateiv/
 ## RC2Managed::GenerateIV method
 
 
-Crea un valore iniziale casuale e lo memorizza negli internali dell'algoritmo.
+Crea un valore iniziale casuale e lo memorizza negli interni dell'algoritmo.
 
 ```cpp
 void System::Security::Cryptography::RC2Managed::GenerateIV() override

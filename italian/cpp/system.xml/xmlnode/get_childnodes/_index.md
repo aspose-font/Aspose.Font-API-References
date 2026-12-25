@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_ChildNodes metodo"
 linktitle: "get_ChildNodes"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNode::get_ChildNodes metodo. Restituisce tutti i nodi figlio del nodo in C++."
+description: "System::Xml::XmlNode::get_ChildNodes metodo. Restituisce tutti i nodi figli del nodo in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlnode/get_childnodes/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlNode::get_ChildNodes()
 
 ### ReturnValue
 
-Un oggetto che contiene tutti i nodi figlio del nodo. Se non ci sono nodi figlio, questo metodo restituisce una [XmlNodeList](../../xmlnodelist/) vuota.
+Un oggetto che contiene tutti i nodi figli del nodo. Se non ci sono nodi figli, questo metodo restituisce una [XmlNodeList](../../xmlnodelist/) vuota.
 
 ## Vedi anche
 

@@ -1,16 +1,16 @@
 ---
-title: "Classe System::ICustomFormatter"
+title: "System::ICustomFormatter classe"
 linktitle: "ICustomFormatter"
 second_title: "Aspose.Font per C++"
-description: "Classe System::ICustomFormatter. Definisce un metodo che esegue la formattazione personalizzata di una rappresentazione stringa di un valore rappresentato dall'oggetto specificato. Gli oggetti di questa classe dovrebbero essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::ICustomFormatter classe. Definisce un metodo che esegue la formattazione personalizzata di una rappresentazione stringa di un valore rappresentato dall'oggetto specificato. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 3500
+weight: 3800
 url: /it/cpp/system/icustomformatter/
 ---
 ## ICustomFormatter class
 
 
-Definisce un metodo che esegue la formattazione personalizzata di una rappresentazione stringa di un valore rappresentato dall'oggetto specificato. Gli oggetti di questa classe dovrebbero essere allocati solo tramite la funzione [System::MakeObject()](../makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Definisce un metodo che esegue la formattazione personalizzata di una rappresentazione stringa di un valore rappresentato dall'oggetto specificato. Gli oggetti di questa classe devono essere allocati solo tramite la funzione [System::MakeObject()](../makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class ICustomFormatter : public virtual System::Object

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::get_TotalHours metodo"
+title: "Metodo System::TimeSpan::get_TotalHours"
 linktitle: "get_TotalHours"
 second_title: "Aspose.Font per C++"
-description: "System::TimeSpan::get_TotalHours metodo. Restituisce il valore dell'oggetto TimeSpan corrente espresso in ore intere e frazionarie in C++."
+description: "Metodo System::TimeSpan::get_TotalHours. Restituisce il valore dell'oggetto TimeSpan corrente espresso in ore intere e frazionarie in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system/timespan/get_totalhours/

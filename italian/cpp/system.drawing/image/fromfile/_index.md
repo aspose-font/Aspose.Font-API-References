@@ -4,7 +4,7 @@ linktitle: "FromFile"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Image::FromFile metodo. Crea un oggetto Image dal file specificato in C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /it/cpp/system.drawing/image/fromfile/
 ---
 ## Image::FromFile method
@@ -19,7 +19,7 @@ static SharedPtr<Image> System::Drawing::Image::FromFile(const String &filename,
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| filename | const String\& | Il nome del file che contiene i dati dell'immagine |
+| filename | const String\\& | Il nome del file che contiene i dati dell'immagine |
 | use_embedded_color_management | bool | IGNORED |
 
 ### ReturnValue

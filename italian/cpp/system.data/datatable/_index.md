@@ -1,8 +1,8 @@
 ---
-title: "System::Data::DataTable classe"
+title: "Classe System::Data::DataTable"
 linktitle: "DataTable"
 second_title: "Aspose.Font per C++"
-description: "System::Data::DataTable classe. Dati strutturati in righe e colonne. Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "Classe System::Data::DataTable. Dati strutturati in righe e colonne. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.data/datatable/

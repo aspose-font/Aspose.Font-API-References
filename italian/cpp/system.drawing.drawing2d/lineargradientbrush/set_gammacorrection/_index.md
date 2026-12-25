@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection"
+title: "System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection metodo"
 linktitle: "set_GammaCorrection"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection. Imposta lo stato della correzione gamma per questo pennello in C++."
+description: "System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection metodo. Imposta lo stato della correzione gamma per questo pennello in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.drawing.drawing2d/lineargradientbrush/set_gammacorrection/

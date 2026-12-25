@@ -1,10 +1,10 @@
 ---
-title: "classe System::Collections::Generic::QueuePtr"
+title: "System::Collections::Generic::QueuePtr classe"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::QueuePtr. Puntatore a coda. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
+description: "System::Collections::Generic::QueuePtr classe. Puntatore di coda. Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
 type: docs
-weight: 3700
+weight: 4200
 url: /it/cpp/system.collections.generic/queueptr/
 ---
 ## QueuePtr class
@@ -20,7 +20,7 @@ template<typename T>class QueuePtr : public System::SmartPtr<T0>
 
 | Metodo | Descrizione |
 | --- | --- |
-| [QueuePtr](./queueptr/)() | Costruisce un puntatore nullo. |
+| [QueuePtr](./queueptr/)() | Crea un puntatore nullo. |
 | [QueuePtr](./queueptr/)(const SharedPtr\<Queue\<T\>\>\&) | Costruisce un puntatore a una coda specifica. |
 
 ## Vedi anche

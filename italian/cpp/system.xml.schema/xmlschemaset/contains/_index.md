@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::Contains method"
+title: "System::Xml::Schema::XmlSchemaSet::Contains metodo"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaSet::Contains method. Indica se l'oggetto XmlSchema della definizione del linguaggio XML Schema (XSD) specificato è presente nell'XmlSchemaSet in C++."
+description: "System::Xml::Schema::XmlSchemaSet::Contains metodo. Indica se l'oggetto XmlSchema del linguaggio di definizione XML Schema (XSD) specificato è presente nel XmlSchemaSet in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemaset/contains/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaset/contains/
 ## XmlSchemaSet::Contains(const SharedPtr\<XmlSchema\>\&) method
 
 
-Indica se l'oggetto [XmlSchema](../../xmlschema/) della definizione del linguaggio XML [Schema](../../) (XSD) specificato è presente nel [XmlSchemaSet](../).
+Indica se l'oggetto [XmlSchema](../../xmlschema/) del linguaggio di definizione XML [Schema](../../) (XSD) specificato è presente nel [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &schema)
@@ -35,7 +35,7 @@ bool System::Xml::Schema::XmlSchemaSet::Contains(const SharedPtr<XmlSchema> &sch
 ## XmlSchemaSet::Contains(String) method
 
 
-Indica se uno schema XML [Schema](../../) della definizione del linguaggio (XSD) con lo spazio dei nomi di destinazione URI specificato è presente nel [XmlSchemaSet](../).
+Indica se uno schema XML [Schema](../../) del linguaggio di definizione (XSD) con lo spazio dei nomi di destinazione URI specificato è presente nel [XmlSchemaSet](../).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaSet::Contains(String targetNamespace)

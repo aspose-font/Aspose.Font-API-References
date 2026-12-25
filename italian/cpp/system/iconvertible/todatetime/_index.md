@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IConvertible::ToDateTime"
+title: "System::IConvertible::ToDateTime metodo"
 linktitle: "ToDateTime"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IConvertible::ToDateTime. Converte il valore di questa istanza in un System::DateTime equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata in C++."
+description: "System::IConvertible::ToDateTime metodo. Converte il valore di questa istanza in un equivalente System::DateTime utilizzando le informazioni di formattazione specifiche per la cultura specificate in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/iconvertible/todatetime/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/todatetime/
 ## IConvertible::ToDateTime method
 
 
-Converte il valore di questa istanza in un [System::DateTime](../../datetime/) equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un equivalente [System::DateTime](../../datetime/) utilizzando le informazioni di formattazione specifiche per la cultura specificate.
 
 ```cpp
 virtual System::DateTime System::IConvertible::ToDateTime(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -19,11 +19,11 @@ virtual System::DateTime System::IConvertible::ToDateTime(System::SharedPtr<Syst
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 
-Un'istanza di [System::DateTime](../../datetime/) equivalente al valore di questa istanza.
+Un'istanza [System::DateTime](../../datetime/) equivalente al valore di questa istanza.
 
 ## Vedi anche
 

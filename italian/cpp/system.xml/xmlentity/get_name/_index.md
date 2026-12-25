@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlEntity::get_Name"
+title: "System::Xml::XmlEntity::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlEntity::get_Name. Restituisce il nome del nodo in C++."
+description: "System::Xml::XmlEntity::get_Name metodo. Restituisce il nome del nodo in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlentity/get_name/

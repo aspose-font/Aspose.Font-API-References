@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::get_Properties metodo"
 linktitle: "get_Properties"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpRequestMessage::get_Properties metodo. Restituisce la collezione delle proprietà della richiesta HTTP in C++."
+description: "System::Net::Http::HttpRequestMessage::get_Properties metodo. Restituisce la raccolta delle proprietà della richiesta HTTP in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net.http/httprequestmessage/get_properties/
@@ -19,14 +19,13 @@ System::SharedPtr<Collections::Generic::IDictionary<String, System::SharedPtr<Ob
 
 ### ReturnValue
 
-La collezione delle proprietà della richiesta HTTP.
+La raccolta delle proprietà della richiesta HTTP.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IDictionary](../../../system.collections.generic/idictionary/)
 * Class [String](../../../system/string/)
-* Class [Object](../../../system/object/)
 * Class [HttpRequestMessage](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

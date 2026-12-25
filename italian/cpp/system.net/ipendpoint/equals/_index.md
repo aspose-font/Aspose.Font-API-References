@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::IPEndPoint::Equals"
-linktitle: "Uguali"
+title: "System::Net::IPEndPoint::Equals metodo"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::IPEndPoint::Equals. Confronta gli oggetti usando la semantica di C# Object.Equals in C++."
+description: "System::Net::IPEndPoint::Equals metodo. Confronta gli oggetti usando la semantica di C# Object.Equals in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.net/ipendpoint/equals/
@@ -19,7 +19,7 @@ bool System::Net::IPEndPoint::Equals(System::SharedPtr<Object> comparand) overri
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) a cui confrontare quello corrente. |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ True se gli oggetti sono considerati uguali e false altrimenti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPEndPoint](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

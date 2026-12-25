@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::SecurityElement::get_Attributes"
+title: "System::Security::SecurityElement::get_Attributes metodo"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::SecurityElement::get_Attributes. Ottiene gli attributi del tag in C++."
+description: "System::Security::SecurityElement::get_Attributes metodo. Ottiene gli attributi del tag in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security/securityelement/get_attributes/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security/securityelement/get_attributes/
 ## SecurityElement::get_Attributes method
 
 
-Restituisce gli attributi del tag.
+Ottiene gli attributi del tag.
 
 ```cpp
 System::Collections::Generic::Dictionary<String, String> System::Security::SecurityElement::get_Attributes()

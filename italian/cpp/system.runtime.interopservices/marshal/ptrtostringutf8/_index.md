@@ -4,13 +4,13 @@ linktitle: "PtrToStringUTF8"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Runtime::InteropServices::Marshal::PtrToStringUTF8. Crea una String gestita da una stringa UTF8 terminata con zero non gestita in C++."
 type: docs
-weight: 800
+weight: 900
 url: /it/cpp/system.runtime.interopservices/marshal/ptrtostringutf8/
 ---
 ## Marshal::PtrToStringUTF8(IntPtr) method
 
 
-Crea una [String](../../../system/string/) gestita da una stringa UTF8 non gestita terminata con zero.
+Crea una [String](../../../system/string/) gestita da una stringa UTF8 terminata con zero non gestita.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUTF8(IntPtr ptr)

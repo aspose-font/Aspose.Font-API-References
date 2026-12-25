@@ -10,7 +10,7 @@ url: /it/cpp/system/datetimeoffset/get_month/
 ## DateTimeOffset::get_Month method
 
 
-Ottiene la componente mese dell'oggetto corrente.
+Restituisce la componente mese dell'oggetto corrente.
 
 ```cpp
 int System::DateTimeOffset::get_Month() const

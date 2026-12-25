@@ -1,8 +1,8 @@
 ---
-title: "System::StringComparer::get_InvariantCultureIgnoreCase metodo"
+title: "System::StringComparer::get_InvariantCultureIgnoreCase method"
 linktitle: "get_InvariantCultureIgnoreCase"
 second_title: "Aspose.Font per C++"
-description: "System::StringComparer::get_InvariantCultureIgnoreCase metodo. Singleton del comparatore della cultura invariante che ignora il case in C++."
+description: "System::StringComparer::get_InvariantCultureIgnoreCase method. Comparatore della cultura invariata che ignora il case singleton in C++."
 type: docs
 weight: 500
 url: /it/cpp/system/stringcomparer/get_invariantcultureignorecase/
@@ -10,7 +10,7 @@ url: /it/cpp/system/stringcomparer/get_invariantcultureignorecase/
 ## StringComparer::get_InvariantCultureIgnoreCase method
 
 
-Singleton del comparatore per la cultura invariata che ignora il maiuscolo/minuscolo.
+Singleton del comparatore della cultura invariata che ignora il maiuscolo/minuscolo.
 
 ```cpp
 static StringComparerPtr System::StringComparer::get_InvariantCultureIgnoreCase()
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_InvariantCultureIgnoreCase(
 
 ### ReturnValue
 
-Puntatore al comparatore di cultura invariabile che ignora le differenze di maiuscole/minuscole.
+Puntatore al comparatore della cultura invariata che ignora il case.
 
 ## Vedi anche
 

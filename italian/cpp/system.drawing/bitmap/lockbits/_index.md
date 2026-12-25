@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::LockBits metodo"
+title: "Metodo System::Drawing::Bitmap::LockBits"
 linktitle: "LockBits"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::LockBits metodo. Blocca un Bitmap nella memoria di sistema in C++."
+description: "Metodo System::Drawing::Bitmap::LockBits. Blocca un Bitmap nella memoria di sistema in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.drawing/bitmap/lockbits/
@@ -51,7 +51,7 @@ Imaging::BitmapDataPtr System::Drawing::Bitmap::LockBits(const Rectangle &rect, 
 | rect | const Rectangle\& | Un rettangolo che specifica l'area dell'immagine da bloccare |
 | flag | Imaging::ImageLockMode | Specifica il livello di accesso al bitmap |
 | formato | Imaging::PixelFormat | Il formato dati di questo bitmap |
-| bitmap_data | const Imaging::BitmapDataPtr\& | Contiene informazioni sull'operazione di blocco |
+| bitmap_data | const Imaging::BitmapDataPtr\& | Contiene informazioni sull'operazione di lock |
 
 ### ReturnValue
 

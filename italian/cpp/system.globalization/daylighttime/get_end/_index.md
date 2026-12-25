@@ -2,7 +2,7 @@
 title: "System::Globalization::DaylightTime::get_End metodo"
 linktitle: "get_End"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::DaylightTime::get_End metodo. Ottiene data e ora in cui termina l'ora legale in C++."
+description: "System::Globalization::DaylightTime::get_End metodo. Ottiene la data e l'ora in cui termina l'ora legale in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.globalization/daylighttime/get_end/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/daylighttime/get_end/
 ## DaylightTime::get_End method
 
 
-Restituisce la data e l'ora in cui termina l'ora legale.
+Restituisce data e ora in cui termina l'ora legale.
 
 ```cpp
 DateTime System::Globalization::DaylightTime::get_End() const

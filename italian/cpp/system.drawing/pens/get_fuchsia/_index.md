@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_Fuchsia"
+title: "System::Drawing::Pens::get_Fuchsia metodo"
 linktitle: "get_Fuchsia"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_Fuchsia. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF00FF in C++."
+description: "System::Drawing::Pens::get_Fuchsia metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF00FF in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.drawing/pens/get_fuchsia/

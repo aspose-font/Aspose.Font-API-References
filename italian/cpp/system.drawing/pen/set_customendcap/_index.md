@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pen::set_CustomEndCap method"
+title: "System::Drawing::Pen::set_CustomEndCap metodo"
 linktitle: "set_CustomEndCap"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pen::set_CustomEndCap method. Imposta il cappuccio finale personalizzato della linea in C++."
+description: "System::Drawing::Pen::set_CustomEndCap metodo. Imposta il cap di fine linea personalizzato in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.drawing/pen/set_customendcap/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/pen/set_customendcap/
 ## Pen::set_CustomEndCap method
 
 
-Imposta il cap finale della linea personalizzato.
+Imposta l'estremità finale della linea personalizzata.
 
 ```cpp
 void System::Drawing::Pen::set_CustomEndCap(const SharedPtr<Drawing2D::CustomLineCap> &value)

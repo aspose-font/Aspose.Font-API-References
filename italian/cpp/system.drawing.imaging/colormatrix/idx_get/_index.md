@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ColorMatrix::idx_get metodo. Restituisce un valore nella riga e colonna specificate in C++."
+description: "System::Drawing::Imaging::ColorMatrix::idx_get metodo. Restituisce un valore nella riga e nella colonna specificate in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.drawing.imaging/colormatrix/idx_get/

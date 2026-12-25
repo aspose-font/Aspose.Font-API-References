@@ -2,7 +2,7 @@
 title: "System::Uri::GetComponents metodo"
 linktitle: "GetComponents"
 second_title: "Aspose.Font per C++"
-description: "System::Uri::GetComponents metodo. Restituisce i componenti specificati dell'URI rappresentato dall'oggetto corrente utilizzando la codifica specificata in C++."
+description: "System::Uri::GetComponents metodo. Restituisce le componenti specificate dell'URI rappresentato dall'oggetto corrente utilizzando la codifica specificata in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system/uri/getcomponents/
@@ -10,7 +10,7 @@ url: /it/cpp/system/uri/getcomponents/
 ## Uri::GetComponents method
 
 
-Restituisce i componenti specificati dell'URI rappresentato dall'oggetto corrente utilizzando la codifica specificata.
+Restituisce le componenti specificate dell'URI rappresentato dall'oggetto corrente utilizzando la codifica specificata.
 
 ```cpp
 String System::Uri::GetComponents(UriComponents components, UriFormat format) const
@@ -24,7 +24,7 @@ String System::Uri::GetComponents(UriComponents components, UriFormat format) co
 
 ### ReturnValue
 
-I componenti richiesti
+Le componenti richieste
 
 ## Vedi anche
 

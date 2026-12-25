@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Uri::UriSchemeHttp"
+title: "System::Uri::UriSchemeHttp campo"
 linktitle: "UriSchemeHttp"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Uri::UriSchemeHttp. Specifica che l'Uri è accessibile tramite il Hypertext Transfer Protocol in C++."
+description: "System::Uri::UriSchemeHttp campo. Specifica che l'Uri è accessibile tramite il Hypertext Transfer Protocol in C++."
 type: docs
 weight: 5000
 url: /it/cpp/system/uri/urischemehttp/

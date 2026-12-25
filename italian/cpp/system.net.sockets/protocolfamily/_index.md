@@ -31,7 +31,7 @@ enum class ProtocolFamily
 | Ipx | n/a | Il protocollo IPX o SPX. |
 | Iso | n/a | Il protocollo ISO. |
 | Osi | n/a | Il protocollo OSI. |
-| Ecma | n/a | Il protocollo della European Computer Manufacturers Association (ECMA). |
+| Ecma | n/a | Il protocollo dell'European Computer Manufacturers Association (ECMA). |
 | DataKit | n/a | Il protocollo DataKit. |
 | Ccitt | n/a | Il protocollo CCITT, come X.25. |
 | Sna | n/a | Il protocollo IBM SNA. |
@@ -49,7 +49,7 @@ enum class ProtocolFamily
 | Cluster | n/a | Il protocollo dei prodotti Microsoft Cluster. |
 | Ieee12844 | n/a | Il protocollo del gruppo di lavoro IEEE 1284.4. |
 | Irda | n/a | Il protocollo IrDA. |
-| NetworkDesigners | n/a | Il protocollo OSI gateway abilitato di Network Designers. |
+| NetworkDesigners | n/a | Il protocollo abilitato per il gateway OSI di Network Designers. |
 | Max | n/a | Il protocollo MAX. |
 
 ## Vedi anche

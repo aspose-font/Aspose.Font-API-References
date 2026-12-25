@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::StringComparer::GetHashCode"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::StringComparer::GetHashCode. Ottiene il codice hash della stringa in C++."
 type: docs

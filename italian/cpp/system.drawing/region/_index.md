@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Drawing::Region"
-linktitle: "Region"
+title: "System::Drawing::Region classe"
+linktitle: "Regione"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Drawing::Region. Rappresenta l'interno di una forma grafica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Drawing::Region classe. Rappresenta l'interno di una forma grafica. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing/region/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/region/
 ## Region class
 
 
-Rappresenta l'interno di una forma grafica. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarla alle funzioni come argomento.
+Rappresenta l'interno di una forma grafica. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class Region : public System::Object
@@ -31,9 +31,9 @@ class Region : public System::Object
 | [Exclude](./exclude/)(const Rectangle\&) | Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'esclusione della regione definita dal rettangolo specificato. |
 | [Exclude](./exclude/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&) | Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'esclusione della regione definita dal percorso specificato. |
 | [Exclude](./exclude/)(const SharedPtr\<Region\>\&) | Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'esclusione della regione specificata. |
-| [GetBounds](./getbounds/)(const SharedPtr\<Graphics\>\&) const | Ottiene una struttura [RectangleF](../rectanglef/) che rappresenta un rettangolo che delimita questo [Region](./) sulla superficie di disegno di un oggetto [Graphics](../graphics/). |
+| [GetBounds](./getbounds/)(const SharedPtr\<Graphics\>\&) const | Ottiene una struttura [RectangleF](../rectanglef/) che rappresenta un rettangolo che delimita questa [Region](./) sulla superficie di disegno di un oggetto [Graphics](../graphics/). |
 | [GetRegionData](./getregiondata/)() const | Restituisce un oggetto RegionData contenente i dati che definiscono la regione rappresentata dall'oggetto corrente. |
-| [GetRegionScans](./getregionscans/)(const SharedPtr\<Drawing2D::Matrix\>\&) const | Restituisce un array di strutture [RectangleF](../rectanglef/) che approssimano questo [Region](./) dopo l'applicazione della trasformazione matriciale specificata. |
+| [GetRegionScans](./getregionscans/)(const SharedPtr\<Drawing2D::Matrix\>\&) const | Restituisce un array di strutture [RectangleF](../rectanglef/) che approssimano questa [Region](./) dopo l'applicazione della trasformazione matriciale specificata. |
 | [Intersect](./intersect/)(const RectangleF\&) | Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'intersezione di questa regione e di una regione definita dal rettangolo specificato. |
 | [Intersect](./intersect/)(const Rectangle\&) | Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'intersezione di questa regione e di una regione definita dal rettangolo specificato. |
 | [Intersect](./intersect/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&) | Sostituisce la regione rappresentata dall'oggetto corrente con il risultato dell'intersezione di questa regione e di una regione definita dal percorso specificato. |
@@ -42,22 +42,22 @@ class Region : public System::Object
 | [IsInfinite](./isinfinite/)(const SharedPtr\<Graphics\>\&) const | Determina se la regione rappresentata dall'oggetto corrente ha un interno infinito sulla superficie di disegno specificata. |
 | [IsVisible](./isvisible/)(const Point\&) const | Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente. |
 | [IsVisible](./isvisible/)(const PointF\&) const | Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente. |
-| [IsVisible](./isvisible/)(const Rectangle\&) | Determina se una parte del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente. |
-| [IsVisible](./isvisible/)(const RectangleF\&) | Determina se una parte del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente. |
-| [IsVisible](./isvisible/)(const Point\&, const SharedPtr\<Graphics\>\&) const | Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata. |
-| [IsVisible](./isvisible/)(const PointF\&, const SharedPtr\<Graphics\>\&) const | Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata. |
-| [IsVisible](./isvisible/)(const Rectangle\&, const SharedPtr\<Graphics\>\&) | Determina se una parte del rettangolo specificato è contenuta all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata. |
-| [IsVisible](./isvisible/)(const RectangleF\&, const SharedPtr\<Graphics\>\&) | Determina se una parte del rettangolo specificato è contenuta all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata. |
+| [IsVisible](./isvisible/)(const Rectangle\&) | Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente. |
+| [IsVisible](./isvisible/)(const RectangleF\&) | Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente. |
+| [IsVisible](./isvisible/)(const Point\&, const SharedPtr\<Graphics\>\&) const | Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata. |
+| [IsVisible](./isvisible/)(const PointF\&, const SharedPtr\<Graphics\>\&) const | Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata. |
+| [IsVisible](./isvisible/)(const Rectangle\&, const SharedPtr\<Graphics\>\&) | Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata. |
+| [IsVisible](./isvisible/)(const RectangleF\&, const SharedPtr\<Graphics\>\&) | Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata. |
 | [IsVisible](./isvisible/)(float, float) const | Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente. |
-| [IsVisible](./isvisible/)(float, float, const SharedPtr\<Graphics\>\&) const | Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata. |
+| [IsVisible](./isvisible/)(float, float, const SharedPtr\<Graphics\>\&) const | Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata. |
 | [MakeEmpty](./makeempty/)() | Inizializza l'oggetto corrente con un interno vuoto. |
 | [MakeInfinite](./makeinfinite/)() | Inizializza questo oggetto regione con un interno infinito. |
-| [Region](./region/)() | Costruisce una nuova istanza della classe [Region](./). |
-| [Region](./region/)(const RectangleF\&) | Costruisce una nuova istanza della classe [Region](./) che rappresenta una regione definita dal rettangolo specificato. |
-| [Region](./region/)(const Rectangle\&) | Costruisce una nuova istanza della classe [Region](./) che rappresenta una regione definita dal rettangolo specificato. |
-| [Region](./region/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&) | Costruisce una nuova istanza della classe [Region](./) che rappresenta una regione definita dal percorso specificato. |
+| [Region](./region/)() | Crea una nuova istanza della classe [Region](./). |
+| [Region](./region/)(const RectangleF\&) | Crea una nuova istanza della classe [Region](./) che rappresenta una regione definita dal rettangolo specificato. |
+| [Region](./region/)(const Rectangle\&) | Crea una nuova istanza della classe [Region](./) che rappresenta una regione definita dal rettangolo specificato. |
+| [Region](./region/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&) | Crea una nuova istanza della classe [Region](./) che rappresenta una regione definita dal percorso specificato. |
 | [Region](./region/)(const SkPath\&) |  |
-| [Region](./region/)(const SharedPtr\<Drawing2D::RegionData\>\&) | Costruisce una nuova istanza della classe [Region](./) che rappresenta una regione definita dall'oggetto RegionData specificato. |
+| [Region](./region/)(const SharedPtr\<Drawing2D::RegionData\>\&) | Crea una nuova istanza della classe [Region](./) che rappresenta una regione definita dall'oggetto RegionData specificato. |
 | [Transform](./transform/)(const SharedPtr\<Drawing2D::Matrix\>\&) | Trasforma questa regione mediante la matrice specificata. |
 | [Transform](./transform/)(const SkMatrix\&) | Trasforma questa regione mediante la matrice specificata. |
 | [Translate](./translate/)(int, int) | Sposta le coordinate della regione dell'importo specificato. |

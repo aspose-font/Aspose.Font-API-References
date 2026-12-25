@@ -19,11 +19,11 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XmlTex
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| scope | XmlNamespaceScope | Un valore [XmlNamespaceScope](../../xmlnamespacescope/) che specifica il tipo di nodi di namespace da restituire. |
+| scope | XmlNamespaceScope | Un valore [XmlNamespaceScope](../../xmlnamespacescope/) che specifica il tipo di nodi namespace da restituire. |
 
 ### ReturnValue
 
-Un oggetto IDictionary che contiene tutti i namespace attualmente in ambito. Se il lettore non è posizionato su un elemento, viene restituito un dizionario vuoto (senza namespace).
+Un oggetto IDictionary che contiene tutti i namespace attualmente in ambito. Se il lettore non è posizionato su un elemento, viene restituito un dizionario vuoto (nessun namespace).
 
 ## Vedi anche
 

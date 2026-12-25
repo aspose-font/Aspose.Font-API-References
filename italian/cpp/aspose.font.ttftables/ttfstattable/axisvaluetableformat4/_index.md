@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4 classe"
 linktitle: "AxisValueTableFormat4"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4 classe. Rappresenta il formato 4 della tabella dei valori dell'asse in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4 classe. Rappresenta Axis value table format 4 in C++."
 type: docs
 weight: 1900
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/
 ## AxisValueTableFormat4 class
 
 
-Rappresenta il formato della tabella dei valori dell'asse 4.
+Rappresenta Axis value table format 4.
 
 ```cpp
 class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase
@@ -20,8 +20,8 @@ class AxisValueTableFormat4 : public Aspose::Font::TtfTables::TtfStatTable::Axis
 
 | Metodo | Descrizione |
 | --- | --- |
-| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>) | Costruttore. |
-| [get_AxisValues](./get_axisvalues/)() | Array di record [AxisValue](../axisvalue/) che forniscono la combinazione di valori dell'asse, uno per ciascun asse contributivo. |
+| [AxisValueTableFormat4](./axisvaluetableformat4/)(uint16_t, uint16_t, const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\&) | Costruttore. |
+| [get_AxisValues](./get_axisvalues/)() | Array di record [AxisValue](../axisvalue/) che forniscono la combinazione di valori dell'asse, uno per ogni asse contributore. |
 ## Vedi anche
 
 * Class [AxisValueTableBase](../axisvaluetablebase/)

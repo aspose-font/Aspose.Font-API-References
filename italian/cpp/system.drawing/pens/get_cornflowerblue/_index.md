@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_CornflowerBlue metodo"
+title: "Metodo System::Drawing::Pens::get_CornflowerBlue"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Pens::get_CornflowerBlue metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF6495ED in C++."
+description: "Metodo System::Drawing::Pens::get_CornflowerBlue. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF6495ED in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/pens/get_cornflowerblue/

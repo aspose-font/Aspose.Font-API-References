@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::GetInitialized metodo"
+title: "Metodo System::Threading::ThreadPoolImpl::GetInitialized"
 linktitle: "GetInitialized"
 second_title: "Aspose.Font per C++"
-description: "System::Threading::ThreadPoolImpl::GetInitialized metodo. Ottiene il singleton dello stato di inizializzazione in C++."
+description: "Metodo System::Threading::ThreadPoolImpl::GetInitialized. Ottiene lo stato di inizializzazione singleton in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.threading/threadpoolimpl/getinitialized/

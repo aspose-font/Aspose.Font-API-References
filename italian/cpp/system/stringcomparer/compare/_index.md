@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::StringComparer::Compare"
+title: "System::StringComparer::Compare method"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::StringComparer::Compare. Confronta due stringhe usando le impostazioni correnti in C++."
+description: "System::StringComparer::Compare method. Confronta due stringhe usando le impostazioni correnti in C++."
 type: docs
 weight: 800
 url: /it/cpp/system/stringcomparer/compare/

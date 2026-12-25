@@ -2,7 +2,7 @@
 title: "System::ComponentModel::DoWorkEventHandler typedef"
 linktitle: "DoWorkEventHandler"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::DoWorkEventHandler typedef. Tipo di gestore per gestire l'evento DoWork in C++."
+description: "typedef System::ComponentModel::DoWorkEventHandler. Tipo di gestore per gestire l'evento DoWork in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.componentmodel/doworkeventhandler/
@@ -13,7 +13,7 @@ url: /it/cpp/system.componentmodel/doworkeventhandler/
 Tipo di gestore per gestire l'evento DoWork.
 
 ```cpp
-using System::ComponentModel::DoWorkEventHandler =  System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
+using System::ComponentModel::DoWorkEventHandler = System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
 ```
 
 ## Vedi anche

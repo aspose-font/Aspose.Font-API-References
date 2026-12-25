@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript metodo"
 linktitle: "SetPostScript"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript metodo. Imposta il valore stringa per il campo PostScript e restituisce il SID associato al nuovo valore stringa impostato in C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript metodo. Imposta il valore di stringa per il campo PostScript e restituisce il SID associato al nuovo valore di stringa impostato in C++."
 type: docs
 weight: 6500
 url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setpostscript/
@@ -10,20 +10,20 @@ url: /it/cpp/aspose.font.cffdataproviders/topdictdataprovider/setpostscript/
 ## TopDictDataProvider::SetPostScript method
 
 
-Imposta il valore stringa per il campo PostScript e restituisce il SID associato al nuovo valore stringa impostato.
+Imposta il valore della stringa per il campo PostScript e restituisce il SID associato al nuovo valore della stringa impostato.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetPostScript(const System::String &value)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::String | Valore per il campo PostScript |
+| valore | const System::String\& | Valore per il campo PostScript |
 
 ### ReturnValue
 
-SID PostScript (identificatore stringa)
+PostScript SID (identificatore di stringa)
 
 ## Vedi anche
 

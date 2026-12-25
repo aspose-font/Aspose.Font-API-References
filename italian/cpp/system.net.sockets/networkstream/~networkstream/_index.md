@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::~NetworkStream method"
+title: "System::Net::Sockets::NetworkStream::~NetworkStream metodo"
 linktitle: "~NetworkStream"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::NetworkStream::~NetworkStream method. Distrugge l'istanza corrente in C++."
+description: "System::Net::Sockets::NetworkStream::~NetworkStream metodo. Distrugge l'istanza corrente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net.sockets/networkstream/~networkstream/

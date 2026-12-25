@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders metodo"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders method"
 linktitle: "get_NoCacheHeaders"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders metodo. Ottiene la raccolta di nomi di campo nella direttiva ''no-cache'' nell'intestazione ''Cache-Control'' in C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders method. Ottiene la collezione di nomi di campo nella direttiva ''no-cache'' nell'intestazione ''Cache-Control'' in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_nocacheheaders/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/cachecontrolheadervalue/get_nocacheheaders/
 ## CacheControlHeaderValue::get_NoCacheHeaders method
 
 
-Ottiene la raccolta dei nomi dei campi nella direttiva 'no-cache' nell'intestazione 'Cache-Control'.
+Ottiene la collezione dei nomi dei campi nella direttiva 'no-cache' dell'intestazione 'Cache-Control'.
 
 ```cpp
 System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::Headers::CacheControlHeaderValue::get_NoCacheHeaders()
@@ -19,7 +19,7 @@ System::SharedPtr<Collections::Generic::ICollection<String>> System::Net::Http::
 
 ### ReturnValue
 
-Una raccolta di nomi di campo nella direttiva 'no-cache' nell'intestazione 'Cache-Control'.
+Una collezione di nomi di campo nella direttiva 'no-cache' nell'intestazione 'Cache-Control'.
 
 ## Vedi anche
 

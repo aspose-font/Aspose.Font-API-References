@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_MinSize di System::Security::Cryptography::KeySizes"
+title: "System::Security::Cryptography::KeySizes::get_MinSize metodo"
 linktitle: "get_MinSize"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_MinSize di System::Security::Cryptography::KeySizes. Ottiene la dimensione minima valida della chiave in C++."
+description: "System::Security::Cryptography::KeySizes::get_MinSize metodo. Ottiene la dimensione minima valida della chiave in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/keysizes/get_minsize/
@@ -19,7 +19,7 @@ int System::Security::Cryptography::KeySizes::get_MinSize() const
 
 ### ReturnValue
 
-Dimensione minima valida della chiave, in bit.
+Dimensione minima valida della chiave, bit.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Via"
+title: "System::Net::Http::Headers::HttpResponseHeaders::get_Via metodo"
 linktitle: "get_Via"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::HttpResponseHeaders::get_Via. Restituisce un valore dell'intestazione ''Via'' in C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders::get_Via metodo. Restituisce un valore dell'intestazione ''Via'' in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.net.http.headers/httpresponseheaders/get_via/

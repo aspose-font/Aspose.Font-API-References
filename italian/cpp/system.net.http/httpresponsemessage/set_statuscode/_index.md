@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpResponseMessage::set_StatusCode method"
+title: "System::Net::Http::HttpResponseMessage::set_StatusCode metodo"
 linktitle: "set_StatusCode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::HttpResponseMessage::set_StatusCode. Imposta il codice di stato HTTP in C++."
+description: "System::Net::Http::HttpResponseMessage::set_StatusCode metodo. Imposta il codice di stato HTTP in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.net.http/httpresponsemessage/set_statuscode/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_StatusCode(HttpStatusCode value
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | HttpStatusCode | Il valore che verrà impostato. |
+| valore | HttpStatusCode | Il valore che sarà impostato. |
 
 ## Vedi anche
 

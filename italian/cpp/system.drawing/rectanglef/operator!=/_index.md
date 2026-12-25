@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::RectangleF::operator!="
+title: "System::Drawing::RectangleF::operator!= method"
 linktitle: "operator!="
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::RectangleF::operator!=. Restituisce sempre true in C++."
+description: "System::Drawing::RectangleF::operator!= method. Restituisce sempre true in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.drawing/rectanglef/operator!=/

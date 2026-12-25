@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_Namespace metodo"
+title: "metodo System::Web::Services::WebServiceBindingAttribute::set_Namespace"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_Namespace metodo. Imposta lo spazio dei nomi associato al binding in C++."
+description: "metodo System::Web::Services::WebServiceBindingAttribute::set_Namespace. Imposta lo spazio dei nomi associato al binding in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.web.services/webservicebindingattribute/set_namespace/

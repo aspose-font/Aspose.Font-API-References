@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::EndGetHostByName metodo"
+title: "Metodo System::Net::Dns::EndGetHostByName"
 linktitle: "EndGetHostByName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Dns::EndGetHostByName metodo. Attende fino al completamento dell'operazione asincrona specificata per creare una nuova istanza della classe IPHostEntry in C++."
+description: "System::Net::Dns::EndGetHostByName method. Attende fino al completamento dell'operazione asincrona specificata per creare una nuova istanza della classe IPHostEntry in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/dns/endgethostbyname/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/dns/endgethostbyname/
 ## Dns::EndGetHostByName method
 
 
-Attende fino al completamento dell'operazione asincrona specificata per creare una nuova istanza della classe IPHostEntry.
+Attende fino al completamento dell'operazione asincrona specificata per creare una nuova istanza IPHostEntry-class.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::EndGetHostByName(System::SharedPtr<IAsyncResult> asyncResult)

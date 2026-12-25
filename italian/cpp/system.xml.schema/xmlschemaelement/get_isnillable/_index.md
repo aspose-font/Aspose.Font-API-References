@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaelement/get_isnillable/
 ## XmlSchemaElement::get_IsNillable method
 
 
-Restituisce informazioni che indicano se **xsi:nil** può comparire nei dati di istanza. Indica se è possibile assegnare un valore nil esplicito all'elemento.
+Restituisce informazioni che indicano se **xsi:nil** può comparire nei dati di istanza. Indica se un valore nil esplicito può essere assegnato all'elemento.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaElement::get_IsNillable()

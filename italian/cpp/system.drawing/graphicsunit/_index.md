@@ -20,10 +20,10 @@ enum class GraphicsUnit
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| Mondo | 0 | Coordinate del Mondo (unità non fisica). |
+| Mondo | 0 | Coordinate del mondo (unità non fisica). |
 | Display | 1 | Le unità di misura del dispositivo di visualizzazione. |
 | Pixel | 2 | Un pixel del dispositivo. |
-| Punto | 3 | Un punto di stampa (1/72 di pollice). |
+| Punto | 3 | Un punto tipografico (1/72 di pollice). |
 | Pollice | 4 | Un pollice. |
 | Document | 5 | 1/300 di pollice. |
 | Millimetro | 6 | Un millimetro. |

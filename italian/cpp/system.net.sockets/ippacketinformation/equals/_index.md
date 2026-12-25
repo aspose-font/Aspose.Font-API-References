@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::IPPacketInformation::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Net::Sockets::IPPacketInformation::Equals metodo. Confronta due oggetti usando la semantica di C# Object.Equals in C++."
 type: docs
@@ -28,7 +28,6 @@ True se gli oggetti sono considerati uguali e false altrimenti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPPacketInformation](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

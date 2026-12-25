@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_AttributeFormDefault metodo"
+title: "Metodo System::Xml::Schema::XmlSchema::get_AttributeFormDefault"
 linktitle: "get_AttributeFormDefault"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchema::get_AttributeFormDefault metodo. Restituisce la forma per gli attributi dichiarati nello spazio dei nomi di destinazione dello schema in C++."
+description: "Metodo System::Xml::Schema::XmlSchema::get_AttributeFormDefault. Restituisce la forma per gli attributi dichiarati nello spazio dei nomi di destinazione dello schema in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschema/get_attributeformdefault/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::set_MaxCookieSize metodo"
+title: "metodo System::Net::CookieContainer::set_MaxCookieSize"
 linktitle: "set_MaxCookieSize"
 second_title: "Aspose.Font per C++"
-description: "System::Net::CookieContainer::set_MaxCookieSize metodo. Imposta la dimensione massima del cookie in C++."
+description: "metodo System::Net::CookieContainer::set_MaxCookieSize. Imposta la dimensione massima del cookie in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.net/cookiecontainer/set_maxcookiesize/

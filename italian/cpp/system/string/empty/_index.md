@@ -1,10 +1,10 @@
 ---
-title: "Campo System::String::Empty"
+title: "System::String::Empty campo"
 linktitle: "Vuoto"
 second_title: "Aspose.Font per C++"
-description: "Campo System::String::Empty. Stringa vuota in C++."
+description: "System::String::Empty campo. Stringa vuota in C++."
 type: docs
-weight: 7400
+weight: 7500
 url: /it/cpp/system/string/empty/
 ---
 ## Empty field

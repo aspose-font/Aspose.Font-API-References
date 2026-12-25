@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::WebRequest::get_CachePolicy"
+title: "System::Net::WebRequest::get_CachePolicy metodo"
 linktitle: "get_CachePolicy"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::WebRequest::get_CachePolicy. Ottiene la politica di cache in C++."
+description: "System::Net::WebRequest::get_CachePolicy metodo. Ottiene la politica di cache in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.net/webrequest/get_cachepolicy/

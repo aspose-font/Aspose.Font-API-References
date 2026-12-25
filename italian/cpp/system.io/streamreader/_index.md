@@ -1,5 +1,5 @@
 ---
-title: "Classe System::IO::StreamReader"
+title: "classe System::IO::StreamReader"
 linktitle: "StreamReader"
 second_title: "Aspose.Font per C++"
 description: "Classe System::IO::StreamReader. Rappresenta un lettore che legge caratteri da un flusso di byte. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
@@ -25,21 +25,22 @@ class StreamReader : public System::IO::TextReader
 | [get_BaseStream](./get_basestream/)() const | Restituisce un puntatore condiviso a un oggetto che rappresenta il flusso sottostante. |
 | [get_CurrentEncoding](./get_currentencoding/)() | Restituisce la codifica attualmente utilizzata. |
 | [get_EndOfStream](./get_endofstream/)() | Restituisce un valore che indica se è stata raggiunta la fine del flusso. |
-| [Peek](./peek/)() override | Legge un singolo carattere dal flusso senza modificare il cursore di lettura del flusso. |
-| [Read](./read/)() override | Legge un singolo carattere dal flusso. |
-| [Read](./read/)(ArrayPtr\<char_t\>, int, int) override | Legge il numero specificato di caratteri dal flusso, li converte nella codifica UTF-16 e scrive i caratteri UTF-16 risultanti nell'array di caratteri specificato a partire dalla posizione indicata. |
-| [ReadLine](./readline/)() override | Legge i caratteri dal flusso fino alla fine della riga corrente. |
-| [ReadToEnd](./readtoend/)() override | Legge i caratteri dal flusso fino alla fine del flusso. |
+| [Peek](./peek/)() override | Legge un singolo carattere dallo stream senza modificare il cursore di lettura dello stream. |
+| [Read](./read/)() override | Legge un singolo carattere dallo stream. |
+| [Read](./read/)(ArrayPtr\<char_t\>, int, int) override | Legge il numero specificato di caratteri dal flusso, li converte nella codifica UTF-16 e scrive i caratteri UTF-16 risultanti nell'array di caratteri specificato a partire dalla posizione specificata. |
+| [ReadLine](./readline/)() override | Legge i caratteri dallo stream fino alla fine della riga corrente. |
+| [ReadToEnd](./readtoend/)() override | Legge i caratteri dallo stream fino alla fine dello stream. |
 | [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte. |
-| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se deve essere abilitata la rilevazione del marcatore di ordine dei byte. |
+| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
 | [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, const EncodingPtr\&) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 1024 byte. |
-| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se deve essere abilitata la rilevazione del marcatore di ordine dei byte. |
-| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se deve essere abilitata la rilevazione del marcatore di ordine dei byte. |
+| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
+| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
+| [StreamReader](./streamreader/)(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
 | [StreamReader](./streamreader/)(const System::String\&) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal file specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte. |
-| [StreamReader](./streamreader/)(const System::String\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal file specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se deve essere abilitata la rilevazione del marcatore di ordine dei byte. |
+| [StreamReader](./streamreader/)(const System::String\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal file specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
 | [StreamReader](./streamreader/)(const System::String\&, const EncodingPtr\&) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal file specificato usando la codifica specificata e un buffer con dimensione predefinita di 4096 byte. |
-| [StreamReader](./streamreader/)(const System::String\&, const EncodingPtr\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se deve essere abilitata la rilevazione del marcatore di ordine dei byte. |
-| [StreamReader](./streamreader/)(const System::String\&, const EncodingPtr\&, bool, int) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal file specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se deve essere abilitata la rilevazione del marcatore di ordine dei byte. |
+| [StreamReader](./streamreader/)(const System::String\&, const EncodingPtr\&, bool) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
+| [StreamReader](./streamreader/)(const System::String\&, const EncodingPtr\&, bool, int) | Crea un'istanza dell'oggetto [StreamReader](./) che legge caratteri dal file specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se la rilevazione del byte order mark deve essere abilitata. |
 | [~StreamReader](./~streamreader/)() | Distruttore. |
 ## Vedi anche
 

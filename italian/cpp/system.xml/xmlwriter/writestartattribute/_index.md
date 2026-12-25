@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlWriter::WriteStartAttribute"
+title: "System::Xml::XmlWriter::WriteStartAttribute metodo"
 linktitle: "WriteStartAttribute"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlWriter::WriteStartAttribute. Scrive l'inizio di un attributo con il nome locale specificato in C++."
+description: "System::Xml::XmlWriter::WriteStartAttribute metodo. Scrive l'inizio di un attributo con il nome locale specificato in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.xml/xmlwriter/writestartattribute/
@@ -19,7 +19,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
 
 ## Vedi anche
 
@@ -39,8 +39,8 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'attributo. |
-| ns | const String\& | L'URI dello spazio dei nomi dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| ns | const String\\& | L'URI di namespace dell'attributo. |
 
 ## Vedi anche
 
@@ -51,7 +51,7 @@ void System::Xml::XmlWriter::WriteStartAttribute(const String &localName, const 
 ## XmlWriter::WriteStartAttribute(const String\&, const String\&, const String\&) method
 
 
-Quando sovrascritto in una classe derivata, scrive l'inizio di un attributo con il prefisso specificato, il nome locale e l'URI dello spazio dei nomi.
+Quando sovrascritto in una classe derivata, scrive l'inizio di un attributo con il prefisso, il nome locale e l'URI dello spazio dei nomi specificati.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, const String &localName, const String &ns)=0
@@ -60,9 +60,9 @@ virtual void System::Xml::XmlWriter::WriteStartAttribute(const String &prefix, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso dello spazio dei nomi dell'attributo. |
-| localName | const String\& | Il nome locale dell'attributo. |
-| ns | const String\& | L'URI dello spazio dei nomi per l'attributo. |
+| prefisso | const String\\& | Il prefisso dello spazio dei nomi dell'attributo. |
+| localName | const String\\& | Il nome locale dell'attributo. |
+| ns | const String\\& | L'URI del namespace per l'attributo. |
 
 ## Vedi anche
 

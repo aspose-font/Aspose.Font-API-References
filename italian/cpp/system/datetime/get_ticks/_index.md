@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::DateTime::get_Ticks"
+title: "System::DateTime::get_Ticks metodo"
 linktitle: "get_Ticks"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::DateTime::get_Ticks. Restituisce il numero di intervalli di 100 nanosecondi trascorsi dal 0:00:00 UTC, 1 gennaio 0001, nel calendario gregoriano, fino alla data e ora rappresentate dall'oggetto corrente in C++."
+description: "System::DateTime::get_Ticks metodo. Restituisce un numero di intervalli di 100 nanosecondi trascorsi dal 0:00:00 UTC, 1 gennaio 0001, nel calendario gregoriano fino alla data e ora rappresentate dall'oggetto corrente in C++."
 type: docs
 weight: 2300
 url: /it/cpp/system/datetime/get_ticks/

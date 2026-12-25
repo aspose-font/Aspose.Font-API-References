@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_Credentials(System::SharedPtr<ICr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | System::SharedPtr\<ICredentials\> | Il valore che verrà impostato. |
+| valore | System::SharedPtr\<ICredentials\> | Il valore che sarà impostato. |
 
 ## Vedi anche
 

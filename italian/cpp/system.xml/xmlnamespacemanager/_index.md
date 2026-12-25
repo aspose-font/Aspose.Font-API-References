@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnamespacemanager/
 ## XmlNamespaceManager class
 
 
-Risolvi, aggiungi e rimuovi spazi dei nomi da una raccolta e fornisci la gestione dell'ambito per questi spazi dei nomi.
+Risolvi, aggiungi e rimuovi namespace da una raccolta e fornisci la gestione dell'ambito per questi namespace.
 
 ```cpp
 class XmlNamespaceManager : public System::Xml::IXmlNamespaceResolver,
@@ -22,27 +22,27 @@ class XmlNamespaceManager : public System::Xml::IXmlNamespaceResolver,
 | Metodo | Descrizione |
 | --- | --- |
 | virtual [AddNamespace](./addnamespace/)(String, String) | Aggiunge lo spazio dei nomi fornito alla collezione. |
-| virtual [get_DefaultNamespace](./get_defaultnamespace/)() | Restituisce l'URI dello spazio dei nomi per lo spazio dei nomi predefinito. |
+| virtual [get_DefaultNamespace](./get_defaultnamespace/)() | Restituisce l'URI dello spazio dei nomi predefinito. |
 | virtual [get_NameTable](./get_nametable/)() | Restituisce il [XmlNameTable](../xmlnametable/) associato a questo oggetto. |
 | [GetEnumerator](./getenumerator/)() override | Restituisce un enumeratore da utilizzare per iterare gli spazi dei nomi nel [XmlNamespaceManager](./). |
-| [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) override | Restituisce una collezione di nomi di spazi dei nomi indicizzati per prefisso che può essere usata per enumerare gli spazi dei nomi attualmente in ambito. |
+| [GetNamespacesInScope](./getnamespacesinscope/)(XmlNamespaceScope) override | Restituisce una collezione di nomi di spazi dei nomi indicizzati per prefisso, che può essere usata per enumerare gli spazi dei nomi attualmente in ambito. |
 | virtual [HasNamespace](./hasnamespace/)(String) | Restituisce un valore che indica se il prefisso fornito ha uno spazio dei nomi definito per l'ambito attualmente spinto. |
 | [LookupNamespace](./lookupnamespace/)(const String\&) override | Restituisce l'URI dello spazio dei nomi per il prefisso specificato. |
 | [LookupPrefix](./lookupprefix/)(const String\&) override | Trova il prefisso dichiarato per il dato URI dello spazio dei nomi. |
 | virtual [PopScope](./popscope/)() | Rimuove dallo stack un ambito di spazio dei nomi. |
 | virtual [PushScope](./pushscope/)() | Aggiunge sullo stack un ambito di spazio dei nomi. |
 | virtual [RemoveNamespace](./removenamespace/)(String, String) | Rimuove lo spazio dei nomi fornito per il prefisso specificato. |
-| [XmlNamespaceManager](./xmlnamespacemanager/)(const SharedPtr\<XmlNameTable\>\&) | Inizializza una nuova istanza della classe [XmlNamespaceManager](./) con la [XmlNameTable](../xmlnametable/) specificata. |
+| [XmlNamespaceManager](./xmlnamespacemanager/)(const SharedPtr\<XmlNameTable\>\&) | Inizializza una nuova istanza della classe [XmlNamespaceManager](./) con il [XmlNameTable](../xmlnametable/) specificato. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

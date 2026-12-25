@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::DateTime::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::DateTime::Equals metodo. Determina se l'istanza specificata della classe DateTime rappresenta lo stesso valore di data e ora dell'oggetto corrente in C++."
+description: "Metodo System::DateTime::Equals. Determina se l'istanza specificata della classe DateTime rappresenta lo stesso valore di data e ora dell'oggetto corrente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system/datetime/equals/
@@ -19,15 +19,14 @@ bool System::DateTime::Equals(DateTime other) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | DateTime | L'istanza della classe [DateTime](../) con cui confrontare l'oggetto corrente. |
+| other | DateTime | L'istanza della classe [DateTime](../) con cui confrontare l'oggetto corrente |
 
 ### ReturnValue
 
-Vero se sia **other** che l'oggetto corrente rappresentano lo stesso valore, altrimenti - falso
+Vero se sia **other** sia l'oggetto corrente rappresentano lo stesso valore, altrimenti - falso
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,11 +47,10 @@ static constexpr bool System::DateTime::Equals(DateTime t1, DateTime t2)
 
 ### ReturnValue
 
-Vero se sia **t1** che **t2** rappresentano lo stesso valore, altrimenti - falso
+Vero se sia **t1** sia **t2** rappresentano lo stesso valore, altrimenti - falso
 
 ## Vedi anche
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

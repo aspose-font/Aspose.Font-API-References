@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_DarkOrange"
+title: "System::Drawing::Pens::get_DarkOrange metodo"
 linktitle: "get_DarkOrange"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_DarkOrange. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF8C00 in C++."
+description: "System::Drawing::Pens::get_DarkOrange metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFF8C00 in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.drawing/pens/get_darkorange/

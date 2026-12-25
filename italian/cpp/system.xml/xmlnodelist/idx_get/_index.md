@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlNodeList::idx_get"
+title: "System::Xml::XmlNodeList::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlNodeList::idx_get. Restituisce un nodo all'indice specificato in C++."
+description: "System::Xml::XmlNodeList::idx_get metodo. Restituisce un nodo all'indice specificato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml/xmlnodelist/idx_get/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNodeList::idx_get(int32_t i)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| i | int32_t | L'indice basato su zero nella lista di nodi. |
+| i | int32_t | L'indice basato su zero nella lista dei nodi. |
 
 ### ReturnValue
 

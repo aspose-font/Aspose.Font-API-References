@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/resettransform/
 ## Graphics::ResetTransform method
 
 
-Reimposta la matrice di trasformazione globale dell'oggetto corrente in modo che diventi una matrice identità.
+Reimposta la matrice di trasformazione mondiale dell'oggetto corrente in modo che diventi una matrice identità.
 
 ```cpp
 void System::Drawing::Graphics::ResetTransform()

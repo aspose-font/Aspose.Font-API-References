@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::Compare metodo"
+title: "Metodo System::Globalization::CompareInfo::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CompareInfo::Compare metodo. Confronta le stringhe. Sono supportate solo le modalità Ordinal e OrdinalIgnoreCase in C++."
+description: "Metodo System::Globalization::CompareInfo::Compare. Confronta le stringhe. Solo le modalità Ordinal e OrdinalIgnoreCase sono supportate in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/compareinfo/compare/
@@ -19,9 +19,9 @@ virtual int System::Globalization::CompareInfo::Compare(const String &a, const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| a | const String\& | Stringa LHS. |
-| b | const String\& | Stringa RHS. |
-| options | CompareOptions | [String](../../../system/string/) tipo di confronto. |
+| a | const String\\& | Stringa LHS. |
+| b | const String\\& | Stringa RHS. |
+| options | CompareOptions | Tipo di confronto [String](../../../system/string/). |
 
 ### ReturnValue
 
@@ -46,8 +46,8 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, c
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| string1 | const String\& | Stringa LHS. |
-| string2 | const String\& | Stringa RHS. |
+| string1 | const String\\& | Stringa LHS. |
+| string2 | const String\\& | Stringa RHS. |
 
 ### ReturnValue
 
@@ -62,7 +62,7 @@ Valore negativo se la stringa LHS precede quella RHS, zero se corrispondono, val
 ## CompareInfo::Compare(const String\&, int, const String\&, int) const method
 
 
-Confronta la sezione finale di una stringa con la sezione finale di un'altra stringa. Non implementato.
+Confronta la sezione finale di una stringa con la sezione finale di una seconda stringa. Non implementato.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, const String &string2, int offset2) const
@@ -71,9 +71,9 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| string1 | const String\& | Prima stringa. |
+| string1 | const String\\& | Prima stringa. |
 | offset1 | int | Indice iniziale dei caratteri in **string1**. |
-| string2 | const String\& | Seconda stringa. |
+| string2 | const String\\& | Seconda stringa. |
 | offset2 | int | Indice iniziale dei caratteri in **string2**. |
 
 ### ReturnValue
@@ -89,7 +89,7 @@ Valore negativo se la prima sezione della stringa precede la seconda sezione del
 ## CompareInfo::Compare(const String\&, int, const String\&, int, CompareOptions) const method
 
 
-Confronta la sezione finale di una stringa con la sezione finale di un'altra stringa usando i metodi di confronto delle stringhe. Non implementato.
+Confronta la sezione finale di una stringa con la sezione finale di una seconda stringa usando i metodi di confronto delle stringhe. Non implementato.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, const String &string2, int offset2, CompareOptions options) const
@@ -98,11 +98,11 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| string1 | const String\& | Prima stringa. |
+| string1 | const String\\& | Prima stringa. |
 | offset1 | int | Indice iniziale dei caratteri in **string1**. |
-| string2 | const String\& | Seconda stringa. |
+| string2 | const String\\& | Seconda stringa. |
 | offset2 | int | Indice iniziale dei caratteri in **string2**. |
-| options | CompareOptions | Opzioni di confronto di [String](../../../system/string/). |
+| options | CompareOptions | [String](../../../system/string/) opzioni di confronto. |
 
 ### ReturnValue
 
@@ -118,7 +118,7 @@ Valore negativo se la prima sezione della stringa precede la seconda sezione del
 ## CompareInfo::Compare(const String\&, int, int, const String\&, int, int) const method
 
 
-Confronta una sezione di una stringa con una sezione di un'altra stringa. Non implementato.
+Confronta una sezione di una stringa con la sezione di una seconda stringa. Non implementato.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, int length1, const String &string2, int offset2, int length2) const
@@ -127,10 +127,10 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| string1 | const String\& | Prima stringa. |
+| string1 | const String\\& | Prima stringa. |
 | offset1 | int | Indice iniziale dei caratteri in **string1**. |
 | length1 | int | Numero di caratteri in **string1** da confrontare. |
-| string2 | const String\& | Seconda stringa. |
+| string2 | const String\\& | Seconda stringa. |
 | offset2 | int | Indice iniziale dei caratteri in **string2**. |
 | length2 | int | Numero di caratteri in **string2** da confrontare. |
 
@@ -147,7 +147,7 @@ Valore negativo se la prima sezione della stringa precede la seconda sezione del
 ## CompareInfo::Compare(const String\&, int, int, const String\&, int, int, CompareOptions) const method
 
 
-Confronta una sezione di una stringa con una sezione di un'altra stringa usando i metodi di confronto delle stringhe. Non implementato.
+Confronta una sezione di una stringa con una sezione di una seconda stringa usando i metodi di confronto delle stringhe. Non implementato.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, int length1, const String &string2, int offset2, int length2, CompareOptions options) const
@@ -156,13 +156,13 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| string1 | const String\& | Prima stringa. |
+| string1 | const String\\& | Prima stringa. |
 | offset1 | int | Indice iniziale dei caratteri in **string1**. |
 | length1 | int | Numero di caratteri in **string1** da confrontare. |
-| string2 | const String\& | Seconda stringa. |
+| string2 | const String\\& | Seconda stringa. |
 | offset2 | int | Indice iniziale dei caratteri in **string2**. |
 | length2 | int | Numero di caratteri in **string2** da confrontare. |
-| options | CompareOptions | Opzioni di confronto di [String](../../../system/string/). |
+| options | CompareOptions | [String](../../../system/string/) opzioni di confronto. |
 
 ### ReturnValue
 

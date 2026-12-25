@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_NegativeSign"
+title: "System::Globalization::NumberFormatInfo::set_NegativeSign method"
 linktitle: "set_NegativeSign"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_NegativeSign. Imposta il segno negativo in C++."
+description: "System::Globalization::NumberFormatInfo::set_NegativeSign method. Imposta il segno negativo in C++."
 type: docs
 weight: 4400
 url: /it/cpp/system.globalization/numberformatinfo/set_negativesign/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NegativeSign(const String &val
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Segno negativo. |
+| valore | const String\\& | Segno negativo. |
 
 ## Vedi anche
 

@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemainfo/get_isdefault/
 ## XmlSchemaInfo::get_IsDefault method
 
 
-Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la convalida dello schema XML [Schema](../../) linguaggio di definizione (XSD).
+Restituisce un valore che indica se questo nodo XML convalidato è stato impostato come risultato di un valore predefinito applicato durante la convalida dello schema XML [Schema](../../) Definition Language (XSD).
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaInfo::get_IsDefault() override

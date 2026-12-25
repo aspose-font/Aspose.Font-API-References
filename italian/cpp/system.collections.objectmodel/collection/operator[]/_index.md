@@ -19,7 +19,7 @@ T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere il valore. |
+| index | int | [Index](../../../system/index/) per ottenere il valore da. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ const T & System::Collections::ObjectModel::Collection<T>::operator[](int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere il valore. |
+| index | int | [Index](../../../system/index/) per ottenere il valore da. |
 
 ### ReturnValue
 

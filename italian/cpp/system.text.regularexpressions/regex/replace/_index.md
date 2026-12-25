@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::Replace method"
-linktitle: "Sostituisci"
+title: "Metodo System::Text::RegularExpressions::Regex::Replace"
+linktitle: "Replace"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::Regex::Replace method. Sostituisce tutte le corrispondenze dell'espressione regolare nella stringa con la stringa di sostituzione in C++."
+description: "Metodo System::Text::RegularExpressions::Regex::Replace. Sostituisce tutte le corrispondenze della regex nella stringa con la stringa di sostituzione in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.text.regularexpressions/regex/replace/
@@ -19,12 +19,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | sostituzione | const char_t * | Stringa di sostituzione. |
 
 ### ReturnValue
 
-Stringa di input con tutte le corrispondenze dell'espressione regolare sostituite con la stringa di sostituzione.
+Stringa di input con tutte le corrispondenze della regex sostituite dalla stringa di sostituzione.
 
 ## Vedi anche
 
@@ -44,7 +44,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | valutatore | const MatchEvaluator\& | Delegato per generare stringhe di sostituzione basate sulle corrispondenze. |
 
 ### ReturnValue
@@ -70,7 +70,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | valutatore | const MatchEvaluator\& | Delegato per generare stringhe di sostituzione basate sulle corrispondenze. |
 | count | int | Limite del numero di sostituzioni. |
 
@@ -97,10 +97,10 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | valutatore | const MatchEvaluator\& | Delegato per generare stringhe di sostituzione basate sulle corrispondenze. |
 | count | int | Limite del numero di sostituzioni. |
-| startat | int | Indice nella stringa di input da cui iniziare la sostituzione. |
+| startat | int | [Index](../../../system/index/) nella stringa di input da cui iniziare la sostituzione. |
 
 ### ReturnValue
 
@@ -125,12 +125,12 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| sostituzione | const String\& | Stringa di sostituzione. |
+| input | const String\\& | Stringa di input. |
+| sostituzione | const String\\& | Stringa di sostituzione. |
 
 ### ReturnValue
 
-Stringa di input con tutte le corrispondenze dell'espressione regolare sostituite con la stringa di sostituzione.
+Stringa di input con tutte le corrispondenze della regex sostituite dalla stringa di sostituzione.
 
 ## Vedi anche
 
@@ -141,7 +141,7 @@ Stringa di input con tutte le corrispondenze dell'espressione regolare sostituit
 ## Regex::Replace(const String\&, const String\&, int) method
 
 
-Sostituisce le sottostringhe nella stringa. Non implementato.
+Sostituisce sottostringhe nella stringa. Non implementato.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement, int count)
@@ -156,7 +156,7 @@ String System::Text::RegularExpressions::Regex::Replace(const String &input, con
 ## Regex::Replace(const String\&, const String\&, int, int) method
 
 
-Sostituisce le sottostringhe nella stringa. Non implementato.
+Sostituisce sottostringhe nella stringa. Non implementato.
 
 ```cpp
 String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &replacement, int count, int startat)
@@ -180,13 +180,13 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | pattern | const char_t * | [Regex](../) modello. |
 | sostituzione | const char_t * | Stringa di sostituzione. |
 
 ### ReturnValue
 
-Stringa di input con tutte le corrispondenze dell'espressione regolare sostituite con la stringa di sostituzione.
+Stringa di input con tutte le corrispondenze della regex sostituite dalla stringa di sostituzione.
 
 ## Vedi anche
 
@@ -206,13 +206,13 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | pattern | const String\& | [Regex](../) modello. |
 | sostituzione | const char_t * | Stringa di sostituzione. |
 
 ### ReturnValue
 
-Stringa di input con tutte le corrispondenze dell'espressione regolare sostituite con la stringa di sostituzione.
+Stringa di input con tutte le corrispondenze della regex sostituite dalla stringa di sostituzione.
 
 ## Vedi anche
 
@@ -223,7 +223,7 @@ Stringa di input con tutte le corrispondenze dell'espressione regolare sostituit
 ## Regex::Replace(const String\&, const String\&, const MatchEvaluator\&) method
 
 
-Sostituisce le corrispondenze regex.
+Sostituisce le corrispondenze della regex.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const MatchEvaluator &evaluator)
@@ -232,8 +232,8 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| pattern | const String\& | Pattern Regexp. |
+| input | const String\\& | Stringa di input. |
+| modello | const String\\& | Modello Regexp. |
 | valutatore | const MatchEvaluator\& | Delegato per generare la stringa di sostituzione per ogni corrispondenza. |
 
 ### ReturnValue
@@ -259,7 +259,7 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | pattern | const String\& | [Regex](../) modello. |
 | valutatore | const MatchEvaluator\& | Delegato per generare stringhe di sostituzione basate sulle corrispondenze. |
 | options | RegexOptions | [Regex](../) opzioni. |
@@ -279,7 +279,7 @@ Stringhe di input con tutte le corrispondenze sostituite.
 ## Regex::Replace(const String\&, const String\&, const String\&) method
 
 
-Sostituisce le corrispondenze regex.
+Sostituisce le corrispondenze della regex.
 
 ```cpp
 static String System::Text::RegularExpressions::Regex::Replace(const String &input, const String &pattern, const String &replacement)
@@ -288,9 +288,9 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
-| pattern | const String\& | Pattern Regexp. |
-| sostituzione | const String\& | Stringa di sostituzione. |
+| input | const String\\& | Stringa di input. |
+| modello | const String\\& | Modello Regexp. |
+| sostituzione | const String\\& | Stringa di sostituzione. |
 
 ### ReturnValue
 
@@ -314,14 +314,14 @@ static String System::Text::RegularExpressions::Regex::Replace(const String &inp
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| input | const String\& | Stringa di input. |
+| input | const String\\& | Stringa di input. |
 | pattern | const String\& | [Regex](../) modello. |
-| sostituzione | const String\& | Stringa di sostituzione. |
+| sostituzione | const String\\& | Stringa di sostituzione. |
 | options | RegexOptions | [Regex](../) opzioni. |
 
 ### ReturnValue
 
-Stringa di input con tutte le corrispondenze dell'espressione regolare sostituite con la stringa di sostituzione.
+Stringa di input con tutte le corrispondenze della regex sostituite dalla stringa di sostituzione.
 
 ## Vedi anche
 

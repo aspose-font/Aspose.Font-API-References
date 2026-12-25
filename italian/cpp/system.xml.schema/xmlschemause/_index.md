@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaUse enum"
 linktitle: "XmlSchemaUse"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaUse enum. Indicatore di come l'attributo è usato in C++."
+description: "System::Xml::Schema::XmlSchemaUse enum. Indicatore di come l'attributo è utilizzato in C++."
 type: docs
 weight: 7800
 url: /it/cpp/system.xml.schema/xmlschemause/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemause/
 ## XmlSchemaUse enum
 
 
-Indicatore di come l'attributo è usato.
+Indicatore di come viene usato l'attributo.
 
 ```cpp
 enum class XmlSchemaUse
@@ -22,8 +22,8 @@ enum class XmlSchemaUse
 | --- | --- | --- |
 | None | 0 | Uso di [Attribute](../../system/attribute/) non specificato. |
 | Optional | 1 | [Attribute](../../system/attribute/) è opzionale. |
-| Prohibited | 2 | [Attribute](../../system/attribute/) non può essere usato. |
-| Required | 3 | [Attribute](../../system/attribute/) deve apparire una volta. |
+| Prohibited | 2 | [Attribute](../../system/attribute/) non può essere utilizzato. |
+| Required | 3 | [Attribute](../../system/attribute/) deve comparire una volta. |
 
 ## Vedi anche
 

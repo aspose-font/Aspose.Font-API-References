@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::DataObject::DataObject costruttore"
+title: "costruttore System::Security::Cryptography::Xml::DataObject::DataObject"
 linktitle: "DataObject"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore DataObject della classe System::Security::Cryptography::Xml::DataObject in C++."

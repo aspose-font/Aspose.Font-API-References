@@ -2,7 +2,7 @@
 title: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions metodo"
 linktitle: "GetFontDefinitions"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions metodo. Restituisce l'array di definizioni Font della sorgente TTC Font in C++."
+description: "Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions metodo. Restituisce l'array di definizioni del Font della sorgente TTC Font in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttcfontsource/getfontdefinitions/
 ## TtcFontSource::GetFontDefinitions method
 
 
-Restituisce l'array di definizioni [Font](../../../aspose.font/font/) della sorgente TTC [Font](../../../aspose.font/font/).
+Restituisce l'array di definizioni del [Font](../../../aspose.font/font/) della sorgente TTC [Font](../../../aspose.font/font/).
 
 ```cpp
 System::ArrayPtr<System::SharedPtr<Sources::FontDefinition>> Aspose::Font::Ttf::TtcFontSource::GetFontDefinitions() override

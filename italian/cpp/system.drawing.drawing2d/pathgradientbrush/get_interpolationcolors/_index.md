@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors metodo"
+title: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors method"
 linktitle: "get_InterpolationColors"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors metodo. Restituisce un valore che definisce un gradiente lineare multicolore in C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors method. Restituisce un valore che definisce un gradiente lineare multicolore in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.drawing2d/pathgradientbrush/get_interpolationcolors/

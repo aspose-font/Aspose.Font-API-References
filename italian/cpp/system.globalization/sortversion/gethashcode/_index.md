@@ -1,6 +1,6 @@
 ---
-title: "System::Globalization::SortVersion::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+title: "Metodo System::Globalization::SortVersion::GetHashCode"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Globalization::SortVersion::GetHashCode metodo. Ottiene il codice hash per l'oggetto corrente in C++."
 type: docs

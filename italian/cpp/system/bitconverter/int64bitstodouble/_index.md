@@ -2,7 +2,7 @@
 title: "Metodo System::BitConverter::Int64BitsToDouble"
 linktitle: "Int64BitsToDouble"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::BitConverter::Int64BitsToDouble. Restituisce un valore a virgola mobile a doppia precisione il cui valore è equivalente al valore in C++."
+description: "Metodo System::BitConverter::Int64BitsToDouble. Restituisce un valore a virgola mobile a doppia precisione il cui valore è equivalente a quello in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/bitconverter/int64bitstodouble/

@@ -1,16 +1,16 @@
 ---
-title: "System::IsTuple method"
-linktitle: "IsTuple"
+title: "Metodo System::IsTuple"
+linktitle: "ÈTuple"
 second_title: "Aspose.Font per C++"
-description: "System::IsTuple method. Verifica se l'oggetto è una tupla (implementa l'interfaccia ITuple). Utilizzato nell'implementazione di pattern posizionali in C++."
+description: "Metodo System::IsTuple. Verifica se l'oggetto è una tupla (implementa l'interfaccia ITuple). Utilizzato nell'implementazione del pattern posizionale in C++."
 type: docs
-weight: 23100
+weight: 24900
 url: /it/cpp/system/istuple/
 ---
 ## System::IsTuple method
 
 
-Verifica se l'oggetto è una tupla (implementa l'interfaccia ITuple). Utilizzato nell'implementazione di pattern posizionali.
+Verifica se l'oggetto è una tupla (implementa l'interfaccia ITuple). Utilizzato nell'implementazione del pattern posizionale.
 
 ```cpp
 bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
@@ -24,7 +24,7 @@ bool System::IsTuple(const SharedPtr<Object> &object, int32_t length)
 
 ### ReturnValue
 
-l'oggetto è una tupla e la sua lunghezza è uguale a quella attesa.
+l'oggetto è una tupla e la sua lunghezza è uguale a quella attesa
 
 ## Vedi anche
 

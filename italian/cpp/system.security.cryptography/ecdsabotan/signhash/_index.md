@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::SignHash metodo"
+title: "System::Security::Cryptography::ECDsaBotan::SignHash method"
 linktitle: "SignHash"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::ECDsaBotan::SignHash. Calcola la firma del valore di input specificato in C++."
+description: "System::Security::Cryptography::ECDsaBotan::SignHash method. Calcola la firma del valore di input specificato in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.security.cryptography/ecdsabotan/signhash/

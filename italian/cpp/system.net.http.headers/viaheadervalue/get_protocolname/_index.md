@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName metodo"
+title: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName method"
 linktitle: "get_ProtocolName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName metodo. Informazioni RTTI in C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::get_ProtocolName method. Informazioni RTTI in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/viaheadervalue/get_protocolname/

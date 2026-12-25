@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_Eras metodo"
 linktitle: "get_Eras"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::Calendar::get_Eras method. Ottiene l'elenco delle ere esistenti nel calendario in C++."
+description: "System::Globalization::Calendar::get_Eras metodo. Ottiene l'elenco delle ere esistenti nel calendario in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.globalization/calendar/get_eras/
@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/calendar/get_eras/
 ## Calendar::get_Eras method
 
 
-Restituisce l'elenco delle ere presenti nel calendario.
+Ottiene l'elenco delle ere presenti nel calendario.
 
 ```cpp
 virtual ArrayPtr<int> System::Globalization::Calendar::get_Eras() const =0

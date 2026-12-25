@@ -28,6 +28,5 @@ Una nuova istanza della classe [Decimal](../) che rappresenta un valore risultat
 ## Vedi anche
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

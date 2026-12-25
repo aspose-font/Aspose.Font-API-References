@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm metodo"
+title: "Metodo System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm"
 linktitle: "get_KeyExchangeAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm metodo. Verifica l'algoritmo di scambio chiavi associato all'oggetto in C++."
+description: "Metodo System::Security::Cryptography::DSACryptoServiceProvider::get_KeyExchangeAlgorithm. Verifica l'algoritmo di scambio chiavi associato all'oggetto in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.security.cryptography/dsacryptoserviceprovider/get_keyexchangealgorithm/

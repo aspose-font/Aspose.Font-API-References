@@ -4,7 +4,7 @@ linktitle: "operator+="
 second_title: "Aspose.Font per C++"
 description: "Metodo System::String::operator+=. Operatore di assegnazione di concatenazione in C++."
 type: docs
-weight: 2900
+weight: 3000
 url: /it/cpp/system/string/operator+=/
 ---
 ## String::operator+=(char_t) method
@@ -27,7 +27,6 @@ riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -52,7 +51,6 @@ riferimento a se stesso.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(double) method
@@ -75,7 +73,6 @@ riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -100,7 +97,6 @@ riferimento a se stesso.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(int32_t) method
@@ -123,7 +119,6 @@ riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -148,7 +143,6 @@ riferimento a se stesso.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(T) method
@@ -163,7 +157,7 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo valore da concatenare con la stringa. Deve essere bool. |
+| T | Tipo valore da concatenare con la stringa. Deve essere bool |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
@@ -175,7 +169,6 @@ riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -200,7 +193,6 @@ riferimento a se stesso.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(uint32_t) method
@@ -223,7 +215,6 @@ riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -248,7 +239,6 @@ riferimento a se stesso.
 ## Vedi anche
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+=(uint8_t) method
@@ -271,7 +261,6 @@ riferimento a se stesso.
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

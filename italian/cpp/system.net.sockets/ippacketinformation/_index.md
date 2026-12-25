@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Net::Sockets::IPPacketInformation"
+title: "System::Net::Sockets::IPPacketInformation classe"
 linktitle: "IPPacketInformation"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::Sockets::IPPacketInformation. Rappresenta le informazioni sul pacchetto. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Net::Sockets::IPPacketInformation classe. Rappresenta le informazioni sul pacchetto. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.sockets/ippacketinformation/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/ippacketinformation/
 ## IPPacketInformation class
 
 
-Rappresenta le informazioni sul pacchetto. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarla alle funzioni come argomento.
+Rappresenta le informazioni sul pacchetto. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class IPPacketInformation : public System::Object

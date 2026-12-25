@@ -10,7 +10,7 @@ url: /it/cpp/system.net.cache/httprequestcachepolicy/get_cachesyncdate/
 ## HttpRequestCachePolicy::get_CacheSyncDate method
 
 
-Ottiene l'ora in cui le risorse memorizzate nella cache devono essere rivalutate.
+Restituisce l'ora in cui le risorse memorizzate nella cache devono essere rivalutate.
 
 ```cpp
 DateTime System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate() const
@@ -19,7 +19,7 @@ DateTime System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate() const
 
 ### ReturnValue
 
-Il tempo in cui le risorse memorizzate nella cache devono essere rivalutate.
+Il momento in cui le risorse memorizzate nella cache devono essere rivalutate.
 
 ## Vedi anche
 

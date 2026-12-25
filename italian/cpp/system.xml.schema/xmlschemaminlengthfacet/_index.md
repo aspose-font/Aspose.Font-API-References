@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaMinLengthFacet classe"
+title: "System::Xml::Schema::XmlSchemaMinLengthFacet class"
 linktitle: "XmlSchemaMinLengthFacet"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaMinLengthFacet classe. Rappresenta l'elemento minLength da XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe può essere usata per specificare una restrizione sulla lunghezza minima del valore dati di un elemento simpleType. La lunghezza deve essere maggiore del valore dell'elemento minLength in C++."
+description: "System::Xml::Schema::XmlSchemaMinLengthFacet class. Rappresenta l'elemento minLength dello XML Schema come specificato dal World Wide Web Consortium (W3C). Questa classe può essere utilizzata per specificare una restrizione sulla lunghezza minima del valore dei dati di un elemento simpleType. La lunghezza deve essere maggiore del valore dell'elemento minLength in C++."
 type: docs
 weight: 4700
 url: /it/cpp/system.xml.schema/xmlschemaminlengthfacet/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/xmlschemaminlengthfacet/
 ## XmlSchemaMinLengthFacet class
 
 
-Rappresenta l'elemento **minLength** da XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe può essere usata per specificare una restrizione sulla lunghezza minima del valore dati di un elemento **simpleType**. La lunghezza deve essere maggiore del valore dell'elemento **minLength**.
+Rappresenta l'elemento **minLength** dello XML [Schema](../) come specificato dal World Wide [Web](../../system.web/) Consortium (W3C). Questa classe può essere utilizzata per specificare una restrizione sulla lunghezza minima del valore dei dati di un elemento **simpleType**. La lunghezza deve essere maggiore del valore dell'elemento **minLength**.
 
 ```cpp
 class XmlSchemaMinLengthFacet : public System::Xml::Schema::XmlSchemaNumericFacet
@@ -23,14 +23,14 @@ class XmlSchemaMinLengthFacet : public System::Xml::Schema::XmlSchemaNumericFace
 | [XmlSchemaMinLengthFacet](./xmlschemaminlengthfacet/)() | Inizializza una nuova istanza della classe [XmlSchemaMinLengthFacet](./). |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [Ptr](./ptr/) | Un alias per un puntatore condiviso a un'istanza di questa classe. |
 ## Osservazioni
 
 
 
-Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Gli oggetti di questa classe dovrebbero essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai istanze di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

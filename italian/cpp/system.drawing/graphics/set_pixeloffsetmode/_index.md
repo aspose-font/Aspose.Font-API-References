@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::set_PixelOffsetMode metodo"
 linktitle: "set_PixelOffsetMode"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::set_PixelOffsetMode metodo. Imposta un valore che specifica come i pixel devono essere spostati durante il rendering sulla superficie rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Graphics::set_PixelOffsetMode method. Imposta un valore che specifica come i pixel devono essere spostati durante il rendering sulla superficie rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 8000
 url: /it/cpp/system.drawing/graphics/set_pixeloffsetmode/
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::set_PixelOffsetMode(Drawing2D::PixelOffsetMode m
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mode | Drawing2D::PixelOffsetMode | Il valore da impostare |
+| modalità | Drawing2D::PixelOffsetMode | Il valore da impostare |
 
 ## Vedi anche
 

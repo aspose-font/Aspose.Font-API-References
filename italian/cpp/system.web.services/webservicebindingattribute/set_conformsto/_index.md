@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::set_ConformsTo metodo"
+title: "metodo System::Web::Services::WebServiceBindingAttribute::set_ConformsTo"
 linktitle: "set_ConformsTo"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::WebServiceBindingAttribute::set_ConformsTo metodo. Imposta la specifica WSI in C++."
+description: "metodo System::Web::Services::WebServiceBindingAttribute::set_ConformsTo. Imposta la specifica WSI in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web.services/webservicebindingattribute/set_conformsto/

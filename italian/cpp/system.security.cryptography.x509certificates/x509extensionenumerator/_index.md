@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator classe"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator class"
 linktitle: "X509ExtensionEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator classe. Enumeratore per iterare attraverso la collezione di estensioni. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator class. Enumeratore per iterare attraverso la collezione di estensioni. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
-weight: 1500
+weight: 1800
 url: /it/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/
 ---
 ## X509ExtensionEnumerator class
 
 
-Enumeratore per iterare attraverso la collezione di estensioni. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
+Enumeratore per iterare attraverso la collezione di estensioni. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class X509ExtensionEnumerator : public System::Collections::Generic::SimpleEnumerator<X509ExtensionCollection::vector_t>
@@ -23,7 +23,7 @@ class X509ExtensionEnumerator : public System::Collections::Generic::SimpleEnume
 | [X509ExtensionEnumerator](./x509extensionenumerator/)(const SharedPtr\<X509ExtensionCollection\>\&) | Crea enumeratore. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [BaseType](./basetype/) | Tipo genitore. |
 | [ThisType](./thistype/) | Questo tipo. |

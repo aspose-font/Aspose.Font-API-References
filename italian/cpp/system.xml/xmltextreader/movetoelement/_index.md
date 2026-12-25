@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/movetoelement/
 ## XmlTextReader::MoveToElement method
 
 
-Si sposta sull'elemento che contiene il nodo attributo corrente.
+Sposta all'elemento che contiene il nodo attributo corrente.
 
 ```cpp
 bool System::Xml::XmlTextReader::MoveToElement() override

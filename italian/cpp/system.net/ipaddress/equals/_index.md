@@ -1,6 +1,6 @@
 ---
 title: "System::Net::IPAddress::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Net::IPAddress::Equals metodo. Confronta gli oggetti utilizzando la semantica di C# Object.Equals in C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Net::IPAddress::Equals(System::SharedPtr<Object> comparand) overrid
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) a cui confrontare quello corrente. |
+| comparand | System::SharedPtr\<Object\> | [Object](../../../system/object/) da confrontare con quello corrente. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ True se gli oggetti sono considerati uguali e false altrimenti.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ static TimeSpan System::Xml::XmlConvert::ToTimeSpan(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. Il formato della stringa deve conformarsi alla raccomandazione W3C XML [Schema](../../../system.xml.schema/) Parte 2: Datatypes per la durata. |
+| s | const String\& | La stringa da convertire. Il formato della stringa deve conformarsi al [Schema](../../../system.xml.schema/) XML W3C Parte 2: raccomandazione sui tipi di dato per la durata. |
 
 ### ReturnValue
 

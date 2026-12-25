@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::get_Width metodo"
+title: "System::Drawing::Bitmap::get_Width method"
 linktitle: "get_Width"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Bitmap::get_Width metodo. Restituisce la larghezza dell'immagine in pixel in C++."
+description: "System::Drawing::Bitmap::get_Width method. Restituisce la larghezza dell'immagine in pixel in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/bitmap/get_width/

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::ColorBlend::get_Colors"
+title: "System::Drawing::Drawing2D::ColorBlend::get_Colors metodo"
 linktitle: "get_Colors"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::ColorBlend::get_Colors. Restituisce un array di colori da utilizzare nelle posizioni corrispondenti lungo un gradiente in C++."
+description: "System::Drawing::Drawing2D::ColorBlend::get_Colors metodo. Restituisce un array di colori da utilizzare nelle posizioni corrispondenti lungo un gradiente in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing.drawing2d/colorblend/get_colors/

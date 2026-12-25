@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::GetYear metodo"
+title: "Metodo System::Globalization::ThaiBuddhistCalendar::GetYear"
 linktitle: "GetYear"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetYear metodo. Restituisce l'anno per il punto temporale specificato in C++."
+description: "Metodo System::Globalization::ThaiBuddhistCalendar::GetYear. Ottiene l'anno per il punto temporale specificato in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.globalization/thaibuddhistcalendar/getyear/

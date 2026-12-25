@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslPolicyErrors enum"
 linktitle: "SslPolicyErrors"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Security::SslPolicyErrors enum. Enumera gli errori di politica SSL in C++."
+description: "System::Net::Security::SslPolicyErrors enum. Elenca gli errori di policy di SSL in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net.security/sslpolicyerrors/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslpolicyerrors/
 ## SslPolicyErrors enum
 
 
-Enumera gli errori di politica di SSL.
+Elenca gli errori di politica di SSL.
 
 ```cpp
 enum class SslPolicyErrors
@@ -20,7 +20,7 @@ enum class SslPolicyErrors
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| None | 0 | Nessun errore di politica SSL. |
+| Nessuno | 0 | Nessun errore di policy SSL. |
 | RemoteCertificateNotAvailable | 1 | Il certificato non è disponibile. |
 | RemoteCertificateNameMismatch | 2 | Il nome del certificato non corrisponde. |
 | RemoteCertificateChainErrors | 4 | La catena del certificato contiene errori. |

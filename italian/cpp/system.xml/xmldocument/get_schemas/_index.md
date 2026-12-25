@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::get_Schemas metodo"
+title: "Metodo System::Xml::XmlDocument::get_Schemas"
 linktitle: "get_Schemas"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlDocument::get_Schemas metodo. Restituisce l'oggetto XmlSchemaSet associato a questo XmlDocument in C++."
+description: "Metodo System::Xml::XmlDocument::get_Schemas. Restituisce l'oggetto XmlSchemaSet associato a questo XmlDocument in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.xml/xmldocument/get_schemas/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::FrameDimension::get_Time metodo"
 linktitle: "get_Time"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::FrameDimension::get_Time metodo. Restituisce la dimensione temporale in C++."
+description: "System::Drawing::Imaging::FrameDimension::get_Time metodo. Restituisce la dimensione del tempo in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing.imaging/framedimension/get_time/

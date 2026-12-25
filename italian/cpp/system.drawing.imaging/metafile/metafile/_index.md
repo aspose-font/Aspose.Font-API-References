@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::Metafile::Metafile costruttore"
+title: "Costruttore System::Drawing::Imaging::Metafile::Metafile"
 linktitle: "Metafile"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::Metafile::Metafile costruttore. NON IMPLEMENTATO in C++."
+description: "Costruttore System::Drawing::Imaging::Metafile::Metafile. NON IMPLEMENTATO in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.drawing.imaging/metafile/metafile/

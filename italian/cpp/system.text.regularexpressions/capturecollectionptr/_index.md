@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::CaptureCollectionPtr typedef"
 linktitle: "CaptureCollectionPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::CaptureCollectionPtr typedef. Puntatore alla raccolta di catture in C++."
+description: "System::Text::RegularExpressions::CaptureCollectionPtr typedef. Puntatore a una raccolta di catture in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.text.regularexpressions/capturecollectionptr/

@@ -29,6 +29,5 @@ Se il nome host e lo schema degli URI rappresentati dall'oggetto corrente e **to
 
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [Uri](../)
-* Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

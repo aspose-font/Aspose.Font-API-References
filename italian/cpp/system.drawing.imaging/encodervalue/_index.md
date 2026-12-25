@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderValue enum"
+title: "enum System::Drawing::Imaging::EncoderValue"
 linktitle: "EncoderValue"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::EncoderValue enum. Specifica il valore del parametro passato a un encoder di immagine JPEG o TIFF in C++."
+description: "enum System::Drawing::Imaging::EncoderValue. Specifica il valore del parametro passato a un codificatore di immagine JPEG o TIFF in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.drawing.imaging/encodervalue/
@@ -33,11 +33,11 @@ enum class EncoderValue
 | VersionGif89 | 10 | Specifica la versione 89a per un'immagine GIF. |
 | RenderProgressive | 11 | Modalità progressiva. |
 | RenderNonProgressive | 12 | Modalità non progressiva. |
-| TransformRotate90 | 13 | Specifica una rotazione senza perdita di qualità di 90 gradi in senso orario per un'immagine JPEG. |
-| TransformRotate180 | 14 | Specifica una rotazione senza perdita di dati di 180 gradi per un'immagine JPEG. |
-| TransformRotate270 | 15 | Specifica una rotazione senza perdita di dati di 270 gradi in senso orario per un'immagine JPEG. |
-| TransformFlipHorizontal | 16 | Specifica un ribaltamento orizzontale senza perdita di dati per un'immagine JPEG. |
-| TransformFlipVertical | 17 | Specifica un ribaltamento verticale senza perdita di dati per un'immagine JPEG. |
+| TransformRotate90 | 13 | Specifica una rotazione senza perdita di 90 gradi in senso orario per un'immagine JPEG. |
+| TransformRotate180 | 14 | Specifica una rotazione senza perdita di 180 gradi per un'immagine JPEG. |
+| TransformRotate270 | 15 | Specifica una rotazione senza perdita di 270 gradi in senso orario per un'immagine JPEG. |
+| TransformFlipHorizontal | 16 | Specifica un ribaltamento orizzontale senza perdita per un'immagine JPEG. |
+| TransformFlipVertical | 17 | Specifica un ribaltamento verticale senza perdita per un'immagine JPEG. |
 | MultiFrame | 18 | Codifica multiframe. |
 | LastFrame | 19 | L'ultimo fotogramma di un'immagine multiframe. |
 | Flush | 20 | L'oggetto encoder deve essere chiuso. |

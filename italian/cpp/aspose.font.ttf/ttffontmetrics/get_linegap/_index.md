@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttf/ttffontmetrics/get_linegap/
 ## TtfFontMetrics::get_LineGap method
 
 
-Restituisce il valore LineGap.
+Ottiene il valore di LineGap.
 
 ```cpp
 double Aspose::Font::Ttf::TtfFontMetrics::get_LineGap() override

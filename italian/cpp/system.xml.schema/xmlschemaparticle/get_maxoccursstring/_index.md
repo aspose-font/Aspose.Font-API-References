@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString metodo"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString method"
 linktitle: "get_MaxOccursString"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString metodo. Restituisce il numero come valore stringa. Numero massimo di volte in cui la particella può verificarsi in C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MaxOccursString method. Restituisce il numero come valore stringa. Numero massimo di volte in cui la particella può verificarsi in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.schema/xmlschemaparticle/get_maxoccursstring/

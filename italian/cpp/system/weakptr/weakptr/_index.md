@@ -1,8 +1,8 @@
 ---
-title: "System::WeakPtr::WeakPtr costruttore"
+title: "Costruttore System::WeakPtr::WeakPtr"
 linktitle: "WeakPtr"
 second_title: "Aspose.Font per C++"
-description: "System::WeakPtr::WeakPtr costruttore. Crea un puntatore debole che fa riferimento allo stesso puntatore a cui punta x in C++."
+description: "Costruttore System::WeakPtr::WeakPtr. Crea un puntatore debole che fa riferimento allo stesso puntatore a cui punta x in C++."
 type: docs
 weight: 100
 url: /it/cpp/system/weakptr/weakptr/
@@ -19,15 +19,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const SmartPtr<Q> &x)
 
 | Parametro | Descrizione |
 | --- | --- |
-| Q | Tipo puntato del puntatore sorgente. |
+| Q | Tipo di puntato del puntatore sorgente. |
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const SmartPtr\\<Q\\>\\& | Puntatore da cui copiare il valore del puntato. |
+| x | const SmartPtr\<Q\>\& | Puntatore da cui copiare il valore del puntato. |
 
 ## Vedi anche
 
-* Class [SmartPtr](../../smartptr/)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | const SmartPtr_\\& | Puntatore da cui copiare il valore del puntato. |
+| ptr | const SmartPtr_\& | Puntatore da cui copiare il valore del puntato. |
 
 ## Vedi anche
 
@@ -54,7 +53,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 ## WeakPtr::WeakPtr(const WeakPtr\<Q\>\&) constructor
 
 
-Costruisce per copia il puntatore debole.
+Costruisce per copia un puntatore debole.
 
 ```cpp
 template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
@@ -67,18 +66,17 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | const WeakPtr\\<Q\\>\\& | Puntatore da cui copiare il valore del puntato. |
+| x | const WeakPtr\<Q\>\& | Puntatore da cui copiare il valore del puntato. |
 
 ## Vedi anche
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WeakPtr::WeakPtr(const WeakPtr_\&) constructor
 
 
-Costruisce per copia il puntatore debole.
+Costruisce per copia un puntatore debole.
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
@@ -87,7 +85,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| ptr | const WeakPtr_\\& | Puntatore da cui copiare il valore del puntato. |
+| ptr | const WeakPtr_\& | Puntatore da cui copiare il valore del puntato. |
 
 ## Vedi anche
 
@@ -98,7 +96,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 ## WeakPtr::WeakPtr(Pointee_ *) constructor
 
 
-Crea un puntatore debole all'oggetto specificato.
+Crea un puntatore debole all'oggetto fornito.
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(Pointee_ *object)
@@ -118,7 +116,7 @@ System::WeakPtr<T>::WeakPtr(Pointee_ *object)
 ## WeakPtr::WeakPtr(SmartPtr_\&&) constructor
 
 
-Costruisce per spostamento il puntatore debole.
+Costruisce per spostamento un puntatore debole.
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
@@ -127,7 +125,7 @@ System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Puntatore da cui spostare il valore del puntato. |
+| x | SmartPtr_\&& | Puntatore da cui spostare il valore puntato. |
 
 ## Vedi anche
 

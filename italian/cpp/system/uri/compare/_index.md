@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::Compare metodo"
+title: "metodo System::Uri::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "System::Uri::Compare metodo. Confronta gli oggetti Uri specificati utilizzando le regole di confronto specificate in C++."
+description: "metodo System::Uri::Compare. Confronta gli oggetti Uri specificati utilizzando le regole di confronto specificate in C++."
 type: docs
 weight: 3500
 url: /it/cpp/system/uri/compare/
@@ -32,7 +32,6 @@ Un valore negativo se **uri1** è minore di **uri2**; 0 se uri1 e uri2 sono ugua
 ## Vedi anche
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Enum [UriComponents](../../uricomponents/)
 * Enum [UriFormat](../../uriformat/)
 * Enum [StringComparison](../../stringcomparison/)

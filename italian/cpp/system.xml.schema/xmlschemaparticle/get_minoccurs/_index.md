@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs metodo"
+title: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs method"
 linktitle: "get_MinOccurs"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs metodo. Restituisce il numero minimo di volte in cui la particella può verificarsi in C++."
+description: "System::Xml::Schema::XmlSchemaParticle::get_MinOccurs method. Restituisce il numero minimo di volte in cui la particella può verificarsi in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.schema/xmlschemaparticle/get_minoccurs/

@@ -19,7 +19,7 @@ System::String & System::Collections::Specialized::StringCollection::operator[](
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice per ottenere l'elemento. |
+| index | int | [Index](../../../system/index/) per ottenere l'elemento a. |
 
 ### ReturnValue
 

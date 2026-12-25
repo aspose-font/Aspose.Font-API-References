@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_Schemas method"
+title: "Metodo System::Xml::XmlReaderSettings::get_Schemas"
 linktitle: "get_Schemas"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::get_Schemas method. Restituisce l'XmlSchemaSet da utilizzare durante la convalida dello schema in C++."
+description: "Metodo System::Xml::XmlReaderSettings::get_Schemas. Restituisce l'XmlSchemaSet da utilizzare durante la convalida dello schema in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.xml/xmlreadersettings/get_schemas/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreadersettings/get_schemas/
 ## XmlReaderSettings::get_Schemas method
 
 
-Restituisce l'XmlSchemaSet da utilizzare durante la convalida dello schema.
+Restituisce il XmlSchemaSet da utilizzare durante la convalida dello schema.
 
 ```cpp
 SharedPtr<Schema::XmlSchemaSet> System::Xml::XmlReaderSettings::get_Schemas()

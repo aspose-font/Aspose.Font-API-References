@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfheadtable/get_ymax/
 ## TtfHeadTable::get_YMax method
 
 
-Restituisce FWord yMax per tutti i riquadri di delimitazione dei glifi.
+Ottiene FWord yMax per tutti i riquadri di delimitazione dei glifi.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHeadTable::get_YMax() const

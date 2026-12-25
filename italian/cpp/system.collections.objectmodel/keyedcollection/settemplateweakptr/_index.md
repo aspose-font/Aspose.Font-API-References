@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr metodo. Rende un argomento di template specifico trattato come puntatore debole invece di puntatore condiviso (se applicabile) in C++."
+description: "System::Collections::ObjectModel::KeyedCollection::SetTemplateWeakPtr metodo. Fa sì che un argomento di modello specifico sia trattato come puntatore debole invece di puntatore condiviso (se applicabile) in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.objectmodel/keyedcollection/settemplateweakptr/

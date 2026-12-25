@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::XmlConvert::ToInt16"
 linktitle: "ToInt16"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlConvert::ToInt16. Converte la Stringa in un equivalente Int16 in C++."
+description: "Metodo System::Xml::XmlConvert::ToInt16. Converte la String in un equivalente Int16 in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.xml/xmlconvert/toint16/
@@ -19,7 +19,7 @@ static int16_t System::Xml::XmlConvert::ToInt16(const String &s)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| s | const String\& | La stringa da convertire. |
+| s | const String\\& | La stringa da convertire. |
 
 ### ReturnValue
 

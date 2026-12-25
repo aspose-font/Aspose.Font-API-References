@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::Cff::CffEncoding::Encode"
+title: "Aspose::Font::Cff::CffEncoding::Encode metodo"
 linktitle: "Encode"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::Cff::CffEncoding::Encode. Codifica il glifo. Non supportato per i tipi di Font CFF in C++."
+description: "Aspose::Font::Cff::CffEncoding::Encode metodo. Codifica il glifo. Non supportato per i tipi di Font CFF in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.cff/cffencoding/encode/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.cff/cffencoding/encode/
 ## CffEncoding::Encode method
 
 
-Codifica il glifo. Non supportato per i tipi di [Font](../../../aspose.font/font/) CFF.
+Codifica il glifo. Non supportato per i tipi di CFF [Font](../../../aspose.font/font/).
 
 ```cpp
 void Aspose::Font::Cff::CffEncoding::Encode(uint32_t gid, uint32_t charCode) override

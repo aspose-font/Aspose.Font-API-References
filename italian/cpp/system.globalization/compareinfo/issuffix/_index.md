@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IsSuffix metodo"
+title: "Metodo System::Globalization::CompareInfo::IsSuffix"
 linktitle: "IsSuffix"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::CompareInfo::IsSuffix metodo. Verifica se la stringa specificata termina con il suffisso specificato in C++."
+description: "Metodo System::Globalization::CompareInfo::IsSuffix. Verifica se la stringa specificata termina con il suffisso specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.globalization/compareinfo/issuffix/
@@ -19,8 +19,8 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| suffisso | const String\& | Stringa di suffisso. |
+| origine | const String\\& | Stringa di origine. |
+| suffisso | const String\\& | Stringa di suffisso. |
 
 ### ReturnValue
 
@@ -44,9 +44,9 @@ virtual bool System::Globalization::CompareInfo::IsSuffix(const String &source, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| origine | const String\& | Stringa di origine. |
-| suffisso | const String\& | Stringa di suffisso. |
-| opzioni | CompareOptions | Opzioni di confronto. |
+| origine | const String\\& | Stringa di origine. |
+| suffisso | const String\\& | Stringa di suffisso. |
+| options | CompareOptions | Opzioni di confronto. |
 
 ### ReturnValue
 

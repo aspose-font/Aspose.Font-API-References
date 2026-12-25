@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectTable::idx_get metodo"
+title: "System::Xml::Schema::XmlSchemaObjectTable::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable::idx_get metodo. Restituisce l'elemento nella XmlSchemaObjectTable specificato dal nome qualificato in C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::idx_get method. Restituisce l'elemento nella XmlSchemaObjectTable specificato dal nome qualificato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/xmlschemaobjecttable/idx_get/
@@ -23,7 +23,7 @@ SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectTable::idx_get(co
 
 ### ReturnValue
 
-L'oggetto [XmlSchemaObject](../../xmlschemaobject/) dell'elemento nella [XmlSchemaObjectTable](../) specificato dal nome qualificato.
+Il [XmlSchemaObject](../../xmlschemaobject/) dell'elemento nella [XmlSchemaObjectTable](../) specificato dal nome qualificato.
 
 ## Vedi anche
 

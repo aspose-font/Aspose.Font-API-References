@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_LocalEndPoint metodo"
+title: "Metodo System::Net::Sockets::Socket::get_LocalEndPoint"
 linktitle: "get_LocalEndPoint"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::Socket::get_LocalEndPoint metodo. Restituisce l'endpoint locale in C++."
+description: "Metodo System::Net::Sockets::Socket::get_LocalEndPoint. Restituisce il punto finale locale in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.net.sockets/socket/get_localendpoint/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/socket/get_localendpoint/
 ## Socket::get_LocalEndPoint method
 
 
-Restituisce l'endpoint locale.
+Restituisce il punto finale locale.
 
 ```cpp
 System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_LocalEndPoint()
@@ -19,7 +19,7 @@ System::SharedPtr<EndPoint> System::Net::Sockets::Socket::get_LocalEndPoint()
 
 ### ReturnValue
 
-L'endpoint locale.
+Il punto finale locale.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "classe System::Security::Cryptography::HashAlgorithm"
+title: "System::Security::Cryptography::HashAlgorithm class"
 linktitle: "HashAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "classe System::Security::Cryptography::HashAlgorithm. Classe base per gli algoritmi di hashing. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo nello stack o usando l'operatore new, poiché causerà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::HashAlgorithm class. Classe base per gli algoritmi di hashing. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.security.cryptography/hashalgorithm/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/hashalgorithm/
 ## HashAlgorithm class
 
 
-Classe base per gli algoritmi di hashing. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo nello stack o usando l'operatore new, poiché causerà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Classe base per gli algoritmi di hashing. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
 
 ```cpp
 class HashAlgorithm : public System::Security::Cryptography::ICryptoTransform

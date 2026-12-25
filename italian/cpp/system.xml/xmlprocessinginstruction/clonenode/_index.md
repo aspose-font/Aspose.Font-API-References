@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlProcessingInstruction::CloneNode(bool deep) o
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| profondo | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. |
+| deep | bool | **true** per clonare ricorsivamente il sottoalbero sotto il nodo specificato; **false** per clonare solo il nodo stesso. |
 
 ### ReturnValue
 

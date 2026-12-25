@@ -1,16 +1,16 @@
 ---
-title: "System::EncoderFallbackPtr typedef"
+title: "typedef System::EncoderFallbackPtr"
 linktitle: "EncoderFallbackPtr"
 second_title: "Aspose.Font per C++"
-description: "System::EncoderFallbackPtr typedef. Un alias per un puntatore intelligente che punta a un'istanza della classe System::Text::EncoderFallback in C++."
+description: "typedef System::EncoderFallbackPtr. Un alias per uno smart pointer che punta a un'istanza della classe System::Text::EncoderFallback in C++."
 type: docs
-weight: 10700
+weight: 11900
 url: /it/cpp/system/encoderfallbackptr/
 ---
 ## EncoderFallbackPtr typedef
 
 
-Un alias per un puntatore intelligente che punta a un'istanza della classe [System::Text::EncoderFallback](../../system.text/encoderfallback/).
+Un alias per uno smart pointer che punta a un'istanza della classe [System::Text::EncoderFallback](../../system.text/encoderfallback/).
 
 ```cpp
 typedef System::SmartPtr<System::Text::EncoderFallback> System::EncoderFallbackPtr

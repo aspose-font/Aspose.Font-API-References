@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_MaxCharactersFromEntities metodo"
+title: "Metodo System::Xml::XmlReaderSettings::set_MaxCharactersFromEntities"
 linktitle: "set_MaxCharactersFromEntities"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReaderSettings::set_MaxCharactersFromEntities metodo. Imposta un valore che indica il numero massimo consentito di caratteri in un documento che risultano dall'espansione delle entità in C++."
+description: "Metodo System::Xml::XmlReaderSettings::set_MaxCharactersFromEntities. Imposta un valore che indica il numero massimo consentito di caratteri in un documento risultante dall'espansione delle entità in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.xml/xmlreadersettings/set_maxcharactersfromentities/

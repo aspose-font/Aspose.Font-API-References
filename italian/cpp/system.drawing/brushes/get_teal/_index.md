@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Teal method"
+title: "System::Drawing::Brushes::get_Teal metodo"
 linktitle: "get_Teal"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Brushes::get_Teal method. Restituisce il colore di riempimento solido il cui valore esadecimale è #FF008080 in C++."
+description: "System::Drawing::Brushes::get_Teal metodo. Restituisce il colore di riempimento solido il cui valore esadecimale è #FF008080 in C++."
 type: docs
 weight: 13100
 url: /it/cpp/system.drawing/brushes/get_teal/

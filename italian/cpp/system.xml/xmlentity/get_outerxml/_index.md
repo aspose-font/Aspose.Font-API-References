@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlEntity::get_OuterXml"
+title: "System::Xml::XmlEntity::get_OuterXml metodo"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlEntity::get_OuterXml. Restituisce il markup che rappresenta questo nodo e tutti i suoi figli in C++."
+description: "System::Xml::XmlEntity::get_OuterXml metodo. Restituisce il markup che rappresenta questo nodo e tutti i suoi figli in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.xml/xmlentity/get_outerxml/

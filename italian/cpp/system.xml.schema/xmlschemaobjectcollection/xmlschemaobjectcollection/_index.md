@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection costruttore"
 linktitle: "XmlSchemaObjectCollection"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection. Inizializza una nuova istanza della classe XmlSchemaObjectCollection in C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection costruttore. Inizializza una nuova istanza della classe XmlSchemaObjectCollection in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.schema/xmlschemaobjectcollection/xmlschemaobjectcollection/

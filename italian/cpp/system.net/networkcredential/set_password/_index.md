@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::set_Password method"
+title: "System::Net::NetworkCredential::set_Password metodo"
 linktitle: "set_Password"
 second_title: "Aspose.Font per C++"
-description: "System::Net::NetworkCredential::set_Password method. Imposta la password in C++."
+description: "System::Net::NetworkCredential::set_Password metodo. Imposta la password in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/networkcredential/set_password/

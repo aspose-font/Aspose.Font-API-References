@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::TimeZoneInfo::get_SupportsDaylightSavingTime"
+title: "System::TimeZoneInfo::get_SupportsDaylightSavingTime metodo"
 linktitle: "get_SupportsDaylightSavingTime"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::TimeZoneInfo::get_SupportsDaylightSavingTime. Ottiene il flag che indica se la zona oraria ha regole di ora legale in C++."
+description: "System::TimeZoneInfo::get_SupportsDaylightSavingTime metodo. Ottiene il flag che indica se il fuso orario ha regole di ora legale in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system/timezoneinfo/get_supportsdaylightsavingtime/

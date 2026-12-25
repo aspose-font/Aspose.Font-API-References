@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/regioninfo/get_name/
 ## RegionInfo::get_Name method
 
 
-Restituisce il nome della regione.
+Ottiene il nome della regione.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_Name() const

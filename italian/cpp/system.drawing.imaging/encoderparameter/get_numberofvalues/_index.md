@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.imaging/encoderparameter/get_numberofvalues/
 ## EncoderParameter::get_NumberOfValues method
 
 
-Restituisce il numero del valore rappresentato dall'oggetto corrente.
+Restituisce il numero di valori rappresentati dall'oggetto corrente.
 
 ```cpp
 int System::Drawing::Imaging::EncoderParameter::get_NumberOfValues() const

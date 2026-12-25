@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr classe"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr class"
 linktitle: "X509Certificate2CollectionPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr classe. Puntatore a una collezione di certificati X509. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr class. Puntatore a una collezione di certificati X509. Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento const in C++."
 type: docs
-weight: 600
+weight: 900
 url: /it/cpp/system.security.cryptography.x509certificates/x509certificate2collectionptr/
 ---
 ## X509Certificate2CollectionPtr class

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_From method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_From metodo"
 linktitle: "set_From"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_From method. Imposta un valore dell'intestazione ''From'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_From metodo. Imposta un valore dell'intestazione ''From'' in C++."
 type: docs
 weight: 3900
 url: /it/cpp/system.net.http.headers/httprequestheaders/set_from/

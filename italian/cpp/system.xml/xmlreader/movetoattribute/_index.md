@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::MoveToAttribute metodo"
+title: "Metodo System::Xml::XmlReader::MoveToAttribute"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlReader::MoveToAttribute metodo. Quando sovrascritto in una classe derivata, si sposta all'attributo con l'indice specificato in C++."
+description: "Metodo System::Xml::XmlReader::MoveToAttribute. Quando sovrascritto in una classe derivata, si sposta all'attributo con l'indice specificato in C++."
 type: docs
 weight: 3200
 url: /it/cpp/system.xml/xmlreader/movetoattribute/
@@ -63,7 +63,7 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name, String ns)=0
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | nome | Stringa | Il nome locale dell'attributo. |
-| ns | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| ns | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

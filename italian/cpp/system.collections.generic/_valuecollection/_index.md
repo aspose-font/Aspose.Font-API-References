@@ -1,8 +1,8 @@
 ---
-title: "classe System::Collections::Generic::_ValueCollection"
+title: "System::Collections::Generic::_ValueCollection classe"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font per C++"
-description: "classe System::Collections::Generic::_ValueCollection. Collezione dei valori di Dictionary. Riferisce la collezione, non copia nulla. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Collections::Generic::_ValueCollection classe. Collezione dei valori del Dictionary. Riferisce la collezione, non copia nulla. Gli oggetti di questa classe devono essere allocati solo mediante la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e utilizza questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/_valuecollection/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/_valuecollection/
 ## _ValueCollection class
 
 
-Collezione dei valori di [Dictionary](../dictionary/). Riferisce la collezione, non copia nulla. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Collezione dei valori di [Dictionary](../dictionary/). Riferisce la collezione, non copia nulla. Gli oggetti di questa classe devono essere allocati solo mediante la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizza questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<typename Dict>class _ValueCollection : public System::Collections::Generic::BaseKVCollection<Dict, Dict::map_t::mapped_type>
@@ -33,7 +33,7 @@ template<typename Dict>class _ValueCollection : public System::Collections::Gene
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Ottiene l'implementazione dell'iteratore end per il contenitore corrente. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [TValue](./tvalue/) | Tipo valore. |
 

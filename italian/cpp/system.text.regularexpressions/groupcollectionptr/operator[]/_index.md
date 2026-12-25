@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] method"
+title: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] metodo"
 linktitle: "operator[]"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] method. Accessore di gruppo in C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr::operator[] metodo. Accessore di gruppo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text.regularexpressions/groupcollectionptr/operator[]/

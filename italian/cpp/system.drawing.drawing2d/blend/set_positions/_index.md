@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::set_Positions method"
+title: "System::Drawing::Drawing2D::Blend::set_Positions metodo"
 linktitle: "set_Positions"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Blend::set_Positions method. Imposta l'array delle posizioni di fusione del gradiente in C++."
+description: "System::Drawing::Drawing2D::Blend::set_Positions metodo. Imposta l'array delle posizioni di fusione del gradiente in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.drawing.drawing2d/blend/set_positions/

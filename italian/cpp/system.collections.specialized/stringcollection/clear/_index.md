@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Clear metodo"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Specialized::StringCollection::Clear method. Elimina tutti gli elementi in C++."
+description: "System::Collections::Specialized::StringCollection::Clear metodo. Elimina tutti gli elementi in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.specialized/stringcollection/clear/

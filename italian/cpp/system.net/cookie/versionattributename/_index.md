@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::VersionAttributeName field"
+title: "System::Net::Cookie::VersionAttributeName campo"
 linktitle: "VersionAttributeName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Cookie::VersionAttributeName field. Il nome dell'attributo ''Version'' in C++."
+description: "System::Net::Cookie::VersionAttributeName campo. Il nome dell'attributo ''Version'' in C++."
 type: docs
 weight: 6200
 url: /it/cpp/system.net/cookie/versionattributename/

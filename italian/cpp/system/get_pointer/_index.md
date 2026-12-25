@@ -4,7 +4,7 @@ linktitle: "get_pointer"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::get_pointer. Ottiene l'oggetto referenziato dallo smart pointer in C++."
 type: docs
-weight: 21200
+weight: 22900
 url: /it/cpp/system/get_pointer/
 ---
 ## System::get_pointer method

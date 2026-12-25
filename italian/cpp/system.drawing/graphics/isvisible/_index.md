@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::IsVisible metodo"
+title: "Metodo System::Drawing::Graphics::IsVisible"
 linktitle: "IsVisible"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics::IsVisible metodo. NON IMPLEMENTATO in C++."
+description: "Metodo System::Drawing::Graphics::IsVisible. NON IMPLEMENTATO in C++."
 type: docs
 weight: 6300
 url: /it/cpp/system.drawing/graphics/isvisible/

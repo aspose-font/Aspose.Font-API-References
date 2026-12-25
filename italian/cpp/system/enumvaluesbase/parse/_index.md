@@ -1,8 +1,8 @@
 ---
-title: "System::EnumValuesBase::Parse metodo"
+title: "Metodo System::EnumValuesBase::Parse"
 linktitle: "Analizza"
 second_title: "Aspose.Font per C++"
-description: "System::EnumValuesBase::Parse metodo. Restituisce un oggetto che rappresenta un valore di costante di enumerazione del tipo di enumerazione specificato con il nome specificato in C++."
+description: "Metodo System::EnumValuesBase::Parse. Restituisce un oggetto che rappresenta il valore di una costante di enumerazione del tipo di enumerazione specificato con il nome specificato in C++."
 type: docs
 weight: 400
 url: /it/cpp/system/enumvaluesbase/parse/
@@ -20,8 +20,8 @@ static SharedPtr<Object> System::EnumValuesBase::Parse(const TypeInfo &type, con
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | type | const TypeInfo\& | L'oggetto [TypeInfo](../../typeinfo/) che rappresenta il tipo del valore di enumerazione da restituire |
-| str | const String\& | Il nome della costante enum |
-| ignoreCase | bool | Specifica se il case deve essere ignorato quando si interpreta il nome della costante enum. |
+| str | const String\\& | Il nome della costante enum |
+| ignoreCase | bool | Specifica se il caso deve essere ignorato durante l'interpretazione del nome della costante enum |
 
 ### ReturnValue
 

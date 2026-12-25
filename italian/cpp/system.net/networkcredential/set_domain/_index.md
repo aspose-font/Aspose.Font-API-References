@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::set_Domain method"
+title: "System::Net::NetworkCredential::set_Domain metodo"
 linktitle: "set_Domain"
 second_title: "Aspose.Font per C++"
-description: "System::Net::NetworkCredential::set_Domain method. Imposta il dominio che verifica le credenziali in C++."
+description: "System::Net::NetworkCredential::set_Domain metodo. Imposta il dominio che verifica le credenziali in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.net/networkcredential/set_domain/

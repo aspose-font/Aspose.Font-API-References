@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::get_Elements metodo"
 linktitle: "get_Elements"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::Matrix::get_Elements metodo. Restituisce un array contenente gli elementi della matrice nell'ordine seguente: m11, m12, m21, m22, dx, dy in C++."
+description: "System::Drawing::Drawing2D::Matrix::get_Elements metodo. Restituisce un array contenente gli elementi della matrice nel seguente ordine: m11, m12, m21, m22, dx, dy in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing.drawing2d/matrix/get_elements/

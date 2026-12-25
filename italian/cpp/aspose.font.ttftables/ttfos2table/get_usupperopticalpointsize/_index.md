@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfos2table/get_usupperopticalpointsize/
 ## TtfOs2Table::get_USUpperOpticalPointSize method
 
 
-Ottiene il valore di USUpperOpticalPointSize.
+Ottiene il valore USUpperOpticalPointSize.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfOs2Table::get_USUpperOpticalPointSize() const

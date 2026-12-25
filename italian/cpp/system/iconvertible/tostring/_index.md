@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IConvertible::ToString"
+title: "System::IConvertible::ToString metodo"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IConvertible::ToString. Analogo al metodo C# Object.ToString(). Consente la conversione di oggetti personalizzati in stringa in C++."
+description: "System::IConvertible::ToString metodo. Analogo al C# Object.ToString() metodo. Consente la conversione di oggetti personalizzati in stringa in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system/iconvertible/tostring/
@@ -10,7 +10,7 @@ url: /it/cpp/system/iconvertible/tostring/
 ## IConvertible::ToString() const method
 
 
-Analogo al metodo C# [Object.ToString()](../../object/tostring/). Consente la conversione di oggetti personalizzati in stringa.
+Analogo del metodo C# [Object.ToString()](../../object/tostring/). Consente di convertire oggetti personalizzati in stringa.
 
 ```cpp
 virtual String System::Object::ToString() const
@@ -30,7 +30,7 @@ virtual String System::Object::ToString() const
 ## IConvertible::ToString(System::SharedPtr\<System::IFormatProvider\>) method
 
 
-Converte il valore di questa istanza in un [System::String](../../string/) equivalente utilizzando le informazioni di formattazione specifiche della cultura specificata.
+Converte il valore di questa istanza in un equivalente [System::String](../../string/) utilizzando le informazioni di formattazione specifiche per la cultura specificate.
 
 ```cpp
 virtual System::String System::IConvertible::ToString(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -39,11 +39,11 @@ virtual System::String System::IConvertible::ToString(System::SharedPtr<System::
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| provider | System::SharedPtr\<System::IFormatProvider\> | Una implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
+| provider | System::SharedPtr\<System::IFormatProvider\> | Un'implementazione dell'interfaccia [System::IFormatProvider](../../iformatprovider/) che fornisce informazioni di formattazione specifiche della cultura. |
 
 ### ReturnValue
 
-Un'istanza di [System::String](../../string/) equivalente al valore di questa istanza.
+Un'istanza [System::String](../../string/) equivalente al valore di questa istanza.
 
 ## Vedi anche
 

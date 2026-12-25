@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/httpresponseheaders/set_age/
 ## HttpResponseHeaders::set_Age method
 
 
-Imposta un valore per l'intestazione 'Age'.
+Imposta un valore dell'intestazione 'Age'.
 
 ```cpp
 void System::Net::Http::Headers::HttpResponseHeaders::set_Age(Nullable<TimeSpan> value)

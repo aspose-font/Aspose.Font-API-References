@@ -1,8 +1,8 @@
 ---
-title: "Metodo IndexOf di System::Data::DataColumnCollection"
+title: "Metodo System::Data::DataColumnCollection::IndexOf"
 linktitle: "IndexOf"
 second_title: "Aspose.Font per C++"
-description: "Metodo IndexOf di System::Data::DataColumnCollection. Cerca la colonna nella collezione in C++."
+description: "Metodo System::Data::DataColumnCollection::IndexOf. Cerca la colonna nella raccolta in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data/datacolumncollection/indexof/
@@ -10,7 +10,7 @@ url: /it/cpp/system.data/datacolumncollection/indexof/
 ## DataColumnCollection::IndexOf method
 
 
-Cerca la colonna nella collezione.
+Cerca la colonna nella raccolta.
 
 ```cpp
 int32_t System::Data::DataColumnCollection::IndexOf(const System::String &columnName)

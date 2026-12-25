@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::ReadElementContentAsFloat"
+title: "System::Xml::XmlReader::ReadElementContentAsFloat metodo"
 linktitle: "ReadElementContentAsFloat"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::ReadElementContentAsFloat. Legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a precisione singola in C++."
+description: "System::Xml::XmlReader::ReadElementContentAsFloat metodo. Legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a precisione singola in C++."
 type: docs
 weight: 5900
 url: /it/cpp/system.xml/xmlreader/readelementcontentasfloat/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlreader/readelementcontentasfloat/
 ## XmlReader::ReadElementContentAsFloat() method
 
 
-Legge l'elemento corrente e restituisce il contenuto come un numero a virgola mobile a precisione singola.
+Legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a precisione singola.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadElementContentAsFloat()
@@ -29,7 +29,7 @@ Il contenuto dell'elemento come numero a virgola mobile a precisione singola.
 ## XmlReader::ReadElementContentAsFloat(String, String) method
 
 
-Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come un numero a virgola mobile a precisione singola.
+Verifica che il nome locale e l'URI dello spazio dei nomi specificati corrispondano a quelli dell'elemento corrente, quindi legge l'elemento corrente e restituisce il contenuto come numero a virgola mobile a precisione singola.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadElementContentAsFloat(String localName, String namespaceURI)

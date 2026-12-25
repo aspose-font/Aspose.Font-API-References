@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly classe"
+title: "classe System::Reflection::Assembly"
 linktitle: "Assembly"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::Assembly classe. Classe di riflessione che descrive l'assembly. Il supporto è limitato poiché le regole sono abbastanza diverse tra C# e C++. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "classe System::Reflection::Assembly. Classe di riflessione che descrive l'assembly. Il supporto è limitato poiché le regole sono abbastanza diverse tra C# e C++. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.reflection/assembly/

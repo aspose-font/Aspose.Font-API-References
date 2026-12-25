@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale metodo"
 linktitle: "get_WidthScale"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale metodo. Restituisce la scala di questo cappuccio personalizzato in C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::get_WidthScale metodo. Restituisce la scala di questo cap personalizzato in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.drawing.drawing2d/customlinecap/get_widthscale/

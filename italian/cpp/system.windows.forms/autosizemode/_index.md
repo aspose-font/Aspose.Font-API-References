@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::AutoSizeMode enumerazione"
+title: "System::Windows::Forms::AutoSizeMode enum"
 linktitle: "AutoSizeMode"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::AutoSizeMode enumerazione. Definisce come funziona l'autosize in C++."
+description: "System::Windows::Forms::AutoSizeMode enum. Definisce come funziona l'autodimensionamento in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.windows.forms/autosizemode/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TransformationMatrix::set_TY metodo"
+title: "Metodo Aspose::Font::TransformationMatrix::set_TY"
 linktitle: "set_TY"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TransformationMatrix::set_TY metodo. Imposta il valore della matrice di trasformazione TY in C++."
+description: "Metodo Aspose::Font::TransformationMatrix::set_TY. Imposta il valore della matrice di trasformazione TY in C++."
 type: docs
 weight: 1600
 url: /it/cpp/aspose.font/transformationmatrix/set_ty/

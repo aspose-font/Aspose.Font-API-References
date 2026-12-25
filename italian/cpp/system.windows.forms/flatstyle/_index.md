@@ -21,8 +21,8 @@ enum class FlatStyle
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Flat | 0 | [Control](../control/) è disegnato piatto. |
-| Popup | 1 | [Control](../control/) è disegnato piatto a meno che il mouse non si muova sopra di esso quando è disegnato in stile 3D. |
-| Standard | 2 | [Control](../control/) è disegnato in stile 3D. |
+| Popup | 1 | [Control](../control/) è disegnato piatto a meno che il mouse non si muova sopra di esso quando è disegnato 3D-like. |
+| Standard | 2 | [Control](../control/) è disegnato 3D-like. |
 | System | 3 | Lo stile è controllato dal sistema operativo. |
 
 ## Vedi anche

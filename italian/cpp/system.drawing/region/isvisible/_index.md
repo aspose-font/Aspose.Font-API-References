@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Region::IsVisible method"
+title: "System::Drawing::Region::IsVisible metodo"
 linktitle: "IsVisible"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Region::IsVisible method. Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente in C++."
+description: "System::Drawing::Region::IsVisible metodo. Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.drawing/region/isvisible/
@@ -30,7 +30,7 @@ bool System::Drawing::Region::IsVisible(const Point &point) const
 ## Region::IsVisible(const Point\&, const SharedPtr\<Graphics\>\&) const method
 
 
-Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata.
+Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Point &point, const SharedPtr<Graphics> &graphics) const
@@ -46,7 +46,6 @@ bool System::Drawing::Region::IsVisible(const Point &point, const SharedPtr<Grap
 
 * Class [Point](../../point/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -73,7 +72,7 @@ bool System::Drawing::Region::IsVisible(const PointF &point) const
 ## Region::IsVisible(const PointF\&, const SharedPtr\<Graphics\>\&) const method
 
 
-Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata.
+Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const PointF &point, const SharedPtr<Graphics> &graphics) const
@@ -89,14 +88,13 @@ bool System::Drawing::Region::IsVisible(const PointF &point, const SharedPtr<Gra
 
 * Class [PointF](../../pointf/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Region::IsVisible(const Rectangle\&) method
 
 
-Determina se una parte del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente.
+Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Rectangle &rect)
@@ -116,7 +114,7 @@ bool System::Drawing::Region::IsVisible(const Rectangle &rect)
 ## Region::IsVisible(const Rectangle\&, const SharedPtr\<Graphics\>\&) method
 
 
-Determina se una parte del rettangolo specificato è contenuta all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata.
+Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Rectangle &rect, const SharedPtr<Graphics> &graphics)
@@ -132,14 +130,13 @@ bool System::Drawing::Region::IsVisible(const Rectangle &rect, const SharedPtr<G
 
 * Class [Rectangle](../../rectangle/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Region::IsVisible(const RectangleF\&) method
 
 
-Determina se una parte del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente.
+Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const RectangleF &rect)
@@ -159,7 +156,7 @@ bool System::Drawing::Region::IsVisible(const RectangleF &rect)
 ## Region::IsVisible(const RectangleF\&, const SharedPtr\<Graphics\>\&) method
 
 
-Determina se una parte del rettangolo specificato è contenuta all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata.
+Determina se una qualsiasi porzione del rettangolo specificato è contenuta nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const RectangleF &rect, const SharedPtr<Graphics> &graphics)
@@ -175,7 +172,6 @@ bool System::Drawing::Region::IsVisible(const RectangleF &rect, const SharedPtr<
 
 * Class [RectangleF](../../rectanglef/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -202,7 +198,7 @@ bool System::Drawing::Region::IsVisible(float x, float y) const
 ## Region::IsVisible(float, float, const SharedPtr\<Graphics\>\&) const method
 
 
-Determina se il punto specificato è contenuto all'interno della regione rappresentata dall'oggetto corrente usando la grafica specificata.
+Determina se il punto specificato è contenuto nella regione rappresentata dall'oggetto corrente utilizzando la grafica specificata.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(float x, float y, const SharedPtr<Graphics> &graphics) const
@@ -218,7 +214,6 @@ bool System::Drawing::Region::IsVisible(float x, float y, const SharedPtr<Graphi
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

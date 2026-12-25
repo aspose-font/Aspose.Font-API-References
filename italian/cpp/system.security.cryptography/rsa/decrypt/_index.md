@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::Decrypt(ByteArrayPtr d
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| data | ByteArrayPtr | [Byte](../../../system/byte/) array da decrittare. |
+| data | ByteArrayPtr | array di [Byte](../../../system/byte/) da decrittare. |
 | padding | SharedPtr\<RSAEncryptionPadding\> | Modalità di padding. |
 
 ### ReturnValue

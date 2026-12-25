@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics class"
 linktitle: "Graphics"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Graphics class. Rappresenta una superficie di disegno. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Drawing::Graphics class. Rappresenta una superficie di disegno. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing/graphics/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/graphics/
 ## Graphics class
 
 
-Rappresenta una superficie di disegno. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta una superficie di disegno. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class Graphics : public virtual System::Object
@@ -35,8 +35,8 @@ class Graphics : public virtual System::Object
 | [DrawBezier](./drawbezier/)(const SharedPtr\<Pen\>\&, const Point\&, const Point\&, const Point\&, const Point\&) | NON IMPLEMENTATO. |
 | [DrawBezier](./drawbezier/)(const SharedPtr\<Pen\>\&, const PointF\&, const PointF\&, const PointF\&, const PointF\&) | NON IMPLEMENTATO. |
 | [DrawBezier](./drawbezier/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float, float, float) | NON IMPLEMENTATO. |
-| [DrawBeziers](./drawbeziers/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) | Disegna una serie di spline di Bézier usando la penna specificata. |
-| [DrawBeziers](./drawbeziers/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) | Disegna una serie di spline di Bézier usando la penna specificata. |
+| [DrawBeziers](./drawbeziers/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) | Disegna una serie di spline di Bezier usando la penna specificata. |
+| [DrawBeziers](./drawbeziers/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) | Disegna una serie di spline di Bezier usando la penna specificata. |
 | [DrawClosedCurve](./drawclosedcurve/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&, float, Drawing2D::FillMode) | Disegna una spline chiusa usando la penna specificata. |
 | [DrawClosedCurve](./drawclosedcurve/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&, float, Drawing2D::FillMode) | Disegna una spline chiusa usando la penna specificata. |
 | [DrawCurve](./drawcurve/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&, float) | Disegna una spline usando la penna specificata. |
@@ -142,7 +142,7 @@ class Graphics : public virtual System::Object
 | static [FromHwnd](./fromhwnd/)(IntPtr) | NON IMPLEMENTATO. |
 | static [FromHwndInternal](./fromhwndinternal/)(IntPtr) | NON IMPLEMENTATO. |
 | static [FromImage](./fromimage/)(const SharedPtr\<Image\>\&) | Crea un nuovo oggetto [Graphics](./) dall'immagine specificata. |
-| [get_Clip](./get_clip/)() | Restituisce un oggetto [Region](../region/) che rappresenta una regione che limita l'area di disegno della superficie di disegno rappresentata dall'attuale oggetto [Graphics](./). |
+| [get_Clip](./get_clip/)() | Restituisce un oggetto [Region](../region/) che rappresenta una regione che limita l'area di disegno della superficie di disegno rappresentata dall'oggetto [Graphics](./) corrente. |
 | [get_ClipBounds](./get_clipbounds/)() const | Restituisce un rettangolo che delimita l'area di ritaglio della superficie rappresentata dall'oggetto corrente. |
 | [get_CompositingMode](./get_compositingmode/)() | Restituisce un valore che indica come le immagini composte vengono disegnate sulla superficie rappresentata dall'oggetto corrente. |
 | [get_CompositingQuality](./get_compositingquality/)() | Restituisce un valore che indica il livello di qualità utilizzato durante la composizione delle immagini. |
@@ -151,22 +151,22 @@ class Graphics : public virtual System::Object
 | [get_InterpolationMode](./get_interpolationmode/)() | Restituisce un valore che indica la modalità di interpolazione associata all'oggetto corrente. |
 | [get_IsClipEmpty](./get_isclipempty/)() const | NON IMPLEMENTATO. |
 | [get_IsVisibleClipEmpty](./get_isvisibleclipempty/)() const | NON IMPLEMENTATO. |
-| [get_PageScale](./get_pagescale/)() const | Restituisce la scala tra unità del mondo e unità di pagina per l'attuale oggetto [Graphics](./). |
+| [get_PageScale](./get_pagescale/)() const | Restituisce la scala tra le unità del mondo e le unità della pagina per l'oggetto [Graphics](./) corrente. |
 | [get_PageUnit](./get_pageunit/)() const | Restituisce le unità di misura utilizzate per le coordinate di pagina sulla superficie rappresentata dall'oggetto corrente. |
 | [get_PixelOffsetMode](./get_pixeloffsetmode/)() | Restituisce un valore che indica come i pixel sono spostati durante il rendering sulla superficie rappresentata dall'oggetto corrente. |
-| [get_RenderingOrigin](./get_renderingorigin/)() const | Restituisce un oggetto [Point](../point/) che rappresenta l'origine del rendering dell'attuale oggetto [Graphics](./) per la dithering e per i pennelli a tratteggio. |
-| [get_SmoothingMode](./get_smoothingmode/)() | Restituisce un valore che indica la modalità di smussatura usata durante il rendering sulla superficie rappresentata dall'oggetto corrente. |
+| [get_RenderingOrigin](./get_renderingorigin/)() const | Restituisce un oggetto [Point](../point/) che rappresenta l'origine del rendering dell'oggetto [Graphics](./) corrente per la dithering e per i pennelli a tratteggio. |
+| [get_SmoothingMode](./get_smoothingmode/)() | Restituisce un valore che indica una modalità di smorzamento utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente. |
 | [get_TextContrast](./get_textcontrast/)() const | NON IMPLEMENTATO. |
 | [get_TextRenderingHint](./get_textrenderinghint/)() | Restituisce un valore che indica la qualità del rendering del testo. |
-| [get_Transform](./get_transform/)() | Restituisce la trasformazione geometrica del mondo per l'attuale oggetto [Graphics](./). |
-| [get_VisibleClipBounds](./get_visibleclipbounds/)() const | Restituisce l'oggetto [RectangleF](../rectanglef/) che rappresenta un rettangolo di delimitazione della regione di ritaglio visibile dell'attuale oggetto [Graphics](./). |
+| [get_Transform](./get_transform/)() | Restituisce la trasformazione geometrica del mondo per l'oggetto [Graphics](./) corrente. |
+| [get_VisibleClipBounds](./get_visibleclipbounds/)() const | Restituisce l'oggetto [RectangleF](../rectanglef/) che rappresenta un rettangolo di delimitazione della regione di ritaglio visibile dell'oggetto [Graphics](./) corrente. |
 | [GetHdc](./gethdc/)() | NON IMPLEMENTATO. |
 | [GetNearestColor](./getnearestcolor/)(Color) | NON IMPLEMENTATO. |
 | [GetSkCanvas](./getskcanvas/)() const |  |
 | [IntersectClip](./intersectclip/)(const System::SharedPtr\<Region\>\&) | Aggiorna la regione di ritaglio di questo oggetto all'intersezione del ritaglio corrente e del ritaglio specificato. |
 | [IntersectClip](./intersectclip/)(System::Drawing::RectangleF) | Aggiorna la regione di ritaglio di questo oggetto all'intersezione del ritaglio corrente e del ritaglio specificato. |
 | [IntersectClip](./intersectclip/)(System::Drawing::Rectangle) | Aggiorna la regione di ritaglio di questo oggetto all'intersezione del ritaglio corrente e del ritaglio specificato. |
-| [IsVisible](./isvisible/)(Point) | Determina se il punto specificato è contenuto nella regione di ritaglio visibile dell'attuale oggetto [Graphics](./). |
+| [IsVisible](./isvisible/)(Point) | Determina se il punto specificato è contenuto nella regione di ritaglio visibile dell'oggetto [Graphics](./) corrente. |
 | [IsVisible](./isvisible/)(PointF) | NON IMPLEMENTATO. |
 | [IsVisible](./isvisible/)(Rectangle) | NON IMPLEMENTATO. |
 | [IsVisible](./isvisible/)(RectangleF) | NON IMPLEMENTATO. |
@@ -174,32 +174,32 @@ class Graphics : public virtual System::Object
 | [IsVisible](./isvisible/)(float, float) | NON IMPLEMENTATO. |
 | [IsVisible](./isvisible/)(float, float, float, float) | NON IMPLEMENTATO. |
 | [IsVisible](./isvisible/)(int32_t, int32_t, int32_t, int32_t) | NON IMPLEMENTATO. |
-| [MeasureCharacterRanges](./measurecharacterranges/)(const System::String\&, const SharedPtr\<Font\>\&, RectangleF, const SharedPtr\<StringFormat\>\&) | Restituisce un array di regioni, ognuna delle quali delimita le posizioni dei caratteri nella stringa specificata. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const | Restituisce la dimensione della stringa specificata quando viene disegnata con il carattere specificato nel formato specificato. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const | Restituisce la dimensione della stringa specificata quando viene disegnata con il carattere specificato nel formato specificato. |
+| [MeasureCharacterRanges](./measurecharacterranges/)(const System::String\&, const SharedPtr\<Font\>\&, RectangleF, const SharedPtr\<StringFormat\>\&) | Restituisce un array di regioni ciascuna delle quali delimita le posizioni dei caratteri nella stringa specificata. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const | Restituisce la dimensione della stringa specificata quando disegnata nel font specificato nel formato specificato. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const | Restituisce la dimensione della stringa specificata quando disegnata nel font specificato nel formato specificato. |
 | [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&, int\&, int\&) const | NON IMPLEMENTATO. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const | Restituisce la dimensione della stringa specificata quando viene disegnata con il carattere specificato nel formato specificato. |
-| [MultiplyTransform](./multiplytransform/)(const SharedPtr\<Drawing2D::Matrix\>\&, Drawing2D::MatrixOrder) | Moltiplica la matrice di trasformazione globale dell'oggetto [Graphics](./) corrente per la matrice specificata. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const | Restituisce la dimensione della stringa specificata quando disegnata nel font specificato nel formato specificato. |
+| [MultiplyTransform](./multiplytransform/)(const SharedPtr\<Drawing2D::Matrix\>\&, Drawing2D::MatrixOrder) | Moltiplica la matrice di trasformazione mondiale dell'oggetto [Graphics](./) corrente per la matrice specificata. |
 | [ReleaseHdc](./releasehdc/)() | NON IMPLEMENTATO. |
 | [ReleaseHdc](./releasehdc/)(IntPtr) | NON IMPLEMENTATO. |
-| [ResetClip](./resetclip/)() | Reimposta la regione di ritaglio per questo oggetto grafico a una regione infinita. |
-| [ResetTransform](./resettransform/)() | Reimposta la matrice di trasformazione globale dell'oggetto corrente in modo che diventi una matrice identità. |
+| [ResetClip](./resetclip/)() | Reimposta la regione di ritaglio per questa grafica a una regione infinita. |
+| [ResetTransform](./resettransform/)() | Reimposta la matrice di trasformazione mondiale dell'oggetto corrente in modo che diventi una matrice identità. |
 | [Restore](./restore/)(const SharedPtr\<Drawing2D::GraphicsState\>\&) | Ripristina lo stato di questo oggetto dallo stato salvato. |
-| [RotateTransform](./rotatetransform/)(float, Drawing2D::MatrixOrder) | Applica la rotazione specificata alla matrice di trasformazione globale dell'oggetto [Graphics](./) corrente nell'ordine specificato. |
+| [RotateTransform](./rotatetransform/)(float, Drawing2D::MatrixOrder) | Applica la rotazione specificata alla matrice di trasformazione mondiale dell'oggetto [Graphics](./) corrente nell'ordine specificato. |
 | [Save](./save/)() | Salva lo stato corrente di questo oggetto e restituisce lo stato salvato. |
-| [ScaleTransform](./scaletransform/)(float, float, Drawing2D::MatrixOrder) | Applica il vettore di scala specificato alla matrice di trasformazione globale dell'oggetto corrente. |
+| [ScaleTransform](./scaletransform/)(float, float, Drawing2D::MatrixOrder) | Applica il vettore di scala specificato alla matrice di trasformazione mondiale dell'oggetto corrente. |
 | [set_Clip](./set_clip/)(const SharedPtr\<Region\>\&) | Imposta una regione che limita l'area di disegno della superficie di disegno rappresentata dall'oggetto corrente. |
-| [set_CompositingMode](./set_compositingmode/)(Drawing2D::CompositingMode) | Imposta un valore che specifica come le immagini composite vengono disegnate sulla superficie rappresentata dall'oggetto corrente. |
+| [set_CompositingMode](./set_compositingmode/)(Drawing2D::CompositingMode) | Imposta un valore che specifica come le immagini composte vengono disegnate sulla superficie rappresentata dall'oggetto corrente. |
 | [set_CompositingQuality](./set_compositingquality/)(Drawing2D::CompositingQuality) | Imposta un valore che specifica il livello di qualità da utilizzare durante la composizione delle immagini. |
 | [set_InterpolationMode](./set_interpolationmode/)(Drawing2D::InterpolationMode) | Imposta un valore che indica la modalità di interpolazione associata all'oggetto corrente. |
-| [set_PageScale](./set_pagescale/)(float) | Imposta la scala tra le unità del mondo e le unità di pagina per l'oggetto [Graphics](./) corrente. |
+| [set_PageScale](./set_pagescale/)(float) | Imposta la scala tra unità mondiali e unità di pagina per l'oggetto [Graphics](./) corrente. |
 | [set_PageUnit](./set_pageunit/)(GraphicsUnit) | Imposta le unità di misura utilizzate per le coordinate di pagina sulla superficie rappresentata dall'oggetto corrente. |
 | [set_PixelOffsetMode](./set_pixeloffsetmode/)(Drawing2D::PixelOffsetMode) | Imposta un valore che specifica come i pixel devono essere spostati durante il rendering sulla superficie rappresentata dall'oggetto corrente. |
 | [set_RenderingOrigin](./set_renderingorigin/)(Point) | Imposta un oggetto [Point](../point/) che specifica l'origine del rendering dell'oggetto [Graphics](./) corrente per la dithering e per i pennelli a tratteggio. |
-| [set_SmoothingMode](./set_smoothingmode/)(Drawing2D::SmoothingMode) | Imposta un valore che specifica una modalità di smoothing utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente. |
+| [set_SmoothingMode](./set_smoothingmode/)(Drawing2D::SmoothingMode) | Imposta un valore che specifica una modalità di smorzamento utilizzata durante il rendering sulla superficie rappresentata dall'oggetto corrente. |
 | [set_TextContrast](./set_textcontrast/)(int32_t) | NON IMPLEMENTATO. |
 | [set_TextRenderingHint](./set_textrenderinghint/)(Text::TextRenderingHint) | Imposta un valore che specifica la qualità del rendering del testo. |
-| [set_Transform](./set_transform/)(const SharedPtr\<Drawing2D::Matrix\>\&) | Imposta la trasformazione geometrica globale per l'oggetto [Graphics](./) corrente. |
+| [set_Transform](./set_transform/)(const SharedPtr\<Drawing2D::Matrix\>\&) | Imposta la trasformazione geometrica mondiale per l'oggetto [Graphics](./) corrente. |
 | [SetClip](./setclip/)(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) | Imposta la regione di ritaglio della superficie di disegno rappresentata dall'oggetto [Graphics](./) corrente al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la regione specificata. |
 | [SetClip](./setclip/)(Rectangle, Drawing2D::CombineMode) | Imposta la regione di ritaglio della superficie di disegno rappresentata dall'oggetto [Graphics](./) corrente al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la regione specificata. |
 | [SetClip](./setclip/)(RectangleF, Drawing2D::CombineMode) | Imposta la regione di ritaglio della superficie di disegno rappresentata dall'oggetto [Graphics](./) corrente al risultato dell'operazione specificata che combina la regione di ritaglio corrente e la regione specificata. |
@@ -209,14 +209,14 @@ class Graphics : public virtual System::Object
 | [TransformPoints](./transformpoints/)(Drawing2D::CoordinateSpace, Drawing2D::CoordinateSpace, const ArrayPtr\<System::Drawing::PointF\>\&) | NON IMPLEMENTATO. |
 | [TranslateClip](./translateclip/)(int, int) | NON IMPLEMENTATO. |
 | [TranslateClip](./translateclip/)(float, float) | NON IMPLEMENTATO. |
-| [TranslateTransform](./translatetransform/)(float, float, Drawing2D::MatrixOrder) | Applica il vettore di traslazione specificato alla matrice di trasformazione globale dell'oggetto [Graphics](./) corrente. |
+| [TranslateTransform](./translatetransform/)(float, float, Drawing2D::MatrixOrder) | Applica il vettore di traslazione specificato alla matrice di trasformazione mondiale dell'oggetto [Graphics](./) corrente. |
 | [~Graphics](./~graphics/)() |  |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
-| [DrawImageAbort](./drawimageabort/) | Il tipo di un oggetto funzione di callback utilizzato come argomento per il metodo DrawImage. |
-| [EnumerateMetafileProc](./enumeratemetafileproc/) | Il tipo di un oggetto funzione di callback utilizzato come argomento per il metodo EnumerateMetafile. |
+| [DrawImageAbort](./drawimageabort/) | Il tipo di un oggetto funzione di callback usato come argomento per il metodo DrawImage. |
+| [EnumerateMetafileProc](./enumeratemetafileproc/) | Il tipo di un oggetto funzione di callback usato come argomento per il metodo EnumerateMetafile. |
 ## Vedi anche
 
 * Class [Object](../../system/object/)

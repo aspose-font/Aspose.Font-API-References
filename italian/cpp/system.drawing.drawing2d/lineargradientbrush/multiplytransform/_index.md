@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::MultiplyTransform(const Sh
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrice | const SharedPtr\<Matrix\>\& | La matrice con cui la matrice di trasformazione dell'oggetto corrente viene moltiplicata |
+| matrice | const SharedPtr\<Matrix\>\& | La matrice con cui la matrice di trasformazione dell'oggetto corrente è moltiplicata |
 | ordine | MatrixOrder | Specifica l'ordine dell'operazione |
 
 ## Vedi anche

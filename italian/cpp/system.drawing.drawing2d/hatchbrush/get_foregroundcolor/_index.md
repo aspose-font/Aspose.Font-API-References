@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Drawing2D::HatchBrush::get_ForegroundColor"
+title: "System::Drawing::Drawing2D::HatchBrush::get_ForegroundColor metodo"
 linktitle: "get_ForegroundColor"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Drawing2D::HatchBrush::get_ForegroundColor. Restituisce un valore che indica il colore di primo piano di questo pennello in C++."
+description: "System::Drawing::Drawing2D::HatchBrush::get_ForegroundColor metodo. Restituisce un valore che indica il colore di primo piano di questo pennello in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing.drawing2d/hatchbrush/get_foregroundcolor/

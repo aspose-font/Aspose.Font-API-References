@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_ValueList classe"
 linktitle: "_ValueList"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::_ValueList classe. Implementa l'elenco dei valori del dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e usare tale puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Collections::Generic::_ValueList classe. Implementa l'elenco dei valori del dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.collections.generic/_valuelist/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/_valuelist/
 ## _ValueList class
 
 
-Implementa l'elenco dei valori del dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usare tale puntatore per passarlo alle funzioni come argomento.
+Implementa l'elenco dei valori del dizionario. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 template<typename Dict>class _ValueList : public System::Collections::Generic::_ValueCollection<Dict>
@@ -28,7 +28,7 @@ template<typename Dict>class _ValueList : public System::Collections::Generic::_
 | virtual [idx_get](./idx_get/)(int) const | Ottiene il valore nella posizione specificata. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [TValue](./tvalue/) | Tipo valore. |
 

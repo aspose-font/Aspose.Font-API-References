@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ToFileTime metodo"
+title: "Metodo System::DateTimeOffset::ToFileTime"
 linktitle: "ToFileTime"
 second_title: "Aspose.Font per C++"
-description: "System::DateTimeOffset::ToFileTime metodo. Converte l'oggetto corrente nel file time di Windows in C++."
+description: "Metodo System::DateTimeOffset::ToFileTime. Converte l'oggetto corrente nel file time di Windows in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system/datetimeoffset/tofiletime/
@@ -19,7 +19,7 @@ int64_t System::DateTimeOffset::ToFileTime() const
 
 ### ReturnValue
 
-L'attuale oggetto [DateTimeOffset](../) espresso come file time di Windows.
+L'oggetto [DateTimeOffset](../) corrente espresso come file time di Windows.
 
 ## Vedi anche
 

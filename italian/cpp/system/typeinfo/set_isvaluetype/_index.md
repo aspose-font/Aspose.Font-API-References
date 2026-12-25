@@ -4,7 +4,7 @@ linktitle: "set_IsValueType"
 second_title: "Aspose.Font per C++"
 description: "System::TypeInfo::set_IsValueType metodo. Imposta un valore che indica se il Tipo è un tipo valore in C++."
 type: docs
-weight: 5000
+weight: 5400
 url: /it/cpp/system/typeinfo/set_isvaluetype/
 ---
 ## TypeInfo::set_IsValueType method

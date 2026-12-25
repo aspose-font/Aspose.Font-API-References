@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor"
+title: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr costruttore"
 linktitle: "GroupCollectionPtr"
 second_title: "Aspose.Font per C++"
-description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr constructor. Costruttore di puntatore nullo in C++."
+description: "System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr costruttore. Costruttore di puntatore nullo in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text.regularexpressions/groupcollectionptr/groupcollectionptr/
@@ -33,7 +33,7 @@ System::Text::RegularExpressions::GroupCollectionPtr::GroupCollectionPtr(const S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const SharedPtr\<GroupCollection\>\& | [Object](../../../system/object/) da riferire. |
+| obj | const SharedPtr\<GroupCollection\>\& | [Object](../../../system/object/) per riferimento. |
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "System::ReadOnlySpan::to_ReadOnlySpan metodo"
+title: "Metodo System::ReadOnlySpan::to_ReadOnlySpan"
 linktitle: "to_ReadOnlySpan"
 second_title: "Aspose.Font per C++"
-description: "System::ReadOnlySpan::to_ReadOnlySpan metodo. Converte un array in un ReadOnlySpan in C++."
+description: "Metodo System::ReadOnlySpan::to_ReadOnlySpan. Converte un array in un ReadOnlySpan in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/readonlyspan/to_readonlyspan/
@@ -27,7 +27,6 @@ Uno span di sola lettura che rappresenta l'array.
 
 ## Vedi anche
 
-* Class [ReadOnlySpan](../)
 * Class [ReadOnlySpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

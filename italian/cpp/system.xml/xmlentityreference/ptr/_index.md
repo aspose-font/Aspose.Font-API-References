@@ -13,7 +13,7 @@ url: /it/cpp/system.xml/xmlentityreference/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::XmlEntityReference::Ptr =  SharedPtr<XmlEntityReference>
+using System::Xml::XmlEntityReference::Ptr = SharedPtr<XmlEntityReference>
 ```
 
 ## Vedi anche

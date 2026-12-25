@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_ForestGreen"
+title: "System::Drawing::Pens::get_ForestGreen metodo"
 linktitle: "get_ForestGreen"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_ForestGreen. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF228B22 in C++."
+description: "System::Drawing::Pens::get_ForestGreen metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF228B22 in C++."
 type: docs
 weight: 4500
 url: /it/cpp/system.drawing/pens/get_forestgreen/

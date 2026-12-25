@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator"
+title: "System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator metodo"
 linktitle: "set_NumberDecimalSeparator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator. Imposta il separatore decimale in C++."
+description: "System::Globalization::NumberFormatInfo::set_NumberDecimalSeparator metodo. Imposta il separatore decimale in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.globalization/numberformatinfo/set_numberdecimalseparator/

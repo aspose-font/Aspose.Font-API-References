@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlQualifiedName::GetHashCode"
-linktitle: "OttieniCodiceHash"
+title: "System::Xml::XmlQualifiedName::GetHashCode metodo"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlQualifiedName::GetHashCode. Restituisce il codice hash per il XmlQualifiedName in C++."
+description: "System::Xml::XmlQualifiedName::GetHashCode metodo. Restituisce il codice hash per l'XmlQualifiedName in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml/xmlqualifiedname/gethashcode/

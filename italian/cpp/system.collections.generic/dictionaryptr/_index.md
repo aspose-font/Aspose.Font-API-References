@@ -2,7 +2,7 @@
 title: "Classe System::Collections::Generic::DictionaryPtr"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Collections::Generic::DictionaryPtr. Classe di puntatore al dizionario con overload degli operatori. Questo tipo è un puntatore per gestire la cancellazione di altri oggetti. Dovrebbe essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
+description: "Classe System::Collections::Generic::DictionaryPtr. Classe di puntatore al dizionario con overload degli operatori. Questo tipo è un puntatore per gestire l'eliminazione di altri oggetti. Deve essere allocato sullo stack e passato alle funzioni sia per valore sia per riferimento costante in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.collections.generic/dictionaryptr/
@@ -25,9 +25,9 @@ template<typename T,typename V>class DictionaryPtr : public System::SmartPtr<T0>
 
 | Metodo | Descrizione |
 | --- | --- |
-| [DictionaryPtr](./dictionaryptr/)() | Inizializza un puntatore nullo. |
+| [DictionaryPtr](./dictionaryptr/)() | Inizializza il puntatore nullo. |
 | [DictionaryPtr](./dictionaryptr/)(const SharedPtr\<Dictionary\<T, V\>\>\&) | Converte il tipo di puntatore. |
-| [operator[]](./operator[]/)(const X\&) const | Operatore di accesso per lavorare con la conversione del tipo di chiave. |
+| [operator[]](./operator[]/)(const X\&) const | Operatore di accesso per gestire la conversione del tipo di chiave. |
 | [operator[]](./operator[]/)(const T\&) const | Operatore di accesso. |
 
 ## Vedi anche

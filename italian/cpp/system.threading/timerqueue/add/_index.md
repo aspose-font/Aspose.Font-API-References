@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Threading::TimerQueue::Add"
-linktitle: "Add"
+title: "System::Threading::TimerQueue::Add metodo"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Threading::TimerQueue::Add. Registra il timer nella coda in C++."
+description: "System::Threading::TimerQueue::Add metodo. Registra il timer nella coda in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.threading/timerqueue/add/
@@ -19,7 +19,7 @@ bool System::Threading::TimerQueue::Add(Timer *timer)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| timer | Timer * | [Timer](../../timer/) da registrare. |
+| timer | Timer * | [Timer](../../timer/) per registrare. |
 
 ### ReturnValue
 

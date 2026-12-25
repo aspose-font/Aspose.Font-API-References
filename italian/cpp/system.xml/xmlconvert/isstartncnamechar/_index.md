@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlConvert::IsStartNCNameChar"
+title: "System::Xml::XmlConvert::IsStartNCNameChar metodo"
 linktitle: "IsStartNCNameChar"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlConvert::IsStartNCNameChar method. Verifica se il carattere fornito è un tipo di Start Name Character valido in C++."
+description: "System::Xml::XmlConvert::IsStartNCNameChar metodo. Verifica se il carattere passato è un tipo di Start Name Character valido in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.xml/xmlconvert/isstartncnamechar/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlconvert/isstartncnamechar/
 ## XmlConvert::IsStartNCNameChar method
 
 
-Verifica se il carattere fornito è un tipo di carattere di avvio nome valido.
+Verifica se il carattere passato è di tipo Start Name Character valido.
 
 ```cpp
 static bool System::Xml::XmlConvert::IsStartNCNameChar(char16_t ch)

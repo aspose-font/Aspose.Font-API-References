@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlParserContext::get_InternalSubset method"
+title: "System::Xml::XmlParserContext::get_InternalSubset metodo"
 linktitle: "get_InternalSubset"
 second_title: "Aspose.Font per C++"
 description: "System::Xml::XmlParserContext::get_InternalSubset metodo. Restituisce il sottoinsieme DTD interno in C++."

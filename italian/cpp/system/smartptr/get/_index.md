@@ -10,7 +10,7 @@ url: /it/cpp/system/smartptr/get/
 ## SmartPtr::get method
 
 
-Ottiene l'oggetto puntato.
+Restituisce l'oggetto puntato.
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::get() const

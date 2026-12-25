@@ -20,6 +20,5 @@ static System::SharedPtr<MeteredCountService> Aspose::Font::MeteredCountService:
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [MeteredCountService](../)
-* Class [MeteredCountService](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

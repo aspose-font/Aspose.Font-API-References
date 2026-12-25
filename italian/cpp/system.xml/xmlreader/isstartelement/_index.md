@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::IsStartElement"
+title: "System::Xml::XmlReader::IsStartElement metodo"
 linktitle: "IsStartElement"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::IsStartElement. Chiama XmlReader::MoveToContent e verifica se il nodo di contenuto corrente è un tag di inizio o un tag di elemento vuoto in C++."
+description: "System::Xml::XmlReader::IsStartElement metodo. Chiama XmlReader::MoveToContent e verifica se il nodo di contenuto corrente è un tag di inizio o un tag di elemento vuoto in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.xml/xmlreader/isstartelement/
@@ -63,7 +63,7 @@ virtual bool System::Xml::XmlReader::IsStartElement(String name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | Stringa | La stringa corrisponde al valore **Name** dell'elemento trovato. |
+| nome | Stringa | La stringa confrontata con il valore **Name** dell'elemento trovato. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbDataReader::Read metodo"
-linktitle: "Read"
+title: "Metodo System::Data::Common::DbDataReader::Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
-description: "System::Data::Common::DbDataReader::Read metodo. Legge il record successivo dal database in C++."
+description: "Metodo System::Data::Common::DbDataReader::Read. Legge il record successivo dal database in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data.common/dbdatareader/read/

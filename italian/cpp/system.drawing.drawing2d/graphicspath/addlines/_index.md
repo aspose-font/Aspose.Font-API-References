@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::AddLines metodo"
 linktitle: "AddLines"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddLines metodo. Aggiunge la serie specificata di segmenti di linea collegati al percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddLines metodo. Aggiunge la serie specificata di segmenti di linea connessi al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addlines/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/graphicspath/addlines/
 ## GraphicsPath::AddLines(const ArrayPtr\<Point\>\&) method
 
 
-Aggiunge la serie specificata di segmenti di linea collegati al percorso rappresentato dall'oggetto corrente.
+Aggiunge la serie specificata di segmenti di linea connessi al percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &points)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &p
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| punti | const ArrayPtr\<Point\>\& | Un array contenente i punti che specificano i segmenti di linea da aggiungere |
+| punti | const ArrayPtr\<Point\>\& | Un array contenente punti che specificano i segmenti di linea da aggiungere |
 
 ## Vedi anche
 
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &p
 ## GraphicsPath::AddLines(const ArrayPtr\<PointF\>\&) method
 
 
-Aggiunge la serie specificata di segmenti di linea collegati al percorso rappresentato dall'oggetto corrente.
+Aggiunge la serie specificata di segmenti di linea connessi al percorso rappresentato dall'oggetto corrente.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<PointF> &points)
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<PointF> &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| punti | const ArrayPtr\<PointF\>\& | Un array contenente i punti che specificano i segmenti di linea da aggiungere |
+| punti | const ArrayPtr\<PointF\>\& | Un array contenente punti che specificano i segmenti di linea da aggiungere |
 
 ## Vedi anche
 

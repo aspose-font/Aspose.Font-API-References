@@ -2,9 +2,9 @@
 title: "Metodo System::String::FromAscii"
 linktitle: "FromAscii"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::String::FromAscii. Crea una String da una stringa ASCII in C++."
+description: "Metodo System::String::FromAscii. Crea String da una stringa ASCII in C++."
 type: docs
-weight: 6700
+weight: 6800
 url: /it/cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
@@ -19,7 +19,7 @@ static String System::String::FromAscii(const char *asciiStr)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| asciiStr | const char * | Puntatore a stringa terminata da null codificata usando la codepage ASCII. |
+| asciiStr | const char * | Puntatore a stringa terminata da null codificata usando la pagina di codice ASCII. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static String System::String::FromAscii(const char *asciiStr)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| asciiStr | const char * | Puntatore a stringa codificata usando la codepage ASCII. |
+| asciiStr | const char * | Puntatore a stringa codificata usando la pagina di codice ASCII. |
 | len | int | Numero di caratteri da gestire. |
 
 ### ReturnValue
@@ -52,7 +51,6 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -68,7 +66,7 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| asciiStr | const std::string\& | Stringa codificata ASCII. |
+| asciiStr | const std::string\& | Stringa codificata in ASCII. |
 
 ### ReturnValue
 
@@ -76,7 +74,6 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 ## Vedi anche
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -19,7 +19,7 @@ bool System::DateTimeOffset::operator<(const DateTimeOffset &other) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | L'oggetto [DateTimeOffset](../) con cui confrontare l'oggetto corrente |
+| other | const DateTimeOffset\& | L'oggetto [DateTimeOffset](../) da confrontare con l'oggetto corrente |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Vero se il valore di data e ora rappresentato dall'oggetto corrente è precedent
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -46,11 +45,11 @@ bool System::DateTimeOffset::operator<(std::nullptr_t) const
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-titolo: System::DateTimeOffset::operator> metodo
-titoloLink: operator>
-second_title: Aspose.Font for C++
-description: 'System::DateTimeOffset::operator> method. Determina se l'oggetto corrente rappresenta il valore di data e ora che è successivo al valore rappresentato dall'oggetto DateTimeOffset specificato in C++.'
-type: docs
+title: System::DateTimeOffset::operator> metodo
+linktitle: operator>
+secondo_titolo: Aspose.Font per C++
+description: 'System::DateTimeOffset::operator> metodo. Determina se l'oggetto corrente rappresenta il valore di data e ora che è successivo al valore rappresentato dall'oggetto DateTimeOffset specificato in C++.'
+tipo: docs
 peso: 3900
 url: /cpp/system/datetimeoffset/operator_/
 ---
@@ -66,7 +65,7 @@ bool System::DateTimeOffset::operator>(const DateTimeOffset &other) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | const DateTimeOffset\& | L'oggetto [DateTimeOffset](../) con cui confrontare l'oggetto corrente |
+| other | const DateTimeOffset\& | L'oggetto [DateTimeOffset](../) da confrontare con l'oggetto corrente |
 
 ### ReturnValue
 
@@ -74,7 +73,6 @@ Vero se il valore di data e ora rappresentato dall'oggetto corrente è successiv
 
 ## Vedi anche
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

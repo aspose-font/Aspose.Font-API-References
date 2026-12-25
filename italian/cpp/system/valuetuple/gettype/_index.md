@@ -1,5 +1,5 @@
 ---
-title: "Metodo System::ValueTuple::GetType"
+title: "System::ValueTuple::GetType metodo"
 linktitle: "GetType"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo GetType della classe System::ValueTuple in C++."

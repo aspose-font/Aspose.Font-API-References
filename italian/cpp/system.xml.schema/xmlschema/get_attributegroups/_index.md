@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchema::get_AttributeGro
 
 ### ReturnValue
 
-Una raccolta [XmlSchemaObjectTable](../../xmlschemaobjecttable/) di tutti i gruppi di attributi globali nello schema.
+Una collezione [XmlSchemaObjectTable](../../xmlschemaobjecttable/) di tutti i gruppi di attributi globali nello schema.
 
 ## Vedi anche
 

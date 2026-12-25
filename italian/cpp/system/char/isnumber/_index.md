@@ -10,7 +10,7 @@ url: /it/cpp/system/char/isnumber/
 ## Char::IsNumber(char_t) method
 
 
-Determina se il carattere specificato è classificato come numero.
+Determina se il carattere specificato è classificato come un numero.
 
 ```cpp
 static bool System::Char::IsNumber(char_t c)
@@ -33,7 +33,7 @@ True se il carattere specificato è un numero, altrimenti - false
 ## Char::IsNumber(const char_t *, int) method
 
 
-Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come numero.
+Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come un numero.
 
 ```cpp
 static bool System::Char::IsNumber(const char_t *str, int idx)

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::OidGroup enum"
+title: "Enum System::Security::Cryptography::OidGroup"
 linktitle: "OidGroup"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::OidGroup enum. Identifica i gruppi OID di Windows in C++."
+description: "Enum System::Security::Cryptography::OidGroup. Identifica i gruppi OID di Windows in C++."
 type: docs
 weight: 5800
 url: /it/cpp/system.security.cryptography/oidgroup/
@@ -25,7 +25,7 @@ enum class OidGroup : int32_t
 | EncryptionAlgorithm | 2 | Gruppo rappresentato da CRYPT_ENCRYPT_ALG_OID_GROUP_ID. |
 | PublicKeyAlgorithm | 3 | Gruppo rappresentato da CRYPT_PUBKEY_ALG_OID_GROUP_ID. |
 | SignatureAlgorithm | 4 | Gruppo rappresentato da CRYPT_SIGN_ALG_OID_GROUP_ID. |
-| Attribute | 5 | Gruppo rappresentato da CRYPT_RDN_ATTR_OID_GROUP_ID. |
+| Attributo | 5 | Gruppo rappresentato da CRYPT_RDN_ATTR_OID_GROUP_ID. |
 | ExtensionOrAttribute | 6 | Gruppo rappresentato da CRYPT_EXT_OR_ATTR_OID_GROUP_ID. |
 | EnhancedKeyUsage | 7 | Gruppo rappresentato da CRYPT_ENHKEY_USAGE_OID_GROUP_ID. |
 | Policy | 8 | Gruppo rappresentato da CRYPT_POLICY_OID_GROUP_ID. |

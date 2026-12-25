@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Char::IsWhiteSpace"
+title: "System::Char::IsWhiteSpace metodo"
 linktitle: "IsWhiteSpace"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Char::IsWhiteSpace. Determina se il carattere specificato è classificato come carattere di spazio bianco in C++."
+description: "System::Char::IsWhiteSpace metodo. Determina se il carattere specificato è classificato come carattere di spazio bianco in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system/char/iswhitespace/
@@ -10,7 +10,7 @@ url: /it/cpp/system/char/iswhitespace/
 ## Char::IsWhiteSpace(char_t) method
 
 
-Determina se il carattere specificato è classificato come carattere di spazio bianco.
+Determina se il carattere specificato è classificato come un carattere di spazio bianco.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(char_t c)
@@ -33,7 +33,7 @@ True se il carattere specificato è un carattere di spazio bianco, altrimenti - 
 ## Char::IsWhiteSpace(const char_t *, int) method
 
 
-Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come carattere di spazio bianco.
+Determina se il carattere all'indice specificato nel buffer di caratteri specificato è classificato come un carattere di spazio bianco.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(const char_t *str, int idx)
@@ -57,7 +57,7 @@ True se il carattere all'indice specificato è un carattere di spazio bianco, al
 ## Char::IsWhiteSpace(const String\&, int) method
 
 
-Determina se il carattere all'indice specificato nella stringa specificata è classificato come carattere di spazio bianco.
+Determina se il carattere all'indice specificato nella stringa specificata è classificato come un carattere di spazio bianco.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(const String &str, int index)
@@ -66,8 +66,8 @@ static bool System::Char::IsWhiteSpace(const String &str, int index)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Una stringa |
-| indice | int | Un indice a base zero nella stringa specificata |
+| str | const String\\& | Una stringa |
+| indice | int | Un indice basato su zero nella stringa specificata |
 
 ### ReturnValue
 

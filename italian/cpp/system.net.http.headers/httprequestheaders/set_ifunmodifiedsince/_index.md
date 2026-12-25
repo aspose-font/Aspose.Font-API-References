@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince metodo"
+title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince method"
 linktitle: "set_IfUnmodifiedSince"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince metodo. Imposta un valore dell'intestazione ''If-Unmodified-Since'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfUnmodifiedSince method. Imposta un valore dell'intestazione ''If-Unmodified-Since'' in C++."
 type: docs
 weight: 4300
 url: /it/cpp/system.net.http.headers/httprequestheaders/set_ifunmodifiedsince/

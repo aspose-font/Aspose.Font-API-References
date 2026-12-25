@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::ClosePath classe"
+title: "classe Aspose::Font::RenderingPath::ClosePath"
 linktitle: "ClosePath"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::RenderingPath::ClosePath classe. Rappresenta l'operazione ClosePath in C++."
+description: "classe Aspose::Font::RenderingPath::ClosePath. Rappresenta l'operazione ClosePath in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.renderingpath/closepath/
@@ -26,8 +26,8 @@ class ClosePath : public Aspose::Font::RenderingPath::IPathSegment
 | [Copy](./copy/)() override | Crea una copia dell'oggetto segmento. |
 | [get_X](./get_x/)() const | Ottiene la coordinata x. |
 | [get_Y](./get_y/)() const | Ottiene la coordinata y. |
-| [Shift](./shift/)(double, double) override | Esegue uno spostamento per le coordinate x e y. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Trasforma le coordinate con la matrice di trasformazione. |
+| [Shift](./shift/)(double, double) override | Esegue lo spostamento per le coordinate x e y. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Trasforma le coordinate con la matrice di trasformazione. |
 ## Vedi anche
 
 * Class [IPathSegment](../ipathsegment/)

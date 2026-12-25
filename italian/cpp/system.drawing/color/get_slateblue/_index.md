@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Color::get_SlateBlue"
+title: "System::Drawing::Color::get_SlateBlue metodo"
 linktitle: "get_SlateBlue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Color::get_SlateBlue. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF6A5ACD in C++."
+description: "System::Drawing::Color::get_SlateBlue metodo. Restituisce un colore il cui valore ARGB in notazione esadecimale è #FF6A5ACD in C++."
 type: docs
 weight: 14600
 url: /it/cpp/system.drawing/color/get_slateblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SlateBlue()
 
 ## Vedi anche
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Globalization::KoreanCalendar::Clone"
-linktitle: "Clona"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Globalization::KoreanCalendar::Clone. Informazioni RTTI in C++."
 type: docs
@@ -23,7 +23,6 @@ Crea una copia dell'oggetto corrente e restituisce un puntatore condiviso a esso
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [KoreanCalendar](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

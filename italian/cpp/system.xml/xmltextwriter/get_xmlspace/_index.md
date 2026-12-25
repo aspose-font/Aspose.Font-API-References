@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_XmlSpace metodo"
+title: "Metodo System::Xml::XmlTextWriter::get_XmlSpace"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlTextWriter::get_XmlSpace metodo. Restituisce un XmlSpace che rappresenta l'ambito xml:space corrente in C++."
+description: "Metodo System::Xml::XmlTextWriter::get_XmlSpace. Restituisce un XmlSpace che rappresenta l'ambito xml:space corrente in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.xml/xmltextwriter/get_xmlspace/
@@ -24,9 +24,9 @@ Un [XmlSpace](../../xmlspace/) che rappresenta l'ambito **xml:space** corrente.
 |||
 |-|-|
 | Valore | Significato |
-| None | Questo è il valore predefinito se non esiste alcun ambito xml:space=\"default\". |
-| Predefinito | L'ambito corrente è xml:space=\"default\". |
-| Preserve | L'ambito corrente è xml:space=\"preserve\". |
+| Nessuno | Questo è il valore predefinito se non esiste alcun ambito xml:space. |
+| Default | L'ambito corrente è xml:space="default". |
+| Preserve | L'ambito corrente è xml:space="preserve". |
 
 ## Vedi anche
 

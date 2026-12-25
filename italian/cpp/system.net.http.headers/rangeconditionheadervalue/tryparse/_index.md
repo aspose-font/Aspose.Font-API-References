@@ -31,6 +31,5 @@ Vero quando l'analisi è completata con successo, altrimenti falso.
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [RangeConditionHeaderValue](../)
-* Class [RangeConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

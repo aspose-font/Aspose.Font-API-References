@@ -1,8 +1,8 @@
 ---
-title: "costruttore Aspose::Font::TransformationMatrix::TransformationMatrix"
+title: "Aspose::Font::TransformationMatrix::TransformationMatrix costruttore"
 linktitle: "TransformationMatrix"
 second_title: "Aspose.Font per C++"
-description: "costruttore Aspose::Font::TransformationMatrix::TransformationMatrix. Crea una matrice di trasformazione standard 1 a 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] in C++."
+description: "Aspose::Font::TransformationMatrix::TransformationMatrix costruttore. Crea una matrice di trasformazione standard 1 a 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0] in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font/transformationmatrix/transformationmatrix/

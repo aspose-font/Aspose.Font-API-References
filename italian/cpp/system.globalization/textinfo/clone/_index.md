@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::TextInfo::Clone"
-linktitle: "Clona"
+title: "System::Globalization::TextInfo::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::TextInfo::Clone metodo. Informazioni RTTI in C++."
+description: "System::Globalization::TextInfo::Clone method. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/textinfo/clone/
@@ -23,7 +23,6 @@ Crea una copia dell'oggetto corrente e restituisce un puntatore condiviso a esso
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

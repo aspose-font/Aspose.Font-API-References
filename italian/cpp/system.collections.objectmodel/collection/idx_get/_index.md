@@ -2,7 +2,7 @@
 title: "Metodo System::Collections::ObjectModel::Collection::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::Collection::idx_get metodo. Ottiene il valore all'indice specificato in C++."
+description: "Metodo System::Collections::ObjectModel::Collection::idx_get. Ottiene il valore all'indice specificato in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.collections.objectmodel/collection/idx_get/
@@ -19,7 +19,7 @@ virtual T System::Collections::ObjectModel::Collection<T>::idx_get(int index) co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere il valore. |
+| index | int | [Index](../../../system/index/) per ottenere il valore da. |
 
 ### ReturnValue
 

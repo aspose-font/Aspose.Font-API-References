@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::HashSet class"
+title: "classe System::Collections::Generic::HashSet"
 linktitle: "HashSet"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::HashSet class. Dichiarazione in avanti della classe HashSet in C++."
+description: "classe System::Collections::Generic::HashSet. Dichiarazione anticipata della classe HashSet in C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /it/cpp/system.collections.generic/hashset/
 ---
 ## HashSet class
 
 
-Dichiarazione in avanti della classe [HashSet](./).
+Dichiarazione anticipata della classe [HashSet](./).
 
 ```cpp
 template<typename T>class HashSet : public System::Collections::Generic::BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
@@ -26,7 +26,7 @@ template<typename T>class HashSet : public System::Collections::Generic::BaseSet
 | [HashSet](./hashset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Crea un hashset basato su valori enumerabili. |
 ## Typedefs
 
-| Typedef | Descrizione |
+| Definizione di tipo | Descrizione |
 | --- | --- |
 | [BaseType](./basetype/) | Tipo base. |
 | [ThisPtr](./thisptr/) | Tipo puntatore. |
@@ -34,7 +34,7 @@ template<typename T>class HashSet : public System::Collections::Generic::BaseSet
 ## Osservazioni
 
 
-Implementazione di set basata su hashing. Gli oggetti di questa classe dovrebbero essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Implementazione di set basata su hashing. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ## Vedi anche
 

@@ -1,8 +1,8 @@
 ---
-title: "Enum Aspose::Font::Renderers::RenderingUtils::LineSpacingType"
+title: "Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum"
 linktitle: "LineSpacingType"
 second_title: "Aspose.Font per C++"
-description: "Enum Aspose::Font::Renderers::RenderingUtils::LineSpacingType. Tipo di interlinea. Numero di pixel o percentuale dell'altezza del font in C++."
+description: "Aspose::Font::Renderers::RenderingUtils::LineSpacingType enum. Tipo di interlinea. Numero di pixel o percentuale dell'altezza del carattere in C++."
 type: docs
 weight: 300
 url: /it/cpp/aspose.font.renderers/renderingutils/linespacingtype/
@@ -21,7 +21,7 @@ enum class LineSpacingType
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Pixel | 0 | Il valore dell'interlinea è impostato in pixel. |
-| PercentOfFontHeight | 1 | Il valore dell'interlinea è impostato in percentuale dell'altezza del font. |
+| PercentOfFontHeight | 1 | Il valore dell'interlinea è impostato in percentuale dell'altezza del carattere. |
 
 ## Vedi anche
 

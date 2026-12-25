@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlTextReader::ReadChars"
+title: "System::Xml::XmlTextReader::ReadChars metodo"
 linktitle: "ReadChars"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlTextReader::ReadChars. Legge il contenuto testuale di un elemento in un buffer di caratteri. Questo metodo è progettato per leggere grandi flussi di testo incorporato richiamandolo più volte in C++."
+description: "System::Xml::XmlTextReader::ReadChars metodo. Legge il contenuto testuale di un elemento in un buffer di caratteri. Questo metodo è progettato per leggere grandi flussi di testo incorporato chiamandolo successivamente in C++."
 type: docs
 weight: 4600
 url: /it/cpp/system.xml/xmltextreader/readchars/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmltextreader/readchars/
 ## XmlTextReader::ReadChars method
 
 
-Legge il contenuto testuale di un elemento in un buffer di caratteri. Questo metodo è progettato per leggere grandi flussi di testo incorporato chiamandolo successivamente.
+Legge il contenuto testuale di un elemento in un buffer di caratteri. Questo metodo è progettato per leggere grandi flussi di testo incorporato richiamandolo più volte.
 
 ```cpp
 int32_t System::Xml::XmlTextReader::ReadChars(const ArrayPtr<char16_t> &buffer, int32_t index, int32_t count)

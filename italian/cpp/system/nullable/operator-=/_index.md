@@ -23,7 +23,7 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Un riferimento costante a un oggetto [Nullable](../) il cui valore rappresentato è usato come argomento a destra del [operator-=()](./) applicato al valore rappresentato dall'oggetto corrente. |
+| other | const Nullable\<T1\>\& | Un riferimento costante a un oggetto [Nullable](../) il cui valore rappresentato è usato come argomento a destra dell'[operator-=()](./) applicato al valore rappresentato dall'oggetto corrente. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ Un riferimento a se stesso
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -51,7 +50,7 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | const T1\& | Un riferimento costante al valore che è usato come valore a destra del [operator-=()](./) applicato al valore rappresentato dall'oggetto corrente. |
+| other | const T1\& | Un riferimento costante al valore usato come valore a destra di [operator-=()](./) applicato al valore rappresentato dall'oggetto corrente. |
 
 ### ReturnValue
 
@@ -59,7 +58,6 @@ Un riferimento a se stesso
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -74,7 +72,6 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-=(T1)
 
 ## Vedi anche
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

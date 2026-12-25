@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator[] metodo"
+title: "System::SmartPtr::operator[] method"
 linktitle: "operator[]"
 second_title: "Aspose.Font per C++"
-description: "System::SmartPtr::operator[] metodo. Accessore per gli elementi dell'array. Compila solo se SmartPtr_ è una specializzazione di System::Array in C++."
+description: "System::SmartPtr::operator[] method. Accessore per gli elementi dell'array. Compila solo se SmartPtr_ è una specializzazione di System::Array in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system/smartptr/operator[]/
@@ -23,7 +23,7 @@ template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| idx | IdxType | Indice nell'array. |
+| idx | IdxType | [Index](../../index/) nell'array. |
 
 ### ReturnValue
 

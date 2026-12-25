@@ -1,8 +1,8 @@
 ---
-title: "Classe System::Security::Cryptography::Xml::TransformChain"
+title: "System::Security::Cryptography::Xml::TransformChain class"
 linktitle: "TransformChain"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Security::Cryptography::Xml::TransformChain. Rappresenta una catena ordinata di trasformazioni. Gli oggetti di questa classe devono essere allocati solo tramite la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarla alle funzioni come argomento in C++."
+description: "System::Security::Cryptography::Xml::TransformChain class. Rappresenta una catena ordinata di trasformazioni. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.security.cryptography.xml/transformchain/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography.xml/transformchain/
 ## TransformChain class
 
 
-Rappresenta una catena ordinata di trasformazioni. Gli oggetti di questa classe devono essere allocati solo usando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarla alle funzioni come argomento.
+Rappresenta una catena ordinata di trasformazioni. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class TransformChain : public System::Object

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Graphics::BeginContainer"
+title: "System::Drawing::Graphics::BeginContainer method"
 linktitle: "BeginContainer"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Graphics::BeginContainer. Salva un contenitore con lo stato corrente di questo oggetto, apre e utilizza un nuovo contenitore e restituisce il contenitore salvato in C++."
+description: "System::Drawing::Graphics::BeginContainer method. Salva un contenitore con lo stato corrente di questo oggetto, apre e utilizza un nuovo contenitore e restituisce il contenitore salvato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing/graphics/begincontainer/

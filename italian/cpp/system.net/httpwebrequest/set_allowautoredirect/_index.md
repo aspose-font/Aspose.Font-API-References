@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::set_AllowAutoRedirect metodo"
+title: "Metodo System::Net::HttpWebRequest::set_AllowAutoRedirect"
 linktitle: "set_AllowAutoRedirect"
 second_title: "Aspose.Font per C++"
-description: "System::Net::HttpWebRequest::set_AllowAutoRedirect metodo. Imposta un valore che indica se la richiesta deve seguire i reindirizzamenti in C++."
+description: "Metodo System::Net::HttpWebRequest::set_AllowAutoRedirect. Imposta un valore che indica se la richiesta deve seguire i reindirizzamenti in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.net/httpwebrequest/set_allowautoredirect/

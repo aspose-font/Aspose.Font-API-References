@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Imaging::ImageFormat::get_Gif"
+title: "System::Drawing::Imaging::ImageFormat::get_Gif metodo"
 linktitle: "get_Gif"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Imaging::ImageFormat::get_Gif. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato immagine Graphics Interchange Format (GIF) in C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Gif metodo. Restituisce un puntatore condiviso a un oggetto ImageFormat che rappresenta il formato immagine Graphics Interchange Format (GIF) in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.drawing.imaging/imageformat/get_gif/

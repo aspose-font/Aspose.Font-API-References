@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing.drawing2d/compositingmode/
 ## CompositingMode enum
 
 
-Specifica come vengono combinati i colori di sorgente e i colori di sfondo.
+Specifica come i colori di origine e i colori di sfondo vengono combinati.
 
 ```cpp
 enum class CompositingMode

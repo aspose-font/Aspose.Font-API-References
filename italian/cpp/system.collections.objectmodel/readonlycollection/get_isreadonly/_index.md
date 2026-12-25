@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly metodo"
+title: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly metodo. Verifica se la collezione è di sola lettura in C++."
+description: "Metodo System::Collections::ObjectModel::ReadOnlyCollection::get_IsReadOnly. Verifica se la collezione è di sola lettura in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.objectmodel/readonlycollection/get_isreadonly/

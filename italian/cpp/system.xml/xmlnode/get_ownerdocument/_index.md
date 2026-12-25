@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlnode/get_ownerdocument/
 ## XmlNode::get_OwnerDocument method
 
 
-Restituisce il [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
+Restituisce lo [XmlDocument](../../xmldocument/) a cui appartiene questo nodo.
 
 ```cpp
 virtual SharedPtr<XmlDocument> System::Xml::XmlNode::get_OwnerDocument()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocument> System::Xml::XmlNode::get_OwnerDocument()
 
 ### ReturnValue
 
-Il [XmlDocument](../../xmldocument/) a cui appartiene questo nodo. Se il nodo è un [XmlDocument](../../xmldocument/) (NodeType è uguale a [XmlNodeType::Document](../../xmlnodetype/)), questo metodo restituisce **nullptr**.
+L'[XmlDocument](../../xmldocument/) a cui appartiene questo nodo. Se il nodo è un [XmlDocument](../../xmldocument/) (NodeType è uguale a [XmlNodeType::Document](../../xmlnodetype/)), questo metodo restituisce **nullptr**.
 
 ## Vedi anche
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Reference::get_TransformChain metodo"
+title: "Metodo get_TransformChain della classe System::Security::Cryptography::Xml::Reference"
 linktitle: "get_TransformChain"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_TransformChain della classe System::Security::Cryptography::Xml::Reference in C++."

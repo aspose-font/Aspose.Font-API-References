@@ -13,7 +13,7 @@ url: /it/cpp/aspose.font/icallbackstartendoperations/startcallbackoperation/
 
 
 ```cpp
-virtual void Aspose::Font::ICallbackStartEndOperations::StartCallbackOperation(System::SharedPtr<ICallbackOperationParams> args)=0
+virtual void Aspose::Font::ICallbackStartEndOperations::StartCallbackOperation(const System::SharedPtr<ICallbackOperationParams> &args)=0
 ```
 
 ## Vedi anche

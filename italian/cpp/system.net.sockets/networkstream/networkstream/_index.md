@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::NetworkStream constructor"
+title: "System::Net::Sockets::NetworkStream::NetworkStream costruttore"
 linktitle: "NetworkStream"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Sockets::NetworkStream::NetworkStream constructor. Costruisce una nuova istanza in C++."
+description: "System::Net::Sockets::NetworkStream::NetworkStream costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.sockets/networkstream/networkstream/

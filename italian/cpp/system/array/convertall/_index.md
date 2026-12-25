@@ -2,9 +2,9 @@
 title: "Metodo System::Array::ConvertAll"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Array::ConvertAll. Costruisce un nuovo oggetto Array e lo riempie con gli elementi dell'array specificato convertiti al tipo OutputType utilizzando il delegato convertitore specificato in C++."
+description: "Metodo System::Array::ConvertAll. Costruisce un nuovo oggetto Array e lo riempie con gli elementi dell'array specificato convertiti al tipo OutputType usando il delegato convertitore specificato in C++."
 type: docs
-weight: 4800
+weight: 5000
 url: /it/cpp/system/array/convertall/
 ---
 ## Array::ConvertAll(ArrayPtr\<InputType\>, Converter\<InputType, OutputType\>) method
@@ -41,7 +41,7 @@ Un nuovo array contenente valori del tipo **OutputType** equivalenti ai valori d
 ## Array::ConvertAll(ArrayPtr\<InputType\>, std::function\<OutputType(InputType)>) method
 
 
-Costruisce un nuovo oggetto [Array](../) e lo riempie con gli elementi dell'array specificato convertiti al tipo **OutputType** usando l'oggetto funzione convertitore specificato.
+Costruisce un nuovo oggetto [Array](../) e lo riempie con gli elementi dell'array specificato convertiti al tipo **OutputType** utilizzando l'oggetto funzione convertitore specificato.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, std::function<OutputType(InputType)> converter)
@@ -56,7 +56,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | input_array | ArrayPtr\<InputType\> | Un oggetto [Array](../) |
-| converter | std::function\<OutputType(InputType)> | Un oggetto funzione usato per convertire ogni elemento dell'array di input in valori equivalenti del tipo **OutputType** |
+| convertitore | std::function\<OutputType(InputType)> | Un oggetto funzione usato per convertire ogni elemento dell'array di input in valori equivalenti del tipo **OutputType** |
 
 ### ReturnValue
 

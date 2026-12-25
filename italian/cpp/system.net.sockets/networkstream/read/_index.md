@@ -1,6 +1,6 @@
 ---
 title: "Metodo System::Net::Sockets::NetworkStream::Read"
-linktitle: "Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Net::Sockets::NetworkStream::Read. Legge il numero specificato di byte dallo stream e li scrive nell'array di byte specificato in C++."
 type: docs
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.sockets/networkstream/read/
 ## NetworkStream::Read(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Legge il numero specificato di byte dal flusso e li scrive nell'array di byte specificato.
+Legge il numero specificato di byte dallo stream e li scrive nell'array di byte specificato.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t size) override
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::NetworkStream::Read(const ArrayPtr<uint8_t> &buffe
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | L'array di byte in cui verranno scritti i byte letti. |
+| buffer | const ArrayPtr\<uint8_t\>\& | L'array di byte dove verranno scritti i byte letti. |
 | offset | int32_t | L'offset in byte nell'array specificato. |
 | size | int32_t | Il numero di byte da leggere. |
 
@@ -36,7 +36,7 @@ Il numero di byte letti.
 ## NetworkStream::Read(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Legge il numero specificato di byte dal flusso e li scrive nell'array di byte specificato.
+Legge il numero specificato di byte dallo stream e li scrive nell'array di byte specificato.
 
 ```cpp
 int32_t System::Net::Sockets::NetworkStream::Read(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t size) override
@@ -46,7 +46,7 @@ int32_t System::Net::Sockets::NetworkStream::Read(const System::Details::ArrayVi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const System::Details::ArrayView\<uint8_t\>\& | La vista dell'array di byte a cui scrivere i byte letti |
-| offset | int32_t | Una posizione a base zero in **buffer** da cui iniziare a scrivere |
+| offset | int32_t | Una posizione basata su 0 in **buffer** da cui iniziare a scrivere |
 | size | int32_t | Il numero di byte da leggere |
 
 ### ReturnValue

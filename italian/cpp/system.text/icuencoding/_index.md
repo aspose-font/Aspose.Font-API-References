@@ -1,16 +1,16 @@
 ---
-title: "classe System::Text::ICUEncoding"
+title: "System::Text::ICUEncoding classe"
 linktitle: "ICUEncoding"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Text::ICUEncoding. Implementazione di codifica basata su ICU. SOLO PER USO INTERNO. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Text::ICUEncoding classe. Implementazione di codifica basata su ICU. SOLO USO INTERNO. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject() . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare questo puntatore per passarla alle funzioni come argomento in C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /it/cpp/system.text/icuencoding/
 ---
 ## ICUEncoding class
 
 
-Implementazione di codifica basata su ICU. SOLO PER USO INTERNO. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Implementazione di codifica basata su ICU. SOLO USO INTERNO. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/) . Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò proverà errori di runtime e/o fallimenti di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare questo puntatore per passarla alle funzioni come argomento.
 
 ```cpp
 class ICUEncoding : public System::Text::Encoding
@@ -49,7 +49,7 @@ class ICUEncoding : public System::Text::Encoding
 | [GetMaxCharCount](./getmaxcharcount/)(int) override | Restituisce il numero massimo di caratteri necessari per decodificare un numero specificato di byte. |
 | [GetPreamble](./getpreamble/)() override | Restituisce una sequenza di byte che indica la codifica (ad es. BOM). |
 | [ICUEncoding](./icuencoding/)(const Details::EncodingInfoInternal *) | Costruttore. |
-| [operator==](./operator==/)(const ICUEncoding\&) const | Confronta le codifiche utilizzando le pagine di codice. |
+| [operator==](./operator==/)(const ICUEncoding\&) const | Confronta le codifiche usando le pagine di codice. |
 ## Campi
 
 | Campo | Descrizione |

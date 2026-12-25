@@ -2,7 +2,7 @@
 title: "System::Net::IPEndPoint::Create metodo"
 linktitle: "Create"
 second_title: "Aspose.Font per C++"
-description: "System::Net::IPEndPoint::Create metodo. Crea una nuova istanza della classe EndPoint usando l'indirizzo socket specificato in C++."
+description: "System::Net::IPEndPoint::Create metodo. Crea una nuova istanza della classe EndPoint utilizzando l'indirizzo socket specificato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.net/ipendpoint/create/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/ipendpoint/create/
 ## IPEndPoint::Create method
 
 
-Crea una nuova istanza della classe [EndPoint](../../endpoint/) usando l'indirizzo socket specificato.
+Crea una nuova istanza della classe [EndPoint](../../endpoint/) utilizzando l'indirizzo socket specificato.
 
 ```cpp
 System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<SocketAddress> socketAddress) override
@@ -19,7 +19,7 @@ System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<So
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| socketAddress | System::SharedPtr\<SocketAddress\> | L'indirizzo socket che verrà usato per inizializzare una nuova istanza. |
+| socketAddress | System::SharedPtr\<SocketAddress\> | L'indirizzo socket che verrà utilizzato per inizializzare una nuova istanza. |
 
 ### ReturnValue
 

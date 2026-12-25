@@ -1,10 +1,10 @@
 ---
 title: "Metodo System::Array::Find"
-linktitle: "Trova"
+linktitle: "Find"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Array::Find. Cerca il primo elemento nell'array specificato che soddisfa le condizioni del predicato specificato in C++."
 type: docs
-weight: 5100
+weight: 5300
 url: /it/cpp/system/array/find/
 ---
 ## Array::Find method

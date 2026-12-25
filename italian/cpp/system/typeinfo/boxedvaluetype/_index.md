@@ -19,7 +19,7 @@ template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
 
 | Parametro | Descrizione |
 | --- | --- |
-| T | Tipo per contenere la struttura [TypeInfo](../). |
+| T | Tipo per cui mantenere la struttura [TypeInfo](../). |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ template<class T> static const TypeInfo & System::TypeInfo::BoxedValueType()
 
 ## Vedi anche
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

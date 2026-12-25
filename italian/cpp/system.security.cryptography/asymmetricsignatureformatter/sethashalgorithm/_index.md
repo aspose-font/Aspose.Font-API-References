@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm"
+title: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm metodo"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm. Imposta l'algoritmo di hash da utilizzare in C++."
+description: "System::Security::Cryptography::AsymmetricSignatureFormatter::SetHashAlgorithm metodo. Imposta l'algoritmo di hash da utilizzare in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/asymmetricsignatureformatter/sethashalgorithm/

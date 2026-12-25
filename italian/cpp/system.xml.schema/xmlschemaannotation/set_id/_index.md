@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnnotation::set_Id metodo"
+title: "System::Xml::Schema::XmlSchemaAnnotation::set_Id method"
 linktitle: "set_Id"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::XmlSchemaAnnotation::set_Id metodo. Imposta la stringa id in C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::set_Id method. Imposta la stringa id in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.xml.schema/xmlschemaannotation/set_id/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnnotation::set_Id(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Il valore da impostare. |
+| valore | const String\\& | Il valore da impostare. |
 
 ## Vedi anche
 

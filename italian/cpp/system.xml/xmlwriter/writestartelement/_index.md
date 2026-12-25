@@ -19,7 +19,7 @@ void System::Xml::XmlWriter::WriteStartElement(const String &localName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'elemento. |
+| localName | const String\\& | Il nome locale dell'elemento. |
 
 ## Vedi anche
 
@@ -39,8 +39,8 @@ void System::Xml::XmlWriter::WriteStartElement(const String &localName, const St
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| localName | const String\& | Il nome locale dell'elemento. |
-| ns | const String\& | L'URI dello spazio dei nomi da associare all'elemento. Se questo spazio dei nomi è già in ambito e ha un prefisso associato, lo scrittore scrive automaticamente anche quel prefisso. |
+| localName | const String\\& | Il nome locale dell'elemento. |
+| ns | const String\\& | L'URI del namespace da associare all'elemento. Se questo namespace è già in scope e ha un prefisso associato, lo scrittore scrive automaticamente anche quel prefisso. |
 
 ## Vedi anche
 
@@ -60,9 +60,9 @@ virtual void System::Xml::XmlWriter::WriteStartElement(const String &prefix, con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| prefisso | const String\& | Il prefisso dello spazio dei nomi dell'elemento. |
-| localName | const String\& | Il nome locale dell'elemento. |
-| ns | const String\& | L'URI dello spazio dei nomi da associare all'elemento. |
+| prefisso | const String\\& | Il prefisso dello spazio dei nomi dell'elemento. |
+| localName | const String\\& | Il nome locale dell'elemento. |
+| ns | const String\\& | L'URI del namespace da associare all'elemento. |
 
 ## Vedi anche
 

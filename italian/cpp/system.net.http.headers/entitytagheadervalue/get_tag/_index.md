@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::EntityTagHeaderValue::get_Tag method"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::get_Tag metodo"
 linktitle: "get_Tag"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::get_Tag method. Informazioni RTTI in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::get_Tag metodo. Informazioni RTTI in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/entitytagheadervalue/get_tag/

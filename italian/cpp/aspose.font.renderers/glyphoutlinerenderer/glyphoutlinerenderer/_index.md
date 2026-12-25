@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer costruttore"
+title: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor"
 linktitle: "GlyphOutlineRenderer"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer costruttore. Inizializza un nuovo oggetto GlyphOutlineRenderer in C++."
+description: "Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer constructor. Inizializza un nuovo oggetto GlyphOutlineRenderer in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.renderers/glyphoutlinerenderer/glyphoutlinerenderer/
 Inizializza un nuovo oggetto [GlyphOutlineRenderer](../).
 
 ```cpp
-Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(System::SharedPtr<Rendering::IGlyphOutlinePainter> painter)
+Aspose::Font::Renderers::GlyphOutlineRenderer::GlyphOutlineRenderer(const System::SharedPtr<Rendering::IGlyphOutlinePainter> &painter)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| pittore | System::SharedPtr\<Rendering::IGlyphOutlinePainter\> | Pittore del glifo. |
+| pittore | const System::SharedPtr\<Rendering::IGlyphOutlinePainter\>\& | Pittore di glifi. |
 
 ## Vedi anche
 

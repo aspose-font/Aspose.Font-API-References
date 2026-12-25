@@ -29,6 +29,5 @@ Una nuova istanza della classe TcpListener.
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [TcpListener](../)
-* Class [TcpListener](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

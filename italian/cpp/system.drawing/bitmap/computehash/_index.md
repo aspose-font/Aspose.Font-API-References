@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Bitmap::ComputeHash"
+title: "System::Drawing::Bitmap::ComputeHash metodo"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Bitmap::ComputeHash. Calcola il valore hash SHA1 in C++."
+description: "System::Drawing::Bitmap::ComputeHash metodo. Calcola il valore hash SHA1 in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.drawing/bitmap/computehash/

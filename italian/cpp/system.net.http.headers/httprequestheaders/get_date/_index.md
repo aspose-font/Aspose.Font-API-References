@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::get_Date method"
+title: "System::Net::Http::Headers::HttpRequestHeaders::get_Date metodo"
 linktitle: "get_Date"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::get_Date method. Ottiene un valore dell'intestazione ''Date'' in C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::get_Date metodo. Ottiene un valore dell'intestazione ''Date'' in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.http.headers/httprequestheaders/get_date/

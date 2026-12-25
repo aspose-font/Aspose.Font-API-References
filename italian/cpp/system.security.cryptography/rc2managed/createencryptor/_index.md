@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RC2Managed::CreateEncryptor metodo"
 linktitle: "CreateEncryptor"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Cryptography::RC2Managed::CreateEncryptor metodo. Crea un oggetto encryptor con i parametri definiti dall'oggetto algoritmo in C++."
+description: "System::Security::Cryptography::RC2Managed::CreateEncryptor method. Crea un oggetto encryptor con i parametri definiti dall'oggetto algoritmo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.cryptography/rc2managed/createencryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RC2Managed::CreateEn
 
 ### ReturnValue
 
-Oggetto encryptor appena creato.
+Nuovo oggetto encryptor creato.
 
 ## Vedi anche
 

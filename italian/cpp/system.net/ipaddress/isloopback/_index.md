@@ -19,16 +19,15 @@ static bool System::Net::IPAddress::IsLoopback(System::SharedPtr<IPAddress> addr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indirizzo | System::SharedPtr\<IPAddress\> | L'indirizzo da verificare. |
+| address | System::SharedPtr\<IPAddress\> | L'indirizzo da verificare. |
 
 ### ReturnValue
 
-True quando l'indirizzo specificato è un indirizzo di loopback, altrimenti false.
+Vero quando l'indirizzo specificato è un indirizzo di loopback, altrimenti falso.
 
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IPAddress](../)
 * Class [IPAddress](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

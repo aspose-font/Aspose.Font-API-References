@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::EncodeName(const String &name)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | const String\& | Un nome da tradurre. |
+| nome | const String\\& | Un nome da tradurre. |
 
 ### ReturnValue
 

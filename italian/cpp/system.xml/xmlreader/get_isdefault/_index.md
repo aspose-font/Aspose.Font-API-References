@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XmlReader::get_IsDefault"
+title: "System::Xml::XmlReader::get_IsDefault metodo"
 linktitle: "get_IsDefault"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XmlReader::get_IsDefault. Quando sovrascritto in una classe derivata, ottiene un valore che indica se il nodo corrente è un attributo generato dal valore predefinito definito nel DTD o nello schema in C++."
+description: "System::Xml::XmlReader::get_IsDefault metodo. Quando sovrascritto in una classe derivata, ottiene un valore che indica se il nodo corrente è un attributo generato dal valore predefinito definito nel DTD o nello schema in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.xml/xmlreader/get_isdefault/

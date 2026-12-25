@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Runtime::Serialization::FormatterConverter::ToSByte"
+title: "System::Runtime::Serialization::FormatterConverter::ToSByte metodo"
 linktitle: "ToSByte"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::Serialization::FormatterConverter::ToSByte. Converte un valore in int8_t in C++."
+description: "System::Runtime::Serialization::FormatterConverter::ToSByte metodo. Converte un valore in un int8_t in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.runtime.serialization/formatterconverter/tosbyte/
@@ -28,7 +28,6 @@ Il valore convertito.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

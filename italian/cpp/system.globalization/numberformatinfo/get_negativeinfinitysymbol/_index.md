@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol"
+title: "System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol method"
 linktitle: "get_NegativeInfinitySymbol"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol. Ottiene il simbolo di infinito negativo in C++."
+description: "System::Globalization::NumberFormatInfo::get_NegativeInfinitySymbol method. Ottiene il simbolo di infinito negativo in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.globalization/numberformatinfo/get_negativeinfinitysymbol/

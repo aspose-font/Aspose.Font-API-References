@@ -4,7 +4,7 @@ linktitle: "UnknownToObject"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::ObjectExt::UnknownToObject. Converte un tipo sconosciuto in Object, gestendo sia i casi di smart pointer che di tipo valore in C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /it/cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method
@@ -27,7 +27,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 
 ### ReturnValue
 
-Smart pointer a [Object](../../object/) che può essere sia un puntatore convertito sia un valore incapsulato.
+Smart pointer a [Object](../../object/) che può essere un puntatore convertito o un valore incapsulato.
 
 ## Vedi anche
 
@@ -56,7 +56,7 @@ template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPt
 
 ### ReturnValue
 
-Smart pointer a [Object](../../object/) che può essere sia un puntatore convertito sia un valore incapsulato.
+Smart pointer a [Object](../../object/) che può essere un puntatore convertito o un valore incapsulato.
 
 ## Vedi anche
 

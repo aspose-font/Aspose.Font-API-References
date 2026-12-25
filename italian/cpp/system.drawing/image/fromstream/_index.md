@@ -4,7 +4,7 @@ linktitle: "FromStream"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Image::FromStream metodo. Crea un oggetto Image dal flusso specificato in C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /it/cpp/system.drawing/image/fromstream/
 ---
 ## Image::FromStream method
@@ -19,7 +19,7 @@ static SharedPtr<Image> System::Drawing::Image::FromStream(const SharedPtr<Syste
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<System::IO::Stream\>\& | Un flusso che contiene dati immagine |
+| flusso | const SharedPtr\<System::IO::Stream\>\& | Un flusso che contiene dati immagine |
 | use_embedded_color_management | bool | IGNORED |
 | validate_image_data | bool | IGNORED |
 

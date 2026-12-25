@@ -1,8 +1,8 @@
 ---
 title: "System::Xml::XmlNameTable::Add metodo"
-linktitle: "Add"
+linktitle: "Aggiungi"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XmlNameTable::Add metodo. Quando sovrascritto in una classe derivata, atomizza la stringa specificata e la aggiunge all'XmlNameTable in C++."
+description: "System::Xml::XmlNameTable::Add metodo. Quando sovrascritto in una classe derivata, atomizza la stringa specificata e la aggiunge al XmlNameTable in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml/xmlnametable/add/
@@ -46,7 +46,7 @@ virtual const String & System::Xml::XmlNameTable::Add(const String &array)=0
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| array | const String\& | Il nome da aggiungere. |
+| array | const String\\& | Il nome da aggiungere. |
 
 ### ReturnValue
 

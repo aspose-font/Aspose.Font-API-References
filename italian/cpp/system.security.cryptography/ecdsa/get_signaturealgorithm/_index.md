@@ -19,7 +19,7 @@ String System::Security::Cryptography::ECDsa::get_SignatureAlgorithm() override
 
 ### ReturnValue
 
-Nome algoritmo.
+Nome dell'algoritmo.
 
 ## Vedi anche
 

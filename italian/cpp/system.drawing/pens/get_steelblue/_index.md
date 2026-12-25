@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_SteelBlue"
+title: "System::Drawing::Pens::get_SteelBlue method"
 linktitle: "get_SteelBlue"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_SteelBlue. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF4682B4 in C++."
+description: "System::Drawing::Pens::get_SteelBlue method. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FF4682B4 in C++."
 type: docs
 weight: 12900
 url: /it/cpp/system.drawing/pens/get_steelblue/

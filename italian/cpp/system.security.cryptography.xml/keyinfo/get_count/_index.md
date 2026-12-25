@@ -1,5 +1,5 @@
 ---
-title: "Metodo get_Count di System::Security::Cryptography::Xml::KeyInfo."
+title: "System::Security::Cryptography::Xml::KeyInfo::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Count della classe System::Security::Cryptography::Xml::KeyInfo in C++."

@@ -21,7 +21,7 @@ enum class MatrixOrder
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
 | Prepend | 0 | La nuova operazione viene applicata prima dell'operazione precedente. |
-| Aggiungi | 1 | La nuova operazione viene applicata dopo l'operazione precedente. |
+| Append | 1 | La nuova operazione viene applicata dopo l'operazione precedente. |
 
 ## Vedi anche
 

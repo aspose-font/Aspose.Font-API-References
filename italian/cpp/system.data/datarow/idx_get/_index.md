@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Data::DataRow::idx_get"
+title: "System::Data::DataRow::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Data::DataRow::idx_get. Informazioni RTTI in C++."
+description: "System::Data::DataRow::idx_get metodo. Informazioni RTTI in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.data/datarow/idx_get/
@@ -23,7 +23,7 @@ System::SharedPtr<System::Object> System::Data::DataRow::idx_get(const int32_t c
 
 ### ReturnValue
 
-Valore incapsulato.
+Valore boxed.
 ## Osservazioni
 
 

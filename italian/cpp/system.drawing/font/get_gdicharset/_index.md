@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/font/get_gdicharset/
 ## Font::get_GdiCharSet method
 
 
-Restituisce un valore che indica il set di caratteri GDI utilizzato dal font rappresentato dall'oggetto corrente.
+Restituisce un valore che indica il set di caratteri GDI usato dal font rappresentato dall'oggetto corrente.
 
 ```cpp
 uint8_t System::Drawing::Font::get_GdiCharSet()

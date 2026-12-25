@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Dns::GetHostByName metodo"
+title: "Metodo System::Net::Dns::GetHostByName"
 linktitle: "GetHostByName"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Dns::GetHostByName metodo. Informazioni RTTI in C++."
+description: "Metodo System::Net::Dns::GetHostByName. Informazioni RTTI in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net/dns/gethostbyname/
@@ -27,7 +27,7 @@ Una nuova istanza della classe IPHostEntry.
 ## Osservazioni
 
 
-Crea una nuova istanza della classe IPHostEntry utilizzando il nome host specificato.
+Crea una nuova istanza della classe IPHostEntry usando il nome host specificato.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

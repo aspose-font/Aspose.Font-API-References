@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_PrefixList metodo"
+title: "Metodo System::Net::WebRequest::get_PrefixList"
 linktitle: "get_PrefixList"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::get_PrefixList metodo. Ottiene l'elenco dei prefissi in C++."
+description: "Metodo System::Net::WebRequest::get_PrefixList. Ottiene l'elenco dei prefissi in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.net/webrequest/get_prefixlist/

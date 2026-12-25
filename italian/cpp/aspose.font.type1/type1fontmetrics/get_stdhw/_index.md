@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.type1/type1fontmetrics/get_stdhw/
 ## Type1FontMetrics::get_StdHW method
 
 
-Ottiene il valore StdHW.
+Ottiene il valore di StdHW.
 
 ```cpp
 double Aspose::Font::Type1::Type1FontMetrics::get_StdHW() const

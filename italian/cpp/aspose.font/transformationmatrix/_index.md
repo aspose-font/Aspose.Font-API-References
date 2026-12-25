@@ -40,7 +40,7 @@ class TransformationMatrix : public System::ICloneable
 | [TransformationMatrix](./transformationmatrix/)() | Crea una matrice di trasformazione standard 1 a 1: [ A B C D TX TY ] = [ 1, 0, 0, 1, 0, 0]. |
 | [TransformationMatrix](./transformationmatrix/)(const System::ArrayPtr\<double\>\&) | Accetta una matrice di trasformazione con la seguente rappresentazione di array: [ A B C D TX TY ]. |
 | [TransformationMatrix](./transformationmatrix/)(double, double, double, double, double, double) | Crea la matrice di trasformazione [ A B C D TX TY ]. |
-| [UnScale](./unscale/)(double, double, double\&, double\&) | Scala indietro x1 e y1 e restituisce x e y prima della matrice di trasformazione. |
+| [UnScale](./unscale/)(double, double, double\&, double\&) | Riscala indietro x1 e y1 e restituisce x e y prima della matrice di trasformazione. |
 | [UnTransform](./untransform/)(double, double, double\&, double\&) | Trasforma indietro x1 e y1 e restituisce x e y prima della matrice di trasformazione. |
 ## Osservazioni
 

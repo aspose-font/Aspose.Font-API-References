@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pen::MultiplyTransform"
+title: "System::Drawing::Pen::MultiplyTransform metodo"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pen::MultiplyTransform. Moltiplica la matrice di trasformazione dell'oggetto corrente per la matrice specificata in C++."
+description: "System::Drawing::Pen::MultiplyTransform metodo. Moltiplica la matrice di trasformazione dell'oggetto corrente per la matrice specificata in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/pen/multiplytransform/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::MultiplyTransform(const SharedPtr<Drawing2D::Matrix> 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrice | const SharedPtr\<Drawing2D::Matrix\>\& | La matrice con cui la matrice di trasformazione dell'oggetto corrente viene moltiplicata |
+| matrice | const SharedPtr\<Drawing2D::Matrix\>\& | La matrice con cui la matrice di trasformazione dell'oggetto corrente è moltiplicata |
 | ordine | Drawing2D::MatrixOrder | Specifica l'ordine dell'operazione |
 
 ## Vedi anche

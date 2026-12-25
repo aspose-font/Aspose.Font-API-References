@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength metodo"
 linktitle: "GetEntityTagLength"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength. Converte una stringa fornita a partire dall'indice specificato in un'istanza della classe EntityTagHeaderValue in C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength metodo. Converte una stringa fornita dall'indice specificato in un'istanza della classe EntityTagHeaderValue in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.net.http.headers/entitytagheadervalue/getentitytaglength/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/entitytagheadervalue/getentitytaglength/
 ## EntityTagHeaderValue::GetEntityTagLength method
 
 
-Converte una stringa fornita a partire dall'indice specificato in un'istanza della classe [EntityTagHeaderValue](../).
+Converte una stringa fornita dall'indice specificato in un'istanza della classe [EntityTagHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLength(String input, int32_t startIndex, System::SharedPtr<EntityTagHeaderValue> &parsedValue)
@@ -31,7 +31,6 @@ La lunghezza di una sottostringa analizzata, altrimenti 0.
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

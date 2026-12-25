@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/ecdsa/exportparameters/
 ## ECDsa::ExportParameters method
 
 
-Esporta i parametri nominati o espliciti.
+Esporta parametri nominati o espliciti.
 
 ```cpp
 virtual ECParameters System::Security::Cryptography::ECDsa::ExportParameters(bool include_private_parameters)
@@ -19,7 +19,7 @@ virtual ECParameters System::Security::Cryptography::ECDsa::ExportParameters(boo
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| include_private_parameters | bool | True per esportare sia i parametri privati che quelli pubblici, false per esportare solo i parametri pubblici. |
+| include_private_parameters | bool | True per esportare sia i parametri privati che pubblici, false per esportare solo i parametri pubblici. |
 
 ### ReturnValue
 

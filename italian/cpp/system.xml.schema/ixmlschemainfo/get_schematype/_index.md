@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType metodo"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType metodo. Restituisce il tipo di schema statico del Linguaggio di Definizione di Schema XML (XSD) di questo nodo XML convalidato in C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_SchemaType metodo. Restituisce il tipo di schema statico del Linguaggio di Definizione dello Schema XML (XSD) di questo nodo XML convalidato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.xml.schema/ixmlschemainfo/get_schematype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.schema/ixmlschemainfo/get_schematype/
 ## IXmlSchemaInfo::get_SchemaType method
 
 
-Restituisce il tipo di schema statico del Linguaggio di Definizione dello [Schema](../../) XML (XSD) di questo nodo XML convalidato.
+Restituisce il tipo di schema statico XML [Schema](../../) Definition Language (XSD) di questo nodo XML convalidato.
 
 ```cpp
 virtual SharedPtr<XmlSchemaType> System::Xml::Schema::IXmlSchemaInfo::get_SchemaType()=0

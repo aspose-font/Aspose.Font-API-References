@@ -1,8 +1,8 @@
 ---
-title: "System::Data::IDataRecord::get_FieldCount metodo"
+title: "Metodo System::Data::IDataRecord::get_FieldCount"
 linktitle: "get_FieldCount"
 second_title: "Aspose.Font per C++"
-description: "System::Data::IDataRecord::get_FieldCount metodo. Informazioni RTTI in C++."
+description: "Metodo System::Data::IDataRecord::get_FieldCount. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.data/idatarecord/get_fieldcount/
@@ -23,7 +23,7 @@ Numero di campi nel record corrente.
 ## Osservazioni
 
 
-Ottiene il numero di campi nel record.
+Restituisce il numero di campi nel record.
 ## Vedi anche
 
 * Class [IDataRecord](../)

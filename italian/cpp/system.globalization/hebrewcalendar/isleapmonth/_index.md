@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Globalization::HebrewCalendar::IsLeapMonth"
+title: "System::Globalization::HebrewCalendar::IsLeapMonth metodo"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Globalization::HebrewCalendar::IsLeapMonth. Verifica se il mese è bisestile in C++."
+description: "System::Globalization::HebrewCalendar::IsLeapMonth metodo. Verifica se il mese è bisestile in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.globalization/hebrewcalendar/isleapmonth/

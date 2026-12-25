@@ -1,19 +1,19 @@
 ---
-title: "Metodo System::Compare"
+title: "System::Compare metodo"
 linktitle: "Compare"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Compare. Confronta due valori in C++."
+description: "System::Compare metodo. Confronta due valori a virgola mobile in C++."
 type: docs
-weight: 15900
+weight: 17300
 url: /it/cpp/system/compare/
 ---
 ## System::Compare(const TA\&, const TB\&) method
 
 
-Confronta due valori.
+Confronta due valori a virgola mobile.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 
@@ -38,10 +38,10 @@ template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::
 ## System::Compare(const TA\&, const TB\&) method
 
 
-Confronta due valori a virgola mobile.
+Confronta due valori.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 

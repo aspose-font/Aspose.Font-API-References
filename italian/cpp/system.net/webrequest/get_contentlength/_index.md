@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_ContentLength method"
+title: "Metodo System::Net::WebRequest::get_ContentLength"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::get_ContentLength method. Ottiene il numero di byte dei dati della richiesta da inviare in C++."
+description: "Metodo System::Net::WebRequest::get_ContentLength. Ottiene il numero di byte dei dati della richiesta da inviare in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.net/webrequest/get_contentlength/

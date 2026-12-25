@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::RectangleF::IntersectsWith"
+title: "System::Drawing::RectangleF::IntersectsWith method"
 linktitle: "IntersectsWith"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::RectangleF::IntersectsWith. Determina se i rettangoli rappresentati dall'oggetto corrente e da quello specificato si intersecano in C++."
+description: "System::Drawing::RectangleF::IntersectsWith method. Determina se i rettangoli rappresentati dall'oggetto corrente e da quello specificato si intersecano in C++."
 type: docs
 weight: 1800
 url: /it/cpp/system.drawing/rectanglef/intersectswith/
@@ -10,7 +10,7 @@ url: /it/cpp/system.drawing/rectanglef/intersectswith/
 ## RectangleF::IntersectsWith method
 
 
-Determina se i rettangoli rappresentati dall'oggetto corrente e da quello specificato si intersecano.
+Determina se i rettangoli rappresentati dagli oggetti corrente e specificato si intersecano.
 
 ```cpp
 bool System::Drawing::RectangleF::IntersectsWith(const RectangleF &rect)
@@ -23,11 +23,10 @@ bool System::Drawing::RectangleF::IntersectsWith(const RectangleF &rect)
 
 ### ReturnValue
 
-Vero se i rettangoli rappresentati dall'oggetto corrente e **rect** si intersecano, altrimenti - falso
+Vero se i rettangoli rappresentati dall'oggetto corrente e da **rect** si intersecano, altrimenti - falso
 
 ## Vedi anche
 
-* Class [RectangleF](../)
 * Class [RectangleF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

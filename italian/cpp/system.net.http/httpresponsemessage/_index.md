@@ -1,8 +1,8 @@
 ---
-title: "classe System::Net::Http::HttpResponseMessage"
+title: "System::Net::Http::HttpResponseMessage classe"
 linktitle: "HttpResponseMessage"
 second_title: "Aspose.Font per C++"
-description: "Classe System::Net::Http::HttpResponseMessage. Rappresenta un messaggio di risposta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore System::SmartPtr e usa questo puntatore per passarlo alle funzioni come argomento in C++."
+description: "System::Net::Http::HttpResponseMessage classe. Rappresenta un messaggio di risposta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione System::MakeObject(). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore System::SmartPtr e utilizzare tale puntatore per passarlo alle funzioni come argomento in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.net.http/httpresponsemessage/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http/httpresponsemessage/
 ## HttpResponseMessage class
 
 
-Rappresenta un messaggio di risposta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgi sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e usa questo puntatore per passarlo alle funzioni come argomento.
+Rappresenta un messaggio di risposta HTTP. Gli oggetti di questa classe devono essere allocati solo utilizzando la funzione [System::MakeObject()](../../system/makeobject/). Non creare mai un'istanza di questo tipo sullo stack o usando l'operatore new, poiché ciò provocherà errori di runtime e/o fault di asserzione. Avvolgere sempre questa classe in un puntatore [System::SmartPtr](../../system/smartptr/) e utilizzare tale puntatore per passarlo alle funzioni come argomento.
 
 ```cpp
 class HttpResponseMessage : public System::IDisposable
@@ -20,8 +20,8 @@ class HttpResponseMessage : public System::IDisposable
 
 | Metodo | Descrizione |
 | --- | --- |
-| [Dispose](./dispose/)() override | Rilascia l'istanza corrente. Questo metodo rilascia anche il contenuto della risposta HTTP. |
-| [EnsureSuccessStatusCode](./ensuresuccessstatuscode/)() | Verifica il codice di stato. Verrà generata una [HttpRequestException](../httprequestexception/) quando il codice di stato non appartiene alla fascia 2xx. |
+| [Dispose](./dispose/)() override | Elimina l'istanza corrente. Questo metodo elimina anche il contenuto della risposta HTTP. |
+| [EnsureSuccessStatusCode](./ensuresuccessstatuscode/)() | Verifica il codice di stato. Verrà sollevata [HttpRequestException](../httprequestexception/) quando il codice di stato non appartiene alla classe 2xx. |
 | [get_Content](./get_content/)() const | Ottiene il contenuto della risposta HTTP. |
 | [get_Headers](./get_headers/)() const | Restituisce le intestazioni del contenuto HTTP. |
 | [get_IsSuccessStatusCode](./get_issuccessstatuscode/)() const | Verifica se il codice di stato indica che l'azione richiesta dal client è stata ricevuta, compresa e accettata. |

@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Imaging::FrameDimension::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Drawing::Imaging::FrameDimension::Equals metodo. Determina se l'oggetto FrameDimension specificato è equivalente all'oggetto corrente in C++."
 type: docs
@@ -23,7 +23,7 @@ bool System::Drawing::Imaging::FrameDimension::Equals(FrameDimensionPtr format)
 
 ### ReturnValue
 
-Vero se l'oggetto corrente è equivalente a **format**, altrimenti - falso
+Vero se l'oggetto corrente è equivalente a **format**, altrimenti - false
 
 ## Vedi anche
 

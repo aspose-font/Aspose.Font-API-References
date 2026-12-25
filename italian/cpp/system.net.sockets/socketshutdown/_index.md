@@ -22,7 +22,7 @@ enum class SocketShutdown
 | --- | --- | --- |
 | Receive | 0 | Disabilita il socket per la ricezione. |
 | Send | 1 | Disabilita il socket per l'invio. |
-| Both | 2 | Disabilita il socket sia per l'invio che per la ricezione. |
+| Both | 2 | Disabilita il socket per l'invio e la ricezione. |
 
 ## Vedi anche
 

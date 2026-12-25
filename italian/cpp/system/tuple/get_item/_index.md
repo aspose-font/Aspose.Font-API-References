@@ -1,8 +1,8 @@
 ---
-title: "System::Tuple::get_Item metodo"
+title: "Metodo System::Tuple::get_Item"
 linktitle: "get_Item"
 second_title: "Aspose.Font per C++"
-description: "System::Tuple::get_Item metodo. Ottiene il valore del componente dell'oggetto Tuple in C++."
+description: "Metodo System::Tuple::get_Item. Ottiene il valore della componente dell'oggetto Tuple in C++."
 type: docs
 weight: 300
 url: /it/cpp/system/tuple/get_item/
@@ -10,7 +10,7 @@ url: /it/cpp/system/tuple/get_item/
 ## Tuple::get_Item method
 
 
-Ottiene il valore del componente dell'oggetto [Tuple](../).
+Ottiene il valore della componente dell'oggetto [Tuple](../).
 
 ```cpp
 template<int32_t> std::tuple_element<Index, tuple_t>::type System::Tuple<Args>::get_Item() const
@@ -19,10 +19,11 @@ template<int32_t> std::tuple_element<Index, tuple_t>::type System::Tuple<Args>::
 
 | Parametro | Descrizione |
 | --- | --- |
-| Indice | Il numero di elementi che la classe dovrebbe restituire. |
+| Index | Il numero di elementi che la classe dovrebbe restituire. |
 
 ## Vedi anche
 
+* Class [Index](../../index/)
 * Class [Tuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

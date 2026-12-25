@@ -1,16 +1,16 @@
 ---
 title: "Metodo System::MakeTuple"
-linktitle: "MakeTuple"
+linktitle: "CreaTuple"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::MakeTuple. Crea una tupla sullo stack in C++."
+description: "Metodo System::MakeTuple. Crea una tupla nello stack in C++."
 type: docs
-weight: 25100
+weight: 26900
 url: /it/cpp/system/maketuple/
 ---
 ## System::MakeTuple method
 
 
-Crea una tupla sullo stack.
+Crea una tupla nello stack.
 
 ```cpp
 template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
@@ -23,11 +23,11 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| args | Args... | Valori dei membri di [Tuple](../tuple/). |
+| args | Args... | [Tuple](../tuple/) valori dei membri. |
 
 ### ReturnValue
 
-Tuple appena creata.
+Tupla appena creata.
 
 ## Vedi anche
 

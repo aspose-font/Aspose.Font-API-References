@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontRendering classe"
+title: "Classe Aspose::Font::IFontRendering"
 linktitle: "IFontRendering"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::IFontRendering classe. Rappresenta un Font in C++."
+description: "Classe Aspose::Font::IFontRendering. Rappresenta un Font in C++."
 type: docs
 weight: 1700
 url: /it/cpp/aspose.font/ifontrendering/

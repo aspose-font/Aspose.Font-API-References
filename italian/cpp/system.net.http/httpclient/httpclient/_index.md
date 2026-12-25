@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpClient::HttpClient costruttore"
+title: "Costruttore System::Net::Http::HttpClient::HttpClient"
 linktitle: "HttpClient"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::HttpClient::HttpClient costruttore. Crea una nuova istanza in C++."
+description: "Costruttore System::Net::Http::HttpClient::HttpClient. Crea una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net.http/httpclient/httpclient/
@@ -55,7 +55,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | gestore | System::SharedPtr\<HttpMessageHandler\> | Il gestore HTTP utilizzato per inviare le richieste. |
-| disposeHandler | bool | Il valore che indica se il handler deve essere eliminato quando questa istanza viene eliminata. |
+| disposeHandler | bool | Il valore che indica se il gestore deve essere eliminato quando questa istanza viene eliminata. |
 
 ## Vedi anche
 

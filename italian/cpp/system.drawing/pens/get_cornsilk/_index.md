@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Drawing::Pens::get_Cornsilk"
+title: "System::Drawing::Pens::get_Cornsilk metodo"
 linktitle: "get_Cornsilk"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Drawing::Pens::get_Cornsilk. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFF8DC in C++."
+description: "System::Drawing::Pens::get_Cornsilk metodo. Restituisce un oggetto Pen con una larghezza di 1 e il cui colore ARGB in notazione esadecimale ha valore #FFFFF8DC in C++."
 type: docs
 weight: 1900
 url: /it/cpp/system.drawing/pens/get_cornsilk/

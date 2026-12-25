@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webresponse/getresponsestream/
 ## WebResponse::GetResponseStream method
 
 
-Restituisce lo stream della risposta.
+Restituisce lo stream di risposta.
 
 ```cpp
 virtual System::SharedPtr<IO::Stream> System::Net::WebResponse::GetResponseStream()=0
@@ -19,7 +19,7 @@ virtual System::SharedPtr<IO::Stream> System::Net::WebResponse::GetResponseStrea
 
 ### ReturnValue
 
-Lo stream di risposta.
+Il flusso di risposta.
 
 ## Vedi anche
 

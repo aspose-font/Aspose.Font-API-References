@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SizeF::Equals method"
-linktitle: "Uguali"
+title: "Metodo System::Drawing::SizeF::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::SizeF::Equals method. Determina se l'oggetto corrente e l'oggetto specificato sono uguali, cioè rappresentano la stessa coppia di valori di larghezza e altezza in C++."
+description: "Metodo System::Drawing::SizeF::Equals. Determina se l'oggetto corrente e l'oggetto specificato sono uguali, cioè rappresentano la stessa coppia di valori di larghezza e altezza in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.drawing/sizef/equals/
@@ -27,7 +27,6 @@ Vero se gli oggetti sono uguali, altrimenti - falso
 
 ## Vedi anche
 
-* Class [SizeF](../)
 * Class [SizeF](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

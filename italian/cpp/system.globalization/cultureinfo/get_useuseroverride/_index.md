@@ -1,8 +1,8 @@
 ---
-title: "Metodo get_UseUserOverride di System::Globalization::CultureInfo"
+title: "System::Globalization::CultureInfo::get_UseUserOverride metodo"
 linktitle: "get_UseUserOverride"
 second_title: "Aspose.Font per C++"
-description: "Metodo get_UseUserOverride di System::Globalization::CultureInfo. Ottiene un flag che indica se il CultureInfo utilizza le impostazioni culturali selezionate dall'utente in C++."
+description: "System::Globalization::CultureInfo::get_UseUserOverride metodo. Ottiene un flag che indica se il CultureInfo utilizza le impostazioni culturali selezionate dall'utente in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.globalization/cultureinfo/get_useuseroverride/

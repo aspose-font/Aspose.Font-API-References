@@ -28,6 +28,5 @@ Puntatore di tipo modificato che è sempre in modalità condivisa.
 ## Vedi anche
 
 * Class [SmartPtr](../)
-* Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

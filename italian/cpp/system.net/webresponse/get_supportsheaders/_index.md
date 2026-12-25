@@ -2,7 +2,7 @@
 title: "System::Net::WebResponse::get_SupportsHeaders metodo"
 linktitle: "get_SupportsHeaders"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebResponse::get_SupportsHeaders metodo. Restituisce un valore che indica se la risposta corrente supporta gli header in C++."
+description: "System::Net::WebResponse::get_SupportsHeaders metodo. Restituisce un valore che indica se la risposta corrente supporta le intestazioni in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.net/webresponse/get_supportsheaders/

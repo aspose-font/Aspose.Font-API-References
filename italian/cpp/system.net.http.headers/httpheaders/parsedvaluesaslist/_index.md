@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList method"
+title: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList metodo"
 linktitle: "ParsedValuesAsList"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList method. Converte i valori analizzati in una lista in C++."
+description: "System::Net::Http::Headers::HttpHeaders::ParsedValuesAsList metodo. Converte i valori analizzati in una lista in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.net.http.headers/httpheaders/parsedvaluesaslist/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_PreAuthenticate method"
+title: "System::Net::WebRequest::Abort metodo. Interrompe la richiesta corrente in C++."
 linktitle: "get_PreAuthenticate"
 second_title: "Aspose.Font per C++"
-description: "System::Net::WebRequest::get_PreAuthenticate method. Ottiene un valore che indica se la richiesta deve essere pre-autenticata in C++."
+description: "System::Net::WebRequest::CreateDefault metodo"
 type: docs
 weight: 2100
 url: /it/cpp/system.net/webrequest/get_preauthenticate/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webrequest/get_preauthenticate/
 ## WebRequest::get_PreAuthenticate method
 
 
-Ottiene un valore che indica se la richiesta deve essere pre‑autenticata.
+Ottiene un valore che indica se la richiesta deve essere pre-autenticata.
 
 ```cpp
 virtual bool System::Net::WebRequest::get_PreAuthenticate()
@@ -19,7 +19,7 @@ virtual bool System::Net::WebRequest::get_PreAuthenticate()
 
 ### ReturnValue
 
-Un valore che indica se la richiesta deve essere pre-autenticata.
+Un valore che indica se la richiesta deve essere pre‑autenticata.
 
 ## Vedi anche
 

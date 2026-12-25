@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearRemapTable metodo"
+title: "Metodo System::Drawing::Imaging::ImageAttributes::ClearRemapTable"
 linktitle: "ClearRemapTable"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearRemapTable metodo. NON IMPLEMENTATO in C++."
+description: "Metodo System::Drawing::Imaging::ImageAttributes::ClearRemapTable. NON IMPLEMENTATO in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.drawing.imaging/imageattributes/clearremaptable/

@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::ConstructorInfo classe"
+title: "classe System::Reflection::ConstructorInfo"
 linktitle: "ConstructorInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::ConstructorInfo classe. Fornisce l'accesso ai metadati del costruttore in C++."
+description: "classe System::Reflection::ConstructorInfo. Fornisce l'accesso ai metadati del costruttore in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.reflection/constructorinfo/
@@ -10,7 +10,7 @@ url: /it/cpp/system.reflection/constructorinfo/
 ## ConstructorInfo class
 
 
-Fornisce accesso ai metadati del costruttore.
+Fornisce l'accesso ai metadati del costruttore.
 
 ```cpp
 class ConstructorInfo : public System::Reflection::MethodBase

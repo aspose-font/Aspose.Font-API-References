@@ -1,8 +1,8 @@
 ---
-title: "Metodo GenerateIV di System::Security::Cryptography::TripleDESManaged"
+title: "System::Security::Cryptography::TripleDESManaged::GenerateIV metodo"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font per C++"
-description: "Metodo GenerateIV di System::Security::Cryptography::TripleDESManaged. Crea un valore iniziale casuale e lo memorizza negli interni dell'algoritmo in C++."
+description: "System::Security::Cryptography::TripleDESManaged::GenerateIV metodo. Crea un valore iniziale casuale e lo memorizza negli interni di algorithm''s in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.security.cryptography/tripledesmanaged/generateiv/
@@ -10,7 +10,7 @@ url: /it/cpp/system.security.cryptography/tripledesmanaged/generateiv/
 ## TripleDESManaged::GenerateIV method
 
 
-Crea un valore iniziale casuale e lo memorizza negli internali dell'algoritmo.
+Crea un valore iniziale casuale e lo memorizza negli interni dell'algoritmo.
 
 ```cpp
 void System::Security::Cryptography::TripleDESManaged::GenerateIV() override

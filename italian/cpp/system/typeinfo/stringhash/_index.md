@@ -2,7 +2,7 @@
 title: "Metodo System::TypeInfo::StringHash"
 linktitle: "StringHash"
 second_title: "Aspose.Font per C++"
-description: "System::TypeInfo::StringHash metodo. Calcola l'hash per la stringa specificata in C++."
+description: "Metodo System::TypeInfo::StringHash. Calcola l'hash per la stringa specificata in C++."
 type: docs
 weight: 200
 url: /it/cpp/system/typeinfo/stringhash/

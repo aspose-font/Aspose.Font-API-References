@@ -10,7 +10,7 @@ url: /it/cpp/system.globalization/gregoriancalendar/getera/
 ## GregorianCalendar::GetEra method
 
 
-Restituisce l'era per il punto temporale specificato.
+Ottiene l'era per il punto temporale specificato.
 
 ```cpp
 int System::Globalization::GregorianCalendar::GetEra(DateTime time) const override

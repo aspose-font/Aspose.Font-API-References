@@ -1,5 +1,5 @@
 ---
-title: "System::Security::SecureString::IsReadOnly method"
+title: "System::Security::SecureString::IsReadOnly metodo"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font per C++"
 description: "System::Security::SecureString::IsReadOnly method. Ottiene il flag che indica se questo oggetto è contrassegnato come sola lettura in C++."

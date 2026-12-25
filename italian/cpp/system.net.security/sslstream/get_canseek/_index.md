@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CanSeek metodo"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Security::SslStream::get_CanSeek metodo. Determina se il flusso supporta la ricerca in C++."
+description: "System::Net::Security::SslStream::get_CanSeek metodo. Determina se lo stream supporta il seeking in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.net.security/sslstream/get_canseek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.security/sslstream/get_canseek/
 ## SslStream::get_CanSeek method
 
 
-Determina se il flusso supporta il posizionamento.
+Determina se lo stream supporta il posizionamento.
 
 ```cpp
 bool System::Net::Security::SslStream::get_CanSeek() const override
@@ -19,7 +19,7 @@ bool System::Net::Security::SslStream::get_CanSeek() const override
 
 ### ReturnValue
 
-True se lo stream supporta la ricerca; altrimenti - false
+True se il flusso supporta la ricerca; altrimenti - false
 
 ## Vedi anche
 

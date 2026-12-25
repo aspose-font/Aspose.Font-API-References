@@ -10,7 +10,7 @@ url: /it/cpp/system.xml/xmlqualifiedname/get_namespace/
 ## XmlQualifiedName::get_Namespace method
 
 
-Restituisce una rappresentazione stringa dello spazio dei nomi del [XmlQualifiedName](../).
+Restituisce una rappresentazione stringa del namespace del [XmlQualifiedName](../).
 
 ```cpp
 String System::Xml::XmlQualifiedName::get_Namespace() const
@@ -19,7 +19,7 @@ String System::Xml::XmlQualifiedName::get_Namespace() const
 
 ### ReturnValue
 
-Una rappresentazione stringa dello spazio dei nomi o di [String::Empty](../../../system/string/empty/) se uno spazio dei nomi non è definito per l'oggetto.
+Una rappresentazione stringa del namespace o [String::Empty](../../../system/string/empty/) se un namespace non è definito per l'oggetto.
 
 ## Vedi anche
 

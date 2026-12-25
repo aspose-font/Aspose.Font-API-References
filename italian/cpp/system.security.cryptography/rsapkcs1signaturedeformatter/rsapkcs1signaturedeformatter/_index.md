@@ -37,7 +37,7 @@ System::Security::Cryptography::RSAPKCS1SignatureDeformatter::RSAPKCS1SignatureD
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Algoritmo da cui estrarre la chiave. |
+| key | const System::SharedPtr\<AsymmetricAlgorithm\>\& | Algoritmo da cui estrarre la chiave. |
 
 ## Vedi anche
 

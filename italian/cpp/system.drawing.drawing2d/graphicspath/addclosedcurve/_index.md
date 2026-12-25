@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve metodo"
+title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve method"
 linktitle: "AddClosedCurve"
 second_title: "Aspose.Font per C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve metodo. Aggiunge la curva chiusa specificata al percorso rappresentato dall'oggetto corrente in C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve method. Aggiunge la curva chiusa specificata al percorso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.drawing.drawing2d/graphicspath/addclosedcurve/
@@ -20,7 +20,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | punti | const ArrayPtr\<Point\>\& | Punti che specificano la curva |
-| tension | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
+| tensione | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
 
 ## Vedi anche
 
@@ -42,7 +42,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | punti | const ArrayPtr\<PointF\>\& | Punti che specificano la curva |
-| tension | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
+| tensione | float | Specifica la quantità di curvatura della curva tra i punti di controllo |
 
 ## Vedi anche
 

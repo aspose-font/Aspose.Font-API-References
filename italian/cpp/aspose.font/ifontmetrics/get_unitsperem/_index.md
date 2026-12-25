@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font/ifontmetrics/get_unitsperem/
 ## IFontMetrics::get_UnitsPerEM method
 
 
-Ottiene le unità per em.
+Restituisce le unità per em.
 
 ```cpp
 virtual uint32_t Aspose::Font::IFontMetrics::get_UnitsPerEM()=0

@@ -1,8 +1,8 @@
 ---
-title: "Campo System::DateTime::MaxTicks"
+title: "System::DateTime::MaxTicks field"
 linktitle: "MaxTicks"
 second_title: "Aspose.Font per C++"
-description: "Campo System::DateTime::MaxTicks. Il numero di 100-nanosecond nell'intervallo di tempo tra il valore DateTime minimo possibile e quello massimo possibile in C++."
+description: "System::DateTime::MaxTicks field. Il numero di intervalli di 100 nanosecondi nell'intervallo di tempo tra il valore DateTime minimo possibile e quello massimo possibile in C++."
 type: docs
 weight: 7200
 url: /it/cpp/system/datetime/maxticks/
@@ -10,7 +10,7 @@ url: /it/cpp/system/datetime/maxticks/
 ## MaxTicks field
 
 
-Il numero di 100-nanosecond nell'intervallo di tempo tra il valore [DateTime](../) minimo possibile e quello massimo possibile.
+Il numero di intervalli di 100 nanosecondi nell'intervallo di tempo tra il valore [DateTime](../) minimo possibile e quello massimo possibile.
 
 ```cpp
 static int64_t System::DateTime::MaxTicks

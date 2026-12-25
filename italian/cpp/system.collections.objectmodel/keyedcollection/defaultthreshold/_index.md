@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold campo"
 linktitle: "defaultThreshold"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold campo. Soglia di creazione del dizionario di ricerca, valore predefinito in C++."
+description: "System::Collections::ObjectModel::KeyedCollection::defaultThreshold campo. Soglia di creazione del dizionario di ricerca, predefinita in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.objectmodel/keyedcollection/defaultthreshold/

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::get_To metodo"
 linktitle: "get_To"
 second_title: "Aspose.Font per C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::get_To metodo. Restituisce una posizione in cui l'invio dei dati deve fermarsi in C++."
+description: "Metodo System::Net::Http::Headers::RangeItemHeaderValue::get_To. Restituisce una posizione in cui l'invio dei dati deve fermarsi in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.net.http.headers/rangeitemheadervalue/get_to/
@@ -10,7 +10,7 @@ url: /it/cpp/system.net.http.headers/rangeitemheadervalue/get_to/
 ## RangeItemHeaderValue::get_To method
 
 
-Restituisce una posizione in cui l'invio dei dati deve fermarsi.
+Restituisce una posizione alla quale l'invio dei dati deve fermarsi.
 
 ```cpp
 Nullable<int64_t> System::Net::Http::Headers::RangeItemHeaderValue::get_To()

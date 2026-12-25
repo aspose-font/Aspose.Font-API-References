@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::IdnMapping::Equals metodo"
-linktitle: "Uguali"
+title: "Metodo System::Globalization::IdnMapping::Equals"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Globalization::IdnMapping::Equals metodo. Confronta due oggetti IdnMapping in C++."
+description: "Metodo System::Globalization::IdnMapping::Equals. Confronta due oggetti IdnMapping in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.globalization/idnmapping/equals/
@@ -28,7 +28,6 @@ true se due oggetti sono uguali, altrimenti - false.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
