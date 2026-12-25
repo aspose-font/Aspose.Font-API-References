@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::InsertBefore metodo"
+title: "Metodo System::Xml::XPath::XPathNavigator::InsertBefore"
 linktitle: "InsertBefore"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::InsertBefore metodo. Restituisce un oggetto XmlWriter utilizzato per creare un nuovo nodo fratello prima del nodo attualmente selezionato in C++."
+description: "Metodo System::Xml::XPath::XPathNavigator::InsertBefore. Restituisce un oggetto XmlWriter utilizzato per creare un nuovo nodo fratello prima del nodo attualmente selezionato in C++."
 type: docs
 weight: 4200
 url: /it/cpp/system.xml.xpath/xpathnavigator/insertbefore/
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(SharedPtr<XPathNav
 ## XPathNavigator::InsertBefore(String) method
 
 
-Crea un nuovo nodo fratello prima del nodo attualmente selezionato usando la stringa XML specificata.
+Crea un nuovo nodo fratello prima del nodo attualmente selezionato utilizzando la stringa XML specificata.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertBefore(String newSibling)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| newSibling | Stringa | La stringa di dati XML per il nuovo nodo fratello. |
+| newSibling | Stringa | La stringa dei dati XML per il nuovo nodo fratello. |
 
 ## Vedi anche
 

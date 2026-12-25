@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfnametable/namerecord/get_platformspecifici
 ## NameRecord::get_PlatformSpecificId method
 
 
-Identificatore di codifica specifico della piattaforma.
+Identificatore di codifica specifico per la piattaforma.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfNameTable::NameRecord::get_PlatformSpecificId() const

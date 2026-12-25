@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::DirectoryInfo::GetFileSystemInfos"
+title: "System::IO::DirectoryInfo::GetFileSystemInfos metodo"
 linktitle: "GetFileSystemInfos"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::DirectoryInfo::GetFileSystemInfos. Restituisce un array contenente puntatori condivisi a oggetti FileSystemInfo che rappresentano tutti i file e le directory situati nella directory rappresentata dall'oggetto corrente in C++."
+description: "System::IO::DirectoryInfo::GetFileSystemInfos metodo. Restituisce un array contenente puntatori condivisi a oggetti FileSystemInfo che rappresentano tutti i file e le directory situati nella directory rappresentata dall'oggetto corrente in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.io/directoryinfo/getfilesysteminfos/
@@ -35,7 +35,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file e delle directory da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file e delle directory da cercare |
 
 ### ReturnValue
 
@@ -61,7 +61,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome dei file e delle directory da cercare |
+| searchPattern | const String\\& | Il modello di nome dei file e delle directory da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory rappresentata dall'oggetto corrente o nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator|= metodo"
+title: "Metodo System::Collections::BitArray::Reference::operator|="
 linktitle: "operator|="
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::Reference::operator|= metodo. Operatore di assegnazione OR in C++."
+description: "System::Collections::BitArray::Reference::operator|= metodo. Assegnazione o operatore in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections/bitarray/reference/operator_=/
@@ -27,7 +27,6 @@ Questo riferimento.
 
 ## Vedi anche
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

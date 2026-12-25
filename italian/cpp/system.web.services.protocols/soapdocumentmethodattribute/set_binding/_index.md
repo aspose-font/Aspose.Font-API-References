@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_bindi
 ## SoapDocumentMethodAttribute::set_Binding method
 
 
-Imposta il binding per il quale un metodo del servizio web XML sta implementando un'operazione.
+Imposta il binding per il quale un metodo di servizio web XML sta implementando un'operazione.
 
 ```cpp
 void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Binding(String value)

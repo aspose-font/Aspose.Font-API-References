@@ -19,7 +19,7 @@ void System::Text::Encoding::set_EncoderFallback(const EncoderFallbackPtr &value
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | const EncoderFallbackPtr\& | [Encoder](../../encoder/) oggetto di fallback. |
+| value | const EncoderFallbackPtr\& | [Encoder](../../encoder/) oggetto fallback. |
 
 ## Vedi anche
 

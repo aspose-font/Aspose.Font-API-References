@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::GetInParameterValue method"
+title: "System::Web::Services::Protocols::SoapMessage::GetInParameterValue metodo"
 linktitle: "GetInParameterValue"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::GetInParameterValue method. Ottiene il valore del parametro di input all'indice specificato in C++."
+description: "System::Web::Services::Protocols::SoapMessage::GetInParameterValue metodo. Ottiene il valore del parametro di input all'indice specificato in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.web.services.protocols/soapmessage/getinparametervalue/
@@ -28,7 +28,6 @@ Il valore del parametro di input.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

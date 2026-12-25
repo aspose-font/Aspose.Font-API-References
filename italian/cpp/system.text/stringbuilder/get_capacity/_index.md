@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::get_Capacity method"
+title: "System::Text::StringBuilder::get_Capacity metodo"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font per C++"
-description: "System::Text::StringBuilder::get_Capacity method. Ottiene la capacità corrente del builder di stringhe in C++."
+description: "System::Text::StringBuilder::get_Capacity metodo. Ottiene la capacità corrente del string builder in C++."
 type: docs
-weight: 800
+weight: 900
 url: /it/cpp/system.text/stringbuilder/get_capacity/
 ---
 ## StringBuilder::get_Capacity method

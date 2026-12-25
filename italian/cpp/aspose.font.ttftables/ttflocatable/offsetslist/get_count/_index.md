@@ -1,8 +1,8 @@
 ---
-title: "Metodo Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count"
+title: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count metodo"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "Metodo Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count. Ottiene il conteggio degli offset dei glifi in C++."
+description: "Aspose::Font::TtfTables::TtfLocaTable::OffsetsList::get_Count metodo. Ottiene il conteggio degli offset dei glifi in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttflocatable/offsetslist/get_count/

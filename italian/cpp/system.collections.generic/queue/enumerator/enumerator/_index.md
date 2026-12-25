@@ -19,7 +19,7 @@ System::Collections::Generic::Queue<T>::Enumerator::Enumerator(const ThisPtr &da
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| data | const ThisPtr\& | [Queue](../../) a cui puntare. |
+| data | const ThisPtr\& | [Queue](../../) per puntare a. |
 
 ## Vedi anche
 

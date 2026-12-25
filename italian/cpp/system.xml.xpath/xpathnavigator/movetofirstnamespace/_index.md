@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::MoveToFirstNamespace"
+title: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace method"
 linktitle: "MoveToFirstNamespace"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::MoveToFirstNamespace. Sposta l'XPathNavigator al primo nodo di spazio dei nomi del nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToFirstNamespace method. Sposta lo XPathNavigator al primo nodo di spazio dei nomi del nodo corrente in C++."
 type: docs
 weight: 5600
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetofirstnamespace/
@@ -38,7 +38,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToFirstNamespace(XPathNames
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | Un valore [XPathNamespaceScope](../../xpathnamespacescope/) che descrive l'ambito del namespace. |
+| namespaceScope | XPathNamespaceScope | Un valore [XPathNamespaceScope](../../xpathnamespacescope/) che descrive l'ambito dello spazio dei nomi. |
 
 ### ReturnValue
 

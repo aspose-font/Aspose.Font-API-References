@@ -19,7 +19,7 @@ T System::Collections::Generic::List<T>::FindLast(System::Predicate<T> match)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| match | System::Predicate\<T\> | [Predicato](../../../system/predicate/) per verificare gli elementi. |
+| match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) per verificare gli elementi. |
 
 ### ReturnValue
 

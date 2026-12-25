@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringReader::Peek metodo"
+title: "Metodo System::IO::StringReader::Peek"
 linktitle: "Peek"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringReader::Peek metodo. Legge un singolo carattere dallo stream senza modificare la posizione dello stream in C++."
+description: "Metodo System::IO::StringReader::Peek. Legge un singolo carattere dal flusso senza modificare la posizione del flusso in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/stringreader/peek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stringreader/peek/
 ## StringReader::Peek method
 
 
-Legge un singolo carattere dallo stream senza modificare la posizione dello stream.
+Legge un singolo carattere dal flusso senza modificare la posizione del flusso.
 
 ```cpp
 virtual int System::IO::StringReader::Peek() override

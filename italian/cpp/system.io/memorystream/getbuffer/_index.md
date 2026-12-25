@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::GetBuffer metodo"
+title: "System::IO::MemoryStream::GetBuffer method"
 linktitle: "GetBuffer"
 second_title: "Aspose.Font per C++"
-description: "System::IO::MemoryStream::GetBuffer metodo. Restituisce un puntatore al buffer sottostante in C++."
+description: "System::IO::MemoryStream::GetBuffer method. Restituisce un puntatore al buffer sottostante in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.io/memorystream/getbuffer/

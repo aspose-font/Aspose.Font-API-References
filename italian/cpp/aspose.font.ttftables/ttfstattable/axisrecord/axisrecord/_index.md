@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord constructor"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord costruttore"
 linktitle: "AxisRecord"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord constructor. Costruttore in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisrecord/axisrecord/
@@ -13,15 +13,15 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisrecord/axisrecord/
 Costruttore.
 
 ```cpp
-Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord(System::String tag, uint16_t axisNameId, uint16_t axisOrdering)
+Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord(const System::String &tag, uint16_t axisNameId, uint16_t axisOrdering)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tag | System::String | Tag, specifica: un tag che identifica l'asse di variazione del design |
-| axisNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo asse |
-| axisOrdering | uint16_t | Il valore che le applicazioni possono utilizzare per determinare l'ordinamento primario dei nomi dei caratteri, o per l'ordinamento delle etichette quando si compongono i nomi di famiglia o di carattere. |
+| tag | const System::String\& | Tag, specifica: Un tag che identifica l'asse di variazione di design |
+| axisNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo asse |
+| axisOrdering | uint16_t | Il valore che le applicazioni possono usare per determinare l'ordinamento primario dei nomi dei caratteri, o per l'ordinamento delle etichette quando si compongono nomi di famiglia o di carattere. |
 
 ## Vedi anche
 

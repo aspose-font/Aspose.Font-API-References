@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlEncodeUnicode metodo"
+title: "Metodo System::Web::HttpUtility::UrlEncodeUnicode"
 linktitle: "UrlEncodeUnicode"
 second_title: "Aspose.Font per C++"
-description: "System::Web::HttpUtility::UrlEncodeUnicode metodo. Codifica il frammento URI usando Unicode in C++."
+description: "Metodo System::Web::HttpUtility::UrlEncodeUnicode. Codifica il frammento URI usando Unicode in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.web/httputility/urlencodeunicode/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web/httputility/urlencodeunicode/
 ## HttpUtility::UrlEncodeUnicode method
 
 
-Codifica il frammento URI usando Unicode.
+Codifica frammento URI usando Unicode.
 
 ```cpp
 static String System::Web::HttpUtility::UrlEncodeUnicode(const String &str)
@@ -19,7 +19,7 @@ static String System::Web::HttpUtility::UrlEncodeUnicode(const String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Frammento URI da codificare. |
+| str | const String\\& | Frammento URI da codificare. |
 
 ### ReturnValue
 

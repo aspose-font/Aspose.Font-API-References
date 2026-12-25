@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringWriter::GetStringBuilder metodo"
+title: "System::IO::StringWriter::GetStringBuilder method"
 linktitle: "GetStringBuilder"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringWriter::GetStringBuilder metodo. Restituisce lo StringBuilder attualmente utilizzato in C++."
+description: "System::IO::StringWriter::GetStringBuilder method. Restituisce lo StringBuilder attualmente utilizzato in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/stringwriter/getstringbuilder/

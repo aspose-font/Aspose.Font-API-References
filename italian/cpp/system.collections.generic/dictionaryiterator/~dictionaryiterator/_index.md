@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator::~DictionaryIterator method"
+title: "Metodo System::Collections::Generic::DictionaryIterator::~DictionaryIterator"
 linktitle: "~DictionaryIterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::DictionaryIterator::~DictionaryIterator method. Distruttore in C++."
+description: "Metodo System::Collections::Generic::DictionaryIterator::~DictionaryIterator. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/dictionaryiterator/~dictionaryiterator/

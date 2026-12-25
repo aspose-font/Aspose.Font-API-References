@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName metodo"
+title: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName method"
 linktitle: "set_ConnectionGroupName"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName metodo. Imposta il nome del gruppo di connessione in C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_ConnectionGroupName method. Imposta il nome del gruppo di connessione in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.web.services.protocols/webclientprotocol/set_connectiongroupname/

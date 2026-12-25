@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::CheckValidity"
+title: "System::Xml::XPath::XPathNavigator::CheckValidity metodo"
 linktitle: "CheckValidity"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::CheckValidity. Verifica che i dati XML nell'XPathNavigator siano conformi allo schema del linguaggio di definizione XML Schema (XSD) fornito in C++."
+description: "System::Xml::XPath::XPathNavigator::CheckValidity metodo. Verifica che i dati XML nell'XPathNavigator siano conformi allo schema del linguaggio di definizione XML Schema (XSD) fornito in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
 ## XPathNavigator::CheckValidity method
 
 
-Verifica che i dati XML nel [XPathNavigator](../) siano conformi allo schema del linguaggio di definizione XML [Schema](../../../system.xml.schema/) (XSD) fornito.
+Verifica che i dati XML nel [XPathNavigator](../) siano conformi al linguaggio di definizione XML [Schema](../../../system.xml.schema/) (XSD) fornito.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System::Xml::Schema::XmlSchemaSet> schemas, System::Xml::Schema::ValidationEventHandler validationEventHandler)
@@ -20,7 +20,7 @@ virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System:
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | Il XmlSchemaSet contenente gli schemi utilizzati per convalidare i dati XML contenuti nel [XPathNavigator](../). |
-| validationEventHandler | System::Xml::Schema::ValidationEventHandler | Il ValidationEventHandler che riceve informazioni sugli avvisi e gli errori di convalida dello schema. |
+| validationEventHandler | System::Xml::Schema::ValidationEventHandler | Il ValidationEventHandler che riceve informazioni sugli avvisi e sugli errori di convalida dello schema. |
 
 ### ReturnValue
 

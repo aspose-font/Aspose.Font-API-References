@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_ValueAsBoolean metodo"
 linktitle: "get_ValueAsBoolean"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::get_ValueAsBoolean method. Restituisce il valore del nodo corrente come Boolean in C++."
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsBoolean metodo. Restituisce il valore del nodo corrente come Boolean in C++."
 type: docs
 weight: 3000
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_valueasboolean/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/get_valueasboolean/
 ## XPathNavigator::get_ValueAsBoolean method
 
 
-Restituisce il valore del nodo corrente come un [Boolean](../../../system/boolean/).
+Restituisce il valore del nodo corrente come [Boolean](../../../system/boolean/).
 
 ```cpp
 bool System::Xml::XPath::XPathNavigator::get_ValueAsBoolean() override
@@ -19,7 +19,7 @@ bool System::Xml::XPath::XPathNavigator::get_ValueAsBoolean() override
 
 ### ReturnValue
 
-Il valore del nodo corrente come un [Boolean](../../../system/boolean/).
+Il valore del nodo corrente come [Boolean](../../../system/boolean/).
 
 ## Vedi anche
 

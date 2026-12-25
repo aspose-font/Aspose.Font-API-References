@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IEnumeratorImplValueType::IEnumeratorImplValueType costruttore"
+title: "System::Collections::IEnumeratorImplValueType::IEnumeratorImplValueType constructor"
 linktitle: "IEnumeratorImplValueType"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IEnumeratorImplValueType::IEnumeratorImplValueType costruttore. costruttore wrapper in C++."
+description: "System::Collections::IEnumeratorImplValueType::IEnumeratorImplValueType constructor. costruttore wrapper in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections/ienumeratorimplvaluetype/ienumeratorimplvaluetype/

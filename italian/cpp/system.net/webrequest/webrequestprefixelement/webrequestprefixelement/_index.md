@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement"
+title: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement costruttore"
 linktitle: "WebRequestPrefixElement"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement. Costruisce una nuova istanza in C++."
+description: "System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement costruttore. Costruisce una nuova istanza in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.net/webrequest/webrequestprefixelement/webrequestprefixelement/

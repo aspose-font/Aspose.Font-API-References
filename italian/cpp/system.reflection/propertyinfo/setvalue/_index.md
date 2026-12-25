@@ -19,7 +19,7 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) su cui scrivere la proprietà. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) per scrivere la proprietà. |
 | valore | System::SharedPtr\<System::Object\> | Valore della proprietà da impostare. |
 
 ## Vedi anche
@@ -41,8 +41,8 @@ void System::Reflection::PropertyInfo::SetValue(System::SharedPtr<System::Object
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) su cui scrivere la proprietà. |
-| indicizzatore | System::SharedPtr\<System::Object\> | Questi sono valori di indice opzionali per le proprietà indicizzate. Per le proprietà non indicizzate, questo valore dovrebbe essere nullo. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) per scrivere la proprietà. |
+| indicizzatore | System::SharedPtr\<System::Object\> | Questi sono valori di indice opzionali per le proprietà indicizzate. Per le proprietà non indicizzate, questo valore dovrebbe essere null. |
 | valore | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Valore della proprietà da impostare. |
 
 ## Vedi anche

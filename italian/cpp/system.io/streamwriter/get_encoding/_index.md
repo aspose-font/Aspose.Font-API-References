@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::get_Encoding metodo"
+title: "Metodo System::IO::StreamWriter::get_Encoding"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamWriter::get_Encoding metodo. Restituisce la codifica attualmente utilizzata in C++."
+description: "Metodo System::IO::StreamWriter::get_Encoding. Restituisce la codifica attualmente utilizzata in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/streamwriter/get_encoding/

@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::AsyncCompletedEventArgs::get_Error metodo"
+title: "Metodo System::ComponentModel::AsyncCompletedEventArgs::get_Error"
 linktitle: "get_Error"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::AsyncCompletedEventArgs::get_Error metodo. Ottiene un valore che indica quale errore si è verificato durante un'operazione asincrona in C++."
+description: "Metodo System::ComponentModel::AsyncCompletedEventArgs::get_Error. Restituisce un valore che indica quale errore si è verificato durante un'operazione asincrona in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.componentmodel/asynccompletedeventargs/get_error/
@@ -19,7 +19,7 @@ const System::Exception & System::ComponentModel::AsyncCompletedEventArgs::get_E
 
 ### ReturnValue
 
-Un'istanza di [System.Exception](../../../system/exception/), se si è verificato un errore durante un'operazione asincrona altrimenti null.
+Un'istanza di [System.Exception](../../../system/exception/), se si è verificato un errore durante un'operazione asincrona, altrimenti null.
 
 ## Vedi anche
 

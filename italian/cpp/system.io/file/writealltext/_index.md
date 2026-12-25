@@ -2,7 +2,7 @@
 title: "System::IO::File::WriteAllText metodo"
 linktitle: "WriteAllText"
 second_title: "Aspose.Font per C++"
-description: "System::IO::File::WriteAllText metodo. Crea un nuovo file di testo o sovrascrive quello esistente e scrive il contenuto della stringa specificata utilizzando la codifica specificata in C++."
+description: "System::IO::File::WriteAllText method. Crea un nuovo file di testo o sovrascrive quello esistente e scrive il contenuto della stringa specificata su di esso utilizzando la codifica specificata in C++."
 type: docs
 weight: 3700
 url: /it/cpp/system.io/file/writealltext/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/file/writealltext/
 ## File::WriteAllText method
 
 
-Crea un nuovo file di testo o sovrascrive quello esistente e scrive il contenuto della stringa specificata nel file usando la codifica specificata.
+Crea un nuovo file di testo o sovrascrive quello esistente e scrive il contenuto della stringa specificata al suo interno utilizzando la codifica specificata.
 
 ```cpp
 static void System::IO::File::WriteAllText(const String &path, const String &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -19,8 +19,8 @@ static void System::IO::File::WriteAllText(const String &path, const String &con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il file da creare o sovrascrivere |
-| contenuti | const String\& | Un array di stringhe |
+| percorso | const String\\& | Il file da creare o sovrascrivere |
+| contenuto | const String\\& | Un array di stringhe |
 | encoding | const EncodingPtr\& | La codifica dei caratteri da utilizzare |
 
 ## Vedi anche

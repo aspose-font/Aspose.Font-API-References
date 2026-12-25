@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::Write metodo"
-linktitle: "Write"
+title: "Metodo System::IO::TextWriter::Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "System::IO::TextWriter::Write metodo. Scrive la rappresentazione stringa del valore booleano specificato sullo stream in C++."
+description: "Metodo System::IO::TextWriter::Write. Scrive la rappresentazione stringa del valore booleano specificato nello stream in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/textwriter/write/
@@ -48,7 +48,7 @@ virtual void System::IO::TextWriter::Write(char_t value)
 ## TextWriter::Write(const ArrayPtr\<char_t\>\&) method
 
 
-Scrive tutti i caratteri dell'array specificato nel flusso.
+Scrive tutti i caratteri dall'array specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
@@ -68,7 +68,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer)
 ## TextWriter::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Scrive l'intervallo specificato di caratteri UTF-16 dall'array di caratteri specificato nel flusso.
+Scrive il sottointervallo specificato di caratteri UTF-16 dall'array di caratteri specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -78,7 +78,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | L'array contenente i caratteri da scrivere |
-| indice | int32_t | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| indice | int32_t | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di caratteri nel sottointervallo da scrivere; -1 specifica che il sottointervallo termina dove termina l'array **buffer** |
 
 ## Vedi anche
@@ -90,7 +90,7 @@ virtual void System::IO::TextWriter::Write(const ArrayPtr<char_t> &buffer, int32
 ## TextWriter::Write(const char_t *) method
 
 
-Scrive la c-string specificata nel flusso.
+Scrive la c-string specificata nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const char_t *value)
@@ -99,7 +99,7 @@ virtual void System::IO::TextWriter::Write(const char_t *value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const char_t * | La c-string da scrivere |
+| valore | const char_t * | La c-stringa da scrivere |
 
 ## Vedi anche
 
@@ -123,14 +123,13 @@ virtual void System::IO::TextWriter::Write(const SharedPtr<Object> &value)
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TextWriter::Write(const String\&, const TArgs\&...) method
 
 
-Scrive i valori specificati formattati secondo il formato specificato nel flusso.
+Scrive i valori specificati formattati secondo il formato specificato nello stream.
 
 ```cpp
 template<class...> void System::IO::TextWriter::Write(const String &format, const TArgs &... args)
@@ -143,8 +142,8 @@ template<class...> void System::IO::TextWriter::Write(const String &format, cons
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| formato | const String\& | Il formato della stringa |
-| argomenti | const TArgs\&... | I valori da scrivere |
+| formato | const String\\& | Il formato della stringa |
+| args | const TArgs\&... | I valori da scrivere |
 
 ## Vedi anche
 
@@ -155,7 +154,7 @@ template<class...> void System::IO::TextWriter::Write(const String &format, cons
 ## TextWriter::Write(const String\&) method
 
 
-Scrive la stringa specificata nel flusso.
+Scrive la stringa specificata nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const String &value)
@@ -164,7 +163,7 @@ virtual void System::IO::TextWriter::Write(const String &value)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da scrivere |
+| valore | const String\\& | La stringa da scrivere |
 
 ## Vedi anche
 
@@ -175,7 +174,7 @@ virtual void System::IO::TextWriter::Write(const String &value)
 ## TextWriter::Write(const TypeInfo\&) method
 
 
-Scrive la rappresentazione stringa dell'oggetto [TypeInfo](../../../system/typeinfo/) specificato sullo stream.
+Scrive la rappresentazione stringa dell'oggetto [TypeInfo](../../../system/typeinfo/) specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(const TypeInfo &value)
@@ -215,7 +214,7 @@ virtual void System::IO::TextWriter::Write(Decimal value)
 ## TextWriter::Write(double) method
 
 
-Scrive la rappresentazione stringa del valore a virgola mobile a doppia precisione specificato nel flusso.
+Scrive la rappresentazione stringa del valore a virgola mobile a doppia precisione specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(double value)
@@ -234,7 +233,7 @@ virtual void System::IO::TextWriter::Write(double value)
 ## TextWriter::Write(float) method
 
 
-Scrive la rappresentazione stringa del valore a virgola mobile a precisione singola specificato nel flusso.
+Scrive la rappresentazione stringa del valore a virgola mobile a precisione singola specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(float value)
@@ -253,7 +252,7 @@ virtual void System::IO::TextWriter::Write(float value)
 ## TextWriter::Write(int) method
 
 
-Scrive la rappresentazione stringa del valore intero a 32 bit specificato nel flusso.
+Scrive la rappresentazione stringa del valore intero a 32 bit specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(int value)
@@ -272,7 +271,7 @@ virtual void System::IO::TextWriter::Write(int value)
 ## TextWriter::Write(int64_t) method
 
 
-Scrive la rappresentazione stringa del valore intero a 64 bit specificato nel flusso.
+Scrive la rappresentazione stringa del valore intero a 64 bit specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(int64_t value)
@@ -291,7 +290,7 @@ virtual void System::IO::TextWriter::Write(int64_t value)
 ## TextWriter::Write(uint32_t) method
 
 
-Scrive la rappresentazione stringa del valore intero senza segno a 32 bit specificato nel flusso.
+Scrive la rappresentazione stringa del valore intero senza segno a 32 bit specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint32_t value)
@@ -310,7 +309,7 @@ virtual void System::IO::TextWriter::Write(uint32_t value)
 ## TextWriter::Write(uint64_t) method
 
 
-Scrive la rappresentazione stringa del valore intero senza segno a 64 bit specificato nel flusso.
+Scrive la rappresentazione stringa del valore intero senza segno a 64 bit specificato nello stream.
 
 ```cpp
 virtual void System::IO::TextWriter::Write(uint64_t value)

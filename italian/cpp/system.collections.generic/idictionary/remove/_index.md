@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::Remove(con
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const TKey\& | Chiave da rimuovere. |
+| key | const TKey\& | Chiave da rimuovere. |
 
 ### ReturnValue
 

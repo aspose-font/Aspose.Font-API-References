@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Diagnostics::PerformanceCounter::PerformanceCounter"
+title: "System::Diagnostics::PerformanceCounter::PerformanceCounter costruttore"
 linktitle: "PerformanceCounter"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Diagnostics::PerformanceCounter::PerformanceCounter. Crea un contatore di performance in C++."
+description: "System::Diagnostics::PerformanceCounter::PerformanceCounter costruttore. Crea un contatore delle prestazioni in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.diagnostics/performancecounter/performancecounter/
@@ -24,7 +24,7 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter()
 ## PerformanceCounter::PerformanceCounter(const String\&, const String\&) constructor
 
 
-Crea un contatore delle prestazioni per una categoria specifica.
+Crea un contatore delle prestazioni di una categoria specifica.
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name)
@@ -39,7 +39,7 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &catego
 ## PerformanceCounter::PerformanceCounter(const String\&, const String\&, const String\&, const String\&) constructor
 
 
-Crea un contatore delle prestazioni per una categoria specifica e un nome di istanza.
+Crea un contatore delle prestazioni per una categoria e un nome di istanza specifici.
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name, const String &instance_name, const String &machine_name)

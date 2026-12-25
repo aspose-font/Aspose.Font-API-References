@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf metodo"
+title: "Metodo System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf"
 linktitle: "~BasicSystemIOStreamBuf"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf metodo. Distruttore in C++."
+description: "Metodo System::IO::BasicSystemIOStreamBuf::~BasicSystemIOStreamBuf. Distruttore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.io/basicsystemiostreambuf/~basicsystemiostreambuf/

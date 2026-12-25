@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::WriteAllLines method"
+title: "System::IO::File::WriteAllLines metodo"
 linktitle: "WriteAllLines"
 second_title: "Aspose.Font per C++"
-description: "System::IO::File::WriteAllLines method. Crea un nuovo file di testo o sovrascrive quello esistente e scrive tutte le stringhe dall'array di stringhe specificato, ogni stringa su una nuova riga, utilizzando la codifica specificata in C++."
+description: "System::IO::File::WriteAllLines metodo. Crea un nuovo file di testo o sovrascrive quello esistente e scrive tutte le stringhe dall'array di stringhe specificato nel file, ogni stringa su una nuova riga, usando la codifica specificata in C++."
 type: docs
 weight: 3600
 url: /it/cpp/system.io/file/writealllines/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/file/writealllines/
 ## File::WriteAllLines(const String\&, const ArrayPtr\<String\>\&, const EncodingPtr\&) method
 
 
-Crea un nuovo file di testo o sovrascrive quello esistente e scrive tutte le stringhe dall'array di stringhe specificato nel file, ogni stringa su una nuova riga, usando la codifica specificata.
+Crea un nuovo file di testo o sovrascrive quello esistente e scrive tutte le stringhe dall'array di stringhe specificato, ogni stringa su una nuova riga, utilizzando la codifica specificata.
 
 ```cpp
 static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<String> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -19,8 +19,8 @@ static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<S
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il file da creare o sovrascrivere |
-| contenuti | const ArrayPtr\<String\>\& | Un array di stringhe |
+| percorso | const String\\& | Il file da creare o sovrascrivere |
+| contenuto | const ArrayPtr\<String\>\& | Un array di stringhe |
 | encoding | const EncodingPtr\& | La codifica dei caratteri da utilizzare |
 
 ## Vedi anche
@@ -34,7 +34,7 @@ static void System::IO::File::WriteAllLines(const String &path, const ArrayPtr<S
 ## File::WriteAllLines(const String\&, const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\&, const EncodingPtr\&) method
 
 
-Crea un nuovo file di testo o sovrascrive quello esistente e scrive tutte le stringhe dalla collezione enumerabile di stringhe specificata nel file, ogni stringa su una nuova riga, usando la codifica specificata.
+Crea un nuovo file di testo o sovrascrive quello esistente e scrive tutte le stringhe dalla collezione enumerabile di stringhe specificata, ogni stringa su una nuova riga, utilizzando la codifica specificata.
 
 ```cpp
 static void System::IO::File::WriteAllLines(const String &path, const SharedPtr<Collections::Generic::IEnumerable<String>> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -43,8 +43,8 @@ static void System::IO::File::WriteAllLines(const String &path, const SharedPtr<
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il file da creare o sovrascrivere |
-| contenuti | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Una collezione enumerabile di stringhe |
+| percorso | const String\\& | Il file da creare o sovrascrivere |
+| contenuto | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Una collezione enumerabile di stringhe |
 | encoding | const EncodingPtr\& | La codifica dei caratteri da utilizzare |
 
 ## Vedi anche

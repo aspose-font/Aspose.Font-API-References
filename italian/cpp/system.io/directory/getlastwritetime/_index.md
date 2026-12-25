@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetLastWriteTime metodo"
 linktitle: "GetLastWriteTime"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Directory::GetLastWriteTime metodo. Restituisce l'ultima ora di scrittura dell'entità specificata come ora locale in C++."
+description: "System::IO::Directory::GetLastWriteTime metodo. Restituisce l'ora dell'ultima scrittura dell'entità specificata come ora locale in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.io/directory/getlastwritetime/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/directory/getlastwritetime/
 ## Directory::GetLastWriteTime method
 
 
-Restituisce l'ora dell'ultima scrittura dell'entità specificata come ora locale.
+Restituisce l'ultimo orario di scrittura dell'entità specificata in ora locale.
 
 ```cpp
 static DateTime System::IO::Directory::GetLastWriteTime(const String &path)
@@ -19,7 +19,7 @@ static DateTime System::IO::Directory::GetLastWriteTime(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui recuperare l'ultima ora di scrittura |
+| percorso | const String\\& | L'entità di cui recuperare l'ora dell'ultima scrittura |
 
 ### ReturnValue
 

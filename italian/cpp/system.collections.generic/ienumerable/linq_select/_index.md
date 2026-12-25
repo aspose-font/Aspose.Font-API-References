@@ -1,10 +1,10 @@
 ---
-title: "Metodo System::Collections::Generic::IEnumerable::LINQ_Select"
+title: "System::Collections::Generic::IEnumerable::LINQ_Select metodo"
 linktitle: "LINQ_Select"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo LINQ_Select della classe System::Collections::Generic::IEnumerable in C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /it/cpp/system.collections.generic/ienumerable/linq_select/
 ---
 ## IEnumerable::LINQ_Select(const Func\<Source, int32_t, Result\>\&) method

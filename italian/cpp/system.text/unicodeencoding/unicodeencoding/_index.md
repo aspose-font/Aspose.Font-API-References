@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Text::UnicodeEncoding::UnicodeEncoding"
+title: "System::Text::UnicodeEncoding::UnicodeEncoding costruttore"
 linktitle: "UnicodeEncoding"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Text::UnicodeEncoding::UnicodeEncoding. Costruttore in C++."
+description: "System::Text::UnicodeEncoding::UnicodeEncoding costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/unicodeencoding/unicodeencoding/
@@ -34,7 +34,7 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | big_endian | bool | Se vero, utilizza il big endian, altrimenti utilizza il little endian. |
-| byte_order_mark | bool | Se vero, fornisce il BOM. |
+| byte_order_mark | bool | Se vero, fornisci il BOM. |
 
 ## Vedi anche
 
@@ -54,7 +54,7 @@ System::Text::UnicodeEncoding::UnicodeEncoding(bool big_endian, bool byte_order_
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | big_endian | bool | Se vero, utilizza il big endian, altrimenti utilizza il little endian. |
-| byte_order_mark | bool | Se vero, fornisce il BOM. |
+| byte_order_mark | bool | Se vero, fornisci il BOM. |
 | throw_on_invalid_bytes | bool | Se vero, genera un'eccezione su byte non validi, altrimenti li ignora. |
 
 ## Vedi anche

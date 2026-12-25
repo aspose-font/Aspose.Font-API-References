@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::Matches"
-linktitle: "Corrispondenze"
+title: "System::Xml::XPath::XPathNavigator::Matches method"
+linktitle: "Matches"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::Matches. Determina se il nodo corrente corrisponde all'XPathExpression specificata in C++."
+description: "System::Xml::XPath::XPathNavigator::Matches method. Determina se il nodo corrente corrisponde all'XPathExpression specificato in C++."
 type: docs
 weight: 4900
 url: /it/cpp/system.xml.xpath/xpathnavigator/matches/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/matches/
 ## XPathNavigator::Matches(SharedPtr\<XPathExpression\>) method
 
 
-Determina se il nodo corrente corrisponde alla [XPathExpression](../../xpathexpression/) specificata.
+Determina se il nodo corrente corrisponde al [XPathExpression](../../xpathexpression/) specificato.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::Matches(SharedPtr<XPathExpression> expr)
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::Matches(SharedPtr<XPathExpressi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| expr | SharedPtr\<XPathExpression\> | Un oggetto [XPathExpression](../../xpathexpression/) che contiene l'espressione [XPath](../../) compilata. |
+| expr | SharedPtr\<XPathExpression\> | Un oggetto [XPathExpression](../../xpathexpression/) contenente l'espressione [XPath](../../) compilata. |
 
 ### ReturnValue
 

@@ -35,7 +35,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome delle directory da cercare |
+| searchPattern | const String\\& | Il modello di nome delle directory da cercare |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ Un array di puntatori condivisi a oggetti [DirectoryInfo](../) che rappresentano
 ## DirectoryInfo::GetDirectories(const String\&, SearchOption) method
 
 
-Cerca le directory che soddisfano i criteri di ricerca specificati sia nella directory rappresentata dall'oggetto corrente sia nell'intero albero delle directory radicato nella directory rappresentata dall'oggetto corrente.
+Cerca le directory che soddisfano i criteri di ricerca specificati sia nella directory rappresentata dall'oggetto corrente sia nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente.
 
 ```cpp
 ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const String &searchPattern, SearchOption searchOption)
@@ -61,7 +61,7 @@ ArrayPtr<DirectoryInfoPtr> System::IO::DirectoryInfo::GetDirectories(const Strin
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| searchPattern | const String\& | Il modello di nome delle directory da cercare |
+| searchPattern | const String\\& | Il modello di nome delle directory da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory rappresentata dall'oggetto corrente o nell'intero albero di directory radicato nella directory rappresentata dall'oggetto corrente |
 
 ### ReturnValue

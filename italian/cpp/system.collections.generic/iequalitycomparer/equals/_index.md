@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::IEqualityComparer::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IEqualityComparer::Equals metodo. Informazioni RTTI in C++."
 type: docs

@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/basedictionary/idx_get/
 ## BaseDictionary::idx_get method
 
 
-Funzione getter indicizzata.
+Funzione getter con chiave.
 
 ```cpp
 mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t &key) const override
@@ -19,7 +19,7 @@ mapped_t System::Collections::Generic::BaseDictionary<Map>::idx_get(const key_t 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | const key_t\& | Chiave per ottenere il valore. |
+| key | const key_t\& | Chiave per ottenere il valore. |
 
 ### ReturnValue
 

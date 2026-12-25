@@ -44,7 +44,7 @@ virtual int System::Text::Encoding::GetBytes(ArrayPtr<char_t> chars, int char_in
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | Caratteri da codificare. |
-| char_index | int | Inizio della porzione di carattere. |
+| char_index | int | Inizio della porzione di caratteri. |
 | char_count | int | Numero di caratteri da convertire. |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) per inserire i caratteri. |
 | byte_index | int | Offset del buffer di output. |
@@ -72,7 +72,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(ArrayPtr<char_t> char
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | Caratteri da codificare. |
-| indice | int | Inizio della porzione di carattere. |
+| indice | int | Inizio della porzione di caratteri. |
 | count | int | Numero di caratteri da convertire. |
 
 ### ReturnValue
@@ -149,7 +149,7 @@ virtual int System::Text::Encoding::GetBytes(const String &s, int char_index, in
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | s | const String\& | [String](../../../system/string/) da codificare. |
-| char_index | int | Inizio della porzione di carattere. |
+| char_index | int | Inizio della porzione di caratteri. |
 | char_count | int | Numero di caratteri da convertire. |
 | bytes | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) per inserire i caratteri. |
 | byte_index | int | Offset del buffer di output. |
@@ -178,7 +178,7 @@ virtual ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const System::Details
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | const System::Details::ArrayView\<char_t\>\& | Caratteri da codificare. |
-| indice | int | Inizio della porzione di carattere. |
+| indice | int | Inizio della porzione di caratteri. |
 | count | int | Numero di caratteri da convertire. |
 
 ### ReturnValue
@@ -204,7 +204,7 @@ template<std::size_t> ArrayPtr<uint8_t> System::Text::Encoding::GetBytes(const S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | const System::Details::StackArray\<char_t, N\>\& | Caratteri da codificare. |
-| indice | int | Inizio della porzione di carattere. |
+| indice | int | Inizio della porzione di caratteri. |
 | count | int | Numero di caratteri da convertire. |
 
 ### ReturnValue
@@ -230,7 +230,7 @@ virtual int System::Text::Encoding::GetBytes(System::Details::ArrayView<char_t> 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | System::Details::ArrayView\<char_t\> | Caratteri da codificare. |
-| char_index | int | Inizio della porzione di carattere. |
+| char_index | int | Inizio della porzione di caratteri. |
 | char_count | int | Numero di caratteri da convertire. |
 | bytes | System::Details::ArrayView\<uint8_t\> | [Buffer](../../../system/buffer/) per inserire i caratteri. |
 | byte_index | int | Offset del buffer di output. |
@@ -257,7 +257,7 @@ template<std::size_t,std::size_t> int System::Text::Encoding::GetBytes(System::D
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | System::Details::StackArray\<char_t, SC\>\& | Caratteri da codificare. |
-| char_index | int | Inizio della porzione di carattere. |
+| char_index | int | Inizio della porzione di caratteri. |
 | char_count | int | Numero di caratteri da convertire. |
 | bytes | System::Details::StackArray\<uint8_t, SB\>\& | [Buffer](../../../system/buffer/) per inserire i caratteri. |
 | byte_index | int | Offset del buffer di output. |

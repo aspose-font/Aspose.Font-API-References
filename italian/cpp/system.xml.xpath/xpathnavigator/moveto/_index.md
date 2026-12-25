@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveTo metodo"
 linktitle: "MoveTo"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::MoveTo metodo. Quando sovrascritto in una classe derivata, sposta l'XPathNavigator nella stessa posizione del XPathNavigator specificato in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveTo metodo. Quando sovrascritto in una classe derivata, sposta lo XPathNavigator nella stessa posizione del XPathNavigator specificato in C++."
 type: docs
 weight: 5000
 url: /it/cpp/system.xml.xpath/xpathnavigator/moveto/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveTo(SharedPtr<XPathNavigator
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| other | SharedPtr\<XPathNavigator\> | Il [XPathNavigator](../) posizionato sul nodo a cui vuoi spostarti. |
+| other | SharedPtr\<XPathNavigator\> | Il [XPathNavigator](../) posizionato sul nodo al quale desideri spostarti. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Windows::Forms::Control::ControlCollection::idx_set"
+title: "System::Windows::Forms::Control::ControlCollection::idx_set metodo"
 linktitle: "idx_set"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::idx_set. Accessore per indice in C++."
+description: "System::Windows::Forms::Control::ControlCollection::idx_set metodo. Accessor per indice in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.windows.forms/control/controlcollection/idx_set/

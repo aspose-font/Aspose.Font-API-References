@@ -2,7 +2,7 @@
 title: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs metodo"
 linktitle: "get_Maxargs"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs metodo. Restituisce il numero massimo di argomenti per la funzione. Questo consente all'utente di distinguere tra funzioni sovraccaricate in C++."
+description: "System::Xml::Xsl::IXsltContextFunction::get_Maxargs metodo. Restituisce il numero massimo di argomenti per la funzione. Questo consente all'utente di differenziare le funzioni sovraccaricate in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.xsl/ixsltcontextfunction/get_maxargs/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xsl/ixsltcontextfunction/get_maxargs/
 ## IXsltContextFunction::get_Maxargs method
 
 
-Restituisce il numero massimo di argomenti per la funzione. Questo consente all'utente di differenziare tra funzioni sovraccaricate.
+Restituisce il numero massimo di argomenti per la funzione. Questo consente all'utente di distinguere tra funzioni sovraccaricate.
 
 ```cpp
 virtual int32_t System::Xml::Xsl::IXsltContextFunction::get_Maxargs()=0

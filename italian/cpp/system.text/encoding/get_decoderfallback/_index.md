@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoding/get_decoderfallback/
 ## Encoding::get_DecoderFallback method
 
 
-Restituisce il fallback del decoder.
+Ottiene il fallback del decoder.
 
 ```cpp
 DecoderFallbackPtr System::Text::Encoding::get_DecoderFallback() const

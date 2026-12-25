@@ -19,7 +19,7 @@ void System::Reflection::FieldInfo::SetValue(const System::SharedPtr<System::Obj
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) su cui scrivere la proprietà. |
+| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) per scrivere la proprietà. |
 | valore | const System::SharedPtr\<System::Object\>\& | Valore della proprietà da impostare. |
 
 ## Vedi anche

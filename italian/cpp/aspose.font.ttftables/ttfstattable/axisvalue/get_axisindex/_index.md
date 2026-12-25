@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::get_AxisIndex method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::get_AxisIndex metodo"
 linktitle: "get_AxisIndex"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::get_AxisIndex method. Ottiene il campo axisIndex. Specifica: indice a base zero nell'array dei record degli assi che identifica l'asse a cui si applica questo valore. Deve essere inferiore a designAxisCount in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValue::get_AxisIndex metodo. Restituisce il campo axisIndex. Specifica: indice a base zero nell'array dei record degli assi che identifica l'asse a cui si applica questo valore. Deve essere inferiore a designAxisCount in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvalue/get_axisindex/
@@ -10,7 +10,7 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvalue/get_axisindex/
 ## AxisValue::get_AxisIndex method
 
 
-Ottiene il campo axisIndex. Spec: Indice a base zero nell'array dei record dell'asse che identifica l'asse a cui si applica questo valore. Deve essere inferiore a designAxisCount.
+Ottiene il campo axisIndex. Specifica: Indice a base zero nell'array dei record degli assi che identifica l'asse a cui si applica questo valore. Deve essere inferiore a designAxisCount.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValue::get_AxisIndex() const

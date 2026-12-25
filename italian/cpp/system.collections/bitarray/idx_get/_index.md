@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::idx_get metodo"
+title: "Metodo System::Collections::BitArray::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::idx_get metodo. Funzione getter in C++."
+description: "Metodo System::Collections::BitArray::idx_get. Funzione getter in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections/bitarray/idx_get/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del bit da estrarre. |
+| index | int | [Index](../../../system/index/) del bit da estrarre. |
 
 ### ReturnValue
 

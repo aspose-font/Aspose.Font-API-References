@@ -19,7 +19,7 @@ System::IO::DirectoryInfo::DirectoryInfo(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso su cui creare un'istanza; il percorso non deve fare riferimento a un'entità esistente |
+| percorso | const String\\& | Un percorso su cui creare un'istanza; il percorso non deve necessariamente fare riferimento a un'entità esistente |
 
 ## Vedi anche
 

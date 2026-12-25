@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::AssemblyConstants::Version campo"
-linktitle: "Versione"
+linktitle: "Version"
 second_title: "Aspose.Font per C++"
 description: "Aspose::Font::AssemblyConstants::Version campo. La versione dell'assembly in C++."
 type: docs

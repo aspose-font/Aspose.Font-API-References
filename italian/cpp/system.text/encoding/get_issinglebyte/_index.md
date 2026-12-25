@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsSingleByte()
 
 ### ReturnValue
 
-True se un singolo carattere viene codificato in un byte singolo, false altrimenti.
+Vero se un singolo carattere viene codificato in un byte singolo, falso altrimenti.
 
 ## Vedi anche
 

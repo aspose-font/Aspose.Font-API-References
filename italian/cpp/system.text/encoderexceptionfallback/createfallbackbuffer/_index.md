@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::EncoderExceptionFallback::CreateFallbackBuffer"
+title: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer metodo"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::EncoderExceptionFallback::CreateFallbackBuffer. Crea il buffer di fallback in C++."
+description: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer metodo. Crea un buffer di fallback in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/encoderexceptionfallback/createfallbackbuffer/

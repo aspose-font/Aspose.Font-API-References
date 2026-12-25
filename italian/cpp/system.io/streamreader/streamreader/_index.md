@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamReader::StreamReader costruttore"
+title: "Costruttore StreamReader di System::IO::StreamReader"
 linktitle: "StreamReader"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamReader::StreamReader costruttore. Crea un'istanza dell'oggetto StreamReader che legge i caratteri dal flusso sottostante specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte in C++."
+description: "Costruttore StreamReader di System::IO::StreamReader. Crea un'istanza dell'oggetto StreamReader che legge i caratteri dal flusso sottostante specificato utilizzando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.io/streamreader/streamreader/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/streamreader/streamreader/
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream)
@@ -19,7 +19,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
+| flusso | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
 
 ## Vedi anche
 
@@ -31,7 +31,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream)
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, bool) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica UTF-8 e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, bool detectEncodingFromByteOrderMarks)
@@ -40,8 +40,8 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, bool det
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
-| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order mark all'inizio del flusso, altrimenti - false |
+| flusso | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del flusso, altrimenti - false |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, bool det
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 1024 byte.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica specificata e un buffer con dimensione predefinita di 1024 byte.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding)
@@ -62,7 +62,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
+| flusso | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
 | encoding | const EncodingPtr\& | La codifica da utilizzare |
 
 ## Vedi anche
@@ -76,7 +76,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica specificata e un buffer con dimensione predefinita di 1024 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks)
@@ -85,9 +85,9 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
+| flusso | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
 | encoding | const EncodingPtr\& | La codifica da utilizzare |
-| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order mark all'inizio del flusso, altrimenti - false |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del flusso, altrimenti - false |
 
 ## Vedi anche
 
@@ -100,7 +100,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 ## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks, int bufferSize)
@@ -109,10 +109,36 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| stream | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
+| flusso | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
 | encoding | const EncodingPtr\& | La codifica da utilizzare |
-| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order mark all'inizio del flusso, altrimenti - false |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del flusso, altrimenti - false |
 | bufferSize | int | La dimensione minima del buffer in byte |
+
+## Vedi anche
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Stream](../../stream/)
+* Typedef [EncodingPtr](../../../system/encodingptr/)
+* Class [StreamReader](../)
+* Namespace [System::IO](../../)
+* Library [Aspose.Font for C++](../../../)
+## StreamReader::StreamReader(const SharedPtr\<Stream\>\&, const EncodingPtr\&, bool, int, bool) constructor
+
+
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+
+```cpp
+System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks, int bufferSize, bool leaveOpen)
+```
+
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| flusso | const SharedPtr\<Stream\>\& | Il flusso sottostante da cui leggere i caratteri |
+| encoding | const EncodingPtr\& | La codifica da utilizzare |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del flusso, altrimenti - false |
+| bufferSize | int | La dimensione minima del buffer in byte |
+| leaveOpen | bool | Indica di non chiudere il flusso quando il lettore è eliminato. |
 
 ## Vedi anche
 
@@ -125,7 +151,7 @@ System::IO::StreamReader::StreamReader(const SharedPtr<Stream> &stream, const En
 ## StreamReader::StreamReader(const System::String\&) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato utilizzando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path)
@@ -145,7 +171,7 @@ System::IO::StreamReader::StreamReader(const System::String &path)
 ## StreamReader::StreamReader(const System::String\&, bool) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato usando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato utilizzando la codifica UTF-8 e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, bool detectEncodingFromByteOrderMarks)
@@ -155,7 +181,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, bool detectEn
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | percorso | const System::String\& | Il percorso del file da cui leggere i caratteri |
-| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order mark all'inizio del file, altrimenti - false |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del file, altrimenti - false |
 
 ## Vedi anche
 
@@ -166,7 +192,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, bool detectEn
 ## StreamReader::StreamReader(const System::String\&, const EncodingPtr\&) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato usando la codifica specificata e un buffer con dimensione predefinita di 4096 byte.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato utilizzando la codifica specificata e un buffer con dimensione predefinita di 4096 byte.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, const EncodingPtr &encoding)
@@ -188,7 +214,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 ## StreamReader::StreamReader(const System::String\&, const EncodingPtr\&, bool) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato usando la codifica specificata e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal flusso sottostante specificato utilizzando la codifica specificata e un buffer con dimensione predefinita di 4096 byte. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks)
@@ -199,7 +225,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 | --- | --- | --- |
 | percorso | const System::String\& | Il percorso del file da cui leggere i caratteri |
 | encoding | const EncodingPtr\& | La codifica da utilizzare |
-| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order mark all'inizio del file, altrimenti - false |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del file, altrimenti - false |
 
 ## Vedi anche
 
@@ -211,7 +237,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 ## StreamReader::StreamReader(const System::String\&, const EncodingPtr\&, bool, int) constructor
 
 
-Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato usando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
+Crea un'istanza dell'oggetto [StreamReader](../) che legge i caratteri dal file specificato utilizzando la codifica specificata e un buffer della dimensione specificata. Un parametro specifica se l'individuazione del byte order mark deve essere abilitata.
 
 ```cpp
 System::IO::StreamReader::StreamReader(const System::String &path, const EncodingPtr &encoding, bool detectEncodingFromByteOrderMarks, int bufferSize)
@@ -222,7 +248,7 @@ System::IO::StreamReader::StreamReader(const System::String &path, const Encodin
 | --- | --- | --- |
 | percorso | const System::String\& | Il percorso del file da cui leggere i caratteri |
 | encoding | const EncodingPtr\& | La codifica da utilizzare |
-| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order mark all'inizio del file, altrimenti - false |
+| detectEncodingFromByteOrderMarks | bool | True per cercare i byte order marks all'inizio del file, altrimenti - false |
 | bufferSize | int | La dimensione minima del buffer in byte |
 
 ## Vedi anche

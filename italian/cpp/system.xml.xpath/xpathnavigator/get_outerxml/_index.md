@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_OuterXml metodo"
+title: "Metodo System::Xml::XPath::XPathNavigator::get_OuterXml"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::get_OuterXml metodo. Restituisce il markup che rappresenta i tag di apertura e chiusura del nodo corrente e dei suoi nodi figli in C++."
+description: "Metodo System::Xml::XPath::XPathNavigator::get_OuterXml. Restituisce il markup che rappresenta i tag di apertura e chiusura del nodo corrente e dei suoi nodi figlio in C++."
 type: docs
 weight: 2500
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_outerxml/
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_OuterXml()
 
 ### ReturnValue
 
-Una [String](../../../system/string/) che contiene il markup che rappresenta i tag di apertura e chiusura del nodo corrente e dei suoi nodi figli.
+Una [String](../../../system/string/) che contiene il markup che rappresenta i tag di apertura e chiusura del nodo corrente e dei suoi nodi figlio.
 
 ## Vedi anche
 

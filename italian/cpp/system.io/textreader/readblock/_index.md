@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextReader::ReadBlock metodo"
+title: "System::IO::TextReader::ReadBlock method"
 linktitle: "ReadBlock"
 second_title: "Aspose.Font per C++"
-description: "System::IO::TextReader::ReadBlock metodo. Legge il numero massimo specificato di caratteri dal lettore di testo corrente e scrive i dati in un buffer, a partire dall'indice specificato in C++."
+description: "System::IO::TextReader::ReadBlock method. Legge il numero massimo specificato di caratteri dal lettore di testo corrente e scrive i dati in un buffer, a partire dall'indice specificato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.io/textreader/readblock/
@@ -20,7 +20,7 @@ virtual int System::IO::TextReader::ReadBlock(ArrayPtr<char_t> buffer, int index
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | ArrayPtr\<char_t\> | Un buffer di caratteri in cui scrivere i dati letti |
-| indice | int | Un indice a base zero in **buffer** da cui iniziare a scrivere |
+| indice | int | Un indice basato su zero in **buffer** da cui iniziare a scrivere |
 | count | int | Il numero massimo di caratteri da leggere |
 
 ### ReturnValue

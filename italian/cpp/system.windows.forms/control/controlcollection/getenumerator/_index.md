@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Control::ControlCollection::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Windows::Forms::Control::ControlCollection::GetEnumerator. Ottiene l'enumeratore per iterare attraverso la collezione in C++."
+description: "System::Windows::Forms::Control::ControlCollection::GetEnumerator metodo. Ottiene l'enumeratore per iterare attraverso la collezione in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.windows.forms/control/controlcollection/getenumerator/

@@ -24,7 +24,7 @@ Aspose::Font::RenderingPath::CurveTo::CurveTo(double x1, double y1, double x2, d
 | x2 | double | Coordinata x2. |
 | y2 | double | Coordinata y2. |
 | x3 | double | Coordinata x3. |
-| y3 | double | Coordinate y3. |
+| y3 | double | Coordinata y3. |
 
 ## Vedi anche
 

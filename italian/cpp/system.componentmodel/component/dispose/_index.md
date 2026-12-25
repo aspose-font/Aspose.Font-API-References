@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/component/dispose/
 ## Component::Dispose method
 
 
-Supporto al pattern Disposable; non fa nulla.
+Supporto al pattern disposable; non fa nulla.
 
 ```cpp
 void System::ComponentModel::Component::Dispose(bool disposing=false)

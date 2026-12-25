@@ -19,7 +19,7 @@ virtual void System::IO::BufferedStream::set_Position(int64_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | L'offset in byte a cui impostare la posizione del flusso |
+| valore | int64_t | L'offset in byte a cui impostare la posizione dello stream |
 
 ## Vedi anche
 

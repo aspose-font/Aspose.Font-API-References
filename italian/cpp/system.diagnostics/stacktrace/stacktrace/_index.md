@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackTrace::StackTrace costruttore"
 linktitle: "StackTrace"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::StackTrace::StackTrace costruttore. Crea una traccia dello stack che descrive lo stato corrente dello stack in C++."
+description: "System::Diagnostics::StackTrace::StackTrace costruttore. Crea una traccia dello stack che descrive lo stato attuale dello stack in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.diagnostics/stacktrace/stacktrace/
@@ -51,7 +51,6 @@ System::Diagnostics::StackTrace::StackTrace(const StackTrace &)=delete
 
 ## Vedi anche
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

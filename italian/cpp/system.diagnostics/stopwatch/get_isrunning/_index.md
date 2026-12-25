@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::get_IsRunning metodo"
+title: "Metodo System::Diagnostics::Stopwatch::get_IsRunning"
 linktitle: "get_IsRunning"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::Stopwatch::get_IsRunning metodo. Verifica se il cronometro è in esecuzione in C++."
+description: "Metodo System::Diagnostics::Stopwatch::get_IsRunning. Verifica se il cronometro è in esecuzione in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.diagnostics/stopwatch/get_isrunning/

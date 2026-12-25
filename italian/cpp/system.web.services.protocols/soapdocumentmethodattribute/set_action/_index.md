@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action method"
 linktitle: "set_Action"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action method. Imposta un valore dell'attributo ''SOAPAction'' in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Action method. Imposta il valore dell'attributo ''SOAPAction'' in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/set_action/

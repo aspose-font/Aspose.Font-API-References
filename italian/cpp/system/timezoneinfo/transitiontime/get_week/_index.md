@@ -10,7 +10,7 @@ url: /it/cpp/system/timezoneinfo/transitiontime/get_week/
 ## TransitionTime::get_Week method
 
 
-Restituisce il numero ordinale della settimana del mese in cui avviene il cambio di orario.
+Restituisce il numero ordinale della settimana del mese in cui si verifica il cambio di orario.
 
 ```cpp
 int System::TimeZoneInfo::TransitionTime::get_Week() const

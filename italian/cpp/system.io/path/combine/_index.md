@@ -19,7 +19,7 @@ static String System::IO::Path::Combine(const ArrayPtr<String> &paths)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorsi | const ArrayPtr\<String\>\& | Un array contenente segmenti di percorso da combinare |
+| paths | const ArrayPtr\<String\>\& | Un array contenente i segmenti di percorso da combinare |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ static String System::IO::Path::Combine(const String &path1, const String &path2
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path1 | const String\& | Il primo segmento di percorso |
-| path2 | const String\& | Il secondo segmento di percorso |
+| path1 | const String\\& | Il primo segmento di percorso |
+| path2 | const String\\& | Il secondo segmento di percorso |
 
 ### ReturnValue
 
@@ -69,9 +69,9 @@ static String System::IO::Path::Combine(const String &path1, const String &path2
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path1 | const String\& | Il primo segmento di percorso |
-| path2 | const String\& | Il secondo segmento di percorso |
-| path3 | const String\& | Il terzo segmento di percorso |
+| path1 | const String\\& | Il primo segmento di percorso |
+| path2 | const String\\& | Il secondo segmento di percorso |
+| path3 | const String\\& | Il terzo segmento di percorso |
 
 ### ReturnValue
 
@@ -95,10 +95,10 @@ static String System::IO::Path::Combine(const String &path1, const String &path2
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| path1 | const String\& | Il primo segmento di percorso |
-| path2 | const String\& | Il secondo segmento di percorso |
-| path3 | const String\& | Il terzo segmento di percorso |
-| path4 | const String\& | Il quarto segmento di percorso |
+| path1 | const String\\& | Il primo segmento di percorso |
+| path2 | const String\\& | Il secondo segmento di percorso |
+| path3 | const String\\& | Il terzo segmento di percorso |
+| path4 | const String\\& | Il quarto segmento di percorso |
 
 ### ReturnValue
 

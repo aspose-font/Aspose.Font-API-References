@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::CopyTo metodo"
+title: "Metodo System::IO::FileInfo::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::CopyTo metodo. Copia il file rappresentato dall'oggetto corrente nella posizione specificata. Se il file di destinazione esiste già, la copia fallisce in C++."
+description: "Metodo System::IO::FileInfo::CopyTo. Copia il file rappresentato dall'oggetto corrente nella posizione specificata. Se il file di destinazione esiste già, la copia fallisce in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/fileinfo/copyto/
@@ -19,7 +19,7 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| destFileName | const String\& | Il nome del file di destinazione |
+| destFileName | const String\\& | Il nome file di destinazione |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ Un oggetto [FileInfo](../) che rappresenta la copia
 ## FileInfo::CopyTo(const String\&, bool) method
 
 
-Copia il file rappresentato dall'oggetto corrente nella posizione specificata. Un parametro specifica se il file di destinazione esistente deve essere sovrascritto.
+Copia il file rappresentato dall'oggetto corrente nella posizione specificata. Un parametro indica se il file di destinazione esistente deve essere sovrascritto.
 
 ```cpp
 FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName, bool overwrite)
@@ -44,8 +44,8 @@ FileInfoPtr System::IO::FileInfo::CopyTo(const String &destFileName, bool overwr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| destFileName | const String\& | Il nome del file di destinazione |
-| sovrascrivi | bool | True se il file di destinazione esistente deve essere sovrascritto, false se la copia deve fallire se il file di destinazione esiste già |
+| destFileName | const String\\& | Il nome file di destinazione |
+| overwrite | bool | True se il file di destinazione esistente deve essere sovrascritto, false se la copia deve fallire se il file di destinazione esiste già |
 
 ### ReturnValue
 

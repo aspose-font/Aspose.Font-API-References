@@ -23,7 +23,7 @@ int System::Text::UTF7Encoding::GetMaxByteCount(int char_count) override
 
 ### ReturnValue
 
-Numero di byte sufficienti per codificare qualsiasi stringa della data lunghezza di caratteri.
+Numero di byte sufficienti per codificare qualsiasi stringa di data lunghezza di caratteri.
 
 ## Vedi anche
 

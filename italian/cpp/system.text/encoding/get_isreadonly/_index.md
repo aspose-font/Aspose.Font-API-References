@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoding::get_IsReadOnly metodo"
+title: "System::Text::Encoding::get_IsReadOnly method"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font per C++"
-description: "System::Text::Encoding::get_IsReadOnly metodo. Verifica se la codifica è di sola lettura in C++."
+description: "System::Text::Encoding::get_IsReadOnly method. Verifica se la codifica è di sola lettura in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.text/encoding/get_isreadonly/

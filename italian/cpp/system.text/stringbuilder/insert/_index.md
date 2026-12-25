@@ -1,16 +1,16 @@
 ---
-title: "System::Text::StringBuilder::Insert metodo"
-linktitle: "Insert"
+title: "System::Text::StringBuilder::Insert method"
+linktitle: "Inserisci"
 second_title: "Aspose.Font per C++"
-description: "System::Text::StringBuilder::Insert metodo. Inserisce caratteri nella posizione fissa del builder in C++."
+description: "System::Text::StringBuilder::Insert method. Inserisce caratteri nella posizione fissa del builder in C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /it/cpp/system.text/stringbuilder/insert/
 ---
 ## StringBuilder::Insert(int, const System::ArrayPtr\<char_t\>\&, int, int) method
 
 
-Inserisce caratteri nella posizione fissa del builder.
+Inserisce i caratteri nella posizione fissa del builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Insert(int index, const System::ArrayPtr<char_t> &chars, int startIndex, int charCount)
@@ -20,17 +20,16 @@ StringBuilder * System::Text::StringBuilder::Insert(int index, const System::Arr
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | indice | int | Posizione in cui inserire i caratteri. |
-| chars | const System::ArrayPtr\<char_t\>\& | [Array](../../../system/array/) da cui inserire la porzione. |
-| startIndex | int | [Array](../../../system/array/) indice iniziale della porzione. |
-| charCount | int | [Array](../../../system/array/) lunghezza della porzione. |
+| chars | const System::ArrayPtr\<char_t\>\& | [Array](../../../system/array/) da cui inserire la sezione. |
+| startIndex | int | Indice di inizio della sezione di [Array](../../../system/array/). |
+| charCount | int | Lunghezza della sezione di [Array](../../../system/array/). |
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -38,7 +37,7 @@ Questo puntatore.
 ## StringBuilder::Insert(int, char_t) method
 
 
-Inserisce un carattere nella posizione fissa del builder.
+Inserisce il carattere nella posizione fissa del builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Insert(int startIndex, char_t ch)
@@ -52,18 +51,17 @@ StringBuilder * System::Text::StringBuilder::Insert(int startIndex, char_t ch)
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Insert(int, const String\&) method
 
 
-Inserisce una stringa nella posizione fissa del builder.
+Inserisce la stringa nella posizione fissa del builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Insert(int startIndex, const String &str)
@@ -77,11 +75,10 @@ StringBuilder * System::Text::StringBuilder::Insert(int startIndex, const String
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -89,7 +86,7 @@ Questo puntatore.
 ## StringBuilder::Insert(int, T) method
 
 
-Inserisce un valore nella posizione fissa del builder.
+Inserisce il valore nella posizione fissa del builder.
 
 ```cpp
 template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder *>::type System::Text::StringBuilder::Insert(int startIndex, T value)
@@ -107,18 +104,17 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Insert(int32_t, const String\&, int32_t) method
 
 
-Inserisce una stringa ripetuta nella posizione fissa del builder.
+Inserisce la stringa ripetuta nella posizione fissa del builder.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Insert(int32_t index, const String &value, int32_t count)
@@ -133,11 +129,10 @@ StringBuilder * System::Text::StringBuilder::Insert(int32_t index, const String 
 
 ### ReturnValue
 
-Questo puntatore.
+Puntatore this.
 
 ## Vedi anche
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

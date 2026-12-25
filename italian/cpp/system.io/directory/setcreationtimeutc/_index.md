@@ -19,7 +19,7 @@ static void System::IO::Directory::SetCreationTimeUtc(const String &path, DateTi
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui impostare l'ora di creazione |
+| percorso | const String\\& | L'entità di cui impostare l'ora di creazione |
 | date | DateTime | Un oggetto [DateTime](../../../system/datetime/) che rappresenta l'ora da impostare come ora UTC |
 
 ## Vedi anche

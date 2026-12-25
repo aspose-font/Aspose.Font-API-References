@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::MoveToRoot"
+title: "System::Xml::XPath::XPathNavigator::MoveToRoot metodo"
 linktitle: "MoveToRoot"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::MoveToRoot. Sposta l'XPathNavigator al nodo radice a cui appartiene il nodo corrente in C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToRoot metodo. Sposta l'XPathNavigator al nodo radice a cui appartiene il nodo corrente in C++."
 type: docs
 weight: 6500
 url: /it/cpp/system.xml.xpath/xpathnavigator/movetoroot/

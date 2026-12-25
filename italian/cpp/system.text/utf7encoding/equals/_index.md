@@ -1,8 +1,8 @@
 ---
 title: "System::Text::UTF7Encoding::Equals metodo"
-linktitle: "Uguali"
+linktitle: "Equals"
 second_title: "Aspose.Font per C++"
-description: "System::Text::UTF7Encoding::Equals metodo. Confronta con l'oggetto in C++."
+description: "System::Text::UTF7Encoding::Equals metodo. Confronta con un oggetto in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/utf7encoding/equals/
@@ -28,7 +28,6 @@ Vero se **obj** è [UTF7Encoding](../) con gli stessi parametri, falso altriment
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

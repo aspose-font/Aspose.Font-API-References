@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/crbegin/
 ## List::crbegin method
 
 
-Ottiene un iteratore inverso all'ultimo elemento qualificato const della raccolta (primo in ordine inverso).
+Ottiene un iteratore inverso all'ultimo elemento qualificato come const della collezione (primo in ordine inverso).
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::crbegin() const no
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'ultimo elemento const nella lista (primo in ordine inverso).
+Un iteratore inverso che punta all'ultimo elemento const-qualificato nella lista (primo in ordine inverso).
 
 ## Vedi anche
 

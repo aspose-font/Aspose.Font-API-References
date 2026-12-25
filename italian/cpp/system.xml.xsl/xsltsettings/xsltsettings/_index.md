@@ -33,8 +33,8 @@ System::Xml::Xsl::XsltSettings::XsltSettings(bool enableDocumentFunction, bool e
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| enableDocumentFunction | bool | **true** per abilitare il supporto per la funzione XSLT **document()**; altrimenti, **false**. |
-| enableScript | bool | **true** per abilitare il supporto per blocchi di script incorporati; altrimenti, **false**. |
+| enableDocumentFunction | bool | **true** per abilitare il supporto alla funzione XSLT **document()**; altrimenti, **false**. |
+| enableScript | bool | **true** per abilitare il supporto per i blocchi di script incorporati; altrimenti, **false**. |
 
 ## Vedi anche
 

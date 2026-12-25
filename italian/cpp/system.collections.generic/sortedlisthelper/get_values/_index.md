@@ -1,5 +1,5 @@
 ---
-title: "Metodo get_Values di System::Collections::Generic::SortedListHelper"
+title: "Metodo System::Collections::Generic::SortedListHelper::get_Values"
 linktitle: "get_Values"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo get_Values della classe System::Collections::Generic::SortedListHelper in C++."

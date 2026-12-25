@@ -1,8 +1,8 @@
 ---
-title: "Campo System::Net::WebRequestMethods::Ftp::Rename"
+title: "System::Net::WebRequestMethods::Ftp::Rename campo"
 linktitle: "Rename"
 second_title: "Aspose.Font per C++"
-description: "Campo System::Net::WebRequestMethods::Ftp::Rename. La rappresentazione stringa del metodo ''RENAME'' di FTP in C++."
+description: "System::Net::WebRequestMethods::Ftp::Rename campo. La rappresentazione stringa del metodo ''RENAME'' di FTP in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.net/webrequestmethods/ftp/rename/

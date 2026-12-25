@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/endwrite/
 ## Stream::EndWrite method
 
 
-Termina un'operazione di scrittura asincrona. Attende finché l'operazione di scrittura asincrona specificata non è completata.
+Termina un'operazione di scrittura asincrona. Attende fino al completamento dell'operazione di scrittura asincrona specificata.
 
 ```cpp
 virtual void System::IO::Stream::EndWrite(System::SharedPtr<System::IAsyncResult> asyncResult)

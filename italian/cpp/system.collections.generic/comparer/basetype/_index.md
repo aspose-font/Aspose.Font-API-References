@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/comparer/basetype/
 Interfaccia implementata.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::BaseType =  IComparer<T>
+using System::Collections::Generic::Comparer< T >::BaseType = IComparer<T>
 ```
 
 ## Vedi anche

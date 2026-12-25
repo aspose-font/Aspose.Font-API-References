@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::GetEnumerator metodo"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::Queue::GetEnumerator metodo. Ottiene l'enumeratore per iterare attraverso la coda in C++."
+description: "System::Collections::Generic::Queue::GetEnumerator metodo. Ottiene un enumeratore per iterare attraverso la coda in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/queue/getenumerator/
@@ -19,7 +19,7 @@ IEnumeratorPtr System::Collections::Generic::Queue<T>::GetEnumerator() override
 
 ### ReturnValue
 
-Puntatore all'enumeratore appena creato.
+Puntatore al nuovo enumeratore creato.
 
 ## Vedi anche
 

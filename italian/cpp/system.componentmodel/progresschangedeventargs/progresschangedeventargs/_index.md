@@ -1,5 +1,5 @@
 ---
-title: "System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs costruttore"
+title: "Costruttore System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs"
 linktitle: "ProgressChangedEventArgs"
 second_title: "Aspose.Font per C++"
 description: "Costruttore System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs. Costruttore in C++."

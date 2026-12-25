@@ -33,7 +33,7 @@ System::Text::StringBuilder::StringBuilder(const String &str)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| str | const String\& | Valore iniziale. |
+| str | const String\\& | Valore iniziale. |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Valore iniziale. |
+| valore | const String\\& | Valore iniziale. |
 | capacità | int | Capacità iniziale della stringa. |
 
 ## Vedi anche
@@ -74,9 +74,9 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | Valore iniziale. |
-| startIndex | int | Indice di inizio della porzione del valore iniziale. |
-| lunghezza | int | Lunghezza della porzione del valore iniziale. |
+| valore | const String\\& | Valore iniziale. |
+| startIndex | int | [Index](../../../system/index/) dell'inizio della fetta del valore iniziale. |
+| lunghezza | int | Lunghezza della fetta del valore iniziale. |
 | capacità | int | Capacità iniziale della stringa. |
 
 ## Vedi anche

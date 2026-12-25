@@ -4,7 +4,7 @@ linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IEnumerable::virtualizeBeginConstIterator metodo. Ottiene l'implementazione dell'iteratore const begin per il contenitore corrente in C++."
 type: docs
-weight: 3200
+weight: 4000
 url: /it/cpp/system.collections.generic/ienumerable/virtualizebeginconstiterator/
 ---
 ## IEnumerable::virtualizeBeginConstIterator method

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Contains metodo"
+title: "Metodo System::Collections::Generic::BaseSet::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::Contains metodo. Verifica se l'elemento è presente nel set in C++."
+description: "Metodo System::Collections::Generic::BaseSet::Contains. Verifica se l'elemento è presente nel set in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.generic/baseset/contains/
@@ -23,7 +23,7 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::Contains(const T &item) co
 
 ### ReturnValue
 
-True se l'elemento è presente nel set, false altrimenti.
+Vero se l'elemento è presente nel set, falso altrimenti.
 
 ## Vedi anche
 

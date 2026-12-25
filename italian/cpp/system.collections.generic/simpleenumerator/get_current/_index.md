@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SimpleEnumerator::get_Current metodo"
+title: "Metodo System::Collections::Generic::SimpleEnumerator::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SimpleEnumerator::get_Current metodo. Ottiene l'elemento ''current'' in C++."
+description: "Metodo System::Collections::Generic::SimpleEnumerator::get_Current. Ottiene l'elemento ''current'' in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.collections.generic/simpleenumerator/get_current/

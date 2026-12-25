@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::operator== metodo"
+title: "Metodo System::Collections::BitArray::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::operator== metodo. Operatore di confronto a livello di bit in C++."
+description: "Metodo System::Collections::BitArray::operator==. Operatore di confronto a livello di bit in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.collections/bitarray/operator==/
@@ -27,7 +27,6 @@ vero se le dimensioni e tutti i bit corrispondono, falso altrimenti.
 
 ## Vedi anche
 
-* Class [BitArray](../)
 * Class [BitArray](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

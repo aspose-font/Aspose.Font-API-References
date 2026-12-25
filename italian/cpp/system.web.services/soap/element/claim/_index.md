@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap::Element::Claim campo"
 linktitle: "Claim"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Element::Claim campo. La rappresentazione stringa del nome dell'elemento ''Claim'' in C++."
+description: "Campo System::Web::Services::Soap::Element::Claim. La rappresentazione stringa del nome dell'elemento ''Claim'' in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services/soap/element/claim/

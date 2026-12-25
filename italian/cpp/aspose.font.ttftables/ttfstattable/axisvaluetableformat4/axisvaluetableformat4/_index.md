@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 constructor"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 costruttore"
 linktitle: "AxisValueTableFormat4"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 constructor. Costruttore in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4 costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/axisvaluetableformat4/
@@ -13,15 +13,15 @@ url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/axisvaluet
 Costruttore.
 
 ```cpp
-Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4(uint16_t flags, uint16_t valueNameId, System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValue>> axisValues)
+Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::AxisValueTableFormat4(uint16_t flags, uint16_t valueNameId, const System::ArrayPtr<System::SharedPtr<TtfStatTable::AxisValue>> &axisValues)
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | flag | uint16_t | Flag |
-| valueNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore dell'attributo |
-| axisValues | System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\> | Array di record [AxisValue](../../axisvalue/) che forniscono la combinazione di valori dell'asse, uno per ciascun asse contributivo. |
+| valueNameId | uint16_t | L'ID nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo |
+| axisValues | const System::ArrayPtr\<System::SharedPtr\<TtfStatTable::AxisValue\>\>\& | Array di record [AxisValue](../../axisvalue/) che forniscono la combinazione di valori dell'asse, uno per ciascun asse contributivo. |
 
 ## Vedi anche
 

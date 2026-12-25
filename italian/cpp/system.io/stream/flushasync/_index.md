@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::Stream::FlushAsync"
+title: "System::IO::Stream::FlushAsync method"
 linktitle: "FlushAsync"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::Stream::FlushAsync. Svuota in modo asincrono tutti i buffer per questo stream, fa sì che tutti i dati bufferizzati vengano scritti sul dispositivo sottostante e monitora le richieste di annullamento in C++."
+description: "System::IO::Stream::FlushAsync method. Cancella in modo asincrono tutti i buffer per questo stream, fa sì che tutti i dati bufferizzati vengano scritti sul dispositivo sottostante e monitora le richieste di annullamento in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.io/stream/flushasync/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/flushasync/
 ## Stream::FlushAsync() method
 
 
-Cancella in modo asincrono tutti i buffer per questo stream, fa sì che i dati bufferizzati vengano scritti sul dispositivo sottostante e monitora le richieste di annullamento.
+Pulizia asincrona di tutti i buffer per questo stream, provoca la scrittura di tutti i dati bufferizzati sul dispositivo sottostante e monitora le richieste di annullamento.
 
 ```cpp
 TaskPtr System::IO::Stream::FlushAsync()
@@ -30,7 +30,7 @@ Un'attività che rappresenta l'operazione di flush asincrona.
 ## Stream::FlushAsync(const Threading::CancellationToken\&) method
 
 
-Cancella in modo asincrono tutti i buffer per questo stream, fa sì che i dati bufferizzati vengano scritti sul dispositivo sottostante e monitora le richieste di annullamento.
+Pulizia asincrona di tutti i buffer per questo stream, provoca la scrittura di tutti i dati bufferizzati sul dispositivo sottostante e monitora le richieste di annullamento.
 
 ```cpp
 virtual TaskPtr System::IO::Stream::FlushAsync(const Threading::CancellationToken &cancellationToken)
@@ -39,7 +39,7 @@ virtual TaskPtr System::IO::Stream::FlushAsync(const Threading::CancellationToke
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| cancellationToken | const Threading::CancellationToken\& | Il token da monitorare per le richieste di cancellazione. |
+| cancellationToken | const Threading::CancellationToken\& | Il token da monitorare per le richieste di annullamento. |
 
 ### ReturnValue
 

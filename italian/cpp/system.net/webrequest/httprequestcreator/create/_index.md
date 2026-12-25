@@ -10,7 +10,7 @@ url: /it/cpp/system.net/webrequest/httprequestcreator/create/
 ## HttpRequestCreator::Create method
 
 
-Crea una nuova istanza della classe WebRequest utilizzando l'URI specificato.
+Crea una nuova istanza della classe WebRequest usando l'URI specificato.
 
 ```cpp
 System::SharedPtr<WebRequest> System::Net::WebRequest::HttpRequestCreator::Create(System::SharedPtr<Uri> Uri)
@@ -28,7 +28,6 @@ Una nuova istanza della classe WebRequest.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [WebRequest](../../)
 * Class [Uri](../../../../system/uri/)
 * Class [HttpRequestCreator](../)
 * Class [WebRequest](../../)

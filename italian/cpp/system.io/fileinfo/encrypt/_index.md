@@ -1,8 +1,8 @@
 ---
 title: "System::IO::FileInfo::Encrypt metodo"
-linktitle: "Encrypt"
+linktitle: "Cifra"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileInfo::Encrypt metodo. NON IMPLEMENTATO in C++."
+description: "Metodo System::IO::FileInfo::Encrypt. NON IMPLEMENTATO in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/fileinfo/encrypt/

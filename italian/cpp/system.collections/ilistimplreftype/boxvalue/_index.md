@@ -2,7 +2,7 @@
 title: "System::Collections::IListImplRefType::BoxValue metodo"
 linktitle: "BoxValue"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::IListImplRefType::BoxValue method. Conversione del riferimento di tipo in valore oggetto in C++."
+description: "System::Collections::IListImplRefType::BoxValue metodo. Conversione del riferimento di tipo in valore oggetto in C++."
 type: docs
 weight: 1200
 url: /it/cpp/system.collections/ilistimplreftype/boxvalue/

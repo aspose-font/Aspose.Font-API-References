@@ -20,9 +20,9 @@ virtual int System::Text::Encoder::GetByteCount(ArrayPtr<char_t> chars, int inde
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | Caratteri da codificare. |
-| index | int | Offset di [Buffer](../../../system/buffer/). |
+| index | int | [Buffer](../../../system/buffer/) offset. |
 | count | int | Numero di caratteri da codificare. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 
@@ -48,7 +48,7 @@ virtual int System::Text::Encoder::GetByteCount(const char_t *chars, int count, 
 | --- | --- | --- |
 | chars | const char_t * | Caratteri da codificare. |
 | count | int | Numero di caratteri da codificare. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 

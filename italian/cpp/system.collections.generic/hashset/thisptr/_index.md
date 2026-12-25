@@ -1,5 +1,5 @@
 ---
-title: "Typedef ThisPtr di System::Collections::Generic::HashSet"
+title: "System::Collections::Generic::HashSet::ThisPtr typedef"
 linktitle: "ThisPtr"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::HashSet::ThisPtr typedef. Tipo puntatore in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/hashset/thisptr/
 Tipo puntatore.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::HashSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Vedi anche

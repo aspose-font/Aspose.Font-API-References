@@ -20,10 +20,10 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(S
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | System::ArrayPtr\<uint8_t\> | Un buffer contenente i dati da scrivere |
-| offset | int | Un offset basato su zero in **buffer** che indica la posizione da cui iniziano i dati da scrivere |
+| offset | int | Un offset basato su 0 in **buffer** che indica la posizione da cui iniziano i dati da scrivere |
 | count | int | Il numero di byte da scrivere |
-| callback | System::AsyncCallback | Una callback da chiamare al completamento dell'operazione. |
-| stato | System::SharedPtr\<System::Object\> | Dati forniti dall'utente utilizzati per identificare in modo univoco ogni operazione di scrittura asincrona |
+| callback | System::AsyncCallback | Una callback da chiamare quando l'operazione è completata |
+| state | System::SharedPtr\<System::Object\> | Dati forniti dall'utente utilizzati per identificare in modo univoco ogni operazione di scrittura asincrona |
 
 ### ReturnValue
 

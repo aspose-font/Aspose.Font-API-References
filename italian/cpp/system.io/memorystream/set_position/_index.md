@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::set_Position metodo"
+title: "System::IO::MemoryStream::set_Position method"
 linktitle: "set_Position"
 second_title: "Aspose.Font per C++"
-description: "System::IO::MemoryStream::set_Position metodo. Imposta la posizione dello stream in C++."
+description: "System::IO::MemoryStream::set_Position method. Imposta la posizione dello stream in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.io/memorystream/set_position/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/memorystream/set_position/
 ## MemoryStream::set_Position method
 
 
-Imposta la posizione del flusso.
+Imposta la posizione dello stream.
 
 ```cpp
 void System::IO::MemoryStream::set_Position(int64_t value) override
@@ -19,7 +19,7 @@ void System::IO::MemoryStream::set_Position(int64_t value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int64_t | L'offset in byte a cui impostare la posizione del flusso |
+| valore | int64_t | L'offset in byte a cui impostare la posizione dello stream |
 
 ## Vedi anche
 

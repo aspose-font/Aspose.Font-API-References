@@ -2,7 +2,7 @@
 title: "System::IO::BasicSTDOStreamWrapper::WriteByte method"
 linktitle: "WriteByte"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BasicSTDOStreamWrapper::WriteByte method. Se la modalità di wrapping è binaria, scrive nello stream il valore intero senza segno a 8 bit specificato, altrimenti lo converte al tipo char_type e poi scrive il risultato nello stream in C++."
+description: "System::IO::BasicSTDOStreamWrapper::WriteByte method. Se la modalità di wrapping è binaria, scrive sullo stream il valore intero senza segno a 8 bit specificato, altrimenti lo converte al tipo char_type e quindi scrive il risultato sullo stream in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/basicstdostreamwrapper/writebyte/

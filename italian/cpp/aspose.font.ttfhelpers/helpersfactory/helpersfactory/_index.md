@@ -1,5 +1,5 @@
 ---
-title: "Costruttore Aspose::Font::TtfHelpers::HelpersFactory::HelpersFactory"
+title: "Aspose::Font::TtfHelpers::HelpersFactory::HelpersFactory costruttore"
 linktitle: "HelpersFactory"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il costruttore HelpersFactory della classe Aspose::Font::TtfHelpers::HelpersFactory in C++."

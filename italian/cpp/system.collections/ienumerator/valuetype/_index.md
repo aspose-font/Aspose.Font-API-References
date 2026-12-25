@@ -13,7 +13,7 @@ url: /it/cpp/system.collections/ienumerator/valuetype/
 Informazioni RTTI.
 
 ```cpp
-using System::Collections::IEnumerator::ValueType =  SharedPtr<System::Object>
+using System::Collections::IEnumerator::ValueType = SharedPtr<System::Object>
 ```
 
 ## Osservazioni

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Reflection::MemberInfo::TypeInternal::get_Name"
+title: "System::Reflection::MemberInfo::TypeInternal::get_Name metodo"
 linktitle: "get_Name"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Reflection::MemberInfo::TypeInternal::get_Name. Ottiene il nome breve del tipo in C++."
+description: "System::Reflection::MemberInfo::TypeInternal::get_Name metodo. Ottiene il nome breve del tipo in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.reflection/memberinfo/typeinternal/get_name/
@@ -10,7 +10,7 @@ url: /it/cpp/system.reflection/memberinfo/typeinternal/get_name/
 ## TypeInternal::get_Name method
 
 
-Ottiene il nome breve del tipo.
+Restituisce il nome breve del tipo.
 
 ```cpp
 const String & System::Reflection::MemberInfo::TypeInternal::get_Name() const
@@ -19,7 +19,7 @@ const String & System::Reflection::MemberInfo::TypeInternal::get_Name() const
 
 ### ReturnValue
 
-Nome breve del tipo.
+nome breve del tipo.
 
 ## Vedi anche
 

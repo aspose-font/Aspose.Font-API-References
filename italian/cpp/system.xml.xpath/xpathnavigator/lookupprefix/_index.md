@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/lookupprefix/
 ## XPathNavigator::LookupPrefix method
 
 
-Restituisce il prefisso dichiarato per l'URI di spazio dei nomi specificato.
+Restituisce il prefisso dichiarato per l'URI dello spazio dei nomi specificato.
 
 ```cpp
 String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceURI) override
@@ -19,7 +19,7 @@ String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceU
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| namespaceURI | const String\& | L'URI dello spazio dei nomi da risolvere per il prefisso. |
+| namespaceURI | const String\\& | L'URI dello spazio dei nomi da risolvere per il prefisso. |
 
 ### ReturnValue
 

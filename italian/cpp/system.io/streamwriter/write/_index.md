@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::Write metodo"
-linktitle: "Write"
+title: "Metodo System::IO::StreamWriter::Write"
+linktitle: "Scrivi"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StreamWriter::Write metodo. Scrive il carattere specificato nello stream in C++."
+description: "Metodo System::IO::StreamWriter::Write. Scrive il carattere specificato nello stream in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.io/streamwriter/write/
@@ -29,7 +29,7 @@ void System::IO::StreamWriter::Write(char_t value) override
 ## StreamWriter::Write(const ArrayPtr\<char_t\>\&) method
 
 
-Scrive tutti i caratteri dell'array specificato nel flusso.
+Scrive tutti i caratteri dall'array specificato nello stream.
 
 ```cpp
 void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
@@ -49,7 +49,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
 ## StreamWriter::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Scrive l'intervallo specificato di caratteri UTF-16 dall'array di caratteri specificato nel flusso.
+Scrive il sottointervallo specificato di caratteri UTF-16 dall'array di caratteri specificato nello stream.
 
 ```cpp
 void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -59,7 +59,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<char_t\>\& | L'array contenente i caratteri da scrivere |
-| indice | int32_t | Un indice basato su zero dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
+| indice | int32_t | Un indice basato su 0 dell'elemento in **buffer** al quale inizia il sottointervallo da scrivere |
 | count | int32_t | Il numero di caratteri nel sottointervallo da scrivere; -1 specifica che il sottointervallo termina dove termina l'array **buffer** |
 
 ## Vedi anche
@@ -71,7 +71,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 ## StreamWriter::Write(const char_t *) method
 
 
-Scrive la c-string specificata nel flusso.
+Scrive la c-string specificata nello stream.
 
 ```cpp
 void System::IO::StreamWriter::Write(const char_t *buffer) override
@@ -80,7 +80,7 @@ void System::IO::StreamWriter::Write(const char_t *buffer) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const char_t * | La c-string da scrivere |
+| buffer | const char_t * | La c-stringa da scrivere |
 
 ## Vedi anche
 
@@ -104,14 +104,13 @@ void System::IO::StreamWriter::Write(const SharedPtr<Object> &obj) override
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StreamWriter::Write(const String\&) method
 
 
-Scrive la stringa specificata nel flusso.
+Scrive la stringa specificata nello stream.
 
 ```cpp
 void System::IO::StreamWriter::Write(const String &value) override
@@ -120,7 +119,7 @@ void System::IO::StreamWriter::Write(const String &value) override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | const String\& | La stringa da scrivere |
+| valore | const String\\& | La stringa da scrivere |
 
 ## Vedi anche
 

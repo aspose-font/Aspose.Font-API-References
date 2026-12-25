@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallback::get_ExceptionFallback metodo"
 linktitle: "get_ExceptionFallback"
 second_title: "Aspose.Font per C++"
-description: "System::Text::DecoderFallback::get_ExceptionFallback metodo. Ottiene l'implementazione predefinita di fallback di eccezione in C++."
+description: "System::Text::DecoderFallback::get_ExceptionFallback metodo. Ottiene l'implementazione predefinita di fallback delle eccezioni in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/decoderfallback/get_exceptionfallback/

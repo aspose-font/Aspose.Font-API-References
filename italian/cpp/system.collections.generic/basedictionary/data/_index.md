@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseDictionary::data metodo"
+title: "Metodo System::Collections::Generic::BaseDictionary::data"
 linktitle: "dati"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseDictionary::data metodo. Accessore dell'archiviazione dati sottostante in C++."
+description: "Metodo System::Collections::Generic::BaseDictionary::data. Accessore dell'archiviazione dati sottostante in C++."
 type: docs
 weight: 1000
 url: /it/cpp/system.collections.generic/basedictionary/data/

@@ -1,5 +1,5 @@
 ---
-title: "System::Text::Encoding::get_Unicode metodo"
+title: "Metodo System::Text::Encoding::get_Unicode"
 linktitle: "get_Unicode"
 second_title: "Aspose.Font per C++"
 description: "System::Text::Encoding::get_Unicode metodo. Ottiene l'oggetto di codifica Unicode standard in C++."
@@ -10,7 +10,7 @@ url: /it/cpp/system.text/encoding/get_unicode/
 ## Encoding::get_Unicode method
 
 
-Ottiene l'oggetto di codifica Unicode standard.
+Ottiene l'oggetto di codifica [Unicode](../../../system.text.unicode/) standard.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Unicode()
@@ -19,7 +19,7 @@ static EncodingPtr System::Text::Encoding::get_Unicode()
 
 ### ReturnValue
 
-Codifica Unicode.
+[Unicode](../../../system.text.unicode/) encoding.
 
 ## Vedi anche
 

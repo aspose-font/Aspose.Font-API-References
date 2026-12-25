@@ -2,7 +2,7 @@
 title: "Metodo System::Reflection::MemberInfo::get_ReflectedType"
 linktitle: "get_ReflectedType"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Reflection::MemberInfo::get_ReflectedType. Ottiene il tipo riflesso in C++."
+description: "Metodo System::Reflection::MemberInfo::get_ReflectedType. Restituisce il tipo riflesso in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.reflection/memberinfo/get_reflectedtype/

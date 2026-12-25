@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Permissions::SecurityPermission::get_Flags metodo"
+title: "Metodo System::Security::Permissions::SecurityPermission::get_Flags"
 linktitle: "get_Flags"
 second_title: "Aspose.Font per C++"
-description: "System::Security::Permissions::SecurityPermission::get_Flags metodo. Informazioni RTTI in C++."
+description: "Metodo System::Security::Permissions::SecurityPermission::get_Flags. Informazioni RTTI in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.security.permissions/securitypermission/get_flags/
@@ -23,7 +23,7 @@ Flag di autorizzazione.
 ## Osservazioni
 
 
-Ottiene i flag associati al permesso.
+Ottiene i flag associati all'autorizzazione.
 ## Vedi anche
 
 * Enum [SecurityPermissionFlag](../../securitypermissionflag/)

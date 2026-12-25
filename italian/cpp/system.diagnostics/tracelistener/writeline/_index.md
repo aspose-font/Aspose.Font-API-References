@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Diagnostics::TraceListener::WriteLine"
+title: "System::Diagnostics::TraceListener::WriteLine metodo"
 linktitle: "WriteLine"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Diagnostics::TraceListener::WriteLine. Scrive una riga nel debugger in C++."
+description: "System::Diagnostics::TraceListener::WriteLine metodo. Scrive una riga nel debugger in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.diagnostics/tracelistener/writeline/
@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::WriteLine(System::String messag
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| message | System::String | Messaggio da scrivere. |
+| messaggio | System::String | Messaggio da scrivere. |
 
 ## Vedi anche
 

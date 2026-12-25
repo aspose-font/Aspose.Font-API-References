@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_::get_Width metodo"
 linktitle: "get_Width"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Screen::Rectangle_::get_Width metodo. Ottiene la dimensione orizzontale in C++."
+description: "System::Windows::Forms::Screen::Rectangle_::get_Width metodo. Restituisce la dimensione orizzontale in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.windows.forms/screen/rectangle_/get_width/

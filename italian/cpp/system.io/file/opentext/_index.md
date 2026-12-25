@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::File::OpenText"
+title: "System::IO::File::OpenText metodo"
 linktitle: "OpenText"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::File::OpenText. Apre il file esistente specificato per la lettura del testo usando la codifica UTF-8 senza condivisione in C++."
+description: "System::IO::File::OpenText metodo. Apre il file esistente specificato per la lettura di testo usando la codifica UTF-8 senza condivisione in C++."
 type: docs
 weight: 2100
 url: /it/cpp/system.io/file/opentext/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/file/opentext/
 ## File::OpenText method
 
 
-Apre il file esistente specificato per leggere il testo usando la codifica UTF-8 senza condivisione.
+Apre il file esistente specificato per leggere testo usando la codifica UTF-8 senza condivisione.
 
 ```cpp
 static StreamReaderPtr System::IO::File::OpenText(const String &path, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -19,7 +19,7 @@ static StreamReaderPtr System::IO::File::OpenText(const String &path, const Enco
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Il percorso del file da aprire |
+| percorso | const String\\& | Il percorso del file da aprire |
 | encoding | const EncodingPtr\& | La codifica dei caratteri da utilizzare |
 
 ### ReturnValue

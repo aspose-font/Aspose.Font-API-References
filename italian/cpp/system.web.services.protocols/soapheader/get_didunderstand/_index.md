@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand method"
+title: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand metodo"
 linktitle: "get_DidUnderstand"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand method. Ottiene un valore che indica se l'intestazione SOAP è stata elaborata correttamente in C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_DidUnderstand metodo. Ottiene un valore che indica se l'intestazione SOAP è stata elaborata correttamente in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services.protocols/soapheader/get_didunderstand/

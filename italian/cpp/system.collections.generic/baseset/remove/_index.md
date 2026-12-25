@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Remove metodo"
+title: "Metodo System::Collections::Generic::BaseSet::Remove"
 linktitle: "Rimuovi"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::Remove metodo. Rimuove l'elemento dal set in C++."
+description: "Metodo System::Collections::Generic::BaseSet::Remove. Rimuove l'elemento dal set in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.collections.generic/baseset/remove/

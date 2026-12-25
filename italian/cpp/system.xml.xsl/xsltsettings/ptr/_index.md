@@ -13,7 +13,7 @@ url: /it/cpp/system.xml.xsl/xsltsettings/ptr/
 Un alias per un puntatore condiviso a un'istanza di questa classe.
 
 ```cpp
-using System::Xml::Xsl::XsltSettings::Ptr =  SharedPtr<XsltSettings>
+using System::Xml::Xsl::XsltSettings::Ptr = SharedPtr<XsltSettings>
 ```
 
 ## Vedi anche

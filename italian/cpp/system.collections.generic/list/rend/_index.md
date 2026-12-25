@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::rend metodo"
 linktitle: "rend"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::List::rend metodo. Ottiene un iteratore inverso per un elemento inesistente prima dell'inizio della collezione qualificata const in C++."
+description: "System::Collections::Generic::List::rend metodo. Ottiene un iteratore inverso per un elemento inesistente prima dell'inizio della raccolta qualificata come const in C++."
 type: docs
 weight: 4100
 url: /it/cpp/system.collections.generic/list/rend/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/list/rend/
 ## List::rend() const method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta qualificata const.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione qualificata come const.
 
 ```cpp
 const_reverse_iterator System::Collections::Generic::List<T>::rend() const noexcept
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::rend() const noexc
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella lista qualificata const (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico che precede il primo elemento nella lista qualificata come const (ultimo in ordine inverso).
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore inverso che punta all'elemento teorico precedente il primo elemento
 ## List::rend() method
 
 
-Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della raccolta.
+Ottiene un iteratore inverso per un elemento non esistente prima dell'inizio della collezione.
 
 ```cpp
 reverse_iterator System::Collections::Generic::List<T>::rend() noexcept
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::List<T>::rend() noexcept
 
 ### ReturnValue
 
-Un iteratore inverso che punta all'elemento teorico precedente il primo elemento nella lista (ultimo in ordine inverso).
+Un iteratore inverso che punta all'elemento teorico che precede il primo elemento nella lista (ultimo in ordine inverso).
 
 ## Vedi anche
 

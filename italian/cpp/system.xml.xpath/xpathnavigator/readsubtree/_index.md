@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::ReadSubtree metodo"
 linktitle: "ReadSubtree"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::XPath::XPathNavigator::ReadSubtree metodo. Restituisce un oggetto XmlReader che contiene il nodo corrente e i suoi nodi figli in C++."
+description: "System::Xml::XPath::XPathNavigator::ReadSubtree metodo. Restituisce un oggetto XmlReader che contiene il nodo corrente e i suoi nodi figlio in C++."
 type: docs
 weight: 6800
 url: /it/cpp/system.xml.xpath/xpathnavigator/readsubtree/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/readsubtree/
 ## XPathNavigator::ReadSubtree method
 
 
-Restituisce un oggetto [XmlReader](../../../system.xml/xmlreader/) che contiene il nodo corrente e i suoi nodi figli.
+Restituisce un oggetto [XmlReader](../../../system.xml/xmlreader/) che contiene il nodo corrente e i suoi nodi figlio.
 
 ```cpp
 virtual SharedPtr<XmlReader> System::Xml::XPath::XPathNavigator::ReadSubtree()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlReader> System::Xml::XPath::XPathNavigator::ReadSubtree()
 
 ### ReturnValue
 
-Un oggetto [XmlReader](../../../system.xml/xmlreader/) che contiene il nodo corrente e i suoi nodi figli.
+Un oggetto [XmlReader](../../../system.xml/xmlreader/) che contiene il nodo corrente e i suoi nodi figlio.
 
 ## Vedi anche
 

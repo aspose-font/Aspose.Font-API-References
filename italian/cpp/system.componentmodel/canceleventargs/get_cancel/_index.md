@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/canceleventargs/get_cancel/
 ## CancelEventArgs::get_Cancel method
 
 
-Ottiene il valore che indica se l'evento deve essere annullato.
+Restituisce un valore che indica se l'evento deve essere annullato.
 
 ```cpp
 bool System::ComponentModel::CancelEventArgs::get_Cancel()

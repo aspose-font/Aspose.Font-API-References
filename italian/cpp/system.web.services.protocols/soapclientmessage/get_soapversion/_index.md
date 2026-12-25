@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapclientmessage/get_soapversion/
 ## SoapClientMessage::get_SoapVersion method
 
 
-Restituisce la versione SOAP utilizzata.
+Restituisce la versione di SOAP utilizzata.
 
 ```cpp
 SoapProtocolVersion System::Web::Services::Protocols::SoapClientMessage::get_SoapVersion() override

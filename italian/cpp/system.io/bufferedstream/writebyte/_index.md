@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::WriteByte metodo"
 linktitle: "WriteByte"
 second_title: "Aspose.Font per C++"
-description: "System::IO::BufferedStream::WriteByte metodo. Scrive il valore intero senza segno a 8 bit specificato nel flusso sottostante in C++."
+description: "System::IO::BufferedStream::WriteByte method. Scrive il valore intero senza segno a 8 bit specificato nello stream sottostante in C++."
 type: docs
 weight: 1500
 url: /it/cpp/system.io/bufferedstream/writebyte/

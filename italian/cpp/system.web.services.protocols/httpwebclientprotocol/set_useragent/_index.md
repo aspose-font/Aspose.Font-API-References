@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/httpwebclientprotocol/set_useragent/
 ## HttpWebClientProtocol::set_UserAgent method
 
 
-Imposta un valore dell'intestazione 'User-Agent'.
+Imposta un valore per l'intestazione 'User-Agent'.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent(String value)

@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/ilistimplvaluetype/idx_get/
 ## IListImplValueType::idx_get method
 
 
-Restituisce l'elemento all'indice specificato.
+Ottiene l'elemento all'indice specificato.
 
 ```cpp
 virtual SharedPtr<System::Object> System::Collections::IListImplValueType<T>::idx_get(int index, int dummy=0) const override

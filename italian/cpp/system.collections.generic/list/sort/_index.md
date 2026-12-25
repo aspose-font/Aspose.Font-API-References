@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::List::Sort method"
+title: "System::Collections::Generic::List::Sort metodo"
 linktitle: "Ordina"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::List::Sort metodo. Ordina gli elementi nella lista usando il comparatore predefinito in C++."
@@ -33,7 +33,7 @@ void System::Collections::Generic::List<T>::Sort(Comparison<T> comparison, bool)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| comparison | Comparison\<T\> | [Confronto](../../../system/comparison/) da usare. |
+| comparison | Comparison\<T\> | [Comparison](../../../system/comparison/) da utilizzare. |
 
 ## Vedi anche
 
@@ -53,7 +53,7 @@ void System::Collections::Generic::List<T>::Sort(const SharedPtr<System::Collect
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| comparatore | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | Comparatore da usare. |
+| comparatore | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | Comparatore da utilizzare. |
 
 ## Vedi anche
 
@@ -74,9 +74,9 @@ void System::Collections::Generic::List<T>::Sort(int index, int count, SharedPtr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice iniziale della porzione. |
+| indice | int | Indice iniziale della slice. |
 | count | int | Dimensione della slice. |
-| comparatore | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | Comparatore da usare. |
+| comparatore | SharedPtr\<System::Collections::Generic::IComparer\<T\>\> | Comparatore da utilizzare. |
 
 ## Vedi anche
 

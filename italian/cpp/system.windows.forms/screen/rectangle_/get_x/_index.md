@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::Screen::Rectangle_::get_X metodo"
 linktitle: "get_X"
 second_title: "Aspose.Font per C++"
-description: "System::Windows::Forms::Screen::Rectangle_::get_X metodo. Ottiene la posizione sinistra in C++."
+description: "System::Windows::Forms::Screen::Rectangle_::get_X metodo. Restituisce la posizione sinistra in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.windows.forms/screen/rectangle_/get_x/

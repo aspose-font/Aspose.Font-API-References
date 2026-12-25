@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo costruttore"
+title: "Costruttore System::Diagnostics::ProcessStartInfo::ProcessStartInfo"
 linktitle: "ProcessStartInfo"
 second_title: "Aspose.Font per C++"
-description: "System::Diagnostics::ProcessStartInfo::ProcessStartInfo costruttore. Crea un oggetto start info vuoto in C++."
+description: "Costruttore System::Diagnostics::ProcessStartInfo::ProcessStartInfo. Crea un oggetto start info vuoto in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.diagnostics/processstartinfo/processstartinfo/
@@ -33,7 +33,7 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileName | const String\& | Nome file o percorso. |
+| fileName | const String\\& | Nome file o percorso. |
 
 ## Vedi anche
 
@@ -53,8 +53,8 @@ System::Diagnostics::ProcessStartInfo::ProcessStartInfo(const String &fileName, 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fileName | const String\& | Nome file o percorso. |
-| arguments | const String\& | Argomenti del [Process](../../process/). |
+| fileName | const String\\& | Nome file o percorso. |
+| arguments | const String\& | [Process](../../process/) argomenti. |
 
 ## Vedi anche
 

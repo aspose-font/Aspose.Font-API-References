@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IListImplValueType::Clear metodo"
-linktitle: "Clear"
+linktitle: "Cancella"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::IListImplValueType::Clear metodo. Elimina tutti gli elementi in C++."
 type: docs

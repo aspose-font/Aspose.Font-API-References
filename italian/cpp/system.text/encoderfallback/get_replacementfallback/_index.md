@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::get_ReplacementFallback metodo"
 linktitle: "get_ReplacementFallback"
 second_title: "Aspose.Font per C++"
-description: "System::Text::EncoderFallback::get_ReplacementFallback metodo. Ottiene l'implementazione predefinita del fallback di sostituzione in C++."
+description: "System::Text::EncoderFallback::get_ReplacementFallback metodo. Ottiene l'implementazione predefinita di fallback di sostituzione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.text/encoderfallback/get_replacementfallback/

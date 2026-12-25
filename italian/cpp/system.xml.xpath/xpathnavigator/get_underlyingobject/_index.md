@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::get_UnderlyingObject"
+title: "System::Xml::XPath::XPathNavigator::get_UnderlyingObject method"
 linktitle: "get_UnderlyingObject"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::get_UnderlyingObject. Utilizzato dalle implementazioni di XPathNavigator che forniscono una vista XML \"virtualizzata\" su un archivio, per fornire l'accesso agli oggetti sottostanti in C++."
+description: "System::Xml::XPath::XPathNavigator::get_UnderlyingObject method. Utilizzato dalle implementazioni di XPathNavigator che forniscono una vista XML \"virtualizzata\" su un archivio, per fornire l'accesso agli oggetti sottostanti in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.xml.xpath/xpathnavigator/get_underlyingobject/
@@ -24,7 +24,6 @@ Il valore predefinito è **nullptr**.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
 * Library [Aspose.Font for C++](../../../)

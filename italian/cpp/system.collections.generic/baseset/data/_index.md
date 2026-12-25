@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::data metodo"
+title: "Metodo System::Collections::Generic::BaseSet::data"
 linktitle: "dati"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::BaseSet::data metodo. Accessore della struttura dati sottostante in C++."
+description: "Metodo System::Collections::Generic::BaseSet::data. Accessore della struttura dati sottostante in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/baseset/data/

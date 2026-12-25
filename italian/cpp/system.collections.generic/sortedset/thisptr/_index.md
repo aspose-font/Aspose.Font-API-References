@@ -13,7 +13,7 @@ url: /it/cpp/system.collections.generic/sortedset/thisptr/
 Tipo puntatore.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::SortedSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## Vedi anche

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_ContentType method"
+title: "System::Web::Services::Protocols::SoapMessage::get_ContentType metodo"
 linktitle: "get_ContentType"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_ContentType method. Ottiene un valore dell'intestazione ''Content-Type'' in C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_ContentType metodo. Ottiene un valore dell'intestazione ''Content-Type'' in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.web.services.protocols/soapmessage/get_contenttype/

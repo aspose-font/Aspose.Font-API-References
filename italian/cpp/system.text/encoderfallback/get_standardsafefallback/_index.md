@@ -2,7 +2,7 @@
 title: "System::Text::EncoderFallback::get_StandardSafeFallback metodo"
 linktitle: "get_StandardSafeFallback"
 second_title: "Aspose.Font per C++"
-description: "System::Text::EncoderFallback::get_StandardSafeFallback metodo. Ottiene l'implementazione predefinita del fallback standard sicuro in C++."
+description: "System::Text::EncoderFallback::get_StandardSafeFallback metodo. Ottiene l'implementazione predefinita di fallback standard sicuro in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.text/encoderfallback/get_standardsafefallback/

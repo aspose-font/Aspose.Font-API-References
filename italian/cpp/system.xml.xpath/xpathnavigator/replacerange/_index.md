@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::ReplaceRange"
+title: "System::Xml::XPath::XPathNavigator::ReplaceRange method"
 linktitle: "ReplaceRange"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::ReplaceRange. Sostituisce un intervallo di nodi fratelli dal nodo corrente al nodo specificato in C++."
+description: "System::Xml::XPath::XPathNavigator::ReplaceRange method. Sostituisce un intervallo di nodi fratelli dal nodo corrente al nodo specificato in C++."
 type: docs
 weight: 6900
 url: /it/cpp/system.xml.xpath/xpathnavigator/replacerange/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.xpath/xpathnavigator/replacerange/
 ## XPathNavigator::ReplaceRange method
 
 
-Sostituisce un intervallo di nodi fratelli dal nodo corrente al nodo specificato.
+Sostituisce un intervallo di nodi fratelli dal nodo corrente fino al nodo specificato.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::ReplaceRange(SharedPtr<XPathNavigator> lastSiblingToReplace)
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::ReplaceRange(Sh
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| lastSiblingToReplace | SharedPtr\<XPathNavigator\> | Un [XPathNavigator](../) posizionato sull'ultimo nodo fratello dell'intervallo da sostituire. |
+| lastSiblingToReplace | SharedPtr\<XPathNavigator\> | Un [XPathNavigator](../) posizionato sull'ultimo nodo fratello nell'intervallo da sostituire. |
 
 ### ReturnValue
 

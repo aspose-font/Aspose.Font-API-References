@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::get_CanWrite metodo"
+title: "Metodo System::IO::FileStream::get_CanWrite"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileStream::get_CanWrite metodo. Determina se il flusso è scrivibile in C++."
+description: "Metodo System::IO::FileStream::get_CanWrite. Determina se lo stream è scrivibile in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.io/filestream/get_canwrite/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filestream/get_canwrite/
 ## FileStream::get_CanWrite method
 
 
-Determina se il flusso è scrivibile.
+Determina se lo stream è scrivibile.
 
 ```cpp
 bool System::IO::FileStream::get_CanWrite() const override
@@ -19,7 +19,7 @@ bool System::IO::FileStream::get_CanWrite() const override
 
 ### ReturnValue
 
-Vero se il flusso è scrivibile; altrimenti - falso.
+True se lo stream è scrivibile; altrimenti - false.
 
 ## Vedi anche
 

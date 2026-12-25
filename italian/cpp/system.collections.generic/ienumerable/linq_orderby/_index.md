@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy method"
+title: "System::Collections::Generic::IEnumerable::LINQ_OrderBy metodo"
 linktitle: "LINQ_OrderBy"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il metodo LINQ_OrderBy della classe System::Collections::Generic::IEnumerable in C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /it/cpp/system.collections.generic/ienumerable/linq_orderby/
 ---
 ## IEnumerable::LINQ_OrderBy(const Func\<Source, Key\>\&) method
@@ -40,7 +40,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 ### ReturnValue
 
-Un IOrderedEnumerable i cui elementi sono ordinati secondo una chiave
+Un IOrderedEnumerable i cui elementi sono ordinati in base a una chiave
 
 ## Vedi anche
 

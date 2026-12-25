@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader
 ## XPathNavigator::InsertAfter(SharedPtr\<XPathNavigator\>) method
 
 
-Crea un nuovo nodo fratello dopo il nodo attualmente selezionato utilizzando i nodi dell'oggetto [XPathNavigator](../) specificato.
+Crea un nuovo nodo fratello dopo il nodo attualmente selezionato utilizzando i nodi nell'oggetto [XPathNavigator](../) specificato.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavigator> newSibling)
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavi
 ## XPathNavigator::InsertAfter(String) method
 
 
-Crea un nuovo nodo fratello dopo il nodo attualmente selezionato usando la stringa XML specificata.
+Crea un nuovo nodo fratello dopo il nodo attualmente selezionato utilizzando la stringa XML specificata.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| newSibling | Stringa | La stringa di dati XML per il nuovo nodo fratello. |
+| newSibling | Stringa | La stringa dei dati XML per il nuovo nodo fratello. |
 
 ## Vedi anche
 

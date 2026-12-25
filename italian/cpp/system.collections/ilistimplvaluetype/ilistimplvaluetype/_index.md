@@ -19,7 +19,7 @@ System::Collections::IListImplValueType<T>::IListImplValueType(System::SharedPtr
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elenco | System::SharedPtr\<System::Collections::Generic::IList\<T\>\> | collezione generica da avvolgere |
+| lista | System::SharedPtr\<System::Collections::Generic::IList\<T\>\> | collezione generica da incapsulare |
 
 ## Vedi anche
 

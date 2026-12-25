@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltSettings::get_Default metodo"
+title: "System::Xml::Xsl::XsltSettings::get_Default method"
 linktitle: "get_Default"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XsltSettings::get_Default metodo. Restituisce un oggetto XsltSettings con le impostazioni predefinite. Il supporto per la funzione XSLT document() e per i blocchi di script incorporati è disabilitato in C++."
+description: "System::Xml::Xsl::XsltSettings::get_Default method. Restituisce un oggetto XsltSettings con le impostazioni predefinite. Il supporto per la funzione XSLT document() e per i blocchi di script incorporati è disabilitato in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.xml.xsl/xsltsettings/get_default/
@@ -24,7 +24,6 @@ Un oggetto [XsltSettings](../) con le opzioni [XsltSettings::set_EnableDocumentF
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XsltSettings](../)
 * Class [XsltSettings](../)
 * Namespace [System::Xml::Xsl](../../)
 * Library [Aspose.Font for C++](../../../)

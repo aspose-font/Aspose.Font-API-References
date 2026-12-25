@@ -19,6 +19,5 @@ BasicSTDIStreamWrapper & System::IO::BasicSTDIStreamWrapper<T, typename>::operat
 ## Vedi anche
 
 * Class [BasicSTDIStreamWrapper](../)
-* Class [BasicSTDIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

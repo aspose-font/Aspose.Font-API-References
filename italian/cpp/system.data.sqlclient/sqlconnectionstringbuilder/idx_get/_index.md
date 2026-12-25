@@ -1,8 +1,8 @@
 ---
-title: "Metodo idx_get di System::Data::SqlClient::SqlConnectionStringBuilder"
+title: "System::Data::SqlClient::SqlConnectionStringBuilder::idx_get metodo"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo idx_get di System::Data::SqlClient::SqlConnectionStringBuilder. Informazioni RTTI in C++."
+description: "System::Data::SqlClient::SqlConnectionStringBuilder::idx_get metodo. Informazioni RTTI in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.data.sqlclient/sqlconnectionstringbuilder/idx_get/
@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| chiave | Stringa | Chiave dell'elemento. |
+| key | Stringa | Chiave dell'elemento. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted"
+title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted metodo"
 linktitle: "OnCompleted"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted. Programma l'azione di continuazione per quando l'operazione di yield si completa in C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnCompleted metodo. Pianifica l'azione di continuazione per quando l'operazione di yield termina in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/oncompleted/
@@ -19,7 +19,7 @@ void System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::OnComplete
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| continuazione | const Action<>\& | L'azione da invocare quando il yield si completa. |
+| continuazione | const Action<>\& | L'azione da invocare quando il yield termina. |
 
 ## Vedi anche
 

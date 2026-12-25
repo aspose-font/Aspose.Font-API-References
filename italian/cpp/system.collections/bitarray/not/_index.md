@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::Not metodo"
 linktitle: "Negazione"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::Not metodo. Negare BitSet in C++."
+description: "System::Collections::BitArray::Not metodo. Negare il BitSet in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.collections/bitarray/not/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections/bitarray/not/
 ## BitArray::Not method
 
 
-Negazione di BitSet.
+Nega BitSet.
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::Not()

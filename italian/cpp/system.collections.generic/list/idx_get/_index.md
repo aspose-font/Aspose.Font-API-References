@@ -1,8 +1,8 @@
 ---
-title: "Metodo idx_get di System::Collections::Generic::List"
+title: "Metodo System::Collections::Generic::List::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font per C++"
-description: "Metodo idx_get di System::Collections::Generic::List. Ottiene l'elemento in una posizione specifica in C++."
+description: "Metodo System::Collections::Generic::List::idx_get. Ottiene l'elemento in una posizione specifica in C++."
 type: docs
 weight: 2900
 url: /it/cpp/system.collections.generic/list/idx_get/
@@ -19,7 +19,7 @@ T System::Collections::Generic::List<T>::idx_get(int index) const override
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice da cui ottenere l'elemento. |
+| index | int | [Index](../../../system/index/) da cui ottenere l'elemento. |
 
 ### ReturnValue
 

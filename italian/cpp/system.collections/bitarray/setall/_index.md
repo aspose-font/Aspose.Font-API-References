@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::BitArray::SetAll metodo"
+title: "Metodo System::Collections::BitArray::SetAll"
 linktitle: "SetAll"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Collections::BitArray::SetAll. Imposta tutti gli elementi a un valore specifico in C++."

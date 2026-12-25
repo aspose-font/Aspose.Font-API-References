@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_ContentEncoding method"
+title: "System::Web::Services::Protocols::SoapMessage::get_ContentEncoding metodo"
 linktitle: "get_ContentEncoding"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_ContentEncoding method. Ottiene un valore dell'intestazione ''Content-Encoding'' in C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_ContentEncoding metodo. Ottiene un valore dell'intestazione ''Content-Encoding'' in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.web.services.protocols/soapmessage/get_contentencoding/
@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapmessage/get_contentencoding/
 ## SoapMessage::get_ContentEncoding method
 
 
-Ottiene un valore dell'intestazione 'Content-Encoding'.
+Ottiene il valore dell'intestazione 'Content-Encoding'.
 
 ```cpp
 String System::Web::Services::Protocols::SoapMessage::get_ContentEncoding()

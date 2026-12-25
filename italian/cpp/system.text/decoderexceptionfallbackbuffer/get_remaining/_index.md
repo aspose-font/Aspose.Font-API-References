@@ -10,7 +10,7 @@ url: /it/cpp/system.text/decoderexceptionfallbackbuffer/get_remaining/
 ## DecoderExceptionFallbackBuffer::get_Remaining method
 
 
-Restituisce il numero di caratteri rimanenti.
+Ottiene il numero di caratteri rimanenti.
 
 ```cpp
 virtual int System::Text::DecoderExceptionFallbackBuffer::get_Remaining() const override

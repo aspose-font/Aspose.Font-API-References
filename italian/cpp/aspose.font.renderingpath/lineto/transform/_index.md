@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::RenderingPath::LineTo::Transform metodo"
-linktitle: "Trasformazione"
+title: "Metodo Aspose::Font::RenderingPath::LineTo::Transform"
+linktitle: "Transform"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::RenderingPath::LineTo::Transform metodo. Trasforma le coordinate con la matrice di trasformazione in C++."
+description: "Metodo Aspose::Font::RenderingPath::LineTo::Transform. Trasforma le coordinate con la matrice di trasformazione in C++."
 type: docs
 weight: 800
 url: /it/cpp/aspose.font.renderingpath/lineto/transform/
@@ -13,13 +13,13 @@ url: /it/cpp/aspose.font.renderingpath/lineto/transform/
 Trasforma le coordinate con la matrice di trasformazione.
 
 ```cpp
-void Aspose::Font::RenderingPath::LineTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::LineTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| matrice | System::SharedPtr\<TransformationMatrix\> | Matrice di trasformazione. |
+| matrice | const System::SharedPtr\<TransformationMatrix\>\& | Matrice di trasformazione. |
 
 ## Vedi anche
 

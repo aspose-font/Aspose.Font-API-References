@@ -24,7 +24,6 @@ Puntatore all'interfaccia che fornisce l'accesso ai valori memorizzati tramite l
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

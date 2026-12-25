@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::get_Values metodo"
+title: "Metodo System::Collections::Generic::SortedList::get_Values"
 linktitle: "get_Values"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::get_Values metodo. Accede alla collezione dei valori in C++."
+description: "Metodo System::Collections::Generic::SortedList::get_Values. Accede alla collezione dei valori in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/sortedlist/get_values/

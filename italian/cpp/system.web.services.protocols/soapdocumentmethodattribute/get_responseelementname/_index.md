@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseElementName method"
+title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseElementName metodo"
 linktitle: "get_ResponseElementName"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseElementName method. Ottiene il nome dell'elemento XML associato alla risposta SOAP in C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ResponseElementName metodo. Ottiene il nome dell'elemento XML associato alla risposta SOAP in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_responseelementname/

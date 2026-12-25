@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::GetEntity"
+title: "System::Xml::Resolvers::XmlPreloadedResolver::GetEntity metodo"
 linktitle: "GetEntity"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::GetEntity. Mappa un URI a un oggetto che contiene la risorsa effettiva in C++."
+description: "System::Xml::Resolvers::XmlPreloadedResolver::GetEntity metodo. Mappa un URI a un oggetto che contiene la risorsa effettiva in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/getentity/
@@ -30,7 +30,6 @@ Un oggetto Stream o TextReader che corrisponde alla sorgente effettiva.
 ## Vedi anche
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [TypeInfo](../../../system/typeinfo/)

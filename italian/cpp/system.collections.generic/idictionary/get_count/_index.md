@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Generic::IDictionary::get_Count metodo"
+title: "Metodo System::Collections::Generic::IDictionary::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
 description: "Metodo System::Collections::Generic::IDictionary::get_Count. Rende visibile la funzione membro get_Count in C++."

@@ -1,8 +1,8 @@
 ---
-title: "Costruttore System::Text::ICUDecoder::ICUDecoder"
+title: "System::Text::ICUDecoder::ICUDecoder costruttore"
 linktitle: "ICUDecoder"
 second_title: "Aspose.Font per C++"
-description: "Costruttore System::Text::ICUDecoder::ICUDecoder. Costruttore in C++."
+description: "System::Text::ICUDecoder::ICUDecoder costruttore. Costruttore in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.text/icudecoder/icudecoder/

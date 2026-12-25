@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::Section::GetHashCode metodo"
-linktitle: "OttieniCodiceHash"
+linktitle: "OttieniHashCode"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Specialized::BitVector32::Section::GetHashCode metodo. Restituisce un codice hash per l'oggetto corrente in C++."
 type: docs

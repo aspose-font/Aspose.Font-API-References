@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/soapclientmessage/get_action/
 ## SoapClientMessage::get_Action method
 
 
-Restituisce un valore dell'attributo 'SOAPAction'.
+Restituisce il valore dell'attributo 'SOAPAction'.
 
 ```cpp
 String System::Web::Services::Protocols::SoapClientMessage::get_Action() override

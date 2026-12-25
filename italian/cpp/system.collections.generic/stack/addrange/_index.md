@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Stack::AddRange"
+title: "System::Collections::Generic::Stack::AddRange metodo"
 linktitle: "AddRange"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Stack::AddRange. Inserisce gli elementi nello stack in C++."
+description: "System::Collections::Generic::Stack::AddRange metodo. Inserisce elementi nello stack in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.collections.generic/stack/addrange/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/stack/addrange/
 ## Stack::AddRange method
 
 
-Inserisce gli elementi nello stack.
+Inserisce elementi nello stack.
 
 ```cpp
 void System::Collections::Generic::Stack<T>::AddRange(IEnumerablePtr collection)

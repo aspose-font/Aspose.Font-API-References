@@ -2,7 +2,7 @@
 title: "System::Text::ICUEncoder::GetByteCount metodo"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font per C++"
-description: "System::Text::ICUEncoder::GetByteCount metodo. Ottiene il numero di byte necessari per codificare un buffer in C++."
+description: "System::Text::ICUEncoder::GetByteCount metodo. Restituisce il numero di byte necessari per codificare un buffer in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.text/icuencoder/getbytecount/
@@ -20,9 +20,9 @@ virtual int System::Text::ICUEncoder::GetByteCount(ArrayPtr<char_t> chars, int i
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | chars | ArrayPtr\<char_t\> | Caratteri da codificare. |
-| index | int | Offset di [Buffer](../../../system/buffer/). |
+| index | int | [Buffer](../../../system/buffer/) offset. |
 | count | int | Numero di caratteri da codificare. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 
@@ -48,7 +48,7 @@ virtual int System::Text::ICUEncoder::GetByteCount(const char_t *chars, int coun
 | --- | --- | --- |
 | chars | const char_t * | Caratteri da codificare. |
 | count | int | Numero di caratteri da codificare. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 

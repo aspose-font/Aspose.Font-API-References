@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetExtension metodo"
 linktitle: "GetExtension"
 second_title: "Aspose.Font per C++"
-description: "System::IO::Path::GetExtension metodo. Restituisce l'estensione del file a cui fa riferimento il percorso specificato in C++."
+description: "System::IO::Path::GetExtension metodo. Restituisce l'estensione del file a cui si riferisce il percorso specificato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.io/path/getextension/
@@ -19,7 +19,7 @@ static String System::IO::Path::GetExtension(const String &path)
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Un percorso a un file |
+| percorso | const String\\& | Un percorso a un file |
 
 ### ReturnValue
 

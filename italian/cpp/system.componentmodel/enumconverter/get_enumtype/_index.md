@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::get_EnumType metodo"
 linktitle: "get_EnumType"
 second_title: "Aspose.Font per C++"
-description: "System::ComponentModel::EnumConverter::get_EnumType metodo. Ottiene il tipo enum con cui lavora EnumConverter; non implementato in C++."
+description: "System::ComponentModel::EnumConverter::get_EnumType metodo. Ottiene il tipo enum con cui EnumConverter sta lavorando; non implementato in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.componentmodel/enumconverter/get_enumtype/
@@ -10,7 +10,7 @@ url: /it/cpp/system.componentmodel/enumconverter/get_enumtype/
 ## EnumConverter::get_EnumType method
 
 
-Ottiene il tipo enum con cui [EnumConverter](../) lavora; non implementato.
+Ottiene il tipo enum con cui [EnumConverter](../) sta lavorando; non implementato.
 
 ```cpp
 const System::TypeInfo & System::ComponentModel::EnumConverter::get_EnumType()

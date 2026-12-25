@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::GetAttribute"
+title: "System::Xml::XPath::XPathNavigator::GetAttribute method"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::GetAttribute. Restituisce il valore dell'attributo con il nome locale e l'URI del namespace specificati in C++."
+description: "System::Xml::XPath::XPathNavigator::GetAttribute method. Restituisce il valore dell'attributo con il nome locale e l'URI dello spazio dei nomi specificati in C++."
 type: docs
 weight: 3800
 url: /it/cpp/system.xml.xpath/xpathnavigator/getattribute/
@@ -20,7 +20,7 @@ virtual String System::Xml::XPath::XPathNavigator::GetAttribute(String localName
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | localName | Stringa | Il nome locale dell'attributo. **localName** è sensibile al maiuscolo/minuscolo. |
-| namespaceURI | Stringa | L'URI dello spazio dei nomi dell'attributo. |
+| namespaceURI | Stringa | L'URI di namespace dell'attributo. |
 
 ### ReturnValue
 

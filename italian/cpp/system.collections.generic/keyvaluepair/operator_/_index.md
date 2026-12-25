@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::KeyValuePair::operator<"
+title: "System::Collections::Generic::KeyValuePair::operator< metodo"
 linktitle: "operator<"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::KeyValuePair::operator<. Patch per classi ereditate da IComparer<KeyValuePair<TKey, TValue>>, non confronta nulla in C++."
+description: "System::Collections::Generic::KeyValuePair::operator< metodo. Patch per classi ereditate da IComparer<KeyValuePair<TKey, TValue>>, non confronta nulla in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections.generic/keyvaluepair/operator_/
@@ -27,7 +27,6 @@ Restituisce sempre false.
 
 ## Vedi anche
 
-* Class [KeyValuePair](../)
 * Class [KeyValuePair](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

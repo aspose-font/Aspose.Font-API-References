@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sortedlist/map_t/
 ## map_t typedef
 
 
-Tipo di dato sottostante.
+Tipo di dati sottostante.
 
 ```cpp
 typedef Detail::FlatMap<TKey, TValue, ComparerAdapter<TKey> > System::Collections::Generic::SortedList< TKey, TValue >::map_t

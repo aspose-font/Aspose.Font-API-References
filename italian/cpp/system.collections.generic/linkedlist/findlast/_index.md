@@ -1,8 +1,8 @@
 ---
-title: "Metodo FindLast di System::Collections::Generic::LinkedList"
+title: "System::Collections::Generic::LinkedList::FindLast metodo"
 linktitle: "FindLast"
 second_title: "Aspose.Font per C++"
-description: "Metodo FindLast di System::Collections::Generic::LinkedList. Esegue una ricerca in direzione inversa di un elemento nella lista in C++."
+description: "System::Collections::Generic::LinkedList::FindLast metodo. Esegue una ricerca in direzione inversa di un elemento nella lista in C++."
 type: docs
 weight: 1700
 url: /it/cpp/system.collections.generic/linkedlist/findlast/
@@ -19,7 +19,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::FindLa
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| elemento | const T\& | Elemento da trovare. |
+| element | const T\& | Elemento da trovare. |
 
 ### ReturnValue
 

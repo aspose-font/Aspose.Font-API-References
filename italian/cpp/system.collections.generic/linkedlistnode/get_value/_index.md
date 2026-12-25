@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedListNode::get_Value method"
+title: "System::Collections::Generic::LinkedListNode::get_Value metodo"
 linktitle: "get_Value"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::LinkedListNode::get_Value method. Ottiene il valore memorizzato in C++."
+description: "System::Collections::Generic::LinkedListNode::get_Value metodo. Ottiene il valore memorizzato in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.collections.generic/linkedlistnode/get_value/

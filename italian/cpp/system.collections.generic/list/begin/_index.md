@@ -1,8 +1,8 @@
 ---
-title: "Metodo begin di System::Collections::Generic::List"
+title: "System::Collections::Generic::List::begin metodo"
 linktitle: "begin"
 second_title: "Aspose.Font per C++"
-description: "Metodo begin di System::Collections::Generic::List. Ottiene un iteratore al primo elemento della collezione costante in C++."
+description: "System::Collections::Generic::List::begin metodo. Ottiene l'iteratore al primo elemento della collezione qualificata come const in C++."
 type: docs
 weight: 700
 url: /it/cpp/system.collections.generic/list/begin/
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::List<T>::begin() const noexcept
 
 ### ReturnValue
 
-Un iteratore che punta al primo elemento nell'istanza costante della lista.
+Un iteratore che punta al primo elemento nell'istanza della lista qualificata come const.
 
 ## Vedi anche
 
@@ -30,7 +30,7 @@ Un iteratore che punta al primo elemento nell'istanza costante della lista.
 ## List::begin() method
 
 
-Ottiene l'iteratore al primo elemento della raccolta.
+Restituisce l'iteratore al primo elemento della collezione.
 
 ```cpp
 iterator System::Collections::Generic::List<T>::begin() noexcept
@@ -39,7 +39,7 @@ iterator System::Collections::Generic::List<T>::begin() noexcept
 
 ### ReturnValue
 
-Un iteratore che punta al primo elemento della lista.
+Un iteratore che punta al primo elemento nella lista.
 
 ## Vedi anche
 

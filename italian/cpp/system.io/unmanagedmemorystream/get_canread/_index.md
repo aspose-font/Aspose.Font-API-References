@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::UnmanagedMemoryStream::get_CanRead"
+title: "System::IO::UnmanagedMemoryStream::get_CanRead metodo"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::UnmanagedMemoryStream::get_CanRead. Determina se il flusso è leggibile in C++."
+description: "System::IO::UnmanagedMemoryStream::get_CanRead metodo. Determina se lo stream è leggibile in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.io/unmanagedmemorystream/get_canread/

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator costruttore"
 linktitle: "Enumerator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator constructor. Costruisce un enumeratore su un dizionario specifico in C++."
+description: "System::Collections::Generic::SortedDictionary::Enumerator::Enumerator costruttore. Costruisce un enumeratore su un dizionario specifico in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections.generic/sorteddictionary/enumerator/enumerator/

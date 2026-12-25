@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::get_Whitespace method"
+title: "System::Xml::Xsl::XsltContext::get_Whitespace metodo"
 linktitle: "get_Whitespace"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Xsl::XsltContext::get_Whitespace method. Quando sovrascritto in una classe derivata, ottiene un valore che indica se includere i nodi di spazio bianco nell'output in C++."
+description: "System::Xml::Xsl::XsltContext::get_Whitespace metodo. Quando sovrascritto in una classe derivata, ottiene un valore che indica se includere i nodi di spazio bianco nell'output in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.xml.xsl/xsltcontext/get_whitespace/

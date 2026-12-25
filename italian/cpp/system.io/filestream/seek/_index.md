@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::Seek method"
-linktitle: "Cerca"
+title: "System::IO::FileStream::Seek metodo"
+linktitle: "Seek"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileStream::Seek method. Imposta la posizione dello stream rappresentato dall'oggetto corrente in C++."
+description: "System::IO::FileStream::Seek metodo. Imposta la posizione del flusso rappresentato dall'oggetto corrente in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.io/filestream/seek/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filestream/seek/
 ## FileStream::Seek method
 
 
-Imposta la posizione del flusso rappresentato dall'oggetto corrente.
+Imposta la posizione dello stream rappresentato dall'oggetto corrente.
 
 ```cpp
 int64_t System::IO::FileStream::Seek(int64_t offset, SeekOrigin origin) override
@@ -24,7 +24,7 @@ int64_t System::IO::FileStream::Seek(int64_t offset, SeekOrigin origin) override
 
 ### ReturnValue
 
-La nuova posizione dello stream.
+La nuova posizione del flusso.
 
 ## Vedi anche
 

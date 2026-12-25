@@ -1,6 +1,6 @@
 ---
 title: "System::IO::File::Replace metodo"
-linktitle: "Sostituisci"
+linktitle: "Replace"
 second_title: "Aspose.Font per C++"
 description: "System::IO::File::Replace metodo. Sostituisce il contenuto di un file con un altro e crea una copia di backup del file sostituito in C++."
 type: docs
@@ -19,10 +19,10 @@ static void System::IO::File::Replace(const String &sourceFileName, const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| sourceFileName | const String\& | Un nome del file con cui sostituire |
-| destinationFileName | const String\& | Un nome del file da sostituire |
-| destinationBackupFileName | const String\& | Un nome del file di backup |
-| ignoreMetadataErrors | bool | Specifica se gli errori di unione dal file sostituito al file di sostituzione devono essere ignorati (true) o meno (false) |
+| sourceFileName | const String\\& | Un nome del file con cui sostituire |
+| destinationFileName | const String\\& | Un nome del file da sostituire |
+| destinationBackupFileName | const String\\& | Un nome del file di backup |
+| ignoreMetadataErrors | bool | Specifica se gli errori di unione dal file sostituito al file di sostituzione devono essere ignorati (true) o no (false) |
 
 ## Vedi anche
 

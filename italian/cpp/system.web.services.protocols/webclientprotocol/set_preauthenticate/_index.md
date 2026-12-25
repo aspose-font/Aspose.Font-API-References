@@ -10,7 +10,7 @@ url: /it/cpp/system.web.services.protocols/webclientprotocol/set_preauthenticate
 ## WebClientProtocol::set_PreAuthenticate method
 
 
-Imposta un valore che indica se la pre-autenticazione è abilitata.
+Imposta un valore che indica se la pre‑autenticazione è abilitata.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_PreAuthenticate(bool value)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials metodo"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials method"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials metodo. Ottiene le informazioni di autenticazione in C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Credentials method. Ottiene le informazioni di autenticazione in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.web.services.protocols/webclientprotocol/get_credentials/

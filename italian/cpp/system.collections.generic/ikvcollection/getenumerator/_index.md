@@ -19,7 +19,7 @@ virtual SharedPtr<IEnumerator<T>> System::Collections::Generic::IKVCollection<T>
 
 ### ReturnValue
 
-Oggetto enumeratore appena creato.
+Nuovo oggetto enumeratore creato.
 ## Osservazioni
 
 

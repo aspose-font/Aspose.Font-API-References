@@ -2,7 +2,7 @@
 title: "System::Web::Services::Soap12::Code::MustUnderstand campo"
 linktitle: "MustUnderstand"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap12::Code::MustUnderstand campo. La rappresentazione stringa del codice ''MustUnderstand'' SOAP versione 1.2 in C++."
+description: "System::Web::Services::Soap12::Code::MustUnderstand campo. La rappresentazione stringa del codice SOAP versione 1.2 ''MustUnderstand'' in C++."
 type: docs
 weight: 500
 url: /it/cpp/system.web.services/soap12/code/mustunderstand/

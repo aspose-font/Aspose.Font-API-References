@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::SetTemplateWeakPtr metodo"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font per C++"
-description: "Come utilizzare il metodo SetTemplateWeakPtr della classe System::Collections::Generic::BaseDictionary in C++."
+description: "System::Collections::Generic::BaseDictionary::SetTemplateWeakPtr metodo. Informazioni RTTI in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.collections.generic/basedictionary/settemplateweakptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/basedictionary/settemplateweakptr/
 ## BaseDictionary::SetTemplateWeakPtr method
 
 
-
+Informazioni RTTI.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::SetTemplateWeakPtr(unsigned int argument) override

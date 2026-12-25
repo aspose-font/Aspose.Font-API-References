@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Web::HttpResponse::AddHeader"
+title: "System::Web::HttpResponse::AddHeader metodo"
 linktitle: "AddHeader"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Web::HttpResponse::AddHeader. Non implementato in C++."
+description: "System::Web::HttpResponse::AddHeader metodo. Non implementato in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web/httpresponse/addheader/

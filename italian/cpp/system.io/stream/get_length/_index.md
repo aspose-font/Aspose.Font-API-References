@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::IO::Stream::get_Length"
+title: "System::IO::Stream::get_Length metodo"
 linktitle: "get_Length"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::IO::Stream::get_Length. Restituisce la lunghezza dello stream in byte in C++."
+description: "System::IO::Stream::get_Length metodo. Restituisce la lunghezza dello stream in byte in C++."
 type: docs
 weight: 1400
 url: /it/cpp/system.io/stream/get_length/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/stream/get_length/
 ## Stream::get_Length method
 
 
-Restituisce la lunghezza del flusso in byte.
+Restituisce la lunghezza dello stream in byte.
 
 ```cpp
 virtual int64_t System::IO::Stream::get_Length() const =0
@@ -19,7 +19,7 @@ virtual int64_t System::IO::Stream::get_Length() const =0
 
 ### ReturnValue
 
-La lunghezza dello stream in byte.
+La lunghezza del flusso in byte.
 
 ## Vedi anche
 

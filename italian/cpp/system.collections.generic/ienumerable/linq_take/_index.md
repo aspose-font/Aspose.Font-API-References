@@ -4,7 +4,7 @@ linktitle: "LINQ_Take"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_Take metodo. Restituisce un numero specificato di elementi contigui dall'inizio di una sequenza in C++."
 type: docs
-weight: 2800
+weight: 3500
 url: /it/cpp/system.collections.generic/ienumerable/linq_take/
 ---
 ## IEnumerable::LINQ_Take method

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileStream::Read metodo"
-linktitle: "Read"
+title: "Metodo System::IO::FileStream::Read"
+linktitle: "Leggi"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileStream::Read metodo. Legge il numero specificato di byte dal flusso e li scrive nell'array di byte specificato in C++."
+description: "Metodo System::IO::FileStream::Read. Legge il numero specificato di byte dallo stream e li scrive nell'array di byte specificato in C++."
 type: docs
 weight: 1300
 url: /it/cpp/system.io/filestream/read/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filestream/read/
 ## FileStream::Read(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Legge il numero specificato di byte dal flusso e li scrive nell'array di byte specificato.
+Legge il numero specificato di byte dallo stream e li scrive nell'array di byte specificato.
 
 ```cpp
 int32_t System::IO::FileStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -20,7 +20,7 @@ int32_t System::IO::FileStream::Read(const ArrayPtr<uint8_t> &buffer, int32_t of
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
 | buffer | const ArrayPtr\<uint8_t\>\& | L'array di byte in cui scrivere i byte letti. |
-| offset | int32_t | Una posizione basata su zero in **buffer** da cui iniziare la scrittura. |
+| offset | int32_t | Una posizione basata su zero in **buffer** da cui iniziare a scrivere. |
 | count | int32_t | Il numero di byte da leggere. |
 
 ### ReturnValue
@@ -36,7 +36,7 @@ Il numero di byte letti.
 ## FileStream::Read(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Legge il numero specificato di byte dal flusso e li scrive nell'array di byte specificato.
+Legge il numero specificato di byte dallo stream e li scrive nell'array di byte specificato.
 
 ```cpp
 int32_t System::IO::FileStream::Read(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -45,8 +45,8 @@ int32_t System::IO::FileStream::Read(const System::Details::ArrayView<uint8_t> &
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | La vista dell'array di byte dove scrivere i byte letti. |
-| offset | int32_t | Una posizione basata su zero in **buffer** da cui iniziare la scrittura. |
+| buffer | const System::Details::ArrayView\<uint8_t\>\& | La vista dell'array di byte a cui scrivere i byte letti. |
+| offset | int32_t | Una posizione basata su zero in **buffer** da cui iniziare a scrivere. |
 | count | int32_t | Il numero di byte da leggere. |
 
 ### ReturnValue

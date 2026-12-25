@@ -1,6 +1,6 @@
 ---
 title: "System::IO::File::Encrypt metodo"
-linktitle: "Encrypt"
+linktitle: "Cifra"
 second_title: "Aspose.Font per C++"
 description: "System::IO::File::Encrypt metodo. NON IMPLEMENTATO in C++."
 type: docs

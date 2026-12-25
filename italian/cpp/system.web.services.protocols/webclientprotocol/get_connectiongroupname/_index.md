@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName metodo"
 linktitle: "get_ConnectionGroupName"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName metodo. Restituisce il nome del gruppo di connessione in C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_ConnectionGroupName metodo. Ottiene il nome del gruppo di connessione in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.web.services.protocols/webclientprotocol/get_connectiongroupname/

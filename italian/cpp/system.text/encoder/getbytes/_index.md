@@ -24,7 +24,7 @@ virtual int System::Text::Encoder::GetBytes(ArrayPtr<char_t> chars, int charInde
 | charCount | int | Lunghezza del sottoarray di origine. |
 | byte | ArrayPtr\<uint8_t\> | Buffer di byte di destinazione. |
 | byteIndex | int | Offset del buffer di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 
@@ -52,7 +52,7 @@ virtual int System::Text::Encoder::GetBytes(const char_t *chars, int charCount, 
 | charCount | int | Lunghezza dell'array di origine. |
 | byte | uint8_t * | Buffer di byte di destinazione. |
 | byteCount | int | Dimensione del buffer di destinazione. |
-| flush | bool | Se true, pulisce lo stato interno del codificatore dopo il calcolo. |
+| flush | bool | Se true, pulisce lo stato interno dell'encoder dopo il calcolo. |
 
 ### ReturnValue
 

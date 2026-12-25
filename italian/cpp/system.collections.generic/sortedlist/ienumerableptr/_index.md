@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedList::IEnumerablePtr typedef"
+title: "typedef System::Collections::Generic::SortedList::IEnumerablePtr"
 linktitle: "IEnumerablePtr"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedList::IEnumerablePtr typedef. Collezione dello stesso tipo di coppie in C++."
+description: "typedef System::Collections::Generic::SortedList::IEnumerablePtr. Tipo di collezione delle stesse coppie in C++."
 type: docs
 weight: 1600
 url: /it/cpp/system.collections.generic/sortedlist/ienumerableptr/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/sortedlist/ienumerableptr/
 ## IEnumerablePtr typedef
 
 
-Collezione dello stesso tipo di coppie.
+Raccolta dello stesso tipo di coppie.
 
 ```cpp
 typedef SharedPtr< IEnumerable<KVPair> > System::Collections::Generic::SortedList< TKey, TValue >::IEnumerablePtr

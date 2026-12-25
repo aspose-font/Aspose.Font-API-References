@@ -2,7 +2,7 @@
 title: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris"
 linktitle: "get_PreloadedUris"
 second_title: "Aspose.Font per C++"
-description: "System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris method. Restituisce una collezione di URI precaricati in C++."
+description: "Metodo System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris. Restituisce una raccolta di URI precaricati in C++."
 type: docs
 weight: 300
 url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/get_preloadeduris/
@@ -10,7 +10,7 @@ url: /it/cpp/system.xml.resolvers/xmlpreloadedresolver/get_preloadeduris/
 ## XmlPreloadedResolver::get_PreloadedUris method
 
 
-Restituisce una raccolta di URI precaricati.
+Restituisce una collezione di URI precaricati.
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerable<SharedPtr<Uri>>> System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris()
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerable<SharedPtr<Uri>>> System::Xml::Resolv
 
 ### ReturnValue
 
-La collezione di URI precaricati.
+La raccolta di URI precaricati.
 
 ## Vedi anche
 

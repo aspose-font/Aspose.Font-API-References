@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ICollection::get_Count metodo"
+title: "Metodo System::Collections::ICollection::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::ICollection::get_Count metodo. Informazioni RTTI in C++."
+description: "Metodo System::Collections::ICollection::get_Count. Informazioni RTTI in C++."
 type: docs
 weight: 100
 url: /it/cpp/system.collections/icollection/get_count/

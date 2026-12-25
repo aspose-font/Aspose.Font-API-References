@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues metodo"
 linktitle: "get_AxisValues"
 second_title: "Aspose.Font per C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues method. Array di record AxisValue che forniscono la combinazione di valori dell'asse, uno per ciascun asse contributivo in C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat4::get_AxisValues metodo. Array di record AxisValue che forniscono la combinazione di valori dell'asse, uno per ciascun asse contributivo in C++."
 type: docs
 weight: 200
 url: /it/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat4/get_axisvalues/

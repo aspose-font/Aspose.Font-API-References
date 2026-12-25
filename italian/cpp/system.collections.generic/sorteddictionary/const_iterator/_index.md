@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedDictionary::const_iterator typedef"
 linktitle: "const_iterator"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::SortedDictionary::const_iterator typedef. Tipo di iteratore const in C++."
+description: "System::Collections::Generic::SortedDictionary::const_iterator typedef. Tipo di iteratore costante in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/sorteddictionary/const_iterator/

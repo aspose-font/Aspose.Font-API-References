@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::Stack::ToArray"
+title: "System::Collections::Generic::Stack::ToArray metodo"
 linktitle: "ToArray"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::Stack::ToArray. Converte lo stack in un array in C++."
+description: "System::Collections::Generic::Stack::ToArray metodo. Converte lo stack in un array in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.collections.generic/stack/toarray/

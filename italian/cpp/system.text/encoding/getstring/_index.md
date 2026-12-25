@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Text::Encoding::GetString"
+title: "System::Text::Encoding::GetString metodo"
 linktitle: "GetString"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Text::Encoding::GetString. Decodifica un buffer di byte in una stringa in C++."
+description: "System::Text::Encoding::GetString metodo. Decodifica un buffer di byte in una stringa in C++."
 type: docs
 weight: 2700
 url: /it/cpp/system.text/encoding/getstring/
@@ -56,6 +56,31 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int in
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
+## Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Decodifica un buffer di byte in una stringa.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Parametro | Tipo | Descrizione |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) da cui leggere i byte. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## Vedi anche
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

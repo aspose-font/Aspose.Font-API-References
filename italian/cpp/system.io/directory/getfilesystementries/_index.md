@@ -19,8 +19,8 @@ static ArrayPtr<String> System::IO::Directory::GetFileSystemEntries(const String
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | Percorso completo o relativo della directory in cui cercare |
-| searchPattern | const String\& | Il modello di nome dei file e delle directory da cercare |
+| percorso | const String\\& | Percorso completo o relativo della directory in cui cercare |
+| searchPattern | const String\\& | Il modello di nome dei file e delle directory da cercare |
 | searchOption | SearchOption | Specifica se la ricerca deve essere eseguita solo nella directory specificata o nell'intero albero di directory radicato nella directory specificata |
 
 ### ReturnValue

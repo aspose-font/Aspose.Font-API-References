@@ -1,5 +1,5 @@
 ---
-title: "Typedef System::IO::BasicSTDIOStreamWrapper::ThisType"
+title: "System::IO::BasicSTDIOStreamWrapper::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font per C++"
 description: "Come utilizzare il typedef System::IO::BasicSTDIOStreamWrapper::ThisType della classe System::IO::BasicSTDIOStreamWrapper in C++."
@@ -13,7 +13,7 @@ url: /it/cpp/system.io/basicstdiostreamwrapper/thistype/
 
 
 ```cpp
-using System::IO::BasicSTDIOStreamWrapper< T, typename >::ThisType =  BasicSTDIOStreamWrapper<T>
+using System::IO::BasicSTDIOStreamWrapper< T, typename >::ThisType = BasicSTDIOStreamWrapper<T>
 ```
 
 ## Vedi anche

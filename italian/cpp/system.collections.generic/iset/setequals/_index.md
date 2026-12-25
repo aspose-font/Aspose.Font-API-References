@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::SetEquals method"
+title: "Metodo System::Collections::Generic::ISet::SetEquals"
 linktitle: "SetEquals"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::ISet::SetEquals method. Verifica se il set e il contenitore contengono gli stessi elementi in C++."
+description: "Metodo System::Collections::Generic::ISet::SetEquals. Verifica se il set e il contenitore contengono gli stessi elementi in C++."
 type: docs
 weight: 900
 url: /it/cpp/system.collections.generic/iset/setequals/

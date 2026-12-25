@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::BinarySearch metodo"
 linktitle: "BinarySearch"
 second_title: "Aspose.Font per C++"
-description: "System::Collections::Generic::List::BinarySearch metodo. Cerca un elemento in una lista ordinata in C++."
+description: "System::Collections::Generic::List::BinarySearch metodo. Cerca l'elemento in una lista ordinata in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/list/binarysearch/
@@ -23,7 +23,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item) const
 
 ### ReturnValue
 
-Indice dell'elemento nella lista ordinata o complemento dell'indice più vicino.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Vedi anche
 
@@ -47,7 +47,7 @@ int System::Collections::Generic::List<T>::BinarySearch(const T &item, const Sha
 
 ### ReturnValue
 
-Indice dell'elemento nella lista ordinata o complemento dell'indice più vicino.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Vedi anche
 
@@ -68,14 +68,14 @@ int System::Collections::Generic::List<T>::BinarySearch(int index, int count, co
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Inizio dell'intervallo. |
-| count | int | Dimensione dell'intervallo. |
+| index | int | [Range](../../../system/range/) inizio. |
+| count | int | [Range](../../../system/range/) dimensione. |
 | elemento | const T\& | Elemento da cercare. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../../comparer/) da usare. |
 
 ### ReturnValue
 
-Indice dell'elemento nella lista ordinata o complemento dell'indice più vicino.
+[Index](../../../system/index/) of the item in sorted list or complement of closest index.
 
 ## Vedi anche
 

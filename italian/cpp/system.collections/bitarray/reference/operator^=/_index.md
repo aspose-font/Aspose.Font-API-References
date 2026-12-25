@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::Reference::operator^= metodo"
 linktitle: "operator^="
 second_title: "Aspose.Font per C++"
-description: "System::Collections::BitArray::Reference::operator^= metodo. Operatore di assegnazione XOR in C++."
+description: "System::Collections::BitArray::Reference::operator^= metodo. Operatore xor di assegnazione in C++."
 type: docs
 weight: 600
 url: /it/cpp/system.collections/bitarray/reference/operator^=/
@@ -27,7 +27,6 @@ Questo riferimento.
 
 ## Vedi anche
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

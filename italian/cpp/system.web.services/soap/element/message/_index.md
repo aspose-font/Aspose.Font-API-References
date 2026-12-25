@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element::Message campo"
+title: "Campo System::Web::Services::Soap::Element::Message"
 linktitle: "Message"
 second_title: "Aspose.Font per C++"
-description: "System::Web::Services::Soap::Element::Message campo. La rappresentazione stringa del nome dell'elemento ''Message'' in C++."
+description: "Campo System::Web::Services::Soap::Element::Message. La rappresentazione stringa del nome dell'elemento ''Message'' in C++."
 type: docs
 weight: 1100
 url: /it/cpp/system.web.services/soap/element/message/

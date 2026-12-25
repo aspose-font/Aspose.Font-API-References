@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MemberInfo::get_DeclaringType method"
+title: "System::Reflection::MemberInfo::get_DeclaringType metodo"
 linktitle: "get_DeclaringType"
 second_title: "Aspose.Font per C++"
-description: "System::Reflection::MemberInfo::get_DeclaringType method. Ottiene il tipo dichiaratore in C++."
+description: "System::Reflection::MemberInfo::get_DeclaringType metodo. Ottiene il tipo dichiaratore in C++."
 type: docs
 weight: 200
 url: /it/cpp/system.reflection/memberinfo/get_declaringtype/

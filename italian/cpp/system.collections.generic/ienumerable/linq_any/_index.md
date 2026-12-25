@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Collections::Generic::IEnumerable::LINQ_Any"
+title: "System::Collections::Generic::IEnumerable::LINQ_Any metodo"
 linktitle: "LINQ_Any"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Collections::Generic::IEnumerable::LINQ_Any. Determina se una sequenza contiene elementi in C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Any metodo. Determina se una sequenza contiene elementi in C++."
 type: docs
 weight: 800
 url: /it/cpp/system.collections.generic/ienumerable/linq_any/
@@ -10,7 +10,7 @@ url: /it/cpp/system.collections.generic/ienumerable/linq_any/
 ## IEnumerable::LINQ_Any() method
 
 
-Determina se una sequenza contiene qualche elemento.
+Determina se una sequenza contiene degli elementi.
 
 ```cpp
 bool System::Collections::Generic::IEnumerable<T>::LINQ_Any()
@@ -19,7 +19,7 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any()
 
 ### ReturnValue
 
-true se la sequenza di origine contiene elementi; altrimenti false.
+true se la sequenza di origine contiene elementi; altrimenti, false.
 
 ## Vedi anche
 
@@ -29,7 +29,7 @@ true se la sequenza di origine contiene elementi; altrimenti false.
 ## IEnumerable::LINQ_Any(std::function\<bool(T)>) method
 
 
-Determina se esiste qualche elemento di una sequenza o se soddisfa una condizione.
+Determina se esiste qualche elemento in una sequenza o se soddisfa una condizione.
 
 ```cpp
 bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T)> predicate)
@@ -38,11 +38,11 @@ bool System::Collections::Generic::IEnumerable<T>::LINQ_Any(std::function<bool(T
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| predicato | std::function\<bool(T)> | Una funzione per verificare ogni elemento rispetto a una condizione. |
+| predicato | std::function\<bool(T)> | Una funzione per testare ogni elemento rispetto a una condizione. |
 
 ### ReturnValue
 
-true se la sequenza di origine contiene elementi; altrimenti false.
+true se la sequenza di origine contiene elementi; altrimenti, false.
 
 ## Vedi anche
 

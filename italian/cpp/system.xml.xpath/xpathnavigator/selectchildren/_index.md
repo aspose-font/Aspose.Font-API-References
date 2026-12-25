@@ -1,8 +1,8 @@
 ---
-title: "Metodo System::Xml::XPath::XPathNavigator::SelectChildren"
+title: "System::Xml::XPath::XPathNavigator::SelectChildren method"
 linktitle: "SelectChildren"
 second_title: "Aspose.Font per C++"
-description: "Metodo System::Xml::XPath::XPathNavigator::SelectChildren. Seleziona tutti i nodi figlio del nodo corrente che hanno il nome locale e l'URI dello spazio dei nomi specificati in C++."
+description: "System::Xml::XPath::XPathNavigator::SelectChildren metodo. Seleziona tutti i nodi figlio del nodo corrente che hanno il nome locale e l'URI dello spazio dei nomi specificati in C++."
 type: docs
 weight: 7300
 url: /it/cpp/system.xml.xpath/xpathnavigator/selectchildren/

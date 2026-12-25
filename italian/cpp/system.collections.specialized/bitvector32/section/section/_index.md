@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::BitVector32::Section::Section costruttore"
-linktitle: "Section"
+linktitle: "Sezione"
 second_title: "Aspose.Font per C++"
 description: "System::Collections::Specialized::BitVector32::Section::Section costruttore. Crea un oggetto vuoto in C++."
 type: docs
@@ -25,7 +25,7 @@ System::Collections::Specialized::BitVector32::Section::Section()
 ## Section::Section(int16_t, int16_t) constructor
 
 
-Crea l'oggetto [Section](../) con maschera e offset specificati.
+Crea un oggetto [Section](../) con maschera e offset specificati.
 
 ```cpp
 System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, int16_t offset)
@@ -34,7 +34,7 @@ System::Collections::Specialized::BitVector32::Section::Section(int16_t mask, in
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| mask | int16_t | maschera specificata |
+| maschera | int16_t | maschera specificata |
 | offset | int16_t | offset specificato |
 
 ## Vedi anche

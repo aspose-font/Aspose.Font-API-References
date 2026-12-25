@@ -19,7 +19,7 @@ static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, Date
 
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| percorso | const String\& | L'entità di cui impostare l'ora dell'ultimo accesso |
+| percorso | const String\\& | L'entità il cui ultimo orario di accesso deve essere impostato |
 | date | DateTime | Un oggetto [DateTime](../../../system/datetime/) che rappresenta l'ora da impostare come ora UTC |
 
 ## Vedi anche

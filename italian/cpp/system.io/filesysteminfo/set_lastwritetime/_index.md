@@ -2,7 +2,7 @@
 title: "System::IO::FileSystemInfo::set_LastWriteTime metodo"
 linktitle: "set_LastWriteTime"
 second_title: "Aspose.Font per C++"
-description: "System::IO::FileSystemInfo::set_LastWriteTime metodo. Imposta l'ora dell'ultima scrittura dell'entità rappresentata dall'oggetto corrente come ora locale in C++."
+description: "System::IO::FileSystemInfo::set_LastWriteTime metodo. Imposta l'ora di ultima scrittura dell'entità rappresentata dall'oggetto corrente come ora locale in C++."
 type: docs
 weight: 2000
 url: /it/cpp/system.io/filesysteminfo/set_lastwritetime/
@@ -10,7 +10,7 @@ url: /it/cpp/system.io/filesysteminfo/set_lastwritetime/
 ## FileSystemInfo::set_LastWriteTime method
 
 
-Imposta l'ultima ora di scrittura dell'entità rappresentata dall'oggetto corrente come ora locale.
+Imposta l'ultima ora di scrittura dell'entità rappresentata dall'oggetto corrente in ora locale.
 
 ```cpp
 void System::IO::FileSystemInfo::set_LastWriteTime(DateTime value)

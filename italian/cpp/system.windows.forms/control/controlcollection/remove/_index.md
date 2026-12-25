@@ -10,7 +10,7 @@ url: /it/cpp/system.windows.forms/control/controlcollection/remove/
 ## ControlCollection::Remove method
 
 
-Rimuove il controllo dalla collezione.
+Rimuove il controllo dalla raccolta.
 
 ```cpp
 virtual bool System::Windows::Forms::Control::ControlCollection::Remove(const System::SharedPtr<Control> &value) override

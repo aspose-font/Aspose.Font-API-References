@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StringWriter::ToString metodo"
+title: "System::IO::StringWriter::ToString method"
 linktitle: "ToString"
 second_title: "Aspose.Font per C++"
-description: "System::IO::StringWriter::ToString metodo. Restituisce la stringa sottostante in C++."
+description: "System::IO::StringWriter::ToString method. Restituisce la stringa sottostante in C++."
 type: docs
 weight: 400
 url: /it/cpp/system.io/stringwriter/tostring/
