@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath класс"
 linktitle: "GraphicsPath"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath класс. Представляет набор соединённых линий и кривых. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Drawing::Drawing2D::GraphicsPath класс. Представляет набор соединённых линий и кривых. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() функции. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/
 ## GraphicsPath class
 
 
-Представляет набор соединённых линий и кривых. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет набор соединённых линий и кривых. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class GraphicsPath : public System::Object
@@ -36,20 +36,20 @@ class GraphicsPath : public System::Object
 | [AddCurve](./addcurve/)(const ArrayPtr\<Point\>\&, float) | Добавляет указанную кривую к пути, представленному текущим объектом. |
 | [AddCurve](./addcurve/)(const ArrayPtr\<PointF\>\&, int, int, float) | Добавляет указанную кривую к пути, представленному текущим объектом. |
 | [AddCurve](./addcurve/)(const ArrayPtr\<Point\>\&, int, int, float) | Добавляет указанную кривую к пути, представленному текущим объектом. |
-| [AddEllipse](./addellipse/)(float, float, float, float) | Добавляет указанную эллипс к пути, представленному текущим объектом. |
-| [AddEllipse](./addellipse/)(int, int, int, int) | Добавляет указанную эллипс к пути, представленному текущим объектом. |
-| [AddEllipse](./addellipse/)(const RectangleF\&) | Добавляет указанную эллипс к пути, представленному текущим объектом. |
-| [AddEllipse](./addellipse/)(const Rectangle\&) | Добавляет указанную эллипс к пути, представленному текущим объектом. |
+| [AddEllipse](./addellipse/)(float, float, float, float) | Добавляет указанный эллипс к пути, представленному текущим объектом. |
+| [AddEllipse](./addellipse/)(int, int, int, int) | Добавляет указанный эллипс к пути, представленному текущим объектом. |
+| [AddEllipse](./addellipse/)(const RectangleF\&) | Добавляет указанный эллипс к пути, представленному текущим объектом. |
+| [AddEllipse](./addellipse/)(const Rectangle\&) | Добавляет указанный эллипс к пути, представленному текущим объектом. |
 | [AddLine](./addline/)(const Point\&, const Point\&) | Добавляет указанную линию к пути, представленному текущим объектом. |
 | [AddLine](./addline/)(const PointF\&, const PointF\&) | Добавляет указанную линию к пути, представленному текущим объектом. |
 | [AddLine](./addline/)(int, int, int, int) | Добавляет указанную линию к пути, представленному текущим объектом. |
 | [AddLine](./addline/)(float, float, float, float) | Добавляет указанную линию к пути, представленному текущим объектом. |
-| [AddLines](./addlines/)(const ArrayPtr\<PointF\>\&) | Добавляет указанную последовательность соединённых отрезков линий к пути, представленному текущим объектом. |
-| [AddLines](./addlines/)(const ArrayPtr\<Point\>\&) | Добавляет указанную последовательность соединённых отрезков линий к пути, представленному текущим объектом. |
+| [AddLines](./addlines/)(const ArrayPtr\<PointF\>\&) | Добавляет указанную последовательность соединённых отрезков к пути, представленному текущим объектом. |
+| [AddLines](./addlines/)(const ArrayPtr\<Point\>\&) | Добавляет указанную последовательность соединённых отрезков к пути, представленному текущим объектом. |
 | [AddPath](./addpath/)(const SharedPtr\<GraphicsPath\>\&, bool) | Добавляет указанный путь к пути, представленному текущим объектом. |
-| [AddPie](./addpie/)(float, float, float, float, float, float) | Добавляет указанную контурную форму сектора к пути, представленному текущим объектом. |
-| [AddPie](./addpie/)(int, int, int, int, float, float) | Добавляет указанную контурную форму сектора к пути, представленному текущим объектом. |
-| [AddPie](./addpie/)(const Rectangle\&, float, float) | Добавляет указанную контурную форму сектора к пути, представленному текущим объектом. |
+| [AddPie](./addpie/)(float, float, float, float, float, float) | Добавляет указанный контур формы сектора к пути, представленному текущим объектом. |
+| [AddPie](./addpie/)(int, int, int, int, float, float) | Добавляет указанный контур формы сектора к пути, представленному текущим объектом. |
+| [AddPie](./addpie/)(const Rectangle\&, float, float) | Добавляет указанный контур формы сектора к пути, представленному текущим объектом. |
 | [AddPolygon](./addpolygon/)(const ArrayPtr\<PointF\>\&) | Добавляет указанный многоугольник к пути, представленному текущим объектом. |
 | [AddPolygon](./addpolygon/)(const ArrayPtr\<Point\>\&) | Добавляет указанный многоугольник к пути, представленному текущим объектом. |
 | [AddRectangle](./addrectangle/)(const Rectangle\&) | Добавляет указанный прямоугольник к пути, представленному текущим объектом. |
@@ -68,28 +68,29 @@ class GraphicsPath : public System::Object
 | [Flatten](./flatten/)(const MatrixPtr\&) | Выравнивает каждую кривую в пути, преобразуя её в последовательность соединённых линий. Используется значение плоскостности 0.25. |
 | [Flatten](./flatten/)(const MatrixPtr\&, float) | Выравнивает каждую кривую в пути, преобразуя её в последовательность соединённых линий. |
 | [get_FillMode](./get_fillmode/)() | Возвращает режим заливки текущего объекта. |
-| [get_PathData](./get_pathdata/)() | Возвращает объект [PathData](../pathdata/), содержащий точки, составляющие путь, представленный текущим объектом, и их типы. |
+| [get_PathData](./get_pathdata/)() | Возвращает объект [PathData](../pathdata/) , содержащий точки, составляющие путь, представленный текущим объектом, и их типы. |
 | [get_PathPoints](./get_pathpoints/)() const | Возвращает массив, содержащий точки, составляющие путь, представленный текущим объектом. |
 | [get_PathTypes](./get_pathtypes/)() const | Возвращает массив, содержащий значения, указывающие типы точек, составляющих путь, представленный текущим объектом. |
-| [get_PointCount](./get_pointcount/)() const | Возвращает количество точек в пути, представленном текущим объектом. |
-| [GetBounds](./getbounds/)(const MatrixPtr\&, const SharedPtr\<Pen\>\&) const | Возвращает объект [RectangleF](../../system.drawing/rectanglef/), представляющий прямоугольник, ограничивающий путь, представленный текущим объектом, когда он преобразуется с помощью указанной матрицы. |
-| [GetFigureFlags](./getfigureflags/)() | Возвращает значение, представляющее побитовое сочетание значений Detail::FigureType, указывающее, какие типы фигур содержатся в пути, представленном текущим объектом. |
-| [GetLastPoint](./getlastpoint/)() const | Возвращает объект [PointF](../../system.drawing/pointf/), представляющий последнюю точку пути. |
+| [get_PointCount](./get_pointcount/)() const | Возвращает количество точек в пути, представляемом текущим объектом. |
+| [GetBounds](./getbounds/)(const MatrixPtr\&, const SharedPtr\<Pen\>\&) const | Возвращает объект [RectangleF](../../system.drawing/rectanglef/), который представляет прямоугольник, ограничивающий путь, представляемый текущим объектом, когда он преобразуется с помощью указанной матрицы. |
+| [GetFigureFlags](./getfigureflags/)() | Возвращает значение, представляющее побитовое сочетание значений Detail::FigureType, которое указывает, какие типы фигур содержатся в пути, представляемом текущим объектом. |
+| [GetLastPoint](./getlastpoint/)() const | Возвращает объект [PointF](../../system.drawing/pointf/), представляющий последнюю точку в пути. |
 | [GraphicsPath](./graphicspath/)(FillMode) | Создаёт новый экземпляр класса [GraphicsPath](./) с указанным режимом заливки. |
-| [GraphicsPath](./graphicspath/)(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Создаёт новый экземпляр объекта [GraphicsPath](./), представляющего указанный путь. |
-| [GraphicsPath](./graphicspath/)(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Создаёт новый экземпляр объекта [GraphicsPath](./), представляющего указанный путь. |
+| [GraphicsPath](./graphicspath/)(const ArrayPtr\<Point\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Создаёт новый экземпляр объекта [GraphicsPath](./), который представляет указанный путь. |
+| [GraphicsPath](./graphicspath/)(const ArrayPtr\<PointF\>\&, const ArrayPtr\<uint8_t\>\&, FillMode) | Создаёт новый экземпляр объекта [GraphicsPath](./), который представляет указанный путь. |
 | [GraphicsPath](./graphicspath/)(const SkPath\&) |  |
-| [IsOutlineVisible](./isoutlinevisible/)(const PointF\&, const SharedPtr\<Pen\>\&) | Указывает, находится ли указанная точка внутри (под) контура этого [GraphicsPath](./), когда он отрисован указанным [Pen](../../system.drawing/pen/). НЕ РЕАЛИЗОВАНО. |
-| [IsVisible](./isvisible/)(const PointF\&) | Определяет, находится ли указанная точка внутри пути, представленного текущим объектом. |
-| [IsVisible](./isvisible/)(float, float) | Определяет, находится ли указанная точка внутри пути, представленного текущим объектом. |
+| [IsOutlineVisible](./isoutlinevisible/)(const PointF\&, const SharedPtr\<Pen\>\&) | Указывает, содержится ли указанная точка внутри (под) контура этого [GraphicsPath](./), когда он отрисован с помощью указанного [Pen](../../system.drawing/pen/). НЕ РЕАЛИЗОВАНО. |
+| [IsVisible](./isvisible/)(const PointF\&) | Определяет, содержится ли указанная точка внутри пути, представляемого текущим объектом. |
+| [IsVisible](./isvisible/)(float, float) | Определяет, содержится ли указанная точка внутри пути, представляемого текущим объектом. |
 | [Reset](./reset/)() | Очищает путь, удаляя из него все точки. |
 | [Reverse](./reverse/)() | Меняет порядок точек в массиве PathPoints этого [GraphicsPath](./) на обратный. |
 | [set_FillMode](./set_fillmode/)(FillMode) | Устанавливает режим заливки текущего объекта. |
 | [SetMarkers](./setmarkers/)() | НЕ РЕАЛИЗОВАНО. |
 | [StartFigure](./startfigure/)() | Начинает новую фигуру. |
-| [Transform](./transform/)(const MatrixPtr\&) | Преобразует путь, представленный текущим объектом, применяя к нему указанную матрицу преобразования. |
+| [Transform](./transform/)(const MatrixPtr\&) | Преобразует путь, представляемый текущим объектом, применяя к нему указанную матрицу преобразования. |
 | [Transform](./transform/)(const SkMatrix\&) |  |
 | [Widen](./widen/)(const SharedPtr\<Pen\>\&) | Заменяет этот путь контуром вокруг оригинального пути. |
+| [Widen](./widen/)(const SharedPtr\<Pen\>\&, const MatrixPtr\&) | Заменяет этот путь контуром вокруг оригинального пути, а затем применяет к нему указанную матрицу преобразования. |
 | [~GraphicsPath](./~graphicspath/)() | Деструктор. |
 ## См. также
 

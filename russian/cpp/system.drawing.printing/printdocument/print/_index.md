@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Printing::PrintDocument::Print"
-linktitle: "Print"
+title: "System::Drawing::Printing::PrintDocument::Print метод"
+linktitle: "Печать"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PrintDocument::Print. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Printing::PrintDocument::Print метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.printing/printdocument/print/

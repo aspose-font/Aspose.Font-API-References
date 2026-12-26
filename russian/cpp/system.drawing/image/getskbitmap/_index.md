@@ -4,7 +4,7 @@ linktitle: "GetSkBitmap"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::GetSkBitmap метод. Возвращает базовый объект SkBitmap в C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ru/cpp/system.drawing/image/getskbitmap/
 ---
 ## Image::GetSkBitmap method

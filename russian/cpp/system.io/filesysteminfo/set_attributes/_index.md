@@ -19,7 +19,7 @@ void System::IO::FileSystemInfo::set_Attributes(FileAttributes value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | FileAttributes | Битовая комбинация значений [FileAttributes](../../fileattributes/), представляющая устанавливаемые атрибуты |
+| value | FileAttributes | Битовая комбинация значений [FileAttributes](../../fileattributes/) , представляющая атрибуты для установки |
 
 ## См. также
 

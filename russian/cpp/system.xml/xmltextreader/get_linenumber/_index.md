@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_LineNumber метод"
 linktitle: "get_LineNumber"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_LineNumber метод. Возвращает текущий номер строки в C++."
+description: "System::Xml::XmlTextReader::get_LineNumber method. Возвращает текущий номер строки в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml/xmltextreader/get_linenumber/

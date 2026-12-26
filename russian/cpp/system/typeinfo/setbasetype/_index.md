@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::SetBaseType метод"
+title: "System::TypeInfo::SetBaseType method"
 linktitle: "SetBaseType"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::SetBaseType метод. Устанавливает дескриптор базового типа в C++."
+description: "System::TypeInfo::SetBaseType method. Устанавливает дескриптор базового типа в C++."
 type: docs
-weight: 5100
+weight: 5500
 url: /ru/cpp/system/typeinfo/setbasetype/
 ---
 ## TypeInfo::SetBaseType method
@@ -19,7 +19,7 @@ void System::TypeInfo::SetBaseType(GetTypeInfoFunPtr basetype)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| basetype | GetTypeInfoFunPtr | Указатель на дескриптор базового типа, который нужно установить. |
+| basetype | GetTypeInfoFunPtr | Указатель на дескриптор базового типа, который необходимо установить. |
 
 ## См. также
 

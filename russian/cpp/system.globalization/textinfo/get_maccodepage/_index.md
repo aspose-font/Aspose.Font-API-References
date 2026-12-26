@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/textinfo/get_maccodepage/
 ## TextInfo::get_MacCodePage method
 
 
-Возвращает кодовую страницу Macintosh.
+Получает кодовую страницу Macintosh.
 
 ```cpp
 virtual int System::Globalization::TextInfo::get_MacCodePage() const

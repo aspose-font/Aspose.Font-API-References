@@ -19,7 +19,7 @@ System::Text::EncoderReplacementFallbackBuffer::EncoderReplacementFallbackBuffer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| резерв | const EncoderReplacementFallbackPtr\& | Резерв для получения информации из. |
+| резерв | const EncoderReplacementFallbackPtr\\& | Fallback для получения информации из. |
 
 ## См. также
 

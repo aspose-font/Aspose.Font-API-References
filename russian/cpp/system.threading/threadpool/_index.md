@@ -1,10 +1,10 @@
 ---
-title: "System::Threading::ThreadPool класс"
+title: "Класс System::Threading::ThreadPool"
 linktitle: "ThreadPool"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ThreadPool класс. API пула потоков, позволяющий помещать задачи в очередь для обработки пулом рабочих потоков. Это статический тип без сервисов экземпляров. Вы никогда не должны создавать его экземпляры каким-либо способом в C++."
+description: "Класс System::Threading::ThreadPool. API пула потоков, позволяющий помещать задания в очередь для обработки пулом рабочих потоков. Это статический тип без экземплярных сервисов. Вы никогда не должны создавать его экземпляры каким-либо способом в C++."
 type: docs
-weight: 1300
+weight: 1600
 url: /ru/cpp/system.threading/threadpool/
 ---
 ## ThreadPool class
@@ -24,10 +24,10 @@ class ThreadPool : public System::Object
 | static [GetInstance](./getinstance/)() | Информация RTTI. |
 | static [GetMaxThreads](./getmaxthreads/)(int\&, int\&) | Получает максимальное количество одновременно работающих потоков. |
 | static [GetMinThreads](./getminthreads/)(int\&, int\&) | Получает минимальное количество потоков, создаваемых пулом. |
-| static [JoinAllThreads](./joinallthreads/)() | Ожидает завершения всех принадлежащих потоков. Ждёт бесконечно. |
+| static [JoinAllThreads](./joinallthreads/)() | Ожидает завершения всех принадлежащих потоков. Ожидает бесконечно. |
 | [operator=](./operator=/)(const ThreadPool\&) | Копирование запрещено. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Помещает элемент работы в очередь, который присутствует с обратным вызовом без параметров. |
-| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Помещает элемент работы в очередь, который присутствует с обратным вызовом без параметров. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback) | Помещает элемент работы в очередь, который содержит обратный вызов без параметров. |
+| static [QueueUserWorkItem](./queueuserworkitem/)(WaitCallback, const System::SharedPtr\<System::Object\>\&) | Помещает элемент работы в очередь, который содержит обратный вызов без параметров. |
 | static [SetMaxThreads](./setmaxthreads/)(int, int) | Устанавливает количество потоков, принадлежащих пулу. |
 | static [SetMinThreads](./setminthreads/)(int, int) | Устанавливает минимальное количество потоков, принадлежащих пулу. |
 | [ThreadPool](./threadpool/)(const ThreadPool\&) | Копирование запрещено. |

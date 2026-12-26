@@ -1,8 +1,8 @@
 ---
-title: "typedef ThisType класса System::Collections::Generic::HashSet"
+title: "typedef System::Collections::Generic::HashSet::ThisType"
 linktitle: "ThisType"
 second_title: "Aspose.Font для C++"
-description: "typedef ThisType класса System::Collections::Generic::HashSet. Сам тип в C++."
+description: "typedef System::Collections::Generic::HashSet::ThisType. Сам тип в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.generic/hashset/thistype/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/hashset/thistype/
 Тип самого себя.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::ThisType =  System::Collections::Generic::HashSet<T>
+using System::Collections::Generic::HashSet< T >::ThisType = System::Collections::Generic::HashSet<T>
 ```
 
 ## См. также

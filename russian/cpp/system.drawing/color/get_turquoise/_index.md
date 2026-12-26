@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Turquoise метод"
 linktitle: "get_Turquoise"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Turquoise метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF40E0D0 в C++."
+description: "System::Drawing::Color::get_Turquoise метод. Возвращает цвет, чье значение ARGB в шестнадцатеричной нотации равно #FF40E0D0 в C++."
 type: docs
 weight: 15600
 url: /ru/cpp/system.drawing/color/get_turquoise/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_turquoise/
 ## Color::get_Turquoise method
 
 
-Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации #FF40E0D0.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF40E0D0.
 
 ```cpp
 static Color System::Drawing::Color::get_Turquoise()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Turquoise()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

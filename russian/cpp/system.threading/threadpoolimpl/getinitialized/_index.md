@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::GetInitialized метод"
+title: "Метод System::Threading::ThreadPoolImpl::GetInitialized"
 linktitle: "GetInitialized"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ThreadPoolImpl::GetInitialized метод. Получает одиночный объект состояния инициализации в C++."
+description: "Метод System::Threading::ThreadPoolImpl::GetInitialized. Получает одиночный объект состояния инициализации в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.threading/threadpoolimpl/getinitialized/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/threadpoolimpl/getinitialized/
 ## ThreadPoolImpl::GetInitialized method
 
 
-Получает одиночку состояния инициализации.
+Получает синглтон состояния инициализации.
 
 ```cpp
 static bool & System::Threading::ThreadPoolImpl::GetInitialized()

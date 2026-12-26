@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ValueTask::Equals"
+title: "System::Threading::Tasks::ValueTask::Equals method"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ValueTask::Equals. Определяет, равен ли данный экземпляр другому объекту в C++."
+description: "System::Threading::Tasks::ValueTask::Equals method. Определяет, равен ли этот экземпляр другому объекту в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading.tasks/valuetask/equals/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/valuetask/equals/
 ## ValueTask::Equals(System::SharedPtr\<System::Object\>) method
 
 
-Определяет, равен ли данный экземпляр другому объекту.
+Определяет, равен ли этот экземпляр другому объекту.
 
 ```cpp
 bool System::Threading::Tasks::ValueTask::Equals(System::SharedPtr<System::Object> obj) override
@@ -35,7 +35,7 @@ bool True, если объект является [ValueTask](../) и равен
 ## ValueTask::Equals(ValueTask) method
 
 
-Определяет, равен ли данный экземпляр другому экземпляру [ValueTask](../).
+Определяет, равен ли этот экземпляр другому экземпляру [ValueTask](../).
 
 ```cpp
 bool System::Threading::Tasks::ValueTask::Equals(ValueTask other) override
@@ -52,7 +52,6 @@ bool True, если экземпляры равны; иначе false.
 
 ## См. также
 
-* Class [ValueTask](../)
 * Class [ValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

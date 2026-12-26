@@ -2,7 +2,7 @@
 title: "System::Globalization::SortVersion::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::SortVersion::operator!= метод. Проверяет, что текущий экземпляр SortVersion не равен указанному объекту SortVersion в C++."
+description: "System::Globalization::SortVersion::operator!= метод. Проверяет, не равен ли текущий экземпляр SortVersion указанному объекту SortVersion в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/sortversion/operator!=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/sortversion/operator!=/
 ## SortVersion::operator!= method
 
 
-Проверяет, что текущий экземпляр [SortVersion](../) не равен указанному объекту [SortVersion](../).
+Проверяет, не равен ли текущий экземпляр [SortVersion](../) указанному объекту [SortVersion](../).
 
 ```cpp
 bool System::Globalization::SortVersion::operator!=(const SortVersion &other)
@@ -27,7 +27,6 @@ true, если объекты представляют разные версии
 
 ## См. также
 
-* Class [SortVersion](../)
 * Class [SortVersion](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

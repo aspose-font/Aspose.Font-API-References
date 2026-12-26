@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderreplacementfallbackbuffer/get_remaining/
 ## EncoderReplacementFallbackBuffer::get_Remaining method
 
 
-Получает количество оставшихся символов в буфере.
+Возвращает количество оставшихся символов в буфере.
 
 ```cpp
 virtual int System::Text::EncoderReplacementFallbackBuffer::get_Remaining() const override
@@ -19,7 +19,7 @@ virtual int System::Text::EncoderReplacementFallbackBuffer::get_Remaining() cons
 
 ### ReturnValue
 
-Количество символов для чтения или 0, если метод Fallback еще не вызывался.
+Количество символов для чтения или 0, если метод Fallback ещё не был вызван.
 
 ## См. также
 

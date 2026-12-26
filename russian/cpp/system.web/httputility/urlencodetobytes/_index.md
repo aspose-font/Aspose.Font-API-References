@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlEncodeToBytes метод"
+title: "Метод System::Web::HttpUtility::UrlEncodeToBytes"
 linktitle: "UrlEncodeToBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::UrlEncodeToBytes метод. Кодирует фрагмент URI в C++."
+description: "Метод System::Web::HttpUtility::UrlEncodeToBytes. Кодирует фрагмент URI в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.web/httputility/urlencodetobytes/
@@ -97,8 +97,8 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlEncodeToBytes(cons
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | байты | const System::ArrayPtr\<uint8_t\>\& | Фрагмент URI для кодирования. |
-| смещение | int32_t | Смещение в данном массиве байтов. |
-| count | int32_t | Количество байтов для чтения. |
+| смещение | int32_t | Смещение в указанном массиве байтов. |
+| count | int32_t | Количество байтов для чтения из. |
 
 ### ReturnValue
 

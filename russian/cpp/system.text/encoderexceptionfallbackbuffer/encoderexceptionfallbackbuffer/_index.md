@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer конструктор"
+title: "Конструктор System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer"
 linktitle: "EncoderExceptionFallbackBuffer"
 second_title: "Aspose.Font для C++"
-description: "System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer конструктор. Конструктор в C++."
+description: "Конструктор System::Text::EncoderExceptionFallbackBuffer::EncoderExceptionFallbackBuffer. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/encoderexceptionfallbackbuffer/encoderexceptionfallbackbuffer/

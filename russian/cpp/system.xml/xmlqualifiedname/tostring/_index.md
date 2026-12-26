@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlQualifiedName::ToString"
+title: "System::Xml::XmlQualifiedName::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlQualifiedName::ToString. Возвращает строковое значение XmlQualifiedName в C++."
+description: "System::Xml::XmlQualifiedName::ToString метод. Возвращает строковое значение XmlQualifiedName в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml/xmlqualifiedname/tostring/
@@ -39,7 +39,7 @@ static String System::Xml::XmlQualifiedName::ToString(const String &name, const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя объекта. |
+| name | const String\& | Имя объекта. |
 | ns | const String\& | Пространство имён объекта. |
 
 ### ReturnValue

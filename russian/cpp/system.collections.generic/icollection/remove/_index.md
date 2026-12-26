@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::ICollection::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::ICollection::Remove метод. Удаляет элемент из коллекции в C++."
 type: docs
@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::ICollection<T>::Remove(const T &item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для удаления. |
+| item | const T\& | Элемент для удаления. |
 
 ### ReturnValue
 

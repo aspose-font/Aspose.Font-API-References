@@ -1,10 +1,10 @@
 ---
-title: "System::Array::ValueType typedef"
+title: "typedef System::Array::ValueType"
 linktitle: "ValueType"
 second_title: "Aspose.Font для C++"
-description: "System::Array::ValueType typedef. Псевдоним типа элементов массива в C++."
+description: "typedef System::Array::ValueType. Псевдоним типа элементов массива в C++."
 type: docs
-weight: 6700
+weight: 6900
 url: /ru/cpp/system/array/valuetype/
 ---
 ## ValueType typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/array/valuetype/
 Псевдоним типа элементов массива.
 
 ```cpp
-using System::Array< T >::ValueType =  T
+using System::Array< T >::ValueType = T
 ```
 
 ## См. также

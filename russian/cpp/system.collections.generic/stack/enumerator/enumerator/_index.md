@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::Stack::Enumerator::Enumerator конструктор"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Stack::Enumerator::Enumerator конструктор. Создаёт перечислитель, проходящий по заданному стеку в C++."
+description: "System::Collections::Generic::Stack::Enumerator::Enumerator конструктор. Создает перечислитель, проходящий по заданному стеку в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/stack/enumerator/enumerator/
@@ -19,7 +19,7 @@ System::Collections::Generic::Stack<T>::Enumerator::Enumerator(const ThisPtr &da
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| data | const ThisPtr\& | [Stack](../../) для перебора. |
+| data | const ThisPtr\& | [Стек](../../) для перебора. |
 
 ## См. также
 

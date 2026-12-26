@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table class"
+title: "Aspose::Font::TtfTables::TtfOs2Table класс"
 linktitle: "TtfOs2Table"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table class. Представляет таблицу \"OS/2\" файла TTF Font в C++."
+description: "Aspose::Font::TtfTables::TtfOs2Table класс. Представляет таблицу \"OS/2\" файла TTF шрифта в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/aspose.font.ttftables/ttfos2table/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfos2table/
 ## TtfOs2Table class
 
 
-Представляет таблицу "OS/2" файла TTF [Font](../../aspose.font/font/)
+Представляет таблицу "OS/2" TTF [Font](../../aspose.font/font/) файла.
 
 ```cpp
 class TtfOs2Table : public Aspose::Font::TtfTables::TtfTableBase
@@ -23,9 +23,9 @@ class TtfOs2Table : public Aspose::Font::TtfTables::TtfTableBase
 | [get_AchVendId](./get_achvendid/)() const | Получает значение AchVendId. |
 | [get_FSSelection](./get_fsselection/)() const | Содержит информацию о характере шаблонов шрифта. |
 | [get_FSType](./get_fstype/)() const | Получает значение FSType. |
-| [get_Panose](./get_panose/)() const | Эта серия из 10 байтов используется для описания визуальных характеристик данного гарнитура. Эти характеристики затем используются для сопоставления шрифта с другими шрифтами схожего внешнего вида, имеющими разные названия. |
+| [get_Panose](./get_panose/)() const | Эта последовательность из 10 байтов используется для описания визуальных характеристик данного шрифта. Эти характеристики затем используются для сопоставления шрифта с другими шрифтами схожего внешнего вида, имеющими разные названия. |
 | [get_SCapHeight](./get_scapheight/)() const | Получает значение SCapHeight. |
-| [get_SFamilyClass](./get_sfamilyclass/)() const | Этот параметр представляет классификацию дизайна семейства шрифтов. Класс шрифта и подкласс шрифта — зарегистрированные значения, присвоенные IBM каждому семейству шрифтов. Этот параметр предназначен для выбора альтернативного шрифта, когда запрашиваемый шрифт недоступен. |
+| [get_SFamilyClass](./get_sfamilyclass/)() const | Этот параметр представляет классификацию дизайна семейства шрифтов. Класс шрифта и подкласс шрифта — это зарегистрированные значения, назначенные IBM для каждого семейства шрифтов. Этот параметр предназначен для использования при выборе альтернативного шрифта, если запрашиваемый шрифт недоступен. |
 | [get_STypoAscender](./get_stypoascender/)() const | Получает значение STypoAscender. |
 | [get_STypoDescender](./get_stypodescender/)() const | Получает значение STypoDescender. |
 | [get_STypoLineGap](./get_stypolinegap/)() const | Получает значение STypoLineGap. |
@@ -42,11 +42,11 @@ class TtfOs2Table : public Aspose::Font::TtfTables::TtfTableBase
 | [get_USMaxContext](./get_usmaxcontext/)() const | Получает значение USMaxContext. |
 | [get_USUpperOpticalPointSize](./get_usupperopticalpointsize/)() const | Получает значение USUpperOpticalPointSize. |
 | [get_USWeightClass](./get_usweightclass/)() const | Указывает визуальный вес (степень черноты или толщины штрихов) символов в [Font](../../aspose.font/font/). |
-| [get_USWidthClass](./get_uswidthclass/)() const | Указывает относительное изменение от нормального соотношения сторон (соотношение ширины к высоте), заданного дизайнером шрифта для глифов в [Font](../../aspose.font/font/). |
+| [get_USWidthClass](./get_uswidthclass/)() const | Указывает относительное отклонение от нормального соотношения сторон (соотношение ширины к высоте), заданного дизайнером шрифтов для глифов в [Font](../../aspose.font/font/). |
 | [get_USWinAscent](./get_uswinascent/)() const | Получает значение USWinAscent. |
 | [get_USWinDescent](./get_uswindescent/)() const | Получает значение USWinDescent. |
 | [get_Version](./get_version/)() const | Получает значение Version. |
-| [get_XAvgCharWidth](./get_xavgcharwidth/)() const | Получает параметр Средняя ширина символов. |
+| [get_XAvgCharWidth](./get_xavgcharwidth/)() const | Получает параметр Average Character Width. |
 | [get_YStrikeoutPosition](./get_ystrikeoutposition/)() const | Получает значение YStrikeoutPosition. |
 | [get_YStrikeoutSize](./get_ystrikeoutsize/)() const | Получает значение YStrikeoutSize. |
 | [get_YSubscriptXOffset](./get_ysubscriptxoffset/)() const | Получает значение YSubscriptXOffset. |

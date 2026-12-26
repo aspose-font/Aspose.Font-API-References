@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::GregorianCalendar::set_CalendarType"
+title: "System::Globalization::GregorianCalendar::set_CalendarType метод"
 linktitle: "set_CalendarType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::GregorianCalendar::set_CalendarType. Устанавливает тип календаря Gregorian в C++."
+description: "System::Globalization::GregorianCalendar::set_CalendarType метод. Устанавливает тип григорианского календаря в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.globalization/gregoriancalendar/set_calendartype/

@@ -2,7 +2,7 @@
 title: "Метод System::Console::get_In"
 linktitle: "get_In"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Console::get_In. Возвращает shared‑pointer, указывающий на объект, представляющий стандартный входной поток в C++."
+description: "Метод System::Console::get_In. Возвращает shared pointer, указывающий на объект, представляющий стандартный поток ввода в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/console/get_in/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/console/get_in/
 ## Console::get_In method
 
 
-Возвращает общий указатель, указывающий на объект, представляющий стандартный поток ввода.
+Возвращает shared pointer, указывающий на объект, представляющий стандартный поток ввода.
 
 ```cpp
 static SharedPtr<System::IO::TextReader> & System::Console::get_In()

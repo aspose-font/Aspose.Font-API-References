@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_UserAgent(Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

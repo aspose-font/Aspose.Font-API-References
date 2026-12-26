@@ -23,7 +23,7 @@ class NameRecord : public System::Object
 | [get_LanguageId](./get_languageid/)() const | Идентификатор языка. |
 | [get_NameId](./get_nameid/)() const | Идентификатор имени. |
 | [get_PlatformId](./get_platformid/)() const | Код идентификатора платформы. |
-| [get_PlatformSpecificId](./get_platformspecificid/)() const | Идентификатор кодировки, специфичный для платформы. |
+| [get_PlatformSpecificId](./get_platformspecificid/)() const | Идентификатор кодировки, специфичной для платформы. |
 | [get_String](./get_string/)() const | Строка в хранилище строк, связанная с этой записью имени. |
 | [NameRecord](./namerecord/)() |  |
 ## См. также

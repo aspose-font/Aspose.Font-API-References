@@ -1,16 +1,16 @@
 ---
-title: "System::TypeInfo::get_IsSealed метод"
+title: "Метод System::TypeInfo::get_IsSealed"
 linktitle: "get_IsSealed"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::get_IsSealed метод. Получает значение, указывающее, объявлен ли тип как sealed в C++."
+description: "Метод System::TypeInfo::get_IsSealed. Возвращает значение, указывающее, объявлен ли тип как sealed в C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /ru/cpp/system/typeinfo/get_issealed/
 ---
 ## TypeInfo::get_IsSealed method
 
 
-Получает значение, указывающее, объявлен ли Type как sealed.
+Возвращает значение, указывающее, объявлен ли тип как sealed.
 
 ```cpp
 bool System::TypeInfo::get_IsSealed() const

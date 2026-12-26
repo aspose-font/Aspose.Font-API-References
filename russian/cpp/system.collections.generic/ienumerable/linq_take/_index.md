@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Take метод"
+title: "Метод System::Collections::Generic::IEnumerable::LINQ_Take"
 linktitle: "LINQ_Take"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Take метод. Возвращает указанное количество последовательных элементов с начала последовательности в C++."
+description: "Метод System::Collections::Generic::IEnumerable::LINQ_Take. Возвращает указанное количество последовательных элементов с начала последовательности в C++."
 type: docs
-weight: 2800
+weight: 3500
 url: /ru/cpp/system.collections.generic/ienumerable/linq_take/
 ---
 ## IEnumerable::LINQ_Take method
@@ -23,7 +23,7 @@ SharedPtr<IEnumerable<Source>> System::Collections::Generic::IEnumerable<Source>
 
 ### ReturnValue
 
-Коллекция [System.Collections.Generic.IEnumerable](../), содержащая указанное количество элементов с начала входной последовательности.
+Экземпляр [System.Collections.Generic.IEnumerable](../), содержащий указанное количество элементов с начала входной последовательности.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::IsHighSurrogate"
+title: "System::Char::IsHighSurrogate метод"
 linktitle: "IsHighSurrogate"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::IsHighSurrogate. Определяет, является ли указанный символ старшим суррогатом в C++."
+description: "Метод System::Char::IsHighSurrogate. Определяет, является ли указанный символ высокосуррогатом в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/char/ishighsurrogate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/ishighsurrogate/
 ## Char::IsHighSurrogate(char_t) method
 
 
-Определяет, является ли указанный символ высоким суррогатом.
+Определяет, является ли указанный символ high surrogate.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsHighSurrogate(char_t c)
 
 ### ReturnValue
 
-True, если указанный символ является старшим суррогатом, иначе — false
+True, если указанный символ является высокосуррогатом, иначе — false
 
 ## См. также
 
@@ -33,7 +33,7 @@ True, если указанный символ является старшим �
 ## Char::IsHighSurrogate(const char_t *, int) method
 
 
-Определяет, является ли символ в указанном индексе в указанном буфере символов высоким суррогатом.
+Определяет, является ли символ в указанном индексе заданного буфера символов high surrogate.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsHighSurrogate(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, если символ по указанному индексу является старшим суррогатом, иначе — false
+True, если символ по указанному индексу является высокосуррогатом, иначе — false
 
 ## См. также
 
@@ -57,7 +57,7 @@ True, если символ по указанному индексу являе�
 ## Char::IsHighSurrogate(const String\&, int) method
 
 
-Определяет, является ли символ в указанном индексе в указанной строке кодовой единицей UTF-16 высокого суррогата.
+Определяет, является ли символ в указанном индексе заданной строки кодовой единицей UTF-16 high surrogate.
 
 ```cpp
 static bool System::Char::IsHighSurrogate(const String &s, int index)
@@ -71,7 +71,7 @@ static bool System::Char::IsHighSurrogate(const String &s, int index)
 
 ### ReturnValue
 
-Истина, если символ по указанному индексу является кодовой единицей UTF-16 high surrogate, иначе - ложь
+True, если символ по указанному индексу является кодовой единицей UTF-16 высокого суррогата, иначе — false
 
 ## См. также
 

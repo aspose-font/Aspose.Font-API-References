@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::Exceptions"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::Exceptions в C++."
 type: docs
-weight: 600
+weight: 700
 url: /ru/cpp/aspose.font.exceptions/
 ---
 
@@ -12,7 +12,7 @@ url: /ru/cpp/aspose.font.exceptions/
 
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [EncodingException](./encodingexception/) |  |
 | [FontAgrumentException](./fontagrumentexception/) |  |

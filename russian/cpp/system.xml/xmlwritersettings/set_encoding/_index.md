@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriterSettings::set_Encoding метод"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlWriterSettings::set_Encoding метод. Устанавливает тип текстового кодирования, используемого в C++."
+description: "System::Xml::XmlWriterSettings::set_Encoding метод. Устанавливает тип текстовой кодировки, используемой в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml/xmlwritersettings/set_encoding/
@@ -19,7 +19,7 @@ void System::Xml::XmlWriterSettings::set_Encoding(const SharedPtr<System::Text::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::Text::Encoding\>\& | Значение для установки. |
+| value | const SharedPtr\<System::Text::Encoding\>\& | Значение для установки. |
 
 ## См. также
 

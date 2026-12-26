@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper"
+title: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper конструктор"
 linktitle: "BasicSystemIStreamWrapper"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper. Конструктор перемещения в C++."
+description: "System::IO::BasicSystemIStreamWrapper::BasicSystemIStreamWrapper конструктор. Конструктор перемещения в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/basicsystemistreamwrapper/basicsystemistreamwrapper/
@@ -24,7 +24,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(B
 ## См. также
 
 * Class [BasicSystemIStreamWrapper](../)
-* Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIStreamWrapper::BasicSystemIStreamWrapper(const BasicSystemIStreamWrapper\&) constructor
@@ -38,7 +37,6 @@ System::IO::BasicSystemIStreamWrapper<Elem, Traits>::BasicSystemIStreamWrapper(c
 
 ## См. также
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

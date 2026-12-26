@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::MoveToPrevious method"
 linktitle: "MoveToPrevious"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::MoveToPrevious. При переопределении в производном классе перемещает XPathNavigator к предыдущему узлу‑сиблинг текущего узла в C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToPrevious method. При переопределении в производном классе перемещает XPathNavigator к предыдущему соседнему узлу текущего узла в C++."
 type: docs
 weight: 6400
 url: /ru/cpp/system.xml.xpath/xpathnavigator/movetoprevious/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/movetoprevious/
 ## XPathNavigator::MoveToPrevious method
 
 
-При переопределении в производном классе перемещает [XPathNavigator](../) к предыдущему узлу‑сиблинг текущего узла.
+При переопределении в производном классе перемещает [XPathNavigator](../) к предыдущему соседнему узлу текущего узла.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToPrevious()=0

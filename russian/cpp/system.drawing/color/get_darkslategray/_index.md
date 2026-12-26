@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_DarkSlateGray метод"
 linktitle: "get_DarkSlateGray"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_DarkSlateGray метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF2F4F4F в C++."
+description: "System::Drawing::Color::get_DarkSlateGray метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF2F4F4F в C++."
 type: docs
 weight: 5700
 url: /ru/cpp/system.drawing/color/get_darkslategray/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSlateGray()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

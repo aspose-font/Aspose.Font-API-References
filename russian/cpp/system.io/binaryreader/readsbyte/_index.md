@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/readsbyte/
 ## BinaryReader::ReadSByte method
 
 
-Считывает один байт из входного потока и возвращает его как знаковое 8‑битное целое значение.
+Считывает один байт из входного потока и возвращает его как знаковое 8-битное целое значение.
 
 ```cpp
 virtual int8_t System::IO::BinaryReader::ReadSByte()
@@ -19,7 +19,7 @@ virtual int8_t System::IO::BinaryReader::ReadSByte()
 
 ### ReturnValue
 
-Считанное знаковое 8‑битное целое значение
+Прочитанное знаковое 8‑битное целое значение
 
 ## См. также
 

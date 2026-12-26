@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaappinfo/get_source/
 ## XmlSchemaAppInfo::get_Source method
 
 
-Возвращает источник информации о приложении.
+Возвращает источник информации приложения.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaAppInfo::get_Source()
@@ -19,7 +19,7 @@ String System::Xml::Schema::XmlSchemaAppInfo::get_Source()
 
 ### ReturnValue
 
-Ссылка Uniform Resource Identifier (URI). Значение по умолчанию — [String::Empty](../../../system/string/empty/). Необязательно.
+Ссылка Uniform Resource Identifier (URI). По умолчанию — [String::Empty](../../../system/string/empty/). Необязательно.
 
 ## См. также
 

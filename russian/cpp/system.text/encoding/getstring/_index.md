@@ -59,6 +59,31 @@ virtual String System::Text::Encoding::GetString(ArrayPtr<uint8_t> bytes, int in
 * Class [Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
+## Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Декодирует буфер байтов в строку.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) для чтения байтов из. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## См. также
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
+* Class [Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Encoding::GetString(const System::Details::ArrayView\<uint8_t\>\&) method
 
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Screen::Rectangle_ класс"
+title: "Класс System::Windows::Forms::Screen::Rectangle_"
 linktitle: "Rectangle_"
 second_title: "Aspose.Font для C++"
-description: "System::Windows::Forms::Screen::Rectangle_ класс. Описывает прямоугольник с позицией и размером. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
+description: "Класс System::Windows::Forms::Screen::Rectangle_. Описывает прямоугольник с позицией и размером. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.windows.forms/screen/rectangle_/
@@ -24,7 +24,7 @@ class Rectangle_
 | [get_Size](./get_size/)() const | Получает размер прямоугольника. |
 | [get_Width](./get_width/)() const | Получает горизонтальный размер. |
 | [get_X](./get_x/)() const | Получает левую позицию. |
-| [get_Y](./get_y/)() const | Получает верхнюю позицию. |
+| [get_Y](./get_y/)() const | Получает позицию сверху. |
 | [Rectangle_](./rectangle_/)(int, int, int, int) | Конструктор. |
 ## См. также
 

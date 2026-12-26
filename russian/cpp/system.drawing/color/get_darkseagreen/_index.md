@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_DarkSeaGreen метод"
 linktitle: "get_DarkSeaGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_DarkSeaGreen метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF8FBC8F в C++."
+description: "System::Drawing::Color::get_DarkSeaGreen метод. Возвращает цвет, у которого значение ARGB в шестнадцатеричной нотации #FF8FBC8F, в C++."
 type: docs
 weight: 5500
 url: /ru/cpp/system.drawing/color/get_darkseagreen/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkSeaGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

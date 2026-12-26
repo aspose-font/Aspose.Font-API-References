@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService::GetCustomerCredit метод"
+title: "метод Aspose::Font::MeteredBillingService::GetCustomerCredit"
 linktitle: "GetCustomerCredit"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод GetCustomerCredit класса Aspose::Font::MeteredBillingService на C++."
+description: "Как использовать метод GetCustomerCredit класса Aspose::Font::MeteredBillingService в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font/meteredbillingservice/getcustomercredit/

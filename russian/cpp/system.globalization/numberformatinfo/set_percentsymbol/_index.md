@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentSymbol(const String &va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Символ процента. |
+| value | const String\& | Символ процента. |
 
 ## См. также
 

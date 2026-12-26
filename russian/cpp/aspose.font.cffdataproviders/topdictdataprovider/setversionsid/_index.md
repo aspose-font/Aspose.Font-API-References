@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setversionsid/
 ## TopDictDataProvider::SetVersionSid method
 
 
-Обновляет значение SID (строковый идентификатор) для поля version (оператор) в данных CFF Top DICT.
+Обновляет значение SID (идентификатор строки) для поля version (оператор) в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetVersionSid(int32_t sid)

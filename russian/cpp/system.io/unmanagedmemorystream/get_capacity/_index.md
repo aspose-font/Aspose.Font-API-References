@@ -1,5 +1,5 @@
 ---
-title: "Метод System::IO::UnmanagedMemoryStream::get_Capacity"
+title: "System::IO::UnmanagedMemoryStream::get_Capacity метод"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IO::UnmanagedMemoryStream::get_Capacity. Возвращает текущую ёмкость базового буфера памяти в C++."

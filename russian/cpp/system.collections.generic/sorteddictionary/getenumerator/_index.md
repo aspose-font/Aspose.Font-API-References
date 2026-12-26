@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::GetEnumerator method"
+title: "System::Collections::Generic::SortedDictionary::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedDictionary::GetEnumerator method. Получает перечислитель для итерации по текущему словарю в C++."
+description: "System::Collections::Generic::SortedDictionary::GetEnumerator метод. Возвращает перечислитель для перебора текущего словаря в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/sorteddictionary/getenumerator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/sorteddictionary/getenumerator/
 ## SortedDictionary::GetEnumerator method
 
 
-Получает перечислитель для обхода текущего словаря.
+Возвращает перечислитель для обхода текущего словаря.
 
 ```cpp
 IEnumeratorPtr System::Collections::Generic::SortedDictionary<TKey, TValue>::GetEnumerator() override

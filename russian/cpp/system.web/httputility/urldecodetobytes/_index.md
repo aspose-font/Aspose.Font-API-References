@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlDecodeToBytes метод"
+title: "Метод System::Web::HttpUtility::UrlDecodeToBytes"
 linktitle: "UrlDecodeToBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::UrlDecodeToBytes метод. Декодирует фрагмент URI из строки байтов в C++."
+description: "Метод System::Web::HttpUtility::UrlDecodeToBytes. Декодирует фрагмент URI из строки байтов в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.web/httputility/urldecodetobytes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web/httputility/urldecodetobytes/
 ## HttpUtility::UrlDecodeToBytes(const String\&) method
 
 
-Декодирует фрагмент URI из строки байтов.
+Декодирует фрагмент URI из байтовой строки.
 
 ```cpp
 static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(const String &str)
@@ -97,8 +97,8 @@ static System::ArrayPtr<uint8_t> System::Web::HttpUtility::UrlDecodeToBytes(cons
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | байты | const System::ArrayPtr\<uint8_t\>\& | Закодированный фрагмент URI. |
-| смещение | int32_t | Смещение в данном массиве байтов. |
-| count | int32_t | Количество байтов для чтения. |
+| смещение | int32_t | Смещение в указанном массиве байтов. |
+| count | int32_t | Количество байтов для чтения из. |
 
 ### ReturnValue
 

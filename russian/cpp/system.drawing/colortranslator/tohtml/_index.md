@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::ColorTranslator::ToHtml метод"
+title: "Метод System::Drawing::ColorTranslator::ToHtml"
 linktitle: "ToHtml"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::ColorTranslator::ToHtml метод. Преобразует указанный объект Color в строковое представление эквивалентного цвета HTML в C++."
+description: "Метод System::Drawing::ColorTranslator::ToHtml. Преобразует указанный объект Color в строковое представление эквивалентного HTML‑цвета в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing/colortranslator/tohtml/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/colortranslator/tohtml/
 ## ColorTranslator::ToHtml method
 
 
-Преобразует указанный объект [Color](../../color/) в строковое представление эквивалентного цвета HTML.
+Преобразует указанный объект [Color](../../color/) в строковое представление эквивалентного HTML‑цвета.
 
 ```cpp
 static String System::Drawing::ColorTranslator::ToHtml(const Color &color)
@@ -23,7 +23,7 @@ static String System::Drawing::ColorTranslator::ToHtml(const Color &color)
 
 ### ReturnValue
 
-Имя цвета HTML, эквивалентного цвету, представленному в **color**
+Имя HTML‑цвета, эквивалентного цвету, представленному в **color**
 
 ## См. также
 

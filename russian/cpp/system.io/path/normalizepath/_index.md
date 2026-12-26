@@ -19,7 +19,7 @@ static String System::IO::Path::NormalizePath(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь для нормализации |
+| path | const String\& | Путь для нормализации |
 
 ### ReturnValue
 

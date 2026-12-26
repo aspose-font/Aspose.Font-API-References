@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializer::Deserialize метод"
+title: "Метод Deserialize в System::Xml::Serialization::XmlSerializer"
 linktitle: "Deserialize"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializer::Deserialize метод. Десериализует XML‑документ в объект в C++."
+description: "Метод Deserialize в System::Xml::Serialization::XmlSerializer. Десериализует XML‑документ в объект в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.serialization/xmlserializer/deserialize/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.serialization/xmlserializer/deserialize/
 ## XmlSerializer::Deserialize(System::SharedPtr\<IO::Stream\>) method
 
 
-Десериализует XML-документ в объект.
+Десериализует XML‑документ в объект.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<IO::Stream> stream)
@@ -28,7 +28,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Stream](../../../system.io/stream/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -36,7 +35,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<IO::TextReader\>) method
 
 
-Десериализует XML-документ в объект.
+Десериализует XML‑документ в объект.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<IO::TextReader> textReader)
@@ -45,7 +44,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| textReader | System::SharedPtr\<IO::TextReader\> | Читатель для чтения документа. |
+| textReader | System::SharedPtr\\<IO::TextReader\\> | Читатель для чтения документа. |
 
 ### ReturnValue
 
@@ -54,7 +53,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextReader](../../../system.io/textreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -62,7 +60,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<XmlReader\>) method
 
 
-Десериализует XML-документ в объект.
+Десериализует XML‑документ в объект.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<XmlReader> xmlReader)
@@ -80,7 +78,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [XmlSerializer](../)
 * Namespace [System::Xml::Serialization](../../)
@@ -88,7 +85,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## XmlSerializer::Deserialize(System::SharedPtr\<XmlReader\>, String) method
 
 
-Десериализует XML-документ в объект.
+Десериализует XML‑документ в объект.
 
 ```cpp
 System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize(System::SharedPtr<XmlReader> xmlReader, String encodingStyle)
@@ -98,7 +95,7 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | xmlReader | System::SharedPtr\<XmlReader\> | Читатель для чтения документа. |
-| encodingStyle | String | Стиль, используемый для сериализации объекта. |
+| encodingStyle | Строка | Стиль, используемый для сериализации объекта. |
 
 ### ReturnValue
 
@@ -107,7 +104,6 @@ System::SharedPtr<Object> System::Xml::Serialization::XmlSerializer::Deserialize
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlReader](../../../system.xml/xmlreader/)
 * Class [String](../../../system/string/)
 * Class [XmlSerializer](../)

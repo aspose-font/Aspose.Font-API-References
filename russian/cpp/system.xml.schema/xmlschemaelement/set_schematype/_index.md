@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_SchemaType метод"
+title: "Метод System::Xml::Schema::XmlSchemaElement::set_SchemaType"
 linktitle: "set_SchemaType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_SchemaType метод. Устанавливает тип элемента. Это может быть либо сложный тип, либо простой тип в C++."
+description: "Метод System::Xml::Schema::XmlSchemaElement::set_SchemaType. Устанавливает тип элемента. Это может быть сложный тип или простой тип в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.xml.schema/xmlschemaelement/set_schematype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaelement/set_schematype/
 ## XmlSchemaElement::set_SchemaType method
 
 
-Устанавливает тип элемента. Это может быть либо сложный тип, либо простой тип.
+Устанавливает тип элемента. Это может быть сложный тип или простой тип.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaElement::set_SchemaType(const SharedPtr<XmlSchemaType> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_SchemaType(const SharedPtr<XmlSc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaType\>\& | Значение для установки. |
 
 ## См. также
 

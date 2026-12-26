@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::ExceptWith method"
-linktitle: "ExceptWith"
+title: "Метод System::Collections::Generic::ISet::ExceptWith"
+linktitle: "ИсключитьС"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::ExceptWith method. Удаляет группу элементов в C++."
+description: "Метод System::Collections::Generic::ISet::ExceptWith. Удаляет группу элементов в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/iset/exceptwith/

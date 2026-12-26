@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::NetworkStream::Flush метод"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::NetworkStream::Flush метод. Очищает буферы этого потока и записывает все накопленные данные во внутреннее хранилище в C++."
+description: "System::Net::Sockets::NetworkStream::Flush метод. Очищает буферы этого потока и записывает все буферизованные данные в базовое хранилище в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.sockets/networkstream/flush/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/networkstream/flush/
 ## NetworkStream::Flush method
 
 
-Очищает буферы этого потока и записывает все буферизованные данные в базовое хранилище.
+Очищает буферы этого потока и записывает все буферизованные данные во внутреннее хранилище.
 
 ```cpp
 void System::Net::Sockets::NetworkStream::Flush() override

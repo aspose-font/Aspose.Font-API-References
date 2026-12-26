@@ -28,6 +28,5 @@ DateTimeOffset System::DateTimeOffset::AddMilliseconds(double milliseconds) cons
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

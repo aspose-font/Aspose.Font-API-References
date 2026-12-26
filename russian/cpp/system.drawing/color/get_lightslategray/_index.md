@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lightslategray/
 ## Color::get_LightSlateGray method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF778899.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF778899.
 
 ```cpp
 static Color System::Drawing::Color::get_LightSlateGray()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSlateGray()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

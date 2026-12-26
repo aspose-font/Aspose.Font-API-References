@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaComplexType::get_IsAbstract метод"
 linktitle: "get_IsAbstract"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_IsAbstract метод. Возвращает информацию, определяющую, может ли элемент complexType использоваться в документе‑пример в C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_IsAbstract метод. Возвращает информацию, определяющую, может ли элемент complexType использоваться в экземпляре документа в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml.schema/xmlschemacomplextype/get_isabstract/
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaComplexType::get_IsAbstract()
 
 ### ReturnValue
 
-Если **true**, элемент не может использовать этот элемент **complexType** напрямую и должен использовать сложный тип, производный от этого элемента **complexType**. Значение по умолчанию — **false**. Необязательно.
+Если **true**, элемент не может использовать этот **complexType** напрямую и должен использовать сложный тип, производный от этого **complexType**. Значение по умолчанию — **false**. Необязательно.
 
 ## См. также
 

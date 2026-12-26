@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaExternal::set_UnhandledAttributes(const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Значение для установки. |
+| value | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Значение для установки. |
 
 ## См. также
 

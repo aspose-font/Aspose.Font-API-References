@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current"
+title: "System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current метод"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current. Возвращает текущий XmlSchemaObject из коллекции в C++."
+description: "System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current метод. Возвращает текущий XmlSchemaObject в коллекции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaobjectenumerator/get_current/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaobjectenumerator/get_current/
 ## XmlSchemaObjectEnumerator::get_Current method
 
 
-Возвращает текущий [XmlSchemaObject](../../xmlschemaobject/) из коллекции.
+Возвращает текущий [XmlSchemaObject](../../xmlschemaobject/) в коллекции.
 
 ```cpp
 const SharedPtr<XmlSchemaObject> & System::Xml::Schema::XmlSchemaObjectEnumerator::get_Current() const override

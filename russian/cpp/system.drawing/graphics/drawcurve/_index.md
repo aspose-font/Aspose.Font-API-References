@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawCurve метод"
+title: "System::Drawing::Graphics::DrawCurve method"
 linktitle: "DrawCurve"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawCurve метод. Рисует сплайн, используя указанную ручку, в C++."
+description: "Метод System::Drawing::Graphics::DrawCurve. Рисует сплайн, используя указанную pen, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing/graphics/drawcurve/
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| перо | const SharedPtr\<Pen\>\& | Ручка, используемая при рисовании сплайна |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
-| tension | float | Значение, определяющее натяжение сплайна |
+| перо | const SharedPtr\<Pen\>\& | pen, используемая при рисовании сплайна |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 
 ## См. также
 
@@ -44,11 +44,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| перо | const SharedPtr\<Pen\>\& | Ручка, используемая при рисовании сплайна |
-| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
+| перо | const SharedPtr\<Pen\>\& | pen, используемая при рисовании сплайна |
+| points | const ArrayPtr\<Point\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
 | смещение | int32_t | Смещение от первого элемента в массиве **points** |
 | numberOfSegments | int32_t | Количество сегментов, включаемых в кривую |
-| tension | float | Значение, определяющее натяжение сплайна |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 
 ## См. также
 
@@ -71,9 +71,9 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| перо | const SharedPtr\<Pen\>\& | Ручка, используемая при рисовании сплайна |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
-| tension | float | Значение, определяющее натяжение сплайна |
+| перо | const SharedPtr\<Pen\>\& | pen, используемая при рисовании сплайна |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 
 ## См. также
 
@@ -96,11 +96,11 @@ void System::Drawing::Graphics::DrawCurve(const SharedPtr<Pen> &pen, const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| перо | const SharedPtr\<Pen\>\& | Ручка, используемая при рисовании сплайна |
-| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) массив точек, определяющих сплайн |
+| перо | const SharedPtr\<Pen\>\& | pen, используемая при рисовании сплайна |
+| points | const ArrayPtr\<PointF\>\& | [Array](../../../system/array/) точек, определяющих сплайн |
 | смещение | int32_t | Смещение от первого элемента в массиве **points** |
 | numberOfSegments | int32_t | Количество сегментов, включаемых в кривую |
-| tension | float | Значение, определяющее натяжение сплайна |
+| натяжение | float | Значение, указывающее натяжение сплайна |
 
 ## См. также
 

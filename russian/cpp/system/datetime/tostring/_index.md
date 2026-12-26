@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::ToString"
+title: "System::DateTime::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::ToString. Возвращает строковое представление значения даты и времени, представленного текущим объектом, используя правила форматирования, определённые текущей культурой в C++."
+description: "System::DateTime::ToString метод. Возвращает строковое представление значения даты и времени, представленного текущим объектом, используя правила форматирования, определённые текущей культурой, в C++."
 type: docs
 weight: 5200
 url: /ru/cpp/system/datetime/tostring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/tostring/
 ## DateTime::ToString() const method
 
 
-Возвращает строковое представление значения даты и времени, представленного текущим объектом, используя правила форматирования, определённые текущей культурой.
+Возвращает строковое представление даты и времени, представленных текущим объектом, используя правила форматирования, определённые текущей культурой.
 
 ```cpp
 String System::DateTime::ToString() const
@@ -64,7 +64,7 @@ String System::DateTime::ToString(const SharedPtr<Globalization::DateTimeFormatI
 ## DateTime::ToString(const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Возвращает строковое представление значения даты и времени, представленного текущим объектом, используя указанную информацию о формате.
+Возвращает строковое представление даты и времени, представленных текущим объектом, используя указанные сведения о формате.
 
 ```cpp
 String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) const
@@ -73,7 +73,7 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Объект, представляющий информацию о формате |
+| provider | const SharedPtr\<IFormatProvider\>\& | Объект, представляющий информацию о формате |
 
 ### ReturnValue
 
@@ -90,7 +90,7 @@ String System::DateTime::ToString(const SharedPtr<IFormatProvider> &provider) co
 ## DateTime::ToString(const String\&) const method
 
 
-Возвращает строковое представление значения даты и времени, представленного текущим объектом, используя указанный формат и правила форматирования, определённые текущей культурой.
+Возвращает строковое представление даты и времени, представленных текущим объектом, используя указанный формат и правила форматирования, определённые текущей культурой.
 
 ```cpp
 String System::DateTime::ToString(const String &format) const
@@ -148,7 +148,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<Globaliz
 ## DateTime::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Возвращает строковое представление значения даты и времени, представленного текущим объектом, используя указанную информацию о формате.
+Возвращает строковое представление даты и времени, представленных текущим объектом, используя указанные сведения о формате.
 
 ```cpp
 String System::DateTime::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -158,7 +158,7 @@ String System::DateTime::ToString(const String &format, const SharedPtr<IFormatP
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | формат | const String\& | Строка формата |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Объект, представляющий информацию о формате |
+| provider | const SharedPtr\<IFormatProvider\>\& | Объект, представляющий информацию о формате |
 
 ### ReturnValue
 

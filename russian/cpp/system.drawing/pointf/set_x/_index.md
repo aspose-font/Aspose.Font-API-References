@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::set_X метод"
+title: "Метод System::Drawing::PointF::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::PointF::set_X метод. Устанавливает значение координаты X, представленной текущим объектом, в C++."
+description: "Метод System::Drawing::PointF::set_X. Устанавливает значение координаты X, представленной текущим объектом, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/pointf/set_x/
@@ -19,7 +19,7 @@ void System::Drawing::PointF::set_X(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

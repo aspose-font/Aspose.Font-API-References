@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509KeyStorageFlags enum"
+title: "System::Security::Cryptography::X509Certificates::X509KeyStorageFlags перечисление"
 linktitle: "X509KeyStorageFlags"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509KeyStorageFlags enum. Определяет, как хранить ключ в C++."
+description: "System::Security::Cryptography::X509Certificates::X509KeyStorageFlags перечисление. Определяет, как хранить ключ в C++."
 type: docs
-weight: 2100
+weight: 2400
 url: /ru/cpp/system.security.cryptography.x509certificates/x509keystorageflags/
 ---
 ## X509KeyStorageFlags enum
@@ -24,7 +24,7 @@ enum class X509KeyStorageFlags : int32_t
 | UserKeySet | 1 | Использовать хранилище, связанное с пользователем, вместо локального машинного. |
 | MachineKeySet | 2 | Использовать локальное машинное хранилище вместо пользовательского. |
 | Exportable | 4 | Помечает импортированные ключи как экспортируемые. |
-| UserProtected | 8 | Уведомлять пользователя, что ключ используется. |
+| UserProtected | 8 | Уведомлять пользователя о том, что ключ используется. |
 | PersistKeySet | 16 | Ключ сохраняется при импорте сертификата. |
 
 ## См. также

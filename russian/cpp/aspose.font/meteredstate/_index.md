@@ -2,7 +2,7 @@
 title: "Aspose::Font::MeteredState перечисление"
 linktitle: "MeteredState"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MeteredState перечисление. Представляет возможные метрированные состояния в C++."
+description: "Aspose::Font::MeteredState перечисление. Представляет возможные состояния измерения в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/aspose.font/meteredstate/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/meteredstate/
 ## MeteredState enum
 
 
-Представляет возможные измеряемые состояния.
+Представляет возможные состояния учёта.
 
 ```cpp
 enum class MeteredState
@@ -20,7 +20,7 @@ enum class MeteredState
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Evaluation | 0 | Metered находится в режиме оценки. |
+| Оценка | 0 | Metered находится в режиме оценки. |
 | Платный | 1 | Metered является платным клиентом. |
 
 ## См. также

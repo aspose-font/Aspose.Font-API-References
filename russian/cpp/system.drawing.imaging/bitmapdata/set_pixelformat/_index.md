@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::BitmapData::set_PixelFormat метод"
 linktitle: "set_PixelFormat"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::BitmapData::set_PixelFormat метод. Устанавливает формат пикселей битмапа в C++."
+description: "System::Drawing::Imaging::BitmapData::set_PixelFormat метод. Устанавливает формат пикселей bitmap‑изображения в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing.imaging/bitmapdata/set_pixelformat/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::BitmapData::set_PixelFormat(PixelFormat value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | PixelFormat | Значение для установки |
+| value | PixelFormat | Значение для установки |
 
 ## См. также
 

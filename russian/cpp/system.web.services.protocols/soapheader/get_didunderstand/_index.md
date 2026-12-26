@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheader/get_didunderstand/
 ## SoapHeader::get_DidUnderstand method
 
 
-Возвращает значение, указывающее, правильно ли обработан SOAP‑заголовок.
+Получает значение, указывающее, правильно ли обработан заголовок SOAP.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapHeader::get_DidUnderstand()

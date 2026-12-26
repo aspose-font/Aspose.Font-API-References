@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Add method"
-linktitle: "Add"
+title: "System::Array::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Add method. Не поддерживается, потому что массив, представленный текущим объектом, доступен только для чтения в C++."
+description: "System::Array::Add метод. Не поддерживается, потому что массив, представленный текущим объектом, является только для чтения в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/array/add/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/array/add/
 ## Array::Add method
 
 
-Не поддерживается, поскольку массив, представляемый текущим объектом, доступен только для чтения.
+Не поддерживается, потому что массив, представляемый текущим объектом, только для чтения.
 
 ```cpp
 virtual void System::Array<T>::Add(const T &) override

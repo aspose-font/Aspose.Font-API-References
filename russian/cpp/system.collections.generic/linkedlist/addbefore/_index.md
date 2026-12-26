@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/linkedlist/addbefore/
 ## LinkedList::AddBefore(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) method
 
 
-Добавляет **newNode** перед **node** в списке.
+Добавляет **newNode** перед **node** списка.
 
 ```cpp
 void System::Collections::Generic::LinkedList<T>::AddBefore(const SharedPtr<LinkedListNode<T>> &node, const SharedPtr<LinkedListNode<T>> &newNode)
@@ -32,7 +32,7 @@ void System::Collections::Generic::LinkedList<T>::AddBefore(const SharedPtr<Link
 ## LinkedList::AddBefore(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) method
 
 
-Добавляет **element** перед **node** в списке.
+Добавляет **element** перед **node** списка.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddBefore(const SharedPtr<LinkedListNode<T>> &node, const T &element)

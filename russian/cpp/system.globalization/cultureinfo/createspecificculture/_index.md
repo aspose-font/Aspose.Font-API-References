@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::CreateSpecificCulture"
+title: "System::Globalization::CultureInfo::CreateSpecificCulture метод"
 linktitle: "CreateSpecificCulture"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::CreateSpecificCulture. Создаёт культуру по имени в C++."
+description: "System::Globalization::CultureInfo::CreateSpecificCulture метод. Создаёт культуру по имени в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.globalization/cultureinfo/createspecificculture/
@@ -19,7 +19,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::CreateSpecificCulture(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Предопределённое имя культуры или имя существующего объекта культуры. |
+| name | const String\& | Предопределённое имя культуры или имя существующего объекта культуры. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp метод"
+title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp"
 linktitle: "set_PersistKeyInCsp"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp метод. Определяет, сохраняется ли ключ в объекте CSP в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInCsp. Определяет, сохраняется ли ключ в объекте CSP в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/set_persistkeyincsp/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSACryptoServiceProvider::set_PersistKeyInC
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | True, чтобы сохранить ключ; в противном случае — false. |
+| value | bool | True, чтобы сохранить ключ, false в противном случае. |
 
 ## См. также
 

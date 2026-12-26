@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_MediumSlateBlue"
+title: "System::Drawing::Pens::get_MediumSlateBlue метод"
 linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_MediumSlateBlue. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF7B68EE в C++."
+description: "System::Drawing::Pens::get_MediumSlateBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF7B68EE в C++."
 type: docs
 weight: 8700
 url: /ru/cpp/system.drawing/pens/get_mediumslateblue/

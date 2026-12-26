@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequest/set_cachepolicy/
 ## WebRequest::set_CachePolicy method
 
 
-Устанавливает политику кэша.
+Устанавливает политику кэширования.
 
 ```cpp
 virtual void System::Net::WebRequest::set_CachePolicy(System::SharedPtr<System::Net::Cache::RequestCachePolicy> value)
@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_CachePolicy(System::SharedPtr<System::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<System::Net::Cache::RequestCachePolicy\> | Политика кэширования для установки. |
+| value | System::SharedPtr\<System::Net::Cache::RequestCachePolicy\> | Политика кэширования для установки. |
 
 ## См. также
 

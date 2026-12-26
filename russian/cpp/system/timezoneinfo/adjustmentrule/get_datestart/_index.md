@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::AdjustmentRule::get_DateStart метод"
+title: "Метод System::TimeZoneInfo::AdjustmentRule::get_DateStart"
 linktitle: "get_DateStart"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::AdjustmentRule::get_DateStart метод. Возвращает объект DateTime, который представляет дату и время, когда правило корректировки вступает в силу в C++."
+description: "Метод System::TimeZoneInfo::AdjustmentRule::get_DateStart. Возвращает объект DateTime, который представляет дату и время, когда правило корректировки вступает в силу, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/timezoneinfo/adjustmentrule/get_datestart/

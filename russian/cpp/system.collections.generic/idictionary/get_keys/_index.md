@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IDictionary::get_Keys"
+title: "System::Collections::Generic::IDictionary::get_Keys метод"
 linktitle: "get_Keys"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IDictionary::get_Keys. Доступ к коллекции ключей в C++."
+description: "System::Collections::Generic::IDictionary::get_Keys метод. Доступ к коллекции ключей в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/idictionary/get_keys/
@@ -24,7 +24,6 @@ virtual SharedPtr<ICollection<TKey>> System::Collections::Generic::IDictionary<T
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ICollection](../../icollection/)
 * Class [IDictionary](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

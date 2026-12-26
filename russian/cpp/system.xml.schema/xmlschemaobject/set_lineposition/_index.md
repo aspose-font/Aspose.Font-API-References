@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::set_LinePosition метод"
+title: "System::Xml::Schema::XmlSchemaObject::set_LinePosition method"
 linktitle: "set_LinePosition"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObject::set_LinePosition метод. Устанавливает позицию строки в файле, к которому относится элемент схемы, в C++."
+description: "System::Xml::Schema::XmlSchemaObject::set_LinePosition method. Устанавливает позицию строки в файле, к которому относится элемент схемы в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemaobject/set_lineposition/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaObject::set_LinePosition(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для установки. |
+| value | int32_t | Значение для установки. |
 
 ## См. также
 

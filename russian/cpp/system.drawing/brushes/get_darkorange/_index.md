@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_DarkOrange метод"
+title: "Метод System::Drawing::Brushes::get_DarkOrange"
 linktitle: "get_DarkOrange"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DarkOrange метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF8C00 в C++."
+description: "Метод System::Drawing::Brushes::get_DarkOrange. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFF8C00 в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.drawing/brushes/get_darkorange/

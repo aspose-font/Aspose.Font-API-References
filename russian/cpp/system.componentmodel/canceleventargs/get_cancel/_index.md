@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::CancelEventArgs::get_Cancel метод"
+title: "Метод System::ComponentModel::CancelEventArgs::get_Cancel"
 linktitle: "get_Cancel"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::CancelEventArgs::get_Cancel метод. Получает значение, указывающее, следует ли отменить событие в C++."
+description: "Метод System::ComponentModel::CancelEventArgs::get_Cancel. Получает значение, указывающее, следует ли отменить событие в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.componentmodel/canceleventargs/get_cancel/

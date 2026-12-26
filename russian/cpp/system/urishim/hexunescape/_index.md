@@ -1,8 +1,8 @@
 ---
-title: "Метод System::UriShim::HexUnescape"
+title: "System::UriShim::HexUnescape method"
 linktitle: "HexUnescape"
 second_title: "Aspose.Font для C++"
-description: "Метод System::UriShim::HexUnescape. Преобразует символ из экранированной шестнадцатеричной формы в C++."
+description: "System::UriShim::HexUnescape method. Преобразует символ из экранированной шестнадцатеричной формы в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/urishim/hexunescape/
@@ -19,7 +19,7 @@ static char16_t System::UriShim::HexUnescape(const String &pattern, int32_t &ind
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pattern | const String\& | [String](../../string/) для чтения экранированной шестнадцатеричной формы. |
+| pattern | const String\& | [String](../../string/) для чтения экранированной шестнадцатеричной формы из. |
 | индекс | int32_t\& | Смещение в заданной строке. |
 
 ### ReturnValue

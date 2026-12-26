@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::IO::SeekOrigin"
+title: "System::IO::SeekOrigin enum"
 linktitle: "SeekOrigin"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::IO::SeekOrigin. Указывает ссылочную позицию в потоке, относительно которой задаётся позиция перемещения в C++."
+description: "System::IO::SeekOrigin enum. Указывает опорную позицию в потоке, относительно которой задаётся позиция для перемещения в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.io/seekorigin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/seekorigin/
 ## SeekOrigin enum
 
 
-Указывает опорную позицию в потоке, относительно которой задаётся позиция перемещения.
+Указывает ссылочную позицию в потоке, относительно которой задаётся позиция перемещения.
 
 ```cpp
 enum class SeekOrigin

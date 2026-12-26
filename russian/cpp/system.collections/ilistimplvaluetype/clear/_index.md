@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IListImplValueType::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::IListImplValueType::Clear метод. Удаляет все элементы в C++."
 type: docs

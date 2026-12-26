@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlDocumentType::WriteTo"
+title: "System::Xml::XmlDocumentType::WriteTo метод"
 linktitle: "WriteTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDocumentType::WriteTo. Сохраняет узел в указанный XmlWriter в C++."
+description: "System::Xml::XmlDocumentType::WriteTo метод. Сохраняет узел в указанный XmlWriter в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml/xmldocumenttype/writeto/
@@ -19,7 +19,7 @@ void System::Xml::XmlDocumentType::WriteTo(const SharedPtr<XmlWriter> &w) overri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

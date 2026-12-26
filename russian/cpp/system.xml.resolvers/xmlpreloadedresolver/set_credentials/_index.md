@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials"
+title: "Метод System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font для C++"
-description: "метод System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials. Устанавливает учётные данные, которые используются для аутентификации базового Net::WebRequest в C++."
+description: "Метод System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials. Устанавливает учетные данные, используемые для аутентификации базового Net::WebRequest в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/set_credentials/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/set_credentials/
 ## XmlPreloadedResolver::set_Credentials method
 
 
-Устанавливает учётные данные, которые используются для аутентификации базового [Net::WebRequest](../../../system.net/webrequest/).
+Устанавливает учетные данные, используемые для аутентификации базового [Net::WebRequest](../../../system.net/webrequest/).
 
 ```cpp
 void System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials(SharedPtr<Net::ICredentials> value) override
@@ -19,7 +19,7 @@ void System::Xml::Resolvers::XmlPreloadedResolver::set_Credentials(SharedPtr<Net
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<Net::ICredentials\> | Значение для установки. |
+| value | SharedPtr\<Net::ICredentials\> | Значение для установки. |
 
 ## См. также
 

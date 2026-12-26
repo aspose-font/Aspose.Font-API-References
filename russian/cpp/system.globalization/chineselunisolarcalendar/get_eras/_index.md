@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::get_Eras метод"
+title: "System::Globalization::ChineseLunisolarCalendar::get_Eras method"
 linktitle: "get_Eras"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ChineseLunisolarCalendar::get_Eras метод. Получает список эр, существующих в календаре в C++."
+description: "System::Globalization::ChineseLunisolarCalendar::get_Eras method. Получает список эпох, существующих в календаре, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/chineselunisolarcalendar/get_eras/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/chineselunisolarcalendar/get_eras/
 ## ChineseLunisolarCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::ChineseLunisolarCalendar::get_Eras() const override

@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberGroupSeparator(const Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Разделитель групп. |
+| value | const String\& | Разделитель группы. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::IO::FileInfo::get_Exists метод"
 linktitle: "get_Exists"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileInfo::get_Exists метод. Возвращает значение, указывающее, существует ли файл, в C++."
+description: "System::IO::FileInfo::get_Exists метод. Возвращает значение, указывающее, существует ли файл в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.io/fileinfo/get_exists/

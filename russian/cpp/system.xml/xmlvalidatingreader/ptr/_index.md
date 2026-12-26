@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlValidatingReader::Ptr =  SharedPtr<XmlValidatingReader>
+using System::Xml::XmlValidatingReader::Ptr = SharedPtr<XmlValidatingReader>
 ```
 
 ## См. также

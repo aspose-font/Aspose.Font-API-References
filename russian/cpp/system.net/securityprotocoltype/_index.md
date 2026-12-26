@@ -4,7 +4,7 @@ linktitle: "SecurityProtocolType"
 second_title: "Aspose.Font для C++"
 description: "Перечисление System::Net::SecurityProtocolType. Перечисляет типы протоколов безопасности в C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /ru/cpp/system.net/securityprotocoltype/
 ---
 ## SecurityProtocolType enum
@@ -20,7 +20,7 @@ enum class SecurityProtocolType
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| SystemDefault | 0 | Должно использоваться значение системы по умолчанию. |
+| SystemDefault | 0 | Необходимо использовать значение системы по умолчанию. |
 | Ssl3 | 48 | Протокол SSL 3.0. |
 | Tls | 192 | Протокол TLS 1.0. |
 | Tls11 | 768 | Протокол TLS 1.1. |

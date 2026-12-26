@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_ConnectionGroupName(System::String value) 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Имя группы соединений для установки. |
+| value | System::String | Имя группы соединений для установки. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::RegionInfo::get_ThreeLetterISORegionName метод"
 linktitle: "get_ThreeLetterISORegionName"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::RegionInfo::get_ThreeLetterISORegionName метод. Получает 3‑буквенный код региона ISO в C++."
+description: "System::Globalization::RegionInfo::get_ThreeLetterISORegionName метод. Получает 3-буквенный ISO-код региона в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.globalization/regioninfo/get_threeletterisoregionname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/regioninfo/get_threeletterisoregionname/
 ## RegionInfo::get_ThreeLetterISORegionName method
 
 
-Получает трёхбуквенный ISO-код региона.
+Получает трехбуквенный ISO-код региона.
 
 ```cpp
 virtual String System::Globalization::RegionInfo::get_ThreeLetterISORegionName() const

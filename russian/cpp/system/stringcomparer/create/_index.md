@@ -2,7 +2,7 @@
 title: "метод System::StringComparer::Create"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "метод System::StringComparer::Create. Создаёт сравниватель, специфичный для культуры, в C++."
+description: "метод System::StringComparer::Create. Создаёт сравниватель для конкретной культуры в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/stringcomparer/create/

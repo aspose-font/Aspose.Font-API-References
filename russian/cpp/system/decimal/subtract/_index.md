@@ -1,6 +1,6 @@
 ---
 title: "System::Decimal::Subtract метод"
-linktitle: "Вычитание"
+linktitle: "Вычесть"
 second_title: "Aspose.Font для C++"
 description: "System::Decimal::Subtract метод. Вычитает одно указанное значение Decimal из другого в C++."
 type: docs
@@ -28,7 +28,6 @@ static Decimal System::Decimal::Subtract(const Decimal &d1, const Decimal &d2)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

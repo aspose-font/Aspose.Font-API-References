@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BufferedStream::BufferedStream конструктор"
+title: "Конструктор System::IO::BufferedStream::BufferedStream"
 linktitle: "BufferedStream"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BufferedStream::BufferedStream конструктор. Создаёт объект BufferedStream, который оборачивает указанный поток и использует буфер длиной 4096 байт в C++."
+description: "Конструктор System::IO::BufferedStream::BufferedStream. Создаёт объект BufferedStream, который оборачивает указанный поток и использует буфер длиной 4096 байт в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/bufferedstream/bufferedstream/

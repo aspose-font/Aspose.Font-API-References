@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetRawBytes метод"
+title: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::GetRawBytes"
 linktitle: "GetRawBytes"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::GetRawBytes метод. Получает все байты структуры CFF INDEX в C++."
+description: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::GetRawBytes. Получает все байты структуры CFF INDEX в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.cffdataproviders/nameindexdataprovider/getrawbytes/

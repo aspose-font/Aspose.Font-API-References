@@ -20,7 +20,7 @@ enum class GlyphState
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Success | 0 | [Glyph](../glyph/) был успешно разобран. |
+| Success | 0 | [Glyph](../glyph/) успешно разобран. |
 | ParsedWithErrors | 1 | [Glyph](../glyph/) был разобран с ошибками. |
 
 ## См. также

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaders::AddHeaders метод"
 linktitle: "AddHeaders"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaders::AddHeaders метод. Объединяет указанный экземпляр класса HttpHeaders с текущим в C++."
+description: "System::Net::Http::Headers::HttpHeaders::AddHeaders method. Объединяет указанный экземпляр класса HttpHeaders с текущим в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http.headers/httpheaders/addheaders/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/httpheaders/addheaders/
 ## HttpHeaders::AddHeaders method
 
 
-Объединяет указанный экземпляр класса HttpHeaders с текущим.
+Объединяет указанный экземпляр HttpHeaders-класса с текущим.
 
 ```cpp
 virtual void System::Net::Http::Headers::HttpHeaders::AddHeaders(System::SharedPtr<HttpHeaders> sourceHeaders)
@@ -19,12 +19,11 @@ virtual void System::Net::Http::Headers::HttpHeaders::AddHeaders(System::SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sourceHeaders | System::SharedPtr\<HttpHeaders\> | Экземпляр класса HttpHeaders, из которого будут добавлены заголовки. |
+| sourceHeaders | System::SharedPtr\<HttpHeaders\> | Экземпляр класса HttpHeaders, из которого будут добавляться заголовки. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpHeaders](../)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

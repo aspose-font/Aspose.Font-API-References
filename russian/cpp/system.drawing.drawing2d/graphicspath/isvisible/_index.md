@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::IsVisible метод"
+title: "System::Drawing::Drawing2D::GraphicsPath::IsVisible method"
 linktitle: "IsVisible"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::IsVisible метод. Определяет, находится ли указанная точка внутри пути, представленного текущим объектом в C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::IsVisible method. Определяет, содержится ли указанная точка внутри пути, представленного текущим объектом в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/isvisible/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/isvisible/
 ## GraphicsPath::IsVisible(const PointF\&) method
 
 
-Определяет, находится ли указанная точка внутри пути, представленного текущим объектом.
+Определяет, содержится ли указанная точка внутри пути, представляемого текущим объектом.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
@@ -30,7 +30,7 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(const PointF &point)
 ## GraphicsPath::IsVisible(float, float) method
 
 
-Определяет, находится ли указанная точка внутри пути, представленного текущим объектом.
+Определяет, содержится ли указанная точка внутри пути, представляемого текущим объектом.
 
 ```cpp
 bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)
@@ -39,8 +39,8 @@ bool System::Drawing::Drawing2D::GraphicsPath::IsVisible(float x, float y)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | float | Координата X проверяемой точки |
-| y | float | Координата Y проверяемой точки |
+| x | float | X-координата точки для проверки |
+| y | float | Y-координата точки для проверки |
 
 ## См. также
 

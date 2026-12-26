@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод operator!= класса в C++."
+description: "Как использовать метод operator!= класса  в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system.security.cryptography/operator!=/

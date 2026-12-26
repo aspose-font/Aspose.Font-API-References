@@ -1,16 +1,16 @@
 ---
-title: "Класс System::Collections::IEnumeratorImplValueType"
+title: "System::Collections::IEnumeratorImplValueType class"
 linktitle: "IEnumeratorImplValueType"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::IEnumeratorImplValueType. Обёртка, создающая негeneric-реализацию IEnumerator над generic-итератором IEnumeratorImplRefType — обёртка для типовых значений в C++."
+description: "Класс System::Collections::IEnumeratorImplValueType. Обёртка, создающая неабобщённую реализацию IEnumerator поверх обобщённого итератора IEnumeratorImplRefType — обёртка для типов‑значений в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/system.collections/ienumeratorimplvaluetype/
 ---
 ## IEnumeratorImplValueType class
 
 
-Обёртка, создающая негeneric-реализацию [IEnumerator](../ienumerator/) над generic-итератором [IEnumeratorImplRefType](../ienumeratorimplreftype/) — обёртка для типовых значений.
+Обёртка, создающая неабобщённую реализацию [IEnumerator](../ienumerator/) поверх обобщённого итератора [IEnumeratorImplRefType](../ienumeratorimplreftype/) — обёртка для типов‑значений.
 
 ```cpp
 template<typename T>class IEnumeratorImplValueType : public System::Collections::IEnumerator

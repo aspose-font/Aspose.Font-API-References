@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::get_IsDefault"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+title: "System::Xml::XmlReader::get_IsDefault метод"
+linktitle: "get_IsDefault"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::get_IsDefault. При переопределении в производном классе возвращает значение, указывающее, является ли текущий узел атрибутом, сгенерированным из значения по умолчанию, определённого в DTD или схеме, в C++."
+description: "System::Xml::XmlReader::get_IsDefault метод. При переопределении в производном классе получает значение, указывающее, является ли текущий узел атрибутом, сгенерированным из значения по умолчанию, определённого в DTD или схеме, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml/xmlreader/get_isdefault/

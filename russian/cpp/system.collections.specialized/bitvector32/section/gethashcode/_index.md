@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/bitvector32/section/gethashcode/
 ## Section::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int32_t System::Collections::Specialized::BitVector32::Section::GetHashCode() const

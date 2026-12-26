@@ -2,7 +2,7 @@
 title: "Метод System::Collections::Generic::ListPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::ListPtr::operator[]. Метод доступа в C++."
+description: "Метод System::Collections::Generic::ListPtr::operator[]. Аксессор в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/listptr/operator[]/
@@ -19,7 +19,7 @@ std::vector<T>::reference System::Collections::Generic::ListPtr<T>::operator[](i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| idx | int | Индекс для доступа к элементу. |
+| idx | int | [Index](../../../system/index/) для доступа к элементу. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ std::vector<T>::const_reference System::Collections::Generic::ListPtr<T>::operat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| idx | int | Индекс для доступа к элементу. |
+| idx | int | [Index](../../../system/index/) для доступа к элементу. |
 
 ### ReturnValue
 

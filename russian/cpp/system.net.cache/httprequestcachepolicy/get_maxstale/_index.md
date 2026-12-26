@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::get_MaxStale method"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_MaxStale метод"
 linktitle: "get_MaxStale"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::get_MaxStale method. Возвращает максимальное значение устаревания, разрешённое для ресурса в C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_MaxStale метод. Возвращает максимальное значение устаревания, разрешённое для ресурса в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_maxstale/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_maxstale/
 ## HttpRequestCachePolicy::get_MaxStale method
 
 
-Получает максимальное значение устаревания, разрешённое для ресурса.
+Возвращает максимальное значение устаревания, разрешённое для ресурса.
 
 ```cpp
 TimeSpan System::Net::Cache::HttpRequestCachePolicy::get_MaxStale() const

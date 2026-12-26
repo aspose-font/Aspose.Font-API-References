@@ -2,7 +2,7 @@
 title: "System::IO::Path::HasExtension метод"
 linktitle: "HasExtension"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::HasExtension метод. Определяет, указывает ли указанный путь на файл с расширением, в C++."
+description: "System::IO::Path::HasExtension метод. Определяет, указывает ли указанный путь на файл с расширением в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.io/path/hasextension/
@@ -19,11 +19,11 @@ static bool System::IO::Path::HasExtension(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь для проверки |
+| path | const String\& | Путь для проверки |
 
 ### ReturnValue
 
-True если **path** указывает на файл с расширением, иначе — false
+True, если **path** указывает на файл с расширением, иначе — false
 
 ## См. также
 

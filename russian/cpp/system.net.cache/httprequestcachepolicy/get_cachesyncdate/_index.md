@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate method"
+title: "System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate метод"
 linktitle: "get_CacheSyncDate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate method. Возвращает время, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены в C++."
+description: "System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate метод. Возвращает время, когда ресурсы, хранящиеся в кэше, должны быть переоценены в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_cachesyncdate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.cache/httprequestcachepolicy/get_cachesyncdate/
 ## HttpRequestCachePolicy::get_CacheSyncDate method
 
 
-Получает время, когда ресурсы, хранящиеся в кэше, должны быть переоценены.
+Возвращает время, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены.
 
 ```cpp
 DateTime System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate() const
@@ -19,7 +19,7 @@ DateTime System::Net::Cache::HttpRequestCachePolicy::get_CacheSyncDate() const
 
 ### ReturnValue
 
-Время, когда ресурсы, хранящиеся в кэше, должны быть переоценены.
+Время, когда ресурсы, хранящиеся в кэше, должны быть повторно проверены.
 
 ## См. также
 

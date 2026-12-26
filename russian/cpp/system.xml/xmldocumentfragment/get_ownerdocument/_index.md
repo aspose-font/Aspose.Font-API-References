@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentFragment::get_OwnerDocument метод"
+title: "Метод System::Xml::XmlDocumentFragment::get_OwnerDocument"
 linktitle: "get_OwnerDocument"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocumentFragment::get_OwnerDocument метод. Возвращает XmlDocument, к которому принадлежит этот узел в C++."
+description: "Метод System::Xml::XmlDocumentFragment::get_OwnerDocument. Возвращает XmlDocument, к которому принадлежит этот узел, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmldocumentfragment/get_ownerdocument/

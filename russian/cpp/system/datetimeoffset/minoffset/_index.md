@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MinOffset поле"
+title: "Поле System::DateTimeOffset::MinOffset"
 linktitle: "MinOffset"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::MinOffset поле. Получает минимальное смещение в тиках в C++."
+description: "Поле System::DateTimeOffset::MinOffset. Возвращает минимальное смещение в тиках в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system/datetimeoffset/minoffset/

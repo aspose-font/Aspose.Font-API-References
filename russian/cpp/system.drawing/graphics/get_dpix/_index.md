@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_DpiX метод"
 linktitle: "get_DpiX"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::get_DpiX метод. Возвращает горизонтальное разрешение в C++."
+description: "Метод System::Drawing::Graphics::get_DpiX. Возвращает горизонтальное разрешение в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/system.drawing/graphics/get_dpix/

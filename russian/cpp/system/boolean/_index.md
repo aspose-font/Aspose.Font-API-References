@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Boolean"
-linktitle: "Boolean"
+title: "System::Boolean class"
+linktitle: "Булево"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Boolean. Класс, который хранит статические члены типа System.Boolean .Net в C++."
+description: "System::Boolean class. Класс, который хранит статические члены типа System.Boolean .Net в C++."
 type: docs
-weight: 600
+weight: 800
 url: /ru/cpp/system/boolean/
 ---
 ## Boolean class
@@ -26,8 +26,8 @@ class Boolean
 
 | Поле | Описание |
 | --- | --- |
-| static [FalseString](./falsestring/) | [String](../string/) представление логического значения 'false'. |
-| static [TrueString](./truestring/) | [String](../string/) представление логического значения 'true'. |
+| static [FalseString](./falsestring/) | Представление булевого значения 'false' в виде [String](../string/). |
+| static [TrueString](./truestring/) | Представление булевого значения 'true' в виде [String](../string/). |
 ## Примечания
 
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Net::TransportType enum"
+title: "Перечисление System::Net::TransportType"
 linktitle: "TransportType"
 second_title: "Aspose.Font для C++"
 description: "Перечисление System::Net::TransportType. Определяет тип транспорта, разрешённый для сокета в C++."
 type: docs
-weight: 4800
+weight: 4900
 url: /ru/cpp/system.net/transporttype/
 ---
 ## TransportType enum

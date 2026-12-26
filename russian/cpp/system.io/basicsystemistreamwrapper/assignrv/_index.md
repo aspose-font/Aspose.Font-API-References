@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::BasicSystemIStreamWrapper::AssignRV"
+title: "System::IO::BasicSystemIStreamWrapper::AssignRV метод"
 linktitle: "AssignRV"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::BasicSystemIStreamWrapper::AssignRV. Используется в конструкторе перемещения и операторе перемещения присваивания для сброса указателей и вызова swap() в C++."
+description: "System::IO::BasicSystemIStreamWrapper::AssignRV метод. Используется в конструкторе перемещения и операторе перемещения присваивания для сброса указателей и вызова swap() в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/basicsystemistreamwrapper/assignrv/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicsystemistreamwrapper/assignrv/
 ## BasicSystemIStreamWrapper::AssignRV method
 
 
-Используется в конструкторе перемещения и операторе перемещающего присваивания для сброса указателей и вызова [swap()](../swap/).
+Используется в конструкторе перемещения и операторе перемещения для сброса указателей и вызова [swap()](../swap/).
 
 ```cpp
 void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::AssignRV(BasicSystemIStreamWrapper &&right)
@@ -23,7 +23,6 @@ void System::IO::BasicSystemIStreamWrapper<Elem, Traits>::AssignRV(BasicSystemIS
 
 ## См. также
 
-* Class [BasicSystemIStreamWrapper](../)
 * Class [BasicSystemIStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

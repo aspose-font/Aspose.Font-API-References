@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Region::~Region"
+title: "System::Drawing::Region::~Region метод"
 linktitle: "~Region"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Region::~Region метод. Деструктор в C++."

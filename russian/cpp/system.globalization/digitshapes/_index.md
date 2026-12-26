@@ -2,7 +2,7 @@
 title: "System::Globalization::DigitShapes enum"
 linktitle: "DigitShapes"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DigitShapes enum. Указывает отображение цифр в C++."
+description: "System::Globalization::DigitShapes enum. Определяет отображение цифр в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.globalization/digitshapes/
@@ -21,7 +21,7 @@ enum class DigitShapes : int32_t
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | Context | 0 | Форма цифры зависит от предыдущего текста. |
-| Нет | 1 | Форма цифры не изменяется. |
+| None | 1 | Форма цифры не изменяется. |
 | NativeNational | 2 | ASCII-цифры 0..9 заменяются национальными цифрами. |
 
 ## См. также

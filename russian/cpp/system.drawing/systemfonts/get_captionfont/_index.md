@@ -1,8 +1,8 @@
 ---
-title: "метод System::Drawing::SystemFonts::get_CaptionFont"
+title: "Метод System::Drawing::SystemFonts::get_CaptionFont"
 linktitle: "get_CaptionFont"
 second_title: "Aspose.Font для C++"
-description: "метод System::Drawing::SystemFonts::get_CaptionFont. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::SystemFonts::get_CaptionFont. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/systemfonts/get_captionfont/

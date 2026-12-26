@@ -2,7 +2,7 @@
 title: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious метод"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious метод. Перемещает к предыдущему символу в C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::MovePrevious метод. Перемещается к предыдущему символу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/decoderexceptionfallbackbuffer/moveprevious/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderexceptionfallbackbuffer/moveprevious/
 ## DecoderExceptionFallbackBuffer::MovePrevious method
 
 
-Переходит к предыдущему символу.
+Перемещается к предыдущему символу.
 
 ```cpp
 virtual bool System::Text::DecoderExceptionFallbackBuffer::MovePrevious() override

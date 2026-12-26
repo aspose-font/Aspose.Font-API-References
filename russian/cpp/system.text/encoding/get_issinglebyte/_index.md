@@ -19,7 +19,7 @@ virtual bool System::Text::Encoding::get_IsSingleByte()
 
 ### ReturnValue
 
-True, если один символ кодируется в один байт, иначе false.
+True если один символ кодируется в один байт, false в противном случае.
 
 ## См. также
 

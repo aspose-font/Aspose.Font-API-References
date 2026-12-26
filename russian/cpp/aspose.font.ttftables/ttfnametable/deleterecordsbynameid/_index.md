@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId method"
 linktitle: "DeleteRecordsByNameId"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId метод. Удаляет все записи, связанные с переданным параметром nameId, в C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecordsByNameId method. Удаляет все записи, связанные с переданным параметром nameId, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttftables/ttfnametable/deleterecordsbynameid/

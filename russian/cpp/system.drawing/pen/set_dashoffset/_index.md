@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::set_DashOffset"
+title: "System::Drawing::Pen::set_DashOffset метод"
 linktitle: "set_DashOffset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::set_DashOffset. Устанавливает расстояние от начала линии до начала шаблона штриха в C++."
+description: "System::Drawing::Pen::set_DashOffset метод. Устанавливает расстояние от начала линии до начала шаблона штриха в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.drawing/pen/set_dashoffset/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_DashOffset(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

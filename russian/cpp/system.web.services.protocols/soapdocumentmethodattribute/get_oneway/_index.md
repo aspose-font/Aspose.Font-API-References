@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_onewa
 ## SoapDocumentMethodAttribute::get_OneWay method
 
 
-Получает значение, указывающее, не ждёт ли клиент завершения обработки метода сервером.
+Получает значение, указывающее, ожидает ли клиент завершения обработки метода сервером.
 
 ```cpp
 bool System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_OneWay()

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings метод"
 linktitle: "set_CompilationSettings"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings метод. Устанавливает XmlSchemaCompilationSettings для XmlSchemaSet в C++."
+description: "System::Xml::Schema::XmlSchemaSet::set_CompilationSettings метод. Устанавливает XmlSchemaCompilationSettings для XmlSchemaSet на C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml.schema/xmlschemaset/set_compilationsettings/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSet::set_CompilationSettings(const SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaCompilationSettings\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaCompilationSettings\>\& | Значение для установки. |
 
 ## См. также
 

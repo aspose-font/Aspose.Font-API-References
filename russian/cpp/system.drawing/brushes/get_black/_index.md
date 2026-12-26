@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_black/
 ## Brushes::get_Black method
 
 
-Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF000000.
+Возвращает сплошной цвет заливки с шестнадцатеричным значением #FF000000.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Black()

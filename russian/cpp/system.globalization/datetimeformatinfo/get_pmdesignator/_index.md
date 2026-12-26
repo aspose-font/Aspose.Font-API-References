@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_PMDesignator метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::get_PMDesignator"
 linktitle: "get_PMDesignator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_PMDesignator метод. Получает обозначение PM в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::get_PMDesignator. Получает обозначение PM в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_pmdesignator/

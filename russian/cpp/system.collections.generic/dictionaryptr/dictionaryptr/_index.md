@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Collections::Generic::DictionaryPtr::DictionaryPtr"
+title: "System::Collections::Generic::DictionaryPtr::DictionaryPtr конструктор"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::DictionaryPtr::DictionaryPtr. Инициализирует нулевой указатель в C++."
+description: "System::Collections::Generic::DictionaryPtr::DictionaryPtr конструктор. Инициализирует нулевой указатель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/dictionaryptr/dictionaryptr/

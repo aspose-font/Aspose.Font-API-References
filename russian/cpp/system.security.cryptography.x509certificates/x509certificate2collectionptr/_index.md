@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr класс"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr class"
 linktitle: "X509Certificate2CollectionPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr класс. Указатель на коллекцию сертификатов X509. Этот тип является указателем для управления удалением других объектов. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2CollectionPtr class. Указатель на коллекцию сертификатов X509. Этот тип представляет собой указатель для управления удалением другого объекта. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
 type: docs
-weight: 600
+weight: 900
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2collectionptr/
 ---
 ## X509Certificate2CollectionPtr class
 
 
-Указатель на коллекцию X509‑сертификатов. Этот тип представляет собой указатель для управления удалением другого объекта. Его следует размещать в стеке и передавать в функции либо по значению, либо по константной ссылке.
+Указатель на коллекцию сертификатов X509. Этот тип является указателем для управления удалением другого объекта. Его следует размещать в стеке и передавать в функции либо по значению, либо по константной ссылке.
 
 ```cpp
 class X509Certificate2CollectionPtr : public System::SmartPtr<T0>

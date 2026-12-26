@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IDictionary::TryGetValue"
+title: "System::Collections::Generic::IDictionary::TryGetValue метод"
 linktitle: "TryGetValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IDictionary::TryGetValue. Ищет значение и возвращает его, если найдено, в C++."
+description: "System::Collections::Generic::IDictionary::TryGetValue метод. Ищет значение и извлекает его, если найдено, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.collections.generic/idictionary/trygetvalue/
@@ -19,12 +19,12 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::TryGetValu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для поиска. |
-| значение | TValue\& | Ссылка, в которую сохраняется полученное значение. |
+| key | const TKey\& | Ключ для поиска. |
+| value | TValue\& | Ссылка для сохранения полученного значения. |
 
 ### ReturnValue
 
-True, если значение найдено и получено, иначе false.
+True, если значение найдено и получено, false в противном случае.
 
 ## См. также
 

@@ -33,7 +33,6 @@ template<typename Q> SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr<Q
 
 * Typedef [SmartPtr_](../smartptr_/)
 * Class [SmartPtr](../)
-* Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SmartPtr::operator=(const SmartPtr_\&) method
@@ -63,7 +62,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(const SmartPtr_ &x)
 ## SmartPtr::operator=(Pointee_ *) method
 
 
-Присваивает необработанный указатель объекту [SmartPtr](../).
+Присваивает неуправляемый указатель объекту [SmartPtr](../).
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(Pointee_ *p)
@@ -88,7 +87,7 @@ SmartPtr_ & System::SmartPtr<T>::operator=(Pointee_ *p)
 ## SmartPtr::operator=(SmartPtr_\&&) method
 
 
-Перемещающее присваивание объекта [SmartPtr](../). x становится непригодным к использованию.
+Выполняет перемещающее присваивание объекту [SmartPtr](../). x становится непригодным.
 
 ```cpp
 SmartPtr_ & System::SmartPtr<T>::operator=(SmartPtr_ &&x) noexcept

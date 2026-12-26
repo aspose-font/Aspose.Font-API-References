@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IList::IndexOf"
+title: "System::Collections::IList::IndexOf метод"
 linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IList::IndexOf. Возвращает первый индекс указанного элемента в C++."
+description: "System::Collections::IList::IndexOf метод. Получает первый индекс указанного элемента в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections/ilist/indexof/
@@ -19,7 +19,7 @@ virtual int System::Collections::IList::IndexOf(SharedPtr<System::Object> item) 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для поиска. |
+| item | SharedPtr\<System::Object\> | Элемент для поиска. |
 
 ### ReturnValue
 

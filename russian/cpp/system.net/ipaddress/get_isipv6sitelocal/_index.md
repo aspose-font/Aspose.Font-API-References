@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/get_isipv6sitelocal/
 ## IPAddress::get_IsIPv6SiteLocal method
 
 
-Возвращает значение, указывающее, является ли адрес site‑local адресом IPv6.
+Возвращает значение, указывающее, является ли адрес локальным IPv6‑адресом site‑local.
 
 ```cpp
 bool System::Net::IPAddress::get_IsIPv6SiteLocal()

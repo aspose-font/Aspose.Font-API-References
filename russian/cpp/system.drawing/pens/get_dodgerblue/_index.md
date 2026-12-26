@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DodgerBlue метод"
+title: "System::Drawing::Pens::get_DodgerBlue method"
 linktitle: "get_DodgerBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_DodgerBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF1E90FF в C++."
+description: "System::Drawing::Pens::get_DodgerBlue method. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF1E90FF в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.drawing/pens/get_dodgerblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_dodgerblue/
 ## Pens::get_DodgerBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF1E90FF.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF1E90FF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DodgerBlue()

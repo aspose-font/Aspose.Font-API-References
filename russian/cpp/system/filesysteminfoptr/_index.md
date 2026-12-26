@@ -1,16 +1,16 @@
 ---
-title: "typedef System::FileSystemInfoPtr"
+title: "System::FileSystemInfoPtr typedef"
 linktitle: "FileSystemInfoPtr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::FileSystemInfoPtr. Псевдоним для умного указателя, указывающего на экземпляр класса System::IO::FileSystemInfo в C++."
+description: "System::FileSystemInfoPtr typedef. Псевдоним для умного указателя, указывающего на экземпляр класса System::IO::FileSystemInfo в C++."
 type: docs
-weight: 12000
+weight: 13200
 url: /ru/cpp/system/filesysteminfoptr/
 ---
 ## FileSystemInfoPtr typedef
 
 
-Псевдоним для умного указателя, указывающего на экземпляр класса [System::IO::FileSystemInfo](../../system.io/filesysteminfo/).
+Псевдоним умного указателя, указывающего на экземпляр класса [System::IO::FileSystemInfo](../../system.io/filesysteminfo/).
 
 ```cpp
 typedef System::SmartPtr<System::IO::FileSystemInfo> System::FileSystemInfoPtr

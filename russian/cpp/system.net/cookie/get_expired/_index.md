@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_Expired метод"
 linktitle: "get_Expired"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::get_Expired метод. Получает значение, указывающее, истёк ли cookie в C++."
+description: "System::Net::Cookie::get_Expired метод. Получает значение, указывающее, истёк ли cookie, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net/cookie/get_expired/

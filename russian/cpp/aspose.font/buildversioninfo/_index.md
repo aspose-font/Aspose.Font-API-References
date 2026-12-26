@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::BuildVersionInfo класс"
+title: "Класс Aspose::Font::BuildVersionInfo"
 linktitle: "BuildVersionInfo"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::BuildVersionInfo класс. Предоставляет информацию о текущем названии продукта и его версии в C++."
+description: "Класс Aspose::Font::BuildVersionInfo. Предоставляет информацию о текущем названии продукта и его версии на C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/buildversioninfo/

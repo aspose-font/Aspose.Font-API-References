@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::get_SignatureLength метод"
+title: "Метод System::Security::Cryptography::Xml::SignedXml::get_SignatureLength"
 linktitle: "get_SignatureLength"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_SignatureLength класса System::Security::Cryptography::Xml::SignedXml в C++."

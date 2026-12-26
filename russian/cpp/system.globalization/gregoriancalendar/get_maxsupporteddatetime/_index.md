@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::GregorianCalendar::get_MaxSupportedDateTime"
+title: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime метод"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::GregorianCalendar::get_MaxSupportedDateTime. Максимальная точка во времени, поддерживаемая календарем, в C++."
+description: "System::Globalization::GregorianCalendar::get_MaxSupportedDateTime метод. Максимальная точка во времени, поддерживаемая календарем, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/gregoriancalendar/get_maxsupporteddatetime/

@@ -1,8 +1,8 @@
 ---
 title: "System::Text::StringBuilder::Append метод"
-linktitle: "Добавить"
+linktitle: "Добавить в конец"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::Append метод. Добавляет символ в построитель в C++."
+description: "System::Text::StringBuilder::Append метод. Добавляет символ в builder в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/stringbuilder/append/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/stringbuilder/append/
 ## StringBuilder::Append(char_t) method
 
 
-Добавляет символ в builder.
+Добавляет символ в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(char_t c)
@@ -28,13 +28,12 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c)
 ## См. также
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(char_t, int) method
 
 
-Добавляет символы в builder.
+Добавляет символы в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
@@ -53,13 +52,12 @@ StringBuilder * System::Text::StringBuilder::Append(char_t c, int count)
 ## См. также
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&) method
 
 
-Добавляет массив символов в builder.
+Добавляет массив символов в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
@@ -76,7 +74,6 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -84,7 +81,7 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr)
 ## StringBuilder::Append(const ArrayPtr\<char_t\>\&, int, int) method
 
 
-Добавляет срез массива символов в builder.
+Добавляет срез массива символов в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr, int startIndex, int charCount)
@@ -103,7 +100,6 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -111,7 +107,7 @@ StringBuilder * System::Text::StringBuilder::Append(const ArrayPtr<char_t> &arr,
 ## StringBuilder::Append(const SharedPtr\<StringBuilder\>\&) method
 
 
-Добавляет содержимое builder в builder.
+Добавляет содержимое построителя в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilder> &builder)
@@ -120,7 +116,7 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| построитель | const SharedPtr\<StringBuilder\>\& | Построитель, из которого добавлять содержимое. |
+| builder | const SharedPtr\<StringBuilder\>\& | Builder, из которого добавлять содержимое. |
 
 ### ReturnValue
 
@@ -128,7 +124,6 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -136,7 +131,7 @@ StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<StringBuilde
 ## StringBuilder::Append(const SharedPtr\<T\>\&) method
 
 
-Добавляет строковое представление объекта в builder.
+Добавляет строковое представление объекта в построитель.
 
 ```cpp
 template<class T> StringBuilder * System::Text::StringBuilder::Append(const SharedPtr<T> &obj)
@@ -157,7 +152,6 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -165,7 +159,7 @@ template<class T> StringBuilder * System::Text::StringBuilder::Append(const Shar
 ## StringBuilder::Append(const String\&) method
 
 
-Добавляет строку в builder.
+Добавляет строку в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str)
@@ -182,7 +176,6 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -190,7 +183,7 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str)
 ## StringBuilder::Append(const String\&, int, int) method
 
 
-Добавляет срез строки в builder.
+Добавляет срез строки в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(const String &str, int startIndex, int charCount)
@@ -209,7 +202,6 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
@@ -217,7 +209,7 @@ StringBuilder * System::Text::StringBuilder::Append(const String &str, int start
 ## StringBuilder::Append(double) method
 
 
-Добавляет значение с плавающей точкой в builder.
+Добавляет значение с плавающей точкой в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(double df)
@@ -234,7 +226,6 @@ StringBuilder * System::Text::StringBuilder::Append(double df)
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -263,13 +254,12 @@ template<class E> std::enable_if<std::is_enum<E>::value, StringBuilder *>::type 
 ## См. также
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(float) method
 
 
-Добавляет значение с плавающей точкой в builder.
+Добавляет значение с плавающей точкой в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(float f)
@@ -287,13 +277,12 @@ StringBuilder * System::Text::StringBuilder::Append(float f)
 ## См. также
 
 * Class [StringBuilder](../)
-* Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
 ## StringBuilder::Append(int) method
 
 
-Добавляет целочисленное значение в builder.
+Добавляет целочисленное значение в построитель.
 
 ```cpp
 StringBuilder * System::Text::StringBuilder::Append(int i)
@@ -310,7 +299,6 @@ StringBuilder * System::Text::StringBuilder::Append(int i)
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -330,7 +318,7 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | T | Значение для сериализации и добавления. |
+| value | T | Значение для сериализации и добавления. |
 
 ### ReturnValue
 
@@ -338,7 +326,6 @@ template<typename T> std::enable_if<std::is_arithmetic<T>::value, StringBuilder 
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

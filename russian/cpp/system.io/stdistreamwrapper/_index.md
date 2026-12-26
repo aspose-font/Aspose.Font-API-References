@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/stdistreamwrapper/
 Специализации [BasicSTDIStreamWrapper](../basicstdistreamwrapper/) для символьных типов char.
 
 ```cpp
-using System::IO::STDIStreamWrapper =  BasicSTDIStreamWrapper<std::istream>
+using System::IO::STDIStreamWrapper = BasicSTDIStreamWrapper<std::istream>
 ```
 
 ## См. также

@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttributeGroup::set_AnyAttribute(const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
 
 ## См. также
 

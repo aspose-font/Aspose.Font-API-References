@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::DynamicWeakPtr constructor"
+title: "System::DynamicWeakPtr::DynamicWeakPtr конструктор"
 linktitle: "DynamicWeakPtr"
 second_title: "Aspose.Font для C++"
-description: "System::DynamicWeakPtr::DynamicWeakPtr constructor. Копирующий конструктор умного указателя в C++."
+description: "Конструктор System::DynamicWeakPtr::DynamicWeakPtr. Копирующее конструирование умного указателя в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/dynamicweakptr/dynamicweakptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/dynamicweakptr/dynamicweakptr/
 ## DynamicWeakPtr::DynamicWeakPtr(const DynamicWeakPtr_\&) constructor
 
 
-Копирующе-конструирует smart pointer.
+Копирующий конструктор умного указателя.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWeakPtr_ &ptr)
@@ -19,7 +19,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | const DynamicWeakPtr_\& | Умный указатель для копирования информации указываемого объекта. |
+| ptr | const DynamicWeakPtr_\& | Умный указатель, из которого копируется информация о pointee. |
 
 ## См. также
 
@@ -30,7 +30,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const DynamicWea
 ## DynamicWeakPtr::DynamicWeakPtr(const SmartPtr\<Q\>\&) constructor
 
 
-Копирующе-конструирует smart pointer.
+Копирующий конструктор умного указателя.
 
 ```cpp
 template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr<Q> &x)
@@ -43,18 +43,17 @@ template<class Q> System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | Умный указатель для копирования информации указываемого объекта. |
+| x | const SmartPtr\<Q\>\& | Умный указатель, из которого копируется информация о pointee. |
 
 ## См. также
 
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::DynamicWeakPtr(const SmartPtr_\&) constructor
 
 
-Копирующе-конструирует smart pointer.
+Копирующий конструктор умного указателя.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ &ptr)
@@ -63,7 +62,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | const SmartPtr_\& | Умный указатель для копирования информации указываемого объекта. |
+| ptr | const SmartPtr_\& | Умный указатель, из которого копируется информация о pointee. |
 
 ## См. также
 
@@ -74,7 +73,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(const SmartPtr_ 
 ## DynamicWeakPtr::DynamicWeakPtr(Pointee_ *) constructor
 
 
-Создает smart pointer, указывающий на заданный объект.
+Создаёт умный указатель, указывающий на заданный объект.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(Pointee_ *object)
@@ -94,7 +93,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(Pointee_ *object
 ## DynamicWeakPtr::DynamicWeakPtr(SmartPtr_\&&) constructor
 
 
-Перемещающе-конструирует smart pointer.
+Перемещающий конструктор умного указателя.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
@@ -103,7 +102,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Умный указатель для перемещения информации указываемого объекта. Становится непригодным после вызова. |
+| x | SmartPtr_\&& | Умный указатель, из которого перемещается информация о pointee. Становится непригодным после вызова. |
 
 ## См. также
 
@@ -114,7 +113,7 @@ System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(SmartPtr_ &&x)
 ## DynamicWeakPtr::DynamicWeakPtr(std::nullptr_t) constructor
 
 
-Создает null smart pointer.
+Создаёт нулевой умный указатель.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::DynamicWeakPtr(std::nullptr_t=nullptr)

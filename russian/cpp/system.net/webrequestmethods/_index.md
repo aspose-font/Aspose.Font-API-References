@@ -4,7 +4,7 @@ linktitle: "WebRequestMethods"
 second_title: "Aspose.Font для C++"
 description: "Класс System::Net::WebRequestMethods. Представляет строковые константы веб‑запросов в C++."
 type: docs
-weight: 3900
+weight: 4000
 url: /ru/cpp/system.net/webrequestmethods/
 ---
 ## WebRequestMethods class

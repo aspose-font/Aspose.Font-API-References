@@ -1,8 +1,8 @@
 ---
-title: "System::Object::Is method"
+title: "Метод System::Object::Is"
 linktitle: "Is"
 second_title: "Aspose.Font для C++"
-description: "System::Object::Is method. Проверяет, представляет ли объект экземпляр типа, описанного targetType. Аналог оператора C# ''is'' в C++."
+description: "Метод System::Object::Is. Проверяет, представляет ли объект экземпляр типа, описанного targetType. Аналог оператора C# ''is'' в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/object/is/
@@ -19,7 +19,7 @@ virtual bool System::Object::Is(const TypeInfo &targetType) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| targetType | const TypeInfo\& | [TypeInfo](../../typeinfo/) структура, описывающая тип, против которого проверяется текущий объект. |
+| targetType | const TypeInfo\& | Структура [TypeInfo](../../typeinfo/) описывающая тип, с которым сравнивается текущий объект. |
 
 ### ReturnValue
 

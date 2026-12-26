@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF7Encoding::GetChars"
+title: "System::Text::UTF7Encoding::GetChars метод"
 linktitle: "GetChars"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF7Encoding::GetChars. Получает символы, полученные в результате декодирования буфера байтов в C++."
+description: "System::Text::UTF7Encoding::GetChars метод. Получить символы, полученные в результате декодирования буфера байтов в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/utf7encoding/getchars/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/utf7encoding/getchars/
 ## UTF7Encoding::GetChars(ArrayPtr\<uint8_t\>) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes)
@@ -34,7 +34,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## UTF7Encoding::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 int System::Text::UTF7Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_index, int byte_count, ArrayPtr<char_t> chars, int char_index) override
@@ -62,7 +62,7 @@ int System::Text::UTF7Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_index
 ## UTF7Encoding::GetChars(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -88,7 +88,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## UTF7Encoding::GetChars(const uint8_t *, int, char_t *, int) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 int System::Text::UTF7Encoding::GetChars(const uint8_t *bytes, int byte_count, char_t *chars, int char_count) override

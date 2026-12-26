@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadValueChunk метод"
 linktitle: "ReadValueChunk"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadValueChunk метод. Считывает большие потоки текста, встроенные в XML‑документ, в C++."
+description: "System::Xml::XmlReader::ReadValueChunk метод. Считывает большие потоки текста, встроенные в XML‑документ в C++."
 type: docs
 weight: 7400
 url: /ru/cpp/system.xml/xmlreader/readvaluechunk/
@@ -19,7 +19,7 @@ virtual int32_t System::Xml::XmlReader::ReadValueChunk(ArrayPtr<char16_t> buffer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Массив символов, который служит буфером, в который записывается текстовое содержимое. Это значение не может быть **nullptr**. |
+| буфер | ArrayPtr\<char16_t\> | Массив символов, служащий буфером, в который записывается текстовое содержимое. Это значение не может быть **nullptr**. |
 | index | int32_t | Смещение внутри буфера, с которого [XmlReader](../) может начать копировать результаты. |
 | count | int32_t | Максимальное количество символов для копирования в буфер. Фактическое количество скопированных символов возвращается этим методом. |
 

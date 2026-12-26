@@ -2,7 +2,7 @@
 title: "System::Data::DataColumn::get_ColumnName метод"
 linktitle: "get_ColumnName"
 second_title: "Aspose.Font для C++"
-description: "System::Data::DataColumn::get_ColumnName метод. RTTI информация в C++."
+description: "System::Data::DataColumn::get_ColumnName метод. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data/datacolumn/get_columnname/

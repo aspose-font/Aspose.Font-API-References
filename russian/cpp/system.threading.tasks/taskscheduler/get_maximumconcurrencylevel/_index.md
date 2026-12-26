@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel method"
+title: "Метод System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel"
 linktitle: "get_MaximumConcurrencyLevel"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel method. Указывает максимальный уровень параллелизма, который этот TaskScheduler может поддерживать в C++."
+description: "Метод System::Threading::Tasks::TaskScheduler::get_MaximumConcurrencyLevel. Указывает максимальный уровень параллелизма, который этот TaskScheduler может поддерживать в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading.tasks/taskscheduler/get_maximumconcurrencylevel/

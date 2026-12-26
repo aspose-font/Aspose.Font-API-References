@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing method"
 linktitle: "set_UnsafeAuthenticatedConnectionSharing"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenticatedConnectionSharing. Устанавливает значение, указывающее, включено ли совместное использование соединения, когда клиент использует NTLM‑аутентификацию, в C++."
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_UnsafeAuthenti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

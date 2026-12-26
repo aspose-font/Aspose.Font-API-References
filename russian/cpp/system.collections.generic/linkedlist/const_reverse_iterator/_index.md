@@ -1,8 +1,8 @@
 ---
-title: "Типовое определение System::Collections::Generic::LinkedList::const_reverse_iterator"
+title: "System::Collections::Generic::LinkedList::const_reverse_iterator typedef"
 linktitle: "const_reverse_iterator"
 second_title: "Aspose.Font для C++"
-description: "Типовое определение System::Collections::Generic::LinkedList::const_reverse_iterator. Тип константного обратного итератора в C++."
+description: "System::Collections::Generic::LinkedList::const_reverse_iterator typedef. Тип константного обратного итератора в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.collections.generic/linkedlist/const_reverse_iterator/

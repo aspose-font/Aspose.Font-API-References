@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_springgreen/
 ## Color::get_SpringGreen method
 
 
-Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации #FF00FF7F.
+Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FF00FF7F.
 
 ```cpp
 static Color System::Drawing::Color::get_SpringGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SpringGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

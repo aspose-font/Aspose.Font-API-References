@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::RemoveParam метод"
+title: "Метод System::Xml::Xsl::XsltArgumentList::RemoveParam"
 linktitle: "RemoveParam"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltArgumentList::RemoveParam метод. Удаляет параметр из XsltArgumentList в C++."
+description: "Метод System::Xml::Xsl::XsltArgumentList::RemoveParam. Удаляет параметр из XsltArgumentList в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.xsl/xsltargumentlist/removeparam/
@@ -19,8 +19,8 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveParam(const String &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const String\& | Имя параметра для удаления. [XsltArgumentList](../) не проверяет, является ли переданное имя допустимым локальным именем; однако имя не может быть **nullptr**. |
-| namespaceUri | const String\& | URI пространства имён параметра для удаления. |
+| name | const String\& | Имя параметра, который нужно удалить. [XsltArgumentList](../) не проверяет, является ли переданное имя допустимым локальным именем; однако имя не может быть **nullptr**. |
+| namespaceUri | const String\& | URI пространства имён параметра, который нужно удалить. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::RemoveParam(const String &
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

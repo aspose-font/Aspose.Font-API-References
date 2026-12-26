@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::CancelEventArgs::CancelEventArgs конструктор"
+title: "Конструктор System::ComponentModel::CancelEventArgs::CancelEventArgs"
 linktitle: "CancelEventArgs"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::ComponentModel::CancelEventArgs::CancelEventArgs. Конструктор; устанавливает свойство Cancel в значение false в C++."
+description: "Конструктор System::ComponentModel::CancelEventArgs::CancelEventArgs. Конструктор; устанавливает свойство Cancel в false в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.componentmodel/canceleventargs/canceleventargs/

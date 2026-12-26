@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob"
+title: "метод System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob"
 linktitle: "ExportCspBlob"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob. Экспортирует блоб с информацией о ключе в C++."
+description: "метод System::Security::Cryptography::ICspAsymmetricAlgorithm::ExportCspBlob. Экспортирует блоб с информацией о ключе в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/icspasymmetricalgorithm/exportcspblob/
@@ -19,7 +19,7 @@ virtual ByteArrayPtr System::Security::Cryptography::ICspAsymmetricAlgorithm::Ex
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| include_private_parameters | bool | True — включить закрытый ключ, false — иначе. |
+| include_private_parameters | bool | True, чтобы включить закрытый ключ, false — иначе. |
 
 ### ReturnValue
 

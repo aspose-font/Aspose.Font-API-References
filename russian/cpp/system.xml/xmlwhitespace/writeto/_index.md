@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWhitespace::WriteTo метод"
 linktitle: "WriteTo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlWhitespace::WriteTo method. Сохраняет узел в указанный XmlWriter на C++."
+description: "System::Xml::XmlWhitespace::WriteTo метод. Сохраняет узел в указанный XmlWriter в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlwhitespace/writeto/
@@ -19,7 +19,7 @@ void System::Xml::XmlWhitespace::WriteTo(const SharedPtr<XmlWriter> &w) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

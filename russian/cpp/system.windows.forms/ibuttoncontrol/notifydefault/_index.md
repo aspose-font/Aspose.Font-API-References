@@ -2,7 +2,7 @@
 title: "System::Windows::Forms::IButtonControl::NotifyDefault метод"
 linktitle: "NotifyDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Windows::Forms::IButtonControl::NotifyDefault метод. Делает элемент управления стандартным или не стандартным в C++."
+description: "System::Windows::Forms::IButtonControl::NotifyDefault метод. Делает элемент управления стандартным или нестандартным в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.windows.forms/ibuttoncontrol/notifydefault/

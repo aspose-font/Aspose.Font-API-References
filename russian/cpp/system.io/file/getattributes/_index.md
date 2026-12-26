@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::GetAttributes"
+title: "System::IO::File::GetAttributes метод"
 linktitle: "GetAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::GetAttributes. Возвращает атрибуты указанной сущности в C++."
+description: "System::IO::File::GetAttributes метод. Возвращает атрибуты указанного объекта в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.io/file/getattributes/
@@ -19,11 +19,11 @@ static FileAttributes System::IO::File::GetAttributes(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к сущности, атрибуты которой нужно вернуть |
+| path | const String\& | Путь к объекту, атрибуты которого нужно вернуть |
 
 ### ReturnValue
 
-Атрибуты сущности, на которую указывает **path**
+Атрибуты объекта, на который ссылается **path**
 
 ## См. также
 

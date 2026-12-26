@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CanSeek метод"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_CanSeek метод. Определяет, поддерживает ли поток перемещение (seek) в C++."
+description: "System::Net::Security::SslStream::get_CanSeek метод. Определяет, поддерживает ли поток перемещение позиции в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net.security/sslstream/get_canseek/

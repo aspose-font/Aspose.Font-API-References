@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector метод"
+title: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector"
 linktitle: "get_Selector"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector метод. Возвращает элемент селектора XPath-выражения в C++."
+description: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::get_Selector. Возвращает элемент селектора XPath-выражения на C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaidentityconstraint/get_selector/

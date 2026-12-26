@@ -19,6 +19,5 @@ const StackFrame & System::Diagnostics::StackFrame::operator=(const StackFrame &
 ## См. также
 
 * Class [StackFrame](../)
-* Class [StackFrame](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

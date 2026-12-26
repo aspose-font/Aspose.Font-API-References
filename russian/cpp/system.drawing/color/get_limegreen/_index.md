@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_limegreen/
 ## Color::get_LimeGreen method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF32CD32.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF32CD32.
 
 ```cpp
 static Color System::Drawing::Color::get_LimeGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LimeGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

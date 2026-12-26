@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/task/continuewith/
 ## Task::ContinueWith(const Action\<TaskPtr\>\&) method
 
 
-Создаёт продолжение, которое выполняется, когда задача завершается.
+Создаёт продолжение, которое выполняется при завершении задания.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &continuationAction)
@@ -35,7 +35,7 @@ TaskPtr System::Threading::Tasks::Task::ContinueWith(const Action<TaskPtr> &cont
 ## Task::ContinueWith(const Func\<TaskPtr, TResult\>\&) method
 
 
-Создаёт продолжение, которое выполняется, когда задача завершается.
+Создаёт продолжение, которое выполняется при завершении задания.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::ContinueWith(const Func<TaskPtr, TResult> &continuationFunction)
@@ -48,7 +48,7 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Task::Con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| continuationFunction | const Func\<TaskPtr, TResult\>\& | Функция получения результата, когда эта задача завершается |
+| continuationFunction | const Func\<TaskPtr, TResult\>\& | Функция для получения результата, когда эта задача завершается |
 
 ### ReturnValue
 

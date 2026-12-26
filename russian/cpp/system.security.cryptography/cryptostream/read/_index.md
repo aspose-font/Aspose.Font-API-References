@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const ArrayPtr<uint8_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Буфер данных назначения. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Буфер данных назначения. |
 | смещение | int32_t | Смещение в буфере назначения. |
 | count | int32_t | Количество байтов для чтения. |
 
@@ -45,7 +45,7 @@ int32_t System::Security::Cryptography::CryptoStream::Read(const System::Details
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Буфер данных назначения. |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Буфер данных назначения. |
 | смещение | int32_t | Смещение в буфере назначения. |
 | count | int32_t | Количество байтов для чтения. |
 

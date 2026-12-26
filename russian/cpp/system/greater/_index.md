@@ -2,15 +2,15 @@
 title: "System::Greater method"
 linktitle: "Greater"
 second_title: "Aspose.Font для C++"
-description: "System::Greater method. Реализует ''>'' относительный перевод шаблона в C++."
+description: "System::Greater method. Реализует перевод относительного шаблона ''>'' в C++."
 type: docs
-weight: 21800
+weight: 23500
 url: /ru/cpp/system/greater/
 ---
 ## System::Greater method
 
 
-Реализует относительный перевод шаблона '>'.
+Реализует перевод относительного шаблона '>'.
 
 ```cpp
 template<class ExpressionT,class ConstantT> bool System::Greater(const ExpressionT &left, const ConstantT &constant)
@@ -24,7 +24,7 @@ template<class ExpressionT,class ConstantT> bool System::Greater(const Expressio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const ExpressionT\& | выражение, которое будет проверяться. |
+| левый | const ExpressionT\& | выражение, которое будет проверено. |
 | константа | const ConstantT\& | выражение, которое будет сравниваться с левым. |
 
 ### ReturnValue

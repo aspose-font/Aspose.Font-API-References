@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeNetPipe поле"
+title: "Поле System::Uri::UriSchemeNetPipe"
 linktitle: "UriSchemeNetPipe"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::UriSchemeNetPipe поле. Указывает, что Uri доступен через схему NetPipe, используемую Windows Communication Foundation в C++."
+description: "Поле System::Uri::UriSchemeNetPipe. Указывает, что Uri доступен через схему NetPipe, используемую Windows Communication Foundation, в C++."
 type: docs
 weight: 5300
 url: /ru/cpp/system/uri/urischemenetpipe/

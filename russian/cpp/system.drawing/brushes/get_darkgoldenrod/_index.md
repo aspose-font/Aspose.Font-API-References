@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkGoldenrod метод"
 linktitle: "get_DarkGoldenrod"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DarkGoldenrod метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFB8860B в C++."
+description: "System::Drawing::Brushes::get_DarkGoldenrod метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFB8860B в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.drawing/brushes/get_darkgoldenrod/

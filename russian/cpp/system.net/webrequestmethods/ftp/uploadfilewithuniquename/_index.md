@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName field"
+title: "System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName поле"
 linktitle: "UploadFileWithUniqueName"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName поле. Строковое представление метода ''STOU'' FTP в C++."
+description: "System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName поле. Строковое представление метода ''STOU'' для FTP в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.net/webrequestmethods/ftp/uploadfilewithuniquename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/uploadfilewithuniquename/
 ## UploadFileWithUniqueName field
 
 
-Строковое представление метода 'STOU' протокола FTP.
+Строковое представление метода 'STOU' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::UploadFileWithUniqueName

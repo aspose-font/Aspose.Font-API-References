@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::StackPtr класс"
 linktitle: "StackPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::StackPtr класс. Указатель стека. Этот тип является указателем для управления удалением другого объекта''. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "System::Collections::Generic::StackPtr класс. Указатель стека. Этот тип представляет собой указатель для управления удалением другого объекта''. Его следует размещать в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
 type: docs
-weight: 4700
+weight: 5200
 url: /ru/cpp/system.collections.generic/stackptr/
 ---
 ## StackPtr class
@@ -24,7 +24,7 @@ template<typename T>class StackPtr : public System::SmartPtr<T0>
 
 | Метод | Описание |
 | --- | --- |
-| [StackPtr](./stackptr/)() | Создаёт нулевой указатель. |
+| [StackPtr](./stackptr/)() | Создает нулевой указатель. |
 | [StackPtr](./stackptr/)(const SharedPtr\<Stack\<T\>\>\&) | Создаёт указатель, ссылающийся на конкретный стек. |
 
 ## См. также

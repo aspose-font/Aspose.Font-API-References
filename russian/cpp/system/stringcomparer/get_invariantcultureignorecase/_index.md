@@ -2,7 +2,7 @@
 title: "метод System::StringComparer::get_InvariantCultureIgnoreCase"
 linktitle: "get_InvariantCultureIgnoreCase"
 second_title: "Aspose.Font для C++"
-description: "метод System::StringComparer::get_InvariantCultureIgnoreCase. Синглтон сравнивателя, игнорирующего регистр, для инвариантной культуры в C++."
+description: "метод System::StringComparer::get_InvariantCultureIgnoreCase. Синглтон сравнивателя инвариантной культуры, игнорирующего регистр, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/stringcomparer/get_invariantcultureignorecase/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/stringcomparer/get_invariantcultureignorecase/
 ## StringComparer::get_InvariantCultureIgnoreCase method
 
 
-Синглтон сравнивателя инвариантной культуры, игнорирующего регистр.
+Синглтон сравнивателя инвариантной культуры без учёта регистра.
 
 ```cpp
 static StringComparerPtr System::StringComparer::get_InvariantCultureIgnoreCase()
@@ -19,7 +19,7 @@ static StringComparerPtr System::StringComparer::get_InvariantCultureIgnoreCase(
 
 ### ReturnValue
 
-Указатель на сравниватель без учёта регистра для инвариантной культуры.
+Указатель на сравниватель инвариантной культуры, игнорирующий регистр.
 
 ## См. также
 

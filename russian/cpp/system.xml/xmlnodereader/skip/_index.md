@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::Skip метод"
+title: "Метод System::Xml::XmlNodeReader::Skip"
 linktitle: "Skip"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeReader::Skip метод. Пропускает дочерние элементы текущего узла в C++."
+description: "Метод System::Xml::XmlNodeReader::Skip. Пропускает дочерние узлы текущего узла в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.xml/xmlnodereader/skip/

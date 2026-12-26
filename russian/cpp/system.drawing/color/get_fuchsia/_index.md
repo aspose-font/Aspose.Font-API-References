@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Fuchsia метод"
 linktitle: "get_Fuchsia"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Fuchsia метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFF00FF в C++."
+description: "System::Drawing::Color::get_Fuchsia метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFFF00FF в C++."
 type: docs
 weight: 6700
 url: /ru/cpp/system.drawing/color/get_fuchsia/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Fuchsia()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

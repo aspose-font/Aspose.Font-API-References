@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/set_gammacorrection/
 ## LinearGradientBrush::set_GammaCorrection method
 
 
-Устанавливает статус коррекции гаммы для этой кисти.
+Устанавливает статус гамма‑коррекции для этой кисти.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection(bool value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_GammaCorrection(bool v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Новое значение гамма‑коррекции |
+| value | bool | Новое значение гамма‑коррекции |
 
 ## См. также
 

@@ -21,13 +21,13 @@ class ParallelLoopResult : public System::Object,
 
 | Метод | Описание |
 | --- | --- |
-| [get_IsCompleted](./get_iscompleted/)() | Получает, завершился ли цикл полностью. |
-| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | Получает наименьший индекс итерации, при котором произошло прерывание. |
-| [ParallelLoopResult](./parallelloopresult/)() | Создаёт [ParallelLoopResult](./). |
+| [get_IsCompleted](./get_iscompleted/)() | Возвращает, завершился ли цикл полностью. |
+| [get_LowestBreakIteration](./get_lowestbreakiteration/)() | Возвращает наименьший индекс итерации, на которой произошёл прерывание. |
+| [ParallelLoopResult](./parallelloopresult/)() | Создаёт объект [ParallelLoopResult](./). |
 ## Примечания
 
 
-Представляет результат операции параллельного цикла, включая информацию о том, завершился ли он, и сведения о прерываниях.
+Представляет результат операции параллельного цикла, включая информацию о том, завершился ли он, и данные о прерываниях.
 ## См. также
 
 * Class [Object](../../system/object/)

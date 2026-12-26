@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_Lavender"
+title: "System::Drawing::Pens::get_Lavender method"
 linktitle: "get_Lavender"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_Lavender. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFE6E6FA в C++."
+description: "System::Drawing::Pens::get_Lavender method. Возвращает объект Pen шириной 1 и ARGB‑цветом в шестнадцатеричной нотации со значением #FFE6E6FA в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.drawing/pens/get_lavender/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_lavender/
 ## Pens::get_Lavender method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFE6E6FA.
+Возвращает объект [Pen](../../pen/) шириной 1 и ARGB‑цветом в шестнадцатеричной нотации со значением #FFE6E6FA.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Lavender()

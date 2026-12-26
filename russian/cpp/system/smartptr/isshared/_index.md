@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsShared метод"
+title: "Метод System::SmartPtr::IsShared"
 linktitle: "IsShared"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::IsShared метод. Проверяет, находится ли указатель в режиме совместного доступа в C++."
+description: "Метод System::SmartPtr::IsShared. Проверяет, находится ли указатель в режиме shared в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system/smartptr/isshared/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/isshared/
 ## SmartPtr::IsShared method
 
 
-Проверяет, находится ли указатель в режиме shared.
+Проверяет, находится ли указатель в совместном режиме.
 
 ```cpp
 bool System::SmartPtr<T>::IsShared() const
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::IsShared() const
 
 ### ReturnValue
 
-Истина, если указатель находится в режиме совместного доступа, иначе ложь.
+Истина, если указатель находится в режиме shared, иначе ложь.
 
 ## См. также
 

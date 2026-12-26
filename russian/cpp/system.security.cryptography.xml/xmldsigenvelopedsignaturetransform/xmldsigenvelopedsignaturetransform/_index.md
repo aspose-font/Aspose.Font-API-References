@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::XmlDsigEnvelopedSignatureTransform"
+title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::XmlDsigEnvelopedSignatureTransform конструктор"
 linktitle: "XmlDsigEnvelopedSignatureTransform"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор XmlDsigEnvelopedSignatureTransform класса System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform в C++."

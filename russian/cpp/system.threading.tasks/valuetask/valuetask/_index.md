@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ValueTask::ValueTask конструктор"
+title: "Конструктор System::Threading::Tasks::ValueTask::ValueTask"
 linktitle: "ValueTask"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::ValueTask::ValueTask конструктор. Создаёт пустой, неинициализированный ValueTask в C++."
+description: "Конструктор System::Threading::Tasks::ValueTask::ValueTask. Создаёт пустой, неинициализированный ValueTask в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/valuetask/valuetask/
@@ -30,7 +30,7 @@ System::Threading::Tasks::ValueTask::ValueTask()
 ## ValueTask::ValueTask(const TaskPtr\&) constructor
 
 
-Создаёт [ValueTask](../) из shared‑pointer к [Task](../../task/).
+Создаёт [ValueTask](../) из shared pointer к [Task](../../task/).
 
 ```cpp
 System::Threading::Tasks::ValueTask::ValueTask(const TaskPtr &task)
@@ -44,7 +44,7 @@ System::Threading::Tasks::ValueTask::ValueTask(const TaskPtr &task)
 
 
 
-Эта [ValueTask](../) будет представлять состояние предоставленной задачи.
+Объект [ValueTask](../) будет представлять состояние предоставленной задачи.
 
 ## См. также
 

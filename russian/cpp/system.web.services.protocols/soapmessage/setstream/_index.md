@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapmessage/setstream/
 ## SoapMessage::SetStream method
 
 
-Устанавливает поток, содержащий данные SOAP‑сообщения.
+Устанавливает поток, содержащий данные сообщения SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::SetStream(System::SharedPtr<System::IO::Stream> stream)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderexceptionfallback/createfallbackbuffer/
 ## DecoderExceptionFallback::CreateFallbackBuffer method
 
 
-Создаёт буфер отката.
+Создаёт буфер резервного копирования.
 
 ```cpp
 virtual DecoderFallbackBufferPtr System::Text::DecoderExceptionFallback::CreateFallbackBuffer() override
@@ -19,7 +19,7 @@ virtual DecoderFallbackBufferPtr System::Text::DecoderExceptionFallback::CreateF
 
 ### ReturnValue
 
-Новый объект резервного буфера.
+Новый созданный объект резервного буфера.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm метод"
+title: "Метод System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm"
 linktitle: "get_HashAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm метод. Получает хеш-алгоритм в C++."
+description: "Метод System::Security::Cryptography::ECDsaBotan::get_HashAlgorithm. Получает алгоритм хеширования в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography/ecdsabotan/get_hashalgorithm/

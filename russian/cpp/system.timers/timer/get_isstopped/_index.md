@@ -19,7 +19,7 @@ bool System::Timers::Timer::get_IsStopped() const
 
 ### ReturnValue
 
-true, если таймер остановлен, false, если он выполняется.
+true, если таймер остановлен, false, если он работает.
 
 ## См. также
 

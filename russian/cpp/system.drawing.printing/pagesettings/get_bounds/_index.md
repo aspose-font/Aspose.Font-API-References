@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PageSettings::get_Bounds метод"
 linktitle: "get_Bounds"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Printing::PageSettings::get_Bounds метод. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Printing::PageSettings::get_Bounds метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.printing/pagesettings/get_bounds/

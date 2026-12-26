@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlentity/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlEntity::Ptr =  SharedPtr<XmlEntity>
+using System::Xml::XmlEntity::Ptr = SharedPtr<XmlEntity>
 ```
 
 ## См. также

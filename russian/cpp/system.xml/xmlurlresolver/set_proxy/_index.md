@@ -19,7 +19,7 @@ void System::Xml::XmlUrlResolver::set_Proxy(const SharedPtr<Net::IWebProxy> &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Net::IWebProxy\>\& | Значение для установки. |
+| value | const SharedPtr\<Net::IWebProxy\>\& | Значение для установки. |
 
 ## См. также
 

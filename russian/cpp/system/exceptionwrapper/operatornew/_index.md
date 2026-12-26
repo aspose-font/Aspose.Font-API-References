@@ -1,5 +1,5 @@
 ---
-title: "System::ExceptionWrapper::operator new метод"
+title: "Метод operator new класса System::ExceptionWrapper"
 linktitle: "operator new"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator new класса System::ExceptionWrapper в C++."

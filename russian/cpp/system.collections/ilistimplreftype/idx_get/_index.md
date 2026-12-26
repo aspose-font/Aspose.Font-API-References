@@ -1,8 +1,8 @@
 ---
-title: "метод System::Collections::IListImplRefType::idx_get"
+title: "Метод System::Collections::IListImplRefType::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "метод System::Collections::IListImplRefType::idx_get. Получает элемент по указанному индексу в C++."
+description: "Метод System::Collections::IListImplRefType::idx_get. Получает элемент по указанному индексу в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections/ilistimplreftype/idx_get/
@@ -20,7 +20,7 @@ virtual SharedPtr<System::Object> System::Collections::IListImplRefType<T>::idx_
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | индекс | int | индекс элемента |
-| заглушка | int | фиктивный параметр для разрешения неоднозначности |
+| заглушка | int | фальшивый параметр для помощи в разрешении неоднозначности |
 
 ## См. также
 

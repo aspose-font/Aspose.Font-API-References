@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::TimeStamp метод"
 linktitle: "TimeStamp"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieCollection::TimeStamp метод. Обновляет метку времени в соответствии с указанным сценарием и возвращает новое значение в C++."
+description: "System::Net::CookieCollection::TimeStamp метод. Обновляет временную метку по указанному сценарию и возвращает новое значение в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net/cookiecollection/timestamp/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookiecollection/timestamp/
 ## CookieCollection::TimeStamp method
 
 
-Обновляет метку времени согласно указанному сценарию и возвращает новое значение.
+Обновляет метку времени по указанному сценарию и возвращает новое значение.
 
 ```cpp
 DateTime System::Net::CookieCollection::TimeStamp(CookieCollection::Stamp how)
@@ -23,7 +23,7 @@ DateTime System::Net::CookieCollection::TimeStamp(CookieCollection::Stamp how)
 
 ### ReturnValue
 
-Новое значение метки времени.
+Новое значение временной метки.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout метод"
+title: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout method"
 linktitle: "get_Timeout"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout метод. Получает интервал времени ожидания до истечения тайм‑аута запроса в C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Timeout method. Получает интервал ожидания до истечения времени запроса в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_timeout/

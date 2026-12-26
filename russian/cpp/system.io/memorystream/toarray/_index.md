@@ -2,7 +2,7 @@
 title: "System::IO::MemoryStream::ToArray метод"
 linktitle: "ToArray"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::ToArray. Возвращает копию базового буфера памяти в виде массива байтов в C++."
+description: "System::IO::MemoryStream::ToArray метод. Возвращает копию базового буфера памяти в виде массива байтов в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.io/memorystream/toarray/

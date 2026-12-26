@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_AntiqueWhite метод"
 linktitle: "get_AntiqueWhite"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_AntiqueWhite метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFAEBD7, в C++."
+description: "System::Drawing::Brushes::get_AntiqueWhite метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFAEBD7 в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/brushes/get_antiquewhite/

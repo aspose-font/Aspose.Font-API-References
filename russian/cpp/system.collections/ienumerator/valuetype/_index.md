@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::IEnumerator::ValueType"
+title: "System::Collections::IEnumerator::ValueType typedef"
 linktitle: "ValueType"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::IEnumerator::ValueType. Информация RTTI в C++."
+description: "System::Collections::IEnumerator::ValueType typedef. Информация RTTI в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections/ienumerator/valuetype/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections/ienumerator/valuetype/
 Информация RTTI.
 
 ```cpp
-using System::Collections::IEnumerator::ValueType =  SharedPtr<System::Object>
+using System::Collections::IEnumerator::ValueType = SharedPtr<System::Object>
 ```
 
 ## Примечания

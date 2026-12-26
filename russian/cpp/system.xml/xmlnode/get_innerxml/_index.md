@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_InnerXml method"
 linktitle: "get_InnerXml"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::get_InnerXml method. Возвращает разметку, представляющую только дочерние узлы этого узла, в C++."
+description: "System::Xml::XmlNode::get_InnerXml method. Возвращает разметку, представляющую только дочерние узлы этого узла в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmlnode/get_innerxml/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlNode::get_InnerXml()
 
 ### ReturnValue
 
-Разметка дочерних узлов этого узла, не включая атрибуты по умолчанию.
+Разметка дочерних узлов этого узла, без включения атрибутов по умолчанию.
 
 ## См. также
 

@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_Y(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

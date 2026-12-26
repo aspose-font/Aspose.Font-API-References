@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::_ValueCollection::Enumerator класс"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_ValueCollection::Enumerator класс. Перечислитель для перебора значений в C++."
+description: "System::Collections::Generic::_ValueCollection::Enumerator класс. Перечислитель для обхода значений в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.generic/_valuecollection/enumerator/

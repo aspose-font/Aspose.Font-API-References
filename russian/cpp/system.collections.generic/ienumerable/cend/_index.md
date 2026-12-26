@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::IEnumerable::cend метод"
+title: "Метод System::Collections::Generic::IEnumerable::cend"
 linktitle: "cend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::cend метод. Получает итератор, указывающий сразу после последнего const‑квалифицированного элемента (если таковой имеется) коллекции в C++."
+description: "Метод System::Collections::Generic::IEnumerable::cend. Получает итератор, указывающий сразу после последнего константного элемента (если такой есть) коллекции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/ienumerable/cend/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/ienumerable/cend/
 ## IEnumerable::cend method
 
 
-Получает итератор, указывающий сразу после последнего константно-квалифицированного элемента (если он есть) коллекции.
+Получает итератор, указывающий сразу после последнего константно‑квалифицированного элемента (если он существует) коллекции.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::cend() const
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::cend() const
 
 ### ReturnValue
 
-Итератор, указывающий сразу после последнего const‑квалифицированного элемента (если таковой имеется) коллекции.
+Итератор, указывающий сразу после последнего константного элемента (если такой есть) коллекции
 
 ## См. также
 

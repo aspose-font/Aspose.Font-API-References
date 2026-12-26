@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::~SecureString метод"
+title: "Метод System::Security::SecureString::~SecureString"
 linktitle: "~SecureString"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureString::~SecureString метод. Деструктор в C++."
+description: "Метод System::Security::SecureString::~SecureString. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security/securestring/~securestring/

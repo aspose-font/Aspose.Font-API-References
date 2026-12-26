@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_RefName(const SharedPtr<XmlQua
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

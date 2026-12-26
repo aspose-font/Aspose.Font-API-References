@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::Ptr typedef"
+title: "typedef System::Xml::XmlConvert::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "typedef System::Xml::XmlConvert::Ptr. Псевдоним для shared pointer к экземпляру этого класса в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.xml/xmlconvert/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlconvert/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlConvert::Ptr =  SharedPtr<XmlConvert>
+using System::Xml::XmlConvert::Ptr = SharedPtr<XmlConvert>
 ```
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUEncoding::GetEncoder метод"
+title: "System::Text::ICUEncoding::GetEncoder method"
 linktitle: "GetEncoder"
 second_title: "Aspose.Font для C++"
-description: "System::Text::ICUEncoding::GetEncoder метод. Получает кодировщик, который перенаправляет запросы к этому объекту в C++."
+description: "System::Text::ICUEncoding::GetEncoder method. Получает кодировщик, который перенаправляет запросы к этому объекту в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/icuencoding/getencoder/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/icuencoding/getencoder/
 ## ICUEncoding::GetEncoder method
 
 
-Получить кодировщик, который перенаправляет запросы к этому объекту.
+Получите энкодер, который перенаправляет запросы к этому объекту.
 
 ```cpp
 EncoderPtr System::Text::ICUEncoding::GetEncoder() override
@@ -19,7 +19,7 @@ EncoderPtr System::Text::ICUEncoding::GetEncoder() override
 
 ### ReturnValue
 
-Созданный кодировщик.
+Недавно созданный кодировщик.
 
 ## См. также
 

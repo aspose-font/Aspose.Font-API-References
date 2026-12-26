@@ -19,11 +19,11 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 
 | Параметр | Описание |
 | --- | --- |
-| OutputType | Тип элемента выходного списка. |
+| OutputType | Тип элементов выходного списка. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| converter | Converter\<T, OutputType\> | [Converter](../../../system/converter/) для использования при преобразовании элементов. |
+| converter | Converter\<T, OutputType\> | [Converter](../../../system/converter/) для преобразования элементов. |
 
 ### ReturnValue
 
@@ -32,7 +32,6 @@ template<typename OutputType> SharedPtr<List<OutputType>> System::Collections::G
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [List](../)
 * Typedef [Converter](../../../system/converter/)
 * Class [List](../)
 * Namespace [System::Collections::Generic](../../)

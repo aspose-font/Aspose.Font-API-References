@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue конструктор"
 linktitle: "ViaHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue конструктор. Создает новый экземпляр в C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/viaheadervalue/viaheadervalue/
@@ -19,8 +19,8 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| protocolVersion | String | Версия протокола. |
-| receivedBy | String | Хост и порт, через которые был получен запрос или ответ. |
+| protocolVersion | Строка | Версия протокола. |
+| receivedBy | Строка | Хост и порт, через которые был получен запрос или ответ. |
 
 ## См. также
 
@@ -40,9 +40,9 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| protocolVersion | String | Версия протокола. |
-| receivedBy | String | Хост и порт, через которые был получен запрос или ответ. |
-| protocolName | String | Имя протокола. |
+| protocolVersion | Строка | Версия протокола. |
+| receivedBy | Строка | Хост и порт, через которые был получен запрос или ответ. |
+| protocolName | Строка | Имя протокола. |
 
 ## См. также
 
@@ -62,10 +62,10 @@ System::Net::Http::Headers::ViaHeaderValue::ViaHeaderValue(String protocolVersio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| protocolVersion | String | Версия протокола. |
-| receivedBy | String | Хост и порт, через которые был получен запрос или ответ. |
-| protocolName | String | Имя протокола. |
-| comment | String | Комментарий. |
+| protocolVersion | Строка | Версия протокола. |
+| receivedBy | Строка | Хост и порт, через которые был получен запрос или ответ. |
+| protocolName | Строка | Имя протокола. |
+| комментарий | Строка | Комментарий. |
 
 ## См. также
 

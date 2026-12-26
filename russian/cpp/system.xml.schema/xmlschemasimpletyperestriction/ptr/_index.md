@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr typedef. Псевдоним для указателя на совместно используемый объект экземпляра этого класса в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemasimpletyperestriction/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimpletyperestriction/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr =  SharedPtr<XmlSchemaSimpleTypeRestriction>
+using System::Xml::Schema::XmlSchemaSimpleTypeRestriction::Ptr = SharedPtr<XmlSchemaSimpleTypeRestriction>
 ```
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::Clone метод"
-linktitle: "Клонировать"
+title: "Метод System::Drawing::FontFamily::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::Clone метод. Возвращает копию текущего объекта FontFamily в C++."
+description: "Метод System::Drawing::FontFamily::Clone. Возвращает копию текущего объекта FontFamily в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing/fontfamily/clone/
@@ -24,7 +24,6 @@ SharedPtr<FontFamily> System::Drawing::FontFamily::Clone()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

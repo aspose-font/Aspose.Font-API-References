@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::GetGlyphWidth"
+title: "Aspose::Font::IFontMetrics::GetGlyphWidth метод"
 linktitle: "GetGlyphWidth"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::GetGlyphWidth. Возвращает ширину глифа в C++."
+description: "Aspose::Font::IFontMetrics::GetGlyphWidth метод. Возвращает ширину глифа в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/aspose.font/ifontmetrics/getglyphwidth/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font/ifontmetrics/getglyphwidth/
 Возвращает ширину глифа.
 
 ```cpp
-virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual double Aspose::Font::IFontMetrics::GetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
 
 ### ReturnValue
 

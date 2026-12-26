@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::set_Positions method"
+title: "System::Drawing::Drawing2D::Blend::set_Positions метод"
 linktitle: "set_Positions"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Blend::set_Positions method. Устанавливает массив позиций смешивания градиента в C++."
+description: "System::Drawing::Drawing2D::Blend::set_Positions метод. Устанавливает массив позиций смешения градиента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing.drawing2d/blend/set_positions/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Blend::set_Positions(const ArrayPtr<float> &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<float\>\& | Массив для установки |
+| value | const ArrayPtr\<float\>\& | Массив для установки |
 
 ## См. также
 

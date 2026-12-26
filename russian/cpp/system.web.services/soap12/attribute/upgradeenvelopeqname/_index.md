@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname field"
+title: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname поле"
 linktitle: "UpgradeEnvelopeQname"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname field. Строковое представление имени атрибута ''qname'' в C++."
+description: "System::Web::Services::Soap12::Attribute::UpgradeEnvelopeQname поле. Строковое представление имени атрибута ''qname'' в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.web.services/soap12/attribute/upgradeenvelopeqname/

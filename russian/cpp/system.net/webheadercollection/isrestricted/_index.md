@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::IsRestricted метод"
+title: "Метод System::Net::WebHeaderCollection::IsRestricted"
 linktitle: "IsRestricted"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::IsRestricted метод. Проверяет, можно ли установить указанный HTTP‑заголовок для запроса в C++."
+description: "Метод System::Net::WebHeaderCollection::IsRestricted. Проверяет, можно ли установить указанный HTTP‑заголовок для запроса в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net/webheadercollection/isrestricted/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webheadercollection/isrestricted/
 ## WebHeaderCollection::IsRestricted method
 
 
-Проверяет, можно ли установить указанный HTTP‑заголовок для запроса.
+Проверяет, можно ли установить указанный HTTP-заголовок для запроса.
 
 ```cpp
 static bool System::Net::WebHeaderCollection::IsRestricted(const String &headerName)

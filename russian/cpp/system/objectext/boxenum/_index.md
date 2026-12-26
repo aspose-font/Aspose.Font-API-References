@@ -1,8 +1,8 @@
 ---
-title: "Метод System::ObjectExt::BoxEnum"
+title: "System::ObjectExt::BoxEnum метод"
 linktitle: "BoxEnum"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::BoxEnum. Упаковывает типы перечислений для передачи в виде Object в C++."
+description: "System::ObjectExt::BoxEnum метод. Упаковывает типы enum для передачи как Object в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/objectext/boxenum/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/objectext/boxenum/
 ## ObjectExt::BoxEnum method
 
 
-Упаковывает типы перечислений для передачи в виде [Object](../../object/).
+Упаковывает типы enum для передачи как [Object](../../object/).
 
 ```cpp
 template<typename T> static SmartPtr<System::BoxedValueBase> System::ObjectExt::BoxEnum(T enumValue)

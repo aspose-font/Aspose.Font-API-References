@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd"
+title: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd метод"
 linktitle: "ParseAdd"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd. Разбирает строковое представление заголовка и добавляет его в текущую коллекцию в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::ParseAdd метод. Разбирает строковое представление заголовка и добавляет его в текущую коллекцию в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/parseadd/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::ParseAdd(String i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строковое представление заголовка. |
+| ввод | Строка | Строковое представление заголовка. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод get_Remaining класса System::Text::DecoderExceptionFallbackBuffer"
+title: "System::Text::DecoderExceptionFallbackBuffer::get_Remaining метод"
 linktitle: "get_Remaining"
 second_title: "Aspose.Font для C++"
-description: "Метод get_Remaining класса System::Text::DecoderExceptionFallbackBuffer. Получает количество оставшихся символов в C++."
+description: "System::Text::DecoderExceptionFallbackBuffer::get_Remaining метод. Получает количество оставшихся символов в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/decoderexceptionfallbackbuffer/get_remaining/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderexceptionfallbackbuffer/get_remaining/
 ## DecoderExceptionFallbackBuffer::get_Remaining method
 
 
-Возвращает количество оставшихся символов.
+Получает количество оставшихся символов.
 
 ```cpp
 virtual int System::Text::DecoderExceptionFallbackBuffer::get_Remaining() const override

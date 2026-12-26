@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer метод"
 linktitle: "get_Issuer"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer метод. Получает имя удостоверяющего центра, выдавшего сертификат X.509v3 в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::get_Issuer метод. Получает имя удостоверяющего центра, выдавшего сертификат X.509v3, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/get_issuer/

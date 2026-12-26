@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::Group::get_Success()
 
 ### ReturnValue
 
-True, если одна или несколько групп были захвачены, иначе false.
+Истина, если захвачена одна или более групп, иначе ложь.
 
 ## См. также
 

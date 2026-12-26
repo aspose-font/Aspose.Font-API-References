@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::KeyIterator::KeyIterator конструктор"
+title: "Конструктор System::Collections::Generic::KeyIterator::KeyIterator"
 linktitle: "KeyIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::KeyIterator::KeyIterator конструктор. Конструктор в C++."
+description: "Конструктор System::Collections::Generic::KeyIterator::KeyIterator. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/keyiterator/keyiterator/
@@ -19,7 +19,7 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(const typename Dict
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | Итератор для удержания. |
+| итератор | const typename Dict::map_t::const_iterator\& | Итератор для удержания. |
 | end | const typename Dict::map_t::const_iterator\& | Итератор до конца контейнера. |
 
 ## См. также
@@ -44,7 +44,6 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(KeyIterator &&other
 ## См. также
 
 * Class [KeyIterator](../)
-* Class [KeyIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)
 ## KeyIterator::KeyIterator(typename Dict::map_t::const_iterator\&&, typename Dict::map_t::const_iterator\&&) constructor
@@ -59,7 +58,7 @@ System::Collections::Generic::KeyIterator<Dict>::KeyIterator(typename Dict::map_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | Итератор для удержания. |
+| итератор | typename Dict::map_t::const_iterator\&& | Итератор для удержания. |
 | end | typename Dict::map_t::const_iterator\&& | Итератор до конца контейнера. |
 
 ## См. также

@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials метод"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials метод. Получает значение, указывающее, равно ли свойство ''Credential'' свойству ''DefaultCredentials'' в C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials метод. Возвращает значение, указывающее, равен ли параметр ''Credential'' параметру ''DefaultCredentials'' в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_usedefaultcredentials/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_usedefaultcrede
 ## WebClientProtocol::get_UseDefaultCredentials method
 
 
-Получает значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Возвращает значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ```cpp
 bool System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredentials()
@@ -19,7 +19,7 @@ bool System::Web::Services::Protocols::WebClientProtocol::get_UseDefaultCredenti
 
 ### ReturnValue
 
-Значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ## См. также
 

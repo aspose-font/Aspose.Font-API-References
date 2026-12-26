@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.xsl/xslcompiledtransform/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Xsl::XslCompiledTransform::Ptr =  SharedPtr<XslCompiledTransform>
+using System::Xml::Xsl::XslCompiledTransform::Ptr = SharedPtr<XslCompiledTransform>
 ```
 
 ## См. также

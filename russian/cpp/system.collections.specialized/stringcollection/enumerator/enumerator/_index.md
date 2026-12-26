@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator constructor"
-linktitle: "Перечислитель"
+title: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator конструктор"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator constructor. Создаёт перечислитель, итерирующий указанную коллекцию в C++."
+description: "System::Collections::Specialized::StringCollection::Enumerator::Enumerator конструктор. Создает перечислитель, перебирающий указанную коллекцию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.specialized/stringcollection/enumerator/enumerator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/enumerator/enumerat
 ## Enumerator::Enumerator constructor
 
 
-Создаёт перечислитель, проходящий по указанной коллекции.
+Создает перечислитель, перебирающий указанную коллекцию.
 
 ```cpp
 System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const SharedPtr<StringCollection> &data)
@@ -19,12 +19,11 @@ System::Collections::Specialized::StringCollection::Enumerator::Enumerator(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| данные | const SharedPtr\<StringCollection\>\& | Коллекция для итерации. |
+| данные | const SharedPtr\<StringCollection\>\& | Коллекция для перебора. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [StringCollection](../../)
 * Class [Enumerator](../)
 * Class [StringCollection](../../)
 * Namespace [System::Collections::Specialized](../../../)

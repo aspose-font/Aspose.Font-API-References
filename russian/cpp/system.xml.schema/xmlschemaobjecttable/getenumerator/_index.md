@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator"
+title: "System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator. Возвращает перечислитель, который может перебрать XmlSchemaObjectTable в C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator метод. Возвращает перечислитель, который может проходить по XmlSchemaObjectTable в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaobjecttable/getenumerator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaobjecttable/getenumerator/
 ## XmlSchemaObjectTable::GetEnumerator method
 
 
-Возвращает перечислитель, который может перебрать [XmlSchemaObjectTable](../).
+Возвращает перечислитель, который может проходить по [XmlSchemaObjectTable](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyValuePair<SharedPtr<XmlQualifiedName>, SharedPtr<XmlSchemaObject>>>> System::Xml::Schema::XmlSchemaObjectTable::GetEnumerator() override
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<Collections::Generic::KeyValuePair<S
 
 ### ReturnValue
 
-Объект Collections::IDictionaryEnumerator, который может перебрать [XmlSchemaObjectTable](../).
+Объект Collections::IDictionaryEnumerator, который может проходить по [XmlSchemaObjectTable](../).
 
 ## См. также
 

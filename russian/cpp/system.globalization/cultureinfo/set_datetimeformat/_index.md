@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::set_DateTimeFormat"
+title: "System::Globalization::CultureInfo::set_DateTimeFormat метод"
 linktitle: "set_DateTimeFormat"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::set_DateTimeFormat. Устанавливает информацию о формате даты в C++."
+description: "System::Globalization::CultureInfo::set_DateTimeFormat метод. Устанавливает информацию о формате даты и времени в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.globalization/cultureinfo/set_datetimeformat/
@@ -19,7 +19,7 @@ virtual void System::Globalization::CultureInfo::set_DateTimeFormat(DateTimeForm
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | DateTimeFormatInfoPtr | Информация о формате даты и времени. |
+| value | DateTimeFormatInfoPtr | Информация о формате даты и времени. |
 
 ## См. также
 

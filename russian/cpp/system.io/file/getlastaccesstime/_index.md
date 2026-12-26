@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::GetLastAccessTime"
+title: "System::IO::File::GetLastAccessTime метод"
 linktitle: "GetLastAccessTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::GetLastAccessTime. Возвращает время последнего доступа к указанной сущности в локальном времени в C++."
+description: "System::IO::File::GetLastAccessTime метод. Возвращает время последнего доступа к указанному объекту в виде локального времени в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.io/file/getlastaccesstime/
@@ -19,11 +19,11 @@ static DateTime System::IO::File::GetLastAccessTime(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Сущность, время последнего доступа к которой нужно получить |
+| path | const String\& | Объект, время последнего доступа к которому нужно получить |
 
 ### ReturnValue
 
-Объект [DateTime](../../../system/datetime/), представляющий время последнего доступа к указанной сущности в локальном времени
+Объект [DateTime](../../../system/datetime/), представляющий время последнего доступа к указанному объекту в виде локального времени
 
 ## См. также
 

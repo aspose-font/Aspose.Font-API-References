@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::set_Location метод"
+title: "Метод System::Drawing::RectangleF::set_Location"
 linktitle: "set_Location"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::set_Location метод. Устанавливает положение верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
+description: "Метод System::Drawing::RectangleF::set_Location. Устанавливает положение верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing/rectanglef/set_location/
@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_Location(PointF value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | PointF | Значение для установки |
+| value | PointF | Значение для установки |
 
 ## См. также
 

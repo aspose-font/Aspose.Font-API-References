@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_Headers(System::SharedPtr<WebHeaderCol
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<WebHeaderCollection\> | Коллекция HTTP‑заголовков для установки. |
+| value | System::SharedPtr\<WebHeaderCollection\> | Коллекция HTTP-заголовков для установки. |
 
 ## См. также
 

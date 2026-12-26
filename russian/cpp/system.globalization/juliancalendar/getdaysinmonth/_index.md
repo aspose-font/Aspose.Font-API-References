@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::GetDaysInMonth метод"
+title: "System::Globalization::JulianCalendar::GetDaysInMonth method"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::GetDaysInMonth метод. Получает количество дней в конкретном месяце в C++."
+description: "Метод System::Globalization::JulianCalendar::GetDaysInMonth. Получает количество дней в указанном месяце в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/juliancalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/juliancalendar/getdaysinmonth/
 ## JulianCalendar::GetDaysInMonth(int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## JulianCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ int System::Globalization::JulianCalendar::GetDaysInMonth(int year, int month, i
 
 ### ReturnValue
 
-Количество дней в указанном месяце указанного года указанной эры.
+Количество дней в указанном месяце указанного года указанной эпохи.
 
 ## См. также
 

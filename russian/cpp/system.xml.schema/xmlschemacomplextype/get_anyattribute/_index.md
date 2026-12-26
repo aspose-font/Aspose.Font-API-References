@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaAnyAttribute> System::Xml::Schema::XmlSchemaComplexType::get_
 
 ### ReturnValue
 
-Компонент [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) сложного типа.
+[XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) компонент сложного типа.
 
 ## См. также
 

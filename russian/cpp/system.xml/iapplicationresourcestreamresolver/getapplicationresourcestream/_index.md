@@ -2,7 +2,7 @@
 title: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream метод"
 linktitle: "GetApplicationResourceStream"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream метод. Возвращает поток ресурса приложения из указанного URI в C++."
+description: "System::Xml::IApplicationResourceStreamResolver::GetApplicationResourceStream метод. Возвращает поток ресурса приложения по указанному URI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/iapplicationresourcestreamresolver/getapplicationresourcestream/

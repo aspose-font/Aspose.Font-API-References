@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::_KeyCollection класс"
 linktitle: "_KeyCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_KeyCollection класс. Коллекция ключей Dictionary. Ссылается на коллекцию, ничего не копирует. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Collections::Generic::_KeyCollection класс. Коллекция ключей Dictionary. Ссылается на коллекцию, ничего не копирует. Экземпляры этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/_keycollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/_keycollection/
 ## _KeyCollection class
 
 
-Коллекция ключей [Dictionary](../dictionary/). Ссылается на коллекцию, ничего не копирует. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Коллекция ключей [Dictionary](../dictionary/). Ссылается на коллекцию, ничего не копирует. Экземпляры этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<typename Dict>class _KeyCollection : public System::Collections::Generic::BaseKVCollection<Dict, Dict::map_t::key_type>
@@ -33,7 +33,7 @@ template<typename Dict>class _KeyCollection : public System::Collections::Generi
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [TKey](./tkey/) | Тип ключа. |
 

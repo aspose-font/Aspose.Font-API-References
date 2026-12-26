@@ -1,8 +1,8 @@
 ---
-title: "System::String::LastIndexOf метод"
+title: "Метод System::String::LastIndexOf"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font для C++"
-description: "System::String::LastIndexOf метод. Обратный поиск символа в C++."
+description: "Метод System::String::LastIndexOf. Обратный поиск символа в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system/string/lastindexof/
@@ -19,11 +19,11 @@ int System::String::LastIndexOf(char_t value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Символ для поиска. |
+| value | char_t | Символ для поиска. |
 
 ### ReturnValue
 
-Индекс последнего положения символа или -1, если не найден.
+[Index](../../index/) of last character position or -1 if not found.
 
 ## См. также
 
@@ -42,12 +42,12 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Символ для поиска. |
-| startIndex | int32_t | Индекс, с которого начинать поиск. |
+| value | char_t | Символ для поиска. |
+| startIndex | int32_t | [Index](../../index/) для начала поиска с. |
 
 ### ReturnValue
 
-Индекс последнего положения символа, начиная с startIndex, или -1, если не найден.
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
 ## См. также
 
@@ -66,13 +66,13 @@ int System::String::LastIndexOf(char_t value, int32_t startIndex, int32_t count)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Символ для поиска. |
-| startIndex | int32_t | Индекс, с которого начинать поиск. |
+| value | char_t | Символ для поиска. |
+| startIndex | int32_t | [Index](../../index/) для начала поиска с. |
 | count | int32_t | Количество символов для просмотра |
 
 ### ReturnValue
 
-Индекс последнего положения символа, начиная с startIndex, или -1, если не найден.
+[Index](../../index/) of last character position since startIndex or -1 if not found.
 
 ## См. также
 
@@ -92,16 +92,15 @@ int System::String::LastIndexOf(const String &str, int startIndex, System::Strin
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
 | comparison_type | System::StringComparison | [Comparison](../../comparison/) режим. |
 
 ### ReturnValue
 
-Индекс последней найденной подстроки или -1, если не найден. Для пустой строки поиска всегда возвращает длину строки.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -119,15 +118,14 @@ int System::String::LastIndexOf(const String &str, int startIndex=INT32_MAX) con
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
 
 ### ReturnValue
 
-Индекс последней найденной подстроки или -1, если не найден. Для пустой строки поиска всегда возвращает длину строки.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -148,11 +146,10 @@ int System::String::LastIndexOf(const String &str, System::StringComparison comp
 
 ### ReturnValue
 
-Индекс последней найденной подстроки или -1, если не найден. Для пустой строки поиска всегда возвращает длину строки.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns string length.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -169,18 +166,17 @@ int System::String::LastIndexOf(const String &value, int startIndex, int count, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
+| value | const String\& | Подстрока для поиска. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
 | count | int | Количество символов для просмотра. |
 | comparisonType | StringComparison | [Comparison](../../comparison/) режим. |
 
 ### ReturnValue
 
-Индекс последней найденной подстроки или -1, если не найден. Для пустой строки поиска всегда возвращает startIndex+count.
+[Index](../../index/) of last found substring or -1 if not found. For empty lookup string, always returns startIndex+count.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

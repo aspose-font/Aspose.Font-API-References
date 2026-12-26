@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_IsReadOnly метод"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo::get_IsReadOnly метод. Проверяет, является ли объект культуры только для чтения в C++."
+description: "System::Globalization::CultureInfo::get_IsReadOnly метод. Проверяет, является ли объект культуры только для чтения, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.globalization/cultureinfo/get_isreadonly/
@@ -19,7 +19,7 @@ bool System::Globalization::CultureInfo::get_IsReadOnly() const
 
 ### ReturnValue
 
-True, если культура только для чтения, иначе false.
+True если культура только для чтения, false в противном случае.
 
 ## См. также
 

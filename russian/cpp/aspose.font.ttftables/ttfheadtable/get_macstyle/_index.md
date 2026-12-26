@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHeadTable::get_MacStyle метод"
 linktitle: "get_MacStyle"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_MacStyle метод. Получает uint16 macStyle в C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_MacStyle метод. Возвращает uint16 macStyle в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/aspose.font.ttftables/ttfheadtable/get_macstyle/

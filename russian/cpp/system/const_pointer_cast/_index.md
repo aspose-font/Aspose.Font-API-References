@@ -2,15 +2,15 @@
 title: "Метод System::const_pointer_cast"
 linktitle: "const_pointer_cast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::const_pointer_cast. Преобразует умные указатели, используя const_cast в C++."
+description: "Метод System::const_pointer_cast. Приводит умные указатели с помощью const_cast в C++."
 type: docs
-weight: 16100
+weight: 17500
 url: /ru/cpp/system/const_pointer_cast/
 ---
 ## System::const_pointer_cast method
 
 
-Преобразует умные указатели, используя const_cast.
+Преобразует умные указатели с помощью const_cast.
 
 ```cpp
 template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> const &x)
@@ -24,7 +24,7 @@ template<class Y,class X> SmartPtr<Y> System::const_pointer_cast(SmartPtr<X> con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | SmartPtr\<X\> const\& | Указатель на источник. |
+| x | SmartPtr\<X\> const\& | Указатель источника. |
 
 ### ReturnValue
 

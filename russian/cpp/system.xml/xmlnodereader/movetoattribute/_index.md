@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::MoveToAttribute метод"
+title: "Метод System::Xml::XmlNodeReader::MoveToAttribute"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeReader::MoveToAttribute метод. Переходит к атрибуту с указанным индексом в C++."
+description: "Метод System::Xml::XmlNodeReader::MoveToAttribute. Переходит к атрибуту с указанным индексом в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml/xmlnodereader/movetoattribute/
@@ -38,7 +38,7 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 
@@ -62,8 +62,8 @@ bool System::Xml::XmlNodeReader::MoveToAttribute(String name, String namespaceUR
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| name | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 

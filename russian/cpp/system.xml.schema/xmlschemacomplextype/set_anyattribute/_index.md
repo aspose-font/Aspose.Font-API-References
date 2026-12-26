@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute метод"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute method. Устанавливает значение для компонента XmlSchemaAnyAttribute сложного типа в C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute метод. Устанавливает значение компонента XmlSchemaAnyAttribute сложного типа в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml.schema/xmlschemacomplextype/set_anyattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacomplextype/set_anyattribute/
 ## XmlSchemaComplexType::set_AnyAttribute method
 
 
-Устанавливает значение для компонента [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) сложного типа.
+Устанавливает значение компонента [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) сложного типа.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_AnyAttribute(const SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
 
 ## См. также
 

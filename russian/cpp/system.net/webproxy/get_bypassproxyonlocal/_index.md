@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::get_BypassProxyOnLocal method"
+title: "System::Net::WebProxy::get_BypassProxyOnLocal метод"
 linktitle: "get_BypassProxyOnLocal"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::get_BypassProxyOnLocal method. Получает значение, указывающее, должен ли прокси‑сервер использоваться для локальных адресов в C++."
+description: "System::Net::WebProxy::get_BypassProxyOnLocal метод. Возвращает значение, указывающее, должен ли прокси‑сервер использоваться для локальных адресов в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/webproxy/get_bypassproxyonlocal/

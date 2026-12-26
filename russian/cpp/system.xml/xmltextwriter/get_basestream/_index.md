@@ -19,7 +19,7 @@ SharedPtr<IO::Stream> System::Xml::XmlTextWriter::get_BaseStream()
 
 ### ReturnValue
 
-Поток, в который записывает [XmlTextWriter](../), или **nullptr**, если [XmlTextWriter](../) был создан с использованием TextWriter, не наследующего класс StreamWriter.
+Поток, в который записывает [XmlTextWriter](../), или **nullptr**, если [XmlTextWriter](../) был создан с использованием TextWriter, который не наследуется от класса StreamWriter.
 
 ## См. также
 

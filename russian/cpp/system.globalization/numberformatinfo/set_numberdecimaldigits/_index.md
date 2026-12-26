@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_NumberDecimalDigits(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Количество цифр. |
+| value | int | Количество цифр. |
 
 ## См. также
 

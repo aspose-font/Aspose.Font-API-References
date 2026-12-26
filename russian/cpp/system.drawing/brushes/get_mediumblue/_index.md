@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_MediumBlue метод"
 linktitle: "get_MediumBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_MediumBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF0000CD, в C++."
+description: "System::Drawing::Brushes::get_MediumBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF0000CD в C++."
 type: docs
 weight: 8300
 url: /ru/cpp/system.drawing/brushes/get_mediumblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_mediumblue/
 ## Brushes::get_MediumBlue method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF0000CD.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF0000CD.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_MediumBlue()

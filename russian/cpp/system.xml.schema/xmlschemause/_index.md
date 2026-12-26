@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaUse перечисление"
+title: "System::Xml::Schema::XmlSchemaUse enum"
 linktitle: "XmlSchemaUse"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaUse перечисление. Индикатор того, как атрибут используется в C++."
+description: "System::Xml::Schema::XmlSchemaUse enum. Индикатор того, как атрибут используется в C++."
 type: docs
 weight: 7800
 url: /ru/cpp/system.xml.schema/xmlschemause/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::MemoryStream::Flush метод"
+title: "System::IO::MemoryStream::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "System::IO::MemoryStream::Flush метод. Не делает ничего в C++."
+description: "System::IO::MemoryStream::Flush method. Не делает ничего в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/memorystream/flush/

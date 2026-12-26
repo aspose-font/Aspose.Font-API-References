@@ -1,10 +1,10 @@
 ---
-title: "typedef System::MakeConstRef_t"
+title: "System::MakeConstRef_t typedef"
 linktitle: "MakeConstRef_t"
 second_title: "Aspose.Font для C++"
-description: "typedef System::MakeConstRef_t. Вспомогательный тип для модификатора MakeConstRef в C++."
+description: "System::MakeConstRef_t typedef. Вспомогательный тип для модификатора MakeConstRef в C++."
 type: docs
-weight: 12400
+weight: 13700
 url: /ru/cpp/system/makeconstref_t/
 ---
 ## MakeConstRef_t typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/makeconstref_t/
 Вспомогательный тип для модификатора [MakeConstRef](../makeconstref/).
 
 ```cpp
-using System::MakeConstRef_t =  typename MakeConstRef<T>::type
+using System::MakeConstRef_t = typename MakeConstRef<T>::type
 ```
 
 ## См. также

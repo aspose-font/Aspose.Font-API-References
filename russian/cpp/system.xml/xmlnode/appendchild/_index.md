@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::AppendChild метод"
 linktitle: "AppendChild"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::AppendChild метод. Добавляет указанный узел в конец списка дочерних узлов этого узла в C++."
+description: "System::Xml::XmlNode::AppendChild метод. Добавляет указанный узел в конец списка дочерних узлов данного узла в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlnode/appendchild/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/appendchild/
 ## XmlNode::AppendChild method
 
 
-Добавляет указанный узел в конец списка дочерних узлов этого узла.
+Добавляет указанный узел в конец списка дочерних узлов данного узла.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::AppendChild(SharedPtr<XmlNode> newChild)
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::AppendChild(SharedPtr<XmlNode> 
 
 ### ReturnValue
 
-Узел добавлен.
+Добавленный узел.
 
 ## См. также
 

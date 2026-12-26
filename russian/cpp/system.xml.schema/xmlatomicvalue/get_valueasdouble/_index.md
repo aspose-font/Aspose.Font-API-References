@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble метод"
+title: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble method"
 linktitle: "get_ValueAsDouble"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble метод. Возвращает значение проверенного XML‑элемента или атрибута как Double в C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_ValueAsDouble method. Возвращает значение проверенного XML‑элемента или атрибута как Double в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlatomicvalue/get_valueasdouble/

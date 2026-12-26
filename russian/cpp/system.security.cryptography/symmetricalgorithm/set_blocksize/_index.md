@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_BlockSize(i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Размер блока в битах. |
+| value | int | Размер блока в битах. |
 
 ## См. также
 

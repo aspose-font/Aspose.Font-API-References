@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsLetterOrDigit метод"
+title: "Метод System::Char::IsLetterOrDigit"
 linktitle: "IsLetterOrDigit"
 second_title: "Aspose.Font для C++"
-description: "System::Char::IsLetterOrDigit метод. Определяет, классифицируется ли указанный символ как Unicode‑буква или десятичная цифра в C++."
+description: "Метод System::Char::IsLetterOrDigit. Определяет, классифицируется ли указанный символ как Unicode‑буква или десятичная цифра в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/char/isletterordigit/
@@ -33,7 +33,7 @@ True, если указанный символ является Unicode‑бук
 ## Char::IsLetterOrDigit(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанном буфере символов как буква Unicode или десятичная цифра.
+Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как буква Unicode или десятичная цифра.
 
 ```cpp
 static bool System::Char::IsLetterOrDigit(const char_t *str, int idx)

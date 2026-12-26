@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::DecoderFallbackBuffer::MovePrevious"
+title: "System::Text::DecoderFallbackBuffer::MovePrevious метод"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::DecoderFallbackBuffer::MovePrevious. Перемещает позицию буфера на один шаг назад, если это возможно, в C++."
+description: "System::Text::DecoderFallbackBuffer::MovePrevious метод. Перемещает позицию буфера на один шаг назад, если это возможно, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/decoderfallbackbuffer/moveprevious/
@@ -19,7 +19,7 @@ virtual bool System::Text::DecoderFallbackBuffer::MovePrevious()=0
 
 ### ReturnValue
 
-Истина, если шаг назад был выполнен, иначе ложь.
+True, если шаг назад был выполнен, иначе false.
 
 ## См. также
 

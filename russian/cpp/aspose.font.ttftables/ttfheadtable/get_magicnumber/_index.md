@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHeadTable::get_MagicNumber метод"
 linktitle: "get_MagicNumber"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHeadTable::get_MagicNumber метод. Получает uint32 magicNumber, установленный в 0x5F0F3CF5 в C++."
+description: "Aspose::Font::TtfTables::TtfHeadTable::get_MagicNumber метод. Возвращает uint32 magicNumber, установленный в 0x5F0F3CF5 в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font.ttftables/ttfheadtable/get_magicnumber/

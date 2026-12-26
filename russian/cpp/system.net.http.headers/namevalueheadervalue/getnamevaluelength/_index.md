@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength method"
+title: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength метод"
 linktitle: "GetNameValueLength"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса NameValueHeaderValue в C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса NameValueHeaderValue в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/getnamevaluelength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | nameValueCreator | HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\> | Функция, используемая для создания новых экземпляров класса [NameValueHeaderValue](../). |
 | parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
@@ -33,7 +33,6 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,7 +48,7 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | System::SharedPtr\<NameValueHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
@@ -61,7 +60,6 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLen
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

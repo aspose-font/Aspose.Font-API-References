@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::GetNamespace метод"
 linktitle: "GetNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::GetNamespace метод. Возвращает значение узла пространства имён, соответствующего указанному локальному имени в C++."
+description: "System::Xml::XPath::XPathNavigator::GetNamespace метод. Возвращает значение узла пространства имён, соответствующего указанному локальному имени, в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.xml.xpath/xpathnavigator/getnamespace/
@@ -19,11 +19,11 @@ virtual String System::Xml::XPath::XPathNavigator::GetNamespace(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя узла пространства имён. |
+| name | Строка | Локальное имя узла пространства имён. |
 
 ### ReturnValue
 
-Объект [String](../../../system/string/), содержащий значение узла пространства имён; [String::Empty](../../../system/string/empty/) если соответствующий узел пространства имён не найден, либо если [XPathNavigator](../) не находится на узле элемента.
+Объект [String](../../../system/string/), содержащий значение узла пространства имён; [String::Empty](../../../system/string/empty/) если соответствующий узел пространства имён не найден, или если [XPathNavigator](../) не находится на узле элемента.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::EncoderFallbackBuffer::GetNextChar"
+title: "System::Text::EncoderFallbackBuffer::GetNextChar method"
 linktitle: "GetNextChar"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::EncoderFallbackBuffer::GetNextChar. Извлекает следующий символ из буфера отката в C++."
+description: "System::Text::EncoderFallbackBuffer::GetNextChar метод. Извлекает следующий символ из буфера отката в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/encoderfallbackbuffer/getnextchar/
@@ -19,7 +19,7 @@ virtual char_t System::Text::EncoderFallbackBuffer::GetNextChar()=0
 
 ### ReturnValue
 
-Извлечённый символ или 0x0000 для обозначения конца последовательности.
+Извлечённый символ или 0x0000, указывающий конец последовательности.
 
 ## См. также
 

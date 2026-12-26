@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/fontmetrics/get_descender/
 ## FontMetrics::get_Descender method
 
 
-Возвращает значение Descender.
+Получает значение Descender.
 
 ```cpp
 double Aspose::Font::FontMetrics::get_Descender() override

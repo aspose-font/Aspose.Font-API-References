@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/fileinfo/appendtext/
 ## FileInfo::AppendText method
 
 
-Открывает файл, представленный текущим объектом, для записи текста с использованием кодировки UTF-8 в режиме 'Append' без совместного доступа.
+Открывает файл, представленный текущим объектом, для записи текста с использованием кодировки UTF-8, в режиме 'Append' без совместного доступа.
 
 ```cpp
 StreamWriterPtr System::IO::FileInfo::AppendText()
@@ -19,7 +19,7 @@ StreamWriterPtr System::IO::FileInfo::AppendText()
 
 ### ReturnValue
 
-Умный указатель на объект [StreamWriter](../../streamwriter/), связанный с открытым файлом
+Умный указатель на объект [StreamWriter](../../streamwriter/) , связанный с открытым файлом
 
 ## См. также
 

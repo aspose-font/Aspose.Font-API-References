@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Orange метод"
 linktitle: "get_Orange"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Orange метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFA500, в C++."
+description: "System::Drawing::Brushes::get_Orange метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFA500 в C++."
 type: docs
 weight: 10000
 url: /ru/cpp/system.drawing/brushes/get_orange/

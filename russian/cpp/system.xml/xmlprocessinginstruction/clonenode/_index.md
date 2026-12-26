@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlProcessingInstruction::CloneNode"
 linktitle: "CloneNode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlProcessingInstruction::CloneNode. Создаёт дубликат этого узла в C++."
+description: "Метод System::Xml::XmlProcessingInstruction::CloneNode. Создает дубликат этого узла в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlprocessinginstruction/clonenode/

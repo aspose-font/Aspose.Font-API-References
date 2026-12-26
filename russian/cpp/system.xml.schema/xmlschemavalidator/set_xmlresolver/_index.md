@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::set_XmlResolver"
+title: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver метод"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaValidator::set_XmlResolver. Устанавливает объект XmlResolver, используемый для разрешения элементов xs:import и xs:include, а также атрибутов xsi:schemaLocation и xsi:noNamespaceSchemaLocation в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::set_XmlResolver метод. Устанавливает объект XmlResolver, используемый для разрешения элементов xs:import и xs:include, а также атрибутов xsi:schemaLocation и xsi:noNamespaceSchemaLocation в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/set_xmlresolver/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::set_XmlResolver(const SharedPtr<Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
 
 ## См. также
 

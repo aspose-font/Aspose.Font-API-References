@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData метод"
+title: "Метод System::Security::Cryptography::RSACryptoServiceProvider::VerifyData"
 linktitle: "VerifyData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::VerifyData метод. Проверяет подпись данных в C++."
+description: "Метод System::Security::Cryptography::RSACryptoServiceProvider::VerifyData. Проверяет подпись данных в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/verifydata/
@@ -21,17 +21,16 @@ bool System::Security::Cryptography::RSACryptoServiceProvider::VerifyData(const 
 | --- | --- | --- |
 | buffer | const ByteArrayPtr\& | [Data](../../../system.data/) для проверки подписи. |
 | halg | const SharedPtr\<Object\>\& | Алгоритм хеширования для использования. |
-| signature | const ByteArrayPtr\& | Подпись в полученном виде. |
+| подпись | const ByteArrayPtr\& | Подпись как получена. |
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RSACryptoServiceProvider](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)

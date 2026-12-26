@@ -1,10 +1,10 @@
 ---
-title: "Метод System::ObjectExt::GetHashCode"
+title: "System::ObjectExt::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::GetHashCode. Реализует вызовы GetHashCode(); работает как с подклассами Object, так и с несвязанными типами в C++."
+description: "System::ObjectExt::GetHashCode метод. Реализует вызовы GetHashCode(); работает как с подклассами Object, так и с несвязанными типами в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system/objectext/gethashcode/
 ---
 ## ObjectExt::GetHashCode method
@@ -27,7 +27,7 @@ template<typename T> static int System::ObjectExt::GetHashCode(const T &obj)
 
 ### ReturnValue
 
-Хеш-код, вычисленный для переданного объекта.
+Хеш‑код рассчитан для переданного объекта.
 
 ## См. также
 

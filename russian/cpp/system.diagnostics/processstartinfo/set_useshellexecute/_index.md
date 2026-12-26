@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_UseShellExecute(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Если true, для выполнения процесса используется оболочка, иначе false. |
+| value | bool | Если true, оболочка используется для выполнения процесса, иначе false. |
 
 ## См. также
 

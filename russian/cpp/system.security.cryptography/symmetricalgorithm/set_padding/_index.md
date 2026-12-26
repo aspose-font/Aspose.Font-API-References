@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Padding(Pad
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | PaddingMode | Режим заполнения. |
+| value | PaddingMode | Режим заполнения. |
 
 ## См. также
 

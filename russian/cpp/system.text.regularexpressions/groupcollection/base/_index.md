@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Text::RegularExpressions::GroupCollection::Base"
-linktitle: "Base"
+title: "System::Text::RegularExpressions::GroupCollection::Base typedef"
+linktitle: "База"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Text::RegularExpressions::GroupCollection::Base. Базовый класс в C++."
+description: "System::Text::RegularExpressions::GroupCollection::Base typedef. Базовый класс в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.text.regularexpressions/groupcollection/base/

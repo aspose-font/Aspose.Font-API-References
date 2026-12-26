@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::FileVersionInfo::GetVersionInfo"
+title: "System::Diagnostics::FileVersionInfo::GetVersionInfo метод"
 linktitle: "GetVersionInfo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::FileVersionInfo::GetVersionInfo. Получает информацию о версии файла; не реализовано в C++."
+description: "System::Diagnostics::FileVersionInfo::GetVersionInfo метод. Получает информацию о версии файла; не реализовано в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.diagnostics/fileversioninfo/getversioninfo/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/fileversioninfo/getversioninfo/
 ## FileVersionInfo::GetVersionInfo method
 
 
-Получает информацию о версии файла; не реализовано.
+Возвращает информацию о версии файла; не реализовано.
 
 ```cpp
 static SharedPtr<System::Diagnostics::FileVersionInfo> System::Diagnostics::FileVersionInfo::GetVersionInfo(const String &fileName)

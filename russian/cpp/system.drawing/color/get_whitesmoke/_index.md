@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_whitesmoke/
 ## Color::get_WhiteSmoke method
 
 
-Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации #FFF5F5F5.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFF5F5F5.
 
 ```cpp
 static Color System::Drawing::Color::get_WhiteSmoke()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_WhiteSmoke()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

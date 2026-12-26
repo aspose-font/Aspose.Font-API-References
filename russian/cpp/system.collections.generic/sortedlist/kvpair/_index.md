@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedList::KVPair typedef"
 linktitle: "KVPair"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedList::KVPair typedef. Тип пары ключ‑значение в C++."
+description: "System::Collections::Generic::SortedList::KVPair typedef. Тип пары ключ-значение в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.collections.generic/sortedlist/kvpair/

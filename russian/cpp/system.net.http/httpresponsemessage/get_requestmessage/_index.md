@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_RequestMessage метод"
 linktitle: "get_RequestMessage"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpResponseMessage::get_RequestMessage метод. Получает HTTP‑сообщение запроса в C++."
+description: "System::Net::Http::HttpResponseMessage::get_RequestMessage метод. Получает сообщение HTTP‑запроса в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http/httpresponsemessage/get_requestmessage/

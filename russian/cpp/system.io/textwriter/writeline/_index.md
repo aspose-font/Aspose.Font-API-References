@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::WriteLine метод"
+title: "System::IO::TextWriter::WriteLine method"
 linktitle: "WriteLine"
 second_title: "Aspose.Font для C++"
-description: "System::IO::TextWriter::WriteLine метод. Записывает символы-разделители строк в поток в C++."
+description: "System::IO::TextWriter::WriteLine method. Записывает символы-разделители строк в поток в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.io/textwriter/writeline/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/textwriter/writeline/
 ## TextWriter::WriteLine() method
 
 
-Записывает символы завершения строки в поток.
+Записывает символы-разделители строк в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine()
@@ -24,7 +24,7 @@ virtual void System::IO::TextWriter::WriteLine()
 ## TextWriter::WriteLine(bool) method
 
 
-Записывает строковое представление указанного логического значения, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного логического значения, за которым следуют символы-разделители строк, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(bool value)
@@ -33,7 +33,7 @@ virtual void System::IO::TextWriter::WriteLine(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для записи |
+| value | bool | Значение для записи |
 
 ## См. также
 
@@ -43,7 +43,7 @@ virtual void System::IO::TextWriter::WriteLine(bool value)
 ## TextWriter::WriteLine(char_t) method
 
 
-Записывает указанный символ, за которым следуют символы завершения строки, в поток.
+Записывает указанный символ, за которым следуют символы-разделители строк, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(char_t value)
@@ -52,7 +52,7 @@ virtual void System::IO::TextWriter::WriteLine(char_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для записи |
+| value | char_t | Значение для записи |
 
 ## См. также
 
@@ -71,7 +71,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
 
 ## См. также
 
@@ -82,7 +82,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer)
 ## TextWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Записывает указанный поддиапазон символов UTF-16 из указанного массива символов, за которыми следуют символы завершения строки, в поток.
+Записывает указанный поддиапазон символов UTF‑16 из указанного массива символов, за которым следуют символы завершения строки, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count)
@@ -91,9 +91,9 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
-| индекс | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
-| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается в конце массива **buffer** |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| индекс | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается там, где заканчивается массив **buffer** |
 
 ## См. также
 
@@ -104,7 +104,7 @@ virtual void System::IO::TextWriter::WriteLine(const ArrayPtr<char_t> &buffer, i
 ## TextWriter::WriteLine(const char_t *) method
 
 
-Записывает указанную C-строку, за которой следуют символы завершения строки, в поток.
+Записывает указанную C‑строку, за которой следуют символы завершения строки, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const char_t *value)
@@ -113,7 +113,7 @@ virtual void System::IO::TextWriter::WriteLine(const char_t *value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для записи |
+| value | const char_t * | C-строка для записи |
 
 ## См. также
 
@@ -123,7 +123,7 @@ virtual void System::IO::TextWriter::WriteLine(const char_t *value)
 ## TextWriter::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Записывает строковое представление указанного объекта, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного объекта, за которым следуют символы-разделители строк, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
@@ -132,12 +132,11 @@ virtual void System::IO::TextWriter::WriteLine(const SharedPtr<Object> &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Object\>\& | Объект для записи |
+| value | const SharedPtr\<Object\>\& | Объект для записи |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -178,7 +177,7 @@ virtual void System::IO::TextWriter::WriteLine(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для записи |
+| value | const String\& | Строка для записи |
 
 ## См. также
 
@@ -189,7 +188,7 @@ virtual void System::IO::TextWriter::WriteLine(const String &value)
 ## TextWriter::WriteLine(const TypeInfo\&) method
 
 
-Записывает строковое представление указанного объекта [TypeInfo](../../../system/typeinfo/), за которым следуют символы-разделители строк, в поток.
+Записывает строковое представление указанного объекта [TypeInfo](../../../system/typeinfo/) за которым следуют символы завершения строки в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
@@ -198,7 +197,7 @@ virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const TypeInfo\& | Объект для записи |
+| value | const TypeInfo\& | Объект для записи |
 
 ## См. также
 
@@ -209,7 +208,7 @@ virtual void System::IO::TextWriter::WriteLine(const TypeInfo &value)
 ## TextWriter::WriteLine(Decimal) method
 
 
-Записывает строковое представление указанного объекта [Decimal](../../../system/decimal/), за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного объекта [Decimal](../../../system/decimal/) за которым следуют символы завершения строки в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(Decimal value)
@@ -218,7 +217,7 @@ virtual void System::IO::TextWriter::WriteLine(Decimal value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Decimal | Объект для записи |
+| value | Decimal | Объект для записи |
 
 ## См. также
 
@@ -238,7 +237,7 @@ virtual void System::IO::TextWriter::WriteLine(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для записи |
+| value | double | Значение для записи |
 
 ## См. также
 
@@ -257,7 +256,7 @@ virtual void System::IO::TextWriter::WriteLine(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для записи |
+| value | float | Значение для записи |
 
 ## См. также
 
@@ -267,7 +266,7 @@ virtual void System::IO::TextWriter::WriteLine(float value)
 ## TextWriter::WriteLine(int) method
 
 
-Записывает строковое представление указанного 32‑битного целочисленного значения, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного 32‑разрядного целого значения, за которым следуют символы завершения строки, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(int value)
@@ -276,7 +275,7 @@ virtual void System::IO::TextWriter::WriteLine(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для записи |
+| value | int | Значение для записи |
 
 ## См. также
 
@@ -286,7 +285,7 @@ virtual void System::IO::TextWriter::WriteLine(int value)
 ## TextWriter::WriteLine(int64_t) method
 
 
-Записывает строковое представление указанного 64‑битного целочисленного значения, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного 64‑разрядного целого значения, за которым следуют символы завершения строки, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(int64_t value)
@@ -295,7 +294,7 @@ virtual void System::IO::TextWriter::WriteLine(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для записи |
+| value | int64_t | Значение для записи |
 
 ## См. также
 
@@ -305,7 +304,7 @@ virtual void System::IO::TextWriter::WriteLine(int64_t value)
 ## TextWriter::WriteLine(uint32_t) method
 
 
-Записывает строковое представление указанного беззнакового 32‑битного целочисленного значения, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного беззнакового 32‑разрядного целого значения, за которым следуют символы завершения строки, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint32_t value)
@@ -314,7 +313,7 @@ virtual void System::IO::TextWriter::WriteLine(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для записи |
+| value | uint32_t | Значение для записи |
 
 ## См. также
 
@@ -324,7 +323,7 @@ virtual void System::IO::TextWriter::WriteLine(uint32_t value)
 ## TextWriter::WriteLine(uint64_t) method
 
 
-Записывает строковое представление указанного беззнакового 64‑битного целочисленного значения, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного беззнакового 64‑разрядного целого значения, за которым следуют символы завершения строки, в поток.
 
 ```cpp
 virtual void System::IO::TextWriter::WriteLine(uint64_t value)
@@ -333,7 +332,7 @@ virtual void System::IO::TextWriter::WriteLine(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для записи |
+| value | uint64_t | Значение для записи |
 
 ## См. также
 

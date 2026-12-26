@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::TransformationMatrix::set_D"
+title: "Aspose::Font::TransformationMatrix::set_D метод"
 linktitle: "set_D"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::TransformationMatrix::set_D. Устанавливает значение трансформационной матрицы D в C++."
+description: "Aspose::Font::TransformationMatrix::set_D метод. Устанавливает значение матрицы трансформации D в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/aspose.font/transformationmatrix/set_d/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::IntersectsWith метод"
+title: "Метод System::Drawing::Rectangle::IntersectsWith"
 linktitle: "IntersectsWith"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::IntersectsWith метод. Определяет, пересекаются ли прямоугольники, представленные текущим и указанным объектами, в C++."
+description: "Метод System::Drawing::Rectangle::IntersectsWith. Определяет, пересекаются ли прямоугольники, представленные текущим и указанным объектами, в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing/rectangle/intersectswith/
@@ -23,11 +23,10 @@ bool System::Drawing::Rectangle::IntersectsWith(const Rectangle &rect)
 
 ### ReturnValue
 
-True, если прямоугольники, представленные текущим объектом и **rect**, пересекаются, иначе — false
+Истина, если прямоугольники, представленные текущим объектом и **rect**, пересекаются, иначе — ложь
 
 ## См. также
 
-* Class [Rectangle](../)
 * Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

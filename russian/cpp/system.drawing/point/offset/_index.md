@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Point::Offset метод"
-linktitle: "Смещение"
+linktitle: "Offset"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Point::Offset метод. Смещает значения координат X и Y, представленные текущим объектом, на указанные значения в C++."
 type: docs
@@ -39,11 +39,10 @@ void System::Drawing::Point::Offset(Point point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | Point | Объект [Point](../), задающий значения смещения координат X и Y |
+| point | Point | Объект [Point](../), указывающий значения смещения координат X и Y |
 
 ## См. также
 
-* Class [Point](../)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

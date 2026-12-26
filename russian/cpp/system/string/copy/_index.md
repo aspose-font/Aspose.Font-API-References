@@ -1,10 +1,10 @@
 ---
 title: "System::String::Copy метод"
-linktitle: "Copy"
+linktitle: "Копировать"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::Copy. Создает копию строки в C++."
+description: "System::String::Copy метод. Создаёт копию строки в C++."
 type: docs
-weight: 6500
+weight: 6600
 url: /ru/cpp/system/string/copy/
 ---
 ## String::Copy method
@@ -27,7 +27,6 @@ static String System::String::Copy(const String &str)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

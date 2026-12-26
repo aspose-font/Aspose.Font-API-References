@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE поле"
+title: "Поле System::Text::UnicodeEncoding::UNICODE_CODE_PAGE"
 linktitle: "UNICODE_CODE_PAGE"
 second_title: "Aspose.Font для C++"
-description: "System::Text::UnicodeEncoding::UNICODE_CODE_PAGE поле. Номер кодовой страницы в little-endian в C++."
+description: "Поле System::Text::UnicodeEncoding::UNICODE_CODE_PAGE. Номер кодовой страницы в порядке little endian в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.text/unicodeencoding/unicode_code_page/

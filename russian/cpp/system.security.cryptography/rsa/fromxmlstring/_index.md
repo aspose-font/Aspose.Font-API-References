@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/rsa/fromxmlstring/
 ## RSA::FromXmlString method
 
 
-Инициализирует объект, используя параметры, закодированные в XML.
+Инициализирует объект с использованием параметров, закодированных в XML.
 
 ```cpp
 void System::Security::Cryptography::RSA::FromXmlString(String xml_string) override
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RSA::FromXmlString(String xml_string) overr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xml_string | String | Параметры в формате XML. |
+| xml_string | Строка | Параметры в формате XML. |
 
 ## См. также
 

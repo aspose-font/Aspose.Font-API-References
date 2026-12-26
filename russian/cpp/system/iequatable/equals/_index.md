@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IEquatable::Equals"
+title: "System::IEquatable::Equals method"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IEquatable::Equals. Определяет, равны ли текущий и указанный объекты в C++."
+description: "System::IEquatable::Equals method. Определяет, равны ли текущий и указанный объекты в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/iequatable/equals/
@@ -23,7 +23,7 @@ virtual bool System::IEquatable<T>::Equals(T other)=0
 
 ### ReturnValue
 
-True если объекты равны, иначе — false
+True, если объекты равны, иначе — false
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "Конструктор System::Collections::Generic::_ValueList::_ValueList"
 linktitle: "_ValueList"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::_ValueList::_ValueList. Инициализирует коллекцию, ссылаясь на указанный словарь в C++."
+description: "Конструктор System::Collections::Generic::_ValueList::_ValueList. Инициализирует коллекцию, ссылающуюся на указанный словарь в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/_valuelist/_valuelist/

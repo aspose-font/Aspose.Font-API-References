@@ -25,7 +25,7 @@ virtual bool System::Globalization::Calendar::IsLeapDay(int year, int month, int
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 
@@ -51,7 +51,7 @@ bool System::Globalization::HijriCalendar::IsLeapDay(int year, int month, int da
 
 ### ReturnValue
 
-True, если указанная дата является високосной, false в противном случае.
+True, если указанная дата является високосной, иначе false.
 
 ## См. также
 

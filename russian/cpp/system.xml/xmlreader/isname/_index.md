@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::IsName"
+title: "System::Xml::XmlReader::IsName метод"
 linktitle: "IsName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::IsName. Возвращает значение, указывающее, является ли строковый аргумент допустимым именем XML в C++."
+description: "System::Xml::XmlReader::IsName метод. Возвращает значение, указывающее, является ли строковый аргумент допустимым именем XML в C++."
 type: docs
 weight: 7800
 url: /ru/cpp/system.xml/xmlreader/isname/

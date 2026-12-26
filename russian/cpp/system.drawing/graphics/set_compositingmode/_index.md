@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::set_CompositingMode метод"
+title: "метод System::Drawing::Graphics::set_CompositingMode"
 linktitle: "set_CompositingMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::set_CompositingMode метод. Устанавливает значение, определяющее, как составные изображения отрисовываются на поверхности, представленной текущим объектом, в C++."
+description: "System::Drawing::Graphics::set_CompositingMode method. Устанавливает значение, которое определяет, как составные изображения рисуются на поверхности, представленной текущим объектом в C++."
 type: docs
 weight: 7500
 url: /ru/cpp/system.drawing/graphics/set_compositingmode/

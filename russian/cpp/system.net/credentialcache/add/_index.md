@@ -1,8 +1,8 @@
 ---
 title: "Метод System::Net::CredentialCache::Add"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::CredentialCache::Add. Добавляет указанные сетевые учетные данные в кэш в C++."
+description: "Метод System::Net::CredentialCache::Add. Добавляет указанные сетевые учётные данные в кэш в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/credentialcache/add/
@@ -19,10 +19,10 @@ void System::Net::CredentialCache::Add(String host, int32_t port, String authent
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Имя хоста, с которым связаны учетные данные. |
-| port | int32_t | Номер порта. |
-| authenticationType | String | Схема аутентификации. |
-| credential | System::SharedPtr\<NetworkCredential\> | Учетные данные для добавления. |
+| хост | Строка | Имя хоста, с которым связаны учётные данные. |
+| порт | int32_t | Номер порта. |
+| authenticationType | Строка | Схема аутентификации. |
+| учётные данные | System::SharedPtr\<NetworkCredential\> | Учётные данные для добавления. |
 
 ## См. также
 
@@ -45,8 +45,8 @@ void System::Net::CredentialCache::Add(System::SharedPtr<Uri> uriPrefix, String 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | Префикс URI ресурса, с которым связаны учетные данные. |
-| authenticationType | String | Схема аутентификации. |
-| credential | System::SharedPtr\<NetworkCredential\> | Учетные данные для добавления. |
+| authenticationType | Строка | Схема аутентификации. |
+| учётные данные | System::SharedPtr\<NetworkCredential\> | Учётные данные для добавления. |
 
 ## См. также
 

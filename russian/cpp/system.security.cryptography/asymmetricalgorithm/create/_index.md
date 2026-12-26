@@ -25,7 +25,6 @@ static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::Asymmetric
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [AsymmetricAlgorithm](../)
-* Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## AsymmetricAlgorithm::Create(const String\&) method
@@ -49,7 +48,6 @@ static SharedPtr<AsymmetricAlgorithm> System::Security::Cryptography::Asymmetric
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsymmetricAlgorithm](../)
 * Class [String](../../../system/string/)
 * Class [AsymmetricAlgorithm](../)
 * Namespace [System::Security::Cryptography](../../)

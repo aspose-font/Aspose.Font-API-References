@@ -1,8 +1,8 @@
 ---
-title: "метод Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics"
+title: "Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics метод"
 linktitle: "get_NumOfLongHorMetrics"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics method. Получает uint16 numOfLongHorMetrics — количество ширин продвижения в таблице метрик в C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_NumOfLongHorMetrics метод. Получает uint16 numOfLongHorMetrics количество ширин продвижения в таблице метрик в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_numoflonghormetrics/

@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters метод"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters метод. Информация RTTI в C++."
+description: "Метод System::Net::Http::Headers::NameValueWithParametersHeaderValue::get_Parameters. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/namevaluewithparametersheadervalue/get_parameters/
@@ -28,7 +28,6 @@ System::SharedPtr<Collections::Generic::ICollection<System::SharedPtr<NameValueH
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [NameValueHeaderValue](../../namevalueheadervalue/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

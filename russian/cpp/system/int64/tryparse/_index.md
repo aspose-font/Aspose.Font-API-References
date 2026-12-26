@@ -1,5 +1,5 @@
 ---
-title: "System::Int64::TryParse метод"
+title: "Метод System::Int64::TryParse"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод TryParse класса System::Int64 в C++."
@@ -55,14 +55,14 @@ static bool System::Int64::TryParse(const String &value, Globalization::NumberSt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования. |
-| стили | Globalization::NumberStyles | Побитовая комбинация значений перечисления NumberStyles, определяющая разрешённый стиль строкового представления числа. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки. |
+| value | const String\& | Строка для преобразования. |
+| стили | Globalization::NumberStyles | Побитовое сочетание значений перечисления NumberStyles, которое определяет разрешённый стиль строкового представления числа. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Указатель на объект, содержащий информацию о формате строки. |
 | result | int64_t\& | Ссылка на переменную 64‑битного знакового целого, в которую помещается результат преобразования. |
 
 ### ReturnValue
 
-True, если преобразование удалось, иначе — false.
+True, если преобразование успешно, иначе — false.
 
 ## См. также
 
@@ -101,12 +101,12 @@ static bool System::Int64::TryParse(const String &value, int64_t &result)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для преобразования. |
+| value | const String\& | Строка для преобразования. |
 | result | int64_t\& | Ссылка на переменную 64‑битного знакового целого, в которую помещается результат преобразования. |
 
 ### ReturnValue
 
-True, если преобразование удалось, иначе — false.
+True, если преобразование успешно, иначе — false.
 
 ## См. также
 

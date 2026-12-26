@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsBackground()
 
 ### ReturnValue
 
-True, если поток является фоновым, иначе false.
+True, если поток является фоновым, false в противном случае.
 
 ## См. также
 

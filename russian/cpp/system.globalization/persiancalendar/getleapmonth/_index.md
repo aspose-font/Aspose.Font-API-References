@@ -1,8 +1,8 @@
 ---
-title: "Метод GetLeapMonth класса System::Globalization::PersianCalendar"
+title: "System::Globalization::PersianCalendar::GetLeapMonth метод"
 linktitle: "GetLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод GetLeapMonth класса System::Globalization::PersianCalendar. Получает високосный месяц для указанного года в C++."
+description: "System::Globalization::PersianCalendar::GetLeapMonth метод. Получает високосный месяц для указанного года в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.globalization/persiancalendar/getleapmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/persiancalendar/getleapmonth/
 ## PersianCalendar::GetLeapMonth(int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## PersianCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::PersianCalendar::GetLeapMonth(int year, int era) const override

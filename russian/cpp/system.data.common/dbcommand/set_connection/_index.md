@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbCommand::set_Connection метод"
+title: "Метод System::Data::Common::DbCommand::set_Connection"
 linktitle: "set_Connection"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbCommand::set_Connection метод. Получает соединение с базой данных, связанное с командой, в C++."
+description: "Метод System::Data::Common::DbCommand::set_Connection. Получает соединение с базой данных, связанное с командой, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.data.common/dbcommand/set_connection/
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbCommand::set_Connection(SharedPtr<System::D
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<System::Data::Common::DbConnection\> | Соединение с базой данных. |
+| value | SharedPtr\<System::Data::Common::DbConnection\> | Соединение с базой данных. |
 
 ## См. также
 

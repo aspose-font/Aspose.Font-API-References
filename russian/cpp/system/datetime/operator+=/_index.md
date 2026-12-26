@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::operator+="
+title: "System::DateTime::operator+= метод"
 linktitle: "operator+="
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::operator+=. Устанавливает текущий объект в значение даты и времени, которое является суммой значения, представленного текущим объектом, и указанного интервала времени в C++."
+description: "System::DateTime::operator+= метод. Устанавливает текущий объект в значение даты и времени, которое является суммой значения, представленного текущим объектом, и указанного интервала времени, в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system/datetime/operator+=/
@@ -19,7 +19,7 @@ DateTime & System::DateTime::operator+=(TimeSpan value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TimeSpan | Интервал времени для добавления |
+| value | TimeSpan | Промежуток времени для добавления |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTime & System::DateTime::operator+=(TimeSpan value)
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::HasSameRules(const TimeZoneInfoPtr &other) const
 
 ### ReturnValue
 
-True если часовые пояса имеют идентичные правила корректировки.
+Истина, если часовые пояса имеют идентичные правила корректировки.
 
 ## См. также
 

@@ -1,10 +1,10 @@
 ---
-title: "System::String::ToByteArray метод"
+title: "Метод System::String::ToByteArray"
 linktitle: "ToByteArray"
 second_title: "Aspose.Font для C++"
-description: "System::String::ToByteArray метод. Преобразует строку или подстроку в массив байтов в C++."
+description: "Метод System::String::ToByteArray. Преобразует строку или её подстроку в массив байтов в C++."
 type: docs
-weight: 4700
+weight: 4800
 url: /ru/cpp/system/string/tobytearray/
 ---
 ## String::ToByteArray method
@@ -19,9 +19,9 @@ ArrayPtr<uint8_t> System::String::ToByteArray(int32_t startIndex=0, int32_t leng
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startIndex | int32_t | Индекс начала подстроки. |
+| startIndex | int32_t | Начальный индекс подстроки. |
 | длина | int32_t | Длина подстроки. |
-| LE | bool | Если true, кодировать символы, используя little endianness; иначе использовать big endianness. |
+| LE | bool | Если true, кодировать символы, используя little‑endianness; иначе — big‑endianness. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Queue::Clear"
-linktitle: "Clear"
+title: "System::Collections::Generic::Queue::Clear метод"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Queue::Clear. Удаляет все элементы в очереди в C++."
+description: "System::Collections::Generic::Queue::Clear метод. Удаляет все элементы из очереди в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/queue/clear/

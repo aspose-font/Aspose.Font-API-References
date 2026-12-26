@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::Parse method"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::Parse method. Преобразует переданную строку в экземпляр класса CacheControlHeaderValue в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::Parse method. Преобразует переданную строку в экземпляр класса CacheControlHeaderValue на C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::Ca
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<CacheControlHeaderValue> System::Net::Http::Headers::Ca
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

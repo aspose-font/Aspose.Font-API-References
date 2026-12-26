@@ -4,7 +4,7 @@ linktitle: "LINQ_Select"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод LINQ_Select класса System::Collections::Generic::IEnumerable в C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /ru/cpp/system.collections.generic/ienumerable/linq_select/
 ---
 ## IEnumerable::LINQ_Select(const Func\<Source, int32_t, Result\>\&) method
@@ -61,7 +61,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Объект [IEnumerable](../), содержащий элементы, возвращаемые функцией **selector**.
+Объект [IEnumerable](../), содержащий элементы, возвращённые функцией **selector**.
 
 ## См. также
 
@@ -91,7 +91,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Объект [IEnumerable](../), содержащий элементы, возвращаемые функцией **selector**.
+Объект [IEnumerable](../), содержащий элементы, возвращённые функцией **selector**.
 
 ## См. также
 

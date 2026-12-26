@@ -1,10 +1,10 @@
 ---
-title: "класс System::Threading::CancellationTokenSource"
+title: "System::Threading::CancellationTokenSource class"
 linktitle: "CancellationTokenSource"
 second_title: "Aspose.Font для C++"
-description: "класс System::Threading::CancellationTokenSource. Источник токена отмены, который может использоваться для инициирования уведомлений об отмене в C++."
+description: "System::Threading::CancellationTokenSource class. Источник токена отмены, который можно использовать для инициирования уведомлений об отмене в C++."
 type: docs
-weight: 400
+weight: 500
 url: /ru/cpp/system.threading/cancellationtokensource/
 ---
 ## CancellationTokenSource class
@@ -22,14 +22,14 @@ class CancellationTokenSource : public System::IDisposable
 | --- | --- |
 | [Cancel](./cancel/)() | Передаёт запрос на отмену. |
 | [CancellationTokenSource](./cancellationtokensource/)() | Создаёт новый [CancellationTokenSource](./). |
-| static [CreateLinkedTokenSource](./createlinkedtokensource/)(const CancellationToken\&, const CancellationToken\&) | Создает связанный источник токенов, который отменяется, когда любой из предоставленных токенов отменяется. |
+| static [CreateLinkedTokenSource](./createlinkedtokensource/)(const CancellationToken\&, const CancellationToken\&) | Создаёт связанный источник токенов, который отменяется, когда любой из предоставленных токенов отменяется. |
 | [Dispose](./dispose/)() override | Освобождает все ресурсы, используемые [CancellationTokenSource](./). |
-| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | Получает, был ли запрошен запрос на отмену. |
-| [get_Token](./get_token/)() const | Получает токен отмены, связанный с этим источником. |
+| [get_IsCancellationRequested](./get_iscancellationrequested/)() const | Возвращает, запрошена ли отмена. |
+| [get_Token](./get_token/)() const | Возвращает токен отмены, связанный с этим источником. |
 ## Примечания
 
 
-Предоставляет механизмы создания и управления токенами отмены для кооперативной отмены операций.
+Предоставляет механизмы создания и управления токенами отмены для совместной отмены операций.
 ## См. также
 
 * Class [IDisposable](../../system/idisposable/)

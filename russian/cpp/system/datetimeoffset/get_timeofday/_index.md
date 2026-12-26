@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_TimeOfDay метод"
 linktitle: "get_TimeOfDay"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_TimeOfDay метод. Возвращает время суток текущего объекта в C++."
+description: "System::DateTimeOffset::get_TimeOfDay метод. Получает время суток текущего объекта в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system/datetimeoffset/get_timeofday/

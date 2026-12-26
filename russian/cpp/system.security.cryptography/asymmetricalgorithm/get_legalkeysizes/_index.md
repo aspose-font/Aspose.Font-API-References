@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/get_legalkeysizes/
 ## AsymmetricAlgorithm::get_LegalKeySizes method
 
 
-Получает массив допустимых размеров ключей.
+Получает массив разрешённых размеров ключей.
 
 ```cpp
 virtual ArrayPtr<SharedPtr<KeySizes>> System::Security::Cryptography::AsymmetricAlgorithm::get_LegalKeySizes()

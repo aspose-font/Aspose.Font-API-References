@@ -23,7 +23,6 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<Globalization::DateTimeFormatInfo\>\&, Globalization::DateTimeStyles, DateTime\&) method
@@ -42,13 +41,12 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<Globaliz
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::TryParse(const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles, DateTime\&) method
 
 
-Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя указанные сведения о формате, специфичном для культуры, и стиль.
+Преобразует указанное строковое представление значения даты и времени в эквивалентный объект [DateTime](../), используя указанные сведения о формате, зависящем от культуры, и стиль.
 
 ```cpp
 static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles, DateTime &result)
@@ -60,7 +58,7 @@ static bool System::DateTime::TryParse(const String &s, const SharedPtr<IFormatP
 | s | const String\& | Строковое представление значения даты и времени для преобразования. |
 | provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/), предоставляющий сведения о форматах, специфичных для культуры. |
 | styles | Globalization::DateTimeStyles | Битовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании из **s** в объект [DateTime](../). |
-| result | DateTime\& | Выходной аргумент, который, если преобразование успешно, содержит результат преобразования. |
+| result | DateTime\& | Выходной аргумент, который при успешном преобразовании содержит результат преобразования. |
 
 ### ReturnValue
 
@@ -72,7 +70,6 @@ True, если преобразование успешно, иначе — false
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -89,7 +86,7 @@ static bool System::DateTime::TryParse(const String &s, DateTime &result)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | s | const String\& | Строковое представление значения даты и времени для преобразования. |
-| result | DateTime\& | Выходной аргумент, который, если преобразование успешно, содержит результат преобразования. |
+| result | DateTime\& | Выходной аргумент, который при успешном преобразовании содержит результат преобразования. |
 
 ### ReturnValue
 
@@ -98,7 +95,6 @@ True, если преобразование успешно, иначе — false
 ## См. также
 
 * Class [String](../../string/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,7 +111,6 @@ static bool System::DateTime::TryParse(const String &s, std::nullptr_t, Globaliz
 
 * Class [String](../../string/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

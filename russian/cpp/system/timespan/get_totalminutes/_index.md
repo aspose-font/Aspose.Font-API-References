@@ -2,7 +2,7 @@
 title: "System::TimeSpan::get_TotalMinutes метод"
 linktitle: "get_TotalMinutes"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::get_TotalMinutes метод. Возвращает значение текущего объекта TimeSpan, выраженное в целых и дробных минутах в C++."
+description: "System::TimeSpan::get_TotalMinutes метод. Возвращает значение текущего объекта TimeSpan, выраженное в целых и дробных минутах, в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/timespan/get_totalminutes/

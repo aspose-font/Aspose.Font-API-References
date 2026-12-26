@@ -1,5 +1,5 @@
 ---
-title: "Поле System::DateTime::TicksPerMillisecond"
+title: "System::DateTime::TicksPerMillisecond поле"
 linktitle: "TicksPerMillisecond"
 second_title: "Aspose.Font для C++"
 description: "System::DateTime::TicksPerMillisecond поле. Количество тиков в миллисекунде в C++."

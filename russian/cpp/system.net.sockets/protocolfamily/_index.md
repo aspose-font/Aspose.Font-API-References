@@ -1,5 +1,5 @@
 ---
-title: "Перечисление System::Net::Sockets::ProtocolFamily"
+title: "System::Net::Sockets::ProtocolFamily enum"
 linktitle: "ProtocolFamily"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Sockets::ProtocolFamily enum. Перечисляет семейства протоколов в C++."
@@ -21,8 +21,8 @@ enum class ProtocolFamily
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | Неизвестно | n/a | Неизвестный протокол. |
-| Неуказано | n/a | Неуказанный протокол. |
-| Unix | n/a | Локальный протокол Unix для хоста. |
+| Не указано | n/a | Неуказанный протокол. |
+| Unix | n/a | Протокол Unix локального доступа к хосту. |
 | InterNetwork | n/a | IPv4. |
 | ImpLink | n/a | Протокол ARPANET IMP. |
 | Pup | n/a | Протокол PUP. |
@@ -33,7 +33,7 @@ enum class ProtocolFamily
 | Osi | n/a | Протокол OSI. |
 | Ecma | n/a | Протокол Европейской ассоциации производителей компьютеров (ECMA). |
 | DataKit | n/a | Протокол DataKit. |
-| Ccitt | n/a | Протокол CCITT, например X.25. |
+| Ccitt | n/a | Протокол CCITT, такой как X.25. |
 | Sna | n/a | Протокол IBM SNA. |
 | DecNet | n/a | Протокол DECNet. |
 | DataLink | n/a | Протокол прямой передачи данных. |
@@ -49,7 +49,7 @@ enum class ProtocolFamily
 | Кластер | n/a | Протокол продуктов Microsoft Cluster. |
 | Ieee12844 | n/a | Протокол рабочей группы IEEE 1284.4. |
 | Irda | n/a | Протокол IrDA. |
-| NetworkDesigners | n/a | Протокол OSI шлюза, включенный в Network Designers. |
+| NetworkDesigners | n/a | Протокол с поддержкой шлюза OSI от Network Designers. |
 | Max | n/a | Протокол MAX. |
 
 ## См. также

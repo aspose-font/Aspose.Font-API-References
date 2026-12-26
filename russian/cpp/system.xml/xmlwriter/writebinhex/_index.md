@@ -2,7 +2,7 @@
 title: "System::Xml::XmlWriter::WriteBinHex метод"
 linktitle: "WriteBinHex"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlWriter::WriteBinHex метод. При переопределении в производном классе кодирует указанные бинарные байты как BinHex и записывает полученный текст в C++."
+description: "System::Xml::XmlWriter::WriteBinHex метод. При переопределении в производном классе кодирует указанные двоичные байты в формат BinHex и записывает полученный текст в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml/xmlwriter/writebinhex/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writebinhex/
 ## XmlWriter::WriteBinHex method
 
 
-При переопределении в производном классе, кодирует указанные двоичные байты как **BinHex** и записывает полученный текст.
+При переопределении в производном классе кодирует указанные бинарные байты как **BinHex** и записывает полученный текст.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteBinHex(ArrayPtr<uint8_t> buffer, int32_t index, int32_t count)

@@ -1,8 +1,8 @@
 ---
-title: "Поле Quality в System::Drawing::Imaging::Encoder"
-linktitle: "Качество"
+title: "System::Drawing::Imaging::Encoder::Quality поле"
+linktitle: "Quality"
 second_title: "Aspose.Font для C++"
-description: "Поле Quality в System::Drawing::Imaging::Encoder. Экземпляр класса Encoder, представляющий категорию параметра качества в C++."
+description: "System::Drawing::Imaging::Encoder::Quality поле. Экземпляр класса Encoder, представляющий категорию параметра качества в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing.imaging/encoder/quality/

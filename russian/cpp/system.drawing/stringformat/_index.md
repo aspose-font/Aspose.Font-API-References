@@ -2,7 +2,7 @@
 title: "System::Drawing::StringFormat class"
 linktitle: "StringFormat"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Drawing::StringFormat. Инкапсулирует информацию о расположении текста, манипуляции отображением и функции OpenType. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Drawing::StringFormat class. Инкапсулирует информацию о разметке текста, манипуляции отображением и функции OpenType. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.drawing/stringformat/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/stringformat/
 ## StringFormat class
 
 
-Инкапсулирует информацию о расположении текста, манипуляции отображением и функции OpenType. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Инкапсулирует информацию о разметке текста, манипуляции отображением и функции OpenType. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class StringFormat : public System::Object
@@ -25,13 +25,13 @@ class StringFormat : public System::Object
 | [get_DigitSubstitutionLanguage](./get_digitsubstitutionlanguage/)() const | Возвращает значение, указывающее язык, используемый при замене локальных цифр на западные цифры. |
 | [get_DigitSubstitutionMethod](./get_digitsubstitutionmethod/)() const | Возвращает метод замены цифр. |
 | [get_FormatFlags](./get_formatflags/)() const | Возвращает побитовое сочетание [StringFormatFlags](../stringformatflags/), которое определяет формат строки, представленный текущим объектом. |
-| static [get_GenericDefault](./get_genericdefault/)() | Возвращает объект [StringFormat](./), представляющий общий формат по умолчанию. |
-| static [get_GenericTypographic](./get_generictypographic/)() | Возвращает объект [StringFormat](./), представляющий общий типографический формат. |
+| static [get_GenericDefault](./get_genericdefault/)() | Возвращает объект [StringFormat](./), который представляет общий формат по умолчанию. |
+| static [get_GenericTypographic](./get_generictypographic/)() | Возвращает объект [StringFormat](./), который представляет общий типографический формат. |
 | [get_HotkeyPrefix](./get_hotkeyprefix/)() const | Возвращает значение, указывающее, как отображается префикс горячей клавиши. |
 | [get_LineAlignment](./get_linealignment/)() const | Возвращает значение, указывающее вертикальное выравнивание строки. |
 | [get_Trimming](./get_trimming/)() const | Возвращает значение, указывающее, как обрезается строка. |
 | [GetCharacterRangesCount](./getcharacterrangescount/)() const | Получает размер массива [CharacterRange](../characterrange/). |
-| [GetTabStops](./gettabstops/)(float\&) const | Возвращает позиции табуляции для текущего объекта [StringFormat](./). |
+| [GetTabStops](./gettabstops/)(float\&) const | Возвращает табуляции для текущего объекта [StringFormat](./). |
 | [set_Alignment](./set_alignment/)(StringAlignment) | Устанавливает горизонтальное выравнивание строки. |
 | [set_FormatFlags](./set_formatflags/)(StringFormatFlags) | Устанавливает флаги формата строки. |
 | [set_HotkeyPrefix](./set_hotkeyprefix/)(Text::HotkeyPrefix) | Устанавливает значение, определяющее, как должен отображаться префикс горячей клавиши. |
@@ -39,7 +39,7 @@ class StringFormat : public System::Object
 | [set_Trimming](./set_trimming/)(StringTrimming) | Устанавливает значение, определяющее, как обрезается строка. |
 | [SetDigitSubstitution](./setdigitsubstitution/)(int32_t, StringDigitSubstitute) | Устанавливает язык и метод замены цифр. |
 | [SetMeasurableCharacterRanges](./setmeasurablecharacterranges/)(const ArrayPtr\<CharacterRange\>\&) | Устанавливает массив объектов [CharacterRange](../characterrange/), представляющих диапазоны символов, измеренные вызовом метода MeasureCharacterRanges(). |
-| [SetTabStops](./settabstops/)(float, const ArrayPtr\<float\>\&) | Устанавливает позиции табуляции для текущего объекта [StringFormat](./). |
+| [SetTabStops](./settabstops/)(float, const ArrayPtr\<float\>\&) | Устанавливает табуляции для текущего объекта [StringFormat](./). |
 | [StringFormat](./stringformat/)() | Создаёт новый экземпляр класса [StringFormat](./). |
 | [StringFormat](./stringformat/)(StringFormatFlags, int32_t) | Создаёт новый экземпляр класса [StringFormat](./) с указанными флагами формата и языком. |
 | [StringFormat](./stringformat/)(const SharedPtr\<StringFormat\>\&) | Конструктор копирования. |

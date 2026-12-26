@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::operator!= метод"
+title: "Метод System::TypeInfo::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::operator!= метод. Определяет, не равны ли текущий и указанный объекты TypeInfo в C++."
+description: "Метод System::TypeInfo::operator!=. Определяет, не равны ли текущий и указанный объекты TypeInfo в C++."
 type: docs
-weight: 4700
+weight: 5000
 url: /ru/cpp/system/typeinfo/operator!=/
 ---
 ## TypeInfo::operator!=(const TypeInfo\&) const method
@@ -23,18 +23,17 @@ bool System::TypeInfo::operator!=(const TypeInfo &info) const
 
 ### ReturnValue
 
-true, если хэши объектов не равны, иначе — false
+True если хеши объектов не равны, иначе — false
 
 ## См. также
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## TypeInfo::operator!=(std::nullptr_t) const method
 
 
-Определяет, является ли текущий объект [TypeInfo](../) не null-объектом, т.е. представляет какой‑то тип.
+Определяет, не является ли текущий объект [TypeInfo](../) нулевым объектом, т. е. представляет некоторый тип.
 
 ```cpp
 bool System::TypeInfo::operator!=(std::nullptr_t) const
@@ -43,7 +42,7 @@ bool System::TypeInfo::operator!=(std::nullptr_t) const
 
 ### ReturnValue
 
-true, если текущий объект [TypeInfo](../) не является null-объектом, иначе — false
+True если текущий объект [TypeInfo](../) не является нулевым объектом, иначе — false
 
 ## См. также
 

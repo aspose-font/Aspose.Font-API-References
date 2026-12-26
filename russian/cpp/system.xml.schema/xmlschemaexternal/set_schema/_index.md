@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::set_Schema метод"
 linktitle: "set_Schema"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaExternal::set_Schema method. Устанавливает XmlSchema для ссылочной схемы в C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_Schema метод. Устанавливает XmlSchema для ссылочной схемы в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemaexternal/set_schema/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaExternal::set_Schema(const SharedPtr<XmlSchem
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchema\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchema\>\& | Значение для установки. |
 
 ## См. также
 

@@ -2,18 +2,18 @@
 title: "System::Collections::Generic::_net_binnary_search метод"
 linktitle: "_net_binnary_search"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_net_binnary_search метод. Реализует бинарный поиск в контейнере с произвольным доступом. Специализация для умных указателей. Использует метод System::Object::CompareTo в C++."
+description: "System::Collections::Generic::_net_binnary_search метод. Реализует бинарный поиск в контейнере с произвольным доступом. Специализация для скалярных типов. Сравнивает элементы с помощью операторов greater и less в C++."
 type: docs
-weight: 4900
+weight: 5400
 url: /ru/cpp/system.collections.generic/_net_binnary_search/
 ---
 ## System::Collections::Generic::_net_binnary_search(const containterT\<T, Allocator\>\&, int, int, T) method
 
 
-Реализует бинарный поиск в контейнере с произвольным доступом. Специализация для умных указателей. Использует метод System::Object::CompareTo.
+Реализует бинарный поиск в контейнере с произвольным доступом. Специализация для скалярных типов. Сравнивает элементы с помощью операторов greater и less.
 
 ```cpp
-template<template< typename, typename > class,class T,class Allocator> std::enable_if<IsSmartPtr<T>::value, int>::type System::Collections::Generic::_net_binnary_search(const containterT<T, Allocator> &container, int index, int count, T value)
+template<template< typename, typename > class,class T,class Allocator> std::enable_if<std::is_scalar<T>::value, int>::type System::Collections::Generic::_net_binnary_search(const containterT<T, Allocator> &container, int index, int count, T value)
 ```
 
 
@@ -21,14 +21,14 @@ template<template< typename, typename > class,class T,class Allocator> std::enab
 | --- | --- |
 | containerT | Тип шаблона контейнера в стиле STL с двумя параметрами шаблона: типом элемента и типом аллокатора. |
 | T | Тип элемента. |
-| Allocator | Тип аллокатора. |
+| Аллокатор | Тип аллокатора. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контейнер | const containterT\\<T, Allocator\\>\\& | Контейнер для поиска. |
+| контейнер | const containterT\<T, Allocator\>\& | Контейнер для поиска. |
 | индекс | int | Индекс начала диапазона поиска. |
 | count | int | Длина диапазона поиска. |
-| значение | T | Искомое значение. |
+| value | T | Искомое значение. |
 
 ### ReturnValue
 
@@ -52,14 +52,14 @@ template<template< typename, typename > class,class T,class Allocator> std::enab
 | --- | --- |
 | containerT | Тип шаблона контейнера в стиле STL с двумя параметрами шаблона: типом элемента и типом аллокатора. |
 | T | Тип элемента. |
-| Allocator | Тип аллокатора. |
+| Аллокатор | Тип аллокатора. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контейнер | const containterT\\<T, Allocator\\>\\& | Контейнер для поиска. |
+| контейнер | const containterT\<T, Allocator\>\& | Контейнер для поиска. |
 | индекс | int | Индекс начала диапазона поиска. |
 | count | int | Длина диапазона поиска. |
-| значение | T | Искомое значение. |
+| value | T | Искомое значение. |
 
 ### ReturnValue
 
@@ -72,10 +72,10 @@ template<template< typename, typename > class,class T,class Allocator> std::enab
 ## System::Collections::Generic::_net_binnary_search(const containterT\<T, Allocator\>\&, int, int, T) method
 
 
-Реализует бинарный поиск в контейнере с произвольным доступом. Специализация для скалярных типов. Сравнивает элементы с помощью операторов больше и меньше.
+Реализует бинарный поиск в контейнере с произвольным доступом. Специализация для умных указателей. Использует метод System::Object::CompareTo.
 
 ```cpp
-template<template< typename, typename > class,class T,class Allocator> std::enable_if<std::is_scalar<T>::value, int>::type System::Collections::Generic::_net_binnary_search(const containterT<T, Allocator> &container, int index, int count, T value)
+template<template< typename, typename > class,class T,class Allocator> std::enable_if<IsSmartPtr<T>::value, int>::type System::Collections::Generic::_net_binnary_search(const containterT<T, Allocator> &container, int index, int count, T value)
 ```
 
 
@@ -83,14 +83,14 @@ template<template< typename, typename > class,class T,class Allocator> std::enab
 | --- | --- |
 | containerT | Тип шаблона контейнера в стиле STL с двумя параметрами шаблона: типом элемента и типом аллокатора. |
 | T | Тип элемента. |
-| Allocator | Тип аллокатора. |
+| Аллокатор | Тип аллокатора. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контейнер | const containterT\\<T, Allocator\\>\\& | Контейнер для поиска. |
+| контейнер | const containterT\<T, Allocator\>\& | Контейнер для поиска. |
 | индекс | int | Индекс начала диапазона поиска. |
 | count | int | Длина диапазона поиска. |
-| значение | T | Искомое значение. |
+| value | T | Искомое значение. |
 
 ### ReturnValue
 
@@ -114,14 +114,14 @@ template<template< typename, typename > class,class T,class Allocator> int Syste
 | --- | --- |
 | containerT | Тип шаблона контейнера в стиле STL с двумя параметрами шаблона: типом элемента и типом аллокатора. |
 | T | Тип элемента. |
-| Allocator | Тип аллокатора. |
+| Аллокатор | Тип аллокатора. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| контейнер | const containterT\\<T, Allocator\\>\\& | Контейнер для поиска. |
+| контейнер | const containterT\<T, Allocator\>\& | Контейнер для поиска. |
 | индекс | int | Индекс начала диапазона поиска. |
 | count | int | Длина диапазона поиска. |
-| значение | T | Искомое значение. |
+| value | T | Искомое значение. |
 | comparer | const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\& | [Comparer](../comparer/) объект. |
 
 ### ReturnValue

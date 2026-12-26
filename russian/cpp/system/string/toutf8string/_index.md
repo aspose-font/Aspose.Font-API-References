@@ -4,7 +4,7 @@ linktitle: "ToUtf8String"
 second_title: "Aspose.Font для C++"
 description: "System::String::ToUtf8String метод. Преобразует строку в std::string. Использует кодировку UTF-8 в C++."
 type: docs
-weight: 5600
+weight: 5700
 url: /ru/cpp/system/string/toutf8string/
 ---
 ## String::ToUtf8String method

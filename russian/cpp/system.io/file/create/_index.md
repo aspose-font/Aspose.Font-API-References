@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::Create"
+title: "System::IO::File::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::Create. Создаёт новый файл (или перезаписывает существующий) и открывает его для чтения и записи с использованием указанного размера буфера и параметров в C++."
+description: "System::IO::File::Create метод. Создаёт новый файл (или перезаписывает существующий) и открывает его для чтения и записи, используя указанный размер буфера и параметры в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/file/create/
@@ -19,13 +19,13 @@ static FileStreamPtr System::IO::File::Create(const String &path, int32_t buffer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно создать или перезаписать |
+| path | const String\& | Путь к файлу для создания или перезаписи |
 | bufferSize | int32_t | Количество байтов, буферизуемых при чтении из файла и записи в файл |
-| опции | FileOptions | Указывает, как создавать или перезаписывать файл |
+| options | FileOptions | Указывает, как создавать или перезаписывать файл |
 
 ### ReturnValue
 
-Разделяемый указатель на объект [FileStream](../../filestream/), связанный с указанным файлом
+Умный указатель на объект [FileStream](../../filestream/), связанный с указанным файлом
 
 ## См. также
 

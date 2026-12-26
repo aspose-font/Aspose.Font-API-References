@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/rectangle/get_top/
 ## Rectangle::get_Top method
 
 
-Возвращает координату Y верхней стороны прямоугольника, представленного текущим объектом.
+Возвращает координату Y верхнего края прямоугольника, представленного текущим объектом.
 
 ```cpp
 int System::Drawing::Rectangle::get_Top() const

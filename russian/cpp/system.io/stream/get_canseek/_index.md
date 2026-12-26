@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::get_CanSeek method"
+title: "Метод System::IO::Stream::get_CanSeek"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::get_CanSeek method. Определяет, поддерживает ли поток поиск в C++."
+description: "Метод System::IO::Stream::get_CanSeek. Определяет, поддерживает ли поток перемещение (seek) в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.io/stream/get_canseek/

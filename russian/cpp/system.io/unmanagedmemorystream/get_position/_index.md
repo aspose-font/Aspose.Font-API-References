@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::UnmanagedMemoryStream::get_Position"
+title: "System::IO::UnmanagedMemoryStream::get_Position метод"
 linktitle: "get_Position"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::UnmanagedMemoryStream::get_Position. Возвращает текущую позицию потока в C++."
+description: "System::IO::UnmanagedMemoryStream::get_Position метод. Возвращает текущую позицию потока в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.io/unmanagedmemorystream/get_position/

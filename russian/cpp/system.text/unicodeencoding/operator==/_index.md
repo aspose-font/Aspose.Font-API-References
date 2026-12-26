@@ -19,11 +19,10 @@ bool System::Text::UnicodeEncoding::operator==(const UnicodeEncoding &) const
 
 ### ReturnValue
 
-Истина, если кодовые страницы и флаги совпадают, иначе ложь.
+True, если кодовые страницы и флаги совпадают, иначе false.
 
 ## См. также
 
-* Class [UnicodeEncoding](../)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

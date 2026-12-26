@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/get_writestate/
 ## XmlWriter::get_WriteState method
 
 
-При переопределении в производном классе, получает состояние записывающего устройства.
+При переопределении в производном классе получает состояние записывающего объекта.
 
 ```cpp
 virtual System::Xml::WriteState System::Xml::XmlWriter::get_WriteState()=0

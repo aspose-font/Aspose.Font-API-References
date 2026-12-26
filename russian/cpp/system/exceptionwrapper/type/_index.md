@@ -1,8 +1,8 @@
 ---
-title: "System::ExceptionWrapper::Type метод"
+title: "Метод Type класса System::ExceptionWrapper"
 linktitle: "Тип"
 second_title: "Aspose.Font для C++"
-description: "System::ExceptionWrapper::Type метод. Сокращение для получения объекта System::TypeInfo для типа Exception в C++."
+description: "Метод System::ExceptionWrapper::Type. Быстрый способ получить объект System::TypeInfo для типа Exception в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/exceptionwrapper/type/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/exceptionwrapper/type/
 ## ExceptionWrapper::Type method
 
 
-Сокращение для получения объекта [System::TypeInfo](../../typeinfo/) для типа [Exception](../../exception/).
+Быстрый способ получить объект [System::TypeInfo](../../typeinfo/) для типа [Exception](../../exception/).
 
 ```cpp
 static const System::TypeInfo & System::ExceptionWrapper<T>::Type()

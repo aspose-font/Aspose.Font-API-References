@@ -1,8 +1,8 @@
 ---
-title: "метод System::Net::Http::Headers::RangeConditionHeaderValue::TryParse"
+title: "System::Net::Http::Headers::RangeConditionHeaderValue::TryParse метод"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::RangeConditionHeaderValue::TryParse. Пытается преобразовать переданную строку в экземпляр класса RangeConditionHeaderValue в C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса RangeConditionHeaderValue в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/rangeconditionheadervalue/tryparse/
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::RangeConditionHeaderValue::TryParse(Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | parsedValue | System::SharedPtr\<RangeConditionHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeConditionHeaderValue](../)
 * Class [RangeConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

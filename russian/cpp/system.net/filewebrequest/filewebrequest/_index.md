@@ -19,7 +19,7 @@ System::Net::FileWebRequest::FileWebRequest(System::SharedPtr<Uri> uri)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI файловой системы запроса. |
+| uri | System::SharedPtr\<Uri\> | URI запроса файловой системы. |
 
 ## См. также
 

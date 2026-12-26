@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get метод"
+title: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get метод. Получает/устанавливает имя шрифта по указанному индексу в C++."
+description: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::idx_get. Получает/устанавливает имя шрифта по указанному индексу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.cffdataproviders/nameindexdataprovider/idx_get/

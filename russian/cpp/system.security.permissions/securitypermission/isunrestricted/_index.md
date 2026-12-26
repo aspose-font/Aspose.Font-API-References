@@ -2,7 +2,7 @@
 title: "System::Security::Permissions::SecurityPermission::IsUnrestricted метод"
 linktitle: "IsUnrestricted"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Permissions::SecurityPermission::IsUnrestricted метод. Проверяет, является ли разрешение неограниченным в C++."
+description: "System::Security::Permissions::SecurityPermission::IsUnrestricted метод. Проверяет, является ли разрешение неограниченным, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.permissions/securitypermission/isunrestricted/
@@ -19,7 +19,7 @@ bool System::Security::Permissions::SecurityPermission::IsUnrestricted()
 
 ### ReturnValue
 
-True если разрешение неограничено, false в противном случае.
+True, если разрешение неограниченно, иначе false.
 
 ## См. также
 

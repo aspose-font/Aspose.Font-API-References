@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::ForEach method"
+title: "System::Collections::Generic::List::ForEach метод"
 linktitle: "ForEach"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::ForEach. Применяет действие ко всем элементам списка в C++."
+description: "System::Collections::Generic::List::ForEach метод. Применяет действие ко всем элементам списка в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.collections.generic/list/foreach/

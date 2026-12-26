@@ -2,7 +2,7 @@
 title: "System::Threading::Monitor::Enter метод"
 linktitle: "Enter"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Monitor::Enter метод. Захватывает эксклюзивную блокировку на указанном объекте в C++."
+description: "System::Threading::Monitor::Enter метод. Получает эксклюзивную блокировку на указанном объекте в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/monitor/enter/
@@ -19,12 +19,11 @@ static void System::Threading::Monitor::Enter(const SharedPtr<Object> &obj)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Объект, на котором необходимо захватить монитор-блокировку. |
+| obj | const SharedPtr\<Object\>\& | Объект, на котором необходимо получить блокировку монитора. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -40,7 +39,6 @@ static void System::Threading::Monitor::Enter(const System::SharedPtr<Object> &o
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [Monitor](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

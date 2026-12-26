@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality метод"
+title: "Метод System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality"
 linktitle: "set_Quality"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality метод. Устанавливает значение качества заголовка ''Accept-Encoding'' в C++."
+description: "Метод System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quality. Устанавливает значение качества заголовка ''Accept-Encoding'' в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/set_quality/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::set_Quali
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<double\> | Значение качества, которое должно быть установлено. |
+| value | Nullable\<double\> | Значение качества, которое должно быть установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator-= метод"
+title: "Метод System::Nullable::operator-="
 linktitle: "operator-="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Nullable::operator-= . Применяет operator-=() к значению, представленному текущим объектом, используя значение, представленное указанным объектом Nullable, в качестве правого аргумента в C++."
+description: "Метод System::Nullable::operator-=. Применяет operator-=() к значению, представленному текущим объектом, используя значение, представленное указанным объектом Nullable, в качестве правого аргумента в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/nullable/operator-=/
@@ -19,11 +19,11 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Базовый тип объекта [Nullable](../), значение которого используется в качестве правого аргумента [operator-=()](./) |
+| T1 | Базовый тип объекта [Nullable](../), значение которого используется в качестве правого аргумента [operator-=()](./). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../), значение которого используется в качестве правого аргумента [operator-=()](./), применяемого к значению, представленному текущим объектом. |
+| other | const Nullable\<T1\>\& | Константная ссылка на объект [Nullable](../), значение которого используется в качестве правого аргумента оператора [operator-=()](./), применяемого к значению, представленному текущим объектом. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ template<typename T1> Nullable<T> System::Nullable<T>::operator-=(const Nullable
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -47,11 +46,11 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Тип значения, используемого в качестве правого аргумента [operator-=()](./) |
+| T1 | Тип значения, используемого в качестве правой части [operator-=()](./). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const T1\& | Константная ссылка на значение, используемое в качестве правого аргумента [operator-=()](./), применяемого к значению, представленному текущим объектом. |
+| other | const T1\& | Константная ссылка на значение, которое используется в качестве правой части [operator-=()](./), применяемого к значению, представленному текущим объектом. |
 
 ### ReturnValue
 
@@ -59,7 +58,6 @@ template<typename T1,typename> std::enable_if<!IsNullable<T1>::value, Nullable<T
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -74,7 +72,6 @@ template<typename T1,typename> Nullable<T> System::Nullable<T>::operator-=(T1)
 
 ## См. также
 
-* Class [Nullable](../)
 * Class [Nullable](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

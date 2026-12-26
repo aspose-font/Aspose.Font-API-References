@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ImageAttributesPtr typedef"
 linktitle: "ImageAttributesPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributesPtr typedef. Синоним для указателя shared pointer на экземпляр класса ImageAttributes в C++."
+description: "System::Drawing::Imaging::ImageAttributesPtr typedef. Псевдоним для умного указателя на экземпляр класса ImageAttributes в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.drawing.imaging/imageattributesptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/imageattributesptr/
 ## ImageAttributesPtr typedef
 
 
-Синоним для указателя shared pointer на экземпляр класса [ImageAttributes](../imageattributes/).
+Псевдоним для умного указателя на экземпляр класса [ImageAttributes](../imageattributes/) .
 
 ```cpp
 typedef SharedPtr<ImageAttributes> System::Drawing::Imaging::ImageAttributesPtr

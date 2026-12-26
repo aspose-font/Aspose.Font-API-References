@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_IsReadOnly метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_IsReadOnly класса System::Net::Http::Headers::HttpHeaderValueCollection< System::String > в C++."

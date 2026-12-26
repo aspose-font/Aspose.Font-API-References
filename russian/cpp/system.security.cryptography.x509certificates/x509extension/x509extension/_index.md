@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension конструктор"
+title: "Конструктор System::Security::Cryptography::X509Certificates::X509Extension::X509Extension"
 linktitle: "X509Extension"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::X509Extension конструктор. Информация RTTI в C++."
+description: "Конструктор System::Security::Cryptography::X509Certificates::X509Extension::X509Extension. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extension/x509extension/
@@ -20,7 +20,7 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | encoded_extension | const SharedPtr\<AsnEncodedData\>\& | Закодированные данные, связанные с сертификатом. |
-| критический | bool | Знак критичности. |
+| критический | bool | Признак критичности. |
 ## Примечания
 
 
@@ -28,7 +28,6 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X509Extension](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -44,9 +43,9 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| oid | const SharedPtr\<Oid\>\& | [Object](../../../system/object/) идентификатор, связанный с расширением. |
+| oid | const SharedPtr\<Oid\>\& | Идентификатор [Object](../../../system/object/) , связанный с расширением. |
 | raw_data | const ByteArrayPtr\& | Необработанные данные, связанные с сертификатом. |
-| критический | bool | Знак критичности. |
+| критический | bool | Признак критичности. |
 
 ## См. также
 
@@ -68,9 +67,9 @@ System::Security::Cryptography::X509Certificates::X509Extension::X509Extension(c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| oid | const String\& | [Object](../../../system/object/) идентификатор, связанный с расширением. |
+| oid | const String\& | Идентификатор [Object](../../../system/object/) , связанный с расширением. |
 | raw_data | const ByteArrayPtr\& | Необработанные данные, связанные с сертификатом. |
-| критический | bool | Знак критичности. |
+| критический | bool | Признак критичности. |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/pointee_/
 ## Pointee_ typedef
 
 
-Тип, на который указывает.
+Тип указателя.
 
 ```cpp
 typedef T System::SmartPtr< T >::Pointee_

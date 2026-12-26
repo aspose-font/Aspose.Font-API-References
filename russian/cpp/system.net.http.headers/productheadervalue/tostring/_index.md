@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductHeaderValue::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку на C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http.headers/productheadervalue/tostring/

@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator конструктор"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::_ValueCollection::Enumerator::Enumerator конструктор. Создает перечислитель значений для указанного словаря в C++."
 type: docs

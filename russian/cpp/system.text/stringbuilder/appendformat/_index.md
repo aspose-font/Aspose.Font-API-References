@@ -2,7 +2,7 @@
 title: "System::Text::StringBuilder::AppendFormat метод"
 linktitle: "AppendFormat"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::AppendFormat метод. Добавляет отформатированную строку в построитель в C++."
+description: "System::Text::StringBuilder::AppendFormat метод. Добавляет отформатированную строку в builder в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/stringbuilder/appendformat/
@@ -33,7 +33,6 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IFormatProvider](../../../system/iformatprovider/)
 * Class [String](../../../system/string/)
@@ -65,7 +64,6 @@ template<class...> StringBuilder * System::Text::StringBuilder::AppendFormat(con
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [String](../../../system/string/)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)

@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::Glyphs::GlyphUInt32Id"
+title: "Aspose::Font::Glyphs::GlyphUInt32Id класс"
 linktitle: "GlyphUInt32Id"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::Glyphs::GlyphUInt32Id. Представляет целочисленный идентификатор глифа в C++."
+description: "Aspose::Font::Glyphs::GlyphUInt32Id класс. Представляет целочисленный идентификатор глифа в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font.glyphs/glyphuint32id/
@@ -27,7 +27,7 @@ class GlyphUInt32Id : public Aspose::Font::Glyphs::GlyphId
 | [GetHashCode](./gethashcode/)() const override | Реализация GetHashCode. |
 | [GlyphUInt32Id](./glyphuint32id/)(uint32_t) | Инициализирует новый объект [GlyphUInt32Id](./). |
 | [set_Value](./set_value/)(uint32_t) | Устанавливает целочисленное значение идентификатора. |
-| [ToGlyphUInt32Id](./toglyphuint32id/)() override | Преобразует [GlyphId](../glyphid/) в [GlyphUInt32Id](./). |
+| [ToGlyphUInt32Id](./toglyphuint32id/)() override | Преобразует [GlyphId](../glyphid/) к [GlyphUInt32Id](./). |
 | [ToString](./tostring/)() const override | Получает или задает строковое представление целочисленного значения. |
 ## См. также
 

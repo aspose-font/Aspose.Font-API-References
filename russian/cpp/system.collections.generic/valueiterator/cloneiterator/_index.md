@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::CloneIterator method"
+title: "System::Collections::Generic::ValueIterator::CloneIterator метод"
 linktitle: "CloneIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::ValueIterator::CloneIterator. Клонирует текущий итератор в C++."
+description: "System::Collections::Generic::ValueIterator::CloneIterator метод. Клонирует текущий итератор в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/valueiterator/cloneiterator/

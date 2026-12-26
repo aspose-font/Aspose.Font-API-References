@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::HasLineInfo метод"
+title: "System::Xml::XmlValidatingReader::HasLineInfo method"
 linktitle: "HasLineInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::HasLineInfo метод. Возвращает значение, указывающее, может ли класс возвращать информацию о строках в C++."
+description: "System::Xml::XmlValidatingReader::HasLineInfo method. Возвращает значение, указывающее, может ли класс возвращать информацию о строках в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.xml/xmlvalidatingreader/haslineinfo/

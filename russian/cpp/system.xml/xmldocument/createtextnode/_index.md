@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::CreateTextNode method"
+title: "Метод System::Xml::XmlDocument::CreateTextNode"
 linktitle: "CreateTextNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::CreateTextNode method. Создает XmlText с указанным текстом на C++."
+description: "Метод System::Xml::XmlDocument::CreateTextNode. Создаёт XmlText с указанным текстом в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml/xmldocument/createtextnode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/createtextnode/
 ## XmlDocument::CreateTextNode method
 
 
-Создает [XmlText](../../xmltext/) с указанным текстом.
+Создаёт [XmlText](../../xmltext/) с указанным текстом.
 
 ```cpp
 virtual SharedPtr<XmlText> System::Xml::XmlDocument::CreateTextNode(const String &text)
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlText> System::Xml::XmlDocument::CreateTextNode(const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| text | const String\& | Текст для узла [Text](../../../system.text/). |
+| text | const String\& | Текст для узла [Text](../../../system.text/) . |
 
 ### ReturnValue
 
-Новый узел [XmlText](../../xmltext/).
+Новый узел [XmlText](../../xmltext/) .
 
 ## См. также
 

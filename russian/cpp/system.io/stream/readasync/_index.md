@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::ReadAsync метод"
+title: "Метод System::IO::Stream::ReadAsync"
 linktitle: "ReadAsync"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::ReadAsync метод. Асинхронно считывает последовательность байтов из текущего потока, перемещает позицию в потоке на количество прочитанных байтов и отслеживает запросы отмены в C++."
+description: "Метод System::IO::Stream::ReadAsync. Асинхронно читает последовательность байтов из текущего потока, перемещает позицию в потоке на количество прочитанных байтов и отслеживает запросы отмены в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.io/stream/readasync/
@@ -19,7 +19,7 @@ RTaskPtr<int32_t> System::IO::Stream::ReadAsync(const ArrayPtr<uint8_t> &buffer,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются прочитанные байты. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются прочитанные байты. |
 | смещение | int32_t | Позиция, начинающаяся с 0, в **buffer**, с которой начинать запись. |
 | count | int32_t | Количество байтов для чтения. |
 
@@ -46,10 +46,10 @@ virtual RTaskPtr<int32_t> System::IO::Stream::ReadAsync(const ArrayPtr<uint8_t> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются прочитанные байты. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются прочитанные байты. |
 | смещение | int32_t | Позиция, начинающаяся с 0, в **buffer**, с которой начинать запись. |
 | count | int32_t | Количество байтов для чтения. |
-| cancellationToken | const Threading::CancellationToken\& | Токен для отслеживания запросов на отмену. |
+| cancellationToken | const Threading::CancellationToken\& | Токен для отслеживания запросов отмены. |
 
 ### ReturnValue
 

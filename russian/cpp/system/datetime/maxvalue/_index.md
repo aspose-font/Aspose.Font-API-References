@@ -1,8 +1,8 @@
 ---
-title: "Поле System::DateTime::MaxValue"
+title: "System::DateTime::MaxValue поле"
 linktitle: "MaxValue"
 second_title: "Aspose.Font для C++"
-description: "Поле System::DateTime::MaxValue. Экземпляр класса DateTime, представляющий максимально возможное значение даты и времени в C++."
+description: "System::DateTime::MaxValue поле. Экземпляр класса DateTime, представляющий максимально возможное значение даты и времени в C++."
 type: docs
 weight: 7300
 url: /ru/cpp/system/datetime/maxvalue/

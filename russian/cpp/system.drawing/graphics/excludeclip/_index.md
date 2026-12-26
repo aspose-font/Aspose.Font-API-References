@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::ExcludeClip метод"
 linktitle: "ExcludeClip"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::ExcludeClip метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Graphics::ExcludeClip. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing/graphics/excludeclip/
@@ -20,7 +20,6 @@ void System::Drawing::Graphics::ExcludeClip(const SharedPtr<Region> &region)
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

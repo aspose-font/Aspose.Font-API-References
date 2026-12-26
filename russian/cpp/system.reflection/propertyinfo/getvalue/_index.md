@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для чтения свойства из. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для чтения свойства. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ System::SharedPtr<System::Object> System::Reflection::PropertyInfo::GetValue(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для чтения свойства из. |
-| индексатор | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Это необязательные значения индекса для индексированных свойств. Для неиндексированных свойств это значение должно быть null. |
+| obj | System::SharedPtr\<System::Object\> | [Object](../../../system/object/) для чтения свойства. |
+| индексатор | System::ArrayPtr\<System::SharedPtr\<System::Object\>\> | Это необязательные индексы для индексированных свойств. Для неиндексированных свойств это значение должно быть null. |
 
 ### ReturnValue
 

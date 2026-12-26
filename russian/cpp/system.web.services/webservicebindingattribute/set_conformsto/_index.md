@@ -19,7 +19,7 @@ void System::Web::Services::WebServiceBindingAttribute::set_ConformsTo(System::S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<WsiProfiles\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<WsiProfiles\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -19,6 +19,5 @@ TextElementEnumerator & System::Globalization::TextElementEnumerator::operator=(
 ## См. также
 
 * Class [TextElementEnumerator](../)
-* Class [TextElementEnumerator](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

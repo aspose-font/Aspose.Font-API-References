@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength метод"
 linktitle: "GetStringWithQualityLength"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса StringWithQualityHeaderValue на C++."
+description: "System::Net::Http::Headers::StringWithQualityHeaderValue::GetStringWithQualityLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса StringWithQualityHeaderValue на C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/stringwithqualityheadervalue/getstringwithqualitylength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::StringWithQualityHeaderValue::GetStri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | System::SharedPtr\<Object\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
@@ -31,7 +31,6 @@ static int32_t System::Net::Http::Headers::StringWithQualityHeaderValue::GetStri
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StringWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

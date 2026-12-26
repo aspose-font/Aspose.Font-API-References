@@ -1,8 +1,8 @@
 ---
-title: "Метод System::EnumValues::GetUnderlyingType"
+title: "System::EnumValues::GetUnderlyingType метод"
 linktitle: "GetUnderlyingType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::EnumValues::GetUnderlyingType. Возвращает базовый тип указанного перечисления в C++."
+description: "System::EnumValues::GetUnderlyingType метод. Возвращает базовый тип указанного перечисления в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/enumvalues/getunderlyingtype/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ImageAttributes конструктор"
+title: "Конструктор System::Drawing::Imaging::ImageAttributes::ImageAttributes"
 linktitle: "ImageAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::ImageAttributes конструктор. Конструктор по умолчанию в C++."
+description: "Конструктор System::Drawing::Imaging::ImageAttributes::ImageAttributes. Конструктор по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/imageattributes/imageattributes/

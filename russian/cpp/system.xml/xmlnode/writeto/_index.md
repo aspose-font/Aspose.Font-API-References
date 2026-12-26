@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlNode::WriteTo"
+title: "System::Xml::XmlNode::WriteTo метод"
 linktitle: "WriteTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlNode::WriteTo. Сохраняет текущий узел в указанный XmlWriter, когда переопределён в производном классе в C++."
+description: "System::Xml::XmlNode::WriteTo метод. Сохраняет текущий узел в указанный XmlWriter, когда переопределяется в производном классе в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.xml/xmlnode/writeto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/writeto/
 ## XmlNode::WriteTo method
 
 
-Сохраняет текущий узел в указанный [XmlWriter](../../xmlwriter/), когда переопределён в производном классе.
+Сохраняет текущий узел в указанный [XmlWriter](../../xmlwriter/), когда переопределяется в производном классе.
 
 ```cpp
 virtual void System::Xml::XmlNode::WriteTo(const SharedPtr<XmlWriter> &w)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlNode::WriteTo(const SharedPtr<XmlWriter> &w)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfOs2Table::get_USWinDescent метод"
+title: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USWinDescent"
 linktitle: "get_USWinDescent"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfOs2Table::get_USWinDescent метод. Получает значение USWinDescent в C++."
+description: "Метод Aspose::Font::TtfTables::TtfOs2Table::get_USWinDescent. Получает значение USWinDescent в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/aspose.font.ttftables/ttfos2table/get_uswindescent/

@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ICspAsymmetricAlgorithm класс"
 linktitle: "ICspAsymmetricAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ICspAsymmetricAlgorithm класс. Базовый класс асимметричного алгоритма. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::ICspAsymmetricAlgorithm класс. Базовый класс асимметричного алгоритма. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.security.cryptography/icspasymmetricalgorithm/

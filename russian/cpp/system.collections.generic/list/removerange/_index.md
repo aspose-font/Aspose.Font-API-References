@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::RemoveRange метод"
+title: "System::Collections::Generic::List::RemoveRange method"
 linktitle: "RemoveRange"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::RemoveRange метод. Удаляет часть списка в C++."
+description: "System::Collections::Generic::List::RemoveRange method. Удаляет часть списка в C++."
 type: docs
 weight: 4000
 url: /ru/cpp/system.collections.generic/list/removerange/
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::RemoveRange(int index, int count)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Позиция начала части. |
+| индекс | int | Начальная позиция среза. |
 | count | int | Количество элементов для удаления. |
 
 ## См. также

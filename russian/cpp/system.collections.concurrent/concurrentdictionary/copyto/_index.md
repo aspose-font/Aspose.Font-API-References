@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::CopyTo"
+title: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::CopyTo. Копирует элементы контейнера в существующие элементы массива в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::CopyTo method. Копирует элементы контейнера в существующие элементы массива в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/copyto/
@@ -20,7 +20,7 @@ virtual void System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | arr | ArrayPtr\<System::Collections::Generic::KeyValuePair\<TKey, TValue\>\> | Массив назначения. |
-| индекс | int | Индекс в целевом массиве. |
+| index | int | [Index](../../../system/index/) в массиве назначения. |
 
 ## См. также
 

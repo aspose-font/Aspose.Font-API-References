@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::List::_add_range"
+title: "System::Collections::Generic::List::_add_range метод"
 linktitle: "_add_range"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::_add_range. Специфично для C++."
+description: "System::Collections::Generic::List::_add_range метод. Специфично для C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/list/_add_range/
@@ -13,13 +13,13 @@ url: /ru/cpp/system.collections.generic/list/_add_range/
 Специфично для C++.
 
 ```cpp
-void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list)
+void System::Collections::Generic::List<T>::_add_range(std::initializer_list<T> list) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| список | std::initializer_list\<T\> | Диапазон для вставки в контейнер. |
+| list | std::initializer_list\<T\> | [Range](../../../system/range/) для вставки в контейнер. |
 
 ## См. также
 

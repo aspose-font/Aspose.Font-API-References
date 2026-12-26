@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::HijriCalendar::get_MinSupportedDateTime"
+title: "System::Globalization::HijriCalendar::get_MinSupportedDateTime метод"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::HijriCalendar::get_MinSupportedDateTime. Минимальная точка времени, поддерживаемая календарем, в C++."
+description: "System::Globalization::HijriCalendar::get_MinSupportedDateTime метод. Минимальная точка времени, поддерживаемая календарем, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/hijricalendar/get_minsupporteddatetime/

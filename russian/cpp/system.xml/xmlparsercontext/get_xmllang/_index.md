@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlParserContext::get_XmlLang"
+title: "System::Xml::XmlParserContext::get_XmlLang метод"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlParserContext::get_XmlLang. Возвращает текущую область xml:lang в C++."
+description: "System::Xml::XmlParserContext::get_XmlLang метод. Возвращает текущую область xml:lang в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml/xmlparsercontext/get_xmllang/

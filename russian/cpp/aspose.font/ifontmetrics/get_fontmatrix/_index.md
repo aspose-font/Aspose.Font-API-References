@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::get_FontMatrix метод"
+title: "Метод Aspose::Font::IFontMetrics::get_FontMatrix"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontMetrics::get_FontMatrix метод. Получает матрицу преобразования Font в C++."
+description: "Метод Aspose::Font::IFontMetrics::get_FontMatrix. Получает матрицу преобразования шрифта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font/ifontmetrics/get_fontmatrix/

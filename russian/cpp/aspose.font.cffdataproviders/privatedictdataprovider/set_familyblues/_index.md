@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_familyblue
 Получает/устанавливает FamilyBlues.
 
 ```cpp
-void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues(System::ArrayPtr<int32_t> value)
+void Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_FamilyBlues(const System::ArrayPtr<int32_t> &value)
 ```
 
 ## См. также

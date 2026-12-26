@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format метод"
 linktitle: "get_Format"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format method. Получает идентификатор формата (номер версии) в C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format метод. Получает идентификатор формата (номер версии) в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_format/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_format/
 ## AxisValueTableBase::get_Format method
 
 
-Получает идентификатор формата (номер версии)
+Получает идентификатор формата (номер версии).
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Format() const

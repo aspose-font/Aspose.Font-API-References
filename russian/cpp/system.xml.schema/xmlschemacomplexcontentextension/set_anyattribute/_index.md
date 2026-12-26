@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute метод"
+title: "Метод System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute метод. Устанавливает компонент XmlSchemaAnyAttribute модели сложного содержимого в C++."
+description: "Метод System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute. Устанавливает компонент XmlSchemaAnyAttribute модели сложного содержимого в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_anyattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_anyattribute
 ## XmlSchemaComplexContentExtension::set_AnyAttribute method
 
 
-Устанавливает компонент [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) модели сложного содержимого.
+Устанавливает компонент [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) сложной модели содержимого.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentExtension::set_AnyAttribute(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
 
 ## См. также
 

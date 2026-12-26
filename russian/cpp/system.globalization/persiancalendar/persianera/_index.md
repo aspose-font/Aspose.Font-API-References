@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Globalization::PersianCalendar::PersianEra"
+title: "System::Globalization::PersianCalendar::PersianEra поле"
 linktitle: "PersianEra"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Globalization::PersianCalendar::PersianEra. Текущая персидская эра в C++."
+description: "System::Globalization::PersianCalendar::PersianEra поле. Текущая персидская эпоха в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/persiancalendar/persianera/

@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Brushes::get_Violet метод"
+title: "Метод System::Drawing::Brushes::get_Violet"
 linktitle: "get_Violet"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Brushes::get_Violet метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFEE82EE в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_violet/
 ## Brushes::get_Violet method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFEE82EE.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFEE82EE.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Violet()

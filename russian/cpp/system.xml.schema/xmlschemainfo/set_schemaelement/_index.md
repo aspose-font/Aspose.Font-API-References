@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_SchemaElement(const SharedPtr<XmlSc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaElement\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaElement\>\& | Значение для установки. |
 
 ## См. также
 

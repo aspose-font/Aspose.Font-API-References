@@ -4,7 +4,7 @@ linktitle: "Int64"
 second_title: "Aspose.Font для C++"
 description: "Класс System::Int64. Содержит методы для работы с 64‑битным целым числом в C++."
 type: docs
-weight: 4200
+weight: 4600
 url: /ru/cpp/system/int64/
 ---
 ## Int64 class

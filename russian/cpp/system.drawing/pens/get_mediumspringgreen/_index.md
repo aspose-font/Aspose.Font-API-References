@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_MediumSpringGreen"
+title: "System::Drawing::Pens::get_MediumSpringGreen method"
 linktitle: "get_MediumSpringGreen"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_MediumSpringGreen. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF00FA9A в C++."
+description: "System::Drawing::Pens::get_MediumSpringGreen method. Возвращает объект Pen шириной 1 и ARGB‑цветом в шестнадцатеричной нотации со значением #FF00FA9A в C++."
 type: docs
 weight: 8800
 url: /ru/cpp/system.drawing/pens/get_mediumspringgreen/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_mediumspringgreen/
 ## Pens::get_MediumSpringGreen method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF00FA9A.
+Возвращает объект [Pen](../../pen/) шириной 1 и ARGB‑цветом в шестнадцатеричной нотации со значением #FF00FA9A.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MediumSpringGreen()

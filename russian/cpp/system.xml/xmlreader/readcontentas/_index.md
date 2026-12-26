@@ -20,16 +20,15 @@ virtual SharedPtr<Object> System::Xml::XmlReader::ReadContentAs(const TypeInfo &
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | returnType | const TypeInfo\& | Тип возвращаемого значения. |
-| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../ixmlnamespaceresolver/) используется для разрешения любых префиксов пространств имён, связанных с преобразованием типов. Например, его можно использовать при преобразовании объекта [XmlQualifiedName](../../xmlqualifiedname/) в **xs:string**. Это значение может быть **nullptr**. |
+| namespaceResolver | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../ixmlnamespaceresolver/), используемый для разрешения любых префиксов пространств имён, связанных с преобразованием типов. Например, его можно использовать при преобразовании объекта [XmlQualifiedName](../../xmlqualifiedname/) в **xs:string**. Это значение может быть **nullptr**. |
 
 ### ReturnValue
 
-Объединённое текстовое содержимое или значение атрибута, преобразованные в запрошенный тип.
+Конкатенированное текстовое содержимое или значение атрибута, преобразованные в запрошенный тип.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [IXmlNamespaceResolver](../../ixmlnamespaceresolver/)
 * Class [XmlReader](../)

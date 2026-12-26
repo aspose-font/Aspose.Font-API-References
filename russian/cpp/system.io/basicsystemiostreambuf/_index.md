@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSystemIOStreamBuf class"
+title: "System::IO::BasicSystemIOStreamBuf класс"
 linktitle: "BasicSystemIOStreamBuf"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BasicSystemIOStreamBuf class. Представляет буфер, который оборачивает потоки, похожие на System::IO::Stream, и позволяет использовать их в качестве внутреннего буфера потоков, аналогичного std::iostream, в C++."
+description: "System::IO::BasicSystemIOStreamBuf класс. Представляет буфер, который оборачивает потоки, похожие на System::IO::Stream, и позволяет использовать их как внутренний буфер потоков, похожих на std::iostream, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/basicsystemiostreambuf/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicsystemiostreambuf/
 ## BasicSystemIOStreamBuf class
 
 
-Представляет буфер, который оборачивает [System::IO::Stream](../stream/)-подобные потоки и позволяет использовать их в качестве внутреннего буфера, аналогичного std::iostream.
+Представляет буфер, который оборачивает потоки, похожие на [System::IO::Stream](../stream/), и позволяет использовать их как внутренний буфер потоков, похожих на std::iostream.
 
 ```cpp
 template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std::basic_streambuf<Elem, std::char_traits<Elem>>
@@ -25,13 +25,13 @@ template<typename Elem,typename Traits>class BasicSystemIOStreamBuf : public std
 | explicit [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(const SharedPtr\<Stream\>\&, SystemIOStreamWrappingMode, const std::locale\&) | Создаёт новый экземпляр [BasicSystemIOStreamBuf](./). |
 | [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(const BasicSystemIOStreamBuf\&) | Конструктор копирования. Удалён. |
 | [BasicSystemIOStreamBuf](./basicsystemiostreambuf/)(BasicSystemIOStreamBuf\&&) | Конструктор перемещения. |
-| [operator=](./operator=/)(const BasicSystemIOStreamBuf\&) | Оператор копирующего присваивания. Удалён. |
+| [operator=](./operator=/)(const BasicSystemIOStreamBuf\&) | Оператор присваивания копированием. Удалён. |
 | [operator=](./operator=/)(BasicSystemIOStreamBuf\&&) | Оператор перемещающего присваивания. |
 | [swap](./swap/)(BasicSystemIOStreamBuf\&) | Вызов swap *this и right, если они не равны. |
 | [~BasicSystemIOStreamBuf](./~basicsystemiostreambuf/)() override | Деструктор. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [char_type](./char_type/) |  |
 | [int_type](./int_type/) |  |

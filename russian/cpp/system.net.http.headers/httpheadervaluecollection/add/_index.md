@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection::Add метод"
-linktitle: "Add"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection::Add метод. Добавляет элемент в коллекцию в C++."
+description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::Add. Добавляет элемент в коллекцию в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/add/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::Add(const T &item
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | для добавления. |
+| item | const T\& | для добавления. |
 
 ## См. также
 

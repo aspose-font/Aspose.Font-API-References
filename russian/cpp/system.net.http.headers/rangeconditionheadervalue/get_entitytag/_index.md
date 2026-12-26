@@ -1,8 +1,8 @@
 ---
-title: "метод System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag"
+title: "System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag метод"
 linktitle: "get_EntityTag"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag. Возвращает значение заголовка ''ETag'' в C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::get_EntityTag метод. Возвращает значение заголовка ''ETag'' в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/rangeconditionheadervalue/get_entitytag/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::None field"
-linktitle: "Нет"
+title: "System::Net::IPAddress::None поле"
+linktitle: "None"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::None field. IPv4-адрес, указывающий, что сервер не должен слушать ни один сетевой интерфейс в C++."
+description: "System::Net::IPAddress::None поле. IPv4-адрес, указывающий, что сервер не должен слушать любой сетевой интерфейс в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.net/ipaddress/none/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/none/
 ## None field
 
 
-IPv4‑адрес, указывающий, что сервер не должен прослушивать ни один сетевой интерфейс.
+IPv4-адрес, указывающий, что сервер не должен прослушивать ни один сетевой интерфейс.
 
 ```cpp
 static System::SharedPtr<IPAddress> System::Net::IPAddress::None

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::GetNameToSidIndex метод"
+title: "Метод Aspose::Font::Cff::CffEncoding::GetNameToSidIndex"
 linktitle: "GetNameToSidIndex"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffEncoding::GetNameToSidIndex метод. Возвращает отображение имени в код символа. Примечание: Код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта \"table\" в C++."
+description: "Метод Aspose::Font::Cff::CffEncoding::GetNameToSidIndex. Возвращает отображение имени в код символа кодировки. Примечание: код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта \\\"table\\\" в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.cff/cffencoding/getnametosidindex/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cff/cffencoding/getnametosidindex/
 ## CffEncoding::GetNameToSidIndex method
 
 
-Возвращает отображение имени в код символа. Примечание: Код символа не является юникодом. Код символа — это индекс символа в кодировке [Font](../../../aspose.font/font/) "table".
+Возвращает отображение имени в код символа кодировки. Примечание: код символа не является юникодом. Код символа — это индекс символа в кодировке [Font](../../../aspose.font/font/) \"table\".
 
 ```cpp
 System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToSidIndex()
@@ -19,7 +19,7 @@ System::SharedPtr<NameToCodeMap> Aspose::Font::Cff::CffEncoding::GetNameToSidInd
 
 ### ReturnValue
 
-Отображение имени в код символа.
+Отображение имени в код символа кодировки.
 
 ## См. также
 

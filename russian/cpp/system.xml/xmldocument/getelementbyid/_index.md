@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlDocument::GetElementById"
 linktitle: "GetElementById"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDocument::GetElementById. Возвращает XmlElement с указанным ID в C++."
+description: "Метод System::Xml::XmlDocument::GetElementById. Возвращает XmlElement с указанным идентификатором в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.xml/xmldocument/getelementbyid/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/getelementbyid/
 ## XmlDocument::GetElementById method
 
 
-Возвращает [XmlElement](../../xmlelement/) с указанным ID.
+Возвращает [XmlElement](../../xmlelement/) с указанным идентификатором.
 
 ```cpp
 virtual SharedPtr<XmlElement> System::Xml::XmlDocument::GetElementById(String elementId)
@@ -19,11 +19,11 @@ virtual SharedPtr<XmlElement> System::Xml::XmlDocument::GetElementById(String el
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| elementId | String | Атрибут ID для сопоставления. |
+| elementId | Строка | Идентификатор атрибута для сопоставления. |
 
 ### ReturnValue
 
-Элемент [XmlElement](../../xmlelement/) с совпадающим ID или **nullptr**, если соответствующий элемент не найден.
+Элемент [XmlElement](../../xmlelement/) с соответствующим идентификатором или **nullptr**, если соответствующий элемент не найден.
 
 ## См. также
 

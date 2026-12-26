@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::CopyTo(const System::ArrayPtr<T> &ar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) для копирования элементов в него. |
+| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) для копирования элементов в. |
 
 ## См. также
 
@@ -39,8 +39,8 @@ void System::Collections::Generic::List<T>::CopyTo(int index, const System::Arra
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Нулевой индекс элемента в списке, представленного текущим объектом, с которого начинать копирование. |
-| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) для копирования элементов в него. |
+| индекс | int | Нулевой индекс элемента в списке, представленного текущим объектом, с которого начинать копирование |
+| array | const System::ArrayPtr\<T\>\& | [Array](../../../system/array/) для копирования элементов в. |
 | arrayIndex | int | Начальная позиция в массиве назначения. |
 | count | int | Количество элементов для копирования. |
 
@@ -62,7 +62,7 @@ void System::Collections::Generic::List<T>::CopyTo(System::ArrayPtr<T> array, in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | System::ArrayPtr\<T\> | Массив назначения. |
+| массив | System::ArrayPtr\<T\> | Массив назначения. |
 | arrayIndex | int | Начальный индекс массива назначения. |
 
 ## См. также

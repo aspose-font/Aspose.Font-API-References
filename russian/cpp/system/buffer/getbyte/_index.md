@@ -10,7 +10,7 @@ url: /ru/cpp/system/buffer/getbyte/
 ## Buffer::GetByte(const SharedPtr\<Array\<T\>\>\&, int) method
 
 
-Интерпретирует указанный типизированный массив как необработанный массив байтов и получает значение байта по указанному смещению в байтах.
+Интерпретирует указанный типизированный массив как необработанный массив байтов и получает значение байта по указанному смещению.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Array<T>> &array, int index)
@@ -23,7 +23,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Arra
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const SharedPtr\<Array\<T\>\>\& | Целевой массив |
+| массив | const SharedPtr\<Array\<T\>\>\& | Целевой массив |
 | индекс | int | Смещение байта, начиная с нуля, которое нужно получить |
 
 ### ReturnValue
@@ -40,7 +40,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const SharedPtr<Arra
 ## Buffer::GetByte(const System::Details::ArrayView\<T\>\&, int) method
 
 
-Интерпретирует указанный типизированный массив как необработанный массив байтов и получает значение байта по указанному смещению в байтах.
+Интерпретирует указанный типизированный массив как необработанный массив байтов и получает значение байта по указанному смещению.
 
 ```cpp
 template<typename T> static uint8_t System::Buffer::GetByte(const System::Details::ArrayView<T> &array, int index)
@@ -53,7 +53,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const System::Detail
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const System::Details::ArrayView\<T\>\& | Целевое представление массива |
+| массив | const System::Details::ArrayView\<T\>\& | Целевое представление массива |
 | индекс | int | Смещение байта, начиная с нуля, которое нужно получить |
 
 ### ReturnValue
@@ -68,7 +68,7 @@ template<typename T> static uint8_t System::Buffer::GetByte(const System::Detail
 ## Buffer::GetByte(const System::Details::StackArray\<T, N\>\&, int) method
 
 
-Интерпретирует указанный типизированный массив как необработанный массив байтов и получает значение байта по указанному смещению в байтах.
+Интерпретирует указанный типизированный массив как необработанный массив байтов и получает значение байта по указанному смещению.
 
 ```cpp
 template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const System::Details::StackArray<T, N> &array, int index)
@@ -82,7 +82,7 @@ template<typename T,std::size_t> static uint8_t System::Buffer::GetByte(const Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const System::Details::StackArray\<T, N\>\& | Целевой стековый массив |
+| массив | const System::Details::StackArray\<T, N\>\& | Целевой стековый массив |
 | индекс | int | Смещение байта, начиная с нуля, которое нужно получить |
 
 ### ReturnValue

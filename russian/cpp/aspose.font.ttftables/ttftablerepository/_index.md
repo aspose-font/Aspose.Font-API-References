@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableRepository class"
+title: "Aspose::Font::TtfTables::TtfTableRepository класс"
 linktitle: "TtfTableRepository"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfTableRepository class. Представляет репозиторий таблиц TTF в C++."
+description: "Aspose::Font::TtfTables::TtfTableRepository класс. Представляет репозиторий таблиц TTF в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/aspose.font.ttftables/ttftablerepository/

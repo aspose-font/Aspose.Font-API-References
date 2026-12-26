@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm метод"
+title: "Метод System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm"
 linktitle: "SetHashAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm метод. Устанавливает алгоритм хеширования, используемый в C++."
+description: "Метод System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetHashAlgorithm. Устанавливает используемый алгоритм хеширования в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/sethashalgorithm/

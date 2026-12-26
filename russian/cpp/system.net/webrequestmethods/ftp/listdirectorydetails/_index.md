@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/listdirectorydetails/
 ## ListDirectoryDetails field
 
 
-Строковое представление метода 'LIST' для FTP.
+Строковое представление метода 'LIST' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::ListDirectoryDetails

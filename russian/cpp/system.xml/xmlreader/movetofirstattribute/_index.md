@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::MoveToFirstAttribute"
+title: "System::Xml::XmlReader::MoveToFirstAttribute метод"
 linktitle: "MoveToFirstAttribute"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::MoveToFirstAttribute. При переопределении в производном классе перемещается к первому атрибуту в C++."
+description: "System::Xml::XmlReader::MoveToFirstAttribute метод. При переопределении в производном классе перемещается к первому атрибуту в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.xml/xmlreader/movetofirstattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/movetofirstattribute/
 ## XmlReader::MoveToFirstAttribute method
 
 
-При переопределении в производном классе переходит к первому атрибуту.
+Когда переопределяется в производном классе, переходит к первому атрибуту.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToFirstAttribute()=0

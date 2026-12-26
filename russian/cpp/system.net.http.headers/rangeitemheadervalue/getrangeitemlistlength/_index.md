@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemListLength метод"
 linktitle: "GetRangeItemListLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemListLength метод. Преобразует переданную строку, начиная с указанной позиции, в коллекцию экземпляров класса RangeItemHeaderValue на C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemListLength метод. Преобразует переданную строку, начиная с указанной позиции, в коллекцию экземпляров класса RangeItemHeaderValue в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/rangeitemheadervalue/getrangeitemlistlength/
@@ -19,9 +19,9 @@ static int32_t System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemLis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
-| rangeCollection | System::SharedPtr\<Collections::Generic::ICollection\<System::SharedPtr\<RangeItemHeaderValue\>\>\> | Экземпляр, в который будет назначена разобранная коллекция. |
+| rangeCollection | System::SharedPtr\<Collections::Generic::ICollection\<System::SharedPtr\<RangeItemHeaderValue\>\>\> | Экземпляр, в который будет присвоена разобранная коллекция. |
 
 ### ReturnValue
 
@@ -32,7 +32,6 @@ static int32_t System::Net::Http::Headers::RangeItemHeaderValue::GetRangeItemLis
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ICollection](../../../system.collections.generic/icollection/)
-* Class [RangeItemHeaderValue](../)
 * Class [RangeItemHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

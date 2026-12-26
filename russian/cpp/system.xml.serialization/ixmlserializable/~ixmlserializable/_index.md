@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Serialization::IXmlSerializable::~IXmlSerializable"
+title: "System::Xml::Serialization::IXmlSerializable::~IXmlSerializable метод"
 linktitle: "~IXmlSerializable"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Serialization::IXmlSerializable::~IXmlSerializable. Деструктор в C++."
+description: "System::Xml::Serialization::IXmlSerializable::~IXmlSerializable метод. Деструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.serialization/ixmlserializable/~ixmlserializable/

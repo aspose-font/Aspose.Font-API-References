@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readattributevalue/
 ## XmlReader::ReadAttributeValue method
 
 
-При переопределении в производном классе разбирает значение атрибута в один или несколько **[Text](../../../system.text/)**, **EntityReference** или **EndEntity** узлов.
+При переопределении в производном классе разбирает значение атрибута в один или несколько **[Text](../../../system.text/)**, **EntityReference**, или **EndEntity** узлов.
 
 ```cpp
 virtual bool System::Xml::XmlReader::ReadAttributeValue()=0

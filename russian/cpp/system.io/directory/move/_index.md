@@ -1,8 +1,8 @@
 ---
 title: "System::IO::Directory::Move метод"
-linktitle: "Переместить"
+linktitle: "Move"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::Move метод. Перемещает указанную сущность в новое место. Если перемещаемая сущность является каталогом, она перемещается со всем её содержимым в C++."
+description: "System::IO::Directory::Move метод. Перемещает указанный объект в новое место. Если перемещаемый объект является каталогом, он перемещается со всем его содержимым в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.io/directory/move/

@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::GetUtcOffsetFromUtc метод"
+title: "метод System::TimeZoneInfo::GetUtcOffsetFromUtc"
 linktitle: "GetUtcOffsetFromUtc"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::GetUtcOffsetFromUtc метод. Внутренняя вспомогательная функция, которая возвращает смещение UTC для даты‑времени UTC в указанном часовом поясе. ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ в C++."
+description: "метод System::TimeZoneInfo::GetUtcOffsetFromUtc. Внутренняя вспомогательная функция, возвращающая смещение UTC для даты‑времени UTC в указанном часовом поясе. ТОЛЬКО ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/timezoneinfo/getutcoffsetfromutc/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/getutcoffsetfromutc/
 ## TimeZoneInfo::GetUtcOffsetFromUtc(DateTime, const TimeZoneInfoPtr\&) method
 
 
-Внутренняя вспомогательная функция, возвращающая смещение UTC для даты‑времени UTC в указанном часовом поясе. ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ.
+Внутренняя вспомогательная функция, возвращающая смещение UTC для даты‑времени UTC в указанном часовом поясе. ТОЛЬКО ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ.
 
 ```cpp
 static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const TimeZoneInfoPtr &zone)
@@ -27,7 +27,7 @@ static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const T
 ## TimeZoneInfo::GetUtcOffsetFromUtc(DateTime, const TimeZoneInfoPtr\&, bool\&, bool\&) method
 
 
-Внутренняя вспомогательная функция, возвращающая смещение UTC для даты‑времени UTC в указанном часовом поясе. ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ.
+Внутренняя вспомогательная функция, возвращающая смещение UTC для даты‑времени UTC в указанном часовом поясе. ТОЛЬКО ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ.
 
 ```cpp
 static TimeSpan System::TimeZoneInfo::GetUtcOffsetFromUtc(DateTime time, const TimeZoneInfoPtr &zone, bool &is_daylight_savings, bool &is_ambiguous_local_dst)

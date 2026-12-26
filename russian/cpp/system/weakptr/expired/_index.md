@@ -10,7 +10,7 @@ url: /ru/cpp/system/weakptr/expired/
 ## WeakPtr::expired method
 
 
-Проверяет, был ли уже удалён ссылочный объект.
+Проверяет, был ли ссылочный объект уже удалён.
 
 ```cpp
 bool System::WeakPtr<T>::expired() const

@@ -33,24 +33,23 @@ bool System::TimeSpan::operator<(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | TimeSpan | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| value | TimeSpan | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
-True если интервал времени, представленный текущим объектом, короче интервала времени, представленного **value**, иначе — false
+True, если интервал времени, представленный текущим объектом, короче интервала, представленного **value**, иначе - false
 
 ## См. также
 
 * Class [TimeSpan](../)
-* Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: System::TimeSpan::operator> метод
-linktitle: operator>
+заголовок: System::TimeSpan::operator> метод
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
-description: 'Как использовать метод operator> класса System::TimeSpan в C++.'
-тип: docs
+описание: 'Как использовать метод operator> класса System::TimeSpan в C++.'
+тип: документы
 вес: 3100
 url: /cpp/system/timespan/operator_/
 ---
@@ -71,7 +70,7 @@ bool System::TimeSpan::operator>(std::nullptr_t) const
 ## TimeSpan::operator>(TimeSpan) const method
 
 
-Определяет, является ли интервал времени, представленный текущим объектом, длиннее интервала времени, представленного указанным объектом.
+Определяет, длиннее ли интервал времени, представленный текущим объектом, интервала времени, представленного указанным объектом.
 
 ```cpp
 bool System::TimeSpan::operator>(TimeSpan value) const
@@ -80,15 +79,14 @@ bool System::TimeSpan::operator>(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | TimeSpan | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| value | TimeSpan | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
-True если интервал времени, представленный текущим объектом, длиннее интервала времени, представленного **value**, иначе — false
+True, если интервал времени, представленный текущим объектом, длиннее интервала, представленного **value**, иначе - false
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

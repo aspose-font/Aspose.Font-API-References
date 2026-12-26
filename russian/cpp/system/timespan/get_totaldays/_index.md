@@ -2,7 +2,7 @@
 title: "System::TimeSpan::get_TotalDays метод"
 linktitle: "get_TotalDays"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::get_TotalDays метод. Возвращает значение текущего объекта TimeSpan, выраженное в целых и дробных днях в C++."
+description: "System::TimeSpan::get_TotalDays метод. Возвращает значение текущего объекта TimeSpan, выраженное в целых и дробных днях, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/timespan/get_totaldays/

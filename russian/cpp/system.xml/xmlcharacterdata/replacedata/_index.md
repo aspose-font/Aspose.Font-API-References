@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCharacterData::ReplaceData метод"
 linktitle: "ReplaceData"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCharacterData::ReplaceData метод. Заменяет указанное количество символов, начиная с указанного смещения, указанной строкой в C++."
+description: "Метод System::Xml::XmlCharacterData::ReplaceData. Заменяет указанное количество символов, начиная с указанного смещения, указанной строкой в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml/xmlcharacterdata/replacedata/
@@ -21,7 +21,7 @@ virtual void System::Xml::XmlCharacterData::ReplaceData(int32_t offset, int32_t 
 | --- | --- | --- |
 | смещение | int32_t | Позиция в строке, с которой начинается замена. |
 | count | int32_t | Количество символов для замены. |
-| strData | String | Новые данные, заменяющие старые строковые данные. |
+| strData | Строка | Новые данные, заменяющие старые строковые данные. |
 
 ## См. также
 

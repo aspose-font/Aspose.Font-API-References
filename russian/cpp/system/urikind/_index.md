@@ -2,15 +2,15 @@
 title: "Перечисление System::UriKind"
 linktitle: "UriKind"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::UriKind. Представляет виды URI в C++."
+description: "Перечисление System::UriKind. Представляет типы URI в C++."
 type: docs
-weight: 9200
+weight: 10200
 url: /ru/cpp/system/urikind/
 ---
 ## UriKind enum
 
 
-Представляет типы URI.
+Представляет виды URI.
 
 ```cpp
 enum class UriKind

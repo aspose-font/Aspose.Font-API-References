@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::get_IndentChars"
+title: "System::Xml::XmlWriterSettings::get_IndentChars метод"
 linktitle: "get_IndentChars"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriterSettings::get_IndentChars. Возвращает строку символов, используемую для отступов. Этот параметр используется, когда значение XmlWriterSettings::set_Indent установлено в true в C++."
+description: "System::Xml::XmlWriterSettings::get_IndentChars метод. Возвращает строку символов, используемую для отступов. Этот параметр используется, когда значение XmlWriterSettings::set_Indent установлено в true в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlwritersettings/get_indentchars/
@@ -19,7 +19,7 @@ String System::Xml::XmlWriterSettings::get_IndentChars()
 
 ### ReturnValue
 
-Строка символов, используемая для отступов. Её можно задать любым строковым значением. Однако, чтобы обеспечить корректный XML, следует указывать только допустимые символы пробела, такие как пробелы, табуляции, возвраты каретки или переводы строки. По умолчанию используется два пробела.
+Строка символов, используемая для отступов. Её можно задать любым строковым значением. Однако, чтобы обеспечить корректный XML, следует указывать только допустимые символы пробельных знаков, такие как пробелы, табуляции, возвраты каретки или переводы строки. Значение по умолчанию — два пробела.
 
 ## См. также
 

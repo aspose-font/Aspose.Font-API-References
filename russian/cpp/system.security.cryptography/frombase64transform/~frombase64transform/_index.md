@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform метод"
+title: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform method"
 linktitle: "~FromBase64Transform"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::FromBase64Transform::~FromBase64Transform метод. Деструктор в C++."

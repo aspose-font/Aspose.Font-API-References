@@ -1,10 +1,10 @@
 ---
-title: "System::TupleFactory класс"
+title: "Класс System::TupleFactory"
 linktitle: "TupleFactory"
 second_title: "Aspose.Font для C++"
-description: "System::TupleFactory класс. Предоставляет статические методы для создания объектов кортежей в C++."
+description: "Класс System::TupleFactory. Предоставляет статические методы для создания кортежных объектов в C++."
 type: docs
-weight: 6500
+weight: 7400
 url: /ru/cpp/system/tuplefactory/
 ---
 ## TupleFactory class

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteRaw метод"
+title: "System::Xml::XmlTextWriter::WriteRaw method"
 linktitle: "WriteRaw"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteRaw метод. Записывает необработанную разметку вручную из буфера символов в C++."
+description: "System::Xml::XmlTextWriter::WriteRaw method. Записывает необработанную разметку вручную из буфера символов в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.xml/xmltextwriter/writeraw/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextWriter::WriteRaw(ArrayPtr<char16_t> buffer, int32_t ind
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
+| буфер | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
 | индекс | int32_t | Позиция в буфере, указывающая начало текста для записи. |
 | count | int32_t | Количество символов для записи. |
 
@@ -41,7 +41,7 @@ void System::Xml::XmlTextWriter::WriteRaw(const String &data) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| data | const String\& | [String](../../../system/string/) содержащий текст для записи. |
+| data | const String\& | [String](../../../system/string/) содержащая текст для записи. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::get_Eras метод"
 linktitle: "get_Eras"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_Eras метод. Получает список эпох, существующих в календаре, в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::get_Eras метод. Возвращает список эпох, существующих в календаре, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/get_eras/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/get_eras/
 ## ThaiBuddhistCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::ThaiBuddhistCalendar::get_Eras() const override

@@ -2,7 +2,7 @@
 title: "System::Decimal::operator*= метод"
 linktitle: "operator*="
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::operator*= метод. Присваивает текущему объекту новое значение, являющееся результатом умножения значений, представленных текущим и указанным объектами, в C++."
+description: "System::Decimal::operator*= метод. Присваивает текущему объекту новое значение, которое является результатом умножения значений, представленных текущим и указанным объектами в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system/decimal/operator_=/
@@ -28,15 +28,14 @@ Decimal & System::Decimal::operator*=(const Decimal &d)
 ## См. также
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 заголовок: System::Decimal::operator<= метод
 заголовок ссылки: operator<=
 второй_заголовок: Aspose.Font для C++
-description: 'System::Decimal::operator<= метод. Определяет, меньше ли значение, представляемое текущим объектом, или равно значению, представляемому указанным объектом, в C++.'
-тип: docs
+description: 'System::Decimal::operator<= метод. Определяет, меньше ли значение, представляемое текущим объектом, или равно значению, представляемому указанным объектом в C++.'
+тип: документы
 вес: 2400
 url: /cpp/system/decimal/operator_=/
 ---
@@ -61,15 +60,14 @@ bool System::Decimal::operator<=(const Decimal &d) const
 ## См. также
 
 * Class [Decimal](../)
-* Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
 заголовок: System::Decimal::operator>= метод
-заголовок ссылки: operator>=
+текст ссылки: operator>=
 второй_заголовок: Aspose.Font для C++
-description: 'System::Decimal::operator>= метод. Определяет, больше ли значение, представляемое текущим объектом, или равно значению, представляемому указанным объектом, в C++.'
-тип: docs
+description: 'System::Decimal::operator>= метод. Определяет, больше ли значение, представляемое текущим объектом, или равно значению, представляемому указанным объектом в C++.'
+тип: документы
 вес: 2800
 url: /cpp/system/decimal/operator_=/
 ---
@@ -93,7 +91,6 @@ bool System::Decimal::operator>=(const Decimal &d) const
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

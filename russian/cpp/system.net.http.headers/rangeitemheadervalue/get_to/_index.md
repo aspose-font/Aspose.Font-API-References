@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::get_To метод"
 linktitle: "get_To"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::get_To метод. Возвращает позицию, на которой должно завершаться отправление данных на C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::get_To метод. Возвращает позицию, в которой должна прекратиться передача данных в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/rangeitemheadervalue/get_to/

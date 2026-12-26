@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse метод"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса ContentDispositionHeaderValue на C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse method. Пытается преобразовать переданную строку в экземпляр класса ContentDispositionHeaderValue в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/tryparse/
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::ContentDispositionHeaderValue::TryParse(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | parsedValue | System::SharedPtr\<ContentDispositionHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ContentDispositionHeaderValue](../)
 * Class [ContentDispositionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

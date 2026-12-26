@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataTableCollection::idx_get"
+title: "System::Data::DataTableCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataTableCollection::idx_get. Информация RTTI в C++."
+description: "System::Data::DataTableCollection::idx_get метод. RTTI информация в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data/datatablecollection/idx_get/
@@ -19,7 +19,7 @@ System::SharedPtr<DataTable> System::Data::DataTableCollection::idx_get(const Sy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя таблицы. |
+| name | const System::String\& | Имя таблицы. |
 
 ### ReturnValue
 

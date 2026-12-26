@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLen
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | System::SharedPtr\<EntityTagHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
@@ -31,7 +31,6 @@ static int32_t System::Net::Http::Headers::EntityTagHeaderValue::GetEntityTagLen
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [EntityTagHeaderValue](../)
 * Class [EntityTagHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

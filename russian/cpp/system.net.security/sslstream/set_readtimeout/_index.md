@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::set_ReadTimeout method"
 linktitle: "set_ReadTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::set_ReadTimeout method. Устанавливает значение, определяющее, может ли текущий поток завершиться по тайм‑ауту в C++."
+description: "System::Net::Security::SslStream::set_ReadTimeout method. Устанавливает значение, определяющее, может ли текущий поток завершиться по тайм-ауту, в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.net.security/sslstream/set_readtimeout/

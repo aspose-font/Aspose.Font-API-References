@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::GetGlyphBBox"
+title: "Aspose::Font::IFontMetrics::GetGlyphBBox метод"
 linktitle: "GetGlyphBBox"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::GetGlyphBBox. Возвращает ограничивающий прямоугольник (BBox) глифа в C++."
+description: "Aspose::Font::IFontMetrics::GetGlyphBBox метод. Возвращает BBox глифа в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/aspose.font/ifontmetrics/getglyphbbox/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font/ifontmetrics/getglyphbbox/
 Возвращает BBox глифа.
 
 ```cpp
-virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(System::SharedPtr<Glyphs::GlyphId> glyphId)=0
+virtual System::SharedPtr<Aspose::Font::FontBBox> Aspose::Font::IFontMetrics::GetGlyphBBox(const System::SharedPtr<Glyphs::GlyphId> &glyphId)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | идентификатор глифа |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | идентификатор глифа |
 
 ### ReturnValue
 

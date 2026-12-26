@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsHexEncoding method"
+title: "метод System::Uri::IsHexEncoding"
 linktitle: "IsHexEncoding"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::IsHexEncoding method. Определяет, закодирован ли символ в указанной строке на заданной позиции в шестнадцатеричном виде в C++."
+description: "Метод System::Uri::IsHexEncoding. Определяет, закодирован ли символ в указанной строке на заданной позиции в шестнадцатеричном виде в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system/uri/ishexencoding/
@@ -19,7 +19,7 @@ static bool System::Uri::IsHexEncoding(const String &pattern, int32_t index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| шаблон | const String\& | Строка для проверки |
+| pattern | const String\& | Строка для проверки |
 | индекс | int32_t | Нулевая позиция символа для проверки |
 
 ### ReturnValue

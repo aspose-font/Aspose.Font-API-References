@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::PrependChild"
+title: "System::Xml::XPath::XPathNavigator::PrependChild метод"
 linktitle: "PrependChild"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::PrependChild. Возвращает объект XmlWriter, используемый для создания нового дочернего узла в начале списка дочерних узлов текущего узла в C++."
+description: "System::Xml::XPath::XPathNavigator::PrependChild метод. Возвращает объект XmlWriter, используемый для создания нового дочернего узла в начале списка дочерних узлов текущего узла в C++."
 type: docs
 weight: 6600
 url: /ru/cpp/system.xml.xpath/xpathnavigator/prependchild/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/prependchild/
 ## XPathNavigator::PrependChild() method
 
 
-Возвращает объект [XmlWriter](../../../system.xml/xmlwriter/), используемый для создания нового дочернего узла в начале списка дочерних узлов текущего узла.
+Возвращает объект [XmlWriter](../../../system.xml/xmlwriter/) , используемый для создания нового дочернего узла в начале списка дочерних узлов текущего узла.
 
 ```cpp
 virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::PrependChild()
 
 ### ReturnValue
 
-Объект [XmlWriter](../../../system.xml/xmlwriter/), используемый для создания нового дочернего узла в начале списка дочерних узлов текущего узла.
+Объект [XmlWriter](../../../system.xml/xmlwriter/) , используемый для создания нового дочернего узла в начале списка дочерних узлов текущего узла.
 
 ## См. также
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XmlReade
 ## XPathNavigator::PrependChild(SharedPtr\<XPathNavigator\>) method
 
 
-Создаёт новый дочерний узел в начале списка дочерних узлов текущего узла, используя узлы указанного объекта [XPathNavigator](../).
+Создает новый дочерний узел в начале списка дочерних узлов текущего узла, используя узлы в указанном объекте [XPathNavigator](../).
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNavigator> newChild)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNav
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newChild | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен в качестве нового дочернего узла. |
+| newChild | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен как новый дочерний узел. |
 
 ## См. также
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(SharedPtr<XPathNav
 ## XPathNavigator::PrependChild(String) method
 
 
-Создаёт новый дочерний узел в начале списка дочерних узлов текущего узла, используя указанный XML‑строку.
+Создаёт новый дочерний узел в начале списка дочерних узлов текущего узла, используя указанную строку XML.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::PrependChild(String newChild)
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::PrependChild(String newChild)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newChild | String | Строка XML‑данных для нового дочернего узла. |
+| newChild | Строка | Строка XML‑данных для нового дочернего узла. |
 
 ## См. также
 

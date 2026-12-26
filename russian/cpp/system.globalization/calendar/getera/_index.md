@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::GetEra метод"
 linktitle: "GetEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::GetEra метод. Получает эпоху для указанного момента времени в C++."
+description: "System::Globalization::Calendar::GetEra метод. Возвращает эру для указанного момента времени в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.globalization/calendar/getera/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getera/
 ## Calendar::GetEra method
 
 
-Получает эпоху для указанной точки во времени.
+Возвращает эпоху для указанного момента времени.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetEra(DateTime time) const

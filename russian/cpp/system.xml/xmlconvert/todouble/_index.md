@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::ToDouble метод"
+title: "Метод System::Xml::XmlConvert::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::ToDouble метод. Преобразует String в эквивалент Double в C++."
+description: "Метод System::Xml::XmlConvert::ToDouble. Преобразует String в эквивалент Double в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlconvert/todouble/
@@ -19,7 +19,7 @@ static double System::Xml::XmlConvert::ToDouble(String s)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Строка для преобразования. |
+| s | Строка | Строка для преобразования. |
 
 ### ReturnValue
 

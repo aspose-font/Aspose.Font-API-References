@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::get_Name метод"
+title: "Метод System::Xml::XmlProcessingInstruction::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlProcessingInstruction::get_Name метод. Возвращает квалифицированное имя узла в C++."
+description: "Метод System::Xml::XmlProcessingInstruction::get_Name. Возвращает квалифицированное имя узла в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlprocessinginstruction/get_name/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlprocessinginstruction/get_name/
 ## XmlProcessingInstruction::get_Name method
 
 
-Возвращает квалифицированное имя узла.
+Возвращает полное (квалифицированное) имя узла.
 
 ```cpp
 String System::Xml::XmlProcessingInstruction::get_Name() override

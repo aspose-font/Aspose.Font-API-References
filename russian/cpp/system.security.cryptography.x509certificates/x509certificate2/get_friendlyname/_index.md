@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName метод"
 linktitle: "get_FriendlyName"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName method. Получает дружественное имя сертификата в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_FriendlyName метод. Получает дружественное имя сертификата в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_friendlyname/

@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::ResetClip метод"
 linktitle: "ResetClip"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::ResetClip метод. Сбрасывает область отсечения для этого графического объекта в бесконечную область в C++."
+description: "System::Drawing::Graphics::ResetClip метод. Сбрасывает область отсечения для этого графического объекта до бесконечной области в C++."
 type: docs
 weight: 6800
 url: /ru/cpp/system.drawing/graphics/resetclip/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/resetclip/
 ## Graphics::ResetClip method
 
 
-Сбрасывает область отсечения для этого объекта Graphics в бесконечную область.
+Сбрасывает область отсечения для этого графического объекта до бесконечной области.
 
 ```cpp
 void System::Drawing::Graphics::ResetClip()

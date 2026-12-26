@@ -19,7 +19,7 @@ virtual int System::IO::StringReader::Read() override
 
 ### ReturnValue
 
-Прочитанный символ или -1, если символ не был прочитан
+Считанный символ или -1, если символ не был считан
 
 ## См. также
 
@@ -29,7 +29,7 @@ virtual int System::IO::StringReader::Read() override
 ## StringReader::Read(ArrayPtr\<char_t\>, int, int) method
 
 
-Читает указанное количество символов из потока в указанный массив символов, начиная с указанной позиции.
+Считывает указанное количество символов из потока в указанный массив символов, начиная с указанной позиции.
 
 ```cpp
 virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, int count) override
@@ -38,7 +38,7 @@ virtual int System::IO::StringReader::Read(ArrayPtr<char_t> buffer, int index, i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | Массив символов, в который записываются символы, считанные из потока |
+| буфер | ArrayPtr\<char_t\> | Массив символов, в который записываются считанные из потока символы |
 | индекс | int | Нулевой индекс в **buffer**, с которого начинать запись |
 | count | int | Количество символов для чтения из потока |
 

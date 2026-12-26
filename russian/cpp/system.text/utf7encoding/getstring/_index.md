@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF7Encoding::GetString"
+title: "System::Text::UTF7Encoding::GetString метод"
 linktitle: "GetString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF7Encoding::GetString. Декодирует буфер байтов в строку в C++."
+description: "System::Text::UTF7Encoding::GetString метод. Декодирует буфер байтов в строку в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.text/utf7encoding/getstring/
@@ -56,6 +56,31 @@ String System::Text::UTF7Encoding::GetString(ArrayPtr<uint8_t> bytes, int index,
 
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
+* Class [UTF7Encoding](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)
+## UTF7Encoding::GetString(const ReadOnlySpan\<uint8_t\>\&) method
+
+
+Декодирует буфер байтов в строку.
+
+```cpp
+String System::Text::Encoding::GetString(const ReadOnlySpan<uint8_t> &bytes)
+```
+
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| bytes | const ReadOnlySpan\<uint8_t\>\& | [Buffer](../../../system/buffer/) для чтения байтов из. |
+
+### ReturnValue
+
+[String](../../../system/string/) of decoded characters.
+
+## См. также
+
+* Class [String](../../../system/string/)
+* Class [ReadOnlySpan](../../../system/readonlyspan/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

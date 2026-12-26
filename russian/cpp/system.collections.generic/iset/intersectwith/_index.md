@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IntersectWith метод"
+title: "System::Collections::Generic::ISet::IntersectWith method"
 linktitle: "IntersectWith"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::IntersectWith метод. Удаляет элементы, отсутствующие в другом контейнере, в C++."
+description: "Метод System::Collections::Generic::ISet::IntersectWith. Удаляет элементы, не присутствующие в другом контейнере, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/iset/intersectwith/

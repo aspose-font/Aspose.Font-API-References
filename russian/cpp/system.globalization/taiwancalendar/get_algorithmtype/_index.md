@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TaiwanCalendar::get_AlgorithmType метод"
+title: "System::Globalization::TaiwanCalendar::get_AlgorithmType method"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanCalendar::get_AlgorithmType метод. Получает тип алгоритма в C++."
+description: "System::Globalization::TaiwanCalendar::get_AlgorithmType method. Получает тип алгоритма в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/taiwancalendar/get_algorithmtype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/get_algorithmtype/
 ## TaiwanCalendar::get_AlgorithmType method
 
 
-Получает тип алгоритма.
+Возвращает тип алгоритма.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::TaiwanCalendar::get_AlgorithmType() const override

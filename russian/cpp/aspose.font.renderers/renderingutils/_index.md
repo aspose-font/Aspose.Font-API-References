@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.renderers/renderingutils/
 ## RenderingUtils class
 
 
-Предоставляет вспомогательные методы для рендеринга.
+Предоставляет вспомогательные методы для отрисовки.
 
 ```cpp
 class RenderingUtils
@@ -25,10 +25,10 @@ class RenderingUtils
 
 | Метод | Описание |
 | --- | --- |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::String, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
-| static [DrawText](./drawtext/)(System::SharedPtr\<Font\>, System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::String\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
+| static [DrawText](./drawtext/)(const System::SharedPtr\<Font\>\&, const System::ArrayPtr\<System::SharedPtr\<Glyphs::GlyphId\>\>\&, double, RenderingUtils::LineSpacingType, int32_t, int32_t) | [Rendering](../../aspose.font.rendering/) текст в BitMap. Возвращает результат в формате PNG в виде потока байтов. |
 | [RenderingUtils](./renderingutils/)() |  |
 ## См. также
 

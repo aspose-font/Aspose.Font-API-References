@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContent::set_Content(SharedPtr<XmlSchem
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<XmlSchemaContent\> | Значение для установки. |
+| value | SharedPtr\<XmlSchemaContent\> | Значение для установки. |
 
 ## См. также
 

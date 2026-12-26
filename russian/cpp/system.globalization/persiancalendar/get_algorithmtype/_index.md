@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::PersianCalendar::get_AlgorithmType"
+title: "System::Globalization::PersianCalendar::get_AlgorithmType метод"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::PersianCalendar::get_AlgorithmType. Получает тип алгоритма в C++."
+description: "System::Globalization::PersianCalendar::get_AlgorithmType метод. Получает тип алгоритма в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/persiancalendar/get_algorithmtype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/persiancalendar/get_algorithmtype/
 ## PersianCalendar::get_AlgorithmType method
 
 
-Получает тип алгоритма.
+Возвращает тип алгоритма.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::PersianCalendar::get_AlgorithmType() const override

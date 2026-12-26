@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::GetElementsByTagName метод"
+title: "Метод System::Xml::XmlDocument::GetElementsByTagName"
 linktitle: "GetElementsByTagName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::GetElementsByTagName метод. Возвращает XmlNodeList, содержащий список всех дочерних элементов, соответствующих указанным XmlDocument::get_LocalName и XmlNode::get_NamespaceURI, в C++."
+description: "Метод System::Xml::XmlDocument::GetElementsByTagName. Возвращает XmlNodeList, содержащий список всех дочерних элементов, соответствующих указанным XmlDocument::get_LocalName и XmlNode::get_NamespaceURI, в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.xml/xmldocument/getelementsbytagname/
@@ -19,12 +19,12 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Имя локального элемента (LocalName) для сопоставления. Специальное значение **\"*\"** соответствует всем тегам. |
-| namespaceURI | String | NamespaceURI для сопоставления. |
+| localName | Строка | LocalName для сопоставления. Специальное значение **\"*\"** соответствует всем тегам. |
+| namespaceURI | Строка | NamespaceURI для сопоставления. |
 
 ### ReturnValue
 
-Объект [XmlNodeList](../../xmlnodelist/) , содержащий список всех подходящих узлов. Если ни один узел не соответствует указанным **localName** и **namespaceURI**, возвращаемая коллекция будет пустой.
+[XmlNodeList](../../xmlnodelist/) содержит список всех соответствующих узлов. Если ни один узел не соответствует указанным **localName** и **namespaceURI**, возвращаемая коллекция будет пустой.
 
 ## См. также
 
@@ -46,11 +46,11 @@ virtual SharedPtr<XmlNodeList> System::Xml::XmlDocument::GetElementsByTagName(St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Квалифицированное имя для сопоставления. Оно сравнивается со значением **get_Name** соответствующего узла. Специальное значение **\"*\"** соответствует всем тегам. |
+| name | Строка | Полное имя для сопоставления. Оно сравнивается со значением **get_Name** соответствующего узла. Специальное значение **\"*\"** соответствует всем тегам. |
 
 ### ReturnValue
 
-Объект [XmlNodeList](../../xmlnodelist/), содержащий список всех подходящих узлов. Если ни один узел не соответствует **name**, возвращаемая коллекция будет пустой.
+[XmlNodeList](../../xmlnodelist/) содержит список всех соответствующих узлов. Если ни один узел не соответствует **name**, возвращаемая коллекция будет пустой.
 
 ## См. также
 

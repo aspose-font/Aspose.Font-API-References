@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal"
+title: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal method"
 linktitle: "get_KeysInternal"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal. Получает обёртку коллекции для доступа к ключам словаря в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::get_KeysInternal method. Получает обёртку коллекции для доступа к ключам словаря в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/get_keysinternal/

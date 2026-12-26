@@ -2,7 +2,7 @@
 title: "System::Collections::BitArray::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArray::idx_get метод. Функция получения в C++."
+description: "System::Collections::BitArray::idx_get метод. Функция получения значения в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.collections/bitarray/idx_get/
@@ -19,7 +19,7 @@ bool System::Collections::BitArray::idx_get(int index) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс бита для извлечения. |
+| index | int | [Index](../../../system/index/) бита для извлечения. |
 
 ### ReturnValue
 

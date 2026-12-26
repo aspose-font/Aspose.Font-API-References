@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getdayofweek/
 ## Calendar::GetDayOfWeek method
 
 
-Получает день недели для указанной точки во времени.
+Возвращает день недели для указанного момента времени.
 
 ```cpp
 virtual DayOfWeek System::Globalization::Calendar::GetDayOfWeek(DateTime time) const

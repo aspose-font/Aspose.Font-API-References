@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::ClosePath::Clone"
-linktitle: "Клонировать"
+title: "Aspose::Font::RenderingPath::ClosePath::Clone метод"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::ClosePath::Clone. Создаёт новый объект, являющийся копией текущего экземпляра, в C++."
+description: "Aspose::Font::RenderingPath::ClosePath::Clone метод. Создает новый объект, который является копией текущего экземпляра в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.renderingpath/closepath/clone/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::ClosePath::Clone(
 
 ### ReturnValue
 
-Новый объект, который является копией этого экземпляра.
+Новый объект, являющийся копией этого экземпляра.
 
 ## См. также
 

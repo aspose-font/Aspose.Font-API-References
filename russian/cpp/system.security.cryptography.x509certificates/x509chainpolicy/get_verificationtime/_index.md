@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_VerificationTime"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::get_VerificationTime метод"
 linktitle: "get_VerificationTime"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_VerificationTime класса System::Security::Cryptography::X509Certificates::X509ChainPolicy в C++."

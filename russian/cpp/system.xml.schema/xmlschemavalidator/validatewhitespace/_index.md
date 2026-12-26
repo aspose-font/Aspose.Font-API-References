@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace метод"
 linktitle: "ValidateWhitespace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace. Проверяет, допускается ли пробельный символ в указанной строке в текущем контексте элемента, и собирает пробельные символы для проверки, если текущий элемент имеет простое содержимое в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace method. Проверяет, разрешён ли пробел в указанной строке в текущем контексте элемента, и собирает пробелы для проверки, если текущий элемент имеет простой контент, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemavalidator/validatewhitespace/
 ## XmlSchemaValidator::ValidateWhitespace(const String\&) method
 
 
-Проверяет, разрешены ли пробельные символы в указанной **string** в контексте текущего элемента, и собирает пробельные символы для проверки, если текущий элемент имеет простое содержимое.
+Проверяет, разрешены ли пробельные символы в указанной **string** в текущем контексте элемента, и собирает пробельные символы для проверки, если текущий элемент имеет простое содержимое.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &elementValue)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &e
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| elementValue | const String\& | Строка **string** с пробельными символами для проверки в текущем контексте элемента. |
+| elementValue | const String\& | Пробел **string** для проверки в текущем контексте элемента. |
 
 ## См. также
 
@@ -30,7 +30,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(const String &e
 ## XmlSchemaValidator::ValidateWhitespace(XmlValueGetter) method
 
 
-Проверяет, допускаются ли пробельные символы, возвращаемые объектом [XmlValueGetter](../../xmlvaluegetter/), в текущем контексте элемента, и собирает пробельные символы для проверки, если текущий элемент имеет простое содержимое.
+Проверяет, разрешён ли пробел, возвращаемый указанным объектом [XmlValueGetter](../../xmlvaluegetter/), в текущем контексте элемента, и собирает пробелы для проверки, если текущий элемент имеет простой контент.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter elementValue)
@@ -39,7 +39,7 @@ void System::Xml::Schema::XmlSchemaValidator::ValidateWhitespace(XmlValueGetter 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| elementValue | XmlValueGetter | Обратный вызов [XmlValueGetter](../../xmlvaluegetter/), используемый для передачи значения пробельных символов в виде типа, совместимого с типом XML [Schema](../../) Definition Language (XSD) атрибута. |
+| elementValue | XmlValueGetter | Обратный вызов [XmlValueGetter](../../xmlvaluegetter/), используемый для передачи значения пробела в виде типа, совместимого с типом языка определения XML [Schema](../../) (XSD) атрибута. |
 
 ## См. также
 

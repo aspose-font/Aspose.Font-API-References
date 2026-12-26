@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference класс"
+title: "Класс System::Collections::BitArray::Reference"
 linktitle: "Reference"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArray::Reference класс. Класс‑ссылка, позволяющий использовать элементы BitArray в контекстах, где требуется bool, в C++."
+description: "Класс System::Collections::BitArray::Reference. Класс‑ссылка, позволяющий использовать элементы BitArray в контекстах, где требуется bool, в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.collections/bitarray/reference/
@@ -21,12 +21,12 @@ class Reference
 | Метод | Описание |
 | --- | --- |
 | [operator bool](./operatorbool/)() const | Преобразует ссылочное значение в bool. |
-| [operator&=](./operator&=/)(bool) | Оператор присваивания (конец). |
-| [operator-=](./operator-=/)(bool) | Оператор присваивания вычитания. |
+| [operator&=](./operator&=/)(bool) | Оператор присваивания завершения. |
+| [operator-=](./operator-=/)(bool) | Оператор вычитания присваивания. |
 | [operator=](./operator=/)(bool) | Устанавливает значение ссылочного бита. |
 | [operator=](./operator=/)(const Reference\&) | Копирует значение бита. |
 | [operator^=](./operator^=/)(bool) | Оператор присваивания xor. |
-| [operator | =](./operator_=/)(bool) | Оператор присваивания or. |
+| [operator | =](./operator_=/)(bool) | Оператор присваивания ИЛИ. |
 | [operator~](./operator~/)() const | Инвертирует ссылочное значение. |
 | [~Reference](./~reference/)() | Удаляет ссылку. |
 ## См. также

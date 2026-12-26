@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::BeginRead method"
+title: "System::Net::Security::SslStream::BeginRead метод"
 linktitle: "BeginRead"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::BeginRead method. Инициирует асинхронную операцию чтения в C++."
+description: "System::Net::Security::SslStream::BeginRead метод. Инициирует асинхронную операцию чтения в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.security/sslstream/beginread/
@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginRead(Syst
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, из которого читаются данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, из которого читаются данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | count | int32_t | Количество байтов для чтения. |
 | asyncCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
@@ -35,7 +35,6 @@ System::SharedPtr<IAsyncResult> System::Net::Security::SslStream::BeginRead(Syst
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [SslStream](../)
 * Namespace [System::Net::Security](../../)
 * Library [Aspose.Font for C++](../../../)

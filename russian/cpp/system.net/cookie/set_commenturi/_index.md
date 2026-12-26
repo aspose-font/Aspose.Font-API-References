@@ -19,7 +19,7 @@ void System::Net::Cookie::set_CommentUri(System::SharedPtr<Uri> value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<Uri\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

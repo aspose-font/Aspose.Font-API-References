@@ -1,10 +1,10 @@
 ---
-title: "typedef System::BadImageFormatException"
+title: "System::BadImageFormatException typedef"
 linktitle: "BadImageFormatException"
 second_title: "Aspose.Font для C++"
-description: "typedef System::BadImageFormatException. Исключение, которое выбрасывается, когда образ файла динамической библиотеки (DLL) или исполняемой программы недействителен. Никогда не оборачивайте экземпляры класса BadImageFormatException в System::SmartPtr в C++."
+description: "System::BadImageFormatException typedef. Исключение, которое выбрасывается, когда образ файла динамической библиотеки (DLL) или исполняемой программы недействителен. Никогда не оборачивайте экземпляры класса BadImageFormatException в System::SmartPtr в C++."
 type: docs
-weight: 9800
+weight: 11000
 url: /ru/cpp/system/badimageformatexception/
 ---
 ## BadImageFormatException typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/badimageformatexception/
 Исключение, которое выбрасывается, когда образ файла динамической библиотеки (DLL) или исполняемой программы недействителен. Никогда не оборачивайте экземпляры класса [BadImageFormatException](./) в [System::SmartPtr](../smartptr/).
 
 ```cpp
-using System::BadImageFormatException =  System::ExceptionWrapper<Details_BadImageFormatException>
+using System::BadImageFormatException = System::ExceptionWrapper<Details_BadImageFormatException>
 ```
 
 ## См. также

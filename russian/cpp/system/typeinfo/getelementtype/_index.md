@@ -1,10 +1,10 @@
 ---
-title: "System::TypeInfo::GetElementType метод"
+title: "Метод System::TypeInfo::GetElementType"
 linktitle: "GetElementType"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::GetElementType метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "Метод System::TypeInfo::GetElementType. НЕ РЕАЛИЗОВАН в C++."
 type: docs
-weight: 3200
+weight: 3400
 url: /ru/cpp/system/typeinfo/getelementtype/
 ---
 ## TypeInfo::GetElementType method
@@ -19,7 +19,6 @@ TypeInfo System::TypeInfo::GetElementType() const
 
 ## См. также
 
-* Class [TypeInfo](../)
 * Class [TypeInfo](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

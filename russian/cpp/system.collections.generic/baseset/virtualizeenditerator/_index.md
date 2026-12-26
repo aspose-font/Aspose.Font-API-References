@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::BaseSet::virtualizeEndIterator метод"
+title: "System::Collections::Generic::BaseSet::virtualizeEndIterator method"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::virtualizeEndIterator метод. Получает реализацию конечного итератора для текущего контейнера в C++."
+description: "System::Collections::Generic::BaseSet::virtualizeEndIterator method. Получает реализацию конечного итератора для текущего контейнера в C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ru/cpp/system.collections.generic/baseset/virtualizeenditerator/
 ---
 ## BaseSet::virtualizeEndIterator method

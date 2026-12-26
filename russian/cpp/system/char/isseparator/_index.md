@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::IsSeparator"
+title: "System::Char::IsSeparator method"
 linktitle: "IsSeparator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::IsSeparator. Определяет, классифицируется ли указанный символ как разделительный символ в C++."
+description: "System::Char::IsSeparator method. Определяет, классифицируется ли указанный символ как разделительный символ в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/char/isseparator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/isseparator/
 ## Char::IsSeparator(char_t) method
 
 
-Определяет, классифицируется ли указанный символ как разделительный символ.
+Определяет, является ли указанный символ классифицированным как разделительный символ.
 
 ```cpp
 static bool System::Char::IsSeparator(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsSeparator(char_t c)
 
 ### ReturnValue
 
-True, если указанный символ является разделительным символом, иначе — false
+True, если указанный символ является разделительным, иначе - false
 
 ## См. также
 
@@ -33,7 +33,7 @@ True, если указанный символ является разделит
 ## Char::IsSeparator(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанном буфере символов как разделительный символ.
+Определяет, является ли символ в указанном индексе в указанном буфере символов классифицированным как разделительный символ.
 
 ```cpp
 static bool System::Char::IsSeparator(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsSeparator(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, если символ по указанному индексу является разделительным символом, иначе — false
+True, если символ по указанному индексу является разделительным, иначе - false
 
 ## См. также
 

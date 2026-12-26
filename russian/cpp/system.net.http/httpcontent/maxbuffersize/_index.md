@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::MaxBufferSize поле"
 linktitle: "MaxBufferSize"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpContent::MaxBufferSize поле. Максимальное количество байтов в C++."
+description: "System::Net::Http::HttpContent::MaxBufferSize поле. Максимальное количество байтов на C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http/httpcontent/maxbuffersize/

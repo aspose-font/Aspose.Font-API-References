@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::UdpClient::Receive метод"
-linktitle: "Получить"
+linktitle: "Receive"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Sockets::UdpClient::Receive метод. Возвращает датаграмму, отправленную сервером в C++."
 type: docs
@@ -19,7 +19,7 @@ System::ArrayPtr<uint8_t> System::Net::Sockets::UdpClient::Receive(System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| remoteEP | System::SharedPtr\<IPEndPoint\>\& | Объект [IPEndPoint](../../../system.net/ipendpoint/) представляющий удалённый хост, от которого были отправлены данные. |
+| remoteEP | System::SharedPtr\<IPEndPoint\>\& | Объект [IPEndPoint](../../../system.net/ipendpoint/), представляющий удалённый хост, откуда были отправлены данные. |
 
 ### ReturnValue
 

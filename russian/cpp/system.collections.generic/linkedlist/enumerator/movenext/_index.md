@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::MoveNext method"
+title: "System::Collections::Generic::LinkedList::Enumerator::MoveNext метод"
 linktitle: "MoveNext"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::MoveNext method. Перемещает перечислитель к следующему элементу (если он есть) в C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::MoveNext метод. Перемещает перечислитель к следующему элементу (если он существует) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/linkedlist/enumerator/movenext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/linkedlist/enumerator/movenext/
 ## Enumerator::MoveNext method
 
 
-Перечислитель указывает на следующий элемент (если он есть).
+Перемещает перечислитель к следующему элементу (если есть).
 
 ```cpp
 bool System::Collections::Generic::LinkedList<T>::Enumerator::MoveNext() override
@@ -19,7 +19,7 @@ bool System::Collections::Generic::LinkedList<T>::Enumerator::MoveNext() overrid
 
 ### ReturnValue
 
-Истина, если следующий элемент был успешно выбран, иначе ложь.
+True если следующий элемент был успешно выбран, иначе false.
 
 ## См. также
 

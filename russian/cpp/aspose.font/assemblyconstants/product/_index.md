@@ -1,8 +1,8 @@
 ---
-title: "Поле Product класса Aspose::Font::AssemblyConstants"
-linktitle: "Product"
+title: "Aspose::Font::AssemblyConstants::Product field"
+linktitle: "Продукт"
 second_title: "Aspose.Font для C++"
-description: "Поле Product класса Aspose::Font::AssemblyConstants. Это используется кодом лицензирования Aspose для проверки того, что лицензия предназначена для правильного продукта в C++."
+description: "Aspose::Font::AssemblyConstants::Product field. Это используется кодом лицензирования Aspose для проверки того, что лицензия предназначена для правильного продукта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font/assemblyconstants/product/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/assemblyconstants/product/
 ## Product field
 
 
-Это используется кодом лицензирования **Aspose**, чтобы проверить, что лицензия предназначена для правильного продукта.
+Это используется кодом лицензирования **Aspose** для проверки того, что лицензия предназначена для правильного продукта.
 
 ```cpp
 static const System::String Aspose::Font::AssemblyConstants::Product

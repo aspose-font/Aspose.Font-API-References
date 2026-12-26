@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1font/get_fonttype/
 ## Type1Font::get_FontType method
 
 
-Получает [Font](../../../aspose.font/font/) тип. Возвращает значение [FontType.Type1](../../../aspose.font/fonttype/).
+Получает тип [Font](../../../aspose.font/font/). Возвращает значение [FontType.Type1](../../../aspose.font/fonttype/).
 
 ```cpp
 Aspose::Font::FontType Aspose::Font::Type1::Type1Font::get_FontType() override

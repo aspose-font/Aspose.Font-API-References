@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| comment | String | Комментарий. |
+| комментарий | Строка | Комментарий. |
 
 ## См. также
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductInfoHeaderValue::ProductInfoHeaderValue(Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| productName | String | Имя токена продукта. |
-| productVersion | String | Версия токена продукта. |
+| productName | Строка | Имя токена продукта. |
+| productVersion | Строка | Версия токена продукта. |
 
 ## См. также
 

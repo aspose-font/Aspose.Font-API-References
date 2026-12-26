@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::BeginWrite"
+title: "System::Net::Sockets::NetworkStream::BeginWrite метод"
 linktitle: "BeginWrite"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::BeginWrite. Инициирует асинхронную операцию записи в C++."
+description: "System::Net::Sockets::NetworkStream::BeginWrite метод. Инициирует асинхронную операцию записи в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.sockets/networkstream/beginwrite/
@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginWrite(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Буфер, содержащий данные для записи. |
+| буфер | System::ArrayPtr\<uint8_t\> | Буфер, содержащий данные для записи. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для записи. |
 | обратный вызов | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
@@ -35,7 +35,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginWrite(
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

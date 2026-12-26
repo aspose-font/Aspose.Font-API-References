@@ -1,5 +1,5 @@
 ---
-title: "System::Runtime::CompilerServices::ConfiguredTaskAwaitable::ConfiguredTaskAwaitable конструктор"
+title: "Конструктор System::Runtime::CompilerServices::ConfiguredTaskAwaitable::ConfiguredTaskAwaitable"
 linktitle: "ConfiguredTaskAwaitable"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор ConfiguredTaskAwaitable класса System::Runtime::CompilerServices::ConfiguredTaskAwaitable в C++."

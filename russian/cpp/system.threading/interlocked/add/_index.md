@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Interlocked::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Interlocked::Add метод. Увеличивает значение атомарно в C++."
 type: docs
@@ -20,7 +20,7 @@ static int32_t System::Threading::Interlocked::Add(int32_t &location1, int32_t v
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | location1 | int32_t\& | Ссылка на переменную для увеличения. |
-| значение | int32_t | Значение для добавления к **location1**. |
+| value | int32_t | Значение для добавления к **location1**. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ static int64_t System::Threading::Interlocked::Add(int64_t &location1, int64_t v
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | location1 | int64_t\& | Ссылка на переменную для увеличения. |
-| значение | int64_t | Значение для добавления к **location1**. |
+| value | int64_t | Значение для добавления к **location1**. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::QueuePtr::QueuePtr конструктор"
 linktitle: "QueuePtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::QueuePtr::QueuePtr конструктор. Создает нулевой указатель в C++."
+description: "System::Collections::Generic::QueuePtr::QueuePtr конструктор. Создаёт нулевой указатель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/queueptr/queueptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/queueptr/queueptr/
 ## QueuePtr::QueuePtr() constructor
 
 
-Создаёт нулевой указатель.
+Создает нулевой указатель.
 
 ```cpp
 System::Collections::Generic::QueuePtr<T>::QueuePtr()
@@ -33,7 +33,7 @@ System::Collections::Generic::QueuePtr<T>::QueuePtr(const SharedPtr<Queue<T>> &o
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<Queue\<T\>\>\& | [Queue](../../queue/) для указания. |
+| obj | const SharedPtr\<Queue\<T\>\>\& | [Queue](../../queue/) для указания на. |
 
 ## См. также
 

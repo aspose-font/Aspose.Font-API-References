@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_CacheControl(System::Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<CacheControlHeaderValue\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<CacheControlHeaderValue\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

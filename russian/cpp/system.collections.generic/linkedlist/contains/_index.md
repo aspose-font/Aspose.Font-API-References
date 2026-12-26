@@ -23,7 +23,7 @@ bool System::Collections::Generic::LinkedList<T>::Contains(const T &element) con
 
 ### ReturnValue
 
-True если **element** найден, иначе false.
+Истина, если **element** найден, иначе ложь.
 
 ## См. также
 

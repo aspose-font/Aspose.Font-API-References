@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Guid::CompareTo"
+title: "System::Guid::CompareTo метод"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Guid::CompareTo. Выполняет арифметическое сравнение GUID, представленных текущим и указанным объектами, в C++."
+description: "System::Guid::CompareTo метод. Выполняет арифметическое сравнение GUID, представленных текущим и указанным объектами, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/guid/compareto/
@@ -27,7 +27,6 @@ int System::Guid::CompareTo(const Guid &g) const
 
 ## См. также
 
-* Class [Guid](../)
 * Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

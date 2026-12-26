@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 метод"
 linktitle: "get_Matrix20"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 method. Возвращает значение во 2‑й строке и 0‑м столбце в C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix20 метод. Возвращает значение во 2‑й строке и 0‑м столбце в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing.imaging/colormatrix/get_matrix20/

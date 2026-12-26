@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lavenderblush/
 ## Color::get_LavenderBlush method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFFF0F5.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFFFF0F5.
 
 ```cpp
 static Color System::Drawing::Color::get_LavenderBlush()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LavenderBlush()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

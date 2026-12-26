@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding метод"
+title: "Метод Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding"
 linktitle: "get_IsBitmapOnlyEmbedding"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding метод. Определяет, разрешает ли fsType встраивание BitmapOnly в C++."
+description: "Метод Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding. Определяет, разрешает ли fsType встраивание только в виде BitmapOnly в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttf/licenseflags/get_isbitmaponlyembedding/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttf/licenseflags/get_isbitmaponlyembedding/
 ## LicenseFlags::get_IsBitmapOnlyEmbedding method
 
 
-Определяет, разрешает ли fsType встраивание только в виде BitmapOnly.
+Определяет, разрешает ли fsType внедрение BitmapOnly.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsBitmapOnlyEmbedding()

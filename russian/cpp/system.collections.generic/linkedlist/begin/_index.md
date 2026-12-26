@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::LinkedList::begin"
+title: "System::Collections::Generic::LinkedList::begin метод"
 linktitle: "begin"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::LinkedList::begin. Возвращает итератор к первому элементу константной коллекции в C++."
+description: "System::Collections::Generic::LinkedList::begin метод. Получает итератор к первому элементу константно-квалифицированной коллекции в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/linkedlist/begin/
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::begin() const noexce
 
 ### ReturnValue
 
-Итератор, указывающий на первый элемент константного экземпляра связного списка.
+Итератор, указывающий на первый элемент константно-квалифицированного экземпляра связного списка.
 
 ## См. также
 
@@ -30,7 +30,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::begin() const noexce
 ## LinkedList::begin() method
 
 
-Получает итератор к первому элементу коллекции.
+Получает итератор на первый элемент коллекции.
 
 ```cpp
 iterator System::Collections::Generic::LinkedList<T>::begin() noexcept

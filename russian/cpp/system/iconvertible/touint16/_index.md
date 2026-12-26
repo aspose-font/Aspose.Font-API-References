@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToUInt16 method"
+title: "Метод System::IConvertible::ToUInt16"
 linktitle: "ToUInt16"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IConvertible::ToUInt16. Преобразует значение этого экземпляра в эквивалентный 16‑битный uint32_teger, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToUInt16. Преобразует значение этого экземпляра в эквивалентное 16‑битное uint32_teger, используя указанные сведения о форматировании, зависящие от культуры, в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/iconvertible/touint16/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/touint16/
 ## IConvertible::ToUInt16 method
 
 
-Преобразует значение этого экземпляра в эквивалентный 16‑битный uint32_teger, используя указанные сведения о форматировании, зависящие от культуры.
+Преобразует значение этого экземпляра в эквивалентный 16-битный uint32_teger, используя указанные сведения о форматировании, зависящие от культуры.
 
 ```cpp
 virtual uint16_t System::IConvertible::ToUInt16(System::SharedPtr<System::IFormatProvider> provider)=0

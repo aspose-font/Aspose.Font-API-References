@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlWriter::WriteChars"
 linktitle: "WriteChars"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::WriteChars. При переопределении в производном классе записывает текст буфер за буфером в C++."
+description: "Метод System::Xml::XmlWriter::WriteChars. При переопределении в производном классе записывает текст по одному буферу за раз в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.xml/xmlwriter/writechars/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writechars/
 ## XmlWriter::WriteChars method
 
 
-При переопределении в производном классе, записывает текст по одному буферу за раз.
+При переопределении в производном классе записывает текст по одному буферу за раз.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteChars(ArrayPtr<char16_t> buffer, int32_t index, int32_t count)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteChars(ArrayPtr<char16_t> buffer, int32
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
+| буфер | ArrayPtr\<char16_t\> | Массив символов, содержащий текст для записи. |
 | индекс | int32_t | Позиция в буфере, указывающая начало текста для записи. |
 | count | int32_t | Количество символов для записи. |
 

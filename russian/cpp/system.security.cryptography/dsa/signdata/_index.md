@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::SignData method"
+title: "Метод System::Security::Cryptography::DSA::SignData"
 linktitle: "SignData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSA::SignData method. Вычисляет хеш-значение указанного массива данных с использованием указанного хеш-алгоритма и подписывает результат в C++."
+description: "Метод System::Security::Cryptography::DSA::SignData. Вычисляет хеш-значение указанного массива данных с использованием указанного хеш-алгоритма и подписывает результат в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/dsa/signdata/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/dsa/signdata/
 ## DSA::SignData(const ByteArrayPtr\&, const HashAlgorithmName\&) method
 
 
-Вычисляет хеш‑значение указанного массива данных, используя указанный хеш‑алгоритм, и подписывает результат.
+Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм, и подписывает результат.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, const HashAlgorithmName &hash_algorithm)
@@ -31,7 +31,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 ## DSA::SignData(const ByteArrayPtr\&, int32_t, int32_t, const HashAlgorithmName\&) method
 
 
-Вычисляет хеш‑значение указанного массива данных, используя указанный хеш‑алгоритм, и подписывает результат.
+Вычисляет хеш-значение указанного массива данных, используя указанный хеш-алгоритм, и подписывает результат.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &data, int32_t offset, int32_t count, const HashAlgorithmName &hash_algorithm)
@@ -54,7 +54,7 @@ ByteArrayPtr System::Security::Cryptography::DSA::SignData(const ByteArrayPtr &d
 ## DSA::SignData(const StreamPtr\&, const HashAlgorithmName\&) method
 
 
-Вычисляет хеш‑значение указанного бинарного потока, используя указанный хеш‑алгоритм, и подписывает результат.
+Вычисляет хеш‑значение указанного бинарного потока, используя указанный алгоритм хеширования, и подписывает результат.
 
 ```cpp
 ByteArrayPtr System::Security::Cryptography::DSA::SignData(const StreamPtr &stream, const HashAlgorithmName &hash_algorithm)

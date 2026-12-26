@@ -4,7 +4,7 @@ linktitle: "EncoderFallbackPtr"
 second_title: "Aspose.Font для C++"
 description: "System::EncoderFallbackPtr typedef. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::EncoderFallback в C++."
 type: docs
-weight: 10700
+weight: 11900
 url: /ru/cpp/system/encoderfallbackptr/
 ---
 ## EncoderFallbackPtr typedef

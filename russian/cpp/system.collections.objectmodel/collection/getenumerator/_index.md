@@ -19,7 +19,7 @@ SharedPtr<Generic::IEnumerator<T>> System::Collections::ObjectModel::Collection<
 
 ### ReturnValue
 
-Создан перечислитель, обходящий текущую коллекцию.
+Создан перечислитель, перебирающий текущую коллекцию.
 
 ## См. также
 

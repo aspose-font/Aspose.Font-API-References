@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::get_Metrics метод"
+title: "Метод Aspose::Font::Font::get_Metrics"
 linktitle: "get_Metrics"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Font::get_Metrics метод. Получает метрики Font в C++."
+description: "Метод Aspose::Font::Font::get_Metrics. Получает метрики шрифта в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/aspose.font/font/get_metrics/

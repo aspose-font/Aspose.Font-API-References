@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::LookupNamespace метод"
+title: "System::Xml::XmlValidatingReader::LookupNamespace method"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::LookupNamespace метод. Разрешает префикс пространства имён в области текущего элемента в C++."
+description: "System::Xml::XmlValidatingReader::LookupNamespace method. Разрешает префикс пространства имён в области текущего элемента в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.xml/xmlvalidatingreader/lookupnamespace/
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::LookupNamespace(const String &prefix) o
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс, чей Uniform Resource Identifier (URI) пространства имён вы хотите разрешить. Чтобы соответствовать пространству имён по умолчанию, передайте пустую строку. |
+| prefix | const String\& | Префикс, URI (Uniform Resource Identifier) пространства имён которого вы хотите разрешить. Чтобы сопоставить пространство имён по умолчанию, передайте пустую строку. |
 
 ### ReturnValue
 

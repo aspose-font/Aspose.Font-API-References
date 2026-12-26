@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice constructor"
+title: "System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice конструктор"
 linktitle: "XmlSchemaChoice"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice constructor. Инициализирует новый экземпляр класса XmlSchemaChoice в C++."
+description: "System::Xml::Schema::XmlSchemaChoice::XmlSchemaChoice конструктор. Инициализирует новый экземпляр класса XmlSchemaChoice в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemachoice/xmlschemachoice/

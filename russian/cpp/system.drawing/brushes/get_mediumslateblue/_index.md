@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_MediumSlateBlue метод"
+title: "Метод System::Drawing::Brushes::get_MediumSlateBlue"
 linktitle: "get_MediumSlateBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_MediumSlateBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF7B68EE в C++."
+description: "Метод System::Drawing::Brushes::get_MediumSlateBlue. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF7B68EE в C++."
 type: docs
 weight: 8700
 url: /ru/cpp/system.drawing/brushes/get_mediumslateblue/

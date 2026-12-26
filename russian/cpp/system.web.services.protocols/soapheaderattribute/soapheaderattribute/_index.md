@@ -19,7 +19,7 @@ System::Web::Services::Protocols::SoapHeaderAttribute::SoapHeaderAttribute(Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| memberName | String | Имя переменной‑члена XML‑службы SOAP, используемое для получения содержимого SOAP‑заголовка. |
+| memberName | Строка | Имя переменной‑члена службы XML SOAP, используемое для получения содержимого SOAP‑заголовка. |
 
 ## См. также
 

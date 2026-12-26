@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF7Encoding::Equals"
+title: "System::Text::UTF7Encoding::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF7Encoding::Equals. Сравнивает с объектом в C++."
+description: "System::Text::UTF7Encoding::Equals метод. Сравнивает с объектом в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/utf7encoding/equals/
@@ -19,7 +19,7 @@ bool System::Text::UTF7Encoding::Equals(SharedPtr<Object> obj) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения. |
+| obj | SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ bool System::Text::UTF7Encoding::Equals(SharedPtr<Object> obj) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

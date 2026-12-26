@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_MemberType метод"
+title: "Метод System::Xml::Schema::XmlSchemaInfo::set_MemberType"
 linktitle: "set_MemberType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_MemberType метод. Устанавливает динамический тип схемы для этого проверенного XML‑узла в C++."
+description: "Метод System::Xml::Schema::XmlSchemaInfo::set_MemberType. Устанавливает динамический тип схемы для этого проверенного XML‑узла в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml.schema/xmlschemainfo/set_membertype/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_MemberType(const SharedPtr<XmlSchem
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
 
 ## См. также
 

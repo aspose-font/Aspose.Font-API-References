@@ -19,7 +19,7 @@ bool System::Collections::Generic::IDictionary<TKey, TValue>::get_IsFixedSize() 
 
 ### ReturnValue
 
-True, если размер фиксирован, иначе false.
+True, если размер фиксирован, false — иначе.
 
 ## См. также
 

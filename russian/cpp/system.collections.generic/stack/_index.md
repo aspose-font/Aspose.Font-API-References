@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Collections::Generic::Stack"
+title: "System::Collections::Generic::Stack класс"
 linktitle: "Стек"
 second_title: "Aspose.Font для C++"
 description: "Класс System::Collections::Generic::Stack. Предварительное объявление класса Stack в C++."
 type: docs
-weight: 4600
+weight: 5100
 url: /ru/cpp/system.collections.generic/stack/
 ---
 ## Stack class
@@ -47,10 +47,10 @@ template<typename T>class Stack : public System::Collections::Generic::IEnumerab
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Коллекция, содержащая элементы одного типа. |
-| [IEnumeratorPtr](./ienumeratorptr/) | Тип [Enumerator](./enumerator/). |
+| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) тип. |
 | [stack_t](./stack_t/) | Информация RTTI. |
 | [ValueType](./valuetype/) | Тип значения. |
 ## Примечания

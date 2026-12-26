@@ -19,7 +19,7 @@ String System::Xml::XmlNodeChangedEventArgs::get_NewValue()
 
 ### ReturnValue
 
-Новое значение узла. Этот метод возвращает **nullptr**, если узел не является атрибутом и не является текстовым узлом, либо если узел удаляется. Если вызван в событии **XmlDocument::NodeChanging**, **get_NewValue** возвращает значение узла, если изменение прошло успешно. Если вызван в событии **XmlDocument::NodeChanged**, **get_NewValue** возвращает текущее значение узла.
+Новое значение узла. Этот метод возвращает **nullptr**, если узел не является ни атрибутом, ни текстовым узлом, или если узел удаляется. Если метод вызывается в событии [XmlDocument::NodeChanging](../../xmldocument/nodechanging/), **get_NewValue** возвращает значение узла, если изменение прошло успешно. Если метод вызывается в событии [XmlDocument::NodeChanged](../../xmldocument/nodechanged/), **get_NewValue** возвращает текущее значение узла.
 
 ## См. также
 

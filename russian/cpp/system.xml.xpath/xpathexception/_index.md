@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Xml::XPath::XPathException"
+title: "System::Xml::XPath::XPathException typedef"
 linktitle: "XPathException"
 second_title: "Aspose.Font для C++"
 description: "Как использовать typedef System::Xml::XPath::XPathException в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.xpath/xpathexception/
 
 
 ```cpp
-using System::Xml::XPath::XPathException =  System::ExceptionWrapper<Details_XPathException>
+using System::Xml::XPath::XPathException = System::ExceptionWrapper<Details_XPathException>
 ```
 
 ## См. также

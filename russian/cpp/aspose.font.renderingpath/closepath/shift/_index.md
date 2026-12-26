@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::ClosePath::Shift"
+title: "Aspose::Font::RenderingPath::ClosePath::Shift метод"
 linktitle: "Shift"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::ClosePath::Shift. Выполняет сдвиг по координатам x и y в C++."
+description: "Aspose::Font::RenderingPath::ClosePath::Shift метод. Выполняет сдвиг по координатам x и y в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.renderingpath/closepath/shift/

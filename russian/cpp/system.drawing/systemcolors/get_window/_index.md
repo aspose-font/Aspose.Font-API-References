@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_window/
 ## SystemColors::get_Window method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет фона в клиентской области окна.
+Возвращает объект [Color](../../color/) объект, который представляет цвет фона в клиентской области окна.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_Window()

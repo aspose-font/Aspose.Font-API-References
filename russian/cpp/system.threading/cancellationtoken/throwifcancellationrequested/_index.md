@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::CancellationToken::ThrowIfCancellationRequested метод"
+title: "Метод System::Threading::CancellationToken::ThrowIfCancellationRequested"
 linktitle: "ThrowIfCancellationRequested"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationToken::ThrowIfCancellationRequested метод. Выбрасывает OperationCanceledException, если отмена была запрошена в C++."
+description: "Метод System::Threading::CancellationToken::ThrowIfCancellationRequested. Выбрасывает OperationCanceledException, если в C++ была запрошена отмена."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/cancellationtoken/throwifcancellationrequested/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/cancellationtoken/throwifcancellationrequested/
 ## CancellationToken::ThrowIfCancellationRequested method
 
 
-Выбрасывает OperationCanceledException, если отмена была запрошена.
+Выбрасывает OperationCanceledException, если была запрошена отмена.
 
 ```cpp
 void System::Threading::CancellationToken::ThrowIfCancellationRequested() const

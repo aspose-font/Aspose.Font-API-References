@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::SchemeDelimiter field"
+title: "Поле System::Uri::SchemeDelimiter"
 linktitle: "SchemeDelimiter"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::SchemeDelimiter field. Указывает символы, которые разделяют схему коммуникационного протокола и часть адреса Uri в C++."
+description: "Поле System::Uri::SchemeDelimiter. Указывает символы, разделяющие схему коммуникационного протокола и часть адреса Uri в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system/uri/schemedelimiter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/schemedelimiter/
 ## SchemeDelimiter field
 
 
-Указывает символы, которые разделяют схему коммуникационного протокола и часть адреса [Uri](../).
+Указывает символы, разделяющие схему коммуникационного протокола и часть адреса [Uri](../).
 
 ```cpp
 static const String System::Uri::SchemeDelimiter

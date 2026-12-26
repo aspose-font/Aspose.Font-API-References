@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_AppWorkspace метод"
 linktitle: "get_AppWorkspace"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_AppWorkspace метод. Возвращает объект Color, который представляет цвет рабочей области приложения в C++."
+description: "System::Drawing::SystemColors::get_AppWorkspace метод. Возвращает объект Color, представляющий цвет рабочей области приложения в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing/systemcolors/get_appworkspace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_appworkspace/
 ## SystemColors::get_AppWorkspace method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет рабочей области приложения.
+Возвращает объект [Color](../../color/) объект, представляющий цвет рабочей области приложения.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_AppWorkspace()

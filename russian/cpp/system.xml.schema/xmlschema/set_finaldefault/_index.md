@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::set_FinalDefault метод"
+title: "System::Xml::Schema::XmlSchema::set_FinalDefault method"
 linktitle: "set_FinalDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::set_FinalDefault метод. Устанавливает атрибут finalDefault, который задаёт значение по умолчанию атрибута final для элементов и сложных типов в целевом пространстве имён схемы в C++."
+description: "System::Xml::Schema::XmlSchema::set_FinalDefault method. Устанавливает атрибут finalDefault, который задаёт значение по умолчанию атрибута final для элементов и сложных типов в целевом пространстве имён схемы в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.xml.schema/xmlschema/set_finaldefault/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchema::set_FinalDefault(XmlSchemaDerivationMethod 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaDerivationMethod | Значение для установки. |
+| value | XmlSchemaDerivationMethod | Значение для установки. |
 
 ## См. также
 

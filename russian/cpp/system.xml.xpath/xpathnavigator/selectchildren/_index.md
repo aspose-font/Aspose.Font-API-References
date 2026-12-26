@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::SelectChildren"
+title: "System::Xml::XPath::XPathNavigator::SelectChildren метод"
 linktitle: "SelectChildren"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::SelectChildren. Выбирает все дочерние узлы текущего узла, у которых локальное имя и URI пространства имён указаны в C++."
+description: "System::Xml::XPath::XPathNavigator::SelectChildren метод. Выбирает все дочерние узлы текущего узла, у которых локальное имя и URI пространства имён указаны в C++."
 type: docs
 weight: 7300
 url: /ru/cpp/system.xml.xpath/xpathnavigator/selectchildren/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/selectchildren/
 ## XPathNavigator::SelectChildren(String, String) method
 
 
-Выбирает все дочерние узлы текущего узла, имеющие указанные локальное имя и URI пространства имен.
+Выбирает все дочерние узлы текущего узла, имеющие указанные локальное имя и URI пространства имён.
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectChildren(String name, String namespaceURI)
@@ -19,12 +19,12 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя дочерних узлов. |
-| namespaceURI | String | URI пространства имён дочерних узлов. |
+| name | Строка | Локальное имя дочерних узлов. |
+| namespaceURI | Строка | URI пространства имён дочерних узлов. |
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
+Экземпляр [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
 
 ## См. также
 
@@ -37,7 +37,7 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 ## XPathNavigator::SelectChildren(XPathNodeType) method
 
 
-Выбирает все дочерние узлы текущего узла, соответствующие [XPathNodeType](../../xpathnodetype/).
+Выбирает все дочерние узлы текущего узла, у которых совпадает [XPathNodeType](../../xpathnodetype/).
 
 ```cpp
 virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectChildren(XPathNodeType type)
@@ -46,11 +46,11 @@ virtual SharedPtr<XPathNodeIterator> System::Xml::XPath::XPathNavigator::SelectC
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| type | XPathNodeType | Тип [XPathNodeType](../../xpathnodetype/) дочерних узлов. |
+| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) дочерних узлов. |
 
 ### ReturnValue
 
-Объект [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
+Экземпляр [XPathNodeIterator](../../xpathnodeiterator/), содержащий выбранные узлы.
 
 ## См. также
 

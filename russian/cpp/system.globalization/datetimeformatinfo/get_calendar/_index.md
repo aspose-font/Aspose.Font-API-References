@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_calendar/
 ## DateTimeFormatInfo::get_Calendar method
 
 
-Получает календарь, связанный с форматировщиком.
+Возвращает календарь, связанный с форматировщиком.
 
 ```cpp
 SharedPtr<Calendar> System::Globalization::DateTimeFormatInfo::get_Calendar() const

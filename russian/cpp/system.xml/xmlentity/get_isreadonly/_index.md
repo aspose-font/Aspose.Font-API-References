@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlEntity::get_IsReadOnly"
+title: "System::Xml::XmlEntity::get_IsReadOnly метод"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlEntity::get_IsReadOnly. Возвращает значение, указывающее, является ли узел только для чтения в C++."
+description: "System::Xml::XmlEntity::get_IsReadOnly метод. Возвращает значение, указывающее, является ли узел только для чтения в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlentity/get_isreadonly/

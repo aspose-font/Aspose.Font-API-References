@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_Uri метод"
 linktitle: "get_Uri"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Uri метод. Получает URI XML Web сервиса в C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Uri метод. Получает URI XML‑веб‑сервиса в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_uri/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_uri/
 ## WebClientProtocol::get_Uri method
 
 
-Получает URI XML [Web](../../../system.web/) сервиса.
+Получает XML [Web](../../../system.web/) сервиса.
 
 ```cpp
 System::SharedPtr<Uri> System::Web::Services::Protocols::WebClientProtocol::get_Uri()
@@ -19,7 +19,7 @@ System::SharedPtr<Uri> System::Web::Services::Protocols::WebClientProtocol::get_
 
 ### ReturnValue
 
-URI XML [Web](../../../system.web/) сервиса.
+XML‑[Web](../../../system.web/) URI сервиса.
 
 ## См. также
 

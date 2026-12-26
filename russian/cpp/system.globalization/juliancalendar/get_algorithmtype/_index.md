@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/juliancalendar/get_algorithmtype/
 ## JulianCalendar::get_AlgorithmType method
 
 
-Получает тип алгоритма.
+Возвращает тип алгоритма.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::JulianCalendar::get_AlgorithmType() const override

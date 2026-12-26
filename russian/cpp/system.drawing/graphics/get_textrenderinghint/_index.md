@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_TextRenderingHint метод"
 linktitle: "get_TextRenderingHint"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::get_TextRenderingHint метод. Возвращает значение, указывающее на качество отображения текста в C++."
+description: "System::Drawing::Graphics::get_TextRenderingHint метод. Возвращает значение, которое указывает качество отображения текста в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.drawing/graphics/get_textrenderinghint/

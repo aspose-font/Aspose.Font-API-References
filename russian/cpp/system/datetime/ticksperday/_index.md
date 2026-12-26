@@ -1,8 +1,8 @@
 ---
-title: "Поле System::DateTime::TicksPerDay"
+title: "System::DateTime::TicksPerDay поле"
 linktitle: "TicksPerDay"
 second_title: "Aspose.Font для C++"
-description: "Поле System::DateTime::TicksPerDay. Количество тиков в дне в C++."
+description: "System::DateTime::TicksPerDay поле. Количество тиков в дне в C++."
 type: docs
 weight: 7600
 url: /ru/cpp/system/datetime/ticksperday/

@@ -1,8 +1,8 @@
 ---
-title: "The number of attributes on the current node. This number includes default attributes."
+title: "System::Xml::XmlNodeReader::get_HasAttributes method"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font для C++"
-description: "The number of attributes on the current node. This number includes default attributes."
+description: "System::Xml::XmlNodeReader::get_HasAttributes method. Возвращает значение, указывающее, содержит ли текущий узел какие-либо атрибуты в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlnodereader/get_hasattributes/

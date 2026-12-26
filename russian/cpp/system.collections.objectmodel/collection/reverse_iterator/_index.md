@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Collections::ObjectModel::Collection::reverse_iterator"
+title: "System::Collections::ObjectModel::Collection::reverse_iterator typedef"
 linktitle: "reverse_iterator"
 second_title: "Aspose.Font для C++"
 description: "Как использовать typedef System::Collections::ObjectModel::Collection::reverse_iterator класса System::Collections::ObjectModel::Collection в C++."

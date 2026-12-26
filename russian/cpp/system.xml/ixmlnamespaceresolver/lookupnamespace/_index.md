@@ -19,7 +19,7 @@ virtual String System::Xml::IXmlNamespaceResolver::LookupNamespace(const String 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс, URI пространства имён которого вы хотите найти. |
+| prefix | const String\& | Префикс, URI пространства имён которого вы хотите найти. |
 
 ### ReturnValue
 

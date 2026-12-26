@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::RotateFlip method"
+title: "Метод System::Drawing::Bitmap::RotateFlip"
 linktitle: "RotateFlip"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::RotateFlip method. Поворачивает изображение на кратный 90‑градусам угол и отражает в C++."
+description: "Метод System::Drawing::Bitmap::RotateFlip. Поворачивает изображение на кратный 90 градусам угол и отражает его в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.drawing/bitmap/rotateflip/

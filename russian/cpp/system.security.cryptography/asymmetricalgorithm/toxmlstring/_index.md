@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString. Записывает параметры алгоритма в XML-строку в C++."
+description: "Метод System::Security::Cryptography::AsymmetricAlgorithm::ToXmlString. Записывает параметры алгоритма в строку XML в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/toxmlstring/

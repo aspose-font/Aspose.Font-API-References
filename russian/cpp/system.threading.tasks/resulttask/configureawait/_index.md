@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/resulttask/configureawait/
 ## ResultTask::ConfigureAwait method
 
 
-Настраивает, как awaits на этой задаче результата должны вести себя относительно захвата контекста.
+Настраивает, как ожидания этого результирующего задания должны вести себя относительно захвата контекста.
 
 ```cpp
 Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::Tasks::ResultTask<T>::ConfigureAwait(bool continueOnCapturedContext) const
@@ -28,7 +28,7 @@ Runtime::CompilerServices::ConfiguredResultTaskAwaitable<T> System::Threading::T
 
 
 
-Это обеспечивает тонко настроенный контроль над потоком контекста для шаблонов async/await
+Это обеспечивает тонкий контроль над потоком контекста для шаблонов async/await
 
 ## См. также
 

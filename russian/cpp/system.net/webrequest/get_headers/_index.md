@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::get_Headers метод"
+title: "System::Net::WebRequest::get_PreAuthenticate method. Получает значение, указывающее, должно ли запрос быть предварительно аутентифицирован в C++."
 linktitle: "get_Headers"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequest::get_Headers метод. Получает коллекцию HTTP-заголовков в C++."
+description: "System::Net::WebRequest::Abort method"
 type: docs
 weight: 1900
 url: /ru/cpp/system.net/webrequest/get_headers/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Image::Clone метод"
-linktitle: "Клонировать"
+title: "System::Drawing::Image::Clone method"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::Clone метод. Создает копию текущего объекта в C++."
+description: "System::Drawing::Image::Clone method. Создаёт копию текущего объекта в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/image/clone/

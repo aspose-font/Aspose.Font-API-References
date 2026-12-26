@@ -19,7 +19,7 @@ String System::Xml::XmlSignificantWhitespace::get_Value() override
 
 ### ReturnValue
 
-Пробельные символы, найденные в узле.
+Символы пробела, найденные в узле.
 
 ## См. также
 

@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlAttribute::get_NodeType() override
 
 ### ReturnValue
 
-Тип узла для узлов [XmlAttribute](../) — [XmlNodeType::Attribute](../../xmlnodetype/).
+Тип узла для узлов [XmlAttribute](../) является [XmlNodeType::Attribute](../../xmlnodetype/).
 
 ## См. также
 

@@ -13,7 +13,7 @@ url: /ru/cpp/system.io.compression/gzipstream/
 Псевдоним для **Aspose::Zip::GZipStream**.
 
 ```cpp
-using System::IO::Compression::GZipStream =  Aspose::Zip::GZipStream
+using System::IO::Compression::GZipStream = Aspose::Zip::GZipStream
 ```
 
 ## См. также

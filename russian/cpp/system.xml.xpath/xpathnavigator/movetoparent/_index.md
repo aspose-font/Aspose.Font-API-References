@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::MoveToParent"
+title: "System::Xml::XPath::XPathNavigator::MoveToParent метод"
 linktitle: "MoveToParent"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::MoveToParent. При переопределении в производном классе перемещает XPathNavigator к родительскому узлу текущего узла в C++."
+description: "System::Xml::XPath::XPathNavigator::MoveToParent метод. При переопределении в производном классе перемещает XPathNavigator к родительскому узлу текущего узла в C++."
 type: docs
 weight: 6300
 url: /ru/cpp/system.xml.xpath/xpathnavigator/movetoparent/

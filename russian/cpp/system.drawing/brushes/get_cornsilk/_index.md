@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Cornsilk метод"
 linktitle: "get_Cornsilk"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Cornsilk метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFF8DC, в C++."
+description: "System::Drawing::Brushes::get_Cornsilk метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFF8DC в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.drawing/brushes/get_cornsilk/

@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMaxValue method"
 linktitle: "get_RangeMaxValue"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMaxValue метод. Максимальное значение диапазона, связанного с указанным идентификатором имени, в C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat2::get_RangeMaxValue method. Максимальное значение для диапазона, связанного с указанным идентификатором имени, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat2/get_rangemaxvalue/

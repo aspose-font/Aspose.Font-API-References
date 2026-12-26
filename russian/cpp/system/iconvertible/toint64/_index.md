@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToInt64 method"
+title: "Метод System::IConvertible::ToInt64"
 linktitle: "ToInt64"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IConvertible::ToInt64. Преобразует значение этого экземпляра в эквивалентное 64‑битное знаковое целое, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToInt64. Преобразует значение этого экземпляра в эквивалентное 64-битное знаковое целое число с использованием указанной информации о форматировании, зависящей от культуры, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/iconvertible/toint64/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/toint64/
 ## IConvertible::ToInt64 method
 
 
-Преобразует значение этого экземпляра в эквивалентное 64-битное знаковое целое число, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентное 64-битное знаковое целое число с использованием указанной культурно-специфической информации о форматировании.
 
 ```cpp
 virtual int64_t System::IConvertible::ToInt64(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int64_t System::IConvertible::ToInt64(System::SharedPtr<System::IFormatP
 
 ### ReturnValue
 
-64‑битное знаковое целое, эквивалентное значению этого экземпляра.
+64-битное знаковое целое число, эквивалентное значению этого экземпляра.
 
 ## См. также
 

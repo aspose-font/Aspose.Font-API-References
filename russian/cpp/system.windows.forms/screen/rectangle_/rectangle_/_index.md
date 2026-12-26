@@ -21,8 +21,8 @@ System::Windows::Forms::Screen::Rectangle_::Rectangle_(int x, int y, int width, 
 | --- | --- | --- |
 | x | int | Левая позиция. |
 | y | int | Верхняя позиция. |
-| width | int | Горизонтальный размер. |
-| height | int | Вертикальный размер. |
+| ширина | int | Горизонтальный размер. |
+| высота | int | Вертикальный размер. |
 
 ## См. также
 

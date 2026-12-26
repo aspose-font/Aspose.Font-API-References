@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::RegionData::set_Data(const ArrayPtr<uint8_t> &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<uint8_t\>\& | Данные для установки |
+| value | const ArrayPtr\<uint8_t\>\& | Данные для установки |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::MethodBase::MethodBase конструктор"
+title: "Конструктор System::Reflection::MethodBase::MethodBase"
 linktitle: "MethodBase"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MethodBase::MethodBase конструктор. Инициализирует новый экземпляр класса MethodBase в C++."
+description: "Конструктор System::Reflection::MethodBase::MethodBase. Инициализирует новый экземпляр класса MethodBase в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.reflection/methodbase/methodbase/

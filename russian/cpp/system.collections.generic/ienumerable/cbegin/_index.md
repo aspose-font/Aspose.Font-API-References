@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::IEnumerable::cbegin метод"
 linktitle: "cbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::cbegin метод. Получает итератор, указывающий на первый элемент с const‑квалификатором (если он есть) коллекции в C++."
+description: "System::Collections::Generic::IEnumerable::cbegin method. Получает итератор, указывающий на первый элемент с const‑квалификатором (если он есть) в коллекции в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/ienumerable/cbegin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/ienumerable/cbegin/
 ## IEnumerable::cbegin method
 
 
-Получает итератор, указывающий на первый константно-квалифицированный элемент (если он есть) коллекции.
+Получает итератор, указывающий на первый константно‑квалифицированный элемент (если он существует) коллекции.
 
 ```cpp
 const_iterator System::Collections::Generic::IEnumerable<T>::cbegin() const
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::IEnumerable<T>::cbegin() const
 
 ### ReturnValue
 
-Итератор, указывающий на первый элемент с const‑квалификатором (если он есть) коллекции
+Итератор, указывающий на первый константно-квалифицированный элемент (если он есть) коллекции.
 
 ## См. также
 

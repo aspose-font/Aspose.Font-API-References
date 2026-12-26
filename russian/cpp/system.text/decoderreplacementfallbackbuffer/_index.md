@@ -1,10 +1,10 @@
 ---
-title: "System::Text::DecoderReplacementFallbackBuffer класс"
+title: "Класс System::Text::DecoderReplacementFallbackBuffer"
 linktitle: "DecoderReplacementFallbackBuffer"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderReplacementFallbackBuffer класс. Буфер для замены стратегии отката декодирования в C++."
+description: "Класс System::Text::DecoderReplacementFallbackBuffer. Буфер для реализации стратегии резервного декодирования в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/system.text/decoderreplacementfallbackbuffer/
 ---
 ## DecoderReplacementFallbackBuffer class
@@ -22,9 +22,9 @@ class DecoderReplacementFallbackBuffer : public System::Text::DecoderFallbackBuf
 | --- | --- |
 | [DecoderReplacementFallbackBuffer](./decoderreplacementfallbackbuffer/)(const DecoderReplacementFallbackPtr\&) | Конструктор. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | Обрабатывает сбой декодирования. |
-| [get_Remaining](./get_remaining/)() const override | Получает количество оставшихся символов в буфере. |
-| [GetNextChar](./getnextchar/)() override | Получает следующий доступный символ. |
-| [MovePrevious](./moveprevious/)() override | Переходит к предыдущему символу. |
+| [get_Remaining](./get_remaining/)() const override | Возвращает количество оставшихся символов в буфере. |
+| [GetNextChar](./getnextchar/)() override | Возвращает следующий доступный символ. |
+| [MovePrevious](./moveprevious/)() override | Перемещается к предыдущему символу. |
 | [Reset](./reset/)() override | Сбрасывает буфер в исходное состояние (до вызова [Fallback()](./fallback/)). |
 ## См. также
 

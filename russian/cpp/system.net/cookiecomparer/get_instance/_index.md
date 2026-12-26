@@ -23,11 +23,10 @@ static System::SharedPtr<CookieComparer> System::Net::CookieComparer::get_Instan
 ## Примечания
 
 
-Реализация 'singleton'. Всегда возвращает тот же экземпляр этого класса.
+Реализация 'singleton'. Всегда возвращает один и тот же экземпляр этого класса.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieComparer](../)
 * Class [CookieComparer](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

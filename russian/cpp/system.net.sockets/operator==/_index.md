@@ -1,5 +1,5 @@
 ---
-title: "метод System::Net::Sockets::operator=="
+title: "System::Net::Sockets::operator== метод"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator== класса в C++."

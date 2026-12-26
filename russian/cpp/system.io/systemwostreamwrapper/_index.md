@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/systemwostreamwrapper/
 Специализации [BasicSystemOStreamWrapper](../basicsystemostreamwrapper/) для символьных типов wchar_t.
 
 ```cpp
-using System::IO::SystemWOStreamWrapper =  BasicSystemOStreamWrapper<wchar_t, std::char_traits<wchar_t>>
+using System::IO::SystemWOStreamWrapper = BasicSystemOStreamWrapper<wchar_t, std::char_traits<wchar_t>>
 ```
 
 ## См. также

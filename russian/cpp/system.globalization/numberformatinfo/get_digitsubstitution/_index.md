@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/get_digitsubstitution/
 ## NumberFormatInfo::get_DigitSubstitution method
 
 
-Получает значение, указывающее, как отображать форму цифры.
+Получает значение, которое указывает, как отображать форму цифры.
 
 ```cpp
 DigitShapes System::Globalization::NumberFormatInfo::get_DigitSubstitution() const

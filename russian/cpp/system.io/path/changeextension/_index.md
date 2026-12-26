@@ -2,7 +2,7 @@
 title: "System::IO::Path::ChangeExtension метод"
 linktitle: "ChangeExtension"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::ChangeExtension метод. Изменяет расширение в указанном пути к файлу в C++."
+description: "System::IO::Path::ChangeExtension метод. Изменяет расширение в указанном файловом пути в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/path/changeextension/
@@ -19,7 +19,7 @@ static String System::IO::Path::ChangeExtension(const String &path, const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу |
+| path | const String\& | Файловый путь |
 | расширение | const String\& | Расширение, которым заменяется расширение в **path** |
 
 ### ReturnValue

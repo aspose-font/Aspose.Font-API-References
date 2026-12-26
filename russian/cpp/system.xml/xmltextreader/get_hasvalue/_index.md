@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::get_HasValue метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+linktitle: "get_HasValue"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlTextReader::get_HasValue метод. Возвращает значение, указывающее, может ли текущий узел иметь XmlTextReader::get_Value, отличное от String::Empty, в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextreader/get_hasvalue/
 ## XmlTextReader::get_HasValue method
 
 
-Возвращает значение, указывающее, может ли текущий узел иметь [XmlTextReader::get_Value](../get_value/) отличное от [String::Empty](../../../system/string/empty/).
+Возвращает значение, указывающее, может ли текущий узел иметь [XmlTextReader::get_Value](../get_value/), отличное от [String::Empty](../../../system/string/empty/).
 
 ```cpp
 bool System::Xml::XmlTextReader::get_HasValue() override

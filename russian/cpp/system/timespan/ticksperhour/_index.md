@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::TicksPerHour поле"
+title: "Поле System::TimeSpan::TicksPerHour"
 linktitle: "TicksPerHour"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::TicksPerHour поле. Количество интервалов по 100 наносекунд в часе в C++."
+description: "Поле System::TimeSpan::TicksPerHour. Количество интервалов по 100 наносекунд в часе в C++."
 type: docs
 weight: 5000
 url: /ru/cpp/system/timespan/ticksperhour/

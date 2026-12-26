@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps метод"
 linktitle: "SetStrokeCaps"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps метод. Устанавливает начальные и конечные caps линии пользовательской крышки, представленной текущим объектом, в C++."
+description: "System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps метод. Устанавливает начальную и конечную line caps пользовательской крышки, представленной текущим объектом, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/customlinecap/setstrokecaps/
 ## CustomLineCap::SetStrokeCaps method
 
 
-Устанавливает начальные и конечные элементы линии пользовательского элемента, представленного текущим объектом.
+Устанавливает начальное и конечное окончания линии пользовательского типа, представленного текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, LineCap endCap)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::CustomLineCap::SetStrokeCaps(LineCap startCap, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startCap | LineCap | Начальный cap для установки |
-| endCap | LineCap | Конечный cap для установки |
+| startCap | LineCap | Начальная крышка для установки |
+| endCap | LineCap | Конечная крышка для установки |
 
 ## См. также
 

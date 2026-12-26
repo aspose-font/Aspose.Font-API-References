@@ -19,7 +19,7 @@ virtual void System::Xml::Schema::XmlSchemaFacet::set_IsFixed(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

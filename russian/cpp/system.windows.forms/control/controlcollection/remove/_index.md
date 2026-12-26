@@ -1,6 +1,6 @@
 ---
 title: "System::Windows::Forms::Control::ControlCollection::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Windows::Forms::Control::ControlCollection::Remove метод. Удаляет элемент управления из коллекции в C++."
 type: docs

@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::Rotate(float angle)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| angle | float | Угол поворота матрицы |
+| угол | float | Угол, на который следует повернуть матрицу |
 
 ## См. также
 
@@ -38,8 +38,8 @@ void System::Drawing::Drawing2D::Matrix::Rotate(float angle, MatrixOrder order)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| angle | float | Угол поворота матрицы |
-| order | MatrixOrder | Порядок, в котором применяется вращение |
+| угол | float | Угол, на который следует повернуть матрицу |
+| порядок | MatrixOrder | Порядок, в котором применяется вращение |
 
 ## См. также
 

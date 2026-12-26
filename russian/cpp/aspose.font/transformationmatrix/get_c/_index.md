@@ -2,7 +2,7 @@
 title: "Aspose::Font::TransformationMatrix::get_C метод"
 linktitle: "get_C"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TransformationMatrix::get_C метод. Получает значение C матрицы преобразования в C++."
+description: "Aspose::Font::TransformationMatrix::get_C метод. Получает значение C в матрице преобразования в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font/transformationmatrix/get_c/

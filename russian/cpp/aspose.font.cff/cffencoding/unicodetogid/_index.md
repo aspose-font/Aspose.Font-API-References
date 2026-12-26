@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::UnicodeToGid метод"
+title: "Метод Aspose::Font::Cff::CffEncoding::UnicodeToGid"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffEncoding::UnicodeToGid метод. Декодирует юникод и возвращает идентификатор глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа CFF Font может быть экземпляром класса (GlyphStringId) или класса (GlyphUInt32Id) в C++."
+description: "Метод Aspose::Font::Cff::CffEncoding::UnicodeToGid. Декодирует юникод и возвращает идентификатор глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа CFF Font может быть экземпляром класса (GlyphStringId) или класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font.cff/cffencoding/unicodetogid/
@@ -19,7 +19,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Cff::CffEncoding::UnicodeToGid(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | uint32_t | Unicode, для получения идентификатора глифа. |
+| unicode | uint32_t | Unicode для получения идентификатора глифа. |
 
 ### ReturnValue
 

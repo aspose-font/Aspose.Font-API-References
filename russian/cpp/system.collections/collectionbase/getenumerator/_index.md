@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::GetEnumerator метод"
+title: "Метод System::Collections::CollectionBase::GetEnumerator"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::GetEnumerator метод. Возвращает перечислитель, который проходит по экземпляру коллекции в C++."
+description: "Метод System::Collections::CollectionBase::GetEnumerator. Возвращает перечислитель, который проходит по экземпляру коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections/collectionbase/getenumerator/

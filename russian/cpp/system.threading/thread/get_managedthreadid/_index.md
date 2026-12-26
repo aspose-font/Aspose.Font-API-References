@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Thread::get_ManagedThreadId"
+title: "System::Threading::Thread::get_ManagedThreadId метод"
 linktitle: "get_ManagedThreadId"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Thread::get_ManagedThreadId. Получает идентификатор потока. Может быть получен из ОС, но если идентификатор потока ОС превышает пределы int, идентификаторы потоков могут пересекаться в C++."
+description: "System::Threading::Thread::get_ManagedThreadId метод. Получает идентификатор потока. Может быть получен из ОС, но если идентификатор потока ОС превышает пределы int, идентификаторы потоков могут пересекаться в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.threading/thread/get_managedthreadid/
@@ -19,7 +19,7 @@ int System::Threading::Thread::get_ManagedThreadId() const
 
 ### ReturnValue
 
-Псевдоуникальный идентификатор потока.
+Псевдо-уникальный идентификатор потока.
 
 ## См. также
 

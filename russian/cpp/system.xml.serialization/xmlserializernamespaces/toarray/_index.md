@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Serialization::XmlSerializerNamespaces::ToArray"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray метод"
 linktitle: "ToArray"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Serialization::XmlSerializerNamespaces::ToArray. Возвращает массив пар префикс‑и‑пространство имён в объекте Serialization::XmlSerializerNamespaces в C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::ToArray метод. Возвращает массив пар префикс‑и‑пространство имён в объекте Serialization::XmlSerializerNamespaces в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.serialization/xmlserializernamespaces/toarray/
@@ -19,7 +19,7 @@ ArrayPtr<SharedPtr<XmlQualifiedName>> System::Xml::Serialization::XmlSerializerN
 
 ### ReturnValue
 
-Массив объектов [XmlQualifiedName](../../../system.xml/xmlqualifiedname/), используемых в качестве квалифицированных имён в документе XML.
+Массив объектов [XmlQualifiedName](../../../system.xml/xmlqualifiedname/), используемых как квалифицированные имена в XML‑документе.
 
 ## См. также
 

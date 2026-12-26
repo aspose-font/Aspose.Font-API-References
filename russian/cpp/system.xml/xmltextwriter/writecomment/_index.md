@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteComment метод"
 linktitle: "WriteComment"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteComment метод. Записывает комментарий, содержащий указанный текст, в C++."
+description: "Метод System::Xml::XmlTextWriter::WriteComment. Записывает комментарий, содержащий указанный текст, в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.xml/xmltextwriter/writecomment/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writecomment/
 ## XmlTextWriter::WriteComment method
 
 
-Записывает комментарий ****, содержащий указанный текст.
+Выводит комментарий ****, содержащий указанный текст.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteComment(String text) override

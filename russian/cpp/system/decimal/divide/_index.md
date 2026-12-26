@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::Divide метод"
-linktitle: "Разделить"
+title: "System::Decimal::Divide method"
+linktitle: "Делить"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::Divide метод. Делит два указанных значения Decimal в C++."
+description: "System::Decimal::Divide method. Делит два указанных значения Decimal в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system/decimal/divide/
@@ -28,7 +28,6 @@ static Decimal System::Decimal::Divide(const Decimal &d1, const Decimal &d2)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

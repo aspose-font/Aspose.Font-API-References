@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders метод"
+title: "System::Web::Services::Protocols::SoapMessage::CollectHeaders method"
 linktitle: "CollectHeaders"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage::CollectHeaders метод. Устанавливает внутреннюю коллекцию заголовков SOAP в C++."
+description: "System::Web::Services::Protocols::SoapMessage::CollectHeaders method. Устанавливает внутреннюю коллекцию заголовков SOAP в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services.protocols/soapmessage/collectheaders/
@@ -26,7 +26,6 @@ void System::Web::Services::Protocols::SoapMessage::CollectHeaders(System::Share
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SoapHeaderDirection](../../soapheaderdirection/)
 * Class [SoapMessage](../)

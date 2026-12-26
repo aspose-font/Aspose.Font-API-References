@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::set_Domain метод"
+title: "System::Net::NetworkCredential::set_Domain method"
 linktitle: "set_Domain"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::set_Domain метод. Устанавливает домен, который проверяет учетные данные в C++."
+description: "System::Net::NetworkCredential::set_Domain method. Устанавливает домен, который проверяет учетные данные, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/networkcredential/set_domain/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/networkcredential/set_domain/
 ## NetworkCredential::set_Domain method
 
 
-Устанавливает домен, проверяющий учетные данные.
+Устанавливает домен, который проверяет учетные данные.
 
 ```cpp
 void System::Net::NetworkCredential::set_Domain(String value)
@@ -19,7 +19,7 @@ void System::Net::NetworkCredential::set_Domain(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Домен для установки. |
+| value | Строка | Домен для установки. |
 
 ## См. также
 

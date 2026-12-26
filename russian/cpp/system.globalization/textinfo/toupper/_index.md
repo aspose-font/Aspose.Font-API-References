@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::TextInfo::ToUpper метод"
+title: "Метод System::Globalization::TextInfo::ToUpper"
 linktitle: "ToUpper"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TextInfo::ToUpper метод. Преобразует символ в верхний регистр в C++."
+description: "Метод System::Globalization::TextInfo::ToUpper. Преобразует символ в верхний регистр в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.globalization/textinfo/toupper/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::LookupNamespace метод"
+title: "Метод System::Xml::XmlNodeReader::LookupNamespace"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeReader::LookupNamespace метод. Разрешает префикс пространства имён в области действия текущего элемента в C++."
+description: "Метод System::Xml::XmlNodeReader::LookupNamespace. Разрешает префикс пространства имён в области текущего элемента в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.xml/xmlnodereader/lookupnamespace/
@@ -19,7 +19,7 @@ String System::Xml::XmlNodeReader::LookupNamespace(const String &prefix) overrid
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс, URI пространства имён которого вы хотите разрешить. Чтобы соответствовать пространству имён по умолчанию, передайте пустую строку. Эта строка не обязана быть атомизирована. |
+| prefix | const String\& | Префикс, пространство имён которого вы хотите разрешить. Чтобы сопоставить пространство имён по умолчанию, передайте пустую строку. Эта строка не обязана быть атомизирована. |
 
 ### ReturnValue
 

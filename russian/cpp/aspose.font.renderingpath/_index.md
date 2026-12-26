@@ -1,10 +1,10 @@
 ---
-title: "Пространство имён Aspose::Font::RenderingPath"
+title: "Aspose::Font::RenderingPath пространство имён"
 linktitle: "Aspose::Font::RenderingPath"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::RenderingPath в C++."
 type: docs
-weight: 1300
+weight: 1500
 url: /ru/cpp/aspose.font.renderingpath/
 ---
 
@@ -20,4 +20,4 @@ url: /ru/cpp/aspose.font.renderingpath/
 | [LineTo](./lineto/) | Представляет операцию [LineTo](./lineto/). |
 | [MoveTo](./moveto/) | Представляет операцию [MoveTo](./moveto/). |
 | [PathSegmentCollection](./pathsegmentcollection/) | Представляет коллекцию сегментов пути. |
-| [SegmentPath](./segmentpath/) | Представляет путь отрисовки. |
+| [SegmentPath](./segmentpath/) | Представляет путь рендеринга. |

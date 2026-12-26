@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/get_haschildnodes/
 ## XmlNode::get_HasChildNodes method
 
 
-Возвращает значение, указывающее, имеет ли этот узел дочерние узлы.
+Возвращает значение, указывающее, имеет ли этот узел какие-либо дочерние узлы.
 
 ```cpp
 virtual bool System::Xml::XmlNode::get_HasChildNodes()

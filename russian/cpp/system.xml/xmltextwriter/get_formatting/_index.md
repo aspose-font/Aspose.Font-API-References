@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::get_Formatting метод"
+title: "System::Xml::XmlTextWriter::get_Formatting method"
 linktitle: "get_Formatting"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::get_Formatting метод. Указывает, как форматируется вывод в C++."
+description: "System::Xml::XmlTextWriter::get_Formatting method. Указывает, как форматируется вывод в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmltextwriter/get_formatting/
@@ -19,7 +19,7 @@ System::Xml::Formatting System::Xml::XmlTextWriter::get_Formatting()
 
 ### ReturnValue
 
-Одно из значений [Formatting](../../formatting/). По умолчанию используется [Formatting::None](../../formatting/) (без специального форматирования).
+Одно из значений [Formatting](../../formatting/). По умолчанию — [Formatting::None](../../formatting/) (без особого форматирования).
 
 ## См. также
 

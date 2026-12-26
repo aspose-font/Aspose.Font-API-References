@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::get_WriteTimeout метод"
+title: "Метод System::Net::Sockets::NetworkStream::get_WriteTimeout"
 linktitle: "get_WriteTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::NetworkStream::get_WriteTimeout метод. Возвращает значение в миллисекундах, определяющее, как долго поток будет пытаться записать данные до истечения времени ожидания в C++."
+description: "Метод System::Net::Sockets::NetworkStream::get_WriteTimeout. Получает значение в миллисекундах, определяющее, как долго поток будет пытаться выполнять запись до истечения времени ожидания в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.net.sockets/networkstream/get_writetimeout/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/idx_get/
 ## XmlReader::idx_get(int32_t) method
 
 
-При переопределении в производном классе получает значение атрибута с указанным индексом.
+При переопределении в производном классе получает значение атрибута по указанному индексу.
 
 ```cpp
 virtual String System::Xml::XmlReader::idx_get(int32_t i)
@@ -34,7 +34,7 @@ virtual String System::Xml::XmlReader::idx_get(int32_t i)
 ## XmlReader::idx_get(String) method
 
 
-Когда переопределяется в производном классе, получает значение атрибута с указанным значением [XmlReader::get_Name](../get_name/).
+При переопределении в производном классе получает значение атрибута с указанным значением [XmlReader::get_Name](../get_name/).
 
 ```cpp
 virtual String System::Xml::XmlReader::idx_get(String name)
@@ -43,7 +43,7 @@ virtual String System::Xml::XmlReader::idx_get(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ virtual String System::Xml::XmlReader::idx_get(String name)
 ## XmlReader::idx_get(String, String) method
 
 
-Когда переопределяется в производном классе, получает значение атрибута с указанными значениями [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/).
+При переопределении в производном классе получает значение атрибута с указанными значениями [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/).
 
 ```cpp
 virtual String System::Xml::XmlReader::idx_get(String name, String namespaceURI)
@@ -67,8 +67,8 @@ virtual String System::Xml::XmlReader::idx_get(String name, String namespaceURI)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| name | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 

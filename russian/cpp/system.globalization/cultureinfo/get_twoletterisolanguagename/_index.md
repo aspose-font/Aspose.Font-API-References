@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::get_TwoLetterISOLanguageName"
+title: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName метод"
 linktitle: "get_TwoLetterISOLanguageName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::get_TwoLetterISOLanguageName. Получает двухбуквенное ISO‑название языка, связанное с культурой, в C++."
+description: "System::Globalization::CultureInfo::get_TwoLetterISOLanguageName method. Получает двухбуквенное ISO‑название языка, связанное с культурой, в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.globalization/cultureinfo/get_twoletterisolanguagename/

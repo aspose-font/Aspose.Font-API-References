@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.renderingpath/lineto/transform/
 Преобразует координаты с помощью матрицы преобразования.
 
 ```cpp
-void Aspose::Font::RenderingPath::LineTo::Transform(System::SharedPtr<TransformationMatrix> matrix) override
+void Aspose::Font::RenderingPath::LineTo::Transform(const System::SharedPtr<TransformationMatrix> &matrix) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | System::SharedPtr\<TransformationMatrix\> | Матрица преобразования. |
+| матрица | const System::SharedPtr\<TransformationMatrix\>\& | Матрица преобразования. |
 
 ## См. также
 

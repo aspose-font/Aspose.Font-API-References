@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpClient класс"
 linktitle: "HttpClient"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpClient класс. Представляет базовый класс HTTP‑клиента для отправки запросов и получения ответов. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::HttpClient класс. Представляет базовый класс HTTP‑клиента для отправки запросов и получения ответов. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http/httpclient/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpclient/
 ## HttpClient class
 
 
-Представляет базовый класс HTTP‑клиента для отправки запросов и получения ответов. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет базовый класс HTTP‑клиента для отправки запросов и получения ответов. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class HttpClient : public System::Net::Http::HttpMessageInvoker
@@ -23,15 +23,15 @@ class HttpClient : public System::Net::Http::HttpMessageInvoker
 | [CancelPendingRequests](./cancelpendingrequests/)() | Отменяет все ожидающие запросы. |
 | [get_BaseAddress](./get_baseaddress/)() | Получает базовый адрес ресурса, используемого для отправки запросов. |
 | [get_DefaultRequestHeaders](./get_defaultrequestheaders/)() | Информация RTTI. |
-| [get_MaxResponseContentBufferSize](./get_maxresponsecontentbuffersize/)() | Получает максимальное количество байт содержимого ответа. |
+| [get_MaxResponseContentBufferSize](./get_maxresponsecontentbuffersize/)() | Получает максимальное количество байтов содержимого ответа. |
 | [get_Timeout](./get_timeout/)() | Получает интервал времени ожидания до истечения тайм‑аута запроса. |
 | [HttpClient](./httpclient/)() | Создаёт новый экземпляр. |
 | [HttpClient](./httpclient/)(System::SharedPtr\<HttpMessageHandler\>) | Создаёт новый экземпляр. |
 | [HttpClient](./httpclient/)(System::SharedPtr\<HttpMessageHandler\>, bool) | Создаёт новый экземпляр. |
 | [Send](./send/)(System::SharedPtr\<HttpRequestMessage\>, HttpCompletionOption) | Отправляет указанный HTTP‑запрос. |
 | [set_BaseAddress](./set_baseaddress/)(System::SharedPtr\<Uri\>) | Устанавливает базовый адрес ресурса, используемого для отправки запросов. |
-| [set_MaxResponseContentBufferSize](./set_maxresponsecontentbuffersize/)(int64_t) | Устанавливает максимальное количество байт содержимого ответа. |
-| [set_Timeout](./set_timeout/)(TimeSpan) | Устанавливает интервал времени ожидания до истечения тайм‑аута запроса. |
+| [set_MaxResponseContentBufferSize](./set_maxresponsecontentbuffersize/)(int64_t) | Устанавливает максимальное количество байтов содержимого ответа. |
+| [set_Timeout](./set_timeout/)(TimeSpan) | Устанавливает промежуток времени ожидания до истечения срока действия запроса. |
 ## См. также
 
 * Class [HttpMessageInvoker](../httpmessageinvoker/)

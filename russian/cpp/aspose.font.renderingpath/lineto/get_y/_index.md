@@ -2,7 +2,7 @@
 title: "Метод Aspose::Font::RenderingPath::LineTo::get_Y"
 linktitle: "get_Y"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::LineTo::get_Y. Получает координату y в C++."
+description: "Метод Aspose::Font::RenderingPath::LineTo::get_Y. Возвращает координату y в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.renderingpath/lineto/get_y/

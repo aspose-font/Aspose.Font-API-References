@@ -1,8 +1,8 @@
 ---
-title: "System::Resources::ResourceManager::GetString method"
+title: "Метод System::Resources::ResourceManager::GetString"
 linktitle: "GetString"
 second_title: "Aspose.Font для C++"
-description: "System::Resources::ResourceManager::GetString method. Получает строковый ресурс в C++."
+description: "Метод System::Resources::ResourceManager::GetString. Получает строковый ресурс в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.resources/resourcemanager/getstring/
@@ -19,7 +19,7 @@ virtual String System::Resources::ResourceManager::GetString(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя ресурса. |
+| name | Строка | Имя ресурса. |
 
 ### ReturnValue
 
@@ -43,8 +43,8 @@ virtual String System::Resources::ResourceManager::GetString(String name, Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя ресурса. |
-| культура | SharedPtr\<System::Globalization::CultureInfo\> | Культура, используемая при поиске ресурсов и декодировании. |
+| name | Строка | Имя ресурса. |
+| культура | SharedPtr\<System::Globalization::CultureInfo\> | Культура, используемая при поиске ресурсов и их декодировании. |
 
 ### ReturnValue
 

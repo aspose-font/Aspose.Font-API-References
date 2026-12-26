@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed метод"
+title: "Метод System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed"
 linktitle: "get_IsMixed"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed метод. Возвращает информацию, определяющую, имеет ли тип смешанную модель содержимого в C++."
+description: "Метод System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed. Возвращает информацию, определяющую, имеет ли тип смешанную модель содержимого в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontent/get_ismixed/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacomplexcontent/get_ismixed/
 ## XmlSchemaComplexContent::get_IsMixed method
 
 
-Возвращает информацию, определяющую, имеет ли тип смешанную модель содержимого.
+Возвращает информацию, определяющую, имеет ли тип модель смешанного содержимого.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed()
@@ -19,7 +19,7 @@ bool System::Xml::Schema::XmlSchemaComplexContent::get_IsMixed()
 
 ### ReturnValue
 
-Если это значение **true**, символьные данные могут появляться между дочерними элементами сложного типа (модель смешанного содержимого). По умолчанию **false**. Необязательно.
+Если это значение **true**, символьные данные могут появляться между дочерними элементами сложного типа (модель смешанного содержимого). Значение по умолчанию — **false**. Необязательно.
 
 ## См. также
 

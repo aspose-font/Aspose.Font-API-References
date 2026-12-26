@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::Matches"
-linktitle: "Совпадения"
+title: "System::Xml::XPath::XPathNavigator::Matches метод"
+linktitle: "Matches"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::Matches. Определяет, соответствует ли текущий узел указанному XPathExpression в C++."
+description: "System::Xml::XPath::XPathNavigator::Matches метод. Определяет, соответствует ли текущий узел указанному XPathExpression в C++."
 type: docs
 weight: 4900
 url: /ru/cpp/system.xml.xpath/xpathnavigator/matches/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoder/get_fallbackbuffer/
 ## Decoder::get_FallbackBuffer method
 
 
-Возвращает буфер отката.
+Получает буфер fallback.
 
 ```cpp
 DecoderFallbackBufferPtr System::Text::Decoder::get_FallbackBuffer() const
@@ -19,7 +19,7 @@ DecoderFallbackBufferPtr System::Text::Decoder::get_FallbackBuffer() const
 
 ### ReturnValue
 
-Объект резервного буфера.
+Объект буфера отката.
 
 ## См. также
 

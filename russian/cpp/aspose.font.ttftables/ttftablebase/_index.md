@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfTableBase class"
+title: "Aspose::Font::TtfTables::TtfTableBase класс"
 linktitle: "TtfTableBase"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfTableBase class. Представляет определение таблицы TTF в C++."
+description: "Aspose::Font::TtfTables::TtfTableBase класс. Представляет определение таблицы TTF в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/aspose.font.ttftables/ttftablebase/

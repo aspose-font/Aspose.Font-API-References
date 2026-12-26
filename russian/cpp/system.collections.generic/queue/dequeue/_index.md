@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::Queue::Dequeue"
-linktitle: "Извлечь"
+title: "System::Collections::Generic::Queue::Dequeue метод"
+linktitle: "Dequeue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::Queue::Dequeue. Получает элемент из начала очереди в C++."
+description: "System::Collections::Generic::Queue::Dequeue метод. Получает элемент из начала очереди в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/queue/dequeue/
@@ -19,7 +19,7 @@ T System::Collections::Generic::Queue<T>::Dequeue()
 
 ### ReturnValue
 
-Извлеченный элемент.
+Извлечённый элемент.
 
 ## См. также
 

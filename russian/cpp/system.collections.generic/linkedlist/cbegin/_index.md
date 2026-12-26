@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::cbegin метод"
 linktitle: "cbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::cbegin метод. Получает итератор к первому элементу с const‑квалификацией в коллекции в C++."
+description: "System::Collections::Generic::LinkedList::cbegin метод. Возвращает итератор к первому элементу, квалифицированному как const, коллекции в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.generic/linkedlist/cbegin/
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::LinkedList<T>::cbegin() const noexc
 
 ### ReturnValue
 
-Итератор, указывающий на первый элемент с const‑квалификацией в связанном списке.
+Итератор, указывающий на первый элемент, квалифицированный как const, в связанном списке.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::set_SendBufferSize метод"
+title: "Метод System::Net::Sockets::TcpClient::set_SendBufferSize"
 linktitle: "set_SendBufferSize"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpClient::set_SendBufferSize метод. Устанавливает размер буфера, который используется для отправки данных в C++."
+description: "System::Net::Sockets::TcpClient::set_SendBufferSize метод. Устанавливает размер буфера, используемого для отправки данных в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net.sockets/tcpclient/set_sendbuffersize/
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::set_SendBufferSize(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение, которое должно быть установлено. |
+| value | int32_t | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables метод"
+title: "Метод Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables"
 linktitle: "GetPlatformTables"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables метод. Возвращает подтаблицы CMap для platformId и platformSpecificId в C++."
+description: "Метод Aspose::Font::TtfTables::TtfCMapTable::GetPlatformTables. Возвращает подтаблицы CMap для planformId и platformSpecificId в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttftables/ttfcmaptable/getplatformtables/

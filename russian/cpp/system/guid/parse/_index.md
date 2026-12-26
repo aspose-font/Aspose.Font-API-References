@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Guid::Parse"
+title: "System::Guid::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Guid::Parse. Преобразует указанное строковое представление GUID в эквивалентный объект Guid в C++."
+description: "System::Guid::Parse метод. Преобразует указанное строковое представление GUID в эквивалентный объект Guid в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/guid/parse/
@@ -19,7 +19,7 @@ static Guid System::Guid::Parse(const String &input)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Строка, содержащая строковое представление GUID |
+| ввод | const String\& | Строка, содержащая строковое представление GUID |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static Guid System::Guid::Parse(const String &input)
 
 ## См. также
 
-* Class [Guid](../)
 * Class [String](../../string/)
 * Class [Guid](../)
 * Namespace [System](../../)

@@ -2,9 +2,9 @@
 title: "System::Array::TrueForAll метод"
 linktitle: "TrueForAll"
 second_title: "Aspose.Font для C++"
-description: "System::Array::TrueForAll метод. Определяет, удовлетворяют ли все элементы в указанном массиве условиям, определённым заданным предикатом в C++."
+description: "System::Array::TrueForAll метод. Определяет, удовлетворяют ли все элементы указанного массива условиям, определённым указанным предикатом в C++."
 type: docs
-weight: 5900
+weight: 6100
 url: /ru/cpp/system/array/trueforall/
 ---
 ## Array::TrueForAll method
@@ -19,7 +19,7 @@ static bool System::Array<T>::TrueForAll(System::ArrayPtr<T> arr, System::Predic
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | System::ArrayPtr\<T\> | Элементы [Array](../), которые необходимо сравнить с условиями |
+| arr | System::ArrayPtr\<T\> | [Array](../) элементы, которые нужно сопоставить с условиями |
 | соответствие | System::Predicate\<T\> | Предикат, определяющий условия сопоставления элементов массива |
 
 ### ReturnValue

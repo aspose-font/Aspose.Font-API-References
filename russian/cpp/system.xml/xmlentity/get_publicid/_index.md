@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::get_PublicId метод"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlEntity::get_PublicId. Возвращает значение публичного идентификатора в объявлении сущности в C++."
+description: "System::Xml::XmlEntity::get_PublicId метод. Возвращает значение публичного идентификатора в объявлении сущности в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmlentity/get_publicid/
@@ -19,7 +19,7 @@ String System::Xml::XmlEntity::get_PublicId()
 
 ### ReturnValue
 
-Публичный идентификатор сущности. Если публичного идентификатора нет, возвращается **nullptr**.
+Публичный идентификатор сущности. Если публичный идентификатор отсутствует, возвращается **nullptr**.
 
 ## См. также
 

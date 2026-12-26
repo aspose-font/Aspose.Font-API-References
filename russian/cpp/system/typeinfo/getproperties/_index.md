@@ -4,13 +4,13 @@ linktitle: "GetProperties"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::GetProperties метод. Возвращает все публичные свойства текущего типа в C++."
 type: docs
-weight: 4000
+weight: 4300
 url: /ru/cpp/system/typeinfo/getproperties/
 ---
 ## TypeInfo::GetProperties() const method
 
 
-Возвращает все публичные свойства текущего Type.
+Возвращает все публичные свойства текущего типа.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties() const
@@ -27,7 +27,7 @@ ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetPrope
 ## TypeInfo::GetProperties(System::Reflection::BindingFlags) const method
 
 
-Ищет свойства текущего Type, используя указанные ограничения привязки.
+Ищет свойства текущего типа, используя указанные ограничения привязки.
 
 ```cpp
 ArrayPtr<SharedPtr<System::Reflection::PropertyInfo>> System::TypeInfo::GetProperties(System::Reflection::BindingFlags bindingAttr) const

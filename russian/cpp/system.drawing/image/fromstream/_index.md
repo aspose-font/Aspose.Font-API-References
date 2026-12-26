@@ -4,7 +4,7 @@ linktitle: "FromStream"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::FromStream метод. Создаёт объект Image из указанного потока в C++."
 type: docs
-weight: 2900
+weight: 3100
 url: /ru/cpp/system.drawing/image/fromstream/
 ---
 ## Image::FromStream method
@@ -25,7 +25,7 @@ static SharedPtr<Image> System::Drawing::Image::FromStream(const SharedPtr<Syste
 
 ### ReturnValue
 
-Указатель SharedPtr на созданный объект [Image](../).
+Умный указатель к созданному объекту [Image](../).
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics class"
 linktitle: "Graphics"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics class. Представляет поверхность рисования. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Drawing::Graphics class. Представляет поверхность для рисования. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/graphics/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/
 ## Graphics class
 
 
-Представляет поверхность рисования. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет поверхность для рисования. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class Graphics : public virtual System::Object
@@ -24,7 +24,7 @@ class Graphics : public virtual System::Object
 | [BeginContainer](./begincontainer/)() | Сохраняет контейнер с текущим состоянием этого объекта, открывает и использует новый контейнер и возвращает сохранённый контейнер. |
 | [BeginContainer](./begincontainer/)(Rectangle, Rectangle, GraphicsUnit) | Сохраняет контейнер с текущим состоянием этого объекта, открывает и использует новый контейнер и возвращает сохранённый контейнер. |
 | [BeginContainer](./begincontainer/)(RectangleF, RectangleF, GraphicsUnit) | Сохраняет контейнер с текущим состоянием этого объекта, открывает и использует новый контейнер и возвращает сохранённый контейнер. |
-| [Clear](./clear/)(Color) | Очищает поверхность рисования, представленную текущим объектом, и заполняет её указанным цветом. |
+| [Clear](./clear/)(Color) | Очищает поверхность для рисования, представленную текущим объектом, и заполняет её указанным цветом. |
 | [CopyFromScreen](./copyfromscreen/)(Point, Point, Size, CopyPixelOperation) | НЕ РЕАЛИЗОВАНО. |
 | [CopyFromScreen](./copyfromscreen/)(int32_t, int32_t, int32_t, int32_t, Size, CopyPixelOperation) | НЕ РЕАЛИЗОВАНО. |
 | [Dispose](./dispose/)() | Освобождает все ресурсы операционной системы, захваченные текущим объектом. |
@@ -94,8 +94,8 @@ class Graphics : public virtual System::Object
 | [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, float, float, float, float, float, float) | Рисует указанный сектор, используя указанное перо, на поверхности, представленной текущим объектом. |
 | [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, Rectangle, float, float) | Рисует указанный сектор, используя указанное перо, на поверхности, представленной текущим объектом. |
 | [DrawPie](./drawpie/)(const SharedPtr\<Pen\>\&, RectangleF, float, float) | Рисует указанный сектор, используя указанное перо, на поверхности, представленной текущим объектом. |
-| [DrawPolygon](./drawpolygon/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) | Рисует многоугольник, используя указанное перо. |
-| [DrawPolygon](./drawpolygon/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) | Рисует многоугольник, используя указанное перо. |
+| [DrawPolygon](./drawpolygon/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<Point\>\&) | Рисует полигон, используя указанное перо. |
+| [DrawPolygon](./drawpolygon/)(const SharedPtr\<Pen\>\&, const ArrayPtr\<PointF\>\&) | Рисует полигон, используя указанное перо. |
 | [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, int, int, int, int) | Рисует указанный прямоугольник, используя указанное перо, на поверхности, представленной текущим объектом. |
 | [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, float, float, float, float) | Рисует указанный прямоугольник, используя указанное перо, на поверхности, представленной текущим объектом. |
 | [DrawRectangle](./drawrectangle/)(const SharedPtr\<Pen\>\&, Rectangle) | Рисует указанный прямоугольник, используя указанное перо, на поверхности, представленной текущим объектом. |
@@ -125,7 +125,7 @@ class Graphics : public virtual System::Object
 | [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, RectangleF) | Заполняет внутреннюю часть эллипса, указанного ограничивающим прямоугольником, используя указанную кисть. |
 | [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, int, int, int, int) | Заполняет внутреннюю часть эллипса, указанного ограничивающим прямоугольником, используя указанную кисть. |
 | [FillEllipse](./fillellipse/)(const SharedPtr\<Brush\>\&, float, float, float, float) | Заполняет внутреннюю часть эллипса, указанного ограничивающим прямоугольником, используя указанную кисть. |
-| [FillPath](./fillpath/)(const SharedPtr\<Brush\>\&, const SharedPtr\<Drawing2D::GraphicsPath\>\&) | Заполняет внутренние области указанного пути, используя указанную кисть. |
+| [FillPath](./fillpath/)(const SharedPtr\<Brush\>\&, const SharedPtr\<Drawing2D::GraphicsPath\>\&) | Заполняет внутренние части указанного пути, используя указанную кисть. |
 | [FillPie](./fillpie/)(const SharedPtr\<Brush\>\&, int, int, int, int, int, int) | Заполняет указанный сектор, используя указанную кисть, на поверхности, представленной текущим объектом. |
 | [FillPie](./fillpie/)(const SharedPtr\<Brush\>\&, float, float, float, float, float, float) | Заполняет указанный сектор, используя указанную кисть, на поверхности, представленной текущим объектом. |
 | [FillPie](./fillpie/)(const SharedPtr\<Brush\>\&, Rectangle, float, float) | Заполняет указанный сектор, используя указанную кисть, на поверхности, представленной текущим объектом. |
@@ -144,7 +144,7 @@ class Graphics : public virtual System::Object
 | static [FromImage](./fromimage/)(const SharedPtr\<Image\>\&) | Создаёт новый объект [Graphics](./) из указанного изображения. |
 | [get_Clip](./get_clip/)() | Возвращает объект [Region](../region/), представляющий регион, ограничивающий область рисования поверхности, представленной текущим объектом [Graphics](./). |
 | [get_ClipBounds](./get_clipbounds/)() const | Возвращает прямоугольник, ограничивающий область отсечения поверхности, представленной текущим объектом. |
-| [get_CompositingMode](./get_compositingmode/)() | Возвращает значение, указывающее, как составные изображения рисуются на поверхности, представленной текущим объектом. |
+| [get_CompositingMode](./get_compositingmode/)() | Возвращает значение, указывающее, как составные изображения отрисовываются на поверхности, представленной текущим объектом. |
 | [get_CompositingQuality](./get_compositingquality/)() | Возвращает значение, указывающее уровень качества, используемый при составлении изображений. |
 | [get_DpiX](./get_dpix/)() | Возвращает горизонтальное разрешение. |
 | [get_DpiY](./get_dpiy/)() | Возвращает вертикальное разрешение. |
@@ -166,7 +166,7 @@ class Graphics : public virtual System::Object
 | [IntersectClip](./intersectclip/)(const System::SharedPtr\<Region\>\&) | Обновляет регион отсечения этого объекта до пересечения текущего региона отсечения и указанного региона. |
 | [IntersectClip](./intersectclip/)(System::Drawing::RectangleF) | Обновляет регион отсечения этого объекта до пересечения текущего региона отсечения и указанного региона. |
 | [IntersectClip](./intersectclip/)(System::Drawing::Rectangle) | Обновляет регион отсечения этого объекта до пересечения текущего региона отсечения и указанного региона. |
-| [IsVisible](./isvisible/)(Point) | Определяет, находится ли указанная точка внутри видимого региона отсечения текущего объекта [Graphics](./). |
+| [IsVisible](./isvisible/)(Point) | Определяет, содержится ли указанная точка в видимом регионе отсечения текущего объекта [Graphics](./). |
 | [IsVisible](./isvisible/)(PointF) | НЕ РЕАЛИЗОВАНО. |
 | [IsVisible](./isvisible/)(Rectangle) | НЕ РЕАЛИЗОВАНО. |
 | [IsVisible](./isvisible/)(RectangleF) | НЕ РЕАЛИЗОВАНО. |
@@ -174,18 +174,18 @@ class Graphics : public virtual System::Object
 | [IsVisible](./isvisible/)(float, float) | НЕ РЕАЛИЗОВАНО. |
 | [IsVisible](./isvisible/)(float, float, float, float) | НЕ РЕАЛИЗОВАНО. |
 | [IsVisible](./isvisible/)(int32_t, int32_t, int32_t, int32_t) | НЕ РЕАЛИЗОВАНО. |
-| [MeasureCharacterRanges](./measurecharacterranges/)(const System::String\&, const SharedPtr\<Font\>\&, RectangleF, const SharedPtr\<StringFormat\>\&) | Возвращает массив областей, каждая из которых ограничивает позиции символов в указанной строке. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const | Возвращает размер указанной строки при отрисовке заданным шрифтом в указанном формате. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const | Возвращает размер указанной строки при отрисовке заданным шрифтом в указанном формате. |
+| [MeasureCharacterRanges](./measurecharacterranges/)(const System::String\&, const SharedPtr\<Font\>\&, RectangleF, const SharedPtr\<StringFormat\>\&) | Возвращает массив регионов, каждый из которых ограничивает позиции символов в указанной строке. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, PointF const\&, System::SharedPtr\<StringFormat\> const\&) const | Возвращает размер указанной строки при отрисовке указанным шрифтом в указанном формате. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, int, System::SharedPtr\<StringFormat\> const\&) const | Возвращает размер указанной строки при отрисовке указанным шрифтом в указанном формате. |
 | [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&, int\&, int\&) const | НЕ РЕАЛИЗОВАНО. |
-| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const | Возвращает размер указанной строки при отрисовке заданным шрифтом в указанном формате. |
+| [MeasureString](./measurestring/)(String const\&, System::SharedPtr\<Font\> const\&, SizeF const\&, System::SharedPtr\<StringFormat\> const\&) const | Возвращает размер указанной строки при отрисовке указанным шрифтом в указанном формате. |
 | [MultiplyTransform](./multiplytransform/)(const SharedPtr\<Drawing2D::Matrix\>\&, Drawing2D::MatrixOrder) | Умножает матрицу мирового преобразования текущего объекта [Graphics](./) на указанную матрицу. |
 | [ReleaseHdc](./releasehdc/)() | НЕ РЕАЛИЗОВАНО. |
 | [ReleaseHdc](./releasehdc/)(IntPtr) | НЕ РЕАЛИЗОВАНО. |
-| [ResetClip](./resetclip/)() | Сбрасывает область отсечения для этого объекта Graphics в бесконечную область. |
+| [ResetClip](./resetclip/)() | Сбрасывает область отсечения для этого графического объекта до бесконечной области. |
 | [ResetTransform](./resettransform/)() | Сбрасывает матрицу мирового преобразования текущего объекта, делая её единичной матрицей. |
 | [Restore](./restore/)(const SharedPtr\<Drawing2D::GraphicsState\>\&) | Восстанавливает состояние этого объекта из сохранённого состояния. |
-| [RotateTransform](./rotatetransform/)(float, Drawing2D::MatrixOrder) | Применяет указанное вращение к матрице мирового преобразования текущего объекта [Graphics](./) в указанном порядке. |
+| [RotateTransform](./rotatetransform/)(float, Drawing2D::MatrixOrder) | Применяет указанное вращение к матрице мирового преобразования текущего объекта [Graphics](./) в заданном порядке. |
 | [Save](./save/)() | Сохраняет текущее состояние этого объекта и возвращает сохранённое состояние. |
 | [ScaleTransform](./scaletransform/)(float, float, Drawing2D::MatrixOrder) | Применяет указанный вектор масштабирования к матрице мирового преобразования текущего объекта. |
 | [set_Clip](./set_clip/)(const SharedPtr\<Region\>\&) | Устанавливает область, ограничивающую область рисования поверхности, представленной текущим объектом. |
@@ -193,18 +193,18 @@ class Graphics : public virtual System::Object
 | [set_CompositingQuality](./set_compositingquality/)(Drawing2D::CompositingQuality) | Устанавливает значение, определяющее уровень качества, используемый при составлении изображений. |
 | [set_InterpolationMode](./set_interpolationmode/)(Drawing2D::InterpolationMode) | Устанавливает значение, указывающее режим интерполяции, связанный с текущим объектом. |
 | [set_PageScale](./set_pagescale/)(float) | Устанавливает масштабирование между мировыми единицами и единицами страницы для текущего объекта [Graphics](./). |
-| [set_PageUnit](./set_pageunit/)(GraphicsUnit) | Устанавливает единицы измерения, используемые для координат страниц на поверхности, представленной текущим объектом. |
-| [set_PixelOffsetMode](./set_pixeloffsetmode/)(Drawing2D::PixelOffsetMode) | Устанавливает значение, определяющее, как пиксели должны смещаться во время отрисовки на поверхности, представленной текущим объектом. |
-| [set_RenderingOrigin](./set_renderingorigin/)(Point) | Устанавливает объект [Point](../point/), определяющий начало отрисовки текущего объекта [Graphics](./) для дизеринга и штриховых кистей. |
-| [set_SmoothingMode](./set_smoothingmode/)(Drawing2D::SmoothingMode) | Устанавливает значение, определяющее режим сглаживания, используемый во время отрисовки на поверхности, представленной текущим объектом. |
+| [set_PageUnit](./set_pageunit/)(GraphicsUnit) | Устанавливает единицы измерения, используемые для координат страницы на поверхности, представленной текущим объектом. |
+| [set_PixelOffsetMode](./set_pixeloffsetmode/)(Drawing2D::PixelOffsetMode) | Устанавливает значение, определяющее, как пиксели должны смещаться при рендеринге на поверхности, представленной текущим объектом. |
+| [set_RenderingOrigin](./set_renderingorigin/)(Point) | Устанавливает объект [Point](../point/), определяющий начало рендеринга текущего объекта [Graphics](./) для дизеринга и штриховых кистей. |
+| [set_SmoothingMode](./set_smoothingmode/)(Drawing2D::SmoothingMode) | Устанавливает значение, определяющее режим сглаживания, используемый при рендеринге на поверхности, представленной текущим объектом. |
 | [set_TextContrast](./set_textcontrast/)(int32_t) | НЕ РЕАЛИЗОВАНО. |
-| [set_TextRenderingHint](./set_textrenderinghint/)(Text::TextRenderingHint) | Устанавливает значение, определяющее качество отрисовки текста. |
+| [set_TextRenderingHint](./set_textrenderinghint/)(Text::TextRenderingHint) | Устанавливает значение, определяющее качество отображения текста. |
 | [set_Transform](./set_transform/)(const SharedPtr\<Drawing2D::Matrix\>\&) | Устанавливает геометрическое мировое преобразование для текущего объекта [Graphics](./). |
 | [SetClip](./setclip/)(const SharedPtr\<Region\>\&, Drawing2D::CombineMode) | Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](./), в результат указанной операции, объединяющей текущую область отсечения и указанную область. |
 | [SetClip](./setclip/)(Rectangle, Drawing2D::CombineMode) | Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](./), в результат указанной операции, объединяющей текущую область отсечения и указанную область. |
 | [SetClip](./setclip/)(RectangleF, Drawing2D::CombineMode) | Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](./), в результат указанной операции, объединяющей текущую область отсечения и указанную область. |
 | [SetClip](./setclip/)(const SharedPtr\<Graphics\>\&, Drawing2D::CombineMode) | НЕ РЕАЛИЗОВАНО. |
-| [SetClip](./setclip/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) | Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](./), в результат указанной операции, объединяющей текущую область отсечения и область, заданную графическим путем. |
+| [SetClip](./setclip/)(const SharedPtr\<Drawing2D::GraphicsPath\>\&, Drawing2D::CombineMode) | Устанавливает область отсечения поверхности рисования, представленной текущим объектом [Graphics](./), в результат указанной операции, объединяющей текущую область отсечения и область, указанную графическим путем. |
 | [TransformPoints](./transformpoints/)(Drawing2D::CoordinateSpace, Drawing2D::CoordinateSpace, const ArrayPtr\<System::Drawing::Point\>\&) | НЕ РЕАЛИЗОВАНО. |
 | [TransformPoints](./transformpoints/)(Drawing2D::CoordinateSpace, Drawing2D::CoordinateSpace, const ArrayPtr\<System::Drawing::PointF\>\&) | НЕ РЕАЛИЗОВАНО. |
 | [TranslateClip](./translateclip/)(int, int) | НЕ РЕАЛИЗОВАНО. |
@@ -213,10 +213,10 @@ class Graphics : public virtual System::Object
 | [~Graphics](./~graphics/)() |  |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
-| [DrawImageAbort](./drawimageabort/) | Тип объекта функции обратного вызова, используемого в качестве аргумента метода DrawImage. |
-| [EnumerateMetafileProc](./enumeratemetafileproc/) | Тип объекта функции обратного вызова, используемого в качестве аргумента метода EnumerateMetafile. |
+| [DrawImageAbort](./drawimageabort/) | Тип объекта функции обратного вызова, используемого в качестве аргумента для метода DrawImage. |
+| [EnumerateMetafileProc](./enumeratemetafileproc/) | Тип объекта функции обратного вызова, используемого в качестве аргумента для метода EnumerateMetafile. |
 ## См. также
 
 * Class [Object](../../system/object/)

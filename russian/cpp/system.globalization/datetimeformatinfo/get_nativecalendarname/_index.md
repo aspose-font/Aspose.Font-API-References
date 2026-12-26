@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_nativecalendarname/
 ## DateTimeFormatInfo::get_NativeCalendarName method
 
 
-Получает название собственного календаря, если доступно.
+Получает название родного календаря, если доступно.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_NativeCalendarName() const

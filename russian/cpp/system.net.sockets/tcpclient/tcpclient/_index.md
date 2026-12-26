@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::TcpClient конструктор"
 linktitle: "TcpClient"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Net::Sockets::TcpClient::TcpClient. Создает новый экземпляр в C++."
+description: "System::Net::Sockets::TcpClient::TcpClient конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.sockets/tcpclient/tcpclient/
@@ -33,7 +33,7 @@ System::Net::Sockets::TcpClient::TcpClient(AddressFamily family)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family | AddressFamily | Семейство адресов. |
+| семейство | AddressFamily | Семейство адресов. |
 
 ## См. также
 
@@ -53,8 +53,8 @@ System::Net::Sockets::TcpClient::TcpClient(String hostname, int32_t port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostname | String | Удаленное имя хоста для подключения. |
-| port | int32_t | Порт удаленного хоста для подключения. |
+| имя хоста | Строка | Удалённое имя хоста для подключения. |
+| порт | int32_t | Порт удалённого хоста для подключения. |
 
 ## См. также
 

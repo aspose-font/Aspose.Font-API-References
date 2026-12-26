@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaImport::get_Namespace метод"
+title: "System::Xml::Schema::XmlSchemaImport::get_Namespace method"
 linktitle: "get_Namespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaImport::get_Namespace метод. Возвращает целевое пространство имён для импортируемой схемы в виде ссылки Uniform Resource Identifier (URI) в C++."
+description: "System::Xml::Schema::XmlSchemaImport::get_Namespace method. Возвращает целевое пространство имён для импортируемой схемы в виде ссылки Uniform Resource Identifier (URI) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaimport/get_namespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaimport/get_namespace/
 ## XmlSchemaImport::get_Namespace method
 
 
-Возвращает целевое пространство имён импортируемой схемы в виде ссылки Uniform Resource Identifier (URI).
+Возвращает целевое пространство имён для импортируемой схемы в виде ссылки Uniform Resource Identifier (URI).
 
 ```cpp
 String System::Xml::Schema::XmlSchemaImport::get_Namespace()

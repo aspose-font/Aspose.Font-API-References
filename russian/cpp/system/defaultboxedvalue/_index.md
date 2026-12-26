@@ -1,10 +1,10 @@
 ---
-title: "класс System::DefaultBoxedValue"
+title: "Класс System::DefaultBoxedValue"
 linktitle: "DefaultBoxedValue"
 second_title: "Aspose.Font для C++"
-description: "Класс System::DefaultBoxedValue. Реализация класса BoxedValue. Позволяет объявлять специализации BoxingValue без дублирования общего кода. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::DefaultBoxedValue. Реализация класса BoxedValue. Позволяет объявлять специализации BoxingValue без дублирования общего кода. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ru/cpp/system/defaultboxedvalue/
 ---
 ## DefaultBoxedValue class
@@ -22,7 +22,7 @@ template<class T>class DefaultBoxedValue : public System::Object
 | --- | --- |
 | [DefaultBoxedValue](./defaultboxedvalue/)(const T\&) | Создаёт новый экземпляр класса [DefaultBoxedValue](./), представляющий указанное значение. |
 | [Equals](./equals/)(ptr) override | Определяет равенство упакованных значений, представленных текущим и указанным объектами. |
-| [GetHashCode](./gethashcode/)() const override | Возвращает хеш‑код текущего объекта. |
+| [GetHashCode](./gethashcode/)() const override | Возвращает хеш-код текущего объекта. |
 | [GetType](./gettype/)() const override | Получает фактический тип объекта. |
 | [is](./is/)() const | Определяет, является ли тип упакованного значения, представленного текущим объектом, **V**. |
 | [ToString](./tostring/)() const override | Возвращает строковое представление упакованного значения. |

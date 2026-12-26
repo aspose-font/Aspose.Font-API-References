@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::AsymmetricAlgorithm::Clear метод"
-linktitle: "Clear"
+title: "Метод System::Security::Cryptography::AsymmetricAlgorithm::Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::AsymmetricAlgorithm::Clear метод. Освобождает все ресурсы в C++."
+description: "Метод System::Security::Cryptography::AsymmetricAlgorithm::Clear. Освобождает все ресурсы в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/clear/

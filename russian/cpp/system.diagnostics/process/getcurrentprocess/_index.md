@@ -2,7 +2,7 @@
 title: "System::Diagnostics::Process::GetCurrentProcess метод"
 linktitle: "GetCurrentProcess"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Process::GetCurrentProcess метод. Получает информацию о текущем процессе. Только Windows в C++."
+description: "System::Diagnostics::Process::GetCurrentProcess метод. Получает информацию о текущем процессе. Windows только в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.diagnostics/process/getcurrentprocess/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/getcurrentprocess/
 ## Process::GetCurrentProcess method
 
 
-Получает информацию о текущем процессе. Только [Windows](../../../system.windows/).
+Получает информацию о текущем процессе. [Windows](../../../system.windows/) только.
 
 ```cpp
 static SharedPtr<Process> System::Diagnostics::Process::GetCurrentProcess()

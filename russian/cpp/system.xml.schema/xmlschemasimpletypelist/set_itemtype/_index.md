@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType метод"
 linktitle: "set_ItemType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType. Устанавливает элемент simpleType, полученный из типа, указанного базовым значением, в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType метод. Устанавливает элемент simpleType, который выводится из типа, указанного базовым значением, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemasimpletypelist/set_itemtype/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleTypeList::set_ItemType(const SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaSimpleType\>\& | Значение для установки. |
 
 ## См. также
 

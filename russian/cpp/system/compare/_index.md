@@ -2,30 +2,30 @@
 title: "Метод System::Compare"
 linktitle: "Compare"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Compare. Сравнивает два значения в C++."
+description: "Метод System::Compare. Сравнивает два числа с плавающей точкой в C++."
 type: docs
-weight: 15900
+weight: 17300
 url: /ru/cpp/system/compare/
 ---
 ## System::Compare(const TA\&, const TB\&) method
 
 
-Сравнивает два значения.
+Сравнивает два числа с плавающей точкой.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| TA | Тип первого сравниваемого значения |
-| TB | Тип второго сравниваемого значения |
+| TA | Тип первого сравниваемого |
+| TB | Тип второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | const TA\& | Первый операнд |
-| b | const TB\& | Второй операнд |
+| a | const TA\& | Первый сравниваемый операнд |
+| b | const TB\& | Второй сравниваемый операнд |
 
 ### ReturnValue
 
@@ -38,22 +38,22 @@ template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::
 ## System::Compare(const TA\&, const TB\&) method
 
 
-Сравнивает два значения с плавающей точкой.
+Сравнивает два значения.
 
 ```cpp
-template<typename TA,typename TB> std::enable_if_t<std::is_floating_point<TA>::value &&std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
+template<typename TA,typename TB> std::enable_if_t<!std::is_floating_point<TA>::value &&!std::is_floating_point<TB>::value, int> System::Compare(const TA &a, const TB &b)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| TA | Тип первого сравниваемого значения |
-| TB | Тип второго сравниваемого значения |
+| TA | Тип первого сравниваемого |
+| TB | Тип второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | const TA\& | Первый операнд |
-| b | const TB\& | Второй операнд |
+| a | const TA\& | Первый сравниваемый операнд |
+| b | const TB\& | Второй сравниваемый операнд |
 
 ### ReturnValue
 

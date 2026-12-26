@@ -2,9 +2,9 @@
 title: "System::Array::EnumeratorPtr typedef"
 linktitle: "EnumeratorPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Array::EnumeratorPtr typedef. Псевдоним типа умного указателя, указывающего на объект IEnumerator, содержащий элементы типа T в C++."
+description: "System::Array::EnumeratorPtr typedef. Псевдоним для типа умного указателя, указывающего на объект IEnumerator, содержащий элементы типа T в C++."
 type: docs
-weight: 6300
+weight: 6500
 url: /ru/cpp/system/array/enumeratorptr/
 ---
 ## EnumeratorPtr typedef

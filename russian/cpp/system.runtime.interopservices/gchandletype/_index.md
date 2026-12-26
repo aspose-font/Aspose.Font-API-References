@@ -1,10 +1,10 @@
 ---
-title: "Перечисление System::Runtime::InteropServices::GCHandleType"
+title: "System::Runtime::InteropServices::GCHandleType перечисление"
 linktitle: "GCHandleType"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Runtime::InteropServices::GCHandleType. Определяет, как сборщик мусора обрабатывает дескриптор в C++."
+description: "System::Runtime::InteropServices::GCHandleType перечисление. Определяет, как сборщик мусора в C++ обрабатывает дескриптор."
 type: docs
-weight: 200
+weight: 500
 url: /ru/cpp/system.runtime.interopservices/gchandletype/
 ---
 ## GCHandleType enum
@@ -23,7 +23,7 @@ enum class GCHandleType
 | Weak | 0 | Слабый указатель. |
 | WeakTrackResurrection | 1 | Слабый указатель с отслеживанием возрождения. |
 | Normal | 2 | Сильный указатель. |
-| Pinned | 3 | Закреплённый (нельзя удалить) указатель. |
+| Закреплено | 3 | Закрепленный (нельзя удалить) указатель. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener класс"
 linktitle: "TcpListener"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpListener класс. Представляет слушатель для TCP сетевых сервисов. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Sockets::TcpListener класс. Представляет слушатель для TCP сетевых сервисов. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.sockets/tcplistener/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/tcplistener/
 ## TcpListener class
 
 
-Представляет слушатель для TCP сетевых сервисов. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет слушатель для TCP сетевых сервисов. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class TcpListener : public System::Object
@@ -21,13 +21,13 @@ class TcpListener : public System::Object
 | Метод | Описание |
 | --- | --- |
 | [AcceptSocket](./acceptsocket/)() | Принимает ожидающий запрос на соединение и возвращает сокет, используемый для отправки и получения данных. |
-| [AcceptTcpClient](./accepttcpclient/)() | Принимает ожидающий запрос на соединение и возвращает экземпляр TcpClient-class, используемый для отправки и получения данных. |
+| [AcceptTcpClient](./accepttcpclient/)() | Принимает ожидающий запрос на соединение и возвращает экземпляр класса TcpClient, используемый для отправки и получения данных. |
 | [AllowNatTraversal](./allownattraversal/)(bool) | Включает или отключает обход NAT. |
 | [BeginAcceptSocket](./beginacceptsocket/)(AsyncCallback, System::SharedPtr\<Object\>) | Инициирует асинхронную операцию accept. |
 | [BeginAcceptTcpClient](./beginaccepttcpclient/)(AsyncCallback, System::SharedPtr\<Object\>) | Инициирует асинхронную операцию accept. |
-| static [Create](./create/)(int32_t) | Создает новый экземпляр, используя указанный номер порта. |
-| [EndAcceptSocket](./endacceptsocket/)(System::SharedPtr\<IAsyncResult\>) | Ожидает завершения указанной асинхронной операции принятия. |
-| [EndAcceptTcpClient](./endaccepttcpclient/)(System::SharedPtr\<IAsyncResult\>) | Ожидает завершения указанной асинхронной операции принятия. |
+| static [Create](./create/)(int32_t) | Создаёт новый экземпляр, используя указанный номер порта. |
+| [EndAcceptSocket](./endacceptsocket/)(System::SharedPtr\<IAsyncResult\>) | Ожидает завершения указанной асинхронной операции accept. |
+| [EndAcceptTcpClient](./endaccepttcpclient/)(System::SharedPtr\<IAsyncResult\>) | Ожидает завершения указанной асинхронной операции accept. |
 | [get_ExclusiveAddressUse](./get_exclusiveaddressuse/)() | Получает значение, указывающее, разрешает ли текущий экземпляр только одному клиенту использовать порт. |
 | [get_LocalEndpoint](./get_localendpoint/)() | Возвращает базовую конечную точку. |
 | [get_Server](./get_server/)() | Информация RTTI. |

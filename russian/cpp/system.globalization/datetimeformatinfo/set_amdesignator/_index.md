@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_AMDesignator(const String &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка обозначения AM. |
+| value | const String\& | Строка обозначения AM. |
 
 ## См. также
 

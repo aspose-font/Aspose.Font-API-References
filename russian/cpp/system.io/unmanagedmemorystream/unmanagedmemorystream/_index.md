@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream"
+title: "System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream конструктор"
 linktitle: "UnmanagedMemoryStream"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream. Создает новый экземпляр UnmanagedMemoryStream на C++."
+description: "System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream конструктор. Создаёт новый экземпляр UnmanagedMemoryStream в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/unmanagedmemorystream/unmanagedmemorystream/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/unmanagedmemorystream/unmanagedmemorystream/
 ## UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *, int64_t) constructor
 
 
-Создает новый экземпляр [UnmanagedMemoryStream](../).
+Создаёт новый экземпляр [UnmanagedMemoryStream](../).
 
 ```cpp
 System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *pointer, int64_t length)
@@ -30,7 +30,7 @@ System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *pointer, int64
 ## UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *, int64_t, int64_t, FileAccess) constructor
 
 
-Создает новый экземпляр [UnmanagedMemoryStream](../).
+Создаёт новый экземпляр [UnmanagedMemoryStream](../).
 
 ```cpp
 System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *pointer, int64_t length, int64_t capacity, FileAccess access)
@@ -41,8 +41,8 @@ System::IO::UnmanagedMemoryStream::UnmanagedMemoryStream(uint8_t *pointer, int64
 | --- | --- | --- |
 | указатель | uint8_t * | Указатель на неуправляемый буфер |
 | длина | int64_t | Размер неуправляемого буфера в байтах |
-| ёмкость | int64_t | Общий объем памяти, выделенный для потока |
-| access | FileAccess | Указывает, должен ли поток быть только для чтения, только для записи или обоими режимами. |
+| ёмкость | int64_t | Общий объём памяти, выделенный для потока |
+| доступ | FileAccess | Указывает, должен ли поток быть только для чтения, только для записи или оба |
 
 ## См. также
 

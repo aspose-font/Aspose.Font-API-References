@@ -2,7 +2,7 @@
 title: "System::Data::DataRowCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataRowCollection::idx_get. Информация RTTI в C++."
+description: "System::Data::DataRowCollection::idx_get метод. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data/datarowcollection/idx_get/

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::set_Factors method"
+title: "System::Drawing::Drawing2D::Blend::set_Factors метод"
 linktitle: "set_Factors"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Blend::set_Factors method. Устанавливает массив факторов смешивания градиента в C++."
+description: "System::Drawing::Drawing2D::Blend::set_Factors метод. Устанавливает массив факторов смешения градиента в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.drawing2d/blend/set_factors/
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Blend::set_Factors(const ArrayPtr<float> &value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<float\>\& | Массив для установки |
+| value | const ArrayPtr\<float\>\& | Массив для установки |
 
 ## См. также
 

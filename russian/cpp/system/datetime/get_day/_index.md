@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::get_Day"
+title: "System::DateTime::get_Day метод"
 linktitle: "get_Day"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::get_Day. Возвращает порядковый номер дня месяца, представленного текущим объектом, в C++."
+description: "System::DateTime::get_Day метод. Возвращает порядковый номер дня месяца, представленного текущим объектом, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system/datetime/get_day/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/get_day/
 ## DateTime::get_Day method
 
 
-Возвращает порядковый номер дня в месяце, представленный текущим объектом.
+Возвращает порядковый номер дня в месяце, представленного текущим объектом.
 
 ```cpp
 int System::DateTime::get_Day() const

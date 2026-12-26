@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса TransferCodingWithQualityHeaderValue в C++."
+description: "System::Net::Http::Headers::TransferCodingWithQualityHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса TransferCodingWithQualityHeaderValue на C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/transfercodingwithqualityheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<TransferCodingWithQualityHeaderValue> System::Net::Http
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingWithQualityHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [TransferCodingWithQualityHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

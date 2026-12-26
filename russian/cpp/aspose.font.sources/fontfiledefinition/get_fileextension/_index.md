@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::Sources::FontFileDefinition::get_FileExtension метод"
+title: "Метод Aspose::Font::Sources::FontFileDefinition::get_FileExtension"
 linktitle: "get_FileExtension"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Sources::FontFileDefinition::get_FileExtension метод. Получает расширение файла шрифта в C++."

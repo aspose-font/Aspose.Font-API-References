@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PerMilleSymbol(const String &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Символ промилле. |
+| value | const String\& | Символ промилле. |
 
 ## См. также
 

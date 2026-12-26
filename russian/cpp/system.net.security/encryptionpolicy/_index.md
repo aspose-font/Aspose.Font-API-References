@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Net::Security::EncryptionPolicy"
+title: "System::Net::Security::EncryptionPolicy enum"
 linktitle: "EncryptionPolicy"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Net::Security::EncryptionPolicy. Перечисляет политики шифрования в C++."
+description: "System::Net::Security::EncryptionPolicy enum. Перечисляет политики шифрования в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.security/encryptionpolicy/
@@ -21,7 +21,7 @@ enum class EncryptionPolicy
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | RequireEncryption | 0 | Требовать шифрование и никогда не разрешать шифр 'Null'. |
-| AllowNoEncryption | 1 | Предпочитать полное шифрование, но шифр 'Null' может быть использован, если сервер согласен. |
+| AllowNoEncryption | 1 | Предпочтительно использовать полное шифрование, но шифр 'Null' может быть использован, если сервер согласен. |
 | NoEncryption | 2 | Разрешить отсутствие шифрования и запросить использование шифра 'Null', если другая сторона может обработать шифр 'Null'. |
 
 ## См. также

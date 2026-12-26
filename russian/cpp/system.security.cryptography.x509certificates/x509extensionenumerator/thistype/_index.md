@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::ThisType"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::ThisType. Этот тип в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::ThisType typedef. Этот тип в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensionenumerator/thistype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509extensionenumerat
 ## ThisType typedef
 
 
-Этот тип.
+Текущий тип.
 
 ```cpp
 typedef X509ExtensionEnumerator System::Security::Cryptography::X509Certificates::X509ExtensionEnumerator::ThisType

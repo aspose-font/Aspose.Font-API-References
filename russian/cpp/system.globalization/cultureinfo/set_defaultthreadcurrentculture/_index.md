@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture"
+title: "System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture метод"
 linktitle: "set_DefaultThreadCurrentCulture"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture. Устанавливает культуру по умолчанию в текущем домене приложения в C++."
+description: "System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture метод. Устанавливает культуру по умолчанию в текущем домене приложения в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system.globalization/cultureinfo/set_defaultthreadcurrentculture/
@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_DefaultThreadCurrentCulture(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const CultureInfoPtr\& | Объект культуры. |
+| value | const CultureInfoPtr\& | Объект культуры. |
 
 ## См. также
 

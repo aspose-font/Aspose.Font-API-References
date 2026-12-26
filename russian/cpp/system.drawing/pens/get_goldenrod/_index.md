@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Goldenrod метод"
+title: "System::Drawing::Pens::get_Goldenrod method"
 linktitle: "get_Goldenrod"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Goldenrod метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FFDAA520 в C++."
+description: "System::Drawing::Pens::get_Goldenrod method. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFDAA520 в C++."
 type: docs
 weight: 5000
 url: /ru/cpp/system.drawing/pens/get_goldenrod/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_goldenrod/
 ## Pens::get_Goldenrod method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FFDAA520.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFDAA520.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Goldenrod()

@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::SHA256::Create"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::SHA256::Create. Создаёт экземпляр алгоритма хеширования в C++."
+description: "Метод System::Security::Cryptography::SHA256::Create. Создает экземпляр алгоритма хеширования в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/sha256/create/
@@ -24,7 +24,6 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,7 +48,6 @@ static SharedPtr<SHA256> System::Security::Cryptography::SHA256::Create(const St
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA256](../)
 * Class [String](../../../system/string/)
 * Class [SHA256](../)
 * Namespace [System::Security::Cryptography](../../)

@@ -23,11 +23,10 @@ bool System::Drawing::Size::Equals(const Size &size) const
 
 ### ReturnValue
 
-True если объекты равны, иначе — false
+True, если объекты равны, иначе — false
 
 ## См. также
 
-* Class [Size](../)
 * Class [Size](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

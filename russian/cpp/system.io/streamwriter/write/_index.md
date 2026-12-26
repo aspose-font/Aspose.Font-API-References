@@ -19,7 +19,7 @@ void System::IO::StreamWriter::Write(char_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Символ для записи |
+| value | char_t | Символ для записи |
 
 ## См. также
 
@@ -38,7 +38,7 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
 
 ## См. также
 
@@ -58,9 +58,9 @@ void System::IO::StreamWriter::Write(const ArrayPtr<char_t> &buffer, int32_t ind
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
-| индекс | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
-| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается в конце массива **buffer** |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| индекс | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается там, где заканчивается массив **buffer** |
 
 ## См. также
 
@@ -80,7 +80,7 @@ void System::IO::StreamWriter::Write(const char_t *buffer) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const char_t * | C-строка для записи |
+| буфер | const char_t * | C-строка для записи |
 
 ## См. также
 
@@ -104,7 +104,6 @@ void System::IO::StreamWriter::Write(const SharedPtr<Object> &obj) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -120,7 +119,7 @@ void System::IO::StreamWriter::Write(const String &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для записи |
+| value | const String\& | Строка для записи |
 
 ## См. также
 

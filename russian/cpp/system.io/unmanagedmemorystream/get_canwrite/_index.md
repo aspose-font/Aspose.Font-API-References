@@ -19,7 +19,7 @@ virtual bool System::IO::UnmanagedMemoryStream::get_CanWrite() const override
 
 ### ReturnValue
 
-True, если поток доступен для записи; иначе — false
+True если поток доступен для записи; иначе - false
 
 ## См. также
 

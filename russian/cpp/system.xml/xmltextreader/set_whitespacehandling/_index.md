@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::set_WhitespaceHandling метод"
 linktitle: "set_WhitespaceHandling"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::set_WhitespaceHandling method. Устанавливает значение, которое определяет, как обрабатываются пробелы в C++."
+description: "System::Xml::XmlTextReader::set_WhitespaceHandling метод. Устанавливает значение, определяющее, как обрабатываются пробелы в C++."
 type: docs
 weight: 5900
 url: /ru/cpp/system.xml/xmltextreader/set_whitespacehandling/
@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_WhitespaceHandling(System::Xml::WhitespaceH
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::WhitespaceHandling | Значение для установки. |
+| value | System::Xml::WhitespaceHandling | Значение для установки. |
 
 ## См. также
 

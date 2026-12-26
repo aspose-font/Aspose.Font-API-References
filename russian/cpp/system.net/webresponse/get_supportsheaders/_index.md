@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebResponse::get_SupportsHeaders метод"
+title: "Метод System::Net::WebResponse::get_SupportsHeaders"
 linktitle: "get_SupportsHeaders"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebResponse::get_SupportsHeaders метод. Возвращает значение, указывающее, поддерживает ли текущий ответ заголовки, в C++."
+description: "Метод System::Net::WebResponse::get_SupportsHeaders. Возвращает значение, указывающее, поддерживает ли текущий ответ заголовки, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/webresponse/get_supportsheaders/

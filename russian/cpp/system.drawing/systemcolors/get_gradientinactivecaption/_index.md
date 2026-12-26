@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_GradientInactiveCaption метод"
+title: "Метод System::Drawing::SystemColors::get_GradientInactiveCaption"
 linktitle: "get_GradientInactiveCaption"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_GradientInactiveCaption метод. Возвращает объект Color, который представляет самый светлый цвет в градиенте заголовка неактивного окна в C++."
+description: "Метод System::Drawing::SystemColors::get_GradientInactiveCaption. Возвращает объект Color, который представляет самый светлый цвет в градиенте заголовка неактивного окна в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/systemcolors/get_gradientinactivecaption/

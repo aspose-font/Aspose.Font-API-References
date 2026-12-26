@@ -1,8 +1,8 @@
 ---
-title: "System::Array::get_IsReadOnly метод"
+title: "Метод System::Array::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Array::get_IsReadOnly метод. Указывает, является ли массив только для чтения в C++."
+description: "Метод System::Array::get_IsReadOnly. Указывает, является ли массив только для чтения в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/array/get_isreadonly/

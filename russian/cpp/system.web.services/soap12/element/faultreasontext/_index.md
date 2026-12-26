@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element::FaultReasonText field"
+title: "System::Web::Services::Soap12::Element::FaultReasonText поле"
 linktitle: "FaultReasonText"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Element::FaultReasonText field. Строковое представление имени элемента ''Text'' в C++."
+description: "System::Web::Services::Soap12::Element::FaultReasonText поле. Строковое представление имени элемента ''Text'' в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.web.services/soap12/element/faultreasontext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/soap12/element/faultreasontext/
 ## FaultReasonText field
 
 
-Строковое представление имени элемента '[Text](../../../../system.text/)' .
+Строковое представление имени элемента '[Text](../../../../system.text/)'
 
 ```cpp
 static const String System::Web::Services::Soap12::Element::FaultReasonText

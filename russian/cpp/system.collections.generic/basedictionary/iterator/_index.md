@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::iterator typedef"
-linktitle: "iterator"
+linktitle: "итератор"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::BaseDictionary::iterator typedef. Тип итератора в C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName метод"
+title: "Метод System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName"
 linktitle: "get_SchemaTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName метод. Возвращает имя встроенного типа данных, определённого в этой схеме или в другой схеме, указанной заданным пространством имён, в C++."
+description: "Метод System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName. Возвращает имя встроенного типа данных, определённого в этой схеме или в другой схеме, указанной заданным пространством имён, в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaelement/get_schematypename/
 ## XmlSchemaElement::get_SchemaTypeName method
 
 
-Возвращает имя встроенного типа данных, определённого в этой схеме или в другой схеме, указанной заданным пространством имён.
+Возвращает имя встроенного типа данных, определённого в этой схеме или в другой схеме, указанной указанным пространством имён.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaElement::get_SchemaTypeName()

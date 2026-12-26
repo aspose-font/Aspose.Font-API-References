@@ -4,7 +4,7 @@ linktitle: "UriHostNameType"
 second_title: "Aspose.Font для C++"
 description: "System::UriHostNameType enum. Представляет тип имени хоста в C++."
 type: docs
-weight: 9100
+weight: 10100
 url: /ru/cpp/system/urihostnametype/
 ---
 ## UriHostNameType enum

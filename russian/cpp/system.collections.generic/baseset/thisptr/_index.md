@@ -4,7 +4,7 @@ linktitle: "ThisPtr"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::BaseSet::ThisPtr typedef. Тип указателя в C++."
 type: docs
-weight: 2500
+weight: 2600
 url: /ru/cpp/system.collections.generic/baseset/thisptr/
 ---
 ## ThisPtr typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/baseset/thisptr/
 Тип указателя.
 
 ```cpp
-using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::BaseSet< T, SET_T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## См. также

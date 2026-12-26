@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette"
 linktitle: "GetAdjustedPalette"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::GetAdjustedPalette. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing.imaging/imageattributes/getadjustedpalette/

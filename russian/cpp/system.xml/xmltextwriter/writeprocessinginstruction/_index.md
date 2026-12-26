@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writeprocessinginstruction/
 ## XmlTextWriter::WriteProcessingInstruction method
 
 
-Записывает инструкцию обработки с пробелом между именем и текстом следующим образом: **<?name text?>**.
+Выводит инструкцию обработки с пробелом между именем и текстом следующим образом: **<?name text?>**.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String text) override
@@ -19,13 +19,13 @@ void System::Xml::XmlTextWriter::WriteProcessingInstruction(String name, String 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя инструкции обработки. |
+| name | Строка | Имя инструкции обработки. |
 | text | String | [Text](../../../system.text/) для включения в инструкцию обработки. |
 ## Примечания
 
 
 
-Этот метод используется для создания объявления XML после того, как [XmlTextWriter::WriteStartDocument](../writestartdocument/) уже был вызван.
+Этот метод используется для создания объявления XML после того, как уже был вызван [XmlTextWriter::WriteStartDocument](../writestartdocument/).
 ## См. также
 
 * Class [String](../../../system/string/)

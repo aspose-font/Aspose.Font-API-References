@@ -1,5 +1,5 @@
 ---
-title: "System::Char::IsPunctuation метод"
+title: "Метод System::Char::IsPunctuation"
 linktitle: "IsPunctuation"
 second_title: "Aspose.Font для C++"
 description: "System::Char::IsPunctuation метод. Определяет, классифицируется ли указанный символ как символ пунктуации в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/ispunctuation/
 ## Char::IsPunctuation(char_t) method
 
 
-Определяет, классифицируется ли указанный символ как символ пунктуации.
+Определяет, является ли указанный символ классифицированным как символ пунктуации.
 
 ```cpp
 static bool System::Char::IsPunctuation(char_t c)
@@ -33,7 +33,7 @@ True, если указанный символ является символом
 ## Char::IsPunctuation(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанном буфере символов как символ пунктуации.
+Определяет, является ли символ в указанном индексе в указанном буфере символов классифицированным как символ пунктуации.
 
 ```cpp
 static bool System::Char::IsPunctuation(const char_t *str, int idx)

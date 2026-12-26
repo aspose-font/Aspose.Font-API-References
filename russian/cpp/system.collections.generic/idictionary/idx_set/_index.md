@@ -19,8 +19,8 @@ virtual void System::Collections::Generic::IDictionary<TKey, TValue>::idx_set(co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для поиска. |
-| значение | TValue | Значение для установки по указанному ключу. |
+| key | const TKey\& | Ключ для поиска. |
+| value | TValue | Значение, которое нужно установить для указанного ключа. |
 
 ## См. также
 

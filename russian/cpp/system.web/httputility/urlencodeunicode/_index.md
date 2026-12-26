@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::UrlEncodeUnicode метод"
+title: "Метод System::Web::HttpUtility::UrlEncodeUnicode"
 linktitle: "UrlEncodeUnicode"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::UrlEncodeUnicode метод. Кодирует фрагмент URI, используя Unicode в C++."
+description: "Метод System::Web::HttpUtility::UrlEncodeUnicode. Кодирует фрагмент URI, используя Unicode, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.web/httputility/urlencodeunicode/

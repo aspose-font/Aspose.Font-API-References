@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddHours(DateTime time, int ho
 
 ### ReturnValue
 
-Момент времени после выполнения вычисления.
+Момент времени после выполнения расчёта.
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/contentlanguage/
 ## ContentLanguage field
 
 
-Заголовок 'Content-Language'.
+Имя заголовка 'Content-Language'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentLanguage

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray::Reference::operator^= метод"
+title: "Метод System::Collections::BitArray::Reference::operator^="
 linktitle: "operator^="
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArray::Reference::operator^= метод. Оператор присваивания XOR в C++."
+description: "Метод System::Collections::BitArray::Reference::operator^= . Оператор присваивания XOR в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections/bitarray/reference/operator^=/
@@ -19,7 +19,7 @@ Reference & System::Collections::BitArray::Reference::operator^=(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Операнд RHS. |
+| value | bool | Операнд справа. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Reference & System::Collections::BitArray::Reference::operator^=(bool value)
 
 ## См. также
 
-* Class [Reference](../)
 * Class [Reference](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

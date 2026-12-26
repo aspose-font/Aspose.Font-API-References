@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/createnavigator/
 ## XmlNode::CreateNavigator method
 
 
-Создаёт XPathNavigator для навигации по этому объекту.
+Создает XPathNavigator для навигации по этому объекту.
 
 ```cpp
 SharedPtr<XPath::XPathNavigator> System::Xml::XmlNode::CreateNavigator() override

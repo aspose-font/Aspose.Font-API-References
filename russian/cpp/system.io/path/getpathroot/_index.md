@@ -19,7 +19,7 @@ static String System::IO::Path::GetPathRoot(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь, из которого получать корень |
+| path | const String\& | Путь, из которого получить корень |
 
 ### ReturnValue
 

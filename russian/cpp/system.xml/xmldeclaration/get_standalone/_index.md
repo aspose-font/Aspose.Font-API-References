@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlDeclaration::get_Standalone"
 linktitle: "get_Standalone"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDeclaration::get_Standalone. Возвращает значение атрибута standalone в C++."
+description: "Метод System::Xml::XmlDeclaration::get_Standalone. Возвращает значение атрибута standalone на C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml/xmldeclaration/get_standalone/

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::operator= method"
+title: "Метод System::Threading::Thread::operator=."
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Thread::operator= method. Копирует данные TLS из другого потока в C++."
+description: "Метод System::Threading::Thread::operator=. Копирует данные TLS из другого потока в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.threading/thread/operator=/
@@ -27,7 +27,6 @@ Thread & System::Threading::Thread::operator=(const Thread &t)
 
 ## См. также
 
-* Class [Thread](../)
 * Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

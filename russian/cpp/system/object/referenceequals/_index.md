@@ -1,8 +1,8 @@
 ---
-title: "System::Object::ReferenceEquals метод"
+title: "Метод System::Object::ReferenceEquals."
 linktitle: "ReferenceEquals"
 second_title: "Aspose.Font для C++"
-description: "System::Object::ReferenceEquals метод. Специализация Object::ReferenceEquals для случая строки и nullptr в C++."
+description: "Метод System::Object::ReferenceEquals. Специализация Object::ReferenceEquals для случая строки и nullptr в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/object/referenceequals/
@@ -23,7 +23,7 @@ bool System::Object::ReferenceEquals(String const &str, std::nullptr_t)
 
 ### ReturnValue
 
-true, если строка равна null, иначе false.
+Истина, если строка равна null, иначе ложь.
 
 ## См. также
 
@@ -73,7 +73,7 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 
 ### ReturnValue
 
-Истина, если указатели совпадают, иначе ложь.
+Истина, если указатели совпадают, и ложь в противном случае.
 
 ## См. также
 
@@ -84,7 +84,7 @@ static bool System::Object::ReferenceEquals(ptr const &objA, ptr const &objB)
 ## Object::ReferenceEquals(T const\&, std::nullptr_t) method
 
 
-Сравнивает объект типa значения с nullptr по ссылке.
+Сравнивает объект значимого типа с nullptr по ссылке.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type System::Object::ReferenceEquals(T const &objA, std::nullptr_t)
@@ -101,7 +101,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-Всегда возвращает ложь, так как типы значений не могут быть обнулены.
+Всегда возвращает false, так как типы значений не могут быть обнулены.
 
 ## См. также
 
@@ -129,7 +129,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, bool>::type Sy
 
 ### ReturnValue
 
-Истина, если адреса объектов совпадают, иначе ложь.
+Истина, если адреса объектов совпадают, и ложь в противном случае.
 
 ## См. также
 

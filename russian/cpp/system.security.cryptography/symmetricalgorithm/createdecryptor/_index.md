@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor метод"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor метод. Создаёт дешифратор с параметрами, связанными с объектом алгоритма в C++."
+description: "System::Security::Cryptography::SymmetricAlgorithm::CreateDecryptor метод. Создаёт дешифратор с параметрами, связанными с объектом алгоритма, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/createdecryptor/
@@ -19,7 +19,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Недавно созданный объект дешифратора.
+Новосозданный объект дешифратора.
 
 ## См. также
 
@@ -45,7 +45,7 @@ virtual SharedPtr<ICryptoTransform> System::Security::Cryptography::SymmetricAlg
 
 ### ReturnValue
 
-Недавно созданный объект дешифратора.
+Новосозданный объект дешифратора.
 
 ## См. также
 

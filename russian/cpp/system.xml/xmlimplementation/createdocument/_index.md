@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlImplementation::CreateDocument"
+title: "System::Xml::XmlImplementation::CreateDocument method"
 linktitle: "CreateDocument"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlImplementation::CreateDocument. Создаёт новый XmlDocument в C++."
+description: "System::Xml::XmlImplementation::CreateDocument method. Создаёт новый XmlDocument в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlimplementation/createdocument/

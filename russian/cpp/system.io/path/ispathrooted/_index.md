@@ -19,11 +19,11 @@ static bool System::IO::Path::IsPathRooted(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь для проверки |
+| path | const String\& | Путь для проверки |
 
 ### ReturnValue
 
-True, если **path** содержит корень, иначе — false
+True если **path** содержит корень, иначе — false
 
 ## См. также
 

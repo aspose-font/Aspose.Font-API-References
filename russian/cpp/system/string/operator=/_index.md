@@ -4,7 +4,7 @@ linktitle: "operator="
 second_title: "Aspose.Font для C++"
 description: "System::String::operator= метод. Оператор присваивания в C++."
 type: docs
-weight: 3100
+weight: 3200
 url: /ru/cpp/system/string/operator=/
 ---
 ## String::operator=(const String\&) method
@@ -28,7 +28,6 @@ String & System::String::operator=(const String &str)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator=(String\&&) method
@@ -51,7 +50,6 @@ String & System::String::operator=(String &&str) noexcept
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

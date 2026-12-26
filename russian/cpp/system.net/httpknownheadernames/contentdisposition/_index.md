@@ -1,5 +1,5 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::ContentDisposition"
+title: "System::Net::HttpKnownHeaderNames::ContentDisposition поле"
 linktitle: "ContentDisposition"
 second_title: "Aspose.Font для C++"
 description: "System::Net::HttpKnownHeaderNames::ContentDisposition поле. Имя заголовка ''Content-Disposition'' в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/contentdisposition/
 ## ContentDisposition field
 
 
-Заголовок 'Content-Disposition'.
+Имя заголовка 'Content-Disposition'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentDisposition

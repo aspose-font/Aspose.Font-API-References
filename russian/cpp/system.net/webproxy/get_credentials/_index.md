@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::get_Credentials метод"
 linktitle: "get_Credentials"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::get_Credentials метод. Получает учетные данные, которые отправляются на прокси‑сервер для аутентификации в C++."
+description: "System::Net::WebProxy::get_Credentials метод. Получает учётные данные, которые отправляются на прокси‑сервер для аутентификации в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/webproxy/get_credentials/
@@ -19,7 +19,7 @@ System::SharedPtr<ICredentials> System::Net::WebProxy::get_Credentials()
 
 ### ReturnValue
 
-Учётные данные, которые отправляются прокси‑серверу для аутентификации.
+Учётные данные, отправляемые прокси‑серверу для аутентификации.
 
 ## См. также
 

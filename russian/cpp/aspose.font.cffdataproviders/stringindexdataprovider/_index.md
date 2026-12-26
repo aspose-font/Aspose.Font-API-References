@@ -20,14 +20,14 @@ class StringIndexDataProvider : public Aspose::Font::CffDataProviders::ICffIndex
 
 | Метод | Описание |
 | --- | --- |
-| virtual [AddString](./addstring/)(System::String) | Добавляет строку в структуру CFF String INDEX. |
+| virtual [AddString](./addstring/)(const System::String\&) | Добавляет строку в структуру CFF String INDEX. |
 | virtual [get_Count](./get_count/)() | Количество объектов в структуре CFF INDEX. |
 | virtual [GetRawBytes](./getrawbytes/)() | Получает все байты структуры CFF INDEX. |
 | virtual [GetString](./getstring/)(int32_t) | Получает строку по указанному индексу из структуры CFF String INDEX. |
 | virtual [idx_get](./idx_get/)(int32_t) | Получает/устанавливает строку по указанному индексу. |
 | virtual [idx_set](./idx_set/)(int32_t, System::String) | Получает/устанавливает строку по указанному индексу. |
 | virtual [RemoveString](./removestring/)(int32_t) | Удаляет строку из структуры CFF String Index по указанному индексу. |
-| virtual [SetString](./setstring/)(System::String, int32_t) | Устанавливает строку в структуре CFF String Index по указанному индексу. |
+| virtual [SetString](./setstring/)(const System::String\&, int32_t) | Устанавливает строку в структуре CFF String Index по указанному индексу. |
 ## См. также
 
 * Class [ICffIndexDataProvider](../icffindexdataprovider/)

@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::ReportProgress метод"
+title: "Метод System::ComponentModel::BackgroundWorker::ReportProgress"
 linktitle: "ReportProgress"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::BackgroundWorker::ReportProgress метод. Вызывает событие System::ComponentModel::BackgroundWorker::ProgressChanged в C++."
+description: "Метод System::ComponentModel::BackgroundWorker::ReportProgress. Вызывает событие System::ComponentModel::BackgroundWorker::ProgressChanged в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.componentmodel/backgroundworker/reportprogress/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.componentmodel/backgroundworker/reportprogress/
 ## BackgroundWorker::ReportProgress(int) method
 
 
-Вызывает событие **System::ComponentModel::BackgroundWorker::ProgressChanged**.
+Вызывает событие [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/).
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress)
@@ -19,7 +19,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| percentProgress | int | Процент от 0 до 100 выполнения фоновой операции, который завершён. |
+| percentProgress | int | Процент от 0 до 100 выполнения фоновой операции. |
 
 ## См. также
 
@@ -29,7 +29,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 ## BackgroundWorker::ReportProgress(int, const System::SharedPtr\<System::Object\>\&) method
 
 
-Вызывает событие **System::ComponentModel::BackgroundWorker::ProgressChanged** с объектом userState.
+Вызывает событие [System::ComponentModel::BackgroundWorker::ProgressChanged](../progresschanged/) с объектом userState.
 
 ```cpp
 void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgress, const System::SharedPtr<System::Object> &userState)
@@ -38,7 +38,7 @@ void System::ComponentModel::BackgroundWorker::ReportProgress(int percentProgres
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| percentProgress | int | Процент от 0 до 100 выполнения фоновой операции, который завершён. |
+| percentProgress | int | Процент от 0 до 100 выполнения фоновой операции. |
 | userState | const System::SharedPtr\<System::Object\>\& | Объект состояния, передаваемый в System::ComponentModel::BackgroundWorker::RunWorkerAsync(System::Object). |
 
 ## См. также

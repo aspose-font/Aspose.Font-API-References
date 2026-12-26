@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadContentAsBinHex метод"
 linktitle: "ReadContentAsBinHex"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadContentAsBinHex метод. Считывает содержимое и возвращает двоичные байты, декодированные из BinHex, в C++."
+description: "System::Xml::XmlReader::ReadContentAsBinHex метод. Считывает содержимое и возвращает бинарные байты, декодированные из BinHex, в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.xml/xmlreader/readcontentasbinhex/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readcontentasbinhex/
 ## XmlReader::ReadContentAsBinHex method
 
 
-Считывает содержимое и возвращает декодированные из **BinHex** двоичные байты.
+Считывает содержимое и возвращает декодированные из **BinHex** бинарные байты.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadContentAsBinHex(ArrayPtr<uint8_t> buffer, int32_t index, int32_t count)
@@ -19,8 +19,8 @@ virtual int32_t System::Xml::XmlReader::ReadContentAsBinHex(ArrayPtr<uint8_t> bu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | The number of attributes on the current node. This number includes default attributes. | The number of attributes on the current node. This number includes default attributes. |
-| индекс | int32_t | The number of attributes on the current node. This number includes default attributes. |
+| буфер | ArrayPtr\<uint8_t\> | Буфер, в который копировать полученный текст. Это значение не может быть **nullptr**. |
+| индекс | int32_t | Смещение в буфере, с которого начинать копирование результата. |
 | count | int32_t | Максимальное количество байтов для копирования в буфер. Фактическое количество скопированных байтов возвращается этим методом. |
 
 ### ReturnValue

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_Notations метод"
+title: "Метод System::Xml::Schema::XmlSchema::get_Notations"
 linktitle: "get_Notations"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::get_Notations метод. Возвращает значение после компиляции схемы для всех обозначений в схеме в C++."
+description: "Метод System::Xml::Schema::XmlSchema::get_Notations. Возвращает значение после компиляции схемы для всех обозначений в схеме в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.xml.schema/xmlschema/get_notations/

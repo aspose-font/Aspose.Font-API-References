@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Web::UI::WebControls::DataGrid::ptr"
+title: "System::Web::UI::WebControls::DataGrid::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Web::UI::WebControls::DataGrid::ptr. Тип указателя на себя в C++."
+description: "System::Web::UI::WebControls::DataGrid::ptr typedef. Тип указателя на себя в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.web.ui.webcontrols/datagrid/ptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.ui.webcontrols/datagrid/ptr/
 ## ptr typedef
 
 
-Тип указателя на себя.
+Тип указателя self.
 
 ```cpp
 typedef SharedPtr<DataGrid> System::Web::UI::WebControls::DataGrid::ptr

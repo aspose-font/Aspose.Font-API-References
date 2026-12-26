@@ -2,7 +2,7 @@
 title: "System::Random::Next метод"
 linktitle: "Next"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Random::Next. Возвращает неотрицательное случайное число, меньше максимального значения int32, в C++."
+description: "System::Random::Next метод. Возвращает неотрицательное случайное число, меньшее максимального значения int32 в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/random/next/

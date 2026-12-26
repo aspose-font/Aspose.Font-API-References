@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Version11 поле"
+title: "Поле System::Net::HttpVersion::Version11"
 linktitle: "Version11"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpVersion::Version11 поле. Представляет версию HTTP 1.1 в C++."
+description: "Поле System::Net::HttpVersion::Version11. Представляет версию HTTP 1.1 в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/httpversion/version11/

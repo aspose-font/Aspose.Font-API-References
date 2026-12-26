@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Use метод"
 linktitle: "get_Use"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Use метод. Возвращает значение, определяющее метод кодирования сообщения в C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_Use метод. Получает значение, определяющее метод кодирования сообщения в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_use/

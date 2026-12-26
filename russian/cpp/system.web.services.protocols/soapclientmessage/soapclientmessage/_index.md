@@ -21,7 +21,7 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 | --- | --- | --- |
 | клиент | System::SharedPtr\<SoapHttpClientProtocol\> | Экземпляр класса клиентского прокси. |
 | msi | System::SharedPtr\<SoapMethodStubInfo\> | Информация о заглушке метода. |
-| url | String | URL XML веб‑сервиса. |
+| url | Строка | URL XML веб‑сервиса. |
 | параметры | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Коллекция параметров. |
 
 ## См. также
@@ -30,7 +30,6 @@ System::Web::Services::Protocols::SoapClientMessage::SoapClientMessage(System::S
 * Class [SoapHttpClientProtocol](../../soaphttpclientprotocol/)
 * Class [String](../../../system/string/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapClientMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

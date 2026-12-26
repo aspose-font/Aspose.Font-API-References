@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::WriteAsync метод"
 linktitle: "WriteAsync"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileStream::WriteAsync метод. Асинхронно записывает последовательность байтов в текущий поток, перемещает текущую позицию в этом потоке на количество записанных байтов и отслеживает запросы отмены в C++."
+description: "System::IO::FileStream::WriteAsync метод. Асинхронно записывает последовательность байтов в текущий поток, перемещает текущую позицию в этом потоке на количество записанных байтов и отслеживает запросы на отмену в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.io/filestream/writeasync/
@@ -19,10 +19,10 @@ TaskPtr System::IO::FileStream::WriteAsync(const ArrayPtr<uint8_t> &buffer, int3
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи. |
-| смещение | int32_t | Индекс, начинающийся с 0, элемента в **buffer**, с которого начинается поддиапазон для записи. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи. |
+| смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи. |
 | count | int32_t | Количество элементов в поддиапазоне для записи. |
-| cancellationToken | const Threading::CancellationToken\& | Токен для отслеживания запросов на отмену. |
+| cancellationToken | const Threading::CancellationToken\& | Токен для отслеживания запросов отмены. |
 
 ### ReturnValue
 

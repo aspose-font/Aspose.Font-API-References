@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanCalendar класс"
 linktitle: "TaiwanCalendar"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanCalendar класс. Календарь Тайваня. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Globalization::TaiwanCalendar. Тайваньский календарь. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.globalization/taiwancalendar/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/
 ## TaiwanCalendar class
 
 
-Календарь Тайваня. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Тайваньский календарь. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class TaiwanCalendar : public System::Globalization::Calendar
@@ -21,22 +21,22 @@ class TaiwanCalendar : public System::Globalization::Calendar
 | Метод | Описание |
 | --- | --- |
 | [Clone](./clone/)() override | Информация RTTI. |
-| [get_AlgorithmType](./get_algorithmtype/)() const override | Получает тип алгоритма. |
-| [get_Eras](./get_eras/)() const override | Получает список эпох, существующих в календаре. |
+| [get_AlgorithmType](./get_algorithmtype/)() const override | Возвращает тип алгоритма. |
+| [get_Eras](./get_eras/)() const override | Возвращает список эпох, существующих в календаре. |
 | [get_MaxSupportedDateTime](./get_maxsupporteddatetime/)() const override | Максимальная точка во времени, поддерживаемая календарём. |
 | [get_MinSupportedDateTime](./get_minsupporteddatetime/)() const override | Минимальная точка во времени, поддерживаемая календарём. |
-| [GetDayOfMonth](./getdayofmonth/)(DateTime) const override | Получает день месяца для указанной точки во времени. |
-| [GetDayOfWeek](./getdayofweek/)(DateTime) const override | Получает день недели для указанной точки во времени. |
-| [GetDayOfYear](./getdayofyear/)(DateTime) const override | Получает день года для указанной точки во времени. |
-| [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const override | Получает количество дней в указанном месяце. |
-| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Получает количество дней в указанном месяце. |
-| [GetDaysInYear](./getdaysinyear/)(int, int) const override | Получает количество дней в указанном году. |
-| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Получает количество дней в указанном году. |
-| [GetEra](./getera/)(DateTime) const override | Получает эпоху для указанной точки во времени. |
-| [GetLeapMonth](./getleapmonth/)(int, int) const override | Получает високосный месяц для указанного года. |
-| virtual [GetLeapMonth](./getleapmonth/)(int) const | Получает високосный месяц для указанного года. |
-| [GetMonth](./getmonth/)(DateTime) const override | Получает месяц для указанной точки во времени. |
-| [GetMonthsInYear](./getmonthsinyear/)(int, int) const override | Получает количество месяцев в указанном году. |
+| [GetDayOfMonth](./getdayofmonth/)(DateTime) const override | Возвращает день месяца для указанного момента времени. |
+| [GetDayOfWeek](./getdayofweek/)(DateTime) const override | Возвращает день недели для указанного момента времени. |
+| [GetDayOfYear](./getdayofyear/)(DateTime) const override | Возвращает день года для указанного момента времени. |
+| [GetDaysInMonth](./getdaysinmonth/)(int, int, int) const override | Возвращает количество дней в указанном месяце. |
+| virtual [GetDaysInMonth](./getdaysinmonth/)(int, int) const | Возвращает количество дней в указанном месяце. |
+| [GetDaysInYear](./getdaysinyear/)(int, int) const override | Возвращает количество дней в указанном году. |
+| virtual [GetDaysInYear](./getdaysinyear/)(int) const | Возвращает количество дней в указанном году. |
+| [GetEra](./getera/)(DateTime) const override | Возвращает эпоху для указанного момента времени. |
+| [GetLeapMonth](./getleapmonth/)(int, int) const override | Возвращает високосный месяц для указанного года. |
+| virtual [GetLeapMonth](./getleapmonth/)(int) const | Возвращает високосный месяц для указанного года. |
+| [GetMonth](./getmonth/)(DateTime) const override | Возвращает месяц для указанного момента времени. |
+| [GetMonthsInYear](./getmonthsinyear/)(int, int) const override | Возвращает количество месяцев в указанном году. |
 | virtual [GetMonthsInYear](./getmonthsinyear/)(int) const | Информация RTTI. |
 | [GetYear](./getyear/)(DateTime) const override | Получает год для указанного момента времени. |
 | [IsLeapDay](./isleapday/)(int, int, int, int) const override | Проверяет, является ли день високосным. |

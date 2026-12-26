@@ -19,7 +19,7 @@ static String System::IO::Directory::GetDirectoryRoot(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь, из которого необходимо получить корневой каталог |
+| path | const String\& | Путь, из которого необходимо получить корневой каталог |
 
 ### ReturnValue
 

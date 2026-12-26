@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::ECDsa::ExportExplicitParameters"
+title: "System::Security::Cryptography::ECDsa::ExportExplicitParameters метод"
 linktitle: "ExportExplicitParameters"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::ECDsa::ExportExplicitParameters. Экспортирует явные параметры в C++."
+description: "System::Security::Cryptography::ECDsa::ExportExplicitParameters метод. Экспортирует явные параметры в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/ecdsa/exportexplicitparameters/
@@ -19,7 +19,7 @@ virtual ECParameters System::Security::Cryptography::ECDsa::ExportExplicitParame
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| include_private_parameters | bool | True, чтобы экспортировать как приватные, так и публичные параметры, false — чтобы экспортировать только публичные параметры. |
+| include_private_parameters | bool | True, чтобы экспортировать как закрытые, так и открытые параметры, false — экспортировать только открытые параметры. |
 
 ### ReturnValue
 

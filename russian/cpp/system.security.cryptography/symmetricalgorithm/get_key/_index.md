@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SymmetricAlgorithm::get_Key метод"
 linktitle: "get_Key"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_Key метод. Получает ключ криптографической операции. Создаёт новый, если ещё не создан, в C++."
+description: "Метод System::Security::Cryptography::SymmetricAlgorithm::get_Key. Получает ключ криптографической операции. Создаёт новый, если ещё не создан, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/get_key/

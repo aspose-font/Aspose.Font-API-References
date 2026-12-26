@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::operator<"
+title: "System::String::operator< метод"
 linktitle: "operator<"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::operator<. Сравнивает строки по порядку в C++."
+description: "System::String::operator< метод. Проводит порядковое сравнение строк в C++."
 type: docs
-weight: 3000
+weight: 3100
 url: /ru/cpp/system/string/operator_/
 ---
 ## String::operator< method
@@ -19,25 +19,24 @@ bool System::String::operator<(const String &str) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | [String](../) для сравнения с текущим. |
+| str | const String\& | [String](../) для сравнения с текущей. |
 
 ### ReturnValue
 
-true, если это считается меньше, чем str, иначе false.
+true, если это считается меньше str, иначе false.
 
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ---
-title: Метод System::String::operator>
-linktitle: operator>
+заголовок: System::String::operator> метод
+заголовок ссылки: operator>
 второй_заголовок: Aspose.Font для C++
-description: 'Метод System::String::operator> . Сравнивает строки по порядку в C++.'
-тип: docs
-вес: 3300
+описание: 'System::String::operator> метод. Проводит порядковое сравнение строк в C++.'
+тип: документы
+вес: 3400
 url: /cpp/system/string/operator_/
 ---
 ## String::operator> method
@@ -52,15 +51,14 @@ bool System::String::operator>(const String &str) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | [String](../) для сравнения с текущим. |
+| str | const String\& | [String](../) для сравнения с текущей. |
 
 ### ReturnValue
 
-true, если это считается больше, чем str, иначе false.
+true, если это считается больше str, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

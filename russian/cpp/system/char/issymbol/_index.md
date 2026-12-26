@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsSymbol метод"
+title: "Метод System::Char::IsSymbol"
 linktitle: "IsSymbol"
 second_title: "Aspose.Font для C++"
-description: "System::Char::IsSymbol метод. Определяет, является ли указанный символ классифицированным как символ в C++."
+description: "Метод System::Char::IsSymbol. Определяет, классифицируется ли указанный символ как символ в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system/char/issymbol/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/issymbol/
 ## Char::IsSymbol(char_t) method
 
 
-Определяет, классифицируется ли указанный символ как символ‑знак.
+Определяет, является ли указанный символ классифицированным как символ.
 
 ```cpp
 static bool System::Char::IsSymbol(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsSymbol(char_t c)
 
 ### ReturnValue
 
-Истина, если указанный символ является символом, иначе - ложь
+True, если указанный символ является символом, иначе — false
 
 ## См. также
 
@@ -33,7 +33,7 @@ static bool System::Char::IsSymbol(char_t c)
 ## Char::IsSymbol(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как символ‑знак.
+Определяет, является ли символ в указанном индексе в указанном буфере символов классифицированным как символ.
 
 ```cpp
 static bool System::Char::IsSymbol(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsSymbol(const char_t *str, int idx)
 
 ### ReturnValue
 
-Истина, если символ по указанному индексу является символом, иначе - ложь
+True, если символ по указанному индексу является символом, иначе — false
 
 ## См. также
 

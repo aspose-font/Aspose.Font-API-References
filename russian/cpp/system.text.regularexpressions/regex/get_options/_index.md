@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex::get_Options метод"
+title: "System::Text::RegularExpressions::Regex::get_Options method"
 linktitle: "get_Options"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Regex::get_Options метод. Получает параметры регулярного выражения в C++."
+description: "System::Text::RegularExpressions::Regex::get_Options method. Получает параметры регулярного выражения в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text.regularexpressions/regex/get_options/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text.regularexpressions/regex/get_options/
 ## Regex::get_Options method
 
 
-Возвращает параметры regex.
+Получает параметры regex.
 
 ```cpp
 RegexOptions System::Text::RegularExpressions::Regex::get_Options()

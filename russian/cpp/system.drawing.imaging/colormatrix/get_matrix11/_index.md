@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 method"
+title: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 метод"
 linktitle: "get_Matrix11"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 method. Возвращает значение в 1‑й строке и 1‑м столбце в C++."
+description: "System::Drawing::Imaging::ColorMatrix::get_Matrix11 метод. Возвращает значение в 1‑й строке и 1‑м столбце в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing.imaging/colormatrix/get_matrix11/

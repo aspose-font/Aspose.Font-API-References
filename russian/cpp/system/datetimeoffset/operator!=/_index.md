@@ -23,11 +23,10 @@ bool System::DateTimeOffset::operator!=(const DateTimeOffset &other) const
 
 ### ReturnValue
 
-Истина, если текущий объект и указанный объект представляют разные значения даты и времени, иначе — ложь
+True, если текущий объект и указанный объект представляют разные значения даты и времени, иначе — false
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

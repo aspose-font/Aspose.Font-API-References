@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor"
+title: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute конструктор"
 linktitle: "WebServiceBindingAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute constructor. Создаёт новый экземпляр в C++."
+description: "System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.web.services/webservicebindingattribute/webservicebindingattribute/
@@ -33,7 +33,7 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя привязки. |
+| name | Строка | Имя привязки. |
 
 ## См. также
 
@@ -53,8 +53,8 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя привязки. |
-| ns | String | Пространство имён, связанное с привязкой. |
+| name | Строка | Имя привязки. |
+| ns | Строка | Пространство имён, связанное с привязкой. |
 
 ## См. также
 
@@ -74,9 +74,9 @@ System::Web::Services::WebServiceBindingAttribute::WebServiceBindingAttribute(St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя привязки. |
-| ns | String | Пространство имён, связанное с привязкой. |
-| location | String | Местоположение, где определена привязка. |
+| name | Строка | Имя привязки. |
+| ns | Строка | Пространство имён, связанное с привязкой. |
+| расположение | Строка | Местоположение, где определена привязка. |
 
 ## См. также
 

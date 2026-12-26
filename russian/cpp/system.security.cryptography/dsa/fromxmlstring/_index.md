@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/dsa/fromxmlstring/
 ## DSA::FromXmlString method
 
 
-Инициализирует объект, используя параметры, закодированные в XML.
+Инициализирует объект с использованием параметров, закодированных в XML.
 
 ```cpp
 virtual void System::Security::Cryptography::DSA::FromXmlString(String xml_string) override
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::DSA::FromXmlString(String xml_strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xml_string | String | Параметры в формате XML. |
+| xml_string | Строка | Параметры в формате XML. |
 
 ## См. также
 

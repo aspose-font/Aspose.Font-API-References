@@ -1,8 +1,8 @@
 ---
-title: "класс Aspose::Font::RenderingPath::CurveTo"
+title: "Класс Aspose::Font::RenderingPath::CurveTo"
 linktitle: "CurveTo"
 second_title: "Aspose.Font для C++"
-description: "класс Aspose::Font::RenderingPath::CurveTo. Представляет операцию CurveTo в C++."
+description: "Класс Aspose::Font::RenderingPath::CurveTo. Представляет операцию CurveTo в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.renderingpath/curveto/
@@ -31,7 +31,7 @@ class CurveTo : public Aspose::Font::RenderingPath::IPathSegment
 | [get_Y2](./get_y2/)() const | Получает координату y2. |
 | [get_Y3](./get_y3/)() const | Получает координату y3. |
 | [Shift](./shift/)(double, double) override | Выполняет сдвиг по координатам x и y. |
-| [Transform](./transform/)(System::SharedPtr\<TransformationMatrix\>) override | Преобразует координаты с помощью матрицы преобразования. |
+| [Transform](./transform/)(const System::SharedPtr\<TransformationMatrix\>\&) override | Преобразует координаты с помощью матрицы преобразования. |
 ## См. также
 
 * Class [IPathSegment](../ipathsegment/)

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_allowwritestreambuffering/
 ## HttpWebRequest::get_AllowWriteStreamBuffering method
 
 
-Получает значение, указывающее, включена ли буферизация при отправке данных.
+Получает значение, указывающее, включено ли буферизирование при отправке данных.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_AllowWriteStreamBuffering()

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInference::InferenceOption enum"
+title: "System::Xml::Schema::XmlSchemaInference::InferenceOption перечисление"
 linktitle: "InferenceOption"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInference::InferenceOption enum. Влияет на информацию о встречаемости и типах, выводимую классом XmlSchemaInference для элементов и атрибутов в XML‑документе в C++."
+description: "System::Xml::Schema::XmlSchemaInference::InferenceOption перечисление. Влияет на информацию о встречаемости и типах, выводимую классом XmlSchemaInference для элементов и атрибутов в XML‑документе в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemainference/inferenceoption/
@@ -20,8 +20,8 @@ enum class InferenceOption
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Ограниченный | 0 | Указывает, что для конкретного элемента или атрибута следует выводить более ограничительное объявление схемы. |
-| Ослабленный | 1 | Указывает, что для конкретного элемента или атрибута следует выводить менее ограничительное объявление схемы. |
+| Ограниченный | 0 | Указывает, что для конкретного элемента или атрибута должна быть выведена более ограничительная декларация схемы. |
+| Ослабленный | 1 | Указывает, что для конкретного элемента или атрибута должна быть выведена менее ограничительная декларация схемы. |
 
 ## См. также
 

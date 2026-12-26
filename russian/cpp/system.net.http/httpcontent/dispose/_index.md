@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::Dispose метод"
+title: "System::Net::Http::HttpContent::Dispose method"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpContent::Dispose метод. Освобождает текущий экземпляр. Этот метод также освобождает поток, который возвращается ''ReadAsStream'', и буфер памяти, если он создан в C++."
+description: "System::Net::Http::HttpContent::Dispose method. Освобождает текущий экземпляр. Этот метод также освобождает поток, возвращаемый ''ReadAsStream'', и буфер памяти, если он создан в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http/httpcontent/dispose/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_bigendianunicode/
 ## Encoding::get_BigEndianUnicode method
 
 
-Получает объект стандартной кодировки Unicode с порядком байтов big-endian.
+Получает стандартный объект кодировки [Unicode](../../../system.text.unicode/) с большим порядком байтов.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUnicode()

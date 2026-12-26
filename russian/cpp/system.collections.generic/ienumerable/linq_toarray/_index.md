@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_ToArray метод"
+title: "System::Collections::Generic::IEnumerable::LINQ_ToArray method"
 linktitle: "LINQ_ToArray"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_ToArray метод. Создаёт массив из последовательности в C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_ToArray method. Создаёт массив из последовательности в C++."
 type: docs
-weight: 2900
+weight: 3600
 url: /ru/cpp/system.collections.generic/ienumerable/linq_toarray/
 ---
 ## IEnumerable::LINQ_ToArray method

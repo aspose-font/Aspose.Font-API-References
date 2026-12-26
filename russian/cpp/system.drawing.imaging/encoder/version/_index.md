@@ -1,8 +1,8 @@
 ---
-title: "Поле Version в System::Drawing::Imaging::Encoder"
-linktitle: "Версия"
+title: "System::Drawing::Imaging::Encoder::Version поле"
+linktitle: "Version"
 second_title: "Aspose.Font для C++"
-description: "Поле Version в System::Drawing::Imaging::Encoder. Экземпляр класса Encoder, представляющий категорию параметра версии в C++."
+description: "System::Drawing::Imaging::Encoder::Version поле. Экземпляр класса Encoder, представляющий категорию параметра версии в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing.imaging/encoder/version/

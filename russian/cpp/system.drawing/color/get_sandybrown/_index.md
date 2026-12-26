@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_SandyBrown метод"
 linktitle: "get_SandyBrown"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_SandyBrown метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF4A460 в C++."
+description: "System::Drawing::Color::get_SandyBrown метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFF4A460 в C++."
 type: docs
 weight: 14000
 url: /ru/cpp/system.drawing/color/get_sandybrown/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_sandybrown/
 ## Color::get_SandyBrown method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFF4A460.
+Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFF4A460.
 
 ```cpp
 static Color System::Drawing::Color::get_SandyBrown()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_SandyBrown()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

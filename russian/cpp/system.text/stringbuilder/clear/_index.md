@@ -1,8 +1,8 @@
 ---
 title: "System::Text::StringBuilder::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::Clear метод. Удаляет все символы из builder в C++."
+description: "System::Text::StringBuilder::Clear метод. Удаляет все символы из построителя в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.text/stringbuilder/clear/
@@ -23,7 +23,6 @@ StringBuilder * System::Text::StringBuilder::Clear()
 
 ## См. также
 
-* Class [StringBuilder](../)
 * Class [StringBuilder](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

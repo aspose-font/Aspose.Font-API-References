@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PositiveInfinitySymbol(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Символ положительной бесконечности. |
+| value | const String\& | Символ положительной бесконечности. |
 
 ## См. также
 

@@ -19,7 +19,7 @@ static void System::Globalization::CultureInfo::set_DefaultThreadCurrentUICultur
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const CultureInfoPtr\& | Культура для установки. |
+| value | const CultureInfoPtr\& | Культура для установки. |
 
 ## См. также
 

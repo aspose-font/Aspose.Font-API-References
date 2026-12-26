@@ -28,6 +28,5 @@ DateTimeOffset System::DateTimeOffset::AddMinutes(double minutes) const
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

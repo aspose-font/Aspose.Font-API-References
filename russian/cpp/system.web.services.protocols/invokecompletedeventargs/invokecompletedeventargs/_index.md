@@ -21,14 +21,13 @@ System::Web::Services::Protocols::InvokeCompletedEventArgs::InvokeCompletedEvent
 | --- | --- | --- |
 | ошибка | Exception | Любая ошибка, возникшая во время асинхронной операции. |
 | отменено | bool | Значение, указывающее, отменена ли асинхронная операция. |
-| userState | System::SharedPtr\<Object\> | Необязательный объект состояния, предоставляемый пользователем, передаваемый методу [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
-| results | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Коллекция результатов асинхронных операций. |
+| userState | System::SharedPtr\<Object\> | Необязательный объект состояния, предоставляемый пользователем, передаваемый в метод [System.ComponentModel.BackgroundWorker.RunWorkerAsync](../../../system.componentmodel/backgroundworker/runworkerasync/)([System.Object](../../../system/object/)). |
+| результаты | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Коллекция результатов асинхронных операций. |
 
 ## См. также
 
 * Typedef [Exception](../../../system/exception/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [InvokeCompletedEventArgs](../)
 * Namespace [System::Web::Services::Protocols](../../)

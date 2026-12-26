@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/stringreader/peek/
 ## StringReader::Peek method
 
 
-Читает один символ из потока, не изменяя позицию потока.
+Считывает один символ из потока, не изменяя позицию потока.
 
 ```cpp
 virtual int System::IO::StringReader::Peek() override
@@ -19,7 +19,7 @@ virtual int System::IO::StringReader::Peek() override
 
 ### ReturnValue
 
-Прочитанный символ или -1, если символ не был прочитан
+Считанный символ или -1, если символ не был считан
 
 ## См. также
 

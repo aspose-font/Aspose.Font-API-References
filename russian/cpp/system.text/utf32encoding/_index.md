@@ -1,16 +1,16 @@
 ---
-title: "Класс System::Text::UTF32Encoding"
+title: "System::Text::UTF32Encoding class"
 linktitle: "UTF32Encoding"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Text::UTF32Encoding. UTF-32 encoding. Objects of this class should only be allocated using System::MakeObject() function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into System::SmartPtr pointer and use this pointer to pass it to functions as argument in C++."
+description: "System::Text::UTF32Encoding class. Кодировка UTF-32. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 2600
+weight: 2800
 url: /ru/cpp/system.text/utf32encoding/
 ---
 ## UTF32Encoding class
 
 
-UTF-32 encoding. Objects of this class should only be allocated using [System::MakeObject()](../../system/makeobject/) function. Never create instance of this type on stack or using operator new, as it will result in runtime errors and/or assertion faults. Always wrap this class into [System::SmartPtr](../../system/smartptr/) pointer and use this pointer to pass it to functions as argument.
+Кодировка UTF-32. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class UTF32Encoding : public System::Text::ICUEncoding
@@ -22,7 +22,7 @@ class UTF32Encoding : public System::Text::ICUEncoding
 | --- | --- |
 | [Clone](./clone/)() override | Клонирует объект кодировки. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Сравнивает с объектом. |
-| [GetHashCode](./gethashcode/)() const override | Получает хеш‑код кодировки. |
+| [GetHashCode](./gethashcode/)() const override | Получает хеш-код кодировки. |
 | [GetPreamble](./getpreamble/)() override | Получить преамбулу кодовой страницы. |
 | [operator==](./operator==/)(const UTF32Encoding\&) const | Сравнивает параметры кодировок. |
 | [UTF32Encoding](./utf32encoding/)() | Конструктор. |
@@ -34,7 +34,7 @@ class UTF32Encoding : public System::Text::ICUEncoding
 | --- | --- |
 | static constexpr [BIG_UTF32_CODE_PAGE](./big_utf32_code_page/) | Магическое число, используемое [Windows](../../system.windows/) для идентификатора кодовой страницы UTF-32 с большим порядком байтов. |
 | static constexpr [DEFAULT_CODE_PAGE](../encoding/default_code_page/) | Значение кодовой страницы по умолчанию. |
-| static constexpr [UTF32_CODE_PAGE](./utf32_code_page/) | Магическое число, используемое [Windows](../../system.windows/) для идентификатора кодовой страницы UTF-32 с маленьким порядком байтов. |
+| static constexpr [UTF32_CODE_PAGE](./utf32_code_page/) | Магическое число, используемое [Windows](../../system.windows/) для идентификатора кодовой страницы UTF-32 с малым порядком байтов. |
 ## См. также
 
 * Class [ICUEncoding](../icuencoding/)

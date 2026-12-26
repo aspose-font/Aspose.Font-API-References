@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::AsnEncodedData::get_RawData метод"
 linktitle: "get_RawData"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::AsnEncodedData::get_RawData. Получает необработанные закодированные данные в C++."
+description: "System::Security::Cryptography::AsnEncodedData::get_RawData метод. Получает необработанные закодированные данные в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.security.cryptography/asnencodeddata/get_rawdata/

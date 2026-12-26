@@ -1,6 +1,6 @@
 ---
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty метод"
-linktitle: "empty"
+linktitle: "пустой"
 second_title: "Aspose.Font для C++"
 description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::empty метод. Определяет, пуста ли коллекция делегатов в C++."
 type: docs

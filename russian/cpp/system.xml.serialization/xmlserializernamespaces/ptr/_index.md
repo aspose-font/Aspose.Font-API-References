@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.serialization/xmlserializernamespaces/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Serialization::XmlSerializerNamespaces::Ptr =  SharedPtr<XmlSerializerNamespaces>
+using System::Xml::Serialization::XmlSerializerNamespaces::Ptr = SharedPtr<XmlSerializerNamespaces>
 ```
 
 ## См. также

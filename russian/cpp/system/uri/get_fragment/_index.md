@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::get_Fragment метод"
+title: "Метод System::Uri::get_Fragment"
 linktitle: "get_Fragment"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::get_Fragment метод. Возвращает экранированный фрагмент URI в C++."
+description: "Метод System::Uri::get_Fragment. Возвращает экранированный фрагмент URI в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/uri/get_fragment/

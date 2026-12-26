@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::WriteElementString"
+title: "System::Xml::XmlWriter::WriteElementString метод"
 linktitle: "WriteElementString"
 second_title: "Aspose.Font для C++"
-description: "метод System::Xml::XmlWriter::WriteElementString. Записывает элемент с указанным локальным именем, URI пространства имен и значением в C++."
+description: "System::Xml::XmlWriter::WriteElementString метод. Записывает элемент с указанным локальным именем, URI пространства имён и значением в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml/xmlwriter/writeelementstring/
@@ -21,7 +21,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 | --- | --- | --- |
 | localName | const String\& | Локальное имя элемента. |
 | ns | const String\& | URI пространства имён, которое следует связать с элементом. |
-| значение | const String\& | Значение элемента. |
+| value | const String\& | Значение элемента. |
 
 ## См. также
 
@@ -42,7 +42,7 @@ void System::Xml::XmlWriter::WriteElementString(const String &localName, const S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | localName | const String\& | Локальное имя элемента. |
-| значение | const String\& | Значение элемента. |
+| value | const String\& | Значение элемента. |
 
 ## См. также
 
@@ -62,10 +62,10 @@ void System::Xml::XmlWriter::WriteElementString(const String &prefix, const Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс элемента. |
+| prefix | const String\& | Префикс элемента. |
 | localName | const String\& | Локальное имя элемента. |
 | ns | const String\& | URI пространства имён элемента. |
-| значение | const String\& | Значение элемента. |
+| value | const String\& | Значение элемента. |
 
 ## См. также
 

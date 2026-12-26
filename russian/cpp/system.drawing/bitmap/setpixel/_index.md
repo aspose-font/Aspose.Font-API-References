@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::SetPixel метод"
+title: "Метод System::Drawing::Bitmap::SetPixel"
 linktitle: "SetPixel"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::SetPixel метод. Устанавливает цвет указанного пикселя в растровом изображении, представляемом текущим объектом, в C++."
+description: "Метод System::Drawing::Bitmap::SetPixel. Устанавливает цвет указанного пикселя в bitmap‑изображении, представленном текущим объектом, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.drawing/bitmap/setpixel/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/bitmap/setpixel/
 ## Bitmap::SetPixel method
 
 
-Устанавливает цвет указанного пикселя в растровом изображении, представленного текущим объектом.
+Устанавливает цвет указанного пикселя в растровом изображении, представленном текущим объектом.
 
 ```cpp
 void System::Drawing::Bitmap::SetPixel(int x, int y, Color color)
@@ -21,7 +21,7 @@ void System::Drawing::Bitmap::SetPixel(int x, int y, Color color)
 | --- | --- | --- |
 | x | int | Координата X пикселя |
 | y | int | Координата Y пикселя |
-| цвет | Color | Новый цвет для установки |
+| цвет | Цвет | Новый цвет для установки |
 
 ## См. также
 

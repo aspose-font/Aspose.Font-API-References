@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth метод"
 linktitle: "GetDaysInMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth метод. Получает количество дней в конкретном месяце в C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth метод. Возвращает количество дней в указанном месяце в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/getdaysinmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/getdaysinmonth/
 ## TaiwanLunisolarCalendar::GetDaysInMonth(int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## TaiwanLunisolarCalendar::GetDaysInMonth(int, int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 int System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth(int year, int month, int era) const override
@@ -49,7 +49,7 @@ int System::Globalization::TaiwanLunisolarCalendar::GetDaysInMonth(int year, int
 
 ### ReturnValue
 
-Количество дней в указанном месяце указанного года указанной эры.
+Количество дней в указанном месяце указанного года указанной эпохи.
 
 ## См. также
 

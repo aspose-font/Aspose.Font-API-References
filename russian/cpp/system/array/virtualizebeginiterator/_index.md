@@ -4,7 +4,7 @@ linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Array::virtualizeBeginIterator. Получает реализацию итератора begin для текущего контейнера в C++."
 type: docs
-weight: 4300
+weight: 4400
 url: /ru/cpp/system/array/virtualizebeginiterator/
 ---
 ## Array::virtualizeBeginIterator method

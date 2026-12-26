@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DarkOrchid метод"
+title: "System::Drawing::Pens::get_DarkOrchid method"
 linktitle: "get_DarkOrchid"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_DarkOrchid метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF9932CC в C++."
+description: "System::Drawing::Pens::get_DarkOrchid method. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF9932CC в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing/pens/get_darkorchid/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_darkorchid/
 ## Pens::get_DarkOrchid method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FF9932CC.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF9932CC.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DarkOrchid()

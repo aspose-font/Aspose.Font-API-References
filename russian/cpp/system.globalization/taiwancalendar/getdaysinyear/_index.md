@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/getdaysinyear/
 ## TaiwanCalendar::GetDaysInYear(int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 ## TaiwanCalendar::GetDaysInYear(int, int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetDaysInYear(int year, int era) const override

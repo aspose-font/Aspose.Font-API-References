@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::get_Length"
+title: "System::String::get_Length метод"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::get_Length. Получает длину строки в C++."
+description: "System::String::get_Length метод. Получает длину строки в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system/string/get_length/

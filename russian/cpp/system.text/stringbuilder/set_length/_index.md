@@ -2,9 +2,9 @@
 title: "System::Text::StringBuilder::set_Length метод"
 linktitle: "set_Length"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::set_Length метод. Обрезает или расширяет построитель строк до указанной длины в C++."
+description: "System::Text::StringBuilder::set_Length метод. Обрезает или расширяет строковый builder до указанной длины в C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ru/cpp/system.text/stringbuilder/set_length/
 ---
 ## StringBuilder::set_Length method

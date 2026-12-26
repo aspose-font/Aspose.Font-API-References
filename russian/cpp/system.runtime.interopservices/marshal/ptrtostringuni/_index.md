@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::PtrToStringUni метод"
 linktitle: "PtrToStringUni"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringUni метод. Создаёт управляемый String из неуправляемой нуль-терминированной unicode-строки в C++."
+description: "System::Runtime::InteropServices::Marshal::PtrToStringUni метод. Создает управляемый String из неуправляемой нуль-терминированной unicode-строки в C++."
 type: docs
-weight: 700
+weight: 800
 url: /ru/cpp/system.runtime.interopservices/marshal/ptrtostringuni/
 ---
 ## Marshal::PtrToStringUni(IntPtr) method
 
 
-Создаёт управляемый [String](../../../system/string/) из неуправляемой нуль-терминированной unicode-строки.
+Создает управляемый [String](../../../system/string/) из неуправляемой нуль-терминированной unicode-строки.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr ptr)
@@ -34,7 +34,7 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr p
 ## Marshal::PtrToStringUni(IntPtr, int) method
 
 
-Создаёт управляемый [String](../../../system/string/) из неуправляемой unicode-строки.
+Создает управляемый [String](../../../system/string/) из неуправляемой unicode-строки.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringUni(IntPtr ptr, int length)

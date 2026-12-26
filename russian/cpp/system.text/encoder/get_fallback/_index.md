@@ -1,8 +1,8 @@
 ---
-title: "Метод get_Fallback класса System::Text::Encoder"
+title: "System::Text::Encoder::get_Fallback метод"
 linktitle: "get_Fallback"
 second_title: "Aspose.Font для C++"
-description: "Метод get_Fallback класса System::Text::Encoder. Получает резервный механизм обработки ошибок в C++."
+description: "System::Text::Encoder::get_Fallback метод. Получает обработку ошибок fallback в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.text/encoder/get_fallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoder/get_fallback/
 ## Encoder::get_Fallback method
 
 
-Возвращает откат обработки ошибок.
+Получает fallback обработки ошибок.
 
 ```cpp
 EncoderFallbackPtr System::Text::Encoder::get_Fallback() const

@@ -4,7 +4,7 @@ linktitle: "const_iterator"
 second_title: "Aspose.Font для C++"
 description: "typedef System::Array::const_iterator. Тип константного итератора в C++."
 type: docs
-weight: 6000
+weight: 6200
 url: /ru/cpp/system/array/const_iterator/
 ---
 ## const_iterator typedef

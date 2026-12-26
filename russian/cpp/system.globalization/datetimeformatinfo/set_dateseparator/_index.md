@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_DateSeparator(const String &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Разделитель даты. |
+| value | const String\& | Разделитель даты. |
 
 ## См. также
 

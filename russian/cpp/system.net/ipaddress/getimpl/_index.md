@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::GetImpl method"
+title: "System::Net::IPAddress::GetImpl метод"
 linktitle: "GetImpl"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::GetImpl method. Возвращает указатель на реализацию в C++."
+description: "System::Net::IPAddress::GetImpl метод. Возвращает указатель на реализацию в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net/ipaddress/getimpl/

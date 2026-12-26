@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequestMethods::File::File constructor"
-linktitle: "Файл"
+title: "System::Net::WebRequestMethods::File::File конструктор"
+linktitle: "File"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequestMethods::File::File constructor. Удалённый конструктор по умолчанию в C++."
+description: "System::Net::WebRequestMethods::File::File конструктор. Удаленный конструктор по умолчанию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/webrequestmethods/file/file/

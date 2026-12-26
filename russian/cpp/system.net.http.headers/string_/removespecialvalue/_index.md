@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::RemoveSpecialValue метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::RemoveSpecialValue"
 linktitle: "RemoveSpecialValue"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод RemoveSpecialValue класса System::Net::Http::Headers::HttpHeaderValueCollection< System::String > в C++."

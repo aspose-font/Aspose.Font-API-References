@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlValueGetter typedef"
 linktitle: "XmlValueGetter"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlValueGetter typedef. Обратный вызов, используемый классом XmlSchemaValidator для передачи значений атрибутов, текста и пробельных символов как типа выполнения, совместимого с типом языка определения XML Schema (XSD) атрибута, текста или пробельного символа в C++."
+description: "System::Xml::Schema::XmlValueGetter typedef. Обратный вызов, используемый классом XmlSchemaValidator для передачи значений атрибутов, текста и пробельных символов в виде типа выполнения, совместимого с типом XML Schema Definition Language (XSD) атрибута, текста или пробельных символов в C++."
 type: docs
 weight: 8600
 url: /ru/cpp/system.xml.schema/xmlvaluegetter/
@@ -10,10 +10,10 @@ url: /ru/cpp/system.xml.schema/xmlvaluegetter/
 ## XmlValueGetter typedef
 
 
-Обратный вызов, используемый классом [XmlSchemaValidator](../xmlschemavalidator/) для передачи значений атрибутов, текста и пробельных символов как типа выполнения, совместимого с типом XML [Schema](../) Definition Language (XSD) атрибута, текста или пробельного символа.
+Обратный вызов, используемый классом [XmlSchemaValidator](../xmlschemavalidator/) для передачи значений атрибутов, текста и пробельных символов в виде типа выполнения, совместимого с типом XML [Schema](../) Definition Language (XSD) атрибута, текста или пробельных символов.
 
 ```cpp
-using System::Xml::Schema::XmlValueGetter =  System::MulticastDelegate<SharedPtr<Object>()>
+using System::Xml::Schema::XmlValueGetter = System::MulticastDelegate<SharedPtr<Object>()>
 ```
 
 

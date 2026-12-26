@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::Remove метод"
-linktitle: "Удалить"
+title: "System::Text::RegularExpressions::CaptureCollection::Remove method"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Remove метод. Отключает изменение коллекции в C++."
+description: "System::Text::RegularExpressions::CaptureCollection::Remove method. Отключает изменение коллекции в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.text.regularexpressions/capturecollection/remove/
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::CaptureCollection::Remove(const CapturePt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const CapturePtr\& | Элемент для удаления; игнорируется. |
+| item | const CapturePtr\& | Элемент для удаления; игнорируется. |
 
 ### ReturnValue
 

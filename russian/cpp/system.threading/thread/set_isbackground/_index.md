@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Thread::set_IsBackground method"
+title: "Метод System::Threading::Thread::set_IsBackground"
 linktitle: "set_IsBackground"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Thread::set_IsBackground method. Устанавливает поток в фоновый или передний режим в C++."
+description: "Метод System::Threading::Thread::set_IsBackground. Устанавливает поток в фоновый или передний режим в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.threading/thread/set_isbackground/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/thread/set_isbackground/
 ## Thread::set_IsBackground method
 
 
-Устанавливает поток в фоновый или передний режим.
+Устанавливает поток в фоновый или передний план.
 
 ```cpp
 void System::Threading::Thread::set_IsBackground(bool is_background)
@@ -19,7 +19,7 @@ void System::Threading::Thread::set_IsBackground(bool is_background)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| is_background | bool | Если true, установить поток в фоновый режим, иначе в передний. |
+| is_background | bool | Если true, установить поток в фоновый режим, иначе — в передний. |
 
 ## См. также
 

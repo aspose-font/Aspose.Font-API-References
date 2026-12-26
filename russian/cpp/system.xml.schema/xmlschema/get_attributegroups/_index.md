@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchema::get_AttributeGroups method"
+title: "Метод System::Xml::Schema::XmlSchema::get_AttributeGroups"
 linktitle: "get_AttributeGroups"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchema::get_AttributeGroups method. Возвращает значение всех глобальных групп атрибутов в схеме после компиляции схемы в C++."
+description: "Метод System::Xml::Schema::XmlSchema::get_AttributeGroups. Возвращает значение всех глобальных групп атрибутов в схеме после компиляции схемы в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschema/get_attributegroups/

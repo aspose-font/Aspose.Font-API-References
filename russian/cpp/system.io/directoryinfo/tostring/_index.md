@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::ToString method"
+title: "Метод System::IO::DirectoryInfo::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::ToString method. Возвращает строку, содержащую путь, представленный текущим объектом, в C++."
+description: "Метод System::IO::DirectoryInfo::ToString. Возвращает строку, содержащую путь, представляемый текущим объектом, в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.io/directoryinfo/tostring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/tostring/
 ## DirectoryInfo::ToString method
 
 
-Возвращает строку, содержащую путь, представляемый текущим объектом.
+Возвращает строку, содержащую путь, представленный текущим объектом.
 
 ```cpp
 String System::IO::DirectoryInfo::ToString() const override

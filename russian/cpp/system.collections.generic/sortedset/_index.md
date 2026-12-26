@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::SortedSet класс"
+title: "Класс System::Collections::Generic::SortedSet"
 linktitle: "SortedSet"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedSet класс. Предварительное объявление класса SortedSet в C++."
+description: "Класс System::Collections::Generic::SortedSet. Объявление вперёд класса SortedSet в C++."
 type: docs
-weight: 4400
+weight: 4900
 url: /ru/cpp/system.collections.generic/sortedset/
 ---
 ## SortedSet class
 
 
-Предварительное объявление класса [SortedSet](./).
+Объявление вперёд класса [SortedSet](./).
 
 ```cpp
 template<typename T>class SortedSet : public System::Collections::Generic::BaseSet<T, std::set<T, ComparerAdapter<T>, System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
@@ -22,12 +22,12 @@ template<typename T>class SortedSet : public System::Collections::Generic::BaseS
 | --- | --- |
 | [get_Max](./get_max/)() const | Получает максимальное значение в [SortedSet](./). |
 | [SortedSet](./sortedset/)() | Информация RTTI. |
-| [SortedSet](./sortedset/)(int) | Создаёт пустое множество с указанной ёмкостью. |
-| [SortedSet](./sortedset/)(const SharedPtr\<IComparer\<T\>\>\&) | Создаёт пустое множество, использующее указанный компаратор равенства. |
+| [SortedSet](./sortedset/)(int) | Создаёт пустой набор с указанной ёмкостью. |
+| [SortedSet](./sortedset/)(const SharedPtr\<IComparer\<T\>\>\&) | Создаёт пустой набор, использующий указанный компаратор равенства. |
 | [SortedSet](./sortedset/)(const SharedPtr\<IEnumerable\<T\>\>\&) | Создаёт [SortedSet](./) на основе перечислимых значений. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [BaseType](./basetype/) | Тип Vase. |
 | [ThisPtr](./thisptr/) | Тип указателя. |

@@ -24,7 +24,7 @@ virtual DateTime System::Globalization::Calendar::AddYears(DateTime time, int ye
 
 ### ReturnValue
 
-Момент времени после выполнения вычисления.
+Момент времени после выполнения расчёта.
 
 ## См. также
 

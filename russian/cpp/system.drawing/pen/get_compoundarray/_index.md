@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::get_CompoundArray"
+title: "System::Drawing::Pen::get_CompoundArray метод"
 linktitle: "get_CompoundArray"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::get_CompoundArray. Возвращает массив значений, задающих составное перо в C++."
+description: "System::Drawing::Pen::get_CompoundArray метод. Возвращает массив значений, задающих составное перо в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing/pen/get_compoundarray/

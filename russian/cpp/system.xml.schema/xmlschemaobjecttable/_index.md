@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectTable класс"
 linktitle: "XmlSchemaObjectTable"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObjectTable класс. Предоставляет коллекции содержащихся элементов в классе XmlSchema (например, Attributes, AttributeGroups, Elements и т.д.) в C++."
+description: "System::Xml::Schema::XmlSchemaObjectTable класс. Предоставляет коллекции для содержащихся элементов в классе XmlSchema (например, Attributes, AttributeGroups, Elements и т.д.) в C++."
 type: docs
 weight: 5300
 url: /ru/cpp/system.xml.schema/xmlschemaobjecttable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaobjecttable/
 ## XmlSchemaObjectTable class
 
 
-Предоставляет коллекции содержащихся элементов в классе [XmlSchema](../xmlschema/) (например, Attributes, AttributeGroups, Elements и т.д.).
+Предоставляет коллекции для содержащихся элементов в классе [XmlSchema](../xmlschema/) (например, Attributes, AttributeGroups, Elements и т.д.).
 
 ```cpp
 class XmlSchemaObjectTable : public System::Collections::Generic::IEnumerable<System::Collections::Generic::KeyValuePair<SharedPtr<System::Xml::XmlQualifiedName>, SharedPtr<System::Xml::Schema::XmlSchemaObject>>>
@@ -28,14 +28,14 @@ class XmlSchemaObjectTable : public System::Collections::Generic::IEnumerable<Sy
 | [idx_get](./idx_get/)(const SharedPtr\<XmlQualifiedName\>\&) | Возвращает элемент в [XmlSchemaObjectTable](./), указанный квалифицированным именем. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

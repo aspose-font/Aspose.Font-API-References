@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::idx_get метод"
+title: "System::Text::RegularExpressions::CaptureCollection::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::CaptureCollection::idx_get метод. Доступ к захвату в C++."
+description: "System::Text::RegularExpressions::CaptureCollection::idx_get method. Доступ к захвату в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text.regularexpressions/capturecollection/idx_get/

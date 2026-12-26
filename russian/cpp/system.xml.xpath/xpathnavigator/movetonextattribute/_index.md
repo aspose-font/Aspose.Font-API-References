@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::MoveToNextAttribute метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XPath::XPathNavigator::MoveToNextAttribute метод. При переопределении в производном классе перемещает XPathNavigator к следующему атрибуту в C++."
 type: docs

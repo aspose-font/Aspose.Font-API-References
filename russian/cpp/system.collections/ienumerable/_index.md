@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Collections::IEnumerable"
+title: "System::Collections::IEnumerable класс"
 linktitle: "IEnumerable"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::IEnumerable. IEnumerable — базовый интерфейс для всех не обобщённых коллекций, которые могут быть перечислены в C++."
+description: "System::Collections::IEnumerable класс. IEnumerable является базовым интерфейсом для всех необобщённых коллекций, которые могут быть перечислены в C++."
 type: docs
-weight: 500
+weight: 600
 url: /ru/cpp/system.collections/ienumerable/
 ---
 ## IEnumerable class

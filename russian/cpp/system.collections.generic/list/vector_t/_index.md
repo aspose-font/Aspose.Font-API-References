@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::vector_t typedef"
+title: "typedef vector_t в System::Collections::Generic::List"
 linktitle: "vector_t"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::vector_t typedef. Информация RTTI в C++."
+description: "typedef vector_t в System::Collections::Generic::List. Информация RTTI в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.collections.generic/list/vector_t/

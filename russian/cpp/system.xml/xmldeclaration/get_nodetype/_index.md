@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlDeclaration::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDeclaration::get_NodeType. Возвращает тип текущего узла в C++."
+description: "Метод System::Xml::XmlDeclaration::get_NodeType. Возвращает тип текущего узла на C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmldeclaration/get_nodetype/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encodinginfo/getencoding/
 ## EncodingInfo::GetEncoding method
 
 
-Получает кодировку, описанную в информации.
+Получает кодировку, описанную в info.
 
 ```cpp
 EncodingPtr System::Text::EncodingInfo::GetEncoding()

@@ -28,6 +28,5 @@ DateTime & System::DateTime::operator=(const DateTime &dt)=default
 ## См. также
 
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

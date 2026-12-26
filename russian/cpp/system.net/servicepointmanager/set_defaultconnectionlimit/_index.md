@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/set_defaultconnectionlimit/
 ## ServicePointManager::set_DefaultConnectionLimit method
 
 
-Устанавливает максимальное количество одновременных соединений, разрешённых экземплярами ServicePoint-class.
+Устанавливает максимальное количество одновременных соединений, разрешённых экземплярами **ServicePoint-class**.
 
 ```cpp
 static void System::Net::ServicePointManager::set_DefaultConnectionLimit(int32_t value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_DefaultConnectionLimit(int32_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для установки. |
+| value | int32_t | Значение для установки. |
 
 ## См. также
 

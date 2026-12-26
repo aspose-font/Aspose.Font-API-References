@@ -10,7 +10,7 @@ url: /ru/cpp/system/guid/gethashcode/
 ## Guid::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int System::Guid::GetHashCode() const

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataTable::get_Rows"
+title: "System::Data::DataTable::get_Rows method"
 linktitle: "get_Rows"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataTable::get_Rows. Информация RTTI в C++."
+description: "System::Data::DataTable::get_Rows method. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.data/datatable/get_rows/

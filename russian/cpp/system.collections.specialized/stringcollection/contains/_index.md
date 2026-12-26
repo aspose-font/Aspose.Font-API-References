@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/contains/
 ## StringCollection::Contains method
 
 
-Проверяет, присутствует ли указанная строка в контейнере.
+Проверяет, присутствует ли конкретная строка в контейнере.
 
 ```cpp
 bool System::Collections::Specialized::StringCollection::Contains(const System::String &value) const
@@ -23,7 +23,7 @@ bool System::Collections::Specialized::StringCollection::Contains(const System::
 
 ### ReturnValue
 
-true, если строка найдена, иначе false.
+True если строка найдена, иначе false.
 
 ## См. также
 

@@ -19,7 +19,7 @@ System::Net::WebRequest::WebRequestPrefixElement::WebRequestPrefixElement(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| P | String | Префикс. |
+| P | Строка | Префикс. |
 | C | System::SharedPtr\<IWebRequestCreate\> | Создаёт новые экземпляры класса [WebRequest](../../). |
 
 ## См. также

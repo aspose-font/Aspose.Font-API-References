@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::set_Text метод"
+title: "Метод System::Security::SecurityElement::set_Text"
 linktitle: "set_Text"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecurityElement::set_Text метод. Устанавливает внутренний текст тега в C++."
+description: "Метод System::Security::SecurityElement::set_Text. Устанавливает внутренний текст тега в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.security/securityelement/set_text/
@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Text(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Внутренний текст тега. |
+| value | const String\& | Внутренний текст тега. |
 
 ## См. также
 

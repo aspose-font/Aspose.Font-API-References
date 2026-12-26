@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::CopyTo метод"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::CopyTo метод. Копирует все объекты XmlSchema из XmlSchemaSet в заданный массив, начиная с указанного индекса в C++."
+description: "System::Xml::Schema::XmlSchemaSet::CopyTo метод. Копирует все объекты XmlSchema из XmlSchemaSet в заданный массив, начиная с указанного индекса на C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaset/copyto/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSet::CopyTo(const ArrayPtr<SharedPtr<XmlSchem
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| схемы | const ArrayPtr\<SharedPtr\<XmlSchema\>\>\& | Массив, в который копируются объекты. |
+| схемы | const ArrayPtr\<SharedPtr\<XmlSchema\>\>\& | Массив, в который копировать объекты. |
 | индекс | int32_t | Индекс в массиве, с которого начнётся копирование. |
 
 ## См. также

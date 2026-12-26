@@ -1,10 +1,10 @@
 ---
-title: "System::dynamic_pointer_cast метод"
+title: "Метод System::dynamic_pointer_cast"
 linktitle: "dynamic_pointer_cast"
 second_title: "Aspose.Font для C++"
-description: "System::dynamic_pointer_cast метод. Приводит умные указатели с помощью dynamic_cast в C++."
+description: "Метод System::dynamic_pointer_cast. Преобразует умные указатели с помощью dynamic_cast в C++."
 type: docs
-weight: 16900
+weight: 18400
 url: /ru/cpp/system/dynamic_pointer_cast/
 ---
 ## System::dynamic_pointer_cast method
@@ -24,7 +24,7 @@ template<class Y,class X> SmartPtr<Y> System::dynamic_pointer_cast(SmartPtr<X> c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | SmartPtr\<X\> const\& | Указатель на источник. |
+| x | SmartPtr\<X\> const\& | Указатель источника. |
 
 ### ReturnValue
 

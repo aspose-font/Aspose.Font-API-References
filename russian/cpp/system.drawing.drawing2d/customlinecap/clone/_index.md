@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::CustomLineCap::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Drawing2D::CustomLineCap::Clone метод. Возвращает копию текущего объекта в C++."
 type: docs
@@ -19,7 +19,6 @@ virtual SharedPtr<CustomLineCap> System::Drawing::Drawing2D::CustomLineCap::Clon
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CustomLineCap](../)
 * Class [CustomLineCap](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

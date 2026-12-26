@@ -1,8 +1,8 @@
 ---
-title: "System::ReadOnlySpan::to_ReadOnlySpan метод"
+title: "Метод System::ReadOnlySpan::to_ReadOnlySpan"
 linktitle: "to_ReadOnlySpan"
 second_title: "Aspose.Font для C++"
-description: "System::ReadOnlySpan::to_ReadOnlySpan метод. Преобразует массив в ReadOnlySpan в C++."
+description: "Метод System::ReadOnlySpan::to_ReadOnlySpan. Преобразует массив в ReadOnlySpan в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/readonlyspan/to_readonlyspan/
@@ -19,15 +19,14 @@ static ThisType System::ReadOnlySpan<T>::to_ReadOnlySpan(const typename BaseType
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const typename BaseType::ArrayPtrT\& | Массив для преобразования. |
+| массив | const typename BaseType::ArrayPtrT\& | Массив для преобразования. |
 
 ### ReturnValue
 
-Неизменяемый span, представляющий массив.
+Только для чтения span, представляющий массив.
 
 ## См. также
 
-* Class [ReadOnlySpan](../)
 * Class [ReadOnlySpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

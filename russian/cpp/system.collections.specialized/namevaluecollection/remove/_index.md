@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::NameValueCollection::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::NameValueCollection::Remove метод. Удаляет конкретный элемент в C++."
 type: docs
@@ -19,11 +19,11 @@ virtual bool System::Collections::Specialized::NameValueCollection::Remove(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const String\& | Элемент для удаления. |
+| item | const String\& | Элемент для удаления. |
 
 ### ReturnValue
 
-True, если элемент найден и удалён, иначе false.
+True если элемент найден и удалён, false в противном случае.
 
 ## См. также
 

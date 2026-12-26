@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::Oid::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::Oid::get_Value. Получает строку идентификатора объекта в C++."
+description: "Метод System::Security::Cryptography::Oid::get_Value. Возвращает строку идентификатора объекта в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/oid/get_value/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/oid/get_value/
 ## Oid::get_Value method
 
 
-Получает строку идентификатора объекта.
+Возвращает строку идентификатора объекта.
 
 ```cpp
 String System::Security::Cryptography::Oid::get_Value() const

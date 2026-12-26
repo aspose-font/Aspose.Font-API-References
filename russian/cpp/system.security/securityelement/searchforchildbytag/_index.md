@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::SearchForChildByTag метод"
+title: "Метод System::Security::SecurityElement::SearchForChildByTag"
 linktitle: "SearchForChildByTag"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecurityElement::SearchForChildByTag метод. Получает дочерний тег по имени в C++."
+description: "Метод System::Security::SecurityElement::SearchForChildByTag. Получает дочерний тег по имени в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security/securityelement/searchforchildbytag/
@@ -23,11 +23,10 @@ SecurityElement System::Security::SecurityElement::SearchForChildByTag(const Str
 
 ### ReturnValue
 
-Элемент-ребёнок или null, если не найден.
+Дочерний элемент или null, если не найден.
 
 ## См. также
 
-* Class [SecurityElement](../)
 * Class [String](../../../system/string/)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)

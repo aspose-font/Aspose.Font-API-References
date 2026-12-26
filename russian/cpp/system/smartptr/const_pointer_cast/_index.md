@@ -2,7 +2,7 @@
 title: "System::SmartPtr::const_pointer_cast метод"
 linktitle: "const_pointer_cast"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::const_pointer_cast метод. Преобразует указатель к другому типу с помощью const_cast над объектом, на который он указывает, в C++."
+description: "System::SmartPtr::const_pointer_cast метод. Преобразует указатель к другому типу, используя const_cast над объектом, на который он указывает, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/smartptr/const_pointer_cast/
@@ -19,15 +19,14 @@ template<class Y> SmartPtr<Y> System::SmartPtr<T>::const_pointer_cast() const
 
 | Параметр | Описание |
 | --- | --- |
-| Y | Целевой тип указываемого объекта. |
+| Y | Тип целевого объекта, на который указывает указатель. |
 
 ### ReturnValue
 
-Указатель изменённого типа, который всегда находится в режиме shared.
+Указатель изменённого типа, который всегда находится в режиме совместного доступа.
 
 ## См. также
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

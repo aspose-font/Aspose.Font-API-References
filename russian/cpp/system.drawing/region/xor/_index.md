@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Region::Xor"
+title: "System::Drawing::Region::Xor метод"
 linktitle: "Xor"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Region::Xor. Заменяет регион, представленный текущим объектом, частями этого региона и регионом, определённым указанным прямоугольником, которые не пересекаются, в C++."
+description: "System::Drawing::Region::Xor метод. Заменяет регион, представленный текущим объектом, частями этого региона и регионом, определённым указанным прямоугольником, которые не пересекаются, в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing/region/xor/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/region/xor/
 ## Region::Xor(const Rectangle\&) method
 
 
-Заменяет регион, представленный текущим объектом, частями этого региона и региона, определённого указанным прямоугольником, которые не пересекаются.
+Заменяет область, представленную текущим объектом, частями этой области и области, определённой указанным прямоугольником, которые не пересекаются.
 
 ```cpp
 void System::Drawing::Region::Xor(const Rectangle &rect)
@@ -19,7 +19,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const Rectangle\& | Прямоугольник, определяющий регион для операции xor с регионом, представленным текущим объектом |
+| rect | const Rectangle\& | Прямоугольник, определяющий регион для XOR с регионом, представленным текущим объектом |
 
 ## См. также
 
@@ -30,7 +30,7 @@ void System::Drawing::Region::Xor(const Rectangle &rect)
 ## Region::Xor(const RectangleF\&) method
 
 
-Заменяет регион, представленный текущим объектом, частями этого региона и региона, определённого указанным прямоугольником, которые не пересекаются.
+Заменяет область, представленную текущим объектом, частями этой области и области, определённой указанным прямоугольником, которые не пересекаются.
 
 ```cpp
 void System::Drawing::Region::Xor(const RectangleF &rect)
@@ -39,7 +39,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rect | const RectangleF\& | Прямоугольник, определяющий регион для операции xor с регионом, представленным текущим объектом |
+| rect | const RectangleF\& | Прямоугольник, определяющий регион для XOR с регионом, представленным текущим объектом |
 
 ## См. также
 
@@ -50,7 +50,7 @@ void System::Drawing::Region::Xor(const RectangleF &rect)
 ## Region::Xor(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Заменяет регион, представленный текущим объектом, частями этого региона и региона, определённого указанным путём, которые не пересекаются.
+Заменяет область, представленную текущим объектом, частями этой области и области, определённой указанным контуром, которые не пересекаются.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Путь, определяющий регион для операции xor с регионом, представленным текущим объектом |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Путь, определяющий регион для XOR с регионом, представленным текущим объектом |
 
 ## См. также
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Xor(const SharedPtr<Drawing2D::GraphicsPath> &path
 ## Region::Xor(const SharedPtr\<Region\>\&) method
 
 
-Заменяет регион, представленный текущим объектом, частями этого региона и указанного региона, которые не пересекаются.
+Заменяет область, представленную текущим объектом, частями этой области и указанной области, которые не пересекаются.
 
 ```cpp
 void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Xor(const SharedPtr<Region> &region)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| регион | const SharedPtr\<Region\>\& | Регион для операции xor с регионом, представленным текущим объектом |
+| region | const SharedPtr\<Region\>\& | Регион для XOR с регионом, представленным текущим объектом |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

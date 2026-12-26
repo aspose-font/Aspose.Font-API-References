@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Variant(CookieVariant value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | CookieVariant | Значение, которое должно быть установлено. |
+| value | CookieVariant | Значение, которое должно быть установлено. |
 
 ## См. также
 

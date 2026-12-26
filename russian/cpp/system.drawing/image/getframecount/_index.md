@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Image::GetFrameCount метод"
+title: "System::Drawing::Image::GetFrameCount method"
 linktitle: "GetFrameCount"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::GetFrameCount метод. Возвращает количество кадров указанного измерения кадра в C++."
+description: "System::Drawing::Image::GetFrameCount method. Возвращает количество кадров указанного измерения кадра в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.drawing/image/getframecount/

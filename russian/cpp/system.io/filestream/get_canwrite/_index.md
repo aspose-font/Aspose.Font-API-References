@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::get_CanWrite метод"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileStream::get_CanWrite метод. Определяет, доступен ли поток для записи в C++."
+description: "System::IO::FileStream::get_CanWrite метод. Определяет, доступна ли запись в поток в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.io/filestream/get_canwrite/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_Weight метод"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_Weight method"
 linktitle: "get_Weight"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_Weight метод. Получает вес в C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_Weight method. Получает вес в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/aspose.font.type1/type1fontmetrics/get_weight/

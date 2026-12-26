@@ -19,7 +19,7 @@ static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<NameValueWithParametersHeaderValue> System::Net::Http::
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueWithParametersHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [NameValueWithParametersHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

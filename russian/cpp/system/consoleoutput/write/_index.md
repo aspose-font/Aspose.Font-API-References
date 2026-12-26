@@ -2,7 +2,7 @@
 title: "System::ConsoleOutput::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "System::ConsoleOutput::Write метод. Выводит строковое представление указанного логического значения в поток вывода, представляемый текущим объектом, в C++."
+description: "System::ConsoleOutput::Write метод. Выводит строковое представление указанного значения типа bool в поток вывода, представляемый текущим объектом в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/consoleoutput/write/
@@ -19,7 +19,7 @@ void System::ConsoleOutput::Write(bool value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для вывода |
+| value | bool | Значение для вывода |
 
 ## См. также
 
@@ -38,7 +38,7 @@ void System::ConsoleOutput::Write(char_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char_t | Значение для вывода |
+| value | char_t | Значение для вывода |
 
 ## См. также
 
@@ -48,7 +48,7 @@ void System::ConsoleOutput::Write(char_t value) override
 ## ConsoleOutput::Write(const ArrayPtr\<char_t\>\&) method
 
 
-Выводит строковое представление указанного массива символов в поток вывода, представляемый текущим объектом.
+Выводит строковое представление указанного массива символов в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
@@ -57,7 +57,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив для вывода |
+| буфер | const ArrayPtr\<char_t\>\& | Массив для вывода |
 
 ## См. также
 
@@ -68,7 +68,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer) override
 ## ConsoleOutput::Write(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Выводит строковое представление диапазона значений указанного массива символов в поток вывода, представляемый текущим объектом.
+Выводит строковое представление диапазона значений указанного массива символов в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -77,7 +77,7 @@ void System::ConsoleOutput::Write(const ArrayPtr<char_t> &buffer, int32_t index,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий значения для вывода |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий значения для вывода |
 | индекс | int32_t | Индекс, с которого начинается диапазон элементов для вывода |
 | count | int32_t | Количество элементов в диапазоне элементов для вывода |
 
@@ -104,7 +104,7 @@ void System::ConsoleOutput::Write(const char *)=delete
 ## ConsoleOutput::Write(const char_t *) method
 
 
-Выводит указанную C‑строку в поток вывода, представляемый текущим объектом.
+Выводит указанную C‑строку в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(const char_t *value) override
@@ -113,7 +113,7 @@ void System::ConsoleOutput::Write(const char_t *value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const char_t * | C-строка для вывода |
+| value | const char_t * | C-строка для вывода |
 
 ## См. также
 
@@ -132,7 +132,7 @@ void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Object\>\& | Объект для вывода |
+| value | const SharedPtr\<Object\>\& | Объект для вывода |
 
 ## См. также
 
@@ -144,7 +144,7 @@ void System::ConsoleOutput::Write(const SharedPtr<Object> &value) override
 ## ConsoleOutput::Write(const String\&) method
 
 
-Выводит указанный объект строки в поток вывода, представляемый текущим объектом.
+Выводит указанный строковый объект в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(const String &value) override
@@ -153,7 +153,7 @@ void System::ConsoleOutput::Write(const String &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Объект строки для вывода |
+| value | const String\& | Объект строки для вывода |
 
 ## См. также
 
@@ -184,7 +184,7 @@ void System::ConsoleOutput::Write(const TypeInfo &value) override
 ## ConsoleOutput::Write(Decimal) method
 
 
-Выводит строковое представление значения [Decimal](../../decimal/) в поток вывода, представленный текущим объектом.
+Выводит строковое представление значения [Decimal](../../decimal/) в поток вывода, представляемый текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(Decimal value) override
@@ -193,7 +193,7 @@ void System::ConsoleOutput::Write(Decimal value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Decimal | Значение для вывода |
+| value | Decimal | Значение для вывода |
 
 ## См. также
 
@@ -213,7 +213,7 @@ void System::ConsoleOutput::Write(double value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для вывода |
+| value | double | Значение для вывода |
 
 ## См. также
 
@@ -223,7 +223,7 @@ void System::ConsoleOutput::Write(double value) override
 ## ConsoleOutput::Write(float) method
 
 
-Выводит строковое представление значения с одинарной точностью плавающей запятой в поток вывода, представляемый текущим объектом.
+Выводит строковое представление значения одинарной точности с плавающей запятой в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(float value) override
@@ -232,7 +232,7 @@ void System::ConsoleOutput::Write(float value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для вывода |
+| value | float | Значение для вывода |
 
 ## См. также
 
@@ -242,7 +242,7 @@ void System::ConsoleOutput::Write(float value) override
 ## ConsoleOutput::Write(int32_t) method
 
 
-Выводит строковое представление 32‑битного целочисленного значения в поток вывода, представляемый текущим объектом.
+Выводит строковое представление 32‑битного целочисленного значения в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(int32_t value) override
@@ -251,7 +251,7 @@ void System::ConsoleOutput::Write(int32_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для вывода |
+| value | int32_t | Значение для вывода |
 
 ## См. также
 
@@ -261,7 +261,7 @@ void System::ConsoleOutput::Write(int32_t value) override
 ## ConsoleOutput::Write(int64_t) method
 
 
-Выводит строковое представление 64‑битного целочисленного значения в поток вывода, представляемый текущим объектом.
+Выводит строковое представление 64‑битного целочисленного значения в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(int64_t value) override
@@ -270,7 +270,7 @@ void System::ConsoleOutput::Write(int64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для вывода |
+| value | int64_t | Значение для вывода |
 
 ## См. также
 
@@ -280,7 +280,7 @@ void System::ConsoleOutput::Write(int64_t value) override
 ## ConsoleOutput::Write(uint32_t) method
 
 
-Выводит строковое представление беззнакового 32‑битного целочисленного значения в поток вывода, представляемый текущим объектом.
+Выводит строковое представление беззнакового 32‑битного целочисленного значения в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(uint32_t value) override
@@ -289,7 +289,7 @@ void System::ConsoleOutput::Write(uint32_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для вывода |
+| value | uint32_t | Значение для вывода |
 
 ## См. также
 
@@ -299,7 +299,7 @@ void System::ConsoleOutput::Write(uint32_t value) override
 ## ConsoleOutput::Write(uint64_t) method
 
 
-Выводит строковое представление беззнакового 64‑битного целочисленного значения в поток вывода, представляемый текущим объектом.
+Выводит строковое представление беззнакового 64‑битного целочисленного значения в поток вывода, представленный текущим объектом.
 
 ```cpp
 void System::ConsoleOutput::Write(uint64_t value) override
@@ -308,7 +308,7 @@ void System::ConsoleOutput::Write(uint64_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для вывода |
+| value | uint64_t | Значение для вывода |
 
 ## См. также
 

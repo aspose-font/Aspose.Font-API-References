@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::IPv6Loopback поле"
+title: "Поле System::Net::IPAddress::IPv6Loopback"
 linktitle: "IPv6Loopback"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::IPv6Loopback поле. IPv6 адрес обратной петли в C++."
+description: "Поле System::Net::IPAddress::IPv6Loopback. IPv6-адрес loopback в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.net/ipaddress/ipv6loopback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/ipv6loopback/
 ## IPv6Loopback field
 
 
-IPv6‑адрес обратной связи.
+IPv6 loopback-адрес.
 
 ```cpp
 static System::SharedPtr<IPAddress> System::Net::IPAddress::IPv6Loopback

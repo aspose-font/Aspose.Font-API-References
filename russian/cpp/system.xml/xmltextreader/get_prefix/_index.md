@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_Prefix метод"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_Prefix метод. Возвращает префикс пространства имён, связанный с текущим узлом в C++."
+description: "System::Xml::XmlTextReader::get_Prefix метод. Возвращает префикс пространства имён, связанный с текущим узлом, в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.xml/xmltextreader/get_prefix/

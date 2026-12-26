@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_CultureTypes метод"
 linktitle: "get_CultureTypes"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo::get_CultureTypes метод. Получает побитовое объединение типов культур, описывающих текущую культуру, в C++."
+description: "System::Globalization::CultureInfo::get_CultureTypes метод. Получает побитовое объединение типов культур, описывающих текущую культуру в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/cultureinfo/get_culturetypes/

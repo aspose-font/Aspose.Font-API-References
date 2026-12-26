@@ -19,7 +19,7 @@ System::SharedPtr<System::Data::DataTable> System::Data::DataRelation::get_Child
 
 ### ReturnValue
 
-Объект Table.
+Объект таблицы.
 
 ## См. также
 

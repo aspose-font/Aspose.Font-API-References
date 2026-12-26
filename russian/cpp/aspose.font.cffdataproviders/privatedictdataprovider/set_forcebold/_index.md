@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_ForceBold"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_ForceBold метод"
 linktitle: "set_ForceBold"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_ForceBold. Получает/устанавливает ForceBold в C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::set_ForceBold метод. Получает/устанавливает ForceBold в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/aspose.font.cffdataproviders/privatedictdataprovider/set_forcebold/

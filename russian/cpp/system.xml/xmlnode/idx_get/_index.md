@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::idx_get метод"
+title: "System::Xml::XmlNode::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::idx_get метод. Возвращает первый дочерний элемент с указанными значениями XmlNode::get_LocalName и XmlNode::get_NamespaceURI в C++."
+description: "System::Xml::XmlNode::idx_get method. Возвращает первый дочерний элемент с указанными значениями XmlNode::get_LocalName и XmlNode::get_NamespaceURI в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.xml/xmlnode/idx_get/
@@ -19,8 +19,8 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String localname, St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localname | String | Локальное имя элемента. |
-| ns | String | URI пространства имён элемента. |
+| localname | Строка | Локальное имя элемента. |
+| ns | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlElement> System::Xml::XmlNode::idx_get(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное (квалифицированное) имя элемента для получения. |
+| name | Строка | Полное имя элемента, который нужно получить. |
 
 ### ReturnValue
 

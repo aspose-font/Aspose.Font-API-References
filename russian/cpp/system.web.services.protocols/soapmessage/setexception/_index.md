@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::SetException метод"
+title: "System::Web::Services::Protocols::SoapMessage::SetException method"
 linktitle: "SetException"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage::SetException метод. Устанавливает исключение, которое выбрасывается методом XML Web службы в C++."
+description: "System::Web::Services::Protocols::SoapMessage::SetException method. Устанавливает исключение, которое выбрасывается методом XML Web сервиса в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.web.services.protocols/soapmessage/setexception/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapmessage/setexception/
 ## SoapMessage::SetException method
 
 
-Устанавливает исключение, которое выбрасывается методом XML [Web](../../../system.web/) службы.
+Устанавливает исключение, которое выбрасывается методом XML [Web](../../../system.web/) сервиса.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::SetException(SoapException ex)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::SetException(SoapException e
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ex | SoapException | Исключение, которое необходимо установить. |
+| ex | SoapException | Исключение, которое должно быть установлено. |
 
 ## См. также
 

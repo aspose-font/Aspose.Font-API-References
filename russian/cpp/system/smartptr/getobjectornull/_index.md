@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/getobjectornull/
 ## SmartPtr::GetObjectOrNull method
 
 
-Возвращает указанный объект (если он есть) или nullptr. То же, что [get()](../get/).
+Получает указанный объект (если он есть) или nullptr. То же, что и [get()](../get/).
 
 ```cpp
 Object * System::SmartPtr<T>::GetObjectOrNull() const

@@ -19,7 +19,6 @@ bool System::Globalization::TextInfo::Equals(SharedPtr<Object> obj) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TextInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

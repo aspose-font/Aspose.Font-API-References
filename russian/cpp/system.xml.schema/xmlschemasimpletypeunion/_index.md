@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion class"
+title: "Класс System::Xml::Schema::XmlSchemaSimpleTypeUnion"
 linktitle: "XmlSchemaSimpleTypeUnion"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::Schema::XmlSchemaSimpleTypeUnion. Представляет элемент union для простых типов из XML Schema, как указано World Wide Web Consortium (W3C). Тип данных union может использоваться для указания содержимого simpleType. Значение элемента simpleType должно быть одним из набора альтернативных типов данных, указанных в union. Типы union всегда являются производными типами и должны включать как минимум два альтернативных типа данных в C++."
+description: "Класс System::Xml::Schema::XmlSchemaSimpleTypeUnion. Представляет элемент union для простых типов из XML Schema, как указано World Wide Web Consortium (W3C). Тип union может использоваться для указания содержимого simpleType. Значение элемента simpleType должно быть одним из набора альтернативных типов данных, указанных в union. Типы union всегда являются производными типами и должны включать как минимум два альтернативных типа данных в C++."
 type: docs
 weight: 6600
 url: /ru/cpp/system.xml.schema/xmlschemasimpletypeunion/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimpletypeunion/
 ## XmlSchemaSimpleTypeUnion class
 
 
-Представляет элемент **union** для простых типов из XML [Schema](../) как указано World Wide [Web](../../system.web/) Consortium (W3C). Тип данных **union** может использоваться для указания содержимого **simpleType**. Значение элемента **simpleType** должно быть одним из набора альтернативных типов данных, указанных в union. Типы **union** всегда являются производными типами и должны включать как минимум два альтернативных типа данных.
+Представляет элемент **union** для простых типов из XML [Schema](../) как указано World Wide [Web](../../system.web/) Consortium (W3C). Тип **union** может использоваться для указания содержимого **simpleType**. Значение элемента **simpleType** должно быть одним из набора альтернативных типов данных, указанных в union. Типы union всегда являются производными типами и должны включать как минимум два альтернативных типа данных.
 
 ```cpp
 class XmlSchemaSimpleTypeUnion : public System::Xml::Schema::XmlSchemaSimpleTypeContent
@@ -27,14 +27,14 @@ class XmlSchemaSimpleTypeUnion : public System::Xml::Schema::XmlSchemaSimpleType
 | [XmlSchemaSimpleTypeUnion](./xmlschemasimpletypeunion/)() | Инициализирует новый экземпляр класса [XmlSchemaSimpleTypeUnion](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/font/get_originalfontname/
 ## Font::get_OriginalFontName method
 
 
-Возвращает первоначально указанное название шрифта.
+Возвращает изначально указанное название шрифта.
 
 ```cpp
 String System::Drawing::Font::get_OriginalFontName()

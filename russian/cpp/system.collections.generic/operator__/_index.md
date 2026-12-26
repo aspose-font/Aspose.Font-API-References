@@ -2,9 +2,9 @@
 title: "Метод System::Collections::Generic::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::operator<<. Вставляет данные в поток с использованием кодировки UTF-8 в C++."
+description: "Метод System::Collections::Generic::operator<<. Вставляет данные в поток, используя кодировку UTF-8 в C++."
 type: docs
-weight: 5400
+weight: 5900
 url: /ru/cpp/system.collections.generic/operator__/
 ---
 ## System::Collections::Generic::operator<<(std::ostream\&, const KeyValuePair\<TKey, TValue\>\&) method

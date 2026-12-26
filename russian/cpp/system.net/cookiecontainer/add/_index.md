@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::Add метод"
-linktitle: "Add"
+title: "Метод System::Net::CookieContainer::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieContainer::Add метод. Добавляет cookie в коллекцию в C++."
+description: "Метод System::Net::CookieContainer::Add. Добавляет cookie в коллекцию в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/cookiecontainer/add/
@@ -19,7 +19,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| куки | System::SharedPtr\<Cookie\> | Кука для добавления. |
+| cookie | System::SharedPtr\<Cookie\> | Cookie, который нужно добавить. |
 
 ## См. также
 
@@ -40,7 +40,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Cookie> cookie, bool th
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| куки | System::SharedPtr\<Cookie\> | Кука для добавления. |
+| cookie | System::SharedPtr\<Cookie\> | Cookie, который нужно добавить. |
 | throwOnError | bool | Значение, указывающее, будет ли выброшено исключение при возникновении ошибки. |
 
 ## См. также
@@ -62,7 +62,7 @@ void System::Net::CookieContainer::Add(System::SharedPtr<CookieCollection> cooki
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| куки | System::SharedPtr\<CookieCollection\> | Коллекция, из которой будут скопированы куки. |
+| cookies | System::SharedPtr\<CookieCollection\> | Коллекция, из которой будут копироваться cookies. |
 
 ## См. также
 
@@ -83,8 +83,8 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI куки. |
-| куки | System::SharedPtr\<Cookie\> | Кука для добавления. |
+| uri | System::SharedPtr\<Uri\> | URI cookie. |
+| cookie | System::SharedPtr\<Cookie\> | Cookie, который нужно добавить. |
 
 ## См. также
 
@@ -106,8 +106,8 @@ void System::Net::CookieContainer::Add(System::SharedPtr<Uri> uri, System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uri | System::SharedPtr\<Uri\> | URI куки. |
-| куки | System::SharedPtr\<CookieCollection\> | Коллекция кук, из которой необходимо скопировать куки. |
+| uri | System::SharedPtr\<Uri\> | URI cookie. |
+| cookies | System::SharedPtr\<CookieCollection\> | Коллекция cookie, из которой необходимо копировать cookies. |
 
 ## См. также
 

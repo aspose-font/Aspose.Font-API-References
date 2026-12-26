@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/basicsystemiostreamwrapper/mybase/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamWrapper< Elem, Traits >::Mybase =  std::basic_iostream<char_type, traits_type>
+using System::IO::BasicSystemIOStreamWrapper< Elem, Traits >::Mybase = std::basic_iostream<char_type, traits_type>
 ```
 
 ## См. также

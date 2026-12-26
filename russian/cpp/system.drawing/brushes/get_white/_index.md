@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_white/
 ## Brushes::get_White method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFFF.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFFF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_White()

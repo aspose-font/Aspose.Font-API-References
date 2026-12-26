@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SimpleEnumerator::get_Current метод"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SimpleEnumerator::get_Current метод. Получает ''current'' элемент в C++."
+description: "System::Collections::Generic::SimpleEnumerator::get_Current метод. Получает элемент ''current'' в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/simpleenumerator/get_current/

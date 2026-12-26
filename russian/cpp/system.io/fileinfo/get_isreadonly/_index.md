@@ -1,8 +1,8 @@
 ---
-title: "System::IO::FileInfo::get_IsReadOnly method"
+title: "System::IO::FileInfo::get_IsReadOnly метод"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileInfo::get_IsReadOnly method. Возвращает значение, указывающее, установлен ли атрибут ReadOnly, в C++."
+description: "System::IO::FileInfo::get_IsReadOnly метод. Возвращает значение, указывающее, установлен ли атрибут ReadOnly в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/fileinfo/get_isreadonly/

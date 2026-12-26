@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::TextureBrush::get_Transform method"
+title: "System::Drawing::TextureBrush::get_Transform метод"
 linktitle: "get_Transform"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::TextureBrush::get_Transform method. Возвращает копию объекта Matrix, который задаёт геометрические преобразования кисти, представленной текущим объектом, в C++."

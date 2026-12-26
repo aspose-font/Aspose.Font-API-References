@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedSet::SortedSet конструктор"
+title: "System::Collections::Generic::SortedSet::SortedSet constructor"
 linktitle: "SortedSet"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedSet::SortedSet конструктор. Информация RTTI в C++."
+description: "System::Collections::Generic::SortedSet::SortedSet constructor. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/sortedset/sortedset/
@@ -28,7 +28,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet()
 ## SortedSet::SortedSet(const SharedPtr\<IComparer\<T\>\>\&) constructor
 
 
-Создаёт пустое множество, использующее указанный компаратор равенства.
+Создаёт пустой набор, использующий указанный компаратор равенства.
 
 ```cpp
 System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IComparer<T>> &comparer)
@@ -65,7 +65,7 @@ System::Collections::Generic::SortedSet<T>::SortedSet(const SharedPtr<IEnumerabl
 ## SortedSet::SortedSet(int) constructor
 
 
-Создаёт пустое множество с указанной ёмкостью.
+Создаёт пустой набор с указанной ёмкостью.
 
 ```cpp
 System::Collections::Generic::SortedSet<T>::SortedSet(int capacity)

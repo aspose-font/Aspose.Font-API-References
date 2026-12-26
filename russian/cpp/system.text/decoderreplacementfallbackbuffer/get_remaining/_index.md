@@ -2,7 +2,7 @@
 title: "System::Text::DecoderReplacementFallbackBuffer::get_Remaining метод"
 linktitle: "get_Remaining"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderReplacementFallbackBuffer::get_Remaining метод. Возвращает количество оставшихся символов в буфере в C++."
+description: "System::Text::DecoderReplacementFallbackBuffer::get_Remaining метод. Получает количество оставшихся символов в буфере в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/decoderreplacementfallbackbuffer/get_remaining/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderreplacementfallbackbuffer/get_remaining/
 ## DecoderReplacementFallbackBuffer::get_Remaining method
 
 
-Получает количество оставшихся символов в буфере.
+Возвращает количество оставшихся символов в буфере.
 
 ```cpp
 virtual int System::Text::DecoderReplacementFallbackBuffer::get_Remaining() const override
@@ -19,7 +19,7 @@ virtual int System::Text::DecoderReplacementFallbackBuffer::get_Remaining() cons
 
 ### ReturnValue
 
-Количество символов для чтения или 0, если метод Fallback еще не вызывался.
+Количество символов для чтения или 0, если метод Fallback ещё не был вызван.
 
 ## См. также
 

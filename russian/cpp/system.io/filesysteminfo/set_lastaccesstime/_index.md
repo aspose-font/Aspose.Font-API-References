@@ -19,7 +19,7 @@ void System::IO::FileSystemInfo::set_LastAccessTime(DateTime value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | DateTime | Объект [DateTime](../../../system/datetime/) представляющий время, которое нужно установить как локальное |
+| value | DateTime | Объект [DateTime](../../../system/datetime/) представляющий время, которое следует установить как локальное |
 
 ## См. также
 

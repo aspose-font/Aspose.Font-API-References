@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_LocalDateTime метод"
 linktitle: "get_LocalDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_LocalDateTime метод. Возвращает значение DateTime, представляющее локальную дату и время в C++."
+description: "System::DateTimeOffset::get_LocalDateTime метод. Возвращает значение DateTime, представляющее локальные дату и время в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system/datetimeoffset/get_localdatetime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetimeoffset/get_localdatetime/
 ## DateTimeOffset::get_LocalDateTime method
 
 
-Возвращает значение [DateTime](../../datetime/), представляющее локальную дату и время.
+Возвращает значение [DateTime](../../datetime/), представляющее локальные дату и время.
 
 ```cpp
 DateTime System::DateTimeOffset::get_LocalDateTime() const

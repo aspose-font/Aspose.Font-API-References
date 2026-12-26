@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::TransformationMatrix::set_B"
+title: "Aspose::Font::TransformationMatrix::set_B метод"
 linktitle: "set_B"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::TransformationMatrix::set_B. Устанавливает значение трансформационной матрицы B в C++."
+description: "Aspose::Font::TransformationMatrix::set_B метод. Устанавливает значение матрицы трансформации B в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/aspose.font/transformationmatrix/set_b/

@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Threading::Tasks::ResultValueTask::ResultValueTask"
+title: "System::Threading::Tasks::ResultValueTask::ResultValueTask конструктор"
 linktitle: "ResultValueTask"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Threading::Tasks::ResultValueTask::ResultValueTask. Создаёт пустой, неинициализированный ResultValueTask в C++."
+description: "System::Threading::Tasks::ResultValueTask::ResultValueTask конструктор. Создаёт пустой, неинициализированный ResultValueTask в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/resultvaluetask/resultvaluetask/
@@ -30,7 +30,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask()
 ## ResultValueTask::ResultValueTask(const RTaskPtr\<T\>\&) constructor
 
 
-Создаёт [ResultValueTask](../) из shared‑pointer к [ResultTask<T>](../../resulttask/).
+Создает [ResultValueTask](../) из разделяемого указателя на [ResultTask<T>](../../resulttask/).
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> &task)
@@ -44,7 +44,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 
 
 
-Этот [ResultValueTask](../) будет представлять состояние и результат предоставленной задачи.
+Объект [ResultValueTask](../) будет представлять состояние и результат предоставленной задачи.
 
 ## См. также
 
@@ -55,7 +55,7 @@ System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const RTaskPtr<T> 
 ## ResultValueTask::ResultValueTask(const T\&) constructor
 
 
-Создаёт завершённый [ResultValueTask](../) с указанным результатом.
+Создает завершённый [ResultValueTask](../) с указанным результатом.
 
 ```cpp
 System::Threading::Tasks::ResultValueTask<T>::ResultValueTask(const T &result)

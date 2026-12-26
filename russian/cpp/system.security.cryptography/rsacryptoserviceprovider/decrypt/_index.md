@@ -20,7 +20,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(B
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | data | ByteArrayPtr | [Byte](../../../system/byte/) массив для расшифровки. |
-| padding | SharedPtr\<RSAEncryptionPadding\> | Режим заполнения. |
+| заполнение | SharedPtr\<RSAEncryptionPadding\> | Режим заполнения. |
 
 ### ReturnValue
 
@@ -47,7 +47,7 @@ ByteArrayPtr System::Security::Cryptography::RSACryptoServiceProvider::Decrypt(c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | rgb | const ByteArrayPtr\& | [Data](../../../system.data/) для расшифровки. |
-| use_oaep | bool | True — использовать заполнение OAEP, false — использовать заполнение PKCS#1 v1.5. |
+| use_oaep | bool | True для использования заполнения OAEP, false для использования заполнения PKCS#1 v1.5. |
 
 ### ReturnValue
 

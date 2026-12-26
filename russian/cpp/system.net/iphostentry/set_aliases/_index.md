@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::set_Aliases метод"
+title: "Метод System::Net::IPHostEntry::set_Aliases"
 linktitle: "set_Aliases"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPHostEntry::set_Aliases метод. Устанавливает коллекцию псевдонимов хоста в C++."
+description: "Метод System::Net::IPHostEntry::set_Aliases. Устанавливает коллекцию псевдонимов узла в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/iphostentry/set_aliases/
@@ -19,7 +19,7 @@ void System::Net::IPHostEntry::set_Aliases(System::ArrayPtr<String> value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<String\> | Коллекция псевдонимов, которую необходимо установить. |
+| value | System::ArrayPtr\<String\> | Коллекция псевдонимов, которую необходимо установить. |
 
 ## См. также
 

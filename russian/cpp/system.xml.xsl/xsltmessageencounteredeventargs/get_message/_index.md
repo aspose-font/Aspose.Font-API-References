@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message метод"
+title: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message method"
 linktitle: "get_Message"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message. Возвращает содержимое элемента xsl:message в C++."
+description: "System::Xml::Xsl::XsltMessageEncounteredEventArgs::get_Message method. Возвращает содержимое элемента xsl:message в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.xsl/xsltmessageencounteredeventargs/get_message/

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::IsLeapYear метод"
+title: "System::Globalization::ChineseLunisolarCalendar::IsLeapYear method"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ChineseLunisolarCalendar::IsLeapYear метод. Проверяет, является ли год високосным в C++."
+description: "System::Globalization::ChineseLunisolarCalendar::IsLeapYear method. Проверяет, является ли год високосным в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/chineselunisolarcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 
@@ -47,7 +47,7 @@ bool System::Globalization::ChineseLunisolarCalendar::IsLeapYear(int year, int e
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 

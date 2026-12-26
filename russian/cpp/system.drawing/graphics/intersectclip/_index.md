@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Graphics::IntersectClip"
+title: "System::Drawing::Graphics::IntersectClip метод"
 linktitle: "IntersectClip"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Graphics::IntersectClip. Обновляет область отсечения этого объекта до пересечения текущей области отсечения и указанной области в C++."
+description: "Метод System::Drawing::Graphics::IntersectClip. Обновляет область обрезки этого объекта до пересечения текущей области обрезки и указанной области в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system.drawing/graphics/intersectclip/
@@ -19,12 +19,11 @@ void System::Drawing::Graphics::IntersectClip(const System::SharedPtr<Region> &r
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| регион | const System::SharedPtr\<Region\>\& | Область для пересечения |
+| region | const System::SharedPtr\<Region\>\& | Регион для пересечения |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

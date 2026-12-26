@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::IsSamePosition method"
 linktitle: "IsSamePosition"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::IsSamePosition method. При переопределении в производном классе определяет, находится ли текущий XPathNavigator в той же позиции, что и указанный XPathNavigator в C++."
+description: "System::Xml::XPath::XPathNavigator::IsSamePosition method. При переопределении в производном классе определяет, находится ли текущий XPathNavigator в том же положении, что и указанный XPathNavigator в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.xml.xpath/xpathnavigator/issameposition/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/issameposition/
 ## XPathNavigator::IsSamePosition method
 
 
-При переопределении в производном классе определяет, находится ли текущий [XPathNavigator](../) в той же позиции, что и указанный [XPathNavigator](../).
+При переопределении в производном классе определяет, находится ли текущий [XPathNavigator](../) в том же положении, что и указанный [XPathNavigator](../).
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::IsSamePosition(SharedPtr<XPathNavigator> other)=0
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::IsSamePosition(SharedPtr<XPathN
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | SharedPtr\<XPathNavigator\> | Экземпляр [XPathNavigator](../), с которым сравнивается данный [XPathNavigator](../). |
+| other | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), сравниваемый с этим [XPathNavigator](../). |
 
 ### ReturnValue
 

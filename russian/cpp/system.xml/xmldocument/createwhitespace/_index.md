@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWhitespace> System::Xml::XmlDocument::CreateWhitespace(cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const String\& | Строка должна содержать только следующие символы **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
+| text | const String\& | Строка должна содержать только следующие символы **'\x20'**, **'\x0d'**, **'\x0a'**, **'\x09'**. |
 
 ### ReturnValue
 

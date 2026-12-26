@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_HotPink метод"
 linktitle: "get_HotPink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_HotPink метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFF69B4 в C++."
+description: "System::Drawing::Color::get_HotPink метод. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFFF69B4 в C++."
 type: docs
 weight: 7600
 url: /ru/cpp/system.drawing/color/get_hotpink/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_HotPink()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

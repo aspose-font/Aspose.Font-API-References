@@ -19,7 +19,7 @@ void System::Data::SqlClient::SqlConnectionStringBuilder::set_NetworkLibrary(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Имя сетевой библиотеки для использования. |
+| value | const String\& | Имя сетевой библиотеки для использования. |
 
 ## См. также
 

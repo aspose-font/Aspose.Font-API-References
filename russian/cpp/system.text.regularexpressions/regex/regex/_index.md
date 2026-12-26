@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Regex конструктор"
+title: "System::Text::RegularExpressions::Regex::Regex конструктор"
 linktitle: "Regex"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Regex конструктор. Создаёт пустое регулярное выражение в C++."
+description: "System::Text::RegularExpressions::Regex::Regex конструктор. Создаёт пустое регулярное выражение в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text.regularexpressions/regex/regex/
@@ -33,7 +33,7 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| шаблон | const String\& | Шаблон в синтаксисе C#. |
+| pattern | const String\& | Шаблон в синтаксисе C#. |
 
 ## См. также
 
@@ -53,8 +53,8 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| шаблон | const String\& | Шаблон в синтаксисе C#. |
-| options | RegexOptions | [Regex](../) параметры сопоставления. |
+| pattern | const String\& | Шаблон в синтаксисе C#. |
+| options | RegexOptions | [Regex](../) опции сопоставления. |
 
 ## См. также
 
@@ -75,8 +75,8 @@ System::Text::RegularExpressions::Regex::Regex(const String &pattern, RegexOptio
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| шаблон | const String\& | Шаблон в синтаксисе C#. |
-| options | RegexOptions | [Regex](../) параметры сопоставления. |
+| pattern | const String\& | Шаблон в синтаксисе C#. |
+| options | RegexOptions | [Regex](../) опции сопоставления. |
 | matchTimeout | TimeSpan | Тайм‑аут для прерывания сопоставления. |
 
 ## См. также

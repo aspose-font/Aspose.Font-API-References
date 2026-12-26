@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::TransformationMatrix::set_C"
+title: "Aspose::Font::TransformationMatrix::set_C метод"
 linktitle: "set_C"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::TransformationMatrix::set_C. Устанавливает значение трансформационной матрицы C в C++."
+description: "Aspose::Font::TransformationMatrix::set_C метод. Устанавливает значение матрицы трансформации C в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/aspose.font/transformationmatrix/set_c/

@@ -28,7 +28,6 @@ static SharedPtr<X509Certificate> System::Security::Cryptography::X509Certificat
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [String](../../../system/string/)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)

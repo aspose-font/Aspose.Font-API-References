@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextFunction::Invoke метод"
+title: "Метод System::Xml::Xsl::IXsltContextFunction::Invoke"
 linktitle: "Invoke"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::IXsltContextFunction::Invoke метод. Предоставляет способ вызова функции с заданными аргументами в указанном контексте в C++."
+description: "Метод System::Xml::Xsl::IXsltContextFunction::Invoke. Предоставляет метод для вызова функции с заданными аргументами в указанном контексте в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xsl/ixsltcontextfunction/invoke/
@@ -21,16 +21,15 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextFunction::Invoke(SharedP
 | --- | --- | --- |
 | xsltContext | SharedPtr\<XsltContext\> | Контекст XSLT для вызова функции. |
 | args | ArrayPtr\<SharedPtr\<Object\>\> | Аргументы вызова функции. Каждый аргумент является элементом массива. |
-| docContext | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Контекстный узел вызова функции. |
+| docContext | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Контекстный узел для вызова функции. |
 
 ### ReturnValue
 
-Объект [Object](../../../system/object/), представляющий возвращаемое значение функции.
+Объект [Object](../../../system/object/) представляющий возвращаемое значение функции.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [XPathNavigator](../../../system.xml.xpath/xpathnavigator/)

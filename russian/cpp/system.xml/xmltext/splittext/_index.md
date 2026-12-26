@@ -2,7 +2,7 @@
 title: "System::Xml::XmlText::SplitText метод"
 linktitle: "SplitText"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlText::SplitText метод. Делит узел на два узла в указанной позиции, оставляя оба в дереве как соседние узлы в C++."
+description: "System::Xml::XmlText::SplitText метод. Разделяет узел на два узла в указанном смещении, оставляя оба в дереве в качестве соседних узлов в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml/xmltext/splittext/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlText> System::Xml::XmlText::SplitText(int32_t offset)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | int32_t | Смещение, в котором следует разделить узел. |
+| смещение | int32_t | Смещение, в котором нужно разделить узел. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual SharedPtr<XmlText> System::Xml::XmlText::SplitText(int32_t offset)
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlText](../)
 * Class [XmlText](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

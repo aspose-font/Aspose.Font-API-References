@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataTable::get_Columns"
+title: "System::Data::DataTable::get_Columns method"
 linktitle: "get_Columns"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataTable::get_Columns. Получает столбцы, присутствующие в таблице в C++."
+description: "System::Data::DataTable::get_Columns method. Получает столбцы, присутствующие в таблице в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data/datatable/get_columns/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.data/datatable/get_columns/
 ## DataTable::get_Columns method
 
 
-Получает столбцы, присутствующие в таблице.
+Получает колонки, присутствующие в таблице.
 
 ```cpp
 System::SharedPtr<DataColumnCollection> System::Data::DataTable::get_Columns()

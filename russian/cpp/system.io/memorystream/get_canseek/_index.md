@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::MemoryStream::get_CanSeek"
+title: "System::IO::MemoryStream::get_CanSeek метод"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::get_CanSeek. Определяет, поддерживает ли поток перемещение в C++."
+description: "System::IO::MemoryStream::get_CanSeek метод. Определяет, поддерживает ли поток поиск в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/memorystream/get_canseek/

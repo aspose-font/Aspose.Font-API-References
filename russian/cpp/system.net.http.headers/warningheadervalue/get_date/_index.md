@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::get_Date method"
+title: "System::Net::Http::Headers::WarningHeaderValue::get_Date метод"
 linktitle: "get_Date"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::get_Date method. Возвращает дату и время предупреждения в C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::get_Date метод. Возвращает дату и время предупреждения в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http.headers/warningheadervalue/get_date/

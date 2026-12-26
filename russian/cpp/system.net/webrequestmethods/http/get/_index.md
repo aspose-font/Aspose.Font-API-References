@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/http/get/
 ## Get field
 
 
-Строковое представление метода 'GET' протокола HTTP.
+Строковое представление метода 'GET' HTTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Http::Get

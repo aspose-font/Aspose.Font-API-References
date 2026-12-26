@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentdepth/
 ## TtfMaxpTable::get_MaxComponentDepth method
 
 
-Получает uint16 maxComponentDepth — уровни рекурсии, устанавливается в 0, если шрифт содержит только простые глифы.
+Получает uint16 maxComponentDepth уровней рекурсии, устанавливается в 0, если шрифт содержит только простые глифы.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentDepth() const

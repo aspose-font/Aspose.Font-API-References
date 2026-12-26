@@ -1,8 +1,8 @@
 ---
-title: "System::TestPredicates::TypeTraits::AnyOfDecimal typedef"
+title: "typedef System::TestPredicates::TypeTraits::AnyOfDecimal"
 linktitle: "AnyOfDecimal"
 second_title: "Aspose.Font для C++"
-description: "System::TestPredicates::TypeTraits::AnyOfDecimal typedef. Проверяет, что хотя бы один из аргументов типа является System::Decimal. Если да, член value устанавливается в true, иначе — в false в C++."
+description: "typedef System::TestPredicates::TypeTraits::AnyOfDecimal. Проверяет, что хотя бы один из аргументов типа является System::Decimal. Если да, член value устанавливается в true, иначе — false в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.testpredicates.typetraits/anyofdecimal/
@@ -10,10 +10,10 @@ url: /ru/cpp/system.testpredicates.typetraits/anyofdecimal/
 ## AnyOfDecimal typedef
 
 
-Проверяет, что хотя бы один из аргументов типа является [System::Decimal](../../system/decimal/). Если да, член value устанавливается в true, иначе — в false.
+Проверяет, что хотя бы один из типовых аргументов является [System::Decimal](../../system/decimal/). Если да, устанавливает член value в true, иначе — false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::AnyOfDecimal =  std::integral_constant<bool, std::is_same<T1, System::Decimal>::value || std::is_same<T2, System::Decimal>::value>
+using System::TestPredicates::TypeTraits::AnyOfDecimal = std::integral_constant<bool, std::is_same<T1, System::Decimal>::value || std::is_same<T2, System::Decimal>::value>
 ```
 
 

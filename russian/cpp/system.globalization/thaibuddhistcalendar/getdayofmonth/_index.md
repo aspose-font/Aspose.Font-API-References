@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth метод"
 linktitle: "GetDayOfMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth method. Получает день месяца для указанного момента времени в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth метод. Возвращает день месяца для указанного момента времени в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdayofmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdayofmonth/
 ## ThaiBuddhistCalendar::GetDayOfMonth method
 
 
-Получает день месяца для указанной точки во времени.
+Возвращает день месяца для указанного момента времени.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDayOfMonth(DateTime time) const override

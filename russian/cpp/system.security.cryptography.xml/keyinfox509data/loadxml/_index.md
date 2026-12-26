@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::LoadXml метод"
+title: "Метод System::Security::Cryptography::Xml::KeyInfoX509Data::LoadXml"
 linktitle: "LoadXml"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод LoadXml класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

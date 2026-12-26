@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::HebrewCalendar::IsLeapMonth"
+title: "System::Globalization::HebrewCalendar::IsLeapMonth method"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::HebrewCalendar::IsLeapMonth. Проверяет, является ли месяц високосным в C++."
+description: "System::Globalization::HebrewCalendar::IsLeapMonth method. Проверяет, является ли месяц високосным в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.globalization/hebrewcalendar/isleapmonth/
@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 
@@ -49,7 +49,7 @@ bool System::Globalization::HebrewCalendar::IsLeapMonth(int year, int month, int
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 

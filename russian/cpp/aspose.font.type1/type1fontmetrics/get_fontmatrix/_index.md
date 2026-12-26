@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix метод"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix method"
 linktitle: "get_FontMatrix"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix метод. Получает матрицу преобразования шрифта в C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix method. Получает матрицу преобразования шрифта в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.type1/type1fontmetrics/get_fontmatrix/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1fontmetrics/get_fontmatrix/
 ## Type1FontMetrics::get_FontMatrix method
 
 
-Получает [Font](../../../aspose.font/font/) матрицу преобразования.
+Получает матрицу преобразования [Font](../../../aspose.font/font/).
 
 ```cpp
 System::SharedPtr<TransformationMatrix> Aspose::Font::Type1::Type1FontMetrics::get_FontMatrix() override

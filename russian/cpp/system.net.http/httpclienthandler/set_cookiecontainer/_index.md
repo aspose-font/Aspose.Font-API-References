@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::HttpClientHandler::set_CookieContainer"
+title: "System::Net::Http::HttpClientHandler::set_CookieContainer метод"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::HttpClientHandler::set_CookieContainer. Устанавливает контейнер cookie, используемый для хранения cookie сервера в C++."
+description: "System::Net::Http::HttpClientHandler::set_CookieContainer метод. Устанавливает контейнер cookie, который используется для хранения cookie сервера в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http/httpclienthandler/set_cookiecontainer/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpClientHandler::set_CookieContainer(System::SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<System::Net::CookieContainer\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<System::Net::CookieContainer\> | Значение, которое будет установлено. |
 
 ## См. также
 

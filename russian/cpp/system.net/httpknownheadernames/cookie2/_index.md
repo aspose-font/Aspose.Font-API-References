@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/cookie2/
 ## Cookie2 field
 
 
-Заголовок 'Cookie2'.
+Имя заголовка 'Cookie2'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Cookie2

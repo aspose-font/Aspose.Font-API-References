@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlProcessingInstruction::set_Data метод"
+title: "Метод System::Xml::XmlProcessingInstruction::set_Data"
 linktitle: "set_Data"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlProcessingInstruction::set_Data метод. Устанавливает содержимое инструкции обработки, исключая цель, в C++."
+description: "Метод System::Xml::XmlProcessingInstruction::set_Data. Устанавливает содержимое инструкции обработки, исключая цель, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlprocessinginstruction/set_data/
@@ -19,7 +19,7 @@ void System::Xml::XmlProcessingInstruction::set_Data(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

@@ -1,10 +1,10 @@
 ---
-title: "System::Net::CookieContainer класс"
+title: "Класс System::Net::CookieContainer"
 linktitle: "CookieContainer"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieContainer класс. Предоставляет контейнер для экземпляров класса CookieCollection. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Net::CookieContainer. Предоставляет контейнер для экземпляров класса CookieCollection. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 400
+weight: 500
 url: /ru/cpp/system.net/cookiecontainer/
 ---
 ## CookieContainer class
@@ -32,7 +32,7 @@ class CookieContainer : public System::Object
 | [get_Capacity](./get_capacity/)() | Получает ёмкость коллекции. |
 | [get_Count](./get_count/)() | Возвращает количество элементов коллекции. |
 | [get_MaxCookieSize](./get_maxcookiesize/)() | Получает максимальный размер cookie. |
-| [get_PerDomainCapacity](./get_perdomaincapacity/)() | Получает ёмкость коллекции на домен. |
+| [get_PerDomainCapacity](./get_perdomaincapacity/)() | Получает ёмкость коллекции для каждого домена. |
 | [GetCookieHeader](./getcookieheader/)(System::SharedPtr\<Uri\>) | Возвращает HTTP-заголовок, содержащий cookie, связанные с указанным URI. |
 | [GetCookieHeader](./getcookieheader/)(System::SharedPtr\<Uri\>, String\&) | Возвращает HTTP-заголовок, содержащий cookie, связанные с указанным URI. |
 | [GetCookies](./getcookies/)(System::SharedPtr\<Uri\>) | Возвращает коллекцию cookie, связанных с указанным URI. |
@@ -40,7 +40,7 @@ class CookieContainer : public System::Object
 | [IsLocalDomain](./islocaldomain/)(String) | Проверяет, является ли указанный домен localhost. |
 | [set_Capacity](./set_capacity/)(int32_t) | Устанавливает ёмкость коллекции. |
 | [set_MaxCookieSize](./set_maxcookiesize/)(int32_t) | Устанавливает максимальный размер cookie. |
-| [set_PerDomainCapacity](./set_perdomaincapacity/)(int32_t) | Устанавливает ёмкость коллекции на домен. |
+| [set_PerDomainCapacity](./set_perdomaincapacity/)(int32_t) | Устанавливает ёмкость коллекции для каждого домена. |
 | [SetCookies](./setcookies/)(System::SharedPtr\<Uri\>, String) | Копирует cookie из указанного заголовка в коллекцию и связывает их с указанным URI. |
 ## Поля
 
@@ -48,7 +48,7 @@ class CookieContainer : public System::Object
 | --- | --- |
 | static [DefaultCookieLengthLimit](./defaultcookielengthlimit/) | Максимальный размер cookie. |
 | static [DefaultCookieLimit](./defaultcookielimit/) | Информация RTTI. |
-| static [DefaultPerDomainCookieLimit](./defaultperdomaincookielimit/) | Максимальное количество элементов коллекции на домен. |
+| static [DefaultPerDomainCookieLimit](./defaultperdomaincookielimit/) | Максимальное количество элементов коллекции для каждого домена. |
 ## См. также
 
 * Class [Object](../../system/object/)

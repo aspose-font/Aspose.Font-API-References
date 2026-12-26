@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::AllKeys метод"
+title: "Метод System::Net::WebHeaderCollection::AllKeys"
 linktitle: "AllKeys"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::AllKeys метод. Возвращает коллекцию имён заголовков, хранящихся в коллекции, в C++."
+description: "Метод System::Net::WebHeaderCollection::AllKeys. Возвращает коллекцию имён заголовков, хранящихся в коллекции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/webheadercollection/allkeys/

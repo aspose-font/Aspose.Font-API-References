@@ -1,10 +1,10 @@
 ---
-title: "System::UriShim class"
+title: "System::UriShim класс"
 linktitle: "UriShim"
 second_title: "Aspose.Font для C++"
-description: "System::UriShim class. Сервисный класс в C++."
+description: "System::UriShim класс. Сервисный класс в C++."
 type: docs
-weight: 7000
+weight: 7900
 url: /ru/cpp/system/urishim/
 ---
 ## UriShim class

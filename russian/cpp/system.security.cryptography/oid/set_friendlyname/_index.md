@@ -19,7 +19,7 @@ void System::Security::Cryptography::Oid::set_FriendlyName(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Удобочитаемое имя объекта. |
+| value | const String\& | Удобочитаемое имя объекта. |
 
 ## См. также
 

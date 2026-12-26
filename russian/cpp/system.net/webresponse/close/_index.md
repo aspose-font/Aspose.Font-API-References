@@ -1,5 +1,5 @@
 ---
-title: "System::Net::WebResponse::Close метод"
+title: "Метод System::Net::WebResponse::Close"
 linktitle: "Close"
 second_title: "Aspose.Font для C++"
 description: "System::Net::WebResponse::Close метод. Закрывает поток ответа в C++."

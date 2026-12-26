@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebRequest::get_UseDefaultCredentials method"
+title: "System::Net::HttpWebRequest::get_UseDefaultCredentials метод"
 linktitle: "get_UseDefaultCredentials"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebRequest::get_UseDefaultCredentials method. Получает значение, указывающее, равно ли свойство ''Credential'' свойству ''DefaultCredentials'' в C++."
+description: "System::Net::HttpWebRequest::get_UseDefaultCredentials метод. Получает значение, указывающее, равен ли параметр ''Credential'' параметру ''DefaultCredentials'' в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.net/httpwebrequest/get_usedefaultcredentials/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_usedefaultcredentials/
 ## HttpWebRequest::get_UseDefaultCredentials method
 
 
-Получает значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Возвращает значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ```cpp
 bool System::Net::HttpWebRequest::get_UseDefaultCredentials() override
@@ -19,7 +19,7 @@ bool System::Net::HttpWebRequest::get_UseDefaultCredentials() override
 
 ### ReturnValue
 
-Значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ## См. также
 

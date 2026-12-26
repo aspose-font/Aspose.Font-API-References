@@ -19,7 +19,7 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | TimeSpan | Смещение UTC. |
+| смещение | TimeSpan | UTC-смещение. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTimeOffset System::DateTimeOffset::ToOffset(TimeSpan offset) const
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

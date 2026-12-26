@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequest/get_cachepolicy/
 ## WebRequest::get_CachePolicy method
 
 
-Получает политику кэша.
+Получает политику кэширования.
 
 ```cpp
 virtual System::SharedPtr<System::Net::Cache::RequestCachePolicy> System::Net::WebRequest::get_CachePolicy()

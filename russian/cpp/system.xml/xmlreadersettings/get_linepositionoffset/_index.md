@@ -19,7 +19,7 @@ int32_t System::Xml::XmlReaderSettings::get_LinePositionOffset()
 
 ### ReturnValue
 
-Смещение позиции строки. По умолчанию равно 0.
+Смещение позиции строки. По умолчанию 0.
 
 ## См. также
 

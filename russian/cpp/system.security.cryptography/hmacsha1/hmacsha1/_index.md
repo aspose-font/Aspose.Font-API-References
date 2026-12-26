@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HMACSHA1::HMACSHA1 конструктор"
+title: "Конструктор System::Security::Cryptography::HMACSHA1::HMACSHA1"
 linktitle: "HMACSHA1"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HMACSHA1::HMACSHA1 конструктор. Конструктор на C++."
+description: "Конструктор System::Security::Cryptography::HMACSHA1::HMACSHA1. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/hmacsha1/hmacsha1/
@@ -19,7 +19,7 @@ System::Security::Cryptography::HMACSHA1::HMACSHA1(const System::ArrayPtr<uint8_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const System::ArrayPtr\<uint8_t\>\& | Ключ хешера. |
+| key | const System::ArrayPtr\<uint8_t\>\& | Ключ хешера. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey метод"
+title: "Метод System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey"
 linktitle: "SetKey"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey метод. Устанавливает значение ключа. Не реализовано в C++."
+description: "Метод System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKey. Устанавливает значение ключа. Не реализовано в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/setkey/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RSAPKCS1SignatureDeformatter::SetKe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | System::SharedPtr\<AsymmetricAlgorithm\> | Алгоритм, из которого извлекается ключ. |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | Алгоритм, из которого извлекается ключ. |
 
 ## См. также
 

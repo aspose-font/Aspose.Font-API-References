@@ -19,7 +19,7 @@ XmlSchemaUse System::Xml::Schema::XmlSchemaAttribute::get_Use()
 
 ### ReturnValue
 
-Одно из следующих значений: None, Prohibited, Optional или Required. Значение по умолчанию — Optional. Optional.
+Одно из следующих значений: None, Prohibited, Optional или Required. По умолчанию — Optional. Необязательно.
 
 ## См. также
 

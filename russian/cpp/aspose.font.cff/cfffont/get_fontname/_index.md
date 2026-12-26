@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontName метод"
+title: "метод Aspose::Font::Cff::CffFont::get_FontName"
 linktitle: "get_FontName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_FontName метод. Получает имя гарнитуры шрифта в C++."
+description: "метод Aspose::Font::Cff::CffFont::get_FontName. Получает название гарнитуры шрифта в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.cff/cfffont/get_fontname/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cff/cfffont/get_fontname/
 ## CffFont::get_FontName method
 
 
-Получает имя гарнитуры [Font](../../../aspose.font/font/).
+Получает название гарнитуры [Font](../../../aspose.font/font/).
 
 ```cpp
 System::String Aspose::Font::Cff::CffFont::get_FontName() override

@@ -1,8 +1,8 @@
 ---
-title: "Конструктор HashSet класса System::Collections::Generic::HashSet"
+title: "Конструктор System::Collections::Generic::HashSet::HashSet"
 linktitle: "HashSet"
 second_title: "Aspose.Font для C++"
-description: "Конструктор HashSet класса System::Collections::Generic::HashSet. Информация RTTI в C++."
+description: "Конструктор System::Collections::Generic::HashSet::HashSet. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/hashset/hashset/
@@ -28,7 +28,7 @@ System::Collections::Generic::HashSet<T>::HashSet()
 ## HashSet::HashSet(const SharedPtr\<IEnumerable\<T\>\>\&) constructor
 
 
-Создаёт hashset на основе перечислимых значений.
+Создаёт HashSet на основе перечислимых значений.
 
 ```cpp
 System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEnumerable<T>> &items)
@@ -44,7 +44,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEnumerable<T>
 ## HashSet::HashSet(const SharedPtr\<IEqualityComparer\<T\>\>\&) constructor
 
 
-Создаёт пустое множество, использующее указанный компаратор равенства.
+Создаёт пустой набор, использующий указанный компаратор равенства.
 
 ```cpp
 System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityComparer<T>> &comparer)
@@ -65,7 +65,7 @@ System::Collections::Generic::HashSet<T>::HashSet(const SharedPtr<IEqualityCompa
 ## HashSet::HashSet(int) constructor
 
 
-Создаёт пустое множество с указанной ёмкостью.
+Создаёт пустой набор с указанной ёмкостью.
 
 ```cpp
 System::Collections::Generic::HashSet<T>::HashSet(int capacity)

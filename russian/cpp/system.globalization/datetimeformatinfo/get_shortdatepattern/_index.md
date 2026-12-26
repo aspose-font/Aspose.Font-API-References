@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_shortdatepattern/
 ## DateTimeFormatInfo::get_ShortDatePattern method
 
 
-Получает шаблон короткой даты.
+Получает короткий шаблон даты.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_ShortDatePattern() const

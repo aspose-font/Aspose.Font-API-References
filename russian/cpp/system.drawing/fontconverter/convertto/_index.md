@@ -21,7 +21,7 @@ System::SharedPtr<System::Object> System::Drawing::FontConverter::ConvertTo(cons
 | --- | --- | --- |
 | context | const System::SharedPtr\<ComponentModel::ITypeDescriptorContext\>\& | [Object](../../../system/object/) информация о контексте преобразования. |
 | культура | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Культура, используемая при преобразовании объектов. |
-| значение | const System::SharedPtr\<System::Object\>\& | Объект для преобразования. |
+| value | const System::SharedPtr\<System::Object\>\& | Объект для преобразования. |
 | destinationType | const System::TypeInfo\& | Тип для преобразования. |
 
 ### ReturnValue

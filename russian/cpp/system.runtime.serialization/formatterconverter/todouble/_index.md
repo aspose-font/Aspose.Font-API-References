@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/todouble/
 ## FormatterConverter::ToDouble method
 
 
-Преобразует значение в double.
+Преобразует значение в тип double.
 
 ```cpp
 double System::Runtime::Serialization::FormatterConverter::ToDouble(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ double System::Runtime::Serialization::FormatterConverter::ToDouble(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ double System::Runtime::Serialization::FormatterConverter::ToDouble(System::Shar
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

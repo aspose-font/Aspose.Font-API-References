@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+= метод"
+title: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+="
 linktitle: "operator+="
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+= метод. Добавляет указанный делегат в коллекцию в C++."
+description: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator+=. Добавляет указанный делегат в коллекцию в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator+=/

@@ -2,7 +2,7 @@
 title: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer метод"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font для C++"
-description: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer метод. Создаёт резервный буфер в C++."
+description: "System::Text::EncoderExceptionFallback::CreateFallbackBuffer метод. Создает буфер отката в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.text/encoderexceptionfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderexceptionfallback/createfallbackbuffer/
 ## EncoderExceptionFallback::CreateFallbackBuffer method
 
 
-Создаёт буфер отката.
+Создаёт буфер резервного копирования.
 
 ```cpp
 virtual EncoderFallbackBufferPtr System::Text::EncoderExceptionFallback::CreateFallbackBuffer() override
@@ -19,7 +19,7 @@ virtual EncoderFallbackBufferPtr System::Text::EncoderExceptionFallback::CreateF
 
 ### ReturnValue
 
-Новый объект резервного буфера.
+Новый созданный объект резервного буфера.
 
 ## См. также
 

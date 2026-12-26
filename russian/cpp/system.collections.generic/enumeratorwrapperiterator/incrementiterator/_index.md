@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator"
+title: "System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator метод"
 linktitle: "IncrementIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator. Перемещает итератор на один шаг вперёд. Необходимо обновить m_is_end и m_pointer в C++."
+description: "System::Collections::Generic::EnumeratorWrapperIterator::IncrementIterator метод. Перемещает итератор на один шаг вперёд. Необходимо обновить m_is_end и m_pointer в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.generic/enumeratorwrapperiterator/incrementiterator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/enumeratorwrapperiterator/incrementitera
 ## EnumeratorWrapperIterator::IncrementIterator method
 
 
-Перемещает итератор на шаг вперёд. Должен обновлять m_is_end и m_pointer.
+Перемещает итератор на один шаг вперёд. Должен обновлять m_is_end и m_pointer.
 
 ```cpp
 void System::Collections::Generic::EnumeratorWrapperIterator<Element>::IncrementIterator() override

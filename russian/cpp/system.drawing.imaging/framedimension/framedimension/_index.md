@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Drawing::Imaging::FrameDimension::FrameDimension"
+title: "System::Drawing::Imaging::FrameDimension::FrameDimension конструктор"
 linktitle: "FrameDimension"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Drawing::Imaging::FrameDimension::FrameDimension. Создаёт новый объект FrameDimension и инициализирует его указанным GUID в C++."
+description: "System::Drawing::Imaging::FrameDimension::FrameDimension конструктор. Создаёт новый объект FrameDimension и инициализирует его указанным GUID в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/framedimension/framedimension/
@@ -19,7 +19,7 @@ System::Drawing::Imaging::FrameDimension::FrameDimension(const System::Guid &gui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| guid | const System::Guid\& | GUID, который будет связан с создаваемым объектом |
+| GUID | const System::Guid\& | GUID, который будет связан с создаваемым объектом |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::ListImpl::Insert метод"
-linktitle: "Вставить"
+title: "Метод System::Collections::CollectionBase::ListImpl::Insert"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::ListImpl::Insert method. Вставляет элемент в коллекцию по указанному индексу в C++."
+description: "Метод System::Collections::CollectionBase::ListImpl::Insert. Вставляет элемент в коллекцию по указанному индексу в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections/collectionbase/listimpl/insert/
@@ -19,8 +19,8 @@ void System::Collections::CollectionBase<T>::ListImpl::Insert(int32_t index, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int32_t | Нулевой индекс, по которому следует вставить **value**. |
-| значение | const T\& | Элемент для вставки. |
+| индекс | int32_t | Индекс, начинающийся с нуля, в котором должно быть вставлено **value**. |
+| value | const T\& | Элемент для вставки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ResultValueTask::get_IsCompleted"
+title: "System::Threading::Tasks::ResultValueTask::get_IsCompleted метод"
 linktitle: "get_IsCompleted"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ResultValueTask::get_IsCompleted. Возвращает значение, указывающее, завершилась ли задача в C++."
+description: "System::Threading::Tasks::ResultValueTask::get_IsCompleted метод. Возвращает значение, указывающее, завершилась ли задача в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading.tasks/resultvaluetask/get_iscompleted/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::get_IsCompleted() const
 
 ### ReturnValue
 
-bool True, если базовая задача завершилась или содержит прямой результат; иначе false.
+bool True если базовая задача завершилась или содержит прямой результат; иначе false.
 
 ## См. также
 

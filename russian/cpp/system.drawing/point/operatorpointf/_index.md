@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Point::operator PointF метод"
-linktitle: "оператор PointF"
+linktitle: "operator PointF"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Point::operator PointF метод. Создаёт экземпляр объекта PointF и инициализирует его значениями координат X и Y текущего объекта Point в C++."
 type: docs

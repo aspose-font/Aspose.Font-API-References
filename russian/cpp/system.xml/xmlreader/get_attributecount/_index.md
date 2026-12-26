@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_AttributeCount метод"
+title: "Метод System::Xml::XmlReader::get_AttributeCount"
 linktitle: "get_AttributeCount"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::get_AttributeCount метод. При переопределении в производном классе возвращает количество атрибутов в текущем узле в C++."
+description: "Метод System::Xml::XmlReader::get_AttributeCount. При переопределении в производном классе получает количество атрибутов в текущем узле в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlreader/get_attributecount/

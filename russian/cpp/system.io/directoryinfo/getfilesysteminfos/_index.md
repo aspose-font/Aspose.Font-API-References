@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::GetFileSystemInfos method"
+title: "System::IO::DirectoryInfo::GetFileSystemInfos метод"
 linktitle: "GetFileSystemInfos"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::GetFileSystemInfos method. Возвращает массив, содержащий разделяемые указатели на объекты FileSystemInfo, представляющие все файлы и каталоги, расположенные в каталоге, представляемом текущим объектом, в C++."
+description: "System::IO::DirectoryInfo::GetFileSystemInfos метод. Возвращает массив, содержащий умные указатели на объекты FileSystemInfo, представляющие все файлы и каталоги, расположенные в каталоге, представляемом текущим объектом, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.io/directoryinfo/getfilesysteminfos/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/getfilesysteminfos/
 ## DirectoryInfo::GetFileSystemInfos() method
 
 
-Возвращает массив, содержащий разделяемые указатели на объекты [FileSystemInfo](../../filesysteminfo/), представляющие все файлы и каталоги, расположенные в каталоге, представляемом текущим объектом.
+Возвращает массив, содержащий умные указатели на объекты [FileSystemInfo](../../filesysteminfo/), представляющие все файлы и каталоги, расположенные в каталоге, представляемом текущим объектом.
 
 ```cpp
 ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos()
@@ -62,7 +62,7 @@ ArrayPtr<FileSystemInfoPtr> System::IO::DirectoryInfo::GetFileSystemInfos(const 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | searchPattern | const String\& | Шаблон имени файлов и каталогов для поиска |
-| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представленном текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представленный текущим объектом |
+| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представляемом текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представляемый текущим объектом |
 
 ### ReturnValue
 

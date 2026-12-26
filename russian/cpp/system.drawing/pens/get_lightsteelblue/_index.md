@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_LightSteelBlue метод"
 linktitle: "get_LightSteelBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_LightSteelBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFB0C4DE в C++."
+description: "System::Drawing::Pens::get_LightSteelBlue метод. Возвращает объект Pen шириной 1 и у которого цвет ARGB в шестнадцатеричной нотации имеет значение #FFB0C4DE в C++."
 type: docs
 weight: 7500
 url: /ru/cpp/system.drawing/pens/get_lightsteelblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_lightsteelblue/
 ## Pens::get_LightSteelBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFB0C4DE.
+Возвращает объект [Pen](../../pen/) шириной 1 и у которого цвет ARGB в шестнадцатеричной нотации имеет значение #FFB0C4DE.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightSteelBlue()

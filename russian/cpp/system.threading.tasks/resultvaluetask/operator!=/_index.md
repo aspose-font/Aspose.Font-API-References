@@ -19,15 +19,14 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator!=(const ResultValueT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const ResultValueTask\& | Другой [ResultValueTask](../) для сравнения с этим экземпляром. |
+| other | const ResultValueTask\& | Другой [ResultValueTask](../), с которым сравнивается этот экземпляр. |
 
 ### ReturnValue
 
-bool True если экземпляры не равны; иначе false.
+bool True, если экземпляры не равны; иначе — false.
 
 ## См. также
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

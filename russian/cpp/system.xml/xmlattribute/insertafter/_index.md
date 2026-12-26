@@ -20,11 +20,11 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::InsertAfter(SharedPtr<XmlNode> new
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | newChild | SharedPtr\<XmlNode\> | Узел [XmlNode](../../xmlnode/) для вставки. |
-| refChild | SharedPtr\<XmlNode\> | Элемент [XmlNode](../../xmlnode/), являющийся узлом‑ссылкой. **newChild** размещается после **refChild**. |
+| refChild | SharedPtr\<XmlNode\> | Узел [XmlNode](../../xmlnode/), который является узлом‑ссылкой. **newChild** размещается после **refChild**. |
 
 ### ReturnValue
 
-Вставленный узел [XmlNode](../../xmlnode/).
+Вставленный [XmlNode](../../xmlnode/).
 
 ## См. также
 

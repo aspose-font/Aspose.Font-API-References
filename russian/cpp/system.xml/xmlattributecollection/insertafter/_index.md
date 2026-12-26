@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttributeCollection::InsertAfter метод"
+title: "System::Xml::XmlAttributeCollection::InsertAfter method"
 linktitle: "InsertAfter"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlAttributeCollection::InsertAfter метод. Вставляет указанный атрибут сразу после указанного эталонного атрибута в C++."
+description: "System::Xml::XmlAttributeCollection::InsertAfter method. Вставляет указанный атрибут сразу после указанного атрибута‑ссылки в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlattributecollection/insertafter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattributecollection/insertafter/
 ## XmlAttributeCollection::InsertAfter method
 
 
-Вставляет указанный атрибут сразу после указанного атрибута‑ссылки.
+Вставляет указанный атрибут сразу после указанного атрибут‑ссылки.
 
 ```cpp
 SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertAfter(const SharedPtr<XmlAttribute> &newNode, const SharedPtr<XmlAttribute> &refNode)
@@ -20,7 +20,7 @@ SharedPtr<XmlAttribute> System::Xml::XmlAttributeCollection::InsertAfter(const S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | newNode | const SharedPtr\<XmlAttribute\>\& | Атрибут для вставки. |
-| refNode | const SharedPtr\<XmlAttribute\>\& | Эталонный атрибут. **newNode** размещается после **refNode**. |
+| refNode | const SharedPtr\<XmlAttribute\>\& | Ссылка‑атрибут. **newNode** размещается после **refNode**. |
 
 ### ReturnValue
 

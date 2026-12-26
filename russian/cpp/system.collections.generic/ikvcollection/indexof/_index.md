@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/ikvcollection/indexof/
 ## IKVCollection::IndexOf method
 
 
-Возвращает индекс элемента в контейнере.
+Получает индекс элемента в контейнере.
 
 ```cpp
 virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &item) const override
@@ -19,11 +19,11 @@ virtual int System::Collections::Generic::IKVCollection<T>::IndexOf(const T &ite
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс элемента в контейнере.
+[Index](../../../system/index/) of item in container.
 
 ## См. также
 

@@ -2,9 +2,9 @@
 title: "Класс System::Text::DecoderExceptionFallbackBuffer"
 linktitle: "DecoderExceptionFallbackBuffer"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderExceptionFallbackBuffer класс. Буфер для стратегии отката декодирования, бросающей исключения. На самом деле ничего не хранит, а бросает исключение. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Text::DecoderExceptionFallbackBuffer. Буфер для стратегии fallback декодирования, бросающей исключения. На самом деле ничего не хранит, а вместо этого бросает исключения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 400
+weight: 500
 url: /ru/cpp/system.text/decoderexceptionfallbackbuffer/
 ---
 ## DecoderExceptionFallbackBuffer class
@@ -22,9 +22,9 @@ class DecoderExceptionFallbackBuffer : public System::Text::DecoderFallbackBuffe
 | --- | --- |
 | [DecoderExceptionFallbackBuffer](./decoderexceptionfallbackbuffer/)() | Конструктор. |
 | [Fallback](./fallback/)(ArrayPtr\<uint8_t\>, int) override | Обрабатывает сбой декодирования. |
-| [get_Remaining](./get_remaining/)() const override | Возвращает количество оставшихся символов. |
-| [GetNextChar](./getnextchar/)() override | Получает следующий доступный символ. |
-| [MovePrevious](./moveprevious/)() override | Переходит к предыдущему символу. |
+| [get_Remaining](./get_remaining/)() const override | Получает количество оставшихся символов. |
+| [GetNextChar](./getnextchar/)() override | Возвращает следующий доступный символ. |
+| [MovePrevious](./moveprevious/)() override | Перемещается к предыдущему символу. |
 ## См. также
 
 * Class [DecoderFallbackBuffer](../decoderfallbackbuffer/)

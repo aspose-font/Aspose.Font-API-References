@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlParserContext::set_Encoding"
+title: "System::Xml::XmlParserContext::set_Encoding method"
 linktitle: "set_Encoding"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlParserContext::set_Encoding. Устанавливает тип кодировки в C++."
+description: "System::Xml::XmlParserContext::set_Encoding method. Устанавливает тип кодировки в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml/xmlparsercontext/set_encoding/
@@ -19,7 +19,7 @@ void System::Xml::XmlParserContext::set_Encoding(const SharedPtr<System::Text::E
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::Text::Encoding\>\& | Значение для установки. |
+| value | const SharedPtr\<System::Text::Encoding\>\& | Значение для установки. |
 
 ## См. также
 

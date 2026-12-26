@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult конструктор"
+title: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult constructor"
 linktitle: "ParallelLoopResult"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult конструктор. Создаёт ParallelLoopResult в C++."
+description: "System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult constructor. Создает объект ParallelLoopResult в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/parallelloopresult/parallelloopresult/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/parallelloopresult/parallelloopresult/
 ## ParallelLoopResult::ParallelLoopResult constructor
 
 
-Создаёт [ParallelLoopResult](../).
+Создает [ParallelLoopResult](../).
 
 ```cpp
 System::Threading::Tasks::ParallelLoopResult::ParallelLoopResult()

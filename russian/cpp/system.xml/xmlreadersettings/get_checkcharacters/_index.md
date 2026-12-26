@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::get_CheckCharacters метод"
+title: "Метод System::Xml::XmlReaderSettings::get_CheckCharacters"
 linktitle: "get_CheckCharacters"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::get_CheckCharacters метод. Возвращает значение, указывающее, выполнять ли проверку символов в C++."
+description: "Метод System::Xml::XmlReaderSettings::get_CheckCharacters. Возвращает значение, указывающее, следует ли выполнять проверку символов в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlreadersettings/get_checkcharacters/

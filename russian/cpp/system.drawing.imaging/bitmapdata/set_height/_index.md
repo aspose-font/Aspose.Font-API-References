@@ -19,7 +19,7 @@ void System::Drawing::Imaging::BitmapData::set_Height(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для установки |
+| value | int | Значение для установки |
 
 ## См. также
 

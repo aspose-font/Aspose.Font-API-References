@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffEncoding::GidToUnicode метод"
+title: "Метод Aspose::Font::Cff::CffEncoding::GidToUnicode"
 linktitle: "GidToUnicode"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffEncoding::GidToUnicode метод. Декодирует Gid в Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа CFF Font может быть экземпляром класса (GlyphStringId) или класса (GlyphUInt32Id) в C++."
+description: "Метод Aspose::Font::Cff::CffEncoding::GidToUnicode. Декодирует Gid в Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа CFF Font может быть экземпляром класса (GlyphStringId) или класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.cff/cffencoding/gidtounicode/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.cff/cffencoding/gidtounicode/
 Декодирует Gid в Unicode. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. Идентификатор глифа CFF [Font](../../../aspose.font/font/) может быть экземпляром класса ([GlyphStringId](../)) или класса ([GlyphUInt32Id](../)).
 
 ```cpp
-uint32_t Aspose::Font::Cff::CffEncoding::GidToUnicode(System::SharedPtr<Glyphs::GlyphId> gid) override
+uint32_t Aspose::Font::Cff::CffEncoding::GidToUnicode(const System::SharedPtr<Glyphs::GlyphId> &gid) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| gid | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа символа для декодирования. |
+| gid | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа символа для декодирования. |
 
 ### ReturnValue
 

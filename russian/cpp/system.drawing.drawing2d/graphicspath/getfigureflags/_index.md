@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/getfigureflags/
 ## GraphicsPath::GetFigureFlags method
 
 
-Возвращает значение, представляющее побитовое сочетание значений Detail::FigureType, указывающее, какие типы фигур содержатся в пути, представленном текущим объектом.
+Возвращает значение, представляющее побитовое сочетание значений Detail::FigureType, которое указывает, какие типы фигур содержатся в пути, представляемом текущим объектом.
 
 ```cpp
 Detail::FigureType System::Drawing::Drawing2D::GraphicsPath::GetFigureFlags()

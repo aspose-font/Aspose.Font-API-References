@@ -4,7 +4,7 @@ linktitle: "LINQ_Count"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::Generic::IEnumerable::LINQ_Count. Возвращает количество элементов в последовательности (вычисленное прямым подсчётом) в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system.collections.generic/ienumerable/linq_count/
 ---
 ## IEnumerable::LINQ_Count() method
@@ -29,7 +29,7 @@ int System::Collections::Generic::IEnumerable<T>::LINQ_Count()
 ## IEnumerable::LINQ_Count(const Func\<T, bool\>\&) method
 
 
-Возвращает количество элементов в последовательности, которые удовлетворяют указанному условию.
+Возвращает количество элементов в последовательности, удовлетворяющих указанному условию.
 
 ```cpp
 int System::Collections::Generic::IEnumerable<T>::LINQ_Count(const Func<T, bool> &predicate)
@@ -38,7 +38,7 @@ int System::Collections::Generic::IEnumerable<T>::LINQ_Count(const Func<T, bool>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| предикат | const Func\\<T, bool\\>\\& | Функция для проверки каждого элемента на соответствие условию. |
+| предикат | const Func\<T, bool\>\& | Функция для проверки каждого элемента на условие. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs метод"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs method"
 linktitle: "set_MaxOccurs"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs метод. Устанавливает максимальное количество раз, которое частица может встречаться в C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs method. Устанавливает максимальное количество раз, которое может возникать частица в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemaparticle/set_maxoccurs/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaparticle/set_maxoccurs/
 ## XmlSchemaParticle::set_MaxOccurs method
 
 
-Устанавливает максимальное количество повторений частицы.
+Устанавливает максимальное количество раз, которое может возникнуть частица.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs(Decimal value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MaxOccurs(Decimal value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Decimal | Значение для установки. |
+| value | Decimal | Значение для установки. |
 
 ## См. также
 

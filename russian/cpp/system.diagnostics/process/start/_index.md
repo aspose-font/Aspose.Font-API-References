@@ -1,6 +1,6 @@
 ---
 title: "System::Diagnostics::Process::Start метод"
-linktitle: "Запуск"
+linktitle: "Start"
 second_title: "Aspose.Font для C++"
 description: "System::Diagnostics::Process::Start метод. Запускает процесс с предопределёнными параметрами в C++."
 type: docs

@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Byte::MinValue"
+title: "System::Byte::MinValue поле"
 linktitle: "MinValue"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Byte::MinValue. Наименьшее возможное значение в C++."
+description: "System::Byte::MinValue поле. Наименьшее возможное значение в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/byte/minvalue/

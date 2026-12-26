@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_DarkCyan метод"
 linktitle: "get_DarkCyan"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_DarkCyan метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF008B8B в C++."
+description: "System::Drawing::Color::get_DarkCyan метод. Возвращает цвет, у которого значение ARGB в шестнадцатеричной нотации #FF008B8B, в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system.drawing/color/get_darkcyan/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_DarkCyan()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

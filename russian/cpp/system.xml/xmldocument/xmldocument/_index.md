@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocument::XmlDocument конструктор"
+title: "Конструктор System::Xml::XmlDocument::XmlDocument"
 linktitle: "XmlDocument"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::XmlDocument конструктор. Инициализирует новый экземпляр класса XmlDocument в C++."
+description: "Конструктор System::Xml::XmlDocument::XmlDocument. Инициализирует новый экземпляр класса XmlDocument в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmldocument/xmldocument/
@@ -33,7 +33,7 @@ System::Xml::XmlDocument::XmlDocument(const SharedPtr<XmlNameTable> &nt)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nt | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 

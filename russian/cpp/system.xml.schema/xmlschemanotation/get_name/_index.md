@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaNotation::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaNotation::get_Name метод. Возвращает имя нотации в C++."
+description: "System::Xml::Schema::XmlSchemaNotation::get_Name метод. Возвращает имя обозначения в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemanotation/get_name/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemanotation/get_name/
 ## XmlSchemaNotation::get_Name method
 
 
-Возвращает имя notation.
+Возвращает имя нотации.
 
 ```cpp
 String System::Xml::Schema::XmlSchemaNotation::get_Name()

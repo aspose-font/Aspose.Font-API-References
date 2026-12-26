@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpParseResult перечисление"
+title: "System::Net::Http::HttpParseResult enum"
 linktitle: "HttpParseResult"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpParseResult перечисление. Указывает результат разбора в C++."
+description: "System::Net::Http::HttpParseResult enum. Указывает результат разбора в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.http/httpparseresult/
@@ -20,9 +20,9 @@ enum class HttpParseResult
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Разобран | 0 | Разбор выполнен успешно. |
-| НеРазобран | 1 | Строка для разбора начинается с недопустимого символа. |
-| НеверныйФормат | 2 | Строка для разбора имеет неверный формат. |
+| Parsed | 0 | Разбор выполнен успешно. |
+| NotParsed | 1 | Строка для разбора начинается с недопустимого символа. |
+| InvalidFormat | 2 | Строка для разбора имеет недопустимый формат. |
 
 ## См. также
 

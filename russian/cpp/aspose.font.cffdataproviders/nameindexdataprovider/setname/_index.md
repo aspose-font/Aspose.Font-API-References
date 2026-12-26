@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName метод"
+title: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName"
 linktitle: "SetName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName метод. Устанавливает имя шрифта по указанному индексу в C++."
+description: "метод Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName. Устанавливает имя шрифта по указанному индексу в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.cffdataproviders/nameindexdataprovider/setname/
 Устанавливает имя шрифта по указанному индексу.
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(System::String name, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::NameIndexDataProvider::SetName(const System::String &name, int32_t index)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | System::String | [Font](../../../aspose.font/font/) имя |
+| name | const System::String\& | [Font](../../../aspose.font/font/) имя |
 | index | int32_t | [Font](../../../aspose.font/font/) индекс |
 
 ## См. также

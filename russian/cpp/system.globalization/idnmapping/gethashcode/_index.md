@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::IdnMapping::GetHashCode. Получает хеш‑код для текущего объекта IdnMapping в C++."
+description: "System::Globalization::IdnMapping::GetHashCode метод. Получает хеш-код текущего объекта IdnMapping в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/idnmapping/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/idnmapping/gethashcode/
 ## IdnMapping::GetHashCode method
 
 
-Получает хеш‑код для текущего объекта [IdnMapping](../).
+Получает хеш-код текущего объекта [IdnMapping](../).
 
 ```cpp
 int System::Globalization::IdnMapping::GetHashCode() const override
@@ -19,7 +19,7 @@ int System::Globalization::IdnMapping::GetHashCode() const override
 
 ### ReturnValue
 
-32-битный знаковый целочисленный хеш-код.
+32‑битный знаковый целочисленный хеш‑код.
 
 ## См. также
 

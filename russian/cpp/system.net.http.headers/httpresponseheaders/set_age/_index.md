@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_Age(Nullable<TimeSpan>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<TimeSpan\> | Значение, которое должно быть установлено. |
+| value | Nullable\<TimeSpan\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

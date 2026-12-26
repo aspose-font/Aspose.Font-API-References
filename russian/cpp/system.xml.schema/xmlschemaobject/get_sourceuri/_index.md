@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri метод"
+title: "System::Xml::Schema::XmlSchemaObject::get_SourceUri method"
 linktitle: "get_SourceUri"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri метод. Возвращает расположение источника для файла, загрузившего схему в C++."
+description: "System::Xml::Schema::XmlSchemaObject::get_SourceUri method. Возвращает расположение источника для файла, загрузившего схему, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemaobject/get_sourceuri/

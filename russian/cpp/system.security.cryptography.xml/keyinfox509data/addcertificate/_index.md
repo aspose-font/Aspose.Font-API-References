@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::KeyInfoX509Data::AddCertificate метод"
+title: "Метод System::Security::Cryptography::Xml::KeyInfoX509Data::AddCertificate"
 linktitle: "AddCertificate"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод AddCertificate класса System::Security::Cryptography::Xml::KeyInfoX509Data в C++."

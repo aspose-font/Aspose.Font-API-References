@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_Removable метод"
 linktitle: "get_Removable"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_Removable метод. Возвращает флаг, указывающий, может ли ключ быть удалён из контейнера в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Removable метод. Получает флаг, указывающий, может ли ключ быть удалён из контейнера в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_removable/

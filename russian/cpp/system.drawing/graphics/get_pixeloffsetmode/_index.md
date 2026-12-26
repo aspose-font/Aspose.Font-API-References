@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_PixelOffsetMode метод"
 linktitle: "get_PixelOffsetMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::get_PixelOffsetMode метод. Возвращает значение, указывающее, как пиксели смещаются при отрисовке на поверхности, представленной текущим объектом, в C++."
+description: "System::Drawing::Graphics::get_PixelOffsetMode метод. Возвращает значение, которое указывает, как пиксели смещаются при рендеринге на поверхности, представленной текущим объектом в C++."
 type: docs
 weight: 5200
 url: /ru/cpp/system.drawing/graphics/get_pixeloffsetmode/

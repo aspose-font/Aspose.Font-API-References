@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_Indentation метод"
 linktitle: "get_Indentation"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::get_Indentation метод. Возвращает, сколько IndentChars записывать для каждого уровня иерархии, когда XmlTextWriter::set_Formatting установлен в Formatting::Indented в C++."
+description: "System::Xml::XmlTextWriter::get_Indentation метод. Возвращает количество IndentChars, которое записывается для каждого уровня иерархии, когда XmlTextWriter::set_Formatting установлен в Formatting::Indented в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmltextwriter/get_indentation/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/get_indentation/
 ## XmlTextWriter::get_Indentation method
 
 
-Возвращает, сколько IndentChars записывать для каждого уровня иерархии, когда [XmlTextWriter::set_Formatting](../set_formatting/) установлен в [Formatting::Indented](../../formatting/).
+Возвращает количество IndentChars, которое записывается для каждого уровня иерархии, когда [XmlTextWriter::set_Formatting](../set_formatting/) установлен в [Formatting::Indented](../../formatting/).
 
 ```cpp
 int32_t System::Xml::XmlTextWriter::get_Indentation()

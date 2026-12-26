@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName метод"
 linktitle: "GetIssuerName"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName метод. Получает имя удостоверяющего центра, выдавшего текущий сертификат, в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetIssuerName метод. Получает название удостоверяющего центра, выдавшего текущий сертификат, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getissuername/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::X509Certificates::X509Certificate
 
 ### ReturnValue
 
-Имя удостоверяющего центра.
+Название удостоверяющего центра.
 
 ## См. также
 

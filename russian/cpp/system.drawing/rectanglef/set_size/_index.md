@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::set_Size метод"
+title: "Метод System::Drawing::RectangleF::set_Size"
 linktitle: "set_Size"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::set_Size метод. Устанавливает ширину и высоту прямоугольника, представленного текущим объектом, в C++."
+description: "Метод System::Drawing::RectangleF::set_Size. Устанавливает ширину и высоту прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.drawing/rectanglef/set_size/
@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_Size(SizeF value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | SizeF | Экземпляр класса [SizeF](../../sizef/) , указывающий значения ширины и высоты для установки |
+| value | SizeF | Экземпляр класса [SizeF](../../sizef/) , задающий значения ширины и высоты |
 
 ## См. также
 

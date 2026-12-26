@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Serialization::XmlSerializerNamespaces::Add"
-linktitle: "Add"
+title: "System::Xml::Serialization::XmlSerializerNamespaces::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Serialization::XmlSerializerNamespaces::Add. Добавляет пару префикс‑и‑пространство имён к объекту Serialization::XmlSerializerNamespaces в C++."
+description: "System::Xml::Serialization::XmlSerializerNamespaces::Add метод. Добавляет пару префикс‑и‑пространство имён в объект Serialization::XmlSerializerNamespaces в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.serialization/xmlserializernamespaces/add/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.serialization/xmlserializernamespaces/add/
 ## XmlSerializerNamespaces::Add method
 
 
-Добавляет пару префикс‑и‑пространство имён к объекту [Serialization::XmlSerializerNamespaces](../).
+Добавляет пару префикс‑и‑пространство имён в объект [Serialization::XmlSerializerNamespaces](../).
 
 ```cpp
 void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &prefix, const String &ns)
@@ -19,7 +19,7 @@ void System::Xml::Serialization::XmlSerializerNamespaces::Add(const String &pref
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс, связанный с пространством имён XML. |
+| prefix | const String\& | Префикс, связанный с пространством имён XML. |
 | ns | const String\& | Пространство имён XML. |
 
 ## См. также

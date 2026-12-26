@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameter::set_Encoder метод"
+title: "Метод System::Drawing::Imaging::EncoderParameter::set_Encoder"
 linktitle: "set_Encoder"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::EncoderParameter::set_Encoder метод. Связывает указанный объект Encoder с текущим объектом EncoderParameter в C++."
+description: "Метод System::Drawing::Imaging::EncoderParameter::set_Encoder. Связывает указанный объект Encoder с текущим объектом EncoderParameter в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing.imaging/encoderparameter/set_encoder/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::EncoderParameter::set_Encoder(const EncoderPtr &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const EncoderPtr\& | Объект [Encoder](../../encoder/), который будет связан с текущим объектом [EncoderParameter](../) |
+| value | const EncoderPtr\& | Объект [Encoder](../../encoder/), который следует связать с текущим объектом [EncoderParameter](../) |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_Style метод"
+title: "Метод Aspose::Font::Cff::CffFont::get_Style"
 linktitle: "get_Style"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_Style метод. Получает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта в C++."
+description: "Метод Aspose::Font::Cff::CffFont::get_Style. Получает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/aspose.font.cff/cfffont/get_style/

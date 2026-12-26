@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroup::set_Particle метод"
+title: "System::Xml::Schema::XmlSchemaGroup::set_Particle method"
 linktitle: "set_Particle"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaGroup::set_Particle метод. Устанавливает один из классов XmlSchemaChoice, XmlSchemaAll или XmlSchemaSequence в C++."
+description: "System::Xml::Schema::XmlSchemaGroup::set_Particle method. Устанавливает один из классов XmlSchemaChoice, XmlSchemaAll или XmlSchemaSequence в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemagroup/set_particle/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaGroup::set_Particle(const SharedPtr<XmlSchema
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaGroupBase\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaGroupBase\>\& | Значение для установки. |
 
 ## См. также
 

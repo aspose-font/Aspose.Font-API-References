@@ -70,7 +70,7 @@ bool System::Drawing::Graphics::IsVisible(int32_t x, int32_t y, int32_t width, i
 ## Graphics::IsVisible(Point) method
 
 
-Определяет, содержится ли указанная точка в видимом регионе отсечения текущего объекта [Graphics](../).
+Определяет, находится ли указанная точка внутри видимой области отсечения текущего объекта [Graphics](../).
 
 ```cpp
 bool System::Drawing::Graphics::IsVisible(Point point)
@@ -83,7 +83,7 @@ bool System::Drawing::Graphics::IsVisible(Point point)
 
 ### ReturnValue
 
-Истина, если **point** содержится в видимом регионе отсечения текущего объекта [Graphics](../), иначе — ложь
+Истина, если **point** находится внутри видимой области отсечения текущего объекта [Graphics](../), иначе — ложь
 
 ## См. также
 

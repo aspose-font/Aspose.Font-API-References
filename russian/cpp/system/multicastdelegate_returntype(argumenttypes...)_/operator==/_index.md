@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator== метод"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator== метод. Определяет, являются ли два экземпляра MulticastDelegate — текущий объект и указанный объект — равными в C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::operator== метод. Определяет, равны ли два экземпляра MulticastDelegate — текущий объект и указанный объект — в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/operator==/

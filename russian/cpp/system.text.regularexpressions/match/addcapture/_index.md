@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Match::AddCapture метод"
+title: "Метод System::Text::RegularExpressions::Match::AddCapture"
 linktitle: "AddCapture"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Match::AddCapture метод. Добавляет захват в совпадение в C++."
+description: "Метод System::Text::RegularExpressions::Match::AddCapture. Добавляет захват в совпадение в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.text.regularexpressions/match/addcapture/
@@ -19,7 +19,7 @@ void System::Text::RegularExpressions::Match::AddCapture(const CapturePtr &item)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const CapturePtr\& | Элемент для добавления. |
+| item | const CapturePtr\& | Элемент для добавления. |
 
 ## См. также
 

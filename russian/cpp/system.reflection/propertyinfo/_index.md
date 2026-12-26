@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Reflection::PropertyInfo"
+title: "System::Reflection::PropertyInfo класс"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Reflection::PropertyInfo. Представляет информацию о свойстве в C++."
+description: "System::Reflection::PropertyInfo класс. Представляет информацию о свойстве в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.reflection/propertyinfo/
 ---
 ## PropertyInfo class
@@ -36,8 +36,8 @@ class PropertyInfo : public System::Reflection::MemberInfo
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) | Создаёт информацию о свойстве [Decimal](../../system/decimal/) из класса с const‑геттером. |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)()) | Создаёт информацию о булевом свойстве. |
 | [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(bool), bool(ClassType::*)() const) | Создаёт информацию о булевом свойстве из класса с const‑геттером. |
-| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) | Создаёт информацию о свойстве типа int64_t. |
-| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) | Создаёт информацию о свойстве типа int64_t из класса с const‑геттером. |
+| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) | Создаёт информацию о свойстве int64_t. |
+| [PropertyInfo](./propertyinfo/)(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) | Создает информацию о свойстве int64_t из класса с const‑геттером. |
 | [set_PropertyType](./set_propertytype/)(const TypeInfo\&) | Устанавливает тип этого свойства. |
 | [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>) | Устанавливает значение свойства в конкретный объект. |
 | [SetValue](./setvalue/)(System::SharedPtr\<System::Object\>, System::SharedPtr\<System::Object\>, System::ArrayPtr\<System::SharedPtr\<System::Object\>\>) | Устанавливает значение свойства в конкретный объект. |

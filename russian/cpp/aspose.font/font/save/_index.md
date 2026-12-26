@@ -1,25 +1,25 @@
 ---
-title: "Aspose::Font::Font::Save метод"
-linktitle: "Save"
+title: "Aspose::Font::Font::Save method"
+linktitle: "Сохранить"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Font::Save метод. Сохраняет шрифт в оригинальном формате в C++."
+description: "Aspose::Font::Font::Save method. Сохраняет Font в оригинальном формате в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/aspose.font/font/save/
 ---
-## Font::Save(System::SharedPtr\<System::IO::Stream\>) method
+## Font::Save(const System::SharedPtr\<System::IO::Stream\>\&) method
 
 
 Сохраняет [Font](../) в оригинальном формате.
 
 ```cpp
-void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) override
+void Aspose::Font::Font::Save(const System::SharedPtr<System::IO::Stream> &stream) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | System::SharedPtr\<System::IO::Stream\> | Поток для сохранения шрифта. |
+| поток | const System::SharedPtr\<System::IO::Stream\>\& | Поток для сохранения шрифта. |
 ## Примечания
 
 
@@ -32,19 +32,19 @@ void Aspose::Font::Font::Save(System::SharedPtr<System::IO::Stream> stream) over
 * Class [Font](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)
-## Font::Save(System::String) method
+## Font::Save(const System::String\&) method
 
 
 Сохраняет [Font](../) в оригинальном формате.
 
 ```cpp
-void Aspose::Font::Font::Save(System::String fileName) override
+void Aspose::Font::Font::Save(const System::String &fileName) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fileName | System::String | Файл для сохранения шрифта. |
+| fileName | const System::String\& | Файл для сохранения шрифта. |
 ## Примечания
 
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::get_Descender"
+title: "Aspose::Font::IFontMetrics::get_Descender method"
 linktitle: "get_Descender"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::get_Descender. Получает значение нижнего выносного знака шрифта в единицах шрифта в C++."
+description: "Aspose::Font::IFontMetrics::get_Descender method. Получает значение нижнего выносного знака шрифта в единицах шрифта в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/ifontmetrics/get_descender/

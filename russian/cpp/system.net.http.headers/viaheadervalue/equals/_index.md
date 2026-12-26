@@ -19,16 +19,15 @@ bool System::Net::Http::Headers::ViaHeaderValue::Equals(System::SharedPtr<Object
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с текущим объектом. |
+| obj | System::SharedPtr\<Object\> | [Object](../../../system/object/) для сравнения с текущим. |
 
 ### ReturnValue
 
-Истина, если объекты считаются равными, и ложь в противном случае.
+True, если объекты считаются равными, и false в противном случае.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

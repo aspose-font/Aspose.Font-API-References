@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.licensing/iventurelicensetarget/setventurelicense/
 
 
 ```cpp
-virtual void Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense(System::SharedPtr<VentureLicense> license)=0
+virtual void Aspose::Font::Licensing::IVentureLicenseTarget::SetVentureLicense(const System::SharedPtr<VentureLicense> &license)=0
 ```
 
 ## См. также

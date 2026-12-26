@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaattribute/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaAttribute::Ptr =  SharedPtr<XmlSchemaAttribute>
+using System::Xml::Schema::XmlSchemaAttribute::Ptr = SharedPtr<XmlSchemaAttribute>
 ```
 
 ## См. также

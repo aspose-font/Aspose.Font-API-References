@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.printing/printpageeventargs/ptr/
 ## ptr typedef
 
 
-Псевдоним для shared‑pointer к экземпляру этого класса.
+Псевдоним для умного указателя на экземпляр этого класса.
 
 ```cpp
 typedef SharedPtr<PrintPageEventArgs> System::Drawing::Printing::PrintPageEventArgs::ptr

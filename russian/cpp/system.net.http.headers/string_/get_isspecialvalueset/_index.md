@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_IsSpecialValueSet метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::get_IsSpecialValueSet"
 linktitle: "get_IsSpecialValueSet"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_IsSpecialValueSet класса System::Net::Http::Headers::HttpHeaderValueCollection< System::String > в C++."

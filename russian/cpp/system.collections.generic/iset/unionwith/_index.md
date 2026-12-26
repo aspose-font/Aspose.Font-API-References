@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::UnionWith метод"
+title: "System::Collections::Generic::ISet::UnionWith method"
 linktitle: "UnionWith"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::UnionWith метод. Добавляет элементы из указанной коллекции, которые ещё не присутствуют в текущем наборе, в C++."
+description: "System::Collections::Generic::ISet::UnionWith method. Добавляет элементы из указанной коллекции, которые ещё не присутствуют в текущем наборе, в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections.generic/iset/unionwith/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteString метод"
 linktitle: "WriteString"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteString метод. Записывает заданное текстовое содержимое в C++."
+description: "Метод System::Xml::XmlTextWriter::WriteString. Записывает заданное текстовое содержимое в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.xml/xmltextwriter/writestring/

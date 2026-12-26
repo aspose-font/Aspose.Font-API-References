@@ -19,7 +19,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| requestUriString | String | URI, используемый для создания нового экземпляра класса [WebRequest](../). |
+| requestUriString | String | The URI, который используется для создания нового экземпляра класса [WebRequest](../). |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Str
 
 
 
-NotSupportedException будет выброшено, если указанный URI начинается с любой схемы, кроме [http://](http://) или [https://](https://).
+Будет выброшено исключение NotSupportedException, если указанный URI начинается с любой схемы, кроме [http://](http://) или [https://](https://).
 
 ## См. также
 
@@ -50,7 +50,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| requestUri | System::SharedPtr\<Uri\> | URI, используемый для создания нового экземпляра класса [WebRequest](../). |
+| requestUri | System::SharedPtr\<Uri\> | The URI, который используется для создания нового экземпляра класса [WebRequest](../). |
 
 ### ReturnValue
 
@@ -59,7 +59,7 @@ static System::SharedPtr<HttpWebRequest> System::Net::WebRequest::CreateHttp(Sys
 
 
 
-NotSupportedException будет выброшено, если указанный URI начинается с любой схемы, кроме [http://](http://) или [https://](https://).
+Будет выброшено исключение NotSupportedException, если указанный URI начинается с любой схемы, кроме [http://](http://) или [https://](https://).
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::Timer класс"
+title: "Класс System::Timers::Timer"
 linktitle: "Timer"
 second_title: "Aspose.Font для C++"
-description: "System::Timers::Timer класс. Таймер, который вызывает делегат в цикле в C++."
+description: "Класс System::Timers::Timer. Таймер, вызывающий делегат в цикле в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.timers/timer/
@@ -26,13 +26,18 @@ class Timer : public System::ComponentModel::Component
 | [get_Enabled](./get_enabled/)() const | Проверяет, активен ли таймер. |
 | [get_Interval](./get_interval/)() const | Получает интервал таймера. |
 | [get_IsStopped](./get_isstopped/)() const | Проверяет, остановлен ли таймер. |
-| [set_AutoReset](./set_autoreset/)(bool) | Устанавливает таймер в режим авто‑сброса или отключает его. |
-| [set_Enabled](./set_enabled/)(bool) | Запускает или останавливает таймер. Запуск таймера не перезапускает подсчёт времени, если таймер уже работает. |
+| [set_AutoReset](./set_autoreset/)(bool) | Устанавливает таймер в режим авто‑сброса или выключает его. |
+| [set_Enabled](./set_enabled/)(bool) | Запускает или останавливает таймер. Запуск таймера не перезапускает отсчёт времени, если таймер уже работает. |
 | [set_Interval](./set_interval/)(double) | Устанавливает интервал таймера. |
-| [Start](./start/)() | Запускает таймер. Не перезапускает подсчёт времени, если таймер уже работает. |
+| [Start](./start/)() | Запускает таймер. Не перезапускает отсчёт времени, если таймер уже работает. |
 | [Stop](./stop/)() | Останавливает таймер. |
 | [Timer](./timer/)() | Информация RTTI. |
 | [Timer](./timer/)(double) | Создаёт остановленный таймер с указанным интервалом. |
+## Поля
+
+| Поле | Описание |
+| --- | --- |
+| [Elapsed](./elapsed/) | Функция обратного вызова, вызываемая таймером. |
 ## См. также
 
 * Class [Component](../../system.componentmodel/component/)

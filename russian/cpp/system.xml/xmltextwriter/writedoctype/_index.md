@@ -19,10 +19,10 @@ void System::Xml::XmlTextWriter::WriteDocType(const String &name, const String &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя DOCTYPE. Оно не должно быть пустым. |
-| pubid | const String\& | Если не null, также записывает PUBLIC "pubid" "sysid", где **pubid** и **sysid** заменяются значениями переданных аргументов. |
-| sysid | const String\& | Если **pubid** равно null, а **sysid** не null, он записывает SYSTEM "sysid", где **sysid** заменяется значением этого аргумента. |
-| subset | const String\& | Если не null, он записывает [subset], где subset заменяется значением этого аргумента. |
+| name | const String\& | Имя DOCTYPE. Оно должно быть непустым. |
+| pubid | const String\& | Если не null, также записывает PUBLIC "pubid" "sysid", где **pubid** и **sysid** заменяются значением переданных аргументов. |
+| sysid | const String\& | Если **pubid** равен null, а **sysid** не null, записывает SYSTEM "sysid", где **sysid** заменяется значением этого аргумента. |
+| subset | const String\& | Если не null, записывает [subset], где subset заменяется значением этого аргумента. |
 
 ## См. также
 

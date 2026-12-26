@@ -1,8 +1,8 @@
 ---
-title: "System::IO::SystemIStreamWrapper typedef"
+title: "typedef System::IO::SystemIStreamWrapper"
 linktitle: "SystemIStreamWrapper"
 second_title: "Aspose.Font для C++"
-description: "System::IO::SystemIStreamWrapper typedef. Специализации BasicSystemIStreamWrapper для символьных типов char в C++."
+description: "typedef System::IO::SystemIStreamWrapper. Специализации BasicSystemIStreamWrapper для символьных типов char в C++."
 type: docs
 weight: 4900
 url: /ru/cpp/system.io/systemistreamwrapper/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/systemistreamwrapper/
 Специализации [BasicSystemIStreamWrapper](../basicsystemistreamwrapper/) для символьных типов char.
 
 ```cpp
-using System::IO::SystemIStreamWrapper =  BasicSystemIStreamWrapper<char, std::char_traits<char>>
+using System::IO::SystemIStreamWrapper = BasicSystemIStreamWrapper<char, std::char_traits<char>>
 ```
 
 ## См. также

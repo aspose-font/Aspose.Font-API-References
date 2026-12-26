@@ -1,16 +1,16 @@
 ---
-title: "System::Drawing::Image::SaveAdd метод"
+title: "System::Drawing::Image::SaveAdd method"
 linktitle: "SaveAdd"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::SaveAdd метод. Добавляет кадр в файл или поток, указанный в предыдущем вызове метода Save() в C++."
+description: "System::Drawing::Image::SaveAdd method. Добавляет кадр в файл или поток, указанные в предыдущем вызове метода Save() в C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /ru/cpp/system.drawing/image/saveadd/
 ---
 ## Image::SaveAdd(const Imaging::EncoderParametersPtr\&) method
 
 
-Добавляет кадр в файл или поток, указанный в предыдущем вызове метода [Save()](../save/).
+Добавляет кадр в файл или поток, указанные в предыдущем вызове метода [Save()](../save/).
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encoder_params)
@@ -30,7 +30,7 @@ void System::Drawing::Image::SaveAdd(const Imaging::EncoderParametersPtr &encode
 ## Image::SaveAdd(const SharedPtr\<Image\>\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Добавляет кадр в файл или поток, указанный в предыдущем вызове метода [Save()](../save/).
+Добавляет кадр в файл или поток, указанные в предыдущем вызове метода [Save()](../save/).
 
 ```cpp
 void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imaging::EncoderParametersPtr &encoder_params)
@@ -39,7 +39,7 @@ void System::Drawing::Image::SaveAdd(const SharedPtr<Image> &image, const Imagin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| image | const SharedPtr\<Image\>\& | Объект [Image](../), содержащий кадр для добавления |
+| image | const SharedPtr\<Image\>\& | Объект [Image](../), содержащий добавляемый кадр |
 | encoder_params | const Imaging::EncoderParametersPtr\& | Параметры кодировщика для использования |
 
 ## См. также

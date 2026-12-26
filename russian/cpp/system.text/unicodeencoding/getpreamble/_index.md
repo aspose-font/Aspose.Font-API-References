@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UnicodeEncoding::GetPreamble метод"
+title: "Метод System::Text::UnicodeEncoding::GetPreamble"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UnicodeEncoding::GetPreamble. Возвращает последовательность байтов, обозначающих кодировку (например, BOM) в C++."
+description: "Метод System::Text::UnicodeEncoding::GetPreamble. Возвращает последовательность байтов, обозначающую кодировку (например, BOM) в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/unicodeencoding/getpreamble/

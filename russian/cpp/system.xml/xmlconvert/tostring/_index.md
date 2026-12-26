@@ -19,7 +19,7 @@ static String System::Xml::XmlConvert::ToString(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для преобразования. |
+| value | bool | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ static String System::Xml::XmlConvert::ToString(char16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char16_t | Значение для преобразования. |
+| value | char16_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -67,7 +67,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | DateTime | Значение для преобразования. |
+| value | DateTime | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -92,8 +92,8 @@ static String System::Xml::XmlConvert::ToString(DateTime value, const String &fo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | DateTime | Значение для преобразования. |
-| формат | const String\& | Структура формата, определяющая, как отображать преобразованную строку. Допустимые форматы включают "yyyy-MM-ddTHH:mm:sszzzzzz" и их подмножества. |
+| value | DateTime | Значение для преобразования. |
+| формат | const String\& | Структура формата, определяющая, как отображать преобразованную строку. Допустимые форматы включают "yyyy-MM-ddTHH:mm:sszzzzzz" и их подсубсеты. |
 
 ### ReturnValue
 
@@ -123,7 +123,7 @@ static String System::Xml::XmlConvert::ToString(DateTime value, XmlDateTimeSeria
 
 ### ReturnValue
 
-[String](../../../system/string/) — эквивалент [DateTime](../../../system/datetime/).
+Эквивалент [String](../../../system/string/) для [DateTime](../../../system/datetime/).
 
 ## См. также
 
@@ -145,11 +145,11 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | DateTimeOffset | [DateTimeOffset](../../../system/datetimeoffset/) для преобразования. |
+| value | DateTimeOffset | Значение [DateTimeOffset](../../../system/datetimeoffset/) для преобразования. |
 
 ### ReturnValue
 
-[String](../../../system/string/) представление предоставленного [DateTimeOffset](../../../system/datetimeoffset/).
+Представление [DateTimeOffset](../../../system/datetimeoffset/) в виде [String](../../../system/string/).
 
 ## См. также
 
@@ -170,12 +170,12 @@ static String System::Xml::XmlConvert::ToString(DateTimeOffset value, const Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | DateTimeOffset | [DateTimeOffset](../../../system/datetimeoffset/) для преобразования. |
-| format | const String\& | Формат, в который преобразуется **s**. Параметр format может быть любым подмножеством рекомендации W3C для типа XML dateTime. Для получения дополнительной информации см. раздел [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) спецификации XML [Schema](../../../system.xml.schema/). |
+| value | DateTimeOffset | Значение [DateTimeOffset](../../../system/datetimeoffset/) для преобразования. |
+| format | const String\& | Формат, в который преобразуется **s**. Параметр format может быть любой подсубсетой рекомендации W3C для типа XML dateTime. Для получения дополнительной информации см. раздел [dateTime](https://www.w3.org/TR/xmlschema-2/#dateTime) спецификации XML [Schema](../../../system.xml.schema/). |
 
 ### ReturnValue
 
-Представление [String](../../../system/string/) в указанном формате поставленного [DateTimeOffset](../../../system/datetimeoffset/).
+Представление [DateTimeOffset](../../../system/datetimeoffset/) в виде [String](../../../system/string/) в указанном формате.
 
 ## См. также
 
@@ -196,7 +196,7 @@ static String System::Xml::XmlConvert::ToString(Decimal value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Decimal | Значение для преобразования. |
+| value | Decimal | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -221,7 +221,7 @@ static String System::Xml::XmlConvert::ToString(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Значение для преобразования. |
+| value | double | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -245,7 +245,7 @@ static String System::Xml::XmlConvert::ToString(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для преобразования. |
+| value | float | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -269,7 +269,7 @@ static String System::Xml::XmlConvert::ToString(Guid value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Guid | Значение для преобразования. |
+| value | Guid | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -294,7 +294,7 @@ static String System::Xml::XmlConvert::ToString(int16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int16_t | Значение для преобразования. |
+| value | int16_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -318,7 +318,7 @@ static String System::Xml::XmlConvert::ToString(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для преобразования. |
+| value | int32_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -342,7 +342,7 @@ static String System::Xml::XmlConvert::ToString(int64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для преобразования. |
+| value | int64_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -366,7 +366,7 @@ static String System::Xml::XmlConvert::ToString(int8_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int8_t | Значение для преобразования. |
+| value | int8_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -390,7 +390,7 @@ static String System::Xml::XmlConvert::ToString(TimeSpan value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TimeSpan | Значение для преобразования. |
+| value | TimeSpan | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -415,7 +415,7 @@ static String System::Xml::XmlConvert::ToString(uint16_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint16_t | Значение для преобразования. |
+| value | uint16_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -439,7 +439,7 @@ static String System::Xml::XmlConvert::ToString(uint32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint32_t | Значение для преобразования. |
+| value | uint32_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -463,7 +463,7 @@ static String System::Xml::XmlConvert::ToString(uint64_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint64_t | Значение для преобразования. |
+| value | uint64_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -487,7 +487,7 @@ static String System::Xml::XmlConvert::ToString(uint8_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint8_t | Значение для преобразования. |
+| value | uint8_t | Значение для преобразования. |
 
 ### ReturnValue
 

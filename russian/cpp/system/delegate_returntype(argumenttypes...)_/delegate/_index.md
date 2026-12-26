@@ -2,7 +2,7 @@
 title: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::Delegate"
 linktitle: "Delegate"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::Delegate. Конструктор по умолчанию. Создаёт объект delegate, который не указывает ни на что в C++."
+description: "System::Delegate< ReturnType(ArgumentTypes...)>::Delegate метод. Конструктор по умолчанию. Создаёт объект делегата, который не указывает ни на что в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/delegate_returntype(argumenttypes...)_/delegate/
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate() method
 
 
-Конструктор по умолчанию. Создает объект делегата, который не указывает ни на что.
+Конструктор по умолчанию. Создаёт объект delegate, который не указывает ни на что.
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate()=default
@@ -38,7 +38,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(const Delegate &)=defau
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(Delegate\&&) method
 
 
-Перемещающий копирующий конструктор. Перенимает владение сущностью, на которую указывает указанный делегат.
+Конструктор перемещения копии. Перехватывает владение сущностью, на которую указывает указанный delegate.
 
 ```cpp
 System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
@@ -57,7 +57,7 @@ System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(Delegate &&o) noexcept
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(int, T\&) method
 
 
-Конструктор. Создает делегат из указанного функционального объекта.
+Конструктор. Создаёт delegate из указанного функционального объекта.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int functor_tag, T &functor)
@@ -71,7 +71,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | functor_tag | int | Фиктивное целочисленное значение; этот аргумент используется для разрешения неоднозначности |
-| functor | T\& | Функциональный объект, на который будет указывать вновь созданный делегат |
+| functor | T\& | Объект‑функция, на который будет указывать вновь созданный делегат |
 
 ## См. также
 
@@ -81,7 +81,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(int f
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(long, T\&&) method
 
 
-Перемещающий конструктор. Создает делегат из указанного функционального объекта.
+Конструктор перемещения. Создаёт delegate из указанного функционального объекта.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long functor_tag, T &&functor)
@@ -95,7 +95,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | functor_tag | long | Фиктивное целочисленное значение; этот аргумент используется для разрешения неоднозначности |
-| functor | T\&& | Функциональный объект, на который будет указывать вновь созданный делегат |
+| functor | T\&& | Объект‑функция, на который будет указывать вновь созданный делегат |
 
 ## См. также
 
@@ -105,7 +105,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(long 
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(MemberType ClassType::*, ClassType *) method
 
 
-Конструктор. Создает делегат, указывающий на указанный нестатический метод указанного объекта.
+Конструктор. Создаёт delegate, указывающий на указанный нестатический метод указанного объекта.
 
 ```cpp
 template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(MemberType ClassType::*member, ClassType *obj)
@@ -120,7 +120,7 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | член | MemberType ClassType::* | Указатель на нестатический метод, на который будет указывать вновь созданный делегат |
-| obj | ClassType * | Указатель на метод-член объекта, на который будет указывать вновь созданный делегат |
+| obj | ClassType * | Указатель на метод‑член объекта, на который будет указывать вновь созданный делегат |
 
 ## См. также
 
@@ -130,7 +130,7 @@ template<class MemberType,class ClassType> System::Delegate<ReturnType(ArgumentT
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(MemberType MemberClass::*, const SharedPtr\<ClassType\>\&) method
 
 
-Конструктор. Создает делегат, указывающий на указанный нестатический метод указанного объекта.
+Конструктор. Создаёт delegate, указывающий на указанный нестатический метод указанного объекта.
 
 ```cpp
 template<class MemberType,class MemberClass,class ClassType> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(MemberType MemberClass::*member, const SharedPtr<ClassType> &obj)
@@ -145,7 +145,7 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | член | MemberType MemberClass::* | Указатель на нестатический метод, на который будет указывать вновь созданный делегат |
-| obj | const SharedPtr\<ClassType\>\& | Указатель shared на метод-член объекта, на который будет указывать вновь созданный делегат |
+| obj | const SharedPtr\<ClassType\>\& | Указатель shared на метод‑член объекта, на который будет указывать вновь созданный делегат |
 
 ## См. также
 
@@ -156,7 +156,7 @@ template<class MemberType,class MemberClass,class ClassType> System::Delegate<Re
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(std::function\<R(Args...)>) method
 
 
-Создает объект делегата, указывающий на объект функции std::function.
+Создаёт объект delegate, указывающий на объект функции std::function.
 
 ```cpp
 template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(std::function<R(Args...)> f)
@@ -165,12 +165,12 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 
 | Параметр | Описание |
 | --- | --- |
-| R | Тип возвращаемого значения функционального объекта, принимаемого конструктором в качестве аргумента |
-| Аргументы | Список аргументов функционального объекта, принимаемого конструктором в качестве аргумента |
+| R | Тип возвращаемого значения объект‑функции, принимаемый конструктором в качестве аргумента |
+| Аргументы | Список аргументов объект‑функции, принимаемый конструктором в качестве аргумента |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| f | std::function\<R(Args...)> | Функциональный объект, на который будет указывать вновь созданный объект делегата |
+| f | std::function\<R(Args...)> | Объект‑функция, на который будет указывать вновь созданный объект делегата |
 
 ## См. также
 
@@ -180,7 +180,7 @@ template<class R,class...> System::Delegate<ReturnType(ArgumentTypes...)>::Deleg
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if\<std::is_bind_expression\<T\>::value\>::type *) method
 
 
-Конструктор. Создает делегат из указанного указателя на объект функции, сгенерированный std::bind().
+Конструктор. Создаёт delegate из указанного указателя на функциональный объект, сгенерированный std::bind().
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<std::is_bind_expression<T>::value>::type *=0)
@@ -189,11 +189,11 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Параметр | Описание |
 | --- | --- |
-| Эта | Тип функционального объекта, сгенерированного std::bind(), принимаемого конструктором в качестве аргумента |
+| Эта | Тип объект‑функции, сгенерированный std::bind() и принимаемый конструктором в качестве аргумента |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| функция | T | Указатель на "bind expression" — указатель на функцию, сгенерированный std::bind(), на который будет указывать вновь созданный экземпляр Delegate |
+| функция | T | Указатель на "bind‑выражение" — указатель на функцию, сгенерированный std::bind(), на который будет указывать вновь созданный экземпляр Delegate |
 
 ## См. также
 
@@ -203,7 +203,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 ## Delegate< ReturnType(ArgumentTypes...)>::Delegate(T, typename std::enable_if<!std::is_bind_expression\<T\>::value\&&std::is_pointer\<T\>::value\&&std::is_function\<typename std::remove_pointer\<T\>::type\>::value\>::type *) method
 
 
-Конструктор. Создает объект делегата из указанного указателя на свободную функцию или статический метод.
+Конструктор. Создаёт объект delegate из указанного указателя на свободную функцию или статический метод.
 
 ```cpp
 template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T function, typename std::enable_if<!std::is_bind_expression<T>::value &&std::is_pointer<T>::value &&std::is_function<typename std::remove_pointer<T>::type>::value>::type *=0)
@@ -212,7 +212,7 @@ template<class T> System::Delegate<ReturnType(ArgumentTypes...)>::Delegate(T fun
 
 | Параметр | Описание |
 | --- | --- |
-| Эта | Тип указателя на функцию или статический метод, принимаемого конструктором в качестве аргумента |
+| Эта | Тип указателя на функцию или статический метод, принимаемый конструктором в качестве аргумента |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |

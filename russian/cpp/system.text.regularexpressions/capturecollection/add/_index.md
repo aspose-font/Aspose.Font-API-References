@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::CaptureCollection::Add метод"
-linktitle: "Add"
+title: "метод System::Text::RegularExpressions::CaptureCollection::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::CaptureCollection::Add метод. Отключает изменение коллекции в C++."
+description: "метод System::Text::RegularExpressions::CaptureCollection::Add. Отключает изменение коллекции в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text.regularexpressions/capturecollection/add/
@@ -19,7 +19,7 @@ void System::Text::RegularExpressions::CaptureCollection::Add(const CapturePtr &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const CapturePtr\& | Элемент для добавления; игнорируется. |
+| item | const CapturePtr\& | Элемент для добавления; игнорируется. |
 
 ## См. также
 

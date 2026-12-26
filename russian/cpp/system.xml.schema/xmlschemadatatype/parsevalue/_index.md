@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemadatatype/parsevalue/
 ## XmlSchemaDatatype::ParseValue method
 
 
-При переопределении в производном классе проверяет указанную **string** на соответствие встроенному или пользовательскому простому типу.
+При переопределении в производном классе проверяет указанную **string** относительно встроенного или пользовательского простого типа.
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ParseValue(String s, SharedPtr<XmlNameTable> nameTable, SharedPtr<IXmlNamespaceResolver> nsmgr)=0
@@ -19,9 +19,9 @@ virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ParseValue(Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Строка **string** для проверки относительно простого типа. |
-| nameTable | SharedPtr\<XmlNameTable\> | Объект [XmlNameTable](../../../system.xml/xmlnametable/), используемый для атомизации при разборе **string**, если данный объект [XmlSchemaDatatype](../) представляет тип **xs:NCName**. |
-| nsmgr | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), используемый при разборе **string**, если данный объект [XmlSchemaDatatype](../) представляет тип **xs:QName**. |
+| s | Строка | Строка **string** для проверки против простого типа. |
+| nameTable | SharedPtr\<XmlNameTable\> | Таблица [XmlNameTable](../../../system.xml/xmlnametable/) для использования при атомизации во время разбора **string**, если этот объект [XmlSchemaDatatype](../) представляет тип **xs:NCName**. |
+| nsmgr | SharedPtr\<IXmlNamespaceResolver\> | Объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) для использования при разборе **string**, если этот объект [XmlSchemaDatatype](../) представляет тип **xs:QName**. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ virtual SharedPtr<Object> System::Xml::Schema::XmlSchemaDatatype::ParseValue(Str
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XmlNameTable](../../../system.xml/xmlnametable/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)

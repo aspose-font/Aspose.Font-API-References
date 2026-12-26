@@ -19,7 +19,7 @@ SharedPtr<IList<TValue>> System::Collections::Generic::SortedListHelper<TKey, TV
 
 ### ReturnValue
 
-Указатель на интерфейс, предоставляющий доступ к хранимым значениям через интерфейс [ICollection](../../icollection/).
+Указатель на интерфейс, предоставляющий доступ к сохранённым значениям через интерфейс [ICollection](../../icollection/).
 
 ## См. также
 

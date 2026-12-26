@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/httprequestheaders/get_referrer/
 ## HttpRequestHeaders::get_Referrer method
 
 
-Получает значение заголовка 'Referer'.
+Возвращает значение заголовка 'Referer'.
 
 ```cpp
 System::SharedPtr<Uri> System::Net::Http::Headers::HttpRequestHeaders::get_Referrer()

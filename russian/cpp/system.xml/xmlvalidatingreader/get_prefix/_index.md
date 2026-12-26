@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Prefix method"
+title: "System::Xml::XmlValidatingReader::get_Prefix метод"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_Prefix method. Возвращает префикс пространства имён, связанный с текущим узлом, в C++."
+description: "System::Xml::XmlValidatingReader::get_Prefix метод. Возвращает префикс пространства имён, связанный с текущим узлом, в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_prefix/

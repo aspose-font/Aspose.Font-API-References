@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::get_Parent method"
+title: "System::IO::DirectoryInfo::get_Parent метод"
 linktitle: "get_Parent"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::get_Parent method. Возвращает разделяемый указатель на объект DirectoryInfo, который представляет путь, указывающий на родительский каталог каталога, представляемого текущим объектом, в C++."
+description: "System::IO::DirectoryInfo::get_Parent метод. Возвращает умный указатель на объект DirectoryInfo, который представляет путь, указывающий на родительский каталог каталога, представляемого текущим объектом, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.io/directoryinfo/get_parent/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/get_parent/
 ## DirectoryInfo::get_Parent method
 
 
-Возвращает разделяемый указатель на объект [DirectoryInfo](../), который представляет путь, указывающий на родительский каталог каталога, представляемого текущим объектом.
+Возвращает умный указатель на объект [DirectoryInfo](../), который представляет путь, указывающий на родительский каталог каталога, представляемого текущим объектом.
 
 ```cpp
 DirectoryInfoPtr System::IO::DirectoryInfo::get_Parent()

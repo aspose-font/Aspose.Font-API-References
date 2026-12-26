@@ -2,9 +2,9 @@
 title: "Класс System::Net::FtpWebRequest"
 linktitle: "FtpWebRequest"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Net::FtpWebRequest. Реализует клиент протокола передачи файлов (FTP). Пустой класс, позволяющий связывать переведённый код со ссылками на FtpWebRequest, но не выполняющий его. Не содержит правильно реализованных членов на C++."
+description: "Класс System::Net::FtpWebRequest. Реализует клиент протокола передачи файлов (FTP). Пустой класс, позволяющий связывать переведённый код со ссылками на FtpWebRequest, но не выполняющий его. Не содержит правильно реализованных членов в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system.net/ftpwebrequest/
 ---
 ## FtpWebRequest class

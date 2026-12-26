@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::CacheControl"
+title: "System::Net::HttpKnownHeaderNames::CacheControl поле"
 linktitle: "CacheControl"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Net::HttpKnownHeaderNames::CacheControl. Имя заголовка ''Cache-Control'' в C++."
+description: "System::Net::HttpKnownHeaderNames::CacheControl поле. Имя заголовка ''Cache-Control'' в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net/httpknownheadernames/cachecontrol/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/cachecontrol/
 ## CacheControl field
 
 
-Заголовок 'Cache-Control'.
+Имя заголовка 'Cache-Control'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::CacheControl

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/addlines/
 ## GraphicsPath::AddLines(const ArrayPtr\<Point\>\&) method
 
 
-Добавляет указанную последовательность соединённых отрезков линий к пути, представленному текущим объектом.
+Добавляет указанную последовательность соединённых отрезков к пути, представленному текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &points)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &p
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<Point\>\& | Массив, содержащий точки, определяющие отрезки линий для добавления |
+| points | const ArrayPtr\<Point\>\& | Массив, содержащий точки, определяющие отрезки линий для добавления |
 
 ## См. также
 
@@ -31,7 +31,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<Point> &p
 ## GraphicsPath::AddLines(const ArrayPtr\<PointF\>\&) method
 
 
-Добавляет указанную последовательность соединённых отрезков линий к пути, представленному текущим объектом.
+Добавляет указанную последовательность соединённых отрезков к пути, представленному текущим объектом.
 
 ```cpp
 void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<PointF> &points)
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddLines(const ArrayPtr<PointF> &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<PointF\>\& | Массив, содержащий точки, определяющие отрезки линий для добавления |
+| points | const ArrayPtr\<PointF\>\& | Массив, содержащий точки, определяющие отрезки линий для добавления |
 
 ## См. также
 

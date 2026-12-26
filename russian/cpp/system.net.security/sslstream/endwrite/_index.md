@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::EndWrite метод"
 linktitle: "EndWrite"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::EndWrite метод. Завершает асинхронную операцию записи. Ожидает, пока указанная асинхронная операция записи не завершится в C++."
+description: "System::Net::Security::SslStream::EndWrite метод. Завершает асинхронную операцию записи. Ожидает завершения указанной асинхронной операции записи в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.security/sslstream/endwrite/

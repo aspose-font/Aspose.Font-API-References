@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::rend method"
+title: "System::Collections::Generic::SortedDictionary::rend метод"
 linktitle: "rend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedDictionary::rend method. Получает обратный итератор для несуществующего элемента перед началом константно-квалифицированной коллекции в C++."
+description: "System::Collections::Generic::SortedDictionary::rend метод. Возвращает обратный итератор для несуществующего элемента перед началом константно-квалифицированной коллекции в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections.generic/sorteddictionary/rend/

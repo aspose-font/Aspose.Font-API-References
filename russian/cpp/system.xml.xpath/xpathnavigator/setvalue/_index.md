@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::SetValue method"
+title: "System::Xml::XPath::XPathNavigator::SetValue метод"
 linktitle: "SetValue"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XPath::XPathNavigator::SetValue method. Устанавливает значение текущего узла в C++."
@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::SetValue(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Новое значение узла. |
+| value | Строка | Новое значение узла. |
 
 ## См. также
 

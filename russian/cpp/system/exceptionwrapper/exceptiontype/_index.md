@@ -13,7 +13,7 @@ url: /ru/cpp/system/exceptionwrapper/exceptiontype/
 Используется для функций приведения типов.
 
 ```cpp
-using System::ExceptionWrapper< T >::ExceptionType =  T
+using System::ExceptionWrapper< T >::ExceptionType = T
 ```
 
 ## См. также

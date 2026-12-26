@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/validationeventhandler_remove/
 ## XmlReaderSettings::ValidationEventHandler_remove method
 
 
-Удаляет обработчик события, который вызывается, когда считыватель обнаруживает ошибки проверки.
+Удаляет обработчик события, который вызывается, когда читатель обнаруживает ошибки проверки.
 
 ```cpp
 template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_remove(Args... value)
@@ -19,7 +19,7 @@ template<class...> void System::Xml::XmlReaderSettings::ValidationEventHandler_r
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Аргументы... | Связанная или статическая функция или экземпляр ValidationEventHandler. |
+| value | Аргументы... | Привязанный или статический метод или экземпляр ValidationEventHandler. |
 
 ## См. также
 

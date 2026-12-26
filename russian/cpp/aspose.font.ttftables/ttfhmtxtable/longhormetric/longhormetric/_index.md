@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::LongHorMetric конструктор"
+title: "конструктор Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric::LongHorMetric"
 linktitle: "LongHorMetric"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор LongHorMetric класса Aspose::Font::TtfTables::TtfHmtxTable::LongHorMetric в C++."

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Imaging::MetafileHeader::set_Bounds"
+title: "System::Drawing::Imaging::MetafileHeader::set_Bounds method"
 linktitle: "set_Bounds"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Imaging::MetafileHeader::set_Bounds method. Устанавливает ограничивающий прямоугольник метафайла, связанного с текущим объектом в C++."
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::MetafileHeader::set_Bounds(const Rectangle &bound
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| границы | const Rectangle\& | Ограничивающий прямоугольник для установки |
+| границы | const Rectangle\& | Прямоугольник границ для установки |
 
 ## См. также
 

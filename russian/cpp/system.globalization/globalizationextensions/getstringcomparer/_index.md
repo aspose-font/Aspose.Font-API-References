@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::GlobalizationExtensions::GetStringComparer метод"
+title: "Метод System::Globalization::GlobalizationExtensions::GetStringComparer"
 linktitle: "GetStringComparer"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::GlobalizationExtensions::GetStringComparer метод. Получает объект StringComparer для указанного объекта CompareInfo и указанных правил сравнения строк в C++."
+description: "Метод System::Globalization::GlobalizationExtensions::GetStringComparer. Получает объект StringComparer для указанного объекта CompareInfo и заданных правил сравнения строк в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/globalizationextensions/getstringcomparer/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/globalizationextensions/getstringcomparer/
 ## GlobalizationExtensions::GetStringComparer method
 
 
-Получает объект [StringComparer](../../../system/stringcomparer/) для указанного объекта [CompareInfo](../../compareinfo/) и указанных правил сравнения строк.
+Получает объект [StringComparer](../../../system/stringcomparer/) для указанного объекта [CompareInfo](../../compareinfo/) и заданных правил сравнения строк.
 
 ```cpp
 static StringComparerPtr System::Globalization::GlobalizationExtensions::GetStringComparer(const CompareInfoPtr &compare_info, CompareOptions options)

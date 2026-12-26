@@ -19,7 +19,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тег | String | Строковое представление экземпляра класса EntityTagHeaderValue. |
+| тег | Строка | Строковое представление экземпляра класса EntityTagHeaderValue. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ System::Net::Http::Headers::EntityTagHeaderValue::EntityTagHeaderValue(String ta
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тег | String | Строковое представление экземпляра класса EntityTagHeaderValue. |
+| тег | Строка | Строковое представление экземпляра класса EntityTagHeaderValue. |
 | isWeak | bool | Значение, указывающее, является ли текущий экземпляр слабым валидатором. |
 
 ## См. также

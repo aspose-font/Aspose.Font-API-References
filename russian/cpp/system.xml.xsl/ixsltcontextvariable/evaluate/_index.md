@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::Evaluate метод"
+title: "Метод System::Xml::Xsl::IXsltContextVariable::Evaluate"
 linktitle: "Evaluate"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::IXsltContextVariable::Evaluate метод. Выполняет вычисление переменной во время выполнения и возвращает объект, представляющий значение переменной в C++."
+description: "Метод System::Xml::Xsl::IXsltContextVariable::Evaluate. Выполняет вычисление переменной во время выполнения и возвращает объект, представляющий значение переменной в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.xsl/ixsltcontextvariable/evaluate/
@@ -28,7 +28,6 @@ virtual SharedPtr<Object> System::Xml::Xsl::IXsltContextVariable::Evaluate(Share
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XsltContext](../../xsltcontext/)
 * Class [IXsltContextVariable](../)
 * Namespace [System::Xml::Xsl](../../)

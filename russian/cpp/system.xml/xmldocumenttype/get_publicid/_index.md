@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlDocumentType::get_PublicId"
+title: "System::Xml::XmlDocumentType::get_PublicId метод"
 linktitle: "get_PublicId"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDocumentType::get_PublicId. Возвращает значение публичного идентификатора в объявлении DOCTYPE в C++."
+description: "System::Xml::XmlDocumentType::get_PublicId метод. Возвращает значение публичного идентификатора в объявлении DOCTYPE в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmldocumenttype/get_publicid/

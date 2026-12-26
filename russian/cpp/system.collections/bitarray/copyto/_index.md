@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::BitArray::CopyTo метод"
+title: "Метод System::Collections::BitArray::CopyTo"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::BitArray::CopyTo метод. Копирует данные в существующие элементы массива в C++."
@@ -19,7 +19,7 @@ void System::Collections::BitArray::CopyTo(System::ArrayPtr<bool> array, int arr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | System::ArrayPtr\<bool\> | Массив назначения. |
+| массив | System::ArrayPtr\<bool\> | Массив назначения. |
 | arrayIndex | int | Начальный индекс целевого массива. |
 
 ## См. также

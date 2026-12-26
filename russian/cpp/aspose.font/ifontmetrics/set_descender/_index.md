@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontMetrics::set_Descender метод"
+title: "Метод Aspose::Font::IFontMetrics::set_Descender"
 linktitle: "set_Descender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontMetrics::set_Descender метод. Получает значение нижнего выносного знака Font в единицах шрифта в C++."
+description: "Метод Aspose::Font::IFontMetrics::set_Descender. Получает значение нижнего выносного знака шрифта в единицах шрифта в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/aspose.font/ifontmetrics/set_descender/

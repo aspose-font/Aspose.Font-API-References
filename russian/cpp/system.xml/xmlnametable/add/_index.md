@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNameTable::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlNameTable::Add метод. При переопределении в производном классе атомизирует указанную строку и добавляет её в XmlNameTable в C++."
 type: docs
@@ -19,7 +19,7 @@ virtual const String & System::Xml::XmlNameTable::Add(const ArrayPtr<char16_t> &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий имя для добавления. |
+| массив | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий имя для добавления. |
 | смещение | int32_t | Нулевой индекс в массиве, указывающий первый символ имени. |
 | длина | int32_t | Количество символов в имени. |
 
@@ -46,7 +46,7 @@ virtual const String & System::Xml::XmlNameTable::Add(const String &array)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const String\& | Имя для добавления. |
+| массив | const String\& | Имя для добавления. |
 
 ### ReturnValue
 

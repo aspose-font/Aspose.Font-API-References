@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::EnumerateFileSystemInfos метод"
+title: "Метод System::IO::DirectoryInfo::EnumerateFileSystemInfos"
 linktitle: "EnumerateFileSystemInfos"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::EnumerateFileSystemInfos метод. Возвращает перечисляемую коллекцию, содержащую все файлы и каталоги, расположенные в директории, представленной текущим объектом, в C++."
+description: "Метод System::IO::DirectoryInfo::EnumerateFileSystemInfos. Возвращает перечислимую коллекцию, содержащую все файлы и каталоги, находящиеся в каталоге, представляемом текущим объектом, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/enumeratefilesysteminfos/
 ## DirectoryInfo::EnumerateFileSystemInfos() method
 
 
-Возвращает перечисляемую коллекцию, содержащую все файлы и каталоги, расположенные в каталоге, представленном текущим объектом.
+Возвращает перечисляемую коллекцию, содержащую все файлы и каталоги, расположенные в каталоге, представляемом текущим объектом.
 
 ```cpp
 SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFileSystemInfos()
@@ -19,7 +19,6 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [DirectoryInfo](../)
 * Namespace [System::IO](../../)
@@ -40,12 +39,11 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 
 ### ReturnValue
 
-Перечисляемая коллекция разделяемых указателей на объекты [FileSystemInfo](../../filesysteminfo/), представляющие найденные файлы и каталоги, имена которых соответствуют **searchPattern**
+Перечислимой коллекцией разделяемых указателей на объекты [FileSystemInfo](../../filesysteminfo/), представляющие найденные файлы и каталоги, имена которых соответствуют **searchPattern**
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Class [DirectoryInfo](../)
@@ -64,16 +62,15 @@ SharedPtr<IEnumerable<FileSystemInfoPtr>> System::IO::DirectoryInfo::EnumerateFi
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | searchPattern | const String\& | Шаблон имени файлов и каталогов для поиска |
-| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представленном текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представленный текущим объектом |
+| searchOption | SearchOption | Указывает, следует ли выполнять поиск только в каталоге, представляемом текущим объектом, или во всём дереве каталогов, корнем которого является каталог, представляемый текущим объектом |
 
 ### ReturnValue
 
-Перечисляемая коллекция разделяемых указателей на объекты [FileSystemInfo](../../filesysteminfo/), представляющие найденные файлы и каталоги, имена которых соответствуют **searchPattern**
+Перечислимой коллекцией разделяемых указателей на объекты [FileSystemInfo](../../filesysteminfo/), представляющие найденные файлы и каталоги, имена которых соответствуют **searchPattern**
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Typedef [FileSystemInfoPtr](../../../system/filesysteminfoptr/)
 * Class [String](../../../system/string/)
 * Enum [SearchOption](../../searchoption/)

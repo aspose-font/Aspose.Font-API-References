@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::MoveTo"
+title: "System::Xml::XPath::XPathNavigator::MoveTo метод"
 linktitle: "MoveTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::MoveTo. При переопределении в производном классе перемещает XPathNavigator в то же положение, что и указанный XPathNavigator в C++."
+description: "System::Xml::XPath::XPathNavigator::MoveTo метод. При переопределении в производном классе перемещает XPathNavigator в то же положение, что и указанный XPathNavigator в C++."
 type: docs
 weight: 5000
 url: /ru/cpp/system.xml.xpath/xpathnavigator/moveto/
@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveTo(SharedPtr<XPathNavigator
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, к которому вы хотите переместиться. |
+| other | SharedPtr\<XPathNavigator\> | [XPathNavigator](../), расположенный на узле, к которому вы хотите переместиться. |
 
 ### ReturnValue
 

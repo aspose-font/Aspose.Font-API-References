@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris метод"
+title: "Метод System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris"
 linktitle: "get_PreloadedUris"
 second_title: "Aspose.Font для C++"
-description: "метод System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris. Возвращает коллекцию предварительно загруженных URI в C++."
+description: "Метод System::Xml::Resolvers::XmlPreloadedResolver::get_PreloadedUris. Возвращает коллекцию предзагруженных URI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/get_preloadeduris/
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerable<SharedPtr<Uri>>> System::Xml::Resolv
 
 ### ReturnValue
 
-Коллекция предварительно загруженных URI.
+Коллекция предзагруженных URI.
 
 ## См. также
 

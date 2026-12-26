@@ -2,7 +2,7 @@
 title: "System::Net::PathList::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Net::PathList::Create метод. Создаёт новый экземпляр в C++."
+description: "System::Net::PathList::Create method. Создает новый экземпляр в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/pathlist/create/
@@ -24,7 +24,6 @@ static System::SharedPtr<PathList> System::Net::PathList::Create()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [PathList](../)
 * Class [PathList](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::ComponentModel::EnumConverter::ConvertFrom метод"
 linktitle: "ConvertFrom"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::EnumConverter::ConvertFrom метод. Выполняет фактическое преобразование типа; не реализовано в C++."
+description: "System::ComponentModel::EnumConverter::ConvertFrom метод. Выполняет фактическое преобразование типов; не реализовано в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.componentmodel/enumconverter/convertfrom/

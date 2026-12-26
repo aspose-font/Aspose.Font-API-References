@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Graphics::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Graphics::Clear метод. Очищает поверхность рисования, представленную текущим объектом, и заполняет её указанным цветом в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/clear/
 ## Graphics::Clear method
 
 
-Очищает поверхность рисования, представленную текущим объектом, и заполняет её указанным цветом.
+Очищает поверхность для рисования, представленную текущим объектом, и заполняет её указанным цветом.
 
 ```cpp
 void System::Drawing::Graphics::Clear(Color color)
@@ -19,7 +19,7 @@ void System::Drawing::Graphics::Clear(Color color)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| цвет | Color | Цвет, которым следует заполнить поверхность |
+| цвет | Цвет | Цвет, которым следует заполнить поверхность |
 
 ## См. также
 

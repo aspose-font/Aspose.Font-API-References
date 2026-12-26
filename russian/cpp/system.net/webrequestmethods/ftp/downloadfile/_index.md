@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/downloadfile/
 ## DownloadFile field
 
 
-Строковое представление метода 'RETR' для FTP.
+Строковое представление метода 'RETR' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::DownloadFile

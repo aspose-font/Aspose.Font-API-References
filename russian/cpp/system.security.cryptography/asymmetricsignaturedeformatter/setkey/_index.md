@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricSignatureDeformatter::Set
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | System::SharedPtr\<AsymmetricAlgorithm\> | Асимметричный алгоритм, содержащий ключ для использования. |
+| key | System::SharedPtr\<AsymmetricAlgorithm\> | Асимметричный алгоритм, содержащий ключ для использования. |
 
 ## См. также
 

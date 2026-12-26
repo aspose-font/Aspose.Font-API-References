@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/tochar/
 ## FormatterConverter::ToChar method
 
 
-Преобразует значение в char16_t.
+Преобразует значение в тип char16_t.
 
 ```cpp
 char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ char16_t System::Runtime::Serialization::FormatterConverter::ToChar(System::Shar
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

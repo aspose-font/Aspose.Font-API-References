@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::BackgroundWorker::RunWorkerAsync метод"
+title: "Метод System::ComponentModel::BackgroundWorker::RunWorkerAsync"
 linktitle: "RunWorkerAsync"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::BackgroundWorker::RunWorkerAsync метод. Запускает выполнение фоновой операции в C++."
+description: "Метод System::ComponentModel::BackgroundWorker::RunWorkerAsync. Запускает выполнение фоновой операции в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.componentmodel/backgroundworker/runworkerasync/
@@ -33,7 +33,7 @@ void System::ComponentModel::BackgroundWorker::RunWorkerAsync(const System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| аргумент | const System::SharedPtr\<System::Object\>\& | Параметр, используемый фоновой операцией, которая будет выполнена в обработчике события **System::ComponentModel::BackgroundWorker::DoWork**. |
+| argument | const System::SharedPtr\<System::Object\>\& | Параметр, используемый фоновой операцией, которая будет выполнена в обработчике события [System::ComponentModel::BackgroundWorker::DoWork](../dowork/). |
 
 ## См. также
 

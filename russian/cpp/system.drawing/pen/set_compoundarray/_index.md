@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::set_CompoundArray"
+title: "System::Drawing::Pen::set_CompoundArray метод"
 linktitle: "set_CompoundArray"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::set_CompoundArray. Устанавливает массив значений, определяющих составное перо в C++."
+description: "System::Drawing::Pen::set_CompoundArray метод. Устанавливает массив значений, определяющих составное перо в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.drawing/pen/set_compoundarray/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pen/set_compoundarray/
 ## Pen::set_CompoundArray method
 
 
-Устанавливает массив значений, определяющий составную ручку.
+Устанавливает массив значений, определяющий составное перо.
 
 ```cpp
 void System::Drawing::Pen::set_CompoundArray(const System::ArrayPtr<float> &value)
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_CompoundArray(const System::ArrayPtr<float> &valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::ArrayPtr\<float\>\& | Значение для установки |
+| value | const System::ArrayPtr\<float\>\& | Значение для установки |
 
 ## См. также
 

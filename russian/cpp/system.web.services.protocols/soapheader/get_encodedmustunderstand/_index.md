@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheader/get_encodedmustunderstand/
 ## SoapHeader::get_EncodedMustUnderstand method
 
 
-Возвращает значение атрибута 'mustUnderstand' при использовании версии SOAP 1.1.
+Получает значение атрибута 'mustUnderstand', когда используется версия SOAP 1.1.
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand()
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::SoapHeader::get_EncodedMustUnderstand()
 
 ### ReturnValue
 
-Значение атрибута 'mustUnderstand', когда используется версия SOAP 1.1.
+Значение атрибута 'mustUnderstand' при использовании версии SOAP 1.1.
 
 ## См. также
 

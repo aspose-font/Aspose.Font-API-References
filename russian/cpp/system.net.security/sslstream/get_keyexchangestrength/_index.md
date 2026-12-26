@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslstream/get_keyexchangestrength/
 ## SslStream::get_KeyExchangeStrength method
 
 
-Возвращает силу используемого алгоритма обмена ключами.
+Возвращает прочность используемого алгоритма обмена ключами.
 
 ```cpp
 virtual int32_t System::Net::Security::SslStream::get_KeyExchangeStrength()

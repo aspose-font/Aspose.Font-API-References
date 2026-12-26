@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::HijriCalendar::set_HijriAdjustment"
+title: "System::Globalization::HijriCalendar::set_HijriAdjustment метод"
 linktitle: "set_HijriAdjustment"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::HijriCalendar::set_HijriAdjustment. Устанавливает корректировку хиджры в C++."
+description: "System::Globalization::HijriCalendar::set_HijriAdjustment метод. Устанавливает хиджрийскую корректировку в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.globalization/hijricalendar/set_hijriadjustment/
@@ -19,7 +19,7 @@ void System::Globalization::HijriCalendar::set_HijriAdjustment(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Целое число от -2 до 2. |
+| value | int | Целое число от -2 до 2. |
 
 ## См. также
 

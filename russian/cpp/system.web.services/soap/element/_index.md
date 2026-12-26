@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap::Element класс"
+title: "Класс System::Web::Services::Soap::Element"
 linktitle: "Element"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap::Element класс. Содержит имена элементов SOAP в C++."
+description: "Класс System::Web::Services::Soap::Element. Содержит имена элементов SOAP в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.web.services/soap/element/

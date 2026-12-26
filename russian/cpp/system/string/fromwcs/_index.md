@@ -2,9 +2,9 @@
 title: "System::String::FromWCS метод"
 linktitle: "FromWCS"
 second_title: "Aspose.Font для C++"
-description: "System::String::FromWCS метод. Создаёт String из широкостроки в C++."
+description: "System::String::FromWCS метод. Создаёт String из широкострочной строки в C++."
 type: docs
-weight: 7100
+weight: 7200
 url: /ru/cpp/system/string/fromwcs/
 ---
 ## String::FromWCS method
@@ -27,7 +27,6 @@ static String System::String::FromWCS(const std::wstring &wcs)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

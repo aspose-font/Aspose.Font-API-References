@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_RetryAfter(System::Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<RetryConditionHeaderValue\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<RetryConditionHeaderValue\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

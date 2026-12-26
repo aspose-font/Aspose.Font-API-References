@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::Parallel::ForEach метод"
 linktitle: "ForEach"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Parallel::ForEach метод. Выполняет операцию foreach над IEnumerable, в которой итерации могут выполняться параллельно в C++."
+description: "System::Threading::Tasks::Parallel::ForEach метод. Выполняет операцию foreach над IEnumerable, при которой итерации могут выполняться параллельно в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/parallel/foreach/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/parallel/foreach/
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) method
 
 
-Выполняет операцию foreach над IEnumerable, при которой итерации могут выполняться параллельно.
+Выполняет операцию foreach над IEnumerable, где итерации могут выполняться параллельно.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const Action<TSource> &body)
@@ -23,12 +23,12 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Перечисляемый источник данных. |
+| source | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Перечисляемый источник данных. |
 | body | const Action\<TSource\>\& | Делегат, вызываемый один раз за итерацию. |
 
 ### ReturnValue
 
-Структура [ParallelLoopResult](../../parallelloopresult/), содержащая информацию о том, какая часть цикла завершена.
+Структура [ParallelLoopResult](../../parallelloopresult/) содержит информацию о том, какая часть цикла завершена.
 ## Примечания
 
 
@@ -46,7 +46,7 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 ## Parallel::ForEach(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) method
 
 
-Выполняет операцию foreach над IEnumerable, при которой итерации могут выполняться параллельно.
+Выполняет операцию foreach над IEnumerable, где итерации могут выполняться параллельно.
 
 ```cpp
 template<typename TSource> static ParallelLoopResult System::Threading::Tasks::Parallel::ForEach(const SharedPtr<Collections::Generic::IEnumerable<TSource>> &source, const SharedPtr<ParallelOptions> &parallelOptions, const Action<TSource> &body)
@@ -59,13 +59,13 @@ template<typename TSource> static ParallelLoopResult System::Threading::Tasks::P
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Перечисляемый источник данных. |
+| source | const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\& | Перечисляемый источник данных. |
 | parallelOptions | const SharedPtr\<ParallelOptions\>\& | Объект, который настраивает поведение этой операции. |
 | body | const Action\<TSource\>\& | Делегат, вызываемый один раз за итерацию. |
 
 ### ReturnValue
 
-Структура [ParallelLoopResult](../../parallelloopresult/), содержащая информацию о том, какая часть цикла завершена.
+Структура [ParallelLoopResult](../../parallelloopresult/) содержит информацию о том, какая часть цикла завершена.
 ## Примечания
 
 

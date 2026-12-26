@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_EntityHandling метод"
 linktitle: "get_EntityHandling"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_EntityHandling метод. Возвращает значение, определяющее, как считыватель обрабатывает сущности в C++."
+description: "System::Xml::XmlTextReader::get_EntityHandling метод. Возвращает значение, определяющее, как читатель обрабатывает сущности в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmltextreader/get_entityhandling/

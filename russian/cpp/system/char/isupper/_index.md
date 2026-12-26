@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsUpper метод"
+title: "Метод System::Char::IsUpper"
 linktitle: "IsUpper"
 second_title: "Aspose.Font для C++"
-description: "System::Char::IsUpper метод. Определяет, классифицируется ли указанный символ как заглавная буква в C++."
+description: "Метод System::Char::IsUpper. Определяет, классифицируется ли указанный символ как заглавная буква в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system/char/isupper/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/isupper/
 ## Char::IsUpper(char_t) method
 
 
-Определяет, классифицируется ли указанный символ как заглавная буква.
+Определяет, является ли указанный символ классифицированным как заглавная буква.
 
 ```cpp
 static bool System::Char::IsUpper(char_t c)
@@ -33,7 +33,7 @@ True, если указанный символ является заглавно
 ## Char::IsUpper(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как заглавная буква.
+Определяет, является ли символ в указанном индексе в указанном буфере символов классифицированным как заглавная буква.
 
 ```cpp
 static bool System::Char::IsUpper(const char_t *str, int idx)
@@ -57,7 +57,7 @@ True, если символ по указанному индексу являе�
 ## Char::IsUpper(const String\&, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе заданной строки как заглавная буква.
+Определяет, является ли символ в указанном индексе в указанной строке классифицированным как заглавная буква.
 
 ```cpp
 static bool System::Char::IsUpper(const String &str, int idx)

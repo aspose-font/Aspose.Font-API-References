@@ -2,7 +2,7 @@
 title: "System::IO::File::Open метод"
 linktitle: "Open"
 second_title: "Aspose.Font для C++"
-description: "System::IO::File::Open метод. Открывает указанный файл в указанном режиме для чтения и записи без совместного доступа в C++."
+description: "System::IO::File::Open метод. Открывает указанный файл в заданном режиме для чтения и записи без совместного доступа в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.io/file/open/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/file/open/
 ## File::Open(const String\&, FileMode) method
 
 
-Открывает указанный файл в заданном режиме для чтения и записи без совместного доступа.
+Открывает указанный файл в указанном режиме для чтения и записи без совместного доступа.
 
 ```cpp
 static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
@@ -19,12 +19,12 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно открыть |
+| path | const String\& | Путь к файлу, который нужно открыть |
 | режим | FileMode | Указывает режим, в котором открывать файл |
 
 ### ReturnValue
 
-Объект [FileStream](../../filestream/), связанный с открытым файлом
+Объект [FileStream](../../filestream/) , связанный с открытым файлом
 
 ## См. также
 
@@ -37,7 +37,7 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode)
 ## File::Open(const String\&, FileMode, FileAccess, FileShare) method
 
 
-Открывает указанный файл в заданном режиме, с указанным типом доступа и параметром совместного доступа.
+Открывает указанный файл в указанном режиме, с указанным типом доступа и параметром совместного доступа.
 
 ```cpp
 static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, FileAccess access, FileShare share=FileShare::None)
@@ -46,14 +46,14 @@ static FileStreamPtr System::IO::File::Open(const String &path, FileMode mode, F
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, который нужно открыть |
+| path | const String\& | Путь к файлу, который нужно открыть |
 | режим | FileMode | Указывает режим, в котором открывать файл |
-| access | FileAccess | Запрашиваемый тип доступа |
+| доступ | FileAccess | Запрашиваемый тип доступа |
 | share | FileShare | Тип доступа, который другие объекты [FileStream](../../filestream/) имеют к открытому файлу |
 
 ### ReturnValue
 
-Объект [FileStream](../../filestream/), связанный с открытым файлом
+Объект [FileStream](../../filestream/) , связанный с открытым файлом
 
 ## См. также
 

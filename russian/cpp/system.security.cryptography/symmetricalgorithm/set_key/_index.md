@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Key(System:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<uint8_t\> | Ключ для установки. |
+| value | System::ArrayPtr\<uint8_t\> | Ключ для установки. |
 
 ## См. также
 

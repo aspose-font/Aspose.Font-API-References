@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInference::set_Occurrence(XmlSchemaInference:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaInference::InferenceOption | Значение для установки. |
+| value | XmlSchemaInference::InferenceOption | Значение для установки. |
 
 ## См. также
 

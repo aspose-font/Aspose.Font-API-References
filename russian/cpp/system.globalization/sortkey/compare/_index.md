@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/sortkey/compare/
 ## SortKey::Compare method
 
 
-Сравнивает два сортировочных ключа.
+Сравнивает два ключа сортировки.
 
 ```cpp
 static int System::Globalization::SortKey::Compare(const SortKeyPtr &sortkey1, const SortKeyPtr &sortkey2)

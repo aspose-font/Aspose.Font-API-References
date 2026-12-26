@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::Remove"
-linktitle: "Удалить"
+title: "System::Collections::Concurrent::ConcurrentDictionary::Remove method"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::Remove. Удаляет элемент из контейнера в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::Remove метод. Удаляет элемент из контейнера в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/remove/
@@ -19,7 +19,7 @@ virtual bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ, по которому удаляется элемент. |
+| key | const TKey\& | Ключ для удаления элемента. |
 
 ### ReturnValue
 

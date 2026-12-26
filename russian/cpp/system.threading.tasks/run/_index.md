@@ -2,7 +2,7 @@
 title: "Метод System::Threading::Tasks::Run"
 linktitle: "Run"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::Run. Помещает указанную работу в очередь на выполнение в пуле потоков и возвращает дескриптор Task для этой работы в C++."
+description: "Метод System::Threading::Tasks::Run. Помещает указанную работу в очередь пула потоков и возвращает дескриптор Task для этой работы в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.threading.tasks/run/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/run/
 ## System::Threading::Tasks::Run(const Action<>\&) method
 
 
-Помещает указанную работу в очередь на выполнение в пуле потоков и возвращает дескриптор [Task](../task/) для этой работы.
+Помещает указанную работу в очередь пула потоков и возвращает дескриптор [Task](../task/) для этой работы.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action)
@@ -19,11 +19,11 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | const Action<>\& | Работа, которую необходимо выполнить асинхронно. |
+| action | const Action<>\& | Работа, которую нужно выполнить асинхронно. |
 
 ### ReturnValue
 
-Объект [Task](../task/), представляющий работу, помещённую в очередь для выполнения в пуле потоков.
+Объект [Task](../task/), представляющий работу, поставленную в очередь для выполнения в пуле потоков.
 
 ## См. также
 
@@ -34,7 +34,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action)
 ## System::Threading::Tasks::Run(const Action<>\&, const CancellationToken\&) method
 
 
-Помещает указанную работу в очередь на выполнение в пуле потоков и возвращает дескриптор [Task](../task/) для этой работы.
+Помещает указанную работу в очередь пула потоков и возвращает дескриптор [Task](../task/) для этой работы.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Action<> &action, const CancellationToken &cancellationToken)
@@ -43,12 +43,12 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| действие | const Action<>\& | Работа, которую необходимо выполнить асинхронно. |
+| action | const Action<>\& | Работа, которую нужно выполнить асинхронно. |
 | cancellationToken | const CancellationToken\& | Токен отмены, который можно использовать для отмены работы, если она ещё не началась. |
 
 ### ReturnValue
 
-Объект [Task](../task/), представляющий работу, помещённую в очередь для выполнения в пуле потоков.
+Объект [Task](../task/), представляющий работу, поставленную в очередь для выполнения в пуле потоков.
 
 ## См. также
 
@@ -60,7 +60,7 @@ TaskPtr System::Threading::Tasks::Run(const Action<> &action, const Cancellation
 ## System::Threading::Tasks::Run(const Func\<TaskPtr\>\&) method
 
 
-Помещает указанную работу в очередь на выполнение в пуле потоков и возвращает прокси для [Task](../task/), возвращаемого функцией.
+Помещает указанную работу в очередь пула потоков и возвращает прокси для [Task](../task/), возвращённого функцией.
 
 ```cpp
 TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
@@ -69,11 +69,11 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| function | const Func\<TaskPtr\>\& | Работа, которую необходимо выполнить асинхронно и которая возвращает [Task](../task/). |
+| function | const Func\<TaskPtr\>\& | Работа, которую нужно выполнить асинхронно, и которая возвращает [Task](../task/). |
 
 ### ReturnValue
 
-Объект [Task](../task/), представляющий прокси для [Task](../task/), возвращаемого функцией.
+Объект [Task](../task/), представляющий прокси для [Task](../task/), возвращённого функцией.
 
 ## См. также
 
@@ -84,7 +84,7 @@ TaskPtr System::Threading::Tasks::Run(const Func<TaskPtr> &function)
 ## System::Threading::Tasks::Run(const Func\<TResult\>\&) method
 
 
-Помещает указанную работу в очередь для выполнения в пуле потоков и возвращает дескриптор [Task<TResult>](../task/) для этой работы.
+Помещает указанную работу в очередь пула потоков и возвращает дескриптор [Task<TResult>](../task/) для этой работы.
 
 ```cpp
 template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const Func<TResult> &function)
@@ -97,11 +97,11 @@ template<typename TResult> RTaskPtr<TResult> System::Threading::Tasks::Run(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| функция | const Func\<TResult\>\& | Работа, которую необходимо выполнить асинхронно. |
+| функция | const Func\<TResult\>\& | Работа, которую нужно выполнить асинхронно. |
 
 ### ReturnValue
 
-Объект [Task<TResult>](../task/) представляет работу, помещённую в очередь для выполнения в пуле потоков.
+Объект [Task<TResult>](../task/), представляющий работу, поставленную в очередь для выполнения в пуле потоков.
 
 ## См. также
 

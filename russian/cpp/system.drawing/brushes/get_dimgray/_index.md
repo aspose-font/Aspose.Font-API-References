@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_DimGray метод"
+title: "Метод System::Drawing::Brushes::get_DimGray"
 linktitle: "get_DimGray"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DimGray метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF696969 в C++."
+description: "Метод System::Drawing::Brushes::get_DimGray. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF696969 в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.drawing/brushes/get_dimgray/

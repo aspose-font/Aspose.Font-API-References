@@ -29,6 +29,5 @@ static int System::DateTimeOffset::Compare(const DateTimeOffset &first, const Da
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

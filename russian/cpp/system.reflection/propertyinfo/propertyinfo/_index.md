@@ -1,8 +1,8 @@
 ---
-title: "конструктор System::Reflection::PropertyInfo::PropertyInfo"
+title: "Конструктор System::Reflection::PropertyInfo::PropertyInfo"
 linktitle: "PropertyInfo"
 second_title: "Aspose.Font для C++"
-description: "конструктор System::Reflection::PropertyInfo::PropertyInfo. Конструктор. Свойство только с const getter в C++."
+description: "Конструктор System::Reflection::PropertyInfo::PropertyInfo. Конструктор. Свойство только с const‑геттером в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.reflection/propertyinfo/propertyinfo/
@@ -20,11 +20,11 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 | Параметр | Описание |
 | --- | --- |
 | PropertyType | Тип свойства. |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | Метод получения. |
 
 ## См. также
@@ -47,11 +47,11 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 | Параметр | Описание |
 | --- | --- |
 | PropertyType | Тип свойства. |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | Метод получения. |
 
 ## См. также
@@ -73,11 +73,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(bool) | Метод установки. |
 | get_prop_method | bool(ClassType::*)() const | Метод получения. |
 
@@ -99,11 +99,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(bool) | Метод установки. |
 | get_prop_method | bool(ClassType::*)() | Метод получения. |
 
@@ -116,7 +116,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)() const) constructor
 
 
-Создаёт информацию о свойстве типа int64_t из класса с const‑геттером.
+Создает информацию о свойстве int64_t из класса с const‑геттером.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)() const)
@@ -125,11 +125,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(int64_t) | Метод установки. |
 | get_prop_method | int64_t(ClassType::*)() const | Метод получения. |
 
@@ -142,7 +142,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(int64_t), int64_t(ClassType::*)()) constructor
 
 
-Создаёт информацию о свойстве типа int64_t.
+Создаёт информацию о свойстве int64_t.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(int64_t), int64_t(ClassType::*get_prop_method)())
@@ -151,11 +151,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(int64_t) | Метод установки. |
 | get_prop_method | int64_t(ClassType::*)() | Метод получения. |
 
@@ -168,7 +168,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Decimal), System::Decimal(ClassType::*)() const) constructor
 
 
-Создаёт информацию о свойстве [Decimal](../../../system/decimal/) из класса с константным геттером.
+Создаёт информацию о свойстве [Decimal](../../../system/decimal/) из класса с const‑геттером.
 
 ```cpp
 template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Decimal), System::Decimal(ClassType::*get_prop_method)() const)
@@ -177,11 +177,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::Decimal) | Метод установки. |
 | get_prop_method | System::Decimal(ClassType::*)() const | Метод получения. |
 
@@ -204,11 +204,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::Decimal) | Метод установки. |
 | get_prop_method | System::Decimal(ClassType::*)() | Метод получения. |
 
@@ -222,7 +222,7 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)() const) constructor
 
 
-Конструктор. Свойство [Nullable](../../../system/nullable/) только с константным геттером.
+Конструктор. Свойство [Nullable](../../../system/nullable/) только с const‑геттером.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)() const)
@@ -232,11 +232,11 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 | Параметр | Описание |
 | --- | --- |
 | PropertyType | Тип свойства. |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | Метод установки. |
 | get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() const | Метод получения. |
 
@@ -250,7 +250,7 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::Nullable\<NullableType\>), System::Nullable\<NullableType\>(ClassType::*)()) constructor
 
 
-Конструктор. Свойство [Nullable](../../../system/nullable/) с сеттером и геттером.
+Конструктор. [Nullable](../../../system/nullable/) свойство с сеттером и геттером.
 
 ```cpp
 template<class NullableType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::Nullable<NullableType>), System::Nullable<NullableType>(ClassType::*get_prop_method)())
@@ -260,11 +260,11 @@ template<class NullableType,typename ClassType> System::Reflection::PropertyInfo
 | Параметр | Описание |
 | --- | --- |
 | PropertyType | Тип свойства. |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::Nullable\<NullableType\>) | Метод установки. |
 | get_prop_method | System::Nullable\<NullableType\>(ClassType::*)() | Метод получения. |
 
@@ -288,11 +288,11 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 | Параметр | Описание |
 | --- | --- |
 | PropertyType | Тип свойства. |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | Метод установки. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() const | Метод получения. |
 
@@ -306,7 +306,7 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 ## PropertyInfo::PropertyInfo(String, void(ClassType::*)(System::SharedPtr\<PropertyType\>), System::SharedPtr\<PropertyType\>(ClassType::*)()) constructor
 
 
-Конструктор. Свойство [Object](../../../system/object/) только с геттером.
+Конструктор. [Object](../../../system/object/) свойство только с геттером.
 
 ```cpp
 template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(String name, void(ClassType::*set_prop_method)(System::SharedPtr<PropertyType>), System::SharedPtr<PropertyType>(ClassType::*get_prop_method)())
@@ -316,11 +316,11 @@ template<class PropertyType,typename ClassType> System::Reflection::PropertyInfo
 | Параметр | Описание |
 | --- | --- |
 | PropertyType | Тип свойства. |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::SharedPtr\<PropertyType\>) | Метод установки. |
 | get_prop_method | System::SharedPtr\<PropertyType\>(ClassType::*)() | Метод получения. |
 
@@ -343,11 +343,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::String) | Метод установки. |
 | get_prop_method | System::String(ClassType::*)() const | Метод получения. |
 
@@ -369,11 +369,11 @@ template<typename ClassType> System::Reflection::PropertyInfo::PropertyInfo(Stri
 
 | Параметр | Описание |
 | --- | --- |
-| ClassType | Тип класса, к которому принадлежит свойство. |
+| ClassType | Тип класса, к которому относится свойство. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя свойства. |
+| name | Строка | Имя свойства. |
 | set_prop_method | void(ClassType::*)(System::String) | Метод установки. |
 | get_prop_method | System::String(ClassType::*)() | Метод получения. |
 

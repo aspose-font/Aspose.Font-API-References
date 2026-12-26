@@ -1,16 +1,16 @@
 ---
-title: "System::Threading::SynchronizationContext класс"
+title: "Класс System::Threading::SynchronizationContext"
 linktitle: "SynchronizationContext"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::SynchronizationContext класс. Предоставляет базовую функциональность для распространения контекста синхронизации между различными операциями синхронизации в C++."
+description: "Класс System::Threading::SynchronizationContext. Предоставляет базовый функционал для распространения контекста синхронизации через различные операции синхронизации в C++."
 type: docs
-weight: 1100
+weight: 1400
 url: /ru/cpp/system.threading/synchronizationcontext/
 ---
 ## SynchronizationContext class
 
 
-Обеспечивает базовую функциональность для распространения контекста синхронизации между различными операциями синхронизации.
+Обеспечивает базовую функциональность для распространения контекста синхронизации через различные операции синхронизации.
 
 ```cpp
 class SynchronizationContext : public System::Object

@@ -19,7 +19,7 @@ static System::SharedPtr<System::Object> System::Activator::CreateInstance(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тип | const System::TypeInfo\& | Тип объекта для создания. |
+| тип | const System::TypeInfo\& | Тип объекта, который нужно создать. |
 
 ## См. также
 

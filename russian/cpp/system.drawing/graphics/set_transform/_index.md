@@ -19,7 +19,7 @@ void System::Drawing::Graphics::set_Transform(const SharedPtr<Drawing2D::Matrix>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | Значение для установки |
+| матрица | const SharedPtr\<Drawing2D::Matrix\>\& | Значение для установки |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetLastWriteTimeUtc метод"
 linktitle: "GetLastWriteTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::GetLastWriteTimeUtc метод. Возвращает время последней записи указанной сущности в формате UTC в C++."
+description: "System::IO::Directory::GetLastWriteTimeUtc метод. Возвращает время последней записи указанного объекта в виде UTC‑времени в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.io/directory/getlastwritetimeutc/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directory/getlastwritetimeutc/
 ## Directory::GetLastWriteTimeUtc method
 
 
-Возвращает время последней записи указанного объекта в формате UTC.
+Возвращает время последней записи указанной сущности в формате UTC.
 
 ```cpp
 static DateTime System::IO::Directory::GetLastWriteTimeUtc(const String &path)
@@ -19,11 +19,11 @@ static DateTime System::IO::Directory::GetLastWriteTimeUtc(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Объект, время последней записи которого нужно получить |
+| path | const String\& | Объект, время последней записи которого нужно получить |
 
 ### ReturnValue
 
-Объект [DateTime](../../../system/datetime/) представляющий время последней записи указанного объекта в виде UTC‑времени
+Объект [DateTime](../../../system/datetime/), представляющий время последней записи указанного объекта в виде UTC времени
 
 ## См. также
 

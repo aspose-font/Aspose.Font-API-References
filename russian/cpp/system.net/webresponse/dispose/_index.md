@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebResponse::Dispose метод"
+title: "Метод System::Net::WebResponse::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebResponse::Dispose метод. Не делает ничего в C++."
+description: "Метод System::Net::WebResponse::Dispose. Не делает ничего в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/webresponse/dispose/

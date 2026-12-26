@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::Calendar::GetSecond"
+title: "System::Globalization::Calendar::GetSecond метод"
 linktitle: "GetSecond"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::Calendar::GetSecond. Получает секунды для указанной точки времени в C++."
+description: "System::Globalization::Calendar::GetSecond метод. Получает секунды для указанного момента времени в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.globalization/calendar/getsecond/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetSecond(DateTime time) const
 
 ### ReturnValue
 
-Секунды в переданной точке времени.
+Секунды в переданном моменте времени.
 
 ## См. также
 

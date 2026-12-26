@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1MetricFont::get_FontName метод"
+title: "Получает [Font](../../../aspose.font/font/) название."
 linktitle: "get_FontName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1MetricFont::get_FontName метод. Получает имя шрифта в C++."
+description: "Aspose::Font::Type1::Type1MetricFont::get_FontFamily method"
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.type1/type1metricfont/get_fontname/

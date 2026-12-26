@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::Contains метод"
+title: "System::Collections::Generic::BaseSet::Contains method"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::Contains метод. Проверяет, присутствует ли элемент в наборе в C++."
+description: "System::Collections::Generic::BaseSet::Contains method. Проверяет, присутствует ли элемент в множестве в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/baseset/contains/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseset/contains/
 ## BaseSet::Contains method
 
 
-Проверяет, присутствует ли элемент в множестве.
+Проверяет, присутствует ли элемент в наборе.
 
 ```cpp
 bool System::Collections::Generic::BaseSet<T, SET_T>::Contains(const T &item) const override
@@ -19,11 +19,11 @@ bool System::Collections::Generic::BaseSet<T, SET_T>::Contains(const T &item) co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент присутствует в наборе, false — в противном случае.
+Истина, если элемент присутствует в множестве, иначе ложь.
 
 ## См. также
 

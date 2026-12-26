@@ -19,8 +19,8 @@ virtual bool System::Xml::XmlElement::HasAttribute(String localName, String name
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута для поиска. |
-| namespaceURI | String | URI пространства имён атрибута для поиска. |
+| localName | Строка | Локальное имя атрибута, который нужно найти. |
+| namespaceURI | Строка | URI пространства имён атрибута, который нужно найти. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ virtual bool System::Xml::XmlElement::HasAttribute(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя атрибута для поиска. Это квалифицированное имя. Оно сравнивается со значением **get_Name** соответствующего узла. |
+| name | Строка | Имя атрибута, который нужно найти. Это квалифицированное имя. Оно сравнивается со значением **get_Name** соответствующего узла. |
 
 ### ReturnValue
 

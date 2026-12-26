@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_LanguageGroup"
+title: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_LanguageGroup метод"
 linktitle: "get_LanguageGroup"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_LanguageGroup. Получает/устанавливает LanguageGroup в C++."
+description: "Aspose::Font::CffDataProviders::PrivateDictDataProvider::get_LanguageGroup метод. Получает/устанавливает LanguageGroup в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font.cffdataproviders/privatedictdataprovider/get_languagegroup/

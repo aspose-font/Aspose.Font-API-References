@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType метод"
 linktitle: "get_ProviderType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType. Возвращает тип провайдера в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_ProviderType метод. Возвращает тип провайдера в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_providertype/

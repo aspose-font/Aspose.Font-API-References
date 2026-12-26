@@ -1,8 +1,8 @@
 ---
-title: "Метод System::SmartPtr::GetPointer"
+title: "System::SmartPtr::GetPointer метод"
 linktitle: "GetPointer"
 second_title: "Aspose.Font для C++"
-description: "Метод System::SmartPtr::GetPointer. Получает указываемый объект (если есть) или nullptr. То же, что get() в C++."
+description: "System::SmartPtr::GetPointer метод. Получает указанный объект (если он есть) или nullptr. То же, что и get() в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system/smartptr/getpointer/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/getpointer/
 ## SmartPtr::GetPointer method
 
 
-Возвращает указанный объект (если он есть) или nullptr. То же, что [get()](../get/).
+Получает указанный объект (если он есть) или nullptr. То же, что и [get()](../get/).
 
 ```cpp
 Pointee_ * System::SmartPtr<T>::GetPointer() const

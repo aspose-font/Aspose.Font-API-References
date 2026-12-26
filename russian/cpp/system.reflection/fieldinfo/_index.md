@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Reflection::FieldInfo"
+title: "System::Reflection::FieldInfo class"
 linktitle: "FieldInfo"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Reflection::FieldInfo. Выявляет атрибуты поля и предоставляет доступ к метаданным поля в C++."
+description: "System::Reflection::FieldInfo class. Выявляет атрибуты поля и предоставляет доступ к метаданным поля в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.reflection/fieldinfo/

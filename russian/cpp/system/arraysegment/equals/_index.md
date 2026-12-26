@@ -1,5 +1,5 @@
 ---
-title: "System::ArraySegment::Equals метод"
+title: "Метод System::ArraySegment::Equals"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод Equals класса System::ArraySegment в C++."
@@ -19,7 +19,6 @@ bool System::ArraySegment<T>::Equals(ArraySegment<T> obj)
 ## См. также
 
 * Class [ArraySegment](../)
-* Class [ArraySegment](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ArraySegment::Equals(System::SharedPtr\<Object\>) method
@@ -34,7 +33,6 @@ virtual bool System::ArraySegment<T>::Equals(System::SharedPtr<Object> obj) over
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [ArraySegment](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

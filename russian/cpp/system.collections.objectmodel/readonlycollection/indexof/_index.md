@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.objectmodel/readonlycollection/indexof/
 ## ReadOnlyCollection::IndexOf method
 
 
-Ищет определённый элемент в коллекции.
+Ищет конкретный элемент в коллекции.
 
 ```cpp
 virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(const T &item) const override
@@ -19,11 +19,11 @@ virtual int System::Collections::ObjectModel::ReadOnlyCollection<T>::IndexOf(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для поиска. |
+| item | const T\& | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента или отрицательное значение, если не найден.
+[Index](../../../system/index/) of the first occurrence of specified item or negative value if not found.
 
 ## См. также
 

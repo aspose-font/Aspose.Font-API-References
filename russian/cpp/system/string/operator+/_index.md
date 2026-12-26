@@ -1,10 +1,10 @@
 ---
-title: "System::String::operator+ метод"
+title: "Метод System::String::operator+"
 linktitle: "operator+"
 second_title: "Aspose.Font для C++"
-description: "System::String::operator+ метод. Добавляет символ в конец строки в C++."
+description: "Метод System::String::operator+. Добавляет символ в конец строки в C++."
 type: docs
-weight: 2800
+weight: 2900
 url: /ru/cpp/system/string/operator+/
 ---
 ## String::operator+(char_t) const method
@@ -28,7 +28,6 @@ String System::String::operator+(char_t x) const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(const String\&) const method
@@ -43,7 +42,7 @@ String System::String::operator+(const String &str) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | [String](../) для добавления в конец текущей. |
+| str | const String\& | [String](../) добавить к концу текущей. |
 
 ### ReturnValue
 
@@ -51,7 +50,6 @@ String System::String::operator+(const String &str) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -71,7 +69,7 @@ template<typename T,std::enable_if_t< IsStringLiteral< T, char_t >::value > *> S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arg | const T\& | Объект для конкатенации с текущей строкой. |
+| arg | const T\& | Сущность для конкатенации с текущей строкой. |
 
 ### ReturnValue
 
@@ -80,6 +78,32 @@ template<typename T,std::enable_if_t< IsStringLiteral< T, char_t >::value > *> S
 ## См. также
 
 * Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::operator+(const T\&) const method
+
+
+Добавляет строковое представление объекта значимого типа в конец строки.
+
+```cpp
+template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Тип значения, для вызова [ToString()](../tostring/). |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | const T\& | [Object](../../object/) для преобразования в строку с помощью вызова [ToString()](../tostring/) и добавления к текущей строке. |
+
+### ReturnValue
+
+[String](../) concatenation result.
+
+## См. также
+
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -95,7 +119,7 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 | Параметр | Описание |
 | --- | --- |
-| T | тип указателя. |
+| T | Тип указателя. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -107,35 +131,6 @@ template<typename T,std::enable_if_t< IsSmartPtr< T >::value > *> String System:
 
 ## См. также
 
-* Class [String](../)
-* Class [String](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## String::operator+(const T\&) const method
-
-
-Добавляет строковое представление объекта типa значения в конец строки.
-
-```cpp
-template<typename T,std::enable_if_t<!IsSmartPtr< T >::value &&!std::is_scalar< T >::value &&!std::is_array< T >::value > *> String System::String::operator+(const T &value) const
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип значения, для которого вызывается [ToString()](../tostring/). |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| value | const T\& | [Object](../../object/) для преобразования в строку с помощью вызова [ToString()](../tostring/) и добавления к текущей строке. |
-
-### ReturnValue
-
-[String](../) concatenation result.
-
-## См. также
-
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -160,7 +155,6 @@ String System::String::operator+(double d) const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(int) const method
@@ -184,7 +178,6 @@ String System::String::operator+(int i) const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(int64_t) const method
@@ -207,7 +200,6 @@ String System::String::operator+(int64_t v) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -236,13 +228,12 @@ template<typename T,std::enable_if_t< std::is_same< T, bool >::value > *> String
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::operator+(uint32_t) const method
 
 
-Добавляет строковое представление беззнакового целого значения в конец строки.
+Добавляет строковое представление беззнакового целого в конец строки.
 
 ```cpp
 String System::String::operator+(uint32_t i) const
@@ -259,7 +250,6 @@ String System::String::operator+(uint32_t i) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

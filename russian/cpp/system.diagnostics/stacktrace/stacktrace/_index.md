@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Diagnostics::StackTrace::StackTrace"
+title: "System::Diagnostics::StackTrace::StackTrace конструктор"
 linktitle: "StackTrace"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Diagnostics::StackTrace::StackTrace. Создает трассировку стека, описывающую текущее состояние стека в C++."
+description: "System::Diagnostics::StackTrace::StackTrace конструктор. Создаёт трассировку стека, описывающую текущее состояние стека в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.diagnostics/stacktrace/stacktrace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/stacktrace/stacktrace/
 ## StackTrace::StackTrace() constructor
 
 
-Создаёт трассировку стека, описывающую текущее состояние стека.
+Создаёт стековую трассировку, описывающую текущее состояние стека.
 
 ```cpp
 System::Diagnostics::StackTrace::StackTrace()
@@ -24,7 +24,7 @@ System::Diagnostics::StackTrace::StackTrace()
 ## StackTrace::StackTrace(bool) constructor
 
 
-Создаёт трассировку стека, описывающую текущее состояние стека.
+Создаёт стековую трассировку, описывающую текущее состояние стека.
 
 ```cpp
 System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
@@ -33,7 +33,7 @@ System::Diagnostics::StackTrace::StackTrace(bool isFileInfoNeeded)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| isFileInfoNeeded | bool | True, чтобы захватить имя файла, номер строки и номер столбца; иначе — false |
+| isFileInfoNeeded | bool | True для захвата имени файла, номера строки и номера столбца; иначе false |
 
 ## См. также
 
@@ -51,7 +51,6 @@ System::Diagnostics::StackTrace::StackTrace(const StackTrace &)=delete
 
 ## См. также
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

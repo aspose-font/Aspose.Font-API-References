@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::SetLength метод"
+title: "Метод System::IO::Stream::SetLength"
 linktitle: "SetLength"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::SetLength метод. Устанавливает длину потока, представленного текущим объектом, в C++."
+description: "Метод System::IO::Stream::SetLength. Устанавливает длину потока, представленного текущим объектом, в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.io/stream/setlength/
@@ -19,7 +19,7 @@ virtual void System::IO::Stream::SetLength(int64_t value)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Длина в байтах, которую необходимо установить |
+| value | int64_t | Длина в байтах, которую нужно установить |
 
 ## См. также
 

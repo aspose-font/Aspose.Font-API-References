@@ -2,7 +2,7 @@
 title: "System::IO::Path::PathSeparator поле"
 linktitle: "PathSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::PathSeparator поле. Символ-разделитель, используемый для разделения строк путей в переменных окружения в C++."
+description: "System::IO::Path::PathSeparator поле. Символ-разделитель, используемый для разделения строк путей в переменных среды в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.io/path/pathseparator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/path/pathseparator/
 ## PathSeparator field
 
 
-Разделительный символ, используемый для разделения строк путей в переменных окружения.
+Символ-разделитель, используемый для разделения строк путей в переменных окружения.
 
 ```cpp
 static const char_t System::IO::Path::PathSeparator

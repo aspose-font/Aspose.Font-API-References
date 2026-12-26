@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/get_ignoreprocessinginstructions/
 ## XmlReaderSettings::get_IgnoreProcessingInstructions method
 
 
-Возвращает значение, указывающее, игнорировать ли инструкции обработки.
+Возвращает значение, указывающее, следует ли игнорировать инструкции обработки.
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_IgnoreProcessingInstructions()

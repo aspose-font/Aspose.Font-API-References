@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::NameValueCollection конструктор"
 linktitle: "NameValueCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::NameValueCollection конструктор. Инициализирует новый экземпляр класса NameValueCollection, который пуст, в C++."
+description: "System::Collections::Specialized::NameValueCollection::NameValueCollection конструктор. Инициализирует новый экземпляр класса NameValueCollection, который пуст в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.specialized/namevaluecollection/namevaluecollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/namevaluecollection/namevaluecollect
 ## NameValueCollection::NameValueCollection() constructor
 
 
-Инициализирует новый экземпляр класса [NameValueCollection](../), который пуст.
+Инициализирует новый экземпляр класса [NameValueCollection](../), который пустой.
 
 ```cpp
 System::Collections::Specialized::NameValueCollection::NameValueCollection()
@@ -33,7 +33,6 @@ System::Collections::Specialized::NameValueCollection::NameValueCollection(const
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

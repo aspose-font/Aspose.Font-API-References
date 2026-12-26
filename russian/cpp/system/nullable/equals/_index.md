@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::Equals method"
+title: "System::Nullable::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::Equals method. Определяет, равно ли значение, представленное текущим объектом, значению, представленному указанным объектом Nullable в C++."
+description: "System::Nullable::Equals метод. Определяет, равно ли значение, представленное текущим объектом, значению, представленному указанным объектом Nullable в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/nullable/equals/
@@ -19,15 +19,15 @@ template<typename T1> std::enable_if<IsNullable<T1>::value, bool>::type System::
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Базовый тип объекта [Nullable](../) для сравнения |
+| T1 | Базовый тип объекта [Nullable](../), с которым сравнивают |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const T1\& | Константная ссылка на объект [Nullable](../) для сравнения |
+| other | const T1\& | Константная ссылка на объект [Nullable](../), с которым сравнивают |
 
 ### ReturnValue
 
-True, если значение, представленное текущим объектом, равно значению, представленному указанным объектом [Nullable](../), иначе — false
+Истина, если значение, представленное текущим объектом, равно значению, представленному указанным объектом [Nullable](../), иначе — ложь
 
 ## См. также
 

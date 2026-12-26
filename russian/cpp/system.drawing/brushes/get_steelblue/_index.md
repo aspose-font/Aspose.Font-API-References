@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_SteelBlue метод"
+title: "Метод System::Drawing::Brushes::get_SteelBlue"
 linktitle: "get_SteelBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_SteelBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF4682B4 в C++."
+description: "Метод System::Drawing::Brushes::get_SteelBlue. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF4682B4 в C++."
 type: docs
 weight: 12900
 url: /ru/cpp/system.drawing/brushes/get_steelblue/

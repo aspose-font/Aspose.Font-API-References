@@ -19,7 +19,7 @@ System::Text::DecoderReplacementFallbackBuffer::DecoderReplacementFallbackBuffer
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| резерв | const DecoderReplacementFallbackPtr\& | Резерв для получения информации из. |
+| резерв | const DecoderReplacementFallbackPtr\& | Fallback для получения информации из. |
 
 ## См. также
 

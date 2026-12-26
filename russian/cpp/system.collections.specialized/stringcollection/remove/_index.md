@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::StringCollection::Remove метод. Удаляет первое вхождение указанной строки в C++."
 type: docs

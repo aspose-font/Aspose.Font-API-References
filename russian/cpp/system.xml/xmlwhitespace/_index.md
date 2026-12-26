@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwhitespace/
 ## XmlWhitespace class
 
 
-Представляет пробельные символы в содержимом элемента.
+Представляет пробелы в содержимом элемента.
 
 ```cpp
 class XmlWhitespace : public System::Xml::XmlCharacterData
@@ -22,7 +22,7 @@ class XmlWhitespace : public System::Xml::XmlCharacterData
 | --- | --- |
 | [CloneNode](./clonenode/)(bool) override | Создаёт дубликат этого узла. |
 | [get_LocalName](./get_localname/)() override | Возвращает локальное имя узла. |
-| [get_Name](./get_name/)() override | Возвращает квалифицированное имя узла. |
+| [get_Name](./get_name/)() override | Возвращает полное (квалифицированное) имя узла. |
 | [get_NodeType](./get_nodetype/)() override | Возвращает тип узла. |
 | [get_PreviousText](./get_previoustext/)() override | Возвращает текстовый узел, который непосредственно предшествует этому узлу. |
 | [get_Value](./get_value/)() override | Возвращает значение узла. |
@@ -31,14 +31,14 @@ class XmlWhitespace : public System::Xml::XmlCharacterData
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Сохраняет узел в указанный [XmlWriter](../xmlwriter/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaXPath::get_XPath method"
+title: "System::Xml::Schema::XmlSchemaXPath::get_XPath метод"
 linktitle: "get_XPath"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::Schema::XmlSchemaXPath::get_XPath метод. Возвращает атрибут для выражения XPath в C++."

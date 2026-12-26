@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames"
 linktitle: "set_AbbreviatedMonthGenitiveNames"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames метод. Устанавливает сокращённые названия месяцев в родительном падеже в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::set_AbbreviatedMonthGenitiveNames. Устанавливает сокращённые названия месяцев в родительном падеже в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.globalization/datetimeformatinfo/set_abbreviatedmonthgenitivenames/

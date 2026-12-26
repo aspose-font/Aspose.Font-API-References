@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_OrderByDescending метод"
+title: "Метод System::Collections::Generic::IEnumerable::LINQ_OrderByDescending"
 linktitle: "LINQ_OrderByDescending"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод LINQ_OrderByDescending класса System::Collections::Generic::IEnumerable в C++."
 type: docs
-weight: 2400
+weight: 2600
 url: /ru/cpp/system.collections.generic/ienumerable/linq_orderbydescending/
 ---
 ## IEnumerable::LINQ_OrderByDescending(const Func\<Source, Key\>\&) method
@@ -27,7 +27,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<Source>> System::Colle
 ## IEnumerable::LINQ_OrderByDescending(const Func\<T, Key\>\&) method
 
 
-Сортирует элементы последовательности по убыванию в соответствии с ключевыми значениями, выбранными с помощью keySelector.
+Сортирует элементы последовательности по убыванию в соответствии со значениями ключей, выбранными с помощью keySelector.
 
 ```cpp
 template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_OrderByDescending(const Func<T, Key> &keySelector)
@@ -40,7 +40,7 @@ template<typename Key> SharedPtr<Linq::IOrderedEnumerable<T>> System::Collection
 
 ### ReturnValue
 
-IOrderedEnumerable, элементы которого отсортированы по убыванию ключа.
+IOrderedEnumerable, элементы которого отсортированы по убывающему порядку ключа
 
 ## См. также
 

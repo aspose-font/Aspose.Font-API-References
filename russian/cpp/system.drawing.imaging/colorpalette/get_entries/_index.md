@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/colorpalette/get_entries/
 ## ColorPalette::get_Entries method
 
 
-Возвращает массив объектов [Color](../../../system.drawing/color/), представленных текущим объектом.
+Возвращает массив объектов [Color](../../../system.drawing/color/) , представленных текущим объектом.
 
 ```cpp
 System::ArrayPtr<Color> System::Drawing::Imaging::ColorPalette::get_Entries() const

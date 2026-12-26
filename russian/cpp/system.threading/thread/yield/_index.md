@@ -2,7 +2,7 @@
 title: "System::Threading::Thread::Yield метод"
 linktitle: "Yield"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Thread::Yield метод. Отдаёт управление потоку в C++."
+description: "System::Threading::Thread::Yield метод. Уступает поток в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.threading/thread/yield/

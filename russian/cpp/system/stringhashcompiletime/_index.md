@@ -4,7 +4,7 @@ linktitle: "StringHashCompiletime"
 second_title: "Aspose.Font для C++"
 description: "Класс System::StringHashCompiletime. Вспомогательный класс, генерирующий хеш-значение из c-строки в C++."
 type: docs
-weight: 6000
+weight: 6900
 url: /ru/cpp/system/stringhashcompiletime/
 ---
 ## StringHashCompiletime class

@@ -2,7 +2,7 @@
 title: "Метод System::TimeZoneInfo::TransitionTime::get_TimeOfDay"
 linktitle: "get_TimeOfDay"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeZoneInfo::TransitionTime::get_TimeOfDay. Возвращает объект DateTime, представляющий конкретное время, в которое происходит изменение времени в C++."
+description: "Метод System::TimeZoneInfo::TransitionTime::get_TimeOfDay. Возвращает объект DateTime, представляющий конкретное время, в которое происходит изменение времени, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/timezoneinfo/transitiontime/get_timeofday/

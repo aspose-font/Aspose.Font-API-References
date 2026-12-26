@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::IsNullOrEmpty"
+title: "System::String::IsNullOrEmpty метод"
 linktitle: "IsNullOrEmpty"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::IsNullOrEmpty. Проверяет, пуста ли строка или считается null в C++."
+description: "System::String::IsNullOrEmpty метод. Проверяет, пуста ли строка или считается null в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system/string/isnullorempty/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/isnullorempty/
 ## String::IsNullOrEmpty() const method
 
 
-Проверяет, пуста ли строка или считается null.
+Проверяет, пуста ли строка или считается нулевой.
 
 ```cpp
 bool System::String::IsNullOrEmpty() const
@@ -19,7 +19,7 @@ bool System::String::IsNullOrEmpty() const
 
 ### ReturnValue
 
-true, если строка пуста или null, иначе false.
+true если строка пуста или null, иначе false.
 
 ## См. также
 
@@ -29,7 +29,7 @@ true, если строка пуста или null, иначе false.
 ## String::IsNullOrEmpty(const String\&) method
 
 
-Проверяет, является ли переданная строка null или пуста.
+Проверяет, является ли переданная строка нулевой или пустой.
 
 ```cpp
 static bool System::String::IsNullOrEmpty(const String &str)
@@ -42,11 +42,10 @@ static bool System::String::IsNullOrEmpty(const String &str)
 
 ### ReturnValue
 
-true, если строка null или пуста, иначе false.
+true если строка null или пуста, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

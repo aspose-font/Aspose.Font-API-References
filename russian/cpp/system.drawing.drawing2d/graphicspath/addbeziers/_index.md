@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers метод"
+title: "Метод System::Drawing::Drawing2D::GraphicsPath::AddBeziers"
 linktitle: "AddBeziers"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::AddBeziers метод. Добавляет последовательность соединённых кубических кривых Безье к текущей фигуре в C++."

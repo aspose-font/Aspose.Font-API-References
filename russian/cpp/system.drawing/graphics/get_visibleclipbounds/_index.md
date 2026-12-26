@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::get_VisibleClipBounds метод"
 linktitle: "get_VisibleClipBounds"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::get_VisibleClipBounds метод. Возвращает объект RectangleF, который представляет ограничивающий прямоугольник видимой области отсечения текущего объекта Graphics в C++."
+description: "System::Drawing::Graphics::get_VisibleClipBounds метод. Возвращает объект RectangleF, представляющий ограничивающий прямоугольник видимой области отсечения текущего объекта Graphics в C++."
 type: docs
 weight: 5800
 url: /ru/cpp/system.drawing/graphics/get_visibleclipbounds/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/get_visibleclipbounds/
 ## Graphics::get_VisibleClipBounds method
 
 
-Возвращает объект [RectangleF](../../rectanglef/), который представляет ограничивающий прямоугольник видимой области отсечения текущего объекта [Graphics](../).
+Возвращает объект [RectangleF](../../rectanglef/) объект, представляющий ограничивающий прямоугольник видимой области отсечения текущего объекта [Graphics](../).
 
 ```cpp
 RectangleF System::Drawing::Graphics::get_VisibleClipBounds() const

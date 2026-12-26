@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::StringFormat::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::StringFormat::Clone метод. Возвращает точную копию текущего объекта в C++."
 type: docs
@@ -19,7 +19,6 @@ SharedPtr<StringFormat> System::Drawing::StringFormat::Clone()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [StringFormat](../)
 * Class [StringFormat](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

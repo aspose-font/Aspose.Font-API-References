@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/tcpclient/get_connected/
 ## TcpClient::get_Connected method
 
 
-Возвращает значение, указывающее, подключён ли сокет к удалённому хосту.
+Возвращает значение, указывающее, подключён ли socket к удалённому хосту.
 
 ```cpp
 bool System::Net::Sockets::TcpClient::get_Connected()
@@ -19,7 +19,7 @@ bool System::Net::Sockets::TcpClient::get_Connected()
 
 ### ReturnValue
 
-Значение, указывающее, подключён ли сокет к удалённому хосту.
+Значение, которое указывает, подключен ли сокет к удалённому хосту.
 
 ## См. также
 

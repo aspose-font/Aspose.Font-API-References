@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameters::EncoderParameters конструктор"
+title: "Конструктор System::Drawing::Imaging::EncoderParameters::EncoderParameters"
 linktitle: "EncoderParameters"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::EncoderParameters::EncoderParameters конструктор. Создаёт новый экземпляр класса EncoderParameters в C++."
+description: "Конструктор System::Drawing::Imaging::EncoderParameters::EncoderParameters. Создаёт новый экземпляр класса EncoderParameters в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/encoderparameters/encoderparameters/

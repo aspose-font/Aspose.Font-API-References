@@ -1,16 +1,16 @@
 ---
-title: "System::String::u_str метод"
+title: "метод System::String::u_str"
 linktitle: "u_str"
 second_title: "Aspose.Font для C++"
-description: "System::String::u_str метод. Возвращает нуль-терминированный буфер в стиле ICU. Может переаллочировать строку в C++."
+description: "метод System::String::u_str. Возвращает буфер, завершаемый нулём, в стиле ICU. Может переаллочировать строку в C++."
 type: docs
-weight: 6100
+weight: 6200
 url: /ru/cpp/system/string/u_str/
 ---
 ## String::u_str method
 
 
-Возвращает буфер, нуль‑терминированный в стиле ICU. Может переаллочировать строку.
+Возвращает буфер с нуль-терминатором в стиле ICU. Может переаллочировать строку.
 
 ```cpp
 const UChar * System::String::u_str() const
@@ -19,7 +19,7 @@ const UChar * System::String::u_str() const
 
 ### ReturnValue
 
-Указатель на буфер строки, завершающейся нулём.
+Указатель на нуль-терминированный буфер строки.
 
 ## См. также
 

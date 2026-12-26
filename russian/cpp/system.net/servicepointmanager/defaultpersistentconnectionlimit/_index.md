@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::DefaultPersistentConnectionLimit поле"
 linktitle: "DefaultPersistentConnectionLimit"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePointManager::DefaultPersistentConnectionLimit поле. По умолчанию количество постоянных соединений в C++."
+description: "System::Net::ServicePointManager::DefaultPersistentConnectionLimit поле. Количество постоянных соединений по умолчанию в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.net/servicepointmanager/defaultpersistentconnectionlimit/

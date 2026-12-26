@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_LineJoin метод"
 linktitle: "get_LineJoin"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::get_LineJoin method. Возвращает значение, указывающее, как соединяются линии, нарисованные этим объектом Pen, в C++."
+description: "System::Drawing::Pen::get_LineJoin метод. Возвращает значение, указывающее, как соединяются линии, нарисованные этим объектом Pen, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/pen/get_linejoin/

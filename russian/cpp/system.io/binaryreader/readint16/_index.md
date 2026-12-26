@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/readint16/
 ## BinaryReader::ReadInt16 method
 
 
-Считывает 2 байта из входного потока и возвращает их как 16‑битное целое значение.
+Считывает 2 байта из входного потока и возвращает их как 16-битное целое значение.
 
 ```cpp
 virtual int16_t System::IO::BinaryReader::ReadInt16()

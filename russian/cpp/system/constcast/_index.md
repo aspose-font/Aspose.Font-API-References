@@ -1,16 +1,16 @@
 ---
-title: "System::ConstCast method"
+title: "System::ConstCast метод"
 linktitle: "ConstCast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ConstCast. Конец устаревших приведения в C++."
+description: "System::ConstCast метод. Завершение устаревших привидений в C++."
 type: docs
-weight: 16200
+weight: 17600
 url: /ru/cpp/system/constcast/
 ---
 ## System::ConstCast method
 
 
-Конец устаревших приведения.
+Завершение устаревших привидений.
 
 ```cpp
 template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(const SmartPtr<TFrom> &obj)
@@ -19,12 +19,12 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 
 | Параметр | Описание |
 | --- | --- |
-| TTo | Тип целевого объекта, на который указывает указатель. |
-| TFrom | Тип исходного объекта, на который указывает указатель. |
+| TTo | Тип целевого указываемого объекта. |
+| TFrom | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SmartPtr\<TFrom\>\& | Указатель на источник. |
+| obj | const SmartPtr\<TFrom\>\& | Указатель источника. |
 
 ### ReturnValue
 
@@ -32,7 +32,7 @@ template<typename TTo,typename TFrom> CastResult<TTo>::type System::ConstCast(co
 ## Примечания
 
 
-Выполняет const приведение над объектами [SmartPtr](../smartptr/).
+Выполняет const‑приведение для объектов [SmartPtr](../smartptr/).
 ## См. также
 
 * Class [SmartPtr](../smartptr/)

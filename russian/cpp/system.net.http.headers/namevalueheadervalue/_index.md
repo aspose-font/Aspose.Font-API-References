@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Net::Http::Headers::NameValueHeaderValue"
+title: "System::Net::Http::Headers::NameValueHeaderValue класс"
 linktitle: "NameValueHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Net::Http::Headers::NameValueHeaderValue. Представляет пару ключ/значение для использования в заголовках. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue класс. Представляет пару ключ/значение для использования в заголовках. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/
@@ -25,7 +25,7 @@ class NameValueHeaderValue : public virtual System::ICloneable
 | [get_Name](./get_name/)() | Возвращает имя текущего экземпляра. |
 | [get_Value](./get_value/)() | Получает значение текущего экземпляра. |
 | [GetHashCode](./gethashcode/)() const override | Аналог метода C# [Object.GetHashCode()](../../system/object/gethashcode/). Позволяет хешировать пользовательские объекты. |
-| static [GetHashCode](./gethashcode/)(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>) | Возвращает хеш‑код всех элементов коллекции. |
+| static [GetHashCode](./gethashcode/)(System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>) | Возвращает хеш-код всех элементов коллекции. |
 | static [GetNameValueLength](./getnamevaluelength/)(String, int32_t, System::SharedPtr\<NameValueHeaderValue\>\&) | Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса [NameValueHeaderValue](./). |
 | static [GetNameValueLength](./getnamevaluelength/)(String, int32_t, HeaderFunc\<System::SharedPtr\<NameValueHeaderValue\>\>, System::SharedPtr\<NameValueHeaderValue\>\&) | Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса [NameValueHeaderValue](./). |
 | static [GetNameValueListLength](./getnamevaluelistlength/)(String, int32_t, char16_t, System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\>) | Преобразует переданную строку, начиная с указанного индекса, в коллекцию экземпляров класса NameValueHeaderValue и возвращает длину разобранной подстроки. |

@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::SetNamedItem(SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| node | SharedPtr\<XmlNode\> | Элемент [XmlNode](../../xmlnode/) для хранения в [XmlNamedNodeMap](../). Если узел с таким именем уже присутствует в карте, он заменяется новым. |
+| node | SharedPtr\<XmlNode\> | [XmlNode](../../xmlnode/) для хранения в [XmlNamedNodeMap](../). Если узел с таким именем уже присутствует в карте, он заменяется новым. |
 
 ### ReturnValue
 

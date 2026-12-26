@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator+= метод"
+title: "Метод System::Decimal::operator+=."
 linktitle: "operator+="
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::operator+= метод. Присваивает текущему объекту новое значение, которое является суммой значений, представленных текущим и указанным объектами в C++."
+description: "Метод System::Decimal::operator+=. Присваивает текущему объекту новое значение, которое является суммой значений, представленных текущим и указанным объектами в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/decimal/operator+=/
@@ -27,7 +27,6 @@ Decimal & System::Decimal::operator+=(const Decimal &d)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

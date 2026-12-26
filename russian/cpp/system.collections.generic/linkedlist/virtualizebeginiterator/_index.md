@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::virtualizeBeginIterator method"
+title: "System::Collections::Generic::LinkedList::virtualizeBeginIterator метод"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::virtualizeBeginIterator method. Получает реализацию начального итератора для текущего контейнера в C++."
+description: "System::Collections::Generic::LinkedList::virtualizeBeginIterator метод. Получает реализацию начального итератора для текущего контейнера в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.collections.generic/linkedlist/virtualizebeginiterator/

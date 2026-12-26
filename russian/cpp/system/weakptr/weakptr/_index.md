@@ -2,7 +2,7 @@
 title: "Конструктор System::WeakPtr::WeakPtr"
 linktitle: "WeakPtr"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::WeakPtr::WeakPtr. Создаёт слабый указатель, ссылающийся на тот же указатель, на который указывает x, в C++."
+description: "Конструктор System::WeakPtr::WeakPtr. Создает слабый указатель, ссылающийся на тот же указатель, на который указывает x, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/weakptr/weakptr/
@@ -19,15 +19,14 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const SmartPtr<Q> &x)
 
 | Параметр | Описание |
 | --- | --- |
-| Q | Тип указываемого объекта исходного указателя. |
+| Q | Тип объекта, на который указывает исходный указатель. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | Указатель, из которого копировать значение указываемого объекта. |
+| x | const SmartPtr\<Q\>\& | Указатель, из которого копировать значение pointee. |
 
 ## См. также
 
-* Class [SmartPtr](../../smartptr/)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -43,7 +42,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | const SmartPtr_\& | Указатель, из которого копировать значение указываемого объекта. |
+| ptr | const SmartPtr_\& | Указатель, из которого копировать значение pointee. |
 
 ## См. также
 
@@ -54,7 +53,7 @@ System::WeakPtr<T>::WeakPtr(const SmartPtr_ &ptr)
 ## WeakPtr::WeakPtr(const WeakPtr\<Q\>\&) constructor
 
 
-Копирует слабый указатель.
+Копирующе‑конструирует слабый указатель.
 
 ```cpp
 template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
@@ -63,22 +62,21 @@ template<class Q,typename> System::WeakPtr<T>::WeakPtr(const WeakPtr<Q> &x)
 
 | Параметр | Описание |
 | --- | --- |
-| Q | Тип исходного объекта, на который указывает указатель. |
+| Q | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const WeakPtr\<Q\>\& | Указатель, из которого копировать значение указываемого объекта. |
+| x | const WeakPtr\<Q\>\& | Указатель, из которого копировать значение pointee. |
 
 ## См. также
 
-* Class [WeakPtr](../)
 * Class [WeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## WeakPtr::WeakPtr(const WeakPtr_\&) constructor
 
 
-Копирует слабый указатель.
+Копирующе‑конструирует слабый указатель.
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
@@ -87,7 +85,7 @@ System::WeakPtr<T>::WeakPtr(const WeakPtr_ &ptr)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | const WeakPtr_\& | Указатель, из которого копировать значение указываемого объекта. |
+| ptr | const WeakPtr_\& | Указатель, из которого копировать значение pointee. |
 
 ## См. также
 
@@ -118,7 +116,7 @@ System::WeakPtr<T>::WeakPtr(Pointee_ *object)
 ## WeakPtr::WeakPtr(SmartPtr_\&&) constructor
 
 
-Перемещает слабый указатель.
+Перемещающе‑конструирует слабый указатель.
 
 ```cpp
 System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
@@ -127,7 +125,7 @@ System::WeakPtr<T>::WeakPtr(SmartPtr_ &&x)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Указатель для перемещения значения указываемого объекта. |
+| x | SmartPtr_\&& | Указатель, из которого перемещается значение указываемого объекта. |
 
 ## См. также
 

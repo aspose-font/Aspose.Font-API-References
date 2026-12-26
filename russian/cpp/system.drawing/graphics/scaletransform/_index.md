@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Graphics::ScaleTransform метод"
+title: "System::Drawing::Graphics::ScaleTransform method"
 linktitle: "ScaleTransform"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Graphics::ScaleTransform метод. Применяет указанный вектор масштабирования к матрице мирового преобразования текущего объекта в C++."
@@ -19,9 +19,9 @@ void System::Drawing::Graphics::ScaleTransform(float sx, float sy, Drawing2D::Ma
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sx | float | Значение, на которое масштабировать матрицу по оси X |
-| sy | float | Значение, на которое масштабировать матрицу по оси Y |
-| order | Drawing2D::MatrixOrder | Порядок, в котором вектор масштабирования применяется к матрице |
+| sx | float | Значение, на которое масштабируется матрица по оси x |
+| sy | float | Значение, на которое масштабируется матрица по оси y |
+| порядок | Drawing2D::MatrixOrder | Порядок, в котором вектор масштабирования применяется к матрице |
 
 ## См. также
 

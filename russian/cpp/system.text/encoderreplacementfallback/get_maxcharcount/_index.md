@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::EncoderReplacementFallback::get_MaxCharCount"
+title: "System::Text::EncoderReplacementFallback::get_MaxCharCount метод"
 linktitle: "get_MaxCharCount"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::EncoderReplacementFallback::get_MaxCharCount. Получает максимальное количество символов, которое экземпляр может вернуть в C++."
+description: "System::Text::EncoderReplacementFallback::get_MaxCharCount метод. Получает максимальное количество символов, которое экземпляр может вернуть в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/encoderreplacementfallback/get_maxcharcount/

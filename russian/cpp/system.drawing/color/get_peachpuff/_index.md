@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_peachpuff/
 ## Color::get_PeachPuff method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFFFDAB9.
+Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFFFDAB9.
 
 ```cpp
 static Color System::Drawing::Color::get_PeachPuff()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_PeachPuff()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

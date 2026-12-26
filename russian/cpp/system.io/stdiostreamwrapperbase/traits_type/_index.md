@@ -1,5 +1,5 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::traits_type typedef"
+title: "typedef System::IO::STDIOStreamWrapperBase::traits_type"
 linktitle: "traits_type"
 second_title: "Aspose.Font для C++"
 description: "Как использовать typedef System::IO::STDIOStreamWrapperBase::traits_type класса System::IO::STDIOStreamWrapperBase в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/stdiostreamwrapperbase/traits_type/
 
 
 ```cpp
-using System::IO::STDIOStreamWrapperBase< T, typename >::traits_type =  typename T::traits_type
+using System::IO::STDIOStreamWrapperBase< T, typename >::traits_type = typename T::traits_type
 ```
 
 ## См. также

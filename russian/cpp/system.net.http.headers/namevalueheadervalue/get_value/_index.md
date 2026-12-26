@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::get_Value метод"
+title: "Метод System::Net::Http::Headers::NameValueHeaderValue::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::get_Value метод. Получает значение текущего экземпляра на C++."
+description: "Метод System::Net::Http::Headers::NameValueHeaderValue::get_Value. Получает значение текущего экземпляра на C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/get_value/

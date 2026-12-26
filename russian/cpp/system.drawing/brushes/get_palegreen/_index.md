@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_PaleGreen метод"
 linktitle: "get_PaleGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_PaleGreen метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF98FB98 в C++."
+description: "System::Drawing::Brushes::get_PaleGreen метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF98FB98 в C++."
 type: docs
 weight: 10400
 url: /ru/cpp/system.drawing/brushes/get_palegreen/

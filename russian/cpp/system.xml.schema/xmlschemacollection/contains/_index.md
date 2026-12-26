@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCollection::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaCollection::Contains метод. Возвращает значение, указывающее, находится ли targetNamespace указанного XmlSchema в коллекции, в C++."
+description: "System::Xml::Schema::XmlSchemaCollection::Contains метод. Возвращает значение, указывающее, находится ли targetNamespace указанного XmlSchema в коллекции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemacollection/contains/
@@ -35,7 +35,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const SharedPtr<XmlSchem
 ## XmlSchemaCollection::Contains(const String\&) method
 
 
-Возвращает значение, указывающее, присутствует ли схема с указанным пространством имён в коллекции.
+Возвращает значение, указывающее, находится ли схема с указанным пространством имён в коллекции.
 
 ```cpp
 bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
@@ -44,7 +44,7 @@ bool System::Xml::Schema::XmlSchemaCollection::Contains(const String &ns)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ns | const String\& | URI пространства имён, связанный со схемой. Для XML-схем обычно это целевое пространство имён. |
+| ns | const String\& | URI пространства имён, связанный со схемой. Для XML‑схем обычно используется target namespace. |
 
 ### ReturnValue
 

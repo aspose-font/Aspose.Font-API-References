@@ -24,7 +24,7 @@ System::Net::Cache::RequestCachePolicy::RequestCachePolicy()
 ## RequestCachePolicy::RequestCachePolicy(RequestCacheLevel) constructor
 
 
-Создать новый экземпляр с указанным значением [RequestCacheLevel](../../requestcachelevel/).
+Создайте новый экземпляр с указанным значением [RequestCacheLevel](../../requestcachelevel/).
 
 ```cpp
 System::Net::Cache::RequestCachePolicy::RequestCachePolicy(RequestCacheLevel level)

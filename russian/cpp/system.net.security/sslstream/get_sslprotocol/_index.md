@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::get_SslProtocol method"
+title: "System::Net::Security::SslStream::get_SslProtocol метод"
 linktitle: "get_SslProtocol"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_SslProtocol method. Возвращает протокол SSL в C++."
+description: "System::Net::Security::SslStream::get_SslProtocol метод. Возвращает протокол SSL в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.net.security/sslstream/get_sslprotocol/

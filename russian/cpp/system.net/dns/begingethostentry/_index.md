@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/dns/begingethostentry/
 ## Dns::BeginGetHostEntry(String, AsyncCallback, System::SharedPtr\<Object\>) method
 
 
-Инициирует асинхронную операцию создания нового экземпляра IPHostEntry-class, используя указанную строку, содержащую имя хоста или IP-адрес.
+Инициирует асинхронную операцию по созданию нового экземпляра IPHostEntry-class, используя указанную строку, содержащую имя хоста или IP‑адрес.
 
 ```cpp
 static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostEntry(String hostNameOrAddress, AsyncCallback requestCallback, System::SharedPtr<Object> stateObject)
@@ -19,9 +19,9 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostEntry(Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostNameOrAddress | String | Строка, содержащая имя хоста или IP‑адрес. |
+| hostNameOrAddress | Строка | Строка, содержащая имя хоста или IP‑адрес. |
 | requestCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
-| stateObject | System::SharedPtr\<Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции. |
+| stateObject | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции. |
 
 ### ReturnValue
 
@@ -33,14 +33,13 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostEntry(Strin
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Dns::BeginGetHostEntry(System::SharedPtr\<IPAddress\>, AsyncCallback, System::SharedPtr\<Object\>) method
 
 
-Инициирует асинхронную операцию создания нового экземпляра IPHostEntry-class, используя указанный IP-адрес.
+Инициирует асинхронную операцию по созданию нового экземпляра IPHostEntry-class, используя указанный IP‑адрес.
 
 ```cpp
 static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostEntry(System::SharedPtr<IPAddress> address, AsyncCallback requestCallback, System::SharedPtr<Object> stateObject)
@@ -51,7 +50,7 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostEntry(Syste
 | --- | --- | --- |
 | address | System::SharedPtr\<IPAddress\> | IP‑адрес. |
 | requestCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
-| stateObject | System::SharedPtr\<Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции. |
+| stateObject | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции. |
 
 ### ReturnValue
 
@@ -63,7 +62,6 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginGetHostEntry(Syste
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [IPAddress](../../ipaddress/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

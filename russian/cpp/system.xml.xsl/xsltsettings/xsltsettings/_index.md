@@ -34,7 +34,7 @@ System::Xml::Xsl::XsltSettings::XsltSettings(bool enableDocumentFunction, bool e
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | enableDocumentFunction | bool | **true** для включения поддержки функции XSLT **document()**; иначе **false**. |
-| enableScript | bool | **true** для включения поддержки встроенных блоков скриптов; иначе **false**. |
+| enableScript | bool | **true** для включения поддержки встроенных блоков скриптов; иначе, **false**. |
 
 ## См. также
 

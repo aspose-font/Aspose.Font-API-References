@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::TtfCMapFormats::TtfCMapFormat8Table class"
+title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat8Table класс"
 linktitle: "TtfCMapFormat8Table"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::TtfCMapFormats::TtfCMapFormat8Table. Представляет подтаблицу CMap формата Format8 файла шрифта TTF в C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat8Table класс. Представляет подтаблицу CMap формата 8 файла TTF Font в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformat8table/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformat8table/
 ## TtfCMapFormat8Table class
 
 
-Представляет подтаблицу CMap формата 8 файла TTF [Font](../../aspose.font/font/) файл.
+Представляет подтаблицу CMap формата 8 файла TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfCMapFormat8Table : public Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable

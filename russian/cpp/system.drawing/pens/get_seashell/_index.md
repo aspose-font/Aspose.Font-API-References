@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_SeaShell метод"
 linktitle: "get_SeaShell"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_SeaShell метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFFF5EE в C++."
+description: "System::Drawing::Pens::get_SeaShell метод. Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFFF5EE в C++."
 type: docs
 weight: 12100
 url: /ru/cpp/system.drawing/pens/get_seashell/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_seashell/
 ## Pens::get_SeaShell method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFFF5EE.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFFFF5EE.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_SeaShell()

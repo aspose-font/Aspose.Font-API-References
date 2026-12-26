@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_NodeType метод"
+title: "Метод System::Xml::XPath::XPathNavigator::get_NodeType"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_NodeType метод. При переопределении в производном классе получает XPathNodeType текущего узла в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::get_NodeType. При переопределении в производном классе получает XPathNodeType текущего узла в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_nodetype/
@@ -19,7 +19,7 @@ virtual XPathNodeType System::Xml::XPath::XPathNavigator::get_NodeType()=0
 
 ### ReturnValue
 
-Одно из значений [XPathNodeType](../../xpathnodetype/) представляющих текущий узел.
+Одно из значений [XPathNodeType](../../xpathnodetype/), представляющих текущий узел.
 
 ## См. также
 

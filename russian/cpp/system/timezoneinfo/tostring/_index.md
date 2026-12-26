@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::ToString метод"
+title: "метод System::TimeZoneInfo::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "метод System::TimeZoneInfo::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system/timezoneinfo/tostring/

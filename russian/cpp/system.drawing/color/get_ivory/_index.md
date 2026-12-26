@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Ivory метод"
 linktitle: "get_Ivory"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Ivory метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFFFFF0 в C++."
+description: "System::Drawing::Color::get_Ivory метод. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации равно #FFFFFFF0 в C++."
 type: docs
 weight: 7900
 url: /ru/cpp/system.drawing/color/get_ivory/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_ivory/
 ## Color::get_Ivory method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFFFFF0.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFFFFFF0.
 
 ```cpp
 static Color System::Drawing::Color::get_Ivory()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Ivory()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

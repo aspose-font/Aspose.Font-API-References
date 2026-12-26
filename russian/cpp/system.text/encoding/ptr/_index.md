@@ -4,7 +4,7 @@ linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
 description: "System::Text::Encoding::Ptr typedef. RTTI в C++."
 type: docs
-weight: 4400
+weight: 4500
 url: /ru/cpp/system.text/encoding/ptr/
 ---
 ## Ptr typedef

@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlTextReader::get_IsDefault метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+linktitle: "get_IsDefault"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlTextReader::get_IsDefault метод. Возвращает значение, указывающее, является ли текущий узел атрибутом, сгенерированным из значения по умолчанию, определённого в DTD или схеме, в C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Xml::XmlTextReader::get_IsDefault() override
 
 ### ReturnValue
 
-Этот метод всегда возвращает **false**. ([XmlTextReader](../) не расширяет атрибуты по умолчанию.)
+Этот метод всегда возвращает **false**. ([XmlTextReader](../) не разворачивает атрибуты по умолчанию.)
 
 ## См. также
 

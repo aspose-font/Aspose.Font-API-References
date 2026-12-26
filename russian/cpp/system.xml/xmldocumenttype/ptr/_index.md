@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmldocumenttype/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlDocumentType::Ptr =  SharedPtr<XmlDocumentType>
+using System::Xml::XmlDocumentType::Ptr = SharedPtr<XmlDocumentType>
 ```
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp метод"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp method"
 linktitle: "get_PersistKeyInCsp"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp метод. Проверяет, сохраняется ли ключ в объекте CSP в C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp method. Проверяет, сохраняется ли ключ в объекте CSP в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/get_persistkeyincsp/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/get_persistke
 ## DSACryptoServiceProvider::get_PersistKeyInCsp method
 
 
-Проверяет, сохранён ли ключ в объекте CSP.
+Проверяет, сохраняется ли ключ в объекте CSP.
 
 ```cpp
 bool System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInCsp() const
@@ -19,7 +19,7 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::get_PersistKeyInC
 
 ### ReturnValue
 
-Истина, если ключ сохраняется, иначе ложь.
+True, если ключ сохранён, иначе false.
 
 ## См. также
 

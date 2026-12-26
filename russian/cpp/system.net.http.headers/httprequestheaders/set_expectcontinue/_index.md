@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue метод"
 linktitle: "set_ExpectContinue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue метод. Устанавливает значение, которое указывает, содержит ли значение заголовка ''Expect'' ''Continue'' в C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue метод. Устанавливает значение, которое указывает, содержит ли заголовок ''Expect'' значение ''Continue'' в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.net.http.headers/httprequestheaders/set_expectcontinue/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_ExpectContinue(Nullable
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<bool\> | Значение, которое должно быть установлено. |
+| value | Nullable\<bool\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

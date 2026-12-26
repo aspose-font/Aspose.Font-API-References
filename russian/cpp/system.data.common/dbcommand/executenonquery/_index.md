@@ -2,7 +2,7 @@
 title: "System::Data::Common::DbCommand::ExecuteNonQuery метод"
 linktitle: "ExecuteNonQuery"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbCommand::ExecuteNonQuery метод. Выполняет команду без запроса в C++."
+description: "Метод System::Data::Common::DbCommand::ExecuteNonQuery. Выполняет команду без запроса в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data.common/dbcommand/executenonquery/

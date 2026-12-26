@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontEnvironmentSettings class"
 linktitle: "IFontEnvironmentSettings"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontEnvironmentSettings class. Представляет функциональность, связанную с настройками, общими для всех шрифтов, созданными библиотекой Aspose.Font в текущей сессии на C++."
+description: "Aspose::Font::IFontEnvironmentSettings class. Представляет функциональность, связанную с настройками, общими для всех шрифтов, созданных библиотекой Aspose.Font в текущей сессии на C++."
 type: docs
 weight: 1500
 url: /ru/cpp/aspose.font/ifontenvironmentsettings/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontenvironmentsettings/
 ## IFontEnvironmentSettings class
 
 
-Представляет функциональность, связанную с настройками, общими для всех шрифтов, созданными библиотекой [Aspose.Font](../) в текущей сессии.
+Представляет функциональность, связанную с настройками, общими для всех шрифтов, созданных библиотекой [Aspose.Font](../) в текущей сессии.
 
 ```cpp
 class IFontEnvironmentSettings : public System::Object

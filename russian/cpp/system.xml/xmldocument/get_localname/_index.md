@@ -19,7 +19,7 @@ String System::Xml::XmlDocument::get_LocalName() override
 
 ### ReturnValue
 
-Для узлов [XmlDocument](../) локальное имя — #document.
+Для узлов [XmlDocument](../) локальное имя равно #document.
 
 ## См. также
 

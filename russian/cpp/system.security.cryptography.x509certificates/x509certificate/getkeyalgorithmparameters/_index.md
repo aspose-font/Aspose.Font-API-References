@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters метод"
 linktitle: "GetKeyAlgorithmParameters"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters. Получает информацию о ключе текущего сертификата в виде массива байтов в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetKeyAlgorithmParameters метод. Получает информацию о ключе текущего сертификата в виде массива байтов в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getkeyalgorithmparameters/

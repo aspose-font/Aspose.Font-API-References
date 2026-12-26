@@ -2,7 +2,7 @@
 title: "Метод System::Collections::Generic::LinkedList::Find"
 linktitle: "Find"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::LinkedList::Find. Выполняет поиск элемента в списке в прямом направлении в C++."
+description: "System::Collections::Generic::LinkedList::Find method. Выполняет поиск элемента в списке в прямом направлении в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.collections.generic/linkedlist/find/

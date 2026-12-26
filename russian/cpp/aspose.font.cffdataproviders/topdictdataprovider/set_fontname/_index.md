@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_fontname/
 Получает/устанавливает FontName.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_FontName(const System::String &value)
 ```
 
 ## См. также

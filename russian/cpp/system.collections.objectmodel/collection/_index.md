@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection класс"
+title: "Класс System::Collections::ObjectModel::Collection"
 linktitle: "Коллекция"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection класс. Базовый тип для обобщённой коллекции. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Collections::ObjectModel::Collection. Базовый тип для обобщённой коллекции. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.objectmodel/collection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.objectmodel/collection/
 ## Collection class
 
 
-Базовый тип для обобщённой коллекции. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Базовый тип для обобщённой коллекции. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<class T>class Collection : public System::Collections::Generic::IList<T>
@@ -48,7 +48,7 @@ template<class T>class Collection : public System::Collections::Generic::IList<T
 | [rbegin](./rbegin/)() | Получает обратный итератор к последнему элементу коллекции (первый в обратном порядке). |
 | [rbegin](./rbegin/)() const | Получает обратный итератор к последнему элементу const‑квалифицированной коллекции (первый в обратном порядке). |
 | [Remove](./remove/)(const T\&) override | Удаляет конкретный элемент. |
-| [RemoveAt](./removeat/)(int) override | Удаляет элемент в указанной позиции. |
+| [RemoveAt](./removeat/)(int) override | Удаляет элемент в определённой позиции. |
 | [rend](./rend/)() | Получает обратный итератор для несуществующего элемента перед началом коллекции. |
 | [rend](./rend/)() const | Получает обратный итератор для несуществующего элемента перед началом const‑квалифицированной коллекции. |
 | [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Делает хранимые указатели слабыми (если применимо). |
@@ -58,7 +58,7 @@ template<class T>class Collection : public System::Collections::Generic::IList<T
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [const_reverse_iterator](./const_reverse_iterator/) |  |
 | [reverse_iterator](./reverse_iterator/) |  |

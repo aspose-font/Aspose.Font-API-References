@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmltext/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlText::Ptr =  SharedPtr<XmlText>
+using System::Xml::XmlText::Ptr = SharedPtr<XmlText>
 ```
 
 ## См. также

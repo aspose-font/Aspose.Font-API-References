@@ -19,7 +19,7 @@ void System::Net::IPEndPoint::set_Address(System::SharedPtr<IPAddress> value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<IPAddress\> | Адрес конечной точки, который необходимо установить. |
+| value | System::SharedPtr\<IPAddress\> | Адрес конечной точки, который необходимо установить. |
 
 ## См. также
 

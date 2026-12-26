@@ -2,7 +2,7 @@
 title: "System::Net::HttpWebRequest::get_CookieContainer метод"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebRequest::get_CookieContainer метод. Получает контейнер cookie, связанный с текущим веб‑запросом в C++."
+description: "System::Net::HttpWebRequest::get_CookieContainer метод. Получает контейнер cookie, связанный с текущим веб‑запросом, в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.net/httpwebrequest/get_cookiecontainer/

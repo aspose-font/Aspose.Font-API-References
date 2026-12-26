@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Namespace field"
+title: "Поле System::Web::Services::Soap12::Namespace"
 linktitle: "Пространство имён"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Namespace field. Значение атрибута ''xmlns:soapenv'' в C++."
+description: "Поле System::Web::Services::Soap12::Namespace. Значение атрибута ''xmlns:soapenv'' в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services/soap12/namespace/

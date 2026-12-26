@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::AppendData метод"
+title: "Метод System::Xml::XmlCharacterData::AppendData"
 linktitle: "AppendData"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCharacterData::AppendData метод. Добавляет указанную строку в конец символьных данных узла в C++."
+description: "Метод System::Xml::XmlCharacterData::AppendData. Добавляет указанную строку в конец символьных данных узла в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlcharacterdata/appenddata/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::AppendData(String strData)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| strData | String | Строка, которую нужно вставить в существующую строку. |
+| strData | Строка | Строка, которую нужно вставить в существующую строку. |
 
 ## См. также
 

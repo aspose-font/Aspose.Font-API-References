@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_ServerCertificateValidationCallback метод"
+title: "Метод System::Net::ServicePointManager::set_ServerCertificateValidationCallback"
 linktitle: "set_ServerCertificateValidationCallback"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePointManager::set_ServerCertificateValidationCallback метод. Устанавливает обратный вызов, который используется для проверки серверного сертификата в C++."
+description: "Метод System::Net::ServicePointManager::set_ServerCertificateValidationCallback. Устанавливает обратный вызов, используемый для проверки сертификата сервера в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.net/servicepointmanager/set_servercertificatevalidationcallback/
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_ServerCertificateValidationCal
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Security::RemoteCertificateValidationCallback | Значение для установки. |
+| value | Security::RemoteCertificateValidationCallback | Значение для установки. |
 
 ## См. также
 

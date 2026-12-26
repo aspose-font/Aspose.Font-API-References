@@ -19,7 +19,7 @@ void System::Security::Cryptography::CryptoStream::Write(const ArrayPtr<uint8_t>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Исходный буфер данных. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Исходный буфер данных. |
 | смещение | int32_t | Смещение в исходном буфере. |
 | count | int32_t | Количество байтов для записи. |
 
@@ -41,7 +41,7 @@ void System::Security::Cryptography::CryptoStream::Write(const System::Details::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Исходный буфер данных. |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Исходный буфер данных. |
 | смещение | int32_t | Смещение в исходном буфере. |
 | count | int32_t | Количество байтов для записи. |
 

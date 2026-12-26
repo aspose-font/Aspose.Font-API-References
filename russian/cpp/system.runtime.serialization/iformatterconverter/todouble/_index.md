@@ -1,8 +1,8 @@
 ---
-title: "System::Runtime::Serialization::IFormatterConverter::ToDouble метод"
+title: "Метод System::Runtime::Serialization::IFormatterConverter::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::Serialization::IFormatterConverter::ToDouble метод. Преобразует значение в double в C++."
+description: "Метод System::Runtime::Serialization::IFormatterConverter::ToDouble. Преобразует значение в double в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.runtime.serialization/iformatterconverter/todouble/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/iformatterconverter/todouble/
 ## IFormatterConverter::ToDouble method
 
 
-Преобразует значение в double.
+Преобразует значение в тип double.
 
 ```cpp
 virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(System::SharedPtr<Object> value)=0
@@ -19,7 +19,7 @@ virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ virtual double System::Runtime::Serialization::IFormatterConverter::ToDouble(Sys
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IFormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

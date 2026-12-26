@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Threading::SynchronizationContext::SynchronizationContext"
+title: "System::Threading::SynchronizationContext::SynchronizationContext конструктор"
 linktitle: "SynchronizationContext"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Threading::SynchronizationContext::SynchronizationContext. Информация RTTI в C++."
+description: "System::Threading::SynchronizationContext::SynchronizationContext конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading/synchronizationcontext/synchronizationcontext/

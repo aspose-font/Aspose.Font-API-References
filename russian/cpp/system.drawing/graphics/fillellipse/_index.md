@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::FillEllipse метод"
 linktitle: "FillEllipse"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::FillEllipse метод. Заполняет внутреннюю часть эллипса, заданного ограничивающим прямоугольником, используя указанную кисть в C++."
+description: "System::Drawing::Graphics::FillEllipse метод. Заполняет внутреннюю часть эллипса, указанного ограничивающим прямоугольником, используя указанную brush в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.drawing/graphics/fillellipse/
@@ -22,8 +22,8 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, float
 | brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/) для заполнения |
 | x | float | Координата X верхнего левого угла ограничивающего прямоугольника |
 | y | float | Координата Y верхнего левого угла ограничивающего прямоугольника |
-| width | float | Ширина ограничивающего прямоугольника |
-| height | float | Высота ограничивающего прямоугольника |
+| ширина | float | Ширина ограничивающего прямоугольника |
+| высота | float | Высота ограничивающего прямоугольника |
 
 ## См. также
 
@@ -47,8 +47,8 @@ void System::Drawing::Graphics::FillEllipse(const SharedPtr<Brush> &brush, int x
 | brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/) для заполнения |
 | x | int | Координата X верхнего левого угла ограничивающего прямоугольника |
 | y | int | Координата Y верхнего левого угла ограничивающего прямоугольника |
-| width | int | Ширина ограничивающего прямоугольника |
-| height | int | Высота ограничивающего прямоугольника |
+| ширина | int | Ширина ограничивающего прямоугольника |
+| высота | int | Высота ограничивающего прямоугольника |
 
 ## См. также
 

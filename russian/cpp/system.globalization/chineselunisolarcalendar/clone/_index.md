@@ -1,8 +1,8 @@
 ---
 title: "System::Globalization::ChineseLunisolarCalendar::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Метод Clone класса System::Globalization::ChineseLunisolarCalendar. Информация RTTI в C++."
+description: "System::Globalization::ChineseLunisolarCalendar::Clone метод. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.globalization/chineselunisolarcalendar/clone/
@@ -19,7 +19,7 @@ SharedPtr<Object> System::Globalization::ChineseLunisolarCalendar::Clone() overr
 ## Примечания
 
 
-Создаёт копию текущего объекта и возвращает shared pointer на него.
+Создаёт копию текущего объекта и возвращает shared pointer на неё.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

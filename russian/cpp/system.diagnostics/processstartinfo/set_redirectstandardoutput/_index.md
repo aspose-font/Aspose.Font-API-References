@@ -19,7 +19,7 @@ void System::Diagnostics::ProcessStartInfo::set_RedirectStandardOutput(bool valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Если true, стандартный вывод перенаправляется, иначе false. |
+| value | bool | Если true, стандартный вывод перенаправлен, иначе false. |
 
 ## См. также
 

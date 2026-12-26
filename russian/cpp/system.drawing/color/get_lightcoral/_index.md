@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_LightCoral метод"
 linktitle: "get_LightCoral"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_LightCoral метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF08080 в C++."
+description: "System::Drawing::Color::get_LightCoral метод. Возвращает цвет, у которого значение ARGB в шестнадцатеричной нотации #FFF08080, в C++."
 type: docs
 weight: 8600
 url: /ru/cpp/system.drawing/color/get_lightcoral/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lightcoral/
 ## Color::get_LightCoral method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF08080.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFF08080.
 
 ```cpp
 static Color System::Drawing::Color::get_LightCoral()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightCoral()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

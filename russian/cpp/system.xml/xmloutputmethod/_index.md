@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Xml::XmlOutputMethod"
+title: "System::Xml::XmlOutputMethod перечисление"
 linktitle: "XmlOutputMethod"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Xml::XmlOutputMethod. Указывает метод, используемый для сериализации вывода XmlWriter в C++."
+description: "System::Xml::XmlOutputMethod перечисление. Указывает метод, используемый для сериализации вывода XmlWriter в C++."
 type: docs
 weight: 6300
 url: /ru/cpp/system.xml/xmloutputmethod/
@@ -20,8 +20,8 @@ enum class XmlOutputMethod
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Xml | 0 | Сериализовать согласно правилам XML 1.0. |
-| Html | 1 | Сериализовать согласно правилам HTML, определённым XSLT. |
+| Xml | 0 | Сериализовать в соответствии с правилами XML 1.0. |
+| Html | 1 | Сериализовать в соответствии с правилами HTML, определенными XSLT. |
 | Text | 2 | Сериализовать только текстовые блоки. |
 | AutoDetect | 3 | Используйте правила XSLT для выбора между методами вывода [XmlOutputMethod::Xml](./) и [XmlOutputMethod::Html](./) во время выполнения. |
 

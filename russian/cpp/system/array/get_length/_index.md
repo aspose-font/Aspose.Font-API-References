@@ -10,10 +10,10 @@ url: /ru/cpp/system/array/get_length/
 ## Array::get_Length method
 
 
-Возвращает 32-битное целое число, представляющее общее количество всех элементов во всех измерениях массива.
+Возвращает 32‑битное целое число, представляющее общее количество всех элементов во всех измерениях массива.
 
 ```cpp
-int32_t System::Array<T>::get_Length() const
+int32_t System::Array<T>::get_Length() const override
 ```
 
 

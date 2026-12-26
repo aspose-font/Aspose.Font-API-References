@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_FontType метод"
+title: "Метод Aspose::Font::Sources::FontDefinition::get_FontType"
 linktitle: "get_FontType"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Sources::FontDefinition::get_FontType метод. Получает тип шрифта в C++."
+description: "Метод Aspose::Font::Sources::FontDefinition::get_FontType. Получает тип шрифта в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.sources/fontdefinition/get_fonttype/

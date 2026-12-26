@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicstdostreamwrapper/readbyte/
 ## BasicSTDOStreamWrapper::ReadByte method
 
 
-Если режим обёртки бинарный, читает один байт из хранилища последнего декодированного символа, иначе читает один символ из потока и преобразует его в тип uint8_t. Не поддерживается!
+Если режим обёртки бинарный, считывает один байт из хранилища последнего декодированного символа, иначе считывает один символ из потока и преобразует его в тип uint8_t. Не поддерживается!
 
 ```cpp
 virtual int System::IO::BasicSTDOStreamWrapper<T, typename>::ReadByte() override
@@ -19,7 +19,7 @@ virtual int System::IO::BasicSTDOStreamWrapper<T, typename>::ReadByte() override
 
 ### ReturnValue
 
-32-битное целочисленное значение, эквивалентное результату чтения
+32‑разрядное целочисленное значение, эквивалентное результату чтения
 
 ## См. также
 

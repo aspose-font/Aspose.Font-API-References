@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::ToSingle"
+title: "System::BitConverter::ToSingle метод"
 linktitle: "ToSingle"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::ToSingle. Преобразует четыре байта из указанного массива, начиная с указанного индекса, в значение числа одинарной точности в C++."
+description: "System::BitConverter::ToSingle метод. Преобразует четыре байта из указанного массива, начиная с указанного индекса, в значение одинарной точности с плавающей запятой в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/bitconverter/tosingle/
@@ -20,11 +20,11 @@ static float System::BitConverter::ToSingle(const System::ArrayPtr<uint8_t> &val
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
-Значение числа одинарной точности, полученное в результате преобразования
+Значение одинарной точности с плавающей запятой, полученное в результате преобразования
 
 ## См. также
 
@@ -44,12 +44,12 @@ static float System::BitConverter::ToSingle(const System::Details::ArrayView<uin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::Details::ArrayView\<uint8_t\>\& | ArrayView содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| value | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, содержащий байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
-Значение числа одинарной точности, полученное в результате преобразования
+Значение одинарной точности с плавающей запятой, полученное в результате преобразования
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::FontEnvironment::ParsingStrictness enum"
 linktitle: "ParsingStrictness"
 second_title: "Aspose.Font для C++"
-description: "Перечисление Aspose::Font::FontEnvironment::ParsingStrictness. Типы строгой разбора в C++."
+description: "Aspose::Font::FontEnvironment::ParsingStrictness enum. Типы строгости разбора в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font/fontenvironment/parsingstrictness/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/fontenvironment/parsingstrictness/
 ## ParsingStrictness enum
 
 
-Типы строгости разбора.
+Разбор типов строгой обработки.
 
 ```cpp
 enum class ParsingStrictness
@@ -20,8 +20,8 @@ enum class ParsingStrictness
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Strict | 0 | Указывает строгий тип. |
-| Толерантный | 1 | Указывает толерантный тип. |
+| Строгий | 0 | Указывает строгий тип. |
+| Tolerant | 1 | Указывает тип Tolerant. |
 
 ## См. также
 

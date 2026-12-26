@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::GetMonthsInYear метод"
+title: "System::Globalization::JulianCalendar::GetMonthsInYear method"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::GetMonthsInYear метод. Информация RTTI в C++."
+description: "Метод System::Globalization::JulianCalendar::GetMonthsInYear. Информация RTTI в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.globalization/juliancalendar/getmonthsinyear/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## JulianCalendar::GetMonthsInYear(int, int) const method
 
 
-Получает количество месяцев в указанном году.
+Возвращает количество месяцев в указанном году.
 
 ```cpp
 int System::Globalization::JulianCalendar::GetMonthsInYear(int year, int era) const override

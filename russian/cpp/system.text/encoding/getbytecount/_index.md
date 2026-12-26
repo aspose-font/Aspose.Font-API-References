@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::Encoding::GetByteCount"
+title: "System::Text::Encoding::GetByteCount method"
 linktitle: "GetByteCount"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::Encoding::GetByteCount. Получает количество символов, необходимое для кодирования буфера символов в C++."
+description: "System::Text::Encoding::GetByteCount method. Получает количество символов, необходимое для кодирования буфера символов в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.text/encoding/getbytecount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getbytecount/
 ## Encoding::GetByteCount(ArrayPtr\<char_t\>) method
 
 
-Получить количество символов, необходимых для кодирования буфера символов.
+Получите количество символов, необходимых для кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
@@ -34,7 +34,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars)
 ## Encoding::GetByteCount(ArrayPtr\<char_t\>, int, int) method
 
 
-Получить количество символов, необходимых для кодирования буфера символов.
+Получите количество символов, необходимых для кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int index, int count)
@@ -60,7 +60,7 @@ virtual int System::Text::Encoding::GetByteCount(ArrayPtr<char_t> chars, int ind
 ## Encoding::GetByteCount(const char_t *, int) method
 
 
-Получить количество символов, необходимых для кодирования буфера символов.
+Получите количество символов, необходимых для кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(const char_t *chars, int count)
@@ -108,7 +108,7 @@ virtual int System::Text::Encoding::GetByteCount(const String &s)
 ## Encoding::GetByteCount(const System::Details::StackArray\<char_t, N\>\&, int, int) method
 
 
-Получить количество символов, необходимых для кодирования буфера символов.
+Получите количество символов, необходимых для кодирования буфера символов.
 
 ```cpp
 template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Details::StackArray<char_t, N> &chars, int index, int count)
@@ -133,7 +133,7 @@ template<std::size_t> int System::Text::Encoding::GetByteCount(const System::Det
 ## Encoding::GetByteCount(System::Details::ArrayView\<char_t\>, int, int) method
 
 
-Получить количество символов, необходимых для кодирования буфера символов.
+Получите количество символов, необходимых для кодирования буфера символов.
 
 ```cpp
 virtual int System::Text::Encoding::GetByteCount(System::Details::ArrayView<char_t> chars, int index, int count)

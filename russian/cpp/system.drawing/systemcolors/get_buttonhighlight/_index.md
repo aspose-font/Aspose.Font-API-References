@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_ButtonHighlight method"
+title: "System::Drawing::SystemColors::get_ButtonHighlight метод"
 linktitle: "get_ButtonHighlight"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_ButtonHighlight method. Возвращает объект Color, который представляет цвет подсветки трёхмерного элемента в C++."
+description: "System::Drawing::SystemColors::get_ButtonHighlight метод. Возвращает объект Color, представляющий цвет подсветки трёхмерного элемента в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing/systemcolors/get_buttonhighlight/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_buttonhighlight/
 ## SystemColors::get_ButtonHighlight method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет подсветки трёхмерного элемента.
+Возвращает объект [Color](../../color/) объект, представляющий цвет подсветки трёхмерного элемента.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_ButtonHighlight()

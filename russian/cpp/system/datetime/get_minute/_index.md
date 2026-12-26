@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::get_Minute метод"
+title: "Метод System::DateTime::get_Minute"
 linktitle: "get_Minute"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::get_Minute метод. Возвращает компонент минут даты и времени, представленный текущим объектом, в C++."
+description: "Метод System::DateTime::get_Minute. Возвращает компонент минут значения даты и времени, представленного текущим объектом, в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system/datetime/get_minute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/get_minute/
 ## DateTime::get_Minute method
 
 
-Возвращает компонент минуты значения даты и времени, представленного текущим объектом.
+Возвращает компонент минут из значения даты и времени, представленного текущим объектом.
 
 ```cpp
 int System::DateTime::get_Minute() const

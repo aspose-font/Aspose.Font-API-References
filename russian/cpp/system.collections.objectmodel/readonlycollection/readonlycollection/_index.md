@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructor"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection конструктор"
 linktitle: "ReadOnlyCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection constructor. Оборачивает коллекцию только для чтения вокруг конкретной коллекции в C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::ReadOnlyCollection конструктор. Оборачивает коллекцию только для чтения вокруг конкретной коллекции в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.objectmodel/readonlycollection/readonlycollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.objectmodel/readonlycollection/readonlycollectio
 ## ReadOnlyCollection::ReadOnlyCollection constructor
 
 
-Оборачивает только‑читаемую коллекцию вокруг определённой коллекции.
+Оборачивает только‑читаемую коллекцию вокруг конкретной коллекции.
 
 ```cpp
 System::Collections::ObjectModel::ReadOnlyCollection<T>::ReadOnlyCollection(const SharedPtr<Generic::IList<T>> &list)
@@ -19,7 +19,7 @@ System::Collections::ObjectModel::ReadOnlyCollection<T>::ReadOnlyCollection(cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| list | const SharedPtr\<Generic::IList\<T\>\>\& | [Collection](../../collection/) для оборачивания. |
+| list | const SharedPtr\<Generic::IList\<T\>\>\& | [Collection](../../collection/) для обёртывания. |
 
 ## См. также
 

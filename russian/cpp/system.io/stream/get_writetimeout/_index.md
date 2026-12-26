@@ -1,5 +1,5 @@
 ---
-title: "System::IO::Stream::get_WriteTimeout метод"
+title: "System::IO::Stream::get_WriteTimeout method"
 linktitle: "get_WriteTimeout"
 second_title: "Aspose.Font для C++"
 description: "System::IO::Stream::get_WriteTimeout method. Получает значение в миллисекундах, определяющее, как долго поток будет пытаться записать данные до истечения времени ожидания в C++."

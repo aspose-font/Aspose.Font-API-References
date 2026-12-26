@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_FontType метод"
+title: "метод Aspose::Font::Cff::CffFont::get_FontType"
 linktitle: "get_FontType"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_FontType метод. Получает тип шрифта. Возвращает значение FontType.CFF в C++."
+description: "метод Aspose::Font::Cff::CffFont::get_FontType. Получает тип шрифта. Возвращает значение FontType.CFF в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font.cff/cfffont/get_fonttype/

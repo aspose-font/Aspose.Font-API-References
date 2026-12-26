@@ -1,16 +1,16 @@
 ---
-title: "Класс System::Collections::IEnumeratorImplRefType"
+title: "System::Collections::IEnumeratorImplRefType класс"
 linktitle: "IEnumeratorImplRefType"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::IEnumeratorImplRefType. Обёртка, создающая не обобщённую реализацию IEnumerator поверх обобщённого Iterator IEnumeratorImplRefType — обёртка для ссылочных типов в C++."
+description: "System::Collections::IEnumeratorImplRefType класс. Обёртка, создающая неабобщённую реализацию IEnumerator поверх обобщённого итератора IEnumeratorImplRefType — обёртка для ссылочных типов в C++."
 type: docs
-weight: 700
+weight: 800
 url: /ru/cpp/system.collections/ienumeratorimplreftype/
 ---
 ## IEnumeratorImplRefType class
 
 
-Обёртка, создающая необобщённую реализацию [IEnumerator](../ienumerator/) поверх обобщённого итератора [IEnumeratorImplRefType](./) — обёртка для ссылочных типов.
+Обёртка, создающая неабобщённую реализацию [IEnumerator](../ienumerator/) поверх обобщённого итератора [IEnumeratorImplRefType](./) — обёртка для ссылочных типов.
 
 ```cpp
 template<typename T>class IEnumeratorImplRefType : public System::Collections::IEnumerator

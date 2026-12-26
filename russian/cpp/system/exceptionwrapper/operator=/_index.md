@@ -28,7 +28,6 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(const ExceptionWrapper
 ## См. также
 
 * Class [ExceptionWrapper](../)
-* Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## ExceptionWrapper::operator=(ExceptionWrapper\&&) method
@@ -51,7 +50,6 @@ ExceptionWrapper & System::ExceptionWrapper<T>::operator=(ExceptionWrapper &&oth
 
 ## См. также
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamBuf::int_type typedef"
 linktitle: "int_type"
 second_title: "Aspose.Font для C++"
-description: "Как использовать typedef System::IO::BasicSystemIOStreamBuf::int_type класса System::IO::BasicSystemIOStreamBuf в C++."
+description: "Как использовать System::IO::BasicSystemIOStreamBuf::int_type typedef класса System::IO::BasicSystemIOStreamBuf в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/basicsystemiostreambuf/int_type/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/basicsystemiostreambuf/int_type/
 
 
 ```cpp
-using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::int_type =  typename traits_type::int_type
+using System::IO::BasicSystemIOStreamBuf< Elem, Traits >::int_type = typename traits_type::int_type
 ```
 
 ## См. также

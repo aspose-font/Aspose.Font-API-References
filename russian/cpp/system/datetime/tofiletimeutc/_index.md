@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::ToFileTimeUtc"
+title: "System::DateTime::ToFileTimeUtc метод"
 linktitle: "ToFileTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::ToFileTimeUtc. Преобразует значение даты и времени, представленное текущим объектом, в файловое время UTC в C++."
+description: "System::DateTime::ToFileTimeUtc метод. Преобразует значение даты и времени, представленного текущим объектом, в файловое время UTC в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/system/datetime/tofiletimeutc/
@@ -19,7 +19,7 @@ int64_t System::DateTime::ToFileTimeUtc() const
 
 ### ReturnValue
 
-Значение файлового времени, эквивалентное значению даты и времени, представленному текущим объектом.
+Значение файлового времени, эквивалентное значению даты и времени, представленного текущим объектом
 
 ## См. также
 

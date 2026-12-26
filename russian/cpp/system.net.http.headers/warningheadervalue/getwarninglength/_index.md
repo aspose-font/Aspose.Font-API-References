@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::WarningHeaderValue::GetWarningLength method"
+title: "System::Net::Http::Headers::WarningHeaderValue::GetWarningLength метод"
 linktitle: "GetWarningLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::WarningHeaderValue::GetWarningLength method. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса WarningHeaderValue в C++."
+description: "System::Net::Http::Headers::WarningHeaderValue::GetWarningLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса WarningHeaderValue в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/warningheadervalue/getwarninglength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::WarningHeaderValue::GetWarningLength(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | System::SharedPtr\<Object\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
@@ -31,7 +31,6 @@ static int32_t System::Net::Http::Headers::WarningHeaderValue::GetWarningLength(
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [WarningHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

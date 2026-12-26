@@ -20,8 +20,8 @@ void System::Net::ServicePoint::SetTcpKeepAlive(bool enabled, int32_t keepAliveT
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | включено | bool | Значение, указывающее, включена ли опция 'Keep-Alive'. |
-| keepAliveTime | int32_t | Тайм-аут в миллисекундах, после которого будет отправлен первый пакет 'Keep-Alive'. |
-| keepAliveInterval | int32_t | Тайм-аут в миллисекундах между отправкой пакетов 'Keep-Alive'. |
+| keepAliveTime | int32_t | Таймаут в миллисекундах, после которого будет отправлен первый пакет 'Keep-Alive'. |
+| keepAliveInterval | int32_t | Таймаут в миллисекундах между отправкой пакетов 'Keep-Alive'. |
 
 ## См. также
 

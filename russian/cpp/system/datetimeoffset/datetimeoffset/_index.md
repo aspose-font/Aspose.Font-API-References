@@ -158,7 +158,7 @@ System::DateTimeOffset::DateTimeOffset(int64_t ticks, TimeSpan offset)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тиков | int64_t | Количество тиков. |
+| ticks | int64_t | Количество тиков. |
 | смещение | TimeSpan | Смещение времени относительно UTC. |
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::Clear метод"
-linktitle: "Clear"
+title: "System::Security::Cryptography::FromBase64Transform::Clear method"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::FromBase64Transform::Clear метод. Освобождает все ресурсы в C++."
+description: "System::Security::Cryptography::FromBase64Transform::Clear method. Освобождает все ресурсы в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/frombase64transform/clear/

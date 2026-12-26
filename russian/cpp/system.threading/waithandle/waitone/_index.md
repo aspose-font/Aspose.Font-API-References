@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::WaitHandle::WaitOne"
+title: "System::Threading::WaitHandle::WaitOne метод"
 linktitle: "WaitOne"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::WaitHandle::WaitOne. Ожидает, пока дескриптор не будет активирован бесконечно в C++."
+description: "System::Threading::WaitHandle::WaitOne метод. Ожидает срабатывания дескриптора неограниченный период в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading/waithandle/waitone/
@@ -42,7 +42,7 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout)
 
 ### ReturnValue
 
-Истина, если дескриптор сработал, ложь, если тайм-аут превышен.
+True, если дескриптор сработал, false, если время ожидания превышено.
 
 ## См. также
 
@@ -62,11 +62,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(int millisecondsTimeout, boo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | millisecondsTimeout | int | [Timeout](../../timeout/) для ожидания, в миллисекундах; -1 означает бесконечное ожидание, 0 — проверка и возврат, положительные значения — тайм-ауты. |
-| exitContext | bool | Если true, ожидание должно снять блокировку с дескриптора перед ожиданием. |
+| exitContext | bool | Если true, ожидание должно снять блокировку с дескриптора перед ожиданием его. |
 
 ### ReturnValue
 
-Истина, если дескриптор сработал, ложь, если тайм-аут превышен.
+True, если дескриптор сработал, false, если время ожидания превышено.
 
 ## См. также
 
@@ -85,11 +85,11 @@ virtual bool System::Threading::WaitHandle::WaitOne(TimeSpan timeout)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| timeout | TimeSpan | [System::TimeSpan](../../../system/timespan/) представляющий количество миллисекунд для ожидания, или [System::TimeSpan](../../../system/timespan/) представляющий -1 миллисекунд для бесконечного ожидания. |
+| timeout | TimeSpan | Объект [System::TimeSpan](../../../system/timespan/) представляющий количество миллисекунд для ожидания, либо [System::TimeSpan](../../../system/timespan/) представляющий -1 миллисекунд для бесконечного ожидания. |
 
 ### ReturnValue
 
-Истина, если дескриптор сработал, ложь, если тайм-аут превышен.
+True, если дескриптор сработал, false, если время ожидания превышено.
 
 ## См. также
 

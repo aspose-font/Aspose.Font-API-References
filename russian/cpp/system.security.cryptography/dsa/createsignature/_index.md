@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::CreateSignature method"
+title: "Метод System::Security::Cryptography::DSA::CreateSignature"
 linktitle: "CreateSignature"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSA::CreateSignature method. Информация RTTI в C++."
+description: "Метод System::Security::Cryptography::DSA::CreateSignature. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/dsa/createsignature/
@@ -27,7 +27,7 @@ virtual ByteArrayPtr System::Security::Cryptography::DSA::CreateSignature(ByteAr
 ## Примечания
 
 
-Создайте подпись [DSA](../) для указанных данных.
+Создать подпись [DSA](../) для указанных данных.
 ## См. также
 
 * Typedef [ByteArrayPtr](../../../system/bytearrayptr/)

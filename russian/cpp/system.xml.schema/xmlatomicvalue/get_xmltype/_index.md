@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlAtomicValue::get_XmlType"
+title: "System::Xml::Schema::XmlAtomicValue::get_XmlType метод"
 linktitle: "get_XmlType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlAtomicValue::get_XmlType. Возвращает XmlSchemaType для проверенного XML‑элемента или атрибута в C++."
+description: "System::Xml::Schema::XmlAtomicValue::get_XmlType метод. Возвращает XmlSchemaType для проверенного XML‑элемента или атрибута в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml.schema/xmlatomicvalue/get_xmltype/
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaType> System::Xml::Schema::XmlAtomicValue::get_XmlType() over
 
 ### ReturnValue
 
-[XmlSchemaType](../../xmlschematype/) для проверенного XML‑элемента или атрибута.
+Текущий [XmlSchemaType](../../xmlschematype/) для проверенного XML‑элемента или атрибута.
 
 ## См. также
 

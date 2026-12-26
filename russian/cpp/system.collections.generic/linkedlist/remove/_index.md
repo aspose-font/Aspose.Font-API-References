@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::LinkedList::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::LinkedList::Remove метод. Удаляет узел из списка в C++."
 type: docs
@@ -44,7 +44,7 @@ bool System::Collections::Generic::LinkedList<T>::Remove(const T &element) overr
 
 ### ReturnValue
 
-Истина, если **element** был найден и удалён, иначе ложь.
+Истина, если **element** найден и удалён, иначе ложь.
 
 ## См. также
 

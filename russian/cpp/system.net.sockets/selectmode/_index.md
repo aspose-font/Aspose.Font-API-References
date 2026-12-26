@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::SelectMode перечисление"
+title: "Перечисление System::Net::Sockets::SelectMode"
 linktitle: "SelectMode"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::SelectMode перечисление. Указывает режим опроса состояния сокета в C++."
+description: "Перечисление System::Net::Sockets::SelectMode. Указывает режим опроса состояния сокета в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net.sockets/selectmode/

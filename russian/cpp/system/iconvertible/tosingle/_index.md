@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToSingle метод"
+title: "Метод System::IConvertible::ToSingle"
 linktitle: "ToSingle"
 second_title: "Aspose.Font для C++"
-description: "System::IConvertible::ToSingle метод. Преобразует значение этого экземпляра в эквивалентное число одинарной точности с плавающей запятой, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "System::IConvertible::ToSingle метод. Преобразует значение этого экземпляра в эквивалентное число с плавающей точкой одинарной точности, используя указанные сведения о форматировании, зависящие от культуры, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/iconvertible/tosingle/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/tosingle/
 ## IConvertible::ToSingle method
 
 
-Преобразует значение этого экземпляра в эквивалентное число одинарной точности с плавающей запятой, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентное число с плавающей запятой одинарной точности, используя указанные сведения о форматировании, зависящие от культуры.
 
 ```cpp
 virtual float System::IConvertible::ToSingle(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual float System::IConvertible::ToSingle(System::SharedPtr<System::IFormatPr
 
 ### ReturnValue
 
-Число одинарной точности с плавающей запятой, эквивалентное значению этого экземпляра.
+Число с плавающей точкой одинарной точности, эквивалентное значению этого экземпляра.
 
 ## См. также
 

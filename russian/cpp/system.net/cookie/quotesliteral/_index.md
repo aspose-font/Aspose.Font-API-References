@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::QuotesLiteral поле"
 linktitle: "QuotesLiteral"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::QuotesLiteral поле. Символ, используемый для обрамления частей attribute''s в C++."
+description: "System::Net::Cookie::QuotesLiteral поле. Символ, используемый для обрамления частей атрибута'' в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.net/cookie/quotesliteral/

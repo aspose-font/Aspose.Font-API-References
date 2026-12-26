@@ -2,7 +2,7 @@
 title: "System::Threading::Interlocked::ExchangeAdd метод"
 linktitle: "ExchangeAdd"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Interlocked::ExchangeAdd метод. Увеличивает значение атомарно с помощью процедуры exchange‑add в C++."
+description: "System::Threading::Interlocked::ExchangeAdd метод. Увеличивает значение атомарно с помощью процедуры exchange-add в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/interlocked/exchangeadd/
@@ -20,7 +20,7 @@ static int32_t System::Threading::Interlocked::ExchangeAdd(int32_t &location1, i
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | location1 | int32_t\& | Ссылка на переменную для увеличения. |
-| значение | int32_t | Значение для добавления к **location1**. |
+| value | int32_t | Значение для добавления к **location1**. |
 
 ### ReturnValue
 
@@ -44,7 +44,7 @@ static int64_t System::Threading::Interlocked::ExchangeAdd(int64_t &location1, i
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | location1 | int64_t\& | Ссылка на переменную для увеличения. |
-| значение | int64_t | Значение для добавления к **location1**. |
+| value | int64_t | Значение для добавления к **location1**. |
 
 ### ReturnValue
 

@@ -4,7 +4,7 @@ linktitle: "X509Certificate"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::X509Certificates::X509Certificate class. Сертификат X.509 версии 3. Шифрованные сертификаты не поддерживаются. Поддерживается только флаг X509KeyStorageFlags::DefaultKeySet. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 300
+weight: 600
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/
 ---
 ## X509Certificate class
@@ -25,25 +25,25 @@ class X509Certificate : public virtual System::Object,
 | static [CreateFromSignedFile](./createfromsignedfile/)(const String\&) | Создаёт сертификат из указанного подписанного файла. |
 | [Dispose](./dispose/)() override | Ничего не делает. |
 | [Equals](./equals/)(SharedPtr\<Object\>) override | Сравнивает два сертификата. |
-| virtual [Export](./export/)(X509ContentType) const | Экспортирует текущий объект в массив байтов с использованием указанного формата. НЕ РЕАЛИЗОВАНО. |
-| virtual [Export](./export/)(X509ContentType, const SecureStringPtr\&) const | Экспортирует текущий объект в массив байтов с использованием указанного формата. НЕ РЕАЛИЗОВАНО. |
-| virtual [Export](./export/)(X509ContentType, const String\&) const | Экспортирует текущий объект в массив байтов с использованием указанного формата. НЕ РЕАЛИЗОВАНО. |
+| virtual [Export](./export/)(X509ContentType) const | Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО. |
+| virtual [Export](./export/)(X509ContentType, const SecureStringPtr\&) const | Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО. |
+| virtual [Export](./export/)(X509ContentType, const String\&) const | Экспортирует текущий объект в массив байтов, используя указанный формат. НЕ РЕАЛИЗОВАНО. |
 | [get_Handle](./get_handle/)() const | Получает дескриптор контекста сертификата Microsoft Cryptographic API. |
 | [get_Issuer](./get_issuer/)() const | Получает название удостоверяющего центра, выдавшего сертификат X.509v3. |
 | [get_Subject](./get_subject/)() const | Получает отличительное имя субъекта из сертификата. |
 | virtual [GetCertHash](./getcerthash/)() const | Получает хеш текущего объекта в виде массива байтов. |
 | virtual [GetCertHash](./getcerthash/)(const HashAlgorithmName\&) const | Получает хеш текущего объекта в виде массива байтов. |
-| virtual [GetCertHashString](./getcerthashstring/)() const | Получает хеш [SHA1](../../system.security.cryptography/sha1/) текущего объекта в виде шестнадцатеричной строки. |
-| virtual [GetCertHashString](./getcerthashstring/)(const HashAlgorithmName\&) const | Получает хеш [SHA1](../../system.security.cryptography/sha1/) текущего объекта в виде шестнадцатеричной строки. |
-| virtual [GetEffectiveDateString](./geteffectivedatestring/)() const | Получает дату действия текущего сертификата. |
+| virtual [GetCertHashString](./getcerthashstring/)() const | Получает хеш [SHA1](../../system.security.cryptography/sha1/) для текущего объекта в виде шестнадцатеричной строки. |
+| virtual [GetCertHashString](./getcerthashstring/)(const HashAlgorithmName\&) const | Получает хеш [SHA1](../../system.security.cryptography/sha1/) для текущего объекта в виде шестнадцатеричной строки. |
+| virtual [GetEffectiveDateString](./geteffectivedatestring/)() const | Получает дату вступления в силу текущего сертификата. |
 | virtual [GetExpirationDateString](./getexpirationdatestring/)() const | Получает дату истечения срока действия текущего сертификата. |
 | virtual [GetFormat](./getformat/)() const | Получает название формата сертификата. |
-| [GetHashCode](./gethashcode/)() const override | Получает хеш‑код сертификата. |
+| [GetHashCode](./gethashcode/)() const override | Получает код хеша сертификата. |
 | virtual [GetIssuerName](./getissuername/)() const | Получает название удостоверяющего центра, выдавшего текущий сертификат. |
 | virtual [GetKeyAlgorithm](./getkeyalgorithm/)() const | Получает информацию о ключе текущего сертификата в виде строки. |
 | virtual [GetKeyAlgorithmParameters](./getkeyalgorithmparameters/)() const | Получает информацию о ключе текущего сертификата в виде массива байтов. |
 | virtual [GetKeyAlgorithmParametersString](./getkeyalgorithmparametersstring/)() const | Получает информацию о ключе текущего сертификата в виде шестнадцатеричной строки. |
-| virtual [GetName](./getname/)() const | Получает название субъекта, которому был выдан текущий сертификат. |
+| virtual [GetName](./getname/)() const | Получает имя субъекта, которому был выдан текущий сертификат. |
 | virtual [GetPublicKey](./getpublickey/)() const | Получает открытый ключ из сертификата в виде массива байтов. |
 | virtual [GetPublicKeyString](./getpublickeystring/)() const | Получает открытый ключ из сертификата в виде шестнадцатеричной строки. |
 | virtual [GetRawCertData](./getrawcertdata/)() const | Получает необработанные данные из сертификата в виде массива байтов. |
@@ -76,7 +76,7 @@ class X509Certificate : public virtual System::Object,
 | [X509Certificate](./x509certificate/)(const ByteArrayPtr\&, const ByteArrayPtr\&, X509KeyStorageFlags) | Конструктор. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Тип указателя. |
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Dns::GetHostEntry"
+title: "System::Net::Dns::GetHostEntry метод"
 linktitle: "GetHostEntry"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Dns::GetHostEntry. Создаёт новый экземпляр IPHostEntry‑class, используя указанную строку, содержащую имя хоста или IP‑адрес, в C++."
+description: "System::Net::Dns::GetHostEntry метод. Создаёт новый экземпляр класса IPHostEntry, используя указанную строку, содержащую имя хоста или IP‑адрес в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net/dns/gethostentry/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/dns/gethostentry/
 ## Dns::GetHostEntry(String) method
 
 
-Создаёт новый экземпляр IPHostEntry-class, используя указанную строку, содержащую имя хоста или IP-адрес.
+Создает новый экземпляр класса IPHostEntry, используя указанную строку, содержащую имя хоста или IP‑адрес.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String hostNameOrAddress)
@@ -19,11 +19,11 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String host
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostNameOrAddress | String | Строка, содержащая имя хоста или IP‑адрес. |
+| hostNameOrAddress | Строка | Строка, содержащая имя хоста или IP‑адрес. |
 
 ### ReturnValue
 
-Новый экземпляр IPHostEntry‑class.
+Новый созданный экземпляр класса IPHostEntry.
 
 ## См. также
 
@@ -36,7 +36,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(String host
 ## Dns::GetHostEntry(System::SharedPtr\<IPAddress\>) method
 
 
-Создаёт новый экземпляр IPHostEntry-class, используя указанный IP-адрес.
+Создаёт новый экземпляр IPHostEntry-class, используя указанный IP‑адрес.
 
 ```cpp
 static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::SharedPtr<IPAddress> address)
@@ -49,7 +49,7 @@ static System::SharedPtr<IPHostEntry> System::Net::Dns::GetHostEntry(System::Sha
 
 ### ReturnValue
 
-Новый экземпляр IPHostEntry‑class.
+Новый созданный экземпляр класса IPHostEntry.
 
 ## См. также
 

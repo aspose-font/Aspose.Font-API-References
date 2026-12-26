@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/koreancalendar/getdayofyear/
 ## KoreanCalendar::GetDayOfYear method
 
 
-Получает день года для указанной точки во времени.
+Возвращает день года для указанного момента времени.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetDayOfYear(DateTime time) const override

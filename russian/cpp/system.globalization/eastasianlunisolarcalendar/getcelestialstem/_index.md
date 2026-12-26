@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem метод"
+title: "Метод System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem"
 linktitle: "GetCelestialStem"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem метод. Получает небесный ствол в C++."
+description: "Метод System::Globalization::EastAsianLunisolarCalendar::GetCelestialStem. Получает небесный ствол в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.globalization/eastasianlunisolarcalendar/getcelestialstem/

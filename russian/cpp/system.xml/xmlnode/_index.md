@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::XmlNode"
+title: "System::Xml::XmlNode класс"
 linktitle: "XmlNode"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::XmlNode. Представляет отдельный узел в XML‑документе на C++."
+description: "System::Xml::XmlNode класс. Представляет отдельный узел в XML-документе в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.xml/xmlnode/
@@ -21,21 +21,21 @@ class XmlNode : public System::Collections::Generic::IEnumerable<SharedPtr<Syste
 
 | Метод | Описание |
 | --- | --- |
-| virtual [AppendChild](./appendchild/)(SharedPtr\<XmlNode\>) | Добавляет указанный узел в конец списка дочерних узлов этого узла. |
+| virtual [AppendChild](./appendchild/)(SharedPtr\<XmlNode\>) | Добавляет указанный узел в конец списка дочерних узлов данного узла. |
 | virtual [Clone](./clone/)() | Создаёт дубликат этого узла. |
-| virtual [CloneNode](./clonenode/)(bool) | Создаёт дубликат узла, когда переопределяется в производном классе. |
-| [CreateNavigator](./createnavigator/)() override | Создаёт XPathNavigator для навигации по этому объекту. |
-| virtual [get_Attributes](./get_attributes/)() | Возвращает [XmlAttributeCollection](../xmlattributecollection/), содержащую атрибуты этого узла. |
+| virtual [CloneNode](./clonenode/)(bool) | Создает дубликат узла, когда переопределяется в производном классе. |
+| [CreateNavigator](./createnavigator/)() override | Создает XPathNavigator для навигации по этому объекту. |
+| virtual [get_Attributes](./get_attributes/)() | Возвращает [XmlAttributeCollection](../xmlattributecollection/), содержащий атрибуты этого узла. |
 | virtual [get_BaseURI](./get_baseuri/)() | Возвращает базовый URI текущего узла. |
 | virtual [get_ChildNodes](./get_childnodes/)() | Возвращает все дочерние узлы узла. |
-| virtual [get_FirstChild](./get_firstchild/)() | Возвращает первый дочерний узел. |
-| virtual [get_HasChildNodes](./get_haschildnodes/)() | Возвращает значение, указывающее, имеет ли этот узел дочерние узлы. |
+| virtual [get_FirstChild](./get_firstchild/)() | Возвращает первый дочерний узел узла. |
+| virtual [get_HasChildNodes](./get_haschildnodes/)() | Возвращает значение, указывающее, имеет ли этот узел какие-либо дочерние узлы. |
 | virtual [get_InnerText](./get_innertext/)() | Возвращает объединённые значения узла и всех его дочерних узлов. |
 | virtual [get_InnerXml](./get_innerxml/)() | Возвращает разметку, представляющую только дочерние узлы этого узла. |
 | virtual [get_IsReadOnly](./get_isreadonly/)() | Возвращает значение, указывающее, является ли узел только для чтения. |
-| virtual [get_LastChild](./get_lastchild/)() | Возвращает последний дочерний узел. |
+| virtual [get_LastChild](./get_lastchild/)() | Возвращает последний дочерний узел узла. |
 | virtual [get_LocalName](./get_localname/)() | Возвращает локальное имя узла, когда переопределяется в производном классе. |
-| virtual [get_Name](./get_name/)() | Возвращает полное (квалифицированное) имя узла, когда переопределяется в производном классе. |
+| virtual [get_Name](./get_name/)() | Возвращает квалифицированное имя узла, когда переопределяется в производном классе. |
 | virtual [get_NamespaceURI](./get_namespaceuri/)() | Возвращает URI пространства имён этого узла. |
 | virtual [get_NextSibling](./get_nextsibling/)() | Возвращает узел, непосредственно следующий за этим узлом. |
 | virtual [get_NodeType](./get_nodetype/)() | Возвращает тип текущего узла, когда переопределяется в производном классе. |
@@ -48,13 +48,13 @@ class XmlNode : public System::Collections::Generic::IEnumerable<SharedPtr<Syste
 | virtual [get_SchemaInfo](./get_schemainfo/)() | Возвращает набор информации после проверки схемы, который был назначен этому узлу в результате проверки схемы. |
 | virtual [get_Value](./get_value/)() | Возвращает значение узла. |
 | [GetEnumerator](./getenumerator/)() override | Возвращает перечислитель, который перебирает дочерние узлы текущего узла. |
-| virtual [GetNamespaceOfPrefix](./getnamespaceofprefix/)(String) | Ищет ближайшее объявление **xmlns** для указанного префикса, которое находится в области действия текущего узла, и возвращает URI пространства имён в объявлении. |
-| virtual [GetPrefixOfNamespace](./getprefixofnamespace/)(String) | Ищет ближайшее объявление **xmlns** для указанного URI пространства имён, которое находится в области действия текущего узла, и возвращает префикс, определённый в этом объявлении. |
+| virtual [GetNamespaceOfPrefix](./getnamespaceofprefix/)(String) | Ищет ближайшее объявление **xmlns** для заданного префикса, которое находится в области действия текущего узла, и возвращает URI пространства имён в объявлении. |
+| virtual [GetPrefixOfNamespace](./getprefixofnamespace/)(String) | Ищет ближайшее объявление **xmlns** для заданного URI пространства имён, которое находится в области действия текущего узла, и возвращает префикс, определённый в этом объявлении. |
 | virtual [idx_get](./idx_get/)(String) | Возвращает первый дочерний элемент с указанным [XmlNode::get_Name](./get_name/). |
 | virtual [idx_get](./idx_get/)(String, String) | Возвращает первый дочерний элемент с указанными значениями [XmlNode::get_LocalName](./get_localname/) и [XmlNode::get_NamespaceURI](./get_namespaceuri/). |
 | virtual [InsertAfter](./insertafter/)(SharedPtr\<XmlNode\>, SharedPtr\<XmlNode\>) | Вставляет указанный узел непосредственно после указанного узла‑ссылки. |
 | virtual [InsertBefore](./insertbefore/)(SharedPtr\<XmlNode\>, SharedPtr\<XmlNode\>) | Вставляет указанный узел непосредственно перед указанным узлом‑ссылкой. |
-| virtual [Normalize](./normalize/)() | Помещает все узлы [XmlText](../xmltext/) на полной глубине поддерева под этим [XmlNode](./) в «нормальную» форму, где только разметка (т.е. теги, комментарии, инструкции обработки, секции CDATA и ссылки на сущности) разделяют узлы [XmlText](../xmltext/), то есть соседних узлов [XmlText](../xmltext/) нет. |
+| virtual [Normalize](./normalize/)() | Переводит все узлы [XmlText](../xmltext/) на полной глубине поддерева под этим [XmlNode](./) в "нормальную" форму, где только разметка (т.е. теги, комментарии, инструкции обработки, секции CDATA и ссылки на сущности) разделяют узлы [XmlText](../xmltext/), то есть соседних узлов [XmlText](../xmltext/) нет. |
 | virtual [PrependChild](./prependchild/)(SharedPtr\<XmlNode\>) | Добавляет указанный узел в начало списка дочерних узлов этого узла. |
 | virtual [RemoveAll](./removeall/)() | Удаляет все дочерние узлы и/или атрибуты текущего узла. |
 | virtual [RemoveChild](./removechild/)(SharedPtr\<XmlNode\>) | Удаляет указанный дочерний узел. |
@@ -67,12 +67,12 @@ class XmlNode : public System::Collections::Generic::IEnumerable<SharedPtr<Syste
 | virtual [set_InnerXml](./set_innerxml/)(String) | Устанавливает разметку, представляющую только дочерние узлы этого узла. |
 | virtual [set_Prefix](./set_prefix/)(String) | Устанавливает префикс пространства имён этого узла. |
 | virtual [set_Value](./set_value/)(String) | Устанавливает значение узла. |
-| virtual [Supports](./supports/)(String, String) | Проверяет, реализует ли реализация DOM конкретную возможность. |
-| virtual [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) | Сохраняет все дочерние узлы узла в указанный [XmlWriter](../xmlwriter/), если переопределено в производном классе. |
-| virtual [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) | Сохраняет текущий узел в указанный [XmlWriter](../xmlwriter/), если переопределено в производном классе. |
+| virtual [Supports](./supports/)(String, String) | Проверяет, реализует ли DOM конкретную функцию. |
+| virtual [WriteContentTo](./writecontentto/)(const SharedPtr\<XmlWriter\>\&) | Сохраняет все дочерние узлы узла в указанный [XmlWriter](../xmlwriter/), когда переопределено в производном классе. |
+| virtual [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) | Сохраняет текущий узел в указанный [XmlWriter](../xmlwriter/), когда переопределено в производном классе. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontBBox::get_YMin метод"
+title: "Метод Aspose::Font::FontBBox::get_YMin"
 linktitle: "get_YMin"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontBBox::get_YMin метод. Получает значение YMin в C++."
+description: "Метод Aspose::Font::FontBBox::get_YMin. Получает значение YMin в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font/fontbbox/get_ymin/

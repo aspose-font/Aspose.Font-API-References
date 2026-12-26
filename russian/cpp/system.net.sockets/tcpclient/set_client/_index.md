@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::set_Client(System::SharedPtr<Socket> value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Socket\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<Socket\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

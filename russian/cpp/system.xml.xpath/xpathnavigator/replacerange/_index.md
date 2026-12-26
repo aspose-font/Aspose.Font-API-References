@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XPath::XPathNavigator::ReplaceRange"
 linktitle: "ReplaceRange"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::ReplaceRange. Заменяет диапазон узлов‑сестёр от текущего узла до указанного узла в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::ReplaceRange. Заменяет диапазон узлов‑соседей от текущего узла до указанного узла в C++."
 type: docs
 weight: 6900
 url: /ru/cpp/system.xml.xpath/xpathnavigator/replacerange/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::ReplaceRange(Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| lastSiblingToReplace | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на последнем узле‑сестре в диапазоне для замены. |
+| lastSiblingToReplace | SharedPtr\<XPathNavigator\> | [XPathNavigator](../), расположенный на последнем узле‑соседе в диапазоне для замены. |
 
 ### ReturnValue
 

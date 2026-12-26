@@ -23,12 +23,11 @@ bool System::Text::UnicodeEncoding::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-Истина, если оба объекта имеют одинаковую кодировку, иначе ложь.
+True если оба объекта имеют одинаковую кодировку, иначе false.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [UnicodeEncoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

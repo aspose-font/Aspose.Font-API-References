@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::Equals метод"
+title: "System::Drawing::FontFamily::Equals method"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::Equals метод. Определяет, являются ли текущий и указанный объекты идентичными в C++."
+description: "System::Drawing::FontFamily::Equals method. Определяет, идентичны ли текущий и указанный объекты в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/fontfamily/equals/
@@ -23,7 +23,7 @@ bool System::Drawing::FontFamily::Equals(System::SharedPtr<System::Object> obj) 
 
 ### ReturnValue
 
-True если текущий и указанный объекты идентичны, иначе — false
+True, если текущий и указанный объекты идентичны, иначе — false
 
 ## См. также
 

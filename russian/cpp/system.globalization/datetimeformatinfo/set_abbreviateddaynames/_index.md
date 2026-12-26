@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames метод"
 linktitle: "set_AbbreviatedDayNames"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames метод. Устанавливает сокращённые названия дней недели в C++."
+description: "System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames метод. Устанавливает сокращённые названия дней в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.globalization/datetimeformatinfo/set_abbreviateddaynames/
@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_AbbreviatedDayNames(const Ar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const ArrayPtr\<String\>\& | [Array](../../../system/array/) сокращённых названий дней недели, начиная с воскресенья. |
+| value | const ArrayPtr\<String\>\& | [Массив](../../../system/array/) сокращённых названий дней, начиная с воскресенья. |
 
 ## См. также
 

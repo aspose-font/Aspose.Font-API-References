@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::FromCanceled method"
+title: "Метод System::Threading::Tasks::FromCanceled"
 linktitle: "FromCanceled"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::FromCanceled method. Создаёт задачу, завершившуюся из‑за отмены с указанным токеном в C++."
+description: "Метод System::Threading::Tasks::FromCanceled. Создаёт задачу, завершившуюся из‑за отмены с указанным токеном в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.threading.tasks/fromcanceled/

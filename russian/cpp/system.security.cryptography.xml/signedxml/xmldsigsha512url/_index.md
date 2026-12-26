@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA512Url поле"
+title: "Поле System::Security::Cryptography::Xml::SignedXml::XmlDsigSHA512Url"
 linktitle: "XmlDsigSHA512Url"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле XmlDsigSHA512Url класса System::Security::Cryptography::Xml::SignedXml в C++."

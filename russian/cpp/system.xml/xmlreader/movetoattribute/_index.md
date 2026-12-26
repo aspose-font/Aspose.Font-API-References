@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::MoveToAttribute"
+title: "System::Xml::XmlReader::MoveToAttribute метод"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::MoveToAttribute. При переопределении в производном классе перемещается к атрибуту с указанным индексом в C++."
+description: "System::Xml::XmlReader::MoveToAttribute метод. При переопределении в производном классе перемещается к атрибуту с указанным индексом в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.xml/xmlreader/movetoattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/movetoattribute/
 ## XmlReader::MoveToAttribute(int32_t) method
 
 
-При переопределении в производном классе переходит к атрибуту с указанным индексом.
+При переопределении в производном классе переходит к атрибуту по указанному индексу.
 
 ```cpp
 virtual void System::Xml::XmlReader::MoveToAttribute(int32_t i)
@@ -29,7 +29,7 @@ virtual void System::Xml::XmlReader::MoveToAttribute(int32_t i)
 ## XmlReader::MoveToAttribute(String) method
 
 
-При переопределении в производном классе перемещается к атрибуту со значением, полученным через [XmlReader::get_Name](../get_name/).
+При переопределении в производном классе перемещается к атрибуту со значением, полученным через указанный [XmlReader::get_Name](../get_name/).
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToAttribute(String name)=0
@@ -38,7 +38,7 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 
@@ -62,8 +62,8 @@ virtual bool System::Xml::XmlReader::MoveToAttribute(String name, String ns)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя атрибута. |
-| ns | String | URI пространства имён атрибута. |
+| name | Строка | Локальное имя атрибута. |
+| ns | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 

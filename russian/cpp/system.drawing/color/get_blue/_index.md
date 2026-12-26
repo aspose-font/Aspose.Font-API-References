@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Blue метод"
 linktitle: "get_Blue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Blue метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF0000FF в C++."
+description: "System::Drawing::Color::get_Blue метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF0000FF в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing/color/get_blue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Blue()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

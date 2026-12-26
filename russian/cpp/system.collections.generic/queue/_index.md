@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Collections::Generic::Queue"
+title: "System::Collections::Generic::Queue class"
 linktitle: "Queue"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Queue класс. Прямое объявление класса Queue в C++."
+description: "System::Collections::Generic::Queue class. Предварительное объявление класса Queue в C++."
 type: docs
-weight: 3600
+weight: 4100
 url: /ru/cpp/system.collections.generic/queue/
 ---
 ## Queue class
@@ -28,13 +28,13 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | Метод | Описание |
 | --- | --- |
 | virtual [Clear](./clear/)() | Удаляет все элементы в очереди. |
-| virtual [Contains](./contains/)(const T\&) const | Проверяет, содержит ли очередь определённый элемент, используя оператор == для сравнения элементов. |
+| virtual [Contains](./contains/)(const T\&) const | Проверяет, содержит ли очередь конкретный элемент, используя оператор == для сравнения элементов. |
 | [data](./data/)() | Доступ к базовой структуре данных. |
 | [data](./data/)() const | Доступ к базовой структуре данных. |
 | [Dequeue](./dequeue/)() | Получает элемент из начала очереди. |
 | [Enqueue](./enqueue/)(const T\&) | Помещает элемент в конец очереди. |
 | virtual [get_Count](./get_count/)() const | Получает количество элементов в очереди. |
-| [GetEnumerator](./getenumerator/)() override | Получает перечислитель для обхода очереди. |
+| [GetEnumerator](./getenumerator/)() override | Получает перечислитель для перебора элементов очереди. |
 | [Peek](./peek/)() | Получает элемент из начала очереди, но не удаляет его из очереди. |
 | [Queue](./queue/)() | Создаёт пустую очередь. |
 | [Queue](./queue/)(int) | Создаёт пустую очередь. |
@@ -45,12 +45,12 @@ template<typename T>class Queue : public System::Collections::Generic::IEnumerab
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [IEnumerablePtr](./ienumerableptr/) | Контейнер элементов одного типа. |
-| [IEnumeratorPtr](./ienumeratorptr/) | Тип [Enumerator](./enumerator/). |
+| [IEnumeratorPtr](./ienumeratorptr/) | [Enumerator](./enumerator/) тип. |
 | [queue_t](./queue_t/) | Информация RTTI. |
-| [ValueType](./valuetype/) | Этот тип. |
+| [ValueType](./valuetype/) | Текущий тип. |
 ## Примечания
 
 

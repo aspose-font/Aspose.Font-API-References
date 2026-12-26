@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::TryComputeLength метод"
 linktitle: "TryComputeLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpContent::TryComputeLength метод. Пытается вычислить размер содержимого в C++."
+description: "System::Net::Http::HttpContent::TryComputeLength метод. Пытается вычислить размер содержимого на C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http/httpcontent/trycomputelength/
@@ -23,7 +23,7 @@ virtual bool System::Net::Http::HttpContent::TryComputeLength(int64_t &length)=0
 
 ### ReturnValue
 
-True, если размер успешно обновлен, иначе false.
+True, когда размер успешно обновлён, иначе false.
 
 ## См. также
 

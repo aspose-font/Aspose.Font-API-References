@@ -19,7 +19,7 @@ static ThisType System::Span<T>::to_Span(const typename BaseType::ArrayPtrT &arr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const typename BaseType::ArrayPtrT\& | Массив для преобразования. |
+| массив | const typename BaseType::ArrayPtrT\& | Массив для преобразования. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ Span, представляющий массив.
 
 ## См. также
 
-* Class [Span](../)
 * Class [Span](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

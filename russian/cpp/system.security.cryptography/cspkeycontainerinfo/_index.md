@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::CspKeyContainerInfo класс"
+title: "Класс System::Security::Cryptography::CspKeyContainerInfo"
 linktitle: "CspKeyContainerInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo класс. Дополнительная информация о криптографической паре ключей в C++."
+description: "Класс System::Security::Cryptography::CspKeyContainerInfo. Дополнительная информация о криптографической паре ключей в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/
@@ -21,12 +21,12 @@ class CspKeyContainerInfo : public virtual System::Object
 | Метод | Описание |
 | --- | --- |
 | [CspKeyContainerInfo](./cspkeycontainerinfo/)(const SharedPtr\<CspParameters\>\&) | Информация RTTI. |
-| [get_Accessible](./get_accessible/)() const | Возвращает флаг, указывающий, доступен ли ключ в контейнере. |
-| [get_Exportable](./get_exportable/)() const | Возвращает флаг, указывающий, может ли ключ быть экспортирован из контейнера. |
-| [get_HardwareDevice](./get_hardwaredevice/)() const | Возвращает флаг, указывающий, является ли ключ аппаратным. |
+| [get_Accessible](./get_accessible/)() const | Получает флаг, указывающий, доступен ли ключ в контейнере. |
+| [get_Exportable](./get_exportable/)() const | Получает флаг, указывающий, может ли ключ быть экспортирован из контейнера. |
+| [get_HardwareDevice](./get_hardwaredevice/)() const | Получает флаг, указывающий, является ли ключ аппаратным. |
 | [get_KeyContainerName](./get_keycontainername/)() const | Получает имя контейнера ключа. |
 | [get_KeyNumber](./get_keynumber/)() const | Получает объект [KeyNumber](../keynumber/). |
-| [get_MachineKeyStore](./get_machinekeystore/)() const | Получает флаг, указывающий, загружен ли ключ из хранилища ключей машины. |
+| [get_MachineKeyStore](./get_machinekeystore/)() const | Получает флаг, указывающий, загружен ли ключ из хранилища машинных ключей. |
 | [get_Protected](./get_protected/)() const | Получает флаг, указывающий, защищён ли ключ от копирования. |
 | [get_ProviderName](./get_providername/)() const | Получает имя поставщика. |
 | [get_ProviderType](./get_providertype/)() const | Получает тип поставщика. |

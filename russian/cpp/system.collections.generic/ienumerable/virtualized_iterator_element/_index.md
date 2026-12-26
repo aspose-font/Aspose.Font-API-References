@@ -4,7 +4,7 @@ linktitle: "virtualized_iterator_element"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IEnumerable::virtualized_iterator_element typedef. Внутренний тип элемента итератора в C++."
 type: docs
-weight: 4100
+weight: 4900
 url: /ru/cpp/system.collections.generic/ienumerable/virtualized_iterator_element/
 ---
 ## virtualized_iterator_element typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/ienumerable/virtualized_iterator_element
 Тип элемента внутреннего итератора.
 
 ```cpp
-using System::Collections::Generic::IEnumerable< T >::virtualized_iterator_element =  T
+using System::Collections::Generic::IEnumerable< T >::virtualized_iterator_element = T
 ```
 
 ## См. также

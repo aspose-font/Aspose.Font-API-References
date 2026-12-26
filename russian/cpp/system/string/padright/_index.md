@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::PadRight"
+title: "System::String::PadRight метод"
 linktitle: "PadRight"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::PadRight. Добавляет заполнение справа от исходной строки в C++."
+description: "System::String::PadRight метод. Добавляет заполнение справа от исходной строки в C++."
 type: docs
-weight: 3600
+weight: 3700
 url: /ru/cpp/system/string/padright/
 ---
 ## String::PadRight method
@@ -28,7 +28,6 @@ String System::String::PadRight(int totalWidth, char_t c=u' ') const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

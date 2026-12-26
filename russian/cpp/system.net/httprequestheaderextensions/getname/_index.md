@@ -2,7 +2,7 @@
 title: "System::Net::HttpRequestHeaderExtensions::GetName метод"
 linktitle: "GetName"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpRequestHeaderExtensions::GetName метод. Возвращает строковое представление указанного заголовка в C++."
+description: "Метод System::Net::HttpRequestHeaderExtensions::GetName. Возвращает строковое представление указанного заголовка в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/httprequestheaderextensions/getname/
@@ -19,7 +19,7 @@ static String System::Net::HttpRequestHeaderExtensions::GetName(HttpRequestHeade
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| заголовок | HttpRequestHeader | Заголовок, для которого необходимо вернуть строковое представление. |
+| заголовок | HttpRequestHeader | Заголовок, строковое представление которого должно быть возвращено. |
 
 ### ReturnValue
 

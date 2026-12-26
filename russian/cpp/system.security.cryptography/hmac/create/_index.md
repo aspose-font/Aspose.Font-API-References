@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HMAC::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HMAC::Create method. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::Security::Cryptography::HMAC::Create метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/hmac/create/

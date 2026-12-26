@@ -1,5 +1,5 @@
 ---
-title: "Конструктор Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::LongVerMetric"
+title: "конструктор Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::LongVerMetric"
 linktitle: "LongVerMetric"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор LongVerMetric класса Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric в C++."

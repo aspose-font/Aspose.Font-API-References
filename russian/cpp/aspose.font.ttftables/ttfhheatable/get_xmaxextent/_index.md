@@ -1,5 +1,5 @@
 ---
-title: "метод Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent"
+title: "Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent method"
 linktitle: "get_XMaxExtent"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TtfTables::TtfHheaTable::get_XMaxExtent method. Получает значение XMaxExtent в C++."

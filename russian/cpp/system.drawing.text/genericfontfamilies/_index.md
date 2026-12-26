@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::GenericFontFamilies перечисление"
+title: "System::Drawing::Text::GenericFontFamilies enum"
 linktitle: "GenericFontFamilies"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Text::GenericFontFamilies enum. Представляет общее семейство шрифтов в C++."
+description: "System::Drawing::Text::GenericFontFamilies enum. Представляет общую семью шрифтов в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing.text/genericfontfamilies/

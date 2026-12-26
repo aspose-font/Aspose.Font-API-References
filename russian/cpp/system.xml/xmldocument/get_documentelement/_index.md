@@ -19,7 +19,7 @@ SharedPtr<XmlElement> System::Xml::XmlDocument::get_DocumentElement()
 
 ### ReturnValue
 
-[XmlElement](../../xmlelement/), представляющий корень дерева XML-документа. Если корень не существует, возвращается **nullptr**.
+Элемент [XmlElement](../../xmlelement/), представляющий корень дерева XML-документа. Если корень отсутствует, возвращается **nullptr**.
 
 ## См. также
 

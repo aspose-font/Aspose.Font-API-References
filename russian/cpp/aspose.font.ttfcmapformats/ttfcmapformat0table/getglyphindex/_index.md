@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table::GetGlyphIndex метод"
+title: "Метод Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table::GetGlyphIndex"
 linktitle: "GetGlyphIndex"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table::GetGlyphIndex метод. Получает индекс глифа для заданного кода символа в C++."
+description: "Метод Aspose::Font::TtfCMapFormats::TtfCMapFormat0Table::GetGlyphIndex. Получает индекс глифа для заданного кода символа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformat0table/getglyphindex/

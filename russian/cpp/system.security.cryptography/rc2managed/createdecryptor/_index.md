@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RC2Managed::CreateDecryptor метод"
+title: "Метод System::Security::Cryptography::RC2Managed::CreateDecryptor"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RC2Managed::CreateDecryptor метод. Создаёт объект дешифратора с параметрами, определёнными объектом алгоритма в C++."
+description: "Метод System::Security::Cryptography::RC2Managed::CreateDecryptor. Создаёт объект дешифратора с параметрами, определёнными объектом алгоритма в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/rc2managed/createdecryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RC2Managed::CreateDe
 
 ### ReturnValue
 
-Недавно созданный объект дешифратора.
+Новосозданный объект дешифратора.
 
 ## См. также
 

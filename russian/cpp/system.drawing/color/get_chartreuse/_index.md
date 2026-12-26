@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Chartreuse метод"
 linktitle: "get_Chartreuse"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Chartreuse метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF7FFF00 в C++."
+description: "System::Drawing::Color::get_Chartreuse метод. Возвращает цвет, чье значение ARGB в шестнадцатеричной нотации равно #FF7FFF00 в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.drawing/color/get_chartreuse/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Chartreuse()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

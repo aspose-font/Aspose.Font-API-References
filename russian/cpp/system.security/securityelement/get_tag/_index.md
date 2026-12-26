@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::SecurityElement::get_Tag"
+title: "System::Security::SecurityElement::get_Tag метод"
 linktitle: "get_Tag"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::SecurityElement::get_Tag. Получает имя тега в C++."
+description: "System::Security::SecurityElement::get_Tag метод. Получает имя тега в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security/securityelement/get_tag/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/get_tag/
 ## SecurityElement::get_Tag method
 
 
-Возвращает имя тега.
+Получает имя тега.
 
 ```cpp
 String System::Security::SecurityElement::get_Tag()

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::ColorMap::get_OldColor метод"
 linktitle: "get_OldColor"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMap::get_OldColor метод. Возвращает старый объект Color, представляющий цвет, который нужно преобразовать, в C++."
+description: "System::Drawing::Imaging::ColorMap::get_OldColor метод. Возвращает старый объект Color, представляющий цвет, который необходимо преобразовать, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.imaging/colormap/get_oldcolor/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/colormap/get_oldcolor/
 ## ColorMap::get_OldColor method
 
 
-Возвращает старый объект [Color](../../../system.drawing/color/), представляющий цвет, который нужно преобразовать.
+Возвращает старый объект [Color](../../../system.drawing/color/) , представляющий цвет, который необходимо преобразовать.
 
 ```cpp
 Color System::Drawing::Imaging::ColorMap::get_OldColor() const

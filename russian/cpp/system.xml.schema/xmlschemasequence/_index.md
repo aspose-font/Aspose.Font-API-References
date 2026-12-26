@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSequence class"
+title: "Класс System::Xml::Schema::XmlSchemaSequence"
 linktitle: "XmlSchemaSequence"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSequence class. Представляет элемент последовательности (композитор) из XML Schema, определённый World Wide Web Consortium (W3C). Последовательность требует, чтобы элементы в группе появлялись в указанном порядке внутри содержащего элемента в C++."
+description: "Класс System::Xml::Schema::XmlSchemaSequence. Представляет элемент последовательности (композитор) из XML Schema, определённый World Wide Web Consortium (W3C). Последовательность требует, чтобы элементы в группе появлялись в указанном порядке внутри содержащего элемента в C++."
 type: docs
 weight: 5700
 url: /ru/cpp/system.xml.schema/xmlschemasequence/
@@ -20,18 +20,18 @@ class XmlSchemaSequence : public System::Xml::Schema::XmlSchemaGroupBase
 
 | Метод | Описание |
 | --- | --- |
-| [get_Items](./get_items/)() override | Элементы, содержащиеся в композиторе. Коллекция из [XmlSchemaElement](../xmlschemaelement/), [XmlSchemaGroupRef](../xmlschemagroupref/), [XmlSchemaChoice](../xmlschemachoice/), [XmlSchemaSequence](./) или [XmlSchemaAny](../xmlschemaany/). |
+| [get_Items](./get_items/)() override | Элементы, содержащиеся в композиторе. Коллекция [XmlSchemaElement](../xmlschemaelement/), [XmlSchemaGroupRef](../xmlschemagroupref/), [XmlSchemaChoice](../xmlschemachoice/), [XmlSchemaSequence](./) или [XmlSchemaAny](../xmlschemaany/). |
 | [XmlSchemaSequence](./xmlschemasequence/)() | Инициализирует новый экземпляр класса [XmlSchemaSequence](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

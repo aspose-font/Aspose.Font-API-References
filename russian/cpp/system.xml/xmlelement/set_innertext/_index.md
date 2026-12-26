@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlelement/set_innertext/
 ## XmlElement::set_InnerText method
 
 
-Устанавливает конкатенированные значения узла и всех его дочерних элементов.
+Устанавливает объединённые значения узла и всех его дочерних элементов.
 
 ```cpp
 void System::Xml::XmlElement::set_InnerText(String value) override
@@ -19,7 +19,7 @@ void System::Xml::XmlElement::set_InnerText(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

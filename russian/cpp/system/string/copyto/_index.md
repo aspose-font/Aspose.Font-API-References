@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/copyto/
 ## String::CopyTo method
 
 
-Копирует символы строки в существующие элементы массива. Изменение размера не выполняется.
+Копирует символы строки в существующие элементы массива. Изменение размера не производится.
 
 ```cpp
 void System::String::CopyTo(int sourceIndex, const ArrayPtr<char_t> &destination, int destinationIndex, int count) const

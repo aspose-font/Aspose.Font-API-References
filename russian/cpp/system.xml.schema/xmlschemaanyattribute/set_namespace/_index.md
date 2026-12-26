@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace метод"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace. Устанавливает пространства имён, содержащие атрибуты, которые могут использоваться в C++."
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace метод. Устанавливает пространства имён, содержащие атрибуты, которые могут использоваться в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemaanyattribute/set_namespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaanyattribute/set_namespace/
 ## XmlSchemaAnyAttribute::set_Namespace method
 
 
-Устанавливает пространства имён, содержащие атрибуты, которые могут быть использованы.
+Устанавливает пространства имён, содержащие атрибуты, которые могут использоваться.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnyAttribute::set_Namespace(const String &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

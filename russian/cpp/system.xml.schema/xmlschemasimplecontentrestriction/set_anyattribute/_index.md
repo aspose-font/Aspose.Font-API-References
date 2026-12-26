@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute метод"
 linktitle: "set_AnyAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute method. Устанавливает XmlSchemaAnyAttribute, который будет использоваться для значения атрибута в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute метод. Устанавливает XmlSchemaAnyAttribute для использования в значении атрибута в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_anyattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/set_anyattribut
 ## XmlSchemaSimpleContentRestriction::set_AnyAttribute method
 
 
-Устанавливает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) для использования в качестве значения атрибута.
+Устанавливает [XmlSchemaAnyAttribute](../../xmlschemaanyattribute/) для использования в значении атрибута.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute(const SharedPtr<XmlSchemaAnyAttribute> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentRestriction::set_AnyAttribute(co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaAnyAttribute\>\& | Значение для установки. |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_blue/
 ## Brushes::get_Blue method
 
 
-Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF0000FF.
+Возвращает сплошной цвет заливки с шестнадцатеричным значением #FF0000FF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Blue()

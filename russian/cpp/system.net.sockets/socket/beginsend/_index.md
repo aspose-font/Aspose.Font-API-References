@@ -19,16 +19,16 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginSend(System::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Буфер для чтения данных. |
+| буфер | System::ArrayPtr\<uint8_t\> | Буфер для чтения данных. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
-| обратный вызов | AsyncCallback | Обратный вызов, который будет выполнен, когда операция завершится. |
-| состояние | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции отправки. |
+| обратный вызов | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
+| состояние | System::SharedPtr\<Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции отправки. |
 
 ### ReturnValue
 
-Объект [IAsyncResult](../../../system/iasyncresult/), представляющий инициированную асинхронную операцию отправки.
+Объект [IAsyncResult](../../../system/iasyncresult/) представляющий инициированную асинхронную операцию отправки.
 
 ## См. также
 
@@ -37,7 +37,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginSend(System::
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString метод"
+title: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString method"
 linktitle: "set_MinOccursString"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString метод. Устанавливает число в виде строкового значения. Минимальное количество раз, которое частица может встречаться в C++."
+description: "System::Xml::Schema::XmlSchemaParticle::set_MinOccursString method. Устанавливает число в виде строкового значения. Минимальное количество раз, которое может возникать частица в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml.schema/xmlschemaparticle/set_minoccursstring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaparticle/set_minoccursstring/
 ## XmlSchemaParticle::set_MinOccursString method
 
 
-Устанавливает число как строковое значение. Минимальное количество раз, которое частица может встречаться.
+Устанавливает число в виде строкового значения. Минимальное количество раз, которое может возникнуть частица.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaParticle::set_MinOccursString(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaParticle::set_MinOccursString(const String &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

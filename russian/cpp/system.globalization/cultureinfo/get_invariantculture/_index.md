@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::get_InvariantCulture"
+title: "System::Globalization::CultureInfo::get_InvariantCulture метод"
 linktitle: "get_InvariantCulture"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::get_InvariantCulture. Получает инвариантную культуру в C++."
+description: "System::Globalization::CultureInfo::get_InvariantCulture метод. Получает инвариантную культуру в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.globalization/cultureinfo/get_invariantculture/

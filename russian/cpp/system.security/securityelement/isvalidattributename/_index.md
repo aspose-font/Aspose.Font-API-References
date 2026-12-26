@@ -2,7 +2,7 @@
 title: "System::Security::SecurityElement::IsValidAttributeName метод"
 linktitle: "IsValidAttributeName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::SecurityElement::IsValidAttributeName. Проверяет, является ли имя атрибута допустимым в C++."
+description: "System::Security::SecurityElement::IsValidAttributeName метод. Проверяет, является ли имя атрибута допустимым в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.security/securityelement/isvalidattributename/
@@ -19,11 +19,11 @@ static bool System::Security::SecurityElement::IsValidAttributeName(const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя для проверки. |
+| name | const String\& | Имя для проверки. |
 
 ### ReturnValue
 
-True если имя допустимо, false в противном случае.
+True, если имя допустимо, иначе false.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsSubsetOf метод"
+title: "System::Collections::Generic::ISet::IsSubsetOf method"
 linktitle: "IsSubsetOf"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::IsSubsetOf метод. Проверяет, является ли текущий набор подмножеством другого контейнера в C++."
+description: "System::Collections::Generic::ISet::IsSubsetOf method. Проверяет, является ли текущий набор подмножеством другого контейнера в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/iset/issubsetof/
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::ISet<T>::IsSubsetOf(IEnumerablePtr ot
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| другой | IEnumerablePtr | Супермножество для проверки. |
+| другой | IEnumerablePtr | Супермножество для сравнения. |
 
 ### ReturnValue
 
-Истина, если все элементы в текущем наборе присутствуют в **other**, иначе ложь.
+Истина, если все элементы текущего набора присутствуют в **other**, иначе ложь.
 
 ## См. также
 

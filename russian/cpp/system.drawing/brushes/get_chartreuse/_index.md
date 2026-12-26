@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Chartreuse метод"
 linktitle: "get_Chartreuse"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Chartreuse метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF7FFF00 в C++."
+description: "System::Drawing::Brushes::get_Chartreuse метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF7FFF00 в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.drawing/brushes/get_chartreuse/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_highlighttext/
 ## SystemColors::get_HighlightText method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет текста выбранных элементов.
+Возвращает объект [Color](../../color/) объект, представляющий цвет текста выбранных элементов.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_HighlightText()

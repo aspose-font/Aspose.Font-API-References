@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::Graphics::DrawBezier"
 linktitle: "DrawBezier"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawBezier метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Graphics::DrawBezier. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.drawing/graphics/drawbezier/

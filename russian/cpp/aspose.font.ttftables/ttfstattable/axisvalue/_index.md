@@ -21,7 +21,7 @@ class AxisValue : public System::Object
 | Метод | Описание |
 | --- | --- |
 | [AxisValue](./axisvalue/)(uint16_t, float) | Конструктор. |
-| [get_AxisIndex](./get_axisindex/)() const | Получает поле axisIndex. Спецификация: Нулевой базовый индекс в массиве записей осей, определяющий ось, к которой применяется это значение. Должен быть меньше designAxisCount. |
+| [get_AxisIndex](./get_axisindex/)() const | Получает поле axisIndex. Спецификация: нулевой базовый индекс в массиве записей осей, идентифицирующий ось, к которой применяется это значение. Должен быть меньше designAxisCount. |
 | [get_Value](./get_value/)() const | Получает числовое значение для этого атрибута. |
 ## См. также
 

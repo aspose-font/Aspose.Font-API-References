@@ -4,7 +4,7 @@ linktitle: "MakeTuple"
 second_title: "Aspose.Font для C++"
 description: "Метод System::MakeTuple. Создаёт кортеж в стеке в C++."
 type: docs
-weight: 25100
+weight: 26900
 url: /ru/cpp/system/maketuple/
 ---
 ## System::MakeTuple method
@@ -23,11 +23,11 @@ template<typename...> ValueTuple<Args...> System::MakeTuple(Args... args)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| args | Args... | [Tuple](../tuple/) значения членов. |
+| args | Args... | Значения членов [Tuple](../tuple/). |
 
 ### ReturnValue
 
-Новосозданный кортеж.
+Недавно созданный кортеж.
 
 ## См. также
 

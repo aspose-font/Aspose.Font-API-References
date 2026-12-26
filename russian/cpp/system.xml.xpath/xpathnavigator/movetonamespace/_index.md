@@ -19,7 +19,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNamespace(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Префикс пространства имён узла. |
+| name | Строка | Префикс пространства имён узла. |
 
 ### ReturnValue
 

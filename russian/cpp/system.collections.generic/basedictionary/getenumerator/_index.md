@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::BaseDictionary::GetEnumerator"
+title: "System::Collections::Generic::BaseDictionary::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::BaseDictionary::GetEnumerator. Создает экземпляр перечислителя, должен быть реализован в подклассе на C++."
+description: "System::Collections::Generic::BaseDictionary::GetEnumerator метод. Создаёт экземпляр перечислителя, должен быть реализован в подклассе в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections.generic/basedictionary/getenumerator/

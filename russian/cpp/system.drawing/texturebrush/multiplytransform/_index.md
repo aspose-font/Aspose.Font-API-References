@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::MultiplyTransform метод"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::TextureBrush::MultiplyTransform метод. Умножает матрицу преобразования текущего объекта на указанную матрицу в C++."
+description: "System::Drawing::TextureBrush::MultiplyTransform метод. Умножает матрицу преобразования текущего объекта''s на указанную матрицу в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing/texturebrush/multiplytransform/
@@ -19,8 +19,8 @@ void System::Drawing::TextureBrush::MultiplyTransform(const SharedPtr<Drawing2D:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
-| order | Drawing2D::MatrixOrder | Указывает порядок операции |
+| матрица | const SharedPtr\<Drawing2D::Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
+| порядок | Drawing2D::MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

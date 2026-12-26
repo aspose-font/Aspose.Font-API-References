@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateElement"
+title: "System::Xml::Schema::XmlSchemaValidator::ValidateElement метод"
 linktitle: "ValidateElement"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaValidator::ValidateElement. Проверяет элемент в текущем контексте в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::ValidateElement метод. Проверяет элемент в текущем контексте в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/validateelement/

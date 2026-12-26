@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetNoOp метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::SetNoOp"
 linktitle: "SetNoOp"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Imaging::ImageAttributes::SetNoOp метод. НЕ РЕАЛИЗОВАНО в C++."

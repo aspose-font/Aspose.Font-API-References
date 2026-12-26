@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/comparer/thistype/
 Текущий тип.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::ThisType =  Comparer<T>
+using System::Collections::Generic::Comparer< T >::ThisType = Comparer<T>
 ```
 
 ## См. также

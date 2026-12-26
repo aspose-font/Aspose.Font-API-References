@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType метод"
+title: "метод Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType"
 linktitle: "get_GlyphIdType"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType метод. Спецификация типа идентификатора глифа в C++."
+description: "метод Aspose::Font::Glyphs::IGlyphAccessor::get_GlyphIdType. Спецификация типа идентификатора глифа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.glyphs/iglyphaccessor/get_glyphidtype/

@@ -4,7 +4,7 @@ linktitle: "Aspose::Font::TtfHelpers"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::TtfHelpers в C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ru/cpp/aspose.font.ttfhelpers/
 ---
 
@@ -15,4 +15,4 @@ url: /ru/cpp/aspose.font.ttfhelpers/
 | Класс | Описание |
 | --- | --- |
 | [HelpersFactory](./helpersfactory/) | Создаёт объекты, связанные с пространством имён [TtfHelpers](./). |
-| [IFontCharactersMerger](./ifontcharactersmerger/) | Объявляет вспомогательные функции для объединения шрифтов TrueType. [Font](../aspose.font/font/) который передаётся параметром font1 считается основным. Это означает, что многие характеристики, связанные с конечным объединённым шрифтом, такие как метрики, структура кодировки и другие, будут взяты из этого основного шрифта. |
+| [IFontCharactersMerger](./ifontcharactersmerger/) | Объявляет вспомогательные функции для объединения шрифтов TrueType. [Font](../aspose.font/font/), передаваемый параметром font1, считается основным. Это означает, что многие характеристики, связанные с конечным объединённым шрифтом, такие как метрики, структура кодировки и другие, будут взяты из этого основного шрифта. |

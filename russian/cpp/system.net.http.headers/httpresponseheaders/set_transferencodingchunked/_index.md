@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpResponseHeaders::set_TransferEncodingChunke
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<bool\> | Значение, которое должно быть установлено. |
+| value | Nullable\<bool\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

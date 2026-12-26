@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::PropertyItem::set_Value метод"
 linktitle: "set_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::PropertyItem::set_Value метод. Устанавливает тип свойства, представленного текущим объектом, в байтах в C++."
+description: "System::Drawing::Imaging::PropertyItem::set_Value метод. Устанавливает тип свойства, представленного текущим объектом, в байтах, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing.imaging/propertyitem/set_value/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::PropertyItem::set_Value(const System::ArrayPtr<ui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::ArrayPtr\<uint8_t\>\& | Значение для установки |
+| value | const System::ArrayPtr\<uint8_t\>\& | Значение для установки |
 
 ## См. также
 

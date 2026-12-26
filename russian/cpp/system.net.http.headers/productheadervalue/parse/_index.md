@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductHeaderValue::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса ProductHeaderValue в C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса ProductHeaderValue на C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/productheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<ProductHeaderValue> System::Net::Http::Headers::Product
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<ProductHeaderValue> System::Net::Http::Headers::Product
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ProductHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [ProductHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

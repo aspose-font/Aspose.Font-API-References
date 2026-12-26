@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight метод"
+title: "метод Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight"
 linktitle: "get_AdvanceHeight"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight метод. Получает значение высоты продвижения в C++."
+description: "метод Aspose::Font::TtfTables::TtfVmtxTable::LongVerMetric::get_AdvanceHeight. Получает значение высоты продвижения в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfvmtxtable/longvermetric/get_advanceheight/

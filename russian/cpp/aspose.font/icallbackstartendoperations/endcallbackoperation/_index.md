@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation метод"
+title: "Метод Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation"
 linktitle: "EndCallbackOperation"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод EndCallbackOperation класса Aspose::Font::ICallbackStartEndOperations в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font/icallbackstartendoperations/endcallbackoperation/
 
 
 ```cpp
-virtual void Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation(System::SharedPtr<ICallbackOperationParams> args)=0
+virtual void Aspose::Font::ICallbackStartEndOperations::EndCallbackOperation(const System::SharedPtr<ICallbackOperationParams> &args)=0
 ```
 
 ## См. также

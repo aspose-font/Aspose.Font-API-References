@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::FromResult метод"
+title: "Метод System::Threading::Tasks::FromResult"
 linktitle: "FromResult"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::FromResult метод. Создаёт задачу, которая успешно завершилась с указанным результатом в C++."
+description: "Метод System::Threading::Tasks::FromResult. Создаёт задачу, которая успешно завершилась с указанным результатом в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.threading.tasks/fromresult/

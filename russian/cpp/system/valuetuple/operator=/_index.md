@@ -1,10 +1,10 @@
 ---
-title: "Метод System::ValueTuple::operator="
+title: "System::ValueTuple::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::ValueTuple::operator=. Деконструирует объект в этот кортеж значений в C++."
+description: "System::ValueTuple::operator= метод. Деконструирует объект в этот кортеж значений в C++."
 type: docs
-weight: 600
+weight: 800
 url: /ru/cpp/system/valuetuple/operator=/
 ---
 ## ValueTuple::operator=(const SharedPtr\<T\>\&) method
@@ -23,7 +23,6 @@ template<typename T> ValueTuple & System::ValueTuple<Args>::operator=(const Shar
 
 ## См. также
 
-* Class [ValueTuple](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
@@ -39,7 +38,6 @@ template<typename ...> ValueTuple & System::ValueTuple<Args>::operator=(const Va
 
 ## См. также
 
-* Class [ValueTuple](../)
 * Class [ValueTuple](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

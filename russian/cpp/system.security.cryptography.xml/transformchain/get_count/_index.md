@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::TransformChain::get_Count метод"
+title: "Метод System::Security::Cryptography::Xml::TransformChain::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_Count класса System::Security::Cryptography::Xml::TransformChain в C++."

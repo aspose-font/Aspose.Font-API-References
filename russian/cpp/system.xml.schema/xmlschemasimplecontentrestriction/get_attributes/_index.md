@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes метод"
 linktitle: "get_Attributes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes method. Возвращает коллекцию XmlSchemaAttribute и XmlSchemaAttributeGroupRef атрибутов для простого типа в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Attributes метод. Возвращает коллекцию XmlSchemaAttribute и XmlSchemaAttributeGroupRef атрибутов для простого типа в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_attributes/

@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::set_Width метод"
 linktitle: "set_Width"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::set_Width метод. Устанавливает ширину прямоугольника, представленного текущим объектом в C++."
+description: "System::Drawing::RectangleF::set_Width метод. Устанавливает ширину прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.drawing/rectanglef/set_width/
@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_Width(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

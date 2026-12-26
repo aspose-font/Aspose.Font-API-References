@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReaderSettings::set_ValidationFlags метод"
+title: "Метод System::Xml::XmlReaderSettings::set_ValidationFlags"
 linktitle: "set_ValidationFlags"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::set_ValidationFlags метод. Устанавливает значение, указывающее параметры проверки схемы. Этот параметр применяется к объектам XmlReader, которые проверяют схемы (значение XmlReaderSettings::get_ValidationType равно ValidationType::Schema) в C++."
+description: "Метод System::Xml::XmlReaderSettings::set_ValidationFlags. Устанавливает значение, указывающее параметры проверки схемы. Эта настройка применяется к объектам XmlReader, которые проверяют схемы (значение XmlReaderSettings::get_ValidationType равно ValidationType::Schema) в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.xml/xmlreadersettings/set_validationflags/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/set_validationflags/
 ## XmlReaderSettings::set_ValidationFlags method
 
 
-Устанавливает значение, указывающее параметры проверки схемы. Этот параметр применяется к объектам [XmlReader](../../xmlreader/), которые проверяют схемы (значение [XmlReaderSettings::get_ValidationType](../get_validationtype/) равно [ValidationType::Schema](../../validationtype/)).
+Устанавливает значение, указывающее параметры проверки схемы. Эта настройка применяется к объектам [XmlReader](../../xmlreader/), которые проверяют схемы (значение [XmlReaderSettings::get_ValidationType](../get_validationtype/) равно [ValidationType::Schema](../../validationtype/)).
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_ValidationFlags(Schema::XmlSchemaValidationFlags value)
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_ValidationFlags(Schema::XmlSchemaValida
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Schema::XmlSchemaValidationFlags | Значение для установки. |
+| value | Schema::XmlSchemaValidationFlags | Значение для установки. |
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing method"
 linktitle: "get_UnsafeAuthenticatedConnectionSharing"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing. Получает значение, указывающее, включено ли совместное использование соединения, когда клиент использует NTLM‑аутентификацию, в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/get_unsafeauthe
 ## HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing method
 
 
-Получает значение, указывающее, включено ли совместное использование соединения, когда клиент использует аутентификацию NTLM.
+Возвращает значение, указывающее, включено ли совместное использование соединения, когда клиент использует аутентификацию NTLM.
 
 ```cpp
 bool System::Web::Services::Protocols::HttpWebClientProtocol::get_UnsafeAuthenticatedConnectionSharing()

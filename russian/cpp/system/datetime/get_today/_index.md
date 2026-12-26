@@ -1,5 +1,5 @@
 ---
-title: "Метод System::DateTime::get_Today"
+title: "System::DateTime::get_Today метод"
 linktitle: "get_Today"
 second_title: "Aspose.Font для C++"
 description: "Метод System::DateTime::get_Today. Возвращает экземпляр класса DateTime, представляющий текущую дату, при этом каждый компонент временной части значения, представленного объектом, установлен в 0 в C++."
@@ -18,7 +18,6 @@ static DateTime System::DateTime::get_Today()
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

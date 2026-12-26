@@ -19,7 +19,7 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
+| headerName | Строка | Имя заголовка. |
 
 ### ReturnValue
 
@@ -43,8 +43,8 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
-| исключить | System::SharedPtr\<Object\> | Значение заголовка, которое нужно исключить. |
+| headerName | Строка | Имя заголовка. |
+| исключить | System::SharedPtr\<Object\> | Значение заголовка для исключения. |
 
 ### ReturnValue
 
@@ -54,7 +54,6 @@ String System::Net::Http::Headers::HttpHeaders::GetHeaderString(String headerNam
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

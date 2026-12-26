@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_LightGreen"
+title: "System::Drawing::Pens::get_LightGreen метод"
 linktitle: "get_LightGreen"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_LightGreen. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF90EE90 в C++."
+description: "System::Drawing::Pens::get_LightGreen метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF90EE90 в C++."
 type: docs
 weight: 6900
 url: /ru/cpp/system.drawing/pens/get_lightgreen/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_lightgreen/
 ## Pens::get_LightGreen method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF90EE90.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF90EE90.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_LightGreen()

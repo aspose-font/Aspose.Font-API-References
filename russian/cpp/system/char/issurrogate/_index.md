@@ -2,7 +2,7 @@
 title: "Метод System::Char::IsSurrogate"
 linktitle: "IsSurrogate"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::IsSurrogate. Определяет, является ли указанный символ кодовым элементом суррогата UTF-16 в C++."
+description: "Метод System::Char::IsSurrogate. Определяет, является ли указанный символ кодовой единицей суррогата UTF-16 в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system/char/issurrogate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/issurrogate/
 ## Char::IsSurrogate(char_t) method
 
 
-Определяет, является ли указанный символ кодовой единицей UTF-16 суррогата.
+Определяет, является ли указанный символ кодовой единицей суррогата UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogate(char_t c)
@@ -23,7 +23,7 @@ static bool System::Char::IsSurrogate(char_t c)
 
 ### ReturnValue
 
-True, если указанный символ является кодовым элементом суррогата UTF-16, иначе — false
+Истина, если указанный символ является кодовой единицей суррогата UTF-16, иначе — ложь
 
 ## См. также
 
@@ -33,7 +33,7 @@ True, если указанный символ является кодовым �
 ## Char::IsSurrogate(const String\&, int) method
 
 
-Определяет, является ли символ в указанном индексе в указанной строке кодовой единицей UTF-16 суррогата.
+Определяет, является ли символ в указанном индексе в указанной строке кодовой единицей суррогата UTF-16.
 
 ```cpp
 static bool System::Char::IsSurrogate(const String &s, int index)
@@ -47,7 +47,7 @@ static bool System::Char::IsSurrogate(const String &s, int index)
 
 ### ReturnValue
 
-True, если символ по указанному индексу является кодовым элементом суррогата UTF-16, иначе — false
+Истина, если символ по указанному индексу является кодовой единицей суррогата UTF-16, иначе — ложь
 
 ## См. также
 

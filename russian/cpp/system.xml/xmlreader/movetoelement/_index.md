@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::MoveToElement method"
+title: "System::Xml::XmlReader::MoveToElement метод"
 linktitle: "MoveToElement"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::MoveToElement method. Когда переопределяется в производном классе, перемещается к элементу, содержащему текущий узел атрибута в C++."
+description: "System::Xml::XmlReader::MoveToElement метод. При переопределении в производном классе перемещается к элементу, содержащему текущий узел атрибута, в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.xml/xmlreader/movetoelement/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/movetoelement/
 ## XmlReader::MoveToElement method
 
 
-При переопределении в производном классе переходит к элементу, содержащему текущий узел атрибута.
+Когда переопределяется в производном классе, переходит к элементу, содержащему текущий узел атрибута.
 
 ```cpp
 virtual bool System::Xml::XmlReader::MoveToElement()=0

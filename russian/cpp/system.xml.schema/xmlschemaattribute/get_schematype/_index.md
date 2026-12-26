@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType method"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType метод"
 linktitle: "get_SchemaType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType method. Возвращает тип атрибута как простой тип в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_SchemaType метод. Возвращает тип атрибута как простой тип в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/get_schematype/

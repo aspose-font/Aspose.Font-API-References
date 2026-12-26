@@ -39,7 +39,7 @@ System::Net::Http::Headers::RangeConditionHeaderValue::RangeConditionHeaderValue
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| entityTag | String | Строковое представление значения заголовка 'ETag'. |
+| entityTag | Строка | Строковое представление значения заголовка 'ETag'. |
 
 ## См. также
 

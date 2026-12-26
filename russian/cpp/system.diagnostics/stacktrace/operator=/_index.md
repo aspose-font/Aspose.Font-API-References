@@ -2,7 +2,7 @@
 title: "System::Diagnostics::StackTrace::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::StackTrace::operator= метод. Нет присваивания в C++."
+description: "System::Diagnostics::StackTrace::operator= метод. Операция присваивания недоступна в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.diagnostics/stacktrace/operator=/
@@ -18,7 +18,6 @@ const StackTrace & System::Diagnostics::StackTrace::operator=(const StackTrace &
 
 ## См. также
 
-* Class [StackTrace](../)
 * Class [StackTrace](../)
 * Namespace [System::Diagnostics](../../)
 * Library [Aspose.Font for C++](../../../)

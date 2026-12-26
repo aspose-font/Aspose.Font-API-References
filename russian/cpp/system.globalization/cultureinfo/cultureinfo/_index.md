@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::CultureInfo конструктор"
 linktitle: "CultureInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo::CultureInfo конструктор. Конструктор на C++."
+description: "System::Globalization::CultureInfo::CultureInfo конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/cultureinfo/cultureinfo/
@@ -19,7 +19,7 @@ System::Globalization::CultureInfo::CultureInfo(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Название культуры. |
+| name | const String\& | Название культуры. |
 
 ## См. также
 
@@ -39,8 +39,8 @@ System::Globalization::CultureInfo::CultureInfo(const String &name, bool use_use
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Название культуры. |
-| use_user_override | bool | Если true, используйте пользовательские значения вместо системных; ПАРАМЕТР ИГНОРИРУЕТСЯ. |
+| name | const String\& | Название культуры. |
+| use_user_override | bool | Если true, использовать пользовательские значения вместо системных; ПАРАМЕТР ИГНОРИРУЕТСЯ. |
 
 ## См. также
 
@@ -83,7 +83,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | культура | int | Идентификатор культуры. |
-| use_user_override | bool | Если true, используйте пользовательские значения вместо системных; ПАРАМЕТР ИГНОРИРУЕТСЯ. |
+| use_user_override | bool | Если true, использовать пользовательские значения вместо системных; ПАРАМЕТР ИГНОРИРУЕТСЯ. |
 
 ## См. также
 
@@ -93,7 +93,7 @@ System::Globalization::CultureInfo::CultureInfo(int culture, bool use_user_overr
 ## CultureInfo::CultureInfo(std::nullptr_t) constructor
 
 
-Всегда генерирует ArgumentNullException.
+Всегда бросает ArgumentNullException.
 
 ```cpp
 System::Globalization::CultureInfo::CultureInfo(std::nullptr_t)

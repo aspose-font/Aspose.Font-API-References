@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Stack::data метод"
 linktitle: "данные"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::Stack::data метод. Внутренний аксессор структуры данных в C++."
+description: "System::Collections::Generic::Stack::data метод. Доступ к внутренней структуре данных в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.collections.generic/stack/data/

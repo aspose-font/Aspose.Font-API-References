@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lightgray/
 ## Color::get_LightGray method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFD3D3D3.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FFD3D3D3.
 
 ```cpp
 static Color System::Drawing::Color::get_LightGray()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightGray()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

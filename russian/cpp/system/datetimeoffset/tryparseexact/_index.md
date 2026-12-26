@@ -21,9 +21,9 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Arr
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) для преобразования. |
 | форматы | const ArrayPtr\<String\>\& | Массивы строк форматов. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
 | стили | Globalization::DateTimeStyles | Стили форматирования даты и времени. |
-| result | DateTimeOffset\& | [DateTimeOffset](../) который эквивалентен **input**. |
+| result | DateTimeOffset\& | [DateTimeOffset](../) эквивалентный **input**. |
 
 ### ReturnValue
 
@@ -36,7 +36,6 @@ true, если **input** успешно преобразован, иначе —
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -54,9 +53,9 @@ static bool System::DateTimeOffset::TryParseExact(const String &input, const Str
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) для преобразования. |
 | формат | const String\& | Строка формата. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
 | стили | Globalization::DateTimeStyles | Стили форматирования даты и времени. |
-| result | DateTimeOffset\& | [DateTimeOffset](../) который эквивалентен **input**. |
+| result | DateTimeOffset\& | [DateTimeOffset](../) эквивалентный **input**. |
 
 ### ReturnValue
 
@@ -68,7 +67,6 @@ true, если **input** успешно преобразован, иначе —
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
 * Enum [DateTimeStyles](../../../system.globalization/datetimestyles/)
-* Class [DateTimeOffset](../)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

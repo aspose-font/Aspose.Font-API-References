@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::ECDsaBotan::VerifyData метод"
 linktitle: "VerifyData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::VerifyData метод. Проверяет, что подпись указанных данных действительна в C++."
+description: "System::Security::Cryptography::ECDsaBotan::VerifyData метод. Проверяет, действительна ли подпись указанных данных в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.security.cryptography/ecdsabotan/verifydata/
@@ -20,7 +20,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. Возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. Возвращает true, если подпись действительна, иначе — false. |
 
 ## См. также
 
@@ -41,8 +41,8 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -65,7 +65,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const ByteArrayPtr &
 | данные | const ByteArrayPtr\& | Подписанные данные. |
 | смещение | int32_t | Смещение в **data**. |
 | count | int32_t | Количество байтов для хеширования. |
-| signature | const ByteArrayPtr\& | Данные подписи. Возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. Возвращает true, если подпись действительна, иначе — false. |
 
 ## См. также
 
@@ -88,8 +88,8 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const ByteArrayPtr &data,
 | данные | const ByteArrayPtr\& | Подписанные данные. |
 | смещение | int32_t | Смещение в **data**. |
 | count | int32_t | Количество байтов для хеширования. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -110,7 +110,7 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyData(const StreamPtr &str
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | поток | const StreamPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. Возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. Возвращает true, если подпись действительна, иначе — false. |
 
 ## См. также
 
@@ -132,8 +132,8 @@ bool System::Security::Cryptography::ECDsa::VerifyData(const StreamPtr &stream, 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | поток | const StreamPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 

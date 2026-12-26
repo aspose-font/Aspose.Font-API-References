@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/get_standardoutput/
 ## Process::get_StandardOutput method
 
 
-Предоставляет средство чтения вывода процесса со стандартного потока. Не реализовано.
+Предоставляет средство чтения стандартного вывода процесса. Не реализовано.
 
 ```cpp
 SharedPtr<System::IO::StreamReader> System::Diagnostics::Process::get_StandardOutput() const

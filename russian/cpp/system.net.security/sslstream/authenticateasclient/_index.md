@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Security::SslStream::AuthenticateAsClient method"
+title: "System::Net::Security::SslStream::AuthenticateAsClient метод"
 linktitle: "AuthenticateAsClient"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Security::SslStream::AuthenticateAsClient method. Аутентифицирует клиентскую сторону соединения в C++."
@@ -19,7 +19,7 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| targetHost | String | Имя сервера, который предоставляет текущий экземпляр. |
+| targetHost | Строка | Имя сервера, который предоставляет текущий экземпляр. |
 
 ## См. также
 
@@ -39,10 +39,10 @@ virtual void System::Net::Security::SslStream::AuthenticateAsClient(String targe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| targetHost | String | Имя сервера, который предоставляет текущий экземпляр. |
+| targetHost | Строка | Имя сервера, который предоставляет текущий экземпляр. |
 | clientCertificates | System::SharedPtr\<System::Security::Cryptography::X509Certificates::X509CertificateCollection\> | Клиентские сертификаты. |
-| enabledSslProtocols | System::Security::Authentication::SslProtocols | Протоколы SSL, которые используются для аутентификации. |
-| checkCertificateRevocation | bool | Значение, указывающее, нужно ли проверять список отзыва сертификатов во время аутентификации. |
+| enabledSslProtocols | System::Security::Authentication::SslProtocols | SSL‑протоколы, используемые для аутентификации. |
+| checkCertificateRevocation | bool | Значение, указывающее, следует ли проверять список отзыва сертификатов во время аутентификации. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::GetAttribute method"
+title: "Метод System::Xml::XmlReader::GetAttribute"
 linktitle: "GetAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::GetAttribute method. Когда переопределяется в производном классе, получает значение атрибута с указанным индексом в C++."
+description: "Метод System::Xml::XmlReader::GetAttribute. При переопределении в производном классе получает значение атрибута с указанным индексом в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.xml/xmlreader/getattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/getattribute/
 ## XmlReader::GetAttribute(int32_t) method
 
 
-При переопределении в производном классе получает значение атрибута с указанным индексом.
+При переопределении в производном классе получает значение атрибута по указанному индексу.
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(int32_t i)=0
@@ -34,7 +34,7 @@ virtual String System::Xml::XmlReader::GetAttribute(int32_t i)=0
 ## XmlReader::GetAttribute(String) method
 
 
-Когда переопределяется в производном классе, получает значение атрибута с указанным значением [XmlReader::get_Name](../get_name/).
+При переопределении в производном классе получает значение атрибута с указанным значением [XmlReader::get_Name](../get_name/).
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(String name)=0
@@ -43,7 +43,7 @@ virtual String System::Xml::XmlReader::GetAttribute(String name)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 
@@ -58,7 +58,7 @@ virtual String System::Xml::XmlReader::GetAttribute(String name)=0
 ## XmlReader::GetAttribute(String, String) method
 
 
-Когда переопределяется в производном классе, получает значение атрибута с указанными значениями [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/).
+При переопределении в производном классе получает значение атрибута с указанными значениями [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/).
 
 ```cpp
 virtual String System::Xml::XmlReader::GetAttribute(String name, String namespaceURI)=0
@@ -67,8 +67,8 @@ virtual String System::Xml::XmlReader::GetAttribute(String name, String namespac
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| name | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 

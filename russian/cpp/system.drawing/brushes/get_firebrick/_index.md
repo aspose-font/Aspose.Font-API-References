@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Firebrick метод"
+title: "Метод System::Drawing::Brushes::get_Firebrick"
 linktitle: "get_Firebrick"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Firebrick метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFB22222 в C++."
+description: "Метод System::Drawing::Brushes::get_Firebrick. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFB22222 в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.drawing/brushes/get_firebrick/

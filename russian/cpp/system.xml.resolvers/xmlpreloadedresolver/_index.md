@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/
 ## XmlPreloadedResolver class
 
 
-Представляет класс, который используется для предварительного заполнения кэша DTD‑файлами или XML‑потоками.
+Представляет класс, используемый для предварительного заполнения кэша DTD или XML‑потоками.
 
 ```cpp
 class XmlPreloadedResolver : public System::Xml::XmlResolver
@@ -27,24 +27,24 @@ class XmlPreloadedResolver : public System::Xml::XmlResolver
 | [get_PreloadedUris](./get_preloadeduris/)() | Возвращает коллекцию предварительно загруженных URI. |
 | [GetEntity](./getentity/)(SharedPtr\<Uri\>, String, const TypeInfo\&) override | Отображает URI на объект, содержащий фактический ресурс. |
 | [Remove](./remove/)(const SharedPtr\<Uri\>\&) | Удаляет данные, соответствующие URI, из [XmlPreloadedResolver](./). |
-| [ResolveUri](./resolveuri/)(SharedPtr\<Uri\>, String) override | Разрешает абсолютный URI из базового и относительного URI. |
-| [set_Credentials](./set_credentials/)(SharedPtr\<Net::ICredentials\>) override | Устанавливает учетные данные, используемые для аутентификации базового [Net::WebRequest](../../system.net/webrequest/). |
-| [SupportsType](./supportstype/)(SharedPtr\<Uri\>, const TypeInfo\&) override | Определяет, поддерживает ли разрешитель другие типы, кроме Stream. |
+| [ResolveUri](./resolveuri/)(SharedPtr\<Uri\>, String) override | Разрешает абсолютный URI из базового и относительных URI. |
+| [set_Credentials](./set_credentials/)(SharedPtr\<Net::ICredentials\>) override | Устанавливает учётные данные, используемые для аутентификации базового [Net::WebRequest](../../system.net/webrequest/). |
+| [SupportsType](./supportstype/)(SharedPtr\<Uri\>, const TypeInfo\&) override | Определяет, поддерживает ли резольвер другие типы, кроме Stream. |
 | [XmlPreloadedResolver](./xmlpreloadedresolver/)() | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./). |
 | [XmlPreloadedResolver](./xmlpreloadedresolver/)(XmlKnownDtds) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанными предварительно загруженными известными DTD. |
-| [XmlPreloadedResolver](./xmlpreloadedresolver/)(const SharedPtr\<XmlResolver\>\&) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанным резервным разрешителем. |
-| [XmlPreloadedResolver](./xmlpreloadedresolver/)(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанным резервным разрешителем и предварительно загруженными известными DTD. |
-| [XmlPreloadedResolver](./xmlpreloadedresolver/)(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds, const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\&) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанным резервным разрешителем, предварительно загруженными известными DTD и сравнивателем равенства URI. |
+| [XmlPreloadedResolver](./xmlpreloadedresolver/)(const SharedPtr\<XmlResolver\>\&) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанным резервным резольвером. |
+| [XmlPreloadedResolver](./xmlpreloadedresolver/)(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанным резервным резольвером и предварительно загруженными известными DTD. |
+| [XmlPreloadedResolver](./xmlpreloadedresolver/)(const SharedPtr\<XmlResolver\>\&, XmlKnownDtds, const SharedPtr\<Collections::Generic::IEqualityComparer\<SharedPtr\<Uri\>\>\>\&) | Инициализирует новый экземпляр класса [XmlPreloadedResolver](./) с указанным резервным резольвером, предварительно загруженными известными DTD и компаратором равенства URI. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

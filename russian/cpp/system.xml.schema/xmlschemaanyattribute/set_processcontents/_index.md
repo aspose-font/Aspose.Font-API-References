@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents method"
+title: "System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents метод"
 linktitle: "set_ProcessContents"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents method. Устанавливает информацию о том, как приложение или XML‑процессор должен обрабатывать проверку XML‑документов для атрибутов, указанных элементом anyAttribute, в C++."
+description: "System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents метод. Устанавливает информацию о том, как приложение или XML‑процессор должен обрабатывать проверку XML‑документов для атрибутов, указанных элементом anyAttribute, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaanyattribute/set_processcontents/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnyAttribute::set_ProcessContents(XmlSchemaCo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaContentProcessing | Значение для установки. |
+| value | XmlSchemaContentProcessing | Значение для установки. |
 
 ## См. также
 

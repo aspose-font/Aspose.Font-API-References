@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::IsValidTag метод"
+title: "Метод System::Security::SecurityElement::IsValidTag"
 linktitle: "IsValidTag"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecurityElement::IsValidTag метод. Проверяет, является ли тег допустимым в C++."
+description: "Метод System::Security::SecurityElement::IsValidTag. Проверяет, является ли тег допустимым в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.security/securityelement/isvalidtag/

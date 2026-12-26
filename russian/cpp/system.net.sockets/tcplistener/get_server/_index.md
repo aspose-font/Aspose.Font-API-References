@@ -19,11 +19,11 @@ System::SharedPtr<Socket> System::Net::Sockets::TcpListener::get_Server()
 
 ### ReturnValue
 
-Основной сетевой сокет.
+Базовый сетевой сокет.
 ## Примечания
 
 
-Возвращает основной сетевой сокет.
+Возвращает базовый сетевой сокет.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::GetCellDescent method"
+title: "System::Drawing::FontFamily::GetCellDescent метод"
 linktitle: "GetCellDescent"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::GetCellDescent method. Возвращает спуск ячейки семейства шрифтов, представленного текущим объектом, для указанного стиля шрифта, в C++."
+description: "System::Drawing::FontFamily::GetCellDescent метод. Возвращает спуск ячейки семейства шрифтов, представленного текущим объектом, для указанного стиля шрифта в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing/fontfamily/getcelldescent/

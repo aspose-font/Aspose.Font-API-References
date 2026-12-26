@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::ContentRange"
+title: "System::Net::HttpKnownHeaderNames::ContentRange поле"
 linktitle: "ContentRange"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Net::HttpKnownHeaderNames::ContentRange. Имя заголовка ''Content-Range'' в C++."
+description: "System::Net::HttpKnownHeaderNames::ContentRange поле. Имя заголовка ''Content-Range'' в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.net/httpknownheadernames/contentrange/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/contentrange/
 ## ContentRange field
 
 
-Заголовок 'Content-Range'.
+Имя заголовка 'Content-Range'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::ContentRange

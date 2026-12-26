@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::AsymmetricAlgorithm::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::AsymmetricAlgorithm::Dispose. Освобождает ресурсы, принадлежащие текущему объекту в C++."
+description: "Метод System::Security::Cryptography::AsymmetricAlgorithm::Dispose. Освобождает ресурсы, принадлежащие текущему объекту, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/dispose/

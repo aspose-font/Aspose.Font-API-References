@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DefaultBoxedValue::unbox"
+title: "System::DefaultBoxedValue::unbox метод"
 linktitle: "unbox"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DefaultBoxedValue::unbox. Разупаковывает упакованное значение в C++."
+description: "System::DefaultBoxedValue::unbox метод. Разупаковывает упакованное значение в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/defaultboxedvalue/unbox/

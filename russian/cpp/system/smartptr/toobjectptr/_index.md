@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::ToObjectPtr метод"
+title: "Метод System::SmartPtr::ToObjectPtr"
 linktitle: "ToObjectPtr"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::ToObjectPtr метод. Преобразует любой тип указателя в указатель на Object. Не требует, чтобы тип Pointee_ был полным в C++."
+description: "Метод System::SmartPtr::ToObjectPtr. Преобразует любой тип указателя в указатель на Object. Не требует, чтобы тип Pointee_ был полностью определён в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system/smartptr/toobjectptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/toobjectptr/
 ## SmartPtr::ToObjectPtr method
 
 
-Преобразует любой тип указателя в указатель на [Object](../../object/). Не требует, чтобы тип [Pointee_](../pointee_/) был полным.
+Преобразует любой тип указателя в указатель на [Object](../../object/). Не требует, чтобы тип [Pointee_](../pointee_/) был полностью определён.
 
 ```cpp
 SmartPtr<Object> System::SmartPtr<T>::ToObjectPtr() const
@@ -27,7 +27,6 @@ SmartPtr<Object> System::SmartPtr<T>::ToObjectPtr() const
 
 ## См. также
 
-* Class [SmartPtr](../)
 * Class [Object](../../object/)
 * Class [SmartPtr](../)
 * Namespace [System](../../)

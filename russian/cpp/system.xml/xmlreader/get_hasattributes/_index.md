@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::get_HasAttributes"
+title: "System::Xml::XmlReader::get_HasAttributes метод"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::get_HasAttributes. Возвращает значение, указывающее, имеет ли текущий узел какие-либо атрибуты в C++."
+description: "System::Xml::XmlReader::get_HasAttributes метод. Возвращает значение, указывающее, имеет ли текущий узел какие-либо атрибуты в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml/xmlreader/get_hasattributes/

@@ -1,6 +1,6 @@
 ---
 title: "Конструктор System::Collections::BitArray::Enumerator::Enumerator"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
 description: "Конструктор System::Collections::BitArray::Enumerator::Enumerator. Создаёт перечислитель в C++."
 type: docs
@@ -24,7 +24,6 @@ System::Collections::BitArray::Enumerator::Enumerator(const SharedPtr<BitArray> 
 ## См. также
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [BitArray](../../)
 * Class [Enumerator](../)
 * Class [BitArray](../../)
 * Namespace [System::Collections](../../../)

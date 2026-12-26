@@ -1,10 +1,10 @@
 ---
-title: "System::Security::Authentication пространство имён"
+title: "Пространство имён System::Security::Authentication"
 linktitle: "System::Security::Authentication"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::Security::Authentication в C++."
 type: docs
-weight: 5900
+weight: 6400
 url: /ru/cpp/system.security.authentication/
 ---
 

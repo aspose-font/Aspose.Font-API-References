@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::PadLeft"
+title: "System::String::PadLeft метод"
 linktitle: "PadLeft"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::PadLeft. Добавляет отступ слева к исходной строке в C++."
+description: "System::String::PadLeft метод. Добавляет отступ слева от исходной строки в C++."
 type: docs
-weight: 3500
+weight: 3600
 url: /ru/cpp/system/string/padleft/
 ---
 ## String::PadLeft method
@@ -28,7 +28,6 @@ String System::String::PadLeft(int totalWidth, char_t c=u' ') const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

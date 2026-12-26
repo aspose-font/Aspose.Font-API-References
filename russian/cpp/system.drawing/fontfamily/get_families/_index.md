@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::get_Families метод"
+title: "Метод System::Drawing::FontFamily::get_Families"
 linktitle: "get_Families"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::get_Families method. Возвращает массив, содержащий все объекты FontFamily, связанные с текущим графическим контекстом в C++."
+description: "Метод System::Drawing::FontFamily::get_Families. Возвращает массив, содержащий все объекты FontFamily, связанные с текущим графическим контекстом в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing/fontfamily/get_families/
@@ -20,7 +20,6 @@ static ArrayPtr<SharedPtr<FontFamily>> System::Drawing::FontFamily::get_Families
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [FontFamily](../)
 * Class [FontFamily](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

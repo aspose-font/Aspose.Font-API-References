@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set метод"
+title: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set метод. Устанавливает XmlSchemaObject по указанному индексу в C++."
+description: "System::Xml::Schema::XmlSchemaObjectCollection::idx_set method. Устанавливает XmlSchemaObject по указанному индексу в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemaobjectcollection/idx_set/
@@ -20,7 +20,7 @@ virtual void System::Xml::Schema::XmlSchemaObjectCollection::idx_set(int32_t ind
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | index | int32_t | Индекс [XmlSchemaObject](../../xmlschemaobject/). |
-| значение | SharedPtr\<XmlSchemaObject\> | Значение для установки. |
+| value | SharedPtr\<XmlSchemaObject\> | Значение для установки. |
 
 ## См. также
 

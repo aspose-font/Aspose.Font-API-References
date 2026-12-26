@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/getmonth/
 ## TaiwanCalendar::GetMonth method
 
 
-Получает месяц для указанной точки во времени.
+Возвращает месяц для указанного момента времени.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetMonth(DateTime time) const override

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_useragent/
 ## HttpWebRequest::get_UserAgent method
 
 
-Получает значение заголовка 'User-Agent'.
+Возвращает значение заголовка 'User-Agent'.
 
 ```cpp
 virtual System::String System::Net::HttpWebRequest::get_UserAgent()

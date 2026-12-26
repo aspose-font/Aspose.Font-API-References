@@ -1,8 +1,8 @@
 ---
-title: "Метод System::SmartPtr::GetObjectOwner"
+title: "System::SmartPtr::GetObjectOwner метод"
 linktitle: "GetObjectOwner"
 second_title: "Aspose.Font для C++"
-description: "Метод System::SmartPtr::GetObjectOwner. Получает объект, на который ссылаются, в C++."
+description: "Метод System::SmartPtr::GetObjectOwner. Получает ссылочный объект в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/smartptr/getobjectowner/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/getobjectowner/
 ## SmartPtr::GetObjectOwner method
 
 
-Получает объект, на который есть ссылка.
+Возвращает объект ссылки.
 
 ```cpp
 Object * System::SmartPtr<T>::GetObjectOwner() const
@@ -19,7 +19,7 @@ Object * System::SmartPtr<T>::GetObjectOwner() const
 
 ### ReturnValue
 
-Возвращает сырой указатель на объект, на который ссылаются, или nullptr.
+Возвращает необработанный указатель на ссылочный объект или nullptr.
 
 ## См. также
 

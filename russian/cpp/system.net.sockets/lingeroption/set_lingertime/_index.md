@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::set_LingerTime method"
+title: "System::Net::Sockets::LingerOption::set_LingerTime метод"
 linktitle: "set_LingerTime"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::LingerOption::set_LingerTime method. Устанавливает задержку тайм‑аута в секундах в C++."
+description: "System::Net::Sockets::LingerOption::set_LingerTime метод. Устанавливает задержку тайм‑аута в секундах в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.sockets/lingeroption/set_lingertime/
@@ -19,7 +19,7 @@ void System::Net::Sockets::LingerOption::set_LingerTime(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение, которое необходимо установить. |
+| value | int32_t | Значение, которое должно быть установлено. |
 
 ## См. также
 

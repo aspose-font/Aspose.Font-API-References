@@ -1,5 +1,5 @@
 ---
-title: "метод System::Xml::Serialization::XmlSerializerImplementation::CanSerialize"
+title: "Метод CanSerialize класса System::Xml::Serialization::XmlSerializerImplementation"
 linktitle: "CanSerialize"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод CanSerialize класса System::Xml::Serialization::XmlSerializerImplementation в C++."

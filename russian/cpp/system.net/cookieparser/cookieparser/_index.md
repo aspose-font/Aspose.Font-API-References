@@ -19,7 +19,7 @@ System::Net::CookieParser::CookieParser(String cookieString)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| cookieString | String | Строковое представление заголовка cookie для разбора. |
+| cookieString | Строка | Строковое представление заголовка cookie для разбора. |
 ## Примечания
 
 

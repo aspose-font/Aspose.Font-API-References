@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::ToLongTimeString"
+title: "System::DateTime::ToLongTimeString метод"
 linktitle: "ToLongTimeString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::ToLongTimeString. Возвращает строку, содержащую представление длительного времени текущего объекта в C++."
+description: "System::DateTime::ToLongTimeString метод. Возвращает строку, содержащую длинное строковое представление времени текущего объекта в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system/datetime/tolongtimestring/

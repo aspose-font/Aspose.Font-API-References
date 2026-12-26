@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UTF7Encoding::operator=="
+title: "System::Text::UTF7Encoding::operator== метод"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF7Encoding::operator==. Сравнивает параметры кодировок в C++."
+description: "System::Text::UTF7Encoding::operator== метод. Сравнивает параметры кодировок в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.text/utf7encoding/operator==/
@@ -23,11 +23,10 @@ bool System::Text::UTF7Encoding::operator==(const UTF7Encoding &other) const
 
 ### ReturnValue
 
-True, если параметры совпадают, иначе false.
+True если параметры совпадают, false в противном случае.
 
 ## См. также
 
-* Class [UTF7Encoding](../)
 * Class [UTF7Encoding](../)
 * Namespace [System::Text](../../)
 * Library [Aspose.Font for C++](../../../)

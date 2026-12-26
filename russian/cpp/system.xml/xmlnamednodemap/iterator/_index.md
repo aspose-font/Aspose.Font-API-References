@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlNamedNodeMap::iterator typedef"
-linktitle: "iterator"
+linktitle: "итератор"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlNamedNodeMap::iterator typedef. Тип итератора в C++."
 type: docs
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlnamednodemap/iterator/
 Тип итератора.
 
 ```cpp
-using System::Xml::XmlNamedNodeMap::iterator =  SmallXmlNodeList::Iterator
+using System::Xml::XmlNamedNodeMap::iterator = SmallXmlNodeList::Iterator
 ```
 
 ## См. также

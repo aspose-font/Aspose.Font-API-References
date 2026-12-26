@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaCollection::get_Count"
+title: "System::Xml::Schema::XmlSchemaCollection::get_Count method"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaCollection::get_Count. Возвращает количество пространств имён, определённых в этой коллекции, в C++."
+description: "System::Xml::Schema::XmlSchemaCollection::get_Count method. Возвращает количество пространств имён, определённых в этой коллекции, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemacollection/get_count/

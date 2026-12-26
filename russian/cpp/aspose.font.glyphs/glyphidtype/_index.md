@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::GlyphIdType enum"
+title: "Aspose::Font::Glyphs::GlyphIdType перечисление"
 linktitle: "GlyphIdType"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::GlyphIdType enum. Указывает типы идентификаторов глифов в C++."
+description: "Aspose::Font::Glyphs::GlyphIdType перечисление. Указывает типы идентификаторов глифа в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font.glyphs/glyphidtype/
@@ -20,7 +20,7 @@ enum class GlyphIdType
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| ASCIIStringName | 0 | ASCII-строка имени глифа. |
+| ASCIIStringName | 0 | Имя глифа ASCII-строки. |
 | Int32Index | 1 | Целочисленный индекс глифа. |
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Web::Services::Description::SoapBindingStyle"
+title: "System::Web::Services::Description::SoapBindingStyle enum"
 linktitle: "SoapBindingStyle"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Web::Services::Description::SoapBindingStyle. Указывает тип действия в XML Web‑service на уровне иерархии классов, к которому применяется это перечисление в C++."
+description: "System::Web::Services::Description::SoapBindingStyle enum. Указывает тип действия в XML Web сервисе на уровне иерархии классов, к которому применяется это перечисление в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.web.services.description/soapbindingstyle/

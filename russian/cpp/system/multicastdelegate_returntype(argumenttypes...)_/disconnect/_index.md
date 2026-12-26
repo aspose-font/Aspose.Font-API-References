@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect метод"
+title: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect"
 linktitle: "disconnect"
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect метод. Удаляет указанный делегат из коллекции делегатов в C++."
+description: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect. Удаляет указанный делегат из коллекции делегатов в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/disconnect/
@@ -103,6 +103,33 @@ MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::dis
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | другой | MulticastDelegate\& | Экземпляр класса MulticastDelegate, который нужно удалить из коллекции делегатов |
+
+### ReturnValue
+
+Ссылка на себя
+
+## См. также
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::disconnect(T\&&) method
+
+
+Удаляет делегаты указанного временного объекта MulticastDelegate из коллекции делегатов.
+
+```cpp
+template<class T,typename std::enable_if< std::is_same< T, MulticastDelegate >::value, int >::type> MulticastDelegate & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::disconnect(T &&other)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Должен быть точно MulticastDelegate (только rvalue); ограничено так, чтобы другие вызываемые объекты всё ещё разрешались к [disconnect(Callback)](./) |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| другой | T\&& | Временный экземпляр класса MulticastDelegate, который нужно удалить из коллекции делегатов |
 
 ### ReturnValue
 

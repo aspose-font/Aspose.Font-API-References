@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/get_signaturealgor
 ## AsymmetricAlgorithm::get_SignatureAlgorithm method
 
 
-Получает алгоритм подписи для использования.
+Получает используемый алгоритм подписи.
 
 ```cpp
 virtual String System::Security::Cryptography::AsymmetricAlgorithm::get_SignatureAlgorithm()

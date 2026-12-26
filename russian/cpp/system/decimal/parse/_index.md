@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::Parse"
+title: "System::Decimal::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::Parse. Преобразует строковое представление десятичного числа в эквивалентный экземпляр класса Decimal в C++."
+description: "System::Decimal::Parse метод. Преобразует строковое представление десятичного числа в эквивалентный экземпляр класса Decimal в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system/decimal/parse/
@@ -27,7 +27,6 @@ static Decimal System::Decimal::Parse(const String &s)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Class [Decimal](../)
 * Namespace [System](../../)
@@ -35,7 +34,7 @@ static Decimal System::Decimal::Parse(const String &s)
 ## Decimal::Parse(const String\&, const SharedPtr\<IFormatProvider\>\&) method
 
 
-Преобразует строковое представление десятичного числа в эквивалентный экземпляр класса [Decimal](../) с использованием указанного поставщика формата.
+Преобразует строковое представление десятичного числа в эквивалентный экземпляр класса [Decimal](../), используя указанный поставщик формата.
 
 ```cpp
 static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatProvider> &provider)
@@ -45,7 +44,7 @@ static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatPr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | s | const String\& | Строковое представление десятичного значения для преобразования |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата |
 
 ### ReturnValue
 
@@ -53,7 +52,6 @@ static Decimal System::Decimal::Parse(const String &s, const SharedPtr<IFormatPr
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -73,7 +71,7 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | s | const String\& | Строковое представление десятичного значения для преобразования |
-| styles | Globalization::NumberStyles | Побитовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании **s** в объект [Decimal](../) |
+| styles | Globalization::NumberStyles | Битовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании **s** в объект [Decimal](../). |
 
 ### ReturnValue
 
@@ -81,7 +79,6 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Class [Decimal](../)
@@ -100,8 +97,8 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | s | const String\& | Строковое представление десятичного значения для преобразования |
-| styles | Globalization::NumberStyles | Побитовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании **s** в объект [Decimal](../) |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата |
+| styles | Globalization::NumberStyles | Битовая комбинация значений перечисления, предоставляющая дополнительную информацию о **s**, о стилевых элементах, которые могут присутствовать в **s**, или о преобразовании **s** в объект [Decimal](../). |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата |
 
 ### ReturnValue
 
@@ -109,7 +106,6 @@ static Decimal System::Decimal::Parse(const String &s, Globalization::NumberStyl
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [String](../../string/)
 * Enum [NumberStyles](../../../system.globalization/numberstyles/)
 * Typedef [SharedPtr](../../sharedptr/)

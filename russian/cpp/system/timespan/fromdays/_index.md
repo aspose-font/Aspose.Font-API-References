@@ -1,8 +1,8 @@
 ---
-title: "Метод System::TimeSpan::FromDays"
+title: "System::TimeSpan::FromDays метод"
 linktitle: "FromDays"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeSpan::FromDays. Возвращает новый объект TimeSpan, представляющий указанный интервал в C++."
+description: "System::TimeSpan::FromDays метод. Возвращает новый объект TimeSpan, который представляет указанный интервал в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system/timespan/fromdays/
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromDays(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Интервал времени, выраженный в количестве дней. |
+| value | double | Интервал времени, выраженный в количестве дней. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static TimeSpan System::TimeSpan::FromDays(double value)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

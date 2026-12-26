@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear метод"
+title: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear method"
 linktitle: "GetMonthsInYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear метод. Информация RTTI в C++."
+description: "System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear method. Информация RTTI в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.globalization/chineselunisolarcalendar/getmonthsinyear/
@@ -24,7 +24,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## ChineseLunisolarCalendar::GetMonthsInYear(int, int) const method
 
 
-Получает количество месяцев в указанном году.
+Возвращает количество месяцев в указанном году.
 
 ```cpp
 int System::Globalization::ChineseLunisolarCalendar::GetMonthsInYear(int year, int era) const override

@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::StringToHGlobalAnsi метод"
+title: "System::Runtime::InteropServices::Marshal::StringToHGlobalAnsi method"
 linktitle: "StringToHGlobalAnsi"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAnsi метод. Копирует содержимое указанной строки в неуправляемую память в C++."
+description: "System::Runtime::InteropServices::Marshal::StringToHGlobalAnsi method. Копирует содержимое указанной строки в неуправляемую память в C++."
 type: docs
-weight: 1400
+weight: 1600
 url: /ru/cpp/system.runtime.interopservices/marshal/stringtohglobalansi/
 ---
 ## Marshal::StringToHGlobalAnsi method

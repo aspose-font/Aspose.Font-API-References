@@ -1,10 +1,10 @@
 ---
-title: "пространство имен System::Xml::Resolvers"
+title: "Пространство имён System::Xml::Resolvers"
 linktitle: "System::Xml::Resolvers"
 second_title: "Aspose.Font для C++"
-description: "Как использовать пространство имен System::Xml::Resolvers в C++."
+description: "Как использовать пространство имён System::Xml::Resolvers в C++."
 type: docs
-weight: 7900
+weight: 9100
 url: /ru/cpp/system.xml.resolvers/
 ---
 
@@ -14,9 +14,9 @@ url: /ru/cpp/system.xml.resolvers/
 
 | Класс | Описание |
 | --- | --- |
-| [XmlPreloadedResolver](./xmlpreloadedresolver/) | Представляет класс, который используется для предварительного заполнения кэша DTD‑файлами или XML‑потоками. |
+| [XmlPreloadedResolver](./xmlpreloadedresolver/) | Представляет класс, используемый для предварительного заполнения кэша DTD или XML‑потоками. |
 ## Enums
 
 | Перечисление | Описание |
 | --- | --- |
-| [XmlKnownDtds](./xmlknowndtds/) | Перечисление [Resolvers::XmlKnownDtds](./xmlknowndtds/) используется [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) и определяет, какие известные DTD распознаёт [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/). |
+| [XmlKnownDtds](./xmlknowndtds/) | Перечисление [Resolvers::XmlKnownDtds](./xmlknowndtds/) используется классом [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/) и определяет, какие известные DTD распознаёт [Resolvers::XmlPreloadedResolver](./xmlpreloadedresolver/). |

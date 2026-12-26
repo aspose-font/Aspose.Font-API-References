@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlnametable/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlNameTable::Ptr =  SharedPtr<XmlNameTable>
+using System::Xml::XmlNameTable::Ptr = SharedPtr<XmlNameTable>
 ```
 
 ## См. также

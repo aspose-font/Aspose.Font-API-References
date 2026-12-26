@@ -4,7 +4,7 @@ linktitle: "IsAlphaPixelFormat"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::IsAlphaPixelFormat метод. Определяет, содержит ли указанный формат пикселей альфа‑информацию в C++."
 type: docs
-weight: 3100
+weight: 3300
 url: /ru/cpp/system.drawing/image/isalphapixelformat/
 ---
 ## Image::IsAlphaPixelFormat method
@@ -19,11 +19,11 @@ static bool System::Drawing::Image::IsAlphaPixelFormat(Imaging::PixelFormat pixf
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| pixfmt | Imaging::PixelFormat | Формат пикселей для проверки |
+| pixfmt | Imaging::PixelFormat | Формат пикселей для тестирования |
 
 ### ReturnValue
 
-Истина, если **pixfmt** содержит альфа‑информацию, иначе — ложь
+Истина, если **pixfmt** содержит альфа‑информацию, иначе — false
 
 ## См. также
 

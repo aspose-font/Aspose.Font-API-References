@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::get_CommentUri метод"
 linktitle: "get_CommentUri"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::get_CommentUri метод. Получает значение ''CommentURL'' атрибута в C++."
+description: "System::Net::Cookie::get_CommentUri method. Получает значение атрибута ''CommentURL'' в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/cookie/get_commenturi/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::PathList::GetEnumerator метод"
+title: "System::Net::PathList::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Net::PathList::GetEnumerator метод. Возвращает перечислитель для текущей коллекции в C++."
+description: "System::Net::PathList::GetEnumerator method. Возвращает перечислитель для текущей коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/pathlist/getenumerator/

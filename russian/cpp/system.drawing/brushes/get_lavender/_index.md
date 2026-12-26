@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lavender/
 ## Brushes::get_Lavender method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFE6E6FA.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFE6E6FA.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Lavender()

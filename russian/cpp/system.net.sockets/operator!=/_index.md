@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::operator!= метод"
+title: "Метод System::Net::Sockets::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод operator!= класса в C++."
+description: "Как использовать метод operator!= класса  в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.net.sockets/operator!=/

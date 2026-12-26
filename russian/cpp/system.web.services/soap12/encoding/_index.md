@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Encoding поле"
-linktitle: "Encoding"
+title: "Поле System::Web::Services::Soap12::Encoding"
+linktitle: "Кодировка"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Encoding поле. Значение атрибута ''xmlns:SOAP-ENC'' в C++."
+description: "Поле System::Web::Services::Soap12::Encoding. Значение атрибута ''xmlns:SOAP-ENC'' в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services/soap12/encoding/

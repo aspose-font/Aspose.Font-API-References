@@ -19,7 +19,7 @@ String System::Net::Http::Headers::AuthenticationHeaderValue::get_Scheme()
 
 ### ReturnValue
 
-Схема, которая может использоваться для авторизации.
+Схема, которую можно использовать для авторизации.
 ## Примечания
 
 

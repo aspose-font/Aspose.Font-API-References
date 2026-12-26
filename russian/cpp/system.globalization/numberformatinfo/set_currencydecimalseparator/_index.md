@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator метод"
 linktitle: "set_CurrencyDecimalSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator метод. Устанавливает десятичный разделитель валюты в C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator метод. Устанавливает разделитель десятичных знаков валюты в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.globalization/numberformatinfo/set_currencydecimalseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyDecimalSeparator(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Десятичный разделитель валюты. |
+| value | const String\& | Десятичный разделитель валюты. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RC2Managed::GenerateIV"
+title: "System::Security::Cryptography::RC2Managed::GenerateIV method"
 linktitle: "GenerateIV"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RC2Managed::GenerateIV. Создает случайное начальное значение и сохраняет его во внутренние структуры алгоритма в C++."
+description: "System::Security::Cryptography::RC2Managed::GenerateIV method. Создает случайное начальное значение и сохраняет его во внутренних данных алгоритма в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/rc2managed/generateiv/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/rc2managed/generateiv/
 ## RC2Managed::GenerateIV method
 
 
-Создаёт случайное начальное значение и сохраняет его во внутренние данные алгоритма.
+Создает случайное начальное значение и сохраняет его во внутренние структуры алгоритма.
 
 ```cpp
 void System::Security::Cryptography::RC2Managed::GenerateIV() override

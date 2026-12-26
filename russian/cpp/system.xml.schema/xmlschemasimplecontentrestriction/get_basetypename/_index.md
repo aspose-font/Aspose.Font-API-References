@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName метод"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName method. Возвращает имя встроенного типа данных или простого типа, от которого этот тип наследуется в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName метод. Возвращает имя встроенного типа данных или простого типа, из которого этот тип выводится в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetypename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_basetypenam
 ## XmlSchemaSimpleContentRestriction::get_BaseTypeName method
 
 
-Возвращает имя встроенного типа данных или простого типа, от которого происходит данный тип.
+Возвращает имя встроенного типа данных или простого типа, от которого этот тип наследуется.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_BaseTypeName()

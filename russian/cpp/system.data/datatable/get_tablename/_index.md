@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataTable::get_TableName"
+title: "System::Data::DataTable::get_TableName method"
 linktitle: "get_TableName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataTable::get_TableName. Получает имя таблицы в C++."
+description: "System::Data::DataTable::get_TableName method. Получает имя таблицы в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.data/datatable/get_tablename/

@@ -19,7 +19,7 @@ int System::Globalization::TextElementEnumerator::get_ElementIndex() const
 
 ### ReturnValue
 
-Индекс текущего текстового элемента.
+[Index](../../../system/index/) of the current text element.
 
 ## См. также
 

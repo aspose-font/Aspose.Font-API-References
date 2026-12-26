@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::RegionInfo::RegionInfo конструктор"
+title: "конструктор System::Globalization::RegionInfo::RegionInfo"
 linktitle: "RegionInfo"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор RegionInfo класса System::Globalization::RegionInfo в C++."
@@ -19,7 +19,6 @@ System::Globalization::RegionInfo::RegionInfo(const RegionInfo &)=delete
 ## См. также
 
 * Class [RegionInfo](../)
-* Class [RegionInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)
 ## RegionInfo::RegionInfo(const String\&) constructor
@@ -34,7 +33,7 @@ System::Globalization::RegionInfo::RegionInfo(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Пара язык и регион (не только регион). Например: "en-US" или "en_US". |
+| name | const String\& | Пара язык и регион (не только регион). Например: "en-US" или "en_US". |
 ## Примечания
 
 

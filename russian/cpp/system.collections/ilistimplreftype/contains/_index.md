@@ -1,8 +1,8 @@
 ---
-title: "метод System::Collections::IListImplRefType::Contains"
+title: "Метод System::Collections::IListImplRefType::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "метод System::Collections::IListImplRefType::Contains. Проверяет, присутствует ли элемент в списке в C++."
+description: "Метод System::Collections::IListImplRefType::Contains. Проверяет, присутствует ли элемент в списке в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections/ilistimplreftype/contains/
@@ -19,11 +19,11 @@ virtual bool System::Collections::IListImplRefType<T>::Contains(SharedPtr<System
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для поиска. |
+| item | SharedPtr\<System::Object\> | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

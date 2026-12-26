@@ -21,8 +21,8 @@ class TtcFontSource : public Aspose::Font::IFontSource
 | Метод | Описание |
 | --- | --- |
 | [GetFontDefinitions](./getfontdefinitions/)() override | Возвращает массив определений [Font](../../aspose.font/font/) источника TTC [Font](../../aspose.font/font/). |
-| [TtcFontSource](./ttcfontsource/)(System::SharedPtr\<Sources::StreamSource\>) | Создаёт источник TTC [Font](../../aspose.font/font/) на основе объекта, предоставляющего поток IStreamSource. |
-| [TtcFontSource](./ttcfontsource/)(System::String) | Создаёт источник TTC [Font](../../aspose.font/font/) на основе пути к файлу коллекции ttc шрифтов. |
+| [TtcFontSource](./ttcfontsource/)(const System::SharedPtr\<Sources::StreamSource\>\&) | Создаёт источник TTC [Font](../../aspose.font/font/) на основе объекта, предоставляющего поток IStreamSource. |
+| [TtcFontSource](./ttcfontsource/)(const System::String\&) | Создаёт источник TTC [Font](../../aspose.font/font/) на основе пути к файлу коллекции ttc шрифтов. |
 ## См. также
 
 * Class [IFontSource](../../aspose.font/ifontsource/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Text::FontCollection::get_Families method"
+title: "System::Drawing::Text::FontCollection::get_Families метод"
 linktitle: "get_Families"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Text::FontCollection::get_Families. Возвращает массив объектов FontFamily, связанных с коллекцией шрифтов, представленной текущим объектом в C++."
+description: "System::Drawing::Text::FontCollection::get_Families метод. Возвращает массив объектов FontFamily, связанных с коллекцией шрифтов, представленной текущим объектом, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing.text/fontcollection/get_families/

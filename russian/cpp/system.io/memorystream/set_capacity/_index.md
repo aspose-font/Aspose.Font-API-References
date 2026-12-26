@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::MemoryStream::set_Capacity"
+title: "System::IO::MemoryStream::set_Capacity метод"
 linktitle: "set_Capacity"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::MemoryStream::set_Capacity. Устанавливает ёмкость базового буфера памяти в C++."
+description: "System::IO::MemoryStream::set_Capacity метод. Устанавливает ёмкость базового буфера памяти в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.io/memorystream/set_capacity/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/memorystream/set_capacity/
 ## MemoryStream::set_Capacity method
 
 
-Устанавливает емкость базового буфера памяти.
+Устанавливает ёмкость базового буфера памяти.
 
 ```cpp
 void System::IO::MemoryStream::set_Capacity(int value)
@@ -19,7 +19,7 @@ void System::IO::MemoryStream::set_Capacity(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Новая ёмкость в байтах, которую следует установить |
+| value | int | Новое значение ёмкости в байтах для установки |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlNode::PrependChild"
+title: "System::Xml::XmlNode::PrependChild метод"
 linktitle: "PrependChild"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::PrependChild method. Добавляет указанный узел в начало списка дочерних узлов этого узла в C++."
+description: "System::Xml::XmlNode::PrependChild метод. Добавляет указанный узел в начало списка дочерних узлов данного узла в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.xml/xmlnode/prependchild/
@@ -23,7 +23,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::PrependChild(SharedPtr<XmlNode>
 
 ### ReturnValue
 
-Узел добавлен.
+Добавленный узел.
 
 ## См. также
 

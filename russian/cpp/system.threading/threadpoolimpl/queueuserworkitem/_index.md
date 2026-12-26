@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/threadpoolimpl/queueuserworkitem/
 ## ThreadPoolImpl::QueueUserWorkItem method
 
 
-Добавляет задачу в очередь.
+Добавляет элемент работы в очередь.
 
 ```cpp
 bool System::Threading::ThreadPoolImpl::QueueUserWorkItem(WaitCallback callback, const System::SharedPtr<System::Object> &state)

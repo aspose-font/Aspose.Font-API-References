@@ -1,8 +1,8 @@
 ---
-title: "метод System::IO::STDIOStreamWrapperBase::Seek"
+title: "Метод System::IO::STDIOStreamWrapperBase::Seek"
 linktitle: "Seek"
 second_title: "Aspose.Font для C++"
-description: "метод System::IO::STDIOStreamWrapperBase::Seek. Устанавливает позицию потока, представленного текущим объектом, в C++."
+description: "Метод System::IO::STDIOStreamWrapperBase::Seek. Устанавливает позицию потока, представленного текущим объектом, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.io/stdiostreamwrapperbase/seek/
@@ -19,7 +19,7 @@ virtual int64_t System::IO::STDIOStreamWrapperBase<T, typename>::Seek(int64_t of
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | int64_t | Смещение в байтах относительно позиции, указанной **origin** |
+| смещение | int64_t | Байтовое смещение относительно позиции, указанной параметром **origin** |
 | origin | SeekOrigin | Указывает позицию, от которой, и направление, в котором вычисляется смещение |
 
 ### ReturnValue

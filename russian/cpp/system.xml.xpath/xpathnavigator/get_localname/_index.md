@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::get_LocalName"
+title: "System::Xml::XPath::XPathNavigator::get_LocalName method"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::get_LocalName. При переопределении в производном классе получает XPathNavigator::get_Name текущего узла без какого‑либо префикса пространства имён в C++."
+description: "System::Xml::XPath::XPathNavigator::get_LocalName method. При переопределении в производном классе получает XPathNavigator::get_Name текущего узла без префикса пространства имён в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_localname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/get_localname/
 ## XPathNavigator::get_LocalName method
 
 
-При переопределении в производном классе получает [XPathNavigator::get_Name](../get_name/) текущего узла без какого‑либо префикса пространства имён.
+При переопределении в производном классе получает [XPathNavigator::get_Name](../get_name/) текущего узла без префикса пространства имён.
 
 ```cpp
 virtual String System::Xml::XPath::XPathNavigator::get_LocalName()=0

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseSet::begin метод"
+title: "Метод System::Collections::Generic::BaseSet::begin"
 linktitle: "begin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseSet::begin метод. Возвращает итератор к первому элементу константной коллекции в C++."
+description: "Метод System::Collections::Generic::BaseSet::begin. Возвращает итератор к первому элементу константно-квалифицированной коллекции в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/baseset/begin/
@@ -19,7 +19,7 @@ const_iterator System::Collections::Generic::BaseSet<T, SET_T>::begin() const no
 
 ### ReturnValue
 
-Итератор, указывающий на первый элемент в константном экземпляре набора хэшей.
+Итератор, указывающий на первый элемент в константно-квалифицированном экземпляре хеш‑множества.
 
 ## См. также
 

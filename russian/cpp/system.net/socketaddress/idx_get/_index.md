@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/socketaddress/idx_get/
 ## SocketAddress::idx_get method
 
 
-Получает значение внутреннего буфера по указанному индексу.
+Получает значение базового буфера по указанному индексу.
 
 ```cpp
 uint8_t System::Net::SocketAddress::idx_get(int32_t offset)

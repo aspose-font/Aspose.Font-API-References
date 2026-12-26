@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::ListPtr класс"
 linktitle: "ListPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ListPtr класс. Указатель списка с операторами доступа. Этот тип является указателем для управления удалением другого объекта''. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "Класс System::Collections::Generic::ListPtr. Указатель на список с операторами доступа. Этот тип представляет собой указатель для управления удалением других объектов. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
 type: docs
-weight: 3500
+weight: 3900
 url: /ru/cpp/system.collections.generic/listptr/
 ---
 ## ListPtr class

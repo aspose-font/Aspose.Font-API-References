@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::IXmlNamespaceResolver::LookupPrefix"
+title: "System::Xml::IXmlNamespaceResolver::LookupPrefix метод"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::IXmlNamespaceResolver::LookupPrefix. Возвращает префикс, сопоставленный с указанным URI пространства имён в C++."
+description: "System::Xml::IXmlNamespaceResolver::LookupPrefix метод. Возвращает префикс, сопоставленный указанному URI пространства имён в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/ixmlnamespaceresolver/lookupprefix/
@@ -23,7 +23,7 @@ virtual String System::Xml::IXmlNamespaceResolver::LookupPrefix(const String &na
 
 ### ReturnValue
 
-Префикс, сопоставленный с URI пространства имён; **nullptr**, если URI пространства имён не сопоставлен с префиксом.
+Префикс, сопоставленный URI пространства имён; **nullptr**, если URI пространства имён не сопоставлен префиксу.
 
 ## См. также
 

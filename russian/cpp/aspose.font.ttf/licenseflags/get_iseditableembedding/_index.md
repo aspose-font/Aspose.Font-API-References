@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding метод"
+title: "Метод Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding"
 linktitle: "get_IsEditableEmbedding"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding метод. Определяет, разрешает ли fsType встраивание Editable в C++."
+description: "Метод Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding. Определяет, разрешает ли fsType встраивание Editable в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttf/licenseflags/get_iseditableembedding/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttf/licenseflags/get_iseditableembedding/
 ## LicenseFlags::get_IsEditableEmbedding method
 
 
-Определяет, разрешает ли fsType встраивание Editable.
+Определяет, разрешает ли fsType внедрение Editable.
 
 ```cpp
 bool Aspose::Font::Ttf::LicenseFlags::get_IsEditableEmbedding()

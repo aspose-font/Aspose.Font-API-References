@@ -2,9 +2,9 @@
 title: "Метод System::MakeAsync"
 linktitle: "MakeAsync"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод MakeAsync класса в C++."
+description: "Как использовать метод MakeAsync класса  в C++."
 type: docs
-weight: 24400
+weight: 26200
 url: /ru/cpp/system/makeasync/
 ---
 ## System::MakeAsync(const Details::AsyncFunction\&) method

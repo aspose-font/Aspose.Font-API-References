@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextreader/resolveentity/
 ## XmlTextReader::ResolveEntity method
 
 
-Разрешает ссылку на сущность для узлов **EntityReference**.
+Разрешает ссылку сущности для узлов **EntityReference**.
 
 ```cpp
 void System::Xml::XmlTextReader::ResolveEntity() override

@@ -1,16 +1,16 @@
 ---
-title: "System::operator<= метод"
+title: "Метод System::operator<= "
 linktitle: "operator<="
 second_title: "Aspose.Font для C++"
-description: "Метод System::operator<=. Определяет, меньше ли указанное значение или равно значению, представленному указанным объектом Nullable, путем применения operator<=() к этим значениям в C++."
+description: "System::operator<= метод. Определяет, является ли указанное значение меньше или равно значению, представленному указанным объектом Nullable, применяя operator<=() к этим значениям в C++."
 type: docs
-weight: 32000
+weight: 34000
 url: /ru/cpp/system/operator_=/
 ---
 ## System::operator<=(const T1\&, const Nullable\<T2\>\&) method
 
 
-Определяет, меньше ли указанное значение или равно значению, представленному указанным объектом [Nullable](../nullable/), путем применения [operator<=()](./) к этим значениям.
+Определяет, является ли указанное значение меньше или равно значению, представленному указанным объектом [Nullable](../nullable/) , применяя [operator<=()](./) к этим значениям.
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator<=(const T1 &some, const Nullable<T2> &other)
@@ -19,8 +19,8 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Тип первого сравниваемого значения |
-| T2 | Базовый тип объекта [Nullable](../nullable/), представляющего второе сравниваемое значение |
+| T1 | Тип первого сравниваемого значения. |
+| T2 | Внутренний тип объекта [Nullable](../nullable/), представляющего значение второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-Истина, если первый сравниваемый меньше или равен второму сравниваемому, иначе — ложь.
+Истина, если первый сравниваемый меньше или равен второму сравниваемому, иначе — ложь
 
 ## См. также
 
@@ -93,18 +93,18 @@ bool System::operator<=(std::nullptr_t, TimeSpan)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ---
-title: метод System::operator>=
-заголовок ссылки: operator>=
+заголовок: System::operator>= метод
+текст ссылки: operator>=
 второй_заголовок: Aspose.Font для C++
-description: 'Метод System::operator>=. Определяет, больше ли указанное значение или равно значению, представленному указанным объектом Nullable, путем применения operator>=() к этим значениям в C++.'
-тип: docs
-weight: 34700
+описание: 'System::operator>= метод. Определяет, является ли указанное значение больше или равно значению, представленному указанным объектом Nullable, применяя operator>=() к этим значениям в C++.'
+тип: документы
+вес: 36700
 url: /cpp/system/operator_=/
 ---
 ## System::operator>=(const T1\&, const Nullable\<T2\>\&) method
 
 
-Определяет, больше ли указанное значение или равно значению, представленному указанным объектом [Nullable](../nullable/), путем применения [operator>=()](./) к этим значениям.
+Определяет, является ли указанное значение больше или равно значению, представленному указанным объектом [Nullable](../nullable/) , применяя [operator>=()](./) к этим значениям.
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator>=(const T1 &some, const Nullable<T2> &other)
@@ -113,8 +113,8 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Тип первого сравниваемого значения |
-| T2 | Базовый тип объекта [Nullable](../nullable/), представляющего второе сравниваемое значение |
+| T1 | Тип первого сравниваемого значения. |
+| T2 | Внутренний тип объекта [Nullable](../nullable/), представляющего значение второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -123,7 +123,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-Истина, если первый сравниваемый больше или равен второму сравниваемому, иначе — ложь.
+Истина, если первый сравниваемый больше или равен второму сравниваемому, иначе — ложь
 
 ## См. также
 

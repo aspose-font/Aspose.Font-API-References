@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_cyan/
 ## Color::get_Cyan method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF00FFFF.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF00FFFF.
 
 ```cpp
 static Color System::Drawing::Color::get_Cyan()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Cyan()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

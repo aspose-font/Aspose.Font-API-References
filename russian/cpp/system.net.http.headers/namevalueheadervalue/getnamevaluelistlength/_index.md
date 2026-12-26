@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueListLength метод"
+title: "Метод System::Net::Http::Headers::NameValueHeaderValue::GetNameValueListLength"
 linktitle: "GetNameValueListLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueHeaderValue::GetNameValueListLength метод. Преобразует переданную строку, начиная с указанного индекса, в коллекцию экземпляров класса NameValueHeaderValue и возвращает длину разобранной подстроки на C++."
+description: "Метод System::Net::Http::Headers::NameValueHeaderValue::GetNameValueListLength. Преобразует переданную строку, начиная с указанного индекса, в коллекцию экземпляров класса NameValueHeaderValue и возвращает длину разобранной подстроки на C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/getnamevaluelistlength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для анализа. |
+| ввод | Строка | Строка для анализа. |
 | startIndex | int32_t | Начальная позиция для анализа. |
 | разделитель | char16_t | Строка, используемая для разделения элементов в указанной строке. |
 | nameValueCollection | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Выходной параметр, в который будет присвоена разобранная коллекция. |
@@ -33,7 +33,6 @@ static int32_t System::Net::Http::Headers::NameValueHeaderValue::GetNameValueLis
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

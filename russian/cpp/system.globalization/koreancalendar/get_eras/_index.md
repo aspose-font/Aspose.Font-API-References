@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/koreancalendar/get_eras/
 ## KoreanCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::KoreanCalendar::get_Eras() const override

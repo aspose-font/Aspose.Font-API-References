@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_WhitespaceHandling метод"
 linktitle: "get_WhitespaceHandling"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_WhitespaceHandling метод. Возвращает значение, которое определяет, как обрабатываются пробелы в C++."
+description: "System::Xml::XmlTextReader::get_WhitespaceHandling метод. Возвращает значение, указывающее, как обрабатываются пробельные символы в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.xml/xmltextreader/get_whitespacehandling/
@@ -19,7 +19,7 @@ System::Xml::WhitespaceHandling System::Xml::XmlTextReader::get_WhitespaceHandli
 
 ### ReturnValue
 
-Одно из значений [WhitespaceHandling](../../whitespacehandling/). По умолчанию используется **[WhitespaceHandling.All](../../whitespacehandling/)** (возвращает узлы **Whitespace** и **SignificantWhitespace**).
+Одно из значений [WhitespaceHandling](../../whitespacehandling/). Значением по умолчанию является **[WhitespaceHandling.All](../../whitespacehandling/)** (возвращает узлы **Whitespace** и **SignificantWhitespace**).
 
 ## См. также
 

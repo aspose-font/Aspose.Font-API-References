@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider конструктор"
+title: "Конструктор System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider"
 linktitle: "RNGCryptoServiceProvider"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider конструктор. Конструктор в C++."
+description: "Конструктор System::Security::Cryptography::RNGCryptoServiceProvider::RNGCryptoServiceProvider. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/rngcryptoserviceprovider/rngcryptoserviceprovider/

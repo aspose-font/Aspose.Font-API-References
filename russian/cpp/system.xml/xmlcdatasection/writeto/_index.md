@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCDataSection::WriteTo метод"
 linktitle: "WriteTo"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCDataSection::WriteTo метод. Сохраняет узел в указанный XmlWriter на C++."
+description: "System::Xml::XmlCDataSection::WriteTo метод. Сохраняет узел в указанный XmlWriter в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml/xmlcdatasection/writeto/
@@ -19,7 +19,7 @@ void System::Xml::XmlCDataSection::WriteTo(const SharedPtr<XmlWriter> &w) overri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

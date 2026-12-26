@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::SignedXml::XmlDecryptionTransformUrl поле"
+title: "Поле System::Security::Cryptography::Xml::SignedXml::XmlDecryptionTransformUrl"
 linktitle: "XmlDecryptionTransformUrl"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле XmlDecryptionTransformUrl класса System::Security::Cryptography::Xml::SignedXml в C++."

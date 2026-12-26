@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue конструктор"
 linktitle: "TransferCodingHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue. Создаёт новый экземпляр в C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/transfercodingheadervalue/transfercodingheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::TransferCodingHeaderValue::TransferCodingHeaderValue
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение. |
+| value | Строка | Значение. |
 
 ## См. также
 

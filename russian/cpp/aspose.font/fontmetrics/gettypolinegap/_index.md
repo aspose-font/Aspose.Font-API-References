@@ -19,7 +19,7 @@ double Aspose::Font::FontMetrics::GetTypoLineGap(double fontSize) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| fontSize | double | [Font](../../font/) размер. |
+| fontSize | double | Размер [Font](../../font/). |
 
 ### ReturnValue
 

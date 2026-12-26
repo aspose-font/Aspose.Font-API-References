@@ -24,7 +24,7 @@ virtual bool System::Collections::Generic::IEqualityComparer<T>::Equals(T x, T y
 
 ### ReturnValue
 
-True, если объекты считаются равными, иначе false.
+Истина, если объекты считаются равными, иначе ложь.
 ## Примечания
 
 

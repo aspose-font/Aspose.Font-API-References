@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaImport::set_Namespace метод"
+title: "System::Xml::Schema::XmlSchemaImport::set_Namespace method"
 linktitle: "set_Namespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaImport::set_Namespace метод. Устанавливает целевое пространство имён для импортируемой схемы в виде ссылки Uniform Resource Identifier (URI) в C++."
+description: "System::Xml::Schema::XmlSchemaImport::set_Namespace method. Устанавливает целевое пространство имён для импортируемой схемы в виде ссылки Uniform Resource Identifier (URI) в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaimport/set_namespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaimport/set_namespace/
 ## XmlSchemaImport::set_Namespace method
 
 
-Устанавливает целевое пространство имён импортируемой схемы в виде ссылки Uniform Resource Identifier (URI).
+Устанавливает целевое пространство имён для импортируемой схемы в виде ссылки Uniform Resource Identifier (URI).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaImport::set_Namespace(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaImport::set_Namespace(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

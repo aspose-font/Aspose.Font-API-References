@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Factories::TextUtilsFactory::GetFontMorseDecoder method"
+title: "Aspose::Font::Factories::TextUtilsFactory::GetFontMorseDecoder метод"
 linktitle: "GetFontMorseDecoder"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Factories::TextUtilsFactory::GetFontMorseDecoder method. Получает экземпляр IFontMorseDecoder в C++."
+description: "Aspose::Font::Factories::TextUtilsFactory::GetFontMorseDecoder метод. Возвращает экземпляр IFontMorseDecoder в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.factories/textutilsfactory/getfontmorsedecoder/

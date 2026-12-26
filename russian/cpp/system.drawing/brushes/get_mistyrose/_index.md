@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_MistyRose метод"
 linktitle: "get_MistyRose"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_MistyRose метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFE4E1, в C++."
+description: "System::Drawing::Brushes::get_MistyRose метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFE4E1 в C++."
 type: docs
 weight: 9300
 url: /ru/cpp/system.drawing/brushes/get_mistyrose/

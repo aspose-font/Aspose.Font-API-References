@@ -2,7 +2,7 @@
 title: "Метод System::Decimal::CompareTo"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::CompareTo. Определяет, меньше ли, равно ли или больше ли значение, представленное текущим объектом, по сравнению со значением, представленным указанным объектом в C++."
+description: "System::Decimal::CompareTo method. Определяет, меньше ли значение, представленное текущим объектом, равно ли оно или больше значения, представленного указанным объектом в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/decimal/compareto/
@@ -27,7 +27,6 @@ int System::Decimal::CompareTo(const Decimal &d) const
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

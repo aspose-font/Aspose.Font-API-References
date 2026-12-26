@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::set_DashCap"
+title: "System::Drawing::Pen::set_DashCap метод"
 linktitle: "set_DashCap"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::set_DashCap. Устанавливает значение, определяющее форму конца, используемую на обоих концах пунктирной линии в C++."
+description: "System::Drawing::Pen::set_DashCap метод. Устанавливает значение, определяющее форму конца, используемого на обоих концах пунктирной линии в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.drawing/pen/set_dashcap/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pen/set_dashcap/
 ## Pen::set_DashCap method
 
 
-Устанавливает значение, определяющее форму, используемую на обоих концах пунктирной линии.
+Устанавливает значение, определяющее заглушку, используемую на обоих концах пунктирной линии.
 
 ```cpp
 void System::Drawing::Pen::set_DashCap(Drawing2D::DashCap value)
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_DashCap(Drawing2D::DashCap value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Drawing2D::DashCap | Значение для установки |
+| value | Drawing2D::DashCap | Значение для установки |
 
 ## См. также
 

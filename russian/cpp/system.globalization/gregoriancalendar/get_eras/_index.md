@@ -2,7 +2,7 @@
 title: "System::Globalization::GregorianCalendar::get_Eras метод"
 linktitle: "get_Eras"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::GregorianCalendar::get_Eras метод. Получает список эр, существующих в календаре в C++."
+description: "System::Globalization::GregorianCalendar::get_Eras метод. Получает список эпох, существующих в календаре, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/gregoriancalendar/get_eras/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/gregoriancalendar/get_eras/
 ## GregorianCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::GregorianCalendar::get_Eras() const override

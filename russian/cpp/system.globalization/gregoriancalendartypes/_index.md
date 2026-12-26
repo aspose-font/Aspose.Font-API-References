@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::GregorianCalendarTypes перечисление"
+title: "Перечисление System::Globalization::GregorianCalendarTypes"
 linktitle: "GregorianCalendarTypes"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::GregorianCalendarTypes перечисление. Типы григорианских календарей в C++."
+description: "Перечисление System::Globalization::GregorianCalendarTypes. Типы григорианских календарей в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.globalization/gregoriancalendartypes/

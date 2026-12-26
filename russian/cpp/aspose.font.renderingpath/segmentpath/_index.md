@@ -2,7 +2,7 @@
 title: "Aspose::Font::RenderingPath::SegmentPath класс"
 linktitle: "SegmentPath"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::RenderingPath::SegmentPath класс. Представляет путь рендеринга в C++."
+description: "Aspose::Font::RenderingPath::SegmentPath класс. Представляет путь отрисовки в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.renderingpath/segmentpath/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.renderingpath/segmentpath/
 ## SegmentPath class
 
 
-Представляет путь отрисовки.
+Представляет путь рендеринга.
 
 ```cpp
 class SegmentPath : public System::ICloneable

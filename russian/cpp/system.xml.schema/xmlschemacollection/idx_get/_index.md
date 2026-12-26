@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaCollection::idx_get метод. Возвращает XmlSchema, связанный с указанным URI пространства имён, в C++."
+description: "System::Xml::Schema::XmlSchemaCollection::idx_get метод. Возвращает XmlSchema, связанный с указанным URI пространства имён в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemacollection/idx_get/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacollection/idx_get/
 ## XmlSchemaCollection::idx_get method
 
 
-Возвращает [XmlSchema](../../xmlschema/), связанный с указанным URI пространства имён.
+Возвращает [XmlSchema](../../xmlschema/) связанный с указанным URI пространства имён.
 
 ```cpp
 SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const String &ns)
@@ -23,7 +23,7 @@ SharedPtr<XmlSchema> System::Xml::Schema::XmlSchemaCollection::idx_get(const Str
 
 ### ReturnValue
 
-Связанный [XmlSchema](../../xmlschema/) с URI пространства имён; **nullptr**, если нет загруженной схемы, связанной с указанным пространством имён, или если пространство имён связано со схемой XDR.
+[XmlSchema](../../xmlschema/) связанный с URI пространства имён; **nullptr**, если для указанного пространства имён нет загруженной схемы или если пространство имён связано со схемой XDR.
 
 ## См. также
 

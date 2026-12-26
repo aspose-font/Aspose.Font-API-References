@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ColorMatrixFlag перечисление"
+title: "System::Drawing::Imaging::ColorMatrixFlag enum"
 linktitle: "ColorMatrixFlag"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ColorMatrixFlag перечисление. Указывает типы изображений и цветов, которые будут затронуты настройками коррекции цвета и градаций серого объекта ImageAttributes в C++."
+description: "System::Drawing::Imaging::ColorMatrixFlag enum. Указывает типы изображений и цветов, которые будут затронуты настройками коррекции цвета и градаций серого объекта ImageAttributes в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.drawing.imaging/colormatrixflag/

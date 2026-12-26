@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmllinkednode/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlLinkedNode::Ptr =  SharedPtr<XmlLinkedNode>
+using System::Xml::XmlLinkedNode::Ptr = SharedPtr<XmlLinkedNode>
 ```
 
 ## См. также

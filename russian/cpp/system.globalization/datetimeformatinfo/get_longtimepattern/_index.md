@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern метод"
 linktitle: "get_LongTimePattern"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern метод. Получает длинный шаблон времени в C++."
+description: "System::Globalization::DateTimeFormatInfo::get_LongTimePattern метод. Получает шаблон длительного времени в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_longtimepattern/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_longtimepattern/
 ## DateTimeFormatInfo::get_LongTimePattern method
 
 
-Получает шаблон длительного времени.
+Возвращает длинный шаблон времени.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_LongTimePattern() const

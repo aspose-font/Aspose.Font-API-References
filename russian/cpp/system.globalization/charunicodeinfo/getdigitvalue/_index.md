@@ -19,7 +19,7 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(char16_t ch)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ch | char16_t | Юникод-символ. |
+| ch | char16_t | Символ Unicode. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ static int System::Globalization::CharUnicodeInfo::GetDigitValue(const String &s
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Строка, содержащая символ Unicode. |
-| индекс | int | Индекс юникод-символа. |
+| индекс | int | Индекс символа Unicode. |
 
 ### ReturnValue
 

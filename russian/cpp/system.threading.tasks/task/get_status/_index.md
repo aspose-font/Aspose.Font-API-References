@@ -1,16 +1,16 @@
 ---
-title: "метод System::Threading::Tasks::Task::get_Status"
+title: "System::Threading::Tasks::Task::get_Status метод"
 linktitle: "get_Status"
 second_title: "Aspose.Font для C++"
-description: "метод System::Threading::Tasks::Task::get_Status. Возвращает текущий статус задачи в C++."
+description: "System::Threading::Tasks::Task::get_Status метод. Получает текущий статус задачи в C++."
 type: docs
-weight: 1800
+weight: 1900
 url: /ru/cpp/system.threading.tasks/task/get_status/
 ---
 ## Task::get_Status method
 
 
-Получает текущий статус задачи.
+Получает текущее состояние задачи.
 
 ```cpp
 TaskStatus System::Threading::Tasks::Task::get_Status() const

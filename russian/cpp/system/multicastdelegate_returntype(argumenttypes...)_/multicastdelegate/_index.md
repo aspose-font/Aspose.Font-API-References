@@ -33,7 +33,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(Callb
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| начальное | Callback\&& | Делегат для добавления в коллекцию делегатов |
+| начальное | Callback\\&& | Делегат для добавления в коллекцию делегатов |
 
 ## См. также
 
@@ -54,6 +54,29 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | o | const MulticastDelegate\& | Экземпляр класса MulticastDelegate, из которого копировать коллекцию делегатов. |
+
+## См. также
+
+* Class [MulticastDelegate< ReturnType(ArgumentTypes...)>](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## MulticastDelegate< ReturnType(ArgumentTypes...)>::MulticastDelegate(F\&&) method
+
+
+Создаёт экземпляр и помещает указанную вызываемую сущность в коллекцию делегатов. Принимает лямбда-выражения, функторы и любые вызываемые объекты, преобразуемые в std::function<ReturnType(ArgumentTypes...)>.
+
+```cpp
+template<class F,typename std::enable_if< !std::is_same< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_convertible< typename std::decay< F >::type, MulticastDelegate >::value &&!std::is_same< typename std::decay< F >::type, std::nullptr_t >::value &&std::is_convertible< decltype(std::declval< typename std::decay< F >::type & >()(std::declval< ArgumentTypes >()...)), ReturnType >::value,int,::type> System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(F &&arg)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| F | Тип вызываемого объекта; он должен быть вызываемым со списком аргументов делегата и возвращать значение, преобразуемое к типу возвращаемого значения делегата. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| arg | F\&& | Вызываемый объект для добавления в коллекцию делегатов |
 
 ## См. также
 
@@ -91,7 +114,7 @@ System::MulticastDelegate<ReturnType(ArgumentTypes...)>::MulticastDelegate(std::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arg | std::function\<ReturnType(ArgumentTypes...)> | Значение для добавления в коллекцию делегатов |
+| arg | std::function\\<ReturnType(ArgumentTypes...)> | Значение для добавления в коллекцию делегатов |
 
 ## См. также
 
@@ -124,7 +147,7 @@ template<class T,typename> System::MulticastDelegate<ReturnType(ArgumentTypes...
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип значения, добавляемого в коллекцию делегатов вновь созданного экземпляра; тип должен быть преобразуемым к типу [Callback](../callback/). |
+| T | Тип значения для добавления в коллекцию делегатов вновь созданного экземпляра; тип должен быть преобразуемым к типу [Callback](../callback/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |

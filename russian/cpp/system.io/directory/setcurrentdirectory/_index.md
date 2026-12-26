@@ -19,7 +19,7 @@ static void System::IO::Directory::SetCurrentDirectory(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к каталогу, который нужно сделать текущим |
+| path | const String\& | Путь к каталогу, который будет сделан текущим |
 
 ## См. также
 

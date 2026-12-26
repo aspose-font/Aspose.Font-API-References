@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Array::Contains"
+title: "System::Array::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Array::Contains. Определяет, находится ли указанный элемент в массиве в C++."
+description: "System::Array::Contains метод. Определяет, находится ли указанный элемент в массиве в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/array/contains/
@@ -19,7 +19,7 @@ virtual bool System::Array<T>::Contains(const T &item) const override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент, который нужно найти в массиве |
+| item | const T\& | Элемент для поиска в массиве |
 
 ### ReturnValue
 

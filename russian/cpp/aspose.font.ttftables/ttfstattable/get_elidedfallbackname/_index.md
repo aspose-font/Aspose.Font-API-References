@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName method"
+title: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName метод"
 linktitle: "get_ElidedFallbackName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName метод. Спецификация: Имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только опускаемые элементы в C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName метод. Спецификация: имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только удаляемые элементы, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/get_elidedfallbackname/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/get_elidedfallbackname/
 ## TtfStatTable::get_ElidedFallbackName method
 
 
-Спецификация: имя, используемое как резервное, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только удаляемые элементы.
+Spec: имя, используемое в качестве резервного, когда проекция имён в конкретную модель шрифта приводит к названию подсемейства, содержащему только опускаемые элементы.
 
 ```cpp
 System::String Aspose::Font::TtfTables::TtfStatTable::get_ElidedFallbackName()

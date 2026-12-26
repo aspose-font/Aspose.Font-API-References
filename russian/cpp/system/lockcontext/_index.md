@@ -1,16 +1,16 @@
 ---
-title: "System::LockContext class"
+title: "System::LockContext класс"
 linktitle: "LockContext"
 second_title: "Aspose.Font для C++"
-description: "System::LockContext class. Объект‑охранник, реализующий оператор lock() из C# в C++."
+description: "System::LockContext класс. Объект‑охранник, реализующий оператор lock() из C# в C++."
 type: docs
-weight: 4300
+weight: 4700
 url: /ru/cpp/system/lockcontext/
 ---
 ## LockContext class
 
 
-Объект‑защита, реализующий оператор C# lock().
+Объект‑охранник, реализующий оператор C# lock().
 
 ```cpp
 class LockContext

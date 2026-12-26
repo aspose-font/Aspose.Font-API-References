@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ResultValueTask::operator=="
+title: "System::Threading::Tasks::ResultValueTask::operator== метод"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ResultValueTask::operator==. Оператор равенства для ResultValueTask в C++."
+description: "System::Threading::Tasks::ResultValueTask::operator== метод. Оператор равенства для ResultValueTask в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.threading.tasks/resultvaluetask/operator==/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ResultValueTask<T>::operator==(const ResultValueT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | const ResultValueTask\& | Другой [ResultValueTask](../) для сравнения с этим экземпляром. |
+| other | const ResultValueTask\& | Другой [ResultValueTask](../), с которым сравнивается этот экземпляр. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ bool True если обе задачи имеют одинаковое знач�
 Если любой из экземпляров содержит прямое значение результата, сравнивает результаты напрямую. В противном случае сравнивает указатели на базовую задачу.
 ## См. также
 
-* Class [ResultValueTask](../)
 * Class [ResultValueTask](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

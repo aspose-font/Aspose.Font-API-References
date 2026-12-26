@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint method"
+title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint метод"
 linktitle: "get_Thumbprint"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint method. Получает отпечаток сертификата в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint метод. Получает отпечаток сертификата в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_thumbprint/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_Thumbprint method
 
 
-Получает отпечаток сертификата.
+Возвращает отпечаток сертификата.
 
 ```cpp
 String System::Security::Cryptography::X509Certificates::X509Certificate2::get_Thumbprint() const

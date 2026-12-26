@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor метод"
 linktitle: "CreateDecryptor"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor метод. Создает объект дешифратора с параметрами, определенными объектом алгоритма в C++."
+description: "System::Security::Cryptography::RijndaelManaged::CreateDecryptor метод. Создаёт объект дешифратора с параметрами, определёнными объектом алгоритма в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/rijndaelmanaged/createdecryptor/
@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::RijndaelManaged::Cre
 
 ### ReturnValue
 
-Недавно созданный объект дешифратора.
+Новосозданный объект дешифратора.
 
 ## См. также
 

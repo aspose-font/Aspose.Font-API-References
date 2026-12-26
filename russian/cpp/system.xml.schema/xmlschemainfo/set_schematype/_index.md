@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_SchemaType(const SharedPtr<XmlSchem
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaType\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaType\>\& | Значение для установки. |
 
 ## См. также
 

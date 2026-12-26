@@ -1,8 +1,8 @@
 ---
 title: "Метод Aspose::Font::RenderingPath::LineTo::Copy"
-linktitle: "Copy"
+linktitle: "Копировать"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::LineTo::Copy. Создаёт копию объекта сегмента в C++."
+description: "Метод Aspose::Font::RenderingPath::LineTo::Copy. Создает копию объекта сегмента в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.renderingpath/lineto/copy/

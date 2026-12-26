@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapmessage/setstage/
 ## SoapMessage::SetStage method
 
 
-Устанавливает стадию обработки SOAP‑сообщения.
+Устанавливает этап обработки сообщения SOAP.
 
 ```cpp
 void System::Web::Services::Protocols::SoapMessage::SetStage(SoapMessageStage stage)

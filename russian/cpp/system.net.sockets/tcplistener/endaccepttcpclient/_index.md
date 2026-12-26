@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/tcplistener/endaccepttcpclient/
 ## TcpListener::EndAcceptTcpClient method
 
 
-Ожидает завершения указанной асинхронной операции принятия.
+Ожидает завершения указанной асинхронной операции accept.
 
 ```cpp
 System::SharedPtr<TcpClient> System::Net::Sockets::TcpListener::EndAcceptTcpClient(System::SharedPtr<IAsyncResult> asyncResult)
@@ -19,7 +19,7 @@ System::SharedPtr<TcpClient> System::Net::Sockets::TcpListener::EndAcceptTcpClie
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/) представляет асинхронную операцию принятия. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию принятия. |
 
 ## См. также
 

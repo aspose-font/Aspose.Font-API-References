@@ -20,11 +20,11 @@ class StackTrace : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [get_FrameCount](./get_framecount/)() const | Получает количество кадров в трассировке стека. |
+| [get_FrameCount](./get_framecount/)() const | Получает количество кадров в стековой трассировке. |
 | virtual [GetFrame](./getframe/)(uint32_t) | Получает стековый кадр. |
 | [operator=](./operator=/)(const StackTrace\&) const | Нет присваивания. |
-| [StackTrace](./stacktrace/)() | Создаёт трассировку стека, описывающую текущее состояние стека. |
-| [StackTrace](./stacktrace/)(bool) | Создаёт трассировку стека, описывающую текущее состояние стека. |
+| [StackTrace](./stacktrace/)() | Создаёт стековую трассировку, описывающую текущее состояние стека. |
+| [StackTrace](./stacktrace/)(bool) | Создаёт стековую трассировку, описывающую текущее состояние стека. |
 | [StackTrace](./stacktrace/)(const StackTrace\&) | Копирование запрещено. |
 | virtual [~StackTrace](./~stacktrace/)() | Деструктор. |
 ## См. также

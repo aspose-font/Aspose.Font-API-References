@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::EncoderFallback::CreateFallbackBuffer"
+title: "System::Text::EncoderFallback::CreateFallbackBuffer метод"
 linktitle: "CreateFallbackBuffer"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::EncoderFallback::CreateFallbackBuffer. Получает буфер, связанный с алгоритмом отката, в C++."
+description: "System::Text::EncoderFallback::CreateFallbackBuffer метод. Получает буфер, связанный с алгоритмом fallback в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/encoderfallback/createfallbackbuffer/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderfallback/createfallbackbuffer/
 ## EncoderFallback::CreateFallbackBuffer method
 
 
-Получает буфер, связанный с резервным алгоритмом.
+Получает буфер, связанный с алгоритмом отката.
 
 ```cpp
 virtual EncoderFallbackBufferPtr System::Text::EncoderFallback::CreateFallbackBuffer()=0

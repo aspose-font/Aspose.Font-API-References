@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlWriter::get_XmlSpace"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::get_XmlSpace. При переопределении в производном классе получает объект XmlSpace, представляющий текущую область xml:space в C++."
+description: "Метод System::Xml::XmlWriter::get_XmlSpace. При переопределении в производном классе получает объект XmlSpace, представляющий текущую область xml:space, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml/xmlwriter/get_xmlspace/
@@ -19,12 +19,12 @@ virtual System::Xml::XmlSpace System::Xml::XmlWriter::get_XmlSpace()
 
 ### ReturnValue
 
-Объект [XmlSpace](../../xmlspace/), представляющий текущую область **xml:space**.
+[XmlSpace](../../xmlspace/) представляющий текущую область **xml:space**.
 
 |||
 |-|-|
 | Значение | Значение |
-| Нет | Это значение по умолчанию, если область xml:space не существует. |
+| None | Это значение по умолчанию, если область xml:space не существует. |
 | Default | Текущая область — xml:space="default". |
 | Preserve | Текущая область — xml:space="preserve". |
 

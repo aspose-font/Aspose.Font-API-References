@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlcharacterdata/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlCharacterData::Ptr =  SharedPtr<XmlCharacterData>
+using System::Xml::XmlCharacterData::Ptr = SharedPtr<XmlCharacterData>
 ```
 
 ## См. также

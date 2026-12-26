@@ -1,8 +1,8 @@
 ---
-title: "System::Diagnostics::Stopwatch::Stopwatch конструктор"
+title: "Конструктор System::Diagnostics::Stopwatch::Stopwatch"
 linktitle: "Stopwatch"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Stopwatch::Stopwatch конструктор. Информация RTTI в C++."
+description: "Конструктор System::Diagnostics::Stopwatch::Stopwatch. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.diagnostics/stopwatch/stopwatch/

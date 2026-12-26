@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::DSACryptoServiceProvider класс"
 linktitle: "DSACryptoServiceProvider"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Security::Cryptography::DSACryptoServiceProvider. Алгоритм DSA в форме CSP. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider класс. Алгоритм DSA в форме CSP. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() функции. Никогда не создавайте экземпляр этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/
@@ -21,7 +21,7 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 
 | Метод | Описание |
 | --- | --- |
-| [CreateSignature](./createsignature/)(ByteArrayPtr) override | Создать подпись [DSA](../dsa/) для указанных данных. |
+| [CreateSignature](./createsignature/)(ByteArrayPtr) override | Создайте подпись [DSA](../dsa/) для указанных данных. |
 | [Dispose](./dispose/)() override | Освобождает данные, связанные с объектом. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)() | Конструктор. Использует параметры по умолчанию. |
 | [DSACryptoServiceProvider](./dsacryptoserviceprovider/)(const DSAParameters\&) | Конструктор. |
@@ -33,9 +33,9 @@ class DSACryptoServiceProvider : public System::Security::Cryptography::DSA,
 | [get_CspKeyContainerInfo](./get_cspkeycontainerinfo/)() override | Получает объект [CspKeyContainerInfo](../cspkeycontainerinfo/). |
 | [get_KeyExchangeAlgorithm](./get_keyexchangealgorithm/)() override | Проверяет алгоритм обмена ключами, связанный с объектом. |
 | [get_KeySize](./get_keysize/)() override | Получает размер ключа. |
-| [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Проверяет, сохранён ли ключ в объекте CSP. |
+| [get_PersistKeyInCsp](./get_persistkeyincsp/)() const | Проверяет, сохраняется ли ключ в объекте CSP. |
 | [get_PublicOnly](./get_publiconly/)() const | Проверяет, присутствует ли только открытый ключ в объекте CSP. |
-| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Получает алгоритм подписи для использования. |
+| [get_SignatureAlgorithm](./get_signaturealgorithm/)() override | Получает используемый алгоритм подписи. |
 | static [get_UseMachineKeyStore](./get_usemachinekeystore/)() | Проверяет, сохраняется ли ключ в хранилище машины вместо пользовательского хранилища. |
 | [ImportCspBlob](./importcspblob/)(ByteArrayPtr) override | Импортирует блоб с информацией о ключе. Не реализовано. |
 | [ImportParameters](./importparameters/)(DSAParameters) override | Импортирует все параметры из структуры данных. |

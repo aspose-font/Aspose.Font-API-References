@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriter::WriteCData"
+title: "System::Xml::XmlWriter::WriteCData метод"
 linktitle: "WriteCData"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::WriteCData. При переопределении в производном классе записывает блок CDATA, содержащий указанный текст в C++."
+description: "System::Xml::XmlWriter::WriteCData метод. При переопределении в производном классе выводит блок ..., содержащий указанный текст в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmlwriter/writecdata/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writecdata/
 ## XmlWriter::WriteCData method
 
 
-При переопределении в производном классе, записывает блок **...**, содержащий указанный текст.
+При переопределении в производном классе записывает блок **...**, содержащий указанный текст.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteCData(String text)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteCData(String text)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | String | Текст, помещаемый внутрь блока CDATA. |
+| text | Строка | Текст, который следует разместить внутри блока CDATA. |
 
 ## См. также
 

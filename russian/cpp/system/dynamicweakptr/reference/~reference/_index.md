@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::Reference::~Reference method"
+title: "Метод System::DynamicWeakPtr::Reference::~Reference"
 linktitle: "~Reference"
 second_title: "Aspose.Font для C++"
-description: "System::DynamicWeakPtr::Reference::~Reference method. Уничтожает ссылку. Обеспечивает вызов Apply() на ссылочном умном указателе в C++."
+description: "Метод System::DynamicWeakPtr::Reference::~Reference. Уничтожает ссылку. Обеспечивает вызов Apply() у ссылочного умного указателя в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/dynamicweakptr/reference/~reference/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/dynamicweakptr/reference/~reference/
 ## Reference::~Reference method
 
 
-Уничтожает ссылку. Обеспечивает вызов Apply() у связанного умного указателя.
+Уничтожает ссылку. Обеспечивает вызов Apply() у ссылочного умного указателя.
 
 ```cpp
 System::DynamicWeakPtr<T, trunkMode, weakLeafs>::Reference::~Reference()

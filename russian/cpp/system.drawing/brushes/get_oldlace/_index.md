@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_OldLace метод"
 linktitle: "get_OldLace"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_OldLace метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFDF5E6 в C++."
+description: "System::Drawing::Brushes::get_OldLace метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFDF5E6 в C++."
 type: docs
 weight: 9700
 url: /ru/cpp/system.drawing/brushes/get_oldlace/

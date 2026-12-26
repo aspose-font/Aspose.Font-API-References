@@ -1,8 +1,8 @@
 ---
-title: "System::Net::PathList::idx_get метод"
+title: "System::Net::PathList::idx_get method"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Net::PathList::idx_get метод. Получает коллекцию куки по указанному пути в C++."
+description: "System::Net::PathList::idx_get method. Получает коллекцию cookie по указанному пути в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/pathlist/idx_get/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/pathlist/idx_get/
 ## PathList::idx_get method
 
 
-Получает коллекцию cookie по указанному пути.
+Получает коллекцию cookies по указанному пути.
 
 ```cpp
 System::SharedPtr<CookieCollection> System::Net::PathList::idx_get(String s)
@@ -19,11 +19,11 @@ System::SharedPtr<CookieCollection> System::Net::PathList::idx_get(String s)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| s | String | Путь. |
+| s | Строка | Путь. |
 
 ### ReturnValue
 
-Коллекция куки по указанному пути.
+Коллекция cookie по указанному пути.
 
 ## См. также
 

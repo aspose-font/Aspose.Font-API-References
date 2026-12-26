@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords метод"
+title: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords method"
 linktitle: "DeleteRecords"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords метод. Удаляет все записи, связанные с указанной платформой, в C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::DeleteRecords method. Удаляет все записи, связанные с указанной платформой, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttftables/ttfnametable/deleterecords/

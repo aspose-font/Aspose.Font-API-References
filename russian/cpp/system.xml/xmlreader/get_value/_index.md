@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::get_Value метод"
+title: "Метод System::Xml::XmlReader::get_Value"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::get_Value метод. При переопределении в производном классе получает текстовое значение текущего узла в C++."
+description: "Метод System::Xml::XmlReader::get_Value. При переопределении в производном классе получает текстовое значение текущего узла в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.xml/xmlreader/get_value/
@@ -32,9 +32,9 @@ virtual String System::Xml::XmlReader::get_Value()=0
 | Comment | Содержимое комментария. |
 | DocumentType | Внутреннее подмножество. |
 | ProcessingInstruction | Весь контент, за исключением цели. |
-| SignificantWhitespace | Пробелы между разметкой в модели смешанного контента. |
+| SignificantWhitespace | Пробельные символы между разметкой в модели смешанного контента. |
 | Text | Содержимое текстового узла. |
-| Whitespace | Пробелы между разметкой. |
+| Whitespace | Пробельные символы между разметкой. |
 | XmlDeclaration | Содержимое декларации. |
 
 ## См. также

@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontMetrics::set_Ascender метод"
 linktitle: "set_Ascender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontMetrics::set_Ascender метод. Получает значение восходящего знака Font в единицах шрифта в C++."
+description: "Aspose::Font::IFontMetrics::set_Ascender method. Получает значение восходящего знака шрифта в единицах шрифта в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/aspose.font/ifontmetrics/set_ascender/

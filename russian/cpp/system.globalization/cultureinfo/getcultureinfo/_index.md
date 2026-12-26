@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::GetCultureInfo"
+title: "System::Globalization::CultureInfo::GetCultureInfo метод"
 linktitle: "GetCultureInfo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::GetCultureInfo. Получает культуру по её имени. То же, что CreateSpecificCulture в C++."
+description: "System::Globalization::CultureInfo::GetCultureInfo метод. Получает культуру по её имени. То же, что и CreateSpecificCulture в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.globalization/cultureinfo/getcultureinfo/
@@ -19,11 +19,11 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Предопределённое имя культуры или имя существующего объекта культуры. |
+| name | const String\& | Предопределённое имя культуры или имя существующего объекта культуры. |
 
 ### ReturnValue
 
-Недавно созданный объект культуры.
+Новосозданный объект культуры.
 
 ## См. также
 
@@ -44,7 +44,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Название культуры. |
+| name | const String\& | Название культуры. |
 | text_and_compare_culture_name | const String\& | Имя культуры, используемое для объектов [TextInfo](../../textinfo/) и [CompareInfo](../../compareinfo/). |
 
 ### ReturnValue
@@ -74,7 +74,7 @@ static CultureInfoPtr System::Globalization::CultureInfo::GetCultureInfo(int32_t
 
 ### ReturnValue
 
-Недавно созданный объект культуры.
+Новосозданный объект культуры.
 
 ## См. также
 
