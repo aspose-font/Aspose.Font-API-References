@@ -2,7 +2,7 @@
 title: "Метод System::Net::HttpWebRequest::get_ServicePoint"
 linktitle: "get_ServicePoint"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::get_ServicePoint. Возвращает сервисную точку, представляющую сетевое соединение с ресурсом в C++."
+description: "Метод System::Net::HttpWebRequest::get_ServicePoint. Возвращает точку обслуживания, представляющую сетевое соединение с ресурсом в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.net/httpwebrequest/get_servicepoint/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_servicepoint/
 ## HttpWebRequest::get_ServicePoint method
 
 
-Возвращает объект service point, представляющий сетевое соединение с ресурсом.
+Возвращает точку обслуживания, представляющую сетевое соединение с ресурсом.
 
 ```cpp
 System::SharedPtr<ServicePoint> System::Net::HttpWebRequest::get_ServicePoint()
@@ -19,7 +19,7 @@ System::SharedPtr<ServicePoint> System::Net::HttpWebRequest::get_ServicePoint()
 
 ### ReturnValue
 
-Сервисная точка, представляющая сетевое соединение с ресурсом.
+Точка обслуживания, представляющая сетевое соединение с ресурсом.
 
 ## См. также
 

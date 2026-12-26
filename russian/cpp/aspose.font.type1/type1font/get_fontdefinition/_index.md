@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Font::get_FontDefinition метод"
+title: "Метод Aspose::Font::Type1::Type1Font::get_FontDefinition"
 linktitle: "get_FontDefinition"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1Font::get_FontDefinition метод. Получает определение шрифта в C++."
+description: "Метод Aspose::Font::Type1::Type1Font::get_FontDefinition. Получает определение шрифта в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.type1/type1font/get_fontdefinition/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::_KeyList::Contains"
+title: "System::Collections::Generic::_KeyList::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::_KeyList::Contains. Проверяет, присутствует ли указанный ключ в коллекции в C++."
+description: "System::Collections::Generic::_KeyList::Contains метод. Проверяет, присутствует ли указанный ключ в коллекции в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/_keylist/contains/
@@ -19,11 +19,11 @@ bool System::Collections::Generic::_KeyList<Dict>::Contains(const TKey &item) co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const TKey\& | Ключ для поиска. |
+| item | const TKey\& | Ключ для поиска. |
 
 ### ReturnValue
 
-True если ключ присутствует, иначе false.
+True, если ключ присутствует, иначе false.
 
 ## См. также
 

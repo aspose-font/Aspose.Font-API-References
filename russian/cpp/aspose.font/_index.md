@@ -1,8 +1,8 @@
 ---
-title: "пространство имён Aspose::Font"
+title: "Aspose::Font namespace"
 linktitle: "Aspose::Font"
 second_title: "Aspose.Font для C++"
-description: "Как использовать пространство имён Aspose::Font в C++."
+description: "Как использовать пространство имен Aspose::Font в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/
@@ -14,16 +14,16 @@ url: /ru/cpp/aspose.font/
 
 | Класс | Описание |
 | --- | --- |
-| [AssemblyConstants](./assemblyconstants/) | Определяет константы, участвующие в проверке лицензии компонента. Раньше они определялись напрямую как атрибуты сборки, но я перенёс их в отдельный класс, потому что в .NET Compact Framework я не могу получить доступ к атрибутам сборки. Теперь код лицензирования, когда компилируется для .NET Compact Framework, использует эти константы вместо атрибутов сборки. |
+| [AssemblyConstants](./assemblyconstants/) | Определяет константы, участвующие в проверке лицензии компонента. Раньше они определялись напрямую как атрибуты сборки, но я переместил их в отдельный класс, потому что в .NET Compact Framework я не могу получить доступ к атрибутам сборки. Теперь код лицензирования, когда компилируется для .NET Compact Framework, использует эти константы вместо атрибутов сборки. |
 | [BuildVersionInfo](./buildversioninfo/) | Предоставляет информацию о текущем названии продукта и версии. |
 | [CryptoProvider](./cryptoprovider/) |  |
 | [Font](./font/) | Представляет базовый класс [Font](./font/). |
-| [FontBBox](./fontbbox/) | Представляет ограничивающий прямоугольник (BBox) [Font](./font/). |
+| [FontBBox](./fontbbox/) | Представляет ограничивающий прямоугольник (BBox) шрифта [Font](./font/). |
 | [FontEnvironment](./fontenvironment/) | Предоставляет информацию о текущей среде и платформе. |
-| [FontFactory](./fontfactory/) | Содержит функциональность для открытия шрифтов разных типов и другие методы для создания различных объектов. |
+| [FontFactory](./fontfactory/) | Содержит функциональность для открытия шрифтов разных типов и другие методы создания различных объектов. |
 | [FontMetrics](./fontmetrics/) | Представляет метрики [Font](./font/). |
-| [ICallbackOperationParams](./icallbackoperationparams/) | Предназначен для хранения различных параметров в сценариях, когда используется интерфейс [ICallbackStartEndOperations](./icallbackstartendoperations/). |
-| [ICallbackStartEndOperations](./icallbackstartendoperations/) | Предназначен для использования в сценариях, когда некоторой логике необходимо выполняться до начала метода и после его завершения. Параметры для [StartCallbackOperation(ICallbackOperationParams)](../) и [EndCallbackOperation(ICallbackOperationParams)](../) должны быть определены классами, которые должны наследовать интерфейс [ICallbackOperationParams](./icallbackoperationparams/). |
+| [ICallbackOperationParams](./icallbackoperationparams/) | Разработан для хранения различных параметров в сценариях, когда используется интерфейс [ICallbackStartEndOperations](./icallbackstartendoperations/). |
+| [ICallbackStartEndOperations](./icallbackstartendoperations/) | Разработан для использования в сценариях, когда некоторая логика должна выполняться до начала метода и после его завершения. Параметры для [StartCallbackOperation(ICallbackOperationParams)](../) и [EndCallbackOperation(ICallbackOperationParams)](../) должны быть определены классами, которые должны наследовать интерфейс [ICallbackOperationParams](./icallbackoperationparams/). |
 | [IEncodingParameters](./iencodingparameters/) | Интерфейс [Common](../aspose.font.common/) для поддержки параметров кодирования. Некоторые типы [Font](./font/) могут иметь несколько алгоритмов/карт кодирования. Поэтому этот интерфейс следует использовать для создания конкретных параметров кодирования шрифтов. |
 | [IFont](./ifont/) | Объявляет общую функциональность для всех форматов шрифтов. Реализуется классами [Font](./font/). |
 | [IFontDefinitionParser](./ifontdefinitionparser/) | Интерфейс [Common](../aspose.font.common/) для парсеров файлов шрифтов. |
@@ -34,12 +34,12 @@ url: /ru/cpp/aspose.font/
 | [IFontSaver](./ifontsaver/) | Определяет интерфейс для функции сохранения [Font](./font/). |
 | [IFontSource](./ifontsource/) | Представляет источник шрифта, часто это коллекция шрифтов, например: файлы ttc, папки и т.д. |
 | [IFontSubset](./ifontsubset/) | Представляет интерфейс подмножества шрифта. |
-| [IStreamFontParser](./istreamfontparser/) | Предназначен для разбора шрифтов на основе байтов потока, предоставляемых объектом Stream. |
+| [IStreamFontParser](./istreamfontparser/) | Разработан для разбора шрифтов на основе байтов потока, предоставляемых объектом Stream. |
 | [ISupportsNameAddressing](./isupportsnameaddressing/) | Определяет члены, специфичные для кодировок, поддерживающих адресацию по именам глифов. |
 | [IUnicodeList](./iunicodelist/) | Представляет список Unicode. |
 | [License](./license/) | Предоставляет методы лицензирования компонента. |
-| [Metered](./metered/) | Предоставляет методы установки измеряемого ключа. |
-| [MeteredBillingService](./meteredbillingservice/) | Этот внутренний класс используется для обработки состояния измерения клиента. |
+| [Metered](./metered/) | Предоставляет методы для установки измеряемого ключа. |
+| [MeteredBillingService](./meteredbillingservice/) | Этот внутренний класс используется для обработки состояния учёта клиента. |
 | [MeteredCountService](./meteredcountservice/) | Этот внутренний класс используется для обработки данных о потреблении клиента, единица измерения — МБ. |
 | [MultiLanguageString](./multilanguagestring/) | Представляет многоязычную строку. |
 | [NameToCodeMap](./nametocodemap/) | Представляет отображение имени в код. |
@@ -53,7 +53,7 @@ url: /ru/cpp/aspose.font/
 | [FontStyle](./fontstyle/) | Указывает стиль [Font](./font/). |
 | [FontType](./fonttype/) | Указывает тип [Font](./font/). |
 | [LicenseState](./licensestate/) | Представляет возможные состояния лицензии. |
-| [MeteredState](./meteredstate/) | Представляет возможные измеряемые состояния. |
+| [MeteredState](./meteredstate/) | Представляет возможные состояния учёта. |
 ## Functions
 
 | Функция | Описание |

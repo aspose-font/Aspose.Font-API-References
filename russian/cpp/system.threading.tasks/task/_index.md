@@ -25,8 +25,9 @@ class Task : public System::IDisposable
 | [Cancel](./cancel/)() | Помечает задачу как отменённую и завершает её. |
 | [Complete](./complete/)() | Помечает задачу как завершённую и завершает её. |
 | [ConfigureAwait](./configureawait/)(bool) const | Настраивает, как ожидания этой задачи должны вести себя относительно захвата контекста. |
-| [ContinueWith](./continuewith/)(const Action\<TaskPtr\>\&) | Создаёт продолжение, которое выполняется, когда задача завершается. |
-| [ContinueWith](./continuewith/)(const Func\<TaskPtr, TResult\>\&) | Создаёт продолжение, которое выполняется, когда задача завершается. |
+| [ContinueWith](./continuewith/)(const Action\<TaskPtr\>\&) | Создаёт продолжение, которое выполняется при завершении задания. |
+| [ContinueWith](./continuewith/)(const Func\<TaskPtr, TResult\>\&) | Создаёт продолжение, которое выполняется при завершении задания. |
+| [Deactivate](./deactivate/)() | Деактивирует задачу для выполнения её текущим планировщиком, если он есть. |
 | [Dispose](./dispose/)() override | Освобождает ресурсы, связанные с задачей. |
 | [Execute](./execute/)() | Выполняет функцию задачи. |
 | [get_AsyncState](./get_asyncstate/)() const | Получает пользовательский объект состояния, связанный с задачей. |
@@ -38,32 +39,32 @@ class Task : public System::IDisposable
 | [get_IsCompleted](./get_iscompleted/)() const | Определяет, завершилась ли задача. |
 | [get_IsFaulted](./get_isfaulted/)() const | Определяет, завершилась ли задача из‑за необработанного исключения. |
 | [get_Scheduler](./get_scheduler/)() const | Получает планировщик, связанный с этой задачей. |
-| [get_Status](./get_status/)() const | Получает текущий статус задачи. |
+| [get_Status](./get_status/)() const | Получает текущее состояние задачи. |
 | [GetAwaiter](./getawaiter/)() const | Получает awaiter для этой задачи для использования с Await. |
-| [RunSynchronously](./runsynchronously/)() | Запускает задачу синхронно в текущем потоке. |
-| [RunSynchronously](./runsynchronously/)(const SharedPtr\<TaskScheduler\>\&) | Запускает задачу синхронно, используя указанный планировщик. |
+| [RunSynchronously](./runsynchronously/)() | Выполняет задачу синхронно в текущем потоке. |
+| [RunSynchronously](./runsynchronously/)(const SharedPtr\<TaskScheduler\>\&) | Выполняет задачу синхронно, используя указанный планировщик. |
 | [set_Function](./set_function/)(const FunctionT\&) | Устанавливает внутреннюю функцию для выполнения. |
 | [set_Scheduler](./set_scheduler/)(const SharedPtr\<TaskScheduler\>\&) | Устанавливает планировщик, связанный с этой задачей. |
-| [set_Status](./set_status/)(TaskStatus) | Устанавливает статус задачи. |
+| [set_Status](./set_status/)(TaskStatus) | Устанавливает состояние задачи. |
 | [Start](./start/)() | Запускает выполнение задачи, используя планировщик по умолчанию. |
 | [Start](./start/)(const SharedPtr\<TaskScheduler\>\&) | Запускает выполнение задачи, используя указанный планировщик. |
 | [Task](./task/)(const Action<>\&) | Создаёт [Task](./) с действием для выполнения. |
 | [Task](./task/)(const Action<>\&, const CancellationToken\&) | Создаёт [Task](./) с действием и токеном отмены. |
-| [Task](./task/)(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) | Создаёт [Task](./) с состоянием‑зависимым действием и объектом состояния. |
-| [Task](./task/)(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&, const CancellationToken\&) | Создаёт [Task](./) с состоянием‑зависимым действием, состоянием и токеном отмены. |
+| [Task](./task/)(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&) | Создаёт [Task](./) с состоянием действия и объектом состояния. |
+| [Task](./task/)(const Action\<SharedPtr\<Object\>\>\&, const SharedPtr\<Object\>\&, const CancellationToken\&) | Создаёт [Task](./) с состоянием действия, объектом состояния и токеном отмены. |
 | [Task](./task/)() | Внутренний конструктор для создания неинициализированных задач. |
 | [Wait](./wait/)(const CancellationToken\&) | Ожидает завершения задачи с поддержкой отмены. |
 | [Wait](./wait/)() | Ожидает завершения задачи. |
 | [~Task](./~task/)() | Деструктор. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [FunctionT](./functiont/) | Внутренняя реализация. Не предназначено для пользовательского кода. |
 ## Примечания
 
 
-Предоставляет реализацию на C++, аналогичную [System.Threading.Tasks.Task](./) в .NET, поддерживая отмену, продолжения и шаблоны async/await.
+Предоставляет реализацию C++, аналогичную [System.Threading.Tasks.Task](./) в .NET, поддерживая отмену, продолжения и шаблоны async/await.
 ## См. также
 
 * Class [IDisposable](../../system/idisposable/)

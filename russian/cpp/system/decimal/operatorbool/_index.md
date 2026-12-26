@@ -2,7 +2,7 @@
 title: "System::Decimal::operator bool метод"
 linktitle: "operator bool"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::operator bool метод. Преобразует значение, представленное текущим объектом, в логическое значение в C++."
+description: "System::Decimal::operator bool метод. Преобразует значение, представляемое текущим объектом, в логическое значение в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/decimal/operatorbool/
@@ -19,7 +19,7 @@ System::Decimal::operator bool() const
 
 ### ReturnValue
 
-Истина, если значение, представленное текущим объектом, не равно 0, иначе — ложь
+Истина, если значение, представляемое текущим объектом, не равно 0, иначе — ложь
 
 ## См. также
 

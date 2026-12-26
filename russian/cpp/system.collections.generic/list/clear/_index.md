@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Clear метод"
-linktitle: "Clear"
+title: "System::Collections::Generic::List::Clear method"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::Clear метод. Удаляет все элементы в C++."
+description: "System::Collections::Generic::List::Clear method. Удаляет все элементы в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.collections.generic/list/clear/

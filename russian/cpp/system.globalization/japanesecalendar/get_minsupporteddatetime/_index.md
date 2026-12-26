@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JapaneseCalendar::get_MinSupportedDateTime метод"
+title: "Метод System::Globalization::JapaneseCalendar::get_MinSupportedDateTime"
 linktitle: "get_MinSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JapaneseCalendar::get_MinSupportedDateTime метод. Минимальная точка во времени, поддерживаемая календарём в C++."
+description: "Метод System::Globalization::JapaneseCalendar::get_MinSupportedDateTime. Минимальный момент времени, поддерживаемый календарём в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/japanesecalendar/get_minsupporteddatetime/

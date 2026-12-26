@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::get_IgnoreWhitespace метод"
 linktitle: "get_IgnoreWhitespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::get_IgnoreWhitespace метод. Возвращает значение, указывающее, игнорировать ли незначительные пробелы в C++."
+description: "System::Xml::XmlReaderSettings::get_IgnoreWhitespace метод. Возвращает значение, указывающее, следует ли игнорировать незначительные пробелы в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml/xmlreadersettings/get_ignorewhitespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/get_ignorewhitespace/
 ## XmlReaderSettings::get_IgnoreWhitespace method
 
 
-Возвращает значение, указывающее, игнорировать ли незначительные пробелы.
+Возвращает значение, указывающее, следует ли игнорировать незначительные пробельные символы.
 
 ```cpp
 bool System::Xml::XmlReaderSettings::get_IgnoreWhitespace()

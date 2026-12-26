@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::FillRegion метод"
 linktitle: "FillRegion"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::FillRegion метод. Заполняет внутреннюю часть указанного региона с использованием указанной кисти в C++."
+description: "System::Drawing::Graphics::FillRegion метод. Заполняет внутреннюю часть указанного региона, используя указанную кисть в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing/graphics/fillregion/
@@ -19,14 +19,13 @@ void System::Drawing::Graphics::FillRegion(const SharedPtr<Brush> &brush, const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/) задает параметры заполнения |
-| регион | const SharedPtr\<Region\>\& | Регион для заполнения |
+| brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/), который задает параметры заполнения |
+| region | const SharedPtr\<Region\>\& | Регион для заполнения |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [Brush](../../brush/)
-* Class [Region](../../region/)
 * Class [Graphics](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

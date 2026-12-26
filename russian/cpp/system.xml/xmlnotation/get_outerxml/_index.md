@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNotation::get_OuterXml метод"
 linktitle: "get_OuterXml"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNotation::get_OuterXml метод. Возвращает разметку, представляющую этот узел и всех его потомков в C++."
+description: "System::Xml::XmlNotation::get_OuterXml метод. Возвращает разметку, представляющую этот узел и всех его дочерних элементов в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml/xmlnotation/get_outerxml/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnotation/get_outerxml/
 ## XmlNotation::get_OuterXml method
 
 
-Возвращает разметку, представляющую этот узел и все его дочерние элементы.
+Возвращает разметку, представляющую этот узел и всех его потомков.
 
 ```cpp
 String System::Xml::XmlNotation::get_OuterXml() override

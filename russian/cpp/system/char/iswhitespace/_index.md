@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::IsWhiteSpace"
+title: "System::Char::IsWhiteSpace метод"
 linktitle: "IsWhiteSpace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::IsWhiteSpace. Определяет, классифицируется ли указанный символ как пробельный символ в C++."
+description: "System::Char::IsWhiteSpace метод. Определяет, классифицируется ли указанный символ как пробельный символ в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system/char/iswhitespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/iswhitespace/
 ## Char::IsWhiteSpace(char_t) method
 
 
-Определяет, классифицируется ли указанный символ как пробельный символ.
+Определяет, является ли указанный символ классифицированным как пробельный символ.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(char_t c)
@@ -33,7 +33,7 @@ True, если указанный символ является пробельн
 ## Char::IsWhiteSpace(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как пробельный символ.
+Определяет, является ли символ в указанном индексе в указанном буфере символов классифицированным как пробельный символ.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(const char_t *str, int idx)
@@ -57,7 +57,7 @@ True, если символ по указанному индексу являе�
 ## Char::IsWhiteSpace(const String\&, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе заданной строки как пробельный символ.
+Определяет, является ли символ в указанном индексе в указанной строке классифицированным как пробельный символ.
 
 ```cpp
 static bool System::Char::IsWhiteSpace(const String &str, int index)

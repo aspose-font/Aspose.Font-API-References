@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/cancellationtokensource/createlinkedtokensource/
 ## CancellationTokenSource::CreateLinkedTokenSource method
 
 
-Создает связанный источник токенов, который отменяется, когда любой из предоставленных токенов отменяется.
+Создаёт связанный источник токенов, который отменяется, когда любой из предоставленных токенов отменяется.
 
 ```cpp
 static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSource::CreateLinkedTokenSource(const CancellationToken &token1, const CancellationToken &token2)
@@ -24,7 +24,7 @@ static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSo
 
 ### ReturnValue
 
-Новый источник токенов, который будет отменён, когда любой из входных токенов отменяется.
+Новый источник токенов, который отменится, когда любой из входных токенов отменяется.
 ## Примечания
 
 
@@ -34,8 +34,6 @@ static SharedPtr<CancellationTokenSource> System::Threading::CancellationTokenSo
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CancellationTokenSource](../)
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

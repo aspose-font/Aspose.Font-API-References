@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::IndexOf"
+title: "System::String::IndexOf метод"
 linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::IndexOf. Поиск символа вперёд в подстроке в C++."
+description: "System::String::IndexOf метод. Поиск символа вперёд в подстроке в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/string/indexof/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/indexof/
 ## String::IndexOf(char_t, int, int) const method
 
 
-Поиск символа вперёд в подстроке.
+Прямой поиск символа в подстроке.
 
 ```cpp
 int System::String::IndexOf(char_t c, int startIndex, int count) const
@@ -20,12 +20,12 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | c | char_t | Символ для поиска. |
-| startIndex | int | Индекс, с которого начинать поиск. |
+| startIndex | int | [Index](../../index/) для начала поиска с. |
 | count | int | Количество символов для просмотра. |
 
 ### ReturnValue
 
-Индекс первой позиции символа, начиная с startIndex, или -1, если не найден.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## См. также
 
@@ -35,7 +35,7 @@ int System::String::IndexOf(char_t c, int startIndex, int count) const
 ## String::IndexOf(char_t, int) const method
 
 
-Поиск символа вперёд.
+Прямой поиск символа.
 
 ```cpp
 int System::String::IndexOf(char_t c, int startIndex=0) const
@@ -45,11 +45,11 @@ int System::String::IndexOf(char_t c, int startIndex=0) const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | c | char_t | Символ для поиска. |
-| startIndex | int | Индекс, с которого начинать поиск. |
+| startIndex | int | [Index](../../index/) для начала поиска с. |
 
 ### ReturnValue
 
-Индекс первой позиции символа, начиная с startIndex, или -1, если не найден.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## См. также
 
@@ -69,16 +69,15 @@ int System::String::IndexOf(const String &str, int startIndex, int count) const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
-| count | int | количество символов для просмотра. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
+| count | int | Количество символов для просмотра. |
 
 ### ReturnValue
 
-Индекс первого найденного подстрока или -1, если не найдено. Для пустой строки поиска всегда возвращает startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -95,16 +94,15 @@ int System::String::IndexOf(const String &str, int startIndex, System::StringCom
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
 | comparison_type | System::StringComparison | [Comparison](../../comparison/) режим. |
 
 ### ReturnValue
 
-Индекс первого найденного подстрока или -1, если не найдено. Для пустой строки поиска всегда возвращает startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -122,15 +120,14 @@ int System::String::IndexOf(const String &str, int startIndex=0) const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
 
 ### ReturnValue
 
-Индекс первого найденного подстрока или -1, если не найдено. Для пустой строки поиска всегда возвращает startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -151,11 +148,10 @@ int System::String::IndexOf(const String &str, System::StringComparison comparis
 
 ### ReturnValue
 
-Индекс первого найденного подстрока или -1, если не найдено. Для пустой строки поиска всегда возвращает 0.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns 0.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -172,18 +168,17 @@ int System::String::IndexOf(const String &value, int startIndex, int count, Syst
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Подстрока для поиска. |
-| startIndex | int | Позиция в исходной строке, с которой начинать поиск. |
-| count | int | количество символов для просмотра. |
+| value | const String\& | Подстрока для поиска. |
+| startIndex | int | Позиция в исходной строке, с которой начинается поиск. |
+| count | int | Количество символов для просмотра. |
 | comparisonType | System::StringComparison | [Comparison](../../comparison/) режим. |
 
 ### ReturnValue
 
-Индекс первого найденного подстрока или -1, если не найдено. Для пустой строки поиска всегда возвращает startIndex.
+[Index](../../index/) of first found substring or -1 if not found. For empty lookup string, always returns startIndex.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

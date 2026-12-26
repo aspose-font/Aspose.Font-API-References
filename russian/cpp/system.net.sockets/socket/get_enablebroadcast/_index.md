@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_EnableBroadcast метод"
 linktitle: "get_EnableBroadcast"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_EnableBroadcast метод. Возвращает значение, указывающее, разрешает ли сокет широковещательные пакеты в C++."
+description: "System::Net::Sockets::Socket::get_EnableBroadcast метод. Получает значение, указывающее, разрешает ли сокет широковещательные пакеты в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.net.sockets/socket/get_enablebroadcast/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/get_enablebroadcast/
 ## Socket::get_EnableBroadcast method
 
 
-Получает значение, указывающее, разрешает ли сокет широковещательные пакеты.
+Получает значение, указывающее, разрешает ли socket широковещательные пакеты.
 
 ```cpp
 bool System::Net::Sockets::Socket::get_EnableBroadcast()

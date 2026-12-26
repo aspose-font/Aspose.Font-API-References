@@ -19,11 +19,11 @@ virtual int System::Collections::IListImplValueType<T>::IndexOf(System::SharedPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<System::Object\> | Элемент для поиска. |
+| value | System::SharedPtr\<System::Object\> | Элемент для поиска. |
 
 ### ReturnValue
 
-Индекс первого появления элемента в контейнере или -1, если не найден.
+[Index](../../../system/index/) of first appearance of item in container or -1 if not found.
 
 ## См. также
 

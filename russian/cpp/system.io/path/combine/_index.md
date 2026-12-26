@@ -2,7 +2,7 @@
 title: "System::IO::Path::Combine метод"
 linktitle: "Combine"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::Combine метод. Объединяет указанные сегменты пути в один путь, вставляя символы разделителя каталогов между сегментами при необходимости в C++."
+description: "System::IO::Path::Combine метод. Объединяет указанные сегменты пути в один путь, при необходимости вставляя символы разделителей каталогов между сегментами, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/path/combine/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/path/combine/
 ## Path::Combine(const ArrayPtr\<String\>\&) method
 
 
-Объединяет указанные сегменты пути в один путь, при необходимости вставляя символы разделителя каталогов между сегментами.
+Объединяет указанные сегменты пути в единый путь, при необходимости вставляя символы разделителя каталогов между сегментами.
 
 ```cpp
 static String System::IO::Path::Combine(const ArrayPtr<String> &paths)
@@ -19,7 +19,7 @@ static String System::IO::Path::Combine(const ArrayPtr<String> &paths)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| пути | const ArrayPtr\<String\>\& | Массив, содержащий сегменты пути для объединения |
+| paths | const ArrayPtr\<String\>\& | Массив, содержащий сегменты пути для объединения |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static String System::IO::Path::Combine(const ArrayPtr<String> &paths)
 ## Path::Combine(const String\&, const String\&) method
 
 
-Объединяет два указанных сегмента пути в один путь, при необходимости вставляя символ разделителя каталогов между сегментами.
+Объединяет два указанных сегмента пути в единый путь, при необходимости вставляя символ разделителя каталогов между сегментами.
 
 ```cpp
 static String System::IO::Path::Combine(const String &path1, const String &path2)
@@ -60,7 +60,7 @@ static String System::IO::Path::Combine(const String &path1, const String &path2
 ## Path::Combine(const String\&, const String\&, const String\&) method
 
 
-Объединяет три указанных сегмента пути в один путь, при необходимости вставляя символы разделителя каталогов между сегментами.
+Объединяет три указанных сегмента пути в единый путь, при необходимости вставляя символы разделителя каталогов между сегментами.
 
 ```cpp
 static String System::IO::Path::Combine(const String &path1, const String &path2, const String &path3)
@@ -86,7 +86,7 @@ static String System::IO::Path::Combine(const String &path1, const String &path2
 ## Path::Combine(const String\&, const String\&, const String\&, const String\&) method
 
 
-Объединяет четыре указанных сегмента пути в один путь, при необходимости вставляя символы разделителя каталогов между сегментами.
+Объединяет четыре указанных сегмента пути в единый путь, при необходимости вставляя символы разделителя каталогов между сегментами.
 
 ```cpp
 static String System::IO::Path::Combine(const String &path1, const String &path2, const String &path3, const String &path4)

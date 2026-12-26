@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsWellFormedUriString метод"
+title: "Метод System::Uri::IsWellFormedUriString"
 linktitle: "IsWellFormedUriString"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::IsWellFormedUriString метод. Определяет, является ли указанная строка корректным URI в C++."
+description: "Метод System::Uri::IsWellFormedUriString. Определяет, является ли указанная строка корректным URI в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system/uri/iswellformeduristring/
@@ -19,12 +19,12 @@ static bool System::Uri::IsWellFormedUriString(const String &uriString, UriKind 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uriString | const String\& | URI для проверки |
+| uriString | const String\& | URI для тестирования |
 | uriKind | UriKind | Тип указанного URI |
 
 ### ReturnValue
 
-Истина, если указанный URI корректен, иначе — ложь
+True, если указанный URI корректен, иначе — false
 
 ## См. также
 

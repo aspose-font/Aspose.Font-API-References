@@ -2,7 +2,7 @@
 title: "System::EnumValuesBase::GetNames метод"
 linktitle: "GetNames"
 second_title: "Aspose.Font для C++"
-description: "Метод System::EnumValuesBase::GetNames. Получает массив имён констант в указанном перечислении в C++."
+description: "System::EnumValuesBase::GetNames метод. Получает массив имён констант в указанном перечислении в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/enumvaluesbase/getnames/

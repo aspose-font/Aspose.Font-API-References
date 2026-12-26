@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CookieContainer::IsLocalDomain method"
+title: "System::Net::CookieContainer::IsLocalDomain метод"
 linktitle: "IsLocalDomain"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieContainer::IsLocalDomain method. Проверяет, является ли указанный домен localhost в C++."
+description: "System::Net::CookieContainer::IsLocalDomain метод. Проверяет, является ли указанный домен localhost в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net/cookiecontainer/islocaldomain/
@@ -19,7 +19,7 @@ bool System::Net::CookieContainer::IsLocalDomain(String host)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Домен для проверки. |
+| хост | Строка | Домен для проверки. |
 
 ### ReturnValue
 

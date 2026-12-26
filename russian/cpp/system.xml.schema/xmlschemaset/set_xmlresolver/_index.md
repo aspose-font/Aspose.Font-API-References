@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver метод"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver метод. Устанавливает XmlResolver, используемый для разрешения пространств имён или местоположений, указанных в элементах include и import схемы в C++."
+description: "System::Xml::Schema::XmlSchemaSet::set_XmlResolver метод. Устанавливает XmlResolver, используемый для разрешения пространств имён или местоположений, указанных в элементах include и import схемы на C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml.schema/xmlschemaset/set_xmlresolver/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSet::set_XmlResolver(const SharedPtr<System::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
 
 ## См. также
 

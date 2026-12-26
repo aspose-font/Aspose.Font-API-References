@@ -1,10 +1,10 @@
 ---
-title: "класс System::EnumValues"
+title: "Класс System::EnumValues"
 linktitle: "EnumValues"
 second_title: "Aspose.Font для C++"
-description: "Класс System::EnumValues. Предоставляет метаинформацию о константах перечисления типа enum **E** в C++."
+description: "Класс System::EnumValues. Предоставляет метаинформацию о константах перечисления типа enum E в C++."
 type: docs
-weight: 2300
+weight: 2500
 url: /ru/cpp/system/enumvalues/
 ---
 ## EnumValues class
@@ -33,7 +33,7 @@ template<typename E,class Guard>class EnumValues : public System::EnumValuesBase
 | [GetValueOf](./getvalueof/)(long) const override | Возвращает упакованное значение константы перечисления с указанным значением. |
 | [GetValues](./getvalues/)() const override | Возвращает массив, содержащий все значения перечисления **E**. |
 | static [GetValues](../enumvaluesbase/getvalues/)(const TypeInfo\&) | Возвращает массив, содержащий все значения указанного типа перечисления. |
-| static [Parse](../enumvaluesbase/parse/)(const TypeInfo\&, const String\&, bool) | Возвращает объект, представляющий значение константы перечисления указанного типа перечисления с указанным именем. |
+| static [Parse](../enumvaluesbase/parse/)(const TypeInfo\&, const String\&, bool) | Возвращает объект, представляющий значение константы перечисления указанного типа с указанным именем. |
 | static [ToObject](../enumvaluesbase/toobject/)(const TypeInfo\&, uint64_t) | Преобразует указанное 64‑битное беззнаковое целое значение в член перечисления. |
 | static [ToObject](../enumvaluesbase/toobject/)(const TypeInfo\&, const SharedPtr\<Object\>\&) | Преобразует указанный объект с целочисленным значением в член перечисления. |
 | virtual [~EnumValues](./~enumvalues/)() | Деструктор. |

@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlSchema>>> System::Xml::
 
 ### ReturnValue
 
-Перечислитель для перебора всех схем в текущей коллекции.
+Перечислитель для итерации по всем схемам в текущей коллекции.
 
 ## См. также
 

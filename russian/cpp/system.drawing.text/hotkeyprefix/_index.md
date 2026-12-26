@@ -2,7 +2,7 @@
 title: "System::Drawing::Text::HotkeyPrefix перечисление"
 linktitle: "HotkeyPrefix"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Text::HotkeyPrefix перечисление. Указывает тип отображения горячих клавиш, связанных с текстом, в C++."
+description: "System::Drawing::Text::HotkeyPrefix перечисление. Указывает тип отображения горячих клавиш, относящихся к тексту в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing.text/hotkeyprefix/
@@ -20,7 +20,7 @@ enum class HotkeyPrefix
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Нет префикса горячей клавиши. |
+| None | 0 | Нет префикса горячей клавиши. |
 | Показать | 1 | Префикс горячей клавиши отображается. |
 | Скрыть | 2 |  |
 

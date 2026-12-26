@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Reflection::AssemblyTypeRegistration"
+title: "System::Reflection::AssemblyTypeRegistration class"
 linktitle: "AssemblyTypeRegistration"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Reflection::AssemblyTypeRegistration. Синглтон для регистрации типа в исполняемой сборке в C++."
+description: "System::Reflection::AssemblyTypeRegistration class. Синглтон для регистрации типа в выполняемой сборке в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.reflection/assemblytyperegistration/
@@ -24,7 +24,7 @@ template<typename T>class AssemblyTypeRegistration : public System::Reflection::
 
 | Метод | Описание |
 | --- | --- |
-| [AssemblyTypeRegistration](./assemblytyperegistration/)() | Создаёт синглтон, тем самым регистрируя тип в исполняемой сборке. |
+| [AssemblyTypeRegistration](./assemblytyperegistration/)() | Создаёт синглтон, тем самым регистрируя тип в выполняемой сборке. |
 | [AssemblyTypeRegistration](./assemblytyperegistration/)(const SharedPtr\<Assembly\>\&) | Создаёт синглтон, тем самым регистрируя тип в указанной сборке. |
 
 ## См. также

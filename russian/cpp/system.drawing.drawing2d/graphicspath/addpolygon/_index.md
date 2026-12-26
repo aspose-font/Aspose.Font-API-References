@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPolygon(const ArrayPtr<Point> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<Point\>\& | Массив, содержащий точки, определяющие добавляемый полигон |
+| points | const ArrayPtr\<Point\>\& | Массив, содержащий точки, определяющие добавляемый полигон |
 
 ## См. также
 
@@ -40,7 +40,7 @@ void System::Drawing::Drawing2D::GraphicsPath::AddPolygon(const ArrayPtr<PointF>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<PointF\>\& | Массив, содержащий точки, определяющие добавляемый полигон |
+| points | const ArrayPtr\<PointF\>\& | Массив, содержащий точки, определяющие добавляемый полигон |
 
 ## См. также
 

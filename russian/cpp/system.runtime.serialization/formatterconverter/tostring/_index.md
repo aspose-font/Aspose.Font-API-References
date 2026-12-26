@@ -19,7 +19,7 @@ String System::Runtime::Serialization::FormatterConverter::ToString(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ String System::Runtime::Serialization::FormatterConverter::ToString(System::Shar
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

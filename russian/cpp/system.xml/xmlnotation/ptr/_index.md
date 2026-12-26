@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlnotation/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlNotation::Ptr =  SharedPtr<XmlNotation>
+using System::Xml::XmlNotation::Ptr = SharedPtr<XmlNotation>
 ```
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::PublicKey::get_Key метод"
+title: "Метод System::Security::Cryptography::X509Certificates::PublicKey::get_Key"
 linktitle: "get_Key"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::PublicKey::get_Key метод. Получает RSACryptoServiceProvider или DSACryptoServiceProvider в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::PublicKey::get_Key. Получает объект RSACryptoServiceProvider или DSACryptoServiceProvider в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography.x509certificates/publickey/get_key/

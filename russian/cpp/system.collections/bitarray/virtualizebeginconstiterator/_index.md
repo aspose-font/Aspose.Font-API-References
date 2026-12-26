@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::BitArray::virtualizeBeginConstIterator"
+title: "System::Collections::BitArray::virtualizeBeginConstIterator метод"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::virtualizeBeginConstIterator. Получает реализацию константного итератора begin для текущего контейнера в C++."
+description: "System::Collections::BitArray::virtualizeBeginConstIterator метод. Получает реализацию begin const iterator для текущего контейнера в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.collections/bitarray/virtualizebeginconstiterator/

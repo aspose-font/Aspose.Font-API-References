@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName метод"
 linktitle: "GetName"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName метод. Получает имя субъекта, которому был выдан текущий сертификат в C++."
+description: "System::Security::Cryptography::X509Certificates::X509Certificate::GetName метод. Получает имя субъекта, для которого был выдан текущий сертификат в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getna
 ## X509Certificate::GetName method
 
 
-Получает название субъекта, которому был выдан текущий сертификат.
+Получает имя субъекта, которому был выдан текущий сертификат.
 
 ```cpp
 virtual String System::Security::Cryptography::X509Certificates::X509Certificate::GetName() const

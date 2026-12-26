@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlreader/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlReader::Ptr =  SharedPtr<XmlReader>
+using System::Xml::XmlReader::Ptr = SharedPtr<XmlReader>
 ```
 
 ## См. также

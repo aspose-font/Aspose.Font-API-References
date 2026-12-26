@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_IsCidKeyedFont метод"
+title: "Метод Aspose::Font::Cff::CffFont::get_IsCidKeyedFont"
 linktitle: "get_IsCidKeyedFont"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_IsCidKeyedFont метод. Получает значение, указывающее, что шрифт является cid-keyed в C++."
+description: "Метод Aspose::Font::Cff::CffFont::get_IsCidKeyedFont. Получает значение, указывающее, что шрифт является cid-keyed в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/aspose.font.cff/cfffont/get_iscidkeyedfont/

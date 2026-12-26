@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::RangeItemHeaderValue::get_From метод"
 linktitle: "get_From"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RangeItemHeaderValue::get_From метод. Информация RTTI на C++."
+description: "System::Net::Http::Headers::RangeItemHeaderValue::get_From метод. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/rangeitemheadervalue/get_from/
@@ -23,7 +23,7 @@ Nullable<int64_t> System::Net::Http::Headers::RangeItemHeaderValue::get_From()
 ## Примечания
 
 
-Возвращает позицию, с которой должно начинаться отправление данных.
+Возвращает позицию, с которой должно начаться отправление данных.
 ## См. также
 
 * Class [Nullable](../../../system/nullable/)

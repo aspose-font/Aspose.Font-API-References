@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::operator!= method"
+title: "Aspose::Font::Glyphs::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::operator!= method. Возвращает true, если два идентификатора глифов не равны в C++."
+description: "Aspose::Font::Glyphs::operator!= метод. Возвращает true, если два идентификатора глифа не равны в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/aspose.font.glyphs/operator!=/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.glyphs/operator!=/
 ## Aspose::Font::Glyphs::operator!=(const System::SharedPtr\<GlyphId\>\&, const System::SharedPtr\<System::Object\>\&) method
 
 
-Возвращает true, если два идентификатора глифов не равны.
+Возвращает true, если два идентификатора глифа не равны.
 
 ```cpp
 bool Aspose::Font::Glyphs::operator!=(const System::SharedPtr<GlyphId> &obj1, const System::SharedPtr<System::Object> &obj2)

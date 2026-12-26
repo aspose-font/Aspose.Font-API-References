@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Decimal::Floor"
-linktitle: "Округление вниз"
+title: "System::Decimal::Floor метод"
+linktitle: "Floor"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Decimal::Floor. Возвращает наибольшее целое значение, которое меньше или равно указанному значению в C++."
+description: "System::Decimal::Floor метод. Возвращает наибольшее целое значение, которое меньше или равно указанному значению в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system/decimal/floor/
@@ -27,7 +27,6 @@ static Decimal System::Decimal::Floor(const Decimal &d)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

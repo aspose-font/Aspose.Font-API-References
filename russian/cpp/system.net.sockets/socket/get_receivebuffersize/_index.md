@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::Socket::get_ReceiveBufferSize метод"
 linktitle: "get_ReceiveBufferSize"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_ReceiveBufferSize метод. Получает размер буфера приема в C++."
+description: "System::Net::Sockets::Socket::get_ReceiveBufferSize метод. Получает размер буфера приёма в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.net.sockets/socket/get_receivebuffersize/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::get_ReceiveBufferSize()
 
 ### ReturnValue
 
-Размер буфера приема.
+Размер буфера приёма.
 
 ## См. также
 

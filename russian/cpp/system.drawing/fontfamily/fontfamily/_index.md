@@ -2,7 +2,7 @@
 title: "System::Drawing::FontFamily::FontFamily конструктор"
 linktitle: "FontFamily"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::FontFamily конструктор. Создаёт новый экземпляр класса FontFamily, представляющего семейство шрифтов с указанным именем, в C++."
+description: "System::Drawing::FontFamily::FontFamily конструктор. Создаёт новый экземпляр класса FontFamily, который представляет семейство шрифтов с указанным именем в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/fontfamily/fontfamily/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/fontfamily/fontfamily/
 ## FontFamily::FontFamily(const String\&) constructor
 
 
-Создаёт новый экземпляр класса [FontFamily](../), представляющего семейство шрифтов с указанным именем.
+Создаёт новый экземпляр класса [FontFamily](../), который представляет семейство шрифтов с указанным именем.
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(const String &name)
@@ -19,7 +19,7 @@ System::Drawing::FontFamily::FontFamily(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя семейства шрифтов |
+| name | const String\& | Имя семейства шрифтов |
 
 ## См. также
 
@@ -30,7 +30,7 @@ System::Drawing::FontFamily::FontFamily(const String &name)
 ## FontFamily::FontFamily(const String\&, const SharedPtr\<Text::FontCollection\>\&) constructor
 
 
-Создаёт новый экземпляр [FontFamily](../) в указанной FontCollection с заданным именем.
+Создает новый экземпляр [FontFamily](../) в указанной FontCollection с указанным именем.
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text::FontCollection> &font_collection)
@@ -39,7 +39,7 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя семейства шрифтов |
+| name | const String\& | Имя семейства шрифтов |
 | font_collection | const SharedPtr\<Text::FontCollection\>\& | Коллекция FontCollection, содержащая этот экземпляр. |
 
 ## См. также
@@ -53,7 +53,7 @@ System::Drawing::FontFamily::FontFamily(const String &name, const SharedPtr<Text
 ## FontFamily::FontFamily(Text::GenericFontFamilies) constructor
 
 
-Создаёт новый экземпляр [FontFamily](../) из указанного общего семейства шрифтов.
+Создает новый экземпляр [FontFamily](../) из указанного общего семейства шрифтов.
 
 ```cpp
 System::Drawing::FontFamily::FontFamily(Text::GenericFontFamilies generic_family)

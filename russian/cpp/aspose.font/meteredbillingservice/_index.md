@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MeteredBillingService class"
+title: "Aspose::Font::MeteredBillingService класс"
 linktitle: "MeteredBillingService"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MeteredBillingService class. Этот внутренний класс используется для обработки состояния метеринга клиента в C++."
+description: "Aspose::Font::MeteredBillingService класс. Этот внутренний класс используется для обработки состояния измерения клиента в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/aspose.font/meteredbillingservice/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/meteredbillingservice/
 ## MeteredBillingService class
 
 
-Этот внутренний класс используется для обработки состояния измерения клиента.
+Этот внутренний класс используется для обработки состояния учёта клиента.
 
 ```cpp
 class MeteredBillingService : public System::Object
@@ -25,10 +25,10 @@ class MeteredBillingService : public System::Object
 | static [get_Instance](./get_instance/)() |  |
 | [GetCustomerCredit](./getcustomercredit/)() |  |
 | [GetCustomerData](./getcustomerdata/)() |  |
-| static [GetMeteredState](./getmeteredstate/)() | Получает состояние метеринга. |
+| static [GetMeteredState](./getmeteredstate/)() | Получает состояние измерения. |
 | [MeteredBillingService](./meteredbillingservice/)() |  |
 | static [ResetMeteredKey](./resetmeteredkey/)() |  |
-| [Setkey](./setkey/)(System::String, System::String) | Устанавливает публичный и приватный ключ подписки. |
+| [Setkey](./setkey/)(const System::String\&, const System::String\&) | Устанавливает публичный и приватный ключ подписки. |
 | [UploadCustomerData](./uploadcustomerdata/)() | Загружает данные о потреблении клиента. |
 ## Поля
 

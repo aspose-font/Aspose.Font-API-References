@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::operator!= метод"
+title: "Метод System::DateTime::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::operator!= метод. Определяет, представляют ли текущий объект и указанный объект DateTime разные значения даты и времени в C++."
+description: "Метод System::DateTime::operator!=. Определяет, представляют ли текущий объект и указанный объект DateTime разные значения даты и времени в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system/datetime/operator!=/
@@ -19,15 +19,14 @@ bool System::DateTime::operator!=(DateTime other) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | DateTime | Объект [DateTime](../) для сравнения с текущим объектом |
+| other | DateTime | [DateTime](../) объект для сравнения с текущим объектом |
 
 ### ReturnValue
 
-Истина, если текущий объект и указанный объект представляют разные значения даты и времени, иначе — ложь
+True, если текущий объект и указанный объект представляют разные значения даты и времени, иначе — false
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

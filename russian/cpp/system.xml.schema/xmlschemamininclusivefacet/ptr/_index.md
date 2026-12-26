@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr typedef. Псевдоним для умного указателя на экземпляр этого класса в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemamininclusivefacet/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemamininclusivefacet/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr =  SharedPtr<XmlSchemaMinInclusiveFacet>
+using System::Xml::Schema::XmlSchemaMinInclusiveFacet::Ptr = SharedPtr<XmlSchemaMinInclusiveFacet>
 ```
 
 ## См. также

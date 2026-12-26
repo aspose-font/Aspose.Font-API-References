@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::TextInfo::get_IsReadOnly метод"
+title: "Метод System::Globalization::TextInfo::get_IsReadOnly"
 linktitle: "get_IsReadOnly"
 second_title: "Aspose.Font для C++"
 description: "System::Globalization::TextInfo::get_IsReadOnly метод. Проверяет, является ли формат только для чтения в C++."

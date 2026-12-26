@@ -1,10 +1,10 @@
 ---
-title: "System::String::Join метод"
+title: "Метод System::String::Join"
 linktitle: "Join"
 second_title: "Aspose.Font для C++"
-description: "System::String::Join метод. Объединяет массив, используя строку в качестве разделителя в C++."
+description: "Метод System::String::Join. Объединяет массив, используя строку в качестве разделителя в C++."
 type: docs
-weight: 7300
+weight: 7400
 url: /ru/cpp/system/string/join/
 ---
 ## String::Join(const String\&, const ArrayPtr\<SharedPtr\<Object\>\>\&) method
@@ -28,10 +28,8 @@ static String System::String::Join(const String &separator, const ArrayPtr<Share
 
 ## См. также
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Object](../../object/)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -58,7 +56,6 @@ static String System::String::Join(const String &separator, const ArrayPtr<Strin
 
 ## См. также
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -76,7 +73,7 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | separator | const String\& | [String](../) для вставки между элементами массива при их объединении. |
-| части | const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\& | - объект перечисления частей |
+| части | const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\& | - перечисляемый объект parts |
 
 ### ReturnValue
 
@@ -84,7 +81,6 @@ static String System::String::Join(const String &separator, const SharedPtr<Syst
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IEnumerable](../../../system.collections.generic/ienumerable/)
 * Class [String](../)
@@ -113,7 +109,6 @@ static String System::String::Join(const String &separator, const System::Detail
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

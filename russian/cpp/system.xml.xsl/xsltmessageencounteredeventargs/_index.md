@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xsl/xsltmessageencounteredeventargs/
 ## XsltMessageEncounteredEventArgs class
 
 
-Предоставляет данные для события **XsltArgumentList::XsltMessageEncountered**.
+Предоставляет данные для события [XsltArgumentList::XsltMessageEncountered](../xsltargumentlist/xsltmessageencountered/).
 
 ```cpp
 class XsltMessageEncounteredEventArgs : public System::EventArgs
@@ -25,10 +25,10 @@ class XsltMessageEncounteredEventArgs : public System::EventArgs
 
 | Поле | Описание |
 | --- | --- |
-| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий «пустой» [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
+| static [Empty](../../system/eventargs/empty/) | Статический член, представляющий "пустой" [EventArgs](../../system/eventargs/) shared pointer (null-pointer). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

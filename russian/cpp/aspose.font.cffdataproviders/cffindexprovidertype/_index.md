@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/cffindexprovidertype/
 ## CffIndexProviderType enum
 
 
-Указывает структуры INDEX, поддерживаемые семейством интерфейсов поставщика индекса.
+Указывает структуры INDEX, поддерживаемые семейством интерфейсов поставщика индексов.
 
 ```cpp
 enum class CffIndexProviderType
@@ -20,7 +20,7 @@ enum class CffIndexProviderType
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| NameIndex | 0 | Имя INDEX. |
+| NameIndex | 0 | Name INDEX. |
 | StringIndex | 1 | String INDEX. |
 
 ## См. также

@@ -2,15 +2,15 @@
 title: "Метод System::ObjectExt::UnknownToObject"
 linktitle: "UnknownToObject"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::UnknownToObject. Преобразует объект неизвестного типа в Object, обрабатывая как типы умных указателей, так и типы значений в C++."
+description: "Метод System::ObjectExt::UnknownToObject. Преобразует неизвестный тип в Object, обрабатывая как тип умного указателя, так и тип значения в C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ru/cpp/system/objectext/unknowntoobject/
 ---
 ## ObjectExt::UnknownToObject(const T\&) method
 
 
-Преобразует объект неизвестного типа в [Object](../../object/), обрабатывая как типы умных указателей, так и типы значений.
+Преобразует неизвестный тип в [Object](../../object/), обрабатывая как тип умного указателя, так и тип значения.
 
 ```cpp
 template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(const T &obj)
@@ -39,7 +39,7 @@ template<typename T> static std::enable_if<!IsSmartPtr<T>::value, System::SmartP
 ## ObjectExt::UnknownToObject(T) method
 
 
-Преобразует объект неизвестного типа в [Object](../../object/), обрабатывая как типы умных указателей, так и типы значений.
+Преобразует неизвестный тип в [Object](../../object/), обрабатывая как тип умного указателя, так и тип значения.
 
 ```cpp
 template<typename T> static std::enable_if<IsSmartPtr<T>::value, System::SmartPtr<Object>>::type System::ObjectExt::UnknownToObject(T obj)

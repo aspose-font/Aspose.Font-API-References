@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/sorteddictionaryptr/sorteddictionaryptr/
 ## SortedDictionaryPtr::SortedDictionaryPtr() constructor
 
 
-Создаёт нулевой указатель.
+Создает нулевой указатель.
 
 ```cpp
 System::Collections::Generic::SortedDictionaryPtr<T, V>::SortedDictionaryPtr()
@@ -33,7 +33,7 @@ System::Collections::Generic::SortedDictionaryPtr<T, V>::SortedDictionaryPtr(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<SortedDictionary\<T, V\>\>\& | Тип [Dictionary](../../dictionary/) для указания. |
+| obj | const SharedPtr\<SortedDictionary\<T, V\>\>\& | [Dictionary](../../dictionary/) для указания на. |
 
 ## См. также
 

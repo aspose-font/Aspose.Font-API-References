@@ -10,7 +10,7 @@ url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/type/
 ## MulticastDelegate< ReturnType(ArgumentTypes...)>::Type method
 
 
-Возвращает ссылку на объект [TypeInfo](../../typeinfo/), представляющий информацию о типе класса MulticastDelegate.
+Возвращает ссылку на объект [TypeInfo](../../typeinfo/) , представляющий информацию о типе класса MulticastDelegate.
 
 ```cpp
 static const TypeInfo & System::MulticastDelegate<ReturnType(ArgumentTypes...)>::Type()

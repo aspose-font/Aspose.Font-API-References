@@ -1,8 +1,8 @@
 ---
-title: "System::Net::ServicePointManager::set_MaxServicePointIdleTime метод"
+title: "Метод System::Net::ServicePointManager::set_MaxServicePointIdleTime"
 linktitle: "set_MaxServicePointIdleTime"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePointManager::set_MaxServicePointIdleTime метод. Устанавливает максимальное время простоя экземпляров класса ServicePoint в C++."
+description: "Метод System::Net::ServicePointManager::set_MaxServicePointIdleTime. Устанавливает максимальное время простоя экземпляров класса ServicePoint в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/set_maxservicepointidletime/
 ## ServicePointManager::set_MaxServicePointIdleTime method
 
 
-Устанавливает максимальное время простоя экземпляров ServicePoint-class.
+Устанавливает максимальное время простоя экземпляров **ServicePoint-class**.
 
 ```cpp
 static void System::Net::ServicePointManager::set_MaxServicePointIdleTime(int32_t value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_MaxServicePointIdleTime(int32_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для установки. |
+| value | int32_t | Значение для установки. |
 
 ## См. также
 

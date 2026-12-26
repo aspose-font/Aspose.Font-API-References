@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxpoints/
 ## TtfMaxpTable::get_MaxPoints method
 
 
-Получает количество точек uint16 maxPoints в несоставном глифе.
+Получает uint16 maxPoints точек в несоставном глифе.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxPoints() const

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::ReadSubtree"
+title: "System::Xml::XmlReader::ReadSubtree метод"
 linktitle: "ReadSubtree"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::ReadSubtree. Возвращает новый экземпляр XmlReader, который можно использовать для чтения текущего узла и всех его потомков в C++."
+description: "System::Xml::XmlReader::ReadSubtree метод. Возвращает новый экземпляр XmlReader, который можно использовать для чтения текущего узла и всех его потомков в C++."
 type: docs
 weight: 7000
 url: /ru/cpp/system.xml/xmlreader/readsubtree/
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlReader> System::Xml::XmlReader::ReadSubtree()
 
 ### ReturnValue
 
-Новый экземпляр XML‑читателя, установленный в состояние [ReadState::Initial](../../readstate/). Вызов метода [XmlReader::Read](../read/) позиционирует новый читатель на узле, который был текущим до вызова метода [XmlReader::ReadSubtree](./).
+Новый экземпляр XML‑чтения, установленный в состояние [ReadState::Initial](../../readstate/). Вызов метода [XmlReader::Read](../read/) позиционирует новый читатель на узле, который был текущим до вызова метода [XmlReader::ReadSubtree](./).
 
 ## См. также
 

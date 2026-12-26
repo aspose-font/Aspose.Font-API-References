@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writesurrogatecharentity/
 ## XmlWriter::WriteSurrogateCharEntity method
 
 
-При переопределении в производном классе, генерирует и записывает сущность суррогатного символа для пары суррогатных символов.
+При переопределении в производном классе генерирует и записывает сущность суррогатного символа для пары суррогатных символов.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteSurrogateCharEntity(char16_t lowChar, char16_t highChar)=0
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteSurrogateCharEntity(char16_t lowChar, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| lowChar | char16_t | Нижний суррогат. Должно быть значение от 0xDC00 до 0xDFFF. |
-| highChar | char16_t | Верхний суррогат. Должно быть значение от 0xD800 до 0xDBFF. |
+| lowChar | char16_t | Нижний суррогат. Должен быть значением в диапазоне от 0xDC00 до 0xDFFF. |
+| highChar | char16_t | Верхний суррогат. Должен быть значением в диапазоне от 0xD800 до 0xDBFF. |
 
 ## См. также
 

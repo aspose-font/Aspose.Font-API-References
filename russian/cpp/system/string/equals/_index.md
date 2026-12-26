@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::Equals"
+title: "System::String::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::Equals. Сравнение строк на равенство. Использует режим сравнения System::StringComparison::Ordinal в C++."
+description: "System::String::Equals метод. Сравнение строк на равенство. Использует режим сравнения System::StringComparison::Ordinal в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/string/equals/
@@ -28,7 +28,6 @@ true, если строки совпадают, иначе false.
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Equals(const String\&, System::StringComparison) const method
@@ -44,15 +43,14 @@ bool System::String::Equals(const String &str, System::StringComparison comparis
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | [String](../) для сравнения с текущей. |
-| comparison_type | System::StringComparison | Режим [Comparison](../../comparison/) (см. [System::StringComparison](../../stringcomparison/) для деталей). |
+| comparison_type | System::StringComparison | [Comparison](../../comparison/) режим (см. [System::StringComparison](../../stringcomparison/) для подробностей). |
 
 ### ReturnValue
 
-true, если строки совпадают при выбранном типе сравнения, иначе false.
+true, если строки совпадают при использовании выбранного типа сравнения, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -60,7 +58,7 @@ true, если строки совпадают при выбранном тип�
 ## String::Equals(const String\&, const String\&) method
 
 
-Equal сравнивает две строки, используя режим сравнения Ordial.
+Сравнивает две строки на равенство, используя режим сравнения Ordial.
 
 ```cpp
 static bool System::String::Equals(const String &strA, const String &strB)
@@ -79,13 +77,12 @@ true, если строки совпадают, иначе false.
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Equals(const String\&, const String\&, System::StringComparison) method
 
 
-Equal сравнивает две строки.
+Сравнивает две строки на равенство.
 
 ```cpp
 static bool System::String::Equals(const String &strA, const String &strB, System::StringComparison comparison_type)
@@ -104,7 +101,6 @@ true, если строки совпадают, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

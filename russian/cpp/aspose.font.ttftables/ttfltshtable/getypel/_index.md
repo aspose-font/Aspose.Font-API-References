@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfLtshTable::GetYPel method"
+title: "Aspose::Font::TtfTables::TtfLtshTable::GetYPel метод"
 linktitle: "GetYPel"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfLtshTable::GetYPel method. Возвращает вертикальную высоту pel для глифа/ноль, если номер глифа некорректен, в C++."
+description: "Aspose::Font::TtfTables::TtfLtshTable::GetYPel метод. Возвращает вертикальную высоту pel для глифа/ноль, если номер глифа некорректен, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttftables/ttfltshtable/getypel/

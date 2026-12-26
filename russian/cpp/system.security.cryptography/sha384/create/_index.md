@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::SHA384::Create"
+title: "System::Security::Cryptography::SHA384::Create method"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::SHA384::Create. Создает экземпляр алгоритма хеширования в C++."
+description: "System::Security::Cryptography::SHA384::Create method. Создает экземпляр алгоритма хеширования в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/sha384/create/
@@ -25,7 +25,6 @@ static SharedPtr<SHA384> System::Security::Cryptography::SHA384::Create()
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [SHA384](../)
-* Class [SHA384](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SHA384::Create(const String\&) method
@@ -40,7 +39,7 @@ static SharedPtr<SHA384> System::Security::Cryptography::SHA384::Create(const St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| algName | const String\& | Должно быть \"System.Security.Cryptography.SHA384\". |
+| algName | const String\& | Must be "System.Security.Cryptography.SHA384". |
 
 ### ReturnValue
 
@@ -49,7 +48,6 @@ static SharedPtr<SHA384> System::Security::Cryptography::SHA384::Create(const St
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA384](../)
 * Class [String](../../../system/string/)
 * Class [SHA384](../)
 * Namespace [System::Security::Cryptography](../../)

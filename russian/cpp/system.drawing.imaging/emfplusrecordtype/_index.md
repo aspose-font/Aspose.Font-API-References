@@ -2,7 +2,7 @@
 title: "Перечисление System::Drawing::Imaging::EmfPlusRecordType"
 linktitle: "EmfPlusRecordType"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Drawing::Imaging::EmfPlusRecordType. Представляет методы, которые могут использоваться с метафайлом для чтения и записи графических команд в C++."
+description: "Перечисление System::Drawing::Imaging::EmfPlusRecordType. Представляет методы, которые можно использовать с метафайлом для чтения и записи графических команд в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing.imaging/emfplusrecordtype/
@@ -63,39 +63,39 @@ enum class EmfPlusRecordType
 | EmfDeleteObject | 40 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | EmfAngleArc | 41 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | EmfEllipse | 42 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfRectangle | 43 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfRoundRect | 44 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfRoundArc | 45 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfChord | 46 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfPie | 47 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfSelectPalette | 48 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfCreatePalette | 49 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfSetPaletteEntries | 50 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfResizePalette | 51 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfRealizePalette | 52 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfExtFloodFill | 53 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfLineTo | 54 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfArcTo | 55 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfPolyDraw | 56 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfSetArcDirection | 57 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfSetMiterLimit | 58 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfBeginPath | 59 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfEndPath | 60 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfCloseFigure | 61 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfЗаполнитьПуть | 62 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfОбвестиИЗаполнитьПуть | 63 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfОбвестиПуть | 64 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfУплощитьПуть | 65 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfРасширитьПуть | 66 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfВыбратьКлипПуть | 67 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfПрерватьПуть | 68 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfПрямоугольник | 43 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfЗакруглённыйПрямоугольник | 44 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfЗакруглённаяДуга | 45 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfХорда | 46 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfСектор | 47 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfВыборПалитры | 48 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfСозданиеПалитры | 49 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfУстановкаЭлементовПалитры | 50 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfИзменениеРазмеровПалитры | 51 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfРеализацияПалитры | 52 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfРасширенноеЗаливание | 53 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfЛинияК | 54 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfДугаК | 55 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfМногоугольноеРисование | 56 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfУстановкаНаправленияДуги | 57 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfУстановкаОграниченияСреза | 58 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfНачалоКонтурa | 59 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfКонецКонтурa | 60 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfЗакрытьФигуру | 61 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfЗаполнениеКонтурa | 62 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfОбводкаИЗаполнениеКонтурa | 63 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfОбводкаКонтурa | 64 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfВыравниваниеКонтурa | 65 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfШирокийКонтур | 66 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfВыборКлипКонтурa | 67 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfAbortPath | 68 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | EmfReserved069 | 69 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfGdiКомментарий | 70 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfЗаполнитьРегион | 71 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfРамкаРегион | 72 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfИнвертироватьРегион | 73 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfРисоватьРегион | 74 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| EmfExtВыбратьКлипРегион | 75 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfGdiComment | 70 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfFillRgn | 71 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfFrameRgn | 72 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfInvertRgn | 73 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfPaintRgn | 74 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
+| EmfExtSelectClipRgn | 75 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | EmfBitBlt | 76 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | EmfStretchBlt | 77 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | EmfMaskBlt | 78 | Обратитесь к "Enhanced-Format Metafiles" в разделе GDI библиотеки MSDN. |
@@ -148,28 +148,28 @@ enum class EmfPlusRecordType
 | Invalid | 16384 | Недопустимые данные. |
 | Заголовок | 16385 | Идентифицирует запись, которая является заголовком EMF+. |
 | Мин | 16385 | Минимальное значение для этого перечисления. |
-| EndOfFile | 16386 | Идентифицирует запись, которая отмечает последнюю запись EMF+ в метафайле. |
-| Comment | 16387 | Смотрите System::Drawing::Graphics::AddMetafileComment(System::Byte[]). |
-| GetDC | 16388 | Смотрите [System::Drawing::Graphics::GetHdc](../../system.drawing/graphics/gethdc/). |
+| EndOfFile | 16386 | Идентифицирует запись, отмечающую последнюю запись EMF+ в метафайле. |
+| Comment | 16387 | См. System::Drawing::Graphics::AddMetafileComment(System::Byte[]). |
+| GetDC | 16388 | См. [System::Drawing::Graphics::GetHdc](../../system.drawing/graphics/gethdc/). |
 | MultiFormatStart | 16389 | Отмечает начало секции с несколькими форматами. |
 | MultiFormatSection | 16390 | Отмечает секцию с несколькими форматами. |
-| MultiFormatEnd | 16391 | Отмечает конец секции с несколькими форматами. |
+| MultiFormatEnd | 16391 | Отмечает конец раздела с несколькими форматами. |
 | Object | 16392 | Отмечает объект. |
-| Clear | 16393 | Смотрите [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
-| FillRects | 16394 | Смотрите перегрузку System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/) методов. |
-| DrawRects | 16395 | Смотрите перегрузку System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/) методов. |
-| FillPolygon | 16396 | Смотрите перегрузку System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/) методов. |
-| DrawLines | 16397 | Смотрите перегрузку System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/) методов. |
-| FillEllipse | 16398 | Смотрите перегрузку System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/) методов. |
-| DrawEllipse | 16399 | Смотрите перегрузку System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/) методов. |
-| FillPie | 16400 | Смотрите перегрузку System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/) методов. |
-| DrawPie | 16401 | Смотрите перегрузку System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/) методов. |
-| DrawArc | 16402 | Смотрите перегрузку System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/) методов. |
-| FillRegion | 16403 | Смотрите System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
-| FillPath | 16404 | Смотрите System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
-| DrawPath | 16405 | См. System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
-| FillClosedCurve | 16406 | См. перегрузку:System::[Drawing::Graphics::FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/) методы. |
-| DrawClosedCurve | 16407 | См. перегрузку:System::[Drawing::Graphics::DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/) методы. |
+| Clear | 16393 | Обратитесь к [System::Drawing::Graphics::Clear(System::Drawing::Color)](../../system.drawing/graphics/clear/). |
+| FillRects | 16394 | Обратитесь к перегрузке:System::[Drawing::Graphics::FillRectangles](../../system.drawing/graphics/fillrectangles/) методов. |
+| DrawRects | 16395 | Обратитесь к перегрузке:System::[Drawing::Graphics::DrawRectangles](../../system.drawing/graphics/drawrectangles/) методов. |
+| FillPolygon | 16396 | Обратитесь к перегрузке:System::[Drawing::Graphics::FillPolygon](../../system.drawing/graphics/fillpolygon/) методов. |
+| DrawLines | 16397 | Обратитесь к перегрузке:System::[Drawing::Graphics::DrawLines](../../system.drawing/graphics/drawlines/) методов. |
+| FillEllipse | 16398 | Обратитесь к перегрузке:System::[Drawing::Graphics::FillEllipse](../../system.drawing/graphics/fillellipse/) методов. |
+| DrawEllipse | 16399 | Обратитесь к перегрузке:System::[Drawing::Graphics::DrawEllipse](../../system.drawing/graphics/drawellipse/) методов. |
+| FillPie | 16400 | Обратитесь к перегрузке:System::[Drawing::Graphics::FillPie](../../system.drawing/graphics/fillpie/) методов. |
+| DrawPie | 16401 | Обратитесь к перегрузке:System::[Drawing::Graphics::DrawPie](../../system.drawing/graphics/drawpie/) методов. |
+| DrawArc | 16402 | Обратитесь к перегрузке:System::[Drawing::Graphics::DrawArc](../../system.drawing/graphics/drawarc/) методов. |
+| FillRegion | 16403 | Обратитесь к System::Drawing::Graphics::FillRegion(System::Drawing::Brush,System::Drawing::Region). |
+| FillPath | 16404 | Обратитесь к System::Drawing::Graphics::FillPath(System::Drawing::Brush,System::Drawing::Drawing2D::GraphicsPath). |
+| DrawPath | 16405 | Обратитесь к System::Drawing::Graphics::DrawPath(System::Drawing::Pen,System::Drawing::Drawing2D::GraphicsPath). |
+| FillClosedCurve | 16406 | Обратитесь к перегрузке:System::[Drawing::Graphics::FillClosedCurve](../../system.drawing/graphics/fillclosedcurve/) методов. |
+| DrawClosedCurve | 16407 | Обратитесь к перегрузке:System::[Drawing::Graphics::DrawClosedCurve](../../system.drawing/graphics/drawclosedcurve/) методов. |
 | DrawCurve | 16408 | См. перегрузку:System::[Drawing::Graphics::DrawCurve](../../system.drawing/graphics/drawcurve/) методы. |
 | DrawBeziers | 16409 | См. перегрузку:System::[Drawing::Graphics::DrawBeziers](../../system.drawing/graphics/drawbeziers/) методы. |
 | DrawImage | 16410 | См. перегрузку:System::[Drawing::Graphics::DrawImage](../../system.drawing/graphics/drawimage/) методы. |
@@ -182,27 +182,27 @@ enum class EmfPlusRecordType
 | SetInterpolationMode | 16417 | См. System::Drawing::Graphics::InterpolationMode. |
 | SetPixelOffsetMode | 16418 | См. System::Drawing::Graphics::PixelOffsetMode. |
 | SetCompositingMode | 16419 | См. System::Drawing::Graphics::CompositingMode. |
-| SetCompositingQuality | 16420 | См. System::Drawing::Graphics::CompositingQuality. |
-| Save | 16421 | См. [System::Drawing::Graphics::Save](../../system.drawing/graphics/save/). |
-| Restore | 16422 | См. System::Drawing::Graphics::Restore(System::Drawing::Drawing2D::GraphicsState). |
-| BeginContainer | 16423 | См. [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) методы. |
-| BeginContainerNoParams | 16424 | См. [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) методы. |
-| EndContainer | 16425 | См. System::Drawing::Graphics::EndContainer(System::Drawing::Drawing2D::GraphicsContainer). |
-| SetWorldTransform | 16426 | См. Overload:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) методы. |
-| ResetWorldTransform | 16427 | См. [System::Drawing::Graphics::ResetTransform](../../system.drawing/graphics/resettransform/). |
-| MultiplyWorldTransform | 16428 | См. Overload:System::[Drawing::Graphics::MultiplyTransform](../../system.drawing/graphics/multiplytransform/) методы. |
-| TranslateWorldTransform | 16429 | См. Overload:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) методы. |
-| ScaleWorldTransform | 16430 | См. Overload:System::[Drawing::Graphics::ScaleTransform](../../system.drawing/graphics/scaletransform/) методы. |
-| RotateWorldTransform | 16431 | См. Overload:System::[Drawing::Graphics::RotateTransform](../../system.drawing/graphics/rotatetransform/) методы. |
-| SetPageTransform | 16432 | См. Overload:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) методы. |
-| ResetClip | 16433 | См. [System::Drawing::Graphics::ResetClip](../../system.drawing/graphics/resetclip/). |
-| SetClipRect | 16434 | См. Overload:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) методы. |
-| SetClipPath | 16435 | См. Overload:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) методы. |
-| SetClipRegion | 16436 | См. Overload:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) методы. |
-| OffsetClip | 16437 | См. Overload:System::[Drawing::Graphics::TranslateClip](../../system.drawing/graphics/translateclip/) методы. |
+| SetCompositingQuality | 16420 | Обратитесь к System::Drawing::Graphics::CompositingQuality. |
+| Save | 16421 | Обратитесь к [System::Drawing::Graphics::Save](../../system.drawing/graphics/save/). |
+| Restore | 16422 | Обратитесь к System::Drawing::Graphics::Restore(System::Drawing::Drawing2D::GraphicsState). |
+| BeginContainer | 16423 | Обратитесь к [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) методам. |
+| BeginContainerNoParams | 16424 | Обратитесь к [System::Drawing::Graphics::BeginContainer](../../system.drawing/graphics/begincontainer/) методам. |
+| EndContainer | 16425 | Обратитесь к System::Drawing::Graphics::EndContainer(System::Drawing::Drawing2D::GraphicsContainer). |
+| SetWorldTransform | 16426 | Обратитесь к перегрузке:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) методам. |
+| ResetWorldTransform | 16427 | Обратитесь к [System::Drawing::Graphics::ResetTransform](../../system.drawing/graphics/resettransform/). |
+| MultiplyWorldTransform | 16428 | Обратитесь к перегрузке:System::[Drawing::Graphics::MultiplyTransform](../../system.drawing/graphics/multiplytransform/) методам. |
+| TranslateWorldTransform | 16429 | Обратитесь к перегрузке:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) методам. |
+| ScaleWorldTransform | 16430 | Обратитесь к перегрузке:System::[Drawing::Graphics::ScaleTransform](../../system.drawing/graphics/scaletransform/) методам. |
+| RotateWorldTransform | 16431 | Обратитесь к перегрузке:System::[Drawing::Graphics::RotateTransform](../../system.drawing/graphics/rotatetransform/) методам. |
+| SetPageTransform | 16432 | Обратитесь к перегрузке:System::[Drawing::Graphics::TransformPoints](../../system.drawing/graphics/transformpoints/) методам. |
+| ResetClip | 16433 | Обратитесь к [System::Drawing::Graphics::ResetClip](../../system.drawing/graphics/resetclip/). |
+| SetClipRect | 16434 | Обратитесь к перегрузке:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) методам. |
+| SetClipPath | 16435 | Обратитесь к перегрузке:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) методам. |
+| SetClipRegion | 16436 | Обратитесь к перегрузке:System::[Drawing::Graphics::SetClip](../../system.drawing/graphics/setclip/) методам. |
+| OffsetClip | 16437 | Обратитесь к перегрузке:System::[Drawing::Graphics::TranslateClip](../../system.drawing/graphics/translateclip/) методам. |
 | DrawDriverString | 16438 | Указывает строку символов, местоположение и информацию о форматировании. |
 | Max | 16438 | Максимальное значение для этого перечисления. |
-| Всего | 16439 | Используется внутренне. |
+| Всего | 16439 | Используется внутри. |
 | WmfRecordBase | 65536 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | WmfSaveDC | 65566 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | WmfRealizePalette | 65589 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
@@ -221,7 +221,7 @@ enum class EmfPlusRecordType
 | WmfSelectClipRegion | 65836 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | WmfSelectObject | 65837 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | WmfSetTextAlign | 65838 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
-| WmfResizePalette | 65849 | Увеличивает или уменьшает размер логической палитры в зависимости от указанного значения. |
+| WmfResizePalette | 65849 | Увеличивает или уменьшает размер логической палитры в соответствии с указанным значением. |
 | WmfDibCreatePatternBrush | 65858 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | WmfSetLayout | 65865 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |
 | WmfDeleteObject | 66032 | Смотрите "Windows-Format Metafiles" в разделе GDI библиотеки MSDN. |

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::TextReader::Read"
+title: "System::IO::TextReader::Read метод"
 linktitle: "Read"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::TextReader::Read. Считывает один символ из потока в C++."
+description: "System::IO::TextReader::Read метод. Считывает один символ из потока в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/textreader/read/
@@ -38,7 +38,7 @@ virtual int System::IO::TextReader::Read(ArrayPtr<char_t> buffer, int index, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | Массив символов UTF-16, в который записываются символы, считанные из потока |
+| буфер | ArrayPtr\<char_t\> | Массив символов UTF-16, в который записываются символы, считанные из потока |
 | индекс | int | Нулевой индекс в **buffer**, с которого начинать запись |
 | count | int | Количество символов для чтения из потока |
 

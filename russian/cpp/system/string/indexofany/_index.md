@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::IndexOfAny"
+title: "System::String::IndexOfAny метод"
 linktitle: "IndexOfAny"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::IndexOfAny. Поиск символа вперёд в C++."
+description: "System::String::IndexOfAny метод. Поиск символа вперёд в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system/string/indexofany/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/indexofany/
 ## String::IndexOfAny(char_t, int) const method
 
 
-Поиск символа вперёд.
+Прямой поиск символа.
 
 ```cpp
 int System::String::IndexOfAny(char_t c, int startIndex=0) const
@@ -20,11 +20,11 @@ int System::String::IndexOfAny(char_t c, int startIndex=0) const
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | c | char_t | Символ для поиска. |
-| startIndex | int | Индекс, с которого начинать поиск. |
+| startIndex | int | [Index](../../index/) для начала поиска с. |
 
 ### ReturnValue
 
-Индекс первой позиции символа, начиная с startIndex, или -1, если не найден.
+[Index](../../index/) of first character position since startIndex or -1 if not found.
 
 ## См. также
 
@@ -34,7 +34,7 @@ int System::String::IndexOfAny(char_t c, int startIndex=0) const
 ## String::IndexOfAny(const ArrayPtr\<char_t\>\&) const method
 
 
-Ищет любой из переданных символов во всей строке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, соответствующего любому из целевых символов.
+Ищет любой из переданных символов во всей строке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, совпадающего с любым из целевых символов.
 
 ```cpp
 int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf) const
@@ -47,7 +47,7 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf) const
 
 ### ReturnValue
 
-Индекс первого совпадающего символа или -1, если не найден.
+[Index](../../index/) of the first matching character or -1 if not found.
 
 ## См. также
 
@@ -58,7 +58,7 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf) const
 ## String::IndexOfAny(const ArrayPtr\<char_t\>\&, int32_t) const method
 
 
-Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, соответствующего любому из целевых символов.
+Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, совпадающего с любым из целевых символов.
 
 ```cpp
 int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex) const
@@ -68,11 +68,11 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) символов для поиска. Порядок не имеет значения. |
-| startindex | int32_t | Индекс, с которого начинать поиск. |
+| startindex | int32_t | [Index](../../index/) с которого начинать поиск. |
 
 ### ReturnValue
 
-Индекс первого совпадающего символа или -1, если не найден.
+[Index](../../index/) of the first matching character or -1 if not found.
 
 ## См. также
 
@@ -83,7 +83,7 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 ## String::IndexOfAny(const ArrayPtr\<char_t\>\&, int32_t, int32_t) const method
 
 
-Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, соответствующего любому из целевых символов.
+Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, совпадающего с любым из целевых символов.
 
 ```cpp
 int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex, int32_t count) const
@@ -93,12 +93,12 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) символов для поиска. Порядок не имеет значения. |
-| startindex | int32_t | Индекс, с которого начинать поиск. |
+| startindex | int32_t | [Index](../../index/) с которого начинать поиск. |
 | count | int32_t | Количество символов для просмотра. |
 
 ### ReturnValue
 
-Индекс первого совпадающего символа или -1, если не найден.
+[Index](../../index/) of the first matching character or -1 if not found.
 
 ## См. также
 
@@ -109,7 +109,7 @@ int System::String::IndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t startindex
 ## String::IndexOfAny(const String\&, int) const method
 
 
-Соответственно ищет все символы строки str в этом объекте. Если найден первый символ, возвращается его позиция, иначе ищется второй и так далее.
+Соответственно ищет все символы строки str в данном объекте. Если найден первый символ, возвращается его позиция, иначе ищется второй и так далее.
 
 ```cpp
 int System::String::IndexOfAny(const String &str, int startIndex=0) const
@@ -123,11 +123,10 @@ int System::String::IndexOfAny(const String &str, int startIndex=0) const
 
 ### ReturnValue
 
-Индекс первого найденного символа или -1, если ничего не найдено.
+[Index](../../index/) of first found character or -1 if none is found.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

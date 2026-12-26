@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::IsStyleAvailable метод"
+title: "Метод System::Drawing::FontFamily::IsStyleAvailable"
 linktitle: "IsStyleAvailable"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::IsStyleAvailable метод. Определяет, доступен ли указанный стиль шрифта в C++."
+description: "Метод System::Drawing::FontFamily::IsStyleAvailable. Определяет, доступен ли указанный стиль шрифта в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing/fontfamily/isstyleavailable/

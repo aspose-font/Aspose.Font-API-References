@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Add метод. Добавляет элемент в коллекцию в C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Add(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const String\& | для добавления. |
+| item | const String\& | для добавления. |
 
 ## См. также
 

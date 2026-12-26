@@ -19,7 +19,7 @@ void System::Xml::XmlAttributeCollection::CopyTo(const ArrayPtr<SharedPtr<XmlAtt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Массив, являющийся получателем объектов, скопированных из этой коллекции. |
+| массив | const ArrayPtr\<SharedPtr\<XmlAttribute\>\>\& | Массив, являющийся получателем объектов, скопированных из этой коллекции. |
 | индекс | int32_t | Индекс в массиве, с которого начинается копирование. |
 
 ## См. также

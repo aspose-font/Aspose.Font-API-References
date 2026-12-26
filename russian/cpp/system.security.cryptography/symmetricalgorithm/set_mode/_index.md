@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_Mode метод"
+title: "Метод System::Security::Cryptography::SymmetricAlgorithm::set_Mode"
 linktitle: "set_Mode"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_Mode метод. Устанавливает режим криптографической операции в C++."
+description: "Метод System::Security::Cryptography::SymmetricAlgorithm::set_Mode. Устанавливает режим криптографической операции в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/set_mode/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_Mode(Cipher
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | CipherMode | Режим шифрования. |
+| value | CipherMode | Режим шифрования. |
 
 ## См. также
 

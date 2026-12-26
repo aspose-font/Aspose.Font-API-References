@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore метод"
 linktitle: "get_MachineKeyStore"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore метод. Получает флаг, указывающий, загружен ли ключ из хранилища ключей машины в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore метод. Возвращает флаг, указывающий, загружен ли ключ из хранилища ключей машины в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_machinekeystore/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_machinekeystor
 ## CspKeyContainerInfo::get_MachineKeyStore method
 
 
-Получает флаг, указывающий, загружен ли ключ из хранилища ключей машины.
+Получает флаг, указывающий, загружен ли ключ из хранилища машинных ключей.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_MachineKeyStore() const

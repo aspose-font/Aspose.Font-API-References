@@ -2,7 +2,7 @@
 title: "System::Web::Services::WebServiceAttribute::get_Name method"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::WebServiceAttribute::get_Name method. Получает имя XML Web service в C++."
+description: "System::Web::Services::WebServiceAttribute::get_Name method. Получает имя XML‑службы в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services/webserviceattribute/get_name/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/webserviceattribute/get_name/
 ## WebServiceAttribute::get_Name method
 
 
-Получает имя XML [Web](../../../system.web/) сервиса.
+Получает имя XML‑службы [Web](../../../system.web/).
 
 ```cpp
 String System::Web::Services::WebServiceAttribute::get_Name()
@@ -19,7 +19,7 @@ String System::Web::Services::WebServiceAttribute::get_Name()
 
 ### ReturnValue
 
-Имя XML [Web](../../../system.web/) сервиса.
+Имя XML‑службы [Web](../../../system.web/).
 
 ## См. также
 

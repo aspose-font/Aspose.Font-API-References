@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlAttribute класс"
+title: "класс System::Xml::XmlAttribute"
 linktitle: "XmlAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlAttribute класс. Представляет атрибут. Допустимые и значения по умолчанию для атрибута определяются в определении типа документа (DTD) или схеме в C++."
+description: "Класс System::Xml::XmlAttribute. Представляет атрибут. Допустимые и значения по умолчанию для атрибута определяются в определении типа документа (DTD) или схеме на C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml/xmlattribute/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattribute/
 ## XmlAttribute class
 
 
-Представляет атрибут. Допустимые и значения по умолчанию для атрибута определены в определении типа документа (DTD) или схеме.
+Представляет атрибут. Допустимые и значения по умолчанию для атрибута определяются в определении типа документа (DTD) или схеме.
 
 ```cpp
 class XmlAttribute : public System::Xml::XmlNode
@@ -20,11 +20,11 @@ class XmlAttribute : public System::Xml::XmlNode
 
 | Метод | Описание |
 | --- | --- |
-| [AppendChild](./appendchild/)(SharedPtr\<XmlNode\>) override | Добавляет указанный узел в конец списка дочерних узлов этого узла. |
+| [AppendChild](./appendchild/)(SharedPtr\<XmlNode\>) override | Добавляет указанный узел в конец списка дочерних узлов данного узла. |
 | [CloneNode](./clonenode/)(bool) override | Создаёт дубликат этого узла. |
-| [get_BaseURI](./get_baseuri/)() override | Возвращает базовый Унифицированный идентификатор ресурса (URI) узла. |
+| [get_BaseURI](./get_baseuri/)() override | Возвращает базовый универсальный идентификатор ресурса (URI) узла. |
 | [get_LocalName](./get_localname/)() override | Возвращает локальное имя узла. |
-| [get_Name](./get_name/)() override | Возвращает квалифицированное имя узла. |
+| [get_Name](./get_name/)() override | Возвращает полное (квалифицированное) имя узла. |
 | [get_NamespaceURI](./get_namespaceuri/)() override | Возвращает URI пространства имён этого узла. |
 | [get_NodeType](./get_nodetype/)() override | Возвращает тип текущего узла. |
 | [get_OwnerDocument](./get_ownerdocument/)() override | Возвращает [XmlDocument](../xmldocument/), к которому принадлежит этот узел. |
@@ -38,7 +38,7 @@ class XmlAttribute : public System::Xml::XmlNode
 | [PrependChild](./prependchild/)(SharedPtr\<XmlNode\>) override | Добавляет указанный узел в начало списка дочерних узлов этого узла. |
 | [RemoveChild](./removechild/)(SharedPtr\<XmlNode\>) override | Удаляет указанный дочерний узел. |
 | [ReplaceChild](./replacechild/)(SharedPtr\<XmlNode\>, SharedPtr\<XmlNode\>) override | Заменяет указанный дочерний узел новым указанным дочерним узлом. |
-| [set_InnerText](./set_innertext/)(String) override | Устанавливает конкатенированные значения узла и всех его дочерних элементов. |
+| [set_InnerText](./set_innertext/)(String) override | Устанавливает объединённые значения узла и всех его дочерних элементов. |
 | [set_InnerXml](./set_innerxml/)(String) override | Устанавливает значение атрибута. |
 | [set_Prefix](./set_prefix/)(String) override | Устанавливает префикс пространства имён этого узла. |
 | [set_Value](./set_value/)(String) override | Устанавливает значение узла. |
@@ -46,14 +46,14 @@ class XmlAttribute : public System::Xml::XmlNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Сохраняет узел в указанный [XmlWriter](../xmlwriter/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

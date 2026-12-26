@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readstring/
 ## XmlReader::ReadString method
 
 
-При переопределении в производном классе считывает содержимое элемента или текстового узла как строку. Однако рекомендуется использовать метод [XmlReader::ReadElementContentAsString](../readelementcontentasstring/), поскольку он предоставляет более простой способ выполнения этой операции.
+При переопределении в производном классе читает содержимое элемента или текстового узла как строку. Однако рекомендуется использовать метод [XmlReader::ReadElementContentAsString](../readelementcontentasstring/) вместо него, поскольку он предоставляет более простой способ выполнения этой операции.
 
 ```cpp
 virtual String System::Xml::XmlReader::ReadString()

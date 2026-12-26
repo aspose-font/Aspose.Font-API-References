@@ -1,8 +1,8 @@
 ---
-title: "System::IO::File::AppendAllText method"
+title: "System::IO::File::AppendAllText метод"
 linktitle: "AppendAllText"
 second_title: "Aspose.Font для C++"
-description: "System::IO::File::AppendAllText method. Добавляет указанную строку в указанный файл, используя указанную кодировку, в C++."
+description: "System::IO::File::AppendAllText метод. Добавляет указанную строку в указанный файл, используя указанную кодировку, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/file/appendalltext/
@@ -19,7 +19,7 @@ static void System::IO::File::AppendAllText(const String &path, const String &co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, в который следует добавить строку |
+| path | const String\& | Путь к файлу, в который следует добавить строку |
 | содержимое | const String\& | Строка для записи в файл |
 | encoding | const EncodingPtr\& | Кодировка символов, которую следует использовать |
 

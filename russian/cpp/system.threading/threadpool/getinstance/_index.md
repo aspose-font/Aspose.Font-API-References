@@ -19,7 +19,7 @@ static ThreadPoolImpl & System::Threading::ThreadPool::GetInstance()
 
 ### ReturnValue
 
-Объект реализации пула.
+Ссылка на объект реализации пула.
 ## Примечания
 
 

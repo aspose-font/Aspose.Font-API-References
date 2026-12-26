@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox метод"
 linktitle: "get_GlyphBBox"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox метод. Получает BBox глифа в C++."
+description: "Aspose::Font::Glyphs::Glyph::get_GlyphBBox метод. Получает ограничивающий прямоугольник (BBox) глифа в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.glyphs/glyph/get_glyphbbox/
 ## Glyph::get_GlyphBBox method
 
 
-Получает ограничивающий прямоугольник глифа.
+Получает BBox глифа.
 
 ```cpp
 System::SharedPtr<FontBBox> Aspose::Font::Glyphs::Glyph::get_GlyphBBox()

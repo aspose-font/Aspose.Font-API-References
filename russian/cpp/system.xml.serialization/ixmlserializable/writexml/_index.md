@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Serialization::IXmlSerializable::WriteXml"
+title: "System::Xml::Serialization::IXmlSerializable::WriteXml метод"
 linktitle: "WriteXml"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Serialization::IXmlSerializable::WriteXml. Сериализует текущий объект в XML-представление в C++."
+description: "System::Xml::Serialization::IXmlSerializable::WriteXml метод. Сериализует текущий объект в XML-представление в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.serialization/ixmlserializable/writexml/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.serialization/ixmlserializable/writexml/
 ## IXmlSerializable::WriteXml method
 
 
-Сериализует текущий объект в XML-представление.
+Сериализует текущий объект в XML‑представление.
 
 ```cpp
 virtual void System::Xml::Serialization::IXmlSerializable::WriteXml(System::SharedPtr<System::Xml::XmlWriter> writer)=0
@@ -19,7 +19,7 @@ virtual void System::Xml::Serialization::IXmlSerializable::WriteXml(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| писатель | System::SharedPtr\<System::Xml::XmlWriter\> | Поток, в который записывается XML-представление текущего объекта |
+| writer | System::SharedPtr\<System::Xml::XmlWriter\> | Поток, в который записывается XML-представление текущего объекта |
 
 ## См. также
 

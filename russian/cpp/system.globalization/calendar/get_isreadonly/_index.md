@@ -19,7 +19,7 @@ bool System::Globalization::Calendar::get_IsReadOnly() const
 
 ### ReturnValue
 
-True, если календарь только для чтения, иначе false.
+True если календарь только для чтения, false в противном случае.
 
 ## См. также
 

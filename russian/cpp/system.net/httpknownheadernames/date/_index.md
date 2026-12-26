@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/date/
 ## Date field
 
 
-Заголовок 'Date'.
+Имя заголовка 'Date'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Date

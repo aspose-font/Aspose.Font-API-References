@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider конструктор"
+title: "Конструктор System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider"
 linktitle: "RSACryptoServiceProvider"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider конструктор. Информация RTTI в C++."
+description: "Конструктор System::Security::Cryptography::RSACryptoServiceProvider::RSACryptoServiceProvider. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/rsacryptoserviceprovider/rsacryptoserviceprovider/

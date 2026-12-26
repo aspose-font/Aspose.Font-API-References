@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webproxy/getdefaultproxy/
 ## WebProxy::GetDefaultProxy method
 
 
-Возвращает прокси, использующий нединамические настройки Internet Explorer.
+Возвращает прокси, использующий статические настройки Internet Explorer.
 
 ```cpp
 static System::SharedPtr<WebProxy> System::Net::WebProxy::GetDefaultProxy()
@@ -24,7 +24,6 @@ static System::SharedPtr<WebProxy> System::Net::WebProxy::GetDefaultProxy()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [WebProxy](../)
 * Class [WebProxy](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

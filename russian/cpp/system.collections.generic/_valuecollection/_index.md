@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Collections::Generic::_ValueCollection"
+title: "System::Collections::Generic::_ValueCollection класс"
 linktitle: "_ValueCollection"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::Generic::_ValueCollection. Коллекция значений Dictionary. Ссылается на коллекцию, не копирует её. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Collections::Generic::_ValueCollection класс. Коллекция значений Dictionary''. Ссылается на коллекцию, не копирует ничего. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/_valuecollection/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/_valuecollection/
 ## _ValueCollection class
 
 
-Коллекция значений [Dictionary](../dictionary/). Ссылается на коллекцию, не копирует её. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Коллекция значений [Dictionary](../dictionary/). Ссылается на коллекцию, не копирует ничего. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 template<typename Dict>class _ValueCollection : public System::Collections::Generic::BaseKVCollection<Dict, Dict::map_t::mapped_type>
@@ -33,7 +33,7 @@ template<typename Dict>class _ValueCollection : public System::Collections::Gene
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [TValue](./tvalue/) | Тип значения. |
 

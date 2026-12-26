@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::set_FontName method"
+title: "Aspose::Font::Cff::CffFont::set_FontName метод"
 linktitle: "set_FontName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::set_FontName method. Устанавливает имя гарнитуры шрифта в C++."
+description: "Aspose::Font::Cff::CffFont::set_FontName метод. Устанавливает имя гарнитуры шрифта в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/aspose.font.cff/cfffont/set_fontname/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cff/cfffont/set_fontname/
 ## CffFont::set_FontName method
 
 
-Устанавливает имя гарнитуры [Font](../../../aspose.font/font/) 
+Устанавливает имя гарнитуры [Font](../../../aspose.font/font/).
 
 ```cpp
 void Aspose::Font::Cff::CffFont::set_FontName(System::String value) override

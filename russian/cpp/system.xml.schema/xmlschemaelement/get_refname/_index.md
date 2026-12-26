@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::get_RefName метод"
+title: "Метод System::Xml::Schema::XmlSchemaElement::get_RefName"
 linktitle: "get_RefName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::get_RefName метод. Возвращает ссылочное имя элемента, объявленного в этой схеме (или в другой схеме, указанной заданным пространством имён) в C++."
+description: "Метод System::Xml::Schema::XmlSchemaElement::get_RefName. Возвращает ссылочное имя элемента, объявленного в этой схеме (или в другой схеме, указанной заданным пространством имён) в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml.schema/xmlschemaelement/get_refname/

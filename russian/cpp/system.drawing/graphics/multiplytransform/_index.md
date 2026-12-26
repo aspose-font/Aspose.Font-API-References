@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::MultiplyTransform метод"
+title: "метод System::Drawing::Graphics::MultiplyTransform"
 linktitle: "MultiplyTransform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::MultiplyTransform метод. Умножает матрицу мирового преобразования текущего объекта Graphics на указанную матрицу в C++."
+description: "Метод System::Drawing::Graphics::MultiplyTransform. Умножает матрицу трансформации мира текущего объекта Graphics на указанную матрицу в C++."
 type: docs
 weight: 6600
 url: /ru/cpp/system.drawing/graphics/multiplytransform/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/graphics/multiplytransform/
 ## Graphics::MultiplyTransform method
 
 
-Умножает матрицу мирового преобразования текущего объекта [Graphics](../) на указанную матрицу.
+Умножает матрицу трансформации мира текущего объекта [Graphics](../) на указанную матрицу.
 
 ```cpp
 void System::Drawing::Graphics::MultiplyTransform(const SharedPtr<Drawing2D::Matrix> &matrix, Drawing2D::MatrixOrder order=Drawing2D::MatrixOrder::Prepend)
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::MultiplyTransform(const SharedPtr<Drawing2D::Mat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | Матрица, которой умножается матрица мирового преобразования текущего объекта [Graphics](../) |
-| order | Drawing2D::MatrixOrder | Порядок умножения |
+| matrix | const SharedPtr\<Drawing2D::Matrix\>\& | Матрица, на которую умножается матрица трансформации мира текущего объекта [Graphics](../). |
+| порядок | Drawing2D::MatrixOrder | Порядок умножения |
 
 ## См. также
 

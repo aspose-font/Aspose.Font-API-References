@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToInt32 method"
+title: "Метод System::IConvertible::ToInt32"
 linktitle: "ToInt32"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IConvertible::ToInt32. Преобразует значение этого экземпляра в эквивалентное 32‑битное знаковое целое, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToInt32. Преобразует значение этого экземпляра в эквивалентное 32‑битное знаковое целое число, используя указанные сведения о форматировании, зависящие от культуры, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system/iconvertible/toint32/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/toint32/
 ## IConvertible::ToInt32 method
 
 
-Преобразует значение этого экземпляра в эквивалентное 32-битное знаковое целое число, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентное 32-битное знаковое целое число с использованием указанной культурно-специфической информации о форматировании.
 
 ```cpp
 virtual int32_t System::IConvertible::ToInt32(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int32_t System::IConvertible::ToInt32(System::SharedPtr<System::IFormatP
 
 ### ReturnValue
 
-32‑битное знаковое целое, эквивалентное значению этого экземпляра.
+32‑битное знаковое целое, эквивалентное значению этого экземпляра
 
 ## См. также
 

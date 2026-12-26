@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern"
 linktitle: "get_UniversalSortableDateTimePattern"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern метод. Получает универсальный сортируемый шаблон даты и времени в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern. Получает универсальный сортируемый шаблон даты и времени в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_universalsortabledatetimepattern/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_universalsortabledateti
 ## DateTimeFormatInfo::get_UniversalSortableDateTimePattern method
 
 
-Получает универсальный шаблон сортируемой даты и времени.
+Получает универсальный сортируемый шаблон даты и времени.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_UniversalSortableDateTimePattern() const

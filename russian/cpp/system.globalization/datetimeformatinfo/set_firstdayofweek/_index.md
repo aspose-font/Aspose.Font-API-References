@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_FirstDayOfWeek(DayOfWeek val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | DayOfWeek | День недели. |
+| value | DayOfWeek | День недели. |
 
 ## См. также
 

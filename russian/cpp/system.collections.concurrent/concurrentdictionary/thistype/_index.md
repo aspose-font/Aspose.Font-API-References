@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Concurrent::ConcurrentDictionary::ThisType"
+title: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef"
 linktitle: "ThisType"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::Concurrent::ConcurrentDictionary::ThisType. Этот тип в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::ThisType typedef. Этот тип в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/thistype/
@@ -10,10 +10,10 @@ url: /ru/cpp/system.collections.concurrent/concurrentdictionary/thistype/
 ## ThisType typedef
 
 
-Этот тип.
+Текущий тип.
 
 ```cpp
-using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType =  ConcurrentDictionary<TKey, TValue>
+using System::Collections::Concurrent::ConcurrentDictionary< TKey, TValue >::ThisType = ConcurrentDictionary<TKey, TValue>
 ```
 
 ## См. также

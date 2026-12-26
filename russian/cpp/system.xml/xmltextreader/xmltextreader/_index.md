@@ -19,7 +19,7 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &input)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML-данные для чтения. |
+| ввод | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML‑данные для чтения. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &input, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML-данные для чтения. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| ввод | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML‑данные для чтения. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 
@@ -63,9 +63,9 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::Stream> &xmlFragme
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xmlFragment | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML-фрагмент для разбора. |
-| fragType | XmlNodeType | Тип [XmlNodeType](../../xmlnodetype/) XML-фрагмента. Это также определяет, что может содержать фрагмент. |
-| context | const SharedPtr\<XmlParserContext\>\& | Контекст [XmlParserContext](../../xmlparsercontext/), в котором будет разбираться **xmlFragment**. Он включает используемый [XmlNameTable](../../xmlnametable/), кодировку, область пространства имён, текущий **xml:lang** и область **xml:space**. |
+| xmlFragment | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML‑фрагмент для разбора. |
+| fragType | XmlNodeType | [XmlNodeType](../../xmlnodetype/) XML‑фрагмента. Это также определяет, что может содержать фрагмент. |
+| context | const SharedPtr\<XmlParserContext\>\& | [XmlParserContext](../../xmlparsercontext/) в котором будет разбираться **xmlFragment**. Включает [XmlNameTable](../../xmlnametable/) для использования, кодировку, область видимости пространств имён, текущий **xml:lang** и область **xml:space**. |
 
 ## См. также
 
@@ -88,7 +88,7 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::TextReader> &input
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML-данные для чтения. |
+| ввод | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML‑данные для чтения. |
 
 ## См. также
 
@@ -109,8 +109,8 @@ System::Xml::XmlTextReader::XmlTextReader(const SharedPtr<IO::TextReader> &input
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML-данные для чтения. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| ввод | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML‑данные для чтения. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 
@@ -132,7 +132,7 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | const String\& | URL файла, содержащего XML-данные. [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается этим значением. |
+| url | const String\& | URL файла, содержащего XML‑данные. [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается в это значение. |
 
 ## См. также
 
@@ -152,8 +152,8 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | const String\& | URL, используемый для разрешения внешних ресурсов. [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается этим значением. |
-| input | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML-данные для чтения. |
+| url | const String\& | URL, используемый для разрешения внешних ресурсов. Значение [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается в этот URL. |
+| ввод | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML‑данные для чтения. |
 
 ## См. также
 
@@ -175,9 +175,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | const String\& | URL, используемый для разрешения внешних ресурсов. [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается этим значением. Если **url** равен **nullptr**, **BaseURI** устанавливается в [String::Empty](../../../system/string/empty/). |
-| input | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML-данные для чтения. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| url | const String\& | URL, используемый для разрешения внешних ресурсов. Значение [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается в этот URL. Если **url** равно **nullptr**, **BaseURI** устанавливается в [String::Empty](../../../system/string/empty/). |
+| ввод | const SharedPtr\<IO::Stream\>\& | Поток, содержащий XML‑данные для чтения. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 
@@ -200,8 +200,8 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | const String\& | URL, используемый для разрешения внешних ресурсов. [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается этим значением. |
-| input | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML-данные для чтения. |
+| url | const String\& | URL, используемый для разрешения внешних ресурсов. Значение [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается в этот URL. |
+| ввод | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML‑данные для чтения. |
 
 ## См. также
 
@@ -223,9 +223,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<IO:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | const String\& | URL, используемый для разрешения внешних ресурсов. [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается этим значением. Если **url** равен **nullptr**, **BaseURI** устанавливается в [String::Empty](../../../system/string/empty/). |
-| input | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML-данные для чтения. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| url | const String\& | URL, используемый для разрешения внешних ресурсов. Значение [XmlTextReader::get_BaseURI](../get_baseuri/) устанавливается в этот URL. Если **url** равно **nullptr**, **BaseURI** устанавливается в [String::Empty](../../../system/string/empty/). |
+| ввод | const SharedPtr\<IO::TextReader\>\& | TextReader, содержащий XML‑данные для чтения. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 
@@ -248,8 +248,8 @@ System::Xml::XmlTextReader::XmlTextReader(const String &url, const SharedPtr<Xml
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| url | const String\& | URL файла, содержащего XML-данные для чтения. |
-| nt | const SharedPtr\<XmlNameTable\>\& | Используемый [XmlNameTable](../../xmlnametable/). |
+| url | const String\& | URL файла, содержащего XML‑данные для чтения. |
+| nt | const SharedPtr\<XmlNameTable\>\& | [XmlNameTable](../../xmlnametable/) для использования. |
 
 ## См. также
 
@@ -271,9 +271,9 @@ System::Xml::XmlTextReader::XmlTextReader(const String &xmlFragment, XmlNodeType
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xmlFragment | const String\& | Строка, содержащая XML-фрагмент для разбора. |
-| fragType | XmlNodeType | Тип [XmlNodeType](../../xmlnodetype/) XML-фрагмента. Это также определяет, что может содержать строка фрагмента. |
-| context | const SharedPtr\<XmlParserContext\>\& | Контекст [XmlParserContext](../../xmlparsercontext/), в котором будет разбираться **xmlFragment**. Он включает используемый [XmlNameTable](../../xmlnametable/), кодировку, область пространства имён, текущий **xml:lang** и область **xml:space**. |
+| xmlFragment | const String\& | Строка, содержащая XML‑фрагмент для разбора. |
+| fragType | XmlNodeType | [XmlNodeType](../../xmlnodetype/) XML‑фрагмента. Это также определяет, что может содержать строка фрагмента. |
+| context | const SharedPtr\<XmlParserContext\>\& | [XmlParserContext](../../xmlparsercontext/) в котором будет разбираться **xmlFragment**. Включает [XmlNameTable](../../xmlnametable/) для использования, кодировку, область видимости пространств имён, текущий **xml:lang** и область **xml:space**. |
 
 ## См. также
 

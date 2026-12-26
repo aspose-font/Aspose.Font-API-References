@@ -1,8 +1,8 @@
 ---
-title: "System::Timers::ElapsedEventHandler typedef"
+title: "typedef System::Timers::ElapsedEventHandler"
 linktitle: "ElapsedEventHandler"
 second_title: "Aspose.Font для C++"
-description: "System::Timers::ElapsedEventHandler typedef. Тип делегата для обработки события таймера в C++."
+description: "typedef System::Timers::ElapsedEventHandler. Тип делегата для обработки события таймера в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.timers/elapsedeventhandler/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.timers/elapsedeventhandler/
 Тип делегата для обработки события таймера.
 
 ```cpp
-using System::Timers::ElapsedEventHandler =  EventHandler<SharedPtr<ElapsedEventArgs>>
+using System::Timers::ElapsedEventHandler = EventHandler<SharedPtr<ElapsedEventArgs>>
 ```
 
 ## См. также

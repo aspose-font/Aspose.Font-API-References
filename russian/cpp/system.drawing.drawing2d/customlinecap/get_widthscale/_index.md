@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/customlinecap/get_widthscale/
 ## CustomLineCap::get_WidthScale method
 
 
-Возвращает масштаб этого пользовательского элемента.
+Возвращает масштаб этого пользовательского типа окончания.
 
 ```cpp
 float System::Drawing::Drawing2D::CustomLineCap::get_WidthScale() const

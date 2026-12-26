@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::Schemas метод"
 linktitle: "Схемы"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::Schemas метод. Возвращает коллекцию всех схем языка определения XML Schema (XSD) в XmlSchemaSet в C++."
+description: "System::Xml::Schema::XmlSchemaSet::Schemas метод. Возвращает коллекцию всех схем XML Schema definition language (XSD) в XmlSchemaSet в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml.schema/xmlschemaset/schemas/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaset/schemas/
 ## XmlSchemaSet::Schemas() method
 
 
-Возвращает коллекцию всех схем языка определения XML [Schema](../../) (XSD) в [XmlSchemaSet](../).
+Возвращает коллекцию всех схем XML [Schema](../../) definition language (XSD) в [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas()
@@ -32,7 +32,7 @@ SharedPtr<Collections::Generic::IList<SharedPtr<XmlSchema>>> System::Xml::Schema
 ## XmlSchemaSet::Schemas(String) method
 
 
-Возвращает коллекцию всех схем языка определения XML [Schema](../../) (XSD) в [XmlSchemaSet](../), принадлежащих указанному пространству имён.
+Возвращает коллекцию всех схем XML [Schema](../../) definition language (XSD) в [XmlSchemaSet](../), принадлежащих заданному пространству имён.
 
 ```cpp
 SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema::XmlSchemaSet::Schemas(String targetNamespace)
@@ -41,11 +41,11 @@ SharedPtr<Collections::Generic::List<SharedPtr<XmlSchema>>> System::Xml::Schema:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| targetNamespace | String | Свойство схемы **targetNamespace**. |
+| targetNamespace | Строка | Свойство схемы **targetNamespace**. |
 
 ### ReturnValue
 
-Объект IList, содержащий все схемы, добавленные в [XmlSchemaSet](../) и принадлежащие указанному пространству имён. Если в [XmlSchemaSet](../) не добавлено схем, возвращается пустая коллекция.
+Объект IList, содержащий все схемы, добавленные в [XmlSchemaSet](../) и принадлежащие заданному пространству имён. Если в [XmlSchemaSet](../) не добавлено схем, возвращается пустая коллекция.
 
 ## См. также
 

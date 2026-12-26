@@ -19,8 +19,8 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rgbHash | System::ArrayPtr\<uint8_t\> | [Данные](../../../system.data/) подписанные с **rgbSignature**. |
-| rgbSignature | System::ArrayPtr\<uint8_t\> | Подпись, которую необходимо проверить для данных. |
+| rgbHash | System::ArrayPtr\<uint8_t\> | [Data](../../../system.data/) подписан с помощью **rgbSignature**. |
+| rgbSignature | System::ArrayPtr\<uint8_t\> | Подпись, подлежащая проверке для данных. |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ virtual bool System::Security::Cryptography::AsymmetricSignatureDeformatter::Ver
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | System::SharedPtr\<HashAlgorithm\> | Алгоритм, используемый для хеширования. |
-| rgbSignature | System::ArrayPtr\<uint8_t\> | Подпись, которую необходимо проверить для данных. |
+| хеш | System::SharedPtr\<HashAlgorithm\> | Алгоритм, используемый для хеширования. |
+| rgbSignature | System::ArrayPtr\<uint8_t\> | Подпись, подлежащая проверке для данных. |
 
 ### ReturnValue
 

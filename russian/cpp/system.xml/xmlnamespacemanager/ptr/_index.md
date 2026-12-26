@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::Ptr typedef"
+title: "typedef System::Xml::XmlNamespaceManager::Ptr"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNamespaceManager::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "typedef System::Xml::XmlNamespaceManager::Ptr. Псевдоним для shared pointer к экземпляру этого класса в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmlnamespacemanager/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlnamespacemanager/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlNamespaceManager::Ptr =  SharedPtr<XmlNamespaceManager>
+using System::Xml::XmlNamespaceManager::Ptr = SharedPtr<XmlNamespaceManager>
 ```
 
 ## См. также

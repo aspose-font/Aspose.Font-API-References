@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::GetKey метод"
+title: "Метод System::Net::WebHeaderCollection::GetKey"
 linktitle: "GetKey"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::GetKey метод. Возвращает ключ по указанному индексу в C++."
+description: "Метод System::Net::WebHeaderCollection::GetKey. Возвращает ключ по указанному индексу в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/webheadercollection/getkey/

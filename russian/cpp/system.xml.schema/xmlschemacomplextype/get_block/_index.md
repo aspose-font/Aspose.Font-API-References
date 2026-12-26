@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexType::get_Block method"
+title: "System::Xml::Schema::XmlSchemaComplexType::get_Block метод"
 linktitle: "get_Block"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexType::get_Block method. Возвращает атрибут block в C++."
+description: "System::Xml::Schema::XmlSchemaComplexType::get_Block метод. Возвращает атрибут block в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemacomplextype/get_block/
@@ -19,7 +19,7 @@ XmlSchemaDerivationMethod System::Xml::Schema::XmlSchemaComplexType::get_Block()
 
 ### ReturnValue
 
-Атрибут **block** предотвращает использование сложного типа в указанном типе наследования. Значение по умолчанию — [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). Необязательно.
+Атрибут **block** предотвращает использование сложного типа в указанном типе наследования. По умолчанию — [XmlSchemaDerivationMethod::None](../../xmlschemaderivationmethod/). Необязательно.
 
 ## См. также
 

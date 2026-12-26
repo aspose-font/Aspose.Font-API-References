@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfHheaTable::get_Descent метод"
 linktitle: "get_Descent"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_Descent метод. Получает значение спуска в C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_Descent метод. Получает descent в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_descent/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_descent/
 ## TtfHheaTable::get_Descent method
 
 
-Получает спуск.
+Получает descent.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_Descent() const
@@ -19,7 +19,7 @@ int16_t Aspose::Font::TtfTables::TtfHheaTable::get_Descent() const
 ## Примечания
 
 
-Спуск.
+descent.
 ## См. также
 
 * Class [TtfHheaTable](../)

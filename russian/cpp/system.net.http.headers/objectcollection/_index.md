@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ObjectCollection class"
+title: "System::Net::Http::Headers::ObjectCollection класс"
 linktitle: "ObjectCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ObjectCollection class. Представляет коллекцию объектов в C++."
+description: "System::Net::Http::Headers::ObjectCollection класс. Представляет коллекцию объектов в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.net.http.headers/objectcollection/
@@ -19,14 +19,14 @@ template<typename T>class ObjectCollection : public System::Collections::ObjectM
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип объекта. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента. |
+| T | Тип объекта. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента. |
 ## Методы
 
 | Метод | Описание |
 | --- | --- |
 | [ObjectCollection](./objectcollection/)() | Информация RTTI. |
 | [ObjectCollection](./objectcollection/)(Action\<T\>) | Создаёт новый экземпляр. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й аргумент шаблона как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Установите n‑й шаблонный аргумент как слабый указатель (а не shared). Позволяет переключать указатели в контейнерах в режим weak. |
 
 ## См. также
 

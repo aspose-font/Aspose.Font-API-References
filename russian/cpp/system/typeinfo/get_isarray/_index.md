@@ -2,9 +2,9 @@
 title: "System::TypeInfo::get_IsArray метод"
 linktitle: "get_IsArray"
 second_title: "Aspose.Font для C++"
-description: "System::TypeInfo::get_IsArray метод. Получает значение, указывающее, является ли тип массивом в C++."
+description: "System::TypeInfo::get_IsArray метод. Возвращает значение, указывающее, является ли тип массивом в C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ru/cpp/system/typeinfo/get_isarray/
 ---
 ## TypeInfo::get_IsArray method

@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::PropertyItem::set_Len метод"
 linktitle: "set_Len"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::PropertyItem::set_Len метод. Устанавливает длину свойства, представленного текущим объектом, в байтах в C++."
+description: "System::Drawing::Imaging::PropertyItem::set_Len метод. Устанавливает длину свойства, представленного текущим объектом, в байтах, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing.imaging/propertyitem/set_len/
@@ -19,7 +19,7 @@ void System::Drawing::Imaging::PropertyItem::set_Len(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для установки |
+| value | int32_t | Значение для установки |
 
 ## См. также
 

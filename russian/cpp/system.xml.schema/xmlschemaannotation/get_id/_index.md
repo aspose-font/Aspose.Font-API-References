@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaAnnotation::get_Id"
+title: "System::Xml::Schema::XmlSchemaAnnotation::get_Id method"
 linktitle: "get_Id"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaAnnotation::get_Id. Возвращает строковый идентификатор в C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::get_Id method. Возвращает строковый идентификатор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemaannotation/get_id/

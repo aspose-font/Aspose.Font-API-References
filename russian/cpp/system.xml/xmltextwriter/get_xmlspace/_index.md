@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_XmlSpace метод"
 linktitle: "get_XmlSpace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::get_XmlSpace метод. Возвращает объект XmlSpace, представляющий текущую область действия xml:space в C++."
+description: "System::Xml::XmlTextWriter::get_XmlSpace метод. Возвращает XmlSpace, представляющий текущую область действия xml:space в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml/xmltextwriter/get_xmlspace/
@@ -19,12 +19,12 @@ System::Xml::XmlSpace System::Xml::XmlTextWriter::get_XmlSpace() override
 
 ### ReturnValue
 
-Объект [XmlSpace](../../xmlspace/), представляющий текущую область **xml:space**.
+[XmlSpace](../../xmlspace/) представляющий текущую область **xml:space**.
 
 |||
 |-|-|
 | Значение | Значение |
-| Нет | Это значение по умолчанию, если область xml:space не существует. |
+| None | Это значение по умолчанию, если область xml:space не существует. |
 | Default | Текущая область — xml:space="default". |
 | Preserve | Текущая область — xml:space="preserve". |
 

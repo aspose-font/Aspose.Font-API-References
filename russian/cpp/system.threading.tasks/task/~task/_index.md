@@ -1,8 +1,8 @@
 ---
-title: "метод System::Threading::Tasks::Task::~Task"
+title: "System::Threading::Tasks::Task::~Task метод"
 linktitle: "~Task"
 second_title: "Aspose.Font для C++"
-description: "метод System::Threading::Tasks::Task::~Task. Деструктор в C++."
+description: "System::Threading::Tasks::Task::~Task метод. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.threading.tasks/task/~task/

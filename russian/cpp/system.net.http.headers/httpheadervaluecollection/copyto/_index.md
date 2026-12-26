@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo метод"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo. Копирует все элементы коллекции в существующие элементы массива в C++."
+description: "System::Net::Http::Headers::HttpHeaderValueCollection::CopyTo метод. Копирует все элементы коллекции в существующие элементы массива в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http.headers/httpheadervaluecollection/copyto/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpHeaderValueCollection<T>::CopyTo(System::Ar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | System::ArrayPtr\<T\> | Массив назначения. |
+| массив | System::ArrayPtr\<T\> | Массив назначения. |
 | arrayIndex | int32_t | Начальный индекс массива назначения. |
 
 ## См. также

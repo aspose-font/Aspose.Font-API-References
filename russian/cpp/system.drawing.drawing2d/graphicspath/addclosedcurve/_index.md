@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve метод"
+title: "Метод System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve"
 linktitle: "AddClosedCurve"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve метод. Добавляет указанный замкнутый контур к пути, представленного текущим объектом, в C++."
+description: "Метод System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve. Добавляет указанную замкнутую кривую к пути, представленному текущим объектом, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/addclosedcurve/
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<Point\>\& | Точки, определяющие кривую |
-| tension | float | Указывает величину изгиба кривой между контрольными точками |
+| points | const ArrayPtr\<Point\>\& | Точки, определяющие кривую |
+| натяжение | float | Указывает степень изгиба кривой между контрольными точками |
 
 ## См. также
 
@@ -41,8 +41,8 @@ void System::Drawing::Drawing2D::GraphicsPath::AddClosedCurve(const ArrayPtr<Poi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| точки | const ArrayPtr\<PointF\>\& | Точки, определяющие кривую |
-| tension | float | Указывает величину изгиба кривой между контрольными точками |
+| points | const ArrayPtr\<PointF\>\& | Точки, определяющие кривую |
+| натяжение | float | Указывает степень изгиба кривой между контрольными точками |
 
 ## См. также
 

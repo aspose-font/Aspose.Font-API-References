@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::QueryPageSettingsEventArgs::ptr typedef"
 linktitle: "ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Printing::QueryPageSettingsEventArgs::ptr typedef. Псевдоним для умного указателя на экземпляр этого класса в C++."
+description: "System::Drawing::Printing::QueryPageSettingsEventArgs::ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.printing/querypagesettingseventargs/ptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.printing/querypagesettingseventargs/ptr/
 ## ptr typedef
 
 
-Псевдоним для shared‑pointer к экземпляру этого класса.
+Псевдоним для умного указателя на экземпляр этого класса.
 
 ```cpp
 typedef SharedPtr<QueryPageSettingsEventArgs> System::Drawing::Printing::QueryPageSettingsEventArgs::ptr

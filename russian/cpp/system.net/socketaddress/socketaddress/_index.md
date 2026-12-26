@@ -19,7 +19,7 @@ System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family | Sockets::AddressFamily | Семейство адресов. |
+| семейство | Sockets::AddressFamily | Семейство адресов. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ System::Net::SocketAddress::SocketAddress(Sockets::AddressFamily family, int32_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family | Sockets::AddressFamily | Семейство адресов. |
+| семейство | Sockets::AddressFamily | Семейство адресов. |
 | size | int32_t | Размер базового буфера. |
 
 ## См. также

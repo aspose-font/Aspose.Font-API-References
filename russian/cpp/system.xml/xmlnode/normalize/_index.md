@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::Normalize метод"
+title: "System::Xml::XmlNode::Normalize method"
 linktitle: "Normalize"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::Normalize метод. Перемещает все узлы XmlText на полной глубине поддерева под этим XmlNode в \\\"нормальную\\\" форму, где только разметка (то есть теги, комментарии, инструкции обработки, секции CDATA и ссылки на сущности) разделяют узлы XmlText, то есть рядом не находятся соседние узлы XmlText в C++."
+description: "System::Xml::XmlNode::Normalize method. Приводит все узлы XmlText на полной глубине поддерева под этим XmlNode к «нормальной» форме, где только разметка (то есть теги, комментарии, инструкции обработки, секции CDATA и ссылки на сущности) разделяют узлы XmlText, то есть в C++ нет соседних узлов XmlText."
 type: docs
 weight: 3300
 url: /ru/cpp/system.xml/xmlnode/normalize/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/normalize/
 ## XmlNode::Normalize method
 
 
-Перемещает все узлы [XmlText](../../xmltext/) на полной глубине поддерева под этим [XmlNode](../) в \"нормальную\" форму, где только разметка (то есть теги, комментарии, инструкции обработки, секции CDATA и ссылки на сущности) разделяют узлы [XmlText](../../xmltext/), то есть рядом не находятся соседние узлы [XmlText](../../xmltext/).
+Помещает все узлы [XmlText](../../xmltext/) на полной глубине поддерева под этим [XmlNode](../) в "нормальную" форму, где только разметка (то есть теги, комментарии, инструкции обработки, секции CDATA и ссылки на сущности) разделяют узлы [XmlText](../../xmltext/), то есть соседних узлов [XmlText](../../xmltext/) нет.
 
 ```cpp
 virtual void System::Xml::XmlNode::Normalize()

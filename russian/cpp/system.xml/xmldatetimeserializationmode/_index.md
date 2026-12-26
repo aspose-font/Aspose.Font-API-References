@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDateTimeSerializationMode enum"
+title: "System::Xml::XmlDateTimeSerializationMode перечисление"
 linktitle: "XmlDateTimeSerializationMode"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlDateTimeSerializationMode enum. Указывает, как обрабатывать значение времени при преобразовании между строкой и DateTime в C++."
@@ -22,7 +22,7 @@ enum class XmlDateTimeSerializationMode
 | --- | --- | --- |
 | Local | 0 | Обрабатывать как локальное время. Если объект [DateTime](../../system/datetime/) представляет координированное всемирное время (UTC), он преобразуется в локальное время. |
 | Utc | 1 | Обрабатывать как UTC. Если объект [DateTime](../../system/datetime/) представляет локальное время, он преобразуется в UTC. |
-| Unspecified | 2 | Обрабатывать как локальное время, если [DateTime](../../system/datetime/) преобразуется в строку. Если строка преобразуется в [DateTime](../../system/datetime/), преобразуйте в локальное время, если указан часовой пояс. |
+| Unspecified | 2 | Обрабатывать как локальное время, если [DateTime](../../system/datetime/) преобразуется в строку. Если строка преобразуется в [DateTime](../../system/datetime/), преобразовать в локальное время, если указана часовая зона. |
 | RoundtripKind | 3 | Информация о часовом поясе должна сохраняться при преобразовании. |
 
 ## См. также

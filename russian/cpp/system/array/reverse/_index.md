@@ -1,10 +1,10 @@
 ---
-title: "System::Array::Reverse method"
+title: "System::Array::Reverse метод"
 linktitle: "Reverse"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Reverse method. Переворачивает элементы в указанном массиве в C++."
+description: "System::Array::Reverse метод. Меняет порядок элементов в указанном массиве в C++."
 type: docs
-weight: 5700
+weight: 5900
 url: /ru/cpp/system/array/reverse/
 ---
 ## Array::Reverse(const ArrayPtr\<Type\>\&) method
@@ -40,8 +40,8 @@ template<typename Type> static void System::Array<T>::Reverse(const ArrayPtr<Typ
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Целевой массив |
-| startIndex | int | Индекс в массиве, с которого начинается диапазон для переворота |
-| count | int | Размер диапазона для переворота |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинается диапазон для разворота |
+| count | int | Размер диапазона для разворота |
 
 ## См. также
 

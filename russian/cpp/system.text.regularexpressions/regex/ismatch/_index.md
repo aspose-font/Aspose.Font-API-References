@@ -2,7 +2,7 @@
 title: "System::Text::RegularExpressions::Regex::IsMatch метод"
 linktitle: "IsMatch"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Regex::IsMatch метод. Сравнивает регулярное выражение со строкой в C++."
+description: "System::Text::RegularExpressions::Regex::IsMatch метод. Проверяет регулярное выражение на соответствие строке в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text.regularexpressions/regex/ismatch/
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::Regex::IsMatch(const String &input, int s
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Целевая строка. |
+| ввод | const String\& | Целевая строка. |
 | startat | int | Начальный индекс. |
 
 ### ReturnValue
@@ -44,9 +44,9 @@ static bool System::Text::RegularExpressions::Regex::IsMatch(const String &input
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
-| шаблон | const String\& | Шаблон регулярного выражения. |
-| опции | RegexOptions | Параметры сопоставления. |
+| ввод | const String\& | Входная строка. |
+| pattern | const String\& | Шаблон регулярного выражения. |
+| options | RegexOptions | Опции сопоставления. |
 | matchTimeout | TimeSpan | Тайм‑аут. |
 | startat | int | [Match](../../match/) начальная позиция. |
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::WriteLine method"
+title: "System::IO::StreamWriter::WriteLine метод"
 linktitle: "WriteLine"
 second_title: "Aspose.Font для C++"
-description: "System::IO::StreamWriter::WriteLine method. Записывает символы завершения строки в поток в C++."
+description: "System::IO::StreamWriter::WriteLine метод. Записывает символы завершения строки в поток в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.io/streamwriter/writeline/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/streamwriter/writeline/
 ## StreamWriter::WriteLine() method
 
 
-Записывает символы завершения строки в поток.
+Записывает символы-разделители строк в поток.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine() override
@@ -33,7 +33,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
 
 ## См. также
 
@@ -44,7 +44,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer) overrid
 ## StreamWriter::WriteLine(const ArrayPtr\<char_t\>\&, int32_t, int32_t) method
 
 
-Записывает указанный поддиапазон символов UTF-16 из указанного массива символов, за которыми следуют символы завершения строки, в поток.
+Записывает указанный поддиапазон символов UTF‑16 из указанного массива символов, за которым следуют символы завершения строки, в поток.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t index, int32_t count) override
@@ -53,9 +53,9 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
-| индекс | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
-| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается в конце массива **buffer** |
+| буфер | const ArrayPtr\<char_t\>\& | Массив, содержащий символы для записи |
+| индекс | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| count | int32_t | Количество символов в поддиапазоне для записи; -1 указывает, что поддиапазон заканчивается там, где заканчивается массив **buffer** |
 
 ## См. также
 
@@ -66,7 +66,7 @@ void System::IO::StreamWriter::WriteLine(const ArrayPtr<char_t> &buffer, int32_t
 ## StreamWriter::WriteLine(const char_t *) method
 
 
-Записывает указанную C-строку, за которой следуют символы завершения строки, в поток.
+Записывает указанную C‑строку, за которой следуют символы завершения строки, в поток.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
@@ -75,7 +75,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const char_t * | C-строка для записи |
+| буфер | const char_t * | C-строка для записи |
 
 ## См. также
 
@@ -85,7 +85,7 @@ void System::IO::StreamWriter::WriteLine(const char_t *buffer) override
 ## StreamWriter::WriteLine(const SharedPtr\<Object\>\&) method
 
 
-Записывает строковое представление указанного объекта, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного объекта, за которым следуют символы-разделители строк, в поток.
 
 ```cpp
 void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
@@ -99,7 +99,6 @@ void System::IO::StreamWriter::WriteLine(const SharedPtr<Object> &obj) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [StreamWriter](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -115,7 +114,7 @@ void System::IO::StreamWriter::WriteLine(const String &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка для записи |
+| value | const String\& | Строка для записи |
 
 ## См. также
 
@@ -126,7 +125,7 @@ void System::IO::StreamWriter::WriteLine(const String &value) override
 ## StreamWriter::WriteLine(const System::SharedPtr\<T\>\&) method
 
 
-Записывает строковое представление указанного объекта, за которым следуют символы завершения строки, в поток.
+Записывает строковое представление указанного объекта, за которым следуют символы-разделители строк, в поток.
 
 ```cpp
 template<typename T> void System::IO::StreamWriter::WriteLine(const System::SharedPtr<T> &obj)

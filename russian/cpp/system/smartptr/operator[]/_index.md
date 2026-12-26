@@ -1,8 +1,8 @@
 ---
-title: "Метод System::SmartPtr::operator[]"
+title: "System::SmartPtr::operator[] метод"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::SmartPtr::operator[]. Доступ к элементам массива. Компилируется только если SmartPtr_ является специализацией System::Array в C++."
+description: "System::SmartPtr::operator[] метод. Аксессор для элементов массива. Компилируется только если SmartPtr_ является специализацией System::Array в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system/smartptr/operator[]/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/operator[]/
 ## SmartPtr::operator[] method
 
 
-Доступ к элементам массива. Компилируется только если [SmartPtr_](../smartptr_/) является специализацией [System::Array](../../array/).
+Аксессор для элементов массива. Компилируется только если [SmartPtr_](../smartptr_/) является специализацией [System::Array](../../array/).
 
 ```cpp
 template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<const SmartPtr_ *>(), std::declval<IdxType>())) System::SmartPtr<T>::operator[](IdxType idx) const
@@ -23,7 +23,7 @@ template<typename IdxType> decltype(System::Details::GetByIndex(std::declval<con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| idx | IdxType | Индекс в массиве. |
+| idx | IdxType | [Index](../../index/) в массиве. |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/meteredcountservice/getandresetcredit/
 ## MeteredCountService::GetAndResetCredit method
 
 
-Получить и сбросить кредит потребления клиента.
+Получает и сбрасывает кредит потребления клиента.
 
 ```cpp
 int64_t Aspose::Font::MeteredCountService::GetAndResetCredit()

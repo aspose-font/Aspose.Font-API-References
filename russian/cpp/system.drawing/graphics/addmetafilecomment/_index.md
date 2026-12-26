@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::AddMetafileComment метод"
+title: "Метод System::Drawing::Graphics::AddMetafileComment"
 linktitle: "AddMetafileComment"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::AddMetafileComment метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Graphics::AddMetafileComment. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/graphics/addmetafilecomment/

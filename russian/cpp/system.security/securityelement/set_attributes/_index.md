@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::set_Attributes метод"
+title: "Метод System::Security::SecurityElement::set_Attributes"
 linktitle: "set_Attributes"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecurityElement::set_Attributes метод. Устанавливает атрибуты тега в C++."
+description: "Метод System::Security::SecurityElement::set_Attributes. Устанавливает атрибуты тега в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.security/securityelement/set_attributes/
@@ -19,7 +19,7 @@ void System::Security::SecurityElement::set_Attributes(System::Collections::Gene
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Collections::Generic::Dictionary\<String, String\> | Коллекция ключей и значений атрибутов. |
+| value | System::Collections::Generic::Dictionary\<String, String\> | Коллекция ключей и значений атрибутов. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::get_Domain метод"
+title: "System::Net::NetworkCredential::get_Domain method"
 linktitle: "get_Domain"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::get_Domain метод. Получает домен, который проверяет учетные данные в C++."
+description: "System::Net::NetworkCredential::get_Domain method. Получает домен, который проверяет учетные данные, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/networkcredential/get_domain/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/networkcredential/get_domain/
 ## NetworkCredential::get_Domain method
 
 
-Получает домен, проверяющий учетные данные.
+Получает домен, который проверяет учетные данные.
 
 ```cpp
 String System::Net::NetworkCredential::get_Domain()

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::DaylightTime::get_Delta"
+title: "System::Globalization::DaylightTime::get_Delta метод"
 linktitle: "get_Delta"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DaylightTime::get_Delta method. Получает разницу между стандартным временем и временем летнего периода в C++."
+description: "System::Globalization::DaylightTime::get_Delta метод. Получает разницу между стандартным временем и летним временем в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.globalization/daylighttime/get_delta/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/daylighttime/get_delta/
 ## DaylightTime::get_Delta method
 
 
-Получает разницу между стандартным временем и летним временем.
+Возвращает разницу между стандартным временем и летним временем.
 
 ```cpp
 TimeSpan System::Globalization::DaylightTime::get_Delta() const

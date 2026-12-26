@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::StringAlignment enum"
+title: "Перечисление System::Drawing::StringAlignment"
 linktitle: "StringAlignment"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::StringAlignment enum. Указывает выравнивание строки относительно её прямоугольника размещения в C++."
+description: "Перечисление System::Drawing::StringAlignment. Указывает выравнивание строки относительно её прямоугольника размещения в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.drawing/stringalignment/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/stringalignment/
 ## StringAlignment enum
 
 
-Указывает выравнивание строки относительно её прямоугольника размещения.
+Указывает выравнивание строки относительно её прямоугольника раскладки.
 
 ```cpp
 enum class StringAlignment
@@ -20,9 +20,9 @@ enum class StringAlignment
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Близко | 0 | Близко. |
+| Near | 0 | Близко. |
 | Центр | 1 | Центр. |
-| Далеко | 2 | Далеко от начала прямоугольника размещения. |
+| Далеко | 2 | Далеко от начала прямоугольника макета. |
 
 ## См. также
 

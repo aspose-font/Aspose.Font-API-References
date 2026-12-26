@@ -2,9 +2,9 @@
 title: "Класс System::Text::ICUDecoder"
 linktitle: "ICUDecoder"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Text::ICUDecoder. Декодер, использующий ICU для декодирования. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Text::ICUDecoder. Декодер, использующий ICU для декодирования. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ru/cpp/system.text/icudecoder/
 ---
 ## ICUDecoder class
@@ -22,9 +22,9 @@ class ICUDecoder : public System::Text::Decoder
 | --- | --- |
 | virtual [Convert](./convert/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, int, bool, int\&, int\&, bool\&) | Преобразует байты в символы. |
 | virtual [Convert](./convert/)(const uint8_t *, int, char_t *, int, bool, int\&, int\&, bool\&) | Преобразует байты в символы. |
-| virtual [GetCharCount](./getcharcount/)(ArrayPtr\<uint8_t\>, int, int) | Возвращает количество символов, необходимое для декодирования буфера. |
-| virtual [GetCharCount](./getcharcount/)(ArrayPtr\<uint8_t\>, int, int, bool) | Возвращает количество символов, необходимое для декодирования буфера. |
-| virtual [GetCharCount](./getcharcount/)(const uint8_t *, int, bool) | Возвращает количество символов, необходимое для декодирования буфера. |
+| virtual [GetCharCount](./getcharcount/)(ArrayPtr\<uint8_t\>, int, int) | Получает количество символов, необходимых для декодирования буфера. |
+| virtual [GetCharCount](./getcharcount/)(ArrayPtr\<uint8_t\>, int, int, bool) | Получает количество символов, необходимых для декодирования буфера. |
+| virtual [GetCharCount](./getcharcount/)(const uint8_t *, int, bool) | Получает количество символов, необходимых для декодирования буфера. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) | Получить символы, полученные в результате декодирования буфера. |
 | virtual [GetChars](./getchars/)(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int, bool) | Получить символы, полученные в результате декодирования буфера. |
 | virtual [GetChars](./getchars/)(const uint8_t *, int, char_t *, int, bool) | Получить символы, полученные в результате декодирования буфера. |
@@ -33,9 +33,9 @@ class ICUDecoder : public System::Text::Decoder
 | virtual [~ICUDecoder](./~icudecoder/)() | Деструктор. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
-| [Base](./base/) | Тип [Base](./base/). |
+| [Base](./base/) | [Base](./base/) тип. |
 ## См. также
 
 * Class [Decoder](../decoder/)

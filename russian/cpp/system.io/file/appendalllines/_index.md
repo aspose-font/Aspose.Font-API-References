@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::AppendAllLines"
+title: "System::IO::File::AppendAllLines метод"
 linktitle: "AppendAllLines"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::AppendAllLines. Добавляет строки из указанной коллекции строк в указанный файл, используя заданную кодировку, записывая каждую строку в новой строке. Если указанный файл не существует, он создаётся. Файл закрывается после записи всех строк в C++."
+description: "System::IO::File::AppendAllLines метод. Добавляет строки из указанной коллекции строк в указанный файл, используя указанную кодировку, записывая каждую строку в новой строке. Если указанный файл не существует, он создаётся. Файл закрывается после записи всех строк в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/file/appendalllines/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/file/appendalllines/
 ## File::AppendAllLines method
 
 
-Добавляет строки из указанной коллекции строк в указанный файл, используя указанную кодировку, записывая каждую строку в новой строке. Если указанный файл не существует, он создаётся. Файл закрывается после записи всех строк.
+Добавляет строки из указанной коллекции строк в указанный файл, используя указанную кодировку, записывая каждую строку в новой строке. Если указанный файл не существует, он будет создан. Файл закрывается после записи всех строк.
 
 ```cpp
 static void System::IO::File::AppendAllLines(const String &path, const SharedPtr<Collections::Generic::IEnumerable<String>> &contents, const EncodingPtr &encoding=Text::Encoding::get_UTF8Unmarked())
@@ -19,7 +19,7 @@ static void System::IO::File::AppendAllLines(const String &path, const SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, в который нужно добавить строки |
+| path | const String\& | Путь к файлу, в который следует добавить строки |
 | содержимое | const SharedPtr\<Collections::Generic::IEnumerable\<String\>\>\& | Строки для записи в файл |
 | encoding | const EncodingPtr\& | Кодировка символов, которую следует использовать |
 

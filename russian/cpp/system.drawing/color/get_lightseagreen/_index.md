@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_LightSeaGreen метод"
 linktitle: "get_LightSeaGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_LightSeaGreen метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FF20B2AA в C++."
+description: "System::Drawing::Color::get_LightSeaGreen метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF20B2AA в C++."
 type: docs
 weight: 9300
 url: /ru/cpp/system.drawing/color/get_lightseagreen/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lightseagreen/
 ## Color::get_LightSeaGreen method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF20B2AA.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF20B2AA.
 
 ```cpp
 static Color System::Drawing::Color::get_LightSeaGreen()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_LightSeaGreen()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

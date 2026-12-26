@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrappingMode enum"
+title: "Перечисление System::IO::STDIOStreamWrappingMode"
 linktitle: "STDIOStreamWrappingMode"
 second_title: "Aspose.Font для C++"
-description: "System::IO::STDIOStreamWrappingMode enum. Указывает режим операций ввода/вывода, которые обёртки будут выполнять над потоками, похожими на std::iostream, в C++."
+description: "Перечисление System::IO::STDIOStreamWrappingMode. Указывает режим операций ввода/вывода, которые обёртки будут выполнять над потоками, похожими на std::iostream, в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.io/stdiostreamwrappingmode/

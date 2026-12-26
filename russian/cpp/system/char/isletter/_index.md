@@ -23,7 +23,7 @@ static bool System::Char::IsLetter(char_t c)
 
 ### ReturnValue
 
-True, если указанный символ является буквой Unicode, иначе — false
+Истина, если указанный символ является буквой Unicode, иначе — ложь
 
 ## См. также
 
@@ -33,7 +33,7 @@ True, если указанный символ является буквой Uni
 ## Char::IsLetter(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе в указанном буфере символов как буква Unicode.
+Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как буква Unicode.
 
 ```cpp
 static bool System::Char::IsLetter(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsLetter(const char_t *str, int idx)
 
 ### ReturnValue
 
-True, если символ по указанному индексу является буквой Unicode, иначе — false
+Истина, если символ по указанному индексу является буквой Unicode, иначе — ложь
 
 ## См. также
 

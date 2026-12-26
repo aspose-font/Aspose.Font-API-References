@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RangeHeaderValue::ToString метод"
+title: "Метод System::Net::Http::Headers::RangeHeaderValue::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "Метод System::Net::Http::Headers::RangeHeaderValue::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/rangeheadervalue/tostring/

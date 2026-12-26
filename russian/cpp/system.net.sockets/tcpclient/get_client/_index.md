@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::TcpClient::get_Client метод"
+title: "Метод System::Net::Sockets::TcpClient::get_Client"
 linktitle: "get_Client"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpClient::get_Client метод. Информация RTTI в C++."
+description: "Метод System::Net::Sockets::TcpClient::get_Client. Информация RTTI в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.sockets/tcpclient/get_client/

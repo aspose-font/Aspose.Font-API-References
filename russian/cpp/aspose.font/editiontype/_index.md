@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::EditionType перечисление"
+title: "Перечисление Aspose::Font::EditionType"
 linktitle: "EditionType"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::EditionType перечисление. Указывает тип издания лицензии в C++."
+description: "Перечисление Aspose::Font::EditionType. Указывает тип издания лицензии в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/aspose.font/editiontype/

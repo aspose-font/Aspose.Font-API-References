@@ -2,7 +2,7 @@
 title: "Перечисление System::Xml::XmlNodeChangedAction"
 linktitle: "XmlNodeChangedAction"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeChangedAction перечисление. Указывает тип изменения узла в C++."
+description: "Перечисление System::Xml::XmlNodeChangedAction. Указывает тип изменения узла в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.xml/xmlnodechangedaction/
@@ -20,9 +20,9 @@ enum class XmlNodeChangedAction
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Вставить | 0 | Узел вставляется в дерево. |
-| Удалить | 1 | Узел удаляется из дерева. |
-| Изменение | 2 | Значение узла изменяется. |
+| Insert | 0 | Узел вставляется в дерево. |
+| Remove | 1 | Узел удаляется из дерева. |
+| Изменить | 2 | Значение узла изменяется. |
 
 ## См. также
 

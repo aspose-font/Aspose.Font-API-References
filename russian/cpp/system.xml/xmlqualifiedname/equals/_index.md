@@ -28,7 +28,6 @@ bool System::Xml::XmlQualifiedName::Equals(SharedPtr<Object> other) override
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XmlQualifiedName](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

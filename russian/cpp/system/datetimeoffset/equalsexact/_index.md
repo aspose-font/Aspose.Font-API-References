@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::EqualsExact метод"
+title: "Метод System::DateTimeOffset::EqualsExact"
 linktitle: "EqualsExact"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::EqualsExact метод. Проверяет, представляют ли два объекта DateTimeOffset одну и ту же точку времени и имеют одинаковое смещение в C++."
+description: "Метод System::DateTimeOffset::EqualsExact. Проверяет, представляют ли два объекта DateTimeOffset одну и ту же точку времени и имеют одинаковый смещение в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system/datetimeoffset/equalsexact/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetimeoffset/equalsexact/
 ## DateTimeOffset::EqualsExact(const DateTimeOffset\&) const method
 
 
-Проверяет, представляют ли два объекта [DateTimeOffset](../) одну и ту же точку времени и имеют одинаковое смещение.
+Проверяет, представляют ли два объекта [DateTimeOffset](../) одну и ту же точку времени и имеют одинаковый смещение.
 
 ```cpp
 bool System::DateTimeOffset::EqualsExact(const DateTimeOffset &other) const
@@ -28,13 +28,12 @@ true, если текущий объект точно равен **other**, ин
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::EqualsExact(const SharedPtr\<Object\>\&) const method
 
 
-Проверяет, представляют ли два объекта [DateTimeOffset](../) одну и ту же точку времени и имеют одинаковое смещение.
+Проверяет, представляют ли два объекта [DateTimeOffset](../) одну и ту же точку времени и имеют одинаковый смещение.
 
 ```cpp
 bool System::DateTimeOffset::EqualsExact(const SharedPtr<Object> &obj) const

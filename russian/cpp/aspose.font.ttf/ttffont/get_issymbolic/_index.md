@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttf/ttffont/get_issymbolic/
 ## TtfFont::get_IsSymbolic method
 
 
-Возвращает true, если [Font](../../../aspose.font/font/) является символическим.
+Возвращает true, если [Font](../../../aspose.font/font/) символический.
 
 ```cpp
 bool Aspose::Font::Ttf::TtfFont::get_IsSymbolic()

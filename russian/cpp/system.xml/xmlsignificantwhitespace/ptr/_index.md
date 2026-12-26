@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlsignificantwhitespace/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlSignificantWhitespace::Ptr =  SharedPtr<XmlSignificantWhitespace>
+using System::Xml::XmlSignificantWhitespace::Ptr = SharedPtr<XmlSignificantWhitespace>
 ```
 
 ## См. также

@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.glyphs/glyphstringid/equals/
 ## GlyphStringId::Equals method
 
 
-Возвращает true, если строковые идентификаторы равны.
+Возвращает true, если идентификаторы строк равны.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphStringId::Equals(System::SharedPtr<System::Object> obj) override

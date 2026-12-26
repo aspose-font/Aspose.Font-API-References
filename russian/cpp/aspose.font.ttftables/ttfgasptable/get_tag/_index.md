@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::TtfTables::TtfGaspTable::get_Tag"
+title: "Aspose::Font::TtfTables::TtfGaspTable::get_Tag метод"
 linktitle: "get_Tag"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable::get_Tag method. Получает тег таблицы в C++."
+description: "Метод Aspose::Font::TtfTables::TtfGaspTable::get_Tag. Получает тег таблицы в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttftables/ttfgasptable/get_tag/

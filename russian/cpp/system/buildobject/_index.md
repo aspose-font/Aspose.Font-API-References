@@ -1,16 +1,16 @@
 ---
-title: "System::BuildObject method"
+title: "System::BuildObject метод"
 linktitle: "BuildObject"
 second_title: "Aspose.Font для C++"
-description: "System::BuildObject method. Создайте объект с совместным владением в C++."
+description: "System::BuildObject метод. Создаёт объект с разделяемым владением в C++."
 type: docs
-weight: 15300
+weight: 16600
 url: /ru/cpp/system/buildobject/
 ---
 ## System::BuildObject method
 
 
-Создайте объект с совместным владением.
+Создайте объект с разделяемым владением.
 
 ```cpp
 template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System::BuildObject(Args &&... args)
@@ -28,12 +28,12 @@ template<typename T,typename...> Details::ObjectBuilder<T, SharedPtr<T>> System:
 
 ### ReturnValue
 
-ObjectBuilder, настроенный для создания shared pointer
+ObjectBuilder, настроенный для построения shared pointer
 ## Примечания
 
 
 
-Создаёт [SharedPtr<T>](../sharedptr/) и возвращает построитель для него
+Создает [SharedPtr<T>](../sharedptr/) и возвращает построитель для него
 [Object](../object/) construction must be finished with [Get()](../get/) call 
 
 ## См. также

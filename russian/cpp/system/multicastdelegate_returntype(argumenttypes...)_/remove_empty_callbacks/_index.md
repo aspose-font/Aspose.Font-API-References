@@ -2,7 +2,7 @@
 title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks метод"
 linktitle: "remove_empty_callbacks"
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks метод. Очищает содержащиеся callbacks, которые пусты (не вызывают ничего) в C++."
+description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::remove_empty_callbacks метод. Очищает содержащиеся обратные вызовы, которые пусты (на самом деле ничего не вызывают) в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/remove_empty_callbacks/

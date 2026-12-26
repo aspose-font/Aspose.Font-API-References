@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::LicenseFlags::get_FSType метод"
+title: "Метод Aspose::Font::Ttf::LicenseFlags::get_FSType"
 linktitle: "get_FSType"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::LicenseFlags::get_FSType метод. Получает необработанное значение fsType из таблицы OS/2 или 0, если это поле отсутствует в таблице в C++."
+description: "Метод Aspose::Font::Ttf::LicenseFlags::get_FSType. Получает необработанное значение fsType из таблицы OS/2 или 0, если это поле отсутствует в таблице в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttf/licenseflags/get_fstype/

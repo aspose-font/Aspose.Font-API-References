@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::get_Headers метод"
 linktitle: "get_Headers"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpResponseMessage::get_Headers метод. Возвращает заголовки содержимого HTTP в C++."
+description: "System::Net::Http::HttpResponseMessage::get_Headers метод. Возвращает заголовки HTTP‑содержимого в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http/httpresponsemessage/get_headers/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpresponsemessage/get_headers/
 ## HttpResponseMessage::get_Headers method
 
 
-Возвращает заголовки содержимого HTTP.
+Возвращает заголовки HTTP‑содержимого.
 
 ```cpp
 System::SharedPtr<Headers::HttpResponseHeaders> System::Net::Http::HttpResponseMessage::get_Headers() const
@@ -19,7 +19,7 @@ System::SharedPtr<Headers::HttpResponseHeaders> System::Net::Http::HttpResponseM
 
 ### ReturnValue
 
-Заголовки HTTP‑содержимого.
+Заголовки содержимого HTTP.
 
 ## См. также
 

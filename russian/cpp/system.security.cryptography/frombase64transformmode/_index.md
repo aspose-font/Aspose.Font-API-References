@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::FromBase64TransformMode enum"
 linktitle: "FromBase64TransformMode"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::FromBase64TransformMode enum. Указывает, следует ли игнорировать пробелы при преобразовании base 64 в C++."
+description: "System::Security::Cryptography::FromBase64TransformMode enum. Указывает, следует ли игнорировать пробелы при преобразовании base64 в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.security.cryptography/frombase64transformmode/

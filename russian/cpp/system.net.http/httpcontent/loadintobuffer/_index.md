@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpContent::LoadIntoBuffer метод"
 linktitle: "LoadIntoBuffer"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpContent::LoadIntoBuffer метод. Сериализует содержимое в буфер памяти в C++."
+description: "System::Net::Http::HttpContent::LoadIntoBuffer метод. Сериализует содержимое в буфер памяти на C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http/httpcontent/loadintobuffer/

@@ -19,7 +19,7 @@ System::Xml::XmlSecureResolver::XmlSecureResolver(const SharedPtr<XmlResolver> &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| resolver | const SharedPtr\<XmlResolver\>\& | XML‑разрешатель, обёрнутый [XmlSecureResolver](../). |
+| resolver | const SharedPtr\<XmlResolver\>\& | XML‑резолвер, обёрнутый [XmlSecureResolver](../). |
 | securityUrl | const String\& | В настоящее время не используется. |
 
 ## См. также

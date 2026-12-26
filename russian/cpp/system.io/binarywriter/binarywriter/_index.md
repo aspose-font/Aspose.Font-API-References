@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::BinaryWriter конструктор"
+title: "System::IO::BinaryWriter::BinaryWriter constructor"
 linktitle: "BinaryWriter"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryWriter::BinaryWriter конструктор. Создаёт экземпляр класса BinaryWriter, который записывает данные в указанный поток, используя указанную кодировку, в C++."
+description: "System::IO::BinaryWriter::BinaryWriter constructor. Создаёт экземпляр класса BinaryWriter, который записывает данные в указанный поток, используя указанную кодировку, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/binarywriter/binarywriter/
@@ -20,8 +20,8 @@ System::IO::BinaryWriter::BinaryWriter(const StreamPtr &stream, const EncodingPt
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | поток | const StreamPtr\& | Выходной поток |
-| encoding | const EncodingPtr\& | Кодировка для использования |
-| leaveopen | bool | Указывает, должен ли поток **stream** оставаться открытым (true) после того, как текущий объект был освобождён, или нет (false) |
+| encoding | const EncodingPtr\& | Кодировка, которую следует использовать |
+| leaveopen | bool | Указывает, должен ли поток **stream** оставаться открытым (true) после того, как текущий объект был освобождён, или нет (false). |
 
 ## См. также
 

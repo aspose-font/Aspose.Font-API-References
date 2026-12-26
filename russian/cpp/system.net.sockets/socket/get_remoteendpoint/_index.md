@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_RemoteEndPoint метод"
+title: "Метод System::Net::Sockets::Socket::get_RemoteEndPoint"
 linktitle: "get_RemoteEndPoint"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_RemoteEndPoint метод. Возвращает удалённую конечную точку в C++."
+description: "Метод System::Net::Sockets::Socket::get_RemoteEndPoint. Возвращает удалённую конечную точку в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.net.sockets/socket/get_remoteendpoint/

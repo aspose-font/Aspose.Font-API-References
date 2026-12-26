@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Thread::get_IsAlive"
+title: "System::Threading::Thread::get_IsAlive метод"
 linktitle: "get_IsAlive"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Thread::get_IsAlive. Проверяет, жив ли поток в C++."
+description: "System::Threading::Thread::get_IsAlive метод. Проверяет, жив ли поток в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading/thread/get_isalive/
@@ -19,7 +19,7 @@ bool System::Threading::Thread::get_IsAlive()
 
 ### ReturnValue
 
-True, если поток выполняется или присоединяется, иначе false.
+True, если поток выполняется или присоединяется, false в противном случае.
 
 ## См. также
 

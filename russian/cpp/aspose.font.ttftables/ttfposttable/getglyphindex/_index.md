@@ -10,20 +10,20 @@ url: /ru/cpp/aspose.font.ttftables/ttfposttable/getglyphindex/
 ## TtfPostTable::GetGlyphIndex method
 
 
-Получает индекс глифа по имени глифа.
+Получает индекс глифа по его имени.
 
 ```cpp
-uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(System::String glyphName)
+uint32_t Aspose::Font::TtfTables::TtfPostTable::GetGlyphIndex(const System::String &glyphName)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphName | System::String | Имя глифа. |
+| glyphName | const System::String\& | Имя глифа. |
 
 ### ReturnValue
 
-Индекс глифа. Когда информация о PostScript именах для глифов в этом файле шрифта не предоставлена, возвращает индекс 0, который соответствует неопределённому глифу или глифу ".notdef".
+Индекс глифа. Когда информация о имени PostScript для глифов в этом файле шрифта не предоставлена, возвращает индекс 0, который соответствует неопределённому глифу или глифу ".notdef".
 
 ## См. также
 

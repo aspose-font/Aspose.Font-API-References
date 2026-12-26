@@ -19,7 +19,7 @@ virtual SharedPtr<XmlAttributeCollection> System::Xml::XmlNode::get_Attributes()
 
 ### ReturnValue
 
-Коллекция [XmlAttributeCollection](../../xmlattributecollection/) содержит атрибуты узла. Если узел имеет тип [XmlNodeType::Element](../../xmlnodetype/), возвращаются атрибуты узла. В противном случае этот метод возвращает **nullptr**.
+Объект [XmlAttributeCollection](../../xmlattributecollection/), содержащий атрибуты узла. Если узел имеет тип [XmlNodeType::Element](../../xmlnodetype/), возвращаются атрибуты узла. В противном случае этот метод возвращает **nullptr**.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::RangeHeaderValue::GetRangeLength метод"
+title: "Метод System::Net::Http::Headers::RangeHeaderValue::GetRangeLength"
 linktitle: "GetRangeLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::RangeHeaderValue::GetRangeLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса RangeHeaderValue в C++."
+description: "Метод System::Net::Http::Headers::RangeHeaderValue::GetRangeLength. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса RangeHeaderValue в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/rangeheadervalue/getrangelength/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/rangeheadervalue/getrangelength/
 ## RangeHeaderValue::GetRangeLength method
 
 
-Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса [RangeHeaderValue](../) class.
+Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса [RangeHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::RangeHeaderValue::GetRangeLength(String input, int32_t startIndex, System::SharedPtr<Object> &parsedValue)
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::RangeHeaderValue::GetRangeLength(Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | System::SharedPtr\<Object\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
@@ -31,7 +31,6 @@ static int32_t System::Net::Http::Headers::RangeHeaderValue::GetRangeLength(Stri
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [RangeHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

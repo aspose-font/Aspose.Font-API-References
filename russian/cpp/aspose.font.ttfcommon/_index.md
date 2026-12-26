@@ -1,10 +1,10 @@
 ---
-title: "Aspose::Font::TtfCommon пространство имён"
+title: "Пространство имён Aspose::Font::TtfCommon"
 linktitle: "Aspose::Font::TtfCommon"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён Aspose::Font::TtfCommon в C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /ru/cpp/aspose.font.ttfcommon/
 ---
 

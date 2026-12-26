@@ -19,7 +19,7 @@ int32_t System::Net::ServicePoint::get_CurrentConnections()
 
 ### ReturnValue
 
-Количество открытых соединений.
+Некоторое количество открытых соединений.
 
 ## См. также
 

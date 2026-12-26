@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::GetEmHeight метод"
+title: "Метод System::Drawing::FontFamily::GetEmHeight"
 linktitle: "GetEmHeight"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::GetEmHeight метод. Возвращает высоту квадрата em в единицах проектирования шрифта для указанного стиля в C++."
+description: "Метод System::Drawing::FontFamily::GetEmHeight. Возвращает высоту квадрата em в единицах проектирования шрифта для указанного стиля в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/fontfamily/getemheight/

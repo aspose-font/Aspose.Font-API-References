@@ -19,7 +19,7 @@ TaskPtr System::Threading::Tasks::Delay(int32_t millisecondsDelay)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| millisecondsDelay | int32_t | Количество миллисекунд, которое следует ждать перед завершением возвращённой задачи, или -1 для бесконечного ожидания. |
+| millisecondsDelay | int32_t | Количество миллисекунд, которое нужно ждать перед завершением возвращаемой задачи, или -1 для бесконечного ожидания. |
 
 ### ReturnValue
 
@@ -42,8 +42,8 @@ TaskPtr System::Threading::Tasks::Delay(int32_t millisecondsDelay, const Cancell
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| millisecondsDelay | int32_t | Количество миллисекунд, которое следует ждать перед завершением возвращённой задачи, или -1 для бесконечного ожидания. |
-| cancellationToken | const CancellationToken\& | Токен отмены, который можно использовать для отмены задержки. |
+| millisecondsDelay | int32_t | Количество миллисекунд, которое нужно ждать перед завершением возвращаемой задачи, или -1 для бесконечного ожидания. |
+| cancellationToken | const CancellationToken\& | Токен отмены, который может быть использован для отмены задержки. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::WebResponse::get_ResponseUri"
+title: "System::Net::WebResponse::get_ResponseUri метод"
 linktitle: "get_ResponseUri"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::WebResponse::get_ResponseUri. Возвращает URI ресурса в C++."
+description: "System::Net::WebResponse::get_ResponseUri метод. Возвращает URI ресурса'' в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/webresponse/get_responseuri/

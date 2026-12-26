@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Add метод"
-linktitle: "Add"
+title: "Метод System::Collections::IListImplRefType::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListImplRefType::Add метод. Добавляет элемент в конец списка в C++."
+description: "Метод System::Collections::IListImplRefType::Add. Добавляет элемент в конец списка в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections/ilistimplreftype/add/
@@ -19,7 +19,7 @@ virtual int System::Collections::IListImplRefType<T>::Add(SharedPtr<System::Obje
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для добавления. |
+| item | SharedPtr\<System::Object\> | Элемент для добавления. |
 
 ## См. также
 

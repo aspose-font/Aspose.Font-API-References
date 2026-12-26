@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::idx_set метод"
+title: "Метод System::Net::WebHeaderCollection::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::idx_set метод. Устанавливает значение заголовка указанного заголовка в C++."
+description: "Метод System::Net::WebHeaderCollection::idx_set. Устанавливает значение заголовка указанного заголовка в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net/webheadercollection/idx_set/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webheadercollection/idx_set/
 ## WebHeaderCollection::idx_set(HttpRequestHeader, String) method
 
 
-Устанавливает значение заголовка для указанного заголовка.
+Устанавливает значение указанного заголовка.
 
 ```cpp
 void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String value)
@@ -20,7 +20,7 @@ void System::Net::WebHeaderCollection::idx_set(HttpRequestHeader header, String 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | заголовок | HttpRequestHeader | Заголовок. |
-| значение | String | Значение заголовка для установки. |
+| value | Строка | Значение заголовка, которое нужно установить. |
 
 ## См. также
 
@@ -42,7 +42,7 @@ void System::Net::WebHeaderCollection::idx_set(HttpResponseHeader header, String
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | заголовок | HttpResponseHeader | Заголовок. |
-| значение | String | Значение заголовка для установки. |
+| value | Строка | Значение заголовка, которое нужно установить. |
 
 ## См. также
 
@@ -63,8 +63,8 @@ void System::Net::WebHeaderCollection::idx_set(String name, String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | String | Значение заголовка для установки. |
+| name | Строка | Имя заголовка. |
+| value | Строка | Значение заголовка, которое нужно установить. |
 
 ## См. также
 

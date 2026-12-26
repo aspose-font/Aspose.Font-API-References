@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlAtomicValue::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlAtomicValue::ToString метод. Возвращает значение типа String проверенного XML‑элемента или атрибута в C++."
+description: "System::Xml::Schema::XmlAtomicValue::ToString method. Возвращает строковое значение проверенного XML‑элемента или атрибута в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml.schema/xmlatomicvalue/tostring/

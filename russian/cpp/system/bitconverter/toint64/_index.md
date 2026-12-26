@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::ToInt64"
+title: "System::BitConverter::ToInt64 method"
 linktitle: "ToInt64"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::ToInt64. Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в 64-битное целочисленное значение в C++."
+description: "System::BitConverter::ToInt64 method. Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в 64-битное целочисленное значение в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/bitconverter/toint64/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/bitconverter/toint64/
 ## BitConverter::ToInt64(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Преобразует восемь байт из указанного массива, начиная с указанного индекса, в 64‑битное целое значение.
+Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в 64‑битное целочисленное значение.
 
 ```cpp
 static int64_t System::BitConverter::ToInt64(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,7 +20,7 @@ static int64_t System::BitConverter::ToInt64(const System::ArrayPtr<uint8_t> &va
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static int64_t System::BitConverter::ToInt64(const System::ArrayPtr<uint8_t> &va
 ## BitConverter::ToInt64(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Преобразует восемь байт из указанного массива, начиная с указанного индекса, в 64‑битное целое значение.
+Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в 64‑битное целочисленное значение.
 
 ```cpp
 static int64_t System::BitConverter::ToInt64(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,8 +44,8 @@ static int64_t System::BitConverter::ToInt64(const System::Details::ArrayView<ui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::Details::ArrayView\<uint8_t\>\& | ArrayView содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| value | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, содержащий байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 

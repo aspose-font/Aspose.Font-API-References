@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::get_Keys метод"
+title: "Метод System::Collections::Specialized::NameValueCollection::get_Keys"
 linktitle: "get_Keys"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::get_Keys метод. Получает все ключи в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::get_Keys. Получает все ключи в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections.specialized/namevaluecollection/get_keys/

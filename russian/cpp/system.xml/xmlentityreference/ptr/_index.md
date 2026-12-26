@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntityReference::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlEntityReference::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса на C++."
+description: "System::Xml::XmlEntityReference::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmlentityreference/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlentityreference/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlEntityReference::Ptr =  SharedPtr<XmlEntityReference>
+using System::Xml::XmlEntityReference::Ptr = SharedPtr<XmlEntityReference>
 ```
 
 ## См. также

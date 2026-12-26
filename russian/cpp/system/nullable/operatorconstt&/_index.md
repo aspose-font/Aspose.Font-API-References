@@ -1,8 +1,8 @@
 ---
-title: "System::Nullable::operator const T & метод"
+title: "operator const T &"
 linktitle: "operator const T &"
 second_title: "Aspose.Font для C++"
-description: "System::Nullable::operator const T & метод. Возвращает константную ссылку на значение, представленное текущим объектом, в C++."
+description: "System::Nullable::operator const T & method. Возвращает постоянную ссылку на значение, представленное текущим объектом в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system/nullable/operatorconstt&/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/nullable/operatorconstt&/
 ## Nullable::operator const T & method
 
 
-Возвращает константную ссылку на значение, представленное текущим объектом.
+Возвращает константную ссылку на значение, представляемое текущим объектом.
 
 ```cpp
 System::Nullable<T>::operator const T &() const
@@ -19,7 +19,7 @@ System::Nullable<T>::operator const T &() const
 
 ### ReturnValue
 
-Константная ссылка на значение, представленное текущим объектом
+Постоянная ссылка на значение, представленное текущим объектом
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_BlanchedAlmond метод"
 linktitle: "get_BlanchedAlmond"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_BlanchedAlmond метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFFFEBCD в C++."
+description: "System::Drawing::Color::get_BlanchedAlmond метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации равно #FFFFEBCD в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.drawing/color/get_blanchedalmond/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_BlanchedAlmond()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

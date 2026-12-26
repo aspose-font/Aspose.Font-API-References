@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidFontRevision метод"
 linktitle: "get_CidFontRevision"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidFontRevision метод. Получает/устанавливает CIDFontRevision в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_CidFontRevision method. Получает/устанавливает CIDFontRevision в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_cidfontrevision/

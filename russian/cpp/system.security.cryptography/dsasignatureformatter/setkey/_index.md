@@ -2,20 +2,24 @@
 title: "System::Security::Cryptography::DSASignatureFormatter::SetKey метод"
 linktitle: "SetKey"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSASignatureFormatter::SetKey метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::Security::Cryptography::DSASignatureFormatter::SetKey метод. Устанавливает ключ, используемый для подписи в C++."
 type: docs
-weight: 300
+weight: 400
 url: /ru/cpp/system.security.cryptography/dsasignatureformatter/setkey/
 ---
 ## DSASignatureFormatter::SetKey method
 
 
-НЕ РЕАЛИЗОВАНО.
+Устанавливает ключ, используемый для подписи.
 
 ```cpp
 void System::Security::Cryptography::DSASignatureFormatter::SetKey(SharedPtr<AsymmetricAlgorithm> key) override
 ```
 
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| key | SharedPtr\<AsymmetricAlgorithm\> | [DSA](../../dsa/) алгоритм, содержащий закрытый ключ. |
 
 ## См. также
 

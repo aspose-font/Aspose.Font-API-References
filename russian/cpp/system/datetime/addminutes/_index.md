@@ -19,7 +19,7 @@ DateTime System::DateTime::AddMinutes(double value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Количество минут для добавления; значение может быть положительным или отрицательным |
+| value | double | Количество минут для добавления; значение может быть положительным или отрицательным |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ DateTime System::DateTime::AddMinutes(double value) const
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

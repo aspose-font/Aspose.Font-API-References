@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriter::Close"
+title: "System::Xml::XmlWriter::Close метод"
 linktitle: "Close"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::Close. При переопределении в производном классе закрывает этот поток и базовый поток в C++."
+description: "System::Xml::XmlWriter::Close метод. При переопределении в производном классе закрывает этот поток и базовый поток в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlwriter/close/

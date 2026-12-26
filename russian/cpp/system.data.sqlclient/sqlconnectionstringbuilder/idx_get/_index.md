@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::SqlClient::SqlConnectionStringBuilder::idx_get
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | String | Ключ элемента. |
+| key | Строка | Ключ элемента. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::BeginWrite метод"
+title: "Метод System::IO::Stream::BeginWrite"
 linktitle: "BeginWrite"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::BeginWrite метод. Инициирует асинхронную операцию записи в C++."
+description: "Метод System::IO::Stream::BeginWrite. Инициирует асинхронную операцию записи на C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.io/stream/beginwrite/
@@ -19,11 +19,11 @@ virtual System::SharedPtr<System::IAsyncResult> System::IO::Stream::BeginWrite(S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Буфер, содержащий данные для записи |
-| смещение | int | Смещение, начинающееся с 0, в **buffer**, указывающее позицию, с которой начинаются данные для записи. |
+| буфер | System::ArrayPtr\<uint8_t\> | Буфер, содержащий данные для записи |
+| смещение | int | Смещение, начинающееся с 0, в **buffer**, указывающее позицию, с которой начинаются данные для записи |
 | count | int | Количество байтов для записи |
-| обратный вызов | System::AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
-| состояние | System::SharedPtr\<System::Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции записи |
+| обратный вызов | System::AsyncCallback | Обратный вызов, который будет вызван после завершения операции |
+| состояние | System::SharedPtr\<System::Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции записи |
 
 ### ReturnValue
 

@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::Headers::HttpHeaders::Remove метод. Пытается удалить элемент по указанному имени в C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaders::Remove(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка, который нужно удалить. |
+| name | Строка | Имя заголовка, который нужно удалить. |
 
 ### ReturnValue
 

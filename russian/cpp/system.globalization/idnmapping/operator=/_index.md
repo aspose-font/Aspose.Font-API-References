@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Globalization::IdnMapping::operator="
+title: "System::Globalization::IdnMapping::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator= класса System::Globalization::IdnMapping в C++."
@@ -18,7 +18,6 @@ IdnMapping & System::Globalization::IdnMapping::operator=(const IdnMapping &)=de
 
 ## См. также
 
-* Class [IdnMapping](../)
 * Class [IdnMapping](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

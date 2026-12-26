@@ -1,10 +1,10 @@
 ---
-title: "System::ExceptionPtr typedef"
+title: "typedef System::ExceptionPtr"
 linktitle: "ExceptionPtr"
 second_title: "Aspose.Font для C++"
-description: "System::ExceptionPtr typedef. Псевдоним типа, используемый обёртками исключений в C++."
+description: "System::ExceptionPtr typedef. Типовой псевдоним, используемый обёртками исключений в C++."
 type: docs
-weight: 11700
+weight: 12900
 url: /ru/cpp/system/exceptionptr/
 ---
 ## ExceptionPtr typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/exceptionptr/
 Типовой псевдоним, используемый обёртками исключений.
 
 ```cpp
-using System::ExceptionPtr =  System::SmartPtr<Details_Exception>
+using System::ExceptionPtr = System::SmartPtr<Details_Exception>
 ```
 
 ## См. также

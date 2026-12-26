@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Collections::IList::Add"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::IList::Add. Добавляет элемент в конец списка в C++."
 type: docs
@@ -19,7 +19,7 @@ virtual int System::Collections::IList::Add(SharedPtr<System::Object> item)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для добавления. |
+| item | SharedPtr\<System::Object\> | Элемент для добавления. |
 
 ### ReturnValue
 

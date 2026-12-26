@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectTable::idx_get(co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | const SharedPtr\<XmlQualifiedName\>\& | Квалифицированное имя [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) элемента, который следует вернуть. |
+| name | const SharedPtr\<XmlQualifiedName\>\& | [XmlQualifiedName](../../../system.xml/xmlqualifiedname/) элемента, который нужно вернуть. |
 
 ### ReturnValue
 

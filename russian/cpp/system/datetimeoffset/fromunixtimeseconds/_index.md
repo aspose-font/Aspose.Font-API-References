@@ -28,6 +28,5 @@ static DateTimeOffset System::DateTimeOffset::FromUnixTimeSeconds(int64_t second
 ## См. также
 
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

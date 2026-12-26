@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpWebResponse::get_StatusDescription метод"
+title: "Метод System::Net::HttpWebResponse::get_StatusDescription"
 linktitle: "get_StatusDescription"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebResponse::get_StatusDescription метод. Возвращает строковое представление кода состояния в C++."
+description: "Метод System::Net::HttpWebResponse::get_StatusDescription. Возвращает строковое представление кода состояния в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net/httpwebresponse/get_statusdescription/

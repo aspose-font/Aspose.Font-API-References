@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_transparent/
 ## Brushes::get_Transparent method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #00FFFFFF.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #00FFFFFF.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Transparent()

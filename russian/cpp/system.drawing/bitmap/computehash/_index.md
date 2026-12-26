@@ -2,7 +2,7 @@
 title: "System::Drawing::Bitmap::ComputeHash метод"
 linktitle: "ComputeHash"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::ComputeHash метод. Вычисляет значение SHA1-хеша в C++."
+description: "System::Drawing::Bitmap::ComputeHash метод. Вычисляет значение SHA1 хеша в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing/bitmap/computehash/
@@ -19,7 +19,7 @@ ArrayPtr<uint8_t> System::Drawing::Bitmap::ComputeHash()
 
 ### ReturnValue
 
-Вычисленный хеш-код.
+Вычисленный код хеша.
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfamilynamesid/
 ## TopDictDataProvider::SetFamilyNameSid method
 
 
-Обновляет значение SID (идентификатор строки) для поля FamilyName в данных CFF Top DICT.
+Обновляет значение SID(string identifier) для поля FamilyName в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetFamilyNameSid(int32_t sid)

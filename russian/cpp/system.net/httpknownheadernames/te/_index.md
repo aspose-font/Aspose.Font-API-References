@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::TE поле"
 linktitle: "TE"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::TE поле. Имя заголовка ''TE'' в C++."
+description: "System::Net::HttpKnownHeaderNames::TE поле. ''TE'' заголовок в C++."
 type: docs
 weight: 5400
 url: /ru/cpp/system.net/httpknownheadernames/te/

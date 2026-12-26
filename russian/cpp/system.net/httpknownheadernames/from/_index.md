@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/from/
 ## From field
 
 
-Заголовок 'From'.
+Имя заголовка 'From'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::From

@@ -2,7 +2,7 @@
 title: "System::IO::Directory::GetFileSystemEntries метод"
 linktitle: "GetFileSystemEntries"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::GetFileSystemEntries метод. Ищет файлы и каталоги, соответствующие указанным критериям поиска, либо в указанном каталоге, либо во всём дереве каталогов, корнем которого является указанный каталог, в C++."
+description: "System::IO::Directory::GetFileSystemEntries метод. Ищет файлы и каталоги, удовлетворяющие указанным критериям поиска, либо в указанном каталоге, либо во всём дереве каталогов, корнем которого является указанный каталог, в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.io/directory/getfilesystementries/
@@ -19,7 +19,7 @@ static ArrayPtr<String> System::IO::Directory::GetFileSystemEntries(const String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Полный или относительный путь к каталогу для поиска |
+| path | const String\& | Полный или относительный путь к каталогу для поиска |
 | searchPattern | const String\& | Шаблон имени файлов и каталогов для поиска |
 | searchOption | SearchOption | Указывает, должен ли поиск выполняться только в указанном каталоге или во всём дереве каталогов, корнем которого является указанный каталог |
 

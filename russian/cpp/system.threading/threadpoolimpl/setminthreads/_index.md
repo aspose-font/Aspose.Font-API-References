@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::ThreadPoolImpl::SetMinThreads метод"
+title: "Метод System::Threading::ThreadPoolImpl::SetMinThreads"
 linktitle: "SetMinThreads"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::ThreadPoolImpl::SetMinThreads метод. Устанавливает минимальное количество потоков, принадлежащих пулу, в C++."
+description: "Метод System::Threading::ThreadPoolImpl::SetMinThreads. Устанавливает минимальное количество потоков, принадлежащих пулу, в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.threading/threadpoolimpl/setminthreads/

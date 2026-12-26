@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::LinearGradientBrush::set_WrapMode(WrapMode valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | WrapMode | Значение для установки |
+| value | WrapMode | Значение для установки |
 
 ## См. также
 

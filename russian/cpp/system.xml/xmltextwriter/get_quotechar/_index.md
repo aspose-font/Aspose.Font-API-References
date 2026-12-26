@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::get_QuoteChar метод"
 linktitle: "get_QuoteChar"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlTextWriter::get_QuoteChar. Возвращает символ, используемый для заключения значений атрибутов в кавычки в C++."
+description: "System::Xml::XmlTextWriter::get_QuoteChar метод. Возвращает, какой символ использовать для заключения значений атрибутов в кавычки в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmltextwriter/get_quotechar/

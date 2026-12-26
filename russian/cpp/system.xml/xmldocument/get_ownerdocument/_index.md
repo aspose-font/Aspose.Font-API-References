@@ -19,12 +19,11 @@ SharedPtr<XmlDocument> System::Xml::XmlDocument::get_OwnerDocument() override
 
 ### ReturnValue
 
-Для узлов [XmlDocument](../) (когда [XmlDocument::get_NodeType](../get_nodetype/) равно [XmlNodeType::Document](../../xmlnodetype/)) этот метод всегда возвращает **nullptr**.
+Для узлов [XmlDocument](../) ([XmlDocument::get_NodeType](../get_nodetype/) равно [XmlNodeType::Document](../../xmlnodetype/)), этот метод всегда возвращает **nullptr**.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [XmlDocument](../)
 * Class [XmlDocument](../)
 * Namespace [System::Xml](../../)
 * Library [Aspose.Font for C++](../../../)

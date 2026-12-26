@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::BitArray::virtualizeEndConstIterator"
+title: "System::Collections::BitArray::virtualizeEndConstIterator метод"
 linktitle: "virtualizeEndConstIterator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::virtualizeEndConstIterator. Получает реализацию константного итератора end для текущего контейнера в C++."
+description: "System::Collections::BitArray::virtualizeEndConstIterator метод. Получает реализацию end const iterator для текущего контейнера в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.collections/bitarray/virtualizeendconstiterator/

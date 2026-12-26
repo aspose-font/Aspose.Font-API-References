@@ -1,6 +1,6 @@
 ---
 title: "System::DateTimeOffset::Subtract метод"
-linktitle: "Вычитание"
+linktitle: "Вычесть"
 second_title: "Aspose.Font для C++"
 description: "System::DateTimeOffset::Subtract метод. Вычитает указанное значение DateTimeOffset из текущего объекта в C++."
 type: docs
@@ -19,7 +19,7 @@ TimeSpan System::DateTimeOffset::Subtract(const DateTimeOffset &value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const DateTimeOffset\& | Значение для вычитания. |
+| value | const DateTimeOffset\& | Значение для вычитания. |
 
 ### ReturnValue
 
@@ -29,13 +29,12 @@ TimeSpan System::DateTimeOffset::Subtract(const DateTimeOffset &value) const
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::Subtract(TimeSpan) const method
 
 
-Вычитает указанный временной интервал из текущего объекта.
+Вычитает указанный интервал времени из текущего объекта.
 
 ```cpp
 DateTimeOffset System::DateTimeOffset::Subtract(TimeSpan value) const
@@ -44,7 +43,7 @@ DateTimeOffset System::DateTimeOffset::Subtract(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TimeSpan | Значение для вычитания. |
+| value | TimeSpan | Значение для вычитания. |
 
 ### ReturnValue
 
@@ -52,7 +51,6 @@ DateTimeOffset System::DateTimeOffset::Subtract(TimeSpan value) const
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

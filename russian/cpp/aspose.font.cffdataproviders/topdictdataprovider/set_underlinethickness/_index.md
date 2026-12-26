@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness метод"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness method"
 linktitle: "set_UnderlineThickness"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness метод. Получает/устанавливает UnderlineThickness в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlineThickness method. Получает/устанавливает UnderlineThickness в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_underlinethickness/

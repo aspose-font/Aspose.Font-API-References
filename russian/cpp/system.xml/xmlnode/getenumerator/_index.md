@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::GetEnumerator метод"
+title: "System::Xml::XmlNode::GetEnumerator method"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::GetEnumerator метод. Возвращает перечислитель, который перебирает дочерние узлы в текущем узле в C++."
+description: "System::Xml::XmlNode::GetEnumerator method. Возвращает перечислитель, который перебирает дочерние узлы текущего узла в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.xml/xmlnode/getenumerator/
@@ -19,7 +19,7 @@ SharedPtr<Collections::Generic::IEnumerator<SharedPtr<XmlNode>>> System::Xml::Xm
 
 ### ReturnValue
 
-Объект [Collections::IEnumerator](../../../system.collections/ienumerator/), который можно использовать для перебора дочерних узлов в текущем узле.
+Объект [Collections::IEnumerator](../../../system.collections/ienumerator/), который можно использовать для перебора дочерних узлов текущего узла.
 
 ## См. также
 

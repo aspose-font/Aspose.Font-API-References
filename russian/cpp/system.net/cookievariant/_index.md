@@ -4,7 +4,7 @@ linktitle: "CookieVariant"
 second_title: "Aspose.Font для C++"
 description: "System::Net::CookieVariant enum. Перечисляет спецификации cookie в C++."
 type: docs
-weight: 4200
+weight: 4300
 url: /ru/cpp/system.net/cookievariant/
 ---
 ## CookieVariant enum

@@ -19,7 +19,7 @@ void System::Globalization::DateTimeFormatInfo::set_PMDesignator(const String &v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Строка обозначения PM. |
+| value | const String\& | Строка обозначения PM. |
 
 ## См. также
 

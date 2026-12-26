@@ -20,7 +20,7 @@ System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetResponse(As
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | обратный вызов | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
-| состояние | System::SharedPtr\<Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции. |
+| состояние | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции. |
 
 ### ReturnValue
 
@@ -31,7 +31,6 @@ System::SharedPtr<IAsyncResult> System::Net::FileWebRequest::BeginGetResponse(As
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [FileWebRequest](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::NameValueCollection::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::GetEnumerator метод. Получает перечислитель для обхода коллекции в C++."
+description: "System::Collections::Specialized::NameValueCollection::GetEnumerator метод. Получает перечислитель для перебора коллекции в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.specialized/namevaluecollection/getenumerator/
@@ -19,7 +19,7 @@ System::SharedPtr<Generic::IEnumerator<String>> System::Collections::Specialized
 
 ### ReturnValue
 
-Создан перечислитель, обходящий текущую коллекцию.
+Создан перечислитель, перебирающий текущую коллекцию.
 
 ## См. также
 

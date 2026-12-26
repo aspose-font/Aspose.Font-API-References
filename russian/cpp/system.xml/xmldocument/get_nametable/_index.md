@@ -2,7 +2,7 @@
 title: "System::Xml::XmlDocument::get_NameTable метод"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocument::get_NameTable метод. Возвращает XmlNameTable, связанный с этой реализацией, в C++."
+description: "System::Xml::XmlDocument::get_NameTable метод. Возвращает объект XmlNameTable, связанный с этой реализацией, в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.xml/xmldocument/get_nametable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/get_nametable/
 ## XmlDocument::get_NameTable method
 
 
-Возвращает [XmlNameTable](../../xmlnametable/) , связанный с этой реализацией.
+Возвращает [XmlNameTable](../../xmlnametable/), связанный с этой реализацией.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::XmlDocument::get_NameTable()

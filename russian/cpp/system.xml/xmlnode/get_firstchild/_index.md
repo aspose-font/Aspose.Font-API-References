@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNode::get_FirstChild метод"
 linktitle: "get_FirstChild"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlNode::get_FirstChild. Возвращает первый дочерний элемент узла в C++."
+description: "System::Xml::XmlNode::get_FirstChild метод. Возвращает первого дочернего узла в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml/xmlnode/get_firstchild/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/get_firstchild/
 ## XmlNode::get_FirstChild method
 
 
-Возвращает первый дочерний узел.
+Возвращает первый дочерний узел узла.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_FirstChild() final
@@ -19,7 +19,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::get_FirstChild() final
 
 ### ReturnValue
 
-Первый дочерний элемент узла. Если такой узел отсутствует, возвращается **nullptr**.
+Первый дочерний узел. Если такого узла нет, возвращается **nullptr**.
 
 ## См. также
 

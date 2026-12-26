@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable class"
+title: "Aspose::Font::TtfTables::TtfCMapTable класс"
 linktitle: "TtfCMapTable"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TtfTables::TtfCMapTable класс. Представляет таблицу \"cmap\" файла шрифта TTF в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfcmaptable/
 ## TtfCMapTable class
 
 
-Представляет таблицу "cmap" файла TTF [Font](../../aspose.font/font/)
+Представляет таблицу "cmap" файла TTF [Font](../../aspose.font/font/).
 
 ```cpp
 class TtfCMapTable : public Aspose::Font::TtfTables::TtfTableBase
@@ -23,7 +23,7 @@ class TtfCMapTable : public Aspose::Font::TtfTables::TtfTableBase
 
 | Метод | Описание |
 | --- | --- |
-| [FindUnicodeTable](./findunicodetable/)() | Ищет и возвращает Unicode CMap. Если существует CMap ucs-4 — возвращает её первой; иначе — возвращает любой найденный Unicode CMap. |
+| [FindUnicodeTable](./findunicodetable/)() | Ищет и возвращает unicode CMap. Если существует ucs-4 CMap — возвращает её первой; иначе — возвращает любой найденный unicode CMap. |
 | static [get_Tag](./get_tag/)() | Получает тег таблицы. |
 | [GetAllSubtables](./getallsubtables/)() | Возвращает все подтаблицы из таблицы CMap. |
 | [GetPlatformTables](./getplatformtables/)(uint16_t, uint16_t) | Возвращает подтаблицы CMap для planformId и platformSpecificId. |

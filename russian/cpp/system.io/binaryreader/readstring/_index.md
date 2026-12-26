@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadString метод"
 linktitle: "ReadString"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryReader::ReadString метод. Считывает строку из текущего потока. Строка предваряется длиной, закодированной как целое число, записываемое по 7 бит за раз, в C++."
+description: "System::IO::BinaryReader::ReadString метод. Считывает строку из текущего потока. Строка предваряется длиной, закодированной как целое число, по семь бит за раз, в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.io/binaryreader/readstring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/readstring/
 ## BinaryReader::ReadString method
 
 
-Читает строку из текущего потока. Строка предваряется длиной, закодированной как целое число, семь бит за раз.
+Считывает строку из текущего потока. Строка предваряется длиной, закодированной как целое число, по 7 бит за раз.
 
 ```cpp
 virtual String System::IO::BinaryReader::ReadString()

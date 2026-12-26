@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::set_WrapMode метод"
 linktitle: "set_WrapMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::TextureBrush::set_WrapMode метод. Устанавливает значение, определяющее, как кисть, представленная текущим объектом, заполняет узор в C++."
+description: "System::Drawing::TextureBrush::set_WrapMode method. Устанавливает значение, которое определяет, как кисть, представляемая текущим объектом, заполняется в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing/texturebrush/set_wrapmode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/texturebrush/set_wrapmode/
 ## TextureBrush::set_WrapMode method
 
 
-Устанавливает значение, определяющее способ тайлинга кисти, представленной текущим объектом.
+Устанавливает значение, определяющее способ заполнения кисти, представленной текущим объектом.
 
 ```cpp
 void System::Drawing::TextureBrush::set_WrapMode(Drawing2D::WrapMode wrap_mode)

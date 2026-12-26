@@ -1,10 +1,10 @@
 ---
-title: "пространство имён System::ComponentModel::Design::Serialization"
+title: "Пространство имён System::ComponentModel::Design::Serialization"
 linktitle: "System::ComponentModel::Design::Serialization"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::ComponentModel::Design::Serialization в C++."
 type: docs
-weight: 3200
+weight: 3600
 url: /ru/cpp/system.componentmodel.design.serialization/
 ---
 
@@ -14,4 +14,4 @@ url: /ru/cpp/system.componentmodel.design.serialization/
 
 | Класс | Описание |
 | --- | --- |
-| [InstanceDescriptor](./instancedescriptor/) | Фиктивный класс для кода, использующего [InstanceDescriptor](./instancedescriptor/) при компиляции. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента. |
+| [InstanceDescriptor](./instancedescriptor/) | Фиктивный класс для кода, использующего [InstanceDescriptor](./instancedescriptor/) для компиляции. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента. |

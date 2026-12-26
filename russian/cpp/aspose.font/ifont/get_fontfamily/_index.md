@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_FontFamily метод"
+title: "Aspose::Font::IFont::get_FontFamily method"
 linktitle: "get_FontFamily"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFont::get_FontFamily метод. Получает семейство шрифтов в C++."
+description: "Aspose::Font::IFont::get_FontFamily method. Получает семейство шрифта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font/ifont/get_fontfamily/

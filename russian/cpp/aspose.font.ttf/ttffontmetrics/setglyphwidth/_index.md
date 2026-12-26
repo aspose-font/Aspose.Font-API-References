@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font.ttf/ttffontmetrics/setglyphwidth/
 Устанавливает ширину глифа.
 
 ```cpp
-void Aspose::Font::Ttf::TtfFontMetrics::SetGlyphWidth(System::SharedPtr<Glyphs::GlyphId> glyphId, double value) override
+void Aspose::Font::Ttf::TtfFontMetrics::SetGlyphWidth(const System::SharedPtr<Glyphs::GlyphId> &glyphId, double value) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| glyphId | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
-| значение | double | Новая ширина |
+| glyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
+| value | double | Новая ширина |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints метод"
+title: "Метод Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints"
 linktitle: "get_MaxComponentPoints"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints метод. Получает uint16 maxComponentPoints точки в составном глифе в C++."
+description: "Метод Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints. Возвращает uint16 maxComponentPoints — количество точек в составном глифе в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentpoints/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentpoints/
 ## TtfMaxpTable::get_MaxComponentPoints method
 
 
-Получает uint16 maxComponentPoints — точки в составном глифе.
+Получает uint16 maxComponentPoints точек в составном глифе.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentPoints() const

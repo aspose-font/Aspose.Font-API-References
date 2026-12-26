@@ -23,11 +23,11 @@ class XmlNodeList : public System::Collections::Generic::IEnumerable<SharedPtr<S
 | --- | --- |
 | virtual [get_Count](./get_count/)() | Возвращает количество узлов в [XmlNodeList](./). |
 | virtual [GetEnumerator](./getenumerator/)() | Обеспечивает поддержку итерации по коллекции узлов в [XmlNodeList](./). |
-| virtual [idx_get](./idx_get/)(int32_t) | Возвращает узел по указанному индексу. |
-| virtual [Item](./item/)(int32_t) | Получает узел по указанному индексу. |
+| virtual [idx_get](./idx_get/)(int32_t) | Возвращает узел по заданному индексу. |
+| virtual [Item](./item/)(int32_t) | Получает узел по заданному индексу. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

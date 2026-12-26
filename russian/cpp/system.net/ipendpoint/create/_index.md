@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipendpoint/create/
 ## IPEndPoint::Create method
 
 
-Создайте новый экземпляр класса [EndPoint](../../endpoint/) с использованием указанного socket-адреса.
+Создайте новый экземпляр класса [EndPoint](../../endpoint/) используя указанный socket-адрес.
 
 ```cpp
 System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<SocketAddress> socketAddress) override
@@ -23,7 +23,7 @@ System::SharedPtr<EndPoint> System::Net::IPEndPoint::Create(System::SharedPtr<So
 
 ### ReturnValue
 
-Новосозданный экземпляр класса EndPoint.
+Новый созданный экземпляр класса EndPoint.
 
 ## См. также
 

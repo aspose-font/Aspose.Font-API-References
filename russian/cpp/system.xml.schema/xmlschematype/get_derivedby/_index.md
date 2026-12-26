@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaType::get_DerivedBy метод"
 linktitle: "get_DerivedBy"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaType::get_DerivedBy метод. Возвращает информацию после компиляции о том, как этот элемент был получен от базового типа в C++."
+description: "System::Xml::Schema::XmlSchemaType::get_DerivedBy метод. Возвращает информацию после компиляции о том, как этот элемент был получен из базового типа в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschematype/get_derivedby/

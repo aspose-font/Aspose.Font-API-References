@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfLocaTable класс"
 linktitle: "TtfLocaTable"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfLocaTable класс. Представляет таблицу \"loca\" файла TTF Font в C++."
+description: "Aspose::Font::TtfTables::TtfLocaTable класс. Представляет таблицу \"loca\" файла шрифта TTF в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/aspose.font.ttftables/ttflocatable/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttflocatable/
 ## TtfLocaTable class
 
 
-Представляет таблицу "loca" файла TTF [Font](../../aspose.font/font/).
+Представляет таблицу "loca" файла TTF [Font](../../aspose.font/font/)
 
 ```cpp
 class TtfLocaTable : public Aspose::Font::TtfTables::TtfTableBase

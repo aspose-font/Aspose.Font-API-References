@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Uri::get_UserInfo"
+title: "метод System::Uri::get_UserInfo"
 linktitle: "get_UserInfo"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Uri::get_UserInfo. Возвращает имя пользователя, пароль и другую пользовательскую информацию, связанную с URI, представленным текущим объектом, в C++."

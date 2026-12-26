@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::get_ID метод"
 linktitle: "get_ID"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::get_ID метод. Получает идентификатор календаря в C++."
+description: "System::Globalization::Calendar::get_ID метод. Возвращает идентификатор календаря в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.globalization/calendar/get_id/
@@ -19,7 +19,7 @@ virtual Details::CalendarId System::Globalization::Calendar::get_ID() const
 
 ### ReturnValue
 
-Идентификатор, определенный календарём.
+Идентификатор, определяемый календарём.
 
 ## См. также
 

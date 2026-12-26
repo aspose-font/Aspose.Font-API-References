@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue конструктор"
+title: "Конструктор System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue"
 linktitle: "NameValueWithParametersHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue конструктор. Создаёт новый экземпляр в C++."
+description: "Конструктор System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithParametersHeaderValue. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/namevaluewithparametersheadervalue/namevaluewithparametersheadervalue/
@@ -33,7 +33,7 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 
 ## См. также
 
@@ -53,8 +53,8 @@ System::Net::Http::Headers::NameValueWithParametersHeaderValue::NameValueWithPar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | String | Значение заголовка. |
+| name | Строка | Имя заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 

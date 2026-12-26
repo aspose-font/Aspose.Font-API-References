@@ -28,6 +28,5 @@ True, если GUID, представленные текущим и указан
 ## См. также
 
 * Class [Guid](../)
-* Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
 title: "Метод System::DateTime::Subtract"
-linktitle: "Вычитание"
+linktitle: "Вычесть"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::Subtract. Возвращает экземпляр класса TimeSpan, представляющий интервал времени между значениями даты и времени, представленными текущим и указанным объектами, в C++."
+description: "Метод System::DateTime::Subtract. Возвращает экземпляр класса TimeSpan, представляющий интервал времени между значениями даты и времени, представленными текущим и указанным объектами в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system/datetime/subtract/
@@ -19,7 +19,7 @@ TimeSpan System::DateTime::Subtract(DateTime value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | DateTime | Экземпляр класса [DateTime](../), обозначающий один конец интервала, который будет вычислен |
+| value | DateTime | Экземпляр класса [DateTime](../), обозначающий один конец вычисляемого интервала. |
 
 ### ReturnValue
 
@@ -29,13 +29,12 @@ TimeSpan System::DateTime::Subtract(DateTime value) const
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
-* Class [DateTime](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTime::Subtract(TimeSpan) const method
 
 
-Возвращает новый экземпляр класса [DateTime](../), представляющий значение даты и времени, которое является результатом вычитания указанного интервала времени из значения, представленного текущим объектом.
+Возвращает новый экземпляр класса [DateTime](../), представляющий значение даты и времени, полученное в результате вычитания указанного интервала времени из значения, представленного текущим объектом.
 
 ```cpp
 DateTime System::DateTime::Subtract(TimeSpan duration) const
@@ -44,15 +43,14 @@ DateTime System::DateTime::Subtract(TimeSpan duration) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| duration | TimeSpan | Интервал времени для вычитания |
+| длительность | TimeSpan | Интервал времени для вычитания |
 
 ### ReturnValue
 
-Новый экземпляр класса [DateTime](../), представляющий значение даты и времени, которое является результатом вычитания **duration** из значения, представленного текущим объектом.
+Новый экземпляр класса [DateTime](../), представляющий значение даты и времени, полученное в результате вычитания **duration** из значения, представленного текущим объектом.
 
 ## См. также
 
-* Class [DateTime](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTime](../)
 * Namespace [System](../../)

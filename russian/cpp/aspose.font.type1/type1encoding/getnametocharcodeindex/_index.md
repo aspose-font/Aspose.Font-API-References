@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Encoding::GetNameToCharCodeIndex метод"
+title: "Метод Aspose::Font::Type1::Type1Encoding::GetNameToCharCodeIndex"
 linktitle: "GetNameToCharCodeIndex"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1Encoding::GetNameToCharCodeIndex метод. Возвращает отображение имени в код символа. Примечание: код символа не является Unicode. Код символа — индекс символа в таблице кодировки шрифта \"table\" в C++."
+description: "Метод Aspose::Font::Type1::Type1Encoding::GetNameToCharCodeIndex. Возвращает отображение имени в код символа. Примечание: Код символа не является юникодом. Код символа — это индекс символа в таблице кодировки шрифта в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.type1/type1encoding/getnametocharcodeindex/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1encoding/getnametocharcodeindex/
 ## Type1Encoding::GetNameToCharCodeIndex method
 
 
-Возвращает отображение имени в код символа. Примечание: Код символа не является юникодом. Код символа — это индекс символа в кодировке [Font](../../../aspose.font/font/) "table".
+Возвращает отображение имени в код символа кодировки. Примечание: код символа не является юникодом. Код символа — это индекс символа в кодировке [Font](../../../aspose.font/font/) \"table\".
 
 ```cpp
 System::SharedPtr<NameToCodeMap> Aspose::Font::Type1::Type1Encoding::GetNameToCharCodeIndex() override
@@ -19,7 +19,7 @@ System::SharedPtr<NameToCodeMap> Aspose::Font::Type1::Type1Encoding::GetNameToCh
 
 ### ReturnValue
 
-Отображение имени в код символа.
+Отображение имени в код символа кодировки.
 
 ## См. также
 

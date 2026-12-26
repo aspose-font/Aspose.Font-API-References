@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::SetAt метод"
+title: "Метод System::Security::SecureString::SetAt"
 linktitle: "SetAt"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureString::SetAt метод. Заменяет существующий символ в указанной позиции в C++."
+description: "Метод System::Security::SecureString::SetAt. Заменяет существующий символ в указанной позиции в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.security/securestring/setat/

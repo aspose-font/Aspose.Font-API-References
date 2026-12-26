@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/getleapmonth/
 ## TaiwanCalendar::GetLeapMonth(int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetLeapMonth(int year) const
 ## TaiwanCalendar::GetLeapMonth(int, int) const method
 
 
-Получает високосный месяц для указанного года.
+Возвращает високосный месяц для указанного года.
 
 ```cpp
 int System::Globalization::TaiwanCalendar::GetLeapMonth(int year, int era) const override

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pen::get_PenType"
+title: "System::Drawing::Pen::get_PenType метод"
 linktitle: "get_PenType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pen::get_PenType. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Pen::get_PenType метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.drawing/pen/get_pentype/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_SignatureAlgorithm method
 
 
-Получает алгоритм, используемый для создания подписи сертификата.
+Возвращает алгоритм, используемый для создания подписи сертификата.
 
 ```cpp
 SharedPtr<Oid> System::Security::Cryptography::X509Certificates::X509Certificate2::get_SignatureAlgorithm() const

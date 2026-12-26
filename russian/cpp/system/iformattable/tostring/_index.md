@@ -1,5 +1,5 @@
 ---
-title: "Метод System::IFormattable::ToString"
+title: "System::IFormattable::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод ToString класса System::IFormattable в C++."

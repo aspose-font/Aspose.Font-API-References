@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpContent::DefaultStringEncoding поле"
+title: "System::Net::Http::HttpContent::DefaultStringEncoding field"
 linktitle: "DefaultStringEncoding"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpContent::DefaultStringEncoding поле. Кодировка по умолчанию в C++."
+description: "System::Net::Http::HttpContent::DefaultStringEncoding field. Кодировка по умолчанию в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http/httpcontent/defaultstringencoding/

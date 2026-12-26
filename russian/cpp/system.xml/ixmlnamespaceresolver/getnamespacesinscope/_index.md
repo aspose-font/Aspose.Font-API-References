@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::IXmlNamespaceResolver::GetNamespacesInScope"
+title: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope метод"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::IXmlNamespaceResolver::GetNamespacesInScope. Возвращает коллекцию определённых сопоставлений префикс‑пространство имён, которые в данный момент находятся в области видимости в C++."
+description: "System::Xml::IXmlNamespaceResolver::GetNamespacesInScope метод. Возвращает коллекцию определённых сопоставлений префикс‑пространство имён, которые в данный момент находятся в области действия в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/ixmlnamespaceresolver/getnamespacesinscope/
 ## IXmlNamespaceResolver::GetNamespacesInScope method
 
 
-Возвращает коллекцию определённых сопоставлений префикс‑пространство имён, которые в данный момент находятся в области видимости.
+Возвращает коллекцию определённых сопоставлений префикса и пространства имён, которые в данный момент находятся в области видимости.
 
 ```cpp
 virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::IXmlNamespaceResolver::GetNamespacesInScope(XmlNamespaceScope scope)=0
@@ -23,7 +23,7 @@ virtual SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml
 
 ### ReturnValue
 
-Коллекция IDictionary, содержащая текущие пространства имён в области видимости.
+Коллекция IDictionary, содержащая текущие пространства имён в области действия.
 
 ## См. также
 

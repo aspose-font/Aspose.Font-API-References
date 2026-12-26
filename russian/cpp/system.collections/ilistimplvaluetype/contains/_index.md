@@ -19,11 +19,11 @@ virtual bool System::Collections::IListImplValueType<T>::Contains(SharedPtr<Syst
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для поиска. |
+| item | SharedPtr\<System::Object\> | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

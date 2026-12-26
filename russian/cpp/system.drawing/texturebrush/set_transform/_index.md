@@ -2,7 +2,7 @@
 title: "System::Drawing::TextureBrush::set_Transform метод"
 linktitle: "set_Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::TextureBrush::set_Transform метод. Устанавливает объект Matrix, который определяет геометрические преобразования для кисти, представляемой текущим объектом, в C++."
+description: "System::Drawing::TextureBrush::set_Transform метод. Устанавливает объект Matrix, который задает геометрические преобразования кисти, представленной текущим объектом, в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.drawing/texturebrush/set_transform/
@@ -19,7 +19,7 @@ void System::Drawing::TextureBrush::set_Transform(const System::SharedPtr<Drawin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const System::SharedPtr\<Drawing2D::Matrix\>\& | Значение для установки |
+| матрица | const System::SharedPtr\<Drawing2D::Matrix\>\& | Значение для установки |
 
 ## См. также
 

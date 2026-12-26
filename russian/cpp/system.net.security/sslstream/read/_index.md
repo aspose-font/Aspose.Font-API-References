@@ -19,7 +19,7 @@ int32_t System::Net::Security::SslStream::Read(const ArrayPtr<uint8_t> &buffer, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 
@@ -45,7 +45,7 @@ int32_t System::Net::Security::SslStream::Read(const System::Details::ArrayView<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 

@@ -43,7 +43,7 @@ String System::Xml::XmlNodeReader::GetAttribute(String name) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 
@@ -67,8 +67,8 @@ String System::Xml::XmlNodeReader::GetAttribute(String name, String namespaceURI
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| name | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 

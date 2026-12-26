@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::get_DisplayName"
+title: "System::Globalization::CultureInfo::get_DisplayName метод"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::get_DisplayName. Получает отображаемое название культуры в C++."
+description: "System::Globalization::CultureInfo::get_DisplayName method. Получает отображаемое название культуры в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.globalization/cultureinfo/get_displayname/

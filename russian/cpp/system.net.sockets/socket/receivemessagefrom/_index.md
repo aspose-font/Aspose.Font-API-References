@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::Socket::ReceiveMessageFrom"
+title: "System::Net::Sockets::Socket::ReceiveMessageFrom метод"
 linktitle: "ReceiveMessageFrom"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::Socket::ReceiveMessageFrom. Принимает данные от указанной конечной точки и записывает их в указанный массив байтов в C++."
+description: "System::Net::Sockets::Socket::ReceiveMessageFrom метод. Получает данные от указанной конечной точки и записывает их в указанный массив байтов в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/system.net.sockets/socket/receivemessagefrom/
@@ -19,12 +19,12 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::ArrayPtr<uint8_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags\& | Поведение приёма. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Удалённая конечная точка. |
-| ipPacketInformation | IPPacketInformation\& | Выходной параметр, в который будет присвоена информация о пакете. |
+| ipPacketInformation | IPPacketInformation\& | Выходной параметр, в который будет назначена информация о пакете. |
 
 ### ReturnValue
 
@@ -52,12 +52,12 @@ int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(System::Details::ArrayV
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags\& | Поведение приёма. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Удалённая конечная точка. |
-| ipPacketInformation | IPPacketInformation\& | Выходной параметр, в который будет присвоена информация о пакете. |
+| ipPacketInformation | IPPacketInformation\& | Выходной параметр, в который будет назначена информация о пакете. |
 
 ### ReturnValue
 
@@ -84,12 +84,12 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::ReceiveMessageFrom(S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Массив байтов, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для получения, которое будет записано в указанный массив байтов, начиная с индекса 'offset'. |
 | socketFlags | SocketFlags\& | Поведение приёма. |
 | remoteEP | System::SharedPtr\<EndPoint\>\& | Удалённая конечная точка. |
-| ipPacketInformation | IPPacketInformation\& | Выходной параметр, в который будет присвоена информация о пакете. |
+| ipPacketInformation | IPPacketInformation\& | Выходной параметр, в который будет назначена информация о пакете. |
 
 ### ReturnValue
 

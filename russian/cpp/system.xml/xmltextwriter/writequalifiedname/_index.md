@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextWriter::WriteQualifiedName метод"
 linktitle: "WriteQualifiedName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteQualifiedName метод. Записывает имя с пространством имён. Этот метод ищет префикс, находящийся в области видимости для заданного пространства имён в C++."
+description: "System::Xml::XmlTextWriter::WriteQualifiedName метод. Записывает имя с пространством имён. Этот метод ищет префикс, который находится в области видимости для заданного пространства имён в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.xml/xmltextwriter/writequalifiedname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmltextwriter/writequalifiedname/
 ## XmlTextWriter::WriteQualifiedName method
 
 
-Записывает имя, квалифицированное пространством имён. Этот метод ищет префикс, находящийся в области видимости для данного пространства имён.
+Выводит имя, квалифицированное пространством имён. Этот метод ищет префикс, находящийся в области видимости для данного пространства имён.
 
 ```cpp
 void System::Xml::XmlTextWriter::WriteQualifiedName(const String &localName, const String &ns) override

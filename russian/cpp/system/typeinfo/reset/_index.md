@@ -4,7 +4,7 @@ linktitle: "reset"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::reset метод. Устанавливает TypeInfo в null в C++."
 type: docs
-weight: 4900
+weight: 5200
 url: /ru/cpp/system/typeinfo/reset/
 ---
 ## TypeInfo::reset method

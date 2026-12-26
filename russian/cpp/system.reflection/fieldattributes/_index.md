@@ -1,10 +1,10 @@
 ---
-title: "Перечисление System::Reflection::FieldAttributes"
+title: "System::Reflection::FieldAttributes enum"
 linktitle: "FieldAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::FieldAttributes enum. Отражённые атрибуты полей в C++."
+description: "enum System::Reflection::FieldAttributes. Отражённые атрибуты полей в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system.reflection/fieldattributes/
 ---
 ## FieldAttributes enum
@@ -21,21 +21,21 @@ enum class FieldAttributes
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | FieldAccessMask | 7 | Маска доступа к члену. Используйте эту маску для получения информации о доступности. |
-| PrivateScope | 0 | Члены, недоступные для ссылки. |
+| PrivateScope | 0 | Члены, не поддерживающие ссылки. |
 | Private | 1 | Приватные члены. |
-| FamANDAssem | 2 | Приватные и ограниченные сборкой члены. |
+| FamANDAssem | 2 | Частные и ограниченные сборкой члены. |
 | Assembly | 3 | Члены, ограниченные сборкой. |
 | Family | 4 | Члены, доступные типу и его подтипам. |
 | FamORAssem | 5 | Члены, доступные типу, подтипам и сборке. |
 | Public | 6 | Члены, доступные любому. |
 | Static | 16 | Статические члены в отличие от экземплярных членов. |
 | InitOnly | 32 | Константные члены, которые можно только инициализировать, но не изменять. |
-| Literal | 64 | Члены, константы времени компиляции. |
-| NotSerialized | 128 | Несериализованные члены. |
+| Literal | 64 | Члены, являющиеся константами времени компиляции. |
+| NotSerialized | 128 | Члены, не сериализуемые. |
 | SpecialName | 512 | Специальное поле одного из указанных ниже имён. |
-| PinvokeImpl | 8192 | Реализация, перенаправленная через Interop. |
-| ReservedMask | 38144 | Зарезервированные флаги только для использования в среде выполнения. |
-| RTSpecialName | 1024 | Среда выполнения должна проверять кодировку имени. |
+| PinvokeImpl | 8192 | Реализация, перенаправляемая через межоперационную совместимость. |
+| ReservedMask | 38144 | Зарезервированные флаги только для использования во время выполнения. |
+| RTSpecialName | 1024 | Среде выполнения следует проверять кодировку имени. |
 | HasFieldMarshal | 4096 | Информация о маршаллингe присутствует. |
 | HasDefault | 32768 | Значение по умолчанию присутствует. |
 | HasFieldRVA | 256 | RVA присутствует. |

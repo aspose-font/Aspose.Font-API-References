@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::UnmanagedMemoryStream::set_PositionPointer"
+title: "System::IO::UnmanagedMemoryStream::set_PositionPointer метод"
 linktitle: "set_PositionPointer"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::UnmanagedMemoryStream::set_PositionPointer. НЕ РЕАЛИЗОВАН в C++."
+description: "System::IO::UnmanagedMemoryStream::set_PositionPointer метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.io/unmanagedmemorystream/set_positionpointer/

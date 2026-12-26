@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::MultiLanguageString class"
+title: "Aspose::Font::MultiLanguageString класс"
 linktitle: "MultiLanguageString"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::MultiLanguageString class. Представляет многоязычную строку в C++."
@@ -20,8 +20,8 @@ class MultiLanguageString : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [AddLanguageString](./addlanguagestring/)(System::String, int32_t) | Добавляет строку определённого языка. |
-| [ContainsString](./containsstring/)(System::String) | Возвращает true, если строка присутствует во всех строках языков. |
+| [AddLanguageString](./addlanguagestring/)(const System::String\&, int32_t) | Добавляет строку определённого языка. |
+| [ContainsString](./containsstring/)(const System::String\&) | Возвращает true, если строка присутствует во всех языковых строках. |
 | [Equals](./equals/)(System::SharedPtr\<System::Object\>) override | Возвращает true, если объекты считаются равными. |
 | [get_IsEmpty](./get_isempty/)() | True, если у [MultiLanguageString](./) нет строк языков. |
 | [GetAllLanguageIds](./getalllanguageids/)() | Получает идентификаторы языков для всех строк или пустой массив, если строки отсутствуют. |

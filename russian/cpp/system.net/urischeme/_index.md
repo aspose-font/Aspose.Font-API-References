@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Net::UriScheme"
+title: "класс System::Net::UriScheme"
 linktitle: "UriScheme"
 second_title: "Aspose.Font для C++"
 description: "Класс System::Net::UriScheme. Представляет схему для URI. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 3400
+weight: 3500
 url: /ru/cpp/system.net/urischeme/
 ---
 ## UriScheme class

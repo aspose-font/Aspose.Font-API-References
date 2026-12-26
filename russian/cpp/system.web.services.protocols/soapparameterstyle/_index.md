@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapParameterStyle enum"
 linktitle: "SoapParameterStyle"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapParameterStyle enum. Перечисляет форматы параметров в SOAP‑сообщении на C++."
+description: "System::Web::Services::Protocols::SoapParameterStyle enum. Перечисляет форматы параметров в сообщении SOAP в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.web.services.protocols/soapparameterstyle/
@@ -20,9 +20,9 @@ enum class SoapParameterStyle
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Default | 0 | Если '[SoapDocumentServiceAttribute](../soapdocumentserviceattribute/)' не применён к классу, то значение по умолчанию — 'Wrapped'. |
-| Bare | 1 | Параметры размещаются в XML‑элементах, которые следуют за элементом 'Body'. |
-| Wrapped | 2 | Параметры инкапсулируются в единственном XML‑элементе, который следует за элементом 'Body'. |
+| Default | 0 | Если к классу не применён атрибут '[SoapDocumentServiceAttribute](../soapdocumentserviceattribute/)', то значение по умолчанию — 'Wrapped'. |
+| Bare | 1 | Параметры размещаются в XML‑элементах, следующих за элементом 'Body'. |
+| Wrapped | 2 | Параметры инкапсулируются в едином XML‑элементе, следующем за элементом 'Body'. |
 
 ## См. также
 

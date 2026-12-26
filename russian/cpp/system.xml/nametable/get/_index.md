@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::NameTable::Get метод"
+title: "Метод System::Xml::NameTable::Get"
 linktitle: "Get"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::NameTable::Get метод. Возвращает атомизированную строку, содержащую те же символы, что и указанный диапазон символов в данном массиве, в C++."
+description: "Метод System::Xml::NameTable::Get. Возвращает атомизированную строку, содержащую те же символы, что и указанный диапазон символов в данном массиве, на C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/nametable/get/
@@ -19,8 +19,8 @@ const String & System::Xml::NameTable::Get(const ArrayPtr<char16_t> &key, int32_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий имя для поиска. |
-| начало | int32_t | Нулевой индекс в массиве, указывающий первый символ имени. |
+| key | const ArrayPtr\<char16_t\>\& | Массив символов, содержащий имя для поиска. |
+| start | int32_t | Индекс в массиве, начинающийся с нуля, указывающий первый символ имени. |
 | len | int32_t | Количество символов в имени. |
 
 ### ReturnValue
@@ -46,7 +46,7 @@ const String & System::Xml::NameTable::Get(const String &value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Имя для поиска. |
+| value | const String\& | Имя для поиска. |
 
 ### ReturnValue
 

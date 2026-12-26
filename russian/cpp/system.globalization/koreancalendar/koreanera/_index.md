@@ -2,7 +2,7 @@
 title: "System::Globalization::KoreanCalendar::KoreanEra поле"
 linktitle: "KoreanEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::KoreanCalendar::KoreanEra поле. Текущая корейская эра в C++."
+description: "System::Globalization::KoreanCalendar::KoreanEra поле. Текущая корейская эпоха в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.globalization/koreancalendar/koreanera/

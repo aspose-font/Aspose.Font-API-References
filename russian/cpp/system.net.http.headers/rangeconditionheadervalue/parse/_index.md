@@ -1,8 +1,8 @@
 ---
-title: "метод System::Net::Http::Headers::RangeConditionHeaderValue::Parse"
+title: "System::Net::Http::Headers::RangeConditionHeaderValue::Parse метод"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::RangeConditionHeaderValue::Parse. Преобразует переданную строку в экземпляр класса RangeConditionHeaderValue в C++."
+description: "System::Net::Http::Headers::RangeConditionHeaderValue::Parse метод. Преобразует переданную строку в экземпляр класса RangeConditionHeaderValue в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/rangeconditionheadervalue/parse/
@@ -19,7 +19,7 @@ static System::SharedPtr<RangeConditionHeaderValue> System::Net::Http::Headers::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ static System::SharedPtr<RangeConditionHeaderValue> System::Net::Http::Headers::
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [RangeConditionHeaderValue](../)
 * Class [String](../../../system/string/)
 * Class [RangeConditionHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

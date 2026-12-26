@@ -2,7 +2,7 @@
 title: "System::Globalization::Calendar::IsValidDay метод"
 linktitle: "IsValidDay"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::Calendar::IsValidDay метод. Проверяет значения года, месяца, дня и эпохи в C++."
+description: "Метод System::Globalization::Calendar::IsValidDay. Проверяет значения года, месяца, дня и эпохи в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.globalization/calendar/isvalidday/
@@ -26,7 +26,7 @@ bool System::Globalization::Calendar::IsValidDay(int year, int month, int day, i
 
 ### ReturnValue
 
-Истина, если значения корректны.
+True, если значения корректны.
 
 ## См. также
 

@@ -1,10 +1,10 @@
 ---
-title: "Метод System::ValueTuple::Type"
+title: "System::ValueTuple::Type метод"
 linktitle: "Тип"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ValueTuple::Type. Возвращает ссылку на объект TypeInfo, представляющий информацию о типе класса ValueTuple в C++."
+description: "System::ValueTuple::Type метод. Возвращает ссылку на объект TypeInfo, представляющий информацию о типе класса ValueTuple в C++."
 type: docs
-weight: 1000
+weight: 1400
 url: /ru/cpp/system/valuetuple/type/
 ---
 ## ValueTuple::Type method

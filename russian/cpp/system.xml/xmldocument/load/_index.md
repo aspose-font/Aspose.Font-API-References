@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlDocument::Load метод"
-linktitle: "Load"
+linktitle: "Загрузка"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlDocument::Load метод. Загружает XML‑документ из указанного потока в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/load/
 ## XmlDocument::Load(SharedPtr\<IO::Stream\>) method
 
 
-Загружает XML-документ из указанного потока.
+Загружает XML‑документ из указанного потока.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
@@ -31,7 +31,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::Stream> inStream)
 ## XmlDocument::Load(SharedPtr\<IO::TextReader\>) method
 
 
-Загружает XML-документ из указанного TextReader.
+Загружает XML‑документ из указанного TextReader.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(SharedPtr<IO::TextReader> txtReader)
@@ -61,7 +61,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| reader | SharedPtr\<XmlReader\> | Объект [XmlReader](../../xmlreader/) используется для подачи XML‑данных в документ. |
+| reader | SharedPtr\<XmlReader\> | [XmlReader](../../xmlreader/) используется для подачи XML‑данных в документ. |
 
 ## См. также
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XmlDocument::Load(SharedPtr<XmlReader> reader)
 ## XmlDocument::Load(String) method
 
 
-Загружает XML-документ из указанного URL.
+Загружает XML‑документ из указанного URL.
 
 ```cpp
 virtual void System::Xml::XmlDocument::Load(String filename)

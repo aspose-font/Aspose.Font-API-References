@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::X509Certificates::X509Extension::get_Critical"
 linktitle: "get_Critical"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Extension::get_Critical метод. Проверяет, является ли расширение критическим в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X509Extension::get_Critical. Проверяет, является ли расширение критическим в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extension/get_critical/

@@ -1,16 +1,16 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::PtrToStringAuto метод"
+title: "Метод System::Runtime::InteropServices::Marshal::PtrToStringAuto"
 linktitle: "PtrToStringAuto"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::PtrToStringAuto метод. Создает управляемый String из неуправляемой нуль-терминированной строки в C++."
+description: "Метод System::Runtime::InteropServices::Marshal::PtrToStringAuto. Создаёт управляемый String из неуправляемой нуль-терминированной строки в C++."
 type: docs
-weight: 600
+weight: 700
 url: /ru/cpp/system.runtime.interopservices/marshal/ptrtostringauto/
 ---
 ## Marshal::PtrToStringAuto(IntPtr) method
 
 
-Создает управляемый [String](../../../system/string/) из неуправляемой нуль-терминированной строки.
+Создаёт управляемый [String](../../../system/string/) из неуправляемой нуль-терминированной строки.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr)
@@ -34,7 +34,7 @@ static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr 
 ## Marshal::PtrToStringAuto(IntPtr, int) method
 
 
-Создает управляемый [String](../../../system/string/) из неуправляемой строки.
+Создаёт управляемый [String](../../../system/string/) из неуправляемой строки.
 
 ```cpp
 static String System::Runtime::InteropServices::Marshal::PtrToStringAuto(IntPtr ptr, int length)

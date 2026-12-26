@@ -2,7 +2,7 @@
 title: "System::Threading::CancellationTokenSource::get_IsCancellationRequested метод"
 linktitle: "get_IsCancellationRequested"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationTokenSource::get_IsCancellationRequested метод. Получает, был ли запрошена отмена в C++."
+description: "System::Threading::CancellationTokenSource::get_IsCancellationRequested метод. Получает, была ли запрошена отмена в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.threading/cancellationtokensource/get_iscancellationrequested/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/cancellationtokensource/get_iscancellationrequeste
 ## CancellationTokenSource::get_IsCancellationRequested method
 
 
-Получает, был ли запрошен запрос на отмену.
+Возвращает, запрошена ли отмена.
 
 ```cpp
 bool System::Threading::CancellationTokenSource::get_IsCancellationRequested() const

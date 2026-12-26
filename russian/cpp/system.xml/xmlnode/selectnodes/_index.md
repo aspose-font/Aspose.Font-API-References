@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlNode::SelectNodes"
+title: "System::Xml::XmlNode::SelectNodes метод"
 linktitle: "SelectNodes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlNode::SelectNodes. Выбирает список узлов, соответствующих выражению XPath на C++."
+description: "System::Xml::XmlNode::SelectNodes метод. Выбирает список узлов, соответствующих выражению XPath в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.xml/xmlnode/selectnodes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnode/selectnodes/
 ## XmlNode::SelectNodes(const String\&) method
 
 
-Выбирает список узлов, соответствующих выражению [XPath](../../../system.xml.xpath/).
+Выбирает список узлов, соответствующих выражению [XPath](../../../system.xml.xpath/)
 
 ```cpp
 SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath)
@@ -23,7 +23,7 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath)
 
 ### ReturnValue
 
-Объект [XmlNodeList](../../xmlnodelist/), содержащий коллекцию узлов, соответствующих запросу [XPath](../../../system.xml.xpath/).
+Объект [XmlNodeList](../../xmlnodelist/) содержит коллекцию узлов, соответствующих запросу [XPath](../../../system.xml.xpath/).
 
 ## См. также
 
@@ -46,11 +46,11 @@ SharedPtr<XmlNodeList> System::Xml::XmlNode::SelectNodes(const String &xpath, co
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | xpath | const String\& | Выражение [XPath](../../../system.xml.xpath/). |
-| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Объект [XmlNamespaceManager](../../xmlnamespacemanager/), используемый для разрешения пространств имён префиксов в выражении [XPath](../../../system.xml.xpath/). |
+| nsmgr | const SharedPtr\<XmlNamespaceManager\>\& | Объект [XmlNamespaceManager](../../xmlnamespacemanager/) для разрешения пространств имён префиксов в выражении [XPath](../../../system.xml.xpath/). |
 
 ### ReturnValue
 
-Объект [XmlNodeList](../../xmlnodelist/), содержащий коллекцию узлов, соответствующих запросу [XPath](../../../system.xml.xpath/).
+Объект [XmlNodeList](../../xmlnodelist/) содержит коллекцию узлов, соответствующих запросу [XPath](../../../system.xml.xpath/).
 
 ## См. также
 

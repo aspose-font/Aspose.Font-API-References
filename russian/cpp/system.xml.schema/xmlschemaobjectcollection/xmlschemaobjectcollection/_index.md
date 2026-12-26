@@ -24,7 +24,7 @@ System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection()
 ## XmlSchemaObjectCollection::XmlSchemaObjectCollection(const SharedPtr\<XmlSchemaObject\>\&) constructor
 
 
-Инициализирует новый экземпляр класса [XmlSchemaObjectCollection](../), принимающий [XmlSchemaObject](../../xmlschemaobject/).
+Инициализирует новый экземпляр класса [XmlSchemaObjectCollection](../), принимающего [XmlSchemaObject](../../xmlschemaobject/).
 
 ```cpp
 System::Xml::Schema::XmlSchemaObjectCollection::XmlSchemaObjectCollection(const SharedPtr<XmlSchemaObject> &parent)

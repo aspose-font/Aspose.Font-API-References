@@ -4,13 +4,13 @@ linktitle: "set_Status"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::set_Status метод. Устанавливает статус задачи в C++."
 type: docs
-weight: 2300
+weight: 2400
 url: /ru/cpp/system.threading.tasks/task/set_status/
 ---
 ## Task::set_Status method
 
 
-Устанавливает статус задачи.
+Устанавливает состояние задачи.
 
 ```cpp
 void System::Threading::Tasks::Task::set_Status(TaskStatus status)

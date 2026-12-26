@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::set_FontFamily метод"
+title: "Метод Aspose::Font::Cff::CffFont::set_FontFamily"
 linktitle: "set_FontFamily"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::set_FontFamily метод. Получает семейство шрифта. Установщик семейства шрифта пока не реализован в C++."
+description: "Метод Aspose::Font::Cff::CffFont::set_FontFamily. Получает семейство шрифта. Установщик семейства шрифта пока не реализован в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/aspose.font.cff/cfffont/set_fontfamily/

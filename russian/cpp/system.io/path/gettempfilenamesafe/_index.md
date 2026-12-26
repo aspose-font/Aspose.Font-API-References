@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/path/gettempfilenamesafe/
 ## Path::GetTempFileNameSafe method
 
 
-Создаёт новый файл с уникальным именем и возвращает полный путь к нему. Является синонимом метода [GetTempFileName_()](../gettempfilename_/) .
+Создаёт новый файл с уникальным именем и возвращает полный путь к нему. Является синонимом метода [GetTempFileName_()](../gettempfilename_/)
 
 ```cpp
 static String System::IO::Path::GetTempFileNameSafe()

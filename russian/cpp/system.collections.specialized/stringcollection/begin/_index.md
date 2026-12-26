@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::begin метод"
 linktitle: "begin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::begin метод. Возвращает итератор на первый элемент константного контейнера. Если контейнер пуст, возвращаемый итератор будет равен end() в C++."
+description: "System::Collections::Specialized::StringCollection::begin метод. Возвращает итератор на первый элемент const‑квалифицированного контейнера. Если контейнер пуст, возвращаемый итератор будет равен end() в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.specialized/stringcollection/begin/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollection/begin/
 ## StringCollection::begin() const method
 
 
-Возвращает итератор на первый элемент константного контейнера. Если контейнер пуст, возвращаемый итератор будет равен [end()](../end/).
+Возвращает итератор на первый элемент const‑квалифицированного контейнера. Если контейнер пуст, возвращаемый итератор будет равен [end()](../end/).
 
 ```cpp
 const_iterator System::Collections::Specialized::StringCollection::begin() const noexcept
@@ -19,7 +19,7 @@ const_iterator System::Collections::Specialized::StringCollection::begin() const
 
 ### ReturnValue
 
-Итератор, указывающий на первый элемент константного контейнера.
+Итератор, указывающий на первый элемент const‑квалифицированного контейнера.
 
 ## См. также
 

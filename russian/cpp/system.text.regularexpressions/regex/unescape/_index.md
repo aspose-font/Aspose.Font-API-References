@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::RegularExpressions::Regex::Unescape"
+title: "System::Text::RegularExpressions::Regex::Unescape метод"
 linktitle: "Разэкранировать"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::RegularExpressions::Regex::Unescape. Декодирует специальные символы в строке, используемой как часть шаблона, в C++."
+description: "System::Text::RegularExpressions::Regex::Unescape метод. Разэкранирует специальные символы в строке, используемой как часть шаблона в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.text.regularexpressions/regex/unescape/
@@ -19,7 +19,7 @@ static String System::Text::RegularExpressions::Regex::Unescape(const String &st
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | [String](../../../system/string/) для декодирования специальных символов в строке. |
+| str | const String\& | [String](../../../system/string/) для разэкранирования специальных символов в. |
 
 ### ReturnValue
 

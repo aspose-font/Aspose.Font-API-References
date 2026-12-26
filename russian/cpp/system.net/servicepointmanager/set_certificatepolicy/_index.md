@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepointmanager/set_certificatepolicy/
 ## ServicePointManager::set_CertificatePolicy method
 
 
-Устанавливает политику сертификатов.
+Устанавливает политику сертификата.
 
 ```cpp
 static void System::Net::ServicePointManager::set_CertificatePolicy(System::SharedPtr<ICertificatePolicy> value)
@@ -19,7 +19,7 @@ static void System::Net::ServicePointManager::set_CertificatePolicy(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<ICertificatePolicy\> | Значение для установки. |
+| value | System::SharedPtr\<ICertificatePolicy\> | Значение для установки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange метод"
+title: "Метод System::Net::Http::Headers::HttpRequestHeaders::set_IfRange"
 linktitle: "set_IfRange"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders::set_IfRange метод. Устанавливает значение заголовка ''If-Range'' в C++."
+description: "Метод System::Net::Http::Headers::HttpRequestHeaders::set_IfRange. Устанавливает значение заголовка ''If-Range'' в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.net.http.headers/httprequestheaders/set_ifrange/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_IfRange(System::SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<RangeConditionHeaderValue\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<RangeConditionHeaderValue\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::BasicSTDIOStreamWrapper::operator="
+title: "System::IO::BasicSTDIOStreamWrapper::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::BasicSTDIOStreamWrapper::operator=. Оператор копирующего присваивания. Удалён в C++."
+description: "System::IO::BasicSTDIOStreamWrapper::operator= метод. Оператор копирующего присваивания. Удалён в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/basicstdiostreamwrapper/operator=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicstdiostreamwrapper/operator=/
 ## BasicSTDIOStreamWrapper::operator= method
 
 
-Оператор копирующего присваивания. Удалён.
+Оператор присваивания копированием. Удалён.
 
 ```cpp
 BasicSTDIOStreamWrapper & System::IO::BasicSTDIOStreamWrapper<T, typename>::operator=(const BasicSTDIOStreamWrapper &)=delete
@@ -18,7 +18,6 @@ BasicSTDIOStreamWrapper & System::IO::BasicSTDIOStreamWrapper<T, typename>::oper
 
 ## См. также
 
-* Class [BasicSTDIOStreamWrapper](../)
 * Class [BasicSTDIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

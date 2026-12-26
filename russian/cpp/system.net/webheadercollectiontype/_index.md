@@ -1,10 +1,10 @@
 ---
-title: "System::Net::WebHeaderCollectionType перечисление"
+title: "Перечисление System::Net::WebHeaderCollectionType"
 linktitle: "WebHeaderCollectionType"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollectionType перечисление. Перечисляет типы коллекции заголовков протокола в C++."
+description: "Перечисление System::Net::WebHeaderCollectionType. Перечисляет типы коллекции заголовков протокола в C++."
 type: docs
-weight: 5000
+weight: 5100
 url: /ru/cpp/system.net/webheadercollectiontype/
 ---
 ## WebHeaderCollectionType enum

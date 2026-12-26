@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator method"
+title: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator метод"
 linktitle: "virtualizeBeginIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator method. Получает реализацию начального итератора для текущего контейнера в C++."
+description: "System::Collections::Specialized::StringCollection::virtualizeBeginIterator метод. Получает реализацию начального итератора для текущего контейнера в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.collections.specialized/stringcollection/virtualizebeginiterator/

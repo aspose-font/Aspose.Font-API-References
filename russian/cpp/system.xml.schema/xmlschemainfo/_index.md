@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::Schema::XmlSchemaInfo"
+title: "System::Xml::Schema::XmlSchemaInfo класс"
 linktitle: "XmlSchemaInfo"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::Schema::XmlSchemaInfo. Представляет набор информации после проверки схемы для проверенного XML‑узла в C++."
+description: "System::Xml::Schema::XmlSchemaInfo класс. Представляет набор информации после проверки схемы (post-schema-validation infoset) проверенного XML‑узла в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.xml.schema/xmlschemainfo/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemainfo/
 ## XmlSchemaInfo class
 
 
-Представляет post-schema-validation infoset проверенного XML‑узла.
+Представляет пост‑схемную валидацию инфосета проверенного XML‑узла.
 
 ```cpp
 class XmlSchemaInfo : public System::Xml::Schema::IXmlSchemaInfo
@@ -35,18 +35,18 @@ class XmlSchemaInfo : public System::Xml::Schema::IXmlSchemaInfo
 | [set_SchemaAttribute](./set_schemaattribute/)(const SharedPtr\<XmlSchemaAttribute\>\&) | Устанавливает скомпилированный объект [XmlSchemaAttribute](../xmlschemaattribute/), соответствующий этому проверенному XML‑узлу. |
 | [set_SchemaElement](./set_schemaelement/)(const SharedPtr\<XmlSchemaElement\>\&) | Устанавливает скомпилированный объект [XmlSchemaElement](../xmlschemaelement/), соответствующий этому проверенному XML‑узлу. |
 | [set_SchemaType](./set_schematype/)(const SharedPtr\<XmlSchemaType\>\&) | Устанавливает статический тип схемы XML [Schema](../) Definition Language (XSD) для этого проверенного XML‑узла. |
-| [set_Validity](./set_validity/)(XmlSchemaValidity) | Устанавливает значение [XmlSchemaValidity](../xmlschemavalidity/) этого проверенного XML‑узла. |
+| [set_Validity](./set_validity/)(XmlSchemaValidity) | Устанавливает значение [XmlSchemaValidity](../xmlschemavalidity/) для этого проверенного XML‑узла. |
 | [XmlSchemaInfo](./xmlschemainfo/)() | Инициализирует новый экземпляр класса [XmlSchemaInfo](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

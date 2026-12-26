@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::ReadElementContentAsLong"
+title: "System::Xml::XmlReader::ReadElementContentAsLong метод"
 linktitle: "ReadElementContentAsLong"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::ReadElementContentAsLong. Считывает текущий элемент и возвращает содержимое как 64‑разрядное знаковое целое в C++."
+description: "System::Xml::XmlReader::ReadElementContentAsLong метод. Считывает текущий элемент и возвращает содержимое как 64‑битное знаковое целое число в C++."
 type: docs
 weight: 6100
 url: /ru/cpp/system.xml/xmlreader/readelementcontentaslong/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readelementcontentaslong/
 ## XmlReader::ReadElementContentAsLong() method
 
 
-Считывает текущий элемент и возвращает содержимое как 64‑битное знаковое целое число.
+Считывает текущий элемент и возвращает содержимое как 64‑разрядное знаковое целое число.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
@@ -19,7 +19,7 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
 
 ### ReturnValue
 
-Содержимое элемента как 64‑разрядное знаковое целое.
+Содержимое элемента как 64‑битное знаковое целое число.
 
 ## См. также
 
@@ -29,7 +29,7 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong()
 ## XmlReader::ReadElementContentAsLong(String, String) method
 
 
-Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает содержимое как 64‑битное знаковое целое число.
+Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает его содержимое как 64‑разрядное знаковое целое число.
 
 ```cpp
 virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localName, String namespaceURI)
@@ -38,12 +38,12 @@ virtual int64_t System::Xml::XmlReader::ReadElementContentAsLong(String localNam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
-Содержимое элемента как 64‑разрядное знаковое целое.
+Содержимое элемента как 64‑битное знаковое целое число.
 
 ## См. также
 

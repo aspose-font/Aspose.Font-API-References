@@ -2,7 +2,7 @@
 title: "System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages метод"
 linktitle: "set_HasMorePages"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages. НЕ РЕАЛИЗОВАН в C++."
+description: "System::Drawing::Printing::PrintPageEventArgs::set_HasMorePages метод. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing.printing/printpageeventargs/set_hasmorepages/

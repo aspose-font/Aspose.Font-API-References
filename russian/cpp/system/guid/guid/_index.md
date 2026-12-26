@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Guid::Guid"
+title: "System::Guid::Guid конструктор"
 linktitle: "Guid"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Guid::Guid. Создаёт объект, представляющий GUID, состоящий из нулей, в C++."
+description: "Конструктор System::Guid::Guid. Создаёт объект, представляющий GUID, состоящий только из нулей, в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/guid/guid/
@@ -24,7 +24,7 @@ System::Guid::Guid()
 ## Guid::Guid(const ArrayPtr\<uint8_t\>\&) constructor
 
 
-Создаёт объект, представляющий GUID, заданный массивом беззнаковых 8‑битных целочисленных значений.
+Создаёт объект, представляющий GUID, указанный в виде массива беззнаковых 8‑битных целочисленных значений.
 
 ```cpp
 System::Guid::Guid(const ArrayPtr<uint8_t> &b)
@@ -58,13 +58,12 @@ System::Guid::Guid(const Guid &guid)
 ## См. также
 
 * Class [Guid](../)
-* Class [Guid](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Guid::Guid(const String\&) constructor
 
 
-Создаёт объект, представляющий GUID, заданный строкой.
+Создаёт объект, представляющий GUID, указанный в виде строки.
 
 ```cpp
 System::Guid::Guid(const String &g)
@@ -84,7 +83,7 @@ System::Guid::Guid(const String &g)
 ## Guid::Guid(const System::Details::ArrayView\<uint8_t\>\&) constructor
 
 
-Создаёт объект, представляющий GUID, заданный представлением массива беззнаковых 8‑битных целочисленных значений.
+Создаёт объект, представляющий GUID, указанный в виде представления массива беззнаковых 8‑битных целочисленных значений.
 
 ```cpp
 System::Guid::Guid(const System::Details::ArrayView<uint8_t> &b)

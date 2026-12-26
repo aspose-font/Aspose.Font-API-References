@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Facets"
+title: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Facets метод"
 linktitle: "get_Facets"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Facets. Возвращает фасет XmlSchema в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Facets метод. Возвращает фасет XmlSchema в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_facets/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentrestriction/get_facets/
 ## XmlSchemaSimpleContentRestriction::get_Facets method
 
 
-Возвращает [Xml](../../../system.xml/)[Schema](../../) фасет.
+Возвращает фасет [Xml](../../../system.xml/)[Schema](../../).
 
 ```cpp
 SharedPtr<XmlSchemaObjectCollection> System::Xml::Schema::XmlSchemaSimpleContentRestriction::get_Facets()

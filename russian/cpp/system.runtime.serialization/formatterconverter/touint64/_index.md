@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/touint64/
 ## FormatterConverter::ToUInt64 method
 
 
-Преобразует значение в uint64_t.
+Преобразует значение в тип uint64_t.
 
 ```cpp
 uint64_t System::Runtime::Serialization::FormatterConverter::ToUInt64(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ uint64_t System::Runtime::Serialization::FormatterConverter::ToUInt64(System::Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ uint64_t System::Runtime::Serialization::FormatterConverter::ToUInt64(System::Sh
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

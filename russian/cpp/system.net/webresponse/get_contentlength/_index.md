@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebResponse::get_ContentLength метод"
+title: "Метод System::Net::WebResponse::get_ContentLength"
 linktitle: "get_ContentLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebResponse::get_ContentLength метод. Информация RTTI в C++."
+description: "Метод System::Net::WebResponse::get_ContentLength. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/webresponse/get_contentlength/

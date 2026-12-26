@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::SetLineCap метод"
 linktitle: "SetLineCap"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::SetLineCap method. НЕ РЕАЛИЗОВАНО в C++."
+description: "System::Drawing::Pen::SetLineCap метод. НЕ РЕАЛИЗОВАНО в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing/pen/setlinecap/

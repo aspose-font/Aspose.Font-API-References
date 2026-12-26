@@ -1,10 +1,10 @@
 ---
-title: "System::String::reset метод"
+title: "метод System::String::reset"
 linktitle: "reset"
 second_title: "Aspose.Font для C++"
-description: "System::String::reset метод. Устанавливает строку в null. Аналогично ''string_variable_name = null'' в C# в C++."
+description: "метод System::String::reset. Устанавливает строку в null. Аналогично ''string_variable_name = null'' в C# в C++."
 type: docs
-weight: 4100
+weight: 4200
 url: /ru/cpp/system/string/reset/
 ---
 ## String::reset method
@@ -23,7 +23,6 @@ String & System::String::reset()
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

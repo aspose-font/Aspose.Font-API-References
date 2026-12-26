@@ -77,7 +77,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Последовательность байтов, представляющая закодированный сертификат. |
-| password | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
 
 ## См. также
 
@@ -99,7 +99,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Последовательность байтов, представляющая закодированный сертификат. |
-| password | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags | Флаги, указывающие, как хранить ключ. |
 
 ## См. также
@@ -123,7 +123,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Последовательность байтов, представляющая закодированный сертификат. |
-| password | const String\& | Пароль, используемый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, используемый для доступа к данным сертификата. |
 
 ## См. также
 
@@ -145,7 +145,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | raw_data | const ByteArrayPtr\& | Последовательность байтов, представляющая закодированный сертификат. |
-| password | const String\& | Пароль, используемый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, используемый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags | Флаги, указывающие, как хранить ключ. |
 
 ## См. также
@@ -168,12 +168,11 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| cert | const SharedPtr\<X509Certificate\>\& | Сертификат, используемый для инициализации этого объекта. |
+| сертификат | const SharedPtr\<X509Certificate\>\& | Сертификат, используемый для инициализации этого объекта. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -189,7 +188,7 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | const String\& | Файл, из которого загружается сертификат. |
+| filename | const String\& | Файл, из которого загружать сертификат. |
 
 ## См. также
 
@@ -209,8 +208,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | const String\& | Файл, из которого загружается сертификат. |
-| password | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
+| filename | const String\& | Файл, из которого загружать сертификат. |
+| пароль | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
 
 ## См. также
 
@@ -231,8 +230,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | const String\& | Файл, из которого загружается сертификат. |
-| password | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
+| filename | const String\& | Файл, из которого загружать сертификат. |
+| пароль | const SecureStringPtr\& | Пароль, используемый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags | Флаги, указывающие, как хранить ключ. |
 
 ## См. также
@@ -255,8 +254,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | const String\& | Файл, из которого загружается сертификат. |
-| password | const String\& | Пароль, используемый для доступа к данным сертификата. |
+| filename | const String\& | Файл, из которого загружать сертификат. |
+| пароль | const String\& | Пароль, используемый для доступа к данным сертификата. |
 
 ## См. также
 
@@ -276,8 +275,8 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| filename | const String\& | Файл, из которого загружается сертификат. |
-| password | const String\& | Пароль, используемый для доступа к данным сертификата. |
+| filename | const String\& | Файл, из которого загружать сертификат. |
+| пароль | const String\& | Пароль, используемый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags | Флаги, указывающие, как хранить ключ. |
 
 ## См. также
@@ -298,7 +297,6 @@ System::Security::Cryptography::X509Certificates::X509Certificate::X509Certifica
 
 ## См. также
 
-* Class [X509Certificate](../)
 * Class [X509Certificate](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)

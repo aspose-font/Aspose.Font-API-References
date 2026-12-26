@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getdaysinmonth/
 ## Calendar::GetDaysInMonth(int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month) const
@@ -34,7 +34,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month)
 ## Calendar::GetDaysInMonth(int, int, int) const method
 
 
-Получает количество дней в указанном месяце.
+Возвращает количество дней в указанном месяце.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month, int era) const
@@ -49,7 +49,7 @@ virtual int System::Globalization::Calendar::GetDaysInMonth(int year, int month,
 
 ### ReturnValue
 
-Количество дней в указанном месяце указанного года указанной эры.
+Количество дней в указанном месяце указанного года указанной эпохи.
 
 ## См. также
 

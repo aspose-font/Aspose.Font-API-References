@@ -55,7 +55,7 @@ System::Net::Http::HttpClient::HttpClient(System::SharedPtr<HttpMessageHandler> 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | обработчик | System::SharedPtr\<HttpMessageHandler\> | Обработчик HTTP, используемый для отправки запросов. |
-| disposeHandler | bool | Значение, указывающее, должен ли обработчик быть уничтожен, когда уничтожается этот экземпляр. |
+| disposeHandler | bool | Значение, указывающее, должен ли обработчик быть освобождён, когда освобождается этот экземпляр. |
 
 ## См. также
 

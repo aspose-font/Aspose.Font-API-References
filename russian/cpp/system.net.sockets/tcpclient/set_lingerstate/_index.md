@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::set_LingerState метод"
 linktitle: "set_LingerState"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpClient::set_LingerState метод. Устанавливает значение, указывающее, будет ли сокет задерживать закрытие в попытке отправить все ожидающие данные в C++."
+description: "System::Net::Sockets::TcpClient::set_LingerState метод. Устанавливает значение, которое указывает, будет ли сокет задерживать закрытие в попытке отправить все ожидающие данные в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.net.sockets/tcpclient/set_lingerstate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/tcpclient/set_lingerstate/
 ## TcpClient::set_LingerState method
 
 
-Устанавливает значение, указывающее, будет ли сокет задерживать закрытие в попытке отправить все ожидающие данные.
+Устанавливает значение, указывающее, будет ли сокет откладывать закрытие в попытке отправить все ожидающие данные.
 
 ```cpp
 void System::Net::Sockets::TcpClient::set_LingerState(System::SharedPtr<LingerOption> value)
@@ -19,7 +19,7 @@ void System::Net::Sockets::TcpClient::set_LingerState(System::SharedPtr<LingerOp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<LingerOption\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<LingerOption\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/set_credentials/
 ## HttpWebRequest::set_Credentials method
 
 
-Устанавливает информацию аутентификации, связанную с текущим запросом.
+Устанавливает информацию об аутентификации, связанную с текущим запросом.
 
 ```cpp
 void System::Net::HttpWebRequest::set_Credentials(System::SharedPtr<ICredentials> value) override
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Credentials(System::SharedPtr<ICredentials
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<ICredentials\> | Информация аутентификации для установки. |
+| value | System::SharedPtr\<ICredentials\> | Информация аутентификации для установки. |
 
 ## См. также
 

@@ -2,9 +2,9 @@
 title: "Класс System::Text::EncoderExceptionFallbackBuffer"
 linktitle: "EncoderExceptionFallbackBuffer"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Text::EncoderExceptionFallbackBuffer. Буфер для стратегии отката кодирования, генерирующей исключения. На самом деле ничего не хранит, а бросает исключения. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Text::EncoderExceptionFallbackBuffer. Буфер для стратегии отката кодировки, генерирующей исключения. На самом деле ничего не хранит, а бросает исключения. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ru/cpp/system.text/encoderexceptionfallbackbuffer/
 ---
 ## EncoderExceptionFallbackBuffer class
@@ -21,11 +21,11 @@ class EncoderExceptionFallbackBuffer : public System::Text::EncoderFallbackBuffe
 | Метод | Описание |
 | --- | --- |
 | [EncoderExceptionFallbackBuffer](./encoderexceptionfallbackbuffer/)() | Конструктор. |
-| [Fallback](./fallback/)(char_t, int) override | Обрабатывает сбой кодирования. |
-| [Fallback](./fallback/)(char_t, char_t, int) override | Обрабатывает сбой кодирования. |
-| [get_Remaining](./get_remaining/)() const override | Возвращает количество оставшихся символов. |
-| [GetNextChar](./getnextchar/)() override | Получает следующий доступный символ. |
-| [MovePrevious](./moveprevious/)() override | Переходит к предыдущему символу. |
+| [Fallback](./fallback/)(char_t, int) override | Обрабатывает сбой кодировки. |
+| [Fallback](./fallback/)(char_t, char_t, int) override | Обрабатывает сбой кодировки. |
+| [get_Remaining](./get_remaining/)() const override | Получает количество оставшихся символов. |
+| [GetNextChar](./getnextchar/)() override | Возвращает следующий доступный символ. |
+| [MovePrevious](./moveprevious/)() override | Перемещается к предыдущему символу. |
 ## См. также
 
 * Class [EncoderFallbackBuffer](../encoderfallbackbuffer/)

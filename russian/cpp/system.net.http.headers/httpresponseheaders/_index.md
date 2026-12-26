@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Net::Http::Headers::HttpResponseHeaders"
+title: "System::Net::Http::Headers::HttpResponseHeaders класс"
 linktitle: "HttpResponseHeaders"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Net::Http::Headers::HttpResponseHeaders. Представляет коллекцию заголовков ''Response''. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::Headers::HttpResponseHeaders класс. Представляет коллекцию заголовков ''Response''. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net.http.headers/httpresponseheaders/
@@ -20,7 +20,7 @@ class HttpResponseHeaders : public System::Net::Http::Headers::HttpHeaders
 
 | Метод | Описание |
 | --- | --- |
-| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Объединяет указанный экземпляр класса HttpHeaders с текущим. |
+| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Объединяет указанный экземпляр HttpHeaders-класса с текущим. |
 | static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Добавляет известные заголовки в указанную коллекцию. |
 | [get_AcceptRanges](./get_acceptranges/)() | Информация RTTI. |
 | [get_Age](./get_age/)() | Получает значение заголовка 'Age'. |

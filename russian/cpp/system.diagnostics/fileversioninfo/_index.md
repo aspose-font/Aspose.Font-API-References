@@ -20,8 +20,8 @@ class FileVersionInfo
 
 | Метод | Описание |
 | --- | --- |
-| [get_ProductVersion](./get_productversion/)() const | Получает поле версии продукта. |
-| static [GetVersionInfo](./getversioninfo/)(const String\&) | Получает информацию о версии файла; не реализовано. |
+| [get_ProductVersion](./get_productversion/)() const | Возвращает поле версии продукта. |
+| static [GetVersionInfo](./getversioninfo/)(const String\&) | Возвращает информацию о версии файла; не реализовано. |
 ## См. также
 
 * Namespace [System::Diagnostics](../)

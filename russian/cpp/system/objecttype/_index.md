@@ -2,15 +2,15 @@
 title: "Класс System::ObjectType"
 linktitle: "ObjectType"
 second_title: "Aspose.Font для C++"
-description: "Класс System::ObjectType. Предоставляет статические методы, реализующие получение типов объектов. Это статический тип без сервисов экземпляра. Вы никогда не должны создавать его экземпляры никакими средствами в C++."
+description: "Класс System::ObjectType. Предоставляет статические методы, реализующие получение типа объекта. Это статический тип без сервисов экземпляра. Вы никогда не должны создавать его экземпляры никакими средствами в C++."
 type: docs
-weight: 5000
+weight: 5600
 url: /ru/cpp/system/objecttype/
 ---
 ## ObjectType class
 
 
-Предоставляет статические методы, реализующие геттеры типов объектов. Это статический тип без сервисов экземпляра. Вы никогда не должны создавать его экземпляры какими‑либо способами.
+Предоставляет статические методы, реализующие геттеры типов объектов. Это статический тип без сервисов экземпляра. Вы никогда не должны создавать его экземпляры каким-либо способом.
 
 ```cpp
 class ObjectType
@@ -32,12 +32,12 @@ class ObjectType
 | static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для MutlicastDelegate. |
 | static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для структур и указателей. |
 | static [GetType](./gettype/)(const String\&) | Реализует перевод typeof(). Перегрузка для строкового типа. |
-| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для uint8_t. |
-| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для uint8_t. |
-| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для uint8_t. |
-| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для uint8_t. |
-| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для uint8_t. |
-| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для uint8_t. |
+| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для [Void](../void/). |
+| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для [Void](../void/). |
+| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для [Void](../void/). |
+| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для [Void](../void/). |
+| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для [Void](../void/). |
+| static [GetType](./gettype/)() | Реализует перевод typeof(). Перегрузка для [Void](../void/). |
 ## См. также
 
 * Namespace [System](../)

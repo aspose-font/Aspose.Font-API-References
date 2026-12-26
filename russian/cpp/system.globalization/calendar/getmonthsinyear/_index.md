@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getmonthsinyear/
 ## Calendar::GetMonthsInYear(int) const method
 
 
-Получает количество месяцев в указанном году.
+Возвращает количество месяцев в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetMonthsInYear(int year) const
 ## Calendar::GetMonthsInYear(int, int) const method
 
 
-Получает количество месяцев в указанном году.
+Возвращает количество месяцев в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonthsInYear(int year, int era) const

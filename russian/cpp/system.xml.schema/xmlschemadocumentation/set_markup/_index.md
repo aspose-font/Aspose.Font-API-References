@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup метод"
+title: "Метод System::Xml::Schema::XmlSchemaDocumentation::set_Markup"
 linktitle: "set_Markup"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaDocumentation::set_Markup метод. Устанавливает массив объектов XmlNode, представляющих дочерние узлы документации в C++."
+description: "Метод System::Xml::Schema::XmlSchemaDocumentation::set_Markup. Устанавливает массив объектов XmlNode, представляющих дочерние узлы документации, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemadocumentation/set_markup/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaDocumentation::set_Markup(const ArrayPtr<Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | Значение для установки. |
+| value | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | Значение для установки. |
 
 ## См. также
 

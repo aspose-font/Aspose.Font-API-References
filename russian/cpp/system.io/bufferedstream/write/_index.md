@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BufferedStream::Write метод. Записывает указанный поддиапазон байтов из указанного массива байтов во внутренний поток в C++."
+description: "System::IO::BufferedStream::Write метод. Записывает указанный поддиапазон байтов из указанного массива байтов в базовый поток в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.io/bufferedstream/write/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/bufferedstream/write/
 ## BufferedStream::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Записывает указанный поддиапазон байтов из указанного массива байтов в базовый поток.
+Записывает указанный поддиапазон байтов из заданного массива байтов в базовый поток.
 
 ```cpp
 virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -19,8 +19,8 @@ virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
-| смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
+| смещение | int32_t | 0‑индексный (нумерация с нуля) индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 
 ## См. также
@@ -32,7 +32,7 @@ virtual void System::IO::BufferedStream::Write(const ArrayPtr<uint8_t> &buffer, 
 ## BufferedStream::Write(const System::Details::ArrayView\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Записывает указанный поддиапазон байтов из указанного массива байтов в базовый поток.
+Записывает указанный поддиапазон байтов из заданного массива байтов в базовый поток.
 
 ```cpp
 virtual void System::IO::BufferedStream::Write(const System::Details::ArrayView<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -41,8 +41,8 @@ virtual void System::IO::BufferedStream::Write(const System::Details::ArrayView<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Массив, содержащий байты для записи |
-| смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Массив, содержащий байты для записи |
+| смещение | int32_t | 0‑индексный (нумерация с нуля) индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 
 ## См. также

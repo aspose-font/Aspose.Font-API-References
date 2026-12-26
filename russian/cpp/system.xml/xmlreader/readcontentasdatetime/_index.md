@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlReader::ReadContentAsDateTime метод"
+title: "Метод System::Xml::XmlReader::ReadContentAsDateTime"
 linktitle: "ReadContentAsDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadContentAsDateTime метод. Считывает текстовое содержимое в текущей позиции как объект DateTime в C++."
+description: "Метод System::Xml::XmlReader::ReadContentAsDateTime. Считывает текстовое содержимое в текущей позиции как объект DateTime в C++."
 type: docs
 weight: 4300
 url: /ru/cpp/system.xml/xmlreader/readcontentasdatetime/

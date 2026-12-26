@@ -1,5 +1,5 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::GetHashCode метод"
+title: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод GetHashCode класса System::MulticastDelegate< ReturnType(ArgumentTypes...)> в C++."

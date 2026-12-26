@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Runtime::Serialization::SerializationInfo::GetValue"
+title: "System::Runtime::Serialization::SerializationInfo::GetValue метод"
 linktitle: "GetValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Runtime::Serialization::SerializationInfo::GetValue. Получает значение из хранилища SerializationInfo. Не реализовано в C++."
+description: "System::Runtime::Serialization::SerializationInfo::GetValue метод. Получает значение из хранилища SerializationInfo. Не реализовано в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.runtime.serialization/serializationinfo/getvalue/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Runtime::Serialization::SerializationI
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const System::String\& | Имя, связанное со значением для получения. |
+| name | const System::String\& | Имя, связанное со значением для получения. |
 | тип | const System::TypeInfo\& | Тип значения для получения. |
 
 ## См. также

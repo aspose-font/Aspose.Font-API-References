@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::List::FindIndex метод"
 linktitle: "FindIndex"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::FindIndex метод. Ищет элемент, соответствующий заданному предикату в C++."
+description: "System::Collections::Generic::List::FindIndex метод. Ищет элемент, соответствующий определённому предикату в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.collections.generic/list/findindex/
@@ -19,13 +19,13 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, int count, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startIndex | int | Индекс, с которого начинать поиск. |
+| startIndex | int | [Index](../../../system/index/) для начала поиска с. |
 | count | int | Количество элементов для просмотра. |
 | match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) для проверки элементов. |
 
 ### ReturnValue
 
-Индекс совпадающего элемента или -1, если не найден.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## См. также
 
@@ -45,12 +45,12 @@ int System::Collections::Generic::List<T>::FindIndex(int startIndex, System::Pre
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startIndex | int | Индекс, с которого начинать поиск. |
+| startIndex | int | [Index](../../../system/index/) для начала поиска с. |
 | match | System::Predicate\<T\> | [Predicate](../../../system/predicate/) для проверки элементов. |
 
 ### ReturnValue
 
-Индекс совпадающего элемента или -1, если не найден.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## См. также
 
@@ -74,7 +74,7 @@ int System::Collections::Generic::List<T>::FindIndex(System::Predicate<T> match)
 
 ### ReturnValue
 
-Индекс совпадающего элемента или -1, если не найден.
+[Index](../../../system/index/) of matching element or -1 if not found.
 
 ## См. также
 

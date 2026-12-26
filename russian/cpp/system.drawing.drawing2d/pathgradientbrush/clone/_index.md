@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::PathGradientBrush::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Drawing2D::PathGradientBrush::Clone метод. Создаёт копию текущего объекта в C++."
 type: docs
@@ -19,12 +19,11 @@ virtual SharedPtr<Object> System::Drawing::Drawing2D::PathGradientBrush::Clone()
 
 ### ReturnValue
 
-Умный указатель shared_ptr на копию текущего объекта.
+Умный указатель (shared pointer) на копию текущего объекта.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [PathGradientBrush](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

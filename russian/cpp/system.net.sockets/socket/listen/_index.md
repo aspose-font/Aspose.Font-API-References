@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Listen метод"
-linktitle: "Listen"
+title: "System::Net::Sockets::Socket::Listen method"
+linktitle: "Прослушивание"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::Listen метод. Изменяет состояние сокета на ''listen'' в C++."
+description: "System::Net::Sockets::Socket::Listen method. Изменяет состояние сокета на ''listen'' в C++."
 type: docs
 weight: 4100
 url: /ru/cpp/system.net.sockets/socket/listen/

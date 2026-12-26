@@ -1,10 +1,10 @@
 ---
-title: "System::String класс"
-linktitle: "String"
+title: "Класс System::String"
+linktitle: "Строка"
 second_title: "Aspose.Font для C++"
-description: "System::String класс. Класс String, используемый по всей библиотеке. Является заменой C# System.String при переводе кода. По причинам оптимизации не считается подклассом Object. Этот тип должен быть выделен в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
+description: "Класс System::String. Класс String используется по всей библиотеке. Является заменой C# System.String при переводе кода. По причинам оптимизации не считается подклассом Object. Этот тип должен выделяться в стеке и передаваться в функции по значению или по ссылке. Никогда не используйте класс System::SmartPtr для управления объектами этого типа в C++."
 type: docs
-weight: 5800
+weight: 6700
 url: /ru/cpp/system/string/
 ---
 ## String class
@@ -20,18 +20,18 @@ class String
 
 | Метод | Описание |
 | --- | --- |
-| [ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES](./asposecpp_value_type_implements_interfaces/)() | [String](./) является типом‑значением на стороне C++, который неявно (без наследования) реализует некоторые интерфейсы. |
-| [begin](./begin/)() const | Возвращает указатель на начало фактического буфера строки. Никогда ничего не переаллоцирует. Не гарантирует, что буфер будет завершён нулём. |
+| [ASPOSECPP_VALUE_TYPE_IMPLEMENTS_INTERFACES](./asposecpp_value_type_implements_interfaces/)() | [String](./) — тип значения на стороне C++, который неявно (без наследования) реализует некоторые интерфейсы. |
+| [begin](./begin/)() const | Возвращает указатель на начало фактического буфера строки. Никогда ничего не переаллочивает. Не гарантирует, что буфер будет нуль-терминирован. |
 | [Clone](./clone/)() const | Создаёт копию текущей строки. |
-| static [Compare](./compare/)(const String\&, int, const String\&, int, int, bool) | Less-equal-greater сравнивает две подстроки. |
-| static [Compare](./compare/)(const String\&, int, const String\&, int, int, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) | Less-equal-greater сравнивает две подстроки. |
-| static [Compare](./compare/)(const String\&, const String\&, System::StringComparison) | Less-equal-greater сравнивает две строки. |
-| static [Compare](./compare/)(const String\&, int, const String\&, int, int, System::StringComparison) | Less-equal-greater сравнивает две строки. |
-| static [Compare](./compare/)(const String\&, const String\&, bool) | Less-equal-greater сравнивает две строки. |
-| static [Compare](./compare/)(const String\&, const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) | Less-equal-greater сравнивает две строки. |
-| static [CompareOrdinal](./compareordinal/)(const String\&, const String\&) | Less-equal-greater сравнивает две строки, используя ординальный режим. |
-| static [CompareOrdinal](./compareordinal/)(const String\&, int, const String\&, int, int) | Less-equal-greater сравнивает две строки, используя ординальный режим. |
-| [CompareTo](./compareto/)(const String\&) const | Сравнивает две строки в стиле 'less-equals-more'. Использует текущую культуру. |
+| static [Compare](./compare/)(const String\&, int, const String\&, int, int, bool) | Сравнивает две подстроки в стиле less-equal-greater. |
+| static [Compare](./compare/)(const String\&, int, const String\&, int, int, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) | Сравнивает две подстроки в стиле less-equal-greater. |
+| static [Compare](./compare/)(const String\&, const String\&, System::StringComparison) | Сравнивает две строки в стиле less-equal-greater. |
+| static [Compare](./compare/)(const String\&, int, const String\&, int, int, System::StringComparison) | Сравнивает две строки в стиле less-equal-greater. |
+| static [Compare](./compare/)(const String\&, const String\&, bool) | Сравнивает две строки в стиле less-equal-greater. |
+| static [Compare](./compare/)(const String\&, const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) | Сравнивает две строки в стиле less-equal-greater. |
+| static [CompareOrdinal](./compareordinal/)(const String\&, const String\&) | Сравнивает две строки в стиле less-equal-greater, используя ординальный режим. |
+| static [CompareOrdinal](./compareordinal/)(const String\&, int, const String\&, int, int) | Сравнивает две строки в стиле less-equal-greater, используя ординальный режим. |
+| [CompareTo](./compareto/)(const String\&) const | Сравнивает две строки в стиле «less-equals-more». Использует текущую культуру. |
 | static [Concat](./concat/)(const ArrayPtr\<String\>\&) | Конкатенирует строки. |
 | static [Concat](./concat/)(const String\&, const String\&) | Конкатенирует строки. |
 | static [Concat](./concat/)(const String\&, const String\&, const String\&) | Конкатенирует строки. |
@@ -39,15 +39,15 @@ class String
 | [Contains](./contains/)(const String\&) const | Проверяет, является ли str подстрокой текущей строки. |
 | [Contains](./contains/)(char16_t) const | Проверяет, содержит ли строка заданный символ. |
 | static [Copy](./copy/)(const String\&) | Создаёт копию строки. |
-| [CopyTo](./copyto/)(int, const ArrayPtr\<char_t\>\&, int, int) const | Копирует символы строки в существующие элементы массива. Изменение размера не выполняется. |
-| [end](./end/)() const | Возвращает указатель на конец фактического буфера строки. Никогда не переаллоцирует ничего. Не гарантирует, что буфер завершается нулём. |
+| [CopyTo](./copyto/)(int, const ArrayPtr\<char_t\>\&, int, int) const | Копирует символы строки в существующие элементы массива. Изменение размера не производится. |
+| [end](./end/)() const | Возвращает указатель на конец фактического буфера строки. Никогда ничего не переаллочивает. Не гарантирует, что буфер будет нуль-терминирован. |
 | [EndsWith](./endswith/)(const String\&) const | Проверяет, заканчивается ли строка указанной подстрокой. |
 | [EndsWith](./endswith/)(const String\&, System::StringComparison) const | Проверяет, заканчивается ли строка указанной подстрокой. |
 | [EndsWith](./endswith/)(const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) const | Проверяет, заканчивается ли строка указанной подстрокой. |
-| [Equals](./equals/)(const String\&, System::StringComparison) const | [String](./) сравнение на равенство. Поддерживаются несколько режимов, предоставляемых перечислением [StringComparison](../stringcomparison/). |
-| [Equals](./equals/)(const String\&) const | [String](./) сравнение на равенство. Использует режим сравнения [System::StringComparison::Ordinal](../stringcomparison/). |
-| static [Equals](./equals/)(const String\&, const String\&) | Equal сравнивает две строки, используя режим сравнения Ordial. |
-| static [Equals](./equals/)(const String\&, const String\&, System::StringComparison) | Equal сравнивает две строки. |
+| [Equals](./equals/)(const String\&, System::StringComparison) const | Сравнение на равенство [String](./). Поддерживаются несколько режимов, предоставляемых перечислением [StringComparison](../stringcomparison/). |
+| [Equals](./equals/)(const String\&) const | Сравнение на равенство [String](./). Используется режим сравнения [System::StringComparison::Ordinal](../stringcomparison/). |
+| static [Equals](./equals/)(const String\&, const String\&) | Сравнивает две строки на равенство, используя режим сравнения Ordial. |
+| static [Equals](./equals/)(const String\&, const String\&, System::StringComparison) | Сравнивает две строки на равенство. |
 | [FastToAscii](./fasttoascii/)(char, int) const | Пытается преобразовать [String](./) в ASCII‑строку. |
 | static [Format](./format/)(const SharedPtr\<IFormatProvider\>\&, const String\&, const Args\&...) | Форматирует строку в стиле C#. |
 | static [Format](./format/)(std::nullptr_t, const String\&, const Args\&...) | Форматирует строку в стиле C#. |
@@ -63,30 +63,30 @@ class String
 | static [FromUtf8](./fromutf8/)(const char *, int) | Создаёт [String](./) из строки utf8. |
 | static [FromUtf8](./fromutf8/)(const uint8_t *) | Создаёт [String](./) из строки utf8. |
 | static [FromUtf8](./fromutf8/)(const std::string\&) | Создаёт [String](./) из строки utf8. |
-| static [FromWCS](./fromwcs/)(const std::wstring\&) | Создаёт [String](./) из widestring. |
+| static [FromWCS](./fromwcs/)(const std::wstring\&) | Создает [String](./) из широких строк. |
 | [get_Length](./get_length/)() const | Получает длину строки. |
 | [GetHashCode](./gethashcode/)() const | Хеширует содержащуюся строку. Реализовано в ICU, не совпадает с хешами в C#. |
 | [IndexOf](./indexof/)(const String\&, System::StringComparison) const | Прямой поиск подстроки. |
-| [IndexOf](./indexof/)(char_t, int) const | Поиск символа вперёд. |
-| [IndexOf](./indexof/)(char_t, int, int) const | Поиск символа вперёд в подстроке. |
+| [IndexOf](./indexof/)(char_t, int) const | Прямой поиск символа. |
+| [IndexOf](./indexof/)(char_t, int, int) const | Прямой поиск символа в подстроке. |
 | [IndexOf](./indexof/)(const String\&, int) const | Прямой поиск подстроки. |
 | [IndexOf](./indexof/)(const String\&, int, System::StringComparison) const | Прямой поиск подстроки. |
 | [IndexOf](./indexof/)(const String\&, int, int, System::StringComparison) const | Прямой поиск подстроки. |
 | [IndexOf](./indexof/)(const String\&, int, int) const | Прямой поиск подстроки. |
-| [IndexOfAny](./indexofany/)(char_t, int) const | Поиск символа вперёд. |
-| [IndexOfAny](./indexofany/)(const String\&, int) const | Соответственно ищет все символы строки str в этом объекте. Если найден первый символ, возвращается его позиция, иначе ищется второй и так далее. |
-| [IndexOfAny](./indexofany/)(const ArrayPtr\<char_t\>\&) const | Ищет любой из переданных символов во всей строке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, соответствующего любому из целевых символов. |
-| [IndexOfAny](./indexofany/)(const ArrayPtr\<char_t\>\&, int32_t) const | Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, соответствующего любому из целевых символов. |
-| [IndexOfAny](./indexofany/)(const ArrayPtr\<char_t\>\&, int32_t, int32_t) const | Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, соответствующего любому из целевых символов. |
+| [IndexOfAny](./indexofany/)(char_t, int) const | Прямой поиск символа. |
+| [IndexOfAny](./indexofany/)(const String\&, int) const | Соответственно ищет все символы строки str в данном объекте. Если найден первый символ, возвращается его позиция, иначе ищется второй и так далее. |
+| [IndexOfAny](./indexofany/)(const ArrayPtr\<char_t\>\&) const | Ищет любой из переданных символов во всей строке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, совпадающего с любым из целевых символов. |
+| [IndexOfAny](./indexofany/)(const ArrayPtr\<char_t\>\&, int32_t) const | Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, совпадающего с любым из целевых символов. |
+| [IndexOfAny](./indexofany/)(const ArrayPtr\<char_t\>\&, int32_t, int32_t) const | Ищет любой из переданных символов в подстроке. Сравнивает первый символ строки со всеми символами в anyOf, затем сравнивает второй и так далее. Возвращает индекс первого символа, совпадающего с любым из целевых символов. |
 | [Insert](./insert/)(int, const String\&) const | Вставляет подстроку в указанную позицию. |
 | [Is](./is/)(const System::TypeInfo\&) const | Проверяет, является ли объект строки типом, указанным в переданном [TypeInfo](../typeinfo/). |
 | [IsAsciiString](./isasciistring/)() const | Указывает, содержит ли [String](./) только ASCII‑символы. |
-| [IsEmpty](./isempty/)() const | Проверяет, что строка не null и пуста. |
-| [IsNormalized](./isnormalized/)(System::Text::NormalizationForm) const | Проверяет, нормализована ли Unicode‑строка с использованием указанной формы нормализации. |
-| [IsNull](./isnull/)() const | Проверяет, считается ли строка null. [String](./) считается null только в том случае, если она создана через конструктор [String()](./string/), перемещена, скопирована или присвоена из null‑строки, либо был вызван метод [reset()](./reset/). |
-| [IsNullOrEmpty](./isnullorempty/)() const | Проверяет, пуста ли строка или считается null. |
-| static [IsNullOrEmpty](./isnullorempty/)(const String\&) | Проверяет, является ли переданная строка null или пуста. |
-| static [IsNullOrWhiteSpace](./isnullorwhitespace/)(const String\&) | Указывает, является ли указанная строка null, пуста или состоит только из пробельных символов. |
+| [IsEmpty](./isempty/)() const | Проверяет, является ли строка одновременно ненулевой и пустой. |
+| [IsNormalized](./isnormalized/)(System::Text::NormalizationForm) const | Проверяет, нормализована ли юникод‑строка с использованием указанной формы нормализации. |
+| [IsNull](./isnull/)() const | Проверяет, считается ли строка нулевой. [String](./) считается нулевой только в случае её создания через конструктор [String()](./string/), перемещения, копирования или присваивания из нулевой строки, либо если был вызван метод [reset()](./reset/). |
+| [IsNullOrEmpty](./isnullorempty/)() const | Проверяет, пуста ли строка или считается нулевой. |
+| static [IsNullOrEmpty](./isnullorempty/)(const String\&) | Проверяет, является ли переданная строка нулевой или пустой. |
+| static [IsNullOrWhiteSpace](./isnullorwhitespace/)(const String\&) | Указывает, является ли указанная строка нулевой, пустой или состоит только из пробельных символов. |
 | static [Join](./join/)(const String\&, const ArrayPtr\<String\>\&, int, int) | Объединяет массив, используя строку в качестве разделителя. |
 | static [Join](./join/)(const String\&, const System::Details::ArrayView\<String\>\&, int, int) | Объединяет массив, используя строку в качестве разделителя. |
 | static [Join](./join/)(const String\&, const SharedPtr\<System::Collections::Generic::IEnumerable\<String\>\>\&) | Объединяет массив, используя строку в качестве разделителя. |
@@ -101,18 +101,20 @@ class String
 | [LastIndexOfAny](./lastindexofany/)(const ArrayPtr\<char_t\>\&) const | Ищет любой из переданных символов во всей строке в обратном порядке. Сравнивает последний символ строки со всеми символами в anyOf, затем сравнивает предыдущий и так далее. Возвращает индекс первого найденного совпадения. |
 | [LastIndexOfAny](./lastindexofany/)(const ArrayPtr\<char_t\>\&, int32_t) const | Ищет любой из переданных символов в подстроке в обратном порядке. Сравнивает последний символ строки со всеми символами в anyOf, затем сравнивает предыдущий и так далее. Возвращает индекс первого найденного совпадения. |
 | [LastIndexOfAny](./lastindexofany/)(const ArrayPtr\<char_t\>\&, int32_t, int32_t) const | Ищет любой из переданных символов в подстроке в обратном порядке. Сравнивает последний символ строки со всеми символами в anyOf, затем сравнивает предыдущий и так далее. Возвращает индекс первого найденного совпадения. |
-| [Normalize](./normalize/)(System::Text::NormalizationForm) const | Нормализует Unicode‑строку с использованием указанной формы нормализации. |
+| [Normalize](./normalize/)() const | Нормализует юникод‑строку, используя форму нормализации Unicode C. |
+| [Normalize](./normalize/)(System::Text::NormalizationForm) const | Нормализует юникод‑строку, используя указанную форму нормализации. |
+| [operator ReadOnlySpan< char16_t >](./operatorreadonlyspan_char16_t_/)() const | Преобразует строку в только‑для‑чтения span. |
 | [operator!=](./operator!=/)(const String\&) const | Оператор сравнения на неравенство. |
-| [operator!=](./operator!=/)(std::nullptr_t) const | Проверяет, что строка не null. Применяет ту же логику, что и вызов [IsNull()](./isnull/). |
-| [operator+](./operator+/)(const String\&) const | Оператор конкатенации [String](./). |
-| [operator+](./operator+/)(const T\&) const | Конкатенация [String](./) со строковым литералом или указателем на строку символов. |
+| [operator!=](./operator!=/)(std::nullptr_t) const | Проверяет, что строка не равна null. Применяет ту же логику, что и вызов [IsNull()](./isnull/). |
+| [operator+](./operator+/)(const String\&) const | [String](./) оператор конкатенации. |
+| [operator+](./operator+/)(const T\&) const | [String](./) конкатенация со строковым литералом или указателем на строку символов. |
 | [operator+](./operator+/)(char_t) const | Добавляет символ в конец строки. |
 | [operator+](./operator+/)(int) const | Добавляет строковое представление целочисленного значения в конец строки. |
-| [operator+](./operator+/)(uint32_t) const | Добавляет строковое представление беззнакового целого значения в конец строки. |
+| [operator+](./operator+/)(uint32_t) const | Добавляет строковое представление беззнакового целого в конец строки. |
 | [operator+](./operator+/)(double) const | Добавляет строковое представление числа с плавающей точкой в конец строки. |
 | [operator+](./operator+/)(int64_t) const | Добавляет строковое представление целочисленного значения в конец строки. |
-| [operator+](./operator+/)(const T\&) const | Добавляет строковое представление объекта ссылочного типа в конец строки. |
-| [operator+](./operator+/)(const T\&) const | Добавляет строковое представление объекта ссылочного типа в конец строки. |
+| [operator+](./operator+/)(const T\&) const | Добавляет строковое представление объекта значимого типа в конец строки. |
+| [operator+](./operator+/)(const T\&) const | Добавляет строковое представление объекта значимого типа в конец строки. |
 | [operator+](./operator+/)(T) const | Добавляет строковое представление логического значения в конец строки. |
 | [operator+=](./operator+=/)(char_t) | Оператор присваивания с конкатенацией. |
 | [operator+=](./operator+=/)(const String\&) | Оператор присваивания с конкатенацией. |
@@ -129,43 +131,44 @@ class String
 | [operator=](./operator=/)(const String\&) | Оператор присваивания. |
 | [operator=](./operator=/)(String\&&) | Оператор перемещающего присваивания. |
 | [operator==](./operator==/)(const String\&) const | Оператор сравнения на равенство. |
-| [operator==](./operator==/)(std::nullptr_t) const | Проверяет, является ли строка null. Применяет ту же логику, что и вызов [IsNull()](./isnull/). |
+| [operator==](./operator==/)(std::nullptr_t) const | Проверяет, что строка равна null. Применяет ту же логику, что и вызов [IsNull()](./isnull/). |
 | [operator>](./operator_/)(const String\&) const | Сравнивает строки по порядку. |
 | [operator[]](./operator[]/)(int) const | Получает символ в указанной позиции. |
 | [PadLeft](./padleft/)(int, char_t) const | Добавляет отступ слева от исходной строки. |
 | [PadRight](./padright/)(int, char_t) const | Добавляет отступ справа от исходной строки. |
-| [rbegin](./rbegin/)() const | Возвращает обратный итератор к последнему символу (если есть) фактического буфера строки. |
+| [rbegin](./rbegin/)() const | Возвращает обратный итератор к последнему символу (если он есть) фактического буфера строки. |
 | [Remove](./remove/)(int32_t, int32_t) const | Извлекает всё, кроме подстроки, из текущей строки. |
-| [rend](./rend/)() const | Возвращает обратный итератор к позиции перед первым символом (если есть) фактического буфера строки. |
+| [rend](./rend/)() const | Возвращает обратный итератор к позиции перед первым символом (если он есть) фактического буфера строки. |
 | [Replace](./replace/)(char_t, char_t) const | Заменяет все вхождения символа в строке. |
 | [Replace](./replace/)(const String\&, const String\&) const | Заменяет все вхождения искомого значения в этой строке. |
 | [reset](./reset/)() | Устанавливает строку в null. Аналогично выражению 'string_variable_name = null' в C#. |
 | [SetCharAt](./setcharat/)(int, char_t) | Устанавливает символ в указанной позиции. |
-| [Split](./split/)(char_t, StringSplitOptions) const | Разделяет строку по символу. |
-| [Split](./split/)(char_t, int32_t, StringSplitOptions) const | Разделяет строку по символу. |
-| [Split](./split/)(char_t, char_t, StringSplitOptions) const | Разделяет строку по одному из двух символов. |
-| [Split](./split/)(const ArrayPtr\<char_t\>\&, StringSplitOptions) const | Разделяет строку по одному из указанных символов. |
-| [Split](./split/)(const ArrayPtr\<char_t\>\&, int32_t, StringSplitOptions) const | Разделяет строку по одному из указанных символов. |
-| [Split](./split/)(const String\&, StringSplitOptions) const | Разделяет строку по подстроке. |
-| [Split](./split/)(const String\&, int, StringSplitOptions) const | Разделяет строку по подстроке. |
-| [Split](./split/)(const ArrayPtr\<String\>\&, StringSplitOptions) const | Разделяет строку по подстроке. |
+| [Split](./split/)(char_t, StringSplitOptions) const | Разбивает строку по символу. |
+| [Split](./split/)(char_t, int32_t, StringSplitOptions) const | Разбивает строку по символу. |
+| [Split](./split/)(char_t, char_t, StringSplitOptions) const | Разбивает строку по одному из двух символов. |
+| [Split](./split/)(const ArrayPtr\<char_t\>\&, StringSplitOptions) const | Разбивает строку по одному из указанных символов. |
+| [Split](./split/)(const ArrayPtr\<char_t\>\&, int32_t, StringSplitOptions) const | Разбивает строку по одному из указанных символов. |
+| [Split](./split/)(const String\&, StringSplitOptions) const | Разбивает строку по подстроке. |
+| [Split](./split/)(const String\&, int, StringSplitOptions) const | Разбивает строку по подстроке. |
+| [Split](./split/)(const ArrayPtr\<String\>\&, StringSplitOptions) const | Разбивает строку по подстроке. |
 | [Split](./split/)(const ArrayPtr\<String\>\&, int, StringSplitOptions) const | Разбивает строку по подстроке. В настоящее время поддерживается массив разделителей из нуля или одного элемента. |
 | [StartsWith](./startswith/)(const String\&) const | Проверяет, начинается ли строка с указанной подстроки. |
 | [StartsWith](./startswith/)(const String\&, System::StringComparison) const | Проверяет, начинается ли строка с указанной подстроки. |
 | [StartsWith](./startswith/)(const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) const | Проверяет, начинается ли строка с указанной подстроки. |
 | [String](./string/)() | Конструктор по умолчанию. Создаёт объект строки, считающийся null. |
 | [String](./string/)(T\&, typename std::enable_if\<IsStringLiteral\<T, char16_t\>::value\>::type *) | Создаёт строку на основе строкового литерала. Считает литерал нуль-терминированной строкой, вычисляет длину целевой строки на основе размера литерала. |
-| [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) | Создаёт строку на основе указателя на символьную строку. Рассматривает указанную строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу. |
+| [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, char16_t\>::value\>::type *) | Создаёт строку на основе указателя на строку символов. Рассматривает указываемую строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу. |
 | explicit [String](./string/)(T\&, typename std::enable_if\<IsStringLiteral\<T, char\>::value\>::type *) | Создаёт строку на основе строкового литерала. Считает литерал нуль-терминированной строкой в UTF8, вычисляет длину целевой строки на основе размера литерала. |
-| explicit [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) | Создаёт строку на основе указателя на символьную строку. Рассматривает указанную строку как нуль-терминированную в UTF8, вычисляет длину целевой строки по нулевому символу. |
-| [String](./string/)(const char16_t *, int) | Создаёт строку из указателя на символьную строку и явной длины. |
-| [String](./string/)(const char *, int) | Создаёт строку из указателя на символьную строку и явной длины. |
-| [String](./string/)(const char16_t *, int, int) | Создаёт строку из указателя на символьную строку, начиная с позиции, используя длину. |
+| explicit [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, char\>::value\>::type *) | Создаёт строку на основе указателя на строку символов. Рассматривает указываемую строку как нуль-терминированную в UTF8, вычисляет длину целевой строки по нулевому символу. |
+| [String](./string/)(const char16_t *, int) | Создаёт строку из указателя на строку символов и явной длины. |
+| [String](./string/)(const ReadOnlySpan\<char16_t\>\&) | Инициализирует новый экземпляр класса [System.String](./) символами Unicode, указанными в заданном только для чтения span. |
+| [String](./string/)(const char *, int) | Создаёт строку из указателя на строку символов и явной длины. |
+| [String](./string/)(const char16_t *, int, int) | Создаёт строку из указателя на строку символов, начиная с позиции, используя длину. |
 | explicit [String](./string/)(const char16_t, int) | Конструктор заполнения. |
 | [String](./string/)(const T\&, typename std::enable_if\<std::is_same\<T, std::nullptr_t\>::value\>::type *) | Конструктор nullptr. Объявлен как шаблон для разрешения приоритетов с другими шаблонными конструкторами. |
 | explicit [String](./string/)(T\&, typename std::enable_if\<IsStringLiteral\<T, wchar_t\>::value\>::type *) | Создаёт строку на основе широкого строкового литерала. Считает литерал нуль-терминированной строкой, вычисляет длину целевой строки на основе размера литерала. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования. |
-| explicit [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) | Создаёт строку на основе указателя на широкую символьную строку. Рассматривает указанную строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования. |
-| explicit [String](./string/)(const wchar_t *, int) | Создаёт строку из указателя на широкую символьную строку и явной длины. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования. |
+| explicit [String](./string/)(const T\&, typename std::enable_if\<IsStringPointer\<T, wchar_t\>::value\>::type *) | Создаёт строку на основе указателя на широкую строку символов. Рассматривает указываемую строку как нуль-терминированную, вычисляет длину целевой строки по нулевому символу. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования. |
+| explicit [String](./string/)(const wchar_t *, int) | Создаёт строку из указателя на широкую строку символов и явной длины. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования. |
 | explicit [String](./string/)(const wchar_t, int) | Конструктор заполнения. Преобразование из wchar_t занимает много времени на некоторых платформах, поэтому не допускаются неявные преобразования. |
 | [String](./string/)(const String\&) | Конструктор копирования. |
 | [String](./string/)(String\&&) | Конструктор перемещения. |
@@ -173,24 +176,24 @@ class String
 | [String](./string/)(const ArrayPtr\<char16_t\>\&, int, int) | Преобразует поддиапазон массива символов в строку. Если параметры выходят за границы массива, создаётся пустая строка. |
 | explicit [String](./string/)(const codeporting_icu::UnicodeString\&) | Оборачивает UnicodeString в [String](./). |
 | explicit [String](./string/)(codeporting_icu::UnicodeString\&&) | Конструктор перемещения. |
-| explicit [String](./string/)(const std::wstring\&) | Создаёт [String](./) из widestring. |
+| explicit [String](./string/)(const std::wstring\&) | Создает [String](./) из широких строк. |
 | explicit [String](./string/)(const std::u16string\&) | Создаёт [String](./) из строки utf16. |
-| explicit [String](./string/)(const std::string\&) | Создаёт [String](./) из строки std::string, представленной в формате UTF-8. |
-| explicit [String](./string/)(const std::u32string\&) | Создаёт [String](./) из строки std::u32string. |
+| explicit [String](./string/)(const std::string\&) | Создает [String](./) из строки std::string, представленной в формате UTF-8. |
+| explicit [String](./string/)(const std::u32string\&) | Создает [String](./) из строки std::u32string. |
 | [Substring](./substring/)(int32_t) const | Извлекает подстроку. |
 | [Substring](./substring/)(int32_t, int32_t) const | Извлекает подстроку. |
 | [ToAsciiString](./toasciistring/)() const | Преобразует строку в std::string. Использует кодировку ASCII. |
 | [ToByteArray](./tobytearray/)(int32_t, int32_t, bool) const | Преобразует строку или подстроку в массив байтов. |
 | [ToCharArray](./tochararray/)(int32_t, int32_t) const | Преобразует строку или подстроку в массив символов. |
 | [ToLower](./tolower/)() const | Преобразует все символы строки в нижний регистр. |
-| [ToLower](./tolower/)(const SharedPtr\<System::Globalization::CultureInfo\>\&) const | Преобразует все символы строки в нижний регистр, используя определённую культуру. |
+| [ToLower](./tolower/)(const SharedPtr\<System::Globalization::CultureInfo\>\&) const | Преобразует все символы строки в нижний регистр, используя конкретную культуру. |
 | [ToLowerInvariant](./tolowerinvariant/)() const | Преобразует все символы строки в нижний регистр, используя инвариантную культуру. |
-| [ToString](./tostring/)() const | Обёртка для работы с классом [String](./) в контекстах, где вызывается [ToString()](./tostring/) для объектов значимых типов. |
-| [ToString](./tostring/)(const SharedPtr\<IFormatProvider\>\&) const | Обёртка для работы с классом [String](./) в контекстах, где вызывается [ToString()](./tostring/) для объектов значимых типов. |
+| [ToString](./tostring/)() const | Обёртка для работы с классом [String](./) в контекстах, где у объектов значимых типов вызывается [ToString()](./tostring/). |
+| [ToString](./tostring/)(const SharedPtr\<IFormatProvider\>\&) const | Обёртка для работы с классом [String](./) в контекстах, где у объектов значимых типов вызывается [ToString()](./tostring/). |
 | [ToU16Str](./tou16str/)() const | Преобразует строку в std::u16string. |
 | [ToU32Str](./tou32str/)() const | Преобразует строку в std::u32string. |
 | [ToUpper](./toupper/)() const | Преобразует все символы строки в верхний регистр. |
-| [ToUpper](./toupper/)(const SharedPtr\<System::Globalization::CultureInfo\>\&) const | Преобразует все символы строки в верхний регистр, используя определённую культуру. |
+| [ToUpper](./toupper/)(const SharedPtr\<System::Globalization::CultureInfo\>\&) const | Преобразует все символы строки в верхний регистр, используя конкретную культуру. |
 | [ToUpperInvariant](./toupperinvariant/)() const | Преобразует все символы строки в верхний регистр, используя инвариантную культуру. |
 | [ToUtf8String](./toutf8string/)() const | Преобразует строку в std::string. Использует кодировку UTF-8. |
 | [ToWCS](./towcs/)() const | Преобразует строку в std::wstring. |
@@ -198,15 +201,15 @@ class String
 | [Trim](./trim/)(char_t) const | Удаляет все вхождения переданного символа как в начале, так и в конце строки. |
 | [Trim](./trim/)(const String\&) const | Удаляет все вхождения переданных символов как в начале, так и в конце строки. |
 | [Trim](./trim/)(const ArrayPtr\<char_t\>\&) const | Удаляет все вхождения переданных символов как в начале, так и в конце строки. |
-| [TrimEnd](./trimend/)() const | Удаляет все пробельные символы в конце строки. |
-| [TrimEnd](./trimend/)(char_t) const | Удаляет все вхождения переданного символа в конце строки. |
-| [TrimEnd](./trimend/)(const String\&) const | Удаляет все вхождения переданных символов в конце строки. |
-| [TrimEnd](./trimend/)(const ArrayPtr\<char_t\>\&) const | Удаляет все вхождения переданных символов в конце строки. |
-| [TrimStart](./trimstart/)() const | Удаляет все пробельные символы в начале строки. |
-| [TrimStart](./trimstart/)(char_t) const | Удаляет все вхождения переданного символа в начале строки. |
-| [TrimStart](./trimstart/)(const String\&) const | Удаляет все вхождения переданных символов в начале строки. |
-| [TrimStart](./trimstart/)(const ArrayPtr\<char_t\>\&) const | Удаляет все вхождения переданных символов в начале строки. |
-| [u_str](./u_str/)() const | Возвращает буфер, нуль‑терминированный в стиле ICU. Может переаллочировать строку. |
+| [TrimEnd](./trimend/)() const | Удаляет все пробельные символы с конца строки. |
+| [TrimEnd](./trimend/)(char_t) const | Удаляет все вхождения переданного символа с конца строки. |
+| [TrimEnd](./trimend/)(const String\&) const | Удаляет все вхождения переданных символов с конца строки. |
+| [TrimEnd](./trimend/)(const ArrayPtr\<char_t\>\&) const | Удаляет все вхождения переданных символов с конца строки. |
+| [TrimStart](./trimstart/)() const | Удаляет все пробельные символы с начала строки. |
+| [TrimStart](./trimstart/)(char_t) const | Удаляет все вхождения переданного символа с начала строки. |
+| [TrimStart](./trimstart/)(const String\&) const | Удаляет все вхождения переданных символов из начала строки. |
+| [TrimStart](./trimstart/)(const ArrayPtr\<char_t\>\&) const | Удаляет все вхождения переданных символов из начала строки. |
+| [u_str](./u_str/)() const | Возвращает буфер с нуль-терминатором в стиле ICU. Может переаллочировать строку. |
 | [~String](./~string/)() | Деструктор. |
 ## Поля
 
@@ -216,7 +219,7 @@ class String
 | static [Null](./null/) | Нулевая строка. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [reverse_iterator](./reverse_iterator/) | Тип обратного итератора. |
 ## Примечания

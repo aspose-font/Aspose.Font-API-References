@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontEncoding::UnicodeToGid method"
+title: "Aspose::Font::IFontEncoding::UnicodeToGid метод"
 linktitle: "UnicodeToGid"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontEncoding::UnicodeToGid. Декодирует Unicode и возвращает glyph id. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1''s является именем глифа, экземпляром класса (GlyphStringId). Идентификатор TTF''s — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
+description: "Aspose::Font::IFontEncoding::UnicodeToGid метод. Декодирует Unicode и возвращает glyph id. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1'' — имя глифа, экземпляр класса (GlyphStringId). Идентификатор TTF'' — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font/ifontencoding/unicodetogid/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontencoding/unicodetogid/
 ## IFontEncoding::UnicodeToGid method
 
 
-Декодирует Unicode и возвращает glyph id. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор [Type1](../../../aspose.font.type1/)'s является именем глифа, экземпляром класса ([GlyphStringId](../)). Идентификатор TTF's — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
+Декодирует Unicode и возвращает glyph id. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: [Type1](../../../aspose.font.type1/)'s id — имя глифа, экземпляр класса ([GlyphStringId](../)). TTF's id — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
 
 ```cpp
 virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::UnicodeToGid(uint32_t unicode)=0
@@ -19,7 +19,7 @@ virtual System::SharedPtr<Glyphs::GlyphId> Aspose::Font::IFontEncoding::UnicodeT
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | uint32_t | Unicode, для получения идентификатора глифа. |
+| unicode | uint32_t | Unicode для получения идентификатора глифа. |
 
 ### ReturnValue
 

@@ -19,7 +19,7 @@ int32_t System::Net::Security::SslStream::EndRead(System::SharedPtr<IAsyncResult
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию чтения. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию чтения |
 
 ### ReturnValue
 

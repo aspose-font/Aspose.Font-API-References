@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::CspKeyContainerInfo::get_Protected"
+title: "System::Security::Cryptography::CspKeyContainerInfo::get_Protected метод"
 linktitle: "get_Protected"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::CspKeyContainerInfo::get_Protected. Возвращает флаг, указывающий, защищён ли ключ от копирования, в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Protected метод. Получает флаг, указывающий, защищён ли ключ от копирования в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_protected/

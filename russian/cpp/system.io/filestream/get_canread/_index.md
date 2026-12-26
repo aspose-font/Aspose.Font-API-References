@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/filestream/get_canread/
 ## FileStream::get_CanRead method
 
 
-Определяет, читаем ли поток.
+Определяет, доступен ли поток для чтения.
 
 ```cpp
 bool System::IO::FileStream::get_CanRead() const override

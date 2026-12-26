@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/istringindexadapter/setitem/
 
 
 ```cpp
-virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::SetItem(System::String name, int32_t index)=0
+virtual void Aspose::Font::CffDataProviders::IStringIndexAdapter::SetItem(const System::String &name, int32_t index)=0
 ```
 
 ## См. также

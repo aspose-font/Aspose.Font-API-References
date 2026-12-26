@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName метод"
+title: "метод System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName"
 linktitle: "get_BaseTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName метод. Возвращает имя сложного типа, от которого этот тип получен посредством ограничения в C++."
+description: "метод System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName. Возвращает имя сложного типа, от которого этот тип получен ограничением, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentrestriction/get_basetypena
 ## XmlSchemaComplexContentRestriction::get_BaseTypeName method
 
 
-Возвращает имя сложного типа, из которого данный тип получен посредством ограничения.
+Возвращает имя сложного типа, от которого данный тип получен путем ограничения.
 
 ```cpp
 SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaComplexContentRestriction::get_BaseTypeName()
@@ -19,7 +19,7 @@ SharedPtr<XmlQualifiedName> System::Xml::Schema::XmlSchemaComplexContentRestrict
 
 ### ReturnValue
 
-Имя сложного типа, от которого этот тип получен посредством ограничения.
+Имя сложного типа, от которого этот тип получен ограничением.
 
 ## См. также
 

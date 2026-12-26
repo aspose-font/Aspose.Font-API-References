@@ -19,7 +19,7 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | Поток, который используется для отправки и получения данных. |
+| innerStream | System::SharedPtr\<IO::Stream\> | Поток, используемый для отправки и получения данных. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | Поток, который используется для отправки и получения данных. |
-| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не оказывает влияния на 'InnerStream'. |
+| innerStream | System::SharedPtr\<IO::Stream\> | Поток, используемый для отправки и получения данных. |
+| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не влияет на 'InnerStream'. |
 
 ## См. также
 
@@ -62,8 +62,8 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | Поток, который используется для отправки и получения данных. |
-| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не оказывает влияния на 'InnerStream'. |
+| innerStream | System::SharedPtr\<IO::Stream\> | Поток, используемый для отправки и получения данных. |
+| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не влияет на 'InnerStream'. |
 | userCertificateValidationCallback | RemoteCertificateValidationCallback | Делегат, используемый для проверки сертификата, предоставленного удалённой стороной. |
 
 ## См. также
@@ -86,10 +86,10 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | Поток, который используется для отправки и получения данных. |
-| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не оказывает влияния на 'InnerStream'. |
+| innerStream | System::SharedPtr\<IO::Stream\> | Поток, используемый для отправки и получения данных. |
+| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не влияет на 'InnerStream'. |
 | userCertificateValidationCallback | RemoteCertificateValidationCallback | Делегат, используемый для проверки сертификата, предоставленного удалённой стороной. |
-| userCertificateSelectionCallback | LocalCertificateSelectionCallback | Делегат, который используется для выбора сертификата, используемого для аутентификации. |
+| userCertificateSelectionCallback | LocalCertificateSelectionCallback | Делегат, используемый для выбора сертификата, используемого для аутентификации. |
 
 ## См. также
 
@@ -112,10 +112,10 @@ System::Net::Security::SslStream::SslStream(System::SharedPtr<IO::Stream> innerS
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| innerStream | System::SharedPtr\<IO::Stream\> | Поток, который используется для отправки и получения данных. |
-| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не оказывает влияния на 'InnerStream'. |
+| innerStream | System::SharedPtr\<IO::Stream\> | Поток, используемый для отправки и получения данных. |
+| leaveInnerStreamOpen | bool | Если true, закрытие текущего экземпляра не влияет на 'InnerStream'. |
 | userCertificateValidationCallback | RemoteCertificateValidationCallback | Делегат, используемый для проверки сертификата, предоставленного удалённой стороной. |
-| userCertificateSelectionCallback | LocalCertificateSelectionCallback | Делегат, который используется для выбора сертификата, используемого для аутентификации. |
+| userCertificateSelectionCallback | LocalCertificateSelectionCallback | Делегат, используемый для выбора сертификата, используемого для аутентификации. |
 | encryptionPolicy | EncryptionPolicy | Политика шифрования. |
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::FromBase64Transform::get_CanTransformMultipleBlocks метод"
+title: "System::Security::Cryptography::FromBase64Transform::get_CanTransformMultipleBlocks method"
 linktitle: "get_CanTransformMultipleBlocks"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::FromBase64Transform::get_CanTransformMultipleBlocks метод. Получает значение, указывающее, может ли быть преобразовано несколько блоков в C++."
+description: "System::Security::Cryptography::FromBase64Transform::get_CanTransformMultipleBlocks method. Возвращает значение, указывающее, могут ли быть преобразованы несколько блоков в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography/frombase64transform/get_cantransformmultipleblocks/

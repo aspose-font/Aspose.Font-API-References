@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpClient::get_LingerState метод"
 linktitle: "get_LingerState"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpClient::get_LingerState метод. Получает значение, указывающее, будет ли сокет задерживать закрытие в попытке отправить все ожидающие данные в C++."
+description: "System::Net::Sockets::TcpClient::get_LingerState метод. Возвращает значение, указывающее, будет ли сокет задерживать закрытие в попытке отправить все ожидающие данные в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net.sockets/tcpclient/get_lingerstate/
@@ -19,7 +19,7 @@ System::SharedPtr<LingerOption> System::Net::Sockets::TcpClient::get_LingerState
 
 ### ReturnValue
 
-Значение, указывающее, будет ли сокет откладывать закрытие в попытке отправить все ожидающие данные.
+Значение, которое указывает, будет ли сокет задерживать закрытие в попытке отправить все ожидающие данные.
 
 ## См. также
 

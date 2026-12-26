@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Diagnostics::StackFrame"
+title: "System::Diagnostics::StackFrame класс"
 linktitle: "StackFrame"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Diagnostics::StackFrame. Получает информацию об отдельном кадре стека. Только MSVS. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Diagnostics::StackFrame класс. Получает информацию об отдельном кадре стека. Только MSVS. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.diagnostics/stackframe/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/stackframe/
 ## StackFrame class
 
 
-Получает информацию об отдельном кадре стека. Только MSVS. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Получает информацию об отдельном кадре стека. Только MSVS. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class StackFrame : public System::Object
@@ -20,7 +20,7 @@ class StackFrame : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [GetFileColumnNumber](./getfilecolumnnumber/)() | Получает номер colnum. |
+| virtual [GetFileColumnNumber](./getfilecolumnnumber/)() | Получает номер столбца. |
 | virtual [GetFileLineNumber](./getfilelinenumber/)() | Получает номер строки. |
 | virtual [GetFileName](./getfilename/)() | Получает имя файла. |
 | [GetMethod](./getmethod/)() | Получает информацию о методе. |

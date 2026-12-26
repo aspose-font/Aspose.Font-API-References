@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::NetworkStream::EndRead method"
+title: "System::Net::Sockets::NetworkStream::EndRead метод"
 linktitle: "EndRead"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::NetworkStream::EndRead method. Ожидает завершения указанной асинхронной операции чтения в C++."
+description: "System::Net::Sockets::NetworkStream::EndRead метод. Ожидает завершения указанной асинхронной операции чтения в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.sockets/networkstream/endread/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::NetworkStream::EndRead(System::SharedPtr<IAsyncRes
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию чтения. |
+| asyncResult | System::SharedPtr\<IAsyncResult\> | Объект [IAsyncResult](../../../system/iasyncresult/), представляющий асинхронную операцию чтения |
 
 ### ReturnValue
 

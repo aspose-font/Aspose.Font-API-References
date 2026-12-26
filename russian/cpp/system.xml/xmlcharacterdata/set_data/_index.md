@@ -2,7 +2,7 @@
 title: "System::Xml::XmlCharacterData::set_Data метод"
 linktitle: "set_Data"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCharacterData::set_Data метод. Устанавливает данные узла в C++."
+description: "Метод System::Xml::XmlCharacterData::set_Data. Устанавливает данные узла в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlcharacterdata/set_data/
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlCharacterData::set_Data(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

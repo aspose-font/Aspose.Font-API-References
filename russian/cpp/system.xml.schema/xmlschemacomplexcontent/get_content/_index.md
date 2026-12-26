@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContent::get_Content метод"
+title: "Метод System::Xml::Schema::XmlSchemaComplexContent::get_Content"
 linktitle: "get_Content"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContent::get_Content метод. Возвращает содержимое в C++."
+description: "Метод System::Xml::Schema::XmlSchemaComplexContent::get_Content. Возвращает содержимое в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontent/get_content/

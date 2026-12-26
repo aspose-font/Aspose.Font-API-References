@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::BitArray::idx_set"
+title: "System::Collections::BitArray::idx_set метод"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::BitArray::idx_set. Функция установки в C++."
+description: "System::Collections::BitArray::idx_set метод. Функция установки в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections/bitarray/idx_set/
@@ -19,8 +19,8 @@ void System::Collections::BitArray::idx_set(int index, bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс бита для установки. |
-| значение | bool | Новое значение бита. |
+| index | int | [Index](../../../system/index/) бита для установки. |
+| value | bool | Новое значение бита. |
 
 ## См. также
 

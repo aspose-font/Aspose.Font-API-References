@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::Seek method"
+title: "System::Net::Security::SslStream::Seek метод"
 linktitle: "Seek"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::Seek method. Устанавливает позицию потока, представленного текущим объектом, в C++."
+description: "System::Net::Security::SslStream::Seek метод. Устанавливает позицию потока, представленного текущим объектом, в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.net.security/sslstream/seek/
@@ -19,7 +19,7 @@ int64_t System::Net::Security::SslStream::Seek(int64_t offset, IO::SeekOrigin or
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | int64_t | Смещение в байтах относительно позиции, указанной **origin** |
+| смещение | int64_t | Байтовое смещение относительно позиции, указанной параметром **origin** |
 | origin | IO::SeekOrigin | Указывает позицию, от которой, и направление, в котором вычисляется смещение |
 
 ### ReturnValue

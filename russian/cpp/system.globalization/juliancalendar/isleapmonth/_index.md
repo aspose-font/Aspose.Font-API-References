@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::IsLeapMonth метод"
+title: "System::Globalization::JulianCalendar::IsLeapMonth method"
 linktitle: "IsLeapMonth"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::IsLeapMonth метод. Проверяет, является ли месяц високосным в C++."
+description: "Метод System::Globalization::JulianCalendar::IsLeapMonth. Проверяет, является ли месяц високосным в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.globalization/juliancalendar/isleapmonth/
@@ -24,7 +24,7 @@ virtual bool System::Globalization::Calendar::IsLeapMonth(int year, int month) c
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 
@@ -49,7 +49,7 @@ bool System::Globalization::JulianCalendar::IsLeapMonth(int year, int month, int
 
 ### ReturnValue
 
-Истина, если указанный месяц високосный, иначе ложь.
+True, если указанный месяц является високосным, иначе false.
 
 ## См. также
 

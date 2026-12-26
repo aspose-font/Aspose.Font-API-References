@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_RoyalBlue метод"
 linktitle: "get_RoyalBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_RoyalBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF4169E1 в C++."
+description: "System::Drawing::Pens::get_RoyalBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF4169E1 в C++."
 type: docs
 weight: 11600
 url: /ru/cpp/system.drawing/pens/get_royalblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_royalblue/
 ## Pens::get_RoyalBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF4169E1.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF4169E1.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_RoyalBlue()

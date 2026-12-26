@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::HttpClient::Send метод"
-linktitle: "Отправка"
+linktitle: "Send"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::HttpClient::Send метод. Отправляет указанный HTTP‑запрос в C++."
 type: docs
@@ -20,7 +20,7 @@ System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpClient::Send(Syste
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | запрос | System::SharedPtr\<HttpRequestMessage\> | HTTP‑запрос, который необходимо отправить. |
-| completionOption | HttpCompletionOption | Значение, указывающее, когда завершать операцию. |
+| completionOption | HttpCompletionOption | Значение, указывающее, когда завершить операцию. |
 
 ## См. также
 

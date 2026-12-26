@@ -2,7 +2,7 @@
 title: "System::Drawing::Image::get_Size метод"
 linktitle: "get_Size"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::get_Size метод. Возвращает объект Size, который представляет ширину и высоту изображения в пикселях в C++."
+description: "System::Drawing::Image::get_Size метод. Возвращает объект Size, представляющий ширину и высоту изображения в пикселях в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.drawing/image/get_size/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/image/get_size/
 ## Image::get_Size method
 
 
-Возвращает объект [Size](../../size/), который представляет ширину и высоту изображения в пикселях.
+Возвращает объект [Size](../../size/), представляющий ширину и высоту изображения в пикселях.
 
 ```cpp
 Size System::Drawing::Image::get_Size() const

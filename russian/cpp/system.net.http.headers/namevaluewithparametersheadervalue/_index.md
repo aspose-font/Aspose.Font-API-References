@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueWithParametersHeaderValue класс"
+title: "класс System::Net::Http::Headers::NameValueWithParametersHeaderValue"
 linktitle: "NameValueWithParametersHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue класс. Представляет пару ключ/значение с параметрами для использования в заголовках. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::Headers::NameValueWithParametersHeaderValue класс. Представляет пару ключ/значение с параметрами для использования в заголовках. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.net.http.headers/namevaluewithparametersheadervalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/namevaluewithparametersheadervalue/
 ## NameValueWithParametersHeaderValue class
 
 
-Представляет пару ключ/значение с параметрами для использования в заголовках. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет пару ключ/значение с параметрами для использования в заголовках. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class NameValueWithParametersHeaderValue : public System::Net::Http::Headers::NameValueHeaderValue

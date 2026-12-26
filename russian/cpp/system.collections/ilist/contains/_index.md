@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IList::Contains"
+title: "System::Collections::IList::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IList::Contains. Проверяет, находится ли элемент в списке в C++."
+description: "System::Collections::IList::Contains метод. Проверяет, находится ли элемент в списке в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections/ilist/contains/
@@ -19,11 +19,11 @@ virtual bool System::Collections::IList::Contains(SharedPtr<System::Object> item
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для поиска. |
+| item | SharedPtr\<System::Object\> | Элемент для поиска. |
 
 ### ReturnValue
 
-True, если элемент найден, иначе false.
+True если элемент найден, иначе false.
 
 ## См. также
 

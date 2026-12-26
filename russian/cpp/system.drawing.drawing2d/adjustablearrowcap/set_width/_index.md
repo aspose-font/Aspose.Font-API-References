@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::AdjustableArrowCap::set_Width(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

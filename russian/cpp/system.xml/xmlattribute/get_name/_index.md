@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattribute/get_name/
 ## XmlAttribute::get_Name method
 
 
-Возвращает квалифицированное имя узла.
+Возвращает полное (квалифицированное) имя узла.
 
 ```cpp
 String System::Xml::XmlAttribute::get_Name() override
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_Name() override
 
 ### ReturnValue
 
-Квалифицированное имя узла атрибута.
+Квалифицированное имя узла‑атрибута.
 
 ## См. также
 

@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/validationeventhandler/
 Представляет метод обратного вызова, который будет обрабатывать события проверки XML-схемы и [ValidationEventArgs](../validationeventargs/).
 
 ```cpp
-using System::Xml::Schema::ValidationEventHandler =  System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<ValidationEventArgs> )>
+using System::Xml::Schema::ValidationEventHandler = System::MulticastDelegate<void(SharedPtr<Object> , SharedPtr<ValidationEventArgs> )>
 ```
 
 

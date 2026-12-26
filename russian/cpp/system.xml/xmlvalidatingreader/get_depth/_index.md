@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XmlValidatingReader::get_Depth метод"
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+linktitle: "get_Depth"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlValidatingReader::get_Depth метод. Возвращает глубину текущего узла в XML‑документе в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/get_depth/
 ## XmlValidatingReader::get_Depth method
 
 
-Возвращает глубину текущего узла в XML-документе.
+Возвращает глубину текущего узла в XML‑документе.
 
 ```cpp
 int32_t System::Xml::XmlValidatingReader::get_Depth() override
@@ -19,7 +19,7 @@ int32_t System::Xml::XmlValidatingReader::get_Depth() override
 
 ### ReturnValue
 
-The number of attributes on the current node. This number includes default attributes.
+Глубина текущего узла в XML-документе.
 
 ## См. также
 

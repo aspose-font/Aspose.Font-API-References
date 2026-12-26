@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::SolidBrush::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SolidBrush::Clone метод. Создает копию текущего объекта в C++."
+description: "System::Drawing::SolidBrush::Clone метод. Создаёт копию текущего объекта в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.drawing/solidbrush/clone/
@@ -19,12 +19,11 @@ virtual SharedPtr<Object> System::Drawing::SolidBrush::Clone() override
 
 ### ReturnValue
 
-Умный указатель shared_ptr на копию текущего объекта.
+Умный указатель (shared pointer) на копию текущего объекта.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SolidBrush](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

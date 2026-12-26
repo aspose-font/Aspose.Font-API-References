@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_XmlLang метод"
 linktitle: "get_XmlLang"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::get_XmlLang метод. При переопределении в производном классе возвращает текущую область xml:lang в C++."
+description: "System::Xml::XmlReader::get_XmlLang метод. При переопределении в производном классе получает текущую область xml:lang в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml/xmlreader/get_xmllang/
@@ -19,7 +19,7 @@ virtual String System::Xml::XmlReader::get_XmlLang()
 
 ### ReturnValue
 
-Текущий диапазон **xml:lang**.
+Текущая область **xml:lang**.
 
 ## См. также
 

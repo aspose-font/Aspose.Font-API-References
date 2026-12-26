@@ -21,13 +21,13 @@ enum class CultureTypes : int32_t
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | NeutralCultures | 1 | Культура, специфичная для языка, но не для страны или региона. |
-| SpecificCultures | 2 | Специфична для страны/региона. |
+| SpecificCultures | 2 | Специфично для страны/региона. |
 | InstalledWin32Cultures | 4 | Культуры, установленные в ОС. |
 | AllCultures | n/a | Все доступные культуры. |
 | UserCustomCulture | 8 | Пользовательские культуры. |
 | ReplacementCultures | 16 | Пользовательские замены для существующих культур. |
-| WindowsOnlyCultures | 32 | Устаревший. |
-| FrameworkCultures | 64 | Устаревший. |
+| WindowsOnlyCultures | 32 | Устарело. |
+| FrameworkCultures | 64 | Устарело. |
 
 ## См. также
 

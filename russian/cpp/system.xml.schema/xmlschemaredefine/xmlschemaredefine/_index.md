@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine конструктор"
+title: "Конструктор System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine"
 linktitle: "XmlSchemaRedefine"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine конструктор. Инициализирует новый экземпляр класса XmlSchemaRedefine в C++."
+description: "Конструктор System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine. Инициализирует новый экземпляр класса XmlSchemaRedefine в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemaredefine/xmlschemaredefine/

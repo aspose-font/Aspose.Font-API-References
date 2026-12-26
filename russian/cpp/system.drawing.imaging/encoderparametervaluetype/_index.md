@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameterValueType enum"
+title: "System::Drawing::Imaging::EncoderParameterValueType перечисление"
 linktitle: "EncoderParameterValueType"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::EncoderParameterValueType enum. Указывает тип значения, представленного классом EncoderParameter в C++."
+description: "System::Drawing::Imaging::EncoderParameterValueType перечисление. Указывает тип значения, представленного классом EncoderParameter в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing.imaging/encoderparametervaluetype/
@@ -20,11 +20,11 @@ enum class EncoderParameterValueType
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| ValueTypeByte | 1 | 8‑битное беззнаковое целое число. |
-| ValueTypeAscii | 2 | 8‑битное беззнаковое целое число, содержащее один 7‑битный символ ASCII. |
+| ValueTypeByte | 1 | 8-битное беззнаковое целое число. |
+| ValueTypeAscii | 2 | 8-битное беззнаковое целое число, содержащее один 7-битный ASCII. |
 | ValueTypeShort | 3 | 16‑битное беззнаковое целое число. |
 | ValueTypeLong | 4 | 32‑битное беззнаковое целое число. |
-| ValueTypeRational | 5 | Дробь, задаваемая двумя типами long — числителем и знаменателем. |
+| ValueTypeRational | 5 | Дробь, заданная двумя типами long — числителем и знаменателем. |
 | ValueTypeLongRange | 6 | Диапазон целых чисел. |
 | ValueTypeUndefined | 7 |  |
 | ValueTypeRationalRange | 8 | Диапазон дробей. |

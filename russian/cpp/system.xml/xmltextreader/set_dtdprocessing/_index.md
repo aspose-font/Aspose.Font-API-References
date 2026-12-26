@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_DtdProcessing(System::Xml::DtdProcessing va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::Xml::DtdProcessing | Значение для установки. |
+| value | System::Xml::DtdProcessing | Значение для установки. |
 
 ## См. также
 

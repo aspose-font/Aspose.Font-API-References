@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_DayOfYear метод"
 linktitle: "get_DayOfYear"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_DayOfYear метод. Возвращает день года текущего объекта в C++."
+description: "System::DateTimeOffset::get_DayOfYear метод. Получает день года текущего объекта в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system/datetimeoffset/get_dayofyear/

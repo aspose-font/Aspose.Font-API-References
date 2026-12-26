@@ -19,7 +19,7 @@ virtual SharedPtr<XmlDocument> System::Xml::XmlNode::get_OwnerDocument()
 
 ### ReturnValue
 
-Документ [XmlDocument](../../xmldocument/), к которому принадлежит этот узел. Если узел является [XmlDocument](../../xmldocument/) (NodeType равно [XmlNodeType::Document](../../xmlnodetype/)), этот метод возвращает **nullptr**.
+[XmlDocument](../../xmldocument/) к которому принадлежит этот узел. Если узел является [XmlDocument](../../xmldocument/) (NodeType равно [XmlNodeType::Document](../../xmlnodetype/)), этот метод возвращает **nullptr**.
 
 ## См. также
 

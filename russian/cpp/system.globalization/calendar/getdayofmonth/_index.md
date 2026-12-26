@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getdayofmonth/
 ## Calendar::GetDayOfMonth method
 
 
-Получает день месяца для указанной точки во времени.
+Возвращает день месяца для указанного момента времени.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDayOfMonth(DateTime time) const

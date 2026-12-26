@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Metered::SetMeteredKey метод"
+title: "Метод Aspose::Font::Metered::SetMeteredKey"
 linktitle: "SetMeteredKey"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Metered::SetMeteredKey метод. Устанавливает измеряемый публичный и приватный ключ в C++."
+description: "Метод Aspose::Font::Metered::SetMeteredKey. Устанавливает измеряемый публичный и приватный ключ в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font/metered/setmeteredkey/
@@ -10,17 +10,17 @@ url: /ru/cpp/aspose.font/metered/setmeteredkey/
 ## Metered::SetMeteredKey method
 
 
-Устанавливает публичный и приватный счетный ключ.
+Устанавливает публичный и приватный счётный ключ.
 
 ```cpp
-void Aspose::Font::Metered::SetMeteredKey(System::String publicKey, System::String privateKey)
+void Aspose::Font::Metered::SetMeteredKey(const System::String &publicKey, const System::String &privateKey)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| publicKey | System::String | публичный ключ |
-| privateKey | System::String | приватный ключ |
+| publicKey | const System::String\& | публичный ключ |
+| privateKey | const System::String\& | приватный ключ |
 
 ## См. также
 

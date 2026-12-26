@@ -22,8 +22,8 @@ class Oid : public System::Object
 | --- | --- |
 | static [FromFriendlyName](./fromfriendlyname/)(const String\&, OidGroup) | Создайте объект OID из указанного удобочитаемого имени OID. |
 | static [FromOidValue](./fromoidvalue/)(const String\&, OidGroup) | Создайте объект OID из указанного значения OID. |
-| [get_FriendlyName](./get_friendlyname/)() const | Получает удобочитаемое имя объекта. |
-| [get_Value](./get_value/)() const | Получает строку идентификатора объекта. |
+| [get_FriendlyName](./get_friendlyname/)() const | Возвращает удобочитаемое имя объекта. |
+| [get_Value](./get_value/)() const | Возвращает строку идентификатора объекта. |
 | [Oid](./oid/)() | Информация RTTI. |
 | [Oid](./oid/)(const SharedPtr\<Oid\>\&) | Конструктор копирования. |
 | [Oid](./oid/)(const String\&) | Конструктор. |

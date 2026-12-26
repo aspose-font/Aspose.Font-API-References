@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpUtilities класс"
+title: "System::Net::Http::HttpUtilities class"
 linktitle: "HttpUtilities"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpUtilities класс. Содержит вспомогательные методы на C++."
+description: "System::Net::Http::HttpUtilities class. Содержит вспомогательные методы в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http/httputilities/
@@ -20,7 +20,7 @@ class HttpUtilities : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| static [IsHttpUri](./ishttpuri/)(System::SharedPtr\<Uri\>) | Проверяет, является ли указанный URI HTTP‑URI. |
+| static [IsHttpUri](./ishttpuri/)(System::SharedPtr\<Uri\>) | Проверяет, является ли указанный URI HTTP URI. |
 ## Поля
 
 | Поле | Описание |

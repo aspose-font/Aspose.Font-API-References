@@ -2,7 +2,7 @@
 title: "System::Drawing::RectangleF::get_Size метод"
 linktitle: "get_Size"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::get_Size метод. Возвращает экземпляр класса SizeF, который задает ширину и высоту прямоугольника, представленного текущим объектом, в C++."
+description: "System::Drawing::RectangleF::get_Size метод. Возвращает экземпляр класса SizeF, который определяет ширину и высоту прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/rectanglef/get_size/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/rectanglef/get_size/
 ## RectangleF::get_Size method
 
 
-Возвращает экземпляр класса [SizeF](../../sizef/), который задает ширину и высоту прямоугольника, представленного текущим объектом.
+Возвращает экземпляр класса [SizeF](../../sizef/), который определяет ширину и высоту прямоугольника, представленного текущим объектом.
 
 ```cpp
 SizeF System::Drawing::RectangleF::get_Size() const

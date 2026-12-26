@@ -2,7 +2,7 @@
 title: "System::IO::TextWriter::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "System::IO::TextWriter::Flush метод. Сбрасывает содержимое буфера в базовый поток в C++."
+description: "System::IO::TextWriter::Flush method. Сбрасывает содержимое буфера в базовый поток в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/textwriter/flush/

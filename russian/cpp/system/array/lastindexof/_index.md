@@ -1,16 +1,16 @@
 ---
-title: "System::Array::LastIndexOf method"
+title: "Метод System::Array::LastIndexOf"
 linktitle: "LastIndexOf"
 second_title: "Aspose.Font для C++"
-description: "System::Array::LastIndexOf method. Определяет индекс последнего вхождения указанного элемента в диапазоне элементов массива, заданном начальным индексом и количеством элементов в диапазоне, в C++."
+description: "Метод System::Array::LastIndexOf. Определяет индекс последнего вхождения указанного элемента в диапазоне элементов массива, заданном начальным индексом и количеством элементов в диапазоне, в C++."
 type: docs
-weight: 5500
+weight: 5700
 url: /ru/cpp/system/array/lastindexof/
 ---
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Определяет индекс последнего вхождения указанного элемента в диапазоне элементов массива, заданного начальным индексом и количеством элементов в диапазоне.
+Определяет индекс последнего вхождения указанного элемента в диапазоне элементов массива, заданном стартовым индексом и количеством элементов в диапазоне.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -20,18 +20,18 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 | Параметр | Описание |
 | --- | --- |
 | ArrayType | Тип элементов в целевом массиве |
-| ValueType | тип элемента для поиска в массиве |
+| ValueType | Тип элемента, который нужно искать в массиве |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента в |
-| значение | const ValueType\& | Индекс элемента, который необходимо определить |
-| startIndex | int | Индекс, с которого начинается поиск |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента |
+| value | const ValueType\& | Индекс элемента, который нужно определить |
+| startIndex | int | [Index](../../index/) с которого начинается поиск |
 | count | int | Количество элементов диапазона, в котором производится поиск |
 
 ### ReturnValue
 
-Индекс последнего вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## См. также
 
@@ -43,7 +43,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&) method
 
 
-Определяет индекс последнего вхождения указанного элемента в массиве.
+Определяет индекс последнего вхождения указанного элемента в массив.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &items, const ValueType &value)
@@ -53,16 +53,16 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 | Параметр | Описание |
 | --- | --- |
 | ArrayType | Тип элементов в целевом массиве |
-| ValueType | тип элемента для поиска в массиве |
+| ValueType | Тип элемента, который нужно искать в массиве |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента в |
-| значение | const ValueType\& | Индекс элемента, который необходимо определить |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента |
+| value | const ValueType\& | Индекс элемента, который нужно определить |
 
 ### ReturnValue
 
-Индекс последнего вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## См. также
 
@@ -74,7 +74,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 ## Array::LastIndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int) method
 
 
-Определяет индекс последнего вхождения указанного элемента в массиве, начиная с указанного индекса.
+Определяет индекс последнего вхождения указанного элемента в массив, начиная с указанного индекса.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::LastIndexOf(const ArrayPtr<ArrayType> &items, const ValueType &value, int startIndex)
@@ -84,17 +84,17 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Las
 | Параметр | Описание |
 | --- | --- |
 | ArrayType | Тип элементов в целевом массиве |
-| ValueType | тип элемента для поиска в массиве |
+| ValueType | Тип элемента, который нужно искать в массиве |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| items | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента в |
-| значение | const ValueType\& | Индекс элемента, который необходимо определить |
-| startIndex | int | Индекс, с которого начинается поиск |
+| items | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента |
+| value | const ValueType\& | Индекс элемента, который нужно определить |
+| startIndex | int | [Index](../../index/) с которого начинается поиск |
 
 ### ReturnValue
 
-Индекс последнего вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the last occurrence of the specified item if the item is found, otherwise -1
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_AMDesignator метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::get_AMDesignator"
 linktitle: "get_AMDesignator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_AMDesignator метод. Получает обозначение AM в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::get_AMDesignator. Получает обозначение AM в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_amdesignator/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_amdesignator/
 ## DateTimeFormatInfo::get_AMDesignator method
 
 
-Получает обозначение AM.
+Возвращает обозначение AM.
 
 ```cpp
 String System::Globalization::DateTimeFormatInfo::get_AMDesignator() const

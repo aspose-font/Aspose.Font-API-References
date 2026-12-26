@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearThreshold метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::ClearThreshold"
 linktitle: "ClearThreshold"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearThreshold метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::ClearThreshold. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing.imaging/imageattributes/clearthreshold/

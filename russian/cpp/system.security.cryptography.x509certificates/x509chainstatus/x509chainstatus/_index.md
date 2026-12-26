@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ChainStatus::X509ChainStatus конструктор"
+title: "Конструктор System::Security::Cryptography::X509Certificates::X509ChainStatus::X509ChainStatus"
 linktitle: "X509ChainStatus"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор X509ChainStatus класса System::Security::Cryptography::X509Certificates::X509ChainStatus в C++."

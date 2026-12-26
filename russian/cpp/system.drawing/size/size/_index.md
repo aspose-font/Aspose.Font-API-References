@@ -1,8 +1,8 @@
 ---
 title: "System::Drawing::Size::Size конструктор"
-linktitle: "Size"
+linktitle: "Размер"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Size::Size конструктор. Создает новый объект Size и инициализирует его значения ширины и высоты нулем в C++."
+description: "System::Drawing::Size::Size конструктор. Создаёт новый объект Size и инициализирует его значения ширины и высоты нулём в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/size/size/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/size/
 ## Size::Size() constructor
 
 
-Создает новый объект [Size](../) и инициализирует его значения ширины и высоты нулем.
+Создаёт новый объект [Size](../) и инициализирует его значения ширины и высоты нулём.
 
 ```cpp
 System::Drawing::Size::Size()
@@ -24,7 +24,7 @@ System::Drawing::Size::Size()
 ## Size::Size(const Point\&) constructor
 
 
-Создает новый объект [Size](../) и инициализирует его соответствующими значениями координат X и Y указанной точки.
+Создаёт новый объект [Size](../) и инициализирует его указанным значением.
 
 ```cpp
 System::Drawing::Size::Size(const Point &point)
@@ -33,7 +33,7 @@ System::Drawing::Size::Size(const Point &point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | const Point\& | Объект [Point](../../point/), чьи координаты X и Y используются для инициализации значений ширины и высоты создаваемого объекта [Size](../). |
+| point | const Point\& | Значение для ширины |
 
 ## См. также
 
@@ -44,7 +44,7 @@ System::Drawing::Size::Size(const Point &point)
 ## Size::Size(int, int) constructor
 
 
-Создает новый объект [Size](../) и инициализирует его указанным значением.
+Значение высоты
 
 ```cpp
 System::Drawing::Size::Size(int width, int height)
@@ -53,8 +53,8 @@ System::Drawing::Size::Size(int width, int height)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| width | int | Значение ширины |
-| height | int | Значение высоты |
+| ширина | int | Значение ширины |
+| высота | int | Значение высоты |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::GetCredential метод"
+title: "System::Net::NetworkCredential::GetCredential method"
 linktitle: "GetCredential"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::GetCredential метод. Возвращает учетные данные для указанного имени хоста, порта и типа аутентификации в C++."
+description: "System::Net::NetworkCredential::GetCredential method. Возвращает учетные данные для указанного имени хоста, порта и типа аутентификации в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/networkcredential/getcredential/
@@ -19,14 +19,13 @@ System::SharedPtr<NetworkCredential> System::Net::NetworkCredential::GetCredenti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Имя хоста. |
-| port | int32_t | Номер порта. |
-| authenticationType | String | Тип аутентификации. |
+| хост | Строка | Имя хоста. |
+| порт | int32_t | Номер порта. |
+| authenticationType | Строка | Тип аутентификации. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NetworkCredential](../)
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)
 * Namespace [System::Net](../../)
@@ -44,12 +43,11 @@ System::SharedPtr<NetworkCredential> System::Net::NetworkCredential::GetCredenti
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uri | System::SharedPtr\<Uri\> | URI. |
-| authenticationType | String | Тип аутентификации. |
+| authenticationType | Строка | Тип аутентификации. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NetworkCredential](../)
 * Class [Uri](../../../system/uri/)
 * Class [String](../../../system/string/)
 * Class [NetworkCredential](../)

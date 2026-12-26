@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToInt16 метод"
+title: "Метод System::IConvertible::ToInt16"
 linktitle: "ToInt16"
 second_title: "Aspose.Font для C++"
-description: "System::IConvertible::ToInt16 метод. Преобразует значение этого экземпляра в эквивалентное 16-битное знаковое целое число, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToInt16. Преобразует значение этого экземпляра в эквивалентное 16‑битное знаковое целое число, используя указанные сведения о форматировании, зависящие от культуры, в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/iconvertible/toint16/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/toint16/
 ## IConvertible::ToInt16 method
 
 
-Преобразует значение этого экземпляра в эквивалентное 16-битное знаковое целое число, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентное 16-битное знаковое целое число с использованием указанной культурно-специфической информации о форматировании.
 
 ```cpp
 virtual int16_t System::IConvertible::ToInt16(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -23,7 +23,7 @@ virtual int16_t System::IConvertible::ToInt16(System::SharedPtr<System::IFormatP
 
 ### ReturnValue
 
-16-битное знаковое целое, эквивалентное значению этого экземпляра.
+16‑битное знаковое целое, эквивалентное значению этого экземпляра.
 
 ## См. также
 

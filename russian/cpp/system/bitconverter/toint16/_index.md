@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::ToInt16"
+title: "System::BitConverter::ToInt16 метод"
 linktitle: "ToInt16"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::ToInt16. Преобразует два байта из указанного массива, начиная с указанного индекса, в 16‑битное целое значение в C++."
+description: "System::BitConverter::ToInt16 метод. Преобразует два байта из указанного массива, начиная с указанного индекса, в 16‑битное целочисленное значение в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/bitconverter/toint16/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/bitconverter/toint16/
 ## BitConverter::ToInt16(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Преобразует два байта из указанного массива, начиная с указанного индекса, в 16‑битное целое значение.
+Преобразует два байта из указанного массива, начиная с указанного индекса, в 16‑битное целочисленное значение.
 
 ```cpp
 static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &va
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
-16‑битное целое значение, полученное в результате преобразования
+16‑битное целочисленное значение, полученное в результате преобразования
 
 ## См. также
 
@@ -35,7 +35,7 @@ static int16_t System::BitConverter::ToInt16(const System::ArrayPtr<uint8_t> &va
 ## BitConverter::ToInt16(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Преобразует два байта из указанного массива, начиная с указанного индекса, в 16‑битное целое значение.
+Преобразует два байта из указанного массива, начиная с указанного индекса, в 16‑битное целочисленное значение.
 
 ```cpp
 static int16_t System::BitConverter::ToInt16(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,12 +44,12 @@ static int16_t System::BitConverter::ToInt16(const System::Details::ArrayView<ui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::Details::ArrayView\<uint8_t\>\& | ArrayView содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| value | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, содержащий байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
-16‑битное целое значение, полученное в результате преобразования
+16‑битное целочисленное значение, полученное в результате преобразования
 
 ## См. также
 

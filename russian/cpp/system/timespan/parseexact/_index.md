@@ -1,5 +1,5 @@
 ---
-title: "Метод System::TimeSpan::ParseExact"
+title: "System::TimeSpan::ParseExact метод"
 linktitle: "ParseExact"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод ParseExact класса System::TimeSpan в C++."
@@ -18,7 +18,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -38,7 +37,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -59,9 +57,9 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) строк форматов. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | стили | Globalization::TimeSpanStyles | Определяет элементы, которые могут присутствовать во входной строке. |
 
 ### ReturnValue
@@ -70,7 +68,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -90,7 +87,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const ArrayPtr
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
@@ -108,7 +104,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
@@ -127,7 +122,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [DateTimeFormatInfo](../../../system.globalization/datetimeformatinfo/)
@@ -147,9 +141,9 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const String\& | Входная строка. |
+| ввод | const String\& | Входная строка. |
 | формат | const String\& | Стандартная или пользовательская строка формата. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата, предоставляющий информацию о форматировании, специфичную для культуры. |
 | стили | Globalization::TimeSpanStyles | Определяет элементы, которые могут присутствовать во входной строке. |
 
 ### ReturnValue
@@ -158,7 +152,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)
@@ -177,7 +170,6 @@ static TimeSpan System::TimeSpan::ParseExact(const String &input, const String &
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [String](../../string/)
 * Enum [TimeSpanStyles](../../../system.globalization/timespanstyles/)
 * Class [TimeSpan](../)

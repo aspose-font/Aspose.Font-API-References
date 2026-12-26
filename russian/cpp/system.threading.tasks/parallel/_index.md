@@ -2,7 +2,7 @@
 title: "System::Threading::Tasks::Parallel класс"
 linktitle: "Parallel"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Parallel класс. Обеспечивает поддержку параллельных циклов и областей в C++"
+description: "System::Threading::Tasks::Parallel класс. Обеспечивает поддержку параллельных циклов и регионов в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/parallel/
@@ -20,8 +20,8 @@ class Parallel
 
 | Метод | Описание |
 | --- | --- |
-| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) | Выполняет операцию foreach над IEnumerable, при которой итерации могут выполняться параллельно. |
-| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) | Выполняет операцию foreach над IEnumerable, при которой итерации могут выполняться параллельно. |
+| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const SharedPtr\<ParallelOptions\>\&, const Action\<TSource\>\&) | Выполняет операцию foreach над IEnumerable, где итерации могут выполняться параллельно. |
+| static [ForEach](./foreach/)(const SharedPtr\<Collections::Generic::IEnumerable\<TSource\>\>\&, const Action\<TSource\>\&) | Выполняет операцию foreach над IEnumerable, где итерации могут выполняться параллельно. |
 ## Примечания
 
 

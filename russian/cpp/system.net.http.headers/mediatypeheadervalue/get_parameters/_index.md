@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::MediaTypeHeaderValue::get_Parameters метод"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_Parameters метод. Возвращает параметры значения заголовка media-type в C++."
+description: "System::Net::Http::Headers::MediaTypeHeaderValue::get_Parameters метод. Возвращает параметры значения заголовка media-type на C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net.http.headers/mediatypeheadervalue/get_parameters/

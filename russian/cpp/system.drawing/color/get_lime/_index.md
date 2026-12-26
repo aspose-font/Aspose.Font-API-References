@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/get_lime/
 ## Color::get_Lime method
 
 
-Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF00FF00.
+Возвращает цвет, значение ARGB которого в шестнадцатеричной записи равно #FF00FF00.
 
 ```cpp
 static Color System::Drawing::Color::get_Lime()
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Lime()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

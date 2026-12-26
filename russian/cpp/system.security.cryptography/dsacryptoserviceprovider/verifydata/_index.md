@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData метод"
+title: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData method"
 linktitle: "VerifyData"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData метод. Проверяет подпись данных в C++."
+description: "System::Security::Cryptography::DSACryptoServiceProvider::VerifyData method. Проверяет подпись данных в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.security.cryptography/dsacryptoserviceprovider/verifydata/
@@ -20,11 +20,11 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyData(const 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | buffer | const ByteArrayPtr\& | [Data](../../../system.data/) для проверки подписи. |
-| signature | const ByteArrayPtr\& | Подпись в полученном виде. |
+| подпись | const ByteArrayPtr\& | Подпись как получена. |
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 
@@ -45,8 +45,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -69,8 +69,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const ByteArrayPtr &data, i
 | данные | const ByteArrayPtr\& | Подписанные данные. |
 | смещение | int32_t | Смещение в **data**. |
 | count | int32_t | Количество байтов для хеширования. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 
@@ -91,8 +91,8 @@ bool System::Security::Cryptography::DSA::VerifyData(const StreamPtr &stream, co
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | поток | const StreamPtr\& | Подписанные данные. |
-| signature | const ByteArrayPtr\& | Данные подписи. |
-| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. возвращает true, если подпись действительна, иначе - false. |
+| подпись | const ByteArrayPtr\& | Данные подписи. |
+| hash_algorithm | const HashAlgorithmName\& | Алгоритм хеширования. Возвращает true, если подпись действительна, иначе - false. |
 
 ## См. также
 

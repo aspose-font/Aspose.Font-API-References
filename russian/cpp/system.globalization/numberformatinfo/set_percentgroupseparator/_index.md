@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::NumberFormatInfo::set_PercentGroupSeparator"
+title: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator метод"
 linktitle: "set_PercentGroupSeparator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::NumberFormatInfo::set_PercentGroupSeparator. Устанавливает разделитель групп в процентных значениях в C++."
+description: "System::Globalization::NumberFormatInfo::set_PercentGroupSeparator метод. Устанавливает разделитель групп в процентных значениях в C++."
 type: docs
 weight: 5200
 url: /ru/cpp/system.globalization/numberformatinfo/set_percentgroupseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PercentGroupSeparator(const St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Разделитель групп в процентных значениях. |
+| value | const String\& | Разделитель групп в процентных значениях. |
 
 ## См. также
 

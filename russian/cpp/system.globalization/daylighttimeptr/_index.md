@@ -19,7 +19,7 @@ typedef SharedPtr< DaylightTime > System::Globalization::DaylightTimePtr
 ## Примечания
 
 
-Умный указатель на экземпляр класса [TimeZone](../../system/timezone/).
+Разделяемый указатель на экземпляр класса [TimeZone](../../system/timezone/).
 ## См. также
 
 * Namespace [System::Globalization](../)

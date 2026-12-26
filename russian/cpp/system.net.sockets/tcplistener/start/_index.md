@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Sockets::TcpListener::Start метод"
-linktitle: "Запуск"
+linktitle: "Start"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Sockets::TcpListener::Start метод. Начинает прослушивание входящих соединений в C++."
 type: docs

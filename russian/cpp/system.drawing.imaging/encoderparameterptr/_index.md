@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Imaging::EncoderParameterPtr typedef"
+title: "typedef System::Drawing::Imaging::EncoderParameterPtr"
 linktitle: "EncoderParameterPtr"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Imaging::EncoderParameterPtr typedef. Псевдоним для умного указателя на экземпляр класса EncoderParameter в C++."

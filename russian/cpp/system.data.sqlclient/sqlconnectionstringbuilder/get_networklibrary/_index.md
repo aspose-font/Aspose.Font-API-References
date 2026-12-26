@@ -10,7 +10,7 @@ url: /ru/cpp/system.data.sqlclient/sqlconnectionstringbuilder/get_networklibrary
 ## SqlConnectionStringBuilder::get_NetworkLibrary method
 
 
-Получает название используемой сетевой библиотеки.
+Возвращает имя используемой сетевой библиотеки.
 
 ```cpp
 String System::Data::SqlClient::SqlConnectionStringBuilder::get_NetworkLibrary() const

@@ -4,7 +4,7 @@ linktitle: "CheckedCast"
 second_title: "Aspose.Font для C++"
 description: "System::CheckedCast метод. Определяет, попадает ли указанное значение в диапазон значений типа TTo, и если да, приводит его к типу TTo в C++."
 type: docs
-weight: 15800
+weight: 17200
 url: /ru/cpp/system/checkedcast/
 ---
 ## System::CheckedCast method
@@ -24,7 +24,7 @@ template<typename TTo,typename TFrom> TTo System::CheckedCast(TFrom value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TFrom | Значение для приведения |
+| value | TFrom | Значение для приведения |
 
 ### ReturnValue
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/bitmapdata/get_stride/
 ## BitmapData::get_Stride method
 
 
-Возвращает ширину строки изображения в байтах.
+Возвращает ширину шага изображения в байтах.
 
 ```cpp
 int System::Drawing::Imaging::BitmapData::get_Stride() const

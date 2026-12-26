@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV method"
+title: "метод Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV"
 linktitle: "set_IV"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV method. Устанавливает значение вектора в C++."
+description: "Метод Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV. Устанавливает значение вектора в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_iv/
@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.rijndael/rijndaelcryptoprovider/set_iv/
 Устанавливает значение вектора.
 
 ```cpp
-void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV(System::ArrayPtr<uint8_t> value)
+void Aspose::Font::Rijndael::RijndaelCryptoProvider::set_IV(const System::ArrayPtr<uint8_t> &value)
 ```
 
 ## См. также

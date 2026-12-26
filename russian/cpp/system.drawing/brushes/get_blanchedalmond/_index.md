@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_BlanchedAlmond метод"
+title: "Метод System::Drawing::Brushes::get_BlanchedAlmond"
 linktitle: "get_BlanchedAlmond"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_BlanchedAlmond метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFEBCD в C++."
+description: "Метод System::Drawing::Brushes::get_BlanchedAlmond. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFEBCD в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.drawing/brushes/get_blanchedalmond/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_blanchedalmond/
 ## Brushes::get_BlanchedAlmond method
 
 
-Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFEBCD.
+Возвращает сплошной цвет заливки с шестнадцатеричным значением #FFFFEBCD.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_BlanchedAlmond()

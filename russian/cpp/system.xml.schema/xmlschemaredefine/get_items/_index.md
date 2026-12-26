@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaRedefine::get_Items метод"
+title: "Метод System::Xml::Schema::XmlSchemaRedefine::get_Items"
 linktitle: "get_Items"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaRedefine::get_Items метод. Возвращает коллекцию следующих классов: XmlSchemaAnnotation, XmlSchemaAttributeGroup, XmlSchemaComplexType, XmlSchemaSimpleType и XmlSchemaGroup в C++."
+description: "Метод System::Xml::Schema::XmlSchemaRedefine::get_Items. Возвращает коллекцию следующих классов: XmlSchemaAnnotation, XmlSchemaAttributeGroup, XmlSchemaComplexType, XmlSchemaSimpleType и XmlSchemaGroup в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemaredefine/get_items/

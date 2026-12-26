@@ -2,7 +2,7 @@
 title: "Конструктор System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName"
 linktitle: "X500DistinguishedName"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName. Конструктор на C++."
+description: "Конструктор System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500DistinguishedName. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/x500distinguishedname/x500distinguishedname/
@@ -19,7 +19,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoded_distinguished_name | const ByteArrayPtr\& | Закодированное различительное имя. |
+| encoded_distinguished_name | const ByteArrayPtr\& | Закодированное отличительное имя. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoded_distinguished_name | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) представляет различительное имя. |
+| encoded_distinguished_name | const SharedPtr\<AsnEncodedData\>\& | [Object](../../../system/object/) представляющий отличительное имя. |
 ## Примечания
 
 
@@ -47,7 +47,6 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [AsnEncodedData](../../../system.security.cryptography/asnencodeddata/)
 * Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -63,12 +62,11 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| distinguishedName | const SharedPtr\<X500DistinguishedName\>\& | Различительное имя, из которого копировать данные. |
+| distinguishedName | const SharedPtr\<X500DistinguishedName\>\& | Отличительное имя, из которого копировать данные. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [X500DistinguishedName](../)
 * Class [X500DistinguishedName](../)
 * Namespace [System::Security::Cryptography::X509Certificates](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -84,7 +82,7 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| distinguished_name | const String\& | Различительное имя. |
+| distinguished_name | const String\& | Отличительное имя. |
 
 ## См. также
 
@@ -104,8 +102,8 @@ System::Security::Cryptography::X509Certificates::X500DistinguishedName::X500Dis
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| distinguished_name | const String\& | Различительное имя. |
-| флаги | X500DistinguishedNameFlags | Битово‑комбинированные флаги, определяющие свойства построения имени. |
+| distinguished_name | const String\& | Отличительное имя. |
+| флаги | X500DistinguishedNameFlags | Битово‑комбинированные флаги, указывающие свойства построения имени. |
 
 ## См. также
 

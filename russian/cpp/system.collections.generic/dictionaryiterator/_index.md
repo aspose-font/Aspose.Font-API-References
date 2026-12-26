@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::DictionaryIterator класс"
+title: "Класс System::Collections::Generic::DictionaryIterator"
 linktitle: "DictionaryIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::DictionaryIterator класс. Итератор словаря, предоставляющий нотацию KeyValuePair в C++."
+description: "Класс System::Collections::Generic::DictionaryIterator. Итератор словаря, предоставляющий нотацию KeyValuePair в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.collections.generic/dictionaryiterator/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::STDIOStreamWrapperBase::get_CanSeek method"
+title: "Метод System::IO::STDIOStreamWrapperBase::get_CanSeek"
 linktitle: "get_CanSeek"
 second_title: "Aspose.Font для C++"
-description: "System::IO::STDIOStreamWrapperBase::get_CanSeek метод. Определяет, поддерживает ли поток перемещение в C++."
+description: "Метод System::IO::STDIOStreamWrapperBase::get_CanSeek. Определяет, поддерживает ли поток перемещение (seek) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/stdiostreamwrapperbase/get_canseek/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextWriter::get_NewLine метод"
+title: "System::IO::TextWriter::get_NewLine method"
 linktitle: "get_NewLine"
 second_title: "Aspose.Font для C++"
-description: "System::IO::TextWriter::get_NewLine метод. Возвращает строку-разделитель строки в C++."
+description: "System::IO::TextWriter::get_NewLine method. Возвращает строку-разделитель строк в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/textwriter/get_newline/

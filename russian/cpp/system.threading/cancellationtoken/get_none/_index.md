@@ -29,6 +29,5 @@ static CancellationToken System::Threading::CancellationToken::get_None()
 ## См. также
 
 * Class [CancellationToken](../)
-* Class [CancellationToken](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

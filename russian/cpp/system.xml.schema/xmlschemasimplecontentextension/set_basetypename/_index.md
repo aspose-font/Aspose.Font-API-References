@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimplecontentextension/set_basetypename/
 ## XmlSchemaSimpleContentExtension::set_BaseTypeName method
 
 
-Устанавливает имя встроенного типа данных или простого типа, от которого расширяется этот тип.
+Устанавливает имя встроенного типа данных или простого типа, из которого расширяется данный тип.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_BaseTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleContentExtension::set_BaseTypeName(cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

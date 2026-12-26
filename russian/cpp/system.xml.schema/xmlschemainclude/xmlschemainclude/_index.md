@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude конструктор"
+title: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude constructor"
 linktitle: "XmlSchemaInclude"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude конструктор. Инициализирует новый экземпляр класса XmlSchemaInclude в C++."
+description: "System::Xml::Schema::XmlSchemaInclude::XmlSchemaInclude constructor. Инициализирует новый экземпляр класса XmlSchemaInclude в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.schema/xmlschemainclude/xmlschemainclude/

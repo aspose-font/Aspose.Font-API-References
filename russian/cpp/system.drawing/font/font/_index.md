@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Font::Font конструктор"
-linktitle: "Font"
+linktitle: "Шрифт"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Font::Font конструктор. Создаёт новый экземпляр класса Font, представляющий указанный существующий шрифт с указанным стилем шрифта в C++."
 type: docs
@@ -19,13 +19,12 @@ System::Drawing::Font::Font(const SharedPtr<Font> &prototype, FontStyle new_styl
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| prototype | const SharedPtr\<Font\>\& | Существующий шрифт, из которого создаётся новый |
+| прототип | const SharedPtr\<Font\>\& | Существующий шрифт, из которого создаётся новый |
 | new_style | FontStyle | Стиль шрифта, применяемый к новому шрифту |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../)
 * Enum [FontStyle](../../fontstyle/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
@@ -42,10 +41,10 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family | const SharedPtr\\<FontFamily\\>\\& | Семейство шрифтов нового шрифта |
+| семейство | const SharedPtr\<FontFamily\>\& | Семейство шрифта нового шрифта |
 | em_size | float | Размер em нового шрифта в единицах, указанных параметром **unit** |
 | стиль | FontStyle | Стиль нового шрифта |
-| единица | GraphicsUnit | Единицы измерения нового шрифта |
+| unit | GraphicsUnit | Единицы измерения нового шрифта |
 | gdi_charset | uint8_t | Набор символов GDI, используемый для нового шрифта |
 | gdi_vertical_font | bool | True, если новый шрифт получен из вертикального шрифта GDI |
 
@@ -70,9 +69,9 @@ System::Drawing::Font::Font(const SharedPtr<FontFamily> &family, float em_size, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family | const SharedPtr\\<FontFamily\\>\\& | Семейство шрифтов нового шрифта |
+| семейство | const SharedPtr\<FontFamily\>\& | Семейство шрифта нового шрифта |
 | em_size | float | Размер em нового шрифта в единицах, указанных параметром **unit** |
-| единица | GraphicsUnit | Единицы измерения нового шрифта |
+| unit | GraphicsUnit | Единицы измерения нового шрифта |
 
 ## См. также
 
@@ -94,10 +93,10 @@ System::Drawing::Font::Font(const String &family_name, float em_size, FontStyle 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family_name | const String\& | Имя семейства шрифтов нового шрифта |
+| family_name | const String\& | Имя семейства шрифта нового шрифта |
 | em_size | float | Размер em нового шрифта в единицах, указанных параметром **unit** |
 | стиль | FontStyle | Стиль нового шрифта |
-| единица | GraphicsUnit | Единицы измерения нового шрифта |
+| unit | GraphicsUnit | Единицы измерения нового шрифта |
 | gdi_charset | uint8_t | Набор символов GDI, используемый для нового шрифта |
 | gdi_vertical_font | bool | True, если новый шрифт получен из вертикального шрифта GDI |
 
@@ -121,9 +120,9 @@ System::Drawing::Font::Font(const String &family_name, float em_size, GraphicsUn
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| family_name | const String\& | Имя семейства шрифтов нового шрифта |
+| family_name | const String\& | Имя семейства шрифта нового шрифта |
 | em_size | float | Размер em нового шрифта в единицах, указанных параметром **unit** |
-| единица | GraphicsUnit | Единицы измерения нового шрифта |
+| unit | GraphicsUnit | Единицы измерения нового шрифта |
 
 ## См. также
 

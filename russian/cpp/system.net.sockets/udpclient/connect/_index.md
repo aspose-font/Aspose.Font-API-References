@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::UdpClient::Connect method"
+title: "System::Net::Sockets::UdpClient::Connect метод"
 linktitle: "Connect"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::UdpClient::Connect method. Устанавливает соединение с указанным портом на указанном хосте в C++."
+description: "System::Net::Sockets::UdpClient::Connect метод. Устанавливает соединение с указанным портом на указанном хосте в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.sockets/udpclient/connect/
@@ -19,8 +19,8 @@ void System::Net::Sockets::UdpClient::Connect(String hostname, int32_t port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hostname | String | Имя удалённого DNS‑хоста, к которому вы планируете подключиться. |
-| port | int32_t | Локальный номер порта, из которого вы планируете общаться. |
+| имя хоста | Строка | Имя удалённого DNS‑хоста, к которому вы планируете подключиться. |
+| порт | int32_t | Локальный номер порта, из которого вы планируете взаимодействовать. |
 
 ## См. также
 
@@ -40,8 +40,8 @@ void System::Net::Sockets::UdpClient::Connect(System::SharedPtr<IPAddress> addr,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| addr | System::SharedPtr\<IPAddress\> | IP‑адрес [IPAddress](../../../system.net/ipaddress/) удалённого хоста, куда отправлять данные. |
-| port | int32_t | Локальный номер порта, из которого вы планируете общаться. |
+| addr | System::SharedPtr\<IPAddress\> | Объект [IPAddress](../../../system.net/ipaddress/) удалённого хоста, куда отправлять данные. |
+| порт | int32_t | Локальный номер порта, из которого вы планируете взаимодействовать. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::CultureInfo::get_Calendar метод"
 linktitle: "get_Calendar"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CultureInfo::get_Calendar метод. Получает календарь, используемый культурой, на C++."
+description: "System::Globalization::CultureInfo::get_Calendar метод. Получает календарь, используемый культурой, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.globalization/cultureinfo/get_calendar/

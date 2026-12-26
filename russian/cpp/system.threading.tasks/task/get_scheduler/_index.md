@@ -2,9 +2,9 @@
 title: "System::Threading::Tasks::Task::get_Scheduler метод"
 linktitle: "get_Scheduler"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::Task::get_Scheduler метод. Получает планировщик, связанный с этой задачей, в C++."
+description: "System::Threading::Tasks::Task::get_Scheduler метод. Получает планировщик, связанный с этой задачей в C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ru/cpp/system.threading.tasks/task/get_scheduler/
 ---
 ## Task::get_Scheduler method

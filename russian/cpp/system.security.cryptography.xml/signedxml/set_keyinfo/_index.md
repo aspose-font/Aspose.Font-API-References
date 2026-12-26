@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::Xml::SignedXml::set_KeyInfo"
+title: "метод System::Security::Cryptography::Xml::SignedXml::set_KeyInfo"
 linktitle: "set_KeyInfo"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод set_KeyInfo класса System::Security::Cryptography::Xml::SignedXml в C++."

@@ -4,7 +4,7 @@ linktitle: "EncoderPtr"
 second_title: "Aspose.Font для C++"
 description: "typedef System::EncoderPtr. Псевдоним умного указателя, указывающего на экземпляр класса System::Text::Encoder в C++."
 type: docs
-weight: 10800
+weight: 12000
 url: /ru/cpp/system/encoderptr/
 ---
 ## EncoderPtr typedef

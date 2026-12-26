@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::operator[]"
+title: "System::String::operator[] метод"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::operator[]. Получает символ в указанной позиции в C++."
+description: "System::String::operator[] метод. Получает символ в указанной позиции в C++."
 type: docs
-weight: 3400
+weight: 3500
 url: /ru/cpp/system/string/operator[]/
 ---
 ## String::operator[] method
@@ -19,11 +19,11 @@ char_t System::String::operator[](int index) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, из которого получить символ. |
+| index | int | [Index](../../index/) для получения символа из. |
 
 ### ReturnValue
 
-Символ в указанной позиции или 0xffff, если выходит за пределы.
+Символ в указанной позиции или 0xffff, если за пределами диапазона.
 
 ## См. также
 

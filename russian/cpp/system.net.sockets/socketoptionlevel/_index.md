@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Net::Sockets::SocketOptionLevel"
+title: "System::Net::Sockets::SocketOptionLevel enum"
 linktitle: "SocketOptionLevel"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Net::Sockets::SocketOptionLevel. Определяет уровни параметров сокета для класса ''Socket'' в C++."
+description: "System::Net::Sockets::SocketOptionLevel enum. Определяет уровни параметров сокета для класса ''Socket'' в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.net.sockets/socketoptionlevel/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socketoptionlevel/
 ## SocketOptionLevel enum
 
 
-Определяет уровни параметров сокета для класса '[Socket](../socket/)' класс.
+Определяет уровни параметров сокета для класса '[Socket](../socket/)'
 
 ```cpp
 enum class SocketOptionLevel

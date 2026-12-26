@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::FillRectangles метод"
+title: "метод System::Drawing::Graphics::FillRectangles"
 linktitle: "FillRectangles"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::FillRectangles метод. Заполняет серию прямоугольников, используя указанную кисть в C++."
+description: "Метод System::Drawing::Graphics::FillRectangles. Заполняет серию прямоугольников с использованием указанной кисти в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.drawing/graphics/fillrectangles/
@@ -19,8 +19,8 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| кисть | const SharedPtr\<Brush\>\& | Кисть, используемая при заполнении прямоугольников |
-| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) прямоугольников для рисования |
+| brush | const SharedPtr\<Brush\>\& | Кисть, используемая при заполнении прямоугольников |
+| rects | const ArrayPtr\<Rectangle\>\& | [Array](../../../system/array/) массив прямоугольников для рисования |
 
 ## См. также
 
@@ -43,8 +43,8 @@ void System::Drawing::Graphics::FillRectangles(const SharedPtr<Brush> &brush, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| кисть | const SharedPtr\<Brush\>\& | Кисть, используемая при заполнении прямоугольников |
-| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) прямоугольников для рисования |
+| brush | const SharedPtr\<Brush\>\& | Кисть, используемая при заполнении прямоугольников |
+| rects | const ArrayPtr\<RectangleF\>\& | [Array](../../../system/array/) массив прямоугольников для рисования |
 
 ## См. также
 

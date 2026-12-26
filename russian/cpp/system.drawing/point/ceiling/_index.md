@@ -2,7 +2,7 @@
 title: "System::Drawing::Point::Ceiling метод"
 linktitle: "Ceiling"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Point::Ceiling метод. Создает объект Point из указанного объекта PointF, округляя значения координат X и Y объекта PointF до следующего большего целого значения в C++."
+description: "System::Drawing::Point::Ceiling метод. Создает объект [Point](../) из указанного объекта [PointF](../../pointf/) путем округления значений координат X и Y объекта [PointF](../../pointf/) до следующего большего целого значения в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.drawing/point/ceiling/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/point/ceiling/
 ## Point::Ceiling method
 
 
-Создает объект [Point](../) из указанного объекта [PointF](../../pointf/), округляя значения координат X и Y объекта [PointF](../../pointf/) до следующего большего целого значения.
+Создает объект [Point](../) из указанного объекта [PointF](../../pointf/) путем округления значений координат X и Y объекта [PointF](../../pointf/) до следующего большего целого значения.
 
 ```cpp
 static Point System::Drawing::Point::Ceiling(const PointF &point)
@@ -19,7 +19,7 @@ static Point System::Drawing::Point::Ceiling(const PointF &point)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| point | const PointF\& | Объект [PointF](../../pointf/), из которого создается объект [Point](../) |
+| point | const PointF\& | Объект [PointF](../../pointf/) для создания объекта [Point](../) |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static Point System::Drawing::Point::Ceiling(const PointF &point)
 
 ## См. также
 
-* Class [Point](../)
 * Class [PointF](../../pointf/)
 * Class [Point](../)
 * Namespace [System::Drawing](../../)

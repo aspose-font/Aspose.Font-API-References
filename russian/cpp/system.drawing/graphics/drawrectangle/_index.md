@@ -2,7 +2,7 @@
 title: "System::Drawing::Graphics::DrawRectangle метод"
 linktitle: "DrawRectangle"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawRectangle метод. Рисует указанный прямоугольник, используя указанное перо, на поверхности, представленной текущим объектом, в C++."
+description: "Метод System::Drawing::Graphics::DrawRectangle. Рисует указанный прямоугольник, используя указанное перо, на поверхности, представленной текущим объектом, в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.drawing/graphics/drawrectangle/
@@ -22,8 +22,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, float x
 | перо | const SharedPtr\<Pen\>\& | Перо, используемое при рисовании прямоугольника |
 | x | float | Координата X верхнего левого угла прямоугольника для рисования |
 | y | float | Координата Y верхнего левого угла прямоугольника для рисования |
-| width | float | Ширина прямоугольника для рисования |
-| height | float | Высота прямоугольника для рисования |
+| ширина | float | Ширина прямоугольника для рисования |
+| высота | float | Высота прямоугольника для рисования |
 
 ## См. также
 
@@ -47,8 +47,8 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, int x, 
 | перо | const SharedPtr\<Pen\>\& | Перо, используемое при рисовании прямоугольника |
 | x | int | Координата X верхнего левого угла прямоугольника для рисования |
 | y | int | Координата Y верхнего левого угла прямоугольника для рисования |
-| width | int | Ширина прямоугольника для рисования |
-| height | int | Высота прямоугольника для рисования |
+| ширина | int | Ширина прямоугольника для рисования |
+| высота | int | Высота прямоугольника для рисования |
 
 ## См. также
 
@@ -70,7 +70,7 @@ void System::Drawing::Graphics::DrawRectangle(const SharedPtr<Pen> &pen, Rectang
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | перо | const SharedPtr\<Pen\>\& | Перо, используемое при рисовании прямоугольника |
-| rect | Rectangle | Объект [Rectangle](../../rectangle/) , который задает расположение и размер прямоугольника для рисования |
+| rect | Rectangle | Объект [Rectangle](../../rectangle/) который задает расположение и размер прямоугольника для рисования |
 
 ## См. также
 

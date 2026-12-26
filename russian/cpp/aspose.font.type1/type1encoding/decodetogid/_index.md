@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1Encoding::DecodeToGid метод"
+title: "Метод Aspose::Font::Type1::Type1Encoding::DecodeToGid"
 linktitle: "DecodeToGid"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1Encoding::DecodeToGid метод. Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор Type1 — имя глифа, экземпляр класса (GlyphStringId). Идентификатор TTF — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
+description: "Метод Aspose::Font::Type1::Type1Encoding::DecodeToGid. Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: Type1''s id — имя глифа, экземпляр класса (GlyphStringId). TTF''s id — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.type1/type1encoding/decodetogid/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.type1/type1encoding/decodetogid/
 ## Type1Encoding::DecodeToGid method
 
 
-Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Например: идентификатор [Type1](../../) — имя глифа, экземпляр класса ([GlyphStringId](../)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
+Декодирует Gid в Unicode. Glyph id — уникальный номер глифа, зависящий от типа шрифта. Для примера: идентификатор [Type1](../../) — имя глифа, экземпляр класса ([GlyphStringId](../)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
 
 ```cpp
 System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToGid(uint32_t charCode) override
@@ -19,7 +19,7 @@ System::SharedPtr<Glyphs::GlyphId> Aspose::Font::Type1::Type1Encoding::DecodeToG
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| charCode | uint32_t | Код символа, для которого требуется получить идентификатор глифа. |
+| charCode | uint32_t | Код символа, для которого нужно получить идентификатор глифа. |
 
 ### ReturnValue
 

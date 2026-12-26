@@ -44,7 +44,7 @@ System::SharedPtr<Cookie> System::Net::CookieCollection::idx_get(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя cookie, которое должно быть возвращено. |
+| name | Строка | Имя cookie, которое должно быть возвращено. |
 
 ### ReturnValue
 

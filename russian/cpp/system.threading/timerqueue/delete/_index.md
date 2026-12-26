@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::TimerQueue::Delete"
+title: "System::Threading::TimerQueue::Delete метод"
 linktitle: "Удалить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::TimerQueue::Delete. Удаляет таймер из очереди в C++."
+description: "System::Threading::TimerQueue::Delete метод. Удаляет таймер из очереди в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading/timerqueue/delete/

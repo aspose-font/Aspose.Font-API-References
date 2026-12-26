@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemFonts класс"
 linktitle: "SystemFonts"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemFonts класс. Предоставляет набор заранее созданных объектов [Font](../font/), представляющих шрифты, используемые для отображения текста в элементах отображения [Windows](../../system.windows/). Это статический тип без сервисов экземпляра. Вам никогда не следует создавать его экземпляры каким-либо способом в C++."
+description: "System::Drawing::SystemFonts класс. Предоставляет набор заранее созданных объектов Font, которые представляют шрифты, используемые для отображения текста в элементах интерфейса Windows. Это статический тип без сервисов экземпляра. Никогда не создавайте его экземпляры никакими способами в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.drawing/systemfonts/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemfonts/
 ## SystemFonts class
 
 
-Предоставляет набор заранее созданных объектов [Font](../font/), представляющих шрифты, используемые для отображения текста в элементах отображения [Windows](../../system.windows/). Это статический тип без сервисов экземпляра. Вам никогда не следует создавать его экземпляры каким-либо способом.
+Предоставляет набор заранее созданных объектов [Font](../font/), которые представляют шрифты, используемые для отображения текста в элементах интерфейса [Windows](../../system.windows/). Это статический тип без сервисов экземпляра. Никогда не создавайте его экземпляры никакими способами.
 
 ```cpp
 class SystemFonts : public System::Object
@@ -21,7 +21,7 @@ class SystemFonts : public System::Object
 | Метод | Описание |
 | --- | --- |
 | static [get_CaptionFont](./get_captionfont/)() | НЕ РЕАЛИЗОВАНО. |
-| static [get_DefaultFont](./get_defaultfont/)() | Возвращает объект [Font](../font/), представляющий шрифт по умолчанию, который приложение может использовать для диалоговых окон и форм. |
+| static [get_DefaultFont](./get_defaultfont/)() | Возвращает объект [Font](../font/), который представляет шрифт по умолчанию, который приложение может использовать для диалоговых окон и форм. |
 | static [get_IconTitleFont](./get_icontitlefont/)() | НЕ РЕАЛИЗОВАНО. |
 | static [get_MenuFont](./get_menufont/)() | НЕ РЕАЛИЗОВАНО. |
 | static [get_MessageBoxFont](./get_messageboxfont/)() | НЕ РЕАЛИЗОВАНО. |

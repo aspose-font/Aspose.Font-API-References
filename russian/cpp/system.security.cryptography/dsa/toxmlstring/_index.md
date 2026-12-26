@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::DSA::ToXmlString method"
+title: "Метод System::Security::Cryptography::DSA::ToXmlString"
 linktitle: "ToXmlString"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::DSA::ToXmlString method. Экспортирует все параметры в формате XML в C++."
+description: "Метод System::Security::Cryptography::DSA::ToXmlString. Экспортирует все параметры в формате XML в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security.cryptography/dsa/toxmlstring/
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::DSA::ToXmlString(bool include_pri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| include_private_parameters | bool | True, чтобы экспортировать как приватные, так и публичные параметры, false — чтобы экспортировать только публичные параметры. |
+| include_private_parameters | bool | True, чтобы экспортировать как закрытые, так и открытые параметры, false — экспортировать только открытые параметры. |
 
 ### ReturnValue
 

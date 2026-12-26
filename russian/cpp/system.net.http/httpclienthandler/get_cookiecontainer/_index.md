@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Net::Http::HttpClientHandler::get_CookieContainer"
+title: "System::Net::Http::HttpClientHandler::get_CookieContainer метод"
 linktitle: "get_CookieContainer"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::HttpClientHandler::get_CookieContainer метод. Получает контейнер cookie, который используется для хранения cookie сервера в C++."

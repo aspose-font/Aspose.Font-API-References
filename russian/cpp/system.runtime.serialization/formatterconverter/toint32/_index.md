@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/toint32/
 ## FormatterConverter::ToInt32 method
 
 
-Преобразует значение в int32_t.
+Преобразует значение в тип int32_t.
 
 ```cpp
 int32_t System::Runtime::Serialization::FormatterConverter::ToInt32(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ int32_t System::Runtime::Serialization::FormatterConverter::ToInt32(System::Shar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ int32_t System::Runtime::Serialization::FormatterConverter::ToInt32(System::Shar
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

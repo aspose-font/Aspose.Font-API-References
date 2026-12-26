@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow method"
+title: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow метод"
 linktitle: "IsDaylightSavingTimeNoThrow"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow method. Проверяет, попадает ли указанная дата и время в диапазон летнего времени в C++."
+description: "System::TimeZoneInfo::IsDaylightSavingTimeNoThrow метод. Проверяет, попадает ли указанная дата и время в диапазон летнего времени в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system/timezoneinfo/isdaylightsavingtimenothrow/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/isdaylightsavingtimenothrow/
 ## TimeZoneInfo::IsDaylightSavingTimeNoThrow method
 
 
-Проверяет, попадает ли указанная дата и время в диапазон действия летнего времени.
+Проверяет, попадает ли указанная дата и время в диапазон летнего времени.
 
 ```cpp
 bool System::TimeZoneInfo::IsDaylightSavingTimeNoThrow(DateTime date_time) const
@@ -23,7 +23,7 @@ bool System::TimeZoneInfo::IsDaylightSavingTimeNoThrow(DateTime date_time) const
 
 ### ReturnValue
 
-True, если date_time относится к летнему времени.
+Истина, если date_time находится в период летнего времени.
 
 ## См. также
 

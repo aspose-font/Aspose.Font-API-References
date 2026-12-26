@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Threading::WaitHandle::WaitTimeout"
+title: "System::Threading::WaitHandle::WaitTimeout поле"
 linktitle: "WaitTimeout"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Threading::WaitHandle::WaitTimeout. Специальное значение, возвращаемое функцией вместо индекса сигнального объекта в массиве, если тайм-аут превышен и ничего не сигнализирует в C++."
+description: "System::Threading::WaitHandle::WaitTimeout поле. Специальное значение, возвращаемое функцией, в противном случае возвращается индекс сигнального объекта в массиве, если время ожидания превышено и ничего не сигнализирует в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.threading/waithandle/waittimeout/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/waithandle/waittimeout/
 ## WaitTimeout field
 
 
-Особое значение, которое возвращается функцией, иначе возвращается индекс сигнального объекта в массиве, если тайм‑аут превышен и ничего не сигнализирует.
+Особое значение, возвращаемое функцией, иначе возвращается индекс сигнального объекта в массиве, если тайм‑аут превышен и ничего не сигнализирует.
 
 ```cpp
 static const int System::Threading::WaitHandle::WaitTimeout

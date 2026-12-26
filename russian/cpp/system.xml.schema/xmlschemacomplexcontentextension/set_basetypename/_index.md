@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName метод"
+title: "Метод System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName"
 linktitle: "set_BaseTypeName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName метод. Устанавливает имя сложного типа, от которого данный тип наследуется посредством расширения в C++."
+description: "Метод System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName. Устанавливает имя сложного типа, от которого данный тип наследуется посредством расширения в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_basetypename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacomplexcontentextension/set_basetypename
 ## XmlSchemaComplexContentExtension::set_BaseTypeName method
 
 
-Устанавливает имя сложного типа, от которого этот тип наследуется посредством расширения.
+Устанавливает имя сложного типа, из которого данный тип получен посредством расширения.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexContentExtension::set_BaseTypeName(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

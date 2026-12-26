@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpContentHeaders::set_ContentMD5(System::Arra
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<uint8_t\> | Значение, которое будет установлено. |
+| value | System::ArrayPtr\<uint8_t\> | Значение, которое будет установлено. |
 
 ## См. также
 

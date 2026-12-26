@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/expect/
 ## Expect field
 
 
-Заголовок 'Expect'.
+Имя заголовка 'Expect'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Expect

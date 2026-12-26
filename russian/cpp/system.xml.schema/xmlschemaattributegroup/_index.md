@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttributeGroup класс"
+title: "Класс System::Xml::Schema::XmlSchemaAttributeGroup"
 linktitle: "XmlSchemaAttributeGroup"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAttributeGroup класс. Представляет элемент attributeGroup из XML Schema, как указано World Wide Web Consortium (W3C). AttributesGroups предоставляет механизм группировки набора объявлений атрибутов, чтобы их можно было включить как группу в определения сложных типов в C++."
+description: "System::Xml::Schema::XmlSchemaAttributeGroup класс. Представляет элемент attributeGroup из XML Schema, как определено World Wide Web Consortium (W3C). AttributesGroups предоставляет механизм группировки набора объявлений атрибутов, чтобы их можно было включить как группу в определения сложных типов в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml.schema/xmlschemaattributegroup/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaattributegroup/
 ## XmlSchemaAttributeGroup class
 
 
-Представляет элемент **attributeGroup** из XML [Schema](../) в соответствии с World Wide [Web](../../system.web/) Consortium (W3C). AttributesGroups предоставляет механизм группировки набора объявлений атрибутов, чтобы их можно было включить как группу в определения сложных типов.
+Представляет элемент **attributeGroup** из XML [Schema](../), как определено World Wide [Web](../../system.web/) Consortium (W3C). AttributesGroups предоставляет механизм группировки набора объявлений атрибутов, чтобы их можно было включить как группу в определения сложных типов.
 
 ```cpp
 class XmlSchemaAttributeGroup : public System::Xml::Schema::XmlSchemaAnnotated
@@ -30,14 +30,14 @@ class XmlSchemaAttributeGroup : public System::Xml::Schema::XmlSchemaAnnotated
 | [XmlSchemaAttributeGroup](./xmlschemaattributegroup/)() | Инициализирует новый экземпляр класса [XmlSchemaAttributeGroup](./). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::XmlDocument::set_Schemas метод"
+title: "Метод System::Xml::XmlDocument::set_Schemas"
 linktitle: "set_Schemas"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XmlDocument::set_Schemas метод. Устанавливает объект XmlSchemaSet, связанный с этим XmlDocument, в C++."
@@ -19,7 +19,7 @@ void System::Xml::XmlDocument::set_Schemas(const SharedPtr<Schema::XmlSchemaSet>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Schema::XmlSchemaSet\>\& | Значение для установки. |
+| value | const SharedPtr\<Schema::XmlSchemaSet\>\& | Значение для установки. |
 
 ## См. также
 

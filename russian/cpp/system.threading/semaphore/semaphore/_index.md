@@ -1,6 +1,6 @@
 ---
 title: "System::Threading::Semaphore::Semaphore конструктор"
-linktitle: "Семафор"
+linktitle: "Semaphore"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Semaphore::Semaphore конструктор. Информация RTTI в C++."
 type: docs
@@ -33,7 +33,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount)
 ## Semaphore::Semaphore(int, int, const String\&) constructor
 
 
-Создаёт именованный семафор.
+Создает именованный семафор.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name)
@@ -55,7 +55,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 ## Semaphore::Semaphore(int, int, const String\&, bool\&) constructor
 
 
-Создаёт именованный семафор.
+Создает именованный семафор.
 
 ```cpp
 System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, const String &name, bool &createdNew)
@@ -67,7 +67,7 @@ System::Threading::Semaphore::Semaphore(int initialCount, int maximumCount, cons
 | initialCount | int | Начальное количество активных записей. |
 | maximumCount | int | Максимальное количество разрешённых записей. |
 | name | const String\& | [Semaphore](../) имя. |
-| createdNew | bool\& | Ссылка на переменную, которая устанавливается в true, если семафор был создан, и в false, если существующий семафор с тем же именем был переиспользован |
+| createdNew | bool\& | Ссылка на переменную, которая устанавливается в true, если семафор был создан, и в false, если был переиспользован существующий семафор с тем же именем |
 
 ## См. также
 

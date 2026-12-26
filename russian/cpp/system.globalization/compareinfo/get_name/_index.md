@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/compareinfo/get_name/
 ## CompareInfo::get_Name method
 
 
-Получает имя культуры, связанной с компаратором.
+Получает название культуры, связанной с компаратором.
 
 ```cpp
 virtual String System::Globalization::CompareInfo::get_Name() const

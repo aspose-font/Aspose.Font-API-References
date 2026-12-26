@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_FontSaver метод"
+title: "Метод Aspose::Font::IFont::get_FontSaver"
 linktitle: "get_FontSaver"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFont::get_FontSaver method. Получает возможность сохранения шрифта в C++."
+description: "Метод Aspose::Font::IFont::get_FontSaver. Получает возможность сохранения шрифта в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font/ifont/get_fontsaver/

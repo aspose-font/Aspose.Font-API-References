@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName метод"
 linktitle: "SetBaseFontName"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName. Устанавливает строковое значение для поля BaseFontName и возвращает SID, связанный с только что установленным строковым значением, в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName method. Устанавливает строковое значение для поля BaseFontName и возвращает SID, связанный с только что установленным строковым значением, в C++."
 type: docs
 weight: 5300
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
@@ -13,17 +13,17 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setbasefontname/
 Устанавливает строковое значение поля BaseFontName и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetBaseFontName(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля BaseFontName |
+| value | const System::String\& | Значение для поля BaseFontName |
 
 ### ReturnValue
 
-BaseFontName SID (идентификатор строки)
+BaseFontName SID(string identifier)
 
 ## См. также
 

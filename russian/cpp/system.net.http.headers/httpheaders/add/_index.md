@@ -1,8 +1,8 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaders::Add метод. Проверяет новую пару имя‑значение и добавляет её в текущую коллекцию в C++."
+description: "System::Net::Http::Headers::HttpHeaders::Add метод. Проверяет новую пару имя-значение и добавляет её в текущую коллекцию в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/httpheaders/add/
@@ -19,8 +19,8 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | String | Значение заголовка. |
+| name | Строка | Имя заголовка. |
+| value | Строка | Значение заголовка. |
 
 ## См. также
 
@@ -31,7 +31,7 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, String value)
 ## HttpHeaders::Add(String, System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\>) method
 
 
-Проверяет новую пару имён‑значений и добавляет её в текущую коллекцию.
+Проверяет новую пару имя‑значение и добавляет её в текущую коллекцию.
 
 ```cpp
 void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr<Collections::Generic::IEnumerable<String>> values)
@@ -40,7 +40,7 @@ void System::Net::Http::Headers::HttpHeaders::Add(String name, System::SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
+| name | Строка | Имя заголовка. |
 | значения | System::SharedPtr\<Collections::Generic::IEnumerable\<String\>\> | Значения заголовка. |
 
 ## См. также

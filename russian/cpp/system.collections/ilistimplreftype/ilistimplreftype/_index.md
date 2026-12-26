@@ -1,8 +1,8 @@
 ---
-title: "конструктор System::Collections::IListImplRefType::IListImplRefType"
+title: "Конструктор System::Collections::IListImplRefType::IListImplRefType"
 linktitle: "IListImplRefType"
 second_title: "Aspose.Font для C++"
-description: "конструктор System::Collections::IListImplRefType::IListImplRefType. Создаёт новый экземпляр объекта в C++."
+description: "Конструктор System::Collections::IListImplRefType::IListImplRefType. Создаёт новый экземпляр объекта в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/ilistimplreftype/ilistimplreftype/

@@ -24,7 +24,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::ReplaceChild(SharedPtr<XmlNode> ne
 
 ### ReturnValue
 
-Элемент [XmlNode](../../xmlnode/) заменён.
+Заменённый [XmlNode](../../xmlnode/).
 
 ## См. также
 

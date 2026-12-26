@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaInfo::set_Validity метод"
+title: "Метод System::Xml::Schema::XmlSchemaInfo::set_Validity"
 linktitle: "set_Validity"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInfo::set_Validity метод. Устанавливает значение XmlSchemaValidity для этого проверенного XML‑узла в C++."
+description: "Метод System::Xml::Schema::XmlSchemaInfo::set_Validity. Устанавливает значение XmlSchemaValidity для этого проверенного XML‑узла в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml.schema/xmlschemainfo/set_validity/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaInfo::set_Validity(XmlSchemaValidity value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaValidity | Значение для установки. |
+| value | XmlSchemaValidity | Значение для установки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Класс Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable class"
+title: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable класс"
 linktitle: "TtfCMapFormatBaseTable"
 second_title: "Aspose.Font для C++"
-description: "Класс Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable. Представляет базовый класс подтаблицы CMap в C++."
+description: "Aspose::Font::TtfCMapFormats::TtfCMapFormatBaseTable класс. Представляет базовый класс подтаблицы CMap в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.ttfcmapformats/ttfcmapformatbasetable/

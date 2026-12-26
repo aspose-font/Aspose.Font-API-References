@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_firstdayofweek/
 ## DateTimeFormatInfo::get_FirstDayOfWeek method
 
 
-Получает первый день недели.
+Возвращает первый день недели.
 
 ```cpp
 DayOfWeek System::Globalization::DateTimeFormatInfo::get_FirstDayOfWeek() const

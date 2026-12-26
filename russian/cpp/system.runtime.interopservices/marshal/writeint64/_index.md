@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt64 метод"
+title: "Метод System::Runtime::InteropServices::Marshal::WriteInt64"
 linktitle: "WriteInt64"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt64 метод. Записывает long в память в C++."
+description: "Метод System::Runtime::InteropServices::Marshal::WriteInt64. Записывает long в память в C++."
 type: docs
-weight: 2000
+weight: 2200
 url: /ru/cpp/system.runtime.interopservices/marshal/writeint64/
 ---
 ## Marshal::WriteInt64 method
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt64(IntPtr ptr, in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | IntPtr | Буфер памяти. |
+| ptr | IntPtr | [Memory](../../../system/memory/) буфер. |
 | смещение | int | Смещение к буферу памяти. |
-| значение | int64_t | для записи. |
+| value | int64_t | для записи. |
 
 ## См. также
 

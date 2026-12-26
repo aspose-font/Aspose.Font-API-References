@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::operator- метод"
+title: "Метод System::DateTimeOffset::operator-"
 linktitle: "operator-"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::operator- метод. Возвращает экземпляр класса TimeSpan, представляющий интервал времени между значениями даты и времени, представленными текущим и указанным объектами в C++."
+description: "Метод System::DateTimeOffset::operator-. Возвращает экземпляр класса TimeSpan, представляющий интервал времени между значениями даты и времени, представленными текущим и указанным объектами в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system/datetimeoffset/operator-/
@@ -29,7 +29,6 @@ TimeSpan System::DateTimeOffset::operator-(const DateTimeOffset &other) const
 
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
-* Class [DateTimeOffset](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DateTimeOffset::operator-(TimeSpan) const method
@@ -44,7 +43,7 @@ DateTimeOffset System::DateTimeOffset::operator-(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | TimeSpan | Интервал времени для вычитания |
+| value | TimeSpan | Интервал времени для вычитания |
 
 ### ReturnValue
 
@@ -52,7 +51,6 @@ DateTimeOffset System::DateTimeOffset::operator-(TimeSpan value) const
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [TimeSpan](../../timespan/)
 * Class [DateTimeOffset](../)
 * Namespace [System](../../)

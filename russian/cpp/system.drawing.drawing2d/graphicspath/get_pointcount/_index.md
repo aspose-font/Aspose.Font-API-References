@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount метод"
 linktitle: "get_PointCount"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount метод. Возвращает количество точек в пути, представленного текущим объектом, в C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::get_PointCount метод. Возвращает количество точек в пути, представленном текущим объектом, в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/get_pointcount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/graphicspath/get_pointcount/
 ## GraphicsPath::get_PointCount method
 
 
-Возвращает количество точек в пути, представленном текущим объектом.
+Возвращает количество точек в пути, представляемом текущим объектом.
 
 ```cpp
 int System::Drawing::Drawing2D::GraphicsPath::get_PointCount() const

@@ -1,26 +1,26 @@
 ---
-title: "System::ExplicitCast метод"
+title: "Метод System::ExplicitCast"
 linktitle: "ExplicitCast"
 second_title: "Aspose.Font для C++"
-description: "System::ExplicitCast метод. Приводит исходный тип к типу результата с помощью явного приведения. Используется, когда исходный и результирующий типы одинаковы в C++."
+description: "Метод System::ExplicitCast. Приводит тип источника к типу результата с помощью явного приведения. Используется для приведения между массивами в C++."
 type: docs
-weight: 18600
+weight: 20100
 url: /ru/cpp/system/explicitcast/
 ---
 ## System::ExplicitCast(const Source\&) method
 
 
-Приводит исходный тип к типу результата с помощью явного приведения. Используется, когда исходный и результирующий типы одинаковы.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для приведения между массивами.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::None, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Array, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -32,78 +32,23 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 
 ## См. также
 
-* Enum [Base64FormattingOptions](../base64formattingoptions/)
+* Class [Array](../array/)
 * Namespace [System](../)
 * Library [Aspose.Font for C++](../../)
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется, когда требуется простое приведение, похожее на конструктор.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для приведения nullptr.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Static, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Null, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| value | const Source\& | [Object](../object/) для приведения. |
-
-### ReturnValue
-
-Результат приведения.
-
-## См. также
-
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::ExplicitCast(const Source\&) method
-
-
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для обёрток исключений.
-
-```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Exception, Result> System::ExplicitCast(const Source &value)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| value | const Source\& | [Object](../object/) для приведения. |
-
-### ReturnValue
-
-Результат приведения.
-
-## См. также
-
-* Typedef [Exception](../exception/)
-* Namespace [System](../)
-* Library [Aspose.Font for C++](../../)
-## System::ExplicitCast(const Source\&) method
-
-
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для приведения объекта к исключению.
-
-```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::ObjectToException, Result> System::ExplicitCast(const Source &value)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -120,17 +65,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется, когда и источник, и результат являются умными указателями (без явного [SmartPtr<...>](../smartptr/) в типе результата).
+Приводит тип источника к типу результата с помощью явного приведения. Используется для обычной распаковки.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Pointer, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Unboxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -147,17 +92,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется, когда и источник, и результат являются умными указателями (с явным [SmartPtr<...>](../smartptr/) в типе результата).
+Приводит тип источника к типу результата с помощью явного приведения. Используется для распаковки интерфейсов.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::PointerToPointer, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceUnboxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -174,17 +119,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для распаковки объекта в nullable.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для упаковки [System::String](../string/).
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::UnboxingToNullable, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::StringBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -201,17 +146,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для упаковки nullable.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для обычной упаковки.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableBoxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Boxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -228,17 +173,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для распаковки nullable-объекта.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для получения интерфейсов из типовых значений.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableUnboxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -255,7 +200,34 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для упаковки enum.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для копирования типовых значений в кучу, когда типовое значение должно быть представлено как умный указатель (в обобщениях, ограниченных типом интерфейса, но специализированных структурой, реализующей этот интерфейс).
+
+```cpp
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::HeapifyBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | const Source\& | [Object](../object/) для приведения. |
+
+### ReturnValue
+
+Результат приведения.
+
+## См. также
+
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::ExplicitCast(const Source\&) method
+
+
+Приводит тип источника к типу результата с помощью явного приведения. Используется для упаковки перечислений.
 
 ```cpp
 template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::EnumBoxing, SmartPtr<BoxedValueBase>> System::ExplicitCast(const Source &value)
@@ -264,8 +236,8 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -284,17 +256,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для копирования значимых типов в кучу, когда значимый тип должен быть представлен как умный указатель (в обобщениях, ограниченных типом интерфейса, но специализированных структурой, реализующей этот интерфейс).
+Приводит тип источника к типу результата с помощью явного приведения. Используется для распаковки nullable‑объекта.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::HeapifyBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableUnboxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -311,17 +283,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для получения интерфейсов из значимых типов.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для упаковки nullable.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::NullableBoxing, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -338,17 +310,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для обычной упаковки.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для распаковки объекта в nullable.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Boxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::UnboxingToNullable, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -365,17 +337,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для упаковки [System::String](../string/).
+Приводит тип источника к типу результата с помощью явного приведения. Используется, когда и источник, и результат являются умными указателями (с явным [SmartPtr<...>](../smartptr/) в типе результата).
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::StringBoxing, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::PointerToPointer, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -392,17 +364,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для распаковки интерфейсов.
+Приводит тип источника к типу результата с помощью явного приведения. Используется, когда и источник, и результат являются умными указателями (без явного [SmartPtr<...>](../smartptr/) в типе результата).
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::InterfaceUnboxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Pointer, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -419,17 +391,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для обычной распаковки.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для приведения объекта к исключению.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Unboxing, Result> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::ObjectToException, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -446,17 +418,45 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для приведения к nullptr.
+Приводит тип источника к типу результата с помощью явного приведения. Используется для обёрток исключений.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Null, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Exception, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| value | const Source\& | [Object](../object/) для приведения. |
+
+### ReturnValue
+
+Результат приведения.
+
+## См. также
+
+* Typedef [Exception](../exception/)
+* Namespace [System](../)
+* Library [Aspose.Font for C++](../../)
+## System::ExplicitCast(const Source\&) method
+
+
+Приводит тип источника к типу результата с помощью явного приведения. Используется, когда требуется простое приведение, похожее на конструктор.
+
+```cpp
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Static, Result> System::ExplicitCast(const Source &value)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -473,17 +473,17 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(const Source\&) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется для приведения между массивами.
+Приводит тип источника к типу результата с помощью явного приведения. Используется, когда типы источника и результата одинаковы.
 
 ```cpp
-template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::Array, typename CastResult<Result>::type> System::ExplicitCast(const Source &value)
+template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::None, Result> System::ExplicitCast(const Source &value)
 ```
 
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -500,7 +500,7 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 ## System::ExplicitCast(Source) method
 
 
-Преобразует тип источника в тип результата с помощью явного приведения. Используется при преобразовании сырого указателя в умный указатель.
+Приводит тип источника к типу результата с помощью явного приведения. Используется при преобразовании сырого указателя в умный указатель.
 
 ```cpp
 template<typename Result,typename Source> std::enable_if_t<Details::CastType<Source, Result>::RawPointer, typename CastResult<std::remove_pointer_t<Result>>::type> System::ExplicitCast(Source value)
@@ -509,8 +509,8 @@ template<typename Result,typename Source> std::enable_if_t<Details::CastType<Sou
 
 | Параметр | Описание |
 | --- | --- |
-| Источник | Тип-источник. |
-| Result | Тип-результат. |
+| Источник | Тип источника. |
+| Результат | Тип результата. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |

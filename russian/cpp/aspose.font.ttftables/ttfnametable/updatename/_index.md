@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfnametable/updatename/
 Обновляет имя в записи(ях), связанных с указанной платформой (комбинация platformId и platformSpecificId), категорией (nameId) и языком (languageId).
 
 ```cpp
-void Aspose::Font::TtfTables::TtfNameTable::UpdateName(TtfNameTable::PlatformId platformId, uint16_t platformSpecificId, TtfNameTable::NameId nameId, uint16_t languageId, System::String newName)
+void Aspose::Font::TtfTables::TtfNameTable::UpdateName(TtfNameTable::PlatformId platformId, uint16_t platformSpecificId, TtfNameTable::NameId nameId, uint16_t languageId, const System::String &newName)
 ```
 
 
@@ -23,7 +23,7 @@ void Aspose::Font::TtfTables::TtfNameTable::UpdateName(TtfNameTable::PlatformId 
 | platformSpecificId | uint16_t | Идентификатор кодировки, специфичной для платформы |
 | nameId | TtfNameTable::NameId | Идентификатор имени, логическая строковая категория, указанная перечислением [NameId](../nameid/) |
 | languageId | uint16_t | Идентификатор языка |
-| newName | System::String | Новое имя или новые строковые данные |
+| newName | const System::String\& | Новое имя или новые строковые данные |
 
 ## См. также
 

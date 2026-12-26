@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_daynames/
 ## DateTimeFormatInfo::get_DayNames method
 
 
-Получает названия дней.
+Возвращает названия дней.
 
 ```cpp
 ArrayPtr<String> System::Globalization::DateTimeFormatInfo::get_DayNames() const

@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/region/region/
 ## Region::Region() constructor
 
 
-Создаёт новый экземпляр класса [Region](../) class.
+Создаёт новый экземпляр класса [Region](../).
 
 ```cpp
 System::Drawing::Region::Region()
@@ -24,7 +24,7 @@ System::Drawing::Region::Region()
 ## Region::Region(const Rectangle\&) constructor
 
 
-Создаёт новый экземпляр класса [Region](../) class that represents a region defined by the specified rectangle.
+Создаёт новый экземпляр класса [Region](../), представляющего регион, определённый указанным прямоугольником.
 
 ```cpp
 System::Drawing::Region::Region(const Rectangle &rect)
@@ -44,7 +44,7 @@ System::Drawing::Region::Region(const Rectangle &rect)
 ## Region::Region(const RectangleF\&) constructor
 
 
-Создаёт новый экземпляр класса [Region](../) class that represents a region defined by the specified rectangle.
+Создаёт новый экземпляр класса [Region](../), представляющего регион, определённый указанным прямоугольником.
 
 ```cpp
 System::Drawing::Region::Region(const RectangleF &rect)
@@ -64,7 +64,7 @@ System::Drawing::Region::Region(const RectangleF &rect)
 ## Region::Region(const SharedPtr\<Drawing2D::GraphicsPath\>\&) constructor
 
 
-Создаёт новый экземпляр класса [Region](../) class that represents a region defined by the specified path.
+Создаёт новый экземпляр класса [Region](../), представляющего регион, определённый указанным путём.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -73,7 +73,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Контур, определяющий регион |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Путь, определяющий регион |
 
 ## См. также
 
@@ -85,7 +85,7 @@ System::Drawing::Region::Region(const SharedPtr<Drawing2D::GraphicsPath> &path)
 ## Region::Region(const SharedPtr\<Drawing2D::RegionData\>\&) constructor
 
 
-Создаёт новый экземпляр класса [Region](../) class that represents a region defined by the specified RegionData object.
+Создаёт новый экземпляр класса [Region](../), представляющего регион, определённый указанным объектом RegionData.
 
 ```cpp
 System::Drawing::Region::Region(const SharedPtr<Drawing2D::RegionData> &region_data)

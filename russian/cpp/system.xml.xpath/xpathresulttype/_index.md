@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathResultType enum"
+title: "System::Xml::XPath::XPathResultType перечисление"
 linktitle: "XPathResultType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathResultType enum. Указывает тип возвращаемого значения XPath‑выражения в C++."
+description: "System::Xml::XPath::XPathResultType перечисление. Указывает тип возвращаемого значения XPath‑выражения в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml.xpath/xpathresulttype/
@@ -26,7 +26,7 @@ enum class XPathResultType
 | NodeSet | 3 | Коллекция узлов. |
 | Navigator | n/a | Фрагмент дерева. |
 | Any | 5 | Любой из типов узлов [XPath](../). |
-| Error | 6 | Выражение не вычисляется в корректный тип [XPath](../). |
+| Error | 6 | Выражение не оценивается в правильный тип [XPath](../). |
 
 ## См. также
 

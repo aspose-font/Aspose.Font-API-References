@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlEntity::get_NotationName"
+title: "System::Xml::XmlEntity::get_NotationName метод"
 linktitle: "get_NotationName"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlEntity::get_NotationName. Возвращает имя необязательного атрибута NDATA в объявлении сущности в C++."
+description: "System::Xml::XmlEntity::get_NotationName метод. Возвращает имя необязательного атрибута NDATA в объявлении сущности в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml/xmlentity/get_notationname/

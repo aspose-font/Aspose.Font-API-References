@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt16 метод"
+title: "Метод System::Runtime::InteropServices::Marshal::WriteInt16"
 linktitle: "WriteInt16"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt16 метод. Записывает short в память в C++."
+description: "Метод System::Runtime::InteropServices::Marshal::WriteInt16. Записывает short в память в C++."
 type: docs
-weight: 1800
+weight: 2000
 url: /ru/cpp/system.runtime.interopservices/marshal/writeint16/
 ---
 ## Marshal::WriteInt16 method
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt16(IntPtr ptr, in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | IntPtr | Буфер памяти. |
+| ptr | IntPtr | [Memory](../../../system/memory/) буфер. |
 | смещение | int | Смещение к буферу памяти. |
-| значение | int16_t | для записи. |
+| value | int16_t | для записи. |
 
 ## См. также
 

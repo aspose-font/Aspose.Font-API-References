@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaType::get_Final метод"
+title: "Метод System::Xml::Schema::XmlSchemaType::get_Final"
 linktitle: "get_Final"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaType::get_Final метод. Возвращает атрибут final производного типа, указывающий, разрешены ли дальнейшие производные в C++."
+description: "Метод System::Xml::Schema::XmlSchemaType::get_Final. Возвращает атрибут final производного типа, указывающий, разрешены ли дальнейшие производные в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschematype/get_final/

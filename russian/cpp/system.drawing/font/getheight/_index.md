@@ -2,7 +2,7 @@
 title: "System::Drawing::Font::GetHeight метод"
 linktitle: "GetHeight"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Font::GetHeight метод. Возвращает межстрочный интервал шрифта, представленного текущим объектом, в текущей единице измерения указанного объекта Graphics в C++."
+description: "System::Drawing::Font::GetHeight метод. Возвращает межстрочный интервал шрифта, представленного текущим объектом, в текущих единицах измерения указанного объекта Graphics в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.drawing/font/getheight/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/font/getheight/
 ## Font::GetHeight(const SharedPtr\<Graphics\>\&) method
 
 
-Возвращает межстрочный интервал шрифта, представленного текущим объектом, в текущей единице измерения указанного объекта [Graphics](../../graphics/).
+Возвращает межстрочный интервал шрифта, представленного текущим объектом, в текущих единицах измерения указанного объекта [Graphics](../../graphics/).
 
 ```cpp
 float System::Drawing::Font::GetHeight(const SharedPtr<Graphics> &graphics)
@@ -19,19 +19,18 @@ float System::Drawing::Font::GetHeight(const SharedPtr<Graphics> &graphics)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| graphics | const SharedPtr\<Graphics\>\& | Объект [Graphics](../../graphics/), задающий единицы измерения |
+| graphics | const SharedPtr\<Graphics\>\& | Объект [Graphics](../../graphics/), который задаёт единицы измерения |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Font](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Font::GetHeight(float) method
 
 
-Возвращает высоту шрифта, представленного текущим объектом, при отрисовке на устройстве отображения с указанным вертикальным разрешением.
+Возвращает высоту шрифта, представленного текущим объектом, при отрисовке на дисплейном устройстве с указанным вертикальным разрешением.
 
 ```cpp
 float System::Drawing::Font::GetHeight(float dpi=DEFAULT_FONT_OPERATIONS_DPI)

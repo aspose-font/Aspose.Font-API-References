@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm метод"
+title: "Метод System::Security::Cryptography::HashAlgorithm::~HashAlgorithm"
 linktitle: "~HashAlgorithm"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::~HashAlgorithm метод. Деструктор в C++."
+description: "Метод System::Security::Cryptography::HashAlgorithm::~HashAlgorithm. Деструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/hashalgorithm/~hashalgorithm/

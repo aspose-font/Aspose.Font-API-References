@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream method"
+title: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream метод"
 linktitle: "GetFontStream"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream method. Возвращает поток файлов шрифта. Не забудьте закрыть поток после использования в C++."
+description: "Aspose::Font::Sources::ByteContentStreamSource::GetFontStream метод. Возвращает поток файла шрифта. Не забудьте закрыть поток после использования в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.sources/bytecontentstreamsource/getfontstream/

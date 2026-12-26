@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlImplementation::HasFeature"
+title: "System::Xml::XmlImplementation::HasFeature method"
 linktitle: "HasFeature"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlImplementation::HasFeature метод. Проверяет, реализует ли реализация модели объектного документа (DOM) конкретную функцию в C++."
+description: "System::Xml::XmlImplementation::HasFeature method. Проверяет, реализует ли реализация Document Object Model (DOM) конкретную функцию в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmlimplementation/hasfeature/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlimplementation/hasfeature/
 ## XmlImplementation::HasFeature method
 
 
-Проверяет, реализует ли реализация модели объектного [Object](../../../system/object/) (DOM) конкретную функцию.
+Проверяет, реализует ли реализация Document [Object](../../../system/object/) Model (DOM) конкретную функцию.
 
 ```cpp
 bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const String &strVersion)
@@ -19,8 +19,8 @@ bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| strFeature | const String\& | Имя пакета функции для проверки. Это имя не чувствительно к регистру. |
-| strVersion | const String\& | Это номер версии имени пакета для проверки. Если версия не указана (**nullptr**), поддержка любой версии функции приводит к тому, что метод возвращает **true**. |
+| strFeature | const String\& | Имя пакета функции для тестирования. Это имя не чувствительно к регистру. |
+| strVersion | const String\& | Это номер версии имени пакета для тестирования. Если версия не указана (**nullptr**), поддержка любой версии функции приводит к тому, что метод возвращает **true**. |
 
 ### ReturnValue
 
@@ -29,7 +29,7 @@ bool System::Xml::XmlImplementation::HasFeature(const String &strFeature, const 
 
 
 
-В следующей таблице показаны комбинации, которые вызывают возврат **true** методом **HasFeature**. |||
+В следующей таблице показаны комбинации, вызывающие возврат **true** у **HasFeature**. |||
 |-|-|
 | strFeature | strVersion |
 | XML | 1.0 |

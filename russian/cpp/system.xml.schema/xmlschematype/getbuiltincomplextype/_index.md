@@ -23,7 +23,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 ### ReturnValue
 
-[XmlSchemaComplexType](../../xmlschemacomplextype/) представляет встроенный сложный тип.
+[XmlSchemaComplexType](../../xmlschemacomplextype/) который представляет встроенный сложный тип.
 
 ## См. также
 
@@ -49,7 +49,7 @@ static SharedPtr<XmlSchemaComplexType> System::Xml::Schema::XmlSchemaType::GetBu
 
 ### ReturnValue
 
-[XmlSchemaComplexType](../../xmlschemacomplextype/) представляет встроенный сложный тип.
+[XmlSchemaComplexType](../../xmlschemacomplextype/) который представляет встроенный сложный тип.
 
 ## См. также
 

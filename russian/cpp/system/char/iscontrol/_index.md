@@ -1,8 +1,8 @@
 ---
-title: "System::Char::IsControl метод"
+title: "Метод System::Char::IsControl"
 linktitle: "IsControl"
 second_title: "Aspose.Font для C++"
-description: "System::Char::IsControl метод. Определяет, является ли указанный символ классифицированным как управляющий символ Unicode в C++."
+description: "System::Char::IsControl method. Определяет, является ли указанный символ классифицированным как управляющий символ Unicode в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/char/iscontrol/
@@ -23,7 +23,7 @@ static bool System::Char::IsControl(char_t c)
 
 ### ReturnValue
 
-Истина, если указанный символ является управляющим символом Unicode, иначе - ложь
+True, если указанный символ является управляющим символом Unicode, иначе — false
 
 ## См. также
 
@@ -33,7 +33,7 @@ static bool System::Char::IsControl(char_t c)
 ## Char::IsControl(const char_t *, int) method
 
 
-Определяет, классифицируется ли символ в указанном индексе указанного буфера символов как управляющий символ Unicode.
+Определяет, классифицируется ли символ в указанном индексе заданного буфера символов как управляющий символ Unicode.
 
 ```cpp
 static bool System::Char::IsControl(const char_t *str, int idx)
@@ -47,7 +47,7 @@ static bool System::Char::IsControl(const char_t *str, int idx)
 
 ### ReturnValue
 
-Истина, если символ по указанному индексу является управляющим символом Unicode, иначе - ложь
+True, если символ по указанному индексу является управляющим символом Unicode, иначе — false
 
 ## См. также
 

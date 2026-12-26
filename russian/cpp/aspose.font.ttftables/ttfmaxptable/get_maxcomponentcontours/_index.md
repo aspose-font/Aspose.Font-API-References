@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours метод"
+title: "Метод Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours"
 linktitle: "get_MaxComponentContours"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours метод. Получает uint16 maxComponentContours контуры в составном глифе в C++."
+description: "Метод Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours. Возвращает uint16 maxComponentContours — количество контуров в составном глифе в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentcontours/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxcomponentcontours/
 ## TtfMaxpTable::get_MaxComponentContours method
 
 
-Получает uint16 maxComponentContours — контуры в составном глифе.
+Получает uint16 maxComponentContours контуров в составном глифе.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxComponentContours() const

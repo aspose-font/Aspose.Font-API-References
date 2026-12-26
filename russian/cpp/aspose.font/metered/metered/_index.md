@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Metered::Metered конструктор"
-linktitle: "Счетный"
+title: "Конструктор Aspose::Font::Metered::Metered"
+linktitle: "Metered"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Metered::Metered конструктор. Инициализирует новый экземпляр этого класса в C++."
+description: "Конструктор Aspose::Font::Metered::Metered. Инициализирует новый экземпляр этого класса в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/metered/metered/

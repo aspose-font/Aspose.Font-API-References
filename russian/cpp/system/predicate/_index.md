@@ -2,9 +2,9 @@
 title: "System::Predicate typedef"
 linktitle: "Predicate"
 second_title: "Aspose.Font для C++"
-description: "System::Predicate typedef. Представляет указатель на предикат — вызываемую сущность, принимающую один аргумент и возвращающую логическое значение в C++."
+description: "System::Predicate typedef. Представляет указатель на предикат — вызываемую сущность, принимающую один аргумент и возвращающую значение типа bool в C++."
 type: docs
-weight: 12600
+weight: 13900
 url: /ru/cpp/system/predicate/
 ---
 ## Predicate typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/predicate/
 Представляет указатель на предикат — вызываемую сущность, принимающую один аргумент и возвращающую логическое значение.
 
 ```cpp
-using System::Predicate =  MulticastDelegate<bool(T)>
+using System::Predicate = MulticastDelegate<bool(T)>
 ```
 
 ## Примечания

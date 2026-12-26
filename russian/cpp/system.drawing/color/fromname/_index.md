@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Color::FromName"
+title: "System::Drawing::Color::FromName метод"
 linktitle: "FromName"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::FromName метод. Создаёт экземпляр класса Color, который представляет цвет с указанным именем в C++."
+description: "System::Drawing::Color::FromName метод. Создаёт экземпляр класса Color, представляющий цвет с указанным именем, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.drawing/color/fromname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/color/fromname/
 ## Color::FromName method
 
 
-Создаёт экземпляр класса [Color](../), который представляет цвет с указанным именем.
+Создает экземпляр класса [Color](../), представляющий цвет с указанным именем.
 
 ```cpp
 static Color System::Drawing::Color::FromName(const String &name)
@@ -19,15 +19,14 @@ static Color System::Drawing::Color::FromName(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя цвета |
+| name | const String\& | Имя цвета |
 
 ### ReturnValue
 
-Экземпляр класса [Color](../), который представляет цвет с именем **name**
+Экземпляр класса [Color](../), представляющий цвет с именем **name**
 
 ## См. также
 
-* Class [Color](../)
 * Class [String](../../../system/string/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

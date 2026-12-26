@@ -2,7 +2,7 @@
 title: "System::TimeZoneInfo::CreateCustomTimeZone метод"
 linktitle: "CreateCustomTimeZone"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::CreateCustomTimeZone метод. Создаёт пользовательский часовой пояс в C++."
+description: "System::TimeZoneInfo::CreateCustomTimeZone метод. Создает пользовательский часовой пояс в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/timezoneinfo/createcustomtimezone/
@@ -20,7 +20,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | const String\& | Идентификатор часового пояса. |
-| base_utc_offset | TimeSpan | Временной интервал между стандартным временем текущего часового пояса и временем UTC. |
+| base_utc_offset | TimeSpan | Временной интервал между стандартным временем текущего часового пояса и UTC. |
 | display_name | const String\& | Отображаемое имя. |
 | standard_display_name | const String\& | Название стандартного времени. |
 
@@ -49,7 +49,7 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | const String\& | Идентификатор часового пояса. |
-| base_utc_offset | TimeSpan | Временной интервал между стандартным временем текущего часового пояса и временем UTC. |
+| base_utc_offset | TimeSpan | Временной интервал между стандартным временем текущего часового пояса и UTC. |
 | display_name | const String\& | Отображаемое имя. |
 | standard_display_name | const String\& | Название стандартного времени. |
 | daylight_display_name | const String\& | Название летнего времени. |
@@ -82,12 +82,12 @@ static TimeZoneInfoPtr System::TimeZoneInfo::CreateCustomTimeZone(const String &
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | id | const String\& | Идентификатор часового пояса. |
-| base_utc_offset | TimeSpan | Временной интервал между стандартным временем текущего часового пояса и временем UTC. |
+| base_utc_offset | TimeSpan | Временной интервал между стандартным временем текущего часового пояса и UTC. |
 | display_name | const String\& | Отображаемое имя. |
 | standard_display_name | const String\& | Название стандартного времени. |
 | daylight_display_name | const String\& | Название летнего времени. |
 | adjustment_rules | const ArrayPtr\<AdjustmentRulePtr\>\& | [Array](../../array/) правил корректировки. |
-| disable_daylight_saving_time | bool | True чтобы удалить любую информацию о переходе на летнее время, присутствующую в adjustment_rules. |
+| disable_daylight_saving_time | bool | True, чтобы удалить любую информацию о летнем времени, присутствующую в adjustment_rules. |
 
 ### ReturnValue
 

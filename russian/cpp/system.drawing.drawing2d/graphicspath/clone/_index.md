@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Drawing2D::GraphicsPath::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Drawing2D::GraphicsPath::Clone метод. Создаёт копию текущего объекта в C++."
 type: docs
@@ -24,7 +24,6 @@ virtual SharedPtr<GraphicsPath> System::Drawing::Drawing2D::GraphicsPath::Clone(
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [GraphicsPath](../)
 * Class [GraphicsPath](../)
 * Namespace [System::Drawing::Drawing2D](../../)
 * Library [Aspose.Font for C++](../../../)

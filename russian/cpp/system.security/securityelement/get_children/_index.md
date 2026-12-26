@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::SecurityElement::get_Children"
+title: "System::Security::SecurityElement::get_Children метод"
 linktitle: "get_Children"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Security::SecurityElement::get_Children. Получает дочерние объекты тега в C++."
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/get_children/
 ## SecurityElement::get_Children method
 
 
-Возвращает дочерние объекты тега.
+Получает дочерние объекты тега.
 
 ```cpp
 System::Collections::Generic::List<SecurityElement> System::Security::SecurityElement::get_Children()
@@ -24,7 +24,6 @@ System::Collections::Generic::List<SecurityElement> System::Security::SecurityEl
 ## См. также
 
 * Class [List](../../../system.collections.generic/list/)
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

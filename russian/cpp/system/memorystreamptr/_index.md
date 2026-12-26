@@ -1,10 +1,10 @@
 ---
-title: "System::MemoryStreamPtr typedef"
+title: "typedef System::MemoryStreamPtr"
 linktitle: "MemoryStreamPtr"
 second_title: "Aspose.Font для C++"
-description: "System::MemoryStreamPtr typedef. Псевдоним умного указателя, который указывает на экземпляр класса System::IO::MemoryStream в C++."
+description: "typedef System::MemoryStreamPtr. Псевдоним умного указателя, который указывает на экземпляр класса System::IO::MemoryStream в C++."
 type: docs
-weight: 12500
+weight: 13800
 url: /ru/cpp/system/memorystreamptr/
 ---
 ## MemoryStreamPtr typedef

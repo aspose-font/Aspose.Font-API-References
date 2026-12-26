@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Stream::get_Position метод"
+title: "Метод System::IO::Stream::get_Position"
 linktitle: "get_Position"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Stream::get_Position метод. Возвращает текущую позицию потока в C++."
+description: "Метод System::IO::Stream::get_Position. Возвращает текущую позицию потока в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.io/stream/get_position/

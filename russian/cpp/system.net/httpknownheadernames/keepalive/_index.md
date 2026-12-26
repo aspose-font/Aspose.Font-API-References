@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::KeepAlive поле"
 linktitle: "KeepAlive"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::KeepAlive поле. Имя заголовка ''Keep-Alive'' в C++."
+description: "System::Net::HttpKnownHeaderNames::KeepAlive поле. ''Keep-Alive'' заголовок в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.net/httpknownheadernames/keepalive/

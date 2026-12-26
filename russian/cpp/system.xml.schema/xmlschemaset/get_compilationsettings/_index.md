@@ -1,5 +1,5 @@
 ---
-title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings method"
+title: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings метод"
 linktitle: "get_CompilationSettings"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::Schema::XmlSchemaSet::get_CompilationSettings метод. Возвращает XmlSchemaCompilationSettings для XmlSchemaSet в C++."
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaCompilationSettings> System::Xml::Schema::XmlSchemaSet::get_C
 
 ### ReturnValue
 
-Элемент [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) для [XmlSchemaSet](../). По умолчанию это экземпляр [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) со значением [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) установленным в **true**.
+Объект [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) для [XmlSchemaSet](../). По умолчанию это экземпляр [XmlSchemaCompilationSettings](../../xmlschemacompilationsettings/) с значением свойства [XmlSchemaCompilationSettings::set_EnableUpaCheck](../../xmlschemacompilationsettings/set_enableupacheck/) установленным в **true**.
 
 ## См. также
 

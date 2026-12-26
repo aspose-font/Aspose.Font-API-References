@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature метод"
+title: "Метод System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature"
 linktitle: "VerifySignature"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature метод. Проверяет подпись хеша данных в C++."
+description: "Метод System::Security::Cryptography::RSAPKCS1SignatureDeformatter::VerifySignature. Проверяет подпись хэша данных в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography/rsapkcs1signaturedeformatter/verifysignature/
@@ -24,7 +24,7 @@ virtual bool System::Security::Cryptography::RSAPKCS1SignatureDeformatter::Verif
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 

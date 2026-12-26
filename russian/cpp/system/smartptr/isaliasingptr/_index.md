@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::IsAliasingPtr метод"
+title: "Метод System::SmartPtr::IsAliasingPtr"
 linktitle: "IsAliasingPtr"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::IsAliasingPtr метод. Проверяет, указывает ли указатель на объект, отличный от принадлежащего (созданный конструктором алиасинга) в C++."
+description: "Метод System::SmartPtr::IsAliasingPtr. Проверяет, указывает ли указатель на объект, отличный от владения (созданный конструктором алиасинга) в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system/smartptr/isaliasingptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/isaliasingptr/
 ## SmartPtr::IsAliasingPtr method
 
 
-Проверяет, указывает ли указатель на объект, отличный от собственного (созданный aliasing‑конструктором).
+Проверяет, указывает ли указатель на объект, отличный от собственного (созданный конструктором‑алиасом).
 
 ```cpp
 bool System::SmartPtr<T>::IsAliasingPtr() const
@@ -19,7 +19,7 @@ bool System::SmartPtr<T>::IsAliasingPtr() const
 
 ### ReturnValue
 
-Истина, если у указателя различаются указываемый и принадлежащий объекты, иначе ложь.
+Истина, если у указателя различаются указанный и владеющий объекты, иначе ложь.
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById метод"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById метод. Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. GlyphId — производный объект. Например: идентификатор Type1 — имя глифа, экземпляр класса (GlyphStringId). Идентификатор TTF — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
+description: "метод Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById. Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. GlyphId — производный объект. Например: идентификатор Type1 — это имя глифа, экземпляр класса (GlyphStringId). Идентификатор TTF — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.glyphs/iglyphaccessor/getglyphbyid/
@@ -10,16 +10,16 @@ url: /ru/cpp/aspose.font.glyphs/iglyphaccessor/getglyphbyid/
 ## IGlyphAccessor::GetGlyphById method
 
 
-Возвращает глиф по идентификатору глифа. Идентификатор [Glyph](../../glyph/) — уникальный номер глифа, зависящий от типа шрифта. [GlyphId](../../glyphid/) — производный объект. Например: идентификатор [Type1](../../../aspose.font.type1/) — имя глифа, экземпляр класса ([GlyphStringId](../../glyphstringid/)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../../glyphuint32id/)).
+Возвращает глиф по идентификатору глифа. Идентификатор [Глиф](../../glyph/) — уникальный номер глифа, зависящий от типа шрифта. [GlyphId](../../glyphid/) — производный объект. Например: идентификатор [Type1](../../../aspose.font.type1/) — это имя глифа, экземпляр класса ([GlyphStringId](../../glyphstringid/)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../../glyphuint32id/)).
 
 ```cpp
-virtual System::SharedPtr<Glyph> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById(System::SharedPtr<GlyphId> id)=0
+virtual System::SharedPtr<Glyph> Aspose::Font::Glyphs::IGlyphAccessor::GetGlyphById(const System::SharedPtr<GlyphId> &id)=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | System::SharedPtr\<GlyphId\> | идентификатор глифа. |
+| id | const System::SharedPtr\<GlyphId\>\& | Идентификатор глифа. |
 
 ### ReturnValue
 

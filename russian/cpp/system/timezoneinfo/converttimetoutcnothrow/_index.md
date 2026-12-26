@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::ConvertTimeToUtcNoThrow метод"
+title: "Метод System::TimeZoneInfo::ConvertTimeToUtcNoThrow"
 linktitle: "ConvertTimeToUtcNoThrow"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::ConvertTimeToUtcNoThrow метод. Преобразует время в UTC. ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ в C++."
+description: "Метод System::TimeZoneInfo::ConvertTimeToUtcNoThrow. Преобразует время в UTC. ДЛЯ ВНУТРЕННЕГО ИСПОЛЬЗОВАНИЯ в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/timezoneinfo/converttimetoutcnothrow/

@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::TryCreate метод"
+title: "Метод System::Uri::TryCreate"
 linktitle: "TryCreate"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::TryCreate метод. Создаёт объект Uri из указанного базового и относительного URI в C++."
+description: "Метод System::Uri::TryCreate. Создаёт объект Uri из указанных базового и относительного URI в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system/uri/trycreate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/trycreate/
 ## Uri::TryCreate(const SharedPtr\<Uri\>\&, const SharedPtr\<Uri\>\&, SharedPtr\<Uri\>\&) method
 
 
-Создаёт объект [Uri](../) из указанного базового и относительного URI.
+Создаёт объект [Uri](../) из указанных базового и относительного URI.
 
 ```cpp
 static bool System::Uri::TryCreate(const SharedPtr<Uri> &baseUri, const SharedPtr<Uri> &relativeUri, SharedPtr<Uri> &result)
@@ -21,16 +21,15 @@ static bool System::Uri::TryCreate(const SharedPtr<Uri> &baseUri, const SharedPt
 | --- | --- | --- |
 | baseUri | const SharedPtr\<Uri\>\& | Базовый URI |
 | relativeUri | const SharedPtr\<Uri\>\& | Относительный URI, который добавляется к базовому URI |
-| result | SharedPtr\<Uri\>\& | Выходной аргумент, который, если построение успешно, указывает на вновь созданный объект [Uri](../) при возврате из метода. |
+| result | SharedPtr\<Uri\>\& | Выходной параметр, который при успешном создании указывает на вновь созданный объект [Uri](../) при возврате из метода |
 
 ### ReturnValue
 
-True, если построение успешно, иначе - false
+Истина, если построение удалось, иначе — false
 
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -48,16 +47,15 @@ static bool System::Uri::TryCreate(const SharedPtr<Uri> &baseUri, const String &
 | --- | --- | --- |
 | baseUri | const SharedPtr\<Uri\>\& | Базовый URI |
 | relativeUri | const String\& | Относительный URI, который добавляется к базовому URI |
-| result | SharedPtr\<Uri\>\& | Выходной аргумент, который, если построение успешно, указывает на вновь созданный объект [Uri](../) при возврате из метода. |
+| result | SharedPtr\<Uri\>\& | Выходной параметр, который при успешном создании указывает на вновь созданный объект [Uri](../) при возврате из метода |
 
 ### ReturnValue
 
-True, если построение успешно, иначе - false
+Истина, если построение удалось, иначе — false
 
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [String](../../string/)
 * Class [Uri](../)
 * Namespace [System](../../)
@@ -65,7 +63,7 @@ True, если построение успешно, иначе - false
 ## Uri::TryCreate(const String\&, UriKind, SharedPtr\<Uri\>\&) method
 
 
-Создаёт объект [Uri](../), представляющий указанный URI; аргумент указывает тип URI.
+Создаёт объект [Uri](../), представляющий указанный URI; аргумент задаёт тип URI.
 
 ```cpp
 static bool System::Uri::TryCreate(const String &uriString, UriKind uriKind, SharedPtr<Uri> &result)
@@ -74,20 +72,19 @@ static bool System::Uri::TryCreate(const String &uriString, UriKind uriKind, Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| uriString | const String\& | Строковый URI, который будет представлять создаваемый объект |
+| uriString | const String\& | Строка URI, которую должен представлять создаваемый объект |
 | uriKind | UriKind | Указывает тип URI |
-| result | SharedPtr\<Uri\>\& | Выходной аргумент, который, если построение успешно, указывает на вновь созданный объект [Uri](../) при возврате из метода. |
+| result | SharedPtr\<Uri\>\& | Выходной параметр, который при успешном создании указывает на вновь созданный объект [Uri](../) при возврате из метода |
 
 ### ReturnValue
 
-True, если построение успешно, иначе - false
+Истина, если построение удалось, иначе — false
 
 ## См. также
 
 * Class [String](../../string/)
 * Enum [UriKind](../../urikind/)
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

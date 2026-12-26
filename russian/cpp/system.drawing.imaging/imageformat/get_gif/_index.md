@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageFormat::get_Gif method"
+title: "System::Drawing::Imaging::ImageFormat::get_Gif метод"
 linktitle: "get_Gif"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageFormat::get_Gif method. Возвращает shared pointer на объект ImageFormat, представляющий формат изображения Graphics Interchange Format (GIF) в C++."
+description: "System::Drawing::Imaging::ImageFormat::get_Gif метод. Возвращает умный указатель на объект ImageFormat, представляющий формат изображений Graphics Interchange Format (GIF) в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing.imaging/imageformat/get_gif/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.imaging/imageformat/get_gif/
 ## ImageFormat::get_Gif method
 
 
-Возвращает shared pointer на объект [ImageFormat](../), представляющий формат изображения [Graphics](../../../system.drawing/graphics/) Interchange Format (GIF).
+Возвращает умный указатель на объект [ImageFormat](../) , представляющий формат изображений [Graphics](../../../system.drawing/graphics/) Interchange Format (GIF).
 
 ```cpp
 static ImageFormatPtr System::Drawing::Imaging::ImageFormat::get_Gif()

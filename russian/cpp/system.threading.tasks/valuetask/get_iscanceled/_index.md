@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::Tasks::ValueTask::get_IsCanceled."
+title: "System::Threading::Tasks::ValueTask::get_IsCanceled метод"
 linktitle: "get_IsCanceled"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::Tasks::ValueTask::get_IsCanceled. Возвращает значение, указывающее, завершилась ли задача из‑за отмены в C++."
+description: "System::Threading::Tasks::ValueTask::get_IsCanceled метод. Возвращает значение, указывающее, завершилась ли задача из‑за отмены в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.threading.tasks/valuetask/get_iscanceled/
@@ -19,7 +19,7 @@ bool System::Threading::Tasks::ValueTask::get_IsCanceled() const
 
 ### ReturnValue
 
-bool True если задача была отменена; иначе false.
+bool True, если задача была отменена; иначе — false.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlCharacterData::DeleteData метод"
+title: "System::Xml::XmlCharacterData::DeleteData method"
 linktitle: "DeleteData"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlCharacterData::DeleteData метод. Удаляет диапазон символов из узла в C++."
+description: "System::Xml::XmlCharacterData::DeleteData method. Удаляет диапазон символов из узла в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlcharacterdata/deletedata/

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Cookie::VersionAttributeName field"
+title: "System::Net::Cookie::VersionAttributeName поле"
 linktitle: "VersionAttributeName"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::VersionAttributeName field. Имя атрибута ''Version'' в C++."
+description: "System::Net::Cookie::VersionAttributeName поле. Имя атрибута ''Version'' в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system.net/cookie/versionattributename/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookie/versionattributename/
 ## VersionAttributeName field
 
 
-Имя атрибута '[Version](../../../system/version/)'
+Имя атрибута '[Version](../../../system/version/)' .
 
 ```cpp
 static const String System::Net::Cookie::VersionAttributeName

@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_Form(XmlSchemaForm value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaForm | Значение для установки. |
+| value | XmlSchemaForm | Значение для установки. |
 
 ## См. также
 

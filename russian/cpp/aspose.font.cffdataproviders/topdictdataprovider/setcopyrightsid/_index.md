@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyrightsid/
 ## TopDictDataProvider::SetCopyrightSid method
 
 
-Обновляет значение SID (идентификатор строки) для поля Copyright в данных CFF Top DICT.
+Обновляет значение SID(string identifier) для поля Copyright в данных CFF Top DICT.
 
 ```cpp
 void Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyrightSid(int32_t sid)

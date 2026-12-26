@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ViaHeaderValue::TryParse метод"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ViaHeaderValue::TryParse метод. Преобразует переданную строку в экземпляр класса ViaHeaderValue на C++."
+description: "System::Net::Http::Headers::ViaHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса ViaHeaderValue в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net.http.headers/viaheadervalue/tryparse/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/viaheadervalue/tryparse/
 ## ViaHeaderValue::TryParse method
 
 
-Преобразует переданную строку в экземпляр класса [ViaHeaderValue](../).
+Пытается преобразовать переданную строку в экземпляр класса [ViaHeaderValue](../).
 
 ```cpp
 static bool System::Net::Http::Headers::ViaHeaderValue::TryParse(String input, System::SharedPtr<ViaHeaderValue> &parsedValue)
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::ViaHeaderValue::TryParse(String input, S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | parsedValue | System::SharedPtr\<ViaHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [ViaHeaderValue](../)
 * Class [ViaHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

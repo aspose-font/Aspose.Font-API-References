@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::GetCreationTime"
+title: "System::IO::File::GetCreationTime метод"
 linktitle: "GetCreationTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::GetCreationTime. Возвращает время создания указанного объекта в локальном времени в C++."
+description: "System::IO::File::GetCreationTime метод. Возвращает время создания указанной сущности в локальном времени в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/file/getcreationtime/
@@ -19,11 +19,11 @@ static DateTime System::IO::File::GetCreationTime(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Объект, время создания которого нужно получить |
+| path | const String\& | Объект, время создания которого нужно получить |
 
 ### ReturnValue
 
-Объект [DateTime](../../../system/datetime/), представляющий время создания указанного объекта в локальном времени
+Объект [DateTime](../../../system/datetime/) представляющий время создания указанной сущности в локальном времени
 
 ## См. также
 

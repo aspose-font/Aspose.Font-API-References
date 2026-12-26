@@ -19,11 +19,11 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginReceive(Syste
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Буфер, в который будут помещены полученные данные. |
+| буфер | System::ArrayPtr\<uint8_t\> | Буфер, в который будут записаны полученные данные. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
-| socketFlags | SocketFlags | Поведение при получении. |
-| обратный вызов | AsyncCallback | Обратный вызов, который будет выполнен, когда операция завершится. |
+| socketFlags | SocketFlags | Поведение приёма. |
+| обратный вызов | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
 | состояние | System::SharedPtr\<Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции получения. |
 
 ### ReturnValue
@@ -37,7 +37,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::Socket::BeginReceive(Syste
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Enum [SocketFlags](../../socketflags/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Socket](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

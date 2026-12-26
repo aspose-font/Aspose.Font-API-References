@@ -1,16 +1,16 @@
 ---
-title: "System::With method"
+title: "Метод System::With"
 linktitle: "With"
 second_title: "Aspose.Font для C++"
-description: "System::With method. Клонирует запись‑ссылку и применяет к ней инициализирующий функтор в C++."
+description: "Метод System::With. Клонирует ссылочную запись и применяет к ней инициализирующий функтор в C++."
 type: docs
-weight: 40200
+weight: 42200
 url: /ru/cpp/system/with/
 ---
 ## System::With(const SharedPtr\<T\>\&, const A\&) method
 
 
-Клонирует запись‑ссылку и применяет к ней инициализирующий функтор.
+Клонирует ссылочную запись и применяет к ней инициализирующий функтор.
 
 ```cpp
 template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &record, const A &initializer)
@@ -25,7 +25,7 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | запись | const SharedPtr\<T\>\& | Умный указатель на объект для клонирования и инициализации. |
-| инициализатор | const A\\& | Функтор инициализации применяется к клону записи. |
+| инициализатор | const A\& | Инициализирующий функтор, применяемый к клонированной записи. |
 
 ### ReturnValue
 
@@ -39,7 +39,7 @@ template<typename T,typename A> SharedPtr<T> System::With(const SharedPtr<T> &re
 ## System::With(const T\&, const A\&) method
 
 
-Копирует структуру записи и применяет к ней функтор инициализации.
+Копирует структуру записи и применяет к ней инициализирующий функтор.
 
 ```cpp
 template<typename T,typename A> T System::With(const T &record, const A &initializer)
@@ -54,11 +54,11 @@ template<typename T,typename A> T System::With(const T &record, const A &initial
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | запись | const T\& | Запись для копирования и инициализации. |
-| инициализатор | const A\\& | Функтор инициализации применяется к копии записи. |
+| инициализатор | const A\& | Функтор инициализации применяется к копии записи. |
 
 ### ReturnValue
 
-Скопированная запись.
+Копия записи.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::TimerQueue::operator="
+title: "System::Threading::TimerQueue::operator= метод"
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::TimerQueue::operator=. Нет копирования в C++."
+description: "System::Threading::TimerQueue::operator= метод. Копирование не допускается в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading/timerqueue/operator=/
@@ -18,7 +18,6 @@ void System::Threading::TimerQueue::operator=(const TimerQueue &)=delete
 
 ## См. также
 
-* Class [TimerQueue](../)
 * Class [TimerQueue](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

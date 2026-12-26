@@ -20,13 +20,13 @@ class IStringIndexAdapter : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [AddItem](./additem/)(System::String) |  |
+| virtual [AddItem](./additem/)(const System::String\&) |  |
 | virtual [GetItem](./getitem/)(int32_t) |  |
 | virtual [GetRawBytes](./getrawbytes/)() |  |
 | virtual [idx_get](./idx_get/)(int32_t) |  |
 | virtual [idx_set](./idx_set/)(int32_t, System::String) |  |
 | virtual [RemoveItem](./removeitem/)(int32_t) |  |
-| virtual [SetItem](./setitem/)(System::String, int32_t) |  |
+| virtual [SetItem](./setitem/)(const System::String\&, int32_t) |  |
 ## См. также
 
 * Class [Object](../../system/object/)

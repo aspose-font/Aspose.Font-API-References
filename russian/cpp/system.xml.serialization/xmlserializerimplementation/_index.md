@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializerImplementation класс"
+title: "Класс System::Xml::Serialization::XmlSerializerImplementation"
 linktitle: "XmlSerializerImplementation"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializerImplementation класс. Внутренний класс для использования с XmlSerializer в C++."
+description: "Класс System::Xml::Serialization::XmlSerializerImplementation. Внутренний класс для использования с XmlSerializer в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.serialization/xmlserializerimplementation/

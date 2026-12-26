@@ -1,10 +1,10 @@
 ---
-title: "System::GetType< System::String > метод"
+title: "Метод System::GetType< System::String >"
 linktitle: "ObjectType::GetType< System::String >"
 second_title: "Aspose.Font для C++"
-description: "System::GetType< System::String > метод. Реализует перевод typeof(). Перегрузка для String в C++."
+description: "Метод System::GetType< System::String >. Реализует перевод typeof(). Перегрузка для String в C++."
 type: docs
-weight: 25800
+weight: 27800
 url: /ru/cpp/system/objecttype.gettype_system.string_/
 ---
 ## System::ObjectType::GetType< System::String > method

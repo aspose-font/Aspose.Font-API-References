@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale метод"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale method"
 linktitle: "set_MaxStale"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale метод. Устанавливает значение, определяющее, будет ли клиент принимать просроченные ответы в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale method. Устанавливает значение, определяющее, будет ли клиент принимать просроченные ответы в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_maxstale/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MaxStale(bool valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

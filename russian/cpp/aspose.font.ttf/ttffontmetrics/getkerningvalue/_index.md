@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font.ttf/ttffontmetrics/getkerningvalue/
 Возвращает значение кернинга для пары глифов.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::GetKerningValue(System::SharedPtr<Glyphs::GlyphId> prevGlyphId, System::SharedPtr<Glyphs::GlyphId> nextGlyphId) override
+double Aspose::Font::Ttf::TtfFontMetrics::GetKerningValue(const System::SharedPtr<Glyphs::GlyphId> &prevGlyphId, const System::SharedPtr<Glyphs::GlyphId> &nextGlyphId) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| prevGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | Первый глиф в паре. |
-| nextGlyphId | System::SharedPtr\<Glyphs::GlyphId\> | [Font](../../../aspose.font/font/) размер. |
+| prevGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | Первый глиф в паре. |
+| nextGlyphId | const System::SharedPtr\<Glyphs::GlyphId\>\& | [Font](../../../aspose.font/font/) размер. |
 
 ### ReturnValue
 

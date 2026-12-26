@@ -1,16 +1,16 @@
 ---
-title: "System::InitObject метод"
+title: "Метод System::InitObject"
 linktitle: "InitObject"
 second_title: "Aspose.Font для C++"
-description: "System::InitObject метод. Запускает инициализацию объекта с совместным владением в C++."
+description: "Метод System::InitObject. Запускает инициализацию объекта с разделяемым владением в C++."
 type: docs
-weight: 21900
+weight: 23600
 url: /ru/cpp/system/initobject/
 ---
 ## System::InitObject method
 
 
-Запускает инициализацию объекта с совместным владением.
+Запускает инициализацию объекта с разделяемым владением.
 
 ```cpp
 template<typename T> Details::ObjectBuilder<T, SharedPtr<T>> System::InitObject(const SharedPtr<T> &object)
@@ -27,7 +27,7 @@ template<typename T> Details::ObjectBuilder<T, SharedPtr<T>> System::InitObject(
 
 ### ReturnValue
 
-ObjectBuilder, настроенный для создания shared pointer
+ObjectBuilder, настроенный для построения shared pointer
 ## Примечания
 
 

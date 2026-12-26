@@ -2,7 +2,7 @@
 title: "System::Uri::CheckSchemeName метод"
 linktitle: "CheckSchemeName"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::CheckSchemeName метод. Определяет, является ли указанная схема допустимой в C++."
+description: "System::Uri::CheckSchemeName метод. Определяет, является ли указанная схема действительной в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system/uri/checkschemename/
@@ -19,11 +19,11 @@ static bool System::Uri::CheckSchemeName(const String &schemeName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| schemeName | const String\& | Имя схемы для тестирования |
+| schemeName | const String\& | Имя схемы для проверки |
 
 ### ReturnValue
 
-True, если указанная строка является допустимой схемой, иначе — false.
+True, если указанная строка является действительной схемой, иначе — false
 
 ## См. также
 

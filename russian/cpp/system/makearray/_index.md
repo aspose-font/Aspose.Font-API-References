@@ -1,10 +1,10 @@
 ---
-title: "System::MakeArray method"
+title: "System::MakeArray метод"
 linktitle: "MakeArray"
 second_title: "Aspose.Font для C++"
-description: "System::MakeArray method. Фабричная функция, создающая новый объект Array, передающая указанные аргументы его конструктору в C++."
+description: "System::MakeArray метод. Фабричная функция, создающая новый объект Array, передающая указанные аргументы его конструктору в C++."
 type: docs
-weight: 24100
+weight: 25900
 url: /ru/cpp/system/makearray/
 ---
 ## System::MakeArray(Args\&&...) method
@@ -47,11 +47,11 @@ template<class T,class Integral,class...> std::enable_if<std::is_integral<Integr
 | Параметр | Описание |
 | --- | --- |
 | T | Тип элементов объекта [Array](../array/), который создаёт функция |
-| Integral | Тип размера массива. |
+| Целый | Тип размера массива. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| size | Integral | Размер создаваемого массива. |
+| size | Целый | Размер создаваемого массива. |
 | args | Args\&&... | Аргументы, передаваемые конструктору создаваемого объекта [Array](../array/) |
 
 ### ReturnValue

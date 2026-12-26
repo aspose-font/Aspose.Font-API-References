@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BinaryWriter::Flush метод"
+title: "System::IO::BinaryWriter::Flush method"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryWriter::Flush метод. Очищает выходной поток в C++."
+description: "System::IO::BinaryWriter::Flush method. Очищает выходной поток в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/binarywriter/flush/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binarywriter/flush/
 ## BinaryWriter::Flush method
 
 
-Очищает выходной поток.
+Сбрасывает буфер потока вывода.
 
 ```cpp
 void System::IO::BinaryWriter::Flush()

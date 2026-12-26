@@ -4,7 +4,7 @@ linktitle: "get_Exception"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::Tasks::Task::get_Exception метод. Получает идентификатор задачи в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system.threading.tasks/task/get_exception/
 ---
 ## Task::get_Exception method

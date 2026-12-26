@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::ParseExact метод"
+title: "Метод System::DateTimeOffset::ParseExact"
 linktitle: "ParseExact"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::ParseExact метод. Преобразует указанную строку в объект DateTimeOffset, используя указанные форматы, поставщик формата и стиль форматирования в C++."
+description: "Метод System::DateTimeOffset::ParseExact. Преобразует указанную строку в объект DateTimeOffset, используя заданные форматы, поставщик формата и стиль форматирования в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system/datetimeoffset/parseexact/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetimeoffset/parseexact/
 ## DateTimeOffset::ParseExact(const String\&, const ArrayPtr\<String\>\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Преобразует указанную строку в объект [DateTimeOffset](../), используя указанные форматы, поставщик формата и стиль форматирования.
+Преобразует указанную строку в объект [DateTimeOffset](../), используя заданные форматы, поставщик формата и стиль форматирования.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const ArrayPtr<String> &formats, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles)
@@ -21,7 +21,7 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) для преобразования. |
 | formats | const ArrayPtr\<String\>\& | [Array](../../array/) строк форматов. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
 | стили | Globalization::DateTimeStyles | Стили форматирования даты и времени. |
 
 ### ReturnValue
@@ -30,7 +30,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Typedef [SharedPtr](../../sharedptr/)
@@ -42,7 +41,7 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 ## DateTimeOffset::ParseExact(const String\&, const String\&, const SharedPtr\<IFormatProvider\>\&, Globalization::DateTimeStyles) method
 
 
-Преобразует указанную строку в объект [DateTimeOffset](../), используя указанный формат, поставщик формата и стиль форматирования.
+Преобразует указанную строку в объект [DateTimeOffset](../), используя заданный формат, поставщик формата и стиль форматирования.
 
 ```cpp
 static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, const String &format, const SharedPtr<IFormatProvider> &provider, Globalization::DateTimeStyles styles=Globalization::DateTimeStyles::None)
@@ -53,7 +52,7 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 | --- | --- | --- |
 | input | const String\& | [String](../../string/) для преобразования. |
 | формат | const String\& | Строка формата. |
-| поставщик | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Поставщик формата. |
 | стили | Globalization::DateTimeStyles | Стили форматирования даты и времени. |
 
 ### ReturnValue
@@ -62,7 +61,6 @@ static DateTimeOffset System::DateTimeOffset::ParseExact(const String &input, co
 
 ## См. также
 
-* Class [DateTimeOffset](../)
 * Class [String](../../string/)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [IFormatProvider](../../iformatprovider/)

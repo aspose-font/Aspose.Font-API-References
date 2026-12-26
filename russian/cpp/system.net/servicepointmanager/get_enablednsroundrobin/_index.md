@@ -2,7 +2,7 @@
 title: "System::Net::ServicePointManager::get_EnableDnsRoundRobin метод"
 linktitle: "get_EnableDnsRoundRobin"
 second_title: "Aspose.Font для C++"
-description: "System::Net::ServicePointManager::get_EnableDnsRoundRobin метод. Возвращает значение, указывающее, вращается ли DNS‑разрешение среди применимых IP‑адресов в C++."
+description: "System::Net::ServicePointManager::get_EnableDnsRoundRobin метод. Возвращает значение, указывающее, вращается ли DNS‑разрешение среди соответствующих IP‑адресов в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/servicepointmanager/get_enablednsroundrobin/
@@ -19,7 +19,7 @@ static bool System::Net::ServicePointManager::get_EnableDnsRoundRobin()
 
 ### ReturnValue
 
-Значение, указывающее, вращается ли DNS‑разрешение среди применимых IP‑адресов.
+Значение, указывающее, вращается ли DNS‑разрешение среди соответствующих IP‑адресов.
 
 ## См. также
 

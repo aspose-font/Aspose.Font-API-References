@@ -1,8 +1,8 @@
 ---
 title: "System::Diagnostics::Stopwatch::Restart метод"
-linktitle: "Перезапуск"
+linktitle: "Restart"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::Stopwatch::Restart метод. Устанавливает измеряемый интервал в ноль, затем начинает измерение времени в C++."
+description: "Метод System::Diagnostics::Stopwatch::Restart. Устанавливает измеренный интервал в ноль, затем начинает измерение времени в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.diagnostics/stopwatch/restart/

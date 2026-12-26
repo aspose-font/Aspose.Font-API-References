@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::operator<< method"
+title: "Метод System::Security::Cryptography::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::operator<< method. Вставляет данные в поток, используя кодировку UTF-8 в C++."
+description: "Метод System::Security::Cryptography::operator<<. Вставляет данные в поток, используя кодировку UTF-8 в C++."
 type: docs
 weight: 6600
 url: /ru/cpp/system.security.cryptography/operator__/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::get_NewLineOnAttributes"
+title: "System::Xml::XmlWriterSettings::get_NewLineOnAttributes метод"
 linktitle: "get_NewLineOnAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriterSettings::get_NewLineOnAttributes. Возвращает значение, указывающее, следует ли записывать атрибуты на новой строке в C++."
+description: "System::Xml::XmlWriterSettings::get_NewLineOnAttributes метод. Возвращает значение, указывающее, следует ли записывать атрибуты на новой строке в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.xml/xmlwritersettings/get_newlineonattributes/

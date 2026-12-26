@@ -1,10 +1,10 @@
 ---
-title: "Метод System::TypeInfo::Hash"
+title: "System::TypeInfo::Hash метод"
 linktitle: "Хеш"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TypeInfo::Hash. Возвращает значение хеша, связанное с типом, представленным текущим объектом в C++."
+description: "System::TypeInfo::Hash метод. Возвращает значение хеша, связанное с типом, представляемым текущим объектом, в C++."
 type: docs
-weight: 4200
+weight: 4500
 url: /ru/cpp/system/typeinfo/hash/
 ---
 ## TypeInfo::Hash method

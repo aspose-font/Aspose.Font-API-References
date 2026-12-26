@@ -4,13 +4,13 @@ linktitle: "get_Namespace"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::get_Namespace метод. Возвращает пространство имён типа в C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /ru/cpp/system/typeinfo/get_namespace/
 ---
 ## TypeInfo::get_Namespace method
 
 
-Получает пространство имён Type.
+Возвращает пространство имён типа.
 
 ```cpp
 String System::TypeInfo::get_Namespace() const

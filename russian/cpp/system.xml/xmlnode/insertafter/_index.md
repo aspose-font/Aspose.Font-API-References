@@ -20,7 +20,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNode::InsertAfter(SharedPtr<XmlNode> 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | newChild | SharedPtr\<XmlNode\> | Узел для вставки. |
-| refChild | SharedPtr\<XmlNode\> | Узел‑ссылка. **newChild** размещается после **refChild**. |
+| refChild | SharedPtr\<XmlNode\> | Узел‑ссылка. **newChild** помещается после **refChild**. |
 
 ### ReturnValue
 

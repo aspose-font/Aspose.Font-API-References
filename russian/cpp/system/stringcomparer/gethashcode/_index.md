@@ -1,8 +1,8 @@
 ---
-title: "Метод System::StringComparer::GetHashCode"
+title: "System::StringComparer::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::StringComparer::GetHashCode. Получает хеш‑код строки в C++."
+description: "System::StringComparer::GetHashCode метод. Получает хеш‑код строки в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system/stringcomparer/gethashcode/

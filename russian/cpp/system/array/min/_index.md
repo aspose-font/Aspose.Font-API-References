@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Min method"
+title: "System::Array::Min метод"
 linktitle: "Мин"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Min method. Находит наименьший элемент в массиве, используя operator<() для сравнения элементов в C++."
+description: "System::Array::Min метод. Находит наименьший элемент в массиве, используя operator<() для сравнения элементов в C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system/array/min/

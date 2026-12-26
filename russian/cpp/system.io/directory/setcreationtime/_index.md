@@ -19,8 +19,8 @@ static void System::IO::Directory::SetCreationTime(const String &path, DateTime 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Объект, время создания которого нужно установить |
-| date | DateTime | Объект [DateTime](../../../system/datetime/) представляющий время, которое нужно установить как локальное |
+| path | const String\& | Объект, время создания которого нужно установить |
+| date | DateTime | Объект [DateTime](../../../system/datetime/) представляющий время, которое следует установить как локальное |
 
 ## См. также
 

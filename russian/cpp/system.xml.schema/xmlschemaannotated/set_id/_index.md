@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaAnnotated::set_Id метод"
 linktitle: "set_Id"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAnnotated::set_Id метод. Устанавливает строковый идентификатор в C++."
+description: "System::Xml::Schema::XmlSchemaAnnotated::set_Id метод. Устанавливает строковый идентификатор id в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.schema/xmlschemaannotated/set_id/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAnnotated::set_Id(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

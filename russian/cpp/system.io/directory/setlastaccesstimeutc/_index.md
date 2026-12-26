@@ -2,7 +2,7 @@
 title: "System::IO::Directory::SetLastAccessTimeUtc метод"
 linktitle: "SetLastAccessTimeUtc"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::SetLastAccessTimeUtc метод. Устанавливает время последнего доступа указанной сущности в формате UTC в C++."
+description: "System::IO::Directory::SetLastAccessTimeUtc метод. Устанавливает время последнего доступа к указанному объекту в виде UTC‑времени в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.io/directory/setlastaccesstimeutc/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directory/setlastaccesstimeutc/
 ## Directory::SetLastAccessTimeUtc method
 
 
-Устанавливает время последнего доступа к указанному объекту как время UTC.
+Устанавливает время последнего доступа к указанной сущности как UTC-время.
 
 ```cpp
 static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, DateTime date)
@@ -19,8 +19,8 @@ static void System::IO::Directory::SetLastAccessTimeUtc(const String &path, Date
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Сущность, время последнего доступа которой необходимо установить |
-| date | DateTime | Объект [DateTime](../../../system/datetime/) , представляющий время, которое нужно установить как UTC‑время |
+| path | const String\& | Объект, для которого необходимо установить время последнего доступа |
+| date | DateTime | Объект [DateTime](../../../system/datetime/) , представляющий время, которое нужно установить как UTC |
 
 ## См. также
 

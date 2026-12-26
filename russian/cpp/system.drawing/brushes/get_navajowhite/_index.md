@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_NavajoWhite метод"
+title: "Метод System::Drawing::Brushes::get_NavajoWhite"
 linktitle: "get_NavajoWhite"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_NavajoWhite метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFDEAD в C++."
+description: "Метод System::Drawing::Brushes::get_NavajoWhite. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFDEAD в C++."
 type: docs
 weight: 9500
 url: /ru/cpp/system.drawing/brushes/get_navajowhite/

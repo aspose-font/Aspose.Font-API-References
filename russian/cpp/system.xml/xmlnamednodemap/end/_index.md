@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnamednodemap/end/
 ## XmlNamedNodeMap::end method
 
 
-Получает итератор для несуществующего элемента за последним элементом коллекции.
+Получает итератор для несуществующего элемента, находящегося за последним элементом коллекции.
 
 ```cpp
 iterator System::Xml::XmlNamedNodeMap::end() const noexcept

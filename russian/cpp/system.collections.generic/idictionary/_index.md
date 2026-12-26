@@ -2,9 +2,9 @@
 title: "System::Collections::Generic::IDictionary класс"
 linktitle: "IDictionary"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IDictionary класс. Интерфейс для контейнеров, похожих на словари. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Collections::Generic::IDictionary. Интерфейс для контейнеров, похожих на словарь. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /ru/cpp/system.collections.generic/idictionary/
 ---
 ## IDictionary class
@@ -28,7 +28,7 @@ template<typename TKey,typename TValue>class IDictionary : public System::Collec
 | virtual [Add](./add/)(const TKey\&, const TValue\&) | Добавляет пару ключ‑значение в контейнер. |
 | virtual [ContainsKey](./containskey/)(const TKey\&) const | Проверяет, содержит ли контейнер ключ. |
 | [CopyTo](./copyto/)(ArrayPtr\<KeyValuePair\<TKey, TValue\>\>, int) override | Копирует содержимое словаря в существующие элементы массива. |
-| virtual [get_Count](./get_count/)() const | Разблокирует функцию‑член get_Count. |
+| virtual [get_Count](./get_count/)() const | Снимает скрытие функции‑члена get_Count. |
 | [get_IsFixedSize](./get_isfixedsize/)() const | Проверяет, фиксирован ли размер коллекции. |
 | [get_IsSynchronized](./get_issynchronized/)() const | Проверяет, является ли контейнер потокобезопасным. |
 | virtual [get_Keys](./get_keys/)() const | Получает доступ к коллекции ключей. |
@@ -42,7 +42,7 @@ template<typename TKey,typename TValue>class IDictionary : public System::Collec
 | virtual [TryGetValue](./trygetvalue/)(const TKey\&, TValue\&) const | Ищет значение и извлекает его, если найдено. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [BaseType](./basetype/) | Информация RTTI. |
 | [KeyValuePairType](./keyvaluepairtype/) | Тип пары ключ‑значение. |

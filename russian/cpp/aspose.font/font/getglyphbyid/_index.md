@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Font::GetGlyphById метод"
+title: "Метод Aspose::Font::Font::GetGlyphById"
 linktitle: "GetGlyphById"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Font::GetGlyphById метод. Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. GlyphId — производный объект. Например: Type1''s id — имя глифа, экземпляр класса (GlyphStringId). TTF''s id — целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
+description: "Метод Aspose::Font::Font::GetGlyphById. Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. GlyphId — производный объект. Например: Type1''s id — это имя глифа, экземпляр класса (GlyphStringId). TTF''s id — это целочисленный индекс, экземпляр класса (GlyphUInt32Id) в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/aspose.font/font/getglyphbyid/
@@ -10,16 +10,16 @@ url: /ru/cpp/aspose.font/font/getglyphbyid/
 ## Font::GetGlyphById method
 
 
-Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. GlyphId — производный объект. Например: [Type1](../../../aspose.font.type1/) имеет идентификатор‑имя глифа, экземпляр класса ([GlyphStringId](../)). Идентификатор TTF — целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
+Возвращает глиф по идентификатору глифа. Идентификатор глифа — уникальный номер глифа, зависящий от типа шрифта. GlyphId — производный объект. Например: [Type1](../../../aspose.font.type1/)'s id — это имя глифа, экземпляр класса ([GlyphStringId](../)). TTF's id — это целочисленный индекс, экземпляр класса ([GlyphUInt32Id](../)).
 
 ```cpp
-System::SharedPtr<Glyphs::Glyph> Aspose::Font::Font::GetGlyphById(System::SharedPtr<Glyphs::GlyphId> id) override=0
+System::SharedPtr<Glyphs::Glyph> Aspose::Font::Font::GetGlyphById(const System::SharedPtr<Glyphs::GlyphId> &id) override=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| id | System::SharedPtr\<Glyphs::GlyphId\> | Идентификатор глифа. |
+| id | const System::SharedPtr\<Glyphs::GlyphId\>\& | Идентификатор глифа. |
 
 ### ReturnValue
 

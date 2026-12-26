@@ -2,7 +2,7 @@
 title: "System::Xml::XmlEntity::CloneNode метод"
 linktitle: "CloneNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlEntity::CloneNode метод. Создаёт дубликат этого узла. Узлы сущностей нельзя клонировать. Вызов этого метода для объекта XmlEntity генерирует исключение в C++."
+description: "System::Xml::XmlEntity::CloneNode метод. Создаёт дубликат этого узла. Узлы Entity нельзя клонировать. Вызов этого метода для объекта XmlEntity бросает исключение в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml/xmlentity/clonenode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlentity/clonenode/
 ## XmlEntity::CloneNode method
 
 
-Создаёт дубликат этого узла. Узлы сущностей нельзя клонировать. Вызов этого метода для объекта [XmlEntity](../) генерирует исключение.
+Создаёт дубликат этого узла. Узлы Entity нельзя клонировать. Вызов этого метода для объекта [XmlEntity](../) бросает исключение.
 
 ```cpp
 SharedPtr<XmlNode> System::Xml::XmlEntity::CloneNode(bool deep) override

@@ -19,7 +19,6 @@ System::SharedPtr<TtfHmtxTable> Aspose::Font::TtfTables::TtfTableRepository::get
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TtfHmtxTable](../../ttfhmtxtable/)
 * Class [TtfTableRepository](../)
 * Namespace [Aspose::Font::TtfTables](../../)
 * Library [Aspose.Font for C++](../../../)

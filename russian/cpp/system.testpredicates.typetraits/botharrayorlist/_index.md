@@ -1,8 +1,8 @@
 ---
-title: "System::TestPredicates::TypeTraits::BothArrayOrList typedef"
+title: "typedef System::TestPredicates::TypeTraits::BothArrayOrList"
 linktitle: "BothArrayOrList"
 second_title: "Aspose.Font для C++"
-description: "System::TestPredicates::TypeTraits::BothArrayOrList typedef. Проверяет, являются ли оба аргумента типа массивами или списками. Если да, член value устанавливается в true, иначе — в false в C++."
+description: "typedef System::TestPredicates::TypeTraits::BothArrayOrList. Проверяет, являются ли оба аргумента типа массивами или списками. Если да, член value устанавливается в true, иначе — в false в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.testpredicates.typetraits/botharrayorlist/
@@ -10,10 +10,10 @@ url: /ru/cpp/system.testpredicates.typetraits/botharrayorlist/
 ## BothArrayOrList typedef
 
 
-Проверяет, являются ли оба типовых аргумента массивами или списками. Если да, член value устанавливается в true, иначе — false.
+Проверяет, являются ли оба типовых аргумента массивами или списками. Если да, член value устанавливается в true, иначе — в false.
 
 ```cpp
-using System::TestPredicates::TypeTraits::BothArrayOrList =  std::integral_constant<bool, (IsArray<T1>::value || IsList<T1>::value) && (IsArray<T2>::value || IsList<T2>::value)>
+using System::TestPredicates::TypeTraits::BothArrayOrList = std::integral_constant<bool, (IsArray<T1>::value || IsList<T1>::value) && (IsArray<T2>::value || IsList<T2>::value)>
 ```
 
 

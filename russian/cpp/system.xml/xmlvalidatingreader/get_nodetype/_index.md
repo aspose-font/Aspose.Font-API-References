@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_NodeType метод"
+title: "System::Xml::XmlValidatingReader::get_NodeType method"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_NodeType метод. Возвращает тип текущего узла в C++."
+description: "System::Xml::XmlValidatingReader::get_NodeType method. Возвращает тип текущего узла в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_nodetype/

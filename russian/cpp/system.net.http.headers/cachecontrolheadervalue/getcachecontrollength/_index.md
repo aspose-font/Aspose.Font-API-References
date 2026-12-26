@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength метод"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength method"
 linktitle: "GetCacheControlLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса CacheControlHeaderValue в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength method. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса CacheControlHeaderValue на C++."
 type: docs
 weight: 3400
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/getcachecontrollength/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/getcachecontrolleng
 ## CacheControlHeaderValue::GetCacheControlLength method
 
 
-Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса [CacheControlHeaderValue](../) .
+Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса [CacheControlHeaderValue](../).
 
 ```cpp
 static int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetCacheControlLength(String input, int32_t startIndex, System::SharedPtr<CacheControlHeaderValue> storeValue, System::SharedPtr<CacheControlHeaderValue> &parsedValue)
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetCacheCont
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | storeValue | System::SharedPtr\<CacheControlHeaderValue\> | Значение, которое должно быть добавлено к разобранному объекту. |
 | parsedValue | System::SharedPtr\<CacheControlHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
@@ -32,7 +32,6 @@ static int32_t System::Net::Http::Headers::CacheControlHeaderValue::GetCacheCont
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CacheControlHeaderValue](../)
 * Class [CacheControlHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

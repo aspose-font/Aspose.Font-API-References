@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::XmlWriter::WriteNode"
+title: "System::Xml::XmlWriter::WriteNode метод"
 linktitle: "WriteNode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriter::WriteNode. При переопределении в производном классе копирует всё из читателя в писатель и перемещает читатель к началу следующего соседнего узла в C++."
+description: "System::Xml::XmlWriter::WriteNode метод. При переопределении в производном классе копирует всё из читателя в писатель и перемещает читателя к началу следующего узла‑соседа в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml/xmlwriter/writenode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writenode/
 ## XmlWriter::WriteNode(SharedPtr\<XmlReader\>, bool) method
 
 
-При переопределении в производном классе, копирует всё из читателя в писатель и перемещает читателя к началу следующего соседа.
+При переопределении в производном классе копирует всё из читателя в записывающий объект и перемещает читателя к началу следующего соседнего узла.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool defattr)
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| reader | SharedPtr\<XmlReader\> | Экземпляр [XmlReader](../../xmlreader/) для чтения. |
-| defattr | bool | **true** — копировать атрибуты по умолчанию из [XmlReader](../../xmlreader/); иначе **false**. |
+| reader | SharedPtr\<XmlReader\> | [XmlReader](../../xmlreader/) для чтения. |
+| defattr | bool | **true**, чтобы скопировать атрибуты по умолчанию из [XmlReader](../../xmlreader/); иначе **false**. |
 
 ## См. также
 
@@ -32,7 +32,7 @@ virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XmlReader> reader, bool
 ## XmlWriter::WriteNode(SharedPtr\<XPath::XPathNavigator\>, bool) method
 
 
-Копирует всё из объекта XPathNavigator в писатель. Позиция XPathNavigator остаётся неизменной.
+Копирует всё из объекта XPathNavigator в записывающий объект. Позиция XPathNavigator остаётся неизменной.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XPath::XPathNavigator> navigator, bool defattr)
@@ -42,7 +42,7 @@ virtual void System::Xml::XmlWriter::WriteNode(SharedPtr<XPath::XPathNavigator> 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | navigator | SharedPtr\<XPath::XPathNavigator\> | XPathNavigator для копирования. |
-| defattr | bool | **true** чтобы скопировать атрибуты по умолчанию; иначе, **false**. |
+| defattr | bool | **true** для копирования атрибутов по умолчанию; иначе **false**. |
 
 ## См. также
 

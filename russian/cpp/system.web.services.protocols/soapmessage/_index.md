@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage класс"
 linktitle: "SoapMessage"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage класс. Представляет сообщение SOAP. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Web::Services::Protocols::SoapMessage. Представляет сообщение SOAP. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.web.services.protocols/soapmessage/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapmessage/
 ## SoapMessage class
 
 
-Представляет сообщение SOAP. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет сообщение SOAP. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class SoapMessage : public System::Object
@@ -31,21 +31,21 @@ class SoapMessage : public System::Object
 | [get_IsSoap12](./get_issoap12/)() | Возвращает значение, указывающее, используется ли версия SOAP 1.2. |
 | [get_OutParameters](./get_outparameters/)() | Получает выходные параметры, передаваемые в метод XML [Web](../../system.web/) сервиса. |
 | virtual [get_SoapVersion](./get_soapversion/)() | Возвращает используемую версию SOAP. |
-| [get_Stage](./get_stage/)() | Получает стадию обработки SOAP‑сообщения. |
-| [get_Stream](./get_stream/)() | Получает поток, содержащий данные SOAP‑сообщения. |
-| virtual [get_Url](./get_url/)() | Возвращает URL XML‑[Web](../../system.web/) сервиса. |
+| [get_Stage](./get_stage/)() | Получает стадию обработки сообщения SOAP. |
+| [get_Stream](./get_stream/)() | Получает поток, содержащий данные сообщения SOAP. |
+| virtual [get_Url](./get_url/)() | Возвращает URL XML [Web](../../system.web/) сервиса. |
 | [GetInParameterValue](./getinparametervalue/)(int32_t) | Получает значение входного параметра по указанному индексу. |
 | [GetOutParameterValue](./getoutparametervalue/)(int32_t) | Получает значение выходного параметра по указанному индексу. |
-| [GetReturnValue](./getreturnvalue/)() | Получает возвращаемое значение метода XML‑[Web](../../system.web/) сервиса. |
+| [GetReturnValue](./getreturnvalue/)() | Получает возвращаемое значение метода XML [Web](../../system.web/) сервиса. |
 | [set_ContentEncoding](./set_contentencoding/)(String) | Устанавливает значение заголовка 'Content-Encoding'. |
 | [set_ContentType](./set_contenttype/)(String) | Устанавливает значение заголовка 'Content-Type'. |
-| [set_InParameters](./set_inparameters/)(System::ArrayPtr\<System::SharedPtr\<Object\>\>) | Устанавливает параметры, передаваемые в метод XML‑[Web](../../system.web/) сервиса. |
-| [set_InternalStream](./set_internalstream/)(System::SharedPtr\<System::IO::Stream\>) | Устанавливает поток, содержащий данные SOAP‑сообщения. |
-| [set_OutParameters](./set_outparameters/)(System::ArrayPtr\<System::SharedPtr\<Object\>\>) | Устанавливает выходные параметры, передаваемые в метод XML‑[Web](../../system.web/) сервиса. |
-| [SetException](./setexception/)(SoapException) | Устанавливает исключение, генерируемое методом XML‑[Web](../../system.web/) сервиса. |
+| [set_InParameters](./set_inparameters/)(System::ArrayPtr\<System::SharedPtr\<Object\>\>) | Устанавливает параметры, передаваемые в метод XML [Web](../../system.web/) сервиса. |
+| [set_InternalStream](./set_internalstream/)(System::SharedPtr\<System::IO::Stream\>) | Устанавливает поток, содержащий данные сообщения SOAP. |
+| [set_OutParameters](./set_outparameters/)(System::ArrayPtr\<System::SharedPtr\<Object\>\>) | Устанавливает выходные параметры, передаваемые в метод XML [Web](../../system.web/) сервиса. |
+| [SetException](./setexception/)(SoapException) | Устанавливает исключение, которое выбрасывается методом XML‑службы [Web](../../system.web/). |
 | [SetHeaders](./setheaders/)(System::SharedPtr\<SoapHeaderCollection\>) | Устанавливает коллекцию заголовков SOAP. |
-| [SetStage](./setstage/)(SoapMessageStage) | Устанавливает стадию обработки SOAP‑сообщения. |
-| [SetStream](./setstream/)(System::SharedPtr\<System::IO::Stream\>) | Устанавливает поток, содержащий данные SOAP‑сообщения. |
+| [SetStage](./setstage/)(SoapMessageStage) | Устанавливает этап обработки сообщения SOAP. |
+| [SetStream](./setstream/)(System::SharedPtr\<System::IO::Stream\>) | Устанавливает поток, содержащий данные сообщения SOAP. |
 | [SoapMessage](./soapmessage/)() | Создаёт новый экземпляр. |
 | [UpdateHeaderValues](./updateheadervalues/)(System::SharedPtr\<Object\>, System::ArrayPtr\<System::SharedPtr\<SoapHeaderMapping\>\>) | Обновляет внутреннюю коллекцию заголовков SOAP. |
 ## См. также

@@ -19,7 +19,7 @@ virtual void System::Xml::XmlDocument::set_XmlResolver(SharedPtr<System::Xml::Xm
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<System::Xml::XmlResolver\> | Значение для установки. |
+| value | SharedPtr\<System::Xml::XmlResolver\> | Значение для установки. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::SmartPtr::GetObjectNotNull метод"
 linktitle: "GetObjectNotNull"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::GetObjectNotNull метод. Получает текущий ссылочный объект (если он есть) или генерирует исключение в C++."
+description: "System::SmartPtr::GetObjectNotNull метод. Получает текущий объект, на который есть ссылка (если есть), или генерирует исключение в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system/smartptr/getobjectnotnull/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/getobjectnotnull/
 ## SmartPtr::GetObjectNotNull method
 
 
-Получает текущий объект, на который есть ссылка (если есть), или бросает исключение.
+Возвращает текущий объект ссылки (если есть) или бросает исключение.
 
 ```cpp
 T * System::SmartPtr<T>::GetObjectNotNull() const

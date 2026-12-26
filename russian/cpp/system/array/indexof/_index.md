@@ -19,11 +19,11 @@ virtual int System::Array<T>::IndexOf(const T &item) const override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Индекс элемента, который необходимо определить |
+| item | const T\& | Индекс элемента, который нужно определить |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## См. также
 
@@ -43,16 +43,16 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 | Параметр | Описание |
 | --- | --- |
 | ArrayType | Тип элементов в целевом массиве |
-| ValueType | тип элемента для поиска в массиве |
+| ValueType | Тип элемента, который нужно искать в массиве |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента в |
-| значение | const ValueType\& | Индекс элемента, который необходимо определить |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента |
+| value | const ValueType\& | Индекс элемента, который нужно определить |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the first occurrence specified item if the item is found, otherwise -1
 
 ## См. также
 
@@ -74,17 +74,17 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 | Параметр | Описание |
 | --- | --- |
 | ArrayType | Тип элементов в целевом массиве |
-| ValueType | тип элемента для поиска в массиве |
+| ValueType | Тип элемента, который нужно искать в массиве |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента в |
-| значение | const ValueType\& | Индекс элемента, который необходимо определить |
-| startIndex | int | Индекс, с которого начинается поиск |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента |
+| value | const ValueType\& | Индекс элемента, который нужно определить |
+| startIndex | int | [Index](../../index/) с которого начинается поиск |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## См. также
 
@@ -96,7 +96,7 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 ## Array::IndexOf(const ArrayPtr\<ArrayType\>\&, const ValueType\&, int, int) method
 
 
-Определяет индекс первого вхождения указанного элемента в диапазоне элементов массива, заданного начальным индексом и количеством элементов в диапазоне.
+Определяет индекс первого вхождения указанного элемента в диапазоне элементов массива, заданном стартовым индексом и количеством элементов в диапазоне.
 
 ```cpp
 template<typename ArrayType,typename ValueType> static int System::Array<T>::IndexOf(const ArrayPtr<ArrayType> &arr, const ValueType &value, int startIndex, int count)
@@ -106,18 +106,18 @@ template<typename ArrayType,typename ValueType> static int System::Array<T>::Ind
 | Параметр | Описание |
 | --- | --- |
 | ArrayType | Тип элементов в целевом массиве |
-| ValueType | тип элемента для поиска в массиве |
+| ValueType | Тип элемента, который нужно искать в массиве |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента в |
-| значение | const ValueType\& | Индекс элемента, который необходимо определить |
-| startIndex | int | Индекс, с которого начинается поиск |
+| arr | const ArrayPtr\<ArrayType\>\& | [Array](../) для поиска указанного элемента |
+| value | const ValueType\& | Индекс элемента, который нужно определить |
+| startIndex | int | [Index](../../index/) с которого начинается поиск |
 | count | int | Количество элементов диапазона, в котором производится поиск |
 
 ### ReturnValue
 
-Индекс первого вхождения указанного элемента, если элемент найден, иначе -1
+[Index](../../index/) of the first occurrence of the specified item if the item is found, otherwise -1
 
 ## См. также
 

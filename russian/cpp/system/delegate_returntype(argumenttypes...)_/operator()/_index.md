@@ -2,7 +2,7 @@
 title: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator()"
 linktitle: "operator()"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator(). Вызывает функцию, метод или объект‑функцию, на который указывает текущий объект delegate в C++."
+description: "Метод System::Delegate< ReturnType(ArgumentTypes...)>::operator(). Вызывает функцию, метод или функциональный объект, на который указывает текущий объект делегата в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/delegate_returntype(argumenttypes...)_/operator()/
 ## Delegate< ReturnType(ArgumentTypes...)>::operator() method
 
 
-Вызывает функцию, метод или функциональный объект, на который указывает текущий объект делегата.
+Вызывает функцию, метод или функциональный объект, на который указывает текущий объект delegate.
 
 ```cpp
 ReturnType System::Delegate<ReturnType(ArgumentTypes...)>::operator()(ArgumentTypes... args) const

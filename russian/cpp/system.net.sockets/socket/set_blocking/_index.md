@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::Socket::set_Blocking"
+title: "System::Net::Sockets::Socket::set_Blocking метод"
 linktitle: "set_Blocking"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::Socket::set_Blocking. Устанавливает значение, указывающее, находится ли сокет в блокирующем режиме в C++."
+description: "System::Net::Sockets::Socket::set_Blocking метод. Устанавливает значение, указывающее, находится ли сокет в блокирующем режиме в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system.net.sockets/socket/set_blocking/
@@ -19,7 +19,7 @@ void System::Net::Sockets::Socket::set_Blocking(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

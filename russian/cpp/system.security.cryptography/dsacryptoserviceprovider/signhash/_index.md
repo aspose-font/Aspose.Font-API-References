@@ -19,7 +19,7 @@ ByteArrayPtr System::Security::Cryptography::DSACryptoServiceProvider::SignHash(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| rgb_hash | const ByteArrayPtr\& | Хеш-значение данных, которые необходимо подписать. |
+| rgb_hash | const ByteArrayPtr\& | Хеш-значение данных для подписи. |
 | str | const String\& | Идентификатор алгоритма хеширования, используемый для создания хеша. |
 
 ### ReturnValue

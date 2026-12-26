@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::IsBaseOf метод"
+title: "Метод System::Uri::IsBaseOf"
 linktitle: "IsBaseOf"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::IsBaseOf метод. Определяет, является ли URI, представленный текущим объектом Uri, базовым URI, представленным указанным объектом Uri, в C++."
+description: "Метод System::Uri::IsBaseOf. Определяет, является ли URI, представленный текущим объектом Uri, базовым для URI, представленного указанным объектом Uri, в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system/uri/isbaseof/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/isbaseof/
 ## Uri::IsBaseOf method
 
 
-Определяет, является ли URI, представленный текущим объектом [Uri](../), базовым URI, представленным указанным объектом [Uri](../).
+Определяет, является ли URI, представленный текущим объектом [Uri](../), базовым для URI, представленного указанным объектом [Uri](../).
 
 ```cpp
 bool System::Uri::IsBaseOf(const SharedPtr<Uri> &uri) const
@@ -23,12 +23,11 @@ bool System::Uri::IsBaseOf(const SharedPtr<Uri> &uri) const
 
 ### ReturnValue
 
-True если URI, представленный текущим объектом [Uri](../), является базовым URI, представленным **uri**
+True, если URI, представленный текущим объектом [Uri](../), является базовым для URI, представленного **uri**
 
 ## См. также
 
 * Typedef [SharedPtr](../../sharedptr/)
-* Class [Uri](../)
 * Class [Uri](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

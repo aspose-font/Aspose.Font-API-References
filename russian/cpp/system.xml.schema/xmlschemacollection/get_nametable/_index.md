@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::XmlSchemaCollection::get_NameTable"
+title: "System::Xml::Schema::XmlSchemaCollection::get_NameTable method"
 linktitle: "get_NameTable"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaCollection::get_NameTable. Возвращает используемую по умолчанию XmlNameTable, применяемую XmlSchemaCollection при загрузке новых схем в C++."
+description: "System::Xml::Schema::XmlSchemaCollection::get_NameTable method. Возвращает таблицу имён XmlNameTable по умолчанию, используемую XmlSchemaCollection при загрузке новых схем в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.schema/xmlschemacollection/get_nametable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemacollection/get_nametable/
 ## XmlSchemaCollection::get_NameTable method
 
 
-Возвращает используемую по умолчанию [XmlNameTable](../../../system.xml/xmlnametable/), применяемую [XmlSchemaCollection](../) при загрузке новых схем.
+Возвращает таблицу имён [XmlNameTable](../../../system.xml/xmlnametable/) по умолчанию, используемую [XmlSchemaCollection](../) при загрузке новых схем.
 
 ```cpp
 SharedPtr<XmlNameTable> System::Xml::Schema::XmlSchemaCollection::get_NameTable()

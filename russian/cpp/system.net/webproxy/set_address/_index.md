@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebProxy::set_Address method"
+title: "System::Net::WebProxy::set_Address метод"
 linktitle: "set_Address"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::set_Address method. Устанавливает адрес текущего прокси‑сервера в C++."
+description: "System::Net::WebProxy::set_Address метод. Устанавливает адрес текущего прокси‑сервера в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net/webproxy/set_address/
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_Address(System::SharedPtr<Uri> value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Адрес для установки. |
+| value | System::SharedPtr\<Uri\> | Адрес для установки. |
 
 ## См. также
 

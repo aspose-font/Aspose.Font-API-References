@@ -4,7 +4,7 @@ linktitle: "GetThumbnailImage"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Image::GetThumbnailImage метод. Получает миниатюру для этого объекта System::Drawing::Image в C++."
 type: docs
-weight: 1900
+weight: 2000
 url: /ru/cpp/system.drawing/image/getthumbnailimage/
 ---
 ## Image::GetThumbnailImage method

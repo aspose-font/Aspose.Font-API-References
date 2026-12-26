@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Violet метод"
 linktitle: "get_Violet"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Violet метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFEE82EE в C++."
+description: "System::Drawing::Pens::get_Violet метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFEE82EE в C++."
 type: docs
 weight: 13600
 url: /ru/cpp/system.drawing/pens/get_violet/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_violet/
 ## Pens::get_Violet method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFEE82EE.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFEE82EE.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Violet()

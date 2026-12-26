@@ -1,8 +1,8 @@
 ---
-title: "System::ExceptionWrapper::operator-> метод"
+title: "Метод operator-> класса System::ExceptionWrapper"
 linktitle: "operator->"
 second_title: "Aspose.Font для C++"
-description: "System::ExceptionWrapper::operator-> метод. Позволяет обращаться к членам объекта Exception в C++."
+description: "Метод System::ExceptionWrapper::operator->. Позволяет получать доступ к членам объекта Exception в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/exceptionwrapper/operator-_/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/exceptionwrapper/operator-_/
 ## ExceptionWrapper::operator-> method
 
 
-Позволяет обращаться к членам объекта [Exception](../../exception/).
+Позволяет получать доступ к членам объекта [Exception](../../exception/).
 
 ```cpp
 T * System::ExceptionWrapper<T>::operator->() const

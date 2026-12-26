@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Collections::ObjectModel::Collection::Remove"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::ObjectModel::Collection::Remove. Удаляет конкретный элемент в C++."
 type: docs
@@ -19,11 +19,11 @@ bool System::Collections::ObjectModel::Collection<T>::Remove(const T &item) over
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для удаления. |
+| item | const T\& | Элемент для удаления. |
 
 ### ReturnValue
 
-True, если элемент найден и удалён, иначе false.
+True если элемент найден и удалён, false в противном случае.
 
 ## См. также
 

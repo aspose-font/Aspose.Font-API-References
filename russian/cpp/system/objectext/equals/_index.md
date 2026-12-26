@@ -1,16 +1,16 @@
 ---
-title: "Метод System::ObjectExt::Equals"
+title: "System::ObjectExt::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::Equals. Замена вызовов C# Object.Equals, работающая для любого типа в C++. Перегрузка для строкового литерала с сравнением строк в C++."
+description: "System::ObjectExt::Equals метод. Замена вызовов C# Object.Equals, работающая с любым типом в C++. Перегрузка для строкового литерала с сравнением строк в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/system/objectext/equals/
 ---
 ## ObjectExt::Equals(const char_t(&), String) method
 
 
-Замена вызовов C# [Object.Equals](../../object/equals/) работающая для любого типа в C++. Перегрузка для строкового литерала с сравнением строк.
+Замена вызовов C# [Object.Equals](../../object/equals/) работающая с любым типом в C++. Перегрузка для строкового литерала с сравнением строк.
 
 ```cpp
 template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], String another)
@@ -23,12 +23,12 @@ template<size_t> static bool System::ObjectExt::Equals(const char_t(&obj)[N], St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const char_t(&) | [String](../../string/) литерал. |
+| obj | const char_t(&) | Литерал [String](../../string/). |
 | another | String | [String](../../string/). |
 
 ### ReturnValue
 
-True, если строки совпадают, иначе false.
+Истина, если строки совпадают, иначе ложь.
 
 ## См. также
 
@@ -48,12 +48,12 @@ bool System::ObjectExt::Equals(const double &obj, const double &another)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const double\& | Левое значение плавающей точки. |
-| другой | const double\& | Правое значение плавающей точки. |
+| obj | const double\& | Значение плавающей точки LHS. |
+| другой | const double\& | Значение плавающей точки RHS. |
 
 ### ReturnValue
 
-True, если **obj** и **another** оба NaN или равны, иначе false.
+Истина, если **obj** и **another** оба NaN или равны, иначе ложь.
 
 ## См. также
 
@@ -72,12 +72,85 @@ bool System::ObjectExt::Equals(const float &obj, const float &another)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const float\& | Левое значение плавающей точки. |
-| другой | const float\& | Правое значение плавающей точки. |
+| obj | const float\& | Значение плавающей точки LHS. |
+| другой | const float\& | Значение плавающей точки RHS. |
 
 ### ReturnValue
 
-True, если **obj** и **another** оба NaN или равны, иначе false.
+Истина, если **obj** и **another** оба NaN или равны, иначе ложь.
+
+## См. также
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const System::String\&, const System::String\&) method
+
+
+[Object.Equals](../../object/equals/) for [System.String](../../string/).
+
+```cpp
+static bool System::ObjectExt::Equals(const System::String &obj, const System::String &another)
+```
+
+## См. также
+
+* Class [String](../../string/)
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const T\&, const T2\&) method
+
+
+Замена вызовов C# [Object.Equals](../../object/equals/) работающая с любым типом в C++. Перегрузка для скалярных типов.
+
+```cpp
+template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Тип первого объекта. |
+| T2 | Тип второго объекта. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | const T\& | Первый объект. |
+| другой | const T2\& | Второй объект. |
+
+### ReturnValue
+
+Истина, если объекты считаются равными, иначе ложь.
+
+## См. также
+
+* Class [ObjectExt](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## ObjectExt::Equals(const T\&, const T2\&) method
+
+
+Замена вызовов C# [Object.Equals](../../object/equals/) работающая с любым типом в C++. Перегрузка для типов умных указателей.
+
+```cpp
+template<typename T,typename T2> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
+```
+
+
+| Параметр | Описание |
+| --- | --- |
+| T | Тип первого объекта. |
+| T2 | Тип второго объекта. |
+
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| obj | const T\& | Первый объект. |
+| другой | const T2\& | Второй объект. |
+
+### ReturnValue
+
+Истина, если объекты считаются равными, иначе ложь.
 
 ## См. также
 
@@ -98,68 +171,10 @@ template<typename T,typename T2> static std::enable_if<IsExceptionWrapper<T>::va
 * Class [ObjectExt](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
-## ObjectExt::Equals(const T\&, const T2\&) method
-
-
-Подстановка для вызовов C# [Object.Equals](../../object/equals/) работающих с любым типом в C++. Перегрузка для типов умных указателей.
-
-```cpp
-template<typename T,typename T2> static std::enable_if<IsSmartPtr<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип первого объекта. |
-| T2 | Тип второго объекта. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | const T\& | Первый объект. |
-| другой | const T2\& | Второй объект. |
-
-### ReturnValue
-
-True, если объекты считаются равными, иначе false.
-
-## См. также
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
-## ObjectExt::Equals(const T\&, const T2\&) method
-
-
-Подстановка для вызовов C# [Object.Equals](../../object/equals/) работающих с любым типом в C++. Перегрузка для скалярных типов.
-
-```cpp
-template<typename T,typename T2> static std::enable_if<!IsSmartPtr<T>::value &&std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(const T &obj, const T2 &another)
-```
-
-
-| Параметр | Описание |
-| --- | --- |
-| T | Тип первого объекта. |
-| T2 | Тип второго объекта. |
-
-| Параметр | Тип | Описание |
-| --- | --- | --- |
-| obj | const T\& | Первый объект. |
-| другой | const T2\& | Второй объект. |
-
-### ReturnValue
-
-True, если объекты считаются равными, иначе false.
-
-## См. также
-
-* Class [ObjectExt](../)
-* Namespace [System](../../)
-* Library [Aspose.Font for C++](../../../)
 ## ObjectExt::Equals(T, const T2\&) method
 
 
-Подстановка для вызовов C# [Object.Equals](../../object/equals/) работающих с любым типом в C++. Перегрузка для структурных типов.
+Замена вызовов C# [Object.Equals](../../object/equals/) работающая с любым типом в C++. Перегрузка для структурных типов.
 
 ```cpp
 template<typename T,typename T2> static std::enable_if<!IsExceptionWrapper<T>::value &&!IsSmartPtr<T>::value &&!std::is_scalar<T>::value, bool>::type System::ObjectExt::Equals(T obj, const T2 &another)
@@ -178,7 +193,7 @@ template<typename T,typename T2> static std::enable_if<!IsExceptionWrapper<T>::v
 
 ### ReturnValue
 
-True, если объекты считаются равными, иначе false.
+Истина, если объекты считаются равными, иначе ложь.
 
 ## См. также
 

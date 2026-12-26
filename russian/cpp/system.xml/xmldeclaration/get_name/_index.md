@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlDeclaration::get_Name"
+title: "System::Xml::XmlDeclaration::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDeclaration::get_Name. Возвращает квалифицированное имя узла в C++."
+description: "System::Xml::XmlDeclaration::get_Name метод. Возвращает квалифицированное имя узла в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmldeclaration/get_name/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldeclaration/get_name/
 ## XmlDeclaration::get_Name method
 
 
-Возвращает квалифицированное имя узла.
+Возвращает полное (квалифицированное) имя узла.
 
 ```cpp
 String System::Xml::XmlDeclaration::get_Name() override

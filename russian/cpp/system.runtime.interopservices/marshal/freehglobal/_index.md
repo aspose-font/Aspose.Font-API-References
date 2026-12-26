@@ -2,7 +2,7 @@
 title: "System::Runtime::InteropServices::Marshal::FreeHGlobal метод"
 linktitle: "FreeHGlobal"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::FreeHGlobal метод. Освобождает неуправляемую память в C++."
+description: "Метод System::Runtime::InteropServices::Marshal::FreeHGlobal. Освобождает неуправляемую память в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.runtime.interopservices/marshal/freehglobal/

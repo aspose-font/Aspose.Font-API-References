@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Unit метод"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Unit method"
 linktitle: "get_Unit"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Unit метод. Информация RTTI в C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Unit method. Информация RTTI в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net.http.headers/contentrangeheadervalue/get_unit/

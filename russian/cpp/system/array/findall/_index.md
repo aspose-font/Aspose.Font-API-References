@@ -2,9 +2,9 @@
 title: "System::Array::FindAll method"
 linktitle: "FindAll"
 second_title: "Aspose.Font для C++"
-description: "System::Array::FindAll method. Получает все элементы, соответствующие условиям, определённым указанным предикатом, в C++."
+description: "System::Array::FindAll method. Получает все элементы, которые соответствуют условиям, определённым указанным предикатом, в C++."
 type: docs
-weight: 5200
+weight: 5400
 url: /ru/cpp/system/array/findall/
 ---
 ## Array::FindAll method

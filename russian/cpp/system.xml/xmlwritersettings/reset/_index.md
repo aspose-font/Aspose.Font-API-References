@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::Reset"
+title: "System::Xml::XmlWriterSettings::Reset метод"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriterSettings::Reset. Сбрасывает члены класса настроек к их значениям по умолчанию в C++."
+description: "System::Xml::XmlWriterSettings::Reset метод. Сбрасывает члены класса настроек к их значениям по умолчанию в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlwritersettings/reset/

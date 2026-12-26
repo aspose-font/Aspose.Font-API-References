@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible метод"
 linktitle: "get_Accessible"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible метод. Возвращает флаг, указывающий, доступен ли ключ в контейнере в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Accessible метод. Получает флаг, указывающий, доступен ли ключ в контейнере в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_accessible/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_accessible/
 ## CspKeyContainerInfo::get_Accessible method
 
 
-Возвращает флаг, указывающий, доступен ли ключ в контейнере.
+Получает флаг, указывающий, доступен ли ключ в контейнере.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Accessible() const

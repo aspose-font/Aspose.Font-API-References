@@ -19,7 +19,7 @@ System::Security::SecurityElement::SecurityElement(const String &tag)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тег | const String\& | Имя XML‑тега. |
+| тег | const String\& | Имя XML-тега. |
 
 ## См. также
 
@@ -39,8 +39,8 @@ System::Security::SecurityElement::SecurityElement(const String &tag, const Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тег | const String\& | Имя XML‑тега. |
-| текст | const String\& | Текст XML внутри указанного тега. |
+| тег | const String\& | Имя XML-тега. |
+| text | const String\& | Текст XML внутри указанного тега. |
 
 ## См. также
 

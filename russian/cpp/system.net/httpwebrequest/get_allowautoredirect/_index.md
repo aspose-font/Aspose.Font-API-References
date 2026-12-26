@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_allowautoredirect/
 ## HttpWebRequest::get_AllowAutoRedirect method
 
 
-Получает значение, указывающее, следует ли запросу следовать за перенаправлениями.
+Получает значение, указывающее, следует ли запросу перенаправления.
 
 ```cpp
 virtual bool System::Net::HttpWebRequest::get_AllowAutoRedirect()

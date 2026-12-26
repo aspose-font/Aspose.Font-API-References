@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear метод"
 linktitle: "GetDaysInYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear method. Получает количество дней в указанном году в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDaysInYear метод. Возвращает количество дней в конкретном году в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdaysinyear/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdaysinyear/
 ## ThaiBuddhistCalendar::GetDaysInYear(int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
@@ -33,7 +33,7 @@ virtual int System::Globalization::Calendar::GetDaysInYear(int year) const
 ## ThaiBuddhistCalendar::GetDaysInYear(int, int) const method
 
 
-Получает количество дней в указанном году.
+Возвращает количество дней в указанном году.
 
 ```cpp
 int System::Globalization::ThaiBuddhistCalendar::GetDaysInYear(int year, int era) const override

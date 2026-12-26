@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpmethod/get_get/
 ## HttpMethod::get_Get method
 
 
-Возвращает HTTP-метод 'GET'.
+Возвращает HTTP‑метод 'GET'.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Get()
@@ -24,7 +24,6 @@ HTTP‑метод 'GET'.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

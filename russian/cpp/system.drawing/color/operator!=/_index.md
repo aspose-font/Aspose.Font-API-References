@@ -19,15 +19,14 @@ bool System::Drawing::Color::operator!=(const Color &r) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| r | const Color\& | Объект [Color](../) для сравнения с текущим объектом |
+| r | const Color\& | Объект [Color](../), с которым сравнивается текущий объект |
 
 ### ReturnValue
 
-True, если текущий и указанный объекты представляют разные цвета, иначе — false
+True, если текущий и указанный объекты представляют разные цвета, иначе - false
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

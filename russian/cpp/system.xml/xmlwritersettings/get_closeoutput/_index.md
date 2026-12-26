@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlWriterSettings::get_CloseOutput"
+title: "System::Xml::XmlWriterSettings::get_CloseOutput метод"
 linktitle: "get_CloseOutput"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlWriterSettings::get_CloseOutput. Возвращает значение, указывающее, должен ли XmlWriter также закрывать базовый поток или TextWriter при вызове метода XmlWriter::Close в C++."
+description: "System::Xml::XmlWriterSettings::get_CloseOutput метод. Возвращает значение, указывающее, должен ли XmlWriter также закрывать базовый поток или TextWriter при вызове метода XmlWriter::Close в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/xmlwritersettings/get_closeoutput/

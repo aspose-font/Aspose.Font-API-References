@@ -2,7 +2,7 @@
 title: "System::Globalization::CompareInfo::GetCompareInfo метод"
 linktitle: "GetCompareInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo::GetCompareInfo метод. Получает объект CompareInfo, связанный с указанной культурой, в C++."
+description: "System::Globalization::CompareInfo::GetCompareInfo метод. Получает CompareInfo, связанный с указанной культурой в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/compareinfo/getcompareinfo/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/compareinfo/getcompareinfo/
 ## CompareInfo::GetCompareInfo(const String\&) method
 
 
-Получает [CompareInfo](../), связанный с указанной культурой.
+Получает [CompareInfo](../) связанную с указанной культурой.
 
 ```cpp
 static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const String &name)
@@ -19,7 +19,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Название культуры. |
+| name | const String\& | Название культуры. |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 ## CompareInfo::GetCompareInfo(const String\&, const SharedPtr\<Reflection::Assembly\>\&) method
 
 
-Получает [CompareInfo](../), связанный с указанной культурой и использующий методы сравнения строк в указанной сборке.
+Получает [CompareInfo](../) связанную с указанной культурой и использующую методы сравнения строк в указанной сборке.
 
 ```cpp
 static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const String &name, const SharedPtr<Reflection::Assembly> &assembly)
@@ -44,8 +44,8 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Название культуры. |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Сборка, содержащая методы сравнения строк. |
+| name | const String\& | Название культуры. |
+| сборка | const SharedPtr\<Reflection::Assembly\>\& | Сборка, содержащая методы сравнения строк. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(const S
 ## CompareInfo::GetCompareInfo(int) method
 
 
-Получает [CompareInfo](../), связанный с указанной культурой.
+Получает [CompareInfo](../) связанную с указанной культурой.
 
 ```cpp
 static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int culture)
@@ -87,7 +87,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 ## CompareInfo::GetCompareInfo(int, const SharedPtr\<Reflection::Assembly\>\&) method
 
 
-Получает [CompareInfo](../), связанный с указанной культурой и использующий методы сравнения строк в указанной сборке.
+Получает [CompareInfo](../) связанную с указанной культурой и использующую методы сравнения строк в указанной сборке.
 
 ```cpp
 static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int culture, const SharedPtr<Reflection::Assembly> &assembly)
@@ -97,7 +97,7 @@ static CompareInfoPtr System::Globalization::CompareInfo::GetCompareInfo(int cul
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | культура | int | Идентификатор культуры (LCID). |
-| assembly | const SharedPtr\<Reflection::Assembly\>\& | Сборка, содержащая методы сравнения строк. |
+| сборка | const SharedPtr\<Reflection::Assembly\>\& | Сборка, содержащая методы сравнения строк. |
 
 ### ReturnValue
 

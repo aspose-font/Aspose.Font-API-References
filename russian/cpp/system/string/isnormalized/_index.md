@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::IsNormalized"
+title: "System::String::IsNormalized метод"
 linktitle: "IsNormalized"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::IsNormalized. Проверяет, нормализована ли юникодная строка с использованием формы нормализации, указанной в C++."
+description: "System::String::IsNormalized метод. Проверяет, нормализована ли юникодная строка с использованием формы нормализации, указанной в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system/string/isnormalized/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/string/isnormalized/
 ## String::IsNormalized method
 
 
-Проверяет, нормализована ли Unicode‑строка с использованием указанной формы нормализации.
+Проверяет, нормализована ли юникод‑строка с использованием указанной формы нормализации.
 
 ```cpp
 bool System::String::IsNormalized(System::Text::NormalizationForm form) const

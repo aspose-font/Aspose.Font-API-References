@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::TripleDESManaged класс"
 linktitle: "TripleDESManaged"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Security::Cryptography::TripleDESManaged. Управляемая реализация TripleDES. Поддерживает только режимы ECB и CFB с заполнением None и режим CBC с заполнениями None, Zeros и PKCS7. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::TripleDESManaged класс. Управляемая реализация TripleDES. Поддерживает только режимы ECB и CFB с заполнением None и режим CBC с заполнениями None, Zeros и PKCS7. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 5200
 url: /ru/cpp/system.security.cryptography/tripledesmanaged/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/tripledesmanaged/
 ## TripleDESManaged class
 
 
-Управляемая реализация [TripleDES](../tripledes/) . Поддерживает только режимы ECB и CFB с заполнением None и режим CBC с заполнениями None, Zeros и PKCS7. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Управляемая реализация [TripleDES](../tripledes/). Поддерживает только режимы ECB и CFB с заполнением None и режим CBC с заполнениями None, Zeros и PKCS7. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class TripleDESManaged : public System::Security::Cryptography::TripleDES
@@ -24,8 +24,8 @@ class TripleDESManaged : public System::Security::Cryptography::TripleDES
 | virtual [CreateDecryptor](./createdecryptor/)() | Создаёт объект дешифратора с параметрами, определёнными объектом алгоритма. |
 | [CreateEncryptor](./createencryptor/)(System::ArrayPtr\<uint8_t\>, System::ArrayPtr\<uint8_t\>) override | Создаёт объект шифратора с явными параметрами. |
 | virtual [CreateEncryptor](./createencryptor/)() | Создаёт объект шифратора с параметрами, определёнными объектом алгоритма. |
-| [GenerateIV](./generateiv/)() override | Создаёт случайное начальное значение и сохраняет его во внутренние данные алгоритма. |
-| [GenerateKey](./generatekey/)() override | Создаёт случайный ключ и сохраняет его во внутренние данные алгоритма. |
+| [GenerateIV](./generateiv/)() override | Создает случайное начальное значение и сохраняет его во внутренние структуры алгоритма. |
+| [GenerateKey](./generatekey/)() override | Создает случайный ключ и сохраняет его во внутренние структуры алгоритма. |
 ## См. также
 
 * Class [TripleDES](../tripledes/)

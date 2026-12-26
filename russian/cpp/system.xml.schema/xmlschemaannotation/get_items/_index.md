@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAnnotation::get_Items метод"
+title: "System::Xml::Schema::XmlSchemaAnnotation::get_Items method"
 linktitle: "get_Items"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaAnnotation::get_Items. Возвращает коллекцию Items, которая используется для хранения дочерних элементов appinfo и documentation в C++."
+description: "System::Xml::Schema::XmlSchemaAnnotation::get_Items method. Возвращает коллекцию Items, используемую для хранения дочерних элементов appinfo и documentation в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.schema/xmlschemaannotation/get_items/

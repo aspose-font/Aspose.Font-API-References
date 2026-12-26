@@ -1,10 +1,10 @@
 ---
-title: "Метод System::Is"
+title: "System::Is метод"
 linktitle: "Is"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Is. Функция сопоставления верхнего уровня. Применяет шаблон к значению в C++."
+description: "System::Is метод. Функция сопоставления верхнего уровня. Применяет шаблон к значению в C++."
 type: docs
-weight: 22000
+weight: 23700
 url: /ru/cpp/system/is/
 ---
 ## System::Is(const E\&, const A\&) method
@@ -24,12 +24,12 @@ template<typename A,typename E> std::enable_if_t<std::is_base_of<Details::Patter
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| e | const E\\& | Значение для сопоставления. |
-| a | const A\\& | Шаблон для применения. |
+| e | const E\& | Значение для сопоставления. |
+| a | const A\& | Шаблон для применения. |
 
 ### ReturnValue
 
-true, если шаблон соответствует значению.
+true, если шаблон совпадает со значением.
 
 ## См. также
 
@@ -38,7 +38,7 @@ true, если шаблон соответствует значению.
 ## System::Is(const ExpressionT\&, const ConstantT\&) method
 
 
-Реализует перевод константного шаблона 'is'.
+Реализует 'is' перевод константного шаблона.
 
 ```cpp
 template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<Details::Pattern, ConstantT>::value, bool> System::Is(const ExpressionT &left, const ConstantT &constant)
@@ -52,7 +52,7 @@ template<class ExpressionT,class ConstantT> std::enable_if_t<!std::is_base_of<De
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const ExpressionT\& | выражение, которое будет проверяться. |
+| левый | const ExpressionT\& | выражение, которое будет проверено. |
 | константа | const ConstantT\& | выражение, которое будет сравниваться с левым. |
 
 ### ReturnValue
@@ -66,7 +66,7 @@ true, если проверка типа прошла успешно, иначе
 ## System::Is(const ExpressionT\&, ResultT\&) method
 
 
-Реализует перевод шаблона объявления 'is'.
+Реализует 'is' перевод шаблона объявления.
 
 ```cpp
 template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const ExpressionT &left, ResultT &result)
@@ -81,8 +81,8 @@ template<class PatternT,class ExpressionT,class ResultT> bool System::Is(const E
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const ExpressionT\& | выражение, которое будет проверяться. |
-| result | ResultT\& | переменная, которой будет присвоен проверенный тип. |
+| левый | const ExpressionT\& | выражение, которое будет проверено. |
+| result | ResultT\& | переменная, которая будет присвоена проверенному типу. |
 
 ### ReturnValue
 

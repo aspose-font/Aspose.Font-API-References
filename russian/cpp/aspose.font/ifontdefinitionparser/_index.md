@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFontDefinitionParser class"
+title: "Aspose::Font::IFontDefinitionParser класс"
 linktitle: "IFontDefinitionParser"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontDefinitionParser class. Общий интерфейс для парсеров файлов шрифтов в C++."
+description: "Aspose::Font::IFontDefinitionParser класс. Общий интерфейс для парсеров файлов шрифтов в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/aspose.font/ifontdefinitionparser/
@@ -20,7 +20,7 @@ class IFontDefinitionParser : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [Parse](./parse/)(System::SharedPtr\<Sources::StreamSource\>) | Разбирает файл шрифта. |
+| virtual [Parse](./parse/)(const System::SharedPtr\<Sources::StreamSource\>\&) | Разбирает файл шрифта. |
 ## См. также
 
 * Class [Object](../../system/object/)

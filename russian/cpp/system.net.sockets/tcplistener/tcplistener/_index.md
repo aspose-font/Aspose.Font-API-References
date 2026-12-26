@@ -2,7 +2,7 @@
 title: "System::Net::Sockets::TcpListener::TcpListener конструктор"
 linktitle: "TcpListener"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::TcpListener::TcpListener конструктор. Создаёт новый экземпляр в C++."
+description: "System::Net::Sockets::TcpListener::TcpListener конструктор. Создает новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.sockets/tcplistener/tcplistener/
@@ -19,7 +19,7 @@ System::Net::Sockets::TcpListener::TcpListener(int32_t port)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| port | int32_t | Номер порта для прослушивания. |
+| порт | int32_t | Номер порта для прослушивания. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ System::Net::Sockets::TcpListener::TcpListener(System::SharedPtr<IPAddress> loca
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | localaddr | System::SharedPtr\<IPAddress\> | Локальный IP-адрес. |
-| port | int32_t | Номер порта для прослушивания. |
+| порт | int32_t | Номер порта для прослушивания. |
 
 ## См. также
 

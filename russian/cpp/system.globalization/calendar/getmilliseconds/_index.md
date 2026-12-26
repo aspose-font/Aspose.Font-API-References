@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::Calendar::GetMilliseconds метод"
+title: "Метод System::Globalization::Calendar::GetMilliseconds"
 linktitle: "GetMilliseconds"
 second_title: "Aspose.Font для C++"
 description: "System::Globalization::Calendar::GetMilliseconds метод. Получает миллисекунды для указанного момента времени в C++."

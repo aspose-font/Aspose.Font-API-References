@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializationReader класс"
+title: "Класс System::Xml::Serialization::XmlSerializationReader"
 linktitle: "XmlSerializationReader"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializationReader класс. Сервисный класс, улучшающий работу XmlReader в C++."
+description: "Класс System::Xml::Serialization::XmlSerializationReader. Сервисный класс, улучшающий работу XmlReader в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.serialization/xmlserializationreader/

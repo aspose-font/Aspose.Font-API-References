@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::Common::DbProviderFactories::GetFactory"
+title: "System::Data::Common::DbProviderFactories::GetFactory метод"
 linktitle: "GetFactory"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::Common::DbProviderFactories::GetFactory. Получает фабрику провайдера БД по имени в C++."
+description: "System::Data::Common::DbProviderFactories::GetFactory метод. Получает фабрику поставщика БД по имени в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data.common/dbproviderfactories/getfactory/
@@ -19,11 +19,11 @@ static SharedPtr<DbProviderFactory> System::Data::Common::DbProviderFactories::G
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| providerInvariantName | const String\& | Имя провайдера (например, имя поставщика базы данных). |
+| providerInvariantName | const String\& | Имя поставщика (например, имя поставщика базы данных). |
 
 ### ReturnValue
 
-Фабрика провайдера.
+Фабрика поставщика.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan::VerifyHash метод"
+title: "Метод System::Security::Cryptography::ECDsaBotan::VerifyHash"
 linktitle: "VerifyHash"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan::VerifyHash метод. Проверяет подпись данных в C++."
+description: "Метод System::Security::Cryptography::ECDsaBotan::VerifyHash. Проверяет подпись данных в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.security.cryptography/ecdsabotan/verifyhash/
@@ -19,12 +19,12 @@ bool System::Security::Cryptography::ECDsaBotan::VerifyHash(ByteArrayPtr hash, B
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Хеш, вычисленный для полученных данных. |
-| signature | ByteArrayPtr | Подпись в полученном виде. |
+| хеш | ByteArrayPtr | Хеш, вычисленный для полученных данных. |
+| подпись | ByteArrayPtr | Подпись как получена. |
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 

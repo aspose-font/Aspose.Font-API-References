@@ -2,7 +2,7 @@
 title: "Конструктор System::Drawing::PointF::PointF"
 linktitle: "PointF"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Drawing::PointF::PointF. Создаёт новый объект PointF и инициализирует его значения координат X и Y нулём в C++."
+description: "Конструктор System::Drawing::PointF::PointF. Создаёт новый объект PointF и инициализирует его координаты X и Y нулём в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing/pointf/pointf/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pointf/pointf/
 ## PointF::PointF() constructor
 
 
-Создаёт новый объект [PointF](../) и инициализирует его значения координат X и Y нулём.
+Создаёт новый объект [PointF](../) и инициализирует его координаты X и Y нулём.
 
 ```cpp
 System::Drawing::PointF::PointF()
@@ -24,7 +24,7 @@ System::Drawing::PointF::PointF()
 ## PointF::PointF(const SizeF\&) constructor
 
 
-Создаёт новый объект [PointF](../) и инициализирует его значения координат X и Y соответственно значениями ширины и высоты указанного объекта [SizeF](../../sizef/).
+Создаёт новый объект [PointF](../) и инициализирует его координаты X и Y значениями ширины и высоты указанного объекта [SizeF](../../sizef/) соответственно.
 
 ```cpp
 System::Drawing::PointF::PointF(const SizeF &size)
@@ -33,7 +33,7 @@ System::Drawing::PointF::PointF(const SizeF &size)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| size | const SizeF\& | Объект [SizeF](../../sizef/), значения ширины и высоты которого используются для инициализации значений координат X и Y создаваемого объекта [PointF](../). |
+| size | const SizeF\& | Объект [SizeF](../../sizef/), значения ширины и высоты которого используются для инициализации координат X и Y создаваемого объекта [PointF](../) |
 
 ## См. также
 

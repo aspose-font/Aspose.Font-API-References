@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::operator bool метод"
+title: "Метод System::Drawing::PointF::operator bool"
 linktitle: "operator bool"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::PointF::operator bool метод. Всегда возвращает true в C++."
+description: "Метод System::Drawing::PointF::operator bool. Всегда возвращает true в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.drawing/pointf/operatorbool/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontDefinition::get_PostscriptNames метод"
+title: "Метод Aspose::Font::Sources::FontDefinition::get_PostscriptNames"
 linktitle: "get_PostscriptNames"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Sources::FontDefinition::get_PostscriptNames метод. Получает имена postscript шрифта как MultiLanguageString в C++."
+description: "Метод Aspose::Font::Sources::FontDefinition::get_PostscriptNames. Получает имена postscript шрифта как MultiLanguageString в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.sources/fontdefinition/get_postscriptnames/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.sources/fontdefinition/get_postscriptnames/
 ## FontDefinition::get_PostscriptNames method
 
 
-Получает имена postscript [Font](../../../aspose.font/font/) как [MultiLanguageString](../../../aspose.font/multilanguagestring/).
+Получает postscript имена [Font](../../../aspose.font/font/) как [MultiLanguageString](../../../aspose.font/multilanguagestring/).
 
 ```cpp
 System::SharedPtr<MultiLanguageString> Aspose::Font::Sources::FontDefinition::get_PostscriptNames() const

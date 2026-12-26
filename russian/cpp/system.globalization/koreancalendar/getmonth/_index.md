@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/koreancalendar/getmonth/
 ## KoreanCalendar::GetMonth method
 
 
-Получает месяц для указанной точки во времени.
+Возвращает месяц для указанного момента времени.
 
 ```cpp
 int System::Globalization::KoreanCalendar::GetMonth(DateTime time) const override

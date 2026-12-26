@@ -1,5 +1,5 @@
 ---
-title: "System::Array::GetLowerBound method"
+title: "Метод System::Array::GetLowerBound"
 linktitle: "GetLowerBound"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Array::GetLowerBound. Возвращает нижнюю границу указанного измерения в C++."

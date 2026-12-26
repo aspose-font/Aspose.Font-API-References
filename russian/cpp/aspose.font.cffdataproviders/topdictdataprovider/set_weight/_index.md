@@ -13,7 +13,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_weight/
 Получает/устанавливает Weight.
 
 ```cpp
-void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight(System::String value)
+void Aspose::Font::CffDataProviders::TopDictDataProvider::set_Weight(const System::String &value)
 ```
 
 ## См. также

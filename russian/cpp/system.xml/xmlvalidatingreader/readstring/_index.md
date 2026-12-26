@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::ReadString method"
+title: "System::Xml::XmlValidatingReader::ReadString метод"
 linktitle: "ReadString"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::ReadString method. Считывает содержимое элемента или текстового узла как строку в C++."
+description: "System::Xml::XmlValidatingReader::ReadString метод. Считывает содержимое элемента или текстового узла как строку в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/system.xml/xmlvalidatingreader/readstring/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/readstring/
 ## XmlValidatingReader::ReadString method
 
 
-Читает содержимое элемента или текстового узла как строку.
+Считывает содержимое элемента или текстового узла как строку.
 
 ```cpp
 String System::Xml::XmlValidatingReader::ReadString() override
@@ -19,7 +19,7 @@ String System::Xml::XmlValidatingReader::ReadString() override
 
 ### ReturnValue
 
-Содержимое элемента или текстового узла. Это может быть пустая строка, если читатель находится не на элементе или текстовом узле, либо если в текущем контексте больше нет текстового содержимого для возврата.
+Содержимое элемента или текстового узла. Это может быть пустая строка, если читатель находится не на элементе или текстовом узле, либо если больше нет текстового содержимого для возврата в текущем контексте.
 
 ## См. также
 

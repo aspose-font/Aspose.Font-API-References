@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::Capture::Capture конструктор"
+title: "Конструктор System::Text::RegularExpressions::Capture::Capture."
 linktitle: "Capture"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::Capture::Capture конструктор. Конструктор в C++."
+description: "Конструктор System::Text::RegularExpressions::Capture::Capture. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text.regularexpressions/capture/capture/
@@ -19,7 +19,7 @@ System::Text::RegularExpressions::Capture::Capture(const UStringPtr &source, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const UStringPtr\& | Строка источника. |
+| source | const UStringPtr\& | Строка-источник. |
 | индекс | int | Начало захваченной подстроки. |
 | длина | int | Длина захваченной подстроки. |
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Decimal::operator%= метод"
+title: "System::Decimal::operator%= method"
 linktitle: "operator%="
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::operator%= метод. Присваивает текущему объекту новое значение, являющееся результатом операции взятия остатка от деления значений, представленных текущим и указанным объектами, в C++."
+description: "System::Decimal::operator%= method. Присваивает текущему объекту новое значение, являющееся результатом операции взятия остатка от деления значений, представленных текущим и указанным объектами, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system/decimal/operator%=/
@@ -27,7 +27,6 @@ Decimal & System::Decimal::operator%=(const Decimal &d)
 
 ## См. также
 
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

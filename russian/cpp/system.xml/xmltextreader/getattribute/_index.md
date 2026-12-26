@@ -43,12 +43,12 @@ String System::Xml::XmlTextReader::GetAttribute(String localName, String namespa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 
-Значение указанного атрибута. Если атрибут не найден, возвращается **nullptr**. Этот метод не перемещает читатель.
+Значение указанного атрибута. Если атрибут не найден, возвращается **nullptr**. Этот метод не перемещает считыватель.
 
 ## См. также
 
@@ -68,7 +68,7 @@ String System::Xml::XmlTextReader::GetAttribute(String name) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 

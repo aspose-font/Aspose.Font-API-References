@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Text::RegularExpressions::GroupCollection::Add"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Text::RegularExpressions::GroupCollection::Add. Отключает добавление элемента в коллекцию в C++."
 type: docs
@@ -19,7 +19,7 @@ void System::Text::RegularExpressions::GroupCollection::Add(const GroupPtr &item
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const GroupPtr\& | Элемент для добавления; игнорируется. |
+| item | const GroupPtr\& | Элемент для добавления; игнорируется. |
 
 ## См. также
 

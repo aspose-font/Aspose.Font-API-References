@@ -1,16 +1,16 @@
 ---
-title: "Метод System::String::Compare"
+title: "System::String::Compare метод"
 linktitle: "Compare"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::Compare. Сравнение «меньше‑равно‑больше» двух строк в C++."
+description: "System::String::Compare метод. Сравнивает две строки в C++ и возвращает меньше, равно или больше."
 type: docs
-weight: 6200
+weight: 6300
 url: /ru/cpp/system/string/compare/
 ---
 ## String::Compare(const String\&, const String\&, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) method
 
 
-Less-equal-greater сравнивает две строки.
+Сравнивает две строки в стиле less-equal-greater.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &ci)
@@ -30,7 +30,6 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -39,7 +38,7 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 ## String::Compare(const String\&, const String\&, bool) method
 
 
-Less-equal-greater сравнивает две строки.
+Сравнивает две строки в стиле less-equal-greater.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, bool ignoreCase=false)
@@ -59,13 +58,12 @@ static int System::String::Compare(const String &strA, const String &strB, bool 
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Compare(const String\&, const String\&, System::StringComparison) method
 
 
-Less-equal-greater сравнивает две строки.
+Сравнивает две строки в стиле less-equal-greater.
 
 ```cpp
 static int System::String::Compare(const String &strA, const String &strB, System::StringComparison comparison_type)
@@ -84,7 +82,6 @@ static int System::String::Compare(const String &strA, const String &strB, Syste
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -92,7 +89,7 @@ static int System::String::Compare(const String &strA, const String &strB, Syste
 ## String::Compare(const String\&, int, const String\&, int, int, bool, const SharedPtr\<System::Globalization::CultureInfo\>\&) method
 
 
-Less-equal-greater сравнивает две подстроки.
+Сравнивает две подстроки в стиле less-equal-greater.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, bool ignoreCase, const SharedPtr<System::Globalization::CultureInfo> &ci)
@@ -115,7 +112,6 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 
 ## См. также
 
-* Class [String](../)
 * Typedef [SharedPtr](../../sharedptr/)
 * Class [CultureInfo](../../../system.globalization/cultureinfo/)
 * Class [String](../)
@@ -124,7 +120,7 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 ## String::Compare(const String\&, int, const String\&, int, int, bool) method
 
 
-Less-equal-greater сравнивает две подстроки.
+Сравнивает две подстроки в стиле less-equal-greater.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, bool ignoreCase=false)
@@ -147,13 +143,12 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::Compare(const String\&, int, const String\&, int, int, System::StringComparison) method
 
 
-Less-equal-greater сравнивает две строки.
+Сравнивает две строки в стиле less-equal-greater.
 
 ```cpp
 static int System::String::Compare(const String &strA, int indexA, const String &strB, int indexB, int length, System::StringComparison comparison_type)
@@ -175,7 +170,6 @@ static int System::String::Compare(const String &strA, int indexA, const String 
 
 ## См. также
 
-* Class [String](../)
 * Enum [StringComparison](../../stringcomparison/)
 * Class [String](../)
 * Namespace [System](../../)

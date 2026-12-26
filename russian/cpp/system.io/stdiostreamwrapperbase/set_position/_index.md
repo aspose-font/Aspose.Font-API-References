@@ -1,8 +1,8 @@
 ---
-title: "метод System::IO::STDIOStreamWrapperBase::set_Position"
+title: "System::IO::STDIOStreamWrapperBase::set_Position метод"
 linktitle: "set_Position"
 second_title: "Aspose.Font для C++"
-description: "метод System::IO::STDIOStreamWrapperBase::set_Position. Устанавливает позицию потока в C++."
+description: "System::IO::STDIOStreamWrapperBase::set_Position метод. Устанавливает позицию потока в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.io/stdiostreamwrapperbase/set_position/
@@ -19,7 +19,7 @@ virtual void System::IO::STDIOStreamWrapperBase<T, typename>::set_Position(int64
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int64_t | Значение для установки позиции потока |
+| value | int64_t | Значение для установки позиции потока |
 
 ## См. также
 

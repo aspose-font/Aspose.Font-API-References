@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::AssemblyConstants::Title field"
-linktitle: "Title"
+linktitle: "Заголовок"
 second_title: "Aspose.Font для C++"
 description: "Как использовать поле Title класса Aspose::Font::AssemblyConstants в C++."
 type: docs

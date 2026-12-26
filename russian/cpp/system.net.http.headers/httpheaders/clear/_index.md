@@ -1,6 +1,6 @@
 ---
 title: "System::Net::Http::Headers::HttpHeaders::Clear метод"
-linktitle: "Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
 description: "System::Net::Http::Headers::HttpHeaders::Clear метод. Удаляет все элементы из коллекции в C++."
 type: docs

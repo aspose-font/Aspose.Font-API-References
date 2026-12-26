@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime метод"
+title: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime method"
 linktitle: "get_MaxSupportedDateTime"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime метод. Максимальная точка во времени, поддерживаемая календарём в C++."
+description: "System::Globalization::ChineseLunisolarCalendar::get_MaxSupportedDateTime method. Максимальная точка во времени, поддерживаемая календарём в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/chineselunisolarcalendar/get_maxsupporteddatetime/

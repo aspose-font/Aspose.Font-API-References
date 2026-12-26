@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::CookieCollection конструктор"
 linktitle: "CookieCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieCollection::CookieCollection constructor. Создаёт новый экземпляр в C++."
+description: "System::Net::CookieCollection::CookieCollection конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/cookiecollection/cookiecollection/

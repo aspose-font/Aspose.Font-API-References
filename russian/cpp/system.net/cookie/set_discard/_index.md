@@ -2,7 +2,7 @@
 title: "System::Net::Cookie::set_Discard метод"
 linktitle: "set_Discard"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Cookie::set_Discard метод. Устанавливает значение ''Discard'' атрибута в C++."
+description: "System::Net::Cookie::set_Discard метод. Устанавливает значение атрибута ''Discard'' в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.net/cookie/set_discard/
@@ -19,7 +19,7 @@ void System::Net::Cookie::set_Discard(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

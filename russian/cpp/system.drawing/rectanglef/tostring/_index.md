@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::RectangleF::ToString"
+title: "System::Drawing::RectangleF::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::RectangleF::ToString. Возвращает строковое представление текущего объекта в C++."
+description: "System::Drawing::RectangleF::ToString метод. Возвращает строковое представление текущего объекта в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.drawing/rectanglef/tostring/

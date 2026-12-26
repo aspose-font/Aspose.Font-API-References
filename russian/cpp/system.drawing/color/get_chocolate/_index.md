@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_Chocolate метод"
 linktitle: "get_Chocolate"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_Chocolate метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFD2691E в C++."
+description: "System::Drawing::Color::get_Chocolate метод. Возвращает цвет, ARGB‑значение которого в шестнадцатеричной нотации #FFD2691E в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.drawing/color/get_chocolate/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_Chocolate()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

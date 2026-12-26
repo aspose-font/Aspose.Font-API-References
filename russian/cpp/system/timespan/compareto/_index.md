@@ -2,7 +2,7 @@
 title: "System::TimeSpan::CompareTo метод"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::CompareTo метод. Сравнивает текущий и указанный объекты в C++."
+description: "System::TimeSpan::CompareTo метод. Сравнивает текущий объект и указанный объект в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/timespan/compareto/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/compareto/
 ## TimeSpan::CompareTo(const SharedPtr\<Object\>\&) const method
 
 
-Сравнивает текущий объект и указанный объект.
+Сравнивает текущий и указанный объекты.
 
 ```cpp
 int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
@@ -19,7 +19,7 @@ int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<Object\>\& | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| obj | const SharedPtr\<Object\>\& | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
@@ -35,7 +35,7 @@ int System::TimeSpan::CompareTo(const SharedPtr<Object> &obj) const
 ## TimeSpan::CompareTo(TimeSpan) const method
 
 
-Сравнивает текущий объект и указанный объект.
+Сравнивает текущий и указанный объекты.
 
 ```cpp
 int System::TimeSpan::CompareTo(TimeSpan value) const
@@ -44,7 +44,7 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | TimeSpan | Объект [TimeSpan](../), с которым сравнивается текущий объект |
+| value | TimeSpan | Объект [TimeSpan](../) для сравнения с текущим объектом |
 
 ### ReturnValue
 
@@ -52,7 +52,6 @@ int System::TimeSpan::CompareTo(TimeSpan value) const
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

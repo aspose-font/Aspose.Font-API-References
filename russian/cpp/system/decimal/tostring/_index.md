@@ -2,7 +2,7 @@
 title: "System::Decimal::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::Decimal::ToString метод. Возвращает строковое представление значения, представляемого объектом, в C++."
+description: "System::Decimal::ToString метод. Возвращает строковое представление значения, представленного объектом, в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system/decimal/tostring/
@@ -34,7 +34,6 @@ String System::Decimal::ToString(const Decimal &value, std::nullptr_t) const
 ## См. также
 
 * Class [String](../../string/)
-* Class [Decimal](../)
 * Class [Decimal](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -84,7 +83,7 @@ String System::Decimal::ToString(const SharedPtr<IFormatProvider> &provider) con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/) предоставляет информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/), предоставляющий информацию о культуре-специфическом формате. |
 
 ### ReturnValue
 
@@ -135,7 +134,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<Globaliza
 ## Decimal::ToString(const String\&, const SharedPtr\<IFormatProvider\>\&) const method
 
 
-Преобразует текущий объект в его строковое представление, используя указанный строковый формат и информацию о форматировании, специфичную для культуры, предоставляемую указанным объектом [IFormatProvider](../../iformatprovider/).
+Преобразует текущий объект в его строковое представление, используя указанный строковый формат и информацию о культуре-специфическом формате, предоставленную указанным объектом [IFormatProvider](../../iformatprovider/).
 
 ```cpp
 String System::Decimal::ToString(const String &format, const SharedPtr<IFormatProvider> &provider) const
@@ -145,7 +144,7 @@ String System::Decimal::ToString(const String &format, const SharedPtr<IFormatPr
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | формат | const String\& | Строковый формат. |
-| provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/) предоставляет информацию о форматировании, специфичную для культуры. |
+| provider | const SharedPtr\<IFormatProvider\>\& | Объект [IFormatProvider](../../iformatprovider/), предоставляющий информацию о культуре-специфическом формате. |
 
 ### ReturnValue
 

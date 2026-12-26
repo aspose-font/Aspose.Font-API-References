@@ -1,10 +1,10 @@
 ---
-title: "System::SmartPtrMode enum"
+title: "Перечисление System::SmartPtrMode"
 linktitle: "SmartPtrMode"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtrMode enum. Тип указателя SmartPtr: слабый или совместный. Определяет, учитывается ли указатель при решении, удалять объект или нет в C++."
+description: "Перечисление System::SmartPtrMode. Тип указателя SmartPtr: слабый или совместный. Определяет, учитывается ли указатель при решении, удалять объект или нет в C++."
 type: docs
-weight: 8500
+weight: 9500
 url: /ru/cpp/system/smartptrmode/
 ---
 ## SmartPtrMode enum
@@ -20,8 +20,8 @@ enum class SmartPtrMode : char
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Совместный | 0 | Режим совместного использования: указатель участвует в подсчёте ссылок. |
-| Weak | 1 | Режим слабого указателя: указатель не участвует в подсчёте ссылок. |
+| Shared | 0 | Режим Shared: указатель участвует в подсчёте ссылок. |
+| Weak | 1 | Режим Weak: указатель не участвует в подсчёте ссылок. |
 
 ## См. также
 

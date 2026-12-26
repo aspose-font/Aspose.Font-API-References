@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::get_DisplayName метод"
+title: "Метод System::TimeZoneInfo::get_DisplayName"
 linktitle: "get_DisplayName"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::get_DisplayName метод. Получает название текущего часового пояса в C++."
+description: "Метод System::TimeZoneInfo::get_DisplayName. Получает название текущего часового пояса в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system/timezoneinfo/get_displayname/

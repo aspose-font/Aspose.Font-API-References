@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr конструктор"
+title: "Конструктор System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr"
 linktitle: "StringCollectionPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr конструктор. Создаёт нулевой указатель в C++."
+description: "Конструктор System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr. Создаёт нулевой указатель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.specialized/stringcollectionptr/stringcollectionptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/stringcollectionptr/stringcollection
 ## StringCollectionPtr::StringCollectionPtr() constructor
 
 
-Создаёт нулевой указатель.
+Создает нулевой указатель.
 
 ```cpp
 System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr()
@@ -24,7 +24,7 @@ System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr()
 ## StringCollectionPtr::StringCollectionPtr(const SharedPtr\<StringCollection\>\&) constructor
 
 
-Создаёт указатель на конкретную коллекцию.
+Создает указатель на конкретную коллекцию.
 
 ```cpp
 System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr(const SharedPtr<StringCollection> &obj)
@@ -33,7 +33,7 @@ System::Collections::Specialized::StringCollectionPtr::StringCollectionPtr(const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const SharedPtr\<StringCollection\>\& | Коллекция, на которую нужно указывать. |
+| obj | const SharedPtr\<StringCollection\>\& | Коллекция, на которую указывает. |
 
 ## См. также
 

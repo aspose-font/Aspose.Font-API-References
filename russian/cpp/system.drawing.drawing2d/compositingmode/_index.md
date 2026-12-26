@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/compositingmode/
 ## CompositingMode enum
 
 
-Указывает, как комбинировать исходные цвета и цвета фона.
+Указывает, как комбинируются исходные цвета и цвета фона.
 
 ```cpp
 enum class CompositingMode

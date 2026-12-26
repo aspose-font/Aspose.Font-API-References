@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Bitmap::SetResolution method"
+title: "System::Drawing::Bitmap::SetResolution метод"
 linktitle: "SetResolution"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Bitmap::SetResolution method. Устанавливает разрешение изображения в C++."
+description: "System::Drawing::Bitmap::SetResolution метод. Устанавливает разрешение изображения в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.drawing/bitmap/setresolution/

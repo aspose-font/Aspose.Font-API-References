@@ -44,12 +44,12 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::SetAttributeNode(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 
-Указанный [XmlAttribute](../../xmlattribute/) для добавления.
+[XmlAttribute](../../xmlattribute/) для добавления.
 
 ## См. также
 

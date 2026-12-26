@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions метод"
+title: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions"
 linktitle: "get_Extensions"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions метод. Получает коллекцию объектов расширений, связанных с сертификатом, в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::get_Extensions. Получает коллекцию объектов расширений, связанных с сертификатом, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_extensions/

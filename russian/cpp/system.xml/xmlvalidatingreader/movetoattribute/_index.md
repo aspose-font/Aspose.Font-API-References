@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::MoveToAttribute метод"
+title: "System::Xml::XmlValidatingReader::MoveToAttribute method"
 linktitle: "MoveToAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::MoveToAttribute метод. Переходит к атрибуту с указанным индексом в C++."
+description: "System::Xml::XmlValidatingReader::MoveToAttribute method. Перемещается к атрибуту с указанным индексом в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.xml/xmlvalidatingreader/movetoattribute/
@@ -29,7 +29,7 @@ void System::Xml::XmlValidatingReader::MoveToAttribute(int32_t i) override
 ## XmlValidatingReader::MoveToAttribute(String, String) method
 
 
-Переходит к атрибуту с указанным локальным именем и унифицированным идентификатором ресурса (URI) пространства имён.
+Переходит к атрибуту с указанным локальным именем и пространством имён Uniform Resource Identifier (URI).
 
 ```cpp
 bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String namespaceURI) override
@@ -38,8 +38,8 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String localName, String 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ bool System::Xml::XmlValidatingReader::MoveToAttribute(String name) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Полное имя атрибута. |
+| name | Строка | Полное имя атрибута. |
 
 ### ReturnValue
 

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Xml::Schema::XmlSchemaInclude::Ptr typedef. Синоним для умного указателя на экземпляр этого класса в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemainclude/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemainclude/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaInclude::Ptr =  SharedPtr<XmlSchemaInclude>
+using System::Xml::Schema::XmlSchemaInclude::Ptr = SharedPtr<XmlSchemaInclude>
 ```
 
 ## См. также

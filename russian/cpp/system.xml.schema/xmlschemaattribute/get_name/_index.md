@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaAttribute::get_Name method"
+title: "System::Xml::Schema::XmlSchemaAttribute::get_Name метод"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaAttribute::get_Name method. Возвращает имя атрибута в C++."
+description: "System::Xml::Schema::XmlSchemaAttribute::get_Name метод. Возвращает имя атрибута в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemaattribute/get_name/

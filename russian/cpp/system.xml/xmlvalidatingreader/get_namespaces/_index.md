@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Namespaces method"
+title: "System::Xml::XmlValidatingReader::get_Namespaces метод"
 linktitle: "get_Namespaces"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_Namespaces method. Возвращает значение, указывающее, включена ли поддержка пространств имён в C++."
+description: "System::Xml::XmlValidatingReader::get_Namespaces метод. Возвращает значение, указывающее, включена ли поддержка пространств имён в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_namespaces/

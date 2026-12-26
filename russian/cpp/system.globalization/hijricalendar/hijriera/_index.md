@@ -1,5 +1,5 @@
 ---
-title: "System::Globalization::HijriCalendar::HijriEra поле"
+title: "Поле System::Globalization::HijriCalendar::HijriEra"
 linktitle: "HijriEra"
 second_title: "Aspose.Font для C++"
 description: "System::Globalization::HijriCalendar::HijriEra поле. Текущая хиджрийская эра в C++."

@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaCompilationSettings::set_EnableUpaCheck(bool 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

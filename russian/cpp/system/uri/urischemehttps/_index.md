@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeHttps field"
+title: "Поле System::Uri::UriSchemeHttps"
 linktitle: "UriSchemeHttps"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::UriSchemeHttps field. Указывает, что Uri доступен через защищённый протокол гипертекстовой передачи (HTTPS) в C++."
+description: "Поле System::Uri::UriSchemeHttps. Указывает, что Uri доступен через защищённый протокол передачи гипертекста (HTTPS) в C++."
 type: docs
 weight: 5100
 url: /ru/cpp/system/uri/urischemehttps/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/urischemehttps/
 ## UriSchemeHttps field
 
 
-Указывает, что [Uri](../) доступен через защищённый протокол гипертекстовой передачи (HTTPS).
+Указывает, что [Uri](../) доступен через защищённый протокол передачи гипертекста.
 
 ```cpp
 static const String System::Uri::UriSchemeHttps

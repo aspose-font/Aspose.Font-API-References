@@ -10,20 +10,20 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setnotice/
 ## TopDictDataProvider::SetNotice method
 
 
-Устанавливает строковое значение поля Notice(оператор) и возвращает SID, связанный с только что установленным строковым значением.
+Устанавливает строковое значение поля Notice (operator) и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetNotice(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля Notice (оператор) |
+| value | const System::String\& | Значение для поля Notice (оператор) |
 
 ### ReturnValue
 
-SID Notice (строковый идентификатор)
+Notice SID (строковый идентификатор)
 
 ## См. также
 

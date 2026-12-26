@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable"
+title: "System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable class"
 linktitle: "ConfiguredResultTaskAwaitable"
 second_title: "Aspose.Font для C++"
 description: "Как использовать класс System::Runtime::CompilerServices::ConfiguredResultTaskAwaitable в C++."
 type: docs
-weight: 100
+weight: 200
 url: /ru/cpp/system.runtime.compilerservices/configuredresulttaskawaitable/
 ---
 ## ConfiguredResultTaskAwaitable class

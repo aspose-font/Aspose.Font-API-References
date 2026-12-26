@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::DataColumnCollection::get_Count"
+title: "System::Data::DataColumnCollection::get_Count метод"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::DataColumnCollection::get_Count. Информация RTTI в C++."
+description: "System::Data::DataColumnCollection::get_Count метод. RTTI информация в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.data/datacolumncollection/get_count/

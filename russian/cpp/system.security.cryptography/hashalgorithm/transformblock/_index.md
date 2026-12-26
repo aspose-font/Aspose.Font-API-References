@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::HashAlgorithm::TransformBlock метод"
 linktitle: "TransformBlock"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::HashAlgorithm::TransformBlock метод. Обрабатывает блок данных и копирует данные в выходной массив в C++."
+description: "Метод System::Security::Cryptography::HashAlgorithm::TransformBlock. Обрабатывает блок данных и копирует данные в выходной массив в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.security.cryptography/hashalgorithm/transformblock/
@@ -19,10 +19,10 @@ int System::Security::Cryptography::HashAlgorithm::TransformBlock(ArrayPtr<uint8
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных. |
+| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных из. |
 | inputOffset | int | Смещение входного буфера. |
 | inputCount | int | Количество байтов для обработки. |
-| outputBuffer | The number of attributes on the current node. This number includes default attributes. | Выходной буфер для копирования данных; nullptr, чтобы не копировать. |
+| outputBuffer | ArrayPtr\<uint8_t\> | Выходной буфер, в который копируются данные; nullptr, чтобы не копировать. |
 | outputOffset | int | Смещение в выходном буфере. |
 
 ### ReturnValue

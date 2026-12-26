@@ -2,7 +2,7 @@
 title: "Aspose::Font::Glyphs::GlyphId::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::GlyphId::Equals метод. Возвращает true, если два идентификатора глифов не равны в C++."
+description: "Aspose::Font::Glyphs::GlyphId::Equals метод. Возвращает true, если два идентификатора глифа не равны в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.glyphs/glyphid/equals/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.glyphs/glyphid/equals/
 ## GlyphId::Equals method
 
 
-Возвращает true, если два идентификатора глифов не равны.
+Возвращает true, если два идентификатора глифа не равны.
 
 ```cpp
 bool Aspose::Font::Glyphs::GlyphId::Equals(System::SharedPtr<System::Object> obj) override

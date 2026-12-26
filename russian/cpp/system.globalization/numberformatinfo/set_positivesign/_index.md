@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_PositiveSign(const String &val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Положительный знак. |
+| value | const String\& | Положительный знак. |
 
 ## См. также
 

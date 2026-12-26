@@ -1,16 +1,16 @@
 ---
 title: "System::Drawing::Image::Save метод"
-linktitle: "Save"
+linktitle: "Сохранить"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Image::Save метод. Сохраняет изображение, представленное текущим объектом, в указанный поток, используя указанный кодировщик и параметры кодировщика в C++."
+description: "System::Drawing::Image::Save метод. Сохраняет изображение, представленное текущим объектом, в указанный поток с использованием заданного кодировщика и параметров кодировщика в C++."
 type: docs
-weight: 2200
+weight: 2300
 url: /ru/cpp/system.drawing/image/save/
 ---
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Сохраняет изображение, представленное текущим объектом, в указанный поток, используя указанный кодировщик и параметры кодировщика.
+Сохраняет изображение, представляемое текущим объектом, в указанный поток, используя указанный кодировщик и параметры кодировщика.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageCodecInfoPtr &encoder, const Imaging::EncoderParametersPtr &encoder_params)
@@ -19,8 +19,8 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | const SharedPtr\<System::IO::Stream\>\& | Поток для сохранения изображения |
-| encoder | const Imaging::ImageCodecInfoPtr\& | Кодировщик для использования |
+| поток | const SharedPtr\<System::IO::Stream\>\& | Поток, в который сохраняется изображение |
+| кодировщик | const Imaging::ImageCodecInfoPtr\& | Кодировщик для использования |
 | encoder_params | const Imaging::EncoderParametersPtr\& | Параметры кодировщика для использования |
 
 ## См. также
@@ -35,7 +35,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 ## Image::Save(const SharedPtr\<System::IO::Stream\>\&, const Imaging::ImageFormatPtr\&) method
 
 
-Сохраняет изображение, представленное текущим объектом, в указанный поток в указанном формате.
+Сохраняет изображение, представляемое текущим объектом, в указанный поток в указанном формате.
 
 ```cpp
 void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, const Imaging::ImageFormatPtr &format)
@@ -44,7 +44,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | const SharedPtr\<System::IO::Stream\>\& | Поток для сохранения изображения |
+| поток | const SharedPtr\<System::IO::Stream\>\& | Поток, в который сохраняется изображение |
 | формат | const Imaging::ImageFormatPtr\& | Формат для сохранения изображения |
 
 ## См. также
@@ -58,7 +58,7 @@ void System::Drawing::Image::Save(const SharedPtr<System::IO::Stream> &stream, c
 ## Image::Save(const String\&) method
 
 
-Сохраняет изображение, представленное текущим объектом, в указанный файл в формате PNG.
+Сохраняет изображение, представляемое текущим объектом, в указанный файл в формате PNG.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename)
@@ -78,7 +78,7 @@ void System::Drawing::Image::Save(const String &filename)
 ## Image::Save(const String\&, const Imaging::ImageCodecInfoPtr\&, const Imaging::EncoderParametersPtr\&) method
 
 
-Сохраняет изображение, представленное текущим объектом, в указанный файл, используя указанный кодировщик и параметры кодировщика.
+Сохраняет изображение, представляемое текущим объектом, в указанный файл, используя указанный кодировщик и параметры кодировщика.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCodecInfoPtr &encoder, const Imaging::EncoderParametersPtr &encoder_params)
@@ -88,7 +88,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | filename | const String\& | Имя файла для сохранения изображения |
-| encoder | const Imaging::ImageCodecInfoPtr\& | Кодировщик для использования |
+| кодировщик | const Imaging::ImageCodecInfoPtr\& | Кодировщик для использования |
 | encoder_params | const Imaging::EncoderParametersPtr\& | Параметры кодировщика для использования |
 
 ## См. также
@@ -102,7 +102,7 @@ void System::Drawing::Image::Save(const String &filename, const Imaging::ImageCo
 ## Image::Save(const String\&, const Imaging::ImageFormatPtr\&) method
 
 
-Сохраняет изображение, представленное текущим объектом, в указанный файл в указанном формате.
+Сохраняет изображение, представляемое текущим объектом, в указанный файл в указанном формате.
 
 ```cpp
 void System::Drawing::Image::Save(const String &filename, const Imaging::ImageFormatPtr &format)

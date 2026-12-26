@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricAlgorithm::set_KeySize(in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Размер используемого ключа. |
+| value | int32_t | Размер используемого ключа. |
 
 ## См. также
 

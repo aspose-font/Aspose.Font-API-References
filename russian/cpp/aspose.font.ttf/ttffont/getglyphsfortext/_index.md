@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.ttf/ttffont/getglyphsfortext/
 Получить представление глифов для текста.
 
 ```cpp
-System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(System::String text) override
+System::ArrayPtr<System::SharedPtr<Glyphs::GlyphId>> Aspose::Font::Ttf::TtfFont::GetGlyphsForText(const System::String &text) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | System::String | Ввод текста. |
+| text | const System::String\& | Входной текст. |
 
 ### ReturnValue
 

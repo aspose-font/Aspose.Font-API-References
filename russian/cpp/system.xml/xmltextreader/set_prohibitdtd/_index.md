@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_ProhibitDtd(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## Deprecated
 Этот метод устарел. Вместо него используйте XmlTextReader::set_DtdProcessing.

@@ -2,7 +2,7 @@
 title: "System::IO::Path::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::ToString метод. Возвращает строковое представление указанного объекта Boost''s path в C++."
+description: "System::IO::Path::ToString метод. Возвращает строковое представление указанного объекта path библиотеки Boost в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.io/path/tostring/
@@ -19,7 +19,7 @@ static String System::IO::Path::ToString(const boost::filesystem::path &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const boost::filesystem::path\& | Объект boost::filesystem::path для преобразования в строку |
+| path | const boost::filesystem::path\& | Объект boost::filesystem::path для преобразования в строку |
 
 ### ReturnValue
 

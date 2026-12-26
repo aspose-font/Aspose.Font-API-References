@@ -1,5 +1,5 @@
 ---
-title: "System::ArraySegment::get_Count метод"
+title: "Метод System::ArraySegment::get_Count"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_Count класса System::ArraySegment в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system/arraysegment/get_count/
 
 
 ```cpp
-int32_t System::ArraySegment<T>::get_Count()
+int32_t System::ArraySegment<T>::get_Count() const
 ```
 
 ## См. также

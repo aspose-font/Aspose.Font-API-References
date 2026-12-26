@@ -19,7 +19,7 @@ bool System::Security::Cryptography::CryptoStream::get_CanRead() const override
 
 ### ReturnValue
 
-True если поток был создан с [CryptoStreamMode::Read](../../cryptostreammode/), иначе false.
+True если поток был создан с [CryptoStreamMode::Read](../../cryptostreammode/), false в противном случае.
 
 ## См. также
 

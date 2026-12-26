@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReaderSettings::get_ValidationFlags метод"
 linktitle: "get_ValidationFlags"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReaderSettings::get_ValidationFlags method. Возвращает значение, указывающее параметры проверки схемы. Этот параметр применяется к объектам XmlReader, которые проверяют схемы (значение XmlReaderSettings::get_ValidationType равно ValidationType::Schema) в C++."
+description: "System::Xml::XmlReaderSettings::get_ValidationFlags метод. Возвращает значение, указывающее параметры проверки схемы. Эта настройка применяется к объектам XmlReader, которые проверяют схемы (значение XmlReaderSettings::get_ValidationType равно ValidationType::Schema) в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.xml/xmlreadersettings/get_validationflags/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/get_validationflags/
 ## XmlReaderSettings::get_ValidationFlags method
 
 
-Возвращает значение, указывающее параметры проверки схемы. Этот параметр применяется к объектам [XmlReader](../../xmlreader/), которые проверяют схемы (значение [XmlReaderSettings::get_ValidationType](../get_validationtype/) равно [ValidationType::Schema](../../validationtype/)).
+Возвращает значение, указывающее параметры проверки схемы. Эта настройка применяется к объектам [XmlReader](../../xmlreader/), которые проверяют схемы (значение [XmlReaderSettings::get_ValidationType](../get_validationtype/) равно [ValidationType::Schema](../../validationtype/)).
 
 ```cpp
 Schema::XmlSchemaValidationFlags System::Xml::XmlReaderSettings::get_ValidationFlags()

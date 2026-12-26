@@ -2,7 +2,7 @@
 title: "System::BoxedValue::IsBoxedEnum метод"
 linktitle: "IsBoxedEnum"
 second_title: "Aspose.Font для C++"
-description: "System::BoxedValue::IsBoxedEnum метод. Определяет, представляет ли текущий объект упакованное значение типа перечисления в C++."
+description: "System::BoxedValue::IsBoxedEnum метод. Определяет, представляет ли текущий объект упакованное значение типа enum в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system/boxedvalue/isboxedenum/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/boxedvalue/isboxedenum/
 ## BoxedValue::IsBoxedEnum method
 
 
-Определяет, представляет ли текущий объект упакованное значение перечислимого типа.
+Определяет, представляет ли текущий объект упакованное значение перечисления.
 
 ```cpp
 bool System::BoxedValue<T>::IsBoxedEnum() override
@@ -19,7 +19,7 @@ bool System::BoxedValue<T>::IsBoxedEnum() override
 
 ### ReturnValue
 
-Всегда ложь
+Всегда false
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::RectangleF::set_X метод"
+title: "Метод System::Drawing::RectangleF::set_X"
 linktitle: "set_X"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::RectangleF::set_X метод. Устанавливает координату X верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
+description: "Метод System::Drawing::RectangleF::set_X. Устанавливает координату X верхнего левого угла прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.drawing/rectanglef/set_x/
@@ -19,7 +19,7 @@ void System::Drawing::RectangleF::set_X(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

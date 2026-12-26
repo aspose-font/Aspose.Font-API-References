@@ -2,7 +2,7 @@
 title: "System::IO::File::WriteAllText метод"
 linktitle: "WriteAllText"
 second_title: "Aspose.Font для C++"
-description: "System::IO::File::WriteAllText метод. Создаёт новый текстовый файл или перезаписывает существующий и записывает содержимое указанной строки в него, используя указанную кодировку, в C++."
+description: "System::IO::File::WriteAllText method. Создает новый текстовый файл или перезаписывает существующий и записывает содержимое указанной строки в него, используя указанную кодировку в C++."
 type: docs
 weight: 3700
 url: /ru/cpp/system.io/file/writealltext/
@@ -19,7 +19,7 @@ static void System::IO::File::WriteAllText(const String &path, const String &con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Файл для создания или перезаписи |
+| path | const String\& | Файл для создания или перезаписи |
 | содержимое | const String\& | Массив строк |
 | encoding | const EncodingPtr\& | Кодировка символов, которую следует использовать |
 

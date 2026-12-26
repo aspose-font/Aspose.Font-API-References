@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/textwriter/ptr/
 ## Ptr typedef
 
 
-Псевдоним для shared pointer на этот класс.
+Псевдоним для shared pointer к этому классу.
 
 ```cpp
 typedef System::SharedPtr<TextWriter> System::IO::TextWriter::Ptr

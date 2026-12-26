@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Size::set_Width"
+title: "System::Drawing::Size::set_Width метод"
 linktitle: "set_Width"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Size::set_Width. Устанавливает значение ширины, представленной текущим объектом, в C++."
+description: "System::Drawing::Size::set_Width метод. Устанавливает значение ширины, представленной текущим объектом в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/size/set_width/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/set_width/
 ## Size::set_Width method
 
 
-Устанавливает значение ширины, представленное текущим объектом.
+Устанавливает значение ширины, представленной текущим объектом.
 
 ```cpp
 void System::Drawing::Size::set_Width(int value)
@@ -19,7 +19,7 @@ void System::Drawing::Size::set_Width(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для установки |
+| value | int | Значение для установки |
 
 ## См. также
 

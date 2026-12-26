@@ -4,7 +4,7 @@ linktitle: "IsNegativeInfinity"
 second_title: "Aspose.Font для C++"
 description: "System::IsNegativeInfinity метод. Определяет, представляет ли указанное значение отрицательную бесконечность в C++."
 type: docs
-weight: 22900
+weight: 24600
 url: /ru/cpp/system/isnegativeinfinity/
 ---
 ## System::IsNegativeInfinity method
@@ -23,11 +23,11 @@ template<typename T> bool System::IsNegativeInfinity(const T &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Значение для проверки |
+| value | const T\& | Значение для проверки |
 
 ### ReturnValue
 
-Истина, если **value** представляет отрицательную бесконечность, иначе - false
+True, если **value** представляет отрицательную бесконечность, иначе — false
 
 ## См. также
 

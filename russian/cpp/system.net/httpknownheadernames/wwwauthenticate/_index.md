@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::WWWAuthenticate поле"
 linktitle: "WWWAuthenticate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::WWWAuthenticate поле. Имя заголовка ''WWW-Authenticate'' в C++."
+description: "System::Net::HttpKnownHeaderNames::WWWAuthenticate поле. ''WWW-Authenticate'' заголовок в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system.net/httpknownheadernames/wwwauthenticate/

@@ -2,7 +2,7 @@
 title: "Поле System::TimeSpan::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font для C++"
-description: "Поле System::TimeSpan::MinValue. /// Объект TimeSpan, представляющий наименьший возможный интервал в C++."
+description: "Поле System::TimeSpan::MinValue. /// Объект TimeSpan, представляющий самый короткий возможный интервал в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system/timespan/minvalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/minvalue/
 ## MinValue field
 
 
-/// Объект [TimeSpan](../), представляющий наименьший возможный интервал.
+/// Объект [TimeSpan](../), представляющий самый короткий возможный интервал.
 
 ```cpp
 static const TimeSpan System::TimeSpan::MinValue

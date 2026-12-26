@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Timers::ElapsedEventArgs::get_SignalTime"
+title: "System::Timers::ElapsedEventArgs::get_SignalTime method"
 linktitle: "get_SignalTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Timers::ElapsedEventArgs::get_SignalTime. Получает время сигнала в C++."
+description: "System::Timers::ElapsedEventArgs::get_SignalTime method. Получает время сигнала в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.timers/elapsedeventargs/get_signaltime/

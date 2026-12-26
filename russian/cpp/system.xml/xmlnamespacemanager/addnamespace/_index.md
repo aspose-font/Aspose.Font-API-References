@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNamespaceManager::AddNamespace метод"
+title: "Метод System::Xml::XmlNamespaceManager::AddNamespace"
 linktitle: "AddNamespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNamespaceManager::AddNamespace method. Добавляет указанное пространство имён в коллекцию в C++."
+description: "Метод System::Xml::XmlNamespaceManager::AddNamespace. Добавляет указанное пространство имён в коллекцию в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlnamespacemanager/addnamespace/
@@ -19,8 +19,8 @@ virtual void System::Xml::XmlNamespaceManager::AddNamespace(String prefix, Strin
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| prefix | String | Префикс, который следует связать с добавляемым пространством имён. Используйте [String::Empty](../../../system/string/empty/) для добавления пространства имён по умолчанию. Если [XmlNamespaceManager](../) будет использоваться для разрешения пространств имён в выражении XML Path Language ([XPath](../../../system.xml.xpath/)), необходимо указать префикс. Если в выражении [XPath](../../../system.xml.xpath/) префикс не указан, считается, что Uniform Resource Identifier (URI) пространства имён является пустым пространством имён. Для получения дополнительной информации о выражениях [XPath](../../../system.xml.xpath/) и о [XmlNamespaceManager](../) см. методы XmlNode::SelectNodes(String) и XPathExpression::SetContext(SharedPtr<XmlNamespaceManager>). |
-| uri | String | Пространство имён для добавления. |
+| prefix | String | Префикс, который следует связать с добавляемым пространством имён. Используйте [String::Empty](../../../system/string/empty/) для добавления пространства имён по умолчанию. Если [XmlNamespaceManager](../) будет использоваться для разрешения пространств имён в выражении XML Path Language ([XPath](../../../system.xml.xpath/)), необходимо указать префикс. Если в выражении [XPath](../../../system.xml.xpath/) префикс не указан, считается, что URI пространства имён является пустым пространством имён. Для получения дополнительной информации о выражениях [XPath](../../../system.xml.xpath/) и [XmlNamespaceManager](../) см. методы XmlNode::SelectNodes(String) и XPathExpression::SetContext(SharedPtr<XmlNamespaceManager>) methods. |
+| uri | Строка | Пространство имён для добавления. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::LingerOption::get_LingerTime method"
+title: "System::Net::Sockets::LingerOption::get_LingerTime метод"
 linktitle: "get_LingerTime"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::LingerOption::get_LingerTime метод. Получает тайм‑аут задержки в секундах в C++."
+description: "System::Net::Sockets::LingerOption::get_LingerTime метод. Получает задержку тайм‑аута в секундах в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.sockets/lingeroption/get_lingertime/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::LingerOption::get_LingerTime()
 
 ### ReturnValue
 
-Тайм‑аут задержки в секундах.
+Задержка тайм‑аута в секундах.
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::DefaultBoxedValue::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DefaultBoxedValue::ToString. Возвращает строковое представление упакованного значения в C++."
+description: "System::DefaultBoxedValue::ToString метод. Возвращает строковое представление упакованного значения в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/defaultboxedvalue/tostring/

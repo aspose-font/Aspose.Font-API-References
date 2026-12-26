@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadElementContentAsInt метод"
 linktitle: "ReadElementContentAsInt"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadElementContentAsInt метод. Считывает текущий элемент и возвращает его содержимое как 32‑разрядное знаковое целое число в C++."
+description: "System::Xml::XmlReader::ReadElementContentAsInt метод. Считывает текущий элемент и возвращает содержимое как 32‑разрядное знаковое целое число в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.xml/xmlreader/readelementcontentasint/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/readelementcontentasint/
 ## XmlReader::ReadElementContentAsInt() method
 
 
-Считывает текущий элемент и возвращает содержимое как 32‑битное знаковое целое число.
+Считывает текущий элемент и возвращает содержимое как 32‑разрядное знаковое целое число.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
@@ -29,7 +29,7 @@ virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt()
 ## XmlReader::ReadElementContentAsInt(String, String) method
 
 
-Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает содержимое как 32‑битное знаковое целое число.
+Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает его содержимое как 32‑разрядное знаковое целое число.
 
 ```cpp
 virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual int32_t System::Xml::XmlReader::ReadElementContentAsInt(String localName
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 

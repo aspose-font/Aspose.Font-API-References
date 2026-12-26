@@ -1,8 +1,8 @@
 ---
-title: "System::IO::BasicSTDIOStreamWrapper::Write method"
+title: "System::IO::BasicSTDIOStreamWrapper::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BasicSTDIOStreamWrapper::Write method. Если режим обёртывания бинарный, записывает в поток указанный поддиапазон байтов из указанного массива байтов, иначе преобразует указанный поддиапазон байтов из указанного массива байтов в тип char_type и затем записывает результат в поток в C++."
+description: "System::IO::BasicSTDIOStreamWrapper::Write метод. Если режим обёртывания бинарный, записывает в поток указанный поддиапазон байтов из указанного массива байтов, иначе преобразует указанный поддиапазон байтов из указанного массива байтов к типу char_type и затем записывает результат в поток в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.io/basicstdiostreamwrapper/write/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/basicstdiostreamwrapper/write/
 ## BasicSTDIOStreamWrapper::Write(const ArrayPtr\<uint8_t\>\&, int32_t, int32_t) method
 
 
-Если режим обёртывания бинарный, записывает в поток указанный поддиапазон байтов из указанного массива байтов, иначе преобразует указанный поддиапазон байтов из указанного массива байтов в тип [char_type](../char_type/) и затем записывает результат в поток.
+Если режим обёртывания бинарный, записывает в поток указанный поддиапазон байтов из заданного массива байтов, иначе преобразует указанный поддиапазон байтов из заданного массива байтов в тип [char_type](../char_type/) и затем записывает результат в поток.
 
 ```cpp
 virtual void System::IO::BasicSTDIOStreamWrapper<T, typename>::Write(const ArrayPtr<uint8_t> &buffer, int32_t offset, int32_t count) override
@@ -19,8 +19,8 @@ virtual void System::IO::BasicSTDIOStreamWrapper<T, typename>::Write(const Array
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
-| смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
+| смещение | int32_t | 0-базовый индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 
 ## См. также
@@ -41,7 +41,7 @@ virtual void System::IO::BasicSTDIOStreamWrapper<T, typename>::Write(const Syste
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Представление массива, содержащее байты для записи |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Представление массива, содержащее байты для записи |
 | смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 

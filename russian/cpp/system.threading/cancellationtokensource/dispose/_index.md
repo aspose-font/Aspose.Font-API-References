@@ -2,7 +2,7 @@
 title: "System::Threading::CancellationTokenSource::Dispose метод"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::CancellationTokenSource::Dispose метод. Освобождает все ресурсы, используемые CancellationTokenSource в C++."
+description: "System::Threading::CancellationTokenSource::Dispose метод. Освобождает все ресурсы, используемые CancellationTokenSource, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading/cancellationtokensource/dispose/
@@ -19,7 +19,7 @@ void System::Threading::CancellationTokenSource::Dispose() override
 ## Примечания
 
 
-Отменяет регистрацию всех обратных вызовов и делает токен непригодным для использования.
+Отменяет регистрацию всех обратных вызовов и делает токен непригодным к использованию.
 Множественные вызовы безопасны и не имеют дополнительного эффекта.
 
 ## См. также

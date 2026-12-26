@@ -22,6 +22,7 @@ class Enumerable
 | --- | --- |
 | static [Empty](./empty/)() | Возвращает пустой объект IEnumerable. |
 | static [Range](./range/)(int32_t, int32_t) | Генерирует последовательность целых чисел в заданном диапазоне. |
+| static [Repeat](./repeat/)(const TResult\&, int32_t) | Генерирует последовательность, содержащую одно повторяющееся значение. |
 ## См. также
 
 * Namespace [System::Linq](../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::Compare method"
+title: "System::Globalization::CompareInfo::Compare метод"
 linktitle: "Compare"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo::Compare method. Сравнивает строки. В C++ поддерживаются только режимы Ordinal и OrdinalIgnoreCase."
+description: "System::Globalization::CompareInfo::Compare метод. Сравнивает строки. Поддерживаются только режимы Ordinal и OrdinalIgnoreCase в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.globalization/compareinfo/compare/
@@ -89,7 +89,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 ## CompareInfo::Compare(const String\&, int, const String\&, int, CompareOptions) const method
 
 
-Сравнивает конечный раздел одной строки с конечным разделом второй строки, используя методы сравнения строк. Не реализовано.
+Сравнивает конечный раздел одной строки с конечным разделом второй строки с использованием методов сравнения строк. Не реализовано.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, const String &string2, int offset2, CompareOptions options) const
@@ -147,7 +147,7 @@ virtual int System::Globalization::CompareInfo::Compare(const String &string1, i
 ## CompareInfo::Compare(const String\&, int, int, const String\&, int, int, CompareOptions) const method
 
 
-Сравнивает часть одной строки с частью второй строки, используя методы сравнения строк. Не реализовано.
+Сравнивает часть одной строки с частью второй строки с использованием методов сравнения строк. Не реализовано.
 
 ```cpp
 virtual int System::Globalization::CompareInfo::Compare(const String &string1, int offset1, int length1, const String &string2, int offset2, int length2, CompareOptions options) const

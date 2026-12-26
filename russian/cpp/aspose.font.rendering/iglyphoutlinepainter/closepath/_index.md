@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Rendering::IGlyphOutlinePainter::ClosePath метод"
+title: "метод Aspose::Font::Rendering::IGlyphOutlinePainter::ClosePath"
 linktitle: "ClosePath"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Rendering::IGlyphOutlinePainter::ClosePath метод. Выполняет операцию ClosePath в C++."
+description: "Метод Aspose::Font::Rendering::IGlyphOutlinePainter::ClosePath. Выполняет операцию ClosePath в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.rendering/iglyphoutlinepainter/closepath/

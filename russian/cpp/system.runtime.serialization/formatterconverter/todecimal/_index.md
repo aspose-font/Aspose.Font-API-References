@@ -19,7 +19,7 @@ Decimal System::Runtime::Serialization::FormatterConverter::ToDecimal(System::Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -29,7 +29,6 @@ Decimal System::Runtime::Serialization::FormatterConverter::ToDecimal(System::Sh
 
 * Class [Decimal](../../../system/decimal/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

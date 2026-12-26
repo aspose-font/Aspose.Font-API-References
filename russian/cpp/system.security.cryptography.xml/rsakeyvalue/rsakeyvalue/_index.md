@@ -1,6 +1,6 @@
 ---
 title: "Конструктор System::Security::Cryptography::Xml::RSAKeyValue::RSAKeyValue"
-linktitle: "RSAKeyValue"
+linktitle: "EncryptionPolicy"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор RSAKeyValue класса System::Security::Cryptography::Xml::RSAKeyValue в C++."
 type: docs

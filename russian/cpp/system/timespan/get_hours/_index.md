@@ -1,8 +1,8 @@
 ---
-title: "Метод System::TimeSpan::get_Hours"
+title: "System::TimeSpan::get_Hours метод"
 linktitle: "get_Hours"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TimeSpan::get_Hours. Возвращает компонент часов временного интервала, представленного текущим объектом TimeSpan в C++."
+description: "System::TimeSpan::get_Hours метод. Возвращает компонент часов временного интервала, представленного текущим объектом TimeSpan в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/timespan/get_hours/

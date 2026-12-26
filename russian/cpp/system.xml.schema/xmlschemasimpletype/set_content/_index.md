@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimpletype/set_content/
 ## XmlSchemaSimpleType::set_Content method
 
 
-Устанавливает один из [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/) или [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
+Устанавливает один из [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), или [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaSimpleType::set_Content(const SharedPtr<XmlSchemaSimpleTypeContent> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaSimpleType::set_Content(const SharedPtr<XmlSc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaSimpleTypeContent\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaSimpleTypeContent\>\& | Значение для установки. |
 
 ## См. также
 

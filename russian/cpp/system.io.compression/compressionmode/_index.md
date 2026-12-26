@@ -2,7 +2,7 @@
 title: "System::IO::Compression::CompressionMode typedef"
 linktitle: "CompressionMode"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Compression::CompressionMode typedef. Псевдоним для Aspose::Zip::CompressionMode enum в C++."
+description: "System::IO::Compression::CompressionMode typedef. Псевдоним для перечисления Aspose::Zip::CompressionMode в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io.compression/compressionmode/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.io.compression/compressionmode/
 Псевдоним для перечисления **Aspose::Zip::CompressionMode**.
 
 ```cpp
-using System::IO::Compression::CompressionMode =  Aspose::Zip::CompressionMode
+using System::IO::Compression::CompressionMode = Aspose::Zip::CompressionMode
 ```
 
 ## См. также

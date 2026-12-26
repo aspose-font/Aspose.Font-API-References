@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::BitVector32::Equals method"
+title: "System::Collections::Specialized::BitVector32::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::BitVector32::Equals method. Определяет, является ли указанный объект тем же, что и текущий, в C++."
+description: "System::Collections::Specialized::BitVector32::Equals метод. Определяет, является ли указанный объект тем же, что и текущий, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.specialized/bitvector32/equals/
@@ -23,11 +23,10 @@ bool System::Collections::Specialized::BitVector32::Equals(const BitVector32 &ob
 
 ### ReturnValue
 
-True, если объекты равны, иначе - false
+True если объекты равны, иначе — false
 
 ## См. также
 
-* Class [BitVector32](../)
 * Class [BitVector32](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

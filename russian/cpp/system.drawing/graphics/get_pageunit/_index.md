@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Drawing::Graphics::get_PageUnit"
+title: "System::Drawing::Graphics::get_PageUnit метод"
 linktitle: "get_PageUnit"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Drawing::Graphics::get_PageUnit. Возвращает единицы измерения, используемые для координат страницы на поверхности, представленной текущим объектом, в C++."

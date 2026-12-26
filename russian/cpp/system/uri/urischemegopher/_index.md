@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::UriSchemeGopher field"
+title: "поле System::Uri::UriSchemeGopher"
 linktitle: "UriSchemeGopher"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::UriSchemeGopher field. Указывает, что Uri доступен через протокол Gopher в C++."
+description: "Поле System::Uri::UriSchemeGopher. Указывает, что Uri доступен через протокол Gopher в C++."
 type: docs
 weight: 4900
 url: /ru/cpp/system/uri/urischemegopher/

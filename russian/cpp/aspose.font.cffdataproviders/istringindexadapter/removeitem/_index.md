@@ -1,5 +1,5 @@
 ---
-title: "Метод Aspose::Font::CffDataProviders::IStringIndexAdapter::RemoveItem"
+title: "метод Aspose::Font::CffDataProviders::IStringIndexAdapter::RemoveItem"
 linktitle: "RemoveItem"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод RemoveItem класса Aspose::Font::CffDataProviders::IStringIndexAdapter в C++."

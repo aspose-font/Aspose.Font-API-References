@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::IndexOf метод"
+title: "System::Globalization::CompareInfo::IndexOf method"
 linktitle: "IndexOf"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo::IndexOf метод. Ищет указанный символ в C++."
+description: "System::Globalization::CompareInfo::IndexOf method. Ищет указанный символ в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.globalization/compareinfo/indexof/
@@ -19,12 +19,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | char16_t | Символ. |
+| source | const String\& | Строка-источник. |
+| value | char16_t | Символ. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -44,13 +44,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | char16_t | Символ. |
-| опции | CompareOptions | Параметры поиска. |
+| source | const String\& | Строка-источник. |
+| value | char16_t | Символ. |
+| options | CompareOptions | Параметры поиска. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -71,13 +71,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | char16_t | Символ. |
-| start_index | int | Индекс начала поиска в исходной строке. |
+| source | const String\& | Строка-источник. |
+| value | char16_t | Символ. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -97,14 +97,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | char16_t | Символ. |
-| start_index | int | Индекс начала поиска в исходной строке. |
-| опции | CompareOptions | Параметры поиска. |
+| source | const String\& | Строка-источник. |
+| value | char16_t | Символ. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
+| options | CompareOptions | Параметры поиска. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -125,14 +125,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | char16_t | Символ. |
-| start_index | int | Индекс начала поиска в исходной строке. |
-| count | int | Количество символов в исходной строке. |
+| source | const String\& | Строка-источник. |
+| value | char16_t | Символ. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
+| count | int | Количество символов в строке-источнике. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -152,15 +152,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, ch
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | char16_t | Символ. |
-| start_index | int | Индекс начала поиска в исходной строке. |
-| count | int | Количество символов в исходной строке. |
-| опции | CompareOptions | Параметры поиска. |
+| source | const String\& | Строка-источник. |
+| value | char16_t | Символ. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
+| count | int | Количество символов в строке-источнике. |
+| options | CompareOptions | Параметры поиска. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -181,12 +181,12 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | const String\& | Значение для поиска. |
+| source | const String\& | Строка-источник. |
+| value | const String\& | Искомое значение. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -206,13 +206,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | const String\& | Значение для поиска. |
-| опции | CompareOptions | Параметры поиска. |
+| source | const String\& | Строка-источник. |
+| value | const String\& | Искомое значение. |
+| options | CompareOptions | Параметры поиска. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -233,13 +233,13 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | const String\& | Значение для поиска. |
-| start_index | int | Индекс начала поиска в исходной строке. |
+| source | const String\& | Строка-источник. |
+| value | const String\& | Искомое значение. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -259,14 +259,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | const String\& | Значение для поиска. |
-| start_index | int | Индекс начала поиска в исходной строке. |
-| опции | CompareOptions | Параметры поиска. |
+| source | const String\& | Строка-источник. |
+| value | const String\& | Искомое значение. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
+| options | CompareOptions | Параметры поиска. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -287,14 +287,14 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | const String\& | Значение для поиска. |
-| start_index | int | Индекс начала поиска в исходной строке. |
-| count | int | Количество символов в исходной строке. |
+| source | const String\& | Строка-источник. |
+| value | const String\& | Искомое значение. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
+| count | int | Количество символов в строке-источнике. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 
@@ -314,15 +314,15 @@ virtual int System::Globalization::CompareInfo::IndexOf(const String &source, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| источник | const String\& | Строка источника. |
-| значение | const String\& | Значение для поиска. |
-| start_index | int | Индекс начала поиска в исходной строке. |
-| count | int | Количество символов в исходной строке. |
-| опции | CompareOptions | Параметры поиска. |
+| source | const String\& | Строка-источник. |
+| value | const String\& | Искомое значение. |
+| start_index | int | Индекс начала поиска в строке-источнике. |
+| count | int | Количество символов в строке-источнике. |
+| options | CompareOptions | Параметры поиска. |
 
 ### ReturnValue
 
-Индекс искомого значения в исходной строке или -1, если не найдено.
+[Index](../../../system/index/) of lookup value in source string or -1 if not found.
 
 ## См. также
 

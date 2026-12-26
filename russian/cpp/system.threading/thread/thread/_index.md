@@ -58,7 +58,6 @@ System::Threading::Thread::Thread(Thread &t)
 ## См. также
 
 * Class [Thread](../)
-* Class [Thread](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Thread::Thread(ThreadStart) constructor

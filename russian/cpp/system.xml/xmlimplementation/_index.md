@@ -20,20 +20,20 @@ class XmlImplementation : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| virtual [CreateDocument](./createdocument/)() | Создает новый [XmlDocument](../xmldocument/). |
-| [HasFeature](./hasfeature/)(const String\&, const String\&) | Проверяет, реализует ли реализация модели объектного документа (DOM) [Object](../../system/object/) конкретную функцию. |
+| virtual [CreateDocument](./createdocument/)() | Создаёт новый [XmlDocument](../xmldocument/). |
+| [HasFeature](./hasfeature/)(const String\&, const String\&) | Проверяет, реализует ли реализация модели [Object](../../system/object/) документа (DOM) конкретную возможность. |
 | [XmlImplementation](./xmlimplementation/)() | Инициализирует новый экземпляр класса [XmlImplementation](./). |
 | [XmlImplementation](./xmlimplementation/)(const SharedPtr\<XmlNameTable\>\&) | Инициализирует новый экземпляр класса [XmlImplementation](./) с указанной [XmlNameTable](../xmlnametable/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

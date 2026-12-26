@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_CadetBlue метод"
 linktitle: "get_CadetBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_CadetBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF5F9EA0 в C++."
+description: "System::Drawing::Brushes::get_CadetBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF5F9EA0, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing/brushes/get_cadetblue/

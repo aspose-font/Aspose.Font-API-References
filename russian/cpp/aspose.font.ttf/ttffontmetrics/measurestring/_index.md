@@ -7,19 +7,19 @@ type: docs
 weight: 1200
 url: /ru/cpp/aspose.font.ttf/ttffontmetrics/measurestring/
 ---
-## TtfFontMetrics::MeasureString(System::ArrayPtr\<uint32_t\>, double) method
+## TtfFontMetrics::MeasureString(const System::ArrayPtr\<uint32_t\>\&, double) method
 
 
 Измеряет текст, представленный массивом кодов символов, и возвращает ширину строки.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(System::ArrayPtr<uint32_t> charCodes, double fontSize)
+double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(const System::ArrayPtr<uint32_t> &charCodes, double fontSize)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| charCodes | System::ArrayPtr\<uint32_t\> | Текстовая строка, представленная массивом кодов символов. |
+| charCodes | const System::ArrayPtr\<uint32_t\>\& | Текстовая строка, представленная массивом кодов символов. |
 | fontSize | double | [Font](../../../aspose.font/font/) размер. |
 
 ### ReturnValue
@@ -32,19 +32,19 @@ double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(System::ArrayPtr<uint32_
 * Class [TtfFontMetrics](../)
 * Namespace [Aspose::Font::Ttf](../../)
 * Library [Aspose.Font for C++](../../../)
-## TtfFontMetrics::MeasureString(System::String, double) method
+## TtfFontMetrics::MeasureString(const System::String\&, double) method
 
 
 Измеряет строку и возвращает её ширину.
 
 ```cpp
-double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(System::String unicode, double fontSize) override
+double Aspose::Font::Ttf::TtfFontMetrics::MeasureString(const System::String &unicode, double fontSize) override
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | System::String | Unicode строка. |
+| unicode | const System::String\& | Unicode-строка. |
 | fontSize | double | [Font](../../../aspose.font/font/) размер. |
 
 ### ReturnValue

@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_MidnightBlue метод"
 linktitle: "get_MidnightBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_MidnightBlue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF191970 в C++."
+description: "System::Drawing::Pens::get_MidnightBlue метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FF191970 в C++."
 type: docs
 weight: 9100
 url: /ru/cpp/system.drawing/pens/get_midnightblue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_midnightblue/
 ## Pens::get_MidnightBlue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF191970.
+Возвращает объект [Pen](../../pen/) шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FF191970.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_MidnightBlue()

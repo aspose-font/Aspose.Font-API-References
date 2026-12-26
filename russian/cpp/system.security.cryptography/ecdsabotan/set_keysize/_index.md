@@ -19,7 +19,7 @@ void System::Security::Cryptography::ECDsaBotan::set_KeySize(int32_t value) over
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Размер используемого ключа. |
+| value | int32_t | Размер используемого ключа. |
 
 ## См. также
 

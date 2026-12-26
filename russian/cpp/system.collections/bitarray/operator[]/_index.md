@@ -19,7 +19,7 @@ Reference System::Collections::BitArray::operator[](int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс бита для доступа. |
+| index | int | [Index](../../../system/index/) бита для доступа. |
 
 ### ReturnValue
 

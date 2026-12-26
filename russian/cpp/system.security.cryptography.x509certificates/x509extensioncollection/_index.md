@@ -1,16 +1,16 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection класс"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection class"
 linktitle: "X509ExtensionCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection класс. Коллекция объектов расширений. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollection класс. Коллекция объектов расширений. Объекты этого класса должны выделяться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 1300
+weight: 1600
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensioncollection/
 ---
 ## X509ExtensionCollection class
 
 
-Коллекция объектов расширений. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи в функции в качестве аргумента.
+Коллекция объектов расширений. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/) function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class X509ExtensionCollection : public System::Collections::Generic::List<SharedPtr<X509Extension>>

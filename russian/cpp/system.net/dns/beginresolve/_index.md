@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/dns/beginresolve/
 ## Dns::BeginResolve method
 
 
-Инициирует асинхронную операцию создания нового экземпляра IPHostEntry-class, используя указанное имя хоста.
+Инициирует асинхронную операцию по созданию нового экземпляра IPHostEntry-class, используя указанное имя хоста.
 
 ```cpp
 static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginResolve(String hostName, AsyncCallback requestCallback, System::SharedPtr<Object> stateObject)
@@ -21,7 +21,7 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginResolve(String hos
 | --- | --- | --- |
 | hostName | String | Имя хоста, которое используется для создания нового экземпляра класса [IPHostEntry](../../iphostentry/). |
 | requestCallback | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
-| stateObject | System::SharedPtr\<Object\> | Пользовательские данные, используемые для уникальной идентификации каждой асинхронной операции. |
+| stateObject | System::SharedPtr\<Object\> | Данные, предоставленные пользователем, используемые для уникальной идентификации каждой асинхронной операции. |
 
 ### ReturnValue
 
@@ -33,7 +33,6 @@ static System::SharedPtr<IAsyncResult> System::Net::Dns::BeginResolve(String hos
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Class [String](../../../system/string/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [Dns](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

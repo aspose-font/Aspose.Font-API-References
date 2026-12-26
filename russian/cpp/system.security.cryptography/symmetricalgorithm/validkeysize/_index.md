@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize метод"
+title: "Метод System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize"
 linktitle: "ValidKeySize"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize метод. Проверяет, является ли размер ключа допустимым в C++."
+description: "Метод System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize. Проверяет, является ли размер ключа допустимым в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/validkeysize/
@@ -23,7 +23,7 @@ bool System::Security::Cryptography::SymmetricAlgorithm::ValidKeySize(int bitLen
 
 ### ReturnValue
 
-Истина, если размер ключа допустим, иначе ложь.
+True, если размер ключа допустим, иначе false.
 
 ## См. также
 

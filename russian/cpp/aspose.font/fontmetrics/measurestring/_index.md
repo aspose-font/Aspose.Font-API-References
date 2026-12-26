@@ -13,14 +13,14 @@ url: /ru/cpp/aspose.font/fontmetrics/measurestring/
 Измеряет строку и возвращает её ширину.
 
 ```cpp
-double Aspose::Font::FontMetrics::MeasureString(System::String unicode, double fontSize) override=0
+double Aspose::Font::FontMetrics::MeasureString(const System::String &unicode, double fontSize) override=0
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| unicode | System::String | Unicode строка. |
-| fontSize | double | [Font](../../font/) размер. |
+| unicode | const System::String\& | Unicode-строка. |
+| fontSize | double | Размер [Font](../../font/). |
 
 ### ReturnValue
 

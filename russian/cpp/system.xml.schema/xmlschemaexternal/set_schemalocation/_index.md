@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation метод"
 linktitle: "set_SchemaLocation"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation метод. Устанавливает Uniform Resource Identifier (URI) расположение для схемы, которое сообщает процессору схемы, где схема физически находится в C++."
+description: "System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation method. Устанавливает расположение Uniform Resource Identifier (URI) для схемы, которое сообщает процессору схемы, где физически находится схема в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.schema/xmlschemaexternal/set_schemalocation/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaexternal/set_schemalocation/
 ## XmlSchemaExternal::set_SchemaLocation method
 
 
-Устанавливает расположение Uniform Resource Identifier (URI) для схемы, которое указывает процессору схемы, где схема физически находится.
+Устанавливает расположение Uniform Resource Identifier (URI) для схемы, которое указывает процессору схемы, где физически находится схема.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaExternal::set_SchemaLocation(const String &va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

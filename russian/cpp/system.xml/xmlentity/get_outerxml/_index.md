@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlentity/get_outerxml/
 ## XmlEntity::get_OuterXml method
 
 
-Возвращает разметку, представляющую этот узел и все его дочерние элементы.
+Возвращает разметку, представляющую этот узел и всех его потомков.
 
 ```cpp
 String System::Xml::XmlEntity::get_OuterXml() override

@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont"
+title: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method"
 linktitle: "get_SecondaryFont"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont. Получает вторичный шрифт в C++."
+description: "Aspose::Font::Common_FontMerger::FontCharactersMerger::get_SecondaryFont method. Получает вторичный шрифт в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.common_fontmerger/fontcharactersmerger/get_secondaryfont/

@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::operator!= метод"
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::operator!= метод. Проверяет, что два указанных объекта не равны в C++."
+description: "System::Collections::Specialized::operator!= метод. Проверяет, не равны ли два указанных объекта в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.specialized/operator!=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/operator!=/
 ## System::Collections::Specialized::operator!= method
 
 
-Проверяет, что два указанных объекта не равны.
+Проверяет, не равны ли два указанных объекта.
 
 ```cpp
 bool System::Collections::Specialized::operator!=(BitVector32::Section a, BitVector32::Section b)

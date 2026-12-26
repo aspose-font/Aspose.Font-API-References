@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_Maroon"
+title: "System::Drawing::Pens::get_Maroon метод"
 linktitle: "get_Maroon"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_Maroon. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF800000 в C++."
+description: "System::Drawing::Pens::get_Maroon метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF800000 в C++."
 type: docs
 weight: 8100
 url: /ru/cpp/system.drawing/pens/get_maroon/

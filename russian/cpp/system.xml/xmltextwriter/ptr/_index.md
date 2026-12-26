@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmltextwriter/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlTextWriter::Ptr =  SharedPtr<XmlTextWriter>
+using System::Xml::XmlTextWriter::Ptr = SharedPtr<XmlTextWriter>
 ```
 
 ## См. также

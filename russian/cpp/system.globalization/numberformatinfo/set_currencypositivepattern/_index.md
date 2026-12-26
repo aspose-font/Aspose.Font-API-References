@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyPositivePattern(int va
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Индекс шаблона в массиве {"$n", "n$", "$ n", "n $"}, где "n" — число, а "$" — символ валюты. |
+| value | int | [Index](../../../system/index/) шаблона в массиве {"$n", "n$", "$ n", "n $"}, где "n" — число, а "$" — символ валюты. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "метод System::Collections::IList::get_IsFixedSize"
+title: "Метод System::Collections::IList::get_IsFixedSize"
 linktitle: "get_IsFixedSize"
 second_title: "Aspose.Font для C++"
-description: "метод System::Collections::IList::get_IsFixedSize. Возвращает значение, указывающее, имеет ли список фиксированный размер в C++."
+description: "Метод System::Collections::IList::get_IsFixedSize. Получает значение, указывающее, имеет ли список фиксированный размер в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections/ilist/get_isfixedsize/
@@ -19,7 +19,7 @@ virtual bool System::Collections::IList::get_IsFixedSize() const
 
 ### ReturnValue
 
-True, когда список имеет фиксированный размер, иначе false.
+True, если список имеет фиксированный размер, иначе false.
 
 ## См. также
 

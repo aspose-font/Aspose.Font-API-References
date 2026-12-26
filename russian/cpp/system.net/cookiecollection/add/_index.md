@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::CookieCollection::Add"
-linktitle: "Add"
+title: "System::Net::CookieCollection::Add method"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::CookieCollection::Add. Добавляет cookie в коллекцию в C++."
+description: "System::Net::CookieCollection::Add method. Добавляет cookie в коллекцию в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/cookiecollection/add/
@@ -19,7 +19,7 @@ void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| куки | const System::SharedPtr\<Cookie\>\& | Кука для добавления. |
+| cookie | const System::SharedPtr\<Cookie\>\& | Cookie, который нужно добавить. |
 
 ## См. также
 
@@ -31,7 +31,7 @@ void System::Net::CookieCollection::Add(const System::SharedPtr<Cookie> &cookie)
 ## CookieCollection::Add(System::SharedPtr\<CookieCollection\>) method
 
 
-Добавляет cookie из указанной коллекции в текущую.
+Добавляет cookie из указанной коллекции к текущей.
 
 ```cpp
 void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cookies)
@@ -40,12 +40,11 @@ void System::Net::CookieCollection::Add(System::SharedPtr<CookieCollection> cook
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| куки | System::SharedPtr\<CookieCollection\> | Коллекция, из которой cookie будут скопированы в текущую. |
+| cookies | System::SharedPtr\<CookieCollection\> | Коллекция, из которой cookie будут скопированы в текущую. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [CookieCollection](../)
 * Class [CookieCollection](../)
 * Namespace [System::Net](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -10,7 +10,7 @@ url: /ru/cpp/system/uri/unescapedatastring/
 ## Uri::UnescapeDataString method
 
 
-Удаляет экранирование из указанной экранированной строки.
+Декодирует указанную экранированную строку.
 
 ```cpp
 static String System::Uri::UnescapeDataString(const String &stringToUnescape)

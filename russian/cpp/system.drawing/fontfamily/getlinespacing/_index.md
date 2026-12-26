@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontFamily::GetLineSpacing метод"
+title: "System::Drawing::FontFamily::GetLineSpacing method"
 linktitle: "GetLineSpacing"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontFamily::GetLineSpacing метод. Возвращает межстрочный интервал семейства шрифтов, представленного текущим объектом, для указанного стиля шрифта в C++."
+description: "System::Drawing::FontFamily::GetLineSpacing method. Возвращает межстрочный интервал семейства шрифтов, представленного текущим объектом, для указанного стиля шрифта в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/fontfamily/getlinespacing/

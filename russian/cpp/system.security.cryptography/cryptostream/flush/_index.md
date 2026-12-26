@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CryptoStream::Flush метод"
 linktitle: "Flush"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CryptoStream::Flush метод. Очищает буфер, передавая его в обёрнутый поток. Не делает ничего, так как алгоритм преобразования может всё ещё ожидать дополнительные данные в C++."
+description: "System::Security::Cryptography::CryptoStream::Flush метод. Очищает буфер в обернутый поток. Не делает ничего, так как алгоритм преобразования может всё ещё ждать дополнительные данные в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/cryptostream/flush/

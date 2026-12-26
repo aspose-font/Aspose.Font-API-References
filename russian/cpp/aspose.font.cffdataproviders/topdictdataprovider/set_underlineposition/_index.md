@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlinePosition"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlinePosition метод"
 linktitle: "set_UnderlinePosition"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlinePosition. Получает/устанавливает UnderlinePosition в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_UnderlinePosition метод. Получает/устанавливает UnderlinePosition в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_underlineposition/

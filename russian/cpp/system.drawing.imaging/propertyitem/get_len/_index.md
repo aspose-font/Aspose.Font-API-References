@@ -2,7 +2,7 @@
 title: "System::Drawing::Imaging::PropertyItem::get_Len метод"
 linktitle: "get_Len"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::PropertyItem::get_Len метод. Возвращает длину свойства, представленного текущим объектом, в байтах в C++."
+description: "System::Drawing::Imaging::PropertyItem::get_Len method. Возвращает длину свойства, представленного текущим объектом, в байтах в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.drawing.imaging/propertyitem/get_len/

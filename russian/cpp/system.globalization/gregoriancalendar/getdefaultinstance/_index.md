@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::GregorianCalendar::GetDefaultInstance"
+title: "System::Globalization::GregorianCalendar::GetDefaultInstance метод"
 linktitle: "GetDefaultInstance"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::GregorianCalendar::GetDefaultInstance. Получает экземпляр календаря Gregorian по умолчанию в C++."
+description: "System::Globalization::GregorianCalendar::GetDefaultInstance метод. Получает экземпляр григорианского календаря по умолчанию в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.globalization/gregoriancalendar/getdefaultinstance/

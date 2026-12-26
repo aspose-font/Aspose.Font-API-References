@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::DnsEndPoint::get_Host"
+title: "System::Net::DnsEndPoint::get_Host метод"
 linktitle: "get_Host"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::DnsEndPoint::get_Host. Информация RTTI в C++."
+description: "System::Net::DnsEndPoint::get_Host метод. Информация RTTI в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/dnsendpoint/get_host/

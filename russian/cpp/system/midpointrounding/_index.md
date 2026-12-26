@@ -4,13 +4,13 @@ linktitle: "MidpointRounding"
 second_title: "Aspose.Font для C++"
 description: "Перечисление System::MidpointRounding. Определяет поведение функций округления в C++."
 type: docs
-weight: 8300
+weight: 9300
 url: /ru/cpp/system/midpointrounding/
 ---
 ## MidpointRounding enum
 
 
-Определяет поведение функций округления.
+Указывает поведение функций округления.
 
 ```cpp
 enum class MidpointRounding

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::virtualizeEndIterator метод"
+title: "Метод System::Collections::ObjectModel::Collection::virtualizeEndIterator method"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection::virtualizeEndIterator метод. Получает реализацию конечного итератора для текущего контейнера в C++."
+description: "Метод System::Collections::ObjectModel::Collection::virtualizeEndIterator. Получает реализацию конечного итератора для текущего контейнера в C++."
 type: docs
 weight: 2400
 url: /ru/cpp/system.collections.objectmodel/collection/virtualizeenditerator/

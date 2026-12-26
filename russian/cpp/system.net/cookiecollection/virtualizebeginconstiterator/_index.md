@@ -2,7 +2,7 @@
 title: "System::Net::CookieCollection::virtualizeBeginConstIterator метод"
 linktitle: "virtualizeBeginConstIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CookieCollection::virtualizeBeginConstIterator метод. Получает реализацию начального константного итератора для текущего контейнера в C++."
+description: "System::Net::CookieCollection::virtualizeBeginConstIterator метод. Получает реализацию begin const iterator для текущего контейнера в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.net/cookiecollection/virtualizebeginconstiterator/

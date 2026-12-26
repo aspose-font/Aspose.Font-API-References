@@ -19,6 +19,5 @@ FileStream & System::IO::FileStream::operator=(const FileStream &)=delete
 ## См. также
 
 * Class [FileStream](../)
-* Class [FileStream](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

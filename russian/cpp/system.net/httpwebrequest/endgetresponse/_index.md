@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::HttpWebRequest::EndGetResponse"
+title: "System::Net::HttpWebRequest::EndGetResponse метод"
 linktitle: "EndGetResponse"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::EndGetResponse. Ожидает завершения указанного асинхронного запроса ресурса в C++."
+description: "System::Net::HttpWebRequest::EndGetResponse метод. Ожидает завершения указанного асинхронного запроса ресурса в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/httpwebrequest/endgetresponse/
@@ -23,7 +23,7 @@ System::SharedPtr<WebResponse> System::Net::HttpWebRequest::EndGetResponse(Syste
 
 ### ReturnValue
 
-Веб‑ответ.
+Веб-ответ.
 
 ## См. также
 

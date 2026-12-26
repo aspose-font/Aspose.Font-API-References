@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Security::SecurityElement::Copy"
-linktitle: "Copy"
+linktitle: "Копировать"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Security::SecurityElement::Copy. Клонирует тег в C++."
 type: docs
@@ -23,7 +23,6 @@ SecurityElement System::Security::SecurityElement::Copy()
 
 ## См. также
 
-* Class [SecurityElement](../)
 * Class [SecurityElement](../)
 * Namespace [System::Security](../../)
 * Library [Aspose.Font for C++](../../../)

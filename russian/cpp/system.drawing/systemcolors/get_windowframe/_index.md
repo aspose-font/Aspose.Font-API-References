@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_windowframe/
 ## SystemColors::get_WindowFrame method
 
 
-Возвращает объект [Color](../../color/) , который представляет цвет рамки окна.
+Возвращает объект [Color](../../color/), который представляет цвет рамки окна.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_WindowFrame()

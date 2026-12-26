@@ -22,10 +22,10 @@ bool System::Security::Cryptography::operator<=(std::nullptr_t, const HashAlgori
 * Library [Aspose.Font for C++](../../)
 ---
 заголовок: System::Security::Cryptography::operator>= метод
-заголовок ссылки: operator>=
+текст ссылки: operator>=
 второй_заголовок: Aspose.Font для C++
 описание: 'Как использовать метод operator>= класса в C++.'
-тип: docs
+тип: документы
 вес: 7300
 url: /cpp/system.security.cryptography/operator_=/
 ---

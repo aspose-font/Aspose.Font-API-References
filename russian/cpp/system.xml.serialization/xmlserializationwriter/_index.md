@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Serialization::XmlSerializationWriter класс"
+title: "Класс System::Xml::Serialization::XmlSerializationWriter"
 linktitle: "XmlSerializationWriter"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlSerializationWriter класс. Сервисный класс, улучшающий работу XmlWriter в C++."
+description: "Класс System::Xml::Serialization::XmlSerializationWriter. Сервисный класс, улучшающий работу XmlWriter в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.serialization/xmlserializationwriter/

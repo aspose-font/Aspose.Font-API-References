@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::License::set_Embedded метод"
+title: "Aspose::Font::License::set_Embedded method"
 linktitle: "set_Embedded"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::License::set_Embedded метод. Номер лицензии был добавлен как встроенный ресурс в C++."
+description: "Aspose::Font::License::set_Embedded method. Номер лицензии был добавлен как встроенный ресурс в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font/license/set_embedded/

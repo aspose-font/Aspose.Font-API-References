@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlresolver/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlResolver::Ptr =  SharedPtr<XmlResolver>
+using System::Xml::XmlResolver::Ptr = SharedPtr<XmlResolver>
 ```
 
 ## См. также

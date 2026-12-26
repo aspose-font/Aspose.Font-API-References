@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit метод"
 linktitle: "get_MaxStaleLimit"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit метод. Получает значение в секундах, определяющее период, в течение которого клиент будет принимать просроченные ответы в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MaxStaleLimit метод. Получает значение в секундах, которое определяет период, в течение которого клиент будет принимать просроченные ответы в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/get_maxstalelimit/
@@ -19,7 +19,7 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MaxS
 
 ### ReturnValue
 
-Значение в секундах, определяющее период, в течение которого клиент будет принимать просроченные ответы.
+Значение в секундах, которое определяет период, в течение которого клиент будет принимать просроченные ответы.
 
 ## См. также
 

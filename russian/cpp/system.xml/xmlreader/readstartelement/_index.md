@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::ReadStartElement метод"
 linktitle: "ReadStartElement"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::ReadStartElement метод. Проверяет, что текущий узел является элементом, и перемещает читатель к следующему узлу в C++."
+description: "System::Xml::XmlReader::ReadStartElement метод. Проверяет, что текущий узел является элементом, и перемещает чтение к следующему узлу в C++."
 type: docs
 weight: 6800
 url: /ru/cpp/system.xml/xmlreader/readstartelement/
@@ -25,7 +25,7 @@ virtual void System::Xml::XmlReader::ReadStartElement()
 ## XmlReader::ReadStartElement(String, String) method
 
 
-Проверяет, что текущий узел содержимого является элементом с заданными значениями [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/), и перемещает читатель к следующему узлу.
+Проверяет, что текущий узел содержимого является элементом с заданными значениями [XmlReader::get_LocalName](../get_localname/) и [XmlReader::get_NamespaceURI](../get_namespaceuri/), и перемещает чтение к следующему узлу.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement(String localname, String ns)
@@ -34,8 +34,8 @@ virtual void System::Xml::XmlReader::ReadStartElement(String localname, String n
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localname | String | Локальное имя элемента. |
-| ns | String | URI пространства имён элемента. |
+| localname | Строка | Локальное имя элемента. |
+| ns | Строка | URI пространства имён элемента. |
 
 ## См. также
 
@@ -46,7 +46,7 @@ virtual void System::Xml::XmlReader::ReadStartElement(String localname, String n
 ## XmlReader::ReadStartElement(String) method
 
 
-Проверяет, что текущий узел содержимого является элементом с заданным значением [XmlReader::get_Name](../get_name/), и перемещает читатель к следующему узлу.
+Проверяет, что текущий узел содержимого является элементом с заданным значением [XmlReader::get_Name](../get_name/), и перемещает чтение к следующему узлу.
 
 ```cpp
 virtual void System::Xml::XmlReader::ReadStartElement(String name)
@@ -55,7 +55,7 @@ virtual void System::Xml::XmlReader::ReadStartElement(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Квалифицированное имя элемента. |
+| name | Строка | Квалифицированное имя элемента. |
 
 ## См. также
 

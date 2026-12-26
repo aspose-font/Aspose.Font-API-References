@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength метод"
+title: "Метод System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength"
 linktitle: "GetTransferCodingLength"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength метод. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса TransferCodingHeaderValue в C++."
+description: "Метод System::Net::Http::Headers::TransferCodingHeaderValue::GetTransferCodingLength. Преобразует переданную строку, начиная с указанного индекса, в экземпляр класса TransferCodingHeaderValue в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/transfercodingheadervalue/gettransfercodinglength/
@@ -19,7 +19,7 @@ static int32_t System::Net::Http::Headers::TransferCodingHeaderValue::GetTransfe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | startIndex | int32_t | Начальная позиция для разбора. |
 | parsedValue | const HeaderFunc\<System::SharedPtr\<TransferCodingHeaderValue\>\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 | transferCodingCreator | System::SharedPtr\<TransferCodingHeaderValue\>\& | Делегат, используемый для создания экземпляров класса [TransferCodingHeaderValue](../). |
@@ -33,7 +33,6 @@ static int32_t System::Net::Http::Headers::TransferCodingHeaderValue::GetTransfe
 * Class [String](../../../system/string/)
 * Typedef [HeaderFunc](../../headerfunc/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingHeaderValue](../)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

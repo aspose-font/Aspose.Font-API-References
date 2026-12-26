@@ -1,5 +1,5 @@
 ---
-title: "System::Array::data_ptr method"
+title: "Метод System::Array::data_ptr"
 linktitle: "data_ptr"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Array::data_ptr. Возвращает необработанный указатель на начало буфера памяти, где хранятся элементы массива в C++."

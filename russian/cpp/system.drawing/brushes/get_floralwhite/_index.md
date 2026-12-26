@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_FloralWhite метод"
 linktitle: "get_FloralWhite"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_FloralWhite метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFAF0, в C++."
+description: "System::Drawing::Brushes::get_FloralWhite метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFAF0 в C++."
 type: docs
 weight: 4400
 url: /ru/cpp/system.drawing/brushes/get_floralwhite/

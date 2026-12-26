@@ -4,7 +4,7 @@ linktitle: "ToU16Str"
 second_title: "Aspose.Font для C++"
 description: "System::String::ToU16Str метод. Преобразует строку в std::u16string в C++."
 type: docs
-weight: 5200
+weight: 5300
 url: /ru/cpp/system/string/tou16str/
 ---
 ## String::ToU16Str method

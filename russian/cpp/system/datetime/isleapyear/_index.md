@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::IsLeapYear"
+title: "System::DateTime::IsLeapYear метод"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::IsLeapYear method. Определяет, является ли указанный год високосным в C++."
+description: "Метод System::DateTime::IsLeapYear. Определяет, является ли указанный год високосным в C++."
 type: docs
 weight: 6500
 url: /ru/cpp/system/datetime/isleapyear/
@@ -23,7 +23,7 @@ static bool System::DateTime::IsLeapYear(int year)
 
 ### ReturnValue
 
-True если указанный год является високосным, иначе — false
+True, если указанный год является високосным, иначе — false
 
 ## См. также
 

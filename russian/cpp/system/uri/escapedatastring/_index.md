@@ -1,8 +1,8 @@
 ---
-title: "System::Uri::EscapeDataString метод"
+title: "Метод System::Uri::EscapeDataString"
 linktitle: "EscapeDataString"
 second_title: "Aspose.Font для C++"
-description: "System::Uri::EscapeDataString метод. Преобразует строку в её экранированное представление в C++."
+description: "Метод System::Uri::EscapeDataString. Преобразует строку в её экранированное представление в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system/uri/escapedatastring/

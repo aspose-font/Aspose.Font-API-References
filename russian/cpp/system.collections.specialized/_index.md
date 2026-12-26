@@ -4,7 +4,7 @@ linktitle: "System::Collections::Specialized"
 second_title: "Aspose.Font для C++"
 description: "Как использовать пространство имён System::Collections::Specialized в C++."
 type: docs
-weight: 3000
+weight: 3400
 url: /ru/cpp/system.collections.specialized/
 ---
 
@@ -14,10 +14,10 @@ url: /ru/cpp/system.collections.specialized/
 
 | Класс | Описание |
 | --- | --- |
-| [BitVector32](./bitvector32/) | Предоставляет простой лёгкий битовый вектор с простым целочисленным или [Boolean](../system/boolean/) доступом к 32‑битному хранилищу. |
+| [BitVector32](./bitvector32/) | Предоставляет простой лёгкий битовый вектор с удобным целочисленным или [Boolean](../system/boolean/) доступом к 32‑битному хранилищу. |
 | [NameValueCollection](./namevaluecollection/) | Коллекция связанных ключей [String](../system/string/) и значений [String](../system/string/), к которым можно получить доступ либо по ключу, либо по индексу. |
 | [StringCollection](./stringcollection/) | Индексированный список строк. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента. |
-| [StringCollectionPtr](./stringcollectionptr/) | Коллекция Stirng с оператором доступа. |
+| [StringCollectionPtr](./stringcollectionptr/) | Коллекция строк указатель с оператором доступа. |
 | [StringDictionary](./stringdictionary/) | [String](../system/string/) в словарь строк. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента. |
 ## Functions
 

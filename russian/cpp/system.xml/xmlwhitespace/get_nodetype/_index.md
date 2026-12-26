@@ -19,7 +19,7 @@ XmlNodeType System::Xml::XmlWhitespace::get_NodeType() override
 
 ### ReturnValue
 
-Для узлов [XmlWhitespace](../) значение равно [XmlNodeType::Whitespace](../../xmlnodetype/).
+Для узлов [XmlWhitespace](../) значение — [XmlNodeType::Whitespace](../../xmlnodetype/).
 
 ## См. также
 

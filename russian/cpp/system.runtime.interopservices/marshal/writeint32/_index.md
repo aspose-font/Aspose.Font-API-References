@@ -1,10 +1,10 @@
 ---
-title: "System::Runtime::InteropServices::Marshal::WriteInt32 метод"
+title: "Метод System::Runtime::InteropServices::Marshal::WriteInt32"
 linktitle: "WriteInt32"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::WriteInt32 метод. Записывает int в память в C++."
+description: "Метод System::Runtime::InteropServices::Marshal::WriteInt32. Записывает int в память в C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /ru/cpp/system.runtime.interopservices/marshal/writeint32/
 ---
 ## Marshal::WriteInt32 method
@@ -19,9 +19,9 @@ static void System::Runtime::InteropServices::Marshal::WriteInt32(IntPtr ptr, in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ptr | IntPtr | Буфер памяти. |
+| ptr | IntPtr | [Memory](../../../system/memory/) буфер. |
 | смещение | int | Смещение к буферу памяти. |
-| значение | int32_t | для записи. |
+| value | int32_t | для записи. |
 
 ## См. также
 

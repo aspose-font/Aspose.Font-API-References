@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_Alignment метод"
 linktitle: "get_Alignment"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::get_Alignment method. Возвращает значение, указывающее выравнивание текущего объекта Pen в C++."
+description: "System::Drawing::Pen::get_Alignment метод. Возвращает значение, указывающее выравнивание текущего объекта Pen в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.drawing/pen/get_alignment/

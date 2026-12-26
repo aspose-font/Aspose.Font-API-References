@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfGaspTable класс"
 linktitle: "TtfGaspTable"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfGaspTable класс. Представляет таблицу \\\"gasp\\\" шрифта TTF в C++."
+description: "Aspose::Font::TtfTables::TtfGaspTable класс. Представляет таблицу \"gasp\" файла TTF Font в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttftables/ttfgasptable/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfgasptable/
 ## TtfGaspTable class
 
 
-Представляет таблицу "gasp" файла TTF [Font](../../aspose.font/font/).
+Представляет таблицу "gasp" файла TTF [Font](../../aspose.font/font/) файл.
 
 ```cpp
 class TtfGaspTable : public Aspose::Font::TtfTables::TtfTableBase

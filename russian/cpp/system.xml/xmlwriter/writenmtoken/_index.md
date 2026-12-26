@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writenmtoken/
 ## XmlWriter::WriteNmToken method
 
 
-При переопределении в производном классе, записывает указанное имя, гарантируя, что оно является допустимым NmToken согласно рекомендациям W3C XML 1.0 ([https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name)).
+При переопределении в производном классе записывает указанное имя, гарантируя, что оно является допустимым NmToken согласно рекомендациям W3C XML 1.0 ([https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name](https://www.w3.org/TR/1998/REC-xml-19980210#NT-Name)).
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteNmToken(const String &name)
@@ -19,7 +19,7 @@ virtual void System::Xml::XmlWriter::WriteNmToken(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя для записи. |
+| name | const String\& | Имя для записи. |
 
 ## См. также
 

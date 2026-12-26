@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlConvert::IsNCNameChar метод"
+title: "Метод System::Xml::XmlConvert::IsNCNameChar"
 linktitle: "IsNCNameChar"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::IsNCNameChar метод. Проверяет, является ли переданный символ допустимым типом символа без двоеточия в C++."
+description: "Метод System::Xml::XmlConvert::IsNCNameChar. Проверяет, является ли переданный символ допустимым типом символа без двоеточия в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml/xmlconvert/isncnamechar/
@@ -19,7 +19,7 @@ static bool System::Xml::XmlConvert::IsNCNameChar(char16_t ch)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ch | char16_t | Символ, который нужно проверить как не являющийся двоеточием. |
+| ch | char16_t | Символ для проверки как символ без двоеточия. |
 
 ### ReturnValue
 

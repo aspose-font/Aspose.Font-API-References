@@ -19,7 +19,7 @@ virtual void System::Net::WebRequest::set_ContentType(String value)=0
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | MIME‑тип для установки. |
+| value | Строка | MIME‑тип, который нужно установить. |
 
 ## См. также
 

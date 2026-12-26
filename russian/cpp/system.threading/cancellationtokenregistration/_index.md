@@ -4,7 +4,7 @@ linktitle: "CancellationTokenRegistration"
 second_title: "Aspose.Font для C++"
 description: "System::Threading::CancellationTokenRegistration класс. Представляет регистрацию обратного вызова токена отмены в C++."
 type: docs
-weight: 300
+weight: 400
 url: /ru/cpp/system.threading/cancellationtokenregistration/
 ---
 ## CancellationTokenRegistration class
@@ -20,12 +20,12 @@ class CancellationTokenRegistration
 
 | Метод | Описание |
 | --- | --- |
-| [Dispose](./dispose/)() | Уничтожает регистрацию и удаляет обратный вызов из связанного [CancellationTokenSource](../cancellationtokensource/). После вызова этого метода зарегистрированный обратный вызов больше не будет вызываться, когда связанный [CancellationTokenSource](../cancellationtokensource/) будет отменён. |
+| [Dispose](./dispose/)() | Освобождает регистрацию и удаляет обратный вызов из связанного [CancellationTokenSource](../cancellationtokensource/). После вызова этого метода зарегистрированный обратный вызов больше не будет вызываться, когда связанный [CancellationTokenSource](../cancellationtokensource/) будет отменён. |
 ## Примечания
 
 
-Этот класс позволяет отменить регистрацию обратного вызова из токена отмены. При уничтожении он удаляет обратный вызов из связанного [CancellationTokenSource](../cancellationtokensource/).
-Этот класс не должен создаваться напрямую — он возвращается методами регистрации [CancellationToken](../cancellationtoken/).
+Этот класс позволяет отменить регистрацию обратного вызова из токена отмены. При освобождении он удаляет обратный вызов из связанного [CancellationTokenSource](../cancellationtokensource/).
+Этот класс не следует создавать напрямую — он возвращается методами регистрации [CancellationToken](../cancellationtoken/).
 
 ## См. также
 

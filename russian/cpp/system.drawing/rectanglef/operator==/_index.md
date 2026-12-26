@@ -2,7 +2,7 @@
 title: "Метод System::Drawing::RectangleF::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::RectangleF::operator==. Всегда возвращает false в C++."
+description: "System::Drawing::RectangleF::operator== метод. Всегда возвращает false в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.drawing/rectanglef/operator==/

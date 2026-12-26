@@ -1,5 +1,5 @@
 ---
-title: "System::Text::RegularExpressions::Capture::get_Length метод"
+title: "Метод System::Text::RegularExpressions::Capture::get_Length"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Text::RegularExpressions::Capture::get_Length. Получает длину захваченной подстроки в C++."

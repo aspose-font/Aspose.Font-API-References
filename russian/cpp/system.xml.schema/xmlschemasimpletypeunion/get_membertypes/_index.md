@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes"
+title: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes метод"
 linktitle: "get_MemberTypes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes. Возвращает массив квалифицированных имён членов встроенных типов данных или элементов simpleType, определённых в этой схеме (или в другой схеме, указанной указанным пространством имён) в C++."
+description: "System::Xml::Schema::XmlSchemaSimpleTypeUnion::get_MemberTypes метод. Возвращает массив квалифицированных имен членов встроенных типов данных или элементов simpleType, определённых в этой схеме (или в другой схеме, указанной заданным пространством имён) в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemasimpletypeunion/get_membertypes/

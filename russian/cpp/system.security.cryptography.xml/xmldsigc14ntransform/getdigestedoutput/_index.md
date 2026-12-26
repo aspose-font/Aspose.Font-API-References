@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::Xml::XmlDsigC14NTransform::GetDigestedOutput метод"
 linktitle: "GetDigestedOutput"
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод GetDigestedOutput класса System::Security::Cryptography::Xml::XmlDsigC14NTransform в C++?"
+description: "Как использовать метод GetDigestedOutput класса System::Security::Cryptography::Xml::XmlDsigC14NTransform в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography.xml/xmldsigc14ntransform/getdigestedoutput/

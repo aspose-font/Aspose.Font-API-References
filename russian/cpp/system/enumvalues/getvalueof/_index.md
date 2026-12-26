@@ -1,8 +1,8 @@
 ---
-title: "Метод System::EnumValues::GetValueOf"
+title: "System::EnumValues::GetValueOf метод"
 linktitle: "GetValueOf"
 second_title: "Aspose.Font для C++"
-description: "Метод System::EnumValues::GetValueOf. Возвращает упакованное значение константы перечисления с указанным именем в C++."
+description: "System::EnumValues::GetValueOf метод. Возвращает упакованное значение константы перечисления с указанным именем в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/enumvalues/getvalueof/

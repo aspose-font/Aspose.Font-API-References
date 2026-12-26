@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::FontStyle перечисление"
+title: "Перечисление System::Drawing::FontStyle"
 linktitle: "FontStyle"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::FontStyle перечисление. Представляет стиль шрифта в C++."
+description: "Перечисление System::Drawing::FontStyle. Представляет стиль шрифта в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing/fontstyle/
@@ -20,11 +20,11 @@ enum class FontStyle
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Обычный | 0 | Обычный. |
-| Полужирный | 1 | Полужирный. |
+| Regular | 0 | Нормальный. |
+| Bold | 1 | Полужирный. |
 | Курсив | 2 | Курсив. |
-| Подчёркнутый | 4 | Подчёркнутый. |
-| Зачёркнутый | 8 | Зачёркнутый. |
+| Подчёркивание | 4 | Подчёркивание. |
+| Зачёркивание | 8 | Зачёркивание. |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlelement/writecontentto/
 ## XmlElement::WriteContentTo method
 
 
-Сохраняет всех дочерних узлов в указанный [XmlWriter](../../xmlwriter/).
+Сохраняет все дочерние элементы узла в указанный [XmlWriter](../../xmlwriter/).
 
 ```cpp
 void System::Xml::XmlElement::WriteContentTo(const SharedPtr<XmlWriter> &w) override
@@ -19,7 +19,7 @@ void System::Xml::XmlElement::WriteContentTo(const SharedPtr<XmlWriter> &w) over
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| w | const SharedPtr\<XmlWriter\>\& | Это [XmlWriter](../../xmlwriter/), в который вы хотите сохранить. |
+| w | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../xmlwriter/) в который вы хотите сохранить. |
 
 ## См. также
 

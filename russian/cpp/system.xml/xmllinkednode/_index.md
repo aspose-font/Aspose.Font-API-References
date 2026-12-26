@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Xml::XmlLinkedNode"
+title: "System::Xml::XmlLinkedNode класс"
 linktitle: "XmlLinkedNode"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Xml::XmlLinkedNode. Возвращает узел, непосредственно предшествующий или следующий за этим узлом в C++."
+description: "System::Xml::XmlLinkedNode класс. Возвращает узел, непосредственно предшествующий или следующий за этим узлом в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml/xmllinkednode/
@@ -18,7 +18,7 @@ class XmlLinkedNode : public System::Xml::XmlNode
 
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

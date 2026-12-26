@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::crend метод"
+title: "System::Collections::Generic::List::crend method"
 linktitle: "crend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::crend метод. Получает обратный итератор для несуществующего константно‑квалифицированного элемента перед началом коллекции в C++."
+description: "System::Collections::Generic::List::crend method. Получает обратный итератор для несуществующего константно‑квалифицированного элемента перед началом коллекции в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.collections.generic/list/crend/

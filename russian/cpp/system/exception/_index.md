@@ -2,9 +2,9 @@
 title: "System::Exception typedef"
 linktitle: "Exception"
 second_title: "Aspose.Font для C++"
-description: "System::Exception typedef. Псевдоним, который следует использовать вместо Details::Exception в C++."
+description: "System::Exception typedef. Псевдоним, используемый вместо Details::Exception в C++."
 type: docs
-weight: 11600
+weight: 12800
 url: /ru/cpp/system/exception/
 ---
 ## Exception typedef
@@ -13,7 +13,7 @@ url: /ru/cpp/system/exception/
 Псевдоним, используемый вместо Details::Exception.
 
 ```cpp
-using System::Exception =  ExceptionWrapper<Details_Exception>
+using System::Exception = ExceptionWrapper<Details_Exception>
 ```
 
 ## См. также

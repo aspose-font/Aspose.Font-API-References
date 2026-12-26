@@ -1,6 +1,6 @@
 ---
 title: "System::IO::FileSystemInfo::Refresh метод"
-linktitle: "Обновить"
+linktitle: "Refresh"
 second_title: "Aspose.Font для C++"
 description: "System::IO::FileSystemInfo::Refresh метод. Обновляет состояние текущего объекта в C++."
 type: docs

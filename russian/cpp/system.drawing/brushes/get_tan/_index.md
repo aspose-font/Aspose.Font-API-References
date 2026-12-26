@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Tan метод"
 linktitle: "get_Tan"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Tan метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFD2B48C, в C++."
+description: "System::Drawing::Brushes::get_Tan метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFD2B48C в C++."
 type: docs
 weight: 13000
 url: /ru/cpp/system.drawing/brushes/get_tan/

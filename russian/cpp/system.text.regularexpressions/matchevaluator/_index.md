@@ -10,10 +10,10 @@ url: /ru/cpp/system.text.regularexpressions/matchevaluator/
 ## MatchEvaluator typedef
 
 
-Тип делегата для оценки сопоставления.
+Тип делегата для оценки совпадения.
 
 ```cpp
-using System::Text::RegularExpressions::MatchEvaluator =  System::MulticastDelegate<System::String(MatchPtr)>
+using System::Text::RegularExpressions::MatchEvaluator = System::MulticastDelegate<System::String(MatchPtr)>
 ```
 
 ## См. также

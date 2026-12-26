@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IStreamFontParser::get_MeteredLength метод"
+title: "Метод Aspose::Font::IStreamFontParser::get_MeteredLength"
 linktitle: "get_MeteredLength"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_MeteredLength класса Aspose::Font::IStreamFontParser в C++."

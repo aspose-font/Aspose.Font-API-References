@@ -1,8 +1,8 @@
 ---
-title: "System::Char::ToLowerInvariant метод"
+title: "Метод System::Char::ToLowerInvariant"
 linktitle: "ToLowerInvariant"
 second_title: "Aspose.Font для C++"
-description: "System::Char::ToLowerInvariant метод. Преобразует указанный символ в нижний регистр в C++."
+description: "Метод System::Char::ToLowerInvariant. Преобразует указанный символ в нижний регистр в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system/char/tolowerinvariant/
@@ -23,7 +23,7 @@ static char_t System::Char::ToLowerInvariant(char_t c)
 
 ### ReturnValue
 
-Указанный символ в нижнем регистре, если указанный символ является прописной буквой, иначе - указанный символ
+Указанный символ в нижнем регистре, если он является заглавной буквой, иначе — указанный символ
 
 ## См. также
 

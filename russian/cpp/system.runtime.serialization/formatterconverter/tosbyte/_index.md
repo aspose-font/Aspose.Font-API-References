@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/formatterconverter/tosbyte/
 ## FormatterConverter::ToSByte method
 
 
-Преобразует значение в int8_t.
+Преобразует значение в тип int8_t.
 
 ```cpp
 int8_t System::Runtime::Serialization::FormatterConverter::ToSByte(System::SharedPtr<Object> value) override
@@ -19,7 +19,7 @@ int8_t System::Runtime::Serialization::FormatterConverter::ToSByte(System::Share
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Object\> | Объект, который нужно преобразовать. |
+| value | System::SharedPtr\<Object\> | Объект, который будет преобразован. |
 
 ### ReturnValue
 
@@ -28,7 +28,6 @@ int8_t System::Runtime::Serialization::FormatterConverter::ToSByte(System::Share
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [FormatterConverter](../)
 * Namespace [System::Runtime::Serialization](../../)
 * Library [Aspose.Font for C++](../../../)

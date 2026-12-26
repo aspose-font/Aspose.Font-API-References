@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Net::FileWebResponse::FileWebResponse"
+title: "System::Net::FileWebResponse::FileWebResponse конструктор"
 linktitle: "FileWebResponse"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Net::FileWebResponse::FileWebResponse. Создаёт новый экземпляр в C++."
+description: "System::Net::FileWebResponse::FileWebResponse конструктор. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/filewebresponse/filewebresponse/

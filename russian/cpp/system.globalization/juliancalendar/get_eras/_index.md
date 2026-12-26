@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::JulianCalendar::get_Eras метод"
+title: "System::Globalization::JulianCalendar::get_Eras method"
 linktitle: "get_Eras"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JulianCalendar::get_Eras метод. Получает список эпох, существующих в календаре, в C++."
+description: "Метод System::Globalization::JulianCalendar::get_Eras. Получает список эпох, существующих в календаре, в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/juliancalendar/get_eras/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/juliancalendar/get_eras/
 ## JulianCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::JulianCalendar::get_Eras() const override

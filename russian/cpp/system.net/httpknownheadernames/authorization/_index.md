@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/authorization/
 ## Authorization field
 
 
-Заголовок 'Authorization'.
+Имя заголовка 'Authorization'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Authorization

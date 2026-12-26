@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlatomicvalue/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlAtomicValue::Ptr =  SharedPtr<XmlAtomicValue>
+using System::Xml::Schema::XmlAtomicValue::Ptr = SharedPtr<XmlAtomicValue>
 ```
 
 ## См. также

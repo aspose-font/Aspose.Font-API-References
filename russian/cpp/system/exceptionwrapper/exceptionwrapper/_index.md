@@ -1,8 +1,8 @@
 ---
-title: "System::ExceptionWrapper::ExceptionWrapper конструктор"
+title: "Конструктор System::ExceptionWrapper::ExceptionWrapper"
 linktitle: "ExceptionWrapper"
 second_title: "Aspose.Font для C++"
-description: "System::ExceptionWrapper::ExceptionWrapper конструктор. Конструктор, который передаёт параметры конструкторам класса Exception и создаёт умный указатель, содержащий новый экземпляр класса Exception в C++."
+description: "Конструктор System::ExceptionWrapper::ExceptionWrapper. Конструктор, который передаёт параметры конструкторам класса Exception и создаёт умный указатель, содержащий новый экземпляр класса Exception в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/exceptionwrapper/exceptionwrapper/
@@ -24,7 +24,7 @@ template<typename ...,typename> System::ExceptionWrapper<T>::ExceptionWrapper(Ar
 ## ExceptionWrapper::ExceptionWrapper(const ExceptionPtr\&) constructor
 
 
-Создаёт экземпляр класса [ExceptionWrapper](../), который содержит переданный указатель.
+Создаёт экземпляр класса [ExceptionWrapper](../), содержащий переданный указатель.
 
 ```cpp
 System::ExceptionWrapper<T>::ExceptionWrapper(const ExceptionPtr &ptr)
@@ -53,11 +53,10 @@ System::ExceptionWrapper<T>::ExceptionWrapper(const ExceptionWrapper &other)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| другой | const ExceptionWrapper\& | Другой экземпляр класса-обёртки, который должен быть скопирован. |
+| другой | const ExceptionWrapper\& | Другой экземпляр класса-обёртки, который необходимо скопировать. |
 
 ## См. также
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -77,7 +76,6 @@ System::ExceptionWrapper<T>::ExceptionWrapper(ExceptionWrapper &&other) noexcept
 
 ## См. также
 
-* Class [ExceptionWrapper](../)
 * Class [ExceptionWrapper](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

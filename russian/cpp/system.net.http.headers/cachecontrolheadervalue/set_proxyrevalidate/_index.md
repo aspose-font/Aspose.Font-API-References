@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate метод"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate method"
 linktitle: "set_ProxyRevalidate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate метод. Устанавливает значение, определяющее, требует ли сервер повторной проверки кэш‑записи, когда она становится устаревшей, для общих кэшей пользовательских агентов в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate method. Устанавливает значение, определяющее, требует ли сервер повторной проверки кэш‑записи, когда она становится устаревшей, для общих кэшей пользовательских агентов в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_proxyrevalidate/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_ProxyRevalidate(bo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

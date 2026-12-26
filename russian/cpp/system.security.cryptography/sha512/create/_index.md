@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::SHA512::Create метод"
 linktitle: "Create"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SHA512::Create method. Создаёт экземпляр алгоритма хеширования в C++."
+description: "System::Security::Cryptography::SHA512::Create метод. Создаёт экземпляр алгоритма хеширования в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/sha512/create/
@@ -24,7 +24,6 @@ static SharedPtr<SHA512> System::Security::Cryptography::SHA512::Create()
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -49,7 +48,6 @@ static SharedPtr<SHA512> System::Security::Cryptography::SHA512::Create(const St
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [SHA512](../)
 * Class [String](../../../system/string/)
 * Class [SHA512](../)
 * Namespace [System::Security::Cryptography](../../)

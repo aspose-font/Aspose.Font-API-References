@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/tochar/
 ## IConvertible::ToChar method
 
 
-Преобразует значение этого экземпляра в эквивалентный символ Unicode, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентный символ Unicode с использованием указанной культурно-специфической информации о форматировании.
 
 ```cpp
 virtual char_t System::IConvertible::ToChar(System::SharedPtr<System::IFormatProvider> provider)=0

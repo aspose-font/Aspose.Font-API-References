@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::DnsEndPoint::ToString"
+title: "System::Net::DnsEndPoint::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::DnsEndPoint::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "System::Net::DnsEndPoint::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/dnsendpoint/tostring/

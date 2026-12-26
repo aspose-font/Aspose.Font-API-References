@@ -1,10 +1,10 @@
 ---
-title: "пространство имен System::Xml::Xsl"
+title: "Пространство имён System::Xml::Xsl"
 linktitle: "System::Xml::Xsl"
 second_title: "Aspose.Font для C++"
-description: "Как использовать пространство имен System::Xml::Xsl в C++."
+description: "Как использовать пространство имён System::Xml::Xsl в C++."
 type: docs
-weight: 8300
+weight: 9500
 url: /ru/cpp/system.xml.xsl/
 ---
 
@@ -16,15 +16,15 @@ url: /ru/cpp/system.xml.xsl/
 | --- | --- |
 | [IXsltContextFunction](./ixsltcontextfunction/) | Предоставляет интерфейс к заданной функции, определённой в таблице стилей Extensible Stylesheet Language for Transformations (XSLT) во время выполнения. |
 | [IXsltContextVariable](./ixsltcontextvariable/) | Предоставляет интерфейс к заданной переменной, определённой в таблице стилей во время выполнения. |
-| [XslCompiledTransform](./xslcompiledtransform/) | Преобразует XML‑данные с помощью таблицы стилей XSLT. |
+| [XslCompiledTransform](./xslcompiledtransform/) | Преобразует XML‑данные с помощью XSLT‑таблицы стилей. |
 | [XsltArgumentList](./xsltargumentlist/) | Содержит переменное количество аргументов, которые являются либо параметрами XSLT, либо объектами расширения. |
 | [XsltContext](./xsltcontext/) | Инкапсулирует текущий контекст выполнения процессора Extensible Stylesheet Language for Transformations (XSLT), позволяя XML Path Language ([XPath](../system.xml.xpath/)) разрешать функции, параметры и пространства имён внутри выражений [XPath](../system.xml.xpath/). |
-| [XsltMessageEncounteredEventArgs](./xsltmessageencounteredeventargs/) | Предоставляет данные для события **XsltArgumentList::XsltMessageEncountered**. |
+| [XsltMessageEncounteredEventArgs](./xsltmessageencounteredeventargs/) | Предоставляет данные для события [XsltArgumentList::XsltMessageEncountered](./xsltargumentlist/xsltmessageencountered/). |
 | [XslTransform](./xsltransform/) | Преобразует XML‑данные с помощью таблицы стилей Extensible Stylesheet Language for Transformations (XSLT). |
-| [XsltSettings](./xsltsettings/) | Указывает функции XSLT, которые следует поддерживать во время выполнения таблицы стилей XSLT. |
+| [XsltSettings](./xsltsettings/) | Указывает функции XSLT, которые следует поддерживать во время выполнения XSLT‑таблицы стилей. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [XsltException](./xsltexception/) |  |
-| [XsltMessageEncounteredEventHandler](./xsltmessageencounteredeventhandler/) | Представляет метод, который будет обрабатывать событие **XsltArgumentList::XsltMessageEncountered**. |
+| [XsltMessageEncounteredEventHandler](./xsltmessageencounteredeventhandler/) | Представляет метод, который будет обрабатывать событие [XsltArgumentList::XsltMessageEncountered](./xsltargumentlist/xsltmessageencountered/). |

@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes method"
+title: "Метод System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes"
 linktitle: "GetNonZeroBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes method. Заполняет существующие элементы массива случайными ненулевыми байтами в C++."
+description: "Метод System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBytes. Заполняет существующие элементы массива случайными ненулевыми байтами в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/randomnumbergenerator/getnonzerobytes/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::RandomNumberGenerator::GetNonZeroBy
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Массив байтов для заполнения. |
+| байты | ArrayPtr\<uint8_t\> | Массив байтов для заполнения. |
 
 ## См. также
 

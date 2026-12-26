@@ -2,7 +2,7 @@
 title: "Метод System::Collections::ObjectModel::Collection::SetTemplateWeakPtr"
 linktitle: "SetTemplateWeakPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection::SetTemplateWeakPtr метод. Делает сохранённые указатели слабыми (если применимо) в C++."
+description: "Метод System::Collections::ObjectModel::Collection::SetTemplateWeakPtr. Делает хранимые указатели слабыми (если применимо) в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.collections.objectmodel/collection/settemplateweakptr/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DateTime::IsDaylightSavingTime"
+title: "System::DateTime::IsDaylightSavingTime метод"
 linktitle: "IsDaylightSavingTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DateTime::IsDaylightSavingTime. Определяет, попадает ли значение даты и времени, представленное текущим объектом, в диапазон летнего времени для текущего часового пояса в C++."
+description: "System::DateTime::IsDaylightSavingTime метод. Определяет, попадает ли значение даты и времени, представленное текущим объектом, в диапазон летнего времени для текущего часового пояса в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system/datetime/isdaylightsavingtime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/isdaylightsavingtime/
 ## DateTime::IsDaylightSavingTime method
 
 
-Определяет, попадает ли значение даты и времени, представленного текущим объектом, в диапазон летнего времени для текущего часового пояса.
+Определяет, попадает ли значение даты и времени, представленного текущим объектом, в диапазон перехода на летнее время для текущего часового пояса.
 
 ```cpp
 bool System::DateTime::IsDaylightSavingTime() const

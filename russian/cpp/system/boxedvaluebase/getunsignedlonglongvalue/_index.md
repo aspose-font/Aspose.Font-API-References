@@ -1,8 +1,8 @@
 ---
-title: "System::BoxedValueBase::GetUnsignedLongLongValue метод"
+title: "Метод System::BoxedValueBase::GetUnsignedLongLongValue"
 linktitle: "GetUnsignedLongLongValue"
 second_title: "Aspose.Font для C++"
-description: "System::BoxedValueBase::GetUnsignedLongLongValue метод. Преобразует упакованное значение, представленное текущим объектом, в 64‑битное целочисленное значение в C++."
+description: "Метод System::BoxedValueBase::GetUnsignedLongLongValue. Преобразует упакованное значение, представленное текущим объектом, в 64‑битное целочисленное значение в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/boxedvaluebase/getunsignedlonglongvalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/boxedvaluebase/getunsignedlonglongvalue/
 ## BoxedValueBase::GetUnsignedLongLongValue method
 
 
-Преобразует упакованное значение, представленное текущим объектом, в 64‑битное целое число.
+Преобразует упакованное, представляемое текущим объектом, в 64‑битное целочисленное значение.
 
 ```cpp
 virtual uint64_t System::BoxedValueBase::GetUnsignedLongLongValue() const =0

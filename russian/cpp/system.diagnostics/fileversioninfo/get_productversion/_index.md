@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::FileVersionInfo::get_ProductVersion"
+title: "System::Diagnostics::FileVersionInfo::get_ProductVersion метод"
 linktitle: "get_ProductVersion"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::FileVersionInfo::get_ProductVersion. Получает поле версии продукта в C++."
+description: "System::Diagnostics::FileVersionInfo::get_ProductVersion метод. Получает поле версии продукта в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.diagnostics/fileversioninfo/get_productversion/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/fileversioninfo/get_productversion/
 ## FileVersionInfo::get_ProductVersion method
 
 
-Получает поле версии продукта.
+Возвращает поле версии продукта.
 
 ```cpp
 String System::Diagnostics::FileVersionInfo::get_ProductVersion() const

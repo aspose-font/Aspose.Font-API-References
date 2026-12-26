@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes метод"
 linktitle: "get_GlobalTypes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes метод. Возвращает все глобальные простые и сложные типы во всех схемах языка определения XML Schema (XSD) в XmlSchemaSet в C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_GlobalTypes метод. Возвращает все глобальные простые и сложные типы во всех схемах XML Schema definition language (XSD) в XmlSchemaSet в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml.schema/xmlschemaset/get_globaltypes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaset/get_globaltypes/
 ## XmlSchemaSet::get_GlobalTypes method
 
 
-Возвращает все глобальные простые и сложные типы во всех схемах языка определения XML [Schema](../../) (XSD) в [XmlSchemaSet](../).
+Возвращает все глобальные простые и сложные типы во всех схемах XML [Schema](../../) definition language (XSD) в [XmlSchemaSet](../).
 
 ```cpp
 SharedPtr<XmlSchemaObjectTable> System::Xml::Schema::XmlSchemaSet::get_GlobalTypes()

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::get_Value метод"
+title: "System::Xml::XmlValidatingReader::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::get_Value метод. Возвращает текстовое значение текущего узла в C++."
+description: "System::Xml::XmlValidatingReader::get_Value method. Возвращает текстовое значение текущего узла в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.xml/xmlvalidatingreader/get_value/
@@ -32,9 +32,9 @@ String System::Xml::XmlValidatingReader::get_Value() override
 | Comment | Содержимое комментария. |
 | DocumentType | Внутреннее подмножество. |
 | ProcessingInstruction | Весь контент, за исключением цели. |
-| SignificantWhitespace | Пробелы между разметкой в модели смешанного контента. |
+| SignificantWhitespace | Пробельные символы между разметкой в модели смешанного контента. |
 | Text | Содержимое текстового узла. |
-| Whitespace | Пробелы между разметкой. |
+| Whitespace | Пробельные символы между разметкой. |
 | XmlDeclaration | Содержимое декларации. |
 
 ## См. также

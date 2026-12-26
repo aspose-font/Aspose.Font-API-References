@@ -28,7 +28,6 @@ SharedPtr<Object> System::Globalization::DateTimeFormatInfo::GetFormat(const Typ
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)

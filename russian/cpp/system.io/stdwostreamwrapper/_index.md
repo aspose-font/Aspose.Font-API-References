@@ -13,7 +13,7 @@ url: /ru/cpp/system.io/stdwostreamwrapper/
 Специализации [BasicSTDOStreamWrapper](../basicstdostreamwrapper/) для типов символов wchar_t.
 
 ```cpp
-using System::IO::STDWOStreamWrapper =  BasicSTDOStreamWrapper<std::wostream>
+using System::IO::STDWOStreamWrapper = BasicSTDOStreamWrapper<std::wostream>
 ```
 
 ## См. также

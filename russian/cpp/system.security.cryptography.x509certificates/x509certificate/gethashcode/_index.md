@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate/getha
 ## X509Certificate::GetHashCode method
 
 
-Получает хеш‑код сертификата.
+Получает код хеша сертификата.
 
 ```cpp
 int32_t System::Security::Cryptography::X509Certificates::X509Certificate::GetHashCode() const override
@@ -19,7 +19,7 @@ int32_t System::Security::Cryptography::X509Certificates::X509Certificate::GetHa
 
 ### ReturnValue
 
-Хеш-код как целое число.
+Хеш‑код как целое число.
 
 ## См. также
 

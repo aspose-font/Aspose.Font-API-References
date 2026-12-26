@@ -23,7 +23,7 @@ static char16_t System::Xml::XmlConvert::ToChar(const String &s)
 
 ### ReturnValue
 
-**[Char](../../../system/char/)**, представляющий один символ.
+Эквивалент **[Char](../../../system/char/)**, представляющий один символ.
 
 ## См. также
 

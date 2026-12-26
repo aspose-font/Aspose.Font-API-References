@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/koreancalendar/get_algorithmtype/
 ## KoreanCalendar::get_AlgorithmType method
 
 
-Получает тип алгоритма.
+Возвращает тип алгоритма.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::KoreanCalendar::get_AlgorithmType() const override

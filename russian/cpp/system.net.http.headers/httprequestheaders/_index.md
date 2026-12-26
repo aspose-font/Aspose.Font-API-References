@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::HttpRequestHeaders класс"
 linktitle: "HttpRequestHeaders"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpRequestHeaders класс. Представляет коллекцию заголовков ''Request''. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Net::Http::Headers::HttpRequestHeaders класс. Представляет коллекцию заголовков ''Request''. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.http.headers/httprequestheaders/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/httprequestheaders/
 ## HttpRequestHeaders class
 
 
-Представляет коллекцию заголовков 'Request'. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет коллекцию заголовков ''Request''. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
@@ -20,7 +20,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 
 | Метод | Описание |
 | --- | --- |
-| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Объединяет указанный экземпляр класса HttpHeaders с текущим. |
+| [AddHeaders](./addheaders/)(System::SharedPtr\<HttpHeaders\>) override | Объединяет указанный экземпляр HttpHeaders-класса с текущим. |
 | static [AddKnownHeaders](./addknownheaders/)(System::SharedPtr\<Collections::Generic::HashSet\<String\>\>) | Добавляет известные заголовки в указанную коллекцию. |
 | [get_Accept](./get_accept/)() | Информация RTTI. |
 | [get_AcceptCharset](./get_acceptcharset/)() | Возвращает значение заголовка 'Accept-Charset'. |
@@ -43,8 +43,8 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [get_MaxForwards](./get_maxforwards/)() | Получает значение заголовка 'Max-Forwards'. |
 | [get_Pragma](./get_pragma/)() | Возвращает значение заголовка 'Pragma'. |
 | [get_ProxyAuthorization](./get_proxyauthorization/)() | Получает значение заголовка 'Proxy-Authorization'. |
-| [get_Range](./get_range/)() | Получает значение заголовка 'Range'. |
-| [get_Referrer](./get_referrer/)() | Получает значение заголовка 'Referer'. |
+| [get_Range](./get_range/)() | Получает значение заголовка '[Range](../../system/range/)'. |
+| [get_Referrer](./get_referrer/)() | Возвращает значение заголовка 'Referer'. |
 | [get_TE](./get_te/)() | Возвращает значение заголовка 'TE'. |
 | [get_Trailer](./get_trailer/)() | Возвращает значение заголовка 'Trailer'. |
 | [get_TransferEncoding](./get_transferencoding/)() | Возвращает значение заголовка 'Transfer-Encoding'. |
@@ -66,7 +66,7 @@ class HttpRequestHeaders : public System::Net::Http::Headers::HttpHeaders
 | [set_IfUnmodifiedSince](./set_ifunmodifiedsince/)(Nullable\<DateTimeOffset\>) | Устанавливает значение заголовка 'If-Unmodified-Since'. |
 | [set_MaxForwards](./set_maxforwards/)(Nullable\<int32_t\>) | Устанавливает значение заголовка 'Max-Forwards'. |
 | [set_ProxyAuthorization](./set_proxyauthorization/)(System::SharedPtr\<AuthenticationHeaderValue\>) | Устанавливает значение заголовка 'Proxy-Authorization'. |
-| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | Устанавливает значение заголовка 'Range'. |
+| [set_Range](./set_range/)(System::SharedPtr\<RangeHeaderValue\>) | Устанавливает значение заголовка '[Range](../../system/range/)'. |
 | [set_Referrer](./set_referrer/)(System::SharedPtr\<Uri\>) | Устанавливает значение заголовка 'Referer'. |
 | [set_TransferEncodingChunked](./set_transferencodingchunked/)(Nullable\<bool\>) | Устанавливает значение, указывающее, содержит ли значение заголовка 'Transfer-Encoding' строку 'Chunked'. |
 ## См. также

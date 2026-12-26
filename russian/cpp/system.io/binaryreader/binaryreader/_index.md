@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::BinaryReader конструктор"
 linktitle: "BinaryReader"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryReader::BinaryReader конструктор. Создаёт экземпляр класса BinaryReader, который читает данные из указанного потока, используя кодировку UTF-8 в C++."
+description: "System::IO::BinaryReader::BinaryReader конструктор. Создаёт экземпляр класса BinaryReader, который считывает данные из указанного потока с использованием кодировки UTF-8 в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/binaryreader/binaryreader/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/binaryreader/
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&) constructor
 
 
-Создаёт экземпляр класса [BinaryReader](../) , который читает данные из указанного потока, используя кодировку UTF-8.
+Создаёт экземпляр класса [BinaryReader](../), который читает данные из указанного потока, используя кодировку UTF-8.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
@@ -19,7 +19,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<Stream\>\& | Входной поток |
+| ввод | const SharedPtr\<Stream\>\& | Входной поток |
 
 ## См. также
 
@@ -31,7 +31,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input)
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&) constructor
 
 
-Создаёт экземпляр класса [BinaryReader](../) , который читает данные из указанного потока, используя указанную кодировку.
+Создаёт экземпляр класса [BinaryReader](../), который читает данные из указанного потока, используя указанную кодировку.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding)
@@ -40,8 +40,8 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<Stream\>\& | Входной поток |
-| encoding | const SharedPtr\<Text::Encoding\>\& | Кодировка для использования |
+| ввод | const SharedPtr\<Stream\>\& | Входной поток |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Кодировка, которую следует использовать |
 
 ## См. также
 
@@ -54,7 +54,7 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 ## BinaryReader::BinaryReader(const SharedPtr\<Stream\>\&, const SharedPtr\<Text::Encoding\>\&, bool) constructor
 
 
-Создаёт экземпляр класса [BinaryReader](../) , который читает данные из указанного потока, используя указанную кодировку.
+Создаёт экземпляр класса [BinaryReader](../), который читает данные из указанного потока, используя указанную кодировку.
 
 ```cpp
 System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const SharedPtr<Text::Encoding> &encoding, bool leaveOpen)
@@ -63,9 +63,9 @@ System::IO::BinaryReader::BinaryReader(const SharedPtr<Stream> &input, const Sha
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<Stream\>\& | Входной поток |
-| encoding | const SharedPtr\<Text::Encoding\>\& | Кодировка для использования |
-| leaveOpen | bool | Указывает, должен ли поток **input** оставаться открытым (true) после того, как текущий объект был освобождён, или нет (false) |
+| ввод | const SharedPtr\<Stream\>\& | Входной поток |
+| encoding | const SharedPtr\<Text::Encoding\>\& | Кодировка, которую следует использовать |
+| leaveOpen | bool | Указывает, должен ли поток **input** оставаться открытым (true) после того, как текущий объект был освобождён, или нет (false). |
 
 ## См. также
 

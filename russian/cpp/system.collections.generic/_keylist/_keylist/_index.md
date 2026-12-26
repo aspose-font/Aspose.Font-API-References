@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Collections::Generic::_KeyList::_KeyList"
+title: "System::Collections::Generic::_KeyList::_KeyList конструктор"
 linktitle: "_KeyList"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::_KeyList::_KeyList. Инициализирует коллекцию, ссылающуюся на указанный словарь в C++."
+description: "System::Collections::Generic::_KeyList::_KeyList конструктор. Инициализирует коллекцию, ссылающуюся на указанный словарь в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/_keylist/_keylist/

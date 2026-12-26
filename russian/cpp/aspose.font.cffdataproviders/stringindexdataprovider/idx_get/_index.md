@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get method"
+title: "Метод Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get method. Получает/устанавливает строку по указанному индексу в C++."
+description: "Метод Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_get. Получает/устанавливает строку по указанному индексу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_get/
@@ -23,7 +23,7 @@ virtual System::String Aspose::Font::CffDataProviders::StringIndexDataProvider::
 
 ### ReturnValue
 
-String
+Строка
 
 ## См. также
 

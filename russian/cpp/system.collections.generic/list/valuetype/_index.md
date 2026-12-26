@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/valuetype/
 ## ValueType typedef
 
 
-Этот тип.
+Текущий тип.
 
 ```cpp
 typedef T System::Collections::Generic::List< T >::ValueType

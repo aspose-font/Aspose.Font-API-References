@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::UnmanagedMemoryStream::Seek"
+title: "System::IO::UnmanagedMemoryStream::Seek метод"
 linktitle: "Seek"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::UnmanagedMemoryStream::Seek. Устанавливает позицию потока, представленного текущим объектом, в C++."
+description: "System::IO::UnmanagedMemoryStream::Seek метод. Устанавливает позицию потока, представленного текущим объектом, в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.io/unmanagedmemorystream/seek/
@@ -19,7 +19,7 @@ virtual int64_t System::IO::UnmanagedMemoryStream::Seek(int64_t offset, SeekOrig
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| смещение | int64_t | Смещение в байтах относительно позиции, указанной **origin** |
+| смещение | int64_t | Байтовое смещение относительно позиции, указанной параметром **origin** |
 | loc | SeekOrigin | Указывает позицию, от которой, и направление, в котором вычисляется смещение |
 
 ### ReturnValue

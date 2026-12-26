@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetDirectoryName метод"
 linktitle: "GetDirectoryName"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::GetDirectoryName метод. Возвращает имя каталога, на который указывает указанный путь в C++."
+description: "System::IO::Path::GetDirectoryName метод. Возвращает имя каталога, на который ссылается указанный путь в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.io/path/getdirectoryname/
@@ -19,7 +19,7 @@ static String System::IO::Path::GetDirectoryName(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к каталогу |
+| path | const String\& | Путь к каталогу |
 
 ### ReturnValue
 

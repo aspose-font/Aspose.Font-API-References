@@ -4,7 +4,7 @@ linktitle: "Null"
 second_title: "Aspose.Font для C++"
 description: "Поле System::String::Null. Нулевая строка в C++."
 type: docs
-weight: 7500
+weight: 7600
 url: /ru/cpp/system/string/null/
 ---
 ## Null field

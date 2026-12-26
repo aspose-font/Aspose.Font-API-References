@@ -19,11 +19,11 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const String\& | Текст для добавления |
-| family | const SharedPtr\\<FontFamily\\>\\& | Семейство шрифтов, используемое для отрисовки текста |
-| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), указывающее стиль шрифта для использования |
+| text | const String\& | Текст для добавления |
+| семейство | const SharedPtr\<FontFamily\>\& | Семейство шрифтов, используемое для отрисовки текста |
+| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), которое указывает стиль шрифта для использования |
 | emSize | float | Высота квадратного блока em, ограничивающего каждый символ строки |
-| origin | Point | Указывает местоположение, где начинается текст |
+| origin | Point | Указывает расположение, где начинается текст |
 | stringFormat | const SharedPtr\<StringFormat\>\& | Формат строки |
 
 ## См. также
@@ -48,11 +48,11 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const String\& | Текст для добавления |
-| family | const SharedPtr\\<FontFamily\\>\\& | Семейство шрифтов, используемое для отрисовки текста |
-| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), указывающее стиль шрифта для использования |
+| text | const String\& | Текст для добавления |
+| семейство | const SharedPtr\<FontFamily\>\& | Семейство шрифтов, используемое для отрисовки текста |
+| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), которое указывает стиль шрифта для использования |
 | emSize | float | Высота квадратного блока em, ограничивающего каждый символ строки |
-| origin | PointF | Указывает местоположение, где начинается текст |
+| origin | PointF | Указывает расположение, где начинается текст |
 | stringFormat | const SharedPtr\<StringFormat\>\& | Формат строки |
 
 ## См. также
@@ -77,9 +77,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const String\& | Текст для добавления |
-| family | const SharedPtr\\<FontFamily\\>\\& | Семейство шрифтов, используемое для отрисовки текста |
-| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), указывающее стиль шрифта для использования |
+| text | const String\& | Текст для добавления |
+| семейство | const SharedPtr\<FontFamily\>\& | Семейство шрифтов, используемое для отрисовки текста |
+| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), которое указывает стиль шрифта для использования |
 | emSize | float | Высота квадратного блока em, ограничивающего каждый символ строки |
 | layoutRect | Rectangle | Прямоугольник, ограничивающий текст |
 | stringFormat | const SharedPtr\<StringFormat\>\& | Формат строки |
@@ -106,9 +106,9 @@ void System::Drawing::Drawing2D::GraphicsPath::AddString(const String &text, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const String\& | Текст для добавления |
-| family | const SharedPtr\\<FontFamily\\>\\& | Семейство шрифтов, используемое для отрисовки текста |
-| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), указывающее стиль шрифта для использования |
+| text | const String\& | Текст для добавления |
+| семейство | const SharedPtr\<FontFamily\>\& | Семейство шрифтов, используемое для отрисовки текста |
+| style | int | Значение перечисления [FontStyle](../../../system.drawing/fontstyle/), которое указывает стиль шрифта для использования |
 | emSize | float | Высота квадратного блока em, ограничивающего каждый символ строки |
 | layoutRect | RectangleF | Прямоугольник, ограничивающий текст |
 | stringFormat | const SharedPtr\<StringFormat\>\& | Формат строки |

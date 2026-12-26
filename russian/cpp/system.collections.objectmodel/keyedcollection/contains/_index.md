@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::KeyedCollection::Contains"
+title: "System::Collections::ObjectModel::KeyedCollection::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::KeyedCollection::Contains. Проверяет, присутствует ли ключ в контейнере в C++."
+description: "System::Collections::ObjectModel::KeyedCollection::Contains метод. Проверяет, присутствует ли ключ в контейнере в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.objectmodel/keyedcollection/contains/
@@ -19,11 +19,11 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Contains(TK
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | TKey | Ключ для поиска. |
+| key | TKey | Ключ для поиска. |
 
 ### ReturnValue
 
-Истина, если ключ найден, иначе ложь.
+True, если ключ найден, иначе false.
 
 ## См. также
 

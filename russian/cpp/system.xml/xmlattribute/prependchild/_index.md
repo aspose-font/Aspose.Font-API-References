@@ -19,11 +19,11 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::PrependChild(SharedPtr<XmlNode> ne
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newChild | SharedPtr\<XmlNode\> | Элемент [XmlNode](../../xmlnode/) для добавления. Если это [XmlDocumentFragment](../../xmldocumentfragment/), всё содержимое фрагмента документа перемещается в список дочерних узлов этого узла. |
+| newChild | SharedPtr\<XmlNode\> | Узел [XmlNode](../../xmlnode/) для добавления. Если это [XmlDocumentFragment](../../xmldocumentfragment/), всё содержимое фрагмента документа перемещается в список дочерних узлов этого узла. |
 
 ### ReturnValue
 
-Элемент [XmlNode](../../xmlnode/) добавлен.
+Добавленный [XmlNode](../../xmlnode/).
 
 ## См. также
 

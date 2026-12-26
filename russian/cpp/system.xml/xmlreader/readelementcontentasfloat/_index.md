@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlReader::ReadElementContentAsFloat"
+title: "System::Xml::XmlReader::ReadElementContentAsFloat метод"
 linktitle: "ReadElementContentAsFloat"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlReader::ReadElementContentAsFloat. Считывает текущий элемент и возвращает его содержимое как число одинарной точности (float) в C++."
+description: "System::Xml::XmlReader::ReadElementContentAsFloat метод. Считывает текущий элемент и возвращает содержимое как число одинарной точности с плавающей запятой в C++."
 type: docs
 weight: 5900
 url: /ru/cpp/system.xml/xmlreader/readelementcontentasfloat/
@@ -19,7 +19,7 @@ virtual float System::Xml::XmlReader::ReadElementContentAsFloat()
 
 ### ReturnValue
 
-Содержимое элемента как число одинарной точности (float).
+Содержимое элемента как число одинарной точности с плавающей запятой.
 
 ## См. также
 
@@ -29,7 +29,7 @@ virtual float System::Xml::XmlReader::ReadElementContentAsFloat()
 ## XmlReader::ReadElementContentAsFloat(String, String) method
 
 
-Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает содержимое как число одинарной точности с плавающей запятой.
+Проверяет, что указанные локальное имя и URI пространства имён соответствуют текущему элементу, затем считывает текущий элемент и возвращает его содержимое как число одинарной точности с плавающей запятой.
 
 ```cpp
 virtual float System::Xml::XmlReader::ReadElementContentAsFloat(String localName, String namespaceURI)
@@ -38,12 +38,12 @@ virtual float System::Xml::XmlReader::ReadElementContentAsFloat(String localName
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя элемента. |
-| namespaceURI | String | URI пространства имён элемента. |
+| localName | Строка | Локальное имя элемента. |
+| namespaceURI | Строка | URI пространства имён элемента. |
 
 ### ReturnValue
 
-Содержимое элемента как число одинарной точности (float).
+Содержимое элемента как число одинарной точности с плавающей запятой.
 
 ## См. также
 

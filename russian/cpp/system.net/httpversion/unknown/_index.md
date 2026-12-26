@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HttpVersion::Unknown поле"
+title: "Поле System::Net::HttpVersion::Unknown"
 linktitle: "Неизвестно"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpVersion::Unknown поле. Представляет неизвестную версию HTTP в C++."
+description: "Поле System::Net::HttpVersion::Unknown. Представляет неизвестную версию HTTP в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/httpversion/unknown/

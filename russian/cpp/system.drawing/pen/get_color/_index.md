@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::get_Color метод"
 linktitle: "get_Color"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::get_Color method. Возвращает цвет этой ручки в C++."
+description: "System::Drawing::Pen::get_Color метод. Возвращает цвет этой ручки в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing/pen/get_color/

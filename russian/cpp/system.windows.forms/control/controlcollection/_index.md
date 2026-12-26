@@ -1,8 +1,8 @@
 ---
-title: "System::Windows::Forms::Control::ControlCollection класс"
+title: "Класс System::Windows::Forms::Control::ControlCollection"
 linktitle: "ControlCollection"
 second_title: "Aspose.Font для C++"
-description: "System::Windows::Forms::Control::ControlCollection класс. Коллекция элементов управления. Не реализовано в C++."
+description: "Класс System::Windows::Forms::Control::ControlCollection. Коллекция элементов управления. Не реализовано в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.windows.forms/control/controlcollection/
@@ -27,9 +27,9 @@ class ControlCollection : public System::Collections::Generic::IList<System::Sha
 | virtual [ContainsKey](./containskey/)(System::String) const | Проверяет, присутствует ли элемент управления с определённым именем в коллекции. |
 | [ControlCollection](./controlcollection/)(const System::SharedPtr\<Control\>\&) | Конструктор. |
 | [CopyTo](./copyto/)(System::ArrayPtr\<System::SharedPtr\<Control\>\>, int) override | Копирует содержимое коллекции в существующие элементы массива. |
-| [Find](./find/)(const System::String\&, bool) const | Ищет указанный элемент управления в коллекции. При необходимости рекурсивно проверяет коллекции вложенных элементов управления. |
+| [Find](./find/)(const System::String\&, bool) const | Ищет именованный элемент управления в коллекции. При необходимости рекурсивно проверяет коллекции вложенных элементов управления. |
 | [get_Count](./get_count/)() const override | Получает количество элементов управления в коллекции. |
-| [get_Owner](./get_owner/)() const | Получает элемент управления‑владельца коллекции. |
+| [get_Owner](./get_owner/)() const | Получает управляющий элемент, владеющий коллекцией. |
 | [GetChildIndex](./getchildindex/)(const System::SharedPtr\<Control\>\&) const | Ищет конкретный элемент управления. |
 | virtual [GetChildIndex](./getchildindex/)(const System::SharedPtr\<Control\>\&, bool) const | Ищет конкретный элемент управления. |
 | [GetEnumerator](./getenumerator/)() override | Получает перечислитель для обхода коллекции. |

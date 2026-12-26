@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemadocumentation/set_source/
 ## XmlSchemaDocumentation::set_Source method
 
 
-Устанавливает Uniform Resource Identifier (URI) источник информации.
+Устанавливает источник информации в виде Унифицированного идентификатора ресурса (URI).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaDocumentation::set_Source(const String &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaDocumentation::set_Source(const String &value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

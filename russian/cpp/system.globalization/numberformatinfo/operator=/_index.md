@@ -19,6 +19,5 @@ NumberFormatInfo & System::Globalization::NumberFormatInfo::operator=(const Numb
 ## См. также
 
 * Class [NumberFormatInfo](../)
-* Class [NumberFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

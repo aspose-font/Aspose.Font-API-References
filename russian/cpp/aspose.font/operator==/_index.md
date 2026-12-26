@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::operator== метод"
+title: "Метод Aspose::Font::operator=="
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::operator== метод. Реализация оператора равенства в C++."
+description: "Метод Aspose::Font::operator==. Реализация оператора равенства в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/aspose.font/operator==/

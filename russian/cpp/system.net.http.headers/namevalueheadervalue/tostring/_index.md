@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::NameValueHeaderValue::ToString method"
+title: "System::Net::Http::Headers::NameValueHeaderValue::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::NameValueHeaderValue::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "System::Net::Http::Headers::NameValueHeaderValue::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/namevalueheadervalue/tostring/
@@ -40,7 +40,7 @@ static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System:
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | значения | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Коллекция экземпляров класса NameValueHeaderValue. |
-| разделитель | char16_t | Строковый разделитель. |
+| separator | char16_t | Строковый разделитель. |
 | leadingSeparator | bool | Значение, указывающее, должен ли строковый разделитель добавляться перед первым элементом коллекции. |
 
 ### ReturnValue
@@ -52,7 +52,6 @@ static String System::Net::Http::Headers::NameValueHeaderValue::ToString(System:
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -69,7 +68,7 @@ static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::S
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | значения | System::SharedPtr\<ObjectCollection\<System::SharedPtr\<NameValueHeaderValue\>\>\> | Коллекция экземпляров класса NameValueHeaderValue. |
-| разделитель | char16_t | Строковый разделитель. |
+| separator | char16_t | Строковый разделитель. |
 | leadingSeparator | bool | Значение, указывающее, должен ли строковый разделитель добавляться перед первым элементом коллекции. |
 | destination | System::SharedPtr\<Text::StringBuilder\> | Экземпляр, в который будет присвоено строковое представление. |
 
@@ -77,7 +76,6 @@ static void System::Net::Http::Headers::NameValueHeaderValue::ToString(System::S
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [ObjectCollection](../../objectcollection/)
-* Class [NameValueHeaderValue](../)
 * Class [StringBuilder](../../../system.text/stringbuilder/)
 * Class [NameValueHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)

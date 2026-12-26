@@ -1,10 +1,10 @@
 ---
-title: "Метод System::ObjectExt::IsBoxedValue"
+title: "System::ObjectExt::IsBoxedValue метод"
 linktitle: "IsBoxedValue"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::IsBoxedValue. Проверяет, является ли объект упакованным значением в C++."
+description: "System::ObjectExt::IsBoxedValue метод. Проверяет, является ли объект упакованным значением в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system/objectext/isboxedvalue/
 ---
 ## ObjectExt::IsBoxedValue method
@@ -23,7 +23,7 @@ static bool System::ObjectExt::IsBoxedValue(const SmartPtr<Object> &obj)
 
 ### ReturnValue
 
-True, если **obj** является упакованным значением, иначе false.
+True если **obj** является упакованным значением, иначе false.
 
 ## См. также
 

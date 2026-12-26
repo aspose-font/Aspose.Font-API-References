@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroupRef::set_RefName метод"
+title: "Метод System::Xml::Schema::XmlSchemaGroupRef::set_RefName"
 linktitle: "set_RefName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaGroupRef::set_RefName метод. Устанавливает имя группы, определенной в этой схеме (или в другой схеме, указанной заданным пространством имён) в C++."
+description: "Метод System::Xml::Schema::XmlSchemaGroupRef::set_RefName. Устанавливает имя группы, определенной в этой схеме (или в другой схеме, указанной в заданном пространстве имён) в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.schema/xmlschemagroupref/set_refname/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemagroupref/set_refname/
 ## XmlSchemaGroupRef::set_RefName method
 
 
-Устанавливает имя группы, определенной в этой схеме (или в другой схеме, указанной указанным пространством имён).
+Устанавливает имя группы, определённой в этой схеме (или в другой схеме, указанной заданным пространством имён).
 
 ```cpp
 void System::Xml::Schema::XmlSchemaGroupRef::set_RefName(const SharedPtr<XmlQualifiedName> &value)
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaGroupRef::set_RefName(const SharedPtr<XmlQual
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlQualifiedName\>\& | Значение для установки. |
 
 ## См. также
 

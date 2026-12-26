@@ -1,10 +1,10 @@
 ---
-title: "System::Diagnostics::ProcessWindowStyle перечисление"
+title: "System::Diagnostics::ProcessWindowStyle enum"
 linktitle: "ProcessWindowStyle"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::ProcessWindowStyle перечисление. Стиль окна процесса в C++."
+description: "System::Diagnostics::ProcessWindowStyle enum. Стиль окна процесса в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system.diagnostics/processwindowstyle/
 ---
 ## ProcessWindowStyle enum

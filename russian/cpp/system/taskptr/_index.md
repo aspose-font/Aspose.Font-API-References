@@ -1,10 +1,10 @@
 ---
-title: "typedef System::TaskPtr"
+title: "System::TaskPtr typedef"
 linktitle: "TaskPtr"
 second_title: "Aspose.Font для C++"
-description: "System::TaskPtr typedef. Псевдоним умного указателя, указывающего на экземпляр класса System::Threading::Tasks::Task в C++."
+description: "typedef System::TaskPtr. Псевдоним умного указателя, указывающего на экземпляр класса System::Threading::Tasks::Task в C++."
 type: docs
-weight: 13300
+weight: 14600
 url: /ru/cpp/system/taskptr/
 ---
 ## TaskPtr typedef

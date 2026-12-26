@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNodeReader::get_Name метод"
+title: "Метод System::Xml::XmlNodeReader::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeReader::get_Name метод. Возвращает квалифицированное имя текущего узла в C++."
+description: "Метод System::Xml::XmlNodeReader::get_Name. Возвращает квалифицированное имя текущего узла в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.xml/xmlnodereader/get_name/
@@ -30,8 +30,8 @@ String System::Xml::XmlNodeReader::get_Name() override
 | Attribute | Имя атрибута. |
 | DocumentType | Имя типа документа. |
 | Element | Имя тега. |
-| EntityReference | Имя ссылки на сущность. |
-| ProcessingInstruction | Цель инструкции обработки. |
+| EntityReference | Имя ссылочной сущности. |
+| ProcessingInstruction | Цель инструкций обработки. |
 | XmlDeclaration | Буквальная строка xml. |
 
 ## См. также

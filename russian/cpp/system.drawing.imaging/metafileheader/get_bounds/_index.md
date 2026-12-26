@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::MetafileHeader::get_Bounds method"
+title: "System::Drawing::Imaging::MetafileHeader::get_Bounds метод"
 linktitle: "get_Bounds"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::MetafileHeader::get_Bounds method. Возвращает ограничивающий прямоугольник метафайла, связанного с текущим объектом в C++."
+description: "System::Drawing::Imaging::MetafileHeader::get_Bounds метод. Возвращает ограничивающий прямоугольник метафайла, связанного с текущим объектом в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.imaging/metafileheader/get_bounds/

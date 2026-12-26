@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::ThreadPool::SetMaxThreads"
+title: "System::Threading::ThreadPool::SetMaxThreads метод"
 linktitle: "SetMaxThreads"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::ThreadPool::SetMaxThreads. Устанавливает количество потоков, принадлежащих пулу, в C++."
+description: "System::Threading::ThreadPool::SetMaxThreads метод. Устанавливает количество потоков, принадлежащих пулу, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.threading/threadpool/setmaxthreads/

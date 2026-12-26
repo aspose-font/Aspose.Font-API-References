@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Specialized::NameValueCollection::Add метод"
-linktitle: "Add"
+title: "Метод System::Collections::Specialized::NameValueCollection::Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::NameValueCollection::Add метод. Переопределяет метод ICollection — не реализовано в C++."
+description: "Метод System::Collections::Specialized::NameValueCollection::Add. Переопределение метода ICollection — не реализовано в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.specialized/namevaluecollection/add/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/namevaluecollection/add/
 ## NameValueCollection::Add(const String\&) method
 
 
-Переопределяет метод [ICollection](../../../system.collections/icollection/) — не реализовано.
+Переопределение метода [ICollection](../../../system.collections/icollection/) — не реализовано.
 
 ```cpp
 virtual void System::Collections::Specialized::NameValueCollection::Add(const String &item) override
@@ -49,7 +49,6 @@ void System::Collections::Specialized::NameValueCollection::Add(const System::Sh
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [NameValueCollection](../)
 * Class [NameValueCollection](../)
 * Namespace [System::Collections::Specialized](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Send метод"
-linktitle: "Отправка"
+title: "Метод System::Net::Sockets::Socket::Send"
+linktitle: "Send"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::Send метод. Отправляет указанные данные в сокет в C++."
+description: "Метод System::Net::Sockets::Socket::Send. Отправляет указанные данные в сокет в C++."
 type: docs
 weight: 4600
 url: /ru/cpp/system.net.sockets/socket/send/
@@ -19,7 +19,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
@@ -71,11 +71,11 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
-| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки при сбое операции отправки. |
+| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция отправки завершится неудачей. |
 
 ### ReturnValue
 
@@ -101,8 +101,8 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, int
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
-| size | int32_t | Количество байтов из указанных данных, которые необходимо отправить. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| size | int32_t | Количество байтов из указанных данных, которое должно быть отправлено. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -128,7 +128,7 @@ int32_t System::Net::Sockets::Socket::Send(System::ArrayPtr<uint8_t> buffer, Soc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
+| буфер | System::ArrayPtr\<uint8_t\> | Данные для отправки. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -154,7 +154,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 
 ### ReturnValue
 
@@ -177,7 +177,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
@@ -204,11 +204,11 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
-| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки при сбое операции отправки. |
+| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция отправки завершится неудачей. |
 
 ### ReturnValue
 
@@ -233,8 +233,8 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
-| size | int32_t | Количество байтов из указанных данных, которые необходимо отправить. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| size | int32_t | Количество байтов из указанных данных, которое должно быть отправлено. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -259,7 +259,7 @@ int32_t System::Net::Sockets::Socket::Send(System::Details::ArrayView<uint8_t> b
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
+| буфер | System::Details::ArrayView\<uint8_t\> | Данные для отправки. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -284,7 +284,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 
 ### ReturnValue
 
@@ -307,7 +307,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
@@ -334,11 +334,11 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов в указанном массиве, начиная с параметра 'offset'. |
 | socketFlags | SocketFlags | Поведение отправки. |
-| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки при сбое операции отправки. |
+| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция отправки завершится неудачей. |
 
 ### ReturnValue
 
@@ -363,8 +363,8 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
-| size | int32_t | Количество байтов из указанных данных, которые необходимо отправить. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| size | int32_t | Количество байтов из указанных данных, которое должно быть отправлено. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -389,7 +389,7 @@ template<std::size_t> int32_t System::Net::Sockets::Socket::Send(System::Details
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
+| буфер | System::Details::StackArray\<uint8_t, N\>\& | Данные для отправки. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -414,7 +414,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| буферы | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Коллекция массивов байтов, из которых необходимо отправлять данные. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Коллекция массивов байтов, из которых данные должны быть отправлены. |
 
 ### ReturnValue
 
@@ -440,7 +440,7 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| буферы | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Коллекция массивов байтов, из которых необходимо отправлять данные. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Коллекция массивов байтов, из которых данные должны быть отправлены. |
 | socketFlags | SocketFlags | Поведение отправки. |
 
 ### ReturnValue
@@ -468,9 +468,9 @@ int32_t System::Net::Sockets::Socket::Send(System::SharedPtr<Collections::Generi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| буферы | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Коллекция массивов байтов, из которых необходимо отправлять данные. |
+| buffers | System::SharedPtr\<Collections::Generic::IList\<ArraySegment\<uint8_t\>\>\> | Коллекция массивов байтов, из которых данные должны быть отправлены. |
 | socketFlags | SocketFlags | Поведение отправки. |
-| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки при сбое операции отправки. |
+| errorCode | SocketError\& | Выходной параметр, в который будет записан код ошибки, если операция отправки завершится неудачей. |
 
 ### ReturnValue
 

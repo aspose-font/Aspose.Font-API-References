@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::IListImplValueType::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::IListImplValueType::Remove метод. Удаляет первое вхождение конкретного элемента из списка в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/ilistimplvaluetype/remove/
 ## IListImplValueType::Remove method
 
 
-Удаляет первое вхождение конкретного элемента из списка.
+Удаляет первое вхождение указанного элемента из списка.
 
 ```cpp
 virtual void System::Collections::IListImplValueType<T>::Remove(SharedPtr<System::Object> item) override
@@ -19,7 +19,7 @@ virtual void System::Collections::IListImplValueType<T>::Remove(SharedPtr<System
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для удаления. |
+| item | SharedPtr\<System::Object\> | Элемент для удаления. |
 
 ## См. также
 

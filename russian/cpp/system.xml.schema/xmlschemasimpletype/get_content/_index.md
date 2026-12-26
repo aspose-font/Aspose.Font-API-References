@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemasimpletype/get_content/
 ## XmlSchemaSimpleType::get_Content method
 
 
-Возвращает один из [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/) или [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
+Возвращает один из [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), или [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
 
 ```cpp
 SharedPtr<XmlSchemaSimpleTypeContent> System::Xml::Schema::XmlSchemaSimpleType::get_Content()
@@ -19,7 +19,7 @@ SharedPtr<XmlSchemaSimpleTypeContent> System::Xml::Schema::XmlSchemaSimpleType::
 
 ### ReturnValue
 
-Один из [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/) или [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
+Один из [XmlSchemaSimpleTypeUnion](../../xmlschemasimpletypeunion/), [XmlSchemaSimpleTypeList](../../xmlschemasimpletypelist/), или [XmlSchemaSimpleTypeRestriction](../../xmlschemasimpletyperestriction/).
 
 ## См. также
 

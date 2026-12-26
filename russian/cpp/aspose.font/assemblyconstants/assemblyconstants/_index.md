@@ -1,5 +1,5 @@
 ---
-title: "Конструктор AssemblyConstants класса Aspose::Font::AssemblyConstants"
+title: "Aspose::Font::AssemblyConstants::AssemblyConstants constructor"
 linktitle: "AssemblyConstants"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор AssemblyConstants класса Aspose::Font::AssemblyConstants в C++."

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslpolicyerrors/
 ## SslPolicyErrors enum
 
 
-Перечисляет ошибки политики SSL.
+Перечисляет ошибки политик SSL.
 
 ```cpp
 enum class SslPolicyErrors
@@ -20,7 +20,7 @@ enum class SslPolicyErrors
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Нет ошибок политики SSL. |
+| None | 0 | Нет ошибок политики SSL. |
 | RemoteCertificateNotAvailable | 1 | Сертификат недоступен. |
 | RemoteCertificateNameMismatch | 2 | Несоответствие имени сертификата. |
 | RemoteCertificateChainErrors | 4 | Цепочка сертификатов содержит ошибки. |

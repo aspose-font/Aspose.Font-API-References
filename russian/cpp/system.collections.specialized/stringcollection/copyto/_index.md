@@ -2,7 +2,7 @@
 title: "System::Collections::Specialized::StringCollection::CopyTo метод"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Specialized::StringCollection::CopyTo метод. Копирует элементы в существующие элементы массива в C++."
+description: "System::Collections::Specialized::StringCollection::CopyTo метод. Копирует элементы в существующий массив в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections.specialized/stringcollection/copyto/
@@ -19,8 +19,8 @@ void System::Collections::Specialized::StringCollection::CopyTo(const ArrayPtr<S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| arr | const ArrayPtr\<System::String\>\& | [Array](../../../system/array/) для копирования данных в. |
-| индекс | const int32_t | Индекс в целевом массиве, с которого начинается копирование данных. |
+| arr | const ArrayPtr\<System::String\>\& | [Массив](../../../system/array/) для копирования данных. |
+| index | const int32_t | [Индекс](../../../system/index/) в целевом массиве, с которого начинать копирование данных. |
 
 ## См. также
 

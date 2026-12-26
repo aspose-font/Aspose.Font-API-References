@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::RSA::ImportParameters"
+title: "System::Security::Cryptography::RSA::ImportParameters method"
 linktitle: "ImportParameters"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::ImportParameters. Импортирует все параметры из структуры данных в C++."
+description: "System::Security::Cryptography::RSA::ImportParameters method. Импортирует все параметры из структуры данных в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.security.cryptography/rsa/importparameters/

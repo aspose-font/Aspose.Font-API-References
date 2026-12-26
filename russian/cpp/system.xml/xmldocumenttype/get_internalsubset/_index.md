@@ -19,7 +19,7 @@ String System::Xml::XmlDocumentType::get_InternalSubset()
 
 ### ReturnValue
 
-Внутреннее подмножество DTD в DOCTYPE. Если внутреннее подмножество DTD отсутствует, возвращается [String::Empty](../../../system/string/empty/).
+Внутреннее подмножество DTD в DOCTYPE. Если внутреннего подмножества DTD нет, возвращается [String::Empty](../../../system/string/empty/).
 
 ## См. также
 

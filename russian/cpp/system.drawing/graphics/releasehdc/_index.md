@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::ReleaseHdc метод"
+title: "Метод System::Drawing::Graphics::ReleaseHdc"
 linktitle: "ReleaseHdc"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::ReleaseHdc метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Graphics::ReleaseHdc. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 6700
 url: /ru/cpp/system.drawing/graphics/releasehdc/

@@ -52,7 +52,6 @@ True, если указанный прямоугольник находится 
 ## См. также
 
 * Class [Rectangle](../)
-* Class [Rectangle](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Rectangle::Contains(int, int) const method
@@ -67,8 +66,8 @@ bool System::Drawing::Rectangle::Contains(int x, int y) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | int | Координата X проверяемой точки |
-| y | int | Координата Y проверяемой точки |
+| x | int | Координата X точки для проверки |
+| y | int | Координата Y точки для проверки |
 
 ### ReturnValue
 

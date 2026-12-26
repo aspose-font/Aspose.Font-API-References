@@ -23,7 +23,7 @@ System::SharedPtr<System::Data::DataRow> System::Data::DataRowView::get_Row()
 ## Примечания
 
 
-Возвращает строку, доступную через представление.
+Получает строку, доступную через представление.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

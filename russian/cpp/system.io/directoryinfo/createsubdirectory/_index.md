@@ -1,8 +1,8 @@
 ---
-title: "System::IO::DirectoryInfo::CreateSubdirectory method"
+title: "Метод System::IO::DirectoryInfo::CreateSubdirectory"
 linktitle: "CreateSubdirectory"
 second_title: "Aspose.Font для C++"
-description: "System::IO::DirectoryInfo::CreateSubdirectory method. Создаёт подкаталоги по указанному пути в C++."
+description: "Метод System::IO::DirectoryInfo::CreateSubdirectory. Создаёт подпапки по указанному пути в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.io/directoryinfo/createsubdirectory/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/directoryinfo/createsubdirectory/
 ## DirectoryInfo::CreateSubdirectory method
 
 
-Создаёт подкаталоги по указанному пути.
+Создаёт вложенные каталоги по указанному пути.
 
 ```cpp
 DirectoryInfoPtr System::IO::DirectoryInfo::CreateSubdirectory(const String &path)
@@ -19,7 +19,7 @@ DirectoryInfoPtr System::IO::DirectoryInfo::CreateSubdirectory(const String &pat
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Указанный путь |
+| path | const String\& | Указанный путь |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::HttpMessageHandler::Send метод"
-linktitle: "Отправка"
+title: "System::Net::Http::HttpMessageHandler::Send method"
+linktitle: "Send"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpMessageHandler::Send метод. Информация RTTI в C++."
+description: "System::Net::Http::HttpMessageHandler::Send method. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http/httpmessagehandler/send/
@@ -23,7 +23,7 @@ virtual System::SharedPtr<HttpResponseMessage> System::Net::Http::HttpMessageHan
 
 ### ReturnValue
 
-Сообщение HTTP‑ответа.
+Сообщение HTTP-ответа.
 ## Примечания
 
 

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlTextReader::get_NodeType метод"
 linktitle: "get_NodeType"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextReader::get_NodeType метод. Возвращает тип текущего узла в C++."
+description: "System::Xml::XmlTextReader::get_NodeType method. Возвращает тип текущего узла в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.xml/xmltextreader/get_nodetype/

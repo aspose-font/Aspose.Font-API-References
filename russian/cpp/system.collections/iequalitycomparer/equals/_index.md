@@ -2,7 +2,7 @@
 title: "System::Collections::IEqualityComparer::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IEqualityComparer::Equals метод. Информация RTTI в C++."
+description: "System::Collections::IEqualityComparer::Equals method. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/iequalitycomparer/equals/
@@ -24,7 +24,7 @@ virtual bool System::Collections::IEqualityComparer::Equals(const SharedPtr<Obje
 
 ### ReturnValue
 
-True, если объекты считаются равными, иначе false.
+Истина, если объекты считаются равными, иначе ложь.
 ## Примечания
 
 
@@ -32,7 +32,6 @@ True, если объекты считаются равными, иначе fals
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [IEqualityComparer](../)
 * Namespace [System::Collections](../../)
 * Library [Aspose.Font for C++](../../../)

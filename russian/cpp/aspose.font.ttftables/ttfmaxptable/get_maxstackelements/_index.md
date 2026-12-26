@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfmaxptable/get_maxstackelements/
 ## TtfMaxpTable::get_MaxStackElements method
 
 
-Получает максимальную глубину стека uint16 maxStackElements.
+Получает uint16 maxStackElements максимальную глубину стека.
 
 ```cpp
 uint16_t Aspose::Font::TtfTables::TtfMaxpTable::get_MaxStackElements() const

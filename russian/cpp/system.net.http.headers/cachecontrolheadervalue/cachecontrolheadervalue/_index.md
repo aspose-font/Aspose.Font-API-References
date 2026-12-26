@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::CacheControlHeaderValue конструктор"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::CacheControlHeaderValue constructor"
 linktitle: "CacheControlHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::CacheControlHeaderValue конструктор. Создаёт новый экземпляр в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::CacheControlHeaderValue constructor. Создаёт новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/cachecontrolheadervalue/

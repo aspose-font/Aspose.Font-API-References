@@ -19,7 +19,7 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginRead(S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны прочитанные байты. |
+| буфер | System::ArrayPtr\<uint8_t\> | Массив байтов, в который будут записаны прочитанные байты. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество байтов для чтения. |
 | обратный вызов | AsyncCallback | Обратный вызов, который будет вызван после завершения операции. |
@@ -35,7 +35,6 @@ System::SharedPtr<IAsyncResult> System::Net::Sockets::NetworkStream::BeginRead(S
 * Class [IAsyncResult](../../../system/iasyncresult/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [AsyncCallback](../../../system/asynccallback/)
-* Class [Object](../../../system/object/)
 * Class [NetworkStream](../)
 * Namespace [System::Net::Sockets](../../)
 * Library [Aspose.Font for C++](../../../)

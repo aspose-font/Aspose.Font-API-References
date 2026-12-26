@@ -2,7 +2,7 @@
 title: "System::Net::WebRequest::get_DefaultWebProxy метод"
 linktitle: "get_DefaultWebProxy"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequest::get_DefaultWebProxy метод. Получает глобальный HTTP-прокси в C++."
+description: "System::Net::WebRequest::get_DefaultWebProxy метод. Получает глобальный HTTP‑прокси в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net/webrequest/get_defaultwebproxy/
@@ -19,7 +19,7 @@ static System::SharedPtr<IWebProxy> System::Net::WebRequest::get_DefaultWebProxy
 
 ### ReturnValue
 
-Глобальный HTTP-прокси.
+Глобальный HTTP‑прокси.
 
 ## См. также
 

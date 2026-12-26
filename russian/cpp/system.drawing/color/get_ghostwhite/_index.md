@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_GhostWhite метод"
 linktitle: "get_GhostWhite"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_GhostWhite метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FFF8F8FF в C++."
+description: "System::Drawing::Color::get_GhostWhite метод. Возвращает цвет, чье значение ARGB в шестнадцатеричной нотации равно #FFF8F8FF в C++."
 type: docs
 weight: 6900
 url: /ru/cpp/system.drawing/color/get_ghostwhite/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_GhostWhite()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

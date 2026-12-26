@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Threading::ThreadPool::GetMaxThreads"
+title: "System::Threading::ThreadPool::GetMaxThreads метод"
 linktitle: "GetMaxThreads"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Threading::ThreadPool::GetMaxThreads. Получает максимальное количество одновременно работающих потоков в C++."
+description: "System::Threading::ThreadPool::GetMaxThreads метод. Получает максимальное количество одновременно работающих потоков в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.threading/threadpool/getmaxthreads/
@@ -19,8 +19,8 @@ static void System::Threading::ThreadPool::GetMaxThreads(int &wt, int &cpt)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| wt | int\& | Ссылка на переменную для сохранения максимального количества доступных рабочих потоков. |
-| cpt | int\& | Ссылка на переменную для сохранения максимального количества доступных [IO](../../../system.io/) потоков. |
+| wt | int\& | Ссылка на переменную для хранения максимального количества доступных рабочих потоков. |
+| cpt | int\& | Ссылка на переменную для хранения максимального количества доступных потоков [IO](../../../system.io/). |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Net::FileWebRequest::get_Headers метод"
 linktitle: "get_Headers"
 second_title: "Aspose.Font для C++"
-description: "System::Net::FileWebRequest::get_Headers метод. Получает коллекцию HTTP‑заголовков в C++."
+description: "System::Net::FileWebRequest::get_Headers метод. Получает коллекцию HTTP-заголовков в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.net/filewebrequest/get_headers/

@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaObjectEnumerator::Dispose метод"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::XmlSchemaObjectEnumerator::Dispose. Не делает ничего в C++."
+description: "System::Xml::Schema::XmlSchemaObjectEnumerator::Dispose метод. Не делает ничего в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.schema/xmlschemaobjectenumerator/dispose/

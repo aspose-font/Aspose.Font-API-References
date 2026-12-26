@@ -19,7 +19,7 @@ static void System::Net::WebRequest::set_PrefixList(System::SharedPtr<Collection
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | Список префиксов для установки. |
+| value | System::SharedPtr\<Collections::Generic::List\<System::SharedPtr\<WebRequest::WebRequestPrefixElement\>\>\> | Список префиксов для установки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::NetworkCredential::NetworkCredential конструктор"
+title: "System::Net::NetworkCredential::NetworkCredential constructor"
 linktitle: "NetworkCredential"
 second_title: "Aspose.Font для C++"
-description: "System::Net::NetworkCredential::NetworkCredential конструктор. Создает новый экземпляр в C++."
+description: "System::Net::NetworkCredential::NetworkCredential constructor. Создает новый экземпляр в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net/networkcredential/networkcredential/
@@ -33,8 +33,8 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| userName | String | Имя пользователя. |
-| password | String | Пароль. |
+| userName | Строка | Имя пользователя. |
+| пароль | Строка | Пароль. |
 
 ## См. также
 
@@ -54,9 +54,9 @@ System::Net::NetworkCredential::NetworkCredential(String userName, String passwo
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| userName | String | Имя пользователя. |
-| password | String | Пароль. |
-| domain | String | Домен, который проверяет учетные данные. |
+| userName | Строка | Имя пользователя. |
+| пароль | Строка | Пароль. |
+| domain | Строка | Домен, который проверяет учетные данные. |
 
 ## См. также
 

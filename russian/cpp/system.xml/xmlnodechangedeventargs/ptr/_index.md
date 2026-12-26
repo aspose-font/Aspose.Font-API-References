@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlnodechangedeventargs/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlNodeChangedEventArgs::Ptr =  SharedPtr<XmlNodeChangedEventArgs>
+using System::Xml::XmlNodeChangedEventArgs::Ptr = SharedPtr<XmlNodeChangedEventArgs>
 ```
 
 ## См. также

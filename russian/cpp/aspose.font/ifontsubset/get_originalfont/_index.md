@@ -2,7 +2,7 @@
 title: "Aspose::Font::IFontSubset::get_OriginalFont метод"
 linktitle: "get_OriginalFont"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFontSubset::get_OriginalFont метод. Получает оригинальный шрифт подмножества Font в C++."
+description: "Aspose::Font::IFontSubset::get_OriginalFont метод. Получает оригинальный шрифт набора шрифтов Font в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font/ifontsubset/get_originalfont/

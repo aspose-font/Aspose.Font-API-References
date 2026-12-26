@@ -19,7 +19,7 @@ String System::Net::HttpWebResponse::GetResponseHeader(String headerName)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| headerName | String | Имя заголовка. |
+| headerName | Строка | Имя заголовка. |
 
 ### ReturnValue
 

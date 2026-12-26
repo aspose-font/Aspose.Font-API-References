@@ -1,10 +1,10 @@
 ---
-title: "Метод System::TypeInfo::IsInstanceOfType"
+title: "System::TypeInfo::IsInstanceOfType method"
 linktitle: "IsInstanceOfType"
 second_title: "Aspose.Font для C++"
-description: "Метод System::TypeInfo::IsInstanceOfType. Определяет, является ли указанный объект экземпляром текущего типа в C++."
+description: "System::TypeInfo::IsInstanceOfType method. Определяет, является ли указанный объект экземпляром текущего типа в C++."
 type: docs
-weight: 4500
+weight: 4800
 url: /ru/cpp/system/typeinfo/isinstanceoftype/
 ---
 ## TypeInfo::IsInstanceOfType method
@@ -23,7 +23,7 @@ bool System::TypeInfo::IsInstanceOfType(const SharedPtr<Object> &obj) const
 
 ### ReturnValue
 
-true, если текущий тип находится в иерархии наследования объекта, представленного obj
+true, если текущий тип находится в иерархии наследования объекта, представленного переменной obj
 
 ## См. также
 

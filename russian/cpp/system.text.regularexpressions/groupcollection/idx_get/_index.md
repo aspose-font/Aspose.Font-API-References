@@ -19,7 +19,7 @@ GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(int index) c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| index | int | [Group](../../group/) индекс. |
+| index | int | Индекс [Группа](../../group/). |
 
 ### ReturnValue
 
@@ -43,7 +43,7 @@ virtual GroupPtr System::Text::RegularExpressions::GroupCollection::idx_get(Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | [Group](../../group/) имя. |
+| name | String | Имя [Group](../../group/). |
 
 ### ReturnValue
 

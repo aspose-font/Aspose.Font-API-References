@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::AcceptLanguage поле"
 linktitle: "AcceptLanguage"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::AcceptLanguage поле. ''Accept-Language'' имя заголовка в C++."
+description: "System::Net::HttpKnownHeaderNames::AcceptLanguage поле. ''Accept-Language'' заголовок в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/httpknownheadernames/acceptlanguage/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/acceptlanguage/
 ## AcceptLanguage field
 
 
-Заголовок 'Accept-Language'.
+Имя заголовка 'Accept-Language'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::AcceptLanguage

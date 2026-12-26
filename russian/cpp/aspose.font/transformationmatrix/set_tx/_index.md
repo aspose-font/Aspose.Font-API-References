@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::TransformationMatrix::set_TX метод"
+title: "Метод Aspose::Font::TransformationMatrix::set_TX"
 linktitle: "set_TX"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::TransformationMatrix::set_TX метод. Устанавливает значение TX в матрице преобразования в C++."

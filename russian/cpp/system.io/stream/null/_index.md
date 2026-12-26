@@ -1,8 +1,8 @@
 ---
-title: "Поле System::IO::Stream::Null"
+title: "System::IO::Stream::Null поле"
 linktitle: "Null"
 second_title: "Aspose.Font для C++"
-description: "Поле System::IO::Stream::Null. Поток без подлежащего хранилища в C++."
+description: "System::IO::Stream::Null поле. Поток без базового хранилища в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.io/stream/null/

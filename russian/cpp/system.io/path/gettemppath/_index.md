@@ -2,7 +2,7 @@
 title: "System::IO::Path::GetTempPath метод"
 linktitle: "GetTempPath"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Path::GetTempPath метод. Возвращает путь к временной директории текущего пользователя, в C++."
+description: "System::IO::Path::GetTempPath метод. Возвращает путь к временной директории текущего пользователя в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.io/path/gettemppath/

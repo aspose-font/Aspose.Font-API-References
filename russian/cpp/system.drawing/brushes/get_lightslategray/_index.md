@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightslategray/
 ## Brushes::get_LightSlateGray method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF778899.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF778899.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightSlateGray()

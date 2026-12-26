@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak метод"
+title: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak method"
 linktitle: "get_IsWeak"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak метод. Возвращает значение, указывающее, является ли текущий экземпляр слабым валидатором в C++."
+description: "System::Net::Http::Headers::EntityTagHeaderValue::get_IsWeak method. Возвращает значение, указывающее, является ли текущий экземпляр слабым валидатором в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net.http.headers/entitytagheadervalue/get_isweak/

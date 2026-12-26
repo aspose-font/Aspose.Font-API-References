@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::ECDsaBotan класс"
+title: "System::Security::Cryptography::ECDsaBotan class"
 linktitle: "ECDsaBotan"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::ECDsaBotan класс. Алгоритм ECDsa в реализации Botan. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Security::Cryptography::ECDsaBotan class. Алгоритм ECDsa в форме Botan. Объекты этого класса должны создаваться только с помощью функции System::MakeObject() function. Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.security.cryptography/ecdsabotan/

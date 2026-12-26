@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById метод"
+title: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById method"
 linktitle: "GetMultiLanguageNameById"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById метод. Возвращает имя по nameId в C++."
+description: "Aspose::Font::TtfTables::TtfNameTable::GetMultiLanguageNameById method. Возвращает имя по nameId в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font.ttftables/ttfnametable/getmultilanguagenamebyid/
@@ -75,7 +75,7 @@ System::SharedPtr<MultiLanguageString> Aspose::Font::TtfTables::TtfNameTable::Ge
 | --- | --- | --- |
 | nameId | TtfNameTable::NameId | Идентификатор имени. |
 | platformId | TtfNameTable::PlatformId | Идентификатор платформы. |
-| platformSpecificId | uint16_t | Идентификатор, специфичный для платформы. |
+| platformSpecificId | uint16_t | Идентификатор конкретной платформы. |
 
 ### ReturnValue
 

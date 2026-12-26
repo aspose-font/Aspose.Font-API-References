@@ -19,7 +19,7 @@ System::Xml::ValidationType System::Xml::XmlReaderSettings::get_ValidationType()
 
 ### ReturnValue
 
-Одно из значений [ValidationType](../../validationtype/), которое указывает, будет ли [XmlReader](../../xmlreader/) выполнять проверку или назначение типа при чтении. По умолчанию — [ValidationType::None](../../validationtype/).
+Одно из значений [ValidationType](../../validationtype/), указывающее, будет ли [XmlReader](../../xmlreader/) выполнять проверку или назначение типа при чтении. Значением по умолчанию является [ValidationType::None](../../validationtype/).
 
 ## См. также
 

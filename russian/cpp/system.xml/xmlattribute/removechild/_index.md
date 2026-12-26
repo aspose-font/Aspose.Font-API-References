@@ -19,7 +19,7 @@ SharedPtr<XmlNode> System::Xml::XmlAttribute::RemoveChild(SharedPtr<XmlNode> old
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| oldChild | SharedPtr\<XmlNode\> | Элемент [XmlNode](../../xmlnode/) для удаления. |
+| oldChild | SharedPtr\<XmlNode\> | [XmlNode](../../xmlnode/) для удаления. |
 
 ### ReturnValue
 

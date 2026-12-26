@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/lineargradientbrush/rotatetransform/
 ## LinearGradientBrush::RotateTransform method
 
 
-Вращает матрицу преобразования текущего объекта.
+Поворачивает матрицу преобразования текущего объекта.
 
 ```cpp
 void System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform(float angle, MatrixOrder order=MatrixOrder::Prepend)
@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::LinearGradientBrush::RotateTransform(float angl
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| angle | float | Угол поворота матрицы |
-| order | MatrixOrder | Указывает порядок операции |
+| угол | float | Угол, на который следует повернуть матрицу |
+| порядок | MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate метод"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate method"
 linktitle: "set_ReadDate"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate метод. Устанавливает дату последнего чтения файла на C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate method. Устанавливает дату последнего чтения файла в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/set_readdate/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::ContentDispositionHeaderValue::set_ReadDate(Nul
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<DateTimeOffset\> | Значение, которое будет установлено. |
+| value | Nullable\<DateTimeOffset\> | Значение, которое будет установлено. |
 
 ## См. также
 

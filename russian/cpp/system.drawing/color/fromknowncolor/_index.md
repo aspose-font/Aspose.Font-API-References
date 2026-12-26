@@ -27,7 +27,6 @@ static Color System::Drawing::Color::FromKnownColor(KnownColor kc)
 
 ## См. также
 
-* Class [Color](../)
 * Enum [KnownColor](../../knowncolor/)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)

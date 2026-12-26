@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::Common::DbConnection::set_ConnectionString"
+title: "System::Data::Common::DbConnection::set_ConnectionString метод"
 linktitle: "set_ConnectionString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::Common::DbConnection::set_ConnectionString. Устанавливает информацию о подключении (например, сервер и порт) в C++."
+description: "System::Data::Common::DbConnection::set_ConnectionString метод. Устанавливает информацию о подключении (например, сервер и порт) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.data.common/dbconnection/set_connectionstring/
@@ -19,7 +19,7 @@ virtual void System::Data::Common::DbConnection::set_ConnectionString(String val
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Строка подключения. |
+| value | Строка | Строка подключения. |
 
 ## См. также
 

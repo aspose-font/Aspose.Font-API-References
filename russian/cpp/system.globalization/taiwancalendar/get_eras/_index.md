@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/get_eras/
 ## TaiwanCalendar::get_Eras method
 
 
-Получает список эпох, существующих в календаре.
+Возвращает список эпох, существующих в календаре.
 
 ```cpp
 ArrayPtr<int> System::Globalization::TaiwanCalendar::get_Eras() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::DynamicWeakPtr::operator= method"
+title: "Метод System::DynamicWeakPtr::operator="
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "System::DynamicWeakPtr::operator= method. Копирующее присваивание умного указателя в C++."
+description: "Метод System::DynamicWeakPtr::operator=. Копирующее присваивание умного указателя в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/dynamicweakptr/operator=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/dynamicweakptr/operator=/
 ## DynamicWeakPtr::operator=(const SmartPtr\<Q\>\&) method
 
 
-Копирующе присваивает smart pointer.
+Копирующее присваивание умного указателя.
 
 ```cpp
 template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr<Q> &x)
@@ -19,11 +19,11 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 
 | Параметр | Описание |
 | --- | --- |
-| Q | Тип исходного объекта, на который указывает указатель. |
+| Q | Тип исходного указываемого объекта. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const SmartPtr\<Q\>\& | Указатель, из которого копировать значение. |
+| x | const SmartPtr\<Q\>\& | Указатель, из которого копирующее присваивание получает значение. |
 
 ### ReturnValue
 
@@ -32,14 +32,13 @@ template<typename Q> DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weak
 ## См. также
 
 * Typedef [DynamicWeakPtr_](../dynamicweakptr_/)
-* Class [SmartPtr](../../smartptr/)
 * Class [DynamicWeakPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## DynamicWeakPtr::operator=(const SmartPtr_\&) method
 
 
-Копирующе присваивает smart pointer.
+Копирующее присваивание умного указателя.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(const SmartPtr_ &x)
@@ -48,7 +47,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const SmartPtr_\& | Указатель, из которого копировать значение. |
+| x | const SmartPtr_\& | Указатель, из которого копирующее присваивание получает значение. |
 
 ### ReturnValue
 
@@ -64,7 +63,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(con
 ## DynamicWeakPtr::operator=(SmartPtr_\&&) method
 
 
-Перемещающе присваивает smart pointer.
+Перемещающее присваивание умного указателя.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(SmartPtr_ &&x)
@@ -73,7 +72,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | SmartPtr_\&& | Указатель, из которого перемещать значение. |
+| x | SmartPtr_\&& | Указатель, из которого перемещающее присваивание получает значение. |
 
 ### ReturnValue
 
@@ -89,7 +88,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(Sma
 ## DynamicWeakPtr::operator=(std::nullptr_t) method
 
 
-Устанавливает smart pointer в null.
+Устанавливает умный указатель в null.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std::nullptr_t)
@@ -109,7 +108,7 @@ DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(std
 ## DynamicWeakPtr::operator=(typename SmartPtr_::Pointee_ *) method
 
 
-Присваивает smart pointer.
+Присваивает умный указатель.
 
 ```cpp
 DynamicWeakPtr_ & System::DynamicWeakPtr<T, trunkMode, weakLeafs>::operator=(typename SmartPtr_::Pointee_ *p)

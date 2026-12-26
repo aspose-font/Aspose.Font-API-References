@@ -41,7 +41,7 @@ void System::Drawing::Drawing2D::Matrix::Shear(float shearX, float shearY, Matri
 | --- | --- | --- |
 | shearX | float | Горизонтальный коэффициент сдвига |
 | shearY | float | Вертикальный коэффициент сдвига |
-| order | MatrixOrder | Порядок, в котором вектор сдвига применяется к матрице |
+| порядок | MatrixOrder | Порядок, в котором вектор сдвига применяется к матрице |
 
 ## См. также
 

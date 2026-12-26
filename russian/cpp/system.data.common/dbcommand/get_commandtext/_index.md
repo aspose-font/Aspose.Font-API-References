@@ -1,8 +1,8 @@
 ---
-title: "System::Data::Common::DbCommand::get_CommandText метод"
+title: "Метод System::Data::Common::DbCommand::get_CommandText"
 linktitle: "get_CommandText"
 second_title: "Aspose.Font для C++"
-description: "System::Data::Common::DbCommand::get_CommandText метод. Информация RTTI в C++."
+description: "Метод System::Data::Common::DbCommand::get_CommandText. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.data.common/dbcommand/get_commandtext/

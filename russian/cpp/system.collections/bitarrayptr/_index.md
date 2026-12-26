@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArrayPtr класс"
+title: "Класс System::Collections::BitArrayPtr"
 linktitle: "BitArrayPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArrayPtr класс. Указатель на BitArray. Этот тип является указателем для управления удалением другого объекта. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "Класс System::Collections::BitArrayPtr. Указатель на BitArray. Этот тип является указателем для управления удалением других объектов. Его следует выделять в стеке и передавать функциям либо по значению, либо по константной ссылке в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections/bitarrayptr/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/bitarrayptr/
 ## BitArrayPtr class
 
 
-Указатель на [BitArray](../bitarray/). Этот тип является указателем для управления удалением другого объекта. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке.
+Указатель на [BitArray](../bitarray/). Этот тип является указателем для управления удалением другого объекта. Его следует выделять в стеке и передавать функциям либо по значению, либо по константной ссылке.
 
 ```cpp
 class BitArrayPtr : public System::SmartPtr<T0>

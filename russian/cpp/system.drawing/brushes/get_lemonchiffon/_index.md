@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lemonchiffon/
 ## Brushes::get_LemonChiffon method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFACD.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFACD.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LemonChiffon()

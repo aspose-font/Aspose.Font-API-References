@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Enumerator класс"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::StringCollection::Enumerator класс. Информация RTTI в C++."
 type: docs
@@ -20,7 +20,7 @@ class Enumerator : public System::Collections::Generic::SimpleEnumerator<std::ve
 
 | Метод | Описание |
 | --- | --- |
-| [Enumerator](./enumerator/)(const SharedPtr\<StringCollection\>\&) | Создаёт перечислитель, проходящий по указанной коллекции. |
+| [Enumerator](./enumerator/)(const SharedPtr\<StringCollection\>\&) | Создает перечислитель, перебирающий указанную коллекцию. |
 ## Примечания
 
 

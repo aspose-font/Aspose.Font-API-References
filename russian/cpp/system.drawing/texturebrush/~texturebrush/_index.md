@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::TextureBrush::~TextureBrush method"
+title: "System::Drawing::TextureBrush::~TextureBrush метод"
 linktitle: "~TextureBrush"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::TextureBrush::~TextureBrush method. Деструктор в C++."

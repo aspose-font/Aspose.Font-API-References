@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpResponseMessage::set_RequestMessage метод"
 linktitle: "set_RequestMessage"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpResponseMessage::set_RequestMessage метод. Устанавливает HTTP‑запрос в C++."
+description: "System::Net::Http::HttpResponseMessage::set_RequestMessage метод. Устанавливает сообщение HTTP‑запроса в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.http/httpresponsemessage/set_requestmessage/
@@ -19,7 +19,7 @@ void System::Net::Http::HttpResponseMessage::set_RequestMessage(System::SharedPt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<HttpRequestMessage\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<HttpRequestMessage\> | Значение, которое будет установлено. |
 
 ## См. также
 

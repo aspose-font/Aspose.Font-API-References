@@ -19,7 +19,7 @@ void System::Security::Cryptography::Pkcs::CmsSigner::set_IncludeOption(X509Cert
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | X509Certificates::X509IncludeOption | Значение перечисления, указывающее, какие сертификаты включать. |
+| value | X509Certificates::X509IncludeOption | Значение перечисления, указывающее, какие сертификаты включать. |
 
 ## См. также
 

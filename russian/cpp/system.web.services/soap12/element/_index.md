@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Element class"
+title: "Класс System::Web::Services::Soap12::Element"
 linktitle: "Element"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Element класс. Содержит имена элементов версии SOAP 1.2 на C++."
+description: "Класс System::Web::Services::Soap12::Element. Содержит имена элементов версии SOAP 1.2 в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.web.services/soap12/element/
@@ -25,12 +25,12 @@ class Element
 
 | Поле | Описание |
 | --- | --- |
-| static [FaultCode](./faultcode/) | Строковое представление имени элемента '[Code](../code/)' . |
+| static [FaultCode](./faultcode/) | Строковое представление имени элемента '[Code](../code/)'. |
 | static [FaultCodeValue](./faultcodevalue/) | Строковое представление имени элемента 'Value'. |
 | static [FaultDetail](./faultdetail/) | Строковое представление имени элемента 'Detail'. |
 | static [FaultNode](./faultnode/) | Строковое представление имени элемента 'Node'. |
 | static [FaultReason](./faultreason/) | Строковое представление имени элемента 'Reason'. |
-| static [FaultReasonText](./faultreasontext/) | Строковое представление имени элемента '[Text](../../../system.text/)' . |
+| static [FaultReasonText](./faultreasontext/) | Строковое представление имени элемента '[Text](../../../system.text/)'. |
 | static [FaultRole](./faultrole/) | Строковое представление имени элемента 'Role'. |
 | static [FaultSubcode](./faultsubcode/) | Строковое представление имени элемента 'Subcode'. |
 | static [Upgrade](./upgrade/) | Строковое представление имени элемента 'Upgrade'. |

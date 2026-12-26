@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::set_FontName метод"
+title: "Метод Aspose::Font::IFont::set_FontName"
 linktitle: "set_FontName"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFont::set_FontName метод. Устанавливает имя гарнитуры шрифта в C++."
+description: "Метод Aspose::Font::IFont::set_FontName. Устанавливает имя гарнитуры шрифта в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/aspose.font/ifont/set_fontname/

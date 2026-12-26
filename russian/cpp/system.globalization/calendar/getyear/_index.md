@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::Calendar::GetYear"
+title: "System::Globalization::Calendar::GetYear метод"
 linktitle: "GetYear"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::Calendar::GetYear. Получает год для указанной точки времени в C++."
+description: "System::Globalization::Calendar::GetYear метод. Получает год для указанного момента времени в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.globalization/calendar/getyear/
@@ -23,7 +23,7 @@ virtual int System::Globalization::Calendar::GetYear(DateTime time) const
 
 ### ReturnValue
 
-Год в переданном моменте времени.
+Год в переданной точке времени.
 
 ## См. также
 

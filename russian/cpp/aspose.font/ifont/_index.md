@@ -29,14 +29,14 @@ class IFont : public virtual System::Object
 | virtual [get_FontSaver](./get_fontsaver/)() | Получает функциональность сохранения [Font](../font/). |
 | virtual [get_FontStyle](./get_fontstyle/)() | Получает стиль [Font](../font/). Это значение вычисляется и представляется в обобщённом типе. |
 | virtual [get_FontType](./get_fonttype/)() | Получает тип [Font](../font/). |
-| virtual [get_GlyphAccessor](./get_glyphaccessor/)() | Получает доступ к глифам [Font](../font/). Возвращает глифы и их идентификаторы. |
+| virtual [get_GlyphAccessor](./get_glyphaccessor/)() | Получает доступ к глифам [Font](../font/). Возвращает глифы и идентификаторы глифов. |
 | virtual [get_Metrics](./get_metrics/)() | Получает метрики [Font](../font/). |
 | virtual [get_NumGlyphs](./get_numglyphs/)() | Получает количество глифов в [Font](../font/). |
-| virtual [get_PostscriptNames](./get_postscriptnames/)() | Получает postscript-имена [Font](../font/). |
+| virtual [get_PostscriptNames](./get_postscriptnames/)() | Получает postscript имена [Font](../font/). |
 | virtual [get_Style](./get_style/)() | Получает стиль [Font](../font/). Это необработанное строковое значение, предоставляемое файлом [Font](../font/). |
 | virtual [set_FontFamily](./set_fontfamily/)(System::String) | Устанавливает семейство [Font](../font/). |
 | virtual [set_FontName](./set_fontname/)(System::String) | Устанавливает имя начертания [Font](../font/). |
-| virtual [set_Style](./set_style/)(System::String) | Устанавливает стиль [Font](../font/). Это необработанное строковое значение, предоставляемое файлом [Font](../font/). |
+| virtual [set_Style](./set_style/)(System::String) | Устанавливает стиль [Font](../font/). Это необработанное строковое значение, предоставленное файлом [Font](../font/). |
 ## См. также
 
 * Class [Object](../../system/object/)

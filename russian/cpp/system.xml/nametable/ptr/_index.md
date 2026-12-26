@@ -2,7 +2,7 @@
 title: "System::Xml::NameTable::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::NameTable::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
+description: "System::Xml::NameTable::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса на C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml/nametable/ptr/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/nametable/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::NameTable::Ptr =  SharedPtr<NameTable>
+using System::Xml::NameTable::Ptr = SharedPtr<NameTable>
 ```
 
 ## См. также

@@ -1,16 +1,16 @@
 ---
-title: "System::Net::HttpWebResponse class"
+title: "Класс System::Net::HttpWebResponse"
 linktitle: "HttpWebResponse"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpWebResponse class. Представляет HTTP-ответ веб‑запроса. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Net::HttpWebResponse. Представляет HTTP-ответ веб‑запроса. Объекты этого класса должны создаваться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
-weight: 2100
+weight: 2200
 url: /ru/cpp/system.net/httpwebresponse/
 ---
 ## HttpWebResponse class
 
 
-Представляет HTTP-ответ веб‑запроса. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/) . Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет HTTP-ответ веб‑запроса. Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class HttpWebResponse : public System::Net::WebResponse
@@ -24,11 +24,11 @@ class HttpWebResponse : public System::Net::WebResponse
 | [get_CharacterSet](./get_characterset/)() | Не реализовано. |
 | [get_ContentLength](./get_contentlength/)() override | Информация RTTI. |
 | [get_ContentType](./get_contenttype/)() override | Возвращает MIME‑тип ресурса. |
-| virtual [get_Cookies](./get_cookies/)() | Возвращает cookie, связанные с веб‑ответом. |
+| virtual [get_Cookies](./get_cookies/)() | Возвращает cookies, связанные с веб‑ответом. |
 | [get_Headers](./get_headers/)() override | Возвращает коллекцию заголовков, связанных с текущим ответом. |
-| virtual [get_Method](./get_method/)() | Возвращает HTTP-метод. |
+| virtual [get_Method](./get_method/)() | Возвращает HTTP‑метод. |
 | [get_ResponseUri](./get_responseuri/)() override | Возвращает URI ресурса. |
-| virtual [get_StatusCode](./get_statuscode/)() | Возвращает код состояния HTTP, связанный с веб-ответом. |
+| virtual [get_StatusCode](./get_statuscode/)() | Возвращает HTTP‑код состояния, связанный с веб‑ответом. |
 | virtual [get_StatusDescription](./get_statusdescription/)() | Возвращает строковое представление кода состояния. |
 | [get_SupportsHeaders](./get_supportsheaders/)() override | Возвращает значение, указывающее, поддерживает ли текущий ответ заголовки. |
 | [GetResponseHeader](./getresponseheader/)(String) | Возвращает соответствующее значение для указанного имени заголовка. |

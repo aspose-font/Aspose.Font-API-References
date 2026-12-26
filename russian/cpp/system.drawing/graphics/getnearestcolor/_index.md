@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::GetNearestColor метод"
+title: "System::Drawing::Graphics::GetNearestColor method"
 linktitle: "GetNearestColor"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::GetNearestColor метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Graphics::GetNearestColor. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.drawing/graphics/getnearestcolor/

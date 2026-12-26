@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::GetIndexDataProvider method"
+title: "Aspose::Font::Cff::CffFont::GetIndexDataProvider метод"
 linktitle: "GetIndexDataProvider"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::GetIndexDataProvider method. Получает поставщика для указанного типа структуры CFF INDEX в C++."
+description: "Aspose::Font::Cff::CffFont::GetIndexDataProvider метод. Получает поставщика для указанного типа структуры CFF INDEX в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/aspose.font.cff/cfffont/getindexdataprovider/
@@ -23,7 +23,7 @@ System::SharedPtr<CffDataProviders::ICffIndexDataProvider> Aspose::Font::Cff::Cf
 
 ### ReturnValue
 
-Реализация интерфейса [ICffIndexDataProvider](../) 
+Реализация интерфейса [ICffIndexDataProvider](../)
 
 ## См. также
 

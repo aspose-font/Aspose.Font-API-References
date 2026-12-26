@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebRequest::Abort метод"
+title: "CreateDefault"
 linktitle: "Abort"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequest::Abort метод. Прерывает текущий запрос в C++."
+description: "System::Net::WebRequest::CreateDefault method. Создает потомка WebRequest для указанной схемы URI в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net/webrequest/abort/

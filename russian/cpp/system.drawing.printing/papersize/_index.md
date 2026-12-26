@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::Printing::PaperSize class"
+title: "System::Drawing::Printing::PaperSize класс"
 linktitle: "PaperSize"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Printing::PaperSize класс. Указывает размер листа бумаги в C++."
@@ -20,18 +20,18 @@ class PaperSize : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [get_Height](./get_height/)() const | Возвращает высоту бумаги в сотых долях дюйма. |
-| [get_Kind](./get_kind/)() const | Возвращает тип бумаги. |
-| [get_PaperName](./get_papername/)() const | Возвращает название типа бумаги. |
-| [get_RawKind](./get_rawkind/)() const | Возвращает целое число, представляющее одно из значений [System::Drawing::Printing::PaperSize](./) или пользовательское значение. |
-| [get_Width](./get_width/)() const | Возвращает ширину бумаги в сотых долях дюйма. |
+| [get_Height](./get_height/)() const | Получает высоту бумаги в сотых долях дюйма. |
+| [get_Kind](./get_kind/)() const | Получает тип бумаги. |
+| [get_PaperName](./get_papername/)() const | Получает название типа бумаги. |
+| [get_RawKind](./get_rawkind/)() const | Получает целое число, представляющее одно из значений [System::Drawing::Printing::PaperSize](./) или пользовательское значение. |
+| [get_Width](./get_width/)() const | Получает ширину бумаги в сотых дюйма. |
 | [PaperSize](./papersize/)() | Инициализирует новый экземпляр класса [System::Drawing::Printing::PaperSize](./). |
 | [PaperSize](./papersize/)(PaperKind, System::String, int32_t, int32_t) | Инициализирует новый экземпляр класса [System::Drawing::Printing::PaperSize](./). |
 | [PaperSize](./papersize/)(System::String, int32_t, int32_t) | Инициализирует новый экземпляр класса [System::Drawing::Printing::PaperSize](./). |
-| [set_Height](./set_height/)(int32_t) | Устанавливает высоту бумаги в сотых долях дюйма. |
-| [set_PaperName](./set_papername/)(System::String) | Устанавливает имя типа бумаги. |
+| [set_Height](./set_height/)(int32_t) | Устанавливает высоту бумаги в сотых дюйма. |
+| [set_PaperName](./set_papername/)(System::String) | Устанавливает название типа бумаги. |
 | [set_RawKind](./set_rawkind/)(int32_t) | Устанавливает целое число, представляющее одно из значений [System::Drawing::Printing::PaperSize](./) или пользовательское значение. |
-| [set_Width](./set_width/)(int32_t) | Устанавливает ширину бумаги в сотых долях дюйма. |
+| [set_Width](./set_width/)(int32_t) | Устанавливает ширину бумаги в сотых дюйма. |
 | [ToString](./tostring/)() const override | Предоставляет информацию о [System::Drawing::Printing::PaperSize](./) в виде строки. |
 ## См. также
 

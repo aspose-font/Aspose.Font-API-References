@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::ReadOnly метод"
 linktitle: "ReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::ReadOnly метод. Получает только для чтения версию форматтера в C++."
+description: "System::Globalization::NumberFormatInfo::ReadOnly метод. Получает только‑читаемую версию форматировщика в C++."
 type: docs
 weight: 6300
 url: /ru/cpp/system.globalization/numberformatinfo/readonly/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/numberformatinfo/readonly/
 ## NumberFormatInfo::ReadOnly method
 
 
-Получает только‑читаемую версию форматировщика.
+Получает только читаемую версию форматировщика.
 
 ```cpp
 static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(NumberFormatInfoPtr nfi)
@@ -19,11 +19,11 @@ static NumberFormatInfoPtr System::Globalization::NumberFormatInfo::ReadOnly(Num
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nfi | NumberFormatInfoPtr | Форматтер для получения только для чтения версии. |
+| nfi | NumberFormatInfoPtr | Форматировщик для получения только‑читаемой версии. |
 
 ### ReturnValue
 
-если **nfi** только для чтения, возвращает его, иначе создает его копию и помечает её как только для чтения.
+если **nfi** только‑читаем, возвращает его, иначе создаёт его копию и помечает её как только‑читаемую.
 
 ## См. также
 

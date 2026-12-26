@@ -4,13 +4,13 @@ linktitle: "GetField"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::GetField метод. Ищет указанное поле, используя указанные ограничения привязки в C++."
 type: docs
-weight: 3300
+weight: 3500
 url: /ru/cpp/system/typeinfo/getfield/
 ---
 ## TypeInfo::GetField method
 
 
-Ищет указанный поле, используя указанные ограничения привязки.
+Ищет указанное поле, используя указанные ограничения привязки.
 
 ```cpp
 SharedPtr<System::Reflection::FieldInfo> System::TypeInfo::GetField(const System::String &name, System::Reflection::BindingFlags bindingAttr) const

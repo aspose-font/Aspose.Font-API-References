@@ -10,7 +10,7 @@ url: /ru/cpp/system.windows.forms/ibuttoncontrol/set_dialogresult/
 ## IButtonControl::set_DialogResult method
 
 
-Устанавливает результат диалога, связанный с кнопкой.
+Устанавливает результат диалогового окна, связанный с кнопкой.
 
 ```cpp
 virtual void System::Windows::Forms::IButtonControl::set_DialogResult(DialogResult value)=0

@@ -1,8 +1,8 @@
 ---
-title: "конструктор System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType"
+title: "Конструктор System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType"
 linktitle: "IEnumeratorImplRefType"
 second_title: "Aspose.Font для C++"
-description: "конструктор System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType. Обёртка конструктора в C++."
+description: "Конструктор System::Collections::IEnumeratorImplRefType::IEnumeratorImplRefType. Обёртка конструктора в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/ienumeratorimplreftype/ienumeratorimplreftype/

@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo"
+title: "System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo конструктор"
 linktitle: "CspKeyContainerInfo"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo. Информация RTTI в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::CspKeyContainerInfo конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/cspkeycontainerinfo/

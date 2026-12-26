@@ -2,7 +2,7 @@
 title: "System::Collections::ObjectModel::KeyedCollection::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::KeyedCollection::idx_get метод. Получает элемент по определённому индексу в C++."
+description: "System::Collections::ObjectModel::KeyedCollection::idx_get метод. Получает элемент по конкретному индексу в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.objectmodel/keyedcollection/idx_get/
@@ -19,11 +19,11 @@ TItem System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::idx_get(TK
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | TKey | Ключ для поиска. |
+| key | TKey | Ключ для поиска. |
 
 ### ReturnValue
 
-Копия ключевого значения.
+Копия значения по ключу.
 
 ## См. также
 

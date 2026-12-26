@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator метод"
 linktitle: "get_NumberDecimalSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator метод. Получает десятичный разделитель в C++."
+description: "System::Globalization::NumberFormatInfo::get_NumberDecimalSeparator метод. Получает разделитель десятичных знаков в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.globalization/numberformatinfo/get_numberdecimalseparator/

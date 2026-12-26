@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::get_IsNeutralCulture"
+title: "System::Globalization::CultureInfo::get_IsNeutralCulture метод"
 linktitle: "get_IsNeutralCulture"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::get_IsNeutralCulture. Проверяет, является ли культура нейтральной в C++."
+description: "System::Globalization::CultureInfo::get_IsNeutralCulture метод. Проверяет, является ли культура нейтральной в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.globalization/cultureinfo/get_isneutralculture/
@@ -19,7 +19,7 @@ virtual bool System::Globalization::CultureInfo::get_IsNeutralCulture() const
 
 ### ReturnValue
 
-Ложно, если культура связана с языком, но не со страной или регионом, иначе ложно.
+false, если культура связана с языком, но не со страной или регионом, false в противном случае.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::Directory::GetFiles метод"
+title: "System::IO::Directory::GetFiles method"
 linktitle: "GetFiles"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::GetFiles метод. Ищет файлы, которые соответствуют указанным критериям поиска, либо в указанном каталоге, либо во всём дереве каталогов, корневым в указанном каталоге, в C++."
+description: "System::IO::Directory::GetFiles method. Ищет файлы, соответствующие указанным критериям поиска, либо в заданном каталоге, либо во всём дереве каталогов, корнем которого является указанный каталог, в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.io/directory/getfiles/
@@ -19,7 +19,7 @@ static ArrayPtr<String> System::IO::Directory::GetFiles(const String &path, cons
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Полный или относительный путь к каталогу для поиска |
+| path | const String\& | Полный или относительный путь к каталогу для поиска |
 | searchPattern | const String\& | Шаблон имени файлов для поиска |
 | searchOption | SearchOption | Указывает, должен ли поиск выполняться только в указанном каталоге или во всём дереве каталогов, корнем которого является указанный каталог |
 

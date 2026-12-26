@@ -2,7 +2,7 @@
 title: "System::Net::WebProxy::set_Credentials метод"
 linktitle: "set_Credentials"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebProxy::set_Credentials метод. Устанавливает учетные данные, которые отправляются на прокси‑сервер для аутентификации в C++."
+description: "System::Net::WebProxy::set_Credentials метод. Устанавливает учётные данные, которые отправляются на прокси‑сервер для аутентификации в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net/webproxy/set_credentials/
@@ -19,7 +19,7 @@ void System::Net::WebProxy::set_Credentials(System::SharedPtr<ICredentials> valu
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<ICredentials\> | Учетные данные для установки. |
+| value | System::SharedPtr\<ICredentials\> | Учётные данные для установки. |
 
 ## См. также
 

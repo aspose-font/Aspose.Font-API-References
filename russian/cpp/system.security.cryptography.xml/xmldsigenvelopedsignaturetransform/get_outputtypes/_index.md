@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::get_OutputTypes"
+title: "System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform::get_OutputTypes метод"
 linktitle: "get_OutputTypes"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_OutputTypes класса System::Security::Cryptography::Xml::XmlDsigEnvelopedSignatureTransform в C++."

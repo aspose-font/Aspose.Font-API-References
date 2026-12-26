@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToDouble метод"
+title: "Метод System::IConvertible::ToDouble"
 linktitle: "ToDouble"
 second_title: "Aspose.Font для C++"
-description: "System::IConvertible::ToDouble метод. Преобразует значение этого экземпляра в эквивалентное число двойной точности с плавающей запятой, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToDouble. Преобразует значение этого экземпляра в эквивалентное число двойной точности с плавающей запятой с использованием указанной информации о форматировании, зависящей от культуры, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/iconvertible/todouble/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/iconvertible/todouble/
 ## IConvertible::ToDouble method
 
 
-Преобразует значение этого экземпляра в эквивалентное число двойной точности с плавающей запятой, используя указанные культурно-специфические сведения о форматировании.
+Преобразует значение этого экземпляра в эквивалентное число двойной точности с плавающей запятой, используя указанную культурно-специфическую информацию о форматировании..
 
 ```cpp
 virtual double System::IConvertible::ToDouble(System::SharedPtr<System::IFormatProvider> provider)=0

@@ -1,16 +1,16 @@
 ---
-title: "метод System::BuildArray"
+title: "Метод System::BuildArray"
 linktitle: "BuildArray"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BuildArray. Создайте массив в C++."
+description: "Метод System::BuildArray. Создает массив в C++."
 type: docs
-weight: 15200
+weight: 16500
 url: /ru/cpp/system/buildarray/
 ---
 ## System::BuildArray method
 
 
-Создайте массив.
+Создать массив.
 
 ```cpp
 template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::BuildArray()
@@ -19,7 +19,7 @@ template<typename T> Details::ObjectBuilder<Details::ArrayStorage<T>> System::Bu
 
 | Параметр | Описание |
 | --- | --- |
-| T | Тип элементов массива для создания |
+| T | Тип элементов массива, который нужно создать |
 
 ### ReturnValue
 
@@ -28,7 +28,7 @@ ObjectBuilder, настроенный для построения массива
 
 
 
-Создаёт [ArrayPtr<T>](../arrayptr/) и возвращает построитель для него
+Создает [ArrayPtr<T>](../arrayptr/) и возвращает построитель для него
 [Object](../object/) construction must be finished with [Get()](../get/) call 
 
 ## См. также

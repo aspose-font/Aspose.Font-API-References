@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::MeteredCountService::get_Instance method"
+title: "Aspose::Font::MeteredCountService::get_Instance метод"
 linktitle: "get_Instance"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_Instance класса Aspose::Font::MeteredCountService в C++."
@@ -19,7 +19,6 @@ static System::SharedPtr<MeteredCountService> Aspose::Font::MeteredCountService:
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [MeteredCountService](../)
 * Class [MeteredCountService](../)
 * Namespace [Aspose::Font](../../)
 * Library [Aspose.Font for C++](../../../)

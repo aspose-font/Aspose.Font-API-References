@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition метод"
+title: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition method"
 linktitle: "get_UnderlinePosition"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition метод. Получает значение позиции подчеркивания в C++."
+description: "Aspose::Font::Type1::Type1FontMetrics::get_UnderlinePosition method. Получает значение позиции подчеркивания в C++."
 type: docs
 weight: 900
 url: /ru/cpp/aspose.font.type1/type1fontmetrics/get_underlineposition/

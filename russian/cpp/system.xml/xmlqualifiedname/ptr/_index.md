@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlqualifiedname/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlQualifiedName::Ptr =  SharedPtr<XmlQualifiedName>
+using System::Xml::XmlQualifiedName::Ptr = SharedPtr<XmlQualifiedName>
 ```
 
 ## См. также

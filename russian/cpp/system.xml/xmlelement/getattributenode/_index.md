@@ -19,8 +19,8 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута. |
 
 ### ReturnValue
 
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlAttribute> System::Xml::XmlElement::GetAttributeNode(String
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя атрибута для получения. Это квалифицированное имя. Оно сравнивается со значением **get_Name** соответствующего узла. |
+| name | Строка | Имя атрибута, который нужно получить. Это квалифицированное имя. Оно сравнивается со значением **get_Name** соответствующего узла. |
 
 ### ReturnValue
 

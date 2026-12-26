@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Specialized::StringCollection::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::StringCollection::Add метод. Добавляет значение в конец списка в C++."
 type: docs
@@ -23,7 +23,7 @@ int System::Collections::Specialized::StringCollection::Add(const System::String
 
 ### ReturnValue
 
-Индекс вставленного элемента.
+[Index](../../../system/index/) of inserted element.
 
 ## См. также
 

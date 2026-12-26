@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPAddress::HostToNetworkOrder method"
+title: "System::Net::IPAddress::HostToNetworkOrder метод"
 linktitle: "HostToNetworkOrder"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPAddress::HostToNetworkOrder method. Преобразует указанный порядок байтов хоста в соответствующий порядок байтов сети в C++."
+description: "System::Net::IPAddress::HostToNetworkOrder метод. Преобразует указанный порядок байтов хоста в соответствующий порядок байтов сети в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.net/ipaddress/hosttonetworkorder/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/ipaddress/hosttonetworkorder/
 ## IPAddress::HostToNetworkOrder(int16_t) method
 
 
-Преобразует указанный порядок байтов хоста в соответствующий сетевой порядок байтов.
+Преобразует указанный порядок байтов хоста в соответствующий порядок байтов сети.
 
 ```cpp
 static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
@@ -19,7 +19,7 @@ static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | int16_t | Значение для преобразования. |
+| хост | int16_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -33,7 +33,7 @@ static int16_t System::Net::IPAddress::HostToNetworkOrder(int16_t host)
 ## IPAddress::HostToNetworkOrder(int32_t) method
 
 
-Преобразует указанный порядок байтов хоста в соответствующий сетевой порядок байтов.
+Преобразует указанный порядок байтов хоста в соответствующий порядок байтов сети.
 
 ```cpp
 static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
@@ -42,7 +42,7 @@ static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | int32_t | Значение для преобразования. |
+| хост | int32_t | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -56,7 +56,7 @@ static int32_t System::Net::IPAddress::HostToNetworkOrder(int32_t host)
 ## IPAddress::HostToNetworkOrder(int64_t) method
 
 
-Преобразует указанный порядок байтов хоста в соответствующий сетевой порядок байтов.
+Преобразует указанный порядок байтов хоста в соответствующий порядок байтов сети.
 
 ```cpp
 static int64_t System::Net::IPAddress::HostToNetworkOrder(int64_t host)
@@ -65,7 +65,7 @@ static int64_t System::Net::IPAddress::HostToNetworkOrder(int64_t host)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | int64_t | Значение для преобразования. |
+| хост | int64_t | Значение для преобразования. |
 
 ### ReturnValue
 

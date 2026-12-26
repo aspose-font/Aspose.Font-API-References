@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::ClearOutputChannel"
 linktitle: "ClearOutputChannel"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::ClearOutputChannel метод. НЕ РЕАЛИЗОВАНО в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::ClearOutputChannel. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing.imaging/imageattributes/clearoutputchannel/

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Collections::Generic::BaseEnumerator"
+title: "System::Collections::Generic::BaseEnumerator класс"
 linktitle: "BaseEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::Generic::BaseEnumerator. Определение перечислителя для обёртывания типов в стиле STL для использования в стиле C#. Не делает никаких утверждений о структуре контейнера, кроме наличия последовательного итератора. Использует функции begin() и end(). Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "System::Collections::Generic::BaseEnumerator класс. Определение перечислителя для обёртывания типов в стиле STL для использования в стиле C#. Не делает никаких предположений о структуре контейнера, кроме наличия последовательного итератора. Использует функции begin() и end(). Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/baseenumerator/
@@ -28,7 +28,7 @@ template<typename Container,typename Element>class BaseEnumerator : public Syste
 | [BaseEnumerator](./baseenumerator/)(const Object::ptr\&, Container\&) | Инициализирует итератор. |
 | [IsValid](./isvalid/)() const | Проверяет, был ли вызван [MoveNext()](./movenext/) и конец не был достигнут. |
 | [MoveNext](./movenext/)() override | Инкремент в стиле перечислителя. |
-| [Reset](./reset/)() override | Сбрасывает перечислитель, позволяя повторно перечислять элементы. |
+| [Reset](./reset/)() override | Сбрасывает перечислитель, чтобы позволить повторно перечислять элементы. |
 
 ## См. также
 

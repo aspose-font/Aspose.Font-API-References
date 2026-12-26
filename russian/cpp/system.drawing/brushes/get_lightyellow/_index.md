@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightyellow/
 ## Brushes::get_LightYellow method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFE0.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFE0.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightYellow()

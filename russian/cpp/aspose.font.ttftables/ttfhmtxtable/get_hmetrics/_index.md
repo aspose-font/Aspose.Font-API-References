@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList класс"
-linktitle: "MetricList"
+title: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics метод"
+linktitle: "get_HMetrics"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHmtxTable::MetricList класс. Представляет список метрик в C++."
+description: "Aspose::Font::TtfTables::TtfHmtxTable::get_HMetrics метод. Получает горизонтальные метрики в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfhmtxtable/get_hmetrics/

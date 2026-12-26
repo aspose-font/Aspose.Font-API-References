@@ -2,7 +2,7 @@
 title: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo конструктор"
 linktitle: "DateTimeFormatInfo"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo конструктор. Конструктор по умолчанию, создает неизменяемую информацию о формате в C++."
+description: "System::Globalization::DateTimeFormatInfo::DateTimeFormatInfo конструктор. Конструктор по умолчанию, создаёт инвариантную информацию о формате в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.globalization/datetimeformatinfo/datetimeformatinfo/

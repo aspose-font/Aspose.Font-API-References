@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set method"
+title: "Метод Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set method. Получает/устанавливает строку по указанному индексу в C++."
+description: "Метод Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set. Получает/устанавливает строку по указанному индексу в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font.cffdataproviders/stringindexdataprovider/idx_set/
@@ -20,7 +20,7 @@ virtual void Aspose::Font::CffDataProviders::StringIndexDataProvider::idx_set(in
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | индекс | int32_t | Индекс строки, индекс означает порядковый номер в структуре CFF INDEX, а не SID |
-| значение | System::String | String |
+| value | System::String | Строка |
 
 ## См. также
 

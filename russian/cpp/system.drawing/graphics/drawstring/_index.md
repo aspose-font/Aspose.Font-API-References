@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawString метод"
+title: "System::Drawing::Graphics::DrawString method"
 linktitle: "DrawString"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawString метод. Рисует указанную строку в указанном месте, используя указанный шрифт и кисть в C++."
+description: "System::Drawing::Graphics::DrawString method. Рисует указанную строку в указанном месте, используя указанный шрифт и кисть в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.drawing/graphics/drawstring/
@@ -30,7 +30,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [StringFormat](../../stringformat/)
 * Class [Graphics](../)
@@ -58,7 +57,6 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [PointF](../../pointf/)
 * Class [StringFormat](../../stringformat/)
@@ -80,14 +78,13 @@ void System::Drawing::Graphics::DrawString(const String &str, const SharedPtr<Fo
 | str | const String\& | Строка для рисования |
 | шрифт | const SharedPtr\<Font\>\& | Шрифт для использования |
 | brush | const SharedPtr\<Brush\>\& | Объект [Brush](../../brush/) для рисования |
-| layoutRectangle | RectangleF | Указывает прямоугольник для отрисовки строки |
+| layoutRectangle | RectangleF | Указывает прямоугольник, в котором будет рисоваться строка |
 | stringFormat | const System::SharedPtr\<System::Drawing::StringFormat\>\& | Указывает формат строки |
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Font](../../font/)
 * Class [Brush](../../brush/)
 * Class [RectangleF](../../rectanglef/)
 * Class [StringFormat](../../stringformat/)

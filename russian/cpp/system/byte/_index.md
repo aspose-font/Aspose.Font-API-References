@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Byte"
+title: "System::Byte class"
 linktitle: "Byte"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Byte. Содержит методы для работы с беззнаковым 8-битным целым числом в C++."
+description: "System::Byte class. Содержит методы для работы с беззнаковым 8-битным целым числом в C++."
 type: docs
-weight: 1100
+weight: 1300
 url: /ru/cpp/system/byte/
 ---
 ## Byte class

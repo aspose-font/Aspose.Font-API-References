@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::Schema::IXmlSchemaInfo::get_Validity"
+title: "System::Xml::Schema::IXmlSchemaInfo::get_Validity метод"
 linktitle: "get_Validity"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::Schema::IXmlSchemaInfo::get_Validity. Возвращает значение XmlSchemaValidity этого проверенного XML‑узла в C++."
+description: "System::Xml::Schema::IXmlSchemaInfo::get_Validity метод. Возвращает значение XmlSchemaValidity этого проверенного XML‑узла в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/ixmlschemainfo/get_validity/

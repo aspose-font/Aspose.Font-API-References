@@ -2,7 +2,7 @@
 title: "Класс System::Collections::Generic::DictionaryPtr"
 linktitle: "DictionaryPtr"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::Generic::DictionaryPtr. Класс указателя словаря с перегрузками операторов. Этот тип представляет собой указатель для управления удалением другого объекта. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
+description: "Класс System::Collections::Generic::DictionaryPtr. Класс указателя словаря с перегрузками операторов. Этот тип — указатель для управления удалением других object''s. Его следует выделять в стеке и передавать в функции либо по значению, либо по константной ссылке в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.collections.generic/dictionaryptr/

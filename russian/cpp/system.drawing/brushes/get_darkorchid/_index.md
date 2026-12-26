@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DarkOrchid метод"
 linktitle: "get_DarkOrchid"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DarkOrchid метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF9932CC в C++."
+description: "System::Drawing::Brushes::get_DarkOrchid метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF9932CC, в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.drawing/brushes/get_darkorchid/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaElement::set_IsNillable метод"
+title: "Метод System::Xml::Schema::XmlSchemaElement::set_IsNillable"
 linktitle: "set_IsNillable"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaElement::set_IsNillable метод. Устанавливает информацию, указывающую, может ли xsi:nil встречаться в данных экземпляра. Указывает, может ли явное значение nil быть назначено элементу в C++."
+description: "Метод System::Xml::Schema::XmlSchemaElement::set_IsNillable. Устанавливает информацию, указывающую, может ли xsi:nil появляться в данных экземпляра. Указывает, может ли явное значение nil быть назначено элементу в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml.schema/xmlschemaelement/set_isnillable/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_IsNillable(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http.headers/authenticationheadervalue/
 ## AuthenticationHeaderValue class
 
 
-Представляет значения заголовков 'Authorization', 'ProxyAuthorization', 'WWW-Authenticate' и 'Proxy-Authenticate'. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Представляет значения заголовков ''Authorization'', ''ProxyAuthorization'', ''WWW-Authenticate'' и ''Proxy-Authenticate''. Объекты этого класса должны создаваться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ```cpp
 class AuthenticationHeaderValue : public System::ICloneable
@@ -24,7 +24,7 @@ class AuthenticationHeaderValue : public System::ICloneable
 | [AuthenticationHeaderValue](./authenticationheadervalue/)(String, String) | Конструктор. |
 | [Clone](./clone/)() override | Информация RTTI. |
 | [Equals](./equals/)(System::SharedPtr\<Object\>) override | Сравнивает объекты, используя семантику C# [Object.Equals](../../system/object/equals/). |
-| [get_Parameter](./get_parameter/)() | Получает учётные данные, содержащие информацию об аутентификации. |
+| [get_Parameter](./get_parameter/)() | Получает учётные данные, содержащие информацию аутентификации. |
 | [get_Scheme](./get_scheme/)() | Информация RTTI. |
 | static [GetAuthenticationLength](./getauthenticationlength/)(String, int32_t, System::SharedPtr\<Object\>\&) | Разбирает указанную строку и возвращает последний индекс её строкового представления. |
 | [GetHashCode](./gethashcode/)() const override | Аналог метода C# [Object.GetHashCode()](../../system/object/gethashcode/). Позволяет хешировать пользовательские объекты. |

@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/cookie/get_version/
 ## Cookie::get_Version method
 
 
-Получает значение атрибута '[Version](../../../system/version/)' .
+Получает значение атрибута '[Version](../../../system/version/)'.
 
 ```cpp
 int32_t System::Net::Cookie::get_Version() const
@@ -19,7 +19,7 @@ int32_t System::Net::Cookie::get_Version() const
 
 ### ReturnValue
 
-Значение атрибута '[Version](../../../system/version/)' .
+Значение атрибута '[Version](../../../system/version/)'.
 
 ## См. также
 

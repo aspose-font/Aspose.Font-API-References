@@ -1,10 +1,10 @@
 ---
-title: "System::operator!= метод"
+title: "Метод System::operator!="
 linktitle: "operator!="
 second_title: "Aspose.Font для C++"
-description: "Как использовать метод operator!= класса в C++."
+description: "Как использовать метод operator!= класса  в C++."
 type: docs
-weight: 25900
+weight: 27900
 url: /ru/cpp/system/operator!=/
 ---
 ## System::operator!=(ArraySegment\<T\>, ArraySegment\<T\>) method
@@ -33,11 +33,11 @@ template<class Chars,typename std::enable_if< IsStringLiteral< Chars, char_t >::
 
 | Параметр | Описание |
 | --- | --- |
-| Chars | [String](../string/) литеральный тип. |
+| Chars | Тип литерала [String](../string/). |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| left | Chars\& | [String](../string/) литерал для сравнения. |
+| left | Chars\& | Литерал [String](../string/) для сравнения. |
 | right | const String\& | [String](../string/) для сравнения. |
 
 ### ReturnValue
@@ -103,7 +103,7 @@ True, если URI не равны, иначе - false
 ## System::operator!=(const SmartPtr\<X\>\&, const SmartPtr\<Y\>\&) method
 
 
-Сравнивает два умных указателя на неравенство.
+Сравнение на неравенство двух умных указателей.
 
 ```cpp
 template<class X,class Y> bool System::operator!=(const SmartPtr<X> &x, const SmartPtr<Y> &y)
@@ -141,13 +141,13 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, Y>::value &&det
 
 | Параметр | Описание |
 | --- | --- |
-| X | тип умного указателя. |
-| Y | тип простого указателя. |
+| X | Тип умного указателя. |
+| Y | Тип простого указателя. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const SmartPtr\<X\>\& | умный указатель для сравнения (слева). |
-| y | const Y * | указатель для сравнения (справа). |
+| x | const SmartPtr\<X\>\& | Умный указатель для сравнения (левый). |
+| y | const Y * | Указатель для сравнения (правый). |
 
 ### ReturnValue
 
@@ -162,7 +162,7 @@ False, если указатели совпадают, иначе true.
 ## System::operator!=(const T1\&, const Nullable\<T2\>\&) method
 
 
-Определяет, не равна ли указанная величина значению, представленному указанным объектом [Nullable](../nullable/), путем применения [operator!=()](./) к этим значениям.
+Определяет, не равна ли указанная величина значению, представленному указанным объектом [Nullable](../nullable/), применяя к этим значениям [operator!=()](./).
 
 ```cpp
 template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::type System::operator!=(const T1 &some, const Nullable<T2> &other)
@@ -171,8 +171,8 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 | Параметр | Описание |
 | --- | --- |
-| T1 | Тип первого сравниваемого значения |
-| T2 | Базовый тип объекта [Nullable](../nullable/), представляющего второе сравниваемое значение |
+| T1 | Тип первого сравниваемого значения. |
+| T2 | Внутренний тип объекта [Nullable](../nullable/), представляющего значение второго сравниваемого |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -181,7 +181,7 @@ template<typename T1,typename T2> std::enable_if<!IsNullable<T1>::value, bool>::
 
 ### ReturnValue
 
-True если сравниваемые значения не равны, иначе - false
+True, если сравниваемые значения не равны, иначе — false
 
 ## См. также
 
@@ -200,13 +200,13 @@ template<class X,class Y> std::enable_if<std::is_base_of<Object, X>::value &&det
 
 | Параметр | Описание |
 | --- | --- |
-| X | тип простого указателя. |
-| Y | тип умного указателя. |
+| X | Тип простого указателя. |
+| Y | Тип умного указателя. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | const X * | указатель для сравнения (справа). |
-| y | const SmartPtr\<Y\>\& | умный указатель для сравнения (слева). |
+| x | const X * | Указатель для сравнения (правый). |
+| y | const SmartPtr\<Y\>\& | Умный указатель для сравнения (левый). |
 
 ### ReturnValue
 
@@ -221,7 +221,7 @@ False, если указатели совпадают, иначе true.
 ## System::operator!=(SmartPtr\<X\> const\&, std::nullptr_t) method
 
 
-Проверяет, что умный указатель не равен null.
+Проверяет, не является ли умный указатель нулевым.
 
 ```cpp
 template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
@@ -230,7 +230,7 @@ template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
 
 | Параметр | Описание |
 | --- | --- |
-| X | Тип указываемого объекта указателя. |
+| X | Тип объекта, на который указывает указатель. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -238,7 +238,7 @@ template<class X> bool System::operator!=(SmartPtr<X> const &x, std::nullptr_t)
 
 ### ReturnValue
 
-False если указатель равен null, иначе true.
+False, если указатель нулевой, иначе true.
 
 ## См. также
 
@@ -271,11 +271,11 @@ template<typename T> bool System::operator!=(std::nullptr_t, const Nullable<T> &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| other | std::nullptr_t | Константная ссылка на объект [Nullable](../nullable/) для тестирования. |
+| other | std::nullptr_t | Константная ссылка на объект [Nullable](../nullable/) для тестирования |
 
 ### ReturnValue
 
-True если указанный объект представляет ненулевое значение, иначе false.
+True, если указанный объект представляет ненулевое значение, иначе false
 
 ## См. также
 
@@ -285,7 +285,7 @@ True если указанный объект представляет нену�
 ## System::operator!=(std::nullptr_t, const String\&) method
 
 
-Проверяет, является ли строка null.
+Проверяет, является ли строка нулевой.
 
 ```cpp
 bool System::operator!=(std::nullptr_t, const String &str)
@@ -298,7 +298,7 @@ bool System::operator!=(std::nullptr_t, const String &str)
 
 ### ReturnValue
 
-false если строка null, иначе true.
+false, если строка нулевая, иначе true.
 
 ## См. также
 
@@ -322,7 +322,7 @@ bool System::operator!=(std::nullptr_t, DateTime)
 ## System::operator!=(std::nullptr_t, SmartPtr\<X\> const\&) method
 
 
-Проверяет, что умный указатель не равен null.
+Проверяет, не является ли умный указатель нулевым.
 
 ```cpp
 template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
@@ -331,7 +331,7 @@ template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
 
 | Параметр | Описание |
 | --- | --- |
-| X | Тип указываемого объекта указателя. |
+| X | Тип объекта, на который указывает указатель. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
@@ -339,7 +339,7 @@ template<class X> bool System::operator!=(std::nullptr_t, SmartPtr<X> const &x)
 
 ### ReturnValue
 
-False если указатель равен null, иначе true.
+False, если указатель нулевой, иначе true.
 
 ## См. также
 

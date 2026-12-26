@@ -23,7 +23,7 @@ virtual SharedPtr<XmlSchemaObject> System::Xml::Schema::XmlSchemaObjectCollectio
 
 ### ReturnValue
 
-Элемент [XmlSchemaObject](../../xmlschemaobject/) по указанному индексу.
+[XmlSchemaObject](../../xmlschemaobject/) по указанному индексу.
 
 ## См. также
 

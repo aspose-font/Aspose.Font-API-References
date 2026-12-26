@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfVheaTable::get_LineGap метод"
 linktitle: "get_LineGap"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfVheaTable::get_LineGap метод. Получает LineGap. Вертикальный типографический зазор для этого шрифта в C++."
+description: "Aspose::Font::TtfTables::TtfVheaTable::get_LineGap метод. Возвращает LineGap. Вертикальный типографический зазор для этого шрифта в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font.ttftables/ttfvheatable/get_linegap/

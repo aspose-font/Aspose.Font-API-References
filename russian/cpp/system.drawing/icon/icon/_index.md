@@ -1,6 +1,6 @@
 ---
 title: "System::Drawing::Icon::Icon конструктор"
-linktitle: "Icon"
+linktitle: "Иконка"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::Icon::Icon конструктор. Создаёт новый экземпляр класса Icon, представляющий значок из указанного файла в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/icon/icon/
 ## Icon::Icon constructor
 
 
-Создаёт новый экземпляр класса [Icon](../), представляющего значок из указанного файла.
+Создаёт новый экземпляр класса [Icon](../) класса, представляющего значок из указанного файла.
 
 ```cpp
 System::Drawing::Icon::Icon(const String &filename)

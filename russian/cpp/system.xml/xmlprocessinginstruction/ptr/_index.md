@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml/xmlprocessinginstruction/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XmlProcessingInstruction::Ptr =  SharedPtr<XmlProcessingInstruction>
+using System::Xml::XmlProcessingInstruction::Ptr = SharedPtr<XmlProcessingInstruction>
 ```
 
 ## См. также

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::BitArray класс"
+title: "Класс System::Collections::BitArray"
 linktitle: "BitArray"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::BitArray класс. Массив битов, к которым можно обращаться по индексу. Объекты этого класса должны выделяться только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
+description: "Класс System::Collections::BitArray. Массив битов, к которым можно обращаться по индексу. Объекты этого класса следует создавать только с помощью функции System::MakeObject(). Никогда не создавайте экземпляр этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель System::SmartPtr и используйте этот указатель для передачи его в функции в качестве аргумента в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/bitarray/
@@ -26,7 +26,7 @@ class BitArray : public virtual System::Object,
 | Метод | Описание |
 | --- | --- |
 | [Add](./add/)(const bool\&) override | Добавляет значение в конец контейнера. |
-| [And](./and/)(const BitArrayPtr\&) | Вычисляет побитовое 'and' между двумя BitSet. |
+| [And](./and/)(const BitArrayPtr\&) | Вычисляет побитовое 'AND' между двумя BitSets. |
 | [BitArray](./bitarray/)(const bitset\&) | Конструктор копирования. |
 | [BitArray](./bitarray/)(const BitArray\&) | Конструктор копирования. |
 | [BitArray](./bitarray/)(const BitArrayPtr\&) | Конструктор копирования. |
@@ -42,7 +42,7 @@ class BitArray : public virtual System::Object,
 | [Get](./get/)(int) const | Получает элемент [BitArray](./). |
 | [get_Count](./get_count/)() const override | Получает размер контейнера. |
 | [get_Length](./get_length/)() const | Получает размер контейнера. |
-| [GetEnumerator](./getenumerator/)() override | Создаёт объект перечислителя. |
+| [GetEnumerator](./getenumerator/)() override | Создает объект перечислителя. |
 | [idx_get](./idx_get/)(int) const | Функция получения. |
 | [idx_set](./idx_set/)(int, bool) | Функция установки. |
 | [Not](./not/)() | Отрицает BitSet. |
@@ -52,16 +52,16 @@ class BitArray : public virtual System::Object,
 | [Or](./or/)(const BitArrayPtr\&) | Вычисляет побитовое 'or' между двумя BitSet. |
 | [Remove](./remove/)(const bool\&) override | Возвращает первое вхождение указанного значения. Не реализовано. |
 | [Set](./set/)(int, bool) | Устанавливает элемент [BitArray](./). |
-| [SetAll](./setall/)(bool) | Устанавливает все элементы в конкретное значение. |
-| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Формальная реализация механизма слабых шаблонных аргументов; не применима к этому классу. |
+| [SetAll](./setall/)(bool) | Устанавливает все элементы в указанное значение. |
+| [SetTemplateWeakPtr](./settemplateweakptr/)(uint32_t) override | Формальная реализация механизма слабых аргументов шаблона; неприменимо к этому классу. |
 | [virtualizeBeginConstIterator](./virtualizebeginconstiterator/)() const override | Получает реализацию константного итератора begin для текущего контейнера. |
 | [virtualizeBeginIterator](./virtualizebeginiterator/)() override | Получает реализацию итератора begin для текущего контейнера. |
 | [virtualizeEndConstIterator](./virtualizeendconstiterator/)() const override | Получает реализацию константного итератора end для текущего контейнера. |
 | [virtualizeEndIterator](./virtualizeenditerator/)() override | Получает реализацию итератора end для текущего контейнера. |
-| [Xor](./xor/)(const BitArrayPtr\&) | Вычисляет побитовое 'xor' между двумя BitSets. |
+| [Xor](./xor/)(const BitArrayPtr\&) | Вычисляет побитовое 'xor' между двумя BitSet. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [bitset](./bitset/) | Информация RTTI. |
 ## Примечания
@@ -86,10 +86,10 @@ void Print(const System::SmartPtr<System::Collections::Generic::IEnumerable<bool
 
 int main()
 {
-  // Создаёт новый экземпляр класса BitArray.
+  // Создает новый экземпляр класса BitArray.
   auto bitArray = MakeObject<System::Collections::BitArray>(3);
 
-  // Выводит значения.
+  // Вывести значения.
   Print(bitArray);
 
   return 0;

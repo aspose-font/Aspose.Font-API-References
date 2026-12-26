@@ -19,7 +19,7 @@ virtual ArrayPtr<uint8_t> System::Security::Cryptography::ICryptoTransform::Tran
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных. |
+| inputBuffer | ArrayPtr\<uint8_t\> | [Buffer](../../../system/buffer/) для чтения данных из. |
 | inputOffset | int | Смещение входного буфера. |
 | inputCount | int | Количество байтов для обработки. |
 

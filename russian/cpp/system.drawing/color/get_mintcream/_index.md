@@ -19,6 +19,5 @@ static Color System::Drawing::Color::get_MintCream()
 ## См. также
 
 * Class [Color](../)
-* Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

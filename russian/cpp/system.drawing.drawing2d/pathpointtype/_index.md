@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::PathPointType enum"
+title: "System::Drawing::Drawing2D::PathPointType перечисление"
 linktitle: "PathPointType"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::PathPointType enum. Указывает тип точки пути в C++."
+description: "System::Drawing::Drawing2D::PathPointType перечисление. Указывает тип точки пути в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.drawing.drawing2d/pathpointtype/
@@ -20,9 +20,9 @@ enum class PathPointType
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Запуск | 0 | Начальная точка. |
-| Линия | 1 | Сегмент линии. |
-| Безье | 3 | Кривая Безье. |
+| Start | 0 | Начальная точка. |
+| Line | 1 | Отрезок линии. |
+| Bezier | 3 | Кривая Безье. |
 | PathTypeMask | 7 | Точка маски типа. |
 | DashMode | 16 | Указывает, что сегмент пунктирный. |
 | PathMarker | 32 | Маркер пути. |

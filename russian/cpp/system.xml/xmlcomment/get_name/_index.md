@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlcomment/get_name/
 ## XmlComment::get_Name method
 
 
-Возвращает квалифицированное имя узла.
+Возвращает полное (квалифицированное) имя узла.
 
 ```cpp
 String System::Xml::XmlComment::get_Name() override

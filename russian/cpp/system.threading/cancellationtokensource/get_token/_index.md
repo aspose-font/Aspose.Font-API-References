@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading/cancellationtokensource/get_token/
 ## CancellationTokenSource::get_Token method
 
 
-Получает токен отмены, связанный с этим источником.
+Возвращает токен отмены, связанный с этим источником.
 
 ```cpp
 CancellationToken System::Threading::CancellationTokenSource::get_Token() const
@@ -23,7 +23,6 @@ CancellationToken System::Threading::CancellationTokenSource::get_Token() const
 
 ## См. также
 
-* Class [CancellationToken](../../cancellationtoken/)
 * Class [CancellationTokenSource](../)
 * Namespace [System::Threading](../../)
 * Library [Aspose.Font for C++](../../../)

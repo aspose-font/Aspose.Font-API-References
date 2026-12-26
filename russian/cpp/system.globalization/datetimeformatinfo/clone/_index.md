@@ -1,6 +1,6 @@
 ---
 title: "System::Globalization::DateTimeFormatInfo::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Globalization::DateTimeFormatInfo::Clone метод. Клонирует информацию о формате в C++."
 type: docs
@@ -19,12 +19,11 @@ SharedPtr<Object> System::Globalization::DateTimeFormatInfo::Clone() override
 
 ### ReturnValue
 
-Недавно созданная копия объекта информации о формате.
+Новосозданная копия объекта информации о формате.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

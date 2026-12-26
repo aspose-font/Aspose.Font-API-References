@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::RegionInfo::get_EnglishName метод"
+title: "метод System::Globalization::RegionInfo::get_EnglishName"
 linktitle: "get_EnglishName"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::RegionInfo::get_EnglishName метод. Получает английское название региона в C++."
+description: "метод System::Globalization::RegionInfo::get_EnglishName. Получает английское название региона в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/regioninfo/get_englishname/

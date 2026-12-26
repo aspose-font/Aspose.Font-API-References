@@ -40,7 +40,7 @@ SharedPtr<ICryptoTransform> System::Security::Cryptography::TripleDESManaged::Cr
 
 ### ReturnValue
 
-Недавно созданный объект дешифратора.
+Новосозданный объект дешифратора.
 
 ## См. также
 

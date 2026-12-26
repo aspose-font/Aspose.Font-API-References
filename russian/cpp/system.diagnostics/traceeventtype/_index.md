@@ -1,10 +1,10 @@
 ---
-title: "Перечисление System::Diagnostics::TraceEventType"
+title: "System::Diagnostics::TraceEventType enum"
 linktitle: "TraceEventType"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Diagnostics::TraceEventType. Определяет тип события, вызвавшего трассировку в C++."
+description: "System::Diagnostics::TraceEventType enum. Определяет тип события, которое вызвало трассировку в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.diagnostics/traceeventtype/
 ---
 ## TraceEventType enum
@@ -24,10 +24,10 @@ enum class TraceEventType
 | Error | 2 | Восстанавливаемая ошибка. |
 | Warning | 4 | Некритическая проблема. |
 | Информация | 8 | Информационное сообщение. |
-| Verbose | 16 | Отладочная трассировка. |
-| Запуск | 256 | Начало логической операции. |
-| Остановить | 512 | Окончание логической операции. |
-| Приостановка | 1024 | Приостановка логической операции. |
+| Подробно | 16 | Отладочная трассировка. |
+| Start | 256 | Начало логической операции. |
+| Остановить | 512 | Остановка логической операции. |
+| Приостановить | 1024 | Приостановка логической операции. |
 | Возобновить | 2048 | Возобновление логической операции. |
 | Передача | 4096 | Изменение идентификатора корреляции. |
 

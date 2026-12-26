@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlsignificantwhitespace/get_name/
 ## XmlSignificantWhitespace::get_Name method
 
 
-Возвращает квалифицированное имя узла.
+Возвращает полное (квалифицированное) имя узла.
 
 ```cpp
 String System::Xml::XmlSignificantWhitespace::get_Name() override

@@ -28,7 +28,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask()
 ## ResultTask::ResultTask(const Func\<T\>\&) constructor
 
 
-Создаёт [ResultTask](../) с функцией, возвращающей значение.
+Создаёт [ResultTask](../) с функцией, которая возвращает значение.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
@@ -37,7 +37,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| функция | const Func\<T\>\& | Функция, выполняемая асинхронно и возвращающая результат |
+| функция | const Func\<T\>\& | Функция, которая будет выполнена асинхронно и возвращает результат |
 
 ## См. также
 
@@ -48,7 +48,7 @@ System::Threading::Tasks::ResultTask<T>::ResultTask(const Func<T> &function)
 ## ResultTask::ResultTask(const T\&) constructor
 
 
-Внутренний конструктор для создания задач результата с указанным результатом.
+Внутренний конструктор для создания результирующих задач с указанным результатом.
 
 ```cpp
 System::Threading::Tasks::ResultTask<T>::ResultTask(const T &result)

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::operator<< метод"
+title: "Метод System::Drawing::operator<<"
 linktitle: "operator<<"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::operator<< метод. Вставьте данные в поток, используя кодировку UTF-8 в C++."
+description: "Метод System::Drawing::operator<<. Вставьте данные в поток, используя кодировку UTF-8 в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing/operator__/

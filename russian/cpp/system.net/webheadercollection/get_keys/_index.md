@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::get_Keys метод"
+title: "Метод System::Net::WebHeaderCollection::get_Keys"
 linktitle: "get_Keys"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::get_Keys метод. Возвращает коллекцию имён заголовков, хранящихся в коллекции, в C++."
+description: "Метод System::Net::WebHeaderCollection::get_Keys. Возвращает коллекцию имён заголовков, хранящихся в коллекции, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/webheadercollection/get_keys/

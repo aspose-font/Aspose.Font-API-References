@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::HttpWebRequest::set_Timeout"
+title: "System::Net::HttpWebRequest::set_Timeout метод"
 linktitle: "set_Timeout"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::HttpWebRequest::set_Timeout. Устанавливает количество времени в миллисекундах, после которого запрос будет прерван по тайм‑ауту, в C++."
+description: "System::Net::HttpWebRequest::set_Timeout метод. Устанавливает количество времени в миллисекундах, после которого запрос будет завершён по тайм-ауту в C++."
 type: docs
 weight: 5600
 url: /ru/cpp/system.net/httpwebrequest/set_timeout/
@@ -19,7 +19,7 @@ void System::Net::HttpWebRequest::set_Timeout(int timeout) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тайм-аут | int | Тайм‑аут для установки. |
+| тайм-аут | int | Тайм-аут для установки. |
 
 ## См. также
 

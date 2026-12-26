@@ -1,8 +1,8 @@
 ---
-title: "Метод System::String::Contains"
+title: "System::String::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::Contains. Проверяет, содержит ли строка заданный символ в C++."
+description: "System::String::Contains метод. Проверяет, содержит ли строка заданный символ в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/string/contains/
@@ -19,7 +19,7 @@ bool System::String::Contains(char16_t value) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | char16_t | Поиск символа. |
+| value | char16_t | Поиск символа. |
 
 ### ReturnValue
 
@@ -50,7 +50,6 @@ true, если подстрока присутствует, иначе false.
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

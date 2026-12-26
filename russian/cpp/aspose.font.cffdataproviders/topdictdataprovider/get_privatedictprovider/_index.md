@@ -2,7 +2,7 @@
 title: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider метод"
 linktitle: "get_PrivateDictProvider"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider метод. Получает провайдер для Private DICT или NULL, если Private dictionary не существует для текущего словаря верхнего уровня в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider метод. Получает провайдер для Private DICT или NULL, если для текущего словаря верхнего уровня не существует Private dictionary в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_privatedictprovider/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/get_privatedictpro
 ## TopDictDataProvider::get_PrivateDictProvider method
 
 
-Получает поставщика для Private DICT или NULL, если Private dictionary не существует для текущего словаря верхнего уровня.
+Получает поставщик для Private DICT или NULL, если Private dictionary не существует для текущего словаря верхнего уровня.
 
 ```cpp
 System::SharedPtr<PrivateDictDataProvider> Aspose::Font::CffDataProviders::TopDictDataProvider::get_PrivateDictProvider()

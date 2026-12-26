@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Collections::Generic::KeyValuePair::KeyValuePair"
+title: "System::Collections::Generic::KeyValuePair::KeyValuePair конструктор"
 linktitle: "KeyValuePair"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::KeyValuePair::KeyValuePair. Инициализатор пары ключ-значение с null в C++."
+description: "System::Collections::Generic::KeyValuePair::KeyValuePair конструктор. Инициализатор пары ключ‑значение со значением null в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/keyvaluepair/keyvaluepair/
@@ -57,8 +57,8 @@ System::Collections::Generic::KeyValuePair<TKey, TValue>::KeyValuePair(const TKe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ. |
-| значение | const TValue\& | Значение. |
+| key | const TKey\& | Ключ. |
+| value | const TValue\& | Значение. |
 
 ## См. также
 

@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAttribute::set_Use(XmlSchemaUse value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | XmlSchemaUse | Значение для установки. |
+| value | XmlSchemaUse | Значение для установки. |
 
 ## См. также
 

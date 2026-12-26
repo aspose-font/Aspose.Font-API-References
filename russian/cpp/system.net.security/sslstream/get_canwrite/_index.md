@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CanWrite метод"
 linktitle: "get_CanWrite"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_CanWrite метод. Определяет, доступна ли запись в поток в C++."
+description: "System::Net::Security::SslStream::get_CanWrite метод. Определяет, доступен ли поток для записи в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.security/sslstream/get_canwrite/
@@ -19,7 +19,7 @@ bool System::Net::Security::SslStream::get_CanWrite() const override
 
 ### ReturnValue
 
-True, если поток доступен для записи; иначе — false
+True если поток доступен для записи; иначе - false
 
 ## См. также
 

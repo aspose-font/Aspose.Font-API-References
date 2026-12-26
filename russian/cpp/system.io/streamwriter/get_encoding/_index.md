@@ -1,5 +1,5 @@
 ---
-title: "System::IO::StreamWriter::get_Encoding method"
+title: "System::IO::StreamWriter::get_Encoding метод"
 linktitle: "get_Encoding"
 second_title: "Aspose.Font для C++"
 description: "System::IO::StreamWriter::get_Encoding метод. Возвращает текущую используемую кодировку в C++."

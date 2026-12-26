@@ -20,7 +20,7 @@ static uint16_t System::BitConverter::ToUInt16(const System::ArrayPtr<uint8_t> &
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
@@ -44,8 +44,8 @@ static uint16_t System::BitConverter::ToUInt16(const System::Details::ArrayView<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::Details::ArrayView\<uint8_t\>\& | ArrayView содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| value | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, содержащий байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 

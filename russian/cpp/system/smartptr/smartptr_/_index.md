@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/smartptr_/
 ## SmartPtr_ typedef
 
 
-Специализированный тип умного указателя.
+Тип специализированного умного указателя.
 
 ```cpp
 typedef SmartPtr<T> System::SmartPtr< T >::SmartPtr_

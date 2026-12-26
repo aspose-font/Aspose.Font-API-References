@@ -1,8 +1,8 @@
 ---
-title: "The number of attributes on the current node. This number includes default attributes."
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+title: "System::Xml::XmlNodeReader::MoveToNextAttribute метод"
+linktitle: "MoveToNextAttribute"
 second_title: "Aspose.Font для C++"
-description: "The number of attributes on the current node. This number includes default attributes."
+description: "System::Xml::XmlNodeReader::MoveToNextAttribute method. Перемещается к следующему атрибуту в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.xml/xmlnodereader/movetonextattribute/

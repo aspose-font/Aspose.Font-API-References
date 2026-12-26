@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters метод"
+title: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters method"
 linktitle: "get_Parameters"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters метод. Возвращает коллекцию параметров заголовка ''Content-Disposition'' на C++."
+description: "System::Net::Http::Headers::ContentDispositionHeaderValue::get_Parameters method. Возвращает коллекцию параметров заголовка ''Content-Disposition'' в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/contentdispositionheadervalue/get_parameters/

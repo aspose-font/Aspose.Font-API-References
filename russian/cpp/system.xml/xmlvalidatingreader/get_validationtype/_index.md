@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlvalidatingreader/get_validationtype/
 ## XmlValidatingReader::get_ValidationType method
 
 
-Возвращает значение, указывающее тип проверки, которую следует выполнить.
+Возвращает значение, указывающее тип выполняемой проверки.
 
 ```cpp
 System::Xml::ValidationType System::Xml::XmlValidatingReader::get_ValidationType()

@@ -2,7 +2,7 @@
 title: "System::Net::Http::HttpRequestMessage::Dispose метод"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::HttpRequestMessage::Dispose метод. Освобождает текущий экземпляр. Этот метод также освобождает содержимое HTTP‑запроса в C++."
+description: "System::Net::Http::HttpRequestMessage::Dispose метод. Удаляет текущий экземпляр. Этот метод также удаляет содержимое HTTP-запроса в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net.http/httprequestmessage/dispose/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httprequestmessage/dispose/
 ## HttpRequestMessage::Dispose method
 
 
-Освобождает текущий экземпляр. Этот метод также освобождает содержимое HTTP‑запроса.
+Освобождает текущий экземпляр. Этот метод также освобождает содержимое HTTP-запроса.
 
 ```cpp
 void System::Net::Http::HttpRequestMessage::Dispose() override

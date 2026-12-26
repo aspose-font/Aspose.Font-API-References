@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId метод"
+title: "Метод Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId"
 linktitle: "set_PlatformSpecificId"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId метод. Устанавливает значение PlatformSpecificId в C++."
+description: "Метод Aspose::Font::Ttf::TtfEncodingParameters::set_PlatformSpecificId. Устанавливает значение PlatformSpecificId в C++."
 type: docs
 weight: 500
 url: /ru/cpp/aspose.font.ttf/ttfencodingparameters/set_platformspecificid/

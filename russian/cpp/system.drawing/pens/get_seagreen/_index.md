@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_SeaGreen метод"
 linktitle: "get_SeaGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_SeaGreen метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF2E8B57 в C++."
+description: "System::Drawing::Pens::get_SeaGreen метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF2E8B57 в C++."
 type: docs
 weight: 12000
 url: /ru/cpp/system.drawing/pens/get_seagreen/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_seagreen/
 ## Pens::get_SeaGreen method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FF2E8B57.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF2E8B57.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_SeaGreen()

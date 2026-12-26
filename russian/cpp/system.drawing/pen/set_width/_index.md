@@ -2,7 +2,7 @@
 title: "System::Drawing::Pen::set_Width метод"
 linktitle: "set_Width"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pen::set_Width method. Устанавливает ширину текущего объекта Pen в C++."
+description: "System::Drawing::Pen::set_Width метод. Устанавливает ширину текущего объекта Pen в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.drawing/pen/set_width/
@@ -19,7 +19,7 @@ void System::Drawing::Pen::set_Width(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Значение для установки |
+| value | float | Значение для установки |
 
 ## См. также
 

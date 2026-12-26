@@ -1,10 +1,10 @@
 ---
-title: "System::String::ToCharArray метод"
+title: "Метод System::String::ToCharArray"
 linktitle: "ToCharArray"
 second_title: "Aspose.Font для C++"
-description: "System::String::ToCharArray метод. Преобразует строку или подстроку в массив символов в C++."
+description: "Метод System::String::ToCharArray. Преобразует строку или подстроку в массив символов в C++."
 type: docs
-weight: 4800
+weight: 4900
 url: /ru/cpp/system/string/tochararray/
 ---
 ## String::ToCharArray method
@@ -19,7 +19,7 @@ ArrayPtr<char_t> System::String::ToCharArray(int32_t startIndex=0, int32_t lengt
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| startIndex | int32_t | Индекс начала подстроки. |
+| startIndex | int32_t | Начальный индекс подстроки. |
 | длина | int32_t | Длина подстроки. |
 
 ### ReturnValue

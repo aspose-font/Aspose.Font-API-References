@@ -23,7 +23,7 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf) const
 
 ### ReturnValue
 
-Индекс последнего совпадающего символа или -1, если не найден.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## См. также
 
@@ -44,11 +44,11 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t starti
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) символов для поиска. Порядок не имеет значения. |
-| startindex | int32_t | Индекс, с которого начинать поиск. |
+| startindex | int32_t | [Index](../../index/) с которого начинать поиск. |
 
 ### ReturnValue
 
-Индекс последнего совпадающего символа или -1, если не найден.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## См. также
 
@@ -69,12 +69,12 @@ int System::String::LastIndexOfAny(const ArrayPtr<char_t> &anyOf, int32_t starti
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | anyOf | const ArrayPtr\<char_t\>\& | [Array](../../array/) символов для поиска. Порядок не имеет значения. |
-| startindex | int32_t | Индекс, с которого начинать поиск. |
+| startindex | int32_t | [Index](../../index/) с которого начинать поиск. |
 | count | int32_t | Количество символов для просмотра. |
 
 ### ReturnValue
 
-Индекс последнего совпадающего символа или -1, если не найден.
+[Index](../../index/) of the last matching character or -1 if not found.
 
 ## См. также
 

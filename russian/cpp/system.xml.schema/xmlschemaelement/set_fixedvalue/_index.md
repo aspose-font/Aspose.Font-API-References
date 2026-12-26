@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaElement::set_FixedValue(const String &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Значение для установки. |
+| value | const String\& | Значение для установки. |
 
 ## См. также
 

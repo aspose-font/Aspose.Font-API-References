@@ -1,5 +1,5 @@
 ---
-title: "Aspose::Font::IStreamFontParser::Parse метод"
+title: "Метод Aspose::Font::IStreamFontParser::Parse"
 linktitle: "Разбор"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод Parse класса Aspose::Font::IStreamFontParser в C++."

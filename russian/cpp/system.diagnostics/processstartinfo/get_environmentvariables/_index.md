@@ -2,7 +2,7 @@
 title: "System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables метод"
 linktitle: "get_EnvironmentVariables"
 second_title: "Aspose.Font для C++"
-description: "System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables метод. Получает переменные окружения процесса в C++."
+description: "System::Diagnostics::ProcessStartInfo::get_EnvironmentVariables метод. Получает переменные среды процесса в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.diagnostics/processstartinfo/get_environmentvariables/

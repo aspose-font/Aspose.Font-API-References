@@ -1,10 +1,10 @@
 ---
-title: "Метод System::String::FromAscii"
+title: "System::String::FromAscii метод"
 linktitle: "FromAscii"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::FromAscii. Создает String из ASCII-строки в C++."
+description: "System::String::FromAscii метод. Создает String из ASCII-строки в C++."
 type: docs
-weight: 6700
+weight: 6800
 url: /ru/cpp/system/string/fromascii/
 ---
 ## String::FromAscii(const char *) method
@@ -27,7 +27,6 @@ static String System::String::FromAscii(const char *asciiStr)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
@@ -53,7 +52,6 @@ static String System::String::FromAscii(const char *asciiStr, int len)
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::FromAscii(const std::string\&) method
@@ -76,7 +74,6 @@ static String System::String::FromAscii(const std::string &asciiStr)
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

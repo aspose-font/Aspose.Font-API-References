@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo method"
+title: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo метод"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo method. Копирует элементы контейнера в существующие элементы массива в C++."
+description: "System::Collections::ObjectModel::ReadOnlyCollection::CopyTo метод. Копирует элементы контейнера в существующие элементы массива в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.objectmodel/readonlycollection/copyto/
@@ -19,7 +19,7 @@ virtual void System::Collections::ObjectModel::ReadOnlyCollection<T>::CopyTo(Sys
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | System::ArrayPtr\<T\> | Массив назначения. |
+| массив | System::ArrayPtr\<T\> | Массив назначения. |
 | индекс | int | Начальный индекс целевого массива. |
 
 ## См. также

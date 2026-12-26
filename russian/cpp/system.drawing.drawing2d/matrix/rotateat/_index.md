@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| angle | float | Угол поворота матрицы |
+| угол | float | Угол, на который следует повернуть матрицу |
 | точка | const PointF\& | Указывает центр вращения |
 
 ## См. также
@@ -40,9 +40,9 @@ void System::Drawing::Drawing2D::Matrix::RotateAt(float angle, const PointF &poi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| angle | float | Угол поворота матрицы |
+| угол | float | Угол, на который следует повернуть матрицу |
 | точка | const PointF\& | Указывает центр вращения |
-| order | MatrixOrder | Порядок, в котором применяется вращение |
+| порядок | MatrixOrder | Порядок, в котором применяется вращение |
 
 ## См. также
 

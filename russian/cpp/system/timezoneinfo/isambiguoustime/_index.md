@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::IsAmbiguousTime метод"
+title: "Метод System::TimeZoneInfo::IsAmbiguousTime"
 linktitle: "IsAmbiguousTime"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::IsAmbiguousTime метод. Проверяет, является ли указанная дата и время неоднозначными и могут ли они соответствовать множеству UTC‑времен в C++."
+description: "Метод System::TimeZoneInfo::IsAmbiguousTime. Проверяет, является ли указанная дата и время неоднозначными и могут ли они соответствовать множеству UTC‑времен в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system/timezoneinfo/isambiguoustime/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/isambiguoustime/
 ## TimeZoneInfo::IsAmbiguousTime(const DateTimeOffset\&) const method
 
 
-Проверяет, является ли указанная дата и время неоднозначными и могут ли они соответствовать множеству UTC‑времен.
+Проверяет, является ли указанная дата и время неоднозначными и могут ли они быть сопоставлены с множеством UTC‑времен.
 
 ```cpp
 bool System::TimeZoneInfo::IsAmbiguousTime(const DateTimeOffset &date_time_offset) const
@@ -34,7 +34,7 @@ True, если date_time неоднозначно.
 ## TimeZoneInfo::IsAmbiguousTime(DateTime) const method
 
 
-Проверяет, является ли указанная дата и время неоднозначными и могут ли они соответствовать множеству UTC‑времен.
+Проверяет, является ли указанная дата и время неоднозначными и могут ли они быть сопоставлены с множеством UTC‑времен.
 
 ```cpp
 bool System::TimeZoneInfo::IsAmbiguousTime(DateTime date_time) const

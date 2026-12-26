@@ -1,8 +1,8 @@
 ---
-title: "System::IO::TextReader::ReadBlock method"
+title: "метод System::IO::TextReader::ReadBlock"
 linktitle: "ReadBlock"
 second_title: "Aspose.Font для C++"
-description: "System::IO::TextReader::ReadBlock метод. Считывает указанное максимальное количество символов из текущего текстового считывателя и записывает данные в буфер, начиная с указанного индекса в C++."
+description: "Метод System::IO::TextReader::ReadBlock. Считывает указанное максимальное количество символов из текущего текстового читателя и записывает данные в буфер, начиная с указанного индекса в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/textreader/readblock/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/textreader/readblock/
 ## TextReader::ReadBlock method
 
 
-Считывает указанное максимальное количество символов из текущего текстового считывателя и записывает данные в буфер, начиная с указанного индекса.
+Считывает указанное максимальное количество символов из текущего TextReader и записывает данные в буфер, начиная с указанного индекса.
 
 ```cpp
 virtual int System::IO::TextReader::ReadBlock(ArrayPtr<char_t> buffer, int index, int count)
@@ -19,13 +19,13 @@ virtual int System::IO::TextReader::ReadBlock(ArrayPtr<char_t> buffer, int index
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | ArrayPtr\<char_t\> | Буфер символов, в который записываются прочитанные данные |
-| индекс | int | Нулевой индекс в **buffer**, с которого начинать запись |
+| буфер | ArrayPtr\<char_t\> | Буфер символов для записи считанных данных |
+| индекс | int | 0‑базовый индекс в **buffer** для начала записи |
 | count | int | Максимальное количество символов для чтения |
 
 ### ReturnValue
 
-Фактическое количество прочитанных символов
+Фактическое количество считанных символов
 
 ## См. также
 

@@ -19,12 +19,11 @@ static SharedPtr<DSA> System::Security::Cryptography::DSA::CreateFromXmlString(c
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xml_string | const String\& | Параметры алгоритма [DSA](../). |
+| xml_string | const String\& | Параметры для алгоритма [DSA](../). |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [DSA](../)
 * Class [String](../../../system/string/)
 * Class [DSA](../)
 * Namespace [System::Security::Cryptography](../../)

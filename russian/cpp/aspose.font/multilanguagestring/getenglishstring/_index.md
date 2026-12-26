@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::MultiLanguageString::GetEnglishString метод"
+title: "Метод Aspose::Font::MultiLanguageString::GetEnglishString"
 linktitle: "GetEnglishString"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::MultiLanguageString::GetEnglishString метод. Возвращает английскую строку, если найдена. В противном случае возвращает первую неанглийскую строку в C++."
+description: "Метод Aspose::Font::MultiLanguageString::GetEnglishString. Возвращает английскую строку, если найдено. В противном случае возвращает первую неанглийскую строку в C++."
 type: docs
 weight: 800
 url: /ru/cpp/aspose.font/multilanguagestring/getenglishstring/

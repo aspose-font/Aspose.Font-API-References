@@ -2,15 +2,15 @@
 title: "Метод System::Array::ConvertAll"
 linktitle: "ConvertAll"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Array::ConvertAll. Создаёт новый объект Array и заполняет его элементами указанного массива, преобразованными в тип OutputType с помощью указанного делегата‑конвертера в C++."
+description: "Метод System::Array::ConvertAll. Создаёт новый объект Array и заполняет его элементами указанного массива, преобразованными к типу **OutputType** с использованием указанного делегата‑конвертера в C++."
 type: docs
-weight: 4800
+weight: 5000
 url: /ru/cpp/system/array/convertall/
 ---
 ## Array::ConvertAll(ArrayPtr\<InputType\>, Converter\<InputType, OutputType\>) method
 
 
-Создает новый объект [Array](../) и заполняет его элементами указанного массива, преобразованными в тип **OutputType** с использованием указанного делегата преобразователя.
+Создаёт новый объект [Array](../) и заполняет его элементами указанного массива, преобразованными к типу **OutputType** с использованием указанного делегата‑конвертера.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, Converter<InputType, OutputType> converter)
@@ -41,7 +41,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 ## Array::ConvertAll(ArrayPtr\<InputType\>, std::function\<OutputType(InputType)>) method
 
 
-Создает новый объект [Array](../) и заполняет его элементами указанного массива, преобразованными в тип **OutputType** с использованием указанного объектa функции преобразователя.
+Создаёт новый объект [Array](../) и заполняет его элементами указанного массива, преобразованными в тип **OutputType** с использованием указанного объект‑функции‑конвертера.
 
 ```cpp
 template<typename InputType,typename OutputType> static ArrayPtr<OutputType> System::Array<T>::ConvertAll(ArrayPtr<InputType> input_array, std::function<OutputType(InputType)> converter)
@@ -56,7 +56,7 @@ template<typename InputType,typename OutputType> static ArrayPtr<OutputType> Sys
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | input_array | ArrayPtr\<InputType\> | Объект [Array](../) |
-| конвертер | std::function\<OutputType(InputType)> | Объект функции, используемый для преобразования каждого элемента входного массива в эквивалентные значения типа **OutputType** |
+| конвертер | std::function\<OutputType(InputType)> | Объект‑функция, используемый для преобразования каждого элемента входного массива в эквивалентные значения типа **OutputType**. |
 
 ### ReturnValue
 

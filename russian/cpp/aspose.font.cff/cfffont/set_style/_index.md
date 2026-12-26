@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::set_Style метод"
+title: "Метод Aspose::Font::Cff::CffFont::set_Style"
 linktitle: "set_Style"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::set_Style метод. Устанавливает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта в C++."
+description: "Метод Aspose::Font::Cff::CffFont::set_Style. Устанавливает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/aspose.font.cff/cfffont/set_style/

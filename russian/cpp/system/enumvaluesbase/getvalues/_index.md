@@ -19,7 +19,7 @@ static ArrayPtr<int64_t> System::EnumValuesBase::GetValues(const TypeInfo &type)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| type | const TypeInfo\& | Объект [TypeInfo](../../typeinfo/), представляющий тип перечисления, значения которого нужно вернуть. |
+| type | const TypeInfo\& | Объект [TypeInfo](../../typeinfo/), представляющий тип перечисления, значения которого нужно вернуть |
 
 ### ReturnValue
 

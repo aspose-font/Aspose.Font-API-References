@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Pens::get_Red"
+title: "System::Drawing::Pens::get_Red метод"
 linktitle: "get_Red"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Pens::get_Red. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFF0000 в C++."
+description: "System::Drawing::Pens::get_Red метод. Возвращает объект Pen с шириной 1 и ARGB‑цветом в шестнадцатеричной нотации со значением #FFFF0000 в C++."
 type: docs
 weight: 11400
 url: /ru/cpp/system.drawing/pens/get_red/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_red/
 ## Pens::get_Red method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFF0000.
+Возвращает объект [Pen](../../pen/) с шириной 1 и ARGB‑цветом в шестнадцатеричной нотации со значением #FFFF0000.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Red()

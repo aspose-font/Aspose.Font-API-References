@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_FormatFlags(StringFormatFlags value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | StringFormatFlags | Значение для установки |
+| value | StringFormatFlags | Значение для установки |
 
 ## См. также
 

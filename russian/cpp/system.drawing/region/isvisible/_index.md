@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Region::IsVisible"
+title: "System::Drawing::Region::IsVisible метод"
 linktitle: "IsVisible"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Region::IsVisible. Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом, в C++."
+description: "System::Drawing::Region::IsVisible метод. Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом, в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.drawing/region/isvisible/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/region/isvisible/
 ## Region::IsVisible(const Point\&) const method
 
 
-Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом.
+Определяет, содержится ли указанная точка в области, представленной текущим объектом.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Point &point) const
@@ -30,7 +30,7 @@ bool System::Drawing::Region::IsVisible(const Point &point) const
 ## Region::IsVisible(const Point\&, const SharedPtr\<Graphics\>\&) const method
 
 
-Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом, с использованием указанных графических средств.
+Определяет, содержится ли указанная точка в области, представленной текущим объектом, с использованием указанных графических параметров.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Point &point, const SharedPtr<Graphics> &graphics) const
@@ -40,20 +40,19 @@ bool System::Drawing::Region::IsVisible(const Point &point, const SharedPtr<Grap
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | точка | const Point\& | Точка для проверки |
-| графика | const SharedPtr\<Graphics\>\& | Контекст графики |
+| графика | const SharedPtr\<Graphics\>\& | Графический контекст |
 
 ## См. также
 
 * Class [Point](../../point/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Region::IsVisible(const PointF\&) const method
 
 
-Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом.
+Определяет, содержится ли указанная точка в области, представленной текущим объектом.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const PointF &point) const
@@ -73,7 +72,7 @@ bool System::Drawing::Region::IsVisible(const PointF &point) const
 ## Region::IsVisible(const PointF\&, const SharedPtr\<Graphics\>\&) const method
 
 
-Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом, с использованием указанных графических средств.
+Определяет, содержится ли указанная точка в области, представленной текущим объектом, с использованием указанных графических параметров.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const PointF &point, const SharedPtr<Graphics> &graphics) const
@@ -83,20 +82,19 @@ bool System::Drawing::Region::IsVisible(const PointF &point, const SharedPtr<Gra
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | точка | const PointF\& | Точка для проверки |
-| графика | const SharedPtr\<Graphics\>\& | Контекст графики |
+| графика | const SharedPtr\<Graphics\>\& | Графический контекст |
 
 ## См. также
 
 * Class [PointF](../../pointf/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Region::IsVisible(const Rectangle\&) method
 
 
-Определяет, содержится ли какая-либо часть указанного прямоугольника внутри региона, представленного текущим объектом.
+Определяет, содержится ли какая‑либо часть указанного прямоугольника в области, представленной текущим объектом.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Rectangle &rect)
@@ -116,7 +114,7 @@ bool System::Drawing::Region::IsVisible(const Rectangle &rect)
 ## Region::IsVisible(const Rectangle\&, const SharedPtr\<Graphics\>\&) method
 
 
-Определяет, содержится ли какая-либо часть указанного прямоугольника внутри региона, представленного текущим объектом, с использованием указанных графических средств.
+Определяет, содержится ли какая‑либо часть указанного прямоугольника в области, представленной текущим объектом, с использованием указанных графических параметров.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const Rectangle &rect, const SharedPtr<Graphics> &graphics)
@@ -126,20 +124,19 @@ bool System::Drawing::Region::IsVisible(const Rectangle &rect, const SharedPtr<G
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | rect | const Rectangle\& | Прямоугольник для проверки |
-| графика | const SharedPtr\<Graphics\>\& | Контекст графики |
+| графика | const SharedPtr\<Graphics\>\& | Графический контекст |
 
 ## См. также
 
 * Class [Rectangle](../../rectangle/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Region::IsVisible(const RectangleF\&) method
 
 
-Определяет, содержится ли какая-либо часть указанного прямоугольника внутри региона, представленного текущим объектом.
+Определяет, содержится ли какая‑либо часть указанного прямоугольника в области, представленной текущим объектом.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const RectangleF &rect)
@@ -159,7 +156,7 @@ bool System::Drawing::Region::IsVisible(const RectangleF &rect)
 ## Region::IsVisible(const RectangleF\&, const SharedPtr\<Graphics\>\&) method
 
 
-Определяет, содержится ли какая-либо часть указанного прямоугольника внутри региона, представленного текущим объектом, с использованием указанных графических средств.
+Определяет, содержится ли какая‑либо часть указанного прямоугольника в области, представленной текущим объектом, с использованием указанных графических параметров.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(const RectangleF &rect, const SharedPtr<Graphics> &graphics)
@@ -169,20 +166,19 @@ bool System::Drawing::Region::IsVisible(const RectangleF &rect, const SharedPtr<
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | rect | const RectangleF\& | Прямоугольник для проверки |
-| графика | const SharedPtr\<Graphics\>\& | Контекст графики |
+| графика | const SharedPtr\<Graphics\>\& | Графический контекст |
 
 ## См. также
 
 * Class [RectangleF](../../rectanglef/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)
 ## Region::IsVisible(float, float) const method
 
 
-Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом.
+Определяет, содержится ли указанная точка в области, представленной текущим объектом.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(float x, float y) const
@@ -191,8 +187,8 @@ bool System::Drawing::Region::IsVisible(float x, float y) const
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | float | Координата X проверяемой точки |
-| y | float | Координата Y проверяемой точки |
+| x | float | Координата X точки для проверки |
+| y | float | Координата Y точки для проверки |
 
 ## См. также
 
@@ -202,7 +198,7 @@ bool System::Drawing::Region::IsVisible(float x, float y) const
 ## Region::IsVisible(float, float, const SharedPtr\<Graphics\>\&) const method
 
 
-Определяет, содержится ли указанная точка внутри региона, представленного текущим объектом, с использованием указанных графических средств.
+Определяет, содержится ли указанная точка в области, представленной текущим объектом, с использованием указанных графических параметров.
 
 ```cpp
 bool System::Drawing::Region::IsVisible(float x, float y, const SharedPtr<Graphics> &graphics) const
@@ -211,14 +207,13 @@ bool System::Drawing::Region::IsVisible(float x, float y, const SharedPtr<Graphi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| x | float | Координата X проверяемой точки |
-| y | float | Координата Y проверяемой точки |
-| графика | const SharedPtr\<Graphics\>\& | Контекст графики |
+| x | float | Координата X точки для проверки |
+| y | float | Координата Y точки для проверки |
+| графика | const SharedPtr\<Graphics\>\& | Графический контекст |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Graphics](../../graphics/)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

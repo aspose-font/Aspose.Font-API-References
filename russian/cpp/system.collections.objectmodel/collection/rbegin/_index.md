@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::Collection::rbegin"
+title: "System::Collections::ObjectModel::Collection::rbegin метод"
 linktitle: "rbegin"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::rbegin. Возвращает обратный итератор к последнему элементу константной коллекции (первый в обратном порядке) в C++."
+description: "System::Collections::ObjectModel::Collection::rbegin метод. Получает обратный итератор к последнему элементу const‑квалифицированной коллекции (первый в обратном порядке) в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.collections.objectmodel/collection/rbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin()
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент в константном списке (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент const‑квалифицированного списка (первый в обратном порядке).
 
 ## См. также
 
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::ObjectModel::Collection<T>::rbegin() noexc
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент в списке (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент списка (первый в обратном порядке).
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::SecurityElement::IsValidText"
+title: "System::Security::SecurityElement::IsValidText метод"
 linktitle: "IsValidText"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::SecurityElement::IsValidText. Проверяет, является ли текст допустимым в C++."
+description: "System::Security::SecurityElement::IsValidText метод. Проверяет, является ли текст допустимым в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.security/securityelement/isvalidtext/
@@ -19,11 +19,11 @@ static bool System::Security::SecurityElement::IsValidText(const String &text)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| text | const String\& | [Text](../../../system.text/) для теста. |
+| text | const String\& | [Text](../../../system.text/) для тестирования. |
 
 ### ReturnValue
 
-True если текст допустим, иначе false.
+True если текст допустим, false в противном случае.
 
 ## См. также
 

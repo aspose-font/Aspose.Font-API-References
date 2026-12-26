@@ -1,5 +1,5 @@
 ---
-title: "Метод GetCustomerData класса Aspose::Font::MeteredBillingService"
+title: "Aspose::Font::MeteredBillingService::GetCustomerData method"
 linktitle: "GetCustomerData"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод GetCustomerData класса Aspose::Font::MeteredBillingService в C++."

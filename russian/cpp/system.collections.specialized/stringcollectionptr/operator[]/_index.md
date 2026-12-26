@@ -1,5 +1,5 @@
 ---
-title: "System::Collections::Specialized::StringCollectionPtr::operator[] метод"
+title: "Метод System::Collections::Specialized::StringCollectionPtr::operator[]"
 linktitle: "operator[]"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Specialized::StringCollectionPtr::operator[] метод. Функция доступа в C++."
@@ -19,7 +19,7 @@ System::String & System::Collections::Specialized::StringCollectionPtr::operator
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| idx | int | Индекс для получения элемента. |
+| idx | int | [Index](../../../system/index/) для получения элемента. |
 
 ### ReturnValue
 

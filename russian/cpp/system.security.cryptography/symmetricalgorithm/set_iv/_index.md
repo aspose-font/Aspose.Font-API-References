@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::set_IV метод"
+title: "Метод System::Security::Cryptography::SymmetricAlgorithm::set_IV"
 linktitle: "set_IV"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::set_IV метод. Устанавливает начальное значение криптографической операции в C++."
+description: "Метод System::Security::Cryptography::SymmetricAlgorithm::set_IV. Устанавливает начальное значение криптографической операции в C++."
 type: docs
 weight: 1400
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/set_iv/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::SymmetricAlgorithm::set_IV(System::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<uint8_t\> | Начальное значение для установки. |
+| value | System::ArrayPtr\<uint8_t\> | Начальное значение для установки. |
 
 ## См. также
 

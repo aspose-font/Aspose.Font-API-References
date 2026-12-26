@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator метод"
+title: "Метод System::Globalization::DateTimeFormatInfo::get_TimeSeparator"
 linktitle: "get_TimeSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::DateTimeFormatInfo::get_TimeSeparator метод. Получает разделитель времени в C++."
+description: "Метод System::Globalization::DateTimeFormatInfo::get_TimeSeparator. Получает разделитель времени в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.globalization/datetimeformatinfo/get_timeseparator/

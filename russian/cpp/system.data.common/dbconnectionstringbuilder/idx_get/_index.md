@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Data::Common::DbConnectionStringBuilder::idx_get"
+title: "System::Data::Common::DbConnectionStringBuilder::idx_get метод"
 linktitle: "idx_get"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Data::Common::DbConnectionStringBuilder::idx_get. Информация RTTI в C++."
+description: "System::Data::Common::DbConnectionStringBuilder::idx_get метод. Информация RTTI в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.data.common/dbconnectionstringbuilder/idx_get/
@@ -19,7 +19,7 @@ virtual Object::ptr System::Data::Common::DbConnectionStringBuilder::idx_get(Str
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключевое слово | String | Имя свойства. |
+| ключевое слово | Строка | Имя свойства. |
 
 ### ReturnValue
 

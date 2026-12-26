@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::ObjectModel::KeyedCollection::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::KeyedCollection::Add метод. Добавляет элемент в конец контейнера в C++."
+description: "System::Collections::ObjectModel::KeyedCollection::Add метод. Добавить элемент в конец контейнера в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.objectmodel/keyedcollection/add/
@@ -19,7 +19,7 @@ virtual void System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Add
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const TItem\& | Элемент для добавления. |
+| item | const TItem\& | Элемент для добавления. |
 
 ## См. также
 

@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.specialized/bitvector32/createsection/
 ## BitVector32::CreateSection(int16_t) method
 
 
-Создаёт первый раздел в серии с указанным максимальным значением.
+Создает первый раздел в серии с указанным максимальным значением.
 
 ```cpp
 static BitVector32::Section System::Collections::Specialized::BitVector32::CreateSection(int16_t maxValue)
@@ -30,7 +30,7 @@ static BitVector32::Section System::Collections::Specialized::BitVector32::Creat
 ## BitVector32::CreateSection(int16_t, BitVector32::Section) method
 
 
-Создаёт следующий раздел в серии с указанным максимальным значением.
+Создает следующий раздел в серии с указанным максимальным значением.
 
 ```cpp
 static BitVector32::Section System::Collections::Specialized::BitVector32::CreateSection(int16_t maxValue, BitVector32::Section previous)

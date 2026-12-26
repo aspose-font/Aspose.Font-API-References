@@ -10,7 +10,7 @@ url: /ru/cpp/system/uribuilder/get_uri/
 ## UriBuilder::get_Uri method
 
 
-Возвращает объект [Uri](../../uri/) , созданный текущим объектом.
+Возвращает объект [Uri](../../uri/), созданный текущим объектом.
 
 ```cpp
 SharedPtr<Uri> System::UriBuilder::get_Uri() const

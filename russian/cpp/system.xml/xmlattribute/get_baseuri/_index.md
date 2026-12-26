@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlattribute/get_baseuri/
 ## XmlAttribute::get_BaseURI method
 
 
-Возвращает базовый Унифицированный идентификатор ресурса (URI) узла.
+Возвращает базовый универсальный идентификатор ресурса (URI) узла.
 
 ```cpp
 String System::Xml::XmlAttribute::get_BaseURI() override
@@ -19,7 +19,7 @@ String System::Xml::XmlAttribute::get_BaseURI() override
 
 ### ReturnValue
 
-Местоположение, из которого был загружен узел, или [String::Empty](../../../system/string/empty/), если у узла нет базового URI. Узлы [Attribute](../../../system/attribute/) имеют тот же базовый URI, что и их элемент‑владелец. Если у узла‑атрибута нет элемента‑владельца, get_BaseURI возвращает [String::Empty](../../../system/string/empty/).
+Местоположение, из которого был загружен узел, или [String::Empty](../../../system/string/empty/) если у узла нет базового URI. Узлы [Attribute](../../../system/attribute/) имеют тот же базовый URI, что и их элемент‑владелец. Если у узла‑атрибута нет элемента‑владельца, get_BaseURI возвращает [String::Empty](../../../system/string/empty/).
 
 ## См. также
 

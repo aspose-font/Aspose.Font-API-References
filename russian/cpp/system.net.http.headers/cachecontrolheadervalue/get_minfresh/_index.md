@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh метод"
 linktitle: "get_MinFresh"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh метод. Получает значение, определяющее срок актуальности, в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_MinFresh метод. Получает значение, определяющее срок жизни свежести в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/get_minfresh/
@@ -19,7 +19,7 @@ Nullable<TimeSpan> System::Net::Http::Headers::CacheControlHeaderValue::get_MinF
 
 ### ReturnValue
 
-Значение, определяющее срок актуальности.
+Значение, определяющее срок жизни свежести.
 
 ## См. также
 

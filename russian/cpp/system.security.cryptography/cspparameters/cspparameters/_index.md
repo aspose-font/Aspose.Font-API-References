@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Security::Cryptography::CspParameters::CspParameters"
+title: "System::Security::Cryptography::CspParameters::CspParameters конструктор"
 linktitle: "CspParameters"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Security::Cryptography::CspParameters::CspParameters. Конструктор в C++."
+description: "System::Security::Cryptography::CspParameters::CspParameters конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography/cspparameters/cspparameters/

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Cff::CffFont::get_CommonFontsSettings method"
+title: "Aspose::Font::Cff::CffFont::get_CommonFontsSettings метод"
 linktitle: "get_CommonFontsSettings"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Cff::CffFont::get_CommonFontsSettings method. Получает/устанавливает настройки, общие для шрифтов CFF. Эти настройки используются в разных сценариях и могут быть изменены для каждого отдельного шрифта в C++."
+description: "Aspose::Font::Cff::CffFont::get_CommonFontsSettings метод. Получает/устанавливает общие настройки для шрифтов CFF. Эти настройки используются в разных сценариях и могут быть изменены для каждого отдельного шрифта в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.cff/cfffont/get_commonfontssettings/

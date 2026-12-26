@@ -1,5 +1,5 @@
 ---
-title: "Перечисление System::Xml::XmlStandalone"
+title: "System::Xml::XmlStandalone enum"
 linktitle: "XmlStandalone"
 second_title: "Aspose.Font для C++"
 description: "Как использовать перечисление System::Xml::XmlStandalone в C++."
@@ -20,7 +20,7 @@ enum class XmlStandalone
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Пропустить | 0 |  |
+| Опустить | 0 |  |
 | Да | 1 |  |
 | Нет | 2 |  |
 

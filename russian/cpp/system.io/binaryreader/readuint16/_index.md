@@ -2,7 +2,7 @@
 title: "System::IO::BinaryReader::ReadUInt16 метод"
 linktitle: "ReadUInt16"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BinaryReader::ReadUInt16 метод. Считывает 2 байта из входного потока и возвращает их как беззнаковое 16-битное целое значение в C++."
+description: "System::IO::BinaryReader::ReadUInt16 метод. Считывает 2 байта из входного потока и возвращает их как беззнаковое 16‑битное целое значение в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.io/binaryreader/readuint16/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/binaryreader/readuint16/
 ## BinaryReader::ReadUInt16 method
 
 
-Читает 2 байта из входного потока и возвращает их как беззнаковое 16‑битное целое значение.
+Считывает 2 байта из входного потока и возвращает их как беззнаковое 16-битное целое значение.
 
 ```cpp
 virtual uint16_t System::IO::BinaryReader::ReadUInt16()
@@ -19,7 +19,7 @@ virtual uint16_t System::IO::BinaryReader::ReadUInt16()
 
 ### ReturnValue
 
-Считанное беззнаковое 16-битное целое значение
+Беззнаковое 16‑битное целое значение, считанное
 
 ## См. также
 

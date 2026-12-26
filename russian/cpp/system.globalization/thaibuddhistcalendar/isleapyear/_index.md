@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear метод"
 linktitle: "IsLeapYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear method. Проверяет, является ли год високосным в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::IsLeapYear метод. Проверяет, является ли год високосным в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/isleapyear/
@@ -23,7 +23,7 @@ virtual bool System::Globalization::Calendar::IsLeapYear(int year) const
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 
@@ -47,7 +47,7 @@ bool System::Globalization::ThaiBuddhistCalendar::IsLeapYear(int year, int era) 
 
 ### ReturnValue
 
-True, если указанный год високосный, иначе false.
+True, если указанный год является високосным, false в противном случае.
 
 ## См. также
 

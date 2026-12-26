@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::get_LineGap"
+title: "Aspose::Font::IFontMetrics::get_LineGap method"
 linktitle: "get_LineGap"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::get_LineGap. Получает значение межстрочного интервала (LineGap) шрифта в единицах шрифта в C++."
+description: "Aspose::Font::IFontMetrics::get_LineGap method. Получает значение LineGap шрифта в единицах шрифта в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font/ifontmetrics/get_linegap/

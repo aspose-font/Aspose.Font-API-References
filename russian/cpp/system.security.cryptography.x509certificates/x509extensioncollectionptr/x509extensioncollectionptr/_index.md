@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr"
+title: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr конструктор"
 linktitle: "X509ExtensionCollectionPtr"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr. Конструктор нулевого указателя в C++."
+description: "System::Security::Cryptography::X509Certificates::X509ExtensionCollectionPtr::X509ExtensionCollectionPtr конструктор. Конструктор нулевого указателя в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.security.cryptography.x509certificates/x509extensioncollectionptr/x509extensioncollectionptr/

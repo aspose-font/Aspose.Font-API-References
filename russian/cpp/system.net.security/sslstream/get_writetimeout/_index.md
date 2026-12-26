@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::get_WriteTimeout method"
+title: "System::Net::Security::SslStream::get_WriteTimeout метод"
 linktitle: "get_WriteTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_WriteTimeout method. Получает значение в миллисекундах, определяющее, как долго поток будет пытаться выполнить запись до истечения тайм‑аута в C++."
+description: "System::Net::Security::SslStream::get_WriteTimeout метод. Получает значение в миллисекундах, определяющее, как долго поток будет пытаться записать данные до истечения времени ожидания в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.net.security/sslstream/get_writetimeout/

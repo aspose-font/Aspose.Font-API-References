@@ -1,8 +1,8 @@
 ---
-title: "Перечисление System::Security::Cryptography::KeyNumber"
+title: "System::Security::Cryptography::KeyNumber перечисление"
 linktitle: "KeyNumber"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Security::Cryptography::KeyNumber. Тип ключа в C++."
+description: "System::Security::Cryptography::KeyNumber перечисление. Тип ключа в C++."
 type: docs
 weight: 5700
 url: /ru/cpp/system.security.cryptography/keynumber/
@@ -21,7 +21,7 @@ enum class KeyNumber
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | Exchange | 1 | Асимметричный ключ обмена. |
-| Подпись | 2 | Асимметричный ключ обмена. |
+| Signature | 2 | Асимметричный ключ обмена. |
 
 ## См. также
 

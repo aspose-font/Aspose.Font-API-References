@@ -2,7 +2,7 @@
 title: "System::Net::HttpKnownHeaderNames::P3P поле"
 linktitle: "P3P"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HttpKnownHeaderNames::P3P поле. Имя заголовка ''P3P'' в C++."
+description: "System::Net::HttpKnownHeaderNames::P3P поле. ''P3P'' заголовок в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.net/httpknownheadernames/p3p/

@@ -2,7 +2,7 @@
 title: "System::Xml::XmlNodeList::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNodeList::GetEnumerator method. Обеспечивает поддержку итерации по коллекции узлов в XmlNodeList в C++."
+description: "System::Xml::XmlNodeList::GetEnumerator метод. Обеспечивает поддержку итерации по коллекции узлов в XmlNodeList в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlnodelist/getenumerator/

@@ -2,7 +2,7 @@
 title: "System::Drawing::SystemColors::get_InfoText метод"
 linktitle: "get_InfoText"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_InfoText метод. Возвращает объект Color, который представляет цвет текста всплывающей подсказки в C++."
+description: "System::Drawing::SystemColors::get_InfoText метод. Возвращает объект Color, представляющий цвет текста ToolTip в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.drawing/systemcolors/get_infotext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/systemcolors/get_infotext/
 ## SystemColors::get_InfoText method
 
 
-Возвращает объект [Color](../../color/), который представляет цвет текста всплывающей подсказки.
+Возвращает объект [Color](../../color/) объект, представляющий цвет текста ToolTip.
 
 ```cpp
 static Color System::Drawing::SystemColors::get_InfoText()

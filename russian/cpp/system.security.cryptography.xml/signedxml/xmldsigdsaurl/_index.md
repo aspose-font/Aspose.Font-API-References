@@ -2,7 +2,7 @@
 title: "Поле System::Security::Cryptography::Xml::SignedXml::XmlDsigDSAUrl"
 linktitle: "XmlDsigDSAUrl"
 second_title: "Aspose.Font для C++"
-description: "Как использовать поле XmlDsigDSAUrl класса System::Security::Cryptography::Xml::SignedXml на C++."
+description: "Как использовать поле XmlDsigDSAUrl класса System::Security::Cryptography::Xml::SignedXml в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.security.cryptography.xml/signedxml/xmldsigdsaurl/

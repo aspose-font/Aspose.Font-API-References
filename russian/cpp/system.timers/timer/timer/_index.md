@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Timers::Timer::Timer"
+title: "System::Timers::Timer::Timer конструктор"
 linktitle: "Timer"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Timers::Timer::Timer. Информация RTTI в C++."
+description: "System::Timers::Timer::Timer конструктор. Информация RTTI в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.timers/timer/timer/

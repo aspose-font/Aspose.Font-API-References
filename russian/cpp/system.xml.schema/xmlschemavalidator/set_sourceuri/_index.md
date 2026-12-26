@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaValidator::set_SourceUri(const SharedPtr<Uri>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<Uri\>\& | Значение для установки. |
+| value | const SharedPtr\<Uri\>\& | Значение для установки. |
 
 ## См. также
 

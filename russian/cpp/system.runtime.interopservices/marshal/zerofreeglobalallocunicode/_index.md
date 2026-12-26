@@ -2,15 +2,15 @@
 title: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode метод"
 linktitle: "ZeroFreeGlobalAllocUnicode"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode метод. Освобождает указатель на неуправляемую строку, выделенный с помощью метода SecureStringToGlobalAllocUnicode в C++."
+description: "System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode метод. Освобождает указатель на неуправляемую строку, который был выделен с помощью метода SecureStringToGlobalAllocUnicode в C++."
 type: docs
-weight: 2200
+weight: 2500
 url: /ru/cpp/system.runtime.interopservices/marshal/zerofreeglobalallocunicode/
 ---
 ## Marshal::ZeroFreeGlobalAllocUnicode method
 
 
-Освобождает неуправляемый указатель строки, выделенный с помощью метода SecureStringToGlobalAllocUnicode.
+Освобождает указатель на неуправляемую строку, выделенный методом SecureStringToGlobalAllocUnicode.
 
 ```cpp
 static void System::Runtime::InteropServices::Marshal::ZeroFreeGlobalAllocUnicode(IntPtr s)

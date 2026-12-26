@@ -13,13 +13,13 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setcopyright/
 Устанавливает строковое значение поля Copyright и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetCopyright(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля Copyright |
+| value | const System::String\& | Значение для поля Copyright |
 
 ### ReturnValue
 

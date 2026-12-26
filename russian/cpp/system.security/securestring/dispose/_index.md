@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecureString::Dispose метод"
+title: "Метод System::Security::SecureString::Dispose"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecureString::Dispose метод. Освобождает все ресурсы, используемые текущим объектом, в C++."
+description: "Метод System::Security::SecureString::Dispose. Освободить все ресурсы, используемые текущим объектом, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.security/securestring/dispose/

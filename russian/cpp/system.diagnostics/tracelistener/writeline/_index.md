@@ -19,7 +19,7 @@ virtual void System::Diagnostics::TraceListener::WriteLine(System::String messag
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| message | System::String | Сообщение для записи. |
+| сообщение | System::String | Сообщение для записи. |
 
 ## См. также
 

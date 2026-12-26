@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::Matrix::get_OffsetY метод"
 linktitle: "get_OffsetY"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Matrix::get_OffsetY метод. Возвращает значение смещения по Y матрицы, представленной текущим объектом, в C++."
+description: "System::Drawing::Drawing2D::Matrix::get_OffsetY метод. Возвращает значение трансляции по оси Y матрицы, представленной текущим объектом, в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing.drawing2d/matrix/get_offsety/

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::DefaultBoxedValue::Equals"
+title: "System::DefaultBoxedValue::Equals метод"
 linktitle: "Equals"
 second_title: "Aspose.Font для C++"
-description: "Метод System::DefaultBoxedValue::Equals. Определяет равенство упакованных значений, представленных текущим и указанным объектами, в C++."
+description: "System::DefaultBoxedValue::Equals метод. Определяет равенство упакованных значений, представленных текущим и указанным объектами, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/defaultboxedvalue/equals/
@@ -19,11 +19,11 @@ bool System::DefaultBoxedValue<T>::Equals(ptr obj) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | ptr | Объект, представляющий упакованное значение, которое сравнивается с упакованным значением, представленным текущим объектом |
+| obj | ptr | Объект, представляющий упакованное значение, которое будет сравниваться с упакованным значением, представленным текущим объектом |
 
 ### ReturnValue
 
-Истина, если упакованное значение, представленное текущим объектом, и **obj** равны, иначе — ложь
+True если упакованное значение, представленное текущим объектом, и **obj** равны, иначе - false
 
 ## См. также
 

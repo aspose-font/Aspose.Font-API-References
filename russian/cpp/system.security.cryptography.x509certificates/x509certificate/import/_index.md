@@ -40,7 +40,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Данные сертификата X.509. |
-| password | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также
@@ -64,7 +64,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | данные | const ByteArrayPtr\& | Имя файла сертификата. |
-| password | const String\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также
@@ -108,7 +108,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | filename | const String\& | Имя файла сертификата. |
-| password | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const SecureStringPtr\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также
@@ -132,7 +132,7 @@ virtual void System::Security::Cryptography::X509Certificates::X509Certificate::
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | filename | const String\& | Имя файла сертификата. |
-| password | const String\& | Пароль, необходимый для доступа к данным сертификата. |
+| пароль | const String\& | Пароль, необходимый для доступа к данным сертификата. |
 | key_storage_flags | X509KeyStorageFlags |  |
 
 ## См. также

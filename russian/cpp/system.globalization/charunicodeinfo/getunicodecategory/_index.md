@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/charunicodeinfo/getunicodecategory/
 ## CharUnicodeInfo::GetUnicodeCategory(char16_t) method
 
 
-Возвращает категорию Unicode указанного символа.
+Возвращает категорию Unicode символа.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(char16_t ch)
@@ -19,7 +19,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ch | char16_t | Юникод-символ. |
+| ch | char16_t | Символ Unicode. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 ## CharUnicodeInfo::GetUnicodeCategory(const String\&, int) method
 
 
-Получает категорию Unicode символа по указанному индексу строки.
+Возвращает категорию Unicode символа по указанному индексу строки.
 
 ```cpp
 static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategory(const String &str, int index)
@@ -44,7 +44,7 @@ static UnicodeCategory System::Globalization::CharUnicodeInfo::GetUnicodeCategor
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | str | const String\& | Строка, содержащая символ Unicode. |
-| индекс | int | Индекс юникод-символа. |
+| индекс | int | Индекс символа Unicode. |
 
 ### ReturnValue
 

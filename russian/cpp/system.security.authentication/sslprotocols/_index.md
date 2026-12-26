@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Authentication::SslProtocols enum"
+title: "Перечисление System::Security::Authentication::SslProtocols"
 linktitle: "SslProtocols"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Authentication::SslProtocols enum. Перечисляет криптографические протоколы в C++."
+description: "Перечисление System::Security::Authentication::SslProtocols. Перечисляет криптографические протоколы в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.authentication/sslprotocols/
@@ -20,7 +20,7 @@ enum class SslProtocols
 
 | Имя | Значение | Описание |
 | --- | --- | --- |
-| Нет | 0 | Операционная система выбирает протокол для использования. |
+| None | 0 | Операционная система выбирает протокол для использования. |
 | Ssl2 | 12 | Протокол SSL 2.0. |
 | Ssl3 | 48 | Протокол SSL 3.0. |
 | Tls | 192 | Протокол TLS 1.0. |

@@ -2,7 +2,7 @@
 title: "System::TimeSpan::FromMilliseconds метод"
 linktitle: "FromMilliseconds"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::FromMilliseconds метод. Возвращает новый объект TimeSpan, который представляет указанный интервал в C++."
+description: "System::TimeSpan::FromMilliseconds метод. Возвращает новый объект TimeSpan, представляющий указанный интервал, в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system/timespan/frommilliseconds/
@@ -19,7 +19,7 @@ static TimeSpan System::TimeSpan::FromMilliseconds(double value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | double | Временной интервал, выраженный в количестве миллисекунд. |
+| value | double | Временной интервал, выраженный в количестве миллисекунд. |
 
 ### ReturnValue
 
@@ -27,7 +27,6 @@ static TimeSpan System::TimeSpan::FromMilliseconds(double value)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

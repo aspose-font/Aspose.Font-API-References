@@ -1,8 +1,8 @@
 ---
-title: "System::Security::SecurityElement::Escape метод"
-linktitle: "Экранировать"
+title: "Метод System::Security::SecurityElement::Escape"
+linktitle: "Escape"
 second_title: "Aspose.Font для C++"
-description: "System::Security::SecurityElement::Escape метод. Экранирует символы в XML-строке в C++."
+description: "Метод System::Security::SecurityElement::Escape. Экранирует символы в строке XML в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.security/securityelement/escape/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security/securityelement/escape/
 ## SecurityElement::Escape method
 
 
-Экранирует символы в XML-строке.
+Экранирует символы в строке XML.
 
 ```cpp
 static String System::Security::SecurityElement::Escape(const String &str)

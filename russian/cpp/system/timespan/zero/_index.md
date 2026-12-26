@@ -2,7 +2,7 @@
 title: "Поле System::TimeSpan::Zero"
 linktitle: "Ноль"
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::Zero field. Объект TimeSpan, представляющий нулевой интервал в C++."
+description: "Поле System::TimeSpan::Zero. Объект TimeSpan, представляющий нулевой интервал в C++."
 type: docs
 weight: 5400
 url: /ru/cpp/system/timespan/zero/

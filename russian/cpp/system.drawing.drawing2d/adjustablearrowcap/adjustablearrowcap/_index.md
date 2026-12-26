@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap конструктор"
 linktitle: "AdjustableArrowCap"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap конструктор. Создаёт новый экземпляр AdjustableArrowCap с указанными шириной и высотой в C++."
+description: "System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap конструктор. Создает новый экземпляр AdjustableArrowCap с указанными шириной и высотой в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/adjustablearrowcap/adjustablearrowcap/
 ## AdjustableArrowCap::AdjustableArrowCap constructor
 
 
-Создаёт новый экземпляр [AdjustableArrowCap](../) с указанными шириной и высотой.
+Создает новый экземпляр [AdjustableArrowCap](../) с указанными шириной и высотой.
 
 ```cpp
 System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap(float width, float height, bool is_filled=true)
@@ -19,8 +19,8 @@ System::Drawing::Drawing2D::AdjustableArrowCap::AdjustableArrowCap(float width, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| width | float | Ширина стрелки |
-| height | float | Высота стрелки |
+| ширина | float | Ширина стрелки |
+| высота | float | Высота стрелки |
 | is_filled | bool | Указывает, должна ли стрелка быть заполнена (true) или нет (false) |
 
 ## См. также

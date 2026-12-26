@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::get_CanRead method"
+title: "System::Net::Security::SslStream::get_CanRead метод"
 linktitle: "get_CanRead"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_CanRead метод. Определяет, может ли поток быть читаемым в C++."
+description: "System::Net::Security::SslStream::get_CanRead метод. Определяет, доступен ли поток для чтения в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.security/sslstream/get_canread/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslstream/get_canread/
 ## SslStream::get_CanRead method
 
 
-Определяет, читаем ли поток.
+Определяет, доступен ли поток для чтения.
 
 ```cpp
 bool System::Net::Security::SslStream::get_CanRead() const override
@@ -19,7 +19,7 @@ bool System::Net::Security::SslStream::get_CanRead() const override
 
 ### ReturnValue
 
-True, если поток читаем; иначе — false
+True если поток читаем; иначе - false
 
 ## См. также
 

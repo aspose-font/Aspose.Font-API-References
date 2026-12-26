@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_LawnGreen метод"
+title: "System::Drawing::Pens::get_LawnGreen method"
 linktitle: "get_LawnGreen"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_LawnGreen метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF7CFC00 в C++."
+description: "System::Drawing::Pens::get_LawnGreen method. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FF7CFC00 в C++."
 type: docs
 weight: 6200
 url: /ru/cpp/system.drawing/pens/get_lawngreen/

@@ -19,7 +19,7 @@ XmlSchemaForm System::Xml::Schema::XmlSchema::get_AttributeFormDefault()
 
 ### ReturnValue
 
-Значение [XmlSchemaForm](../../xmlschemaform/), которое указывает, должны ли атрибуты из целевого пространства имён быть квалифицированы префиксом пространства имён. По умолчанию — [XmlSchemaForm::None](../../xmlschemaform/).
+Значение [XmlSchemaForm](../../xmlschemaform/), указывающее, должны ли атрибуты из целевого пространства имён быть квалифицированы префиксом пространства имён. По умолчанию — [XmlSchemaForm::None](../../xmlschemaform/).
 
 ## См. также
 

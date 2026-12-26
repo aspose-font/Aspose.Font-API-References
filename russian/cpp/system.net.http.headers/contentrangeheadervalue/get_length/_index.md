@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length метод"
+title: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length method"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length метод. Получает длину тела сущности в C++."
+description: "System::Net::Http::Headers::ContentRangeHeaderValue::get_Length method. Получает длину тела сущности в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net.http.headers/contentrangeheadervalue/get_length/

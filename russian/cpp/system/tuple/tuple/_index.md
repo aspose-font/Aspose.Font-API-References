@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Tuple::Tuple"
+title: "System::Tuple::Tuple конструктор"
 linktitle: "Tuple"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Tuple::Tuple. Создаёт объект кортежа в C++."
+description: "System::Tuple::Tuple конструктор. Создаёт объект кортежа в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/tuple/tuple/
@@ -19,7 +19,7 @@ System::Tuple<Args>::Tuple(Args... args)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| args | Args... | Аргументы, передаваемые конструктору создаваемого объекта [Tuple](../) |
+| args | Args... | Аргументы, передаваемые конструктору объекта [Tuple](../), который создаётся |
 
 ## См. также
 

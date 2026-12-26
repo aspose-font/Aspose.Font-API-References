@@ -13,7 +13,7 @@ url: /ru/cpp/system.componentmodel/doworkeventhandler/
 Тип обработчика для события DoWork.
 
 ```cpp
-using System::ComponentModel::DoWorkEventHandler =  System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
+using System::ComponentModel::DoWorkEventHandler = System::EventHandler<System::SharedPtr<DoWorkEventArgs>>
 ```
 
 ## См. также

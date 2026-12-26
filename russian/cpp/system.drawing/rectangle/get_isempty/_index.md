@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::get_IsEmpty метод"
+title: "Метод System::Drawing::Rectangle::get_IsEmpty"
 linktitle: "get_IsEmpty"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::get_IsEmpty метод. Определяет, имеют ли координаты X и Y левого верхнего угла прямоугольника, представленного текущим объектом, а также его ширина и высота значения 0 в C++."
+description: "Метод System::Drawing::Rectangle::get_IsEmpty. Определяет, имеют ли координаты X и Y верхнего левого угла прямоугольника, представленного текущим объектом, а также его ширина и высота значения 0 в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing/rectangle/get_isempty/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/rectangle/get_isempty/
 ## Rectangle::get_IsEmpty method
 
 
-Определяет, равны ли координаты X и Y верхнего левого угла прямоугольника, представленного текущим объектом, а также его ширина и высота нулю.
+Определяет, имеют ли координаты X и Y верхнего левого угла прямоугольника, представленного текущим объектом, а также его ширина и высота значение 0.
 
 ```cpp
 bool System::Drawing::Rectangle::get_IsEmpty() const
@@ -19,7 +19,7 @@ bool System::Drawing::Rectangle::get_IsEmpty() const
 
 ### ReturnValue
 
-True, если координаты X и Y верхнего левого угла прямоугольника, представленного текущим объектом, а также его ширина и высота имеют значение 0, иначе — false
+True если координаты X и Y верхнего левого угла прямоугольника, представленного текущим объектом, а также его ширина и высота имеют значение 0, иначе — false
 
 ## См. также
 

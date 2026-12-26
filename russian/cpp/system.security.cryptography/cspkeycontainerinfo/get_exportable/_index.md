@@ -2,7 +2,7 @@
 title: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable метод"
 linktitle: "get_Exportable"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable метод. Возвращает флаг, указывающий, может ли ключ быть экспортирован из контейнера в C++."
+description: "System::Security::Cryptography::CspKeyContainerInfo::get_Exportable метод. Получает флаг, указывающий, может ли ключ быть экспортирован из контейнера в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_exportable/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography/cspkeycontainerinfo/get_exportable/
 ## CspKeyContainerInfo::get_Exportable method
 
 
-Возвращает флаг, указывающий, может ли ключ быть экспортирован из контейнера.
+Получает флаг, указывающий, может ли ключ быть экспортирован из контейнера.
 
 ```cpp
 bool System::Security::Cryptography::CspKeyContainerInfo::get_Exportable() const

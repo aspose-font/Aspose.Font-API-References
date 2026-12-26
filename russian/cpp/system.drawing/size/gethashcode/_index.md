@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/size/gethashcode/
 ## Size::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int32_t System::Drawing::Size::GetHashCode() const

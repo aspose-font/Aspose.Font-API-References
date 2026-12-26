@@ -1,8 +1,8 @@
 ---
-title: "System::Net::IPHostEntry::get_AddressList метод"
+title: "Метод System::Net::IPHostEntry::get_AddressList"
 linktitle: "get_AddressList"
 second_title: "Aspose.Font для C++"
-description: "System::Net::IPHostEntry::get_AddressList метод. Получает коллекцию IP‑адресов хоста в C++."
+description: "Метод System::Net::IPHostEntry::get_AddressList. Получает коллекцию IP‑адресов узла в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.net/iphostentry/get_addresslist/
@@ -19,7 +19,7 @@ System::ArrayPtr<System::SharedPtr<IPAddress>> System::Net::IPHostEntry::get_Add
 
 ### ReturnValue
 
-Коллекция IP‑адресов хоста.
+Коллекция IP‑адресов узла.
 
 ## См. также
 

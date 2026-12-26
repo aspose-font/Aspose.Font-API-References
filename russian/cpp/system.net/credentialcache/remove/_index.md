@@ -1,8 +1,8 @@
 ---
-title: "System::Net::CredentialCache::Remove метод"
-linktitle: "Удалить"
+title: "System::Net::CredentialCache::Remove method"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "System::Net::CredentialCache::Remove метод. Удаляет сетевые учетные данные для указанного имени хоста, порта и типа аутентификации в C++."
+description: "System::Net::CredentialCache::Remove method. Удаляет сетевые учетные данные для указанного имени хоста, порта и типа аутентификации в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.net/credentialcache/remove/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/credentialcache/remove/
 ## CredentialCache::Remove(String, int32_t, String) method
 
 
-Удаляет сетевые учётные данные для указанного имени хоста, порта и типа аутентификации.
+Удаляет сетевые учетные данные для указанного имени хоста, порта и типа аутентификации.
 
 ```cpp
 void System::Net::CredentialCache::Remove(String host, int32_t port, String authenticationType)
@@ -19,9 +19,9 @@ void System::Net::CredentialCache::Remove(String host, int32_t port, String auth
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| host | String | Имя хоста, с которым связаны учетные данные. |
-| port | int32_t | Номер порта. |
-| authenticationType | String | Тип аутентификации. |
+| хост | Строка | Имя хоста, с которым связаны учётные данные. |
+| порт | int32_t | Номер порта. |
+| authenticationType | Строка | Тип аутентификации. |
 
 ## См. также
 
@@ -32,7 +32,7 @@ void System::Net::CredentialCache::Remove(String host, int32_t port, String auth
 ## CredentialCache::Remove(System::SharedPtr\<Uri\>, String) method
 
 
-Удаляет сетевые учётные данные для указанного префикса URI и типа аутентификации.
+Удаляет сетевые учетные данные для указанного префикса URI и типа аутентификации.
 
 ```cpp
 void System::Net::CredentialCache::Remove(System::SharedPtr<Uri> uriPrefix, String authenticationType)
@@ -42,7 +42,7 @@ void System::Net::CredentialCache::Remove(System::SharedPtr<Uri> uriPrefix, Stri
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | uriPrefix | System::SharedPtr\<Uri\> | Префикс URI. |
-| authenticationType | String | Тип аутентификации. |
+| authenticationType | Строка | Тип аутентификации. |
 
 ## См. также
 

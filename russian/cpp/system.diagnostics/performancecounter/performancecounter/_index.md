@@ -24,7 +24,7 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter()
 ## PerformanceCounter::PerformanceCounter(const String\&, const String\&) constructor
 
 
-Создаёт счётчик производительности определённой категории.
+Создаёт счётчик производительности для определённой категории.
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name)
@@ -39,7 +39,7 @@ System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &catego
 ## PerformanceCounter::PerformanceCounter(const String\&, const String\&, const String\&, const String\&) constructor
 
 
-Создаёт счётчик производительности определённой категории и имени экземпляра.
+Создает счетчик производительности для определенной категории и имени экземпляра.
 
 ```cpp
 System::Diagnostics::PerformanceCounter::PerformanceCounter(const String &category_name, const String &counter_name, const String &instance_name, const String &machine_name)

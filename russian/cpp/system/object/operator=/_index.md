@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Object::operator="
+title: "Метод System::Object::operator=."
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "Метод System::Object::operator=. Оператор присваивания. На самом деле ничего не копирует, а лишь инициализирует новый объект и позволяет копировать конструировать подклассы в C++."
+description: "Метод System::Object::operator=. Оператор присваивания. На самом деле ничего не копирует, просто инициализирует новый объект и позволяет копировать конструировать подклассы в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system/object/operator=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/object/operator=/
 ## Object::operator= method
 
 
-Оператор присваивания. На самом деле ничего не копирует, просто инициализирует новый объект и позволяет создавать копии подклассов.
+Оператор присваивания. На самом деле ничего не копирует, просто инициализирует новый объект и позволяет копировать конструировать подклассы.
 
 ```cpp
 Object & System::Object::operator=(Object const &x)
@@ -23,7 +23,6 @@ Object & System::Object::operator=(Object const &x)
 
 ## См. также
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

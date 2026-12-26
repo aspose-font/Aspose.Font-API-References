@@ -19,7 +19,7 @@ SharedPtr<XmlNameTable> System::Xml::XmlReaderSettings::get_NameTable()
 
 ### ReturnValue
 
-XmlNameTable, который хранит все атомизированные строки, используемые всеми экземплярами [XmlReader](../../xmlreader/), созданными с использованием этого объекта [XmlReaderSettings](../). По умолчанию это **nullptr**. Созданный экземпляр [XmlReader](../../xmlreader/) будет использовать новую пустую [NameTable](../../nametable/), если это значение равно **nullptr**.
+[XmlNameTable](../../xmlnametable/) который хранит все атомизированные строки, используемые всеми экземплярами [XmlReader](../../xmlreader/), созданными с помощью этого объекта [XmlReaderSettings](../). По умолчанию это **nullptr**. Созданный экземпляр [XmlReader](../../xmlreader/) будет использовать новую пустую [NameTable](../../nametable/), если это значение равно **nullptr**.
 
 ## См. также
 

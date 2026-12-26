@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::DnsEndPoint::get_AddressFamily"
+title: "System::Net::DnsEndPoint::get_AddressFamily метод"
 linktitle: "get_AddressFamily"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::DnsEndPoint::get_AddressFamily. Информация RTTI в C++."
+description: "System::Net::DnsEndPoint::get_AddressFamily метод. Информация RTTI в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/dnsendpoint/get_addressfamily/

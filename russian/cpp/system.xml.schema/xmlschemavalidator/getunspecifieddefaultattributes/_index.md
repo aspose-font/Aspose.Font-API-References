@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes method"
 linktitle: "GetUnspecifiedDefaultAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes метод. Проверяет ограничения идентичности по умолчанию атрибутов и заполняет указанный List объектами XmlSchemaAttribute для всех атрибутов с значениями по умолчанию, которые ранее не были проверены с помощью метода XmlSchemaValidator::ValidateAttribute в контексте элемента в C++."
+description: "System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes method. Проводит проверку ограничений идентичности на атрибутах по умолчанию и заполняет указанный List объектами XmlSchemaAttribute для любых атрибутов с значениями по умолчанию, которые ранее не были проверены с помощью метода XmlSchemaValidator::ValidateAttribute в контексте элемента в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.xml.schema/xmlschemavalidator/getunspecifieddefaultattributes/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemavalidator/getunspecifieddefaultattribute
 ## XmlSchemaValidator::GetUnspecifiedDefaultAttributes method
 
 
-Проверяет ограничения идентичности по умолчанию атрибутов и заполняет указанный List объектами [XmlSchemaAttribute](../../xmlschemaattribute/) для всех атрибутов с значениями по умолчанию, которые ранее не были проверены с помощью метода [XmlSchemaValidator::ValidateAttribute](../validateattribute/) в контексте элемента.
+Проверяет ограничения идентичности на атрибутах по умолчанию и заполняет указанный List объектами [XmlSchemaAttribute](../../xmlschemaattribute/) для любых атрибутов с значениями по умолчанию, которые ранее не были проверены с помощью метода [XmlSchemaValidator::ValidateAttribute](../validateattribute/) в контексте элемента.
 
 ```cpp
 void System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes(const SharedPtr<Collections::Generic::List<SharedPtr<Object>>> &defaultAttributes)
@@ -19,13 +19,12 @@ void System::Xml::Schema::XmlSchemaValidator::GetUnspecifiedDefaultAttributes(co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| defaultAttributes | const SharedPtr\<Collections::Generic::List\<SharedPtr\<Object\>\>\>\& | List для заполнения объектами [XmlSchemaAttribute](../../xmlschemaattribute/) для всех атрибутов, которые ещё не встречались во время проверки в контексте элемента. |
+| defaultAttributes | const SharedPtr\<Collections::Generic::List\<SharedPtr\<Object\>\>\>\& | List для заполнения объектами [XmlSchemaAttribute](../../xmlschemaattribute/) для любых атрибутов, ещё не встреченных во время проверки в контексте элемента. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [List](../../../system.collections.generic/list/)
-* Class [Object](../../../system/object/)
 * Class [XmlSchemaValidator](../)
 * Namespace [System::Xml::Schema](../../)
 * Library [Aspose.Font for C++](../../../)

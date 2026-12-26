@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_Ivory метод"
 linktitle: "get_Ivory"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Ivory метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFF0, в C++."
+description: "System::Drawing::Brushes::get_Ivory метод. Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFF0 в C++."
 type: docs
 weight: 5800
 url: /ru/cpp/system.drawing/brushes/get_ivory/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_ivory/
 ## Brushes::get_Ivory method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFFFFFF0.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFFFFFF0.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_Ivory()

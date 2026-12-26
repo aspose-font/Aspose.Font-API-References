@@ -1,16 +1,16 @@
 ---
-title: "Метод System::Array::Sort"
-linktitle: "Сортировать"
+title: "System::Array::Sort метод"
+linktitle: "Sort"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Array::Sort. Сортирует два массива: один, содержащий ключи, и другой — соответствующие элементы, основываясь на значениях массива с ключами, элементы которого сравниваются с помощью оператора< в C++."
+description: "System::Array::Sort метод. Сортирует два массива: один, содержащий ключи, и другой — соответствующие элементы, основываясь на значениях массива с ключами, элементы которого сравниваются с помощью оператора< в C++."
 type: docs
-weight: 5800
+weight: 6000
 url: /ru/cpp/system/array/sort/
 ---
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&) method
 
 
-Сортирует два массива: один, содержащий ключи, а другой — соответствующие элементы, основываясь на значениях массива, содержащего ключи, элементы которого сравниваются с помощью operator<.
+Сортирует два массива: один, содержащий ключи, и другой — соответствующие элементы, основываясь на значениях массива, содержащего ключи, элементы которого сравниваются с помощью оператора <.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items)
@@ -36,7 +36,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 ## Array::Sort(const ArrayPtr\<TKey\>\&, const ArrayPtr\<TValue\>\&, int, int) method
 
 
-Сортирует два массива: один, содержащий ключи, а другой — соответствующие элементы, основываясь на значениях массива, содержащего ключи, элементы которого сравниваются с помощью сравнивателя по умолчанию.
+Сортирует два массива: один, содержащий ключи, и другой — соответствующие элементы, основываясь на значениях массива, содержащего ключи, элементы которого сравниваются с помощью компаратора по умолчанию.
 
 ```cpp
 template<typename TKey,typename TValue> static void System::Array<T>::Sort(const ArrayPtr<TKey> &keys, const ArrayPtr<TValue> &items, int index, int length)
@@ -64,7 +64,7 @@ template<typename TKey,typename TValue> static void System::Array<T>::Sort(const
 ## Array::Sort(const ArrayPtr\<Type\>\&) method
 
 
-Сортирует элементы в указанном массиве, используя сравниватель по умолчанию.
+Сортирует элементы в указанном массиве, используя компаратор по умолчанию.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr)
@@ -84,7 +84,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 ## Array::Sort(const ArrayPtr\<Type\>\&, const SharedPtr\<System::Collections::Generic::IComparer\<T\>\>\&) method
 
 
-Сортирует элементы в указанном массиве, используя указанный сравниватель.
+Сортирует элементы в указанном массиве, используя указанный компаратор.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const SharedPtr<System::Collections::Generic::IComparer<T>> &comparator)
@@ -122,10 +122,26 @@ template<typename Type,typename Y> static void System::Array<T>::Sort(const Arra
 * Class [Array](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
+## Array::Sort(const ArrayPtr\<Type\>\&, const System::Comparison\<T\>\&) method
+
+
+Сортирует элементы в указанном массиве, используя указанное сравнение.
+
+```cpp
+template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, const System::Comparison<T> &comparison)
+```
+
+## См. также
+
+* Typedef [ArrayPtr](../../arrayptr/)
+* Class [Comparison](../../comparison/)
+* Class [Array](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
 ## Array::Sort(const ArrayPtr\<Type\>\&, int, int) method
 
 
-Сортирует диапазон элементов в указанном массиве, используя сравниватель по умолчанию.
+Сортирует диапазон элементов в указанном массиве, используя компаратор по умолчанию.
 
 ```cpp
 template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> &arr, int startIndex, int count)
@@ -135,7 +151,7 @@ template<typename Type> static void System::Array<T>::Sort(const ArrayPtr<Type> 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | arr | const ArrayPtr\<Type\>\& | Целевой массив |
-| startIndex | int | Индекс, обозначающий начало диапазона элементов для сортировки |
+| startIndex | int | Индекс, указывающий начало диапазона элементов для сортировки |
 | count | int | Размер диапазона элементов для сортировки |
 
 ## См. также

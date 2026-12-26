@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnamespacemanager/lookupprefix/
 ## XmlNamespaceManager::LookupPrefix method
 
 
-Находит префикс, объявленный для указанного URI пространства имён.
+Находит префикс, объявленный для данного URI пространства имён.
 
 ```cpp
 String System::Xml::XmlNamespaceManager::LookupPrefix(const String &uri) override
@@ -23,7 +23,7 @@ String System::Xml::XmlNamespaceManager::LookupPrefix(const String &uri) overrid
 
 ### ReturnValue
 
-Соответствующий префикс. Если соответствующий префикс не найден, метод возвращает [String::Empty](../../../system/string/empty/). Если передано значение null, возвращается **nullptr**.
+Соответствующий префикс. Если сопоставленного префикса нет, метод возвращает [String::Empty](../../../system/string/empty/). Если передано значение null, возвращается **nullptr**.
 
 ## См. также
 

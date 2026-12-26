@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Timers::Timer::set_Interval"
+title: "System::Timers::Timer::set_Interval метод"
 linktitle: "set_Interval"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Timers::Timer::set_Interval. Устанавливает интервал таймера в C++."
+description: "System::Timers::Timer::set_Interval метод. Устанавливает интервал таймера в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.timers/timer/set_interval/

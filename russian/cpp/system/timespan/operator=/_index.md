@@ -1,8 +1,8 @@
 ---
-title: "System::TimeSpan::operator= метод"
+title: "Метод System::TimeSpan::operator="
 linktitle: "operator="
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::operator= метод. Устанавливает временной интервал, представленный указанным объектом TimeSpan, в текущий объект TimeSpan в C++."
+description: "Метод System::TimeSpan::operator=. Устанавливает интервал времени, представленный указанным объектом TimeSpan, в текущий объект TimeSpan в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system/timespan/operator=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/operator=/
 ## TimeSpan::operator= method
 
 
-Устанавливает временной интервал, представленный указанным объектом [TimeSpan](../), в текущий объект [TimeSpan](../).
+Устанавливает интервал времени, представленный указанным объектом [TimeSpan](../), в текущий объект [TimeSpan](../).
 
 ```cpp
 TimeSpan & System::TimeSpan::operator=(const TimeSpan &)=default
@@ -23,7 +23,6 @@ TimeSpan & System::TimeSpan::operator=(const TimeSpan &)=default
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

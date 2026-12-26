@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::ObjectModel::Collection::Contains"
+title: "System::Collections::ObjectModel::Collection::Contains метод"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::ObjectModel::Collection::Contains. Проверяет, присутствует ли элемент в коллекции в C++."
+description: "System::Collections::ObjectModel::Collection::Contains метод. Проверяет, присутствует ли элемент в коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.objectmodel/collection/contains/
@@ -19,11 +19,11 @@ bool System::Collections::ObjectModel::Collection<T>::Contains(const T &item) co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | для поиска. |
+| item | const T\& | для поиска. |
 
 ### ReturnValue
 
-Истина, если элемент присутствует, иначе ложь.
+True, если элемент присутствует, false в противном случае.
 
 ## См. также
 

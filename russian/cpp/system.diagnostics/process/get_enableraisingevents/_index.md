@@ -10,7 +10,7 @@ url: /ru/cpp/system.diagnostics/process/get_enableraisingevents/
 ## Process::get_EnableRaisingEvents method
 
 
-Возвращает, следует ли генерировать событие Exited при завершении процесса.
+Получает, следует ли генерировать событие Exited при завершении процесса.
 
 ```cpp
 bool System::Diagnostics::Process::get_EnableRaisingEvents() const

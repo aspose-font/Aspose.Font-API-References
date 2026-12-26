@@ -1,5 +1,5 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::GetHeaderStringWithoutSpecial метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::GetHeaderStringWithoutSpecial"
 linktitle: "GetHeaderStringWithoutSpecial"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод GetHeaderStringWithoutSpecial класса System::Net::Http::Headers::HttpHeaderValueCollection< System::String > в C++."

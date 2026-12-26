@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase метод"
+title: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase method"
 linktitle: "set_SyntheticBase"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase метод. Получает/устанавливает SyntheticBase в C++."
+description: "Aspose::Font::CffDataProviders::TopDictDataProvider::set_SyntheticBase method. Получает/устанавливает SyntheticBase в C++."
 type: docs
 weight: 4500
 url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/set_syntheticbase/

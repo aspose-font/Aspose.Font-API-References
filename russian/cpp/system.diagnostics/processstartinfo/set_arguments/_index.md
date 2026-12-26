@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::ProcessStartInfo::set_Arguments"
+title: "System::Diagnostics::ProcessStartInfo::set_Arguments метод"
 linktitle: "set_Arguments"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::ProcessStartInfo::set_Arguments. Устанавливает аргументы процесса в C++."
+description: "System::Diagnostics::ProcessStartInfo::set_Arguments метод. Устанавливает аргументы процесса в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.diagnostics/processstartinfo/set_arguments/

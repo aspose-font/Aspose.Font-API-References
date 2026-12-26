@@ -1,10 +1,10 @@
 ---
-title: "System::Int32 class"
+title: "System::Int32 класс"
 linktitle: "Int32"
 second_title: "Aspose.Font для C++"
-description: "System::Int32 class. Содержит методы для работы с 32‑битным целым числом в C++."
+description: "Класс System::Int32. Содержит методы для работы с 32‑битным целым числом в C++."
 type: docs
-weight: 4100
+weight: 4500
 url: /ru/cpp/system/int32/
 ---
 ## Int32 class

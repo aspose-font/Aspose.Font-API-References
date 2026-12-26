@@ -2,7 +2,7 @@
 title: "System::Xml::Schema::XmlSchemaSet::get_Count метод"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaSet::get_Count метод. Возвращает количество логических схем языка определения XML Schema (XSD) в XmlSchemaSet в C++."
+description: "System::Xml::Schema::XmlSchemaSet::get_Count метод. Возвращает количество логических схем XML Schema definition language (XSD) в XmlSchemaSet на C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemaset/get_count/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.schema/xmlschemaset/get_count/
 ## XmlSchemaSet::get_Count method
 
 
-Возвращает количество логических XML [Schema](../../) (XSD) схем в [XmlSchemaSet](../).
+Возвращает количество логических схем XML [Schema](../../) definition language (XSD) в [XmlSchemaSet](../).
 
 ```cpp
 int32_t System::Xml::Schema::XmlSchemaSet::get_Count()

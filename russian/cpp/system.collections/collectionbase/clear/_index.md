@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::CollectionBase::Clear метод"
-linktitle: "Clear"
+title: "Метод System::Collections::CollectionBase::Clear"
+linktitle: "Очистить"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::Clear метод. Удаляет все объекты из экземпляра коллекции. Этот метод нельзя переопределить в C++."
+description: "Метод System::Collections::CollectionBase::Clear. Удаляет все объекты из экземпляра коллекции. Этот метод нельзя переопределить в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections/collectionbase/clear/

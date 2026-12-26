@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpwebrequest/get_proxy/
 ## HttpWebRequest::get_Proxy method
 
 
-Получает HTTP‑прокси.
+Возвращает HTTP‑прокси.
 
 ```cpp
 System::SharedPtr<IWebProxy> System::Net::HttpWebRequest::get_Proxy() override

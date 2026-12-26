@@ -23,12 +23,11 @@ bool System::Globalization::CultureInfo::Equals(SharedPtr<Object> obj) override
 
 ### ReturnValue
 
-True если **obj** является [CultureInfo](../) и имеет те же параметры, что и этот объект, false в противном случае.
+Истина, если **obj** является [CultureInfo](../) и имеет те же параметры, что и этот объект, иначе ложь.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent метод"
+title: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent method"
 linktitle: "get_Ascent"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent метод. Получает восход в C++."
+description: "Aspose::Font::TtfTables::TtfHheaTable::get_Ascent method. Получает восход в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_ascent/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font.ttftables/ttfhheatable/get_ascent/
 ## TtfHheaTable::get_Ascent method
 
 
-Получает подъем.
+Получает ascent.
 
 ```cpp
 int16_t Aspose::Font::TtfTables::TtfHheaTable::get_Ascent() const

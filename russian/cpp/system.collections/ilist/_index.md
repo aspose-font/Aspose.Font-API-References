@@ -1,10 +1,10 @@
 ---
-title: "Класс System::Collections::IList"
+title: "System::Collections::IList класс"
 linktitle: "IList"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::IList. IList представляет необобщённую коллекцию объектов, к которым можно обращаться по индексу индивидуально в C++."
+description: "System::Collections::IList класс. IList представляет необобщённую коллекцию объектов, к которым можно обращаться индивидуально по индексу в C++."
 type: docs
-weight: 1000
+weight: 1100
 url: /ru/cpp/system.collections/ilist/
 ---
 ## IList class
@@ -26,7 +26,7 @@ class IList : public virtual System::Collections::ICollection
 | virtual [get_IsFixedSize](./get_isfixedsize/)() const | Возвращает значение, указывающее, имеет ли список фиксированный размер. |
 | virtual [idx_get](./idx_get/)(int, int) const | Информация RTTI. |
 | virtual [IndexOf](./indexof/)(SharedPtr\<System::Object\>) const | Возвращает первый индекс указанного элемента. |
-| virtual [Insert](./insert/)(int, SharedPtr\<System::Object\>) | Вставляет элемент в список по указанному индексу. |
+| virtual [Insert](./insert/)(int, SharedPtr\<System::Object\>) | Вставляет элемент в список в указанном индексе. |
 | virtual [Remove](./remove/)(SharedPtr\<System::Object\>) | Удаляет первое вхождение указанного элемента из списка. |
 | virtual [RemoveAt](./removeat/)(int) | Удаляет элемент из списка по указанному индексу. |
 ## См. также

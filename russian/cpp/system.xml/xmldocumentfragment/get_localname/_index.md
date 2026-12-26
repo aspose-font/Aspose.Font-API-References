@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlDocumentFragment::get_LocalName метод"
+title: "Метод System::Xml::XmlDocumentFragment::get_LocalName"
 linktitle: "get_LocalName"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlDocumentFragment::get_LocalName метод. Возвращает локальное имя узла в C++."
+description: "Метод System::Xml::XmlDocumentFragment::get_LocalName. Возвращает локальное имя узла в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml/xmldocumentfragment/get_localname/

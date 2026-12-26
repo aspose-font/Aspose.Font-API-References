@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Drawing2D::Blend::Blend constructor"
+title: "System::Drawing::Drawing2D::Blend::Blend конструктор"
 linktitle: "Blend"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::Blend::Blend constructor. Создаёт новый экземпляр класса Blend в C++."
+description: "System::Drawing::Drawing2D::Blend::Blend конструктор. Создаёт новый экземпляр класса Blend в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.drawing.drawing2d/blend/blend/

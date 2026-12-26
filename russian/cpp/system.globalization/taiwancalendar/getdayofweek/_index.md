@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwancalendar/getdayofweek/
 ## TaiwanCalendar::GetDayOfWeek method
 
 
-Получает день недели для указанной точки во времени.
+Возвращает день недели для указанного момента времени.
 
 ```cpp
 DayOfWeek System::Globalization::TaiwanCalendar::GetDayOfWeek(DateTime time) const override

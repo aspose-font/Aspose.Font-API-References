@@ -4,13 +4,13 @@ linktitle: "UriFormat"
 second_title: "Aspose.Font для C++"
 description: "Перечисление System::UriFormat. Указывает, как URI экранируется в C++."
 type: docs
-weight: 9000
+weight: 10000
 url: /ru/cpp/system/uriformat/
 ---
 ## UriFormat enum
 
 
-Указывает, как происходит экранирование URI.
+Указывает, как экранируется URI.
 
 ```cpp
 enum class UriFormat
@@ -21,7 +21,7 @@ enum class UriFormat
 | Имя | Значение | Описание |
 | --- | --- | --- |
 | UriEscaped | 1 | Экранирование согласно RFC-2396. |
-| Неэкранировано | 2 | Без экранирования. |
+| Unescaped | 2 | Без экранирования. |
 | SafeUnescaped | 3 | Только символы, имеющие зарезервированное значение в URI, экранируются. |
 
 ## См. также

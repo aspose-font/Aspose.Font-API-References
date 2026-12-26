@@ -2,7 +2,7 @@
 title: "Метод System::Security::Cryptography::RSA::SignHash"
 linktitle: "SignHash"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::RSA::SignHash. Вычисляет подпись для указанного хеш‑значения в C++."
+description: "Метод System::Security::Cryptography::RSA::SignHash. Вычисляет подпись для указанного значения хэша в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security.cryptography/rsa/signhash/
@@ -19,9 +19,9 @@ virtual ByteArrayPtr System::Security::Cryptography::RSA::SignHash(ByteArrayPtr 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| hash | ByteArrayPtr | Хеш‑значение. |
+| хеш | ByteArrayPtr | Значение хэша. |
 | hash_algorithm | HashAlgorithmName | Алгоритм хеширования. |
-| padding | SharedPtr\<RSASignaturePadding\> | Режим заполнения. Возвращает подпись [RSA](../) для указанного хеша. |
+| padding | SharedPtr\<RSASignaturePadding\> | Режим заполнения. Возвращает подпись [RSA](../) для указанного хэша. |
 
 ## См. также
 

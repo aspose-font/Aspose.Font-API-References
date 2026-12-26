@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightgreen/
 ## Brushes::get_LightGreen method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FF90EE90.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF90EE90.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightGreen()

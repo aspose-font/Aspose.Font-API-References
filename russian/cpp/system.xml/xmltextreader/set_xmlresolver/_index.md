@@ -19,7 +19,7 @@ void System::Xml::XmlTextReader::set_XmlResolver(const SharedPtr<System::Xml::Xm
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
 
 ## См. также
 

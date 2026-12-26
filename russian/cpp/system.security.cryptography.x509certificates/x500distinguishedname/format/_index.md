@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format метод"
-linktitle: "Формат"
+title: "Метод System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format"
+linktitle: "Format"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format метод. Форматирует имя для печати в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X500DistinguishedName::Format. Форматирует имя для печати в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography.x509certificates/x500distinguishedname/format/
@@ -19,11 +19,11 @@ virtual String System::Security::Cryptography::X509Certificates::X500Distinguish
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| multi_line | bool | Определяет, использовать ли многострочный вывод. |
+| multi_line | bool | Нужно ли использовать многострочный вывод. |
 
 ### ReturnValue
 
-Различительное имя X509 в читаемом виде.
+Отличительное имя X509 в читаемом виде.
 
 ## См. также
 

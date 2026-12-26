@@ -2,7 +2,7 @@
 title: "System::IO::BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper конструктор"
 linktitle: "BasicSystemIOStreamWrapper"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper конструктор. Перемещающий конструктор в C++."
+description: "System::IO::BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper конструктор. Конструктор перемещения в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/basicsystemiostreamwrapper/basicsystemiostreamwrapper/
@@ -24,7 +24,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 ## См. также
 
 * Class [BasicSystemIOStreamWrapper](../)
-* Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)
 ## BasicSystemIOStreamWrapper::BasicSystemIOStreamWrapper(const BasicSystemIOStreamWrapper\&) constructor
@@ -38,7 +37,6 @@ System::IO::BasicSystemIOStreamWrapper<Elem, Traits>::BasicSystemIOStreamWrapper
 
 ## См. также
 
-* Class [BasicSystemIOStreamWrapper](../)
 * Class [BasicSystemIOStreamWrapper](../)
 * Namespace [System::IO](../../)
 * Library [Aspose.Font for C++](../../../)

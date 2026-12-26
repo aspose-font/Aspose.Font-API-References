@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter метод"
+title: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter"
 linktitle: "get_NotAfter"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter метод. Получает локальную дату и время, после которых сертификат более не действителен, в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter. Получает локальную дату и время, после которых сертификат более не действителен, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_notafter/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.security.cryptography.x509certificates/x509certificate2/get_
 ## X509Certificate2::get_NotAfter method
 
 
-Получает локальные дату и время, после которых сертификат более не действителен.
+Возвращает локальные дату и время, после которых сертификат более не действителен.
 
 ```cpp
 DateTime System::Security::Cryptography::X509Certificates::X509Certificate2::get_NotAfter() const

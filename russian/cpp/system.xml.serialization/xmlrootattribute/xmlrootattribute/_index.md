@@ -2,7 +2,7 @@
 title: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute конструктор"
 linktitle: "XmlRootAttribute"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute конструктор. Создает новый экземпляр класса XmlRootAttribute на C++."
+description: "System::Xml::Serialization::XmlRootAttribute::XmlRootAttribute конструктор. Создает новый экземпляр класса XmlRootAttribute в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.serialization/xmlrootattribute/xmlrootattribute/

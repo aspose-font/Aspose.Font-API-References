@@ -13,17 +13,17 @@ url: /ru/cpp/aspose.font.cffdataproviders/topdictdataprovider/setfontname/
 Устанавливает строковое значение поля FontName и возвращает SID, связанный с только что установленным строковым значением.
 
 ```cpp
-int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(System::String value)
+int32_t Aspose::Font::CffDataProviders::TopDictDataProvider::SetFontName(const System::String &value)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::String | Значение для поля FontName |
+| value | const System::String\& | Значение для поля FontName |
 
 ### ReturnValue
 
-FontName SID(строковый идентификатор)
+FontName SID(string identifier)
 
 ## См. также
 

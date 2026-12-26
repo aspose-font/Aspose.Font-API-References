@@ -19,7 +19,7 @@ virtual int32_t System::IO::UnmanagedMemoryStream::Read(const ArrayPtr<uint8_t> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов, в который записываются считанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 
@@ -45,7 +45,7 @@ virtual int32_t System::IO::UnmanagedMemoryStream::Read(const System::Details::A
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Представление массива байтов, в которое записываются считанные байты |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Представление массива байтов, в которое записываются прочитанные байты |
 | смещение | int32_t | Нулевая позиция в **buffer**, с которой начинать запись |
 | count | int32_t | Количество байтов для чтения |
 

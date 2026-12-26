@@ -19,7 +19,7 @@ void System::Net::Http::Headers::HttpRequestHeaders::set_ProxyAuthorization(Syst
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<AuthenticationHeaderValue\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<AuthenticationHeaderValue\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

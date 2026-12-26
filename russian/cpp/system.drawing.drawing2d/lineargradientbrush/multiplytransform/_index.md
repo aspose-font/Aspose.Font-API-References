@@ -19,8 +19,8 @@ void System::Drawing::Drawing2D::LinearGradientBrush::MultiplyTransform(const Sh
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| matrix | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
-| order | MatrixOrder | Указывает порядок операции |
+| матрица | const SharedPtr\<Matrix\>\& | Матрица, на которую умножается матрица преобразования текущего объекта |
+| порядок | MatrixOrder | Указывает порядок операции |
 
 ## См. также
 

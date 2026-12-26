@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains метод"
+title: "Метод System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains"
 linktitle: "Contains"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains метод. Проверяет, присутствует ли элемент в коллекции в C++."
+description: "Метод System::Net::Http::Headers::HttpHeaderValueCollection< System::String >::Contains. Проверяет, присутствует ли элемент в коллекции в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.http.headers/string_/contains/
@@ -19,7 +19,7 @@ bool System::Net::Http::Headers::HttpHeaderValueCollection<System::String>::Cont
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const String\& | Элемент для поиска. |
+| item | const String\& | Элемент для поиска. |
 
 ### ReturnValue
 

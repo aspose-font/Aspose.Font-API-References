@@ -2,7 +2,7 @@
 title: "System::Globalization::TaiwanLunisolarCalendar::GetEra метод"
 linktitle: "GetEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::TaiwanLunisolarCalendar::GetEra метод. Получает эпоху для указанного момента времени в C++."
+description: "System::Globalization::TaiwanLunisolarCalendar::GetEra метод. Возвращает эпоху для указанного момента времени в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/getera/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/taiwanlunisolarcalendar/getera/
 ## TaiwanLunisolarCalendar::GetEra method
 
 
-Получает эпоху для указанной точки во времени.
+Возвращает эпоху для указанного момента времени.
 
 ```cpp
 int System::Globalization::TaiwanLunisolarCalendar::GetEra(DateTime time) const override

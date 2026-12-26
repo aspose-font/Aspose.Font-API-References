@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::TypeInfo::TypeInfo"
+title: "System::TypeInfo::TypeInfo конструктор"
 linktitle: "TypeInfo"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::TypeInfo::TypeInfo. Конструктор по умолчанию (тип не установлен) в C++."
+description: "System::TypeInfo::TypeInfo конструктор. Конструктор по умолчанию (тип не установлен) в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system/typeinfo/typeinfo/
@@ -33,7 +33,7 @@ System::TypeInfo::TypeInfo(const char_t *name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const char_t * | Имя типа. |
+| name | const char_t * | Имя типа. |
 
 ## См. также
 
@@ -52,8 +52,8 @@ System::TypeInfo::TypeInfo(const char_t *name, uint32_t hash)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const char_t * | Имя типа. |
-| hash | uint32_t | Хеш имени типа. |
+| name | const char_t * | Имя типа. |
+| хеш | uint32_t | Хеш имени типа. |
 
 ## См. также
 

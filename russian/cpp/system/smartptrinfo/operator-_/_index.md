@@ -2,7 +2,7 @@
 title: "System::SmartPtrInfo::operator-> метод"
 linktitle: "operator->"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtrInfo::operator-> метод. Позволяет вызывать методы Object, на который указывает ссылочный указатель в C++."
+description: "System::SmartPtrInfo::operator-> метод. Позволяет вызывать методы объекта Object, на который указывает ссылочный указатель, в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/smartptrinfo/operator-_/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptrinfo/operator-_/
 ## SmartPtrInfo::operator-> method
 
 
-Позволяет вызывать методы [Object](../../object/) на который указывает ссылочный указатель.
+Позволяет вызывать методы [Object](../../object/), на который указывает ссылочный указатель.
 
 ```cpp
 Object * System::SmartPtrInfo::operator->() const

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::get_LCID"
+title: "System::Globalization::CultureInfo::get_LCID метод"
 linktitle: "get_LCID"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::get_LCID. Получает идентификатор культуры в C++."
+description: "System::Globalization::CultureInfo::get_LCID метод. Получает идентификатор культуры в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.globalization/cultureinfo/get_lcid/

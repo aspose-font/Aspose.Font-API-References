@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Concurrent::ConcurrentDictionary::TryAdd"
+title: "System::Collections::Concurrent::ConcurrentDictionary::TryAdd метод"
 linktitle: "TryAdd"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Concurrent::ConcurrentDictionary::TryAdd. Пытается добавить пару ключ/значение в словарь в C++."
+description: "System::Collections::Concurrent::ConcurrentDictionary::TryAdd метод. Пытается добавить пару ключ/значение в словарь в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.concurrent/concurrentdictionary/tryadd/
@@ -19,8 +19,8 @@ bool System::Collections::Concurrent::ConcurrentDictionary<TKey, TValue>::TryAdd
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для добавления. |
-| значение | const TValue\& | Значение для добавления. |
+| key | const TKey\& | Ключ для добавления. |
+| value | const TValue\& | Значение для добавления. |
 
 ### ReturnValue
 

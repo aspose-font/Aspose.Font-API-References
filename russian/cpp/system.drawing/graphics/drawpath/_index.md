@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::DrawPath метод"
+title: "System::Drawing::Graphics::DrawPath method"
 linktitle: "DrawPath"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::DrawPath метод. Рисует указанную траекторию, используя указанное перо в C++."
+description: "System::Drawing::Graphics::DrawPath method. Рисует указанный путь, используя указанное перо в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing/graphics/drawpath/
@@ -20,7 +20,7 @@ void System::Drawing::Graphics::DrawPath(const SharedPtr<Pen> &pen, const Shared
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | pen | const SharedPtr\<Pen\>\& | Объект [Pen](../../pen/) для рисования |
-| путь | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Графический путь для рисования |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Графический путь для рисования |
 
 ## См. также
 

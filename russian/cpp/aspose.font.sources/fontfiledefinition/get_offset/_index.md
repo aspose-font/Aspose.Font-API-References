@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Sources::FontFileDefinition::get_Offset метод"
+title: "Метод Aspose::Font::Sources::FontFileDefinition::get_Offset"
 linktitle: "get_Offset"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Sources::FontFileDefinition::get_Offset метод. Получает смещение внутри потока в C++."
+description: "Метод Aspose::Font::Sources::FontFileDefinition::get_Offset. Получает смещение внутри потока в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.sources/fontfiledefinition/get_offset/

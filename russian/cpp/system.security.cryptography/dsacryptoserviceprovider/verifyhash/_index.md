@@ -21,11 +21,11 @@ bool System::Security::Cryptography::DSACryptoServiceProvider::VerifyHash(const 
 | --- | --- | --- |
 | rgb_hash | const ByteArrayPtr\& | Хеш, вычисленный для полученных данных. |
 | str | const String\& | Имя используемого алгоритма хеширования. |
-| rgb_signature | const ByteArrayPtr\& | Подпись в полученном виде. |
+| rgb_signature | const ByteArrayPtr\& | Подпись как получена. |
 
 ### ReturnValue
 
-True, если подпись действительна, false — в противном случае.
+True, если подпись действительна, иначе false.
 
 ## См. также
 

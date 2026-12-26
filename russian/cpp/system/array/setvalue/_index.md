@@ -1,10 +1,10 @@
 ---
-title: "System::Array::SetValue метод"
+title: "Метод System::Array::SetValue"
 linktitle: "SetValue"
 second_title: "Aspose.Font для C++"
-description: "System::Array::SetValue метод. Устанавливает значение элемента по указанному индексу в C++."
+description: "Метод System::Array::SetValue. Устанавливает значение элемента по указанному индексу в C++."
 type: docs
-weight: 4100
+weight: 4200
 url: /ru/cpp/system/array/setvalue/
 ---
 ## Array::SetValue method
@@ -19,8 +19,8 @@ void System::Array<T>::SetValue(const T &value, int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const T\& | Константная ссылка на значение, которое нужно установить |
-| индекс | int | Индекс элемента |
+| value | const T\& | Константная ссылка на значение, которое нужно установить |
+| index | int | [Index](../../index/) элемента |
 
 ## См. также
 

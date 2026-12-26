@@ -1,8 +1,8 @@
 ---
-title: "System::IConvertible::ToBoolean метод"
+title: "Метод System::IConvertible::ToBoolean"
 linktitle: "ToBoolean"
 second_title: "Aspose.Font для C++"
-description: "System::IConvertible::ToBoolean метод. Преобразует значение этого экземпляра в эквивалентное логическое значение, используя указанные сведения о форматировании, зависящие от культуры, в C++."
+description: "Метод System::IConvertible::ToBoolean. Преобразует значение этого экземпляра в эквивалентное логическое значение, используя указанные сведения о форматировании, зависящие от культуры, в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/iconvertible/toboolean/

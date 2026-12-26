@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::_IsLittleEndian"
+title: "System::BitConverter::_IsLittleEndian метод"
 linktitle: "_IsLittleEndian"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::_IsLittleEndian. Указывает порядок байтов текущей архитектуры в C++."
+description: "System::BitConverter::_IsLittleEndian метод. Указывает порядок байтов текущей архитектуры в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/bitconverter/_islittleendian/
@@ -19,7 +19,7 @@ static bool System::BitConverter::_IsLittleEndian()
 
 ### ReturnValue
 
-true, если архитектура использует порядок little endian, иначе false
+true, если архитектура имеет порядок little endian, иначе false
 
 ## См. также
 

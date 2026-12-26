@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/gregoriancalendar/getdayofweek/
 ## GregorianCalendar::GetDayOfWeek method
 
 
-Получает день недели для указанной точки во времени.
+Возвращает день недели для указанного момента времени.
 
 ```cpp
 DayOfWeek System::Globalization::GregorianCalendar::GetDayOfWeek(DateTime time) const override

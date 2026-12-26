@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XmlDeclaration::set_InnerText"
+title: "System::Xml::XmlDeclaration::set_InnerText метод"
 linktitle: "set_InnerText"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDeclaration::set_InnerText. Устанавливает объединённые значения XmlDeclaration в C++."
+description: "System::Xml::XmlDeclaration::set_InnerText метод. Устанавливает конкатенированные значения XmlDeclaration в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmldeclaration/set_innertext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldeclaration/set_innertext/
 ## XmlDeclaration::set_InnerText method
 
 
-Устанавливает объединённые значения [XmlDeclaration](../).
+Устанавливает конкатенированные значения [XmlDeclaration](../).
 
 ```cpp
 void System::Xml::XmlDeclaration::set_InnerText(String value) override
@@ -19,7 +19,7 @@ void System::Xml::XmlDeclaration::set_InnerText(String value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение для установки. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

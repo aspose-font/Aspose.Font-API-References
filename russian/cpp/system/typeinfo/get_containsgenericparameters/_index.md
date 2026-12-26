@@ -4,13 +4,13 @@ linktitle: "get_ContainsGenericParameters"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::get_ContainsGenericParameters метод. Возвращает значение, указывающее, содержит ли текущий объект Type параметры типа, которые не были заменены конкретными типами в C++."
 type: docs
-weight: 1200
+weight: 1300
 url: /ru/cpp/system/typeinfo/get_containsgenericparameters/
 ---
 ## TypeInfo::get_ContainsGenericParameters method
 
 
-Возвращает значение, указывающее, имеет ли текущий объект Type параметризованные типы, которые не заменены конкретными типами.
+Возвращает значение, указывающее, имеет ли текущий объект Type параметры типа, которые не заменены конкретными типами.
 
 ```cpp
 bool System::TypeInfo::get_ContainsGenericParameters() const

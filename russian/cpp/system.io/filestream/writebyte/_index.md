@@ -2,7 +2,7 @@
 title: "System::IO::FileStream::WriteByte метод"
 linktitle: "WriteByte"
 second_title: "Aspose.Font для C++"
-description: "System::IO::FileStream::WriteByte метод. Записывает указанное беззнаковое 8-битное целочисленное значение в поток в C++."
+description: "System::IO::FileStream::WriteByte метод. Записывает указанное беззнаковое 8-битное целое значение в поток в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.io/filestream/writebyte/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.io/filestream/writebyte/
 ## FileStream::WriteByte method
 
 
-Записывает указанное беззнаковое 8-битное целое значение в поток.
+Записывает указанное беззнаковое 8-битное целочисленное значение в поток.
 
 ```cpp
 void System::IO::FileStream::WriteByte(uint8_t value) override
@@ -19,7 +19,7 @@ void System::IO::FileStream::WriteByte(uint8_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint8_t | Значение для записи. |
+| value | uint8_t | Записываемое значение. |
 
 ## См. также
 

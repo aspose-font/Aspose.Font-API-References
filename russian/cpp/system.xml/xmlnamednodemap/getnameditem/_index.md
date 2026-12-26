@@ -19,8 +19,8 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String loc
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя узла для получения. |
-| namespaceURI | String | URI (Uniform Resource Identifier) пространства имён узла для получения. |
+| localName | Строка | Локальное имя узла для получения. |
+| namespaceURI | Строка | URI (Uniform Resource Identifier) пространства имён узла для получения. |
 
 ### ReturnValue
 
@@ -37,7 +37,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String loc
 ## XmlNamedNodeMap::GetNamedItem(String) method
 
 
-Получает [XmlNode](../../xmlnode/) по указанному имени.
+Получает объект [XmlNode](../../xmlnode/), указанный по имени.
 
 ```cpp
 virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String name)
@@ -46,7 +46,7 @@ virtual SharedPtr<XmlNode> System::Xml::XmlNamedNodeMap::GetNamedItem(String nam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| name | String | Полное имя узла для получения. Оно сравнивается со значением [XmlNode::get_Name](../../xmlnode/get_name/) соответствующего узла. |
+| name | String | Полное (квалифицированное) имя узла для получения. Оно сравнивается со значением [XmlNode::get_Name](../../xmlnode/get_name/) соответствующего узла. |
 
 ### ReturnValue
 

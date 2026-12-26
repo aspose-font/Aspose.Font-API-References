@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Object::Object"
+title: "System::Object::Object constructor"
 linktitle: "Object"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Object::Object. Создаёт объект. Инициализирует все внутренние структуры данных в C++."
+description: "Конструктор System::Object::Object. Создает объект. Инициализирует все внутренние структуры данных в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system/object/object/
@@ -24,7 +24,7 @@ System::Object::Object()
 ## Object::Object(Object const\&) constructor
 
 
-Конструктор копирования. На самом деле ничего не копирует, просто инициализирует новый объект и позволяет создавать копии подклассов.
+Конструктор копирования. На самом деле ничего не копирует, просто инициализирует новый объект и позволяет копировать конструировать подклассы.
 
 ```cpp
 System::Object::Object(Object const &x)
@@ -37,7 +37,6 @@ System::Object::Object(Object const &x)
 
 ## См. также
 
-* Class [Object](../)
 * Class [Object](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

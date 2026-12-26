@@ -2,7 +2,7 @@
 title: "System::Globalization::JapaneseLunisolarCalendar::JapaneseEra поле"
 linktitle: "JapaneseEra"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::JapaneseLunisolarCalendar::JapaneseEra поле. Текущая японская эпоха в C++."
+description: "System::Globalization::JapaneseLunisolarCalendar::JapaneseEra поле. Текущая японская эра в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.globalization/japaneselunisolarcalendar/japaneseera/

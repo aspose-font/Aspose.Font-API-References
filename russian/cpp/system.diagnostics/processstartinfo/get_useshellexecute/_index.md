@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Diagnostics::ProcessStartInfo::get_UseShellExecute"
+title: "System::Diagnostics::ProcessStartInfo::get_UseShellExecute метод"
 linktitle: "get_UseShellExecute"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Diagnostics::ProcessStartInfo::get_UseShellExecute. Получает свойство UseShellExecute в C++."
+description: "System::Diagnostics::ProcessStartInfo::get_UseShellExecute метод. Получает свойство UseShellExecute в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.diagnostics/processstartinfo/get_useshellexecute/
@@ -19,7 +19,7 @@ bool System::Diagnostics::ProcessStartInfo::get_UseShellExecute() const
 
 ### ReturnValue
 
-Если true, для выполнения процесса используется оболочка, иначе false.
+Если true, оболочка используется для выполнения процесса, иначе false.
 
 ## См. также
 

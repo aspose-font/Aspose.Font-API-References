@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Net::HttpKnownHeaderNames::Age"
+title: "System::Net::HttpKnownHeaderNames::Age поле"
 linktitle: "Age"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Net::HttpKnownHeaderNames::Age. Заголовок ''Age'' в C++."
+description: "System::Net::HttpKnownHeaderNames::Age поле. Имя заголовка ''Age'' в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net/httpknownheadernames/age/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/httpknownheadernames/age/
 ## Age field
 
 
-Заголовок 'Age'.
+Имя заголовка 'Age'.
 
 ```cpp
 static const String System::Net::HttpKnownHeaderNames::Age

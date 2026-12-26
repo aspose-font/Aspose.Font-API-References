@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Collections::BitArray::And"
-linktitle: "И"
+linktitle: "And"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::BitArray::And. Вычисляет побитовое ''and'' между двумя BitSet в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/bitarray/and/
 ## BitArray::And method
 
 
-Вычисляет побитовое 'and' между двумя BitSet.
+Вычисляет побитовое 'AND' между двумя BitSets.
 
 ```cpp
 BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)
@@ -19,11 +19,11 @@ BitArrayPtr System::Collections::BitArray::And(const BitArrayPtr &value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const BitArrayPtr\& | Операнд RHS. |
+| value | const BitArrayPtr\& | Операнд справа. |
 
 ### ReturnValue
 
-Результат побитового 'and'.
+Побитовый результат 'and'.
 
 ## См. также
 

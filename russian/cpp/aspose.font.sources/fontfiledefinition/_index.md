@@ -20,10 +20,10 @@ class FontFileDefinition : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [FontFileDefinition](./fontfiledefinition/)(System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) | Создаёт определение файла, используя только содержимое файла. |
-| [FontFileDefinition](./fontfiledefinition/)(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>) | Создаёт определение файла, используя только содержимое файла. |
-| [FontFileDefinition](./fontfiledefinition/)(System::String, System::SharedPtr\<Aspose::Font::Sources::StreamSource\>, int64_t) | Создаёт определение файла, используя только содержимое файла. |
-| [FontFileDefinition](./fontfiledefinition/)(System::SharedPtr\<System::IO::FileInfo\>) | Создаёт определение файла, используя файл шрифта (представленный объектом FileInfo) и содержимое файла. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) | Создаёт определение файла, используя только содержимое файла. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&) | Создаёт определение файла, используя только содержимое файла. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::String\&, const System::SharedPtr\<Aspose::Font::Sources::StreamSource\>\&, int64_t) | Создаёт определение файла, используя только содержимое файла. |
+| [FontFileDefinition](./fontfiledefinition/)(const System::SharedPtr\<System::IO::FileInfo\>\&) | Создаёт определение файла, используя файл шрифта (представленный объектом FileInfo) и содержимое файла. |
 | [get_FileExtension](./get_fileextension/)() const | Получает расширение файла [Font](../../aspose.font/font/). |
 | [get_FileName](./get_filename/)() const | Получает имя файла [Font](../../aspose.font/font/). |
 | [get_Offset](./get_offset/)() const | Получает смещение внутри потока. |

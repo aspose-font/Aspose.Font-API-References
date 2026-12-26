@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.security/sslstream/get_isauthenticated/
 ## SslStream::get_IsAuthenticated method
 
 
-Возвращает значение, указывающее, успешно ли прошла аутентификация.
+Возвращает значение, указывающее, успешно ли пройдена аутентификация.
 
 ```cpp
 bool System::Net::Security::SslStream::get_IsAuthenticated() const override

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector метод"
+title: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector"
 linktitle: "set_Selector"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector метод. Устанавливает элемент селектора XPath-выражения в C++."
+description: "Метод System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector. Устанавливает элемент селектора XPath-выражения на C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.xml.schema/xmlschemaidentityconstraint/set_selector/
@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaIdentityConstraint::set_Selector(const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaXPath\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaXPath\>\& | Значение для установки. |
 
 ## См. также
 

@@ -1,5 +1,5 @@
 ---
-title: "System::IConvertible::ToString method"
+title: "Метод System::IConvertible::ToString"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
 description: "Метод System::IConvertible::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
@@ -30,7 +30,7 @@ virtual String System::Object::ToString() const
 ## IConvertible::ToString(System::SharedPtr\<System::IFormatProvider\>) method
 
 
-Преобразует значение этого экземпляра в эквивалентный [System::String](../../string/), используя указанные сведения о форматировании, зависящие от культуры.
+Преобразует значение этого экземпляра в эквивалентный [System::String](../../string/) с использованием указанной информации о форматировании, зависящей от культуры.
 
 ```cpp
 virtual System::String System::IConvertible::ToString(System::SharedPtr<System::IFormatProvider> provider)=0
@@ -43,7 +43,7 @@ virtual System::String System::IConvertible::ToString(System::SharedPtr<System::
 
 ### ReturnValue
 
-[System::String](../../string/) экземпляр, эквивалентный значению этого экземпляра.
+Экземпляр [System::String](../../string/), эквивалентный значению этого экземпляра.
 
 ## См. также
 

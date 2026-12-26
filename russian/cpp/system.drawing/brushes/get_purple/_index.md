@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Brushes::get_Purple метод"
+title: "Метод System::Drawing::Brushes::get_Purple"
 linktitle: "get_Purple"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_Purple метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF800080 в C++."
+description: "Метод System::Drawing::Brushes::get_Purple. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF800080 в C++."
 type: docs
 weight: 11300
 url: /ru/cpp/system.drawing/brushes/get_purple/

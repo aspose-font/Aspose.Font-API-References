@@ -2,7 +2,7 @@
 title: "System::Xml::XmlConvert::VerifyTOKEN метод"
 linktitle: "VerifyTOKEN"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlConvert::VerifyTOKEN метод. Проверяет, что строка является допустимым токеном в соответствии с рекомендацией W3C XML Schema Part2: Datatypes в C++."
+description: "System::Xml::XmlConvert::VerifyTOKEN метод. Проверяет, является ли строка допустимым токеном в соответствии с рекомендацией W3C XML Schema Part2: Datatypes в C++."
 type: docs
 weight: 3300
 url: /ru/cpp/system.xml/xmlconvert/verifytoken/

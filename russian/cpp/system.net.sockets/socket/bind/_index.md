@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Bind метод"
-linktitle: "Bind"
+title: "System::Net::Sockets::Socket::Bind method"
+linktitle: "Привязка"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::Bind метод. Привязывает сокет к указанной локальной конечной точке в C++."
+description: "System::Net::Sockets::Socket::Bind method. Привязывает сокет к указанной локальной конечной точке в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.net.sockets/socket/bind/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.sockets/socket/bind/
 ## Socket::Bind method
 
 
-Привязывает сокет к указанной локальной конечной точке.
+Привязывает socket к указанной локальной конечной точке.
 
 ```cpp
 void System::Net::Sockets::Socket::Bind(System::SharedPtr<EndPoint> localEP)

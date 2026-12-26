@@ -1,10 +1,10 @@
 ---
-title: "Метод System::TypeInfo::get_Assembly"
+title: "System::TypeInfo::get_Assembly метод"
 linktitle: "get_Assembly"
 second_title: "Aspose.Font для C++"
 description: "System::TypeInfo::get_Assembly метод. НЕ РЕАЛИЗОВАНО. Возвращает указатель на сборку, в которой объявлен тип, представленный текущим объектом, в C++."
 type: docs
-weight: 900
+weight: 1000
 url: /ru/cpp/system/typeinfo/get_assembly/
 ---
 ## TypeInfo::get_Assembly method

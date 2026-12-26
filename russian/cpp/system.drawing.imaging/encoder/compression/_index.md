@@ -1,8 +1,8 @@
 ---
-title: "Поле Compression в System::Drawing::Imaging::Encoder"
+title: "System::Drawing::Imaging::Encoder::Compression поле"
 linktitle: "Сжатие"
 second_title: "Aspose.Font для C++"
-description: "Поле Compression в System::Drawing::Imaging::Encoder. Экземпляр класса Encoder, представляющий категорию параметра сжатия в C++."
+description: "System::Drawing::Imaging::Encoder::Compression поле. Экземпляр класса Encoder, представляющий категорию параметра сжатия в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing.imaging/encoder/compression/

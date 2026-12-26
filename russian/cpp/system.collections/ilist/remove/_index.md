@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::IList::Remove"
-linktitle: "Удалить"
+title: "System::Collections::IList::Remove метод"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::IList::Remove. Удаляет первое вхождение указанного элемента из списка в C++."
+description: "System::Collections::IList::Remove метод. Удаляет первое вхождение указанного элемента из списка в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.collections/ilist/remove/
@@ -19,7 +19,7 @@ virtual void System::Collections::IList::Remove(SharedPtr<System::Object> item)=
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | SharedPtr\<System::Object\> | Элемент для удаления. |
+| item | SharedPtr\<System::Object\> | Элемент для удаления. |
 
 ## См. также
 

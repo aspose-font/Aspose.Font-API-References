@@ -10,7 +10,7 @@ url: /ru/cpp/system/random/nextdouble/
 ## Random::NextDouble method
 
 
-Возвращает случайное число в диапазоне от 0.0 до 1.0.
+Возвращает случайное число от 0.0 до 1.0.
 
 ```cpp
 virtual double System::Random::NextDouble()

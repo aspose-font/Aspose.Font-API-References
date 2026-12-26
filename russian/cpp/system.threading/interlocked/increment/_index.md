@@ -1,8 +1,8 @@
 ---
 title: "System::Threading::Interlocked::Increment метод"
-linktitle: "Increment"
+linktitle: "Инкремент"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Interlocked::Increment метод. Инкрементирует значение атомарно в C++."
+description: "Метод System::Threading::Interlocked::Increment. Увеличивает значение атомарно в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.threading/interlocked/increment/
@@ -19,7 +19,7 @@ static int32_t System::Threading::Interlocked::Increment(int32_t &location)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | int32_t\& | Ссылка на переменную для инкремента. |
+| расположение | int32_t\& | Ссылка на переменную для инкремента. |
 
 ### ReturnValue
 
@@ -42,7 +42,7 @@ static int64_t System::Threading::Interlocked::Increment(int64_t &location)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| location | int64_t\& | Ссылка на переменную для инкремента. |
+| расположение | int64_t\& | Ссылка на переменную для инкремента. |
 
 ### ReturnValue
 

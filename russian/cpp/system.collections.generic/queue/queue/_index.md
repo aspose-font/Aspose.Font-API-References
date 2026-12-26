@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::Queue::Queue конструктор"
 linktitle: "Queue"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::Queue::Queue. Создает пустую очередь в C++."
+description: "System::Collections::Generic::Queue::Queue конструктор. Создаёт пустую очередь в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/queue/queue/

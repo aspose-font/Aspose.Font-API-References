@@ -2,7 +2,7 @@
 title: "System::Drawing::Color::get_CornflowerBlue метод"
 linktitle: "get_CornflowerBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Color::get_CornflowerBlue метод. Возвращает цвет, значение ARGB которого в шестнадцатеричной нотации #FF6495ED в C++."
+description: "System::Drawing::Color::get_CornflowerBlue метод. Возвращает цвет, у которого значение ARGB в шестнадцатеричной нотации #FF6495ED, в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing/color/get_cornflowerblue/
@@ -18,7 +18,6 @@ static Color System::Drawing::Color::get_CornflowerBlue()
 
 ## См. также
 
-* Class [Color](../)
 * Class [Color](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

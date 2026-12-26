@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Interlocked::Read метод"
+title: "Метод System::Threading::Interlocked::Read"
 linktitle: "Read"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Interlocked::Read метод. Возвращает 64‑битное значение, загруженное как атомарная операция в C++."
+description: "Метод System::Threading::Interlocked::Read. Возвращает 64‑битное значение, загруженное атомарной операцией в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.threading/interlocked/read/

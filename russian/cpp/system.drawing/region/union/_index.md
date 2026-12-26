@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Drawing::Region::Union"
+title: "System::Drawing::Region::Union метод"
 linktitle: "Union"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Drawing::Region::Union. Заменяет регион, представленный текущим объектом, результатом объединения этого региона и региона, определённого указанным прямоугольником, в C++."
+description: "System::Drawing::Region::Union метод. Заменяет регион, представленный текущим объектом, результатом объединения этого региона и региона, определённого указанным прямоугольником, в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.drawing/region/union/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/region/union/
 ## Region::Union(const Rectangle\&) method
 
 
-Заменяет регион, представленный текущим объектом, результатом объединения этого региона и региона, определённого указанным прямоугольником.
+Заменяет область, представленную текущим объектом, результатом объединения этой области и области, определённой указанным прямоугольником.
 
 ```cpp
 void System::Drawing::Region::Union(const Rectangle &rect)
@@ -30,7 +30,7 @@ void System::Drawing::Region::Union(const Rectangle &rect)
 ## Region::Union(const RectangleF\&) method
 
 
-Заменяет регион, представленный текущим объектом, результатом операции объединения этого региона и региона, определённого указанным прямоугольником.
+Заменяет область, представленную текущим объектом, результатом операции объединения этой области и области, определённой указанным прямоугольником.
 
 ```cpp
 void System::Drawing::Region::Union(const RectangleF &rect)
@@ -50,7 +50,7 @@ void System::Drawing::Region::Union(const RectangleF &rect)
 ## Region::Union(const SharedPtr\<Drawing2D::GraphicsPath\>\&) method
 
 
-Заменяет регион, представленный текущим объектом, результатом объединения этого региона и региона, определённого указанным путем.
+Заменяет область, представленную текущим объектом, результатом объединения этой области и области, определённой указанным контуром.
 
 ```cpp
 void System::Drawing::Region::Union(const SharedPtr<Drawing2D::GraphicsPath> &path)
@@ -59,7 +59,7 @@ void System::Drawing::Region::Union(const SharedPtr<Drawing2D::GraphicsPath> &pa
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Путь, определяющий регион для объединения с этим регионом |
+| path | const SharedPtr\<Drawing2D::GraphicsPath\>\& | Путь, определяющий регион для объединения с этим регионом |
 
 ## См. также
 
@@ -71,7 +71,7 @@ void System::Drawing::Region::Union(const SharedPtr<Drawing2D::GraphicsPath> &pa
 ## Region::Union(const SharedPtr\<Region\>\&) method
 
 
-Заменяет регион, представленный текущим объектом, результатом объединения этого региона и указанного региона.
+Заменяет область, представленную текущим объектом, результатом объединения этой области и указанной области.
 
 ```cpp
 void System::Drawing::Region::Union(const SharedPtr<Region> &region)
@@ -80,12 +80,11 @@ void System::Drawing::Region::Union(const SharedPtr<Region> &region)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| регион | const SharedPtr\<Region\>\& | Регион для объединения с этим регионом |
+| region | const SharedPtr\<Region\>\& | Регион, с которым объединить этот регион |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Region](../)
 * Class [Region](../)
 * Namespace [System::Drawing](../../)
 * Library [Aspose.Font for C++](../../../)

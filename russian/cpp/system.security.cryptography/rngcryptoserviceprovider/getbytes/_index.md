@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes метод"
+title: "Метод System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes"
 linktitle: "GetBytes"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes метод. Заполняет существующие элементы массива случайными байтами в C++."
+description: "Метод System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes. Заполняет существующие элементы массива случайными байтами в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/rngcryptoserviceprovider/getbytes/
@@ -19,7 +19,7 @@ void System::Security::Cryptography::RNGCryptoServiceProvider::GetBytes(ArrayPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Массив байтов для заполнения. |
+| байты | ArrayPtr\<uint8_t\> | Массив байтов для заполнения. |
 
 ## См. также
 

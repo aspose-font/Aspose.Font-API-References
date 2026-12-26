@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::Socket constructor"
+title: "System::Net::Sockets::Socket::Socket конструктор"
 linktitle: "Socket"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::Socket constructor. Создаёт новый экземпляр в C++."
+description: "System::Net::Sockets::Socket::Socket конструктор. Создает новый экземпляр в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.net.sockets/socket/socket/

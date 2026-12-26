@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Schema::XmlSchemaGroupBase класс"
+title: "Класс System::Xml::Schema::XmlSchemaGroupBase"
 linktitle: "XmlSchemaGroupBase"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Schema::XmlSchemaGroupBase класс. Абстрактный класс для XmlSchemaAll, XmlSchemaChoice или XmlSchemaSequence на C++."
+description: "Класс System::Xml::Schema::XmlSchemaGroupBase. Абстрактный класс для XmlSchemaAll, XmlSchemaChoice или XmlSchemaSequence в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.xml.schema/xmlschemagroupbase/
@@ -23,7 +23,7 @@ class XmlSchemaGroupBase : public System::Xml::Schema::XmlSchemaParticle
 | virtual [get_Items](./get_items/)() | Эта коллекция используется для добавления новых элементов в композитор. |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## См. также

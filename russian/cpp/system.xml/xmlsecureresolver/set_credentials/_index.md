@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlsecureresolver/set_credentials/
 ## XmlSecureResolver::set_Credentials method
 
 
-Устанавливает учетные данные, используемые для аутентификации веб‑запросов.
+Устанавливает учётные данные, используемые для аутентификации веб‑запросов.
 
 ```cpp
 void System::Xml::XmlSecureResolver::set_Credentials(SharedPtr<Net::ICredentials> value) override
@@ -19,7 +19,7 @@ void System::Xml::XmlSecureResolver::set_Credentials(SharedPtr<Net::ICredentials
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | SharedPtr\<Net::ICredentials\> | Значение для установки. |
+| value | SharedPtr\<Net::ICredentials\> | Значение для установки. |
 
 ## См. также
 

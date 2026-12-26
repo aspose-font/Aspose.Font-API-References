@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::CacheControlHeaderValue::set_MinFresh метод"
 linktitle: "set_MinFresh"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MinFresh метод. Устанавливает значение, определяющее срок жизни свежести в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::set_MinFresh метод. Устанавливает значение, которое определяет срок актуальности в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/set_minfresh/
@@ -19,7 +19,7 @@ void System::Net::Http::Headers::CacheControlHeaderValue::set_MinFresh(Nullable<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | Nullable\<TimeSpan\> | Значение, которое должно быть установлено. |
+| value | Nullable\<TimeSpan\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

@@ -2,7 +2,7 @@
 title: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator метод"
 linktitle: "set_CurrencyGroupSeparator"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator метод. Устанавливает разделитель групп валюты в C++."
+description: "System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator метод. Устанавливает разделитель групп валют в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.globalization/numberformatinfo/set_currencygroupseparator/
@@ -19,7 +19,7 @@ void System::Globalization::NumberFormatInfo::set_CurrencyGroupSeparator(const S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Разделитель групп валюты. |
+| value | const String\& | Разделитель групп валюты. |
 
 ## См. также
 

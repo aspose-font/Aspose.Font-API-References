@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name метод"
+title: "Метод System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name"
 linktitle: "get_Name"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name метод. Получает отличительное имя сертификата в C++."
+description: "Метод System::Security::Cryptography::X509Certificates::X500DistinguishedName::get_Name. Получает отличительное имя сертификата в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.security.cryptography.x509certificates/x500distinguishedname/get_name/

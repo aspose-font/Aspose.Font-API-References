@@ -1,8 +1,8 @@
 ---
-title: "The number of attributes on the current node. This number includes default attributes."
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+title: "System::Xml::XmlNodeReader::get_IsDefault method"
+linktitle: "get_IsDefault"
 second_title: "Aspose.Font для C++"
-description: "The number of attributes on the current node. This number includes default attributes."
+description: "System::Xml::XmlNodeReader::get_IsDefault method. Возвращает значение, указывающее, является ли текущий узел атрибутом, сгенерированным из значения по умолчанию, определённого в DTD (document type definition) или схеме в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.xml/xmlnodereader/get_isdefault/

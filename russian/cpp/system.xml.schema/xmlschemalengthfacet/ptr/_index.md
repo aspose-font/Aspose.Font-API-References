@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.schema/xmlschemalengthfacet/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::Schema::XmlSchemaLengthFacet::Ptr =  SharedPtr<XmlSchemaLengthFacet>
+using System::Xml::Schema::XmlSchemaLengthFacet::Ptr = SharedPtr<XmlSchemaLengthFacet>
 ```
 
 ## См. также

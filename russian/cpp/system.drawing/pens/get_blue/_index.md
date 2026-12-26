@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Blue метод"
 linktitle: "get_Blue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Blue метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF0000FF в C++."
+description: "System::Drawing::Pens::get_Blue метод. Возвращает объект Pen шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FF0000FF в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.drawing/pens/get_blue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_blue/
 ## Pens::get_Blue method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FF0000FF.
+Возвращает объект [Pen](../../pen/) шириной 1 и цветом ARGB в шестнадцатеричной записи со значением #FF0000FF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Blue()

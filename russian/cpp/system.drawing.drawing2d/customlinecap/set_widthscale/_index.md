@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.drawing2d/customlinecap/set_widthscale/
 ## CustomLineCap::set_WidthScale method
 
 
-Устанавливает значение масштаба этого пользовательского элемента.
+Устанавливает значение масштаба этого пользовательского типа окончания.
 
 ```cpp
 void System::Drawing::Drawing2D::CustomLineCap::set_WidthScale(float value)
@@ -19,7 +19,7 @@ void System::Drawing::Drawing2D::CustomLineCap::set_WidthScale(float value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | float | Новое значение масштаба |
+| value | float | Новое значение масштаба |
 
 ## См. также
 

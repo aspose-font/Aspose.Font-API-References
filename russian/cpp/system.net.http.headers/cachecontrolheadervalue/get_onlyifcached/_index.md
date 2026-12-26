@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Http::Headers::CacheControlHeaderValue::get_OnlyIfCached метод"
+title: "System::Net::Http::Headers::CacheControlHeaderValue::get_OnlyIfCached method"
 linktitle: "get_OnlyIfCached"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::CacheControlHeaderValue::get_OnlyIfCached метод. Получает значение, определяющее, должен ли клиент использовать только закешированные записи в C++."
+description: "System::Net::Http::Headers::CacheControlHeaderValue::get_OnlyIfCached method. Получает значение, определяющее, должен ли клиент использовать только закешированные записи в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.net.http.headers/cachecontrolheadervalue/get_onlyifcached/

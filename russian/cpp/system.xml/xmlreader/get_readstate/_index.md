@@ -2,7 +2,7 @@
 title: "System::Xml::XmlReader::get_ReadState метод"
 linktitle: "get_ReadState"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlReader::get_ReadState метод. При переопределении в производном классе возвращает состояние считывателя в C++."
+description: "System::Xml::XmlReader::get_ReadState метод. При переопределении в производном классе получает состояние считывателя в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.xml/xmlreader/get_readstate/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreader/get_readstate/
 ## XmlReader::get_ReadState method
 
 
-При переопределении в производном классе получает состояние считывателя.
+При переопределении в производном классе получает состояние читателя.
 
 ```cpp
 virtual System::Xml::ReadState System::Xml::XmlReader::get_ReadState()=0
@@ -19,7 +19,7 @@ virtual System::Xml::ReadState System::Xml::XmlReader::get_ReadState()=0
 
 ### ReturnValue
 
-Одно из значений перечисления, определяющих состояние считывателя.
+Одно из значений перечисления, указывающее состояние считывателя.
 
 ## См. также
 

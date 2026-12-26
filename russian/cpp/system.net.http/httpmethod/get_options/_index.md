@@ -10,7 +10,7 @@ url: /ru/cpp/system.net.http/httpmethod/get_options/
 ## HttpMethod::get_Options method
 
 
-Возвращает HTTP-метод 'OPTIONS'.
+Возвращает HTTP‑метод 'OPTIONS'.
 
 ```cpp
 static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Options()
@@ -19,12 +19,11 @@ static System::SharedPtr<HttpMethod> System::Net::Http::HttpMethod::get_Options(
 
 ### ReturnValue
 
-HTTP‑метод 'OPTIONS'.
+Метод HTTP 'OPTIONS'.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [HttpMethod](../)
 * Class [HttpMethod](../)
 * Namespace [System::Net::Http](../../)
 * Library [Aspose.Font for C++](../../../)

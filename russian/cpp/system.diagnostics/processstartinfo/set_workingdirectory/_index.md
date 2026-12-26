@@ -1,5 +1,5 @@
 ---
-title: "System::Diagnostics::ProcessStartInfo::set_WorkingDirectory метод"
+title: "Метод System::Diagnostics::ProcessStartInfo::set_WorkingDirectory"
 linktitle: "set_WorkingDirectory"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Diagnostics::ProcessStartInfo::set_WorkingDirectory. Устанавливает рабочий каталог процесса в C++."

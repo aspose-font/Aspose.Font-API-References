@@ -10,7 +10,7 @@ url: /ru/cpp/system/uribuilder/uribuilder/
 ## UriBuilder::UriBuilder(const SharedPtr\<Uri\>\&) constructor
 
 
-Создаёт объект [UriBuilder](../) , представляющий указанный URI.
+Создаёт объект [UriBuilder](../), который представляет указанный URI.
 
 ```cpp
 System::UriBuilder::UriBuilder(const SharedPtr<Uri> &uri)
@@ -26,7 +26,7 @@ System::UriBuilder::UriBuilder(const SharedPtr<Uri> &uri)
 ## UriBuilder::UriBuilder(const String\&) constructor
 
 
-Создаёт объект [UriBuilder](../) , представляющий указанный URI.
+Создаёт объект [UriBuilder](../), который представляет указанный URI.
 
 ```cpp
 System::UriBuilder::UriBuilder(const String &uri)

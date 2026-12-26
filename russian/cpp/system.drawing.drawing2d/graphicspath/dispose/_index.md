@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::GraphicsPath::Dispose метод"
 linktitle: "Dispose"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::GraphicsPath::Dispose метод. Освобождает все ресурсы операционной системы, полученные текущим объектом в C++."
+description: "System::Drawing::Drawing2D::GraphicsPath::Dispose метод. Освобождает все ресурсы операционной системы, приобретённые текущим объектом в C++."
 type: docs
 weight: 2000
 url: /ru/cpp/system.drawing.drawing2d/graphicspath/dispose/

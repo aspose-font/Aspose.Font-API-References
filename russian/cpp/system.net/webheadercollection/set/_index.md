@@ -1,8 +1,8 @@
 ---
-title: "System::Net::WebHeaderCollection::Set метод"
+title: "Метод System::Net::WebHeaderCollection::Set"
 linktitle: "Set"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebHeaderCollection::Set метод. Устанавливает значение указанного заголовка в C++."
+description: "Метод System::Net::WebHeaderCollection::Set. Устанавливает значение указанного заголовка в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.net/webheadercollection/set/
@@ -19,8 +19,8 @@ void System::Net::WebHeaderCollection::Set(String name, String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | String | Значение для установки. |
+| name | Строка | Имя заголовка. |
+| value | Строка | Значение для установки. |
 
 ## См. также
 

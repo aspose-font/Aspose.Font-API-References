@@ -1,16 +1,16 @@
 ---
-title: "Метод System::String::TrimStart"
+title: "System::String::TrimStart метод"
 linktitle: "TrimStart"
 second_title: "Aspose.Font для C++"
-description: "Метод System::String::TrimStart. Удаляет все пробельные символы в начале строки в C++."
+description: "Метод System::String::TrimStart. Удаляет все пробельные символы с начала строки в C++."
 type: docs
-weight: 6000
+weight: 6100
 url: /ru/cpp/system/string/trimstart/
 ---
 ## String::TrimStart() const method
 
 
-Удаляет все пробельные символы в начале строки.
+Удаляет все пробельные символы с начала строки.
 
 ```cpp
 String System::String::TrimStart() const
@@ -24,13 +24,12 @@ String System::String::TrimStart() const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimStart(char_t) const method
 
 
-Удаляет все вхождения переданного символа в начале строки.
+Удаляет все вхождения переданного символа с начала строки.
 
 ```cpp
 String System::String::TrimStart(char_t ch) const
@@ -48,13 +47,12 @@ String System::String::TrimStart(char_t ch) const
 ## См. также
 
 * Class [String](../)
-* Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## String::TrimStart(const ArrayPtr\<char_t\>\&) const method
 
 
-Удаляет все вхождения переданных символов в начале строки.
+Удаляет все вхождения переданных символов из начала строки.
 
 ```cpp
 String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
@@ -71,7 +69,6 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 
 ## См. также
 
-* Class [String](../)
 * Typedef [ArrayPtr](../../arrayptr/)
 * Class [String](../)
 * Namespace [System](../../)
@@ -79,7 +76,7 @@ String System::String::TrimStart(const ArrayPtr<char_t> &anyOf) const
 ## String::TrimStart(const String\&) const method
 
 
-Удаляет все вхождения переданных символов в начале строки.
+Удаляет все вхождения переданных символов из начала строки.
 
 ```cpp
 String System::String::TrimStart(const String &anyOf) const
@@ -96,7 +93,6 @@ String System::String::TrimStart(const String &anyOf) const
 
 ## См. также
 
-* Class [String](../)
 * Class [String](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

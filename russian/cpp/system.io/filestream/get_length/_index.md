@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::FileStream::get_Length"
+title: "System::IO::FileStream::get_Length метод"
 linktitle: "get_Length"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::FileStream::get_Length. Возвращает длину потока в байтах в C++."
+description: "System::IO::FileStream::get_Length метод. Возвращает длину потока в байтах в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.io/filestream/get_length/

@@ -1,8 +1,8 @@
 ---
-title: "System::IO::StreamWriter::StreamWriter конструктор"
+title: "Конструктор System::IO::StreamWriter::StreamWriter"
 linktitle: "StreamWriter"
 second_title: "Aspose.Font для C++"
-description: "System::IO::StreamWriter::StreamWriter конструктор. Создаёт экземпляр объекта StreamWriter, который записывает символы в указанный базовый поток, используя кодировку UTF-8 и буфер размером по умолчанию 1024 байта в C++."
+description: "Конструктор System::IO::StreamWriter::StreamWriter. Создаёт экземпляр объекта StreamWriter, который записывает символы в указанный базовый поток, используя кодировку UTF-8 и буфер размером по умолчанию 1024 байта в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.io/streamwriter/streamwriter/
@@ -19,7 +19,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | const SharedPtr\<Stream\>\& | Базовый поток для записи символов |
+| поток | const SharedPtr\<Stream\>\& | Базовый поток, в который записываются символы |
 
 ## См. также
 
@@ -40,8 +40,8 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | const SharedPtr\<Stream\>\& | Базовый поток для записи символов |
-| encoding | const EncodingPtr\& | Кодировка для использования |
+| поток | const SharedPtr\<Stream\>\& | Базовый поток, в который записываются символы |
+| encoding | const EncodingPtr\& | Кодировка, которую следует использовать |
 
 ## См. также
 
@@ -54,7 +54,7 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 ## StreamWriter::StreamWriter(const SharedPtr\<Stream\>\&, const EncodingPtr\&, int, bool) constructor
 
 
-Создаёт экземпляр объекта [StreamWriter](../), который записывает символы в указанный базовый поток, используя указанную кодировку и буфер указанного размера. Параметр определяет, следует ли закрывать базовый поток при освобождении объекта [StreamWriter](../).
+Создаёт экземпляр объекта [StreamWriter](../), который записывает символы в указанный базовый поток, используя указанную кодировку и буфер указанного размера. Параметр указывает, следует ли закрывать базовый поток при освобождении объекта [StreamWriter](../).
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const EncodingPtr &encoding, int buffer_size, bool leave_open=false)
@@ -63,8 +63,8 @@ System::IO::StreamWriter::StreamWriter(const SharedPtr<Stream> &stream, const En
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | const SharedPtr\<Stream\>\& | Базовый поток для записи символов |
-| encoding | const EncodingPtr\& | Кодировка для использования |
+| поток | const SharedPtr\<Stream\>\& | Базовый поток, в который записываются символы |
+| encoding | const EncodingPtr\& | Кодировка, которую следует использовать |
 | buffer_size | int | Минимальный размер буфера в байтах |
 | leave_open | bool | Указывает, следует ли оставлять базовый поток открытым после освобождения текущего объекта [StreamWriter](../) |
 
@@ -88,7 +88,7 @@ System::IO::StreamWriter::StreamWriter(const String &path)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, в который будут записываться символы |
+| path | const String\& | Путь к файлу, в который записываются символы |
 
 ## См. также
 
@@ -99,7 +99,7 @@ System::IO::StreamWriter::StreamWriter(const String &path)
 ## StreamWriter::StreamWriter(const String\&, bool, const EncodingPtr\&, int) constructor
 
 
-Создаёт экземпляр объекта [StreamWriter](../), который записывает символы в указанный файл, используя заданную кодировку и размер буфера. Параметр указывает, следует ли добавлять данные в файл или перезаписать файл.
+Создаёт экземпляр объекта [StreamWriter](../), который записывает символы в указанный файл, используя указанную кодировку и размер буфера. Параметр указывает, следует ли добавлять данные в файл или перезаписывать его.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path, bool append, const EncodingPtr &encoding, int buffer_size)
@@ -108,9 +108,9 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, в который будут записываться символы |
-| append | bool | Указывает, следует ли добавить данные в указанный файл (true) или перезаписать файл (false) |
-| encoding | const EncodingPtr\& | Кодировка для использования |
+| path | const String\& | Путь к файлу, в который записываются символы |
+| append | bool | Указывает, следует ли добавлять данные в указанный файл (true) или перезаписать файл (false) |
+| encoding | const EncodingPtr\& | Кодировка, которую следует использовать |
 | buffer_size | int | Размер буфера, который следует использовать |
 
 ## См. также
@@ -123,7 +123,7 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 ## StreamWriter::StreamWriter(const String\&, bool, const EncodingPtr\&) constructor
 
 
-Создаёт экземпляр объекта [StreamWriter](../), который записывает символы в указанный файл, используя заданную кодировку и буфер размером по умолчанию 1024 байта. Параметр указывает, следует ли добавить данные в файл или перезаписать файл.
+Создаёт экземпляр объекта [StreamWriter](../), который записывает символы в указанный файл, используя указанную кодировку и буфер размером по умолчанию 1024 байта. Параметр указывает, следует ли добавлять данные в файл или перезаписать его.
 
 ```cpp
 System::IO::StreamWriter::StreamWriter(const String &path, bool append, const EncodingPtr &encoding=System::Text::Encoding::get_UTF8Unmarked())
@@ -132,9 +132,9 @@ System::IO::StreamWriter::StreamWriter(const String &path, bool append, const En
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Путь к файлу, в который будут записываться символы |
-| append | bool | Указывает, следует ли добавить данные в указанный файл (true) или перезаписать файл (false) |
-| encoding | const EncodingPtr\& | Кодировка для использования |
+| path | const String\& | Путь к файлу, в который записываются символы |
+| append | bool | Указывает, следует ли добавлять данные в указанный файл (true) или перезаписать файл (false) |
+| encoding | const EncodingPtr\& | Кодировка, которую следует использовать |
 
 ## См. также
 

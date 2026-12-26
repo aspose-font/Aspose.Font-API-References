@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/datetimeformatinfo/get_invariantinfo/
 ## DateTimeFormatInfo::get_InvariantInfo method
 
 
-Получает инвариантный форматировщик даты и времени.
+Возвращает инвариантный форматировщик даты и времени.
 
 ```cpp
 static const DateTimeFormatInfoPtr & System::Globalization::DateTimeFormatInfo::get_InvariantInfo()

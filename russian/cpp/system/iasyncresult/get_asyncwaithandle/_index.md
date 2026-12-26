@@ -1,5 +1,5 @@
 ---
-title: "System::IAsyncResult::get_AsyncWaitHandle метод"
+title: "Метод System::IAsyncResult::get_AsyncWaitHandle"
 linktitle: "get_AsyncWaitHandle"
 second_title: "Aspose.Font для C++"
 description: "System::IAsyncResult::get_AsyncWaitHandle метод. Возвращает экземпляр WaitHandle, который можно использовать для ожидания завершения асинхронной операции в C++."

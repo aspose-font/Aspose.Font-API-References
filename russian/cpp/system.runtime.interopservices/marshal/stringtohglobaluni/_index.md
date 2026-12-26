@@ -4,7 +4,7 @@ linktitle: "StringToHGlobalUni"
 second_title: "Aspose.Font для C++"
 description: "System::Runtime::InteropServices::Marshal::StringToHGlobalUni метод. Копирует содержимое указанной строки в неуправляемую память в C++."
 type: docs
-weight: 1600
+weight: 1800
 url: /ru/cpp/system.runtime.interopservices/marshal/stringtohglobaluni/
 ---
 ## Marshal::StringToHGlobalUni method

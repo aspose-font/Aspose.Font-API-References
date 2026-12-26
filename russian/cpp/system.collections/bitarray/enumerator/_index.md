@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::BitArray::Enumerator класс"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::BitArray::Enumerator класс. Тип перечислителя для целей итерации в C++."
 type: docs

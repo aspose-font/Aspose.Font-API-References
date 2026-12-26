@@ -2,7 +2,7 @@
 title: "System::Drawing::Brushes::get_DodgerBlue метод"
 linktitle: "get_DodgerBlue"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Brushes::get_DodgerBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF1E90FF в C++."
+description: "System::Drawing::Brushes::get_DodgerBlue метод. Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FF1E90FF, в C++."
 type: docs
 weight: 4200
 url: /ru/cpp/system.drawing/brushes/get_dodgerblue/

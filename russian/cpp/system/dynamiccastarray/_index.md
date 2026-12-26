@@ -1,10 +1,10 @@
 ---
-title: "метод System::DynamicCastArray"
+title: "System::DynamicCastArray метод"
 linktitle: "DynamicCastArray"
 second_title: "Aspose.Font для C++"
 description: "Метод System::DynamicCastArray. Выполняет приведение элементов указанного массива к другому типу в C++."
 type: docs
-weight: 18000
+weight: 19500
 url: /ru/cpp/system/dynamiccastarray/
 ---
 ## System::DynamicCastArray method
@@ -19,12 +19,12 @@ template<class To,class From> SharedPtr<Array<To>> System::DynamicCastArray(cons
 
 | Параметр | Описание |
 | --- | --- |
-| To | Тип, к которому приводятся элементы указанного массива |
-| From | Тип элементов массива, элементы которого нужно привести |
+| To | Тип, к которому нужно привести элементы указанного массива |
+| From | Тип элементов массива, которые необходимо привести |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| from | const SharedPtr\<Array\<From\>\>\& | Умный указатель на массив, содержащий элементы для приведения |
+| из | const SharedPtr\<Array\<From\>\>\& | Умный указатель на массив, содержащий элементы для приведения |
 
 ### ReturnValue
 

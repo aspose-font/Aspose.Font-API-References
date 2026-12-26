@@ -1,8 +1,8 @@
 ---
-title: "System::DateTime::MaxTicks поле"
+title: "System::DateTime::MaxTicks field"
 linktitle: "MaxTicks"
 second_title: "Aspose.Font для C++"
-description: "System::DateTime::MaxTicks поле. Количество интервалов по 100 наносекунд в промежутке времени между минимально возможным и максимально возможным значением DateTime в C++."
+description: "System::DateTime::MaxTicks field. Количество 100-наносекундных интервалов во временном промежутке между минимально возможным и максимально возможным значением DateTime в C++."
 type: docs
 weight: 7200
 url: /ru/cpp/system/datetime/maxticks/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/datetime/maxticks/
 ## MaxTicks field
 
 
-Количество интервалов по 100 наносекунд в промежутке времени между минимально возможным и максимально возможным значением [DateTime](../).
+Количество 100-наносекундных интервалов во временном промежутке между минимально возможным и максимально возможным значением [DateTime](../).
 
 ```cpp
 static int64_t System::DateTime::MaxTicks

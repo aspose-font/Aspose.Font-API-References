@@ -1,8 +1,8 @@
 ---
-title: "Метод System::BitConverter::ToDouble"
+title: "System::BitConverter::ToDouble method"
 linktitle: "ToDouble"
 second_title: "Aspose.Font для C++"
-description: "Метод System::BitConverter::ToDouble. Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в значение числа с двойной точностью в C++."
+description: "System::BitConverter::ToDouble метод. Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в значение двойной точности с плавающей запятой в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/bitconverter/todouble/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/bitconverter/todouble/
 ## BitConverter::ToDouble(const System::ArrayPtr\<uint8_t\>\&, int) method
 
 
-Преобразует восемь байт из указанного массива, начиная с указанного индекса, в значение двойной точности с плавающей запятой.
+Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в значение двойной точности с плавающей запятой.
 
 ```cpp
 static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &value, int startIndex)
@@ -20,11 +20,11 @@ static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &va
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | value | const System::ArrayPtr\<uint8_t\>\& | [Array](../../array/) содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
-Значение числа с двойной точностью, полученное в результате преобразования
+Значение двойной точности с плавающей запятой, полученное в результате преобразования
 
 ## См. также
 
@@ -35,7 +35,7 @@ static double System::BitConverter::ToDouble(const System::ArrayPtr<uint8_t> &va
 ## BitConverter::ToDouble(const System::Details::ArrayView\<uint8_t\>\&, int) method
 
 
-Преобразует восемь байт из указанного массива, начиная с указанного индекса, в значение двойной точности с плавающей запятой.
+Преобразует восемь байтов из указанного массива, начиная с указанного индекса, в значение двойной точности с плавающей запятой.
 
 ```cpp
 static double System::BitConverter::ToDouble(const System::Details::ArrayView<uint8_t> &value, int startIndex)
@@ -44,12 +44,12 @@ static double System::BitConverter::ToDouble(const System::Details::ArrayView<ui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const System::Details::ArrayView\<uint8_t\>\& | ArrayView содержащий байты для преобразования |
-| startIndex | int | Индекс в массиве, с которого начинать брать байты для преобразования |
+| value | const System::Details::ArrayView\<uint8_t\>\& | ArrayView, содержащий байты для преобразования |
+| startIndex | int | [Index](../../index/) в массиве, с которого начинать брать байты для преобразования |
 
 ### ReturnValue
 
-Значение числа с двойной точностью, полученное в результате преобразования
+Значение двойной точности с плавающей запятой, полученное в результате преобразования
 
 ## См. также
 

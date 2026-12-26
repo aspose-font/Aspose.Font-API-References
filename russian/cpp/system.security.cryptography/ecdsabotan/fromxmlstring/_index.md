@@ -41,7 +41,7 @@ void System::Security::Cryptography::ECDsaBotan::FromXmlString(String xml_string
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xml_string | String | Параметры в формате XML. |
+| xml_string | Строка | Параметры в формате XML. |
 
 ## См. также
 

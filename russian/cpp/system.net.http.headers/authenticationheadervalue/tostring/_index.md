@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::ToString"
+title: "System::Net::Http::Headers::AuthenticationHeaderValue::ToString метод"
 linktitle: "ToString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::AuthenticationHeaderValue::ToString. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
+description: "System::Net::Http::Headers::AuthenticationHeaderValue::ToString метод. Аналог метода C# Object.ToString(). Позволяет преобразовывать пользовательские объекты в строку в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.net.http.headers/authenticationheadervalue/tostring/

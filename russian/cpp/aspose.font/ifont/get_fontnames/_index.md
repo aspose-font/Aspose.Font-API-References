@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::IFont::get_FontNames метод"
+title: "Aspose::Font::IFont::get_FontNames method"
 linktitle: "get_FontNames"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::IFont::get_FontNames метод. Получает имена шрифтов в C++."
+description: "Aspose::Font::IFont::get_FontNames method. Получает имена шрифтов в C++."
 type: docs
 weight: 600
 url: /ru/cpp/aspose.font/ifont/get_fontnames/

@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlwriter/writestartelement/
 ## XmlWriter::WriteStartElement(const String\&) method
 
 
-При переопределении в производном классе, записывает начальный тег с указанным локальным именем.
+При переопределении в производном классе записывает открывающий тег с указанным локальным именем.
 
 ```cpp
 void System::Xml::XmlWriter::WriteStartElement(const String &localName)
@@ -30,7 +30,7 @@ void System::Xml::XmlWriter::WriteStartElement(const String &localName)
 ## XmlWriter::WriteStartElement(const String\&, const String\&) method
 
 
-При переопределении в производном классе, записывает указанный начальный тег и связывает его с заданным пространством имён.
+При переопределении в производном классе записывает указанный открывающий тег и связывает его с заданным пространством имён.
 
 ```cpp
 void System::Xml::XmlWriter::WriteStartElement(const String &localName, const String &ns)
@@ -40,7 +40,7 @@ void System::Xml::XmlWriter::WriteStartElement(const String &localName, const St
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | localName | const String\& | Локальное имя элемента. |
-| ns | const String\& | URI пространства имён, которое следует связать с элементом. Если это пространство имён уже находится в области видимости и имеет связанный префикс, писатель автоматически также записывает этот префикс. |
+| ns | const String\& | URI пространства имён, которое следует связать с элементом. Если это пространство имён уже находится в области видимости и имеет связанный префикс, запись автоматически также выводит этот префикс. |
 
 ## См. также
 
@@ -51,7 +51,7 @@ void System::Xml::XmlWriter::WriteStartElement(const String &localName, const St
 ## XmlWriter::WriteStartElement(const String\&, const String\&, const String\&) method
 
 
-При переопределении в производном классе, записывает указанный начальный тег и связывает его с заданным пространством имён и префиксом.
+При переопределении в производном классе записывает указанный открывающий тег и связывает его с заданным пространством имён и префиксом.
 
 ```cpp
 virtual void System::Xml::XmlWriter::WriteStartElement(const String &prefix, const String &localName, const String &ns)=0
@@ -60,7 +60,7 @@ virtual void System::Xml::XmlWriter::WriteStartElement(const String &prefix, con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| префикс | const String\& | Префикс пространства имён элемента. |
+| prefix | const String\& | Префикс пространства имён элемента. |
 | localName | const String\& | Локальное имя элемента. |
 | ns | const String\& | URI пространства имён, которое следует связать с элементом. |
 

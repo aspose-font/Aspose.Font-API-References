@@ -1,8 +1,8 @@
 ---
-title: "typedef System::WeakPtr::SmartPtr_"
+title: "System::WeakPtr::SmartPtr_ typedef"
 linktitle: "SmartPtr_"
 second_title: "Aspose.Font для C++"
-description: "typedef System::WeakPtr::SmartPtr_. Псевдоним соответствующего класса SmartPtr в C++."
+description: "System::WeakPtr::SmartPtr_ typedef. Псевдоним соответствующего класса SmartPtr в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/weakptr/smartptr_/

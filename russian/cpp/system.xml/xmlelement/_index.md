@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlElement класс"
+title: "Класс System::Xml::XmlElement"
 linktitle: "XmlElement"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlElement класс. Представляет элемент в C++."
+description: "Класс System::Xml::XmlElement. Представляет элемент в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.xml/xmlelement/
@@ -22,11 +22,11 @@ class XmlElement : public System::Xml::XmlLinkedNode
 | --- | --- |
 | [CloneNode](./clonenode/)(bool) override | Создаёт дубликат этого узла. |
 | virtual [get_HasAttributes](./get_hasattributes/)() | Возвращает значение **bool**, указывающее, имеет ли текущий узел какие-либо атрибуты. |
-| [get_InnerText](./get_innertext/)() override | Возвращает конкатенированные значения узла и всех его дочерних узлов. |
+| [get_InnerText](./get_innertext/)() override | Возвращает объединённые значения узла и всех его дочерних элементов. |
 | [get_InnerXml](./get_innerxml/)() override | Возвращает разметку, представляющую только дочерние элементы этого узла. |
 | [get_IsEmpty](./get_isempty/)() | Возвращает формат тега элемента. |
 | [get_LocalName](./get_localname/)() override | Возвращает локальное имя текущего узла. |
-| [get_Name](./get_name/)() override | Возвращает квалифицированное имя узла. |
+| [get_Name](./get_name/)() override | Возвращает полное (квалифицированное) имя узла. |
 | [get_NamespaceURI](./get_namespaceuri/)() override | Возвращает URI пространства имён этого узла. |
 | [get_NodeType](./get_nodetype/)() override | Возвращает тип текущего узла. |
 | [get_OwnerDocument](./get_ownerdocument/)() override | Возвращает [XmlDocument](../xmldocument/), к которому принадлежит этот узел. |
@@ -47,7 +47,7 @@ class XmlElement : public System::Xml::XmlLinkedNode
 | virtual [RemoveAttributeAt](./removeattributeat/)(int32_t) | Удаляет узел атрибута с указанным индексом из элемента. (Если удалённый атрибут имеет значение по умолчанию, оно сразу заменяется). |
 | virtual [RemoveAttributeNode](./removeattributenode/)(SharedPtr\<XmlAttribute\>) | Удаляет указанный [XmlAttribute](../xmlattribute/). |
 | virtual [RemoveAttributeNode](./removeattributenode/)(String, String) | Удаляет [XmlAttribute](../xmlattribute/), указанный локальным именем и URI пространства имён. (Если удалённый атрибут имеет значение по умолчанию, оно сразу заменяется). |
-| [set_InnerText](./set_innertext/)(String) override | Устанавливает конкатенированные значения узла и всех его дочерних элементов. |
+| [set_InnerText](./set_innertext/)(String) override | Устанавливает объединённые значения узла и всех его дочерних элементов. |
 | [set_InnerXml](./set_innerxml/)(String) override | Устанавливает разметку, представляющую только дочерние элементы этого узла. |
 | [set_IsEmpty](./set_isempty/)(bool) | Устанавливает формат тега элемента. |
 | [set_Prefix](./set_prefix/)(String) override | Устанавливает префикс пространства имён этого узла. |
@@ -59,14 +59,14 @@ class XmlElement : public System::Xml::XmlLinkedNode
 | [WriteTo](./writeto/)(const SharedPtr\<XmlWriter\>\&) override | Сохраняет текущий узел в указанный [XmlWriter](../xmlwriter/). |
 ## Typedefs
 
-| Определение типа | Описание |
+| Типовое определение | Описание |
 | --- | --- |
 | [Ptr](./ptr/) | Псевдоним для shared pointer к экземпляру этого класса. |
 ## Примечания
 
 
 
-Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с помощью оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
+Объекты этого класса должны выделяться только с помощью функции [System::MakeObject()](../../system/makeobject/). Никогда не создавайте экземпляры этого типа в стеке или с использованием оператора new, так как это приведёт к ошибкам времени выполнения и/или сбоям утверждений. Всегда оборачивайте этот класс в указатель [System::SmartPtr](../../system/smartptr/) и используйте этот указатель для передачи его в функции в качестве аргумента.
 
 ## См. также
 

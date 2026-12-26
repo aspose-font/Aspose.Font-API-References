@@ -23,7 +23,7 @@ static TimeSpan System::Xml::XmlConvert::ToTimeSpan(const String &s)
 
 ### ReturnValue
 
-Эквивалент [TimeSpan](../../../system/timespan/) строки.
+Эквивалент строки в виде [TimeSpan](../../../system/timespan/).
 
 ## См. также
 

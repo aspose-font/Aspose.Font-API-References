@@ -2,7 +2,7 @@
 title: "Перечисление System::Xml::Resolvers::XmlKnownDtds"
 linktitle: "XmlKnownDtds"
 second_title: "Aspose.Font для C++"
-description: "Перечисление System::Xml::Resolvers::XmlKnownDtds. Перечисление Resolvers::XmlKnownDtds используется Resolvers::XmlPreloadedResolver и определяет, какие известные DTD распознаются Resolvers::XmlPreloadedResolver в C++."
+description: "Перечисление System::Xml::Resolvers::XmlKnownDtds. Перечисление Resolvers::XmlKnownDtds используется Resolvers::XmlPreloadedResolver и определяет, какие известные DTD распознаёт Resolvers::XmlPreloadedResolver в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.resolvers/xmlknowndtds/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.resolvers/xmlknowndtds/
 ## XmlKnownDtds enum
 
 
-Перечисление [Resolvers::XmlKnownDtds](./) используется [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) и определяет, какие известные DTD распознаются [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/).
+Перечисление [Resolvers::XmlKnownDtds](./) используется [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/) и определяет, какие известные DTD распознаёт [Resolvers::XmlPreloadedResolver](../xmlpreloadedresolver/).
 
 ```cpp
 enum class XmlKnownDtds

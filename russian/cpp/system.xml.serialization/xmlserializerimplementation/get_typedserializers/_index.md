@@ -1,5 +1,5 @@
 ---
-title: "метод System::Xml::Serialization::XmlSerializerImplementation::get_TypedSerializers"
+title: "Метод get_TypedSerializers класса System::Xml::Serialization::XmlSerializerImplementation"
 linktitle: "get_TypedSerializers"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_TypedSerializers класса System::Xml::Serialization::XmlSerializerImplementation в C++."

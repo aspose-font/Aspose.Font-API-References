@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::ObjectModel::KeyedCollection::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::ObjectModel::KeyedCollection::Remove метод. Удаляет ключ из контейнера в C++."
 type: docs
@@ -19,11 +19,11 @@ bool System::Collections::ObjectModel::KeyedCollection<TKey, TItem>::Remove(TKey
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | TKey | Ключ для удаления. |
+| key | TKey | Ключ для удаления. |
 
 ### ReturnValue
 
-Истина, если ключ найден и удалён, иначе ложь.
+True если ключ найден и удалён, false в противном случае.
 
 ## См. также
 

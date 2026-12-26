@@ -2,7 +2,7 @@
 title: "Метод System::ObjectExt::CoalesceInternal"
 linktitle: "CoalesceInternal"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ObjectExt::CoalesceInternal. Реализация перевода оператора ''??'' для non-nullable‑типов. Перегрузка для случая, когда RT2 преобразуем к RT1 в C++."
+description: "Метод System::ObjectExt::CoalesceInternal. Реализация перевода оператора ''??'' для не‑nullable типов. Перегрузка для случая, когда RT2 преобразуем к RT1 в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system/objectext/coalesceinternal/
@@ -19,13 +19,13 @@ template<typename RT1,typename RT2,typename F> static std::conditional<std::is_c
 
 | Параметр | Описание |
 | --- | --- |
-| T0 | Тип значения LHS. |
-| T1 | Тип лямбда-выражения, инкапсулирующего RHS. |
+| T0 | Тип значения левой части. |
+| T1 | Тип лямбда‑выражения, инкапсулирующего выражение правой части. |
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | RT1 | Значение LHS. |
-| функция | F | Выражение RHS. |
+| value | RT1 | Значение левой части. |
+| func | F | Выражение правой части. |
 
 ### ReturnValue
 

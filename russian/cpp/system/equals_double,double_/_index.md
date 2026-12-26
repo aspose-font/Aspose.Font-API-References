@@ -4,7 +4,7 @@ linktitle: "Equals< double, double >"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Equals< double, double >. Специализация для значений двойной точности с плавающей запятой в C++."
 type: docs
-weight: 18400
+weight: 19900
 url: /ru/cpp/system/equals_double,double_/
 ---
 ## System::Equals< double, double > method
@@ -19,12 +19,12 @@ bool System::Equals<double, double>(const double &a, const double &b)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| a | const double\& | Первый операнд |
-| b | const double\& | Второй операнд |
+| a | const double\& | Первый сравниваемый операнд |
+| b | const double\& | Второй сравниваемый операнд |
 
 ### ReturnValue
 
-True, если оба значения NaN или равны, иначе — false
+Истина, если оба значения NaN или равны, иначе — false
 
 ## См. также
 

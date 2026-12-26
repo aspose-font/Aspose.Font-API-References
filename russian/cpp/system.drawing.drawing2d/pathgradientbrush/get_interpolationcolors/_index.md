@@ -2,7 +2,7 @@
 title: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors метод"
 linktitle: "get_InterpolationColors"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors метод. Возвращает значение, определяющее многоцветный линейный градиент в C++."
+description: "System::Drawing::Drawing2D::PathGradientBrush::get_InterpolationColors метод. Возвращает значение, определяющее многокрасный линейный градиент в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.drawing.drawing2d/pathgradientbrush/get_interpolationcolors/

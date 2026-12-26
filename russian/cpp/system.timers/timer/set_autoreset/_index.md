@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Timers::Timer::set_AutoReset"
+title: "System::Timers::Timer::set_AutoReset метод"
 linktitle: "set_AutoReset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Timers::Timer::set_AutoReset. Устанавливает таймер в режим авто‑сброса или отключает его в C++."
+description: "System::Timers::Timer::set_AutoReset метод. Устанавливает таймер в режим автоматического сброса или выводит его из этого режима в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.timers/timer/set_autoreset/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.timers/timer/set_autoreset/
 ## Timer::set_AutoReset method
 
 
-Устанавливает таймер в режим авто‑сброса или отключает его.
+Устанавливает таймер в режим авто‑сброса или выключает его.
 
 ```cpp
 void System::Timers::Timer::set_AutoReset(bool autoreset)
@@ -19,7 +19,7 @@ void System::Timers::Timer::set_AutoReset(bool autoreset)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| автосброс | bool | true, чтобы таймер вызывался в цикле, false — чтобы остановить его после первого вызова. |
+| автосброс | bool | true, чтобы таймер вызывался в цикле, false, чтобы остановить его после первого вызова. |
 
 ## См. также
 

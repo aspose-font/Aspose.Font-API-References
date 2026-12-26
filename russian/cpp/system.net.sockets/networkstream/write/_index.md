@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Sockets::NetworkStream::Write"
+title: "System::Net::Sockets::NetworkStream::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Sockets::NetworkStream::Write. Записывает указанный поддиапазон байтов из заданного массива байтов в поток в C++."
+description: "System::Net::Sockets::NetworkStream::Write метод. Записывает указанный поддиапазон байтов из заданного массива байтов в поток в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.net.sockets/networkstream/write/
@@ -19,7 +19,7 @@ void System::Net::Sockets::NetworkStream::Write(const ArrayPtr<uint8_t> &buffer,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи. |
 | смещение | int32_t | Смещение в байтах в указанном массиве. |
 | size | int32_t | Количество элементов в поддиапазоне для записи. |
 
@@ -41,7 +41,7 @@ void System::Net::Sockets::NetworkStream::Write(const System::Details::ArrayView
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Представление массива, содержащее байты для записи |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Представление массива, содержащее байты для записи |
 | смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | size | int32_t | Количество элементов в поддиапазоне для записи |
 

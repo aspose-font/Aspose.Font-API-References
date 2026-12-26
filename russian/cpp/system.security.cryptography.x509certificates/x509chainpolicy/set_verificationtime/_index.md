@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_VerificationTime"
+title: "System::Security::Cryptography::X509Certificates::X509ChainPolicy::set_VerificationTime метод"
 linktitle: "set_VerificationTime"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод set_VerificationTime класса System::Security::Cryptography::X509Certificates::X509ChainPolicy в C++."

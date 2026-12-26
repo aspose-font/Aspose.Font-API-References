@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::CompareInfo::GetHashCode метод"
+title: "Метод System::Globalization::CompareInfo::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::CompareInfo::GetHashCode метод. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
+description: "Метод System::Globalization::CompareInfo::GetHashCode. Аналог метода C# Object.GetHashCode(). Позволяет хешировать пользовательские объекты в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.globalization/compareinfo/gethashcode/
@@ -38,8 +38,8 @@ virtual int System::Globalization::CompareInfo::GetHashCode(const String &value,
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Входная строка. |
-| options | CompareOptions | [String](../../../system/string/) параметры сравнения. |
+| value | const String\& | Входная строка. |
+| options | CompareOptions | [String](../../../system/string/) опции сравнения. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Imaging::ImageAttributes::SetGamma метод"
+title: "Метод System::Drawing::Imaging::ImageAttributes::SetGamma"
 linktitle: "SetGamma"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Imaging::ImageAttributes::SetGamma метод. НЕ РЕАЛИЗОВАН в C++."
+description: "Метод System::Drawing::Imaging::ImageAttributes::SetGamma. НЕ РЕАЛИЗОВАН в C++."
 type: docs
 weight: 1800
 url: /ru/cpp/system.drawing.imaging/imageattributes/setgamma/

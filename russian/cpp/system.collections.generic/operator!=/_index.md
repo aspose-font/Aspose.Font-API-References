@@ -4,7 +4,7 @@ linktitle: "operator!="
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::Generic::operator!=. Сравнивает две пары ключ‑значение, используя обратную семантику ''equals'' в C++."
 type: docs
-weight: 5300
+weight: 5800
 url: /ru/cpp/system.collections.generic/operator!=/
 ---
 ## System::Collections::Generic::operator!= method
@@ -24,12 +24,12 @@ template<typename TKey,typename TValue> bool System::Collections::Generic::opera
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| лево | const KeyValuePair\<TKey, TValue\>\& | Операнд LHS. |
-| право | const KeyValuePair\<TKey, TValue\>\& | Операнд RHS. |
+| левый | const KeyValuePair\<TKey, TValue\>\& | Операнд слева. |
+| право | const KeyValuePair\<TKey, TValue\>\& | Операнд справа. |
 
 ### ReturnValue
 
-True, если оба ключа и значения не совпадают, иначе false.
+Истина, если оба ключа и значения не совпадают, иначе ложь.
 
 ## См. также
 

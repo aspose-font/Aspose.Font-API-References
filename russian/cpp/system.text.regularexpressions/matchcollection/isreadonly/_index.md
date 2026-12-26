@@ -1,8 +1,8 @@
 ---
-title: "System::Text::RegularExpressions::MatchCollection::IsReadOnly method"
+title: "метод System::Text::RegularExpressions::MatchCollection::IsReadOnly"
 linktitle: "IsReadOnly"
 second_title: "Aspose.Font для C++"
-description: "System::Text::RegularExpressions::MatchCollection::IsReadOnly method. Помечает коллекцию как только для чтения в C++."
+description: "метод System::Text::RegularExpressions::MatchCollection::IsReadOnly. Помечает коллекцию как только для чтения в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text.regularexpressions/matchcollection/isreadonly/

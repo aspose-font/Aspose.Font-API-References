@@ -19,6 +19,5 @@ DateTimeFormatInfo & System::Globalization::DateTimeFormatInfo::operator=(const 
 ## См. также
 
 * Class [DateTimeFormatInfo](../)
-* Class [DateTimeFormatInfo](../)
 * Namespace [System::Globalization](../../)
 * Library [Aspose.Font for C++](../../../)

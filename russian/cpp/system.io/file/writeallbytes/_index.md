@@ -1,8 +1,8 @@
 ---
-title: "Метод System::IO::File::WriteAllBytes"
+title: "System::IO::File::WriteAllBytes метод"
 linktitle: "WriteAllBytes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::IO::File::WriteAllBytes. Перезаписывает указанный бинарный файл и записывает в него указанные байты в C++."
+description: "System::IO::File::WriteAllBytes метод. Перезаписывает указанный двоичный файл и записывает в него указанные байты в C++."
 type: docs
 weight: 3500
 url: /ru/cpp/system.io/file/writeallbytes/
@@ -19,7 +19,7 @@ static void System::IO::File::WriteAllBytes(const String &path, const ArrayPtr<u
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Файл для записи |
+| path | const String\& | Файл, в который записывать |
 | байты | const ArrayPtr\<uint8_t\>\& | Массив байтов, содержащий байты для записи в указанный файл |
 
 ## См. также

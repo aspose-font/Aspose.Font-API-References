@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaAppInfo::set_Markup(const ArrayPtr<SharedPtr<
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | Значение для установки. |
+| value | const ArrayPtr\<SharedPtr\<XmlNode\>\>\& | Значение для установки. |
 
 ## См. также
 

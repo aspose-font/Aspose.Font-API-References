@@ -2,7 +2,7 @@
 title: "System::Runtime::Serialization::StreamingContext класс"
 linktitle: "StreamingContext"
 second_title: "Aspose.Font для C++"
-description: "System::Runtime::Serialization::StreamingContext класс. Фиктивный класс, позволяющий компилировать переведённые классы, использующие StreamingContext. Не управляйте экземплярами этого класса с помощью SmartPtr, они должны быть выделены только в стеке в C++."
+description: "System::Runtime::Serialization::StreamingContext класс. Пустой класс, позволяющий компилировать переведённые классы, использующие StreamingContext. Не управляйте экземплярами этого класса с помощью SmartPtr, они должны быть выделены только в стеке в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.runtime.serialization/streamingcontext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.runtime.serialization/streamingcontext/
 ## StreamingContext class
 
 
-Фиктивный класс, позволяющий компилировать переведённые классы, использующие StreamingContext. Не управляйте экземплярами этого класса с помощью [SmartPtr](../../system/smartptr/), они должны быть выделены только в стеке.
+Пустой класс, позволяющий компилировать переведённые классы, использующие StreamingContext. Не управляйте экземплярами этого класса с помощью [SmartPtr](../../system/smartptr/), они должны быть выделены только в стеке.
 
 ```cpp
 class StreamingContext

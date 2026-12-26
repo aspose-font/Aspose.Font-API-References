@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::CultureInfo::GetFormat"
+title: "System::Globalization::CultureInfo::GetFormat метод"
 linktitle: "GetFormat"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::CultureInfo::GetFormat. Получает объект формата для конкретного типа в C++."
+description: "System::Globalization::CultureInfo::GetFormat метод. Получает объект формата для конкретного типа в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.globalization/cultureinfo/getformat/
@@ -28,7 +28,6 @@ SharedPtr<Object> System::Globalization::CultureInfo::GetFormat(const TypeInfo &
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [TypeInfo](../../../system/typeinfo/)
 * Class [CultureInfo](../)
 * Namespace [System::Globalization](../../)

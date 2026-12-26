@@ -2,7 +2,7 @@
 title: "System::TimeSpan::operator+= метод"
 linktitle: "operator+="
 second_title: "Aspose.Font для C++"
-description: "System::TimeSpan::operator+= метод. Присваивает текущему объекту интервал времени, который является суммой интервала, представленного текущим объектом, и указанного объекта в C++."
+description: "System::TimeSpan::operator+= метод. Присваивает текущему объекту временной интервал, который является суммой интервалов, представленных текущим и указанными объектами, в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system/timespan/operator+=/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timespan/operator+=/
 ## TimeSpan::operator+= method
 
 
-Присваивает текущему объекту интервал времени, который является суммой интервалов, представленных текущим и указанным объектами.
+Назначает текущему объекту интервал времени, который является суммой интервалов времени, представленных текущим и указанным объектами.
 
 ```cpp
 TimeSpan & System::TimeSpan::operator+=(TimeSpan value)
@@ -27,7 +27,6 @@ TimeSpan & System::TimeSpan::operator+=(TimeSpan value)
 
 ## См. также
 
-* Class [TimeSpan](../)
 * Class [TimeSpan](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)

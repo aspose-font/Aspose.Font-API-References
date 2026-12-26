@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Printing::PrintAction enum"
+title: "System::Drawing::Printing::PrintAction перечисление"
 linktitle: "PrintAction"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Printing::PrintAction enum. Указывает тип операции печати в C++."
+description: "System::Drawing::Printing::PrintAction перечисление. Указывает тип операции печати в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system.drawing.printing/printaction/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing.printing/printaction/
 ## PrintAction enum
 
 
-Указывает тип печатной операции.
+Указывает тип операции печати.
 
 ```cpp
 enum class PrintAction

@@ -1,8 +1,8 @@
 ---
-title: "System::DateTimeOffset::MinValue поле"
+title: "Поле System::DateTimeOffset::MinValue"
 linktitle: "MinValue"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::MinValue поле. Получает самое раннее значение DateTimeOffset в C++."
+description: "Поле System::DateTimeOffset::MinValue. Получает самое раннее значение DateTimeOffset в C++."
 type: docs
 weight: 6300
 url: /ru/cpp/system/datetimeoffset/minvalue/

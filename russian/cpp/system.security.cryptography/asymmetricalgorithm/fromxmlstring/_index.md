@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString"
+title: "System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString метод"
 linktitle: "FromXmlString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString. Считывает параметры алгоритма из XML-строки в C++."
+description: "System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString метод. Читает параметры алгоритма из XML‑строки в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.security.cryptography/asymmetricalgorithm/fromxmlstring/
@@ -19,7 +19,7 @@ virtual void System::Security::Cryptography::AsymmetricAlgorithm::FromXmlString(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| xmlString | String | Строка параметров в формате XML. |
+| xmlString | Строка | Строка параметров в формате XML. |
 
 ## См. также
 

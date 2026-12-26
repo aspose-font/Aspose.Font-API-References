@@ -2,7 +2,7 @@
 title: "System::Net::Security::SslStream::get_CanTimeout метод"
 linktitle: "get_CanTimeout"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::get_CanTimeout метод. Получает значение, определяющее, может ли текущий поток завершать работу по тайм‑ауту в C++."
+description: "System::Net::Security::SslStream::get_CanTimeout метод. Получает значение, определяющее, может ли текущий поток завершаться по тайм‑ауту в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.net.security/sslstream/get_cantimeout/
@@ -19,7 +19,7 @@ bool System::Net::Security::SslStream::get_CanTimeout() const override
 
 ### ReturnValue
 
-True, когда текущий поток может завершить работу по тайм‑ауту, иначе — false.
+True, когда текущий поток может завершать работу по тайм-ауту, иначе — false.
 
 ## См. также
 

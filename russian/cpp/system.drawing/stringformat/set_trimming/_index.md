@@ -19,7 +19,7 @@ void System::Drawing::StringFormat::set_Trimming(StringTrimming value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | StringTrimming | Значение для установки |
+| value | StringTrimming | Значение для установки |
 
 ## См. также
 

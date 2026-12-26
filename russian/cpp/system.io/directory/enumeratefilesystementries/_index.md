@@ -2,7 +2,7 @@
 title: "System::IO::Directory::EnumerateFileSystemEntries метод"
 linktitle: "EnumerateFileSystemEntries"
 second_title: "Aspose.Font для C++"
-description: "System::IO::Directory::EnumerateFileSystemEntries метод. Ищет файлы и каталоги, которые соответствуют указанным критериям поиска, либо в указанном каталоге, либо во всём дереве каталогов, корневым в указанном каталоге, в C++."
+description: "System::IO::Directory::EnumerateFileSystemEntries метод. Выполняет поиск файлов и каталогов, соответствующих указанным критериям поиска, либо в заданном каталоге, либо во всём дереве каталогов, корнем которого является указанный каталог, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.io/directory/enumeratefilesystementries/
@@ -19,7 +19,7 @@ static StringEnumerablePtr System::IO::Directory::EnumerateFileSystemEntries(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| путь | const String\& | Полный или относительный путь к каталогу для поиска |
+| path | const String\& | Полный или относительный путь к каталогу для поиска |
 | searchPattern | const String\& | Шаблон имени файлов и каталогов для поиска |
 | searchOption | SearchOption | Указывает, должен ли поиск выполняться только в указанном каталоге или во всём дереве каталогов, корнем которого является указанный каталог |
 

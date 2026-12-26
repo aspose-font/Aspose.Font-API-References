@@ -2,7 +2,7 @@
 title: "System::Drawing::Pens::get_Salmon метод"
 linktitle: "get_Salmon"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Salmon метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFA8072 в C++."
+description: "System::Drawing::Pens::get_Salmon метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFA8072 в C++."
 type: docs
 weight: 11800
 url: /ru/cpp/system.drawing/pens/get_salmon/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_salmon/
 ## Pens::get_Salmon method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFA8072.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFA8072.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Salmon()

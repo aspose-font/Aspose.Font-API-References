@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlreadersettings/set_checkcharacters/
 ## XmlReaderSettings::set_CheckCharacters method
 
 
-Устанавливает значение, указывающее, следует ли выполнять проверку символов.
+Устанавливает значение, указывающее, выполнять ли проверку символов.
 
 ```cpp
 void System::Xml::XmlReaderSettings::set_CheckCharacters(bool value)
@@ -19,7 +19,7 @@ void System::Xml::XmlReaderSettings::set_CheckCharacters(bool value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение для установки. |
+| value | bool | Значение для установки. |
 
 ## См. также
 

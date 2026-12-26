@@ -1,5 +1,5 @@
 ---
-title: "System::Drawing::TextureBrush::get_Image method"
+title: "System::Drawing::TextureBrush::get_Image метод"
 linktitle: "get_Image"
 second_title: "Aspose.Font для C++"
 description: "System::Drawing::TextureBrush::get_Image method. Возвращает изображение, используемое текущим объектом TextureBrush в C++."

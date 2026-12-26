@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlValidatingReader::Close метод"
+title: "System::Xml::XmlValidatingReader::Close method"
 linktitle: "Close"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlValidatingReader::Close метод. Изменяет XmlReader::get_ReadState на Closed в C++."
+description: "System::Xml::XmlValidatingReader::Close method. Изменяет XmlReader::get_ReadState на Closed в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlvalidatingreader/close/

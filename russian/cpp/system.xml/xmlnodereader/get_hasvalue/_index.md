@@ -1,8 +1,8 @@
 ---
-title: "The number of attributes on the current node. This number includes default attributes."
-linktitle: "The number of attributes on the current node. This number includes default attributes."
+title: "System::Xml::XmlNodeReader::get_HasValue method"
+linktitle: "get_HasValue"
 second_title: "Aspose.Font для C++"
-description: "The number of attributes on the current node. This number includes default attributes."
+description: "System::Xml::XmlNodeReader::get_HasValue method. Возвращает значение, указывающее, может ли текущий узел иметь значение XmlNodeReader::get_Value в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.xml/xmlnodereader/get_hasvalue/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmlnodereader/get_hasvalue/
 ## XmlNodeReader::get_HasValue method
 
 
-The number of attributes on the current node. This number includes default attributes.
+Возвращает значение, указывающее, может ли текущий узел иметь значение [XmlNodeReader::get_Value](../get_value/).
 
 ```cpp
 bool System::Xml::XmlNodeReader::get_HasValue() override

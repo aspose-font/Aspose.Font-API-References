@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlNode::Clone метод"
-linktitle: "Клонировать"
+title: "Метод System::Xml::XmlNode::Clone"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlNode::Clone метод. Создаёт дубликат этого узла в C++."
+description: "Метод System::Xml::XmlNode::Clone. Создаёт дубликат этого узла в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml/xmlnode/clone/

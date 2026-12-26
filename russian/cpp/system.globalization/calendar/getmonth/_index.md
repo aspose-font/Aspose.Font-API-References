@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Globalization::Calendar::GetMonth"
+title: "System::Globalization::Calendar::GetMonth метод"
 linktitle: "GetMonth"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Globalization::Calendar::GetMonth. Получает месяц для указанной точки времени в C++."
+description: "System::Globalization::Calendar::GetMonth метод. Получает месяц для указанного момента времени в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.globalization/calendar/getmonth/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/calendar/getmonth/
 ## Calendar::GetMonth method
 
 
-Получает месяц для указанной точки во времени.
+Возвращает месяц для указанного момента времени.
 
 ```cpp
 virtual int System::Globalization::Calendar::GetMonth(DateTime time) const

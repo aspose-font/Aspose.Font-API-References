@@ -1,8 +1,8 @@
 ---
-title: "System::SmartPtr::operator* метод"
+title: "Метод System::SmartPtr::operator*"
 linktitle: "operator*"
 second_title: "Aspose.Font для C++"
-description: "System::SmartPtr::operator* метод. Получает ссылку на указанный объект. Проверяет, что указатель не равен null в C++."
+description: "System::SmartPtr::operator* метод. Получает ссылку на указанный объект. Утверждает, что указатель не равен null в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system/smartptr/operator_/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/smartptr/operator_/
 ## SmartPtr::operator* method
 
 
-Получает ссылку на указанный объект. Проверяет, что указатель не равен null.
+Получает ссылку на указанный объект. Утверждает, что указатель не равен null.
 
 ```cpp
 Pointee_ & System::SmartPtr<T>::operator*() const
@@ -32,14 +32,14 @@ title: System::SmartPtr::operator< метод
 linktitle: operator<
 второй_заголовок: Aspose.Font для C++
 description: 'System::SmartPtr::operator< метод. Обеспечивает семантику сравнения на меньше для класса SmartPtr в C++.'
-тип: docs
+тип: документы
 вес: 2700
 url: /cpp/system/smartptr/operator_/
 ---
 ## SmartPtr::operator<(SmartPtr\<Y\> const\&) const method
 
 
-Предоставляет семантику сравнения «меньше» для класса [SmartPtr](../).
+Обеспечивает семантику сравнения на меньше для класса [SmartPtr](../).
 
 ```cpp
 template<class Y> bool System::SmartPtr<T>::operator<(SmartPtr<Y> const &x) const
@@ -56,18 +56,17 @@ template<class Y> bool System::SmartPtr<T>::operator<(SmartPtr<Y> const &x) cons
 
 ### ReturnValue
 
-Истина, если объект, на который ссылается [SmartPtr](../), «меньше» x, и ложь в противном случае.
+Истина, если объект, на который ссылается [SmartPtr](../), 'меньше' чем x, и ложь в противном случае.
 
 ## См. также
 
-* Class [SmartPtr](../)
 * Class [SmartPtr](../)
 * Namespace [System](../../)
 * Library [Aspose.Font for C++](../../../)
 ## SmartPtr::operator<(Y *) const method
 
 
-Предоставляет семантику сравнения «меньше» для класса [SmartPtr](../).
+Обеспечивает семантику сравнения на меньше для класса [SmartPtr](../).
 
 ```cpp
 template<class Y> bool System::SmartPtr<T>::operator<(Y *p) const
@@ -84,7 +83,7 @@ template<class Y> bool System::SmartPtr<T>::operator<(Y *p) const
 
 ### ReturnValue
 
-Истина, если объект, на который ссылается [SmartPtr](../), «меньше» p, и ложь в противном случае.
+Истина, если объект, на который ссылается [SmartPtr](../), 'меньше' чем p, и ложь в противном случае.
 
 ## См. также
 

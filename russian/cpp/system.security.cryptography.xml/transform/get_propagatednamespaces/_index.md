@@ -1,5 +1,5 @@
 ---
-title: "System::Security::Cryptography::Xml::Transform::get_PropagatedNamespaces метод"
+title: "Метод System::Security::Cryptography::Xml::Transform::get_PropagatedNamespaces"
 linktitle: "get_PropagatedNamespaces"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод get_PropagatedNamespaces класса System::Security::Cryptography::Xml::Transform в C++."

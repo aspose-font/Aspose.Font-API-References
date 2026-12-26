@@ -33,10 +33,10 @@ System::Drawing::Printing::PaperSize::PaperSize(PaperKind kind, System::String n
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| kind | PaperKind | Тип бумаги. |
-| имя | System::String | Название бумаги. |
-| width | int32_t | Ширина бумаги в сотых дюйма. |
-| height | int32_t | Высота бумаги в сотых дюйма. |
+| тип | PaperKind | Тип бумаги. |
+| name | System::String | Имя бумаги. |
+| ширина | int32_t | Ширина бумаги в сотых долях дюйма. |
+| высота | int32_t | Высота бумаги в сотых долях дюйма. |
 
 ## См. также
 
@@ -57,9 +57,9 @@ System::Drawing::Printing::PaperSize::PaperSize(System::String name, int32_t wid
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | System::String | Название бумаги. |
-| width | int32_t | Ширина бумаги в сотых дюйма. |
-| height | int32_t | Высота бумаги в сотых дюйма. |
+| name | System::String | Имя бумаги. |
+| ширина | int32_t | Ширина бумаги в сотых долях дюйма. |
+| высота | int32_t | Высота бумаги в сотых долях дюйма. |
 
 ## См. также
 

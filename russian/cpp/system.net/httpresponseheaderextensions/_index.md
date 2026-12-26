@@ -1,10 +1,10 @@
 ---
-title: "System::Net::HttpResponseHeaderExtensions class"
+title: "System::Net::HttpResponseHeaderExtensions класс"
 linktitle: "HttpResponseHeaderExtensions"
 second_title: "Aspose.Font для C++"
 description: "System::Net::HttpResponseHeaderExtensions класс. Содержит вспомогательные методы для работы с перечислением HttpResponseHeader в C++."
 type: docs
-weight: 1700
+weight: 1800
 url: /ru/cpp/system.net/httpresponseheaderextensions/
 ---
 ## HttpResponseHeaderExtensions class

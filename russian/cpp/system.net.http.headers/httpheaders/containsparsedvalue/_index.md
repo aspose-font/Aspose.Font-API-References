@@ -19,8 +19,8 @@ bool System::Net::Http::Headers::HttpHeaders::ContainsParsedValue(String name, S
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя заголовка. |
-| значение | System::SharedPtr\<Object\> | Значение заголовка. |
+| name | Строка | Имя заголовка. |
+| value | System::SharedPtr\<Object\> | Значение заголовка. |
 
 ### ReturnValue
 
@@ -30,7 +30,6 @@ True, если заголовок содержит указанное значе
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [HttpHeaders](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

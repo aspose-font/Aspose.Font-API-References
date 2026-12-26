@@ -1,6 +1,6 @@
 ---
 title: "Aspose::Font::Glyphs::GlyphIdList::Remove метод"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "Aspose::Font::Glyphs::GlyphIdList::Remove метод. Удаляет идентификатор глифа из списка в C++."
 type: docs

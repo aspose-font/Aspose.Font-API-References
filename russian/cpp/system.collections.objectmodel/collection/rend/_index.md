@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::ObjectModel::Collection::rend метод"
+title: "Метод System::Collections::ObjectModel::Collection::rend"
 linktitle: "rend"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::ObjectModel::Collection::rend метод. Получает обратный итератор для несуществующего элемента перед началом константно‑квалифицированной коллекции в C++."
+description: "Метод System::Collections::ObjectModel::Collection::rend. Получает обратный итератор для несуществующего элемента перед началом константно‑квалифицированной коллекции в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.collections.objectmodel/collection/rend/

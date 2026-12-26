@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XmlTextWriter::WriteEndElement метод"
+title: "System::Xml::XmlTextWriter::WriteEndElement method"
 linktitle: "WriteEndElement"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XmlTextWriter::WriteEndElement метод. Закрывает один элемент и снимает соответствующую область пространства имён в C++."
+description: "System::Xml::XmlTextWriter::WriteEndElement method. Закрывает один элемент и снимает соответствующую область видимости пространства имён в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.xml/xmltextwriter/writeendelement/

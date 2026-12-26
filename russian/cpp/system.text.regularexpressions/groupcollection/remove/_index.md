@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Text::RegularExpressions::GroupCollection::Remove"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Text::RegularExpressions::GroupCollection::Remove. Отключает удаление элемента из коллекции в C++."
 type: docs
@@ -19,7 +19,7 @@ bool System::Text::RegularExpressions::GroupCollection::Remove(const GroupPtr &i
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const GroupPtr\& | Элемент для удаления; игнорируется. |
+| item | const GroupPtr\& | Элемент для удаления; игнорируется. |
 
 ## См. также
 

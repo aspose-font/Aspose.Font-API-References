@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Rectangle::set_Height method"
+title: "System::Drawing::Rectangle::set_Height метод"
 linktitle: "set_Height"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Rectangle::set_Height method. Устанавливает высоту прямоугольника, представленного текущим объектом, в C++."
+description: "System::Drawing::Rectangle::set_Height метод. Устанавливает высоту прямоугольника, представленного текущим объектом, в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.drawing/rectangle/set_height/
@@ -19,7 +19,7 @@ void System::Drawing::Rectangle::set_Height(int value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int | Значение для установки |
+| value | int | Значение для установки |
 
 ## См. также
 

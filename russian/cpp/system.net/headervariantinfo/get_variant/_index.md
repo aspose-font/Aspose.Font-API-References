@@ -1,8 +1,8 @@
 ---
-title: "System::Net::HeaderVariantInfo::get_Variant метод"
+title: "Метод System::Net::HeaderVariantInfo::get_Variant"
 linktitle: "get_Variant"
 second_title: "Aspose.Font для C++"
-description: "System::Net::HeaderVariantInfo::get_Variant метод. Возвращает спецификацию cookie''s в C++."
+description: "Метод System::Net::HeaderVariantInfo::get_Variant. Возвращает спецификацию cookie в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.net/headervariantinfo/get_variant/
@@ -19,7 +19,7 @@ CookieVariant System::Net::HeaderVariantInfo::get_Variant()
 
 ### ReturnValue
 
-Спецификация cookie.
+Спецификация куки.
 
 ## См. также
 

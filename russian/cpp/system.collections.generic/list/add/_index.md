@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::Add method"
-linktitle: "Add"
+title: "System::Collections::Generic::List::Add метод"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::Add. Добавляет элемент в конец списка в C++."
+description: "System::Collections::Generic::List::Add метод. Добавляет элемент в конец списка в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/list/add/
@@ -19,7 +19,7 @@ void System::Collections::Generic::List<T>::Add(const T &item) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| элемент | const T\& | Элемент для добавления. |
+| item | const T\& | Элемент для добавления. |
 
 ## См. также
 

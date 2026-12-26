@@ -1,8 +1,8 @@
 ---
-title: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull метод"
+title: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull"
 linktitle: "IsNull"
 second_title: "Aspose.Font для C++"
-description: "System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull метод. Определяет, пуста ли коллекция делегатов в C++."
+description: "Метод System::MulticastDelegate< ReturnType(ArgumentTypes...)>::IsNull. Определяет, пуста ли коллекция делегатов в C++."
 type: docs
 weight: 1300
 url: /ru/cpp/system/multicastdelegate_returntype(argumenttypes...)_/isnull/

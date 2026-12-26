@@ -2,7 +2,7 @@
 title: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue конструктор"
 linktitle: "ProductHeaderValue"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue конструктор. Создаёт новый экземпляр в C++."
+description: "System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue конструктор. Создаёт новый экземпляр на C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.net.http.headers/productheadervalue/productheadervalue/
@@ -19,7 +19,7 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя токена продукта. |
+| name | Строка | Имя токена продукта. |
 
 ## См. также
 
@@ -39,8 +39,8 @@ System::Net::Http::Headers::ProductHeaderValue::ProductHeaderValue(String name, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя токена продукта. |
-| версия | String | Версия токена продукта. |
+| name | Строка | Имя токена продукта. |
+| версия | Строка | Версия токена продукта. |
 
 ## См. также
 

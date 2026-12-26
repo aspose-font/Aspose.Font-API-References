@@ -19,7 +19,7 @@ int32_t System::Xml::XmlReaderSettings::get_LineNumberOffset()
 
 ### ReturnValue
 
-Смещение номера строки. По умолчанию — 0.
+Смещение номера строки. По умолчанию 0.
 
 ## См. также
 

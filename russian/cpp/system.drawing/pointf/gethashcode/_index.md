@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::PointF::GetHashCode метод"
+title: "Метод System::Drawing::PointF::GetHashCode"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::PointF::GetHashCode метод. Возвращает хеш‑код для текущего объекта в C++."
+description: "Метод System::Drawing::PointF::GetHashCode. Возвращает хеш-код текущего объекта в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.drawing/pointf/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pointf/gethashcode/
 ## PointF::GetHashCode method
 
 
-Возвращает хеш‑код текущего объекта.
+Возвращает хеш-код текущего объекта.
 
 ```cpp
 int System::Drawing::PointF::GetHashCode() const

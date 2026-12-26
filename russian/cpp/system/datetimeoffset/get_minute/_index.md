@@ -2,7 +2,7 @@
 title: "System::DateTimeOffset::get_Minute метод"
 linktitle: "get_Minute"
 second_title: "Aspose.Font для C++"
-description: "System::DateTimeOffset::get_Minute метод. Возвращает компонент минут текущего объекта в C++."
+description: "System::DateTimeOffset::get_Minute метод. Получает компонент минут текущего объекта в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system/datetimeoffset/get_minute/

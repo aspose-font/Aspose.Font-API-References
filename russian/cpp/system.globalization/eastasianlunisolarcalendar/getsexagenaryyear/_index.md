@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear метод"
+title: "Метод System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear"
 linktitle: "GetSexagenaryYear"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear метод. Получает год в шестидесятилетнем цикле в C++."
+description: "Метод System::Globalization::EastAsianLunisolarCalendar::GetSexagenaryYear. Получает год в шестидесятилетнем цикле в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/eastasianlunisolarcalendar/getsexagenaryyear/

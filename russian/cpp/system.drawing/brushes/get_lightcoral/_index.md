@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/brushes/get_lightcoral/
 ## Brushes::get_LightCoral method
 
 
-Возвращает сплошной цвет заливки, значение которого в шестнадцатеричном виде #FFF08080.
+Возвращает сплошной цвет заливки, шестнадцатеричное значение которого #FFF08080.
 
 ```cpp
 static SharedPtr<Brush> System::Drawing::Brushes::get_LightCoral()

@@ -1,8 +1,8 @@
 ---
-title: "System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext method"
+title: "Метод System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext"
 linktitle: "FromCurrentSynchronizationContext"
 second_title: "Aspose.Font для C++"
-description: "System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext method. Создаёт TaskScheduler, связанный с текущим потоком в C++."
+description: "Метод System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext. Создаёт TaskScheduler, связанный с текущим потоком в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.threading.tasks/taskscheduler/fromcurrentsynchronizationcontext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.threading.tasks/taskscheduler/fromcurrentsynchronizationcont
 ## TaskScheduler::FromCurrentSynchronizationContext method
 
 
-Создает [TaskScheduler](../), связанный с текущим потоком.
+Создаёт [TaskScheduler](../), связанный с текущим потоком.
 
 ```cpp
 static SharedPtr<TaskScheduler> System::Threading::Tasks::TaskScheduler::FromCurrentSynchronizationContext()
@@ -24,7 +24,6 @@ static SharedPtr<TaskScheduler> System::Threading::Tasks::TaskScheduler::FromCur
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TaskScheduler](../)
 * Class [TaskScheduler](../)
 * Namespace [System::Threading::Tasks](../../)
 * Library [Aspose.Font for C++](../../../)

@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::Glyphs::CompositeGlyphComponent class"
+title: "Aspose::Font::Glyphs::CompositeGlyphComponent класс"
 linktitle: "CompositeGlyphComponent"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::Glyphs::CompositeGlyphComponent class. Представляет составной компонент глифа (глиф с матрицей размещения) в C++."
+description: "Aspose::Font::Glyphs::CompositeGlyphComponent класс. Представляет составной компонент глифа (глиф с матрицей размещения) в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.glyphs/compositeglyphcomponent/
@@ -20,8 +20,8 @@ class CompositeGlyphComponent : public System::Object
 
 | Метод | Описание |
 | --- | --- |
-| [CompareTo](./compareto/)(System::SharedPtr\<CompositeGlyphComponent\>) |  |
-| [get_Glyph](./get_glyph/)() const | Получает компонентный глиф. |
+| [CompareTo](./compareto/)(const System::SharedPtr\<CompositeGlyphComponent\>\&) |  |
+| [get_Glyph](./get_glyph/)() const | Получает компонент глифа. |
 | [get_Matrix](./get_matrix/)() const | Получает матрицу преобразования компонента. |
 ## См. также
 

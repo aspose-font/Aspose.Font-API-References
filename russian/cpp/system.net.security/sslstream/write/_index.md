@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Security::SslStream::Write method"
+title: "System::Net::Security::SslStream::Write метод"
 linktitle: "Write"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Security::SslStream::Write method. Записывает указанный массив байтов в поток в C++."
+description: "System::Net::Security::SslStream::Write метод. Записывает указанный массив байтов в поток в C++."
 type: docs
 weight: 3800
 url: /ru/cpp/system.net.security/sslstream/write/
@@ -19,7 +19,7 @@ void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив байтов для записи. |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив байтов для записи. |
 
 ## См. также
 
@@ -39,7 +39,7 @@ void System::Net::Security::SslStream::Write(const ArrayPtr<uint8_t> &buffer, in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
+| буфер | const ArrayPtr\<uint8_t\>\& | Массив, содержащий байты для записи |
 | смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 
@@ -61,7 +61,7 @@ void System::Net::Security::SslStream::Write(const System::Details::ArrayView<ui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Массив байтов для записи. |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Массив байтов для записи. |
 
 ## См. также
 
@@ -80,7 +80,7 @@ void System::Net::Security::SslStream::Write(const System::Details::ArrayView<ui
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| buffer | const System::Details::ArrayView\<uint8_t\>\& | Массив, содержащий байты для записи |
+| буфер | const System::Details::ArrayView\<uint8_t\>\& | Массив, содержащий байты для записи |
 | смещение | int32_t | Нулевой индекс элемента в **buffer**, с которого начинается поддиапазон для записи |
 | count | int32_t | Количество элементов в поддиапазоне для записи |
 

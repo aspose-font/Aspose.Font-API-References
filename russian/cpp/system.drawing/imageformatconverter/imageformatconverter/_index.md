@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/imageformatconverter/imageformatconverter/
 ## ImageFormatConverter::ImageFormatConverter constructor
 
 
-Создаёт новый экземпляр [ImageFormatConverter](../).
+Создает новый экземпляр [ImageFormatConverter](../).
 
 ```cpp
 System::Drawing::ImageFormatConverter::ImageFormatConverter()

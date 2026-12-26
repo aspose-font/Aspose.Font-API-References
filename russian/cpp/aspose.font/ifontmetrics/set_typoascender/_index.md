@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::IFontMetrics::set_TypoAscender"
+title: "Aspose::Font::IFontMetrics::set_TypoAscender метод"
 linktitle: "set_TypoAscender"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::IFontMetrics::set_TypoAscender. Получает типографическое значение ascender шрифта Font в единицах шрифта в C++."
+description: "Aspose::Font::IFontMetrics::set_TypoAscender метод. Получает типографическое значение восходящего знака шрифта в единицах шрифта в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/aspose.font/ifontmetrics/set_typoascender/
@@ -10,7 +10,7 @@ url: /ru/cpp/aspose.font/ifontmetrics/set_typoascender/
 ## IFontMetrics::set_TypoAscender method
 
 
-Получает типографическое значение ascender шрифта [Font](../../font/) в единицах шрифта.
+Получает типографическое значение восходящего знака [Font](../../font/) в единицах шрифта.
 
 ```cpp
 virtual void Aspose::Font::IFontMetrics::set_TypoAscender(double value)=0

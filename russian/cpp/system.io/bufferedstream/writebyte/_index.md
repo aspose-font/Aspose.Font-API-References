@@ -2,7 +2,7 @@
 title: "System::IO::BufferedStream::WriteByte метод"
 linktitle: "WriteByte"
 second_title: "Aspose.Font для C++"
-description: "System::IO::BufferedStream::WriteByte метод. Записывает указанное беззнаковое 8‑битное целое значение во внутренний поток в C++."
+description: "System::IO::BufferedStream::WriteByte метод. Записывает указанное беззнаковое 8‑битное целое значение в базовый поток в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.io/bufferedstream/writebyte/
@@ -19,7 +19,7 @@ virtual void System::IO::BufferedStream::WriteByte(uint8_t value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | uint8_t | Значение для записи |
+| value | uint8_t | Значение для записи |
 
 ## См. также
 

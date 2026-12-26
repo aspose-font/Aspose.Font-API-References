@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Net::Http::Headers::TransferCodingHeaderValue::TryParse"
+title: "System::Net::Http::Headers::TransferCodingHeaderValue::TryParse метод"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Net::Http::Headers::TransferCodingHeaderValue::TryParse. Пытается преобразовать переданную строку в экземпляр класса TransferCodingHeaderValue в C++."
+description: "System::Net::Http::Headers::TransferCodingHeaderValue::TryParse метод. Пытается преобразовать переданную строку в экземпляр класса TransferCodingHeaderValue в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.net.http.headers/transfercodingheadervalue/tryparse/
@@ -19,18 +19,17 @@ static bool System::Net::Http::Headers::TransferCodingHeaderValue::TryParse(Stri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | String | Строка для разбора. |
+| ввод | Строка | Строка для разбора. |
 | parsedValue | System::SharedPtr\<TransferCodingHeaderValue\>\& | Экземпляр, в который будет присвоен разобранный объект. |
 
 ### ReturnValue
 
-True, когда разбор выполнен успешно, иначе false.
+Истина, когда разбор выполнен успешно, иначе ложь.
 
 ## См. также
 
 * Class [String](../../../system/string/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [TransferCodingHeaderValue](../)
 * Class [TransferCodingHeaderValue](../)
 * Namespace [System::Net::Http::Headers](../../)
 * Library [Aspose.Font for C++](../../../)

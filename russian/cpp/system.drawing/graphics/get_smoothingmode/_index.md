@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Graphics::get_SmoothingMode метод"
+title: "Метод System::Drawing::Graphics::get_SmoothingMode"
 linktitle: "get_SmoothingMode"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Graphics::get_SmoothingMode метод. Возвращает значение, указывающее режим сглаживания, используемый при рендеринге на поверхности, представленной текущим объектом, в C++."
+description: "Метод System::Drawing::Graphics::get_SmoothingMode. Возвращает значение, указывающее режим сглаживания, используемый при рендеринге поверхности, представленной текущим объектом, в C++."
 type: docs
 weight: 5400
 url: /ru/cpp/system.drawing/graphics/get_smoothingmode/

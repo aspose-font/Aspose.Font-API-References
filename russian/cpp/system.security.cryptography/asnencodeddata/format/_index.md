@@ -1,6 +1,6 @@
 ---
 title: "System::Security::Cryptography::AsnEncodedData::Format метод"
-linktitle: "Формат"
+linktitle: "Format"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::AsnEncodedData::Format метод. Форматирует данные в человекочитаемом виде в C++."
 type: docs
@@ -19,7 +19,7 @@ virtual String System::Security::Cryptography::AsnEncodedData::Format(bool multi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| multi_line | bool | Определяет, использовать ли многострочный вывод. |
+| multi_line | bool | Нужно ли использовать многострочный вывод. |
 
 ### ReturnValue
 

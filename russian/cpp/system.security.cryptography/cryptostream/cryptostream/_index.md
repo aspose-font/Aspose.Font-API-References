@@ -1,5 +1,5 @@
 ---
-title: "Конструктор System::Security::Cryptography::CryptoStream::CryptoStream"
+title: "System::Security::Cryptography::CryptoStream::CryptoStream конструктор"
 linktitle: "CryptoStream"
 second_title: "Aspose.Font для C++"
 description: "System::Security::Cryptography::CryptoStream::CryptoStream конструктор. Конструктор в C++."

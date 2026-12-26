@@ -1,8 +1,8 @@
 ---
-title: "System::Net::Sockets::Socket::get_IsBound метод"
+title: "Метод System::Net::Sockets::Socket::get_IsBound"
 linktitle: "get_IsBound"
 second_title: "Aspose.Font для C++"
-description: "System::Net::Sockets::Socket::get_IsBound метод. Возвращает значение, которое указывает, привязан ли сокет к определённому локальному порту в C++."
+description: "Метод System::Net::Sockets::Socket::get_IsBound. Возвращает значение, указывающее, привязан ли сокет к определённому локальному порту в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.net.sockets/socket/get_isbound/
@@ -19,7 +19,7 @@ bool System::Net::Sockets::Socket::get_IsBound()
 
 ### ReturnValue
 
-Значение, которое указывает, привязан ли сокет к определённому локальному порту.
+Значение, указывающее, привязан ли сокет к определённому локальному порту.
 
 ## См. также
 

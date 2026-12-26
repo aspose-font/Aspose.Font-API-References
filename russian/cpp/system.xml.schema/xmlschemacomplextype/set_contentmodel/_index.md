@@ -19,7 +19,7 @@ void System::Xml::Schema::XmlSchemaComplexType::set_ContentModel(const SharedPtr
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<XmlSchemaContentModel\>\& | Значение для установки. |
+| value | const SharedPtr\<XmlSchemaContentModel\>\& | Значение для установки. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_Azure метод"
+title: "System::Drawing::Pens::get_Azure method"
 linktitle: "get_Azure"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_Azure метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FFF0FFFF в C++."
+description: "System::Drawing::Pens::get_Azure method. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFF0FFFF в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.drawing/pens/get_azure/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_azure/
 ## Pens::get_Azure method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной записи, значение которого #FFF0FFFF.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, имеющим значение #FFF0FFFF.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_Azure()

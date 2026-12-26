@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/servicepoint/set_connectionlimit/
 ## ServicePoint::set_ConnectionLimit method
 
 
-Устанавливает максимальное количество соединений, разрешённых текущим экземпляром.
+Устанавливает максимальное количество соединений, разрешённое текущим экземпляром.
 
 ```cpp
 void System::Net::ServicePoint::set_ConnectionLimit(int32_t value)
@@ -19,7 +19,7 @@ void System::Net::ServicePoint::set_ConnectionLimit(int32_t value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | int32_t | Значение для установки. |
+| value | int32_t | Значение для установки. |
 
 ## См. также
 

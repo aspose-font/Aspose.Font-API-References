@@ -2,7 +2,7 @@
 title: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek метод"
 linktitle: "GetDayOfWeek"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek метод. Получает день недели для указанного момента времени в C++."
+description: "System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek метод. Возвращает день недели для указанного момента времени в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/getdayofweek/
 ## ThaiBuddhistCalendar::GetDayOfWeek method
 
 
-Получает день недели для указанной точки во времени.
+Возвращает день недели для указанного момента времени.
 
 ```cpp
 DayOfWeek System::Globalization::ThaiBuddhistCalendar::GetDayOfWeek(DateTime time) const override

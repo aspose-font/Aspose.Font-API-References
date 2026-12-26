@@ -2,7 +2,7 @@
 title: "System::Globalization::IdnMapping::get_UseStd3AsciiRules метод"
 linktitle: "get_UseStd3AsciiRules"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::IdnMapping::get_UseStd3AsciiRules метод. Возвращает флаг, указывающий, используются ли стандартные правила именования в операциях в C++."
+description: "System::Globalization::IdnMapping::get_UseStd3AsciiRules метод. Получает флаг, указывающий, используются ли в операциях в C++ стандартные правила именования."
 type: docs
 weight: 400
 url: /ru/cpp/system.globalization/idnmapping/get_usestd3asciirules/

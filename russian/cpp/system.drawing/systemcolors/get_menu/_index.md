@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::SystemColors::get_Menu метод"
+title: "Метод System::Drawing::SystemColors::get_Menu"
 linktitle: "get_Menu"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::SystemColors::get_Menu метод. Возвращает объект Color, который представляет цвет фона меню в C++."
+description: "Метод System::Drawing::SystemColors::get_Menu. Возвращает объект Color, который представляет цвет фона меню в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.drawing/systemcolors/get_menu/

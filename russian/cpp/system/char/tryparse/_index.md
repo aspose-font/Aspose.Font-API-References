@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Char::TryParse"
+title: "System::Char::TryParse method"
 linktitle: "TryParse"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Char::TryParse. Пытается преобразовать строку, состоящую из одного символа, в символ UTF-16. Функция завершается успешно только когда входная строка не равна null и имеет длину ровно один символ в C++."
+description: "System::Char::TryParse method. Пытается преобразовать строку, состоящую из одного символа, в символ UTF-16. Функция успешна только тогда, когда входная строка не равна null и имеет длину ровно один символ в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system/char/tryparse/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/char/tryparse/
 ## Char::TryParse method
 
 
-Пытается преобразовать строку, состоящую из одного символа, в символ UTF-16. Функция завершается успешно только тогда, когда входная строка не равна null и имеет длину ровно один символ.
+Пытается преобразовать строку, состоящую из одного символа, в символ UTF-16. Функция успешно завершается только тогда, когда входная строка не равна null и имеет длину ровно один символ.
 
 ```cpp
 static bool System::Char::TryParse(const System::String &s, char_t &result)
@@ -24,7 +24,7 @@ static bool System::Char::TryParse(const System::String &s, char_t &result)
 
 ### ReturnValue
 
-Истина, если преобразование успешно, иначе — ложь
+True, если преобразование успешно, иначе — false
 
 ## См. также
 

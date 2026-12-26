@@ -4,13 +4,13 @@ linktitle: "MakeYieldEnumerator"
 second_title: "Aspose.Font для C++"
 description: "Метод System::MakeYieldEnumerator. Создаёт IEnumerator из функции yield в C++."
 type: docs
-weight: 25500
+weight: 27500
 url: /ru/cpp/system/makeyieldenumerator/
 ---
 ## System::MakeYieldEnumerator method
 
 
-Создает IEnumerator из функции yield.
+Создаёт IEnumerator из функции yield.
 
 ```cpp
 template<typename T> SharedPtr<Collections::Generic::IEnumerator<T>> System::MakeYieldEnumerator(const Details::YieldFunction<T> &fnc)

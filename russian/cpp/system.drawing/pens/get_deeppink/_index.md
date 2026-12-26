@@ -1,8 +1,8 @@
 ---
-title: "System::Drawing::Pens::get_DeepPink метод"
+title: "Метод System::Drawing::Pens::get_DeepPink"
 linktitle: "get_DeepPink"
 second_title: "Aspose.Font для C++"
-description: "System::Drawing::Pens::get_DeepPink метод. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFF1493 в C++."
+description: "Метод System::Drawing::Pens::get_DeepPink. Возвращает объект Pen с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFF1493 в C++."
 type: docs
 weight: 3900
 url: /ru/cpp/system.drawing/pens/get_deeppink/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.drawing/pens/get_deeppink/
 ## Pens::get_DeepPink method
 
 
-Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации, значение которого #FFFF1493.
+Возвращает объект [Pen](../../pen/) с шириной 1 и цветом ARGB в шестнадцатеричной нотации со значением #FFFF1493.
 
 ```cpp
 static SharedPtr<Pen> System::Drawing::Pens::get_DeepPink()

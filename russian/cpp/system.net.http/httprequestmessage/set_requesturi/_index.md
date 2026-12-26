@@ -19,7 +19,7 @@ void System::Net::Http::HttpRequestMessage::set_RequestUri(System::SharedPtr<Uri
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Uri\> | Значение, которое будет установлено. |
+| value | System::SharedPtr\<Uri\> | Значение, которое будет установлено. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Web::Services::Soap::ConformanceClaim"
+title: "System::Web::Services::Soap::ConformanceClaim поле"
 linktitle: "ConformanceClaim"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Web::Services::Soap::ConformanceClaim. Значение атрибута ''xmlns:wsi'' в C++."
+description: "System::Web::Services::Soap::ConformanceClaim поле. Значение атрибута ''xmlns:wsi'' в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.web.services/soap/conformanceclaim/

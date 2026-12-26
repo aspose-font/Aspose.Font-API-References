@@ -1,8 +1,8 @@
 ---
-title: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding метод"
+title: "Метод System::Security::Cryptography::SymmetricAlgorithm::get_Padding"
 linktitle: "get_Padding"
 second_title: "Aspose.Font для C++"
-description: "System::Security::Cryptography::SymmetricAlgorithm::get_Padding метод. Получает заполнение криптографической операции в C++."
+description: "Метод System::Security::Cryptography::SymmetricAlgorithm::get_Padding. Получает заполнение криптографической операции в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.security.cryptography/symmetricalgorithm/get_padding/

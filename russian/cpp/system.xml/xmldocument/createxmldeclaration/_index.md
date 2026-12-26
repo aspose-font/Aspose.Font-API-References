@@ -2,7 +2,7 @@
 title: "Метод System::Xml::XmlDocument::CreateXmlDeclaration"
 linktitle: "CreateXmlDeclaration"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XmlDocument::CreateXmlDeclaration. Создаёт узел XmlDeclaration с указанными значениями в C++."
+description: "Метод System::Xml::XmlDocument::CreateXmlDeclaration. Создает узел XmlDeclaration с указанными значениями в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml/xmldocument/createxmldeclaration/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml/xmldocument/createxmldeclaration/
 ## XmlDocument::CreateXmlDeclaration method
 
 
-Создаёт узел [XmlDeclaration](../../xmldeclaration/) с указанными значениями.
+Создает узел [XmlDeclaration](../../xmldeclaration/) с указанными значениями.
 
 ```cpp
 virtual SharedPtr<XmlDeclaration> System::Xml::XmlDocument::CreateXmlDeclaration(const String &version, const String &encoding, const String &standalone)
@@ -20,7 +20,7 @@ virtual SharedPtr<XmlDeclaration> System::Xml::XmlDocument::CreateXmlDeclaration
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | версия | const String\& | Версия должна быть "1.0". |
-| encoding | const String\& | Значение атрибута encoding. Это кодировка, которая используется при сохранении [XmlDocument](../) в файл или поток; поэтому её необходимо установить в строку, поддерживаемую классом [Text::Encoding](../../../system.text/encoding/), иначе вызов "XmlDocument::Save(String)" завершится ошибкой. Если значение равно **nullptr** или [String::Empty](../../../system/string/empty/), метод [XmlDocument::Save](../save/) не записывает атрибут encoding в объявление XML и поэтому используется кодировка по умолчанию UTF-8. |
+| encoding | const String\& | Значение атрибута encoding. Это кодировка, которая используется при сохранении [XmlDocument](../) в файл или поток; поэтому её необходимо установить в строку, поддерживаемую классом [Text::Encoding](../../../system.text/encoding/), иначе вызов "XmlDocument::Save(String)" завершится ошибкой. Если значение равно **nullptr** или [String::Empty](../../../system/string/empty/), метод [XmlDocument::Save](../save/) не записывает атрибут encoding в объявление XML, и поэтому используется кодировка по умолчанию UTF-8. |
 | standalone | const String\& | Значение должно быть либо "yes", либо "no". Если оно равно **nullptr** или [String::Empty](../../../system/string/empty/), метод [XmlDocument::Save](../save/) не записывает атрибут standalone в объявление XML. |
 
 ### ReturnValue
@@ -30,7 +30,7 @@ virtual SharedPtr<XmlDeclaration> System::Xml::XmlDocument::CreateXmlDeclaration
 
 
 
-Примечание: Если [XmlDocument](../) сохраняется в объект TextWriter или в [XmlTextWriter](../../xmltextwriter/), значение этой кодировки отбрасывается. Вместо этого используется кодировка TextWriter или [XmlTextWriter](../../xmltextwriter/). Это гарантирует, что записанный XML можно будет прочитать обратно с правильной кодировкой.
+Примечание: Если [XmlDocument](../) сохраняется в TextWriter или в [XmlTextWriter](../../xmltextwriter/), значение этой кодировки отбрасывается. Вместо этого используется кодировка TextWriter или [XmlTextWriter](../../xmltextwriter/). Это гарантирует, что записанный XML можно будет прочитать с правильной кодировкой.
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)

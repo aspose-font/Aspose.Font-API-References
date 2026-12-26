@@ -1,8 +1,8 @@
 ---
-title: "System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType метод"
+title: "Метод System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType"
 linktitle: "get_AlgorithmType"
 second_title: "Aspose.Font для C++"
-description: "System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType метод. Получает тип алгоритма в C++."
+description: "Метод System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType. Получает тип алгоритма в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.globalization/thaibuddhistcalendar/get_algorithmtype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.globalization/thaibuddhistcalendar/get_algorithmtype/
 ## ThaiBuddhistCalendar::get_AlgorithmType method
 
 
-Получает тип алгоритма.
+Возвращает тип алгоритма.
 
 ```cpp
 CalendarAlgorithmType System::Globalization::ThaiBuddhistCalendar::get_AlgorithmType() const override

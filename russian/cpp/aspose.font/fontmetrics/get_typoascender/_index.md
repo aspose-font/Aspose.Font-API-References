@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::FontMetrics::get_TypoAscender метод"
+title: "Метод Aspose::Font::FontMetrics::get_TypoAscender"
 linktitle: "get_TypoAscender"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::FontMetrics::get_TypoAscender метод. Получает значение TypoAscender в C++."
+description: "Метод Aspose::Font::FontMetrics::get_TypoAscender. Получает значение TypoAscender в C++."
 type: docs
 weight: 700
 url: /ru/cpp/aspose.font/fontmetrics/get_typoascender/

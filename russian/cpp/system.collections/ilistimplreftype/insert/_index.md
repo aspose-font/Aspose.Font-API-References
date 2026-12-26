@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::IListImplRefType::Insert метод"
-linktitle: "Вставить"
+title: "Метод System::Collections::IListImplRefType::Insert"
+linktitle: "Insert"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::IListImplRefType::Insert метод. Вставляет элемент в указанную позицию, сдвигая другие элементы в C++."
+description: "Метод System::Collections::IListImplRefType::Insert. Вставляет элемент в указанную позицию, сдвигая другие элементы в C++."
 type: docs
 weight: 900
 url: /ru/cpp/system.collections/ilistimplreftype/insert/
@@ -19,8 +19,8 @@ virtual void System::Collections::IListImplRefType<T>::Insert(int index, System:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в который вставляются элементы. |
-| значение | System::SharedPtr\<System::Object\> | Элемент для вставки в указанный индекс. |
+| index | int | [Index](../../../system/index/) для вставки элементов. |
+| value | System::SharedPtr\<System::Object\> | Элемент для вставки в указанный индекс. |
 
 ## См. также
 

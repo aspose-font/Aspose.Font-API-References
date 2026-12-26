@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Timers::Timer::Stop"
+title: "System::Timers::Timer::Stop method"
 linktitle: "Остановить"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Timers::Timer::Stop. Останавливает таймер в C++."
+description: "System::Timers::Timer::Stop method. Останавливает таймер в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.timers/timer/stop/
