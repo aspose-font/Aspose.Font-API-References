@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::get_WebName метод"
 linktitle: "get_WebName"
 second_title: "Aspose.Font для C++"
-description: "System::Text::Encoding::get_WebName метод. Получает совместимое с IANA имя кодировки в C++."
+description: "System::Text::Encoding::get_WebName метод. Получает имя кодировки, совместимое с IANA, в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.text/encoding/get_webname/

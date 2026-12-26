@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::BaseDictionary::get_Count"
+title: "System::Collections::Generic::BaseDictionary::get_Count метод"
 linktitle: "get_Count"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::BaseDictionary::get_Count. Получает количество элементов в C++."
+description: "System::Collections::Generic::BaseDictionary::get_Count метод. Получает количество элементов в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.collections.generic/basedictionary/get_count/

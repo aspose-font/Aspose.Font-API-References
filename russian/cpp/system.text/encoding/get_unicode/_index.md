@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_unicode/
 ## Encoding::get_Unicode method
 
 
-Получает стандартный объект кодировки Unicode.
+Получает стандартный объект кодировки [Unicode](../../../system.text.unicode/).
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_Unicode()
@@ -19,7 +19,7 @@ static EncodingPtr System::Text::Encoding::get_Unicode()
 
 ### ReturnValue
 
-Кодировка Unicode.
+[Unicode](../../../system.text.unicode/) encoding.
 
 ## См. также
 

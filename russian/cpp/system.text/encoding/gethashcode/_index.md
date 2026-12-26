@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/gethashcode/
 ## Encoding::GetHashCode method
 
 
-Создаёт хеш кодировки.
+Хеширует кодировку.
 
 ```cpp
 int System::Text::Encoding::GetHashCode() const override

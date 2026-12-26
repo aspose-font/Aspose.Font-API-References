@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::List::idx_set метод"
+title: "Метод System::Collections::Generic::List::idx_set"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::List::idx_set метод. Устанавливает элемент в определённой позиции в C++."
+description: "Метод System::Collections::Generic::List::idx_set. Устанавливает элемент в указанной позиции в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.collections.generic/list/idx_set/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/list/idx_set/
 ## List::idx_set method
 
 
-Устанавливает элемент в конкретной позиции.
+Устанавливает элемент в указанной позиции.
 
 ```cpp
 void System::Collections::Generic::List<T>::idx_set(int index, T value) override
@@ -19,8 +19,8 @@ void System::Collections::Generic::List<T>::idx_set(int index, T value) override
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, в котором устанавливается элемент. |
-| значение | T | Значение, которое будет установлено в указанную позицию. |
+| index | int | [Index](../../../system/index/) для установки элемента. |
+| value | T | Значение для установки в указанную позицию. |
 
 ## См. также
 

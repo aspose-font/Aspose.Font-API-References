@@ -13,15 +13,15 @@ url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisrecord/axisrecord/
 Конструктор.
 
 ```cpp
-Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord(System::String tag, uint16_t axisNameId, uint16_t axisOrdering)
+Aspose::Font::TtfTables::TtfStatTable::AxisRecord::AxisRecord(const System::String &tag, uint16_t axisNameId, uint16_t axisOrdering)
 ```
 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| тег | System::String | Тег, спецификация: Тег, идентифицирующий ось вариации дизайна |
+| тег | const System::String\& | Tag, спецификация: тег, идентифицирующий ось вариации дизайна |
 | axisNameId | uint16_t | Идентификатор имени для записей в таблице 'name', которые предоставляют строку отображения для этой оси |
-| axisOrdering | uint16_t | Значение, которое приложения могут использовать для определения первичной сортировки названий шрифтов или для упорядочения меток при составлении семейства или названий шрифтов. |
+| axisOrdering | uint16_t | Значение, которое приложения могут использовать для определения первичной сортировки имён шрифтов или для упорядочения меток при составлении семейных или имён шрифтов. |
 
 ## См. также
 

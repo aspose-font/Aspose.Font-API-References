@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::get_ValueAsDateTime"
+title: "System::Xml::XPath::XPathNavigator::get_ValueAsDateTime метод"
 linktitle: "get_ValueAsDateTime"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::get_ValueAsDateTime. Возвращает значение текущего узла'' как DateTime в C++."
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsDateTime метод. Возвращает значение текущего узла как DateTime в C++."
 type: docs
 weight: 3100
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_valueasdatetime/

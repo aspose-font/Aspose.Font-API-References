@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::IKVCollection::GetEnumerator"
+title: "System::Collections::Generic::IKVCollection::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::IKVCollection::GetEnumerator. Информация RTTI в C++."
+description: "System::Collections::Generic::IKVCollection::GetEnumerator метод. Информация RTTI в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.collections.generic/ikvcollection/getenumerator/

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslTransform::set_XmlResolver метод"
+title: "Метод System::Xml::Xsl::XslTransform::set_XmlResolver"
 linktitle: "set_XmlResolver"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslTransform::set_XmlResolver метод. Устанавливает XmlResolver, используемый для разрешения внешних ресурсов при вызове метода XslTransform::Transform в C++."
+description: "Метод System::Xml::Xsl::XslTransform::set_XmlResolver. Устанавливает XmlResolver, используемый для разрешения внешних ресурсов при вызове метода XslTransform::Transform в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xsl/xsltransform/set_xmlresolver/
@@ -19,7 +19,7 @@ void System::Xml::Xsl::XslTransform::set_XmlResolver(const SharedPtr<System::Xml
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
+| value | const SharedPtr\<System::Xml::XmlResolver\>\& | Значение для установки. |
 
 ## См. также
 

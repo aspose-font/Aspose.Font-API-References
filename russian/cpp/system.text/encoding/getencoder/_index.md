@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getencoder/
 ## Encoding::GetEncoder method
 
 
-Получить кодировщик, который перенаправляет запросы к этому объекту.
+Получите энкодер, который перенаправляет запросы к этому объекту.
 
 ```cpp
 virtual EncoderPtr System::Text::Encoding::GetEncoder()
@@ -19,7 +19,7 @@ virtual EncoderPtr System::Text::Encoding::GetEncoder()
 
 ### ReturnValue
 
-Созданный кодировщик.
+Недавно созданный кодировщик.
 
 ## См. также
 

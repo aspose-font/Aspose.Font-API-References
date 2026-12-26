@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::get_HasChildren метод"
+title: "Метод System::Xml::XPath::XPathNavigator::get_HasChildren"
 linktitle: "get_HasChildren"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_HasChildren метод. Возвращает значение, указывающее, имеет ли текущий узел дочерние узлы в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::get_HasChildren. Возвращает значение, указывающее, содержит ли текущий узел дочерние узлы, в C++."
 type: docs
 weight: 1600
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_haschildren/

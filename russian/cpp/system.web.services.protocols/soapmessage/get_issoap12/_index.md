@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 метод"
+title: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 method"
 linktitle: "get_IsSoap12"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 метод. Возвращает значение, указывающее, используется ли версия SOAP 1.2 в C++."
+description: "System::Web::Services::Protocols::SoapMessage::get_IsSoap12 method. Возвращает значение, указывающее, используется ли версия SOAP 1.2 в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.web.services.protocols/soapmessage/get_issoap12/

@@ -1,8 +1,8 @@
 ---
-title: "Класс System::Collections::Generic::LinkedList::Enumerator"
-linktitle: "Перечислитель"
+title: "System::Collections::Generic::LinkedList::Enumerator класс"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "Класс System::Collections::Generic::LinkedList::Enumerator. Перечислитель для обхода связного списка в C++."
+description: "System::Collections::Generic::LinkedList::Enumerator класс. Перечислитель для обхода связного списка в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.collections.generic/linkedlist/enumerator/
@@ -23,7 +23,7 @@ class Enumerator : public virtual System::Object,
 | --- | --- |
 | [Enumerator](./enumerator/)(const SharedPtr\<LinkedList\<T\>\>\&) | Создаёт перечислитель. |
 | [get_Current](./get_current/)() const override | Получает текущий элемент. |
-| [MoveNext](./movenext/)() override | Перечислитель указывает на следующий элемент (если он есть). |
+| [MoveNext](./movenext/)() override | Перемещает перечислитель к следующему элементу (если есть). |
 ## См. также
 
 * Class [Object](../../../system/object/)

@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues метод"
+title: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues method"
 linktitle: "UpdateHeaderValues"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues метод. Обновляет внутреннюю коллекцию заголовков SOAP в C++."
+description: "System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues method. Обновляет внутреннюю коллекцию заголовков SOAP в C++."
 type: docs
 weight: 2800
 url: /ru/cpp/system.web.services.protocols/soapmessage/updateheadervalues/
@@ -25,7 +25,6 @@ void System::Web::Services::Protocols::SoapMessage::UpdateHeaderValues(System::S
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)

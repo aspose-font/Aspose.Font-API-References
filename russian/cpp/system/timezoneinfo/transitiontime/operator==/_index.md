@@ -1,5 +1,5 @@
 ---
-title: "Метод System::TimeZoneInfo::TransitionTime::operator=="
+title: "System::TimeZoneInfo::TransitionTime::operator== method"
 linktitle: "operator=="
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод operator== класса System::TimeZoneInfo::TransitionTime в C++."
@@ -18,7 +18,6 @@ bool System::TimeZoneInfo::TransitionTime::operator==(const TransitionTime &othe
 
 ## См. также
 
-* Class [TransitionTime](../)
 * Class [TransitionTime](../)
 * Class [TimeZoneInfo](../../)
 * Namespace [System](../../../)

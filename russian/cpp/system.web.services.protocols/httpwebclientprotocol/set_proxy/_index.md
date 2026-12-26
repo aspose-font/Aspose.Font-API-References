@@ -1,5 +1,5 @@
 ---
-title: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy method"
 linktitle: "set_Proxy"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy. Устанавливает информацию о прокси в C++."
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_Proxy(System::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<Net::IWebProxy\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<Net::IWebProxy\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

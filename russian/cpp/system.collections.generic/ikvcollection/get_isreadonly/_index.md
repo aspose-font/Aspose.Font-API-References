@@ -19,7 +19,7 @@ virtual bool System::Collections::Generic::IKVCollection<T>::get_IsReadOnly() co
 
 ### ReturnValue
 
-True, если контейнер только для чтения, иначе false.
+True если контейнер только для чтения, false в противном случае.
 
 ## См. также
 

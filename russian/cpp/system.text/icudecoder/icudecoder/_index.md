@@ -19,7 +19,7 @@ System::Text::ICUDecoder::ICUDecoder(ICUEncoding *encoding)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoding | ICUEncoding * | [Encoding](../../encoding/) для копирования параметров. |
+| encoding | ICUEncoding * | [Encoding](../../encoding/) для копирования параметров из. |
 
 ## См. также
 

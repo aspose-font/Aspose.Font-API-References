@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Protocols::SoapHttpClientProtocol::Discover method"
+title: "System::Web::Services::Protocols::SoapHttpClientProtocol::Discover метод"
 linktitle: "Discover"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapHttpClientProtocol::Discover method. Привязывает текущий экземпляр к XML веб-службе в C++."
+description: "System::Web::Services::Protocols::SoapHttpClientProtocol::Discover метод. Привязывает текущий экземпляр к XML‑веб‑службе в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services.protocols/soaphttpclientprotocol/discover/

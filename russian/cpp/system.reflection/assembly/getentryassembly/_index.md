@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetEntryAssembly метод"
+title: "System::Reflection::Assembly::GetEntryAssembly method"
 linktitle: "GetEntryAssembly"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::GetEntryAssembly метод. Получает начальную (точку входа) сборку в C++."
+description: "Метод System::Reflection::Assembly::GetEntryAssembly. Получает главную сборку в C++."
 type: docs
 weight: 1100
 url: /ru/cpp/system.reflection/assembly/getentryassembly/
@@ -19,12 +19,11 @@ static System::SharedPtr<Assembly> System::Reflection::Assembly::GetEntryAssembl
 
 ### ReturnValue
 
-Указатель на запись aseembly.
+Указатель на главную сборку.
 
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Assembly](../)
 * Class [Assembly](../)
 * Namespace [System::Reflection](../../)
 * Library [Aspose.Font for C++](../../../)

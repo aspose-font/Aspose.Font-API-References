@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallback::get_StandardSafeFallback метод"
 linktitle: "get_StandardSafeFallback"
 second_title: "Aspose.Font для C++"
-description: "System::Text::DecoderFallback::get_StandardSafeFallback метод. Получает реализацию стандартного безопасного отката по умолчанию в C++."
+description: "System::Text::DecoderFallback::get_StandardSafeFallback метод. Получает реализацию стандартного безопасного fallback по умолчанию в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.text/decoderfallback/get_standardsafefallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderfallback/get_standardsafefallback/
 ## DecoderFallback::get_StandardSafeFallback method
 
 
-Получает реализацию стандартного безопасного резервного механизма по умолчанию.
+Получает стандартную безопасную реализацию отката по умолчанию.
 
 ```cpp
 static const DecoderFallbackPtr System::Text::DecoderFallback::get_StandardSafeFallback()

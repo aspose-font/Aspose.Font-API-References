@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::~Enumerator метод"
+title: "Метод System::Array::Enumerator::~Enumerator"
 linktitle: "~Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Enumerator::~Enumerator метод. Деструктор в C++."
+description: "Метод System::Array::Enumerator::~Enumerator. Деструктор в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system/array/enumerator/~enumerator/

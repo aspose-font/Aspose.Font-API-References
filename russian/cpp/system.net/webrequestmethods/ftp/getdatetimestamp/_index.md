@@ -2,7 +2,7 @@
 title: "System::Net::WebRequestMethods::Ftp::GetDateTimestamp поле"
 linktitle: "GetDateTimestamp"
 second_title: "Aspose.Font для C++"
-description: "System::Net::WebRequestMethods::Ftp::GetDateTimestamp поле. Строковое представление метода ''MDTM'' FTP в C++."
+description: "System::Net::WebRequestMethods::Ftp::GetDateTimestamp поле. Строковое представление метода ''MDTM'' для FTP в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.net/webrequestmethods/ftp/getdatetimestamp/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/getdatetimestamp/
 ## GetDateTimestamp field
 
 
-Строковое представление метода 'MDTM' для FTP.
+Строковое представление метода 'MDTM' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::GetDateTimestamp

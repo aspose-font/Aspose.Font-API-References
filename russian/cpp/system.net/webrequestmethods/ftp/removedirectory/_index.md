@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/removedirectory/
 ## RemoveDirectory field
 
 
-Строковое представление метода 'RMD' протокола FTP.
+Строковое представление метода 'RMD' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::RemoveDirectory

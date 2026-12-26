@@ -1,6 +1,6 @@
 ---
 title: "System::Xml::XPath::XPathNavigator::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XPath::XPathNavigator::Clone метод. При переопределении в производном классе создаёт новый XPathNavigator, расположенный в том же узле, что и этот XPathNavigator, в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/clone/
 ## XPathNavigator::Clone method
 
 
-При переопределении в производном классе создаёт новый [XPathNavigator](../), расположенный в том же узле, что и этот [XPathNavigator](../).
+При переопределении в производном классе создает новый [XPathNavigator](../), расположенный в том же узле, что и этот [XPathNavigator](../).
 
 ```cpp
 virtual SharedPtr<XPathNavigator> System::Xml::XPath::XPathNavigator::Clone()=0

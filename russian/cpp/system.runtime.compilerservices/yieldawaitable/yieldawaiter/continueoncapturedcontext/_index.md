@@ -1,8 +1,8 @@
 ---
-title: "Поле System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext"
+title: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext поле"
 linktitle: "continueOnCapturedContext"
 second_title: "Aspose.Font для C++"
-description: "Поле System::Runtime::CompilerServices::YieldAwaiter::continueOnCapturedContext. Указывает, следует ли продолжать в захваченном контексте синхронизации в C++."
+description: "System::Runtime::CompilerServices::YieldAwaitable::YieldAwaiter::continueOnCapturedContext поле. Указывает, следует ли продолжать в захваченном контексте синхронизации в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.runtime.compilerservices/yieldawaitable/yieldawaiter/continueoncapturedcontext/

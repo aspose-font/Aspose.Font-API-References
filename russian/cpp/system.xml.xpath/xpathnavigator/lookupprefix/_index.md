@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::LookupPrefix"
+title: "System::Xml::XPath::XPathNavigator::LookupPrefix метод"
 linktitle: "LookupPrefix"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::LookupPrefix. Возвращает префикс, объявленный для указанного URI пространства имён в C++."
+description: "System::Xml::XPath::XPathNavigator::LookupPrefix метод. Возвращает префикс, объявленный для указанного URI пространства имен в C++."
 type: docs
 weight: 4800
 url: /ru/cpp/system.xml.xpath/xpathnavigator/lookupprefix/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/lookupprefix/
 ## XPathNavigator::LookupPrefix method
 
 
-Возвращает префикс, объявленный для указанного URI пространства имён.
+Возвращает префикс, объявленный для указанного URI пространства имен.
 
 ```cpp
 String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceURI) override
@@ -19,11 +19,11 @@ String System::Xml::XPath::XPathNavigator::LookupPrefix(const String &namespaceU
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| namespaceURI | const String\& | URI пространства имён, для которого нужно определить префикс. |
+| namespaceURI | const String\& | URI пространства имен для разрешения префикса. |
 
 ### ReturnValue
 
-Объект [String](../../../system/string/), содержащий префикс пространства имён, назначенный указанному URI пространства имён; в противном случае — [String::Empty](../../../system/string/empty/), если префикс не назначен указанному URI пространства имён. Возвращаемый [String](../../../system/string/) атомизирован.
+Объект [String](../../../system/string/), содержащий префикс пространства имен, назначенный указанному URI пространства имен; в противном случае — [String::Empty](../../../system/string/empty/), если префикс не назначен указанному URI пространства имен. Возвращаемый [String](../../../system/string/) атомизирован.
 
 ## См. также
 

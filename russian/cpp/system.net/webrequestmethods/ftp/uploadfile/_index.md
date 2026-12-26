@@ -10,7 +10,7 @@ url: /ru/cpp/system.net/webrequestmethods/ftp/uploadfile/
 ## UploadFile field
 
 
-Строковое представление метода 'STOR' протокола FTP.
+Строковое представление метода 'STOR' FTP.
 
 ```cpp
 static const String System::Net::WebRequestMethods::Ftp::UploadFile

@@ -1,5 +1,5 @@
 ---
-title: "Конструктор Aspose::Font::TtfTables::TtfGaspTable::GaspRange::GaspRange"
+title: "Aspose::Font::TtfTables::TtfGaspTable::GaspRange::GaspRange конструктор"
 linktitle: "GaspRange"
 second_title: "Aspose.Font для C++"
 description: "Как использовать конструктор GaspRange класса Aspose::Font::TtfTables::TtfGaspTable::GaspRange в C++."

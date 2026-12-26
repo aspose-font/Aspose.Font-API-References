@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderreplacementfallbackbuffer/getnextchar/
 ## DecoderReplacementFallbackBuffer::GetNextChar method
 
 
-Получает следующий доступный символ.
+Возвращает следующий доступный символ.
 
 ```cpp
 virtual char_t System::Text::DecoderReplacementFallbackBuffer::GetNextChar() override

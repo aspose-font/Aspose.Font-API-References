@@ -19,7 +19,7 @@ System::Web::Services::Protocols::SoapHeader::SoapHeader(System::SharedPtr<Xml::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| elem | System::SharedPtr\<Xml::XmlElement\> | Элемент XML, используемый для инициализации нового экземпляра. |
+| elem | System::SharedPtr\<Xml::XmlElement\> | XML-элемент, используемый для инициализации нового экземпляра. |
 
 ## См. также
 

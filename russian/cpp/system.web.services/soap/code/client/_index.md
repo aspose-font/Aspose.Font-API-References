@@ -1,8 +1,8 @@
 ---
 title: "System::Web::Services::Soap::Code::Client поле"
-linktitle: "Клиент"
+linktitle: "Client"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap::Code::Client поле. Строковое представление ''Client'' SOAP кода в C++."
+description: "System::Web::Services::Soap::Code::Client поле. Строковое представление SOAP‑кода ''Client'' в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services/soap/code/client/

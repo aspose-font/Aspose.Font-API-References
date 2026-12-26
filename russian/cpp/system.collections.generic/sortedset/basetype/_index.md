@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::SortedSet::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedSet::BaseType typedef. Тип Vase в C++."
+description: "System::Collections::Generic::SortedSet::BaseType typedef. Тип‑ваза в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/sortedset/basetype/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/sortedset/basetype/
 Тип Vase.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::BaseType =  BaseSet<T, std::set<T, ComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::SortedSet< T >::BaseType = BaseSet<T, std::set<T, ComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
 ## См. также

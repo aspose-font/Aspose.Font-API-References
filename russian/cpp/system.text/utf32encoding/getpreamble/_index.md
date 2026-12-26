@@ -1,8 +1,8 @@
 ---
-title: "System::Text::UTF32Encoding::GetPreamble метод"
+title: "Метод System::Text::UTF32Encoding::GetPreamble"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font для C++"
-description: "System::Text::UTF32Encoding::GetPreamble метод. Получить преамбулу кодовой страницы в C++."
+description: "Метод System::Text::UTF32Encoding::GetPreamble. Получить преамбулу кодовой страницы в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/utf32encoding/getpreamble/

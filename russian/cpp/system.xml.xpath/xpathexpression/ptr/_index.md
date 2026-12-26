@@ -1,5 +1,5 @@
 ---
-title: "typedef System::Xml::XPath::XPathExpression::Ptr"
+title: "System::Xml::XPath::XPathExpression::Ptr typedef"
 linktitle: "Ptr"
 second_title: "Aspose.Font для C++"
 description: "System::Xml::XPath::XPathExpression::Ptr typedef. Псевдоним для shared pointer к экземпляру этого класса в C++."
@@ -13,7 +13,7 @@ url: /ru/cpp/system.xml.xpath/xpathexpression/ptr/
 Псевдоним для shared pointer к экземпляру этого класса.
 
 ```cpp
-using System::Xml::XPath::XPathExpression::Ptr =  SharedPtr<XPathExpression>
+using System::Xml::XPath::XPathExpression::Ptr = SharedPtr<XPathExpression>
 ```
 
 ## См. также

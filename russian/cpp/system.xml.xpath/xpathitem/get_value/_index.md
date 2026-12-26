@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_Value метод"
+title: "System::Xml::XPath::XPathItem::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathItem::get_Value метод. Когда переопределяется в производном классе, получает строковое значение элемента в C++."
+description: "System::Xml::XPath::XPathItem::get_Value method. При переопределении в производном классе возвращает строковое значение элемента в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xpath/xpathitem/get_value/
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathItem::get_Value()=0
 
 ### ReturnValue
 
-Значение **string** элемента.
+Значение элемента **string**.
 
 ## См. также
 

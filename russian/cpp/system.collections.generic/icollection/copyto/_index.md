@@ -19,7 +19,7 @@ virtual void System::Collections::Generic::ICollection<T>::CopyTo(System::ArrayP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | System::ArrayPtr\<T\> | Массив назначения. |
+| массив | System::ArrayPtr\<T\> | Массив назначения. |
 | arrayIndex | int | Начальный индекс массива назначения. |
 
 ## См. также

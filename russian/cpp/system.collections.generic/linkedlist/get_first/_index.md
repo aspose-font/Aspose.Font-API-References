@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::LinkedList::get_First"
+title: "System::Collections::Generic::LinkedList::get_First метод"
 linktitle: "get_First"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::LinkedList::get_First. Возвращает указатель на первый элемент списка в C++."
+description: "System::Collections::Generic::LinkedList::get_First метод. Получает указатель на первый элемент списка в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.collections.generic/linkedlist/get_first/
@@ -19,7 +19,7 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::get_Fi
 
 ### ReturnValue
 
-Первый элемент списка.
+Первый элемент в списке.
 
 ## См. также
 

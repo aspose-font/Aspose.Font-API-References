@@ -10,7 +10,7 @@ url: /ru/cpp/system.windows.forms/screen/rectangle_/get_y/
 ## Rectangle_::get_Y method
 
 
-Получает верхнюю позицию.
+Получает позицию сверху.
 
 ```cpp
 int System::Windows::Forms::Screen::Rectangle_::get_Y() const

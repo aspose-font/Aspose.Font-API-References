@@ -1,8 +1,8 @@
 ---
-title: "typedef System::Collections::Generic::IDictionary::BaseType"
+title: "System::Collections::Generic::IDictionary::BaseType typedef"
 linktitle: "BaseType"
 second_title: "Aspose.Font для C++"
-description: "typedef System::Collections::Generic::IDictionary::BaseType. Информация RTTI в C++."
+description: "System::Collections::Generic::IDictionary::BaseType typedef. Информация RTTI в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.collections.generic/idictionary/basetype/
@@ -19,7 +19,7 @@ typedef ICollection<KeyValuePair<TKey, TValue> > System::Collections::Generic::I
 ## Примечания
 
 
-Тип базового интерфейса.
+Базовый тип интерфейса.
 ## См. также
 
 * Class [IDictionary](../)

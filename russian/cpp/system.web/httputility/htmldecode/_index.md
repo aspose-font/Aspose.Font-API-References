@@ -1,8 +1,8 @@
 ---
-title: "System::Web::HttpUtility::HtmlDecode метод"
+title: "Метод System::Web::HttpUtility::HtmlDecode"
 linktitle: "HtmlDecode"
 second_title: "Aspose.Font для C++"
-description: "System::Web::HttpUtility::HtmlDecode метод. Декодирует фрагмент Html в C++."
+description: "Метод System::Web::HttpUtility::HtmlDecode. Декодирует HTML-фрагмент в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.web/httputility/htmldecode/
@@ -19,11 +19,11 @@ static String System::Web::HttpUtility::HtmlDecode(const String &str)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | Фрагмент Html для декодирования. |
+| str | const String\& | HTML-фрагмент для декодирования. |
 
 ### ReturnValue
 
-Декодированный фрагмент Html.
+Декодированный HTML-фрагмент.
 
 ## См. также
 
@@ -43,7 +43,7 @@ static void System::Web::HttpUtility::HtmlDecode(const String &str, const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| str | const String\& | Фрагмент Html для декодирования. |
+| str | const String\& | HTML-фрагмент для декодирования. |
 | вывод | const SharedPtr\<IO::TextWriter\>\& | Объект TextWriter для вывода. |
 
 ## См. также

@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::BaseDictionary::TryGetValue метод"
 linktitle: "TryGetValue"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseDictionary::TryGetValue метод. Ищет значение по ключу и извлекает его, если найдено, в C++."
+description: "System::Collections::Generic::BaseDictionary::TryGetValue метод. Ищет значение по ключу и получает его, если найдено, в C++."
 type: docs
 weight: 2100
 url: /ru/cpp/system.collections.generic/basedictionary/trygetvalue/
@@ -19,12 +19,12 @@ bool System::Collections::Generic::BaseDictionary<Map>::TryGetValue(const key_t 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const key_t\& | Ключ для поиска. |
-| значение | mapped_t\& | Ссылка для хранения найденного значения. |
+| key | const key_t\& | Ключ для поиска. |
+| value | mapped_t\& | Ссылка для сохранения найденного значения. |
 
 ### ReturnValue
 
-true, если значение найдено и извлечено, иначе false.
+true, если значение найдено и получено, иначе false.
 
 ## См. также
 

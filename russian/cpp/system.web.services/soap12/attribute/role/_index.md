@@ -1,8 +1,8 @@
 ---
-title: "System::Web::Services::Soap12::Attribute::Role field"
+title: "System::Web::Services::Soap12::Attribute::Role поле"
 linktitle: "Роль"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Soap12::Attribute::Role field. Строковое представление имени атрибута ''role'' в C++."
+description: "System::Web::Services::Soap12::Attribute::Role поле. Строковое представление имени атрибута ''role'' в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.web.services/soap12/attribute/role/

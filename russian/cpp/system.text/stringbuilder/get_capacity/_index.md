@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::get_Capacity метод"
+title: "System::Text::StringBuilder::get_Capacity method"
 linktitle: "get_Capacity"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::get_Capacity метод. Получает текущую ёмкость построителя строк в C++."
+description: "System::Text::StringBuilder::get_Capacity method. Получает текущую ёмкость StringBuilder в C++."
 type: docs
-weight: 800
+weight: 900
 url: /ru/cpp/system.text/stringbuilder/get_capacity/
 ---
 ## StringBuilder::get_Capacity method

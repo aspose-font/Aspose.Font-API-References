@@ -25,6 +25,5 @@ SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedListNode<T>::ge
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
 * Class [LinkedListNode](../)
-* Class [LinkedListNode](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

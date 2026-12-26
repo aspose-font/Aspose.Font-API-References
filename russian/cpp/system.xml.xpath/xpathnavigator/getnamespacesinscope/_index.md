@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope метод"
+title: "Метод System::Xml::XPath::XPathNavigator::GetNamespacesInScope"
 linktitle: "GetNamespacesInScope"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::GetNamespacesInScope метод. Возвращает области видимости пространств имён текущего узла в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::GetNamespacesInScope. Возвращает области имён, действующие в текущем узле, в C++."
 type: docs
 weight: 4000
 url: /ru/cpp/system.xml.xpath/xpathnavigator/getnamespacesinscope/
@@ -23,7 +23,7 @@ SharedPtr<Collections::Generic::IDictionary<String, String>> System::Xml::XPath:
 
 ### ReturnValue
 
-Коллекция IDictionary имён пространств имён, индексируемая по префиксу.
+Коллекция IDictionary имён пространств имён, ключом которой является префикс.
 
 ## См. также
 

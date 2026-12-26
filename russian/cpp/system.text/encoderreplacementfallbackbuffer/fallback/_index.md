@@ -1,8 +1,8 @@
 ---
 title: "System::Text::EncoderReplacementFallbackBuffer::Fallback метод"
-linktitle: "Fallback"
+linktitle: "Откат"
 second_title: "Aspose.Font для C++"
-description: "System::Text::EncoderReplacementFallbackBuffer::Fallback метод. Обрабатывает сбой кодирования в C++."
+description: "System::Text::EncoderReplacementFallbackBuffer::Fallback метод. Обрабатывает ошибку кодирования в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.text/encoderreplacementfallbackbuffer/fallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderreplacementfallbackbuffer/fallback/
 ## EncoderReplacementFallbackBuffer::Fallback(char_t, int) method
 
 
-Обрабатывает сбой кодирования.
+Обрабатывает сбой кодировки.
 
 ```cpp
 virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t charUnknown, int index) override
@@ -34,7 +34,7 @@ True, если строка замены предоставлена и не пу
 ## EncoderReplacementFallbackBuffer::Fallback(char_t, char_t, int) method
 
 
-Обрабатывает сбой кодирования.
+Обрабатывает сбой кодировки.
 
 ```cpp
 virtual bool System::Text::EncoderReplacementFallbackBuffer::Fallback(char_t charUnknownHigh, char_t charUnknownLow, int index) override

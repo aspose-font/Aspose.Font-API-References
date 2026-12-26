@@ -1,8 +1,8 @@
 ---
-title: "System::Text::EncoderExceptionFallbackBuffer::MovePrevious метод"
+title: "Метод System::Text::EncoderExceptionFallbackBuffer::MovePrevious"
 linktitle: "MovePrevious"
 second_title: "Aspose.Font для C++"
-description: "System::Text::EncoderExceptionFallbackBuffer::MovePrevious метод. Перемещается к предыдущему символу в C++."
+description: "Метод System::Text::EncoderExceptionFallbackBuffer::MovePrevious. Переходит к предыдущему символу в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/encoderexceptionfallbackbuffer/moveprevious/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoderexceptionfallbackbuffer/moveprevious/
 ## EncoderExceptionFallbackBuffer::MovePrevious method
 
 
-Переходит к предыдущему символу.
+Перемещается к предыдущему символу.
 
 ```cpp
 virtual bool System::Text::EncoderExceptionFallbackBuffer::MovePrevious() override

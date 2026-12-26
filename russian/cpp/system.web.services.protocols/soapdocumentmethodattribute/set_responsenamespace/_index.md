@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapDocumentMethodAttribute::set_Response
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

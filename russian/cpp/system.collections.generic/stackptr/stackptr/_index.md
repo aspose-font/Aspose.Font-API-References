@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/stackptr/stackptr/
 ## StackPtr::StackPtr() constructor
 
 
-Создаёт нулевой указатель.
+Создает нулевой указатель.
 
 ```cpp
 System::Collections::Generic::StackPtr<T>::StackPtr()

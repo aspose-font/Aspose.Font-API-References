@@ -2,7 +2,7 @@
 title: "System::Text::DecoderFallbackBuffer::Reset метод"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::DecoderFallbackBuffer::Reset. Сбрасывает буфер в исходное состояние в C++."
+description: "System::Text::DecoderFallbackBuffer::Reset метод. Сбрасывает буфер в исходное состояние в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/decoderfallbackbuffer/reset/

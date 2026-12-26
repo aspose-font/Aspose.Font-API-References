@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_InnerXml()
 
 ### ReturnValue
 
-[String](../../../system/string/) содержащая разметку дочерних узлов текущего узла.
+Объект [String](../../../system/string/), содержащий разметку дочерних узлов текущего узла.
 
 ## См. также
 

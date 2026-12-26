@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetManifestResourceStream метод"
+title: "Метод System::Reflection::Assembly::GetManifestResourceStream"
 linktitle: "GetManifestResourceStream"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::GetManifestResourceStream метод. Возвращает поток, связанный с манифестным ресурсом в C++."
+description: "Метод System::Reflection::Assembly::GetManifestResourceStream. Получает поток, связанный с ресурсом манифеста в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.reflection/assembly/getmanifestresourcestream/
@@ -19,7 +19,7 @@ virtual System::SharedPtr<System::IO::Stream> System::Reflection::Assembly::GetM
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | String | Имя ресурса. |
+| name | Строка | Имя ресурса. |
 
 ### ReturnValue
 

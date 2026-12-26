@@ -1,8 +1,8 @@
 ---
-title: "System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs конструктор"
+title: "Конструктор System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs"
 linktitle: "AsyncCompletedEventArgs"
 second_title: "Aspose.Font для C++"
-description: "System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs конструктор. Конструктор в C++."
+description: "Конструктор System::ComponentModel::AsyncCompletedEventArgs::AsyncCompletedEventArgs. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.componentmodel/asynccompletedeventargs/asynccompletedeventargs/

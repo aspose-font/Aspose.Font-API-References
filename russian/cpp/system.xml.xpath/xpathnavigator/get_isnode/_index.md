@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_IsNode метод"
 linktitle: "get_IsNode"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_IsNode метод. Возвращает значение, указывающее, представляет ли текущий узел XPath-узел в C++."
+description: "System::Xml::XPath::XPathNavigator::get_IsNode метод. Возвращает значение, указывающее, представляет ли текущий узел узел XPath в C++."
 type: docs
 weight: 1900
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_isnode/

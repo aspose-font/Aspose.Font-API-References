@@ -53,7 +53,7 @@ System::Text::StringBuilder::StringBuilder(const String &value, int capacity)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Начальное значение. |
+| value | const String\& | Начальное значение. |
 | ёмкость | int | Начальная ёмкость строки. |
 
 ## См. также
@@ -74,8 +74,8 @@ System::Text::StringBuilder::StringBuilder(const String &value, int startIndex, 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | const String\& | Начальное значение. |
-| startIndex | int | Индекс начала среза начального значения. |
+| value | const String\& | Начальное значение. |
+| startIndex | int | [Index](../../../system/index/) начала среза начального значения. |
 | длина | int | Длина среза начального значения. |
 | ёмкость | int | Начальная ёмкость строки. |
 

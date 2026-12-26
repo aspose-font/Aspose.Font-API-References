@@ -1,5 +1,5 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::IPathSegment::CompareTo"
+title: "Aspose::Font::RenderingPath::IPathSegment::CompareTo метод"
 linktitle: "CompareTo"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод CompareTo класса Aspose::Font::RenderingPath::IPathSegment в C++."

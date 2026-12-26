@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::get_ValueAsDouble"
+title: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble метод"
 linktitle: "get_ValueAsDouble"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::get_ValueAsDouble. Возвращает значение текущего узла как Double в C++."
+description: "System::Xml::XPath::XPathNavigator::get_ValueAsDouble метод. Возвращает значение текущего узла как Double в C++."
 type: docs
 weight: 3200
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_valueasdouble/

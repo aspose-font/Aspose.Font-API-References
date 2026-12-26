@@ -1,8 +1,8 @@
 ---
-title: "typedef BaseType класса System::Collections::Generic::HashSet"
+title: "typedef System::Collections::Generic::HashSet::BaseType"
 linktitle: "BaseType"
 second_title: "Aspose.Font для C++"
-description: "typedef BaseType класса System::Collections::Generic::HashSet. Базовый тип в C++."
+description: "typedef System::Collections::Generic::HashSet::BaseType. Базовый тип в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/hashset/basetype/
@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/hashset/basetype/
 Базовый тип.
 
 ```cpp
-using System::Collections::Generic::HashSet< T >::BaseType =  BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
+using System::Collections::Generic::HashSet< T >::BaseType = BaseSet<T, std::unordered_set<T, EqualityComparerHashAdapter<T>, EqualityComparerAdapter<T>, typename System::Details::CollectionHelpers::ContainerPointerMode<T>::allocator_type>>
 ```
 
 ## См. также

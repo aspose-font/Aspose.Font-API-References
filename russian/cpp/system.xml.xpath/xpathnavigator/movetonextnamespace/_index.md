@@ -38,7 +38,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNextNamespace(XPathNamesp
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| namespaceScope | XPathNamespaceScope | Значение [XPathNamespaceScope](../../xpathnamespacescope/) описывающее область пространства имён. |
+| namespaceScope | XPathNamespaceScope | Значение [XPathNamespaceScope](../../xpathnamespacescope/), описывающее область пространства имён. |
 
 ### ReturnValue
 

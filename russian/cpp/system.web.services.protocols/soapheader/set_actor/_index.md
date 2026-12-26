@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheader/set_actor/
 ## SoapHeader::set_Actor method
 
 
-Устанавливает URI получателя заголовка SOAP при использовании версии SOAP 1.1.
+Устанавливает URI получателя заголовка SOAP, когда используется версия SOAP 1.1.
 
 ```cpp
 void System::Web::Services::Protocols::SoapHeader::set_Actor(String value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_Actor(String value)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

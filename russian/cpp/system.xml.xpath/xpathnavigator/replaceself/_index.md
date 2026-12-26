@@ -19,7 +19,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XmlReader
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newNode | SharedPtr\<XmlReader\> | Объект [XmlReader](../../../system.xml/xmlreader/) позиционированный на XML-данных нового узла. |
+| newNode | SharedPtr\<XmlReader\> | Объект [XmlReader](../../../system.xml/xmlreader/), позиционированный на XML‑данных нового узла. |
 
 ## См. также
 
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(SharedPtr<XPathNavi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newNode | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../) позиционированный на новом узле. |
+| newNode | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на новом узле. |
 
 ## См. также
 
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::ReplaceSelf(String newNode)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newNode | String | Строка XML-данных для нового узла. |
+| newNode | Строка | Строка XML‑данных для нового узла. |
 
 ## См. также
 

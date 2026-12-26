@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getchars/
 ## Encoding::GetChars(ArrayPtr\<uint8_t\>) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes)
@@ -34,7 +34,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## Encoding::GetChars(ArrayPtr\<uint8_t\>, int, int, ArrayPtr\<char_t\>, int) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_index, int byte_count, ArrayPtr<char_t> chars, int char_index)
@@ -62,7 +62,7 @@ virtual int System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int byte_i
 ## Encoding::GetChars(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -88,7 +88,7 @@ virtual ArrayPtr<char_t> System::Text::Encoding::GetChars(ArrayPtr<uint8_t> byte
 ## Encoding::GetChars(const uint8_t *, int, char_t *, int) method
 
 
-Получить символы, полученные в результате декодирования буфера байтов.
+Получите символы, полученные в результате декодирования буфера байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetChars(const uint8_t *bytes, int byte_count, char_t *chars, int char_count)

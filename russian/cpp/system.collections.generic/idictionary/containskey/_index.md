@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::ContainsKe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для поиска. |
+| key | const TKey\& | Ключ для поиска. |
 
 ### ReturnValue
 
-True если ключ присутствует, иначе false.
+True, если ключ присутствует, иначе false.
 
 ## См. также
 

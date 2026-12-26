@@ -19,7 +19,7 @@ void System::Collections::Generic::LinkedList<T>::CopyTo(ArrayPtr<T> array, int 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | ArrayPtr\<T\> | назначение |
+| массив | ArrayPtr\<T\> | назначение |
 | индекс | int | нуль‑базовый индекс в массиве, с которого начинается копирование. |
 
 ## См. также

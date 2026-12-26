@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_Prefix метод"
 linktitle: "get_Prefix"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_Prefix метод. При переопределении в производном классе возвращает префикс пространства имён, связанный с текущим узлом в C++."
+description: "System::Xml::XPath::XPathNavigator::get_Prefix метод. При переопределении в производном классе получает префикс пространства имен, связанный с текущим узлом в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_prefix/
@@ -19,7 +19,7 @@ virtual String System::Xml::XPath::XPathNavigator::get_Prefix()=0
 
 ### ReturnValue
 
-Строка [String](../../../system/string/) содержащая префикс пространства имён, связанный с текущим узлом.
+Объект [String](../../../system/string/), содержащий префикс пространства имен, связанный с текущим узлом.
 
 ## См. также
 

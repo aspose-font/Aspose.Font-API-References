@@ -1,8 +1,8 @@
 ---
-title: "System::Text::Encoder::Convert метод"
-linktitle: "Convert"
+title: "Метод System::Text::Encoder::Convert"
+linktitle: "Конвертировать"
 second_title: "Aspose.Font для C++"
-description: "System::Text::Encoder::Convert метод. Преобразует символы в байты в C++."
+description: "Метод System::Text::Encoder::Convert. Преобразует символы в байты в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/encoder/convert/
@@ -22,13 +22,13 @@ virtual void System::Text::Encoder::Convert(ArrayPtr<char_t> chars, int charInde
 | chars | ArrayPtr\<char_t\> | Символы для кодирования. |
 | charIndex | int | Смещение входного буфера. |
 | charCount | int | Размер входного буфера. |
-| байты | The number of attributes on the current node. This number includes default attributes. | Буфер байтов назначения. |
+| байты | ArrayPtr\<uint8_t\> | Буфер байтов назначения. |
 | byteIndex | int | Смещение массива назначения. |
 | byteCount | int | Размер массива назначения. |
-| сброс | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
-| charsUsed | int\& | Ссылка на переменную для хранения количества прочитанных символов. |
+| flush | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
+| charsUsed | int\& | Ссылка на переменную для хранения количества считанных символов. |
 | bytesUsed | int\& | Ссылка на переменную для хранения количества записанных байтов. |
-| завершено | bool\& | Ссылка на переменную, которая будет установлена в true, если входной буфер исчерпан, и в false в противном случае. |
+| completed | bool\& | Ссылка на переменную, которая будет установлена в true, если входной буфер исчерпан, и в false в противном случае. |
 
 ## См. также
 
@@ -52,10 +52,10 @@ virtual void System::Text::Encoder::Convert(const char_t *chars, int charCount, 
 | charCount | int | Размер входного буфера. |
 | байты | uint8_t * | Буфер байтов назначения. |
 | byteCount | int | Размер массива назначения. |
-| сброс | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
-| charsUsed | int\& | Ссылка на переменную для хранения количества прочитанных символов. |
+| flush | bool | Если true, очищает внутреннее состояние кодировщика после вычисления. |
+| charsUsed | int\& | Ссылка на переменную для хранения количества считанных символов. |
 | bytesUsed | int\& | Ссылка на переменную для хранения количества записанных байтов. |
-| завершено | bool\& | Ссылка на переменную, которая будет установлена в true, если входной буфер исчерпан, и в false в противном случае. |
+| completed | bool\& | Ссылка на переменную, которая будет установлена в true, если входной буфер исчерпан, и в false в противном случае. |
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "метод System::Reflection::ConstructorInfo::get_MemberType"
+title: "System::Reflection::ConstructorInfo::get_MemberType метод"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font для C++"
-description: "метод System::Reflection::ConstructorInfo::get_MemberType. Возвращает значение MemberTypes, указывающее, что данный член является конструктором, в C++."
+description: "System::Reflection::ConstructorInfo::get_MemberType метод. Получает значение MemberTypes, указывающее, что этот член является конструктором в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.reflection/constructorinfo/get_membertype/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.reflection/constructorinfo/get_membertype/
 ## ConstructorInfo::get_MemberType method
 
 
-Возвращает значение [MemberTypes](../../membertypes/), указывающее, что данный член является конструктором.
+Получает значение [MemberTypes](../../membertypes/) , указывающее, что этот член является конструктором.
 
 ```cpp
 virtual MemberTypes System::Reflection::ConstructorInfo::get_MemberType() const override

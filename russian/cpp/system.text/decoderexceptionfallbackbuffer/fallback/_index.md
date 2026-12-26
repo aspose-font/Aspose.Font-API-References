@@ -1,6 +1,6 @@
 ---
 title: "System::Text::DecoderExceptionFallbackBuffer::Fallback метод"
-linktitle: "Fallback"
+linktitle: "Откат"
 second_title: "Aspose.Font для C++"
 description: "System::Text::DecoderExceptionFallbackBuffer::Fallback метод. Обрабатывает сбой декодирования в C++."
 type: docs

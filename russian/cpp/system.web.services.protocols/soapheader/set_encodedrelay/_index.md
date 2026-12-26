@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapHeader::set_EncodedRelay(String value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 ## Примечания
 
 

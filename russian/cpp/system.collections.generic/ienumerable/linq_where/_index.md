@@ -1,16 +1,16 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_Where метод"
+title: "System::Collections::Generic::IEnumerable::LINQ_Where method"
 linktitle: "LINQ_Where"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_Where метод. Фильтрует последовательность на основе указанного предиката в C++."
+description: "System::Collections::Generic::IEnumerable::LINQ_Where method. Фильтрует последовательность на основе указанного предиката в C++."
 type: docs
-weight: 3100
+weight: 3800
 url: /ru/cpp/system.collections.generic/ienumerable/linq_where/
 ---
 ## IEnumerable::LINQ_Where method
 
 
-Фильтрует последовательность на основе указанного предиката.
+Фильтрует последовательность по указанному предикату.
 
 ```cpp
 SharedPtr<IEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_Where(std::function<bool(T)> predicate)
@@ -19,7 +19,7 @@ SharedPtr<IEnumerable<T>> System::Collections::Generic::IEnumerable<T>::LINQ_Whe
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| предикат | std::function\\<bool(T)> | Функция, которая проверяет каждый элемент на некоторое условие. |
+| предикат | std::function\<bool(T)> | Функция, проверяющая каждый элемент на выполнение некоторого условия. |
 
 ### ReturnValue
 

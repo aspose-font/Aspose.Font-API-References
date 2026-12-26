@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathNavigator::Evaluate метод"
+title: "Метод System::Xml::XPath::XPathNavigator::Evaluate"
 linktitle: "Evaluate"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::Evaluate метод. Выполняет оценку XPathExpression и возвращает типизированный результат в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::Evaluate. Выполняет оценку XPathExpression и возвращает типизированный результат в C++."
 type: docs
 weight: 1200
 url: /ru/cpp/system.xml.xpath/xpathnavigator/evaluate/
@@ -28,7 +28,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -55,7 +54,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(SharedPtr
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [XPathExpression](../../xpathexpression/)
 * Class [XPathNodeIterator](../../xpathnodeiterator/)
 * Class [XPathNavigator](../)
@@ -82,7 +80,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XPathNavigator](../)
 * Namespace [System::Xml::XPath](../../)
@@ -90,7 +87,7 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 ## XPathNavigator::Evaluate(String, SharedPtr\<IXmlNamespaceResolver\>) method
 
 
-Выполняет оценку указанного выражения [XPath](../../) и возвращает типизированный результат, используя объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), указанный для разрешения префиксов пространств имён в выражении [XPath](../../).
+Выполняет оценку указанного выражения [XPath](../../) и возвращает типизированный результат, используя указанный объект [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) для разрешения префиксов пространств имён в выражении [XPath](../../).
 
 ```cpp
 virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xpath, SharedPtr<IXmlNamespaceResolver> resolver)
@@ -109,7 +106,6 @@ virtual SharedPtr<Object> System::Xml::XPath::XPathNavigator::Evaluate(String xp
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/)
 * Class [XPathNavigator](../)

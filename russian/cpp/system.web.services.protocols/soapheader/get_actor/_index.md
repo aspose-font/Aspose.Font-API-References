@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapHeader::get_Actor метод"
 linktitle: "get_Actor"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapHeader::get_Actor method. Получает URI получателя заголовка SOAP, когда используется версия SOAP 1.1 в C++."
+description: "System::Web::Services::Protocols::SoapHeader::get_Actor метод. Получает URI получателя заголовка SOAP, когда используется версия SOAP 1.1 в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.web.services.protocols/soapheader/get_actor/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/soapheader/get_actor/
 ## SoapHeader::get_Actor method
 
 
-Возвращает URI получателя SOAP‑заголовка при использовании версии SOAP 1.1.
+Получает URI получателя заголовка SOAP, когда используется версия SOAP 1.1.
 
 ```cpp
 String System::Web::Services::Protocols::SoapHeader::get_Actor()

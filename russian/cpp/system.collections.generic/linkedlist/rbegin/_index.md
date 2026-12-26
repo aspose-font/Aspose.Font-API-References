@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::rbegin метод"
 linktitle: "rbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::rbegin метод. Возвращает обратный итератор к последнему элементу const‑квалифицированной коллекции (первый в обратном порядке) в C++."
+description: "System::Collections::Generic::LinkedList::rbegin метод. Получает обратный итератор к последнему элементу константно-квалифицированной коллекции (первый в обратном порядке) в C++."
 type: docs
 weight: 2200
 url: /ru/cpp/system.collections.generic/linkedlist/rbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() con
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент в const‑квалифицированном связанном списке (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент в константно-квалифицированном связном списке (первый в обратном порядке).
 
 ## См. также
 
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::LinkedList<T>::rbegin() noexcept
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент связного списка (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент в связном списке (первый в обратном порядке).
 
 ## См. также
 

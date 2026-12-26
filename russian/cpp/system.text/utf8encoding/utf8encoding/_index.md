@@ -33,8 +33,8 @@ System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_identifie
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder_should_emit_utf8_identifier | bool | Вставлять ли BOM. |
-| throw_on_invalid_bytes | bool | Выбрасывать ли исключение при недопустимых байтах вместо их замены. |
+| encoder_should_emit_utf8_identifier | bool | Нужно ли вставлять BOM. |
+| throw_on_invalid_bytes | bool | Нужно ли генерировать исключение при недопустимых байтах вместо их замены. |
 
 ## См. также
 
@@ -53,7 +53,7 @@ System::Text::UTF8Encoding::UTF8Encoding(bool encoder_should_emit_utf8_idetifier
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| encoder_should_emit_utf8_idetifier | bool | Вставлять ли BOM. |
+| encoder_should_emit_utf8_idetifier | bool | Нужно ли вставлять BOM. |
 
 ## См. также
 

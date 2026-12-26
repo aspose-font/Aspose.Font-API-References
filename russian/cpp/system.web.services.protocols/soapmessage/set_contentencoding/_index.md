@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::SoapMessage::set_ContentEncoding(String v
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | String | Значение, которое должно быть установлено. |
+| value | Строка | Значение, которое должно быть установлено. |
 
 ## См. также
 

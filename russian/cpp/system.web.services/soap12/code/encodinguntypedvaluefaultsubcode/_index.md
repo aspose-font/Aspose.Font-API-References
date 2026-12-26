@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services/soap12/code/encodinguntypedvaluefaultsubcode/
 ## EncodingUntypedValueFaultSubcode field
 
 
-Строковое представление кода 'UntypedValue' версии SOAP 1.2.
+Строковое представление кода SOAP версии 1.2 'UntypedValue'.
 
 ```cpp
 static const String System::Web::Services::Soap12::Code::EncodingUntypedValueFaultSubcode

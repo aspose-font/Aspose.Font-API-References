@@ -31,7 +31,7 @@ virtual SharedPtr<XmlWriter> System::Xml::XPath::XPathNavigator::InsertAfter()
 ## XPathNavigator::InsertAfter(SharedPtr\<XmlReader\>) method
 
 
-Создаёт новый соседний узел после текущего выбранного узла, используя XML‑содержимое указанного объекта [XmlReader](../../../system.xml/xmlreader/).
+Создает новый соседний узел после текущего выбранного узла, используя XML‑содержимое указанного объекта [XmlReader](../../../system.xml/xmlreader/).
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader> newSibling)
@@ -40,7 +40,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XmlReader\> | Объект [XmlReader](../../../system.xml/xmlreader/), расположенный на XML‑данных нового соседнего узла. |
+| newSibling | SharedPtr\<XmlReader\> | Объект [XmlReader](../../../system.xml/xmlreader/), расположенный на XML‑данных нового узла‑соседа. |
 
 ## См. также
 
@@ -52,7 +52,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XmlReader
 ## XPathNavigator::InsertAfter(SharedPtr\<XPathNavigator\>) method
 
 
-Создаёт новый соседний узел после текущего выбранного узла, используя узлы указанного объекта [XPathNavigator](../).
+Создает новый узел‑сосед после текущего выбранного узла, используя узлы в указанном объекте [XPathNavigator](../).
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavigator> newSibling)
@@ -61,7 +61,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavi
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newSibling | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен как новый соседний узел. |
+| newSibling | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), расположенный на узле, который будет добавлен как новый узел‑сосед. |
 
 ## См. также
 
@@ -73,7 +73,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(SharedPtr<XPathNavi
 ## XPathNavigator::InsertAfter(String) method
 
 
-Создаёт новый соседний узел после текущего выбранного узла, используя указанную XML‑строку.
+Создаёт новый соседний узел после текущего выбранного узла, используя указанную строку XML.
 
 ```cpp
 virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
@@ -82,7 +82,7 @@ virtual void System::Xml::XPath::XPathNavigator::InsertAfter(String newSibling)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| newSibling | String | Строка XML‑данных для нового соседнего узла. |
+| newSibling | Строка | Строка XML‑данных для нового узла‑соседа. |
 
 ## См. также
 

@@ -2,15 +2,15 @@
 title: "System::Reflection::MethodInfo::get_MemberType метод"
 linktitle: "get_MemberType"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::MethodInfo::get_MemberType метод. Получает значение MemberTypes, указывающее, что этот член является методом в C++."
+description: "System::Reflection::MethodInfo::get_MemberType метод. Возвращает значение MemberTypes, указывающее, что этот член является методом в C++."
 type: docs
-weight: 200
+weight: 300
 url: /ru/cpp/system.reflection/methodinfo/get_membertype/
 ---
 ## MethodInfo::get_MemberType method
 
 
-Получает значение [MemberTypes](../../membertypes/) , указывающее, что этот член является методом.
+Возвращает значение [MemberTypes](../../membertypes/), указывающее, что этот член является методом.
 
 ```cpp
 virtual MemberTypes System::Reflection::MethodInfo::get_MemberType() const override

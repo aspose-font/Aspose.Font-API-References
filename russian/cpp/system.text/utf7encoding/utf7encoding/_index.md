@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Text::UTF7Encoding::UTF7Encoding"
+title: "System::Text::UTF7Encoding::UTF7Encoding конструктор"
 linktitle: "UTF7Encoding"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Text::UTF7Encoding::UTF7Encoding. Конструктор в C++."
+description: "System::Text::UTF7Encoding::UTF7Encoding конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.text/utf7encoding/utf7encoding/
@@ -33,7 +33,7 @@ System::Text::UTF7Encoding::UTF7Encoding(bool allow_optionals)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| allow_optionals | bool | Определяет, следует ли кодировать (false) символы, которые допускается оставлять без кодирования, или оставлять их как есть (true). |
+| allow_optionals | bool | Нужно ли кодировать (false) символы, которые разрешено оставлять без кодирования, или оставить их как есть (true). |
 
 ## См. также
 

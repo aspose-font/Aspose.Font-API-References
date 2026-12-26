@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle метод"
 linktitle: "get_ParameterStyle"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle метод. Возвращает значение, указывающее, инкапсулированы ли параметры в единственном XML‑элементе под элементом ''Body'' в C++."
+description: "System::Web::Services::Protocols::SoapDocumentMethodAttribute::get_ParameterStyle метод. Получает значение, указывающее, инкапсулированы ли параметры в единственном XML‑элементе под элементом ''Body'' в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.web.services.protocols/soapdocumentmethodattribute/get_parameterstyle/

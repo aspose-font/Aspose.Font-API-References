@@ -2,7 +2,7 @@
 title: "System::Collections::Generic::LinkedList::virtualizeEndIterator метод"
 linktitle: "virtualizeEndIterator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::virtualizeEndIterator метод. Возвращает реализацию конечного итератора для текущего контейнера в C++."
+description: "System::Collections::Generic::LinkedList::virtualizeEndIterator метод. Получает реализацию конечного итератора для текущего контейнера в C++."
 type: docs
 weight: 3000
 url: /ru/cpp/system.collections.generic/linkedlist/virtualizeenditerator/

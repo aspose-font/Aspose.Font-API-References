@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::get_HasAttributes метод"
 linktitle: "get_HasAttributes"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::get_HasAttributes метод. Возвращает значение, указывающее, имеет ли текущий узел какие‑либо атрибуты в C++."
+description: "System::Xml::XPath::XPathNavigator::get_HasAttributes метод. Возвращает значение, указывающее, имеет ли текущий узел какие‑либо атрибуты, в C++."
 type: docs
 weight: 1500
 url: /ru/cpp/system.xml.xpath/xpathnavigator/get_hasattributes/

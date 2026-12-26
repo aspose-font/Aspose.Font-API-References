@@ -1,8 +1,8 @@
 ---
-title: "Метод System::ComponentModel::TypeConverter::ConvertFromString"
+title: "System::ComponentModel::TypeConverter::ConvertFromString метод"
 linktitle: "ConvertFromString"
 second_title: "Aspose.Font для C++"
-description: "Метод System::ComponentModel::TypeConverter::ConvertFromString. Преобразует строку в объект в C++."
+description: "System::ComponentModel::TypeConverter::ConvertFromString метод. Преобразует строку в объект в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.componentmodel/typeconverter/convertfromstring/
@@ -21,7 +21,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) информация о контексте преобразования. |
 | культура | const System::SharedPtr\<System::Globalization::CultureInfo\>\& | Культура, используемая при преобразовании объектов. |
-| текст | const System::String\& | Значение для преобразования. |
+| text | const System::String\& | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -50,7 +50,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | context | const System::SharedPtr\<ITypeDescriptorContext\>\& | [Object](../../../system/object/) информация о контексте преобразования. |
-| текст | const System::String\& | Значение для преобразования. |
+| text | const System::String\& | Значение для преобразования. |
 
 ### ReturnValue
 
@@ -77,7 +77,7 @@ System::SharedPtr<System::Object> System::ComponentModel::TypeConverter::Convert
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| текст | const System::String\& | Значение для преобразования. |
+| text | const System::String\& | Значение для преобразования. |
 
 ### ReturnValue
 

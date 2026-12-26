@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::LookupNamespace"
+title: "System::Xml::XPath::XPathNavigator::LookupNamespace метод"
 linktitle: "LookupNamespace"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::LookupNamespace. Возвращает URI пространства имён для указанного префикса в C++."
+description: "System::Xml::XPath::XPathNavigator::LookupNamespace метод. Возвращает URI пространства имен для указанного префикса в C++."
 type: docs
 weight: 4700
 url: /ru/cpp/system.xml.xpath/xpathnavigator/lookupnamespace/
@@ -23,7 +23,7 @@ String System::Xml::XPath::XPathNavigator::LookupNamespace(const String &prefix)
 
 ### ReturnValue
 
-Объект [String](../../../system/string/), содержащий URI пространства имён, назначенный указанному префиксу; **nullptr**, если для указанного префикса не назначен URI пространства имён. Возвращаемый [String](../../../system/string/) атомизирован.
+Объект [String](../../../system/string/), содержащий URI пространства имен, назначенный указанному префиксу; **nullptr**, если для указанного префикса не назначен URI пространства имен. Возвращаемый [String](../../../system/string/) атомизирован.
 
 ## См. также
 

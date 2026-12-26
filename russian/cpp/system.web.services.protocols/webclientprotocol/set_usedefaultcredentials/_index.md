@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials метод"
 linktitle: "set_UseDefaultCredentials"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials метод. Устанавливает значение, указывающее, равно ли свойство ''Credential'' свойству ''DefaultCredentials'' в C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials метод. Устанавливает значение, указывающее, равен ли параметр ''Credential'' параметру ''DefaultCredentials'' в C++."
 type: docs
 weight: 1700
 url: /ru/cpp/system.web.services.protocols/webclientprotocol/set_usedefaultcredentials/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/webclientprotocol/set_usedefaultcrede
 ## WebClientProtocol::set_UseDefaultCredentials method
 
 
-Устанавливает значение, указывающее, равно ли свойство 'Credential' свойству 'DefaultCredentials'.
+Устанавливает значение, указывающее, равен ли параметр 'Credential' параметру 'DefaultCredentials'.
 
 ```cpp
 void System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredentials(bool value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::WebClientProtocol::set_UseDefaultCredenti
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | bool | Значение, которое должно быть установлено. |
+| value | bool | Значение, которое должно быть установлено. |
 
 ## См. также
 

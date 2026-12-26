@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId method"
+title: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId метод"
 linktitle: "get_PlatformSpecificId"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId method. Получает идентификатор специфичного для платформы кодирования в C++."
+description: "Aspose::Font::TtfTables::TtfCMapTable::TtfCMapSubtableDescription::get_PlatformSpecificId метод. Получает идентификатор кодировки, специфичный для платформы, в C++."
 type: docs
 weight: 300
 url: /ru/cpp/aspose.font.ttftables/ttfcmaptable/ttfcmapsubtabledescription/get_platformspecificid/

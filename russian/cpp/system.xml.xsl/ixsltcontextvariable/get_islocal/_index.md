@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::IXsltContextVariable::get_IsLocal метод"
+title: "Метод System::Xml::Xsl::IXsltContextVariable::get_IsLocal"
 linktitle: "get_IsLocal"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::IXsltContextVariable::get_IsLocal метод. Возвращает значение, указывающее, является ли переменная локальной в C++."
+description: "Метод System::Xml::Xsl::IXsltContextVariable::get_IsLocal. Возвращает значение, указывающее, является ли переменная локальной в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.xml.xsl/ixsltcontextvariable/get_islocal/

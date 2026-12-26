@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::SegmentPath::Clone"
-linktitle: "Клонировать"
+title: "Aspose::Font::RenderingPath::SegmentPath::Clone метод"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::SegmentPath::Clone. Клонирует путь в C++."
+description: "Aspose::Font::RenderingPath::SegmentPath::Clone метод. Клонирует путь в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.renderingpath/segmentpath/clone/

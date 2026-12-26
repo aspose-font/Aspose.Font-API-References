@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getcharcount/
 ## Encoding::GetCharCount(ArrayPtr\<uint8_t\>) method
 
 
-Получить количество символов, необходимых для декодирования буфера байтов.
+Получите количество символов, необходимых для декодирования буфера байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
@@ -19,7 +19,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 
 ### ReturnValue
 
@@ -34,7 +34,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes)
 ## Encoding::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Получить количество символов, необходимых для декодирования буфера байтов.
+Получите количество символов, необходимых для декодирования буфера байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -43,7 +43,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int in
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | индекс | int | Начало среза. |
 | count | int | Размер среза. |
 
@@ -60,7 +60,7 @@ virtual int System::Text::Encoding::GetCharCount(ArrayPtr<uint8_t> bytes, int in
 ## Encoding::GetCharCount(const uint8_t *, int) method
 
 
-Получить количество символов, необходимых для декодирования буфера байтов.
+Получите количество символов, необходимых для декодирования буфера байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetCharCount(const uint8_t *bytes, int count)

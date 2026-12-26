@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_bigendianutf32/
 ## Encoding::get_BigEndianUTF32 method
 
 
-Получает объект стандартной кодировки UTF-32 с порядком байтов big-endian.
+Получает стандартный объект кодировки big-endian UTF-32.
 
 ```cpp
 static EncodingPtr System::Text::Encoding::get_BigEndianUTF32()

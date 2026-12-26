@@ -13,7 +13,7 @@ url: /ru/cpp/system.collections.generic/sortedset/thisptr/
 Тип указателя.
 
 ```cpp
-using System::Collections::Generic::SortedSet< T >::ThisPtr =  SharedPtr<ThisType>
+using System::Collections::Generic::SortedSet< T >::ThisPtr = SharedPtr<ThisType>
 ```
 
 ## См. также

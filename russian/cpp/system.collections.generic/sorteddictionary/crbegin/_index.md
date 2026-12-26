@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::SortedDictionary::crbegin метод"
+title: "System::Collections::Generic::SortedDictionary::crbegin method"
 linktitle: "crbegin"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::SortedDictionary::crbegin метод. Получает обратный итератор к последнему элементу с const‑квалификацией в коллекции (первый в обратном порядке) в C++."
+description: "System::Collections::Generic::SortedDictionary::crbegin method. Получает обратный итератор к последнему элементу, квалифицированному как const, коллекции (первый в обратном порядке) в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections.generic/sorteddictionary/crbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::SortedDictionary<TKey, TVal
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент с const‑квалификацией в карте (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент, квалифицированный как const, в карте (первый в обратном порядке).
 
 ## См. также
 

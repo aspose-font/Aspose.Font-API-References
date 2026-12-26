@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUDecoder::GetCharCount метод"
+title: "Метод System::Text::ICUDecoder::GetCharCount"
 linktitle: "GetCharCount"
 second_title: "Aspose.Font для C++"
-description: "System::Text::ICUDecoder::GetCharCount метод. Получает количество символов, необходимых для декодирования буфера в C++."
+description: "Метод System::Text::ICUDecoder::GetCharCount. Получает количество символов, необходимых для декодирования буфера в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/icudecoder/getcharcount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/icudecoder/getcharcount/
 ## ICUDecoder::GetCharCount(ArrayPtr\<uint8_t\>, int, int) method
 
 
-Возвращает количество символов, необходимое для декодирования буфера.
+Получает количество символов, необходимых для декодирования буфера.
 
 ```cpp
 virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count)
@@ -19,7 +19,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | index | int | [Buffer](../../../system/buffer/) смещение. |
 | count | int | Количество байтов для декодирования. |
 
@@ -36,7 +36,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 ## ICUDecoder::GetCharCount(ArrayPtr\<uint8_t\>, int, int, bool) method
 
 
-Возвращает количество символов, необходимое для декодирования буфера.
+Получает количество символов, необходимых для декодирования буфера.
 
 ```cpp
 virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int index, int count, bool flush)
@@ -45,10 +45,10 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | index | int | [Buffer](../../../system/buffer/) смещение. |
 | count | int | Количество байтов для декодирования. |
-| сброс | bool | Если истинно, очищает внутреннее состояние декодера после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние декодера после вычисления. |
 
 ### ReturnValue
 
@@ -63,7 +63,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(ArrayPtr<uint8_t> bytes, int 
 ## ICUDecoder::GetCharCount(const uint8_t *, int, bool) method
 
 
-Возвращает количество символов, необходимое для декодирования буфера.
+Получает количество символов, необходимых для декодирования буфера.
 
 ```cpp
 virtual int System::Text::ICUDecoder::GetCharCount(const uint8_t *bytes, int count, bool flush)
@@ -74,7 +74,7 @@ virtual int System::Text::ICUDecoder::GetCharCount(const uint8_t *bytes, int cou
 | --- | --- | --- |
 | байты | const uint8_t * | Байты для декодирования. |
 | count | int | Количество байтов для декодирования. |
-| сброс | bool | Если истинно, очищает внутреннее состояние декодера после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние декодера после вычисления. |
 
 ### ReturnValue
 

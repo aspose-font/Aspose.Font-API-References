@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToAttribute(String localNam
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя атрибута. |
-| namespaceURI | String | URI пространства имён атрибута; **nullptr** для пустого пространства имён. |
+| localName | Строка | Локальное имя атрибута. |
+| namespaceURI | Строка | URI пространства имён атрибута; **nullptr** для пустого пространства имён. |
 
 ### ReturnValue
 

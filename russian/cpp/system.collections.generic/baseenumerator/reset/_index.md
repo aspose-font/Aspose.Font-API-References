@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::BaseEnumerator::Reset метод"
+title: "System::Collections::Generic::BaseEnumerator::Reset method"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::BaseEnumerator::Reset метод. Сбрасывает перечислитель, позволяя повторно перечислять элементы в C++."
+description: "System::Collections::Generic::BaseEnumerator::Reset method. Сбрасывает перечислитель, позволяя повторно перечислять элементы в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.collections.generic/baseenumerator/reset/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/baseenumerator/reset/
 ## BaseEnumerator::Reset method
 
 
-Сбрасывает перечислитель, позволяя повторно перечислять элементы.
+Сбрасывает перечислитель, чтобы позволить повторно перечислять элементы.
 
 ```cpp
 void System::Collections::Generic::BaseEnumerator<Container, Element>::Reset() override

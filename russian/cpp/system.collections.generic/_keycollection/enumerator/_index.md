@@ -1,8 +1,8 @@
 ---
 title: "System::Collections::Generic::_KeyCollection::Enumerator класс"
-linktitle: "Перечислитель"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::_KeyCollection::Enumerator класс. Перечислитель для обхода ключей в C++."
+description: "System::Collections::Generic::_KeyCollection::Enumerator класс. Перечислитель для перебора ключей в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.collections.generic/_keycollection/enumerator/

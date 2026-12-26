@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathDocument::XPathDocument конструктор"
+title: "System::Xml::XPath::XPathDocument::XPathDocument constructor"
 linktitle: "XPathDocument"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathDocument::XPathDocument конструктор. Инициализирует новый экземпляр класса XPathDocument из XML-данных в указанном объекте Stream в C++."
+description: "System::Xml::XPath::XPathDocument::XPathDocument constructor. Инициализирует новый экземпляр класса XPathDocument из XML‑данных в указанном объекте Stream в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.xml.xpath/xpathdocument/xpathdocument/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathdocument/xpathdocument/
 ## XPathDocument::XPathDocument(const SharedPtr\<IO::Stream\>\&) constructor
 
 
-Инициализирует новый экземпляр класса [XPathDocument](../) из XML-данных в указанном объекте Stream.
+Инициализирует новый экземпляр класса [XPathDocument](../) из XML‑данных в указанном объекте Stream.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &stream)
@@ -19,7 +19,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &st
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| поток | const SharedPtr\<IO::Stream\>\& | Объект Stream, содержащий XML-данные. |
+| поток | const SharedPtr\<IO::Stream\>\& | Объект Stream, содержащий XML‑данные. |
 
 ## См. также
 
@@ -31,7 +31,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::Stream> &st
 ## XPathDocument::XPathDocument(const SharedPtr\<IO::TextReader\>\&) constructor
 
 
-Инициализирует новый экземпляр класса [XPathDocument](../) из XML-данных, содержащихся в указанном объекте TextReader.
+Инициализирует новый экземпляр класса [XPathDocument](../) из XML‑данных, содержащихся в указанном объекте TextReader.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader> &textReader)
@@ -40,7 +40,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<IO::TextReader>
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| textReader | const SharedPtr\<IO::TextReader\>\& | Объект TextReader, содержащий XML-данные. |
+| textReader | const SharedPtr\<IO::TextReader\>\& | Объект TextReader, содержащий XML‑данные. |
 
 ## См. также
 
@@ -73,7 +73,7 @@ System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &rea
 ## XPathDocument::XPathDocument(const SharedPtr\<XmlReader\>\&, XmlSpace) constructor
 
 
-Инициализирует новый экземпляр класса [XPathDocument](../) из XML‑данных, содержащихся в указанном объекте [XmlReader](../../../system.xml/xmlreader/), с указанной обработкой пробельных символов.
+Инициализирует новый экземпляр класса [XPathDocument](../) из XML‑данных, содержащихся в указанном объекте [XmlReader](../../../system.xml/xmlreader/) с указанной обработкой пробельных символов.
 
 ```cpp
 System::Xml::XPath::XPathDocument::XPathDocument(const SharedPtr<XmlReader> &reader, XmlSpace space)

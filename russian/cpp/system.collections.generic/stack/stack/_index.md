@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::Collections::Generic::Stack::Stack"
+title: "System::Collections::Generic::Stack::Stack конструктор"
 linktitle: "Стек"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::Stack::Stack. Создаёт пустой стек в C++."
+description: "System::Collections::Generic::Stack::Stack конструктор. Создаёт пустой стек в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/stack/stack/

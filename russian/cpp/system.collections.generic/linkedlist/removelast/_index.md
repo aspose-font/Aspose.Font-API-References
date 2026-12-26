@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::LinkedList::RemoveLast"
+title: "System::Collections::Generic::LinkedList::RemoveLast метод"
 linktitle: "RemoveLast"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::LinkedList::RemoveLast. Удаляет последний узел из списка в C++."
+description: "System::Collections::Generic::LinkedList::RemoveLast метод. Удаляет последний узел из списка в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.collections.generic/linkedlist/removelast/

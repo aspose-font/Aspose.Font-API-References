@@ -1,8 +1,8 @@
 ---
-title: "метод System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri"
+title: "Метод System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri"
 linktitle: "ResolveUri"
 second_title: "Aspose.Font для C++"
-description: "метод System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri. Разрешает абсолютный URI из базового и относительного URI в C++."
+description: "Метод System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri. Вычисляет абсолютный URI из базового и относительного URI в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/resolveuri/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.resolvers/xmlpreloadedresolver/resolveuri/
 ## XmlPreloadedResolver::ResolveUri method
 
 
-Разрешает абсолютный URI из базового и относительного URI.
+Разрешает абсолютный URI из базового и относительных URI.
 
 ```cpp
 SharedPtr<Uri> System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri(SharedPtr<Uri> baseUri, String relativeUri) override
@@ -20,11 +20,11 @@ SharedPtr<Uri> System::Xml::Resolvers::XmlPreloadedResolver::ResolveUri(SharedPt
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | baseUri | SharedPtr\<Uri\> | Базовый URI, используемый для разрешения относительного URI. |
-| relativeUri | String | URI для разрешения. URI может быть абсолютным или относительным. Если абсолютный, это значение эффективно заменяет значение **baseUri**. Если относительный, он комбинируется с **baseUri**, чтобы получить абсолютный URI. |
+| relativeUri | Строка | URI для разрешения. URI может быть абсолютным или относительным. Если абсолютный, это значение фактически заменяет значение **baseUri**. Если относительный, оно комбинируется с **baseUri**, образуя абсолютный URI. |
 
 ### ReturnValue
 
-Объект [Uri](../../../system/uri/), представляющий абсолютный URI, или **nullptr**, если относительный URI не может быть разрешён.
+Элемент [Uri](../../../system/uri/), представляющий абсолютный URI, или **nullptr**, если относительный URI не может быть разрешён.
 
 ## См. также
 

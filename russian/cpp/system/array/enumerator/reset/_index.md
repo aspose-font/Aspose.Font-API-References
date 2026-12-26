@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::Reset метод"
+title: "Метод System::Array::Enumerator::Reset"
 linktitle: "Reset"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Enumerator::Reset метод. Сбрасывает индекс текущего элемента в C++."
+description: "Метод System::Array::Enumerator::Reset. Сбрасывает индекс текущего элемента в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/array/enumerator/reset/

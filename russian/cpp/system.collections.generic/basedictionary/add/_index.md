@@ -1,6 +1,6 @@
 ---
 title: "System::Collections::Generic::BaseDictionary::Add метод"
-linktitle: "Add"
+linktitle: "Сложить"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::BaseDictionary::Add метод. Добавляет пару ключ‑значение в словарь в C++."
 type: docs
@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/basedictionary/add/
 ## BaseDictionary::Add method
 
 
-Добавляет пару ключ‑значение в словарь.
+Добавляет пару ключ-значение в словарь.
 
 ```cpp
 void System::Collections::Generic::BaseDictionary<Map>::Add(const key_t &key, const mapped_t &value) override
@@ -19,8 +19,8 @@ void System::Collections::Generic::BaseDictionary<Map>::Add(const key_t &key, co
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const key_t\& | Ключ, для которого вставляется значение. |
-| значение | const mapped_t\& | Значение для вставки. |
+| key | const key_t\& | Ключ, для которого вставляется значение. |
+| value | const mapped_t\& | Значение для вставки. |
 
 ## См. также
 

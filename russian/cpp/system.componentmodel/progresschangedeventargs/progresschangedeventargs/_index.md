@@ -2,7 +2,7 @@
 title: "System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs конструктор"
 linktitle: "ProgressChangedEventArgs"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs. Конструктор в C++."
+description: "System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.componentmodel/progresschangedeventargs/progresschangedeventargs/
@@ -19,7 +19,7 @@ System::ComponentModel::ProgressChangedEventArgs::ProgressChangedEventArgs(int p
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| progressPercentage | int | Процент выполненной асинхронной задачи. |
+| progressPercentage | int | Процент выполнения асинхронной задачи. |
 | userState | System::SharedPtr\<System::Object\> | Уникальное состояние пользователя. |
 
 ## См. также

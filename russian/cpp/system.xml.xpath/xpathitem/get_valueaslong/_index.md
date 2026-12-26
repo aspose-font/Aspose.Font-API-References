@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathItem::get_ValueAsLong метод"
+title: "System::Xml::XPath::XPathItem::get_ValueAsLong method"
 linktitle: "get_ValueAsLong"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathItem::get_ValueAsLong метод. Когда переопределяется в производном классе, получает значение элемента'' как Int64 в C++."
+description: "System::Xml::XPath::XPathItem::get_ValueAsLong method. Когда переопределяется в производном классе, получает значение элемента'' как Int64 в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.xpath/xpathitem/get_valueaslong/

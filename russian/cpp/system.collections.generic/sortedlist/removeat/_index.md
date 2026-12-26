@@ -19,7 +19,7 @@ void System::Collections::Generic::SortedList<TKey, TValue>::RemoveAt(int index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Индекс, по которому удаляется элемент. |
+| index | int | [Индекс](../../../system/index/) для удаления элемента в позиции. |
 
 ## См. также
 

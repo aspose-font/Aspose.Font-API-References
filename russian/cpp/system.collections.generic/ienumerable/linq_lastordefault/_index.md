@@ -1,10 +1,10 @@
 ---
-title: "System::Collections::Generic::IEnumerable::LINQ_LastOrDefault метод"
+title: "Метод System::Collections::Generic::IEnumerable::LINQ_LastOrDefault"
 linktitle: "LINQ_LastOrDefault"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::IEnumerable::LINQ_LastOrDefault метод. Возвращает последний элемент последовательности или значение по умолчанию, если последовательность пуста, в C++."
+description: "Метод System::Collections::Generic::IEnumerable::LINQ_LastOrDefault. Возвращает последний элемент последовательности или значение по умолчанию, если последовательность пуста, в C++."
 type: docs
-weight: 1900
+weight: 2100
 url: /ru/cpp/system.collections.generic/ienumerable/linq_lastordefault/
 ---
 ## IEnumerable::LINQ_LastOrDefault method

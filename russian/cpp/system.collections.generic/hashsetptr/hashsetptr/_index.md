@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::HashSetPtr::HashSetPtr конструктор"
+title: "System::Collections::Generic::HashSetPtr::HashSetPtr constructor"
 linktitle: "HashSetPtr"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::HashSetPtr::HashSetPtr конструктор. Конструктор нулевого указателя в C++."
+description: "System::Collections::Generic::HashSetPtr::HashSetPtr constructor. Конструктор нулевого указателя в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/hashsetptr/hashsetptr/

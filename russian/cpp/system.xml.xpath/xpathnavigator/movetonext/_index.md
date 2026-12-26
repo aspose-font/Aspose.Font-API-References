@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::MoveToNext"
+title: "System::Xml::XPath::XPathNavigator::MoveToNext method"
 linktitle: "MoveToNext"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::MoveToNext. При переопределении в производном классе перемещает XPathNavigator к следующему узлу‑сестре текущего узла в C++."
+description: "Метод System::Xml::XPath::XPathNavigator::MoveToNext. При переопределении в производном классе перемещает XPathNavigator к следующему узлу‑соседу текущего узла в C++."
 type: docs
 weight: 6000
 url: /ru/cpp/system.xml.xpath/xpathnavigator/movetonext/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/movetonext/
 ## XPathNavigator::MoveToNext() method
 
 
-При переопределении в производном классе перемещает [XPathNavigator](../) к следующему узлу‑сестре текущего узла.
+При переопределении в производном классе перемещает [XPathNavigator](../) к следующему узлу‑соседу текущего узла.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
@@ -29,7 +29,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext()=0
 ## XPathNavigator::MoveToNext(String, String) method
 
 
-Перемещает [XPathNavigator](../) к следующему узлу‑сестре с указанным локальным именем и URI пространства имён.
+Перемещает [XPathNavigator](../) к следующему узлу‑соседу с указанным локальным именем и URI пространства имён.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, String namespaceURI)
@@ -38,8 +38,8 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| localName | String | Локальное имя следующего узла‑сестры, к которому следует переместиться. |
-| namespaceURI | String | URI пространства имён следующего узла‑сестры, к которому следует переместиться. |
+| localName | Строка | Локальное имя следующего узла‑соседа, к которому следует переместиться. |
+| namespaceURI | Строка | URI пространства имён следующего узла‑соседа, к которому следует переместиться. |
 
 ### ReturnValue
 
@@ -54,7 +54,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(String localName, St
 ## XPathNavigator::MoveToNext(XPathNodeType) method
 
 
-Перемещает [XPathNavigator](../) к следующему узлу‑сестре текущего узла, соответствующему указанному типу [XPathNodeType](../../xpathnodetype/).
+Перемещает [XPathNavigator](../) к следующему узлу‑соседу текущего узла, соответствующему указанному [XPathNodeType](../../xpathnodetype/).
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(XPathNodeType type)
@@ -63,7 +63,7 @@ virtual bool System::Xml::XPath::XPathNavigator::MoveToNext(XPathNodeType type)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| type | XPathNodeType | Тип [XPathNodeType](../../xpathnodetype/) узла‑сестры, к которому следует переместиться. |
+| type | XPathNodeType | [XPathNodeType](../../xpathnodetype/) узла‑соседа, к которому следует переместиться. |
 
 ### ReturnValue
 

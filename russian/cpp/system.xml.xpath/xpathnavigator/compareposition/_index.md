@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNavigator::ComparePosition method"
 linktitle: "ComparePosition"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNavigator::ComparePosition method. Сравнивает позицию текущего XPathNavigator с позицией указанного XPathNavigator в C++."
+description: "System::Xml::XPath::XPathNavigator::ComparePosition method. Сравнивает положение текущего XPathNavigator с положением указанного XPathNavigator в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xpath/xpathnavigator/compareposition/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/compareposition/
 ## XPathNavigator::ComparePosition method
 
 
-Сравнивает позицию текущего [XPathNavigator](../) с позицией указанного [XPathNavigator](../).
+Сравнивает положение текущего [XPathNavigator](../) с положением указанного [XPathNavigator](../).
 
 ```cpp
 virtual XmlNodeOrder System::Xml::XPath::XPathNavigator::ComparePosition(SharedPtr<XPathNavigator> nav)
@@ -19,11 +19,11 @@ virtual XmlNodeOrder System::Xml::XPath::XPathNavigator::ComparePosition(SharedP
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| nav | SharedPtr\<XPathNavigator\> | [XPathNavigator](../) для сравнения. |
+| nav | SharedPtr\<XPathNavigator\> | Объект [XPathNavigator](../), с которым сравнивать. |
 
 ### ReturnValue
 
-Значение [XmlNodeOrder](../../../system.xml/xmlnodeorder/), представляющее сравнительную позицию двух объектов [XPathNavigator](../).
+Значение [XmlNodeOrder](../../../system.xml/xmlnodeorder/), представляющее относительное положение двух объектов [XPathNavigator](../).
 
 ## См. также
 

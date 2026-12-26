@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::XPath::XPathExpression::Compile метод"
+title: "Метод System::Xml::XPath::XPathExpression::Compile"
 linktitle: "Compile"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathExpression::Compile метод. Компилирует указанное XPath-выражение и возвращает объект XPathExpression, представляющий XPath-выражение в C++."
+description: "Метод System::Xml::XPath::XPathExpression::Compile. Компилирует указанное XPath-выражение и возвращает объект XPathExpression, представляющий XPath-выражение, в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system.xml.xpath/xpathexpression/compile/
@@ -36,7 +36,7 @@ static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(c
 ## XPathExpression::Compile(const String\&, const SharedPtr\<IXmlNamespaceResolver\>\&) method
 
 
-Компилирует указанное [XPath](../../)-выражение с объектом [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/), указанным для разрешения пространств имён, и возвращает объект [XPathExpression](../), представляющий [XPath](../../)-выражение.
+Компилирует указанное [XPath](../../)-выражение с использованием указанного объекта [IXmlNamespaceResolver](../../../system.xml/ixmlnamespaceresolver/) для разрешения пространств имён и возвращает объект [XPathExpression](../), представляющий [XPath](../../)-выражение.
 
 ```cpp
 static SharedPtr<XPathExpression> System::Xml::XPath::XPathExpression::Compile(const String &xpath, const SharedPtr<IXmlNamespaceResolver> &nsResolver)

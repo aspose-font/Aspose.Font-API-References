@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ISet::IsSupersetOf method"
+title: "Метод System::Collections::Generic::ISet::IsSupersetOf"
 linktitle: "IsSupersetOf"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::ISet::IsSupersetOf method. Проверяет, является ли текущий набор надмножеством другого контейнера в C++."
+description: "Метод System::Collections::Generic::ISet::IsSupersetOf. Проверяет, является ли текущий набор надмножеством другого контейнера в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/iset/issupersetof/
@@ -23,7 +23,7 @@ virtual bool System::Collections::Generic::ISet<T>::IsSupersetOf(IEnumerablePtr 
 
 ### ReturnValue
 
-Истина, если все элементы в **other** присутствуют в наборе, иначе ложь.
+True, если все элементы в **other** присутствуют в наборе, иначе false.
 
 ## См. также
 

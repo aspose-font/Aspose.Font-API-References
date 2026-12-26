@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/sortedlist/this_t/
 ## this_t typedef
 
 
-Этот тип.
+Текущий тип.
 
 ```cpp
 typedef SortedList<TKey, TValue> System::Collections::Generic::SortedList< TKey, TValue >::this_t

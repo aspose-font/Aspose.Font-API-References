@@ -10,10 +10,10 @@ url: /ru/cpp/system.collections.generic/comparer/basetype/
 ## BaseType typedef
 
 
-Интерфейс реализован.
+Реализованный интерфейс.
 
 ```cpp
-using System::Collections::Generic::Comparer< T >::BaseType =  IComparer<T>
+using System::Collections::Generic::Comparer< T >::BaseType = IComparer<T>
 ```
 
 ## См. также

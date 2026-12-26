@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XslCompiledTransform::Transform method"
+title: "System::Xml::Xsl::XslCompiledTransform::Transform метод"
 linktitle: "Transform"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XslCompiledTransform::Transform method. Выполняет преобразование, используя входной документ, указанный объектом IXPathNavigable, и выводит результаты в XmlWriter в C++."
+description: "System::Xml::Xsl::XslCompiledTransform::Transform метод. Выполняет преобразование, используя входной документ, указанный объектом IXPathNavigable, и выводит результаты в XmlWriter в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.xml.xsl/xslcompiledtransform/transform/
@@ -19,8 +19,8 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
 
 ## См. также
 
@@ -42,9 +42,9 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
+| результаты | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
 
 ## См. также
 
@@ -67,9 +67,9 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
+| результаты | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
 
 ## См. также
 
@@ -92,9 +92,9 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Он может быть либо [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)), либо XPathDocument, содержащим данные для преобразования. |
+| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Объект, реализующий интерфейс IXPathNavigable. Это может быть [XmlNode](../../../system.xml/xmlnode/) (обычно [XmlDocument](../../../system.xml/xmldocument/)) или XPathDocument, содержащий данные для преобразования. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
 
 ## См. также
 
@@ -117,10 +117,10 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<System::X
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Документ для преобразования, указанный объектом IXPathNavigable. |
+| ввод | const SharedPtr\<System::Xml::XPath::IXPathNavigable\>\& | Документ для преобразования, указанный объектом IXPathNavigable. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Список аргументов как [XsltArgumentList](../../xsltargumentlist/). |
-| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) , в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с помощью объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращаемого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
-| documentResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
+| documentResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если он **nullptr**, функция **document()** не разрешается. |
 
 ## См. также
 
@@ -145,7 +145,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | input | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) содержащий входной документ. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
 
 ## См. также
 
@@ -167,9 +167,9 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) содержащий входной документ. |
+| input | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий входной документ. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
+| результаты | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
 
 ## См. также
 
@@ -183,7 +183,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 ## XslCompiledTransform::Transform(const SharedPtr\<XmlReader\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный объектом [XmlReader](../../../system.xml/xmlreader/), и выводит результаты в TextWriter. [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы времени выполнения.
+Выполняет преобразование, используя входной документ, указанный объектом [XmlReader](../../../system.xml/xmlreader/) и выводит результаты в TextWriter. [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы во время выполнения.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader> &input, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<IO::TextWriter> &results)
@@ -192,9 +192,9 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) содержащий входной документ. |
+| input | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий входной документ. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
+| результаты | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
 
 ## См. также
 
@@ -208,7 +208,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 ## XslCompiledTransform::Transform(const SharedPtr\<XmlReader\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный объектом [XmlReader](../../../system.xml/xmlreader/), и выводит результаты в [XmlWriter](../../../system.xml/xmlwriter/). [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы времени выполнения.
+Выполняет преобразование, используя входной документ, указанный объектом [XmlReader](../../../system.xml/xmlreader/) и выводит результаты в [XmlWriter](../../../system.xml/xmlwriter/). [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы во время выполнения.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader> &input, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<XmlWriter> &results)
@@ -217,9 +217,9 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) содержащий входной документ. |
+| input | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий входной документ. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
 
 ## См. также
 
@@ -233,7 +233,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 ## XslCompiledTransform::Transform(const SharedPtr\<XmlReader\>\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&, const SharedPtr\<XmlResolver\>\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный объектом [XmlReader](../../../system.xml/xmlreader/), и выводит результаты в [XmlWriter](../../../system.xml/xmlwriter/). [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы времени выполнения, а [XmlResolver](../../../system.xml/xmlresolver/) разрешает функцию XSLT **document()**.
+Выполняет преобразование, используя входной документ, указанный объектом [XmlReader](../../../system.xml/xmlreader/) и выводит результаты в [XmlWriter](../../../system.xml/xmlwriter/). [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы во время выполнения, а [XmlResolver](../../../system.xml/xmlresolver/) разрешает функцию XSLT **document()**.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader> &input, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<XmlWriter> &results, const SharedPtr<XmlResolver> &documentResolver)
@@ -242,10 +242,10 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const SharedPtr<XmlReader
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| input | const SharedPtr\<XmlReader\>\& | [XmlReader](../../../system.xml/xmlreader/) содержащий входной документ. |
+| input | const SharedPtr\<XmlReader\>\& | Объект [XmlReader](../../../system.xml/xmlreader/), содержащий входной документ. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
-| documentResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если это **nullptr**, функция **document()** не разрешается. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
+| documentResolver | const SharedPtr\<XmlResolver\>\& | [XmlResolver](../../../system.xml/xmlresolver/) используется для разрешения функции XSLT **document()**. Если он **nullptr**, функция **document()** не разрешается. |
 
 ## См. также
 
@@ -270,7 +270,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | inputUri | const String\& | URI входного документа. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
 
 ## См. также
 
@@ -283,7 +283,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 ## XslCompiledTransform::Transform(const String\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::Stream\>\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный URI, и выводит результаты в поток. [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы времени выполнения.
+Выполняет преобразование, используя входной документ, указанный URI, и выводит результаты в поток. [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы во время выполнения.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<IO::Stream> &results)
@@ -294,7 +294,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | --- | --- | --- |
 | inputUri | const String\& | URI входного документа. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<IO::Stream\>\& | Поток, в который вы хотите вывести данные. |
+| результаты | const SharedPtr\<IO::Stream\>\& | Поток, в который следует вывести данные. |
 
 ## См. также
 
@@ -308,7 +308,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 ## XslCompiledTransform::Transform(const String\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<IO::TextWriter\>\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный в URI, и выводит результаты в TextWriter.
+Выполняет преобразование, используя входной документ, указанный URI, и выводит результаты в TextWriter.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<IO::TextWriter> &results)
@@ -319,7 +319,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | --- | --- | --- |
 | inputUri | const String\& | URI входного документа. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который вы хотите вывести данные. |
+| результаты | const SharedPtr\<IO::TextWriter\>\& | TextWriter, в который следует вывести данные. |
 
 ## См. также
 
@@ -333,7 +333,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 ## XslCompiledTransform::Transform(const String\&, const SharedPtr\<XsltArgumentList\>\&, const SharedPtr\<XmlWriter\>\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный URI, и выводит результаты в [XmlWriter](../../../system.xml/xmlwriter/). [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы времени выполнения.
+Выполняет преобразование, используя входной документ, указанный URI, и выводит результаты в [XmlWriter](../../../system.xml/xmlwriter/). [XsltArgumentList](../../xsltargumentlist/) предоставляет дополнительные аргументы во время выполнения.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, const SharedPtr<XsltArgumentList> &arguments, const SharedPtr<XmlWriter> &results)
@@ -344,7 +344,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 | --- | --- | --- |
 | inputUri | const String\& | URI входного документа. |
 | arguments | const SharedPtr\<XsltArgumentList\>\& | Объект [XsltArgumentList](../../xsltargumentlist/), содержащий аргументы, квалифицированные пространством имён, используемые в качестве входных данных для преобразования. Это значение может быть **nullptr**. |
-| results | const SharedPtr\<XmlWriter\>\& | Объект [XmlWriter](../../../system.xml/xmlwriter/), в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, следует создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого из значения [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные настройки вывода. |
+| results | const SharedPtr\<XmlWriter\>\& | [XmlWriter](../../../system.xml/xmlwriter/) в который вы хотите выводить. Если таблица стилей содержит элемент **xsl:output**, вы должны создать [XmlWriter](../../../system.xml/xmlwriter/) с использованием объекта [XmlWriterSettings](../../../system.xml/xmlwritersettings/), возвращённого значением [XslCompiledTransform::get_OutputSettings](../get_outputsettings/). Это гарантирует, что у [XmlWriter](../../../system.xml/xmlwriter/) правильные параметры вывода. |
 
 ## См. также
 
@@ -358,7 +358,7 @@ void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, c
 ## XslCompiledTransform::Transform(const String\&, const String\&) method
 
 
-Выполняет преобразование, используя входной документ, указанный в URI, и выводит результаты в файл.
+Выполняет преобразование, используя входной документ, указанный URI, и выводит результаты в файл.
 
 ```cpp
 void System::Xml::Xsl::XslCompiledTransform::Transform(const String &inputUri, const String &resultsFile)

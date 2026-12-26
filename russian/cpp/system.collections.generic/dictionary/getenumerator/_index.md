@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/dictionary/getenumerator/
 ## Dictionary::GetEnumerator method
 
 
-Создаёт объект перечислителя.
+Создает объект перечислителя.
 
 ```cpp
 virtual IEnumeratorPtr System::Collections::Generic::Dictionary<TKey, TValue>::GetEnumerator() override

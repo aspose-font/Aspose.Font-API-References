@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/icuencoding/getdecoder/
 ## ICUEncoding::GetDecoder method
 
 
-Получить декодер, который перенаправляет запросы к этому объекту.
+Получите декодер, который перенаправляет запросы к этому объекту.
 
 ```cpp
 DecoderPtr System::Text::ICUEncoding::GetDecoder() override
@@ -19,7 +19,7 @@ DecoderPtr System::Text::ICUEncoding::GetDecoder() override
 
 ### ReturnValue
 
-Новосозданный декодер.
+Недавно созданный декодер.
 
 ## См. также
 

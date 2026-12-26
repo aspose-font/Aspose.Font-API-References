@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::WebClientProtocol::get_Url метод"
 linktitle: "get_Url"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::WebClientProtocol::get_Url метод. Получает URL XML‑веб‑службы в C++."
+description: "System::Web::Services::Protocols::WebClientProtocol::get_Url метод. Возвращает URL XML‑веб‑службы в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_url/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/webclientprotocol/get_url/
 ## WebClientProtocol::get_Url method
 
 
-Получает URL XML‑[Web](../../../system.web/) службы.
+Возвращает URL XML‑[Web](../../../system.web/) службы.
 
 ```cpp
 String System::Web::Services::Protocols::WebClientProtocol::get_Url()
@@ -19,7 +19,7 @@ String System::Web::Services::Protocols::WebClientProtocol::get_Url()
 
 ### ReturnValue
 
-URL XML [Web](../../../system.web/) службы.
+XML [Web](../../../system.web/) URL службы.
 
 ## См. также
 

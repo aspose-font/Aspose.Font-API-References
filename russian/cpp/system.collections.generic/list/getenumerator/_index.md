@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::List::GetEnumerator"
+title: "System::Collections::Generic::List::GetEnumerator метод"
 linktitle: "GetEnumerator"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::GetEnumerator. Возвращает перечислитель для обхода элементов списка в C++."
+description: "System::Collections::Generic::List::GetEnumerator метод. Получает перечислитель для перебора элементов списка в C++."
 type: docs
 weight: 2700
 url: /ru/cpp/system.collections.generic/list/getenumerator/

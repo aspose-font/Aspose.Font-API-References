@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections/collectionbase/listimpl/idx_get/
 ## ListImpl::idx_get method
 
 
-Возвращает элемент по указанному индексу.
+Возвращает элемент с указанным индексом.
 
 ```cpp
 T System::Collections::CollectionBase<T>::ListImpl::idx_get(int32_t index)
@@ -19,7 +19,7 @@ T System::Collections::CollectionBase<T>::ListImpl::idx_get(int32_t index)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int32_t | Нулевой индекс элемента для получения или установки. |
+| индекс | int32_t | Нулевой индекс элемента, который нужно получить или установить. |
 
 ### ReturnValue
 

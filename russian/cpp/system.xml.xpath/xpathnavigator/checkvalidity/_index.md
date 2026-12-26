@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::CheckValidity"
+title: "System::Xml::XPath::XPathNavigator::CheckValidity метод"
 linktitle: "CheckValidity"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::CheckValidity. Проверяет, соответствуют ли XML‑данные в XPathNavigator схеме XML Schema (XSD), предоставленной в C++."
+description: "System::Xml::XPath::XPathNavigator::CheckValidity метод. Проверяет, что XML‑данные в XPathNavigator соответствуют схеме языка определения XML Schema (XSD), предоставленной в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xpath/xpathnavigator/checkvalidity/
 ## XPathNavigator::CheckValidity method
 
 
-Проверяет, соответствуют ли XML‑данные в [XPathNavigator](../) схеме XML [Schema](../../../system.xml.schema/) (XSD), предоставленной.
+Проверяет, что XML‑данные в [XPathNavigator](../) соответствуют схеме языка определения XML [Schema](../../../system.xml.schema/) (XSD), предоставленной.
 
 ```cpp
 virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System::Xml::Schema::XmlSchemaSet> schemas, System::Xml::Schema::ValidationEventHandler validationEventHandler)
@@ -19,8 +19,8 @@ virtual bool System::Xml::XPath::XPathNavigator::CheckValidity(SharedPtr<System:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | Объект XmlSchemaSet, содержащий схемы, используемые для проверки XML‑данных, содержащихся в [XPathNavigator](../). |
-| validationEventHandler | System::Xml::Schema::ValidationEventHandler | Объект ValidationEventHandler, получающий информацию о предупреждениях и ошибках проверки схемы. |
+| schemas | SharedPtr\<System::Xml::Schema::XmlSchemaSet\> | XmlSchemaSet, содержащий схемы, используемые для проверки XML‑данных, содержащихся в [XPathNavigator](../). |
+| validationEventHandler | System::Xml::Schema::ValidationEventHandler | ValidationEventHandler, получающий информацию о предупреждениях и ошибках проверки схемы. |
 
 ### ReturnValue
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Text::ICUDecoder::GetChars метод"
+title: "Метод System::Text::ICUDecoder::GetChars"
 linktitle: "GetChars"
 second_title: "Aspose.Font для C++"
-description: "System::Text::ICUDecoder::GetChars метод. Получает символы, полученные в результате декодирования буфера в C++."
+description: "Метод System::Text::ICUDecoder::GetChars. Получает символы, полученные в результате декодирования буфера в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.text/icudecoder/getchars/
@@ -19,7 +19,7 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | byteIndex | int | Смещение входного буфера. |
 | byteCount | int | Размер входного буфера. |
 | chars | ArrayPtr\<char_t\> | Буфер целевых символов. |
@@ -47,12 +47,12 @@ virtual int System::Text::ICUDecoder::GetChars(ArrayPtr<uint8_t> bytes, int byte
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| байты | The number of attributes on the current node. This number includes default attributes. | Байты для декодирования. |
+| байты | ArrayPtr\<uint8_t\> | Байты для декодирования. |
 | byteIndex | int | Смещение входного буфера. |
 | byteCount | int | Размер входного буфера. |
 | chars | ArrayPtr\<char_t\> | Буфер целевых символов. |
 | charIndex | int | Смещение массива назначения. |
-| сброс | bool | Если истинно, очищает внутреннее состояние декодера после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние декодера после вычисления. |
 
 ### ReturnValue
 
@@ -80,7 +80,7 @@ virtual int System::Text::ICUDecoder::GetChars(const uint8_t *bytes, int byteCou
 | byteCount | int | Размер входного буфера. |
 | chars | char_t * | Буфер целевых символов. |
 | charCount | int | Размер массива назначения. |
-| сброс | bool | Если истинно, очищает внутреннее состояние декодера после вычисления. |
+| flush | bool | Если true, очищает внутреннее состояние декодера после вычисления. |
 
 ### ReturnValue
 

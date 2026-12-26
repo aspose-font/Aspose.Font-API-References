@@ -1,8 +1,8 @@
 ---
-title: "System::Reflection::Assembly::GetName метод"
+title: "Метод System::Reflection::Assembly::GetName"
 linktitle: "GetName"
 second_title: "Aspose.Font для C++"
-description: "System::Reflection::Assembly::GetName метод. Возвращает имя сборки в C++."
+description: "Метод System::Reflection::Assembly::GetName. Получает имя сборки в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.reflection/assembly/getname/
@@ -19,7 +19,7 @@ virtual SharedPtr<AssemblyName> System::Reflection::Assembly::GetName() const
 
 ### ReturnValue
 
-Указатель на [AssemblyName](../../assemblyname/) объект.
+Указатель на объект [AssemblyName](../../assemblyname/).
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor"
-linktitle: "Перечислитель"
+title: "System::Collections::Generic::LinkedList::Enumerator::Enumerator конструктор"
+linktitle: "Enumerator"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator constructor. Создаёт перечислитель в C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::Enumerator конструктор. Создает перечислитель в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/linkedlist/enumerator/enumerator/
@@ -19,12 +19,11 @@ System::Collections::Generic::LinkedList<T>::Enumerator::Enumerator(const Shared
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| list | const SharedPtr\<LinkedList\<T\>\>\& | [List](../../../list/) для перебора. |
+| list | const SharedPtr\<LinkedList\<T\>\>\& | [Список](../../../list/) для перебора. |
 
 ## См. также
 
 * Typedef [SharedPtr](../../../../system/sharedptr/)
-* Class [LinkedList](../../)
 * Class [Enumerator](../)
 * Class [LinkedList](../../)
 * Namespace [System::Collections::Generic](../../../)

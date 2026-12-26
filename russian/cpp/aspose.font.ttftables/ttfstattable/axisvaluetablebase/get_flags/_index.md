@@ -1,8 +1,8 @@
 ---
-title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags method"
+title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags метод"
 linktitle: "get_Flags"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags method. Получает поле флагов таблицы значений оси в C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableBase::get_Flags метод. Получает поле флагов таблицы значений оси в C++."
 type: docs
 weight: 100
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetablebase/get_flags/

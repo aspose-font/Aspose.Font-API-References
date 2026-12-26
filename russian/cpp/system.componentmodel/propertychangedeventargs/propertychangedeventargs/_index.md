@@ -1,8 +1,8 @@
 ---
-title: "Конструктор System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs"
+title: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs конструктор"
 linktitle: "PropertyChangedEventArgs"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs. Инициализирует аргументы события PropertyChanged в C++."
+description: "System::ComponentModel::PropertyChangedEventArgs::PropertyChangedEventArgs конструктор. Инициализирует аргументы события PropertyChanged в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.componentmodel/propertychangedeventargs/propertychangedeventargs/

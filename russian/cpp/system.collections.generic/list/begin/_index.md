@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Collections::Generic::List::begin"
+title: "System::Collections::Generic::List::begin метод"
 linktitle: "begin"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::begin. Возвращает итератор к первому элементу константной коллекции в C++."
+description: "System::Collections::Generic::List::begin метод. Возвращает итератор на первый элемент константной коллекции в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.collections.generic/list/begin/
@@ -30,7 +30,7 @@ const_iterator System::Collections::Generic::List<T>::begin() const noexcept
 ## List::begin() method
 
 
-Получает итератор к первому элементу коллекции.
+Получает итератор на первый элемент коллекции.
 
 ```cpp
 iterator System::Collections::Generic::List<T>::begin() noexcept
@@ -39,7 +39,7 @@ iterator System::Collections::Generic::List<T>::begin() noexcept
 
 ### ReturnValue
 
-Итератор, указывающий на первый элемент в списке.
+Итератор, указывающий на первый элемент списка.
 
 ## См. также
 

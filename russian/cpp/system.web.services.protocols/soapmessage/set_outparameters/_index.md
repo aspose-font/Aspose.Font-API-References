@@ -2,7 +2,7 @@
 title: "System::Web::Services::Protocols::SoapMessage::set_OutParameters метод"
 linktitle: "set_OutParameters"
 second_title: "Aspose.Font для C++"
-description: "System::Web::Services::Protocols::SoapMessage::set_OutParameters метод. Устанавливает выходные параметры, передаваемые в метод XML‑веб‑службы в C++."
+description: "System::Web::Services::Protocols::SoapMessage::set_OutParameters метод. Устанавливает выходные параметры, передаваемые в метод XML-веб-службы в C++."
 type: docs
 weight: 2300
 url: /ru/cpp/system.web.services.protocols/soapmessage/set_outparameters/
@@ -19,13 +19,12 @@ void System::Web::Services::Protocols::SoapMessage::set_OutParameters(System::Ar
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Значение, которое должно быть установлено. |
+| value | System::ArrayPtr\<System::SharedPtr\<Object\>\> | Значение, которое должно быть установлено. |
 
 ## См. также
 
 * Typedef [ArrayPtr](../../../system/arrayptr/)
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [SoapMessage](../)
 * Namespace [System::Web::Services::Protocols](../../)
 * Library [Aspose.Font for C++](../../../)

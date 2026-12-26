@@ -24,6 +24,5 @@ IEnumerator * System::Collections::Generic::IEnumerator<T>::AsVirtualizedIterato
 ## См. также
 
 * Class [IEnumerator](../)
-* Class [IEnumerator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

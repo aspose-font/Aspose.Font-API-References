@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/decoderfallback/createfallbackbuffer/
 ## DecoderFallback::CreateFallbackBuffer method
 
 
-Получает буфер, связанный с резервным алгоритмом.
+Получает буфер, связанный с алгоритмом отката.
 
 ```cpp
 virtual DecoderFallbackBufferPtr System::Text::DecoderFallback::CreateFallbackBuffer()=0

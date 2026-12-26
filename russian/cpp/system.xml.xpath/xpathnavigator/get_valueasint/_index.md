@@ -19,7 +19,7 @@ int32_t System::Xml::XPath::XPathNavigator::get_ValueAsInt() override
 
 ### ReturnValue
 
-Текущее значение узла как [Int32](../../../system/int32/).
+Значение текущего узла как [Int32](../../../system/int32/).
 
 ## См. также
 

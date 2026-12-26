@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd метод"
+title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd method"
 linktitle: "get_DaylightTransitionEnd"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd метод. Возвращает информацию о переходе от стандартного времени к летнему времени в C++."
+description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightTransitionEnd method. Возвращает информацию о переходе от стандартного времени к летнему времени в C++."
 type: docs
 weight: 600
 url: /ru/cpp/system/timezoneinfo/adjustmentrule/get_daylighttransitionend/

@@ -1,10 +1,10 @@
 ---
-title: "System::Text::StringBuilder::idx_set метод"
+title: "System::Text::StringBuilder::idx_set method"
 linktitle: "idx_set"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::idx_set метод. Устанавливает символ в указанной позиции в C++."
+description: "System::Text::StringBuilder::idx_set method. Устанавливает символ в указанной позиции в C++."
 type: docs
-weight: 1100
+weight: 1200
 url: /ru/cpp/system.text/stringbuilder/idx_set/
 ---
 ## StringBuilder::idx_set method
@@ -19,7 +19,7 @@ void System::Text::StringBuilder::idx_set(int index, char_t c)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| индекс | int | Позиция в построителе. |
+| индекс | int | Позиция в builder. |
 | c | char_t | Символ для установки. |
 
 ## См. также

@@ -19,7 +19,7 @@ System::Reflection::MethodInfo::MethodInfo(const String &name)
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | const String\& | Имя метода. |
+| name | const String\& | Имя метода. |
 
 ## См. также
 

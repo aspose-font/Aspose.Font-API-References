@@ -1,8 +1,8 @@
 ---
 title: "Aspose::Font::RenderingPath::MoveTo::Clone метод"
-linktitle: "Клонировать"
+linktitle: "Clone"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::RenderingPath::MoveTo::Clone метод. Создает новый объект, который является копией текущего экземпляра в C++."
+description: "Aspose::Font::RenderingPath::MoveTo::Clone метод. Создаёт новый объект, являющийся копией текущего экземпляра в C++."
 type: docs
 weight: 200
 url: /ru/cpp/aspose.font.renderingpath/moveto/clone/
@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> Aspose::Font::RenderingPath::MoveTo::Clone() o
 
 ### ReturnValue
 
-Новый объект, который является копией этого экземпляра.
+Новый объект, являющийся копией этого экземпляра.
 
 ## См. также
 

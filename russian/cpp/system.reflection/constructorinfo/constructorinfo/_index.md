@@ -20,7 +20,7 @@ System::Reflection::ConstructorInfo::ConstructorInfo(const String &full_name, st
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | full_name | const String\& | имя конструктора |
-| default_constructor | std::function\<System::Object::ptr()> | указатель на функцию конструктора |
+| default_constructor | std::function\<System::Object::ptr()> | указатель функции на конструктор |
 
 ## См. также
 

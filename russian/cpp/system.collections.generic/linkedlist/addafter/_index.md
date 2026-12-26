@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/linkedlist/addafter/
 ## LinkedList::AddAfter(const SharedPtr\<LinkedListNode\<T\>\>\&, const SharedPtr\<LinkedListNode\<T\>\>\&) method
 
 
-Добавляет **newNode** после **node** в списке.
+Добавляет **newNode** после **node** списка.
 
 ```cpp
 void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<LinkedListNode<T>> &node, const SharedPtr<LinkedListNode<T>> &newNode)
@@ -32,7 +32,7 @@ void System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<Linke
 ## LinkedList::AddAfter(const SharedPtr\<LinkedListNode\<T\>\>\&, const T\&) method
 
 
-Добавляет **element** после **node** в списке.
+Добавляет **element** после **node** списка.
 
 ```cpp
 SharedPtr<LinkedListNode<T>> System::Collections::Generic::LinkedList<T>::AddAfter(const SharedPtr<LinkedListNode<T>> &node, const T &element)

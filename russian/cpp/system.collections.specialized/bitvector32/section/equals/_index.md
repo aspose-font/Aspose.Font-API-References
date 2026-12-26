@@ -23,7 +23,7 @@ bool System::Collections::Specialized::BitVector32::Section::Equals(const BitVec
 
 ### ReturnValue
 
-True, если объекты равны, иначе - false
+True если объекты равны, иначе — false
 
 ## См. также
 

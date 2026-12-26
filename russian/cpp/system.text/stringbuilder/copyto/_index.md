@@ -2,7 +2,7 @@
 title: "System::Text::StringBuilder::CopyTo метод"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Text::StringBuilder::CopyTo метод. Копирует данные builder''s в существующие позиции массива в C++."
+description: "System::Text::StringBuilder::CopyTo метод. Копирует данные построителя в существующие позиции массива в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/stringbuilder/copyto/
@@ -19,9 +19,9 @@ void System::Text::StringBuilder::CopyTo(int sourceIndex, System::ArrayPtr<char_
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| sourceIndex | int | Индекс в builder, с которого начинать копирование. |
+| sourceIndex | int | [Index](../../../system/index/) в построителе, с которого начинать копирование. |
 | destination | System::ArrayPtr\<char_t\> const\& | Массив назначения. |
-| destinationIndex | int | Индекс в целевом массиве, с которого начинать вставку. |
+| destinationIndex | int | [Index](../../../system/index/) в массиве назначения, чтобы начать вставку. |
 | count | int | Количество символов для копирования. |
 
 ## См. также

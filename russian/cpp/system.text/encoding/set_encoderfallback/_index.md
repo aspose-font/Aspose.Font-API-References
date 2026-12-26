@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::set_EncoderFallback метод"
 linktitle: "set_EncoderFallback"
 second_title: "Aspose.Font для C++"
-description: "System::Text::Encoding::set_EncoderFallback метод. Устанавливает запасной вариант кодировщика в C++."
+description: "System::Text::Encoding::set_EncoderFallback метод. Устанавливает резервный обработчик кодировщика в C++."
 type: docs
 weight: 2900
 url: /ru/cpp/system.text/encoding/set_encoderfallback/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/set_encoderfallback/
 ## Encoding::set_EncoderFallback method
 
 
-Устанавливает резервный кодировщик.
+Устанавливает резерв кодировщика.
 
 ```cpp
 void System::Text::Encoding::set_EncoderFallback(const EncoderFallbackPtr &value)
@@ -19,7 +19,7 @@ void System::Text::Encoding::set_EncoderFallback(const EncoderFallbackPtr &value
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| value | const EncoderFallbackPtr\& | [Encoder](../../encoder/) объект резервного кодировщика. |
+| value | const EncoderFallbackPtr\& | [Encoder](../../encoder/) объект fallback. |
 
 ## См. также
 

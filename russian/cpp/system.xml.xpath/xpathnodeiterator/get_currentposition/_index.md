@@ -2,7 +2,7 @@
 title: "System::Xml::XPath::XPathNodeIterator::get_CurrentPosition method"
 linktitle: "get_CurrentPosition"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::XPath::XPathNodeIterator::get_CurrentPosition method. При переопределении в производном классе получает индекс текущей позиции в выбранном наборе узлов в C++."
+description: "System::Xml::XPath::XPathNodeIterator::get_CurrentPosition method. Когда переопределён в производном классе, получает индекс текущей позиции в выбранном наборе узлов в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xpath/xpathnodeiterator/get_currentposition/

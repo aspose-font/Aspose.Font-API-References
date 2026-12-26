@@ -1,8 +1,8 @@
 ---
-title: "Метод Aspose::Font::RenderingPath::ClosePath::Copy"
-linktitle: "Copy"
+title: "Aspose::Font::RenderingPath::ClosePath::Copy метод"
+linktitle: "Копировать"
 second_title: "Aspose.Font для C++"
-description: "Метод Aspose::Font::RenderingPath::ClosePath::Copy. Создаёт копию объекта сегмента в C++."
+description: "Aspose::Font::RenderingPath::ClosePath::Copy метод. Создаёт копию объекта сегмента в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.renderingpath/closepath/copy/

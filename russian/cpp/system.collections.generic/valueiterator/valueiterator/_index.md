@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::ValueIterator::ValueIterator constructor"
+title: "System::Collections::Generic::ValueIterator::ValueIterator конструктор"
 linktitle: "ValueIterator"
 second_title: "Aspose.Font для C++"
-description: "Конструктор System::Collections::Generic::ValueIterator::ValueIterator. Конструктор в C++."
+description: "System::Collections::Generic::ValueIterator::ValueIterator конструктор. Конструктор в C++."
 type: docs
 weight: 100
 url: /ru/cpp/system.collections.generic/valueiterator/valueiterator/
@@ -19,7 +19,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(const typename 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| iterator | const typename Dict::map_t::const_iterator\& | Итератор для удержания. |
+| итератор | const typename Dict::map_t::const_iterator\& | Итератор для удержания. |
 | end | const typename Dict::map_t::const_iterator\& | Итератор до конца контейнера. |
 
 ## См. также
@@ -39,7 +39,7 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(typename Dict::
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| iterator | typename Dict::map_t::const_iterator\&& | Итератор для удержания. |
+| итератор | typename Dict::map_t::const_iterator\&& | Итератор для удержания. |
 | end | typename Dict::map_t::const_iterator\&& | Итератор до конца контейнера. |
 
 ## См. также
@@ -59,11 +59,10 @@ System::Collections::Generic::ValueIterator<Dict>::ValueIterator(ValueIterator &
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| другой | ValueIterator\&& | Итератор, из которого перемещаются данные. |
+| другой | ValueIterator\&& | Iteratro для перемещения данных из. |
 
 ## См. также
 
-* Class [ValueIterator](../)
 * Class [ValueIterator](../)
 * Namespace [System::Collections::Generic](../../)
 * Library [Aspose.Font for C++](../../../)

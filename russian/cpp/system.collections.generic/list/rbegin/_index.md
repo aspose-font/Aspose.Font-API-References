@@ -2,7 +2,7 @@
 title: "Метод System::Collections::Generic::List::rbegin"
 linktitle: "rbegin"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Collections::Generic::List::rbegin. Возвращает обратный итератор к последнему элементу константной коллекции (первому в обратном порядке) в C++."
+description: "Метод System::Collections::Generic::List::rbegin. Получает обратный итератор к последнему элементу константно-квалифицированной коллекции (первый в обратном порядке) в C++."
 type: docs
 weight: 3600
 url: /ru/cpp/system.collections.generic/list/rbegin/
@@ -19,7 +19,7 @@ const_reverse_iterator System::Collections::Generic::List<T>::rbegin() const noe
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент в константном списке (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент const‑квалифицированного списка (первый в обратном порядке).
 
 ## См. также
 
@@ -39,7 +39,7 @@ reverse_iterator System::Collections::Generic::List<T>::rbegin() noexcept
 
 ### ReturnValue
 
-Обратный итератор, указывающий на последний элемент в списке (первый в обратном порядке).
+Обратный итератор, указывающий на последний элемент списка (первый в обратном порядке).
 
 ## См. также
 

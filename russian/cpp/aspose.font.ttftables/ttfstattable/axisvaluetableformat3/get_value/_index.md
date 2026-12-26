@@ -2,7 +2,7 @@
 title: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_Value method"
 linktitle: "get_Value"
 second_title: "Aspose.Font для C++"
-description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_Value method. Числовое значение для этого значения атрибута в C++."
+description: "Aspose::Font::TtfTables::TtfStatTable::AxisValueTableFormat3::get_Value method. Числовое значение для этого атрибута в C++."
 type: docs
 weight: 400
 url: /ru/cpp/aspose.font.ttftables/ttfstattable/axisvaluetableformat3/get_value/

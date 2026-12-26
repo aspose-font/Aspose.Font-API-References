@@ -2,7 +2,7 @@
 title: "Метод System::Text::UTF8Encoding::GetPreamble"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UTF8Encoding::GetPreamble. Получить преамбулу кодовой страницы в C++."
+description: "Метод System::Text::UTF8Encoding::GetPreamble. Получает преамбулу кодовой страницы в C++."
 type: docs
 weight: 700
 url: /ru/cpp/system.text/utf8encoding/getpreamble/

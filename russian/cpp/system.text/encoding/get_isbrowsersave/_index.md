@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/get_isbrowsersave/
 ## Encoding::get_IsBrowserSave method
 
 
-Проверяет, можно ли использовать кодировку в браузере для сохранения содержимого.
+Проверяет, может ли кодировка использоваться в браузере для сохранения содержимого.
 
 ```cpp
 virtual bool System::Text::Encoding::get_IsBrowserSave()

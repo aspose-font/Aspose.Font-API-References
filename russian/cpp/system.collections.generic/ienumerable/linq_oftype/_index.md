@@ -4,7 +4,7 @@ linktitle: "LINQ_OfType"
 second_title: "Aspose.Font для C++"
 description: "System::Collections::Generic::IEnumerable::LINQ_OfType метод. Фильтрует элементы последовательности по указанному типу в C++."
 type: docs
-weight: 2200
+weight: 2400
 url: /ru/cpp/system.collections.generic/ienumerable/linq_oftype/
 ---
 ## IEnumerable::LINQ_OfType() method
@@ -19,7 +19,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 | Параметр | Описание |
 | --- | --- |
-| ResultType | Тип, по которому фильтровать элементы последовательности. |
+| ResultType | Тип для фильтрации элементов последовательности. |
 
 ### ReturnValue
 

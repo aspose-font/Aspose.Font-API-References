@@ -10,7 +10,7 @@ url: /ru/cpp/system.collections.generic/basedictionary/data/
 ## BaseDictionary::data() method
 
 
-Доступ к базовому хранилищу данных.
+Доступ к внутреннему хранилищу данных.
 
 ```cpp
 Map & System::Collections::Generic::BaseDictionary<Map>::data()
@@ -29,7 +29,7 @@ Map & System::Collections::Generic::BaseDictionary<Map>::data()
 ## BaseDictionary::data() const method
 
 
-Доступ к базовому хранилищу данных.
+Доступ к внутреннему хранилищу данных.
 
 ```cpp
 const Map & System::Collections::Generic::BaseDictionary<Map>::data() const

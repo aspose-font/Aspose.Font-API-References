@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Xml::XPath::XPathNavigator::CreateAttributes"
+title: "System::Xml::XPath::XPathNavigator::CreateAttributes метод"
 linktitle: "CreateAttributes"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Xml::XPath::XPathNavigator::CreateAttributes. Возвращает объект XmlWriter, используемый для создания новых атрибутов в текущем элементе на C++."
+description: "System::Xml::XPath::XPathNavigator::CreateAttributes метод. Возвращает объект XmlWriter, используемый для создания новых атрибутов в текущем элементе в C++."
 type: docs
 weight: 800
 url: /ru/cpp/system.xml.xpath/xpathnavigator/createattributes/

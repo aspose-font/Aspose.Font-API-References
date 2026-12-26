@@ -1,8 +1,8 @@
 ---
-title: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta метод"
+title: "Метод System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta"
 linktitle: "get_DaylightDelta"
 second_title: "Aspose.Font для C++"
-description: "System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta метод. Возвращает объект TimeSpan, который представляет количество времени, необходимое для формирования летнего времени часового пояса в C++."
+description: "Метод System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta. Возвращает объект TimeSpan, который представляет количество времени, необходимое для формирования перехода на летнее время в часовом поясе, в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system/timezoneinfo/adjustmentrule/get_daylightdelta/
@@ -10,7 +10,7 @@ url: /ru/cpp/system/timezoneinfo/adjustmentrule/get_daylightdelta/
 ## AdjustmentRule::get_DaylightDelta method
 
 
-Возвращает объект [TimeSpan](../../../timespan/), который представляет количество времени, необходимое для формирования летнего времени часового пояса.
+Возвращает объект [TimeSpan](../../../timespan/), который представляет количество времени, необходимое для формирования перехода на летнее время в часовом поясе.
 
 ```cpp
 TimeSpan System::TimeZoneInfo::AdjustmentRule::get_DaylightDelta() const

@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::Encoding::GetMaxCharCount"
+title: "System::Text::Encoding::GetMaxCharCount method"
 linktitle: "GetMaxCharCount"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::Encoding::GetMaxCharCount. Получает максимальное количество символов, необходимое для декодирования указанного количества байтов в C++."
+description: "System::Text::Encoding::GetMaxCharCount method. Получает максимальное количество символов, необходимое для декодирования указанного количества байтов в C++."
 type: docs
 weight: 2500
 url: /ru/cpp/system.text/encoding/getmaxcharcount/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/encoding/getmaxcharcount/
 ## Encoding::GetMaxCharCount method
 
 
-Получить максимальное количество символов, необходимое для декодирования указанного количества байтов.
+Получить максимальное количество символов, необходимое для декодирования заданного количества байтов.
 
 ```cpp
 virtual int System::Text::Encoding::GetMaxCharCount(int byte_count)=0

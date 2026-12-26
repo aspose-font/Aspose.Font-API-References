@@ -19,7 +19,7 @@ virtual TValue System::Collections::Generic::IDictionary<TKey, TValue>::idx_get(
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для поиска. |
+| key | const TKey\& | Ключ для поиска. |
 
 ### ReturnValue
 

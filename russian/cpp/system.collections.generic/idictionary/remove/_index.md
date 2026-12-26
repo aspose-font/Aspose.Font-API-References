@@ -1,6 +1,6 @@
 ---
 title: "Метод System::Collections::Generic::IDictionary::Remove"
-linktitle: "Удалить"
+linktitle: "Remove"
 second_title: "Aspose.Font для C++"
 description: "Метод System::Collections::Generic::IDictionary::Remove. Удаляет ключ из контейнера в C++."
 type: docs
@@ -19,11 +19,11 @@ virtual bool System::Collections::Generic::IDictionary<TKey, TValue>::Remove(con
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| ключ | const TKey\& | Ключ для удаления. |
+| key | const TKey\& | Ключ для удаления. |
 
 ### ReturnValue
 
-Истина, если ключ был найден и удалён, иначе ложь.
+Истина, если ключ найден и удалён, иначе ложь.
 
 ## См. также
 

@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject метод"
+title: "Метод System::Xml::Xsl::XsltArgumentList::GetExtensionObject"
 linktitle: "GetExtensionObject"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltArgumentList::GetExtensionObject метод. Возвращает объект, связанный с указанным пространством имён, в C++."
+description: "Метод System::Xml::Xsl::XsltArgumentList::GetExtensionObject. Возвращает объект, связанный с указанным пространством имён в C++."
 type: docs
 weight: 500
 url: /ru/cpp/system.xml.xsl/xsltargumentlist/getextensionobject/
@@ -28,7 +28,6 @@ SharedPtr<Object> System::Xml::Xsl::XsltArgumentList::GetExtensionObject(const S
 ## См. также
 
 * Typedef [SharedPtr](../../../system/sharedptr/)
-* Class [Object](../../../system/object/)
 * Class [String](../../../system/string/)
 * Class [XsltArgumentList](../)
 * Namespace [System::Xml::Xsl](../../)

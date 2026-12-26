@@ -4,7 +4,7 @@ linktitle: "LINQ_SelectMany"
 second_title: "Aspose.Font для C++"
 description: "Как использовать метод LINQ_SelectMany класса System::Collections::Generic::IEnumerable в C++."
 type: docs
-weight: 2700
+weight: 2900
 url: /ru/cpp/system.collections.generic/ienumerable/linq_selectmany/
 ---
 ## IEnumerable::LINQ_SelectMany(const Func\<Source, SharedPtr\<IEnumerable\<Result\>\>\>\&) method
@@ -44,7 +44,7 @@ template<typename ResultType> SharedPtr<IEnumerable<ResultType>> System::Collect
 
 ### ReturnValue
 
-Объект [IEnumerable](../), содержащий результат вызова функции проекции один-ко-многим для каждого элемента входной последовательности.
+Объект [IEnumerable](../), содержащий результат вызова функции проекции «один‑ко‑многим» для каждого элемента входной последовательности.
 
 ## См. также
 

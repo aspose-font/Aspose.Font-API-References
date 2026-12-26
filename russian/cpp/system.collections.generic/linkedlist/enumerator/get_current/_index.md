@@ -1,8 +1,8 @@
 ---
-title: "System::Collections::Generic::LinkedList::Enumerator::get_Current method"
+title: "System::Collections::Generic::LinkedList::Enumerator::get_Current метод"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::Generic::LinkedList::Enumerator::get_Current method. Получает текущий элемент в C++."
+description: "System::Collections::Generic::LinkedList::Enumerator::get_Current метод. Получает текущий элемент в C++."
 type: docs
 weight: 200
 url: /ru/cpp/system.collections.generic/linkedlist/enumerator/get_current/

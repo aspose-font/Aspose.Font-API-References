@@ -1,8 +1,8 @@
 ---
-title: "System::Array::Enumerator::get_Current метод"
+title: "Метод System::Array::Enumerator::get_Current"
 linktitle: "get_Current"
 second_title: "Aspose.Font для C++"
-description: "System::Array::Enumerator::get_Current метод. Возвращает копию текущего элемента в C++."
+description: "Метод System::Array::Enumerator::get_Current. Возвращает копию текущего элемента в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system/array/enumerator/get_current/

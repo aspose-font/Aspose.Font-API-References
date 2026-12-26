@@ -2,7 +2,7 @@
 title: "System::Collections::CollectionBase::ListImpl::CopyTo method"
 linktitle: "CopyTo"
 second_title: "Aspose.Font для C++"
-description: "System::Collections::CollectionBase::ListImpl::CopyTo method. Копирует всю коллекцию в совместимый одномерный массив Array, начиная с указанного индекса целевого массива в C++."
+description: "System::Collections::CollectionBase::ListImpl::CopyTo method. Копирует всю коллекцию в совместимый одномерный Array, начиная с указанного индекса целевого массива в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.collections/collectionbase/listimpl/copyto/
@@ -19,7 +19,7 @@ void System::Collections::CollectionBase<T>::ListImpl::CopyTo(const ArrayPtr<T> 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| array | const ArrayPtr\<T\>\& | Одномерный [Array](../../../../system/array/), который является получателем элементов, скопированных из коллекции. [Array](../../../../system/array/) должен иметь нумерацию с нуля. |
+| array | const ArrayPtr\<T\>\& | Одномерный [Array](../../../../system/array/), который является получателем элементов, скопированных из коллекции. [Array](../../../../system/array/) должен иметь нулевую индексацию. |
 | индекс | int32_t | Нулевой индекс в **array**, с которого начинается копирование. |
 
 ## См. также

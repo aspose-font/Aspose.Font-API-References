@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer"
+title: "System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer method"
 linktitle: "set_CookieContainer"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer. Устанавливает контейнер, используемый для хранения cookie‑файлов, в C++."
+description: "Метод System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer. Устанавливает контейнер, используемый для хранения cookie‑файлов в C++."
 type: docs
 weight: 1000
 url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/set_cookiecontainer/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.web.services.protocols/httpwebclientprotocol/set_cookieconta
 ## HttpWebClientProtocol::set_CookieContainer method
 
 
-Устанавливает контейнер, используемый для хранения куки.
+Устанавливает контейнер, используемый для хранения cookies.
 
 ```cpp
 void System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContainer(System::SharedPtr<System::Net::CookieContainer> value)
@@ -19,7 +19,7 @@ void System::Web::Services::Protocols::HttpWebClientProtocol::set_CookieContaine
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | System::SharedPtr\<System::Net::CookieContainer\> | Значение, которое должно быть установлено. |
+| value | System::SharedPtr\<System::Net::CookieContainer\> | Значение, которое должно быть установлено. |
 
 ## См. также
 

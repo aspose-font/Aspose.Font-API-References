@@ -1,8 +1,8 @@
 ---
-title: "Метод System::Text::UnicodeEncoding::GetHashCode"
+title: "System::Text::UnicodeEncoding::GetHashCode метод"
 linktitle: "GetHashCode"
 second_title: "Aspose.Font для C++"
-description: "Метод System::Text::UnicodeEncoding::GetHashCode. Вычисляет хеш кодировки в C++."
+description: "System::Text::UnicodeEncoding::GetHashCode метод. Хеширует кодировку в C++."
 type: docs
 weight: 400
 url: /ru/cpp/system.text/unicodeencoding/gethashcode/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.text/unicodeencoding/gethashcode/
 ## UnicodeEncoding::GetHashCode method
 
 
-Создаёт хеш кодировки.
+Хеширует кодировку.
 
 ```cpp
 int System::Text::UnicodeEncoding::GetHashCode() const override

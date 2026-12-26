@@ -2,7 +2,7 @@
 title: "System::Text::Encoding::GetPreamble метод"
 linktitle: "GetPreamble"
 second_title: "Aspose.Font для C++"
-description: "System::Text::Encoding::GetPreamble метод. Возвращает последовательность байтов, обозначающую кодировку (например, BOM) в C++."
+description: "System::Text::Encoding::GetPreamble метод. Возвращает последовательность байтов, обозначающих кодировку (например, BOM) в C++."
 type: docs
 weight: 2600
 url: /ru/cpp/system.text/encoding/getpreamble/

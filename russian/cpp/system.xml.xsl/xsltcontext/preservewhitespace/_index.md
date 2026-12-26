@@ -1,8 +1,8 @@
 ---
-title: "System::Xml::Xsl::XsltContext::PreserveWhitespace метод"
+title: "Метод System::Xml::Xsl::XsltContext::PreserveWhitespace"
 linktitle: "PreserveWhitespace"
 second_title: "Aspose.Font для C++"
-description: "System::Xml::Xsl::XsltContext::PreserveWhitespace метод. При переопределении в производном классе определяет, следует ли сохранять узлы пробельных символов или удалять их для данного контекста в C++."
+description: "Метод System::Xml::Xsl::XsltContext::PreserveWhitespace. При переопределении в производном классе определяет, следует ли сохранять узлы пробельных символов или удалять их для данного контекста в C++."
 type: docs
 weight: 300
 url: /ru/cpp/system.xml.xsl/xsltcontext/preservewhitespace/
@@ -10,7 +10,7 @@ url: /ru/cpp/system.xml.xsl/xsltcontext/preservewhitespace/
 ## XsltContext::PreserveWhitespace method
 
 
-При переопределении в производном классе определяет, следует ли сохранять узлы пробельных символов или удалять их в данном контексте.
+При переопределении в производном классе определяет, сохранять ли узлы пробельных символов или удалять их в данном контексте.
 
 ```cpp
 virtual bool System::Xml::Xsl::XsltContext::PreserveWhitespace(SharedPtr<System::Xml::XPath::XPathNavigator> node)=0
@@ -19,7 +19,7 @@ virtual bool System::Xml::Xsl::XsltContext::PreserveWhitespace(SharedPtr<System:
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| node | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Узел пробельных символов, который должен быть сохранён или удалён в текущем контексте. |
+| node | SharedPtr\<System::Xml::XPath::XPathNavigator\> | Узел пробельного символа, который должен быть сохранён или удалён в текущем контексте. |
 
 ### ReturnValue
 

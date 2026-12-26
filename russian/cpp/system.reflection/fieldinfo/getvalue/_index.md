@@ -19,7 +19,7 @@ System::SharedPtr<System::Object> System::Reflection::FieldInfo::GetValue(const 
 
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) для чтения свойства из. |
+| obj | const System::SharedPtr\<System::Object\>\& | [Object](../../../system/object/) для чтения свойства. |
 
 ### ReturnValue
 
