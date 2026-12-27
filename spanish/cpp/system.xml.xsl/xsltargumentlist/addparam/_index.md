@@ -1,0 +1,32 @@
+---
+title: "System::Xml::Xsl::XsltArgumentList::AddParam método"
+linktitle: "AddParam"
+second_title: "Aspose.Font para C++"
+description: "System::Xml::Xsl::XsltArgumentList::AddParam método. Añade un parámetro a XsltArgumentList y lo asocia con el nombre calificado por espacio de nombres en C++."
+type: docs
+weight: 300
+url: /es/cpp/system.xml.xsl/xsltargumentlist/addparam/
+---
+## XsltArgumentList::AddParam method
+
+
+Añade un parámetro a [XsltArgumentList](../) y lo asocia con el nombre calificado por espacio de nombres.
+
+```cpp
+void System::Xml::Xsl::XsltArgumentList::AddParam(const String &name, const String &namespaceUri, const SharedPtr<Object> &parameter)
+```
+
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| nombre | const String\& | El nombre a asociar con el parámetro. |
+| namespaceUri | const String\& | El URI del espacio de nombres a asociar con el parámetro. Para usar el espacio de nombres predeterminado, especifique una cadena vacía. |
+| parámetro | const SharedPtr\<Object\>\& | El valor del parámetro o el objeto que se añadirá a la lista. |
+
+## Ver también
+
+* Class [String](../../../system/string/)
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [XsltArgumentList](../)
+* Namespace [System::Xml::Xsl](../../)
+* Library [Aspose.Font for C++](../../../)

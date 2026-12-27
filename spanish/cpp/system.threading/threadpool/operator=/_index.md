@@ -1,0 +1,23 @@
+---
+title: "System::Threading::ThreadPool::operator= método"
+linktitle: "operator="
+second_title: "Aspose.Font para C++"
+description: "System::Threading::ThreadPool::operator= método. No hay copia en C++."
+type: docs
+weight: 1000
+url: /es/cpp/system.threading/threadpool/operator=/
+---
+## ThreadPool::operator= method
+
+
+Sin copias.
+
+```cpp
+void System::Threading::ThreadPool::operator=(const ThreadPool &)=delete
+```
+
+## Ver también
+
+* Class [ThreadPool](../)
+* Namespace [System::Threading](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,22 @@
+---
+title: "typedef System::Threading::wait_handle_t"
+linktitle: "wait_handle_t"
+second_title: "Aspose.Font para C++"
+description: "System::Threading::wait_handle_t typedef. Tipo de manejador en C++."
+type: docs
+weight: 2800
+url: /es/cpp/system.threading/wait_handle_t/
+---
+## wait_handle_t typedef
+
+
+Tipo de manejador.
+
+```cpp
+typedef void* System::Threading::wait_handle_t
+```
+
+## Ver también
+
+* Namespace [System::Threading](../)
+* Library [Aspose.Font for C++](../../)

@@ -1,0 +1,56 @@
+---
+title: "Método System::String::Substring"
+linktitle: "Substring"
+second_title: "Aspose.Font para C++"
+description: "Método System::String::Substring. Extrae una subcadena en C++."
+type: docs
+weight: 4600
+url: /es/cpp/system/string/substring/
+---
+## String::Substring(int32_t) const method
+
+
+Extrae una subcadena.
+
+```cpp
+String System::String::Substring(int32_t startIndex) const
+```
+
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| startIndex | int32_t | Índice de inicio de la subcadena. |
+
+### ReturnValue
+
+Subcadena extraída.
+
+## Ver también
+
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)
+## String::Substring(int32_t, int32_t) const method
+
+
+Extrae una subcadena.
+
+```cpp
+String System::String::Substring(int32_t startIndex, int32_t length) const
+```
+
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| startIndex | int32_t | Índice de inicio de la subcadena. |
+| longitud | int32_t | Longitud de la subcadena. |
+
+### ReturnValue
+
+Subcadena extraída.
+
+## Ver también
+
+* Class [String](../)
+* Namespace [System](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,23 @@
+---
+title: "Constructor System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine"
+linktitle: "XmlSchemaRedefine"
+second_title: "Aspose.Font para C++"
+description: "Constructor System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine. Inicializa una nueva instancia de la clase XmlSchemaRedefine en C++."
+type: docs
+weight: 100
+url: /es/cpp/system.xml.schema/xmlschemaredefine/xmlschemaredefine/
+---
+## XmlSchemaRedefine::XmlSchemaRedefine constructor
+
+
+Inicializa una nueva instancia de la clase [XmlSchemaRedefine](../).
+
+```cpp
+System::Xml::Schema::XmlSchemaRedefine::XmlSchemaRedefine()
+```
+
+## Ver también
+
+* Class [XmlSchemaRedefine](../)
+* Namespace [System::Xml::Schema](../../)
+* Library [Aspose.Font for C++](../../../)
