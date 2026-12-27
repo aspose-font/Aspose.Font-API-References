@@ -1,0 +1,29 @@
+---
+title: "System::Text::ICUDecoder::ICUDecoder constructor"
+linktitle: "ICUDecoder"
+second_title: "Aspose.Font para C++"
+description: "System::Text::ICUDecoder::ICUDecoder constructor. Constructor en C++."
+type: docs
+weight: 100
+url: /es/cpp/system.text/icudecoder/icudecoder/
+---
+## ICUDecoder::ICUDecoder constructor
+
+
+Constructor.
+
+```cpp
+System::Text::ICUDecoder::ICUDecoder(ICUEncoding *encoding)
+```
+
+
+| Parámetro | Tipo | Descripción |
+| --- | --- | --- |
+| encoding | ICUEncoding * | [Encoding](../../encoding/) para copiar parámetros de. |
+
+## Ver también
+
+* Class [ICUEncoding](../../icuencoding/)
+* Class [ICUDecoder](../)
+* Namespace [System::Text](../../)
+* Library [Aspose.Font for C++](../../../)

@@ -1,0 +1,29 @@
+---
+title: "Método System::Globalization::CultureInfo::get_Calendar"
+linktitle: "get_Calendar"
+second_title: "Aspose.Font para C++"
+description: "Método System::Globalization::CultureInfo::get_Calendar. Obtiene el calendario utilizado por la cultura en C++."
+type: docs
+weight: 500
+url: /es/cpp/system.globalization/cultureinfo/get_calendar/
+---
+## CultureInfo::get_Calendar method
+
+
+Obtiene el calendario usado por la cultura.
+
+```cpp
+virtual CalendarPtr System::Globalization::CultureInfo::get_Calendar() const
+```
+
+
+### ReturnValue
+
+[Calendar](../../calendar/) object.
+
+## Ver también
+
+* Typedef [CalendarPtr](../../calendarptr/)
+* Class [CultureInfo](../)
+* Namespace [System::Globalization](../../)
+* Library [Aspose.Font for C++](../../../)

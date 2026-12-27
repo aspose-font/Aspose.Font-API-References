@@ -1,0 +1,28 @@
+---
+title: "Método System::Security::Cryptography::RSAEncryptionPadding::get_Pkcs1"
+linktitle: "get_Pkcs1"
+second_title: "Aspose.Font para C++"
+description: "Método System::Security::Cryptography::RSAEncryptionPadding::get_Pkcs1. Información RTTI en C++."
+type: docs
+weight: 600
+url: /es/cpp/system.security.cryptography/rsaencryptionpadding/get_pkcs1/
+---
+## RSAEncryptionPadding::get_Pkcs1 method
+
+
+Información RTTI.
+
+```cpp
+static SharedPtr<RSAEncryptionPadding> System::Security::Cryptography::RSAEncryptionPadding::get_Pkcs1()
+```
+
+## Observaciones
+
+
+Obtiene el modo PKCS #1 v1.5.
+## Ver también
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [RSAEncryptionPadding](../)
+* Namespace [System::Security::Cryptography](../../)
+* Library [Aspose.Font for C++](../../../)

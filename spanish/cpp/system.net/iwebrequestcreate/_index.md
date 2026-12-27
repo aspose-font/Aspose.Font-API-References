@@ -1,0 +1,28 @@
+---
+title: "Clase System::Net::IWebRequestCreate"
+linktitle: "IWebRequestCreate"
+second_title: "Aspose.Font para C++"
+description: "Clase System::Net::IWebRequestCreate. Proporciona los métodos para crear instancias de la clase WebRequest. Los objetos de esta clase solo deben asignarse usando la función System::MakeObject(). Nunca cree una instancia de este tipo en la pila o usando el operador new, ya que provocará errores de tiempo de ejecución y/o fallas de aserción. Siempre envuelva esta clase en un puntero System::SmartPtr y use ese puntero para pasarlo a funciones como argumento en C++."
+type: docs
+weight: 2900
+url: /es/cpp/system.net/iwebrequestcreate/
+---
+## IWebRequestCreate class
+
+
+Proporciona los métodos para crear instancias de la clase [WebRequest](../webrequest/). Los objetos de esta clase solo deben asignarse usando la función [System::MakeObject()](../../system/makeobject/). Nunca cree una instancia de este tipo en la pila o usando el operador new, ya que provocará errores de tiempo de ejecución y/o fallas de aserción. Siempre envuelva esta clase en un puntero [System::SmartPtr](../../system/smartptr/) y use ese puntero para pasarlo a funciones como argumento.
+
+```cpp
+class IWebRequestCreate : public System::Object
+```
+
+## Métodos
+
+| Método | Descripción |
+| --- | --- |
+| virtual [Create](./create/)(System::SharedPtr\<Uri\>) | Información RTTI. |
+## Ver también
+
+* Class [Object](../../system/object/)
+* Namespace [System::Net](../)
+* Library [Aspose.Font for C++](../../)

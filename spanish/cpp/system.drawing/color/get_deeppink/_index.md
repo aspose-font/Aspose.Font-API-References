@@ -1,0 +1,23 @@
+---
+title: "System::Drawing::Color::get_DeepPink method"
+linktitle: "get_DeepPink"
+second_title: "Aspose.Font para C++"
+description: "System::Drawing::Color::get_DeepPink method. Devuelve un color cuyo valor ARGB en notación hexadecimal es #FFFF1493 en C++."
+type: docs
+weight: 6000
+url: /es/cpp/system.drawing/color/get_deeppink/
+---
+## Color::get_DeepPink method
+
+
+Devuelve un color cuyo valor ARGB en notación hexadecimal es #FFFF1493.
+
+```cpp
+static Color System::Drawing::Color::get_DeepPink()
+```
+
+## Ver también
+
+* Class [Color](../)
+* Namespace [System::Drawing](../../)
+* Library [Aspose.Font for C++](../../../)

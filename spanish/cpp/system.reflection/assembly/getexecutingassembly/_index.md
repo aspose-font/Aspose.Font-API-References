@@ -1,0 +1,29 @@
+---
+title: "System::Reflection::Assembly::GetExecutingAssembly method"
+linktitle: "GetExecutingAssembly"
+second_title: "Aspose.Font para C++"
+description: "System::Reflection::Assembly::GetExecutingAssembly method. Obtiene el ensamblado en ejecución en C++."
+type: docs
+weight: 1200
+url: /es/cpp/system.reflection/assembly/getexecutingassembly/
+---
+## Assembly::GetExecutingAssembly method
+
+
+Obtiene el ensamblado en ejecución.
+
+```cpp
+static System::SharedPtr<Assembly> System::Reflection::Assembly::GetExecutingAssembly()
+```
+
+
+### ReturnValue
+
+Puntero al ensamblado en ejecución.
+
+## Ver también
+
+* Typedef [SharedPtr](../../../system/sharedptr/)
+* Class [Assembly](../)
+* Namespace [System::Reflection](../../)
+* Library [Aspose.Font for C++](../../../)
