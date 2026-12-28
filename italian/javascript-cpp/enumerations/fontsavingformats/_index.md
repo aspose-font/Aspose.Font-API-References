@@ -8,7 +8,7 @@ url: /it/javascript-cpp/enumerations/fontsavingformats/
 ---
 ## FontSavingFormats enumeration
 
-Specifica il tipo di Font.
+Specifica il tipo di font.
 
 ```csharp
 public enum FontSavingFormats
@@ -18,9 +18,9 @@ public enum FontSavingFormats
 
 | Nome | Valore | Descrizione |
 | --- | --- | --- |
-| TTF | `0` | TTF (TrueType) formato Font. |
-| WOFF | `1` | WOFF(Web Open Font Format). |
-| WOFF2 | `2` | WOFF File Format 2.0 |
-| SVG | `3` | SVG (Scalable Vector Graphics) formato Font |
-| OTF | `4` | OTF (OpenType) formato Font |
+| TTF | `0` | Formato Font TTF (TrueType). |
+| WOFF | `1` | WOFF (Web Open Font Format). |
+| WOFF2 | `2` | Formato file WOFF 2.0 |
+| SVG | `3` | Formato Font SVG (Scalable Vector Graphics) |
+| OTF | `4` | Formato Font OTF (OpenType) |
 

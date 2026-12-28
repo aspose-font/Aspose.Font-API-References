@@ -21,16 +21,16 @@ function AsposeFontConvertToWOFF2(
 | Parametro | Tipo | Descrizione |
 | --------- | ---- | ----------- |
 | fileBlob | Oggetto Blob | Contenuto del font sorgente per la conversione. |
-| fileName | stringa | Nome file. |
+| fileName | string | Nome file. |
 | fontType | FontType | Tipo di Font da convertire. |
 
 ### Valore di ritorno
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
 |  | errorCode | codice errore (0 nessun errore) |
-|  | errorText | testo errore (\"\" nessun errore) |
+|  | errorText | (\"\" nessun errore) |
 |  | fileNameResult | nome file risultato |
 
 ### Esempi
