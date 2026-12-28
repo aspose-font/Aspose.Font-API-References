@@ -8,7 +8,7 @@ url: /zh/nodejs-cpp/enumerations/ttfnametableplatformid/
 ---
 ## TtfNameTablePlatformId enumeration
 
-指定 PlatformId
+指定 PlatformId.
 
 ```cssharp
  enum TtfNameTablePlatformId
@@ -19,6 +19,6 @@ url: /zh/nodejs-cpp/enumerations/ttfnametableplatformid/
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
 |  | Unicode | `0` | Unicode |
-|  | Macintosh | `1` | Macintosh 脚本管理器代码。 |
-|  | ISO | `2` | Apple 规范: (保留; 请勿使用) MS 规范: ISO 编码。注意，自 OpenType Specification v1.3 起，平台 ID 2 (ISO) 已被弃用。它原本用于表示 ISO/IEC 10646，而不是 Unicode；两者的字符编码分配完全相同。 |
-|  | Microsoft | `3` | Microsoft 编码。 |
+|  | Macintosh | `1` | Macintosh Script Manager 代码. |
+|  | ISO | `2` | Apple 规范: (保留; 请勿使用) MS 规范: ISO 编码。注意，自 OpenType Specification v1.3 起，平台 ID 2 (ISO) 已被弃用。它原本用于表示 ISO/IEC 10646，而非 Unicode；两者的字符代码分配完全相同。 |
+|  | Microsoft | `3` | Microsoft 编码. |

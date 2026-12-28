@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetInfo"
-second_title: "Aspose.Font 用于 Node.js，通过 C++"
+second_title: "Aspose.Font for Node.js via C++"
 description: "从字体文件获取信息（元数据）。"
 type: docs
 url: /zh/nodejs-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_获取信息（元数据）自字体文件._
+_从字体文件获取信息（元数据）。_
 
 ```js
 function AsposeFontGetInfo(
@@ -17,16 +17,16 @@ function AsposeFontGetInfo(
 
 | 参数 | 类型 | 描述 |
 | --------- | ---- | ----------- |
-| fileName | string | 文件名。 |
+| fileName | 字符串 | 文件名。 |
 
 ### 返回值
 
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 代码错误 (0 无错误) |
-|  | errorText | 文本错误 (\"\" 无错误) |
-|  | 记录 | JSON 对象数组 : |
+|  | errorCode | 错误代码（0 表示无错误） |
+|  | errorText | 错误文本（"" 表示无错误） |
+|  | 记录 | JSON 对象数组： |
 |  | * NameId | 名称标识符 |
 |  | * PlatformId | 平台标识符 |
 |  | * PlatformSpecificId | 平台特定标识符 |
