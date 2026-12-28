@@ -1,7 +1,7 @@
 ---
 title: "Aufzählungen"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Funktionen zum Konvertieren von Schriftarten in True-Type-Formate."
+description: "Funktionen zum Konvertieren von Schriften in True-Type-Formate."
 type: docs
 url: /de/javascript-cpp/enumerations/
 ---

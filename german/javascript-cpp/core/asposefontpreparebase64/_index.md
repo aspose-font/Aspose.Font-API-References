@@ -1,12 +1,12 @@
 ---
 title: "AsposeFontPrepareBase64"
 second_title: "Aspose.Font für JavaScript über C++"
-description: "Speichere das BLOB der String-Darstellung im Memory-FS zur Verarbeitung."
+description: "Speichere das BLOB der Zeichenkettenrepräsentation im Memory FS zur Verarbeitung."
 type: docs
 url: /de/javascript-cpp/core/asposefontpreparebase64/
 ---
 ## AsposeFontPrepareBase64 function
-_Speichert die String-Darstellung des BLOB im Memory FS zur Verarbeitung._
+_Speichere die String-Darstellung des BLOB im Memory FS zur Verarbeitung._
 
 ```js
 function AsposeFontPrepareBase64(

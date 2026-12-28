@@ -29,31 +29,33 @@ is_root: true
 
 | Funktion | Beschreibung |
 | -------- | ----------- |
-| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Lese Informationen (Metadaten) aus einer Schriftdatei. |
+| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Rufe Informationen (Metadaten) aus einer Schriftdatei ab. |
 | [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Setze Informationen (Metadaten) in einer Schriftdatei. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Gibt grundlegende Schriftart-Eigenschaften zurück: Familienname, Stil und Schrifttyp. |
 
 
 ## Glyph Font functions
 
 | Funktion | Beschreibung |
 | -------- | ----------- |
-| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Lese die Glyphenanzahl der Schriftart. |
-| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Lese die Metriken der Schriftart. |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Rufe die Glyphenanzahl der Schriftart ab. |
+| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Rufe die Metriken der Schriftart ab. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Rufe die Glyphennamen der Schriftart ab. |
 
 
 ## Core Functions
 
 | Funktion | Beschreibung |
 | -------- | ----------- |
-| [AsposeFontPrepare](./core/asposefontprepare/) | Speichere das BLOB im Memory-FS zur Verarbeitung. |
-| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Speichere das BLOB der String-Darstellung im Memory-FS zur Verarbeitung. |
+| [AsposeFontPrepare](./core/asposefontprepare/) | Speichere das BLOB im Memory FS zur Verarbeitung. |
+| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Speichere das BLOB der Zeichenkettenrepräsentation im Memory FS zur Verarbeitung. |
 
 
 ## Miscellaneous
 
 | Name | Beschreibung |
 | -------------- | -------------- |
-| [AsposeFontAbout](./misc/asposefontabout/) | Lese Informationen über das Produkt. |
+| [AsposeFontAbout](./misc/asposefontabout/) | Rufe Informationen über das Produkt ab. |
 | [DownloadFile](./misc/downloadfile/) | Erstelle einen Link in HTML, um die Datei herunterzuladen. |
 | [DownloadFileAuto](./misc/downloadfileauto) | Erstelle einen Link in HTML, um die Datei herunterzuladen und starte den Download nach 2 Sekunden. |
 
@@ -66,7 +68,7 @@ is_root: true
 | [FontStyle](./enumerations/fontstyle/) | Gibt den Schriftstil an. |
 | [TtfNameTableNameId](./enumerations/ttfnametablenameid/) | Gibt die NameId an. |
 | [TtfNameTablePlatformId](./enumerations/ttfnametableplatformid/) | Stellt die PlatformId-Aufzählung dar. |
-| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Stellt die plattformspezifische ID-Aufzählung für Macintosh dar. |
+| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Stellt die Macintosh-Plattform-spezifische ID-Aufzählung dar. |
 | [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Stellt die Microsoft-Plattform-spezifische ID-Aufzählung dar. |
 | [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Stellt die Unicode-Plattform-spezifische ID-Aufzählung dar. |
 | [TtfNameTableMacLanguageId](./enumerations/ttfnametablemaclanguageid/) | MacLanguageId-Aufzählung. |
