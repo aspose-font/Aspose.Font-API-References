@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToWOFF2"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "يقوم بتحويل الخط إلى تنسيق woff2"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "يحوِّل الخط إلى تنسيق woff2"
 type: docs
 weight: 10
 url: /ar/javascript-cpp/convert/asposefontconverttowoff2/
 ---
 ## AsposeFontConvertToWOFF2 function
 
-يقوم بتحويل الخط إلى تنسيق WOFF2.
+يحوِّل الخط إلى تنسيق WOFF2.
 
 ```js
 function AsposeFontConvertToWOFF2(
@@ -31,7 +31,7 @@ function AsposeFontConvertToWOFF2(
 | ----- | ----------- |
 |  | errorCode | رمز الخطأ (0 لا خطأ) |
 |  | errorText | نص الخطأ ("" لا خطأ) |
-|  | fileNameResult | اسم ملف النتيجة |
+|  | اسم ملف النتيجة | انظر أيضًا |
 
 ### أمثلة
 
@@ -82,7 +82,7 @@ function AsposeFontConvertToWOFF2(
 
 ```
 
-### انظر أيضًا
+### AsposeFontGetInfo
 
 * function [AsposeFontConvert](../asposefontconvert/)
 * enum [FontType](../../enumerations/fonttype/)

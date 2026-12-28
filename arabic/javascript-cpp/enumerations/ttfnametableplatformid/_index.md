@@ -1,7 +1,7 @@
 ---
-title: "عدد TtfNameTablePlatformId"
-second_title: "Aspose.Font للـ JavaScript عبر C++"
-description: "عدد Aspose.Font.TtfNameTablePlatformId. يحدد PlatformId"
+title: "تعداد TtfNameTablePlatformId"
+second_title: "Aspose.Font لـ JavaScript عبر C++"
+description: "تعداد Aspose.Font.TtfNameTablePlatformId. يحدد PlatformId"
 type: docs
 weight: 130
 url: /ar/javascript-cpp/enumerations/ttfnametableplatformid/
