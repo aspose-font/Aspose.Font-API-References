@@ -1,9 +1,9 @@
 ---
 title: "الفئة FontMetrics"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.FontMetrics. تمثل مقاييس الخط."
+description: "الفئة Aspose.Font.FontMetrics. تمثّل Font metrics"
 type: docs
-weight: 320
+weight: 360
 url: /ar/net/aspose.font/fontmetrics/
 ---
 ## FontMetrics class
@@ -33,18 +33,18 @@ public abstract class FontMetrics : IFontMetrics
 
 | الاسم | الوصف |
 | --- | --- |
-| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | يعيد الصاعد لحجم الخط المحدد. |
-| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | يعيد النازل لحجم الخط المحدد. |
-| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | يعيد BBox للرمز. يعيد FontBBox إذا لم يتم تعريف BBox للرمز. قد يتم تجاوزها بواسطة مشتقات ترميز الخط المحددة. |
-| virtual [GetGlyphWidth](../../aspose.font/fontmetrics/getglyphwidth/)(GlyphId) | يعيد glyph width. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط المحدد. |
-| virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue/)(GlyphId, GlyphId) | يعيد قيمة الترصيع للزوج من الرموز. |
-| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | يعيد النازل لحجم الخط المحدد. |
-| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | يعيد النازل لحجم الخط المحدد. |
-| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | يعيد الفجوة بين السطور لحجم الخط المحدد. |
+| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | يعيد ascender لحجم خط محدد. |
+| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | يعيد descender لحجم خط محدد. |
+| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | يعيد BBox للglyph. يعيد FontBBox إذا لم يتم تعريف BBox للglyph. قد يتم تجاوزها بواسطة مشتقين من ترميز الخط المحدد. |
+| virtual [GetGlyphWidth](../../aspose.font/fontmetrics/getglyphwidth/)(GlyphId) | يعيد glyph width. قد يتم تجاوزها بواسطة وراثي تشفير الخط المحدد. |
+| virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue/)(GlyphId, GlyphId) | يعيد قيمة kerning للزوج glyph. |
+| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | يعيد descender لحجم خط محدد. |
+| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | يعيد descender لحجم خط محدد. |
+| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | يعيد الفجوة بين السطور لحجم خط محدد. |
 | abstract [MeasureString](../../aspose.font/fontmetrics/measurestring/)(string, double) | يقيس السلسلة ويعيد عرض السلسلة. |
-| abstract [SetGlyphWidth](../../aspose.font/fontmetrics/setglyphwidth/)(GlyphId, double) | يضبط عرض الرمز. |
+| abstract [SetGlyphWidth](../../aspose.font/fontmetrics/setglyphwidth/)(GlyphId, double) | يضبط عرض glyph. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../ifontmetrics/)
 * namespace [Aspose.Font](../../aspose.font/)

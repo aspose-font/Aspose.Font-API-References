@@ -1,7 +1,7 @@
 ---
 title: "Version16Dot16.Clone"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة Version16Dot16. إنشاء نسخة من كائن Version16Dot16."
+description: "طريقة Version16Dot16. إنشاء نسخة من كائن Version16Dot16"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.ttfcommon/version16dot16/clone/
@@ -18,7 +18,7 @@ public virtual object Clone()
 
 كائن من النوع [`Version16Dot16`](../)
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Version16Dot16](../)
 * namespace [Aspose.Font.TtfCommon](../../../aspose.font.ttfcommon/)

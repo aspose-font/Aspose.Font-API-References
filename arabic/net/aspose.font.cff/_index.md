@@ -6,7 +6,7 @@ type: docs
 weight: 20
 url: /ar/net/aspose.font.cff/
 ---
-توفر مساحة الاسم **Aspose.Font.Cff** الفئات التي تصف الكائنات المتعلقة بتنسيق خط CFF.
+توفر مساحة الاسم **Aspose.Font.Cff** فئات تصف الكائنات المتعلقة بتنسيق الخط CFF.
 
 ## الفئات
 

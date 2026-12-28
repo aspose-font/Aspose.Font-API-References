@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1fontmetrics/fontmatrix/
 public override TransformationMatrix FontMatrix { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [Type1FontMetrics](../)

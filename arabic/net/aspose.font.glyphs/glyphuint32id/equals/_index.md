@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.glyphs/glyphuint32id/equals/
 ---
 ## GlyphUInt32Id.Equals method
 
-يرجع true إذا كانت Ids متساوية.
+يعيد true إذا كانت Ids متساوية.
 
 ```csharp
 public override bool Equals(object obj)
@@ -16,13 +16,13 @@ public override bool Equals(object obj)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj | Object | معرف الشكل للمقارنة معه |
+| obj | Object | معرف glyph للمقارنة به |
 
 ### قيمة الإرجاع
 
 نتيجة المقارنة
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

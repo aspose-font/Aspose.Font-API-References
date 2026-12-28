@@ -1,14 +1,14 @@
 ---
 title: "StreamSource.GetFontStream"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة StreamSource. تُعيد تدفق Font"
+description: "طريقة StreamSource. تُرجع دفق الخط."
 type: docs
 weight: 40
 url: /ar/net/aspose.font.sources/streamsource/getfontstream/
 ---
 ## StreamSource.GetFontStream method
 
-يرجع تدفق الخط.
+يعيد تدفق الخط.
 
 ```csharp
 public abstract Stream GetFontStream()
@@ -16,9 +16,9 @@ public abstract Stream GetFontStream()
 
 ### قيمة الإرجاع
 
-تدفق Font.
+دفق الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

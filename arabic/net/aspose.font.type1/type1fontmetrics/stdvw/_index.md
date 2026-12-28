@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1fontmetrics/stdvw/
 public double StdVW { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Type1FontMetrics](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

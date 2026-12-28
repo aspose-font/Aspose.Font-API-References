@@ -1,14 +1,14 @@
 ---
 title: "IPathSegment.Shift"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IPathSegment. ينفذ إزاحة بإحداثيات x و y"
+description: "طريقة IPathSegment. ينفذ إزاحة بواسطة إحداثيات x و y"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.renderingpath/ipathsegment/shift/
 ---
 ## IPathSegment.Shift method
 
-ينفّذ إزاحة بواسطة إحداثيات x و y.
+ينفذ إزاحة بواسطة إحداثيات x و y.
 
 ```csharp
 public void Shift(double dx, double dy)
@@ -19,7 +19,7 @@ public void Shift(double dx, double dy)
 | dx | Double | قيمة dx. |
 | dy | Double | قيمة dy. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IPathSegment](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

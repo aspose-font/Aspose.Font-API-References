@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetPostScript"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تقوم بتعيين قيمة سلسلة لحقل PostScript وتعيد SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا"
+description: "TopDictDataProvider method. يضبط قيمة نصية لحقل PostScript ويعيد SID المرتبط بالقيمة النصية التي تم ضبطها حديثًا"
 type: docs
 weight: 400
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setpostscript/
 ---
 ## TopDictDataProvider.SetPostScript method
 
-يضبط قيمة سلسلة لحقل PostScript ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
+يضبط قيمة السلسلة لحقل PostScript ويعيد SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا.
 
 ```csharp
 public int SetPostScript(string value)
@@ -16,13 +16,13 @@ public int SetPostScript(string value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | String | قيمة لحقل PostScript |
+| قيمة | سلسلة | القيمة لحقل PostScript |
 
 ### قيمة الإرجاع
 
-PostScript SID (معرف السلسلة)
+PostScript SID (معرف نصي)
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfvheatable/version/
 public Version16Dot16 Version { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Version16Dot16](../../../aspose.font.ttfcommon/version16dot16/)
 * class [TtfVheaTable](../)

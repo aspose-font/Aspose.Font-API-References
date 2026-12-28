@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfFont"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Ttf.TtfFont. تمثل خط TrueType (TTF)."
+description: "الفئة Aspose.Font.Ttf.TtfFont. تمثل خط TrueType TTF"
 type: docs
-weight: 870
+weight: 910
 url: /ar/net/aspose.font.ttf/ttffont/
 ---
 ## TtfFont class
@@ -25,11 +25,11 @@ public class TtfFont : Font
 | override [FontName](../../aspose.font.ttf/ttffont/fontname/) { get; set; } | يحصل أو يضبط اسم واجهة الخط. |
 | override [FontNames](../../aspose.font.ttf/ttffont/fontnames/) { get; } | يحصل على أسماء الخط. |
 | [FontSaver](../../aspose.font/font/fontsaver/) { get; } | يحصل على وظيفة حفظ الخط. |
-| override [FontStyle](../../aspose.font.ttf/ttffont/fontstyle/) { get; } | يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام. |
+| override [FontStyle](../../aspose.font.ttf/ttffont/fontstyle/) { get; } | يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام. |
 | override [FontType](../../aspose.font.ttf/ttffont/fonttype/) { get; } | يحصل على نوع الخط. يُعيد قيمة FontType.TTF. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | مستخرج رموز الخط. يسترجع الرموز ومعرفات الرموز. |
-| override [GlyphIdType](../../aspose.font.ttf/ttffont/glyphidtype/) { get; } | يحصل على مواصفات نوع معرف الرمز. |
-| [IsSymbolic](../../aspose.font.ttf/ttffont/issymbolic/) { get; } | يرجع true في حالة كون الخط رمزيًا. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | الوصول إلى رموز الخط. يسترجع الرموز ومعرفات الرموز. |
+| override [GlyphIdType](../../aspose.font.ttf/ttffont/glyphidtype/) { get; } | يحصل على مواصفة نوع معرف الرمز. |
+| [IsSymbolic](../../aspose.font.ttf/ttffont/issymbolic/) { get; } | يرجع true في حالة كان الخط رمزيًا. |
 | override [Metrics](../../aspose.font.ttf/ttffont/metrics/) { get; } | يحصل على مقاييس الخط. |
 | override [NumGlyphs](../../aspose.font.ttf/ttffont/numglyphs/) { get; } | يحصل على عدد الرموز في الخط. |
 | override [PostscriptNames](../../aspose.font.ttf/ttffont/postscriptnames/) { get; } | يحصل على أسماء خط Postscript. |
@@ -40,21 +40,23 @@ public class TtfFont : Font
 
 | الاسم | الوصف |
 | --- | --- |
-| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert)(FontType) | يحوّل الخط إلى تنسيق آخر. |
-| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_1)(FontType, ICollection&lt;uint&gt;) | يحوّل الخط إلى تنسيق آخر مع مجموعة أحرف محدودة |
-| override [GetAllGlyphIds](../../aspose.font.ttf/ttffont/getallglyphids/)() | يرجع مصفوفة من جميع معرفات الرموز المتاحة في الخط. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font/glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)). دعم عنونة الرموز بالاسم (سلسلة) متاح لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لتوجيه الرموز بالاسم. |
-| override [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid)(GlyphId) | يرجع الرمز حسب معرفه. معرف الرمز هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرف رمز خط TTF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font/glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)). دعم عنونة الرموز بالاسم (سلسلة) متاح لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لتوجيه الرموز بالاسم. |
-| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_1)(string) | يرجع الرمز حسب اسمه. دعم عنونة الرموز بالاسم (سلسلة) متاح لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لتوجيه الرموز بالاسم. |
-| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_2)(uint) | يرجع الرمز حسب معرفه. |
-| virtual [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid)(GlyphId, GlyphIdList) | يحصل على شكل باستخدام معرف الشكل الممرّر ويملأ القائمة الممرّرة لمعرفات الأشكال بمكونات هذا الشكل. معرف الشكل هو رقم فريد لشكل، يعتمد على نوع الخط. يمكن أن يكون معرف شكل خط TTF مثالًا على فئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) أو فئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) . دعم عنونة الشكل بالاسم (سلسلة) للخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF داخل، تُستخدم هياكل CFF لعنونة الأشكال بالاسم. |
-| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid_1)(string, GlyphIdList) | يحصل على شكل باستخدام اسم الشكل الممرّر ويملأ القائمة الممرّرة لمعرفات الأشكال بمكونات هذا الشكل. |
-| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid_2)(uint, GlyphIdList) | يحصل على شكل باستخدام فهرس الشكل الممرّر ويملأ القائمة الممرّرة لمعرفات الأشكال بمكونات هذا الشكل. |
-| override [GetGlyphsForText](../../aspose.font.ttf/ttffont/getglyphsfortext/)(string) | احصل على تمثيل الأشكال للنص. |
+| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert_2)(FontType) | يحوّل الخط إلى تنسيق آخر. |
+| override [Convert](../../aspose.font.ttf/ttffont/convert/#convert)(FontType, ConversionOptions) | يحوّل الخط إلى تنسيق آخر باستخدام خيارات التحويل المحددة. |
+| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_3)(FontType, ICollection&lt;uint&gt;) | يحوّل الخط إلى تنسيق آخر مع مجموعة أحرف محدودة |
+| [Convert](../../aspose.font.ttf/ttffont/convert/#convert_1)(FontType, ICollection&lt;uint&gt;, ConversionOptions) | يحوِّل الخط إلى تنسيق آخر مع تحديد مجموعة الأحرف باستخدام خيارات التحويل المحددة. |
+| override [GetAllGlyphIds](../../aspose.font.ttf/ttffont/getallglyphids/)() | يعيد مصفوفة من جميع معرّفات glyph ids المتاحة في الخط. معرّف glyph هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرّف glyph لخط TTF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). يتم دعم عنونة glyph بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعنونة glyphs بالاسم. |
+| override [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid)(GlyphId) | يعيد glyph حسب معرّف glyph. معرّف glyph هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرّف glyph لخط TTF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). يتم دعم عنونة glyph بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعنونة glyphs بالاسم. |
+| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_1)(string) | يعيد glyph حسب اسم glyph. يتم دعم عنونة glyph بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعنونة glyphs بالاسم. |
+| [GetGlyphById](../../aspose.font.ttf/ttffont/getglyphbyid/#getglyphbyid_2)(uint) | يعيد glyph حسب معرّف glyph. |
+| virtual [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid)(GlyphId, GlyphIdList) | يحصل على glyph باستخدام معرّف glyph الممرَّر ويملأ القائمة الممرَّرة لمعرّفات glyph بمكوّنات هذا glyph. معرّف glyph هو رقم فريد للرمز، يعتمد على نوع الخط. يمكن أن يكون معرّف glyph لخط TTF مثالًا على الفئة ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) أو الفئة ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)). يتم دعم عنونة glyph بالاسم (string) لخطوط TTF عبر تعيين جدول Post. في حالة وجود خط CFF، تُستخدم هياكل CFF لعنونة glyphs بالاسم. |
+| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid_1)(string, GlyphIdList) | يحصل على glyph باستخدام اسم glyph الممرَّر ويملأ القائمة الممرَّرة لمعرّفات glyph بمكوّنات هذا glyph. |
+| [GetGlyphComponentsById](../../aspose.font.ttf/ttffont/getglyphcomponentsbyid/#getglyphcomponentsbyid_2)(uint, GlyphIdList) | يحصل على glyph باستخدام فهرس glyph الممرَّر ويملأ القائمة الممرَّرة لمعرّفات glyph بمكوّنات هذا glyph. |
+| override [GetGlyphsForText](../../aspose.font.ttf/ttffont/getglyphsfortext/)(string) | احصل على تمثيل glyphs للنص. |
 | virtual [Save](../../aspose.font/font/save/)(Stream) | يحفظ الخط بالتنسيق الأصلي. |
 | virtual [Save](../../aspose.font/font/save/)(string) | يحفظ الخط بالتنسيق الأصلي. |
 | [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | يحفظ الخط بالتنسيق المحدد. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../aspose.font/font/)
 * namespace [Aspose.Font.Ttf](../../aspose.font.ttf/)

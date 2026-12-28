@@ -1,20 +1,20 @@
 ---
 title: "Type1Font.FontStyle"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Type1Font. يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام"
+description: "خاصية Type1Font. تُرجع نمط الخط. هذه قيمة محسوبة وممثلة في النوع العام"
 type: docs
 weight: 60
 url: /ar/net/aspose.font.type1/type1font/fontstyle/
 ---
 ## Type1Font.FontStyle property
 
-يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام.
+يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام.
 
 ```csharp
 public override FontStyle FontStyle { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontStyle](../../../aspose.font/fontstyle/)
 * class [Type1Font](../)

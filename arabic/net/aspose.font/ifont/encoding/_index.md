@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifont/encoding/
 public IFontEncoding Encoding { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontEncoding](../../ifontencoding/)
 * interface [IFont](../)

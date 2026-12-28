@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.PostScript"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. الحصول/التعيين PostScript"
+description: "خاصية TopDictDataProvider. يحصل/يضبط PostScript"
 type: docs
 weight: 160
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/postscript/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/postscript/
 public string PostScript { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.SetFullNameSid"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تحديث قيمة معرف SIDstring لحقل FullName في بيانات CFF Top DICT"
+description: "TopDictDataProvider طريقة. يحدث قيمة معرف SIDstring لحقل FullName في بيانات CFF Top DICT"
 type: docs
 weight: 370
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setfullnamesid/
@@ -16,9 +16,9 @@ public void SetFullNameSid(int sid)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | Int32 | قيمة SID جديدة لحقل FullName (المشغل) |
+| sid | Int32 | قيمة SID الجديدة لحقل FullName (المشغل) |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

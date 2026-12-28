@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/fontmetrics/getglyphwidth/
 ---
 ## FontMetrics.GetGlyphWidth method
 
-يعيد glyph width. قد يتم تجاوزها بواسطة الوراثة الخاصة بترميز الخط المحدد.
+يعيد glyph width. قد يتم تجاوزها بواسطة وراثي تشفير الخط المحدد.
 
 ```csharp
 public virtual double GetGlyphWidth(GlyphId glyphId)
@@ -16,13 +16,13 @@ public virtual double GetGlyphWidth(GlyphId glyphId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | GlyphId | معرف الحرف. |
+| glyphId | GlyphId | معرف glyph. |
 
 ### قيمة الإرجاع
 
 عرض الحرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [FontMetrics](../)

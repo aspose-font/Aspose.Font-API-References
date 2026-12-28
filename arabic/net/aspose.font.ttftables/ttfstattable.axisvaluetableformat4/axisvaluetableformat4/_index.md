@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetableformat4/axisvaluet
 ---
 ## TtfStatTable.AxisValueTableFormat4 constructor
 
-الباني
+منشئ
 
 ```csharp
 public AxisValueTableFormat4(ushort flags, ushort valueNameId, AxisValue[] axisValues)
@@ -16,11 +16,11 @@ public AxisValueTableFormat4(ushort flags, ushort valueNameId, AxisValue[] axisV
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الأعلام | UInt16 | الأعلام |
-| valueNameId | UInt16 | معرّف الاسم للمدخلات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
-| axisValues | AxisValue[] | مصفوفة من سجلات AxisValue التي توفر تركيبة قيم المحور، واحدة لكل محور مساهم. |
+| علامات | UInt16 | علامات |
+| valueNameId | UInt16 | معرّف الاسم للإدخالات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
+| axisValues | AxisValue[] | مصفوفة سجلات AxisValue التي توفر مجموعة قيم المحاور، واحدة لكل محور مساهم. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValue](../../ttfstattable.axisvalue/)
 * class [AxisValueTableFormat4](../)

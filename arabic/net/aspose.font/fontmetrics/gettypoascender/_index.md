@@ -1,14 +1,14 @@
 ---
 title: "FontMetrics.GetTypoAscender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة FontMetrics. تُرجع النزول لحجم خط محدد"
+description: "طريقة FontMetrics. تُرجع المنحدر لحجم الخط المحدد"
 type: docs
 weight: 160
 url: /ar/net/aspose.font/fontmetrics/gettypoascender/
 ---
 ## FontMetrics.GetTypoAscender method
 
-يعيد النازل لحجم الخط المحدد.
+يعيد descender لحجم خط محدد.
 
 ```csharp
 public virtual double GetTypoAscender(double fontSize)
@@ -22,7 +22,7 @@ public virtual double GetTypoAscender(double fontSize)
 
 قيمة الصاعد الطباعي.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

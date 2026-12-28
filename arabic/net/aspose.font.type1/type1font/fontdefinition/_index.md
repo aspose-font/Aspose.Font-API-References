@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.FontDefinition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Type1Font. يحصل على تعريف الخط"
+description: "خاصية Type1Font. يحصل على تعريف Font"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.type1/type1font/fontdefinition/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1font/fontdefinition/
 public override FontDefinition FontDefinition { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [Type1Font](../)

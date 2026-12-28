@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/ifontmetrics/setglyphwidth/
 ---
 ## IFontMetrics.SetGlyphWidth method
 
-يضبط عرض الرمز.
+يضبط عرض glyph.
 
 ```csharp
 public void SetGlyphWidth(GlyphId glyphId, double value)
@@ -16,10 +16,10 @@ public void SetGlyphWidth(GlyphId glyphId, double value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | GlyphId | معرف الحرف. |
-| القيمة | Double | العرض الجديد |
+| glyphId | GlyphId | معرف glyph. |
+| قيمة | Double | العرض الجديد |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFontMetrics](../)

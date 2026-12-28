@@ -1,9 +1,9 @@
 ---
-title: "فئة LineTo"
+title: "الفئة LineTo"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.RenderingPath.LineTo. تمثل عملية LineTo"
+description: "الفئة Aspose.Font.RenderingPath.LineTo. تمثل عملية LineTo"
 type: docs
-weight: 670
+weight: 710
 url: /ar/net/aspose.font.renderingpath/lineto/
 ---
 ## LineTo class
@@ -25,12 +25,12 @@ public class LineTo : IPathSegment
 
 | الاسم | الوصف |
 | --- | --- |
-| [Clone](../../aspose.font.renderingpath/lineto/clone/)() | ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي. |
-| [Copy](../../aspose.font.renderingpath/lineto/copy/)() | ينشئ نسخة من كائن المقطع. |
-| [Shift](../../aspose.font.renderingpath/lineto/shift/)(double, double) | ينفّذ إزاحة بواسطة إحداثيات x و y. |
+| [Clone](../../aspose.font.renderingpath/lineto/clone/)() | ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي. |
+| [Copy](../../aspose.font.renderingpath/lineto/copy/)() | ينشئ نسخة من كائن القطعة. |
+| [Shift](../../aspose.font.renderingpath/lineto/shift/)(double, double) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [Transform](../../aspose.font.renderingpath/lineto/transform/)(TransformationMatrix) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

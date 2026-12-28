@@ -18,11 +18,11 @@ public TtcFontFileDefinition(int fontIndex, string fileExtension, StreamSource s
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontIndex | Int32 | فهرس الخط داخل مجموعة خطوط TTC. |
-| fileExtension | String | امتداد مجموعة ملفات الخط. |
+| fileExtension | سلسلة | امتداد مجموعة ملفات الخط. |
 | streamSource | StreamSource | مصدر مجموعة ملفات الخط. |
 | offset | Int64 | إزاحة إلى بيانات الخط في مجموعة ملفات الخط، راجع رأس TTC، جدول الإزاحة في مواصفات ملف الخط OpenType. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../../aspose.font.sources/streamsource/)
 * class [TtcFontFileDefinition](../)

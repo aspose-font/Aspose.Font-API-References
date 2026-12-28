@@ -1,14 +1,14 @@
 ---
-title: "Struct TtfVmtxTable.LongVerMetric"
+title: "الهيكل TtfVmtxTable.LongVerMetric"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.TtfTables.TtfVmtxTableLongVerMetric struct. يمثل سجل المقاييس العمودية"
+description: "Aspose.Font.TtfTables.TtfVmtxTableLongVerMetric هيكل. يمثل سجل القياسات العمودية"
 type: docs
-weight: 1430
+weight: 1470
 url: /ar/net/aspose.font.ttftables/ttfvmtxtable.longvermetric/
 ---
 ## TtfVmtxTable.LongVerMetric structure
 
-يمثل سجل المقاييس العمودية.
+يمثل سجل القياسات العمودية.
 
 ```csharp
 public struct LongVerMetric
@@ -18,10 +18,10 @@ public struct LongVerMetric
 
 | الاسم | الوصف |
 | --- | --- |
-| [AdvanceHeight](../../aspose.font.ttftables/ttfvmtxtable.longvermetric/advanceheight) { get; } | يحصل على قيمة ارتفاع التقدم. |
-| [TopSideBearing](../../aspose.font.ttftables/ttfvmtxtable.longvermetric/topsidebearing) { get; } | يحصل على قيمة التحمل على الجانب العلوي. |
+| [AdvanceHeight](../../aspose.font.ttftables/ttfvmtxtable.longvermetric/advanceheight) { get; } | يحصل على قيمة الارتفاع المتقدم. |
+| [TopSideBearing](../../aspose.font.ttftables/ttfvmtxtable.longvermetric/topsidebearing) { get; } | يحصل على قيمة التحمل الجانبي العلوي. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVmtxTable](../ttfvmtxtable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

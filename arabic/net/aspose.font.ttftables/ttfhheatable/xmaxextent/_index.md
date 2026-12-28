@@ -18,7 +18,7 @@ public short XMaxExtent { get; }
 
 قيمة XMaxExtent.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/ifontmetrics/linegap/
 ---
 ## IFontMetrics.LineGap property
 
-يحصل على قيمة الفجوة بين السطور (LineGap) للخط بوحدات الخط.
+يحصل على قيمة الفجوة بين السطور للخط في وحدات الخط.
 
 ```csharp
 public double LineGap { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1fontmetrics/xheight/
 public double XHeight { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Type1FontMetrics](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

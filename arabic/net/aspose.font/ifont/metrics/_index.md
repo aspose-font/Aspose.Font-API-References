@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifont/metrics/
 public IFontMetrics Metrics { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../../ifontmetrics/)
 * interface [IFont](../)

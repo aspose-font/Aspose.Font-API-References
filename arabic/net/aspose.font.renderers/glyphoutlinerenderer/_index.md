@@ -1,9 +1,9 @@
 ---
 title: "الفئة GlyphOutlineRenderer"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.Renderers.GlyphOutlineRenderer. تمثّل مُعالج مخطط الحرف."
+description: "الفئة Aspose.Font.Renderers.GlyphOutlineRenderer. تمثل عارض مخطط glyph"
 type: docs
-weight: 570
+weight: 610
 url: /ar/net/aspose.font.renderers/glyphoutlinerenderer/
 ---
 ## GlyphOutlineRenderer class
@@ -18,20 +18,20 @@ public class GlyphOutlineRenderer : GlyphRendererBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [GlyphOutlineRenderer](glyphoutlinerenderer/)(IGlyphOutlinePainter) | يُهيئ كائنًا جديدًا `GlyphOutlineRenderer`. |
+| [GlyphOutlineRenderer](glyphoutlinerenderer/)(IGlyphOutlinePainter) | يُهيئ كائنًا جديدًا من `GlyphOutlineRenderer`. |
 
 ## الطرق
 
 | الاسم | الوصف |
 | --- | --- |
-| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, GlyphId) | يقوم برسم الحرف. |
-| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, uint) | يقوم برسم الحرف. |
-| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, GlyphId, TransformationMatrix) | يقوم برسم الحرف. |
-| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, uint, TransformationMatrix) | يقوم برسم الحرف. |
-| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, GlyphId, Glyph, TransformationMatrix) | يقوم برسم الحرف، وهو هدف هذا الإصدار المحمَّل - لاستخدامه مع ذاكرة التخزين المؤقتة للحروف. |
-| [RenderIndependentGlyphPath](../../aspose.font.renderers/glyphrendererbase/renderindependentglyphpath/)(IFont, GlyphId, Glyph, TransformationMatrix) | يقوم برسم الحرف باستخدام مسار حرف مستقل. عائلة الدالة RenderGlyph() تغير مسار الحرف أثناء الرسم. يؤدي ذلك إلى ضرورة إعادة تحميل هذا الحرف مرة أخرى. تستخدم هذه الدالة نسخة من مسار الحرف ولا تغير مسار الحرف الأصلي، لذا يمكن إعادة استخدام نفس الحرف عدة مرات. يُقصد بهذا الإصدار من الدالة الاستخدام مع ذاكرة التخزين المؤقتة للحروف. |
+| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, GlyphId) | يعرض glyph. |
+| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, uint) | يعرض glyph. |
+| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, GlyphId, TransformationMatrix) | يعرض glyph. |
+| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, uint, TransformationMatrix) | يعرض glyph. |
+| [RenderGlyph](../../aspose.font.renderers/glyphrendererbase/renderglyph/)(IFont, GlyphId, Glyph, TransformationMatrix) | يعرض glyph، وهو هدف هذا الإصدار المحمل - لاستخدامه مع ذاكرة التخزين المؤقت للـ glyphs. |
+| [RenderIndependentGlyphPath](../../aspose.font.renderers/glyphrendererbase/renderindependentglyphpath/)(IFont, GlyphId, Glyph, TransformationMatrix) | يعرض glyph باستخدام مسار glyph مستقل. عائلة الدوال RenderGlyph() تغير مسار glyph أثناء العرض. وهذا يؤدي إلى ضرورة إعادة تحميل هذا glyph مرة أخرى. تستخدم هذه الدالة نسخة من مسار glyph ولا تغير مسار glyph الأصلي، لذا يمكن إعادة استخدام نفس glyph عدة مرات. يُقصد بهذا الإصدار من الدالة الاستخدام مع ذاكرة التخزين المؤقت للـ glyphs. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphRendererBase](../glyphrendererbase/)
 * namespace [Aspose.Font.Renderers](../../aspose.font.renderers/)

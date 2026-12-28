@@ -1,14 +1,14 @@
 ---
 title: "TtfNameTable.DeleteRecords"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfNameTable. تحذف جميع السجلات المتعلقة بالمعلمات الممررة"
+description: "طريقة TtfNameTable. تحذف جميع السجلات المرتبطة بالمعلمات الممررة"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttfnametable/deleterecords/
 ---
 ## DeleteRecords(PlatformId, ushort, NameId) {#deleterecords_1}
 
-يحذف جميع السجلات المتعلقة بالمعلمات المُمرَّرة.
+يحذف جميع السجلات المتعلقة بالمعلمات الممرَّرة.
 
 ```csharp
 public void DeleteRecords(PlatformId platformId, ushort platformSpecificId, NameId nameId)
@@ -16,11 +16,11 @@ public void DeleteRecords(PlatformId platformId, ushort platformSpecificId, Name
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| platformId | PlatformId | معرّف المنصة |
+| platformId | PlatformId | معرف المنصة |
 | platformSpecificId | UInt16 | معرّف الترميز الخاص بالمنصة |
-| nameId | NameId | معرّف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد [`NameId`](../../ttfnametable.nameid/) |
+| nameId | NameId | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد [`NameId`](../../ttfnametable.nameid/) |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [PlatformId](../../ttfnametable.platformid/)
 * enum [NameId](../../ttfnametable.nameid/)
@@ -40,10 +40,10 @@ public void DeleteRecords(PlatformId platformId, ushort platformSpecificId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| platformId | PlatformId | معرّف المنصة |
+| platformId | PlatformId | معرف المنصة |
 | platformSpecificId | UInt16 | معرّف الترميز الخاص بالمنصة |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [PlatformId](../../ttfnametable.platformid/)
 * class [TtfNameTable](../)
@@ -54,7 +54,7 @@ public void DeleteRecords(PlatformId platformId, ushort platformSpecificId)
 
 ## DeleteRecords(PlatformId, ushort, NameId, ushort) {#deleterecords_2}
 
-يحذف السجل (السجلات) المتعلقة بالمعلمات المحددة.
+يحذف السجل(ات) المتعلقة بالمعلمات المحددة.
 
 ```csharp
 public void DeleteRecords(PlatformId platformId, ushort platformSpecificId, NameId nameId, 
@@ -63,12 +63,12 @@ public void DeleteRecords(PlatformId platformId, ushort platformSpecificId, Name
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| platformId | PlatformId | معرّف المنصة |
+| platformId | PlatformId | معرف المنصة |
 | platformSpecificId | UInt16 | معرّف الترميز الخاص بالمنصة |
-| nameId | NameId | معرّف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد [`NameId`](../../ttfnametable.nameid/) |
+| nameId | NameId | معرف الاسم، فئة السلسلة المنطقية، المحددة بواسطة تعداد [`NameId`](../../ttfnametable.nameid/) |
 | languageId | UInt16 | معرّف اللغة |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [PlatformId](../../ttfnametable.platformid/)
 * enum [NameId](../../ttfnametable.nameid/)

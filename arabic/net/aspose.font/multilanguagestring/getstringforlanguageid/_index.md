@@ -8,7 +8,7 @@ url: /ar/net/aspose.font/multilanguagestring/getstringforlanguageid/
 ---
 ## MultiLanguageString.GetStringForLanguageId method
 
-يرجع السلسلة المتعلقة بمعرف اللغة الممرَّر، إذا وُجدت. وإلا يرجع سلسلة فارغة.
+يرجع السلسلة المتعلقة بمعرف اللغة الممرَّر، إذا وجدت. وإلا يرجع سلسلة فارغة.
 
 ```csharp
 public string GetStringForLanguageId(int languageId)
@@ -22,7 +22,7 @@ public string GetStringForLanguageId(int languageId)
 
 السلسلة المرتبطة بمعرف اللغة الممرَّر، إذا وُجدت. وإلا سلسلة فارغة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

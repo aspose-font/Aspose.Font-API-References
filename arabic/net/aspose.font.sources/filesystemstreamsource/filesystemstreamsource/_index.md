@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.sources/filesystemstreamsource/filesystemstreamsource/
 ---
 ## FileSystemStreamSource constructor
 
-يهيئ كائن جديد [`FileSystemStreamSource`](../).
+يهيئ كائن [`FileSystemStreamSource`](../) جديد.
 
 ```csharp
 public FileSystemStreamSource(string fileName)
@@ -16,9 +16,9 @@ public FileSystemStreamSource(string fileName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | String | اسم الملف. |
+| fileName | سلسلة | اسم الملف. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FileSystemStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

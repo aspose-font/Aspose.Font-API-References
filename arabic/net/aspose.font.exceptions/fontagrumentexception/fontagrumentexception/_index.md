@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.exceptions/fontagrumentexception/fontagrumentexception/
 ---
 ## FontAgrumentException() {#constructor}
 
-يهيئ كائن [`FontAgrumentException`](../) جديد.
+يهيئ كائن جديد [`FontAgrumentException`](../).
 
 ```csharp
 public FontAgrumentException()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontAgrumentException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -24,7 +24,7 @@ public FontAgrumentException()
 
 ## FontAgrumentException(string) {#constructor_2}
 
-يهيئ كائن [`FontAgrumentException`](../) جديد.
+يهيئ كائن جديد [`FontAgrumentException`](../).
 
 ```csharp
 public FontAgrumentException(string message)
@@ -32,9 +32,9 @@ public FontAgrumentException(string message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontAgrumentException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -44,7 +44,7 @@ public FontAgrumentException(string message)
 
 ## FontAgrumentException(string, Exception) {#constructor_3}
 
-يهيئ كائن [`FontAgrumentException`](../) جديد.
+يهيئ كائن جديد [`FontAgrumentException`](../).
 
 ```csharp
 public FontAgrumentException(string message, Exception innerException)
@@ -52,10 +52,10 @@ public FontAgrumentException(string message, Exception innerException)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 | الاستثناء الداخلي | استثناء | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontAgrumentException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -65,7 +65,7 @@ public FontAgrumentException(string message, Exception innerException)
 
 ## FontAgrumentException(SerializationInfo, StreamingContext) {#constructor_1}
 
-يهيئ كائن [`FontAgrumentException`](../) جديد.
+يهيئ كائن جديد [`FontAgrumentException`](../).
 
 ```csharp
 public FontAgrumentException(SerializationInfo info, StreamingContext context)
@@ -73,10 +73,10 @@ public FontAgrumentException(SerializationInfo info, StreamingContext context)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلومات | SerializationInfo | الكائن الذي يحتفظ ببيانات الكائن المتسلسلة. |
-| السياق | StreamingContext | المعلومات السياقية حول المصدر أو الوجهة. |
+| معلومات | SerializationInfo | الكائن الذي يحمل بيانات الكائن المتسلسل. |
+| السياق | StreamingContext | معلومات السياق حول المصدر أو الوجهة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontAgrumentException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)

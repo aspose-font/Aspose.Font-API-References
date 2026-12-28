@@ -1,14 +1,14 @@
 ---
 title: "LineTo.Clone"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة LineTo. تنشئ كائنًا جديدًا يكون نسخة من المثيل الحالي"
+description: "طريقة LineTo. ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.renderingpath/lineto/clone/
 ---
 ## LineTo.Clone method
 
-ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي.
+ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي.
 
 ```csharp
 public object Clone()
@@ -18,7 +18,7 @@ public object Clone()
 
 كائن جديد يكون نسخة من هذا المثيل.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [LineTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

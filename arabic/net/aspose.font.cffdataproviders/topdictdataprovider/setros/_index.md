@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetRos"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تعيين القيم لحقل مشغل ملحق ترتيب ROSRegistry"
+description: "طريقة TopDictDataProvider. تعيين قيم لحقل مُشغل ملحق ترتيب ROSRegistry"
 type: docs
 weight: 420
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setros/
 ---
 ## SetRos(string, string, int) {#setros_1}
 
-يضبط قيم لحقل ROS(Registry Ordering Supplement) (المشغل).
+يضبط القيم لحقل ROS (Registry Ordering Supplement) (المعامل).
 
 ```csharp
 public void SetRos(string registry, string ordering, int supplement)
@@ -16,11 +16,11 @@ public void SetRos(string registry, string ordering, int supplement)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السجل | String | قيمة String لحقل السجل |
-| الترتيب | String | قيمة String لحقل الترتيب |
-| ملحق | Int32 | قيمة حقل الإضافة |
+| السجل | سلسلة | قيمة نصية لحقل السجل |
+| الترتيب | سلسلة | قيمة نصية لحقل الترتيب |
+| ملحق | Int32 | قيمة حقل الملحق |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)
@@ -30,7 +30,7 @@ public void SetRos(string registry, string ordering, int supplement)
 
 ## SetRos(int, int, int) {#setros}
 
-يضبط قيم لحقل ROS(Registry Ordering Supplement) (المشغل). يجب استخدام معرفات السلسلة (SID) لمعلمات السجل والترتيب.
+يضبط القيم لحقل ROS (Registry Ordering Supplement) (المعامل). يجب استخدام معرفات السلسلة (SID) لسجلات ومعلمات الترتيب.
 
 ```csharp
 public void SetRos(int registry, int ordering, int supplement)
@@ -38,11 +38,11 @@ public void SetRos(int registry, int ordering, int supplement)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| السجل | Int32 | معرف SID لحقل "Registry" |
-| الترتيب | Int32 | معرف SID لحقل "Ordering" |
-| ملحق | Int32 | قيمة حقل الإضافة |
+| السجل | Int32 | SID لحقل "Registry" |
+| الترتيب | Int32 | SID لحقل "Ordering" |
+| ملحق | Int32 | قيمة حقل الملحق |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

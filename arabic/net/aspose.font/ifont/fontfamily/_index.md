@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/ifont/fontfamily/
 ---
 ## IFont.FontFamily property
 
-يحصل أو يضبط عائلة الخط.
+يحصل أو يعيّن عائلة الخط.
 
 ```csharp
 public string FontFamily { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../)
 * namespace [Aspose.Font](../../../aspose.font/)

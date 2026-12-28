@@ -18,7 +18,7 @@ public void MoveTo(MoveTo moveTo)
 | --- | --- | --- |
 | moveTo | MoveTo | مرجع MoveTo |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MoveTo](../../../aspose.font.renderingpath/moveto/)
 * interface [IGlyphOutlinePainter](../)

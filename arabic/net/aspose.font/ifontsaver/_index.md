@@ -1,9 +1,9 @@
 ---
-title: "الواجهة IFontSaver"
+title: "واجهة IFontSaver"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الواجهة Aspose.Font.IFontSaver. تُعرّف واجهة لوظيفة حفظ الخط."
+description: "واجهة Aspose.Font.IFontSaver. تُعرّف واجهة لوظيفة حفظ الخط."
 type: docs
-weight: 510
+weight: 550
 url: /ar/net/aspose.font/ifontsaver/
 ---
 ## IFontSaver interface
@@ -22,7 +22,7 @@ public interface IFontSaver
 | [Save](../../aspose.font/ifontsaver/save/#save_1)(string) | يحفظ الخط بالتنسيق الأصلي. |
 | [SaveToFormat](../../aspose.font/ifontsaver/savetoformat/)(Stream, FontSavingFormats) | يحفظ الخط بالتنسيق المحدد. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

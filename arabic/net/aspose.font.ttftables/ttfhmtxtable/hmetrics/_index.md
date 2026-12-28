@@ -1,7 +1,7 @@
 ---
 title: "TtfHmtxTable.HMetrics"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfHmtxTable خاصية. يحصل على المقاييس الأفقية"
+description: "خاصية TtfHmtxTable. يحصل على المقاييس الأفقية"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttftables/ttfhmtxtable/hmetrics/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfhmtxtable/hmetrics/
 public MetricList HMetrics { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MetricList](../../ttfhmtxtable.metriclist/)
 * class [TtfHmtxTable](../)

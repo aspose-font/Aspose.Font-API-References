@@ -1,20 +1,20 @@
 ---
 title: "CompositeGlyphComponent.Glyph"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية CompositeGlyphComponent. تحصل على الشكل المكوّن"
+description: "خاصية CompositeGlyphComponent. تحصل على الرمز المكوّن"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.glyphs/compositeglyphcomponent/glyph/
 ---
 ## CompositeGlyphComponent.Glyph property
 
-يحصل على الحرف المكوّن.
+يحصل على حرف المكوّن.
 
 ```csharp
 public Glyph Glyph { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Glyph](../../glyph/)
 * class [CompositeGlyphComponent](../)

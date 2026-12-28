@@ -1,14 +1,14 @@
 ---
 title: "الفئة ClosePath"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.RenderingPath.ClosePath. تمثل عملية ClosePath"
+description: "فئة Aspose.Font.RenderingPath.ClosePath. تمثل عملية ClosePath"
 type: docs
-weight: 640
+weight: 680
 url: /ar/net/aspose.font.renderingpath/closepath/
 ---
 ## ClosePath class
 
-يمثل عملية ClosePath.
+يمثل عملية إغلاق المسار (ClosePath).
 
 ```csharp
 public class ClosePath : IPathSegment
@@ -25,12 +25,12 @@ public class ClosePath : IPathSegment
 
 | الاسم | الوصف |
 | --- | --- |
-| [Clone](../../aspose.font.renderingpath/closepath/clone/)() | ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي. |
-| [Copy](../../aspose.font.renderingpath/closepath/copy/)() | ينشئ نسخة من كائن المقطع. |
-| [Shift](../../aspose.font.renderingpath/closepath/shift/)(double, double) | ينفّذ إزاحة بواسطة إحداثيات x و y. |
+| [Clone](../../aspose.font.renderingpath/closepath/clone/)() | ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي. |
+| [Copy](../../aspose.font.renderingpath/closepath/copy/)() | ينشئ نسخة من كائن القطعة. |
+| [Shift](../../aspose.font.renderingpath/closepath/shift/)(double, double) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [Transform](../../aspose.font.renderingpath/closepath/transform/)(TransformationMatrix) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

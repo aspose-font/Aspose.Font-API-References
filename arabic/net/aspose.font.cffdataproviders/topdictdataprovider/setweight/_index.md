@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetWeight"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تعيين قيمة نصية لحقل Weight وإرجاع SID المرتبط بالقيمة النصية التي تم تعيينها حديثًا"
+description: "TopDictDataProvider طريقة. يضبط قيمة سلسلة لحقل Weight ويعيد SID المرتبط بالقيمة السلسلية التي تم ضبطها حديثًا"
 type: docs
 weight: 450
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setweight/
 ---
 ## TopDictDataProvider.SetWeight method
 
-يضبط قيمة سلسلة لحقل Weight ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
+يضبط قيمة السلسلة لحقل Weight ويعيد SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا.
 
 ```csharp
 public int SetWeight(string value)
@@ -16,13 +16,13 @@ public int SetWeight(string value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | String | قيمة لحقل Weight |
+| قيمة | سلسلة | القيمة لحقل Weight |
 
 ### قيمة الإرجاع
 
-Weight SID (معرف نصي)
+Weight SID(string identifier)
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

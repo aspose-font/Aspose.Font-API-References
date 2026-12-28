@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/italicangle/
 ---
 ## TopDictDataProvider.ItalicAngle property
 
-يحصل/يضبط ItalicAngle.
+الحصول/التعيين ItalicAngle.
 
 ```csharp
 public int ItalicAngle { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

@@ -1,7 +1,7 @@
 ---
 title: "TtfFontMetrics.FontMatrix"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFontMetrics. يحصل على قيمة FontBBox"
+description: "خاصية TtfFontMetrics. تحصل على قيمة FontBBox."
 type: docs
 weight: 40
 url: /ar/net/aspose.font.ttf/ttffontmetrics/fontmatrix/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffontmetrics/fontmatrix/
 public override TransformationMatrix FontMatrix { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [TtfFontMetrics](../)

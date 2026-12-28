@@ -1,14 +1,14 @@
 ---
-title: "Enum TtfNameTable.MSPlatformSpecificId"
+title: "التعداد TtfNameTable.MSPlatformSpecificId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.TtfTables.TtfNameTableMSPlatformSpecificId enum. يمثل تعداد Microsoft platform PlatformSpecificId"
+description: "Aspose.Font.TtfTables.TtfNameTableMSPlatformSpecificId تعداد. يمثل تعداد Microsoft platform PlatformSpecificId"
 type: docs
-weight: 1200
+weight: 1240
 url: /ar/net/aspose.font.ttftables/ttfnametable.msplatformspecificid/
 ---
 ## TtfNameTable.MSPlatformSpecificId enumeration
 
-يمثل تعداد Microsoft platform PlatformSpecificId.
+يمثل تعداد PlatformSpecificId لمنصة Microsoft.
 
 ```csharp
 public enum MSPlatformSpecificId
@@ -30,7 +30,7 @@ public enum MSPlatformSpecificId
 | Reserved3 | `9` | Reserved3 MS PlatformSpecificId. |
 | Unicode_UCS4 | `10` | Unicode UCS4 MS PlatformSpecificId. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfNameTable](../ttfnametable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

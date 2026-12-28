@@ -1,9 +1,9 @@
 ---
 title: "تعداد GlyphState"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.Glyphs.GlyphState تعداد. يحدد حالة الحرف"
+description: "تعداد Aspose.Font.Glyphs.GlyphState. يحدد حالة الحرف"
 type: docs
-weight: 430
+weight: 470
 url: /ar/net/aspose.font.glyphs/glyphstate/
 ---
 ## GlyphState enumeration
@@ -21,7 +21,7 @@ public enum GlyphState
 | Success | `0` | تم تحليل الحرف بنجاح. |
 | ParsedWithErrors | `1` | تم تحليل الحرف مع أخطاء. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.Glyphs](../../aspose.font.glyphs/)
 * assembly [Aspose.Font](../../)

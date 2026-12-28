@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.sources/fontdefinition/fonttype/
 public FontType FontType { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [FontDefinition](../)

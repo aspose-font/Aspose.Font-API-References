@@ -1,14 +1,14 @@
 ---
 title: "IFontMetrics.GetAscender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFontMetrics. تُرجع ascender لحجم الخط المحدد"
+description: "طريقة IFontMetrics. تُرجع الصاعد لحجم الخط المحدد"
 type: docs
 weight: 110
 url: /ar/net/aspose.font/ifontmetrics/getascender/
 ---
 ## IFontMetrics.GetAscender method
 
-يعيد الصاعد لحجم الخط المحدد.
+يعيد ascender لحجم خط محدد.
 
 ```csharp
 public double GetAscender(double fontSize)
@@ -22,7 +22,7 @@ public double GetAscender(double fontSize)
 
 قيمة الصاعد.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

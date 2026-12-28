@@ -1,14 +1,14 @@
 ---
 title: "RenderingUtils.DrawText"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة RenderingUtils. رسم النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات."
+description: "طريقة RenderingUtils. عرض النص في BitMap. إرجاع النتيجة بصيغة PNGformat كتيار من البايتات"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.renderers/renderingutils/drawtext/
 ---
 ## DrawText(Font, string, double) {#drawtext_2}
 
-تصيير النص في صورة BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات.
+تصيير النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات
 
 ```csharp
 public static Stream DrawText(Font font, string text, double fontSize)
@@ -16,15 +16,15 @@ public static Stream DrawText(Font font, string text, double fontSize)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | الخط | الخط |
-| نص | String | نص |
+| الخط | Font | Font |
+| text | سلسلة | نص |
 | fontSize | Double | حجم الخط |
 
 ### قيمة الإرجاع
 
 صورة بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * class [RenderingUtils](../)
@@ -35,7 +35,7 @@ public static Stream DrawText(Font font, string text, double fontSize)
 
 ## DrawText(Font, string, double, LineSpacingType, int, int) {#drawtext_3}
 
-تصيير النص في صورة BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات.
+تصيير النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات
 
 ```csharp
 public static Stream DrawText(Font font, string text, double fontSize, 
@@ -44,18 +44,18 @@ public static Stream DrawText(Font font, string text, double fontSize,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | الخط | الخط |
-| نص | String | نص |
+| الخط | Font | Font |
+| text | سلسلة | نص |
 | fontSize | Double | حجم الخط |
-| lineSpacingType | LineSpacingType | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط |
-| lineSpacingValue | Int32 | قيمة تباعد الأسطر |
-| maxWidth | Int32 | العرض الأقصى بالبكسل للصورة |
+| lineSpacingType | LineSpacingType | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط |
+| lineSpacingValue | Int32 | قيمة تباعد السطر |
+| maxWidth | Int32 | العرض الأقصى بالبكسلات للصورة |
 
 ### قيمة الإرجاع
 
 صورة بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * enum [LineSpacingType](../../renderingutils.linespacingtype/)
@@ -67,7 +67,7 @@ public static Stream DrawText(Font font, string text, double fontSize,
 
 ## DrawText(Font, GlyphId[], double) {#drawtext}
 
-تصيير النص في صورة BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات.
+تصيير النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات
 
 ```csharp
 public static Stream DrawText(Font font, GlyphId[] glyphIds, double fontSize)
@@ -75,15 +75,15 @@ public static Stream DrawText(Font font, GlyphId[] glyphIds, double fontSize)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | الخط | الخط |
-| glyphIds | GlyphId[] | نص ممثل كمصفوفة من معرفات الحروف |
+| الخط | Font | Font |
+| glyphIds | GlyphId[] | نص ممثل كمصفوفة من معرفات الرموز |
 | fontSize | Double | حجم الخط |
 
 ### قيمة الإرجاع
 
 صورة بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
@@ -95,7 +95,7 @@ public static Stream DrawText(Font font, GlyphId[] glyphIds, double fontSize)
 
 ## DrawText(Font, GlyphId[], double, LineSpacingType, int, int) {#drawtext_1}
 
-تصيير النص في صورة BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات.
+تصيير النص في BitMap. إرجاع النتيجة بصيغة PNG كتيار من البايتات
 
 ```csharp
 public static Stream DrawText(Font font, GlyphId[] glyphIds, double fontSize, 
@@ -104,18 +104,18 @@ public static Stream DrawText(Font font, GlyphId[] glyphIds, double fontSize,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | الخط | الخط |
-| glyphIds | GlyphId[] | نص ممثل كمصفوفة من معرفات الحروف |
+| الخط | Font | Font |
+| glyphIds | GlyphId[] | نص ممثل كمصفوفة من معرفات الرموز |
 | fontSize | Double | حجم الخط |
-| lineSpacingType | LineSpacingType | نوع تباعد الأسطر. عدد البكسلات أو نسبة من ارتفاع الخط |
-| lineSpacingValue | Int32 | قيمة تباعد الأسطر |
-| maxWidth | Int32 | العرض الأقصى بالبكسل للصورة |
+| lineSpacingType | LineSpacingType | نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط |
+| lineSpacingValue | Int32 | قيمة تباعد السطر |
+| maxWidth | Int32 | العرض الأقصى بالبكسلات للصورة |
 
 ### قيمة الإرجاع
 
 صورة بصيغة PNG كتيار من البايتات
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

@@ -1,7 +1,7 @@
 ---
 title: "Glyph.Path"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Glyph. تسترجع مسار الحرف"
+description: "خاصية Glyph. تحصل على مسار الـ glyph."
 type: docs
 weight: 50
 url: /ar/net/aspose.font.glyphs/glyph/path/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.glyphs/glyph/path/
 public virtual SegmentPath Path { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [SegmentPath](../../../aspose.font.renderingpath/segmentpath/)
 * class [Glyph](../)

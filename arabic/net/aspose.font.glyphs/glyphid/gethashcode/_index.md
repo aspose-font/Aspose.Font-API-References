@@ -1,14 +1,14 @@
 ---
 title: "GlyphId.GetHashCode"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة GlyphId. تُرجع قيمة التجزئة للكائن"
+description: "طريقة GlyphId. تُعيد قيمة التجزئة للكائن"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.glyphs/glyphid/gethashcode/
 ---
 ## GlyphId.GetHashCode method
 
-يرجع hashcode للكائن.
+يعيد hashcode للكائن.
 
 ```csharp
 public abstract int GetHashCode()
@@ -18,7 +18,7 @@ public abstract int GetHashCode()
 
 قيمة التجزئة للكائن.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

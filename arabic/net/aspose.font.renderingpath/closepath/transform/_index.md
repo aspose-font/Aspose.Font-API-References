@@ -18,7 +18,7 @@ public void Transform(TransformationMatrix matrix)
 | --- | --- | --- |
 | مصفوفة | TransformationMatrix | مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [ClosePath](../)

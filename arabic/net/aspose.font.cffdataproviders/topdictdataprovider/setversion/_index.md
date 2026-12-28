@@ -1,14 +1,14 @@
 ---
 title: "TopDictDataProvider.SetVersion"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TopDictDataProvider. تقوم بتعيين قيمة سلسلة لحقل version المشغل وتعيد SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا"
+description: "TopDictDataProvider method. يضبط قيمة نصية لحقل versionfieldoperator ويعيد SID المرتبط بالقيمة النصية التي تم ضبطها حديثًا"
 type: docs
 weight: 430
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setversion/
 ---
 ## TopDictDataProvider.SetVersion method
 
-يضبط قيمة سلسلة لحقل version (المشغل) ويعيد SID المرتبط بقيمة السلسلة التي تم ضبطها حديثًا.
+يضبط قيمة السلسلة لحقل version (المعامل) ويعيد SID المرتبط بقيمة السلسلة التي تم تعيينها حديثًا.
 
 ```csharp
 public int SetVersion(string value)
@@ -16,13 +16,13 @@ public int SetVersion(string value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | String | قيمة السلسلة لحقل version (المشغل) |
+| قيمة | سلسلة | قيمة نصية لحقل version (operator) |
 
 ### قيمة الإرجاع
 
-version SID (معرف السلسلة)
+version SID (معرف نصي)
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

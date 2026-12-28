@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.CvtTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول cvt"
+description: "خاصية TtfTableRepository. يحصل على جدول cvt"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttftables/ttftablerepository/cvttable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/cvttable/
 public TtfCvtTable CvtTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCvtTable](../../ttfcvttable/)
 * class [TtfTableRepository](../)

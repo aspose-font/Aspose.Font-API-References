@@ -1,14 +1,14 @@
 ---
 title: "الفئة TtfCMapFormat6Table"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfCMapFormats.TtfCMapFormat6Table. تمثل جدول فرعي CMap من النوع Format6 لملف الخط TTF"
+description: "Aspose.Font.TtfCMapFormats.TtfCMapFormat6Table فئة. يمثل جدول فرعي Format6 CMap لملف الخط TTF"
 type: docs
-weight: 940
+weight: 980
 url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformat6table/
 ---
 ## TtfCMapFormat6Table class
 
-يمثل جدولًا فرعيًا من نوع Format6 لـ CMap في ملف الخط TTF.
+يمثل جدولًا فرعيًا من نوع Format6 في ملف خط TTF.
 
 ```csharp
 public class TtfCMapFormat6Table : TtfCMapFormatBaseTable
@@ -26,9 +26,9 @@ public class TtfCMapFormat6Table : TtfCMapFormatBaseTable
 | الاسم | الوصف |
 | --- | --- |
 | override [GetAllCodes](../../aspose.font.ttfcmapformats/ttfcmapformat6table/getallcodes/)() | يحصل على جميع الرموز من جدول فرعي CMap الحالي. |
-| override [GetGlyphIndex](../../aspose.font.ttfcmapformats/ttfcmapformat6table/getglyphindex/)(uint) | يحصل على فهرس الحرف لرمز حرف معين. |
+| override [GetGlyphIndex](../../aspose.font.ttfcmapformats/ttfcmapformat6table/getglyphindex/)(uint) | يحصل على فهرس glyph لرمز حرف معين. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)
 * namespace [Aspose.Font.TtfCMapFormats](../../aspose.font.ttfcmapformats/)

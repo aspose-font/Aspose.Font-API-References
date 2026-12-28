@@ -18,7 +18,7 @@ public object Clone()
 
 نسخة من المسار.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [SegmentPath](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

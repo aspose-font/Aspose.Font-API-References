@@ -1,7 +1,7 @@
 ---
 title: "StreamSource.Clone"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة StreamSource. تنسخ كائن مصدر التدفق"
+description: "طريقة StreamSource. تنسخ كائن مصدر الدفق."
 type: docs
 weight: 30
 url: /ar/net/aspose.font.sources/streamsource/clone/
@@ -16,9 +16,9 @@ public abstract object Clone()
 
 ### قيمة الإرجاع
 
-نسخة من كائن مصدر التدفق.
+نسخة من كائن مصدر الدفق.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

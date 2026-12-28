@@ -1,14 +1,14 @@
 ---
 title: "TtfPostTable.GetGlyphName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfPostTable. يحصل على اسم الحرف حسب فهرس الحرف"
+description: "طريقة TtfPostTable. تحصل على اسم الحرف حسب فهرس الحرف"
 type: docs
 weight: 140
 url: /ar/net/aspose.font.ttftables/ttfposttable/getglyphname/
 ---
 ## TtfPostTable.GetGlyphName method
 
-يسترجع اسم الرمز حسب مؤشر الرمز.
+يحصل على اسم glyph حسب فهرس glyph.
 
 ```csharp
 public string GetGlyphName(uint glyphIndex)
@@ -20,9 +20,9 @@ public string GetGlyphName(uint glyphIndex)
 
 ### قيمة الإرجاع
 
-اسم الحرف. عندما لا يتم توفير معلومات اسم PostScript للأحرف في ملف الخط هذا، يُرجع null.
+اسم الحرف. عندما لا يتم توفير معلومات اسم PostScript للأحرف في ملف الخط هذا، تُرجع null.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

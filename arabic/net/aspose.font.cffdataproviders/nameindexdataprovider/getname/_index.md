@@ -1,7 +1,7 @@
 ---
 title: "NameIndexDataProvider.GetName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة NameIndexDataProvider. تحصل على اسم الخط في الفهرس المحدد"
+description: "طريقة NameIndexDataProvider. تحصّل على اسم الخط في الفهرس المحدد"
 type: docs
 weight: 40
 url: /ar/net/aspose.font.cffdataproviders/nameindexdataprovider/getname/
@@ -22,7 +22,7 @@ public abstract string GetName(int index)
 
 اسم الخط
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

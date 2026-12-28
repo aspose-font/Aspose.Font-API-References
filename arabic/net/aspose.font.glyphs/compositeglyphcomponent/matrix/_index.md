@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.glyphs/compositeglyphcomponent/matrix/
 public TransformationMatrix Matrix { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [CompositeGlyphComponent](../)

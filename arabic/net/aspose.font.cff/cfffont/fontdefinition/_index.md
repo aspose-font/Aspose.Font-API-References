@@ -1,7 +1,7 @@
 ---
 title: "CffFont.FontDefinition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية CffFont. يحصل على تعريف الخط"
+description: "خاصية CffFont. تحصل على تعريف الخط."
 type: docs
 weight: 30
 url: /ar/net/aspose.font.cff/cfffont/fontdefinition/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cff/cfffont/fontdefinition/
 public override FontDefinition FontDefinition { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [CffFont](../)

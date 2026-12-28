@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.YSuperscriptXOffset"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfOs2Table. تحصل على قيمة YSuperscriptXOffset"
+description: "خاصية TtfOs2Table. يحصل على قيمة YSuperscriptXOffset"
 type: docs
 weight: 330
 url: /ar/net/aspose.font.ttftables/ttfos2table/ysuperscriptxoffset/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/ysuperscriptxoffset/
 public short YSuperscriptXOffset { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

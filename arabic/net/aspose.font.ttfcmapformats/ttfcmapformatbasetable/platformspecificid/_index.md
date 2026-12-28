@@ -1,7 +1,7 @@
 ---
 title: "TtfCMapFormatBaseTable.PlatformSpecificId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfCMapFormatBaseTable. يحصل على PlatformSpecificId"
+description: "خاصية TtfCMapFormatBaseTable. تحصل على PlatformSpecificId"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformatbasetable/platformspecificid/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformatbasetable/platformspecifici
 public ushort PlatformSpecificId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormatBaseTable](../)
 * namespace [Aspose.Font.TtfCMapFormats](../../../aspose.font.ttfcmapformats/)

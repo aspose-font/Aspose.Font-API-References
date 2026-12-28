@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.AchVendId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfOs2Table. تحصل على قيمة AchVendId"
+description: "خاصية TtfOs2Table. يحصل على قيمة AchVendId"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttftables/ttfos2table/achvendid/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/achvendid/
 public byte[] AchVendId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

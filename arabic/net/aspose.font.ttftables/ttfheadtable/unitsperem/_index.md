@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/unitsperem/
 public uint UnitsPerEM { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

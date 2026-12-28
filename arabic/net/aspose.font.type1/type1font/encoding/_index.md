@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.Encoding"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Type1Font. يحصل على ترميز الخط"
+description: "خاصية Type1Font. يحصل على ترميز Font"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.type1/type1font/encoding/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1font/encoding/
 public override IFontEncoding Encoding { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontEncoding](../../../aspose.font/ifontencoding/)
 * class [Type1Font](../)

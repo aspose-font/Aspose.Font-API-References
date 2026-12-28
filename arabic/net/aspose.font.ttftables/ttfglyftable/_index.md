@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfGlyfTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfGlyfTable. تمثّل جدول glyf لملف الخط TTF"
+description: "فئة Aspose.Font.TtfTables.TtfGlyfTable. تمثّل جدول glyf لملف الخط TTF"
 type: docs
-weight: 1080
+weight: 1120
 url: /ar/net/aspose.font.ttftables/ttfglyftable/
 ---
 ## TtfGlyfTable class
@@ -26,10 +26,10 @@ public class TtfGlyfTable : TtfTableBase
 
 | الاسم | الوصف |
 | --- | --- |
-| virtual [ContainsGlyph](../../aspose.font.ttftables/ttfglyftable/containsglyph/)(int) | تُعيد true إذا كان الجدول يحتوي على glyph بالـ glyphIndex |
-| virtual [GetGlyph](../../aspose.font.ttftables/ttfglyftable/getglyph/)(uint) | تُعيد glyph وفقًا لـ glyph index |
+| virtual [ContainsGlyph](../../aspose.font.ttftables/ttfglyftable/containsglyph/)(int) | يرجع true إذا كان الجدول يحتوي على glyph مع glyphIndex. |
+| virtual [GetGlyph](../../aspose.font.ttftables/ttfglyftable/getglyph/)(uint) | يرجع glyph حسب glyph index. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

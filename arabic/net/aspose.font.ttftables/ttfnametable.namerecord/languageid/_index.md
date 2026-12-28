@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfnametable.namerecord/languageid/
 public ushort LanguageId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

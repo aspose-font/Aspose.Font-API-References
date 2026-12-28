@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.StrokeWidth"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. قراءة/كتابة StrokeWidth"
+description: "TopDictDataProvider خاصية. يحصل/يضبط StrokeWidth"
 type: docs
 weight: 180
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/strokewidth/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/strokewidth/
 public int StrokeWidth { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

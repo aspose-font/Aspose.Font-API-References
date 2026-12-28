@@ -1,14 +1,14 @@
 ---
 title: "الفئة TtfStatTable.AxisValueTableBase"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfStatTableAxisValueTableBase. الفئة الأساسية لبنية جدول قيمة المحور. المواصفة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط محددة على محور معين من تباين التصميم أو مجموعة من قيم محاور تباين التصميم والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع."
+description: "الفئة Aspose.Font.TtfTables.TtfStatTableAxisValueTableBase. الفئة الأساسية لبنية جدول قيمة المحور. Spec جداول قيمة المحور توفر تفاصيل حول قيمة سمة نمطية محددة على محور معين من تباين التصميم أو مجموعة من قيم محاور تباين التصميم والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء العائلات الفرعية"
 type: docs
-weight: 1330
+weight: 1370
 url: /ar/net/aspose.font.ttftables/ttfstattable.axisvaluetablebase/
 ---
 ## TtfStatTable.AxisValueTableBase class
 
-الفئة الأساسية لبنية جدول قيمة المحور. المواصفة: جداول قيم المحور توفر تفاصيل حول قيمة سمة نمط محددة على محور معين من تباين التصميم، أو مجموعة من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء الفروع.
+الفئة الأساسية لبنية جدول قيمة المحور. Spec: جداول قيمة المحور توفر تفاصيل حول قيمة سمة نمطية محددة على محور معين من تباين التصميم، أو مجموعة من قيم محاور تباين التصميم، والعلاقة بين تلك القيم والملصقات المستخدمة كعناصر في أسماء العائلات الفرعية.
 
 ```csharp
 public abstract class AxisValueTableBase
@@ -23,7 +23,7 @@ public abstract class AxisValueTableBase
 | [ValueName](../../aspose.font.ttftables/ttfstattable.axisvaluetablebase/valuename) { get; } | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 | [ValueNameId](../../aspose.font.ttftables/ttfstattable.axisvaluetablebase/valuenameid) { get; } | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfStatTable](../ttfstattable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

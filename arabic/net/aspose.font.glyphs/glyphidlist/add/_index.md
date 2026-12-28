@@ -1,14 +1,14 @@
 ---
 title: "GlyphIdList.Add"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة GlyphIdList. تضيف معرف الحرف إلى القائمة"
+description: "طريقة GlyphIdList. تُضيف معرف الشكل إلى القائمة"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.glyphs/glyphidlist/add/
 ---
 ## GlyphIdList.Add method
 
-يضيف معرف glyph إلى القائمة.
+يضيف معرف الحرف إلى القائمة.
 
 ```csharp
 public void Add(GlyphId glyphId)
@@ -18,7 +18,7 @@ public void Add(GlyphId glyphId)
 | --- | --- | --- |
 | glyphId | GlyphId | معرف الحرف |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../glyphid/)
 * class [GlyphIdList](../)

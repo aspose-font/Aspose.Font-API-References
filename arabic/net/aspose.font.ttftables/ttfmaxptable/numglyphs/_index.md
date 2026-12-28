@@ -1,7 +1,7 @@
 ---
 title: "TtfMaxpTable.NumGlyphs"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfMaxpTable. تُرجع عدد uint16 numGlyphs وهو عدد الأحرف في الخط"
+description: "خاصية TtfMaxpTable. تحصل على عدد uint16 numGlyphs وهو عدد الحروف في الخط"
 type: docs
 weight: 140
 url: /ar/net/aspose.font.ttftables/ttfmaxptable/numglyphs/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfmaxptable/numglyphs/
 public ushort NumGlyphs { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfMaxpTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

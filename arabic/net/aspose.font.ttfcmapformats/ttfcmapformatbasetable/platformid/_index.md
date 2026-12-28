@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformatbasetable/platformid/
 public ushort PlatformId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormatBaseTable](../)
 * namespace [Aspose.Font.TtfCMapFormats](../../../aspose.font.ttfcmapformats/)

@@ -1,14 +1,14 @@
 ---
 title: "TtfPostTable.GetAllGlyphIndexesForGlyphName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfPostTable. تحصل على مصفوفة من فهارس الرموز المتحركة حسب اسم الرمز"
+description: "طريقة TtfPostTable. يحصل على مصفوفة من فهارس الرموز المتحركة حسب اسم الرمز"
 type: docs
 weight: 120
 url: /ar/net/aspose.font.ttftables/ttfposttable/getallglyphindexesforglyphname/
 ---
 ## TtfPostTable.GetAllGlyphIndexesForGlyphName method
 
-يسترجع مصفوفة مؤشرات الرموز حسب اسم الرمز.
+يحصل على مصفوفة فهارس glyphs حسب اسم glyph.
 
 ```csharp
 public uint[] GetAllGlyphIndexesForGlyphName(string glyphName)
@@ -16,13 +16,13 @@ public uint[] GetAllGlyphIndexesForGlyphName(string glyphName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphName | String | اسم الرمز |
+| glyphName | سلسلة | اسم الرمز المتحرك |
 
 ### قيمة الإرجاع
 
 مصفوفة من فهارس الرموز المتحركة
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

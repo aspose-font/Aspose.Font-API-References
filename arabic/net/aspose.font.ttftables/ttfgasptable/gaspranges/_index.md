@@ -1,20 +1,20 @@
 ---
 title: "TtfGaspTable.GaspRanges"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfGaspTable خاصية. قائمة سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة"
+description: "خاصية TtfGaspTable. قائمة سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttftables/ttfgasptable/gaspranges/
 ---
 ## TtfGaspTable.GaspRanges property
 
-القائمة من سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة.
+قائمة سجلات GaspRange توفر سلوكيات موصى بها لأحجام ppem المختلفة.
 
 ```csharp
 public List<GaspRange> GaspRanges { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * struct [GaspRange](../../ttfgasptable.gasprange/)
 * class [TtfGaspTable](../)

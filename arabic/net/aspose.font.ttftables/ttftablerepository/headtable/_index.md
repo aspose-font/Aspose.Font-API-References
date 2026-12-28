@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.HeadTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول head"
+description: "خاصية TtfTableRepository. يحصل على جدول head"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.ttftables/ttftablerepository/headtable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/headtable/
 public TtfHeadTable HeadTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../../ttfheadtable/)
 * class [TtfTableRepository](../)

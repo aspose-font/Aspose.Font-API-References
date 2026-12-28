@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.cff/cfffont/postscriptnames/
 ---
 ## CffFont.PostscriptNames property
 
-الحصول على أسماء الخط Postscript.
+يحصل على أسماء الخط postscript.
 
 ```csharp
 public override MultiLanguageString PostscriptNames { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * class [CffFont](../)

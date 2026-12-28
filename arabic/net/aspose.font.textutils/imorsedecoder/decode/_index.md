@@ -17,16 +17,16 @@ public string Decode(string morseText, MorseAlphabets alphabet = MorseAlphabets.
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| morseText | String | نص مشفر بشفرة مورس، أي نص مثل "... --- ..." (SOS) |
-| alphabet | MorseAlphabets | أبجدية شفرة مورس |
-| inputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المشفر |
-| outputSeparator | Char | رمز يستخدم لفصل الكلمات في النص المفكك |
+| morseText | سلسلة | نص مشفر بشيفرة مورس، أي نص مثل "... --- ..."(SOS) |
+| أبجدية | MorseAlphabets | أبجدية شيفرة مورس |
+| inputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المشفر |
+| outputSeparator | Char | رمز يُستخدم لفصل الكلمات في النص المفكك |
 
 ### قيمة الإرجاع
 
-النص المفكك
+نص مفكك
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [MorseAlphabets](../../morsealphabets/)
 * interface [IMorseDecoder](../)

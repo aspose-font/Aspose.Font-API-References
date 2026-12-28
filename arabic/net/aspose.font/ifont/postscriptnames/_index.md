@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/ifont/postscriptnames/
 ---
 ## IFont.PostscriptNames property
 
-الحصول على أسماء الخط Postscript.
+يحصل على أسماء الخط postscript.
 
 ```csharp
 public MultiLanguageString PostscriptNames { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../multilanguagestring/)
 * interface [IFont](../)

@@ -1,7 +1,7 @@
 ---
-title: "الفئة CffFontMetrics"
+title: "فئة CffFontMetrics"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Cff.CffFontMetrics. تمثل مقاييس خط CFF"
+description: "فئة Aspose.Font.Cff.CffFontMetrics. تمثل مقاييس خط CFF"
 type: docs
 weight: 40
 url: /ar/net/aspose.font.cff/cfffontmetrics/
@@ -33,19 +33,19 @@ public class CffFontMetrics : FontMetrics
 
 | الاسم | الوصف |
 | --- | --- |
-| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | يعيد الصاعد لحجم الخط المحدد. |
-| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | يعيد النازل لحجم الخط المحدد. |
+| virtual [GetAscender](../../aspose.font/fontmetrics/getascender/)(double) | يعيد ascender لحجم خط محدد. |
+| virtual [GetDescender](../../aspose.font/fontmetrics/getdescender/)(double) | يعيد descender لحجم خط محدد. |
 | [GetFontMatrixForGlyph](../../aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/)(GlyphId) | يحسب مصفوفة التحويل للـ glyph المحدد بالمعرف. |
-| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | يعيد BBox للرمز. يعيد FontBBox إذا لم يتم تعريف BBox للرمز. قد يتم تجاوزها بواسطة مشتقات ترميز الخط المحددة. |
-| override [GetGlyphWidth](../../aspose.font.cff/cfffontmetrics/getglyphwidth/)(GlyphId) | يرجع عرض glyph. قد يتم تجاوزه بواسطة وراثي ترميز Font المحددين. |
-| virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue/)(GlyphId, GlyphId) | يعيد قيمة الترصيع للزوج من الرموز. |
-| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | يعيد النازل لحجم الخط المحدد. |
-| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | يعيد النازل لحجم الخط المحدد. |
-| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | يعيد الفجوة بين السطور لحجم الخط المحدد. |
+| virtual [GetGlyphBBox](../../aspose.font/fontmetrics/getglyphbbox/)(GlyphId) | يعيد BBox للglyph. يعيد FontBBox إذا لم يتم تعريف BBox للglyph. قد يتم تجاوزها بواسطة مشتقين من ترميز الخط المحدد. |
+| override [GetGlyphWidth](../../aspose.font.cff/cfffontmetrics/getglyphwidth/)(GlyphId) | يرجع عرض glyph. قد يتم تجاوزها من قبل وراثي تشفير الخط المحددين. |
+| virtual [GetKerningValue](../../aspose.font/fontmetrics/getkerningvalue/)(GlyphId, GlyphId) | يعيد قيمة kerning للزوج glyph. |
+| virtual [GetTypoAscender](../../aspose.font/fontmetrics/gettypoascender/)(double) | يعيد descender لحجم خط محدد. |
+| virtual [GetTypoDescender](../../aspose.font/fontmetrics/gettypodescender/)(double) | يعيد descender لحجم خط محدد. |
+| virtual [GetTypoLineGap](../../aspose.font/fontmetrics/gettypolinegap/)(double) | يعيد الفجوة بين السطور لحجم خط محدد. |
 | override [MeasureString](../../aspose.font.cff/cfffontmetrics/measurestring/)(string, double) | يقيس السلسلة ويعيد عرض السلسلة. |
-| override [SetGlyphWidth](../../aspose.font.cff/cfffontmetrics/setglyphwidth/)(GlyphId, double) | يضبط عرض الرمز. |
+| override [SetGlyphWidth](../../aspose.font.cff/cfffontmetrics/setglyphwidth/)(GlyphId, double) | يضبط عرض glyph. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../../aspose.font/fontmetrics/)
 * namespace [Aspose.Font.Cff](../../aspose.font.cff/)

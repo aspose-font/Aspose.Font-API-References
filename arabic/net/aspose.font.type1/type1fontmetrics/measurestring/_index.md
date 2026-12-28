@@ -16,14 +16,14 @@ public override double MeasureString(string unicode, double fontSize)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | String | سلسلة يونيكود. |
+| unicode | سلسلة | سلسلة Unicode. |
 | fontSize | Double | حجم الخط. |
 
 ### قيمة الإرجاع
 
 عرض السلسلة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Type1FontMetrics](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

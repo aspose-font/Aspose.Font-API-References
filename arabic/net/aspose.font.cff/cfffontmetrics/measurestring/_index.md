@@ -1,7 +1,7 @@
 ---
 title: "CffFontMetrics.MeasureString"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة CffFontMetrics. تقيس النص وتعيد عرض النص"
+description: "طريقة CffFontMetrics. تقيس string وتعيد عرض string"
 type: docs
 weight: 80
 url: /ar/net/aspose.font.cff/cfffontmetrics/measurestring/
@@ -16,14 +16,14 @@ public override double MeasureString(string unicode, double fontSize)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | String | سلسلة يونيكود. |
+| unicode | سلسلة | سلسلة Unicode. |
 | fontSize | Double | حجم الخط. |
 
 ### قيمة الإرجاع
 
 عرض السلسلة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFontMetrics](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

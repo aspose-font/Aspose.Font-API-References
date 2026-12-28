@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.utils/compressionutils/compressionutils/
 ---
 ## CompressionUtils constructor
 
-المنشئ الافتراضي
+البناء الافتراضي.
 
 ```csharp
 public CompressionUtils()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CompressionUtils](../)
 * namespace [Aspose.Font.Utils](../../../aspose.font.utils/)

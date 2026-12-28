@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.FpgmTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول fpgm"
+description: "خاصية TtfTableRepository. يحصل على جدول fpgm"
 type: docs
 weight: 40
 url: /ar/net/aspose.font.ttftables/ttftablerepository/fpgmtable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/fpgmtable/
 public TtfFpgmTable FpgmTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfFpgmTable](../../ttffpgmtable/)
 * class [TtfTableRepository](../)

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/cmaptable/
 public TtfCMapTable CMapTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapTable](../../ttfcmaptable/)
 * class [TtfTableRepository](../)

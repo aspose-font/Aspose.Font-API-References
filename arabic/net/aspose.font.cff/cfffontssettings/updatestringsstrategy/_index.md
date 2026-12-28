@@ -1,20 +1,20 @@
 ---
 title: "CffFontsSettings.UpdateStringsStrategy"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية CffFontsSettings. استراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام الخيار AddStringAsIs افتراضيًا"
+description: "خاصية CffFontsSettings. استراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام خيار AddStringAsIs بشكل افتراضي"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.cff/cfffontssettings/updatestringsstrategy/
 ---
 ## CffFontsSettings.UpdateStringsStrategy property
 
-استراتيجية تحديث السلاسل في بنية CFF String INDEX. يتم استخدام خيار AddStringAsIs بشكل افتراضي.
+استراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام خيار AddStringAsIs بشكل افتراضي.
 
 ```csharp
 public CffUpdateStringIndexStrategy UpdateStringsStrategy { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [CffUpdateStringIndexStrategy](../../../aspose.font.cffdataproviders/cffupdatestringindexstrategy/)
 * class [CffFontsSettings](../)

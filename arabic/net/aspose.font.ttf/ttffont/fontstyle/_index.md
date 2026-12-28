@@ -1,20 +1,20 @@
 ---
 title: "TtfFont.FontStyle"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. تحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام."
+description: "خاصية TtfFont. تحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام."
 type: docs
 weight: 70
 url: /ar/net/aspose.font.ttf/ttffont/fontstyle/
 ---
 ## TtfFont.FontStyle property
 
-يحصل على نمط الخط. هذه قيمة محسوبة وممثلة في نوع عام.
+يحصل على نمط الخط. هذه قيمة محسوبة وممثلة بنوع عام.
 
 ```csharp
 public override FontStyle FontStyle { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontStyle](../../../aspose.font/fontstyle/)
 * class [TtfFont](../)

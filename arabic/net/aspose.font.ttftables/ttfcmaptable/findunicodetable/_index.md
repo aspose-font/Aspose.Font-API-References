@@ -1,7 +1,7 @@
 ---
 title: "TtfCMapTable.FindUnicodeTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfCMapTable. تبحث وتُرجع CMap يونيكود. إذا كان هناك CMap ucs4 تُرجعه أولاً وإلا تُرجع أي CMap يونيكود يمكنها العثور عليه"
+description: "طريقة TtfCMapTable. تبحث وتُرجع CMap يونيكود. إذا كان هناك CMap ucs4 تُرجعه أولاً وإلا تُرجع أي CMap يونيكود يمكنها العثور عليه."
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttftables/ttfcmaptable/findunicodetable/
@@ -18,7 +18,7 @@ public TtfCMapFormatBaseTable FindUnicodeTable()
 
 جدول فرعي يونيكود.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormatBaseTable](../../../aspose.font.ttfcmapformats/ttfcmapformatbasetable/)
 * class [TtfCMapTable](../)

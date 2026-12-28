@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontenvironment/current/
 public static FontEnvironment Current { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontEnvironment](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription/forma
 public ushort Format { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapSubtableDescription](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

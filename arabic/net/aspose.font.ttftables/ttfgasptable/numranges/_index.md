@@ -1,7 +1,7 @@
 ---
 title: "TtfGaspTable.NumRanges"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfGaspTable خاصية. يحصل على سجلات GaspRange"
+description: "خاصية TtfGaspTable. تحصل على سجلات GaspRange"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttftables/ttfgasptable/numranges/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfgasptable/numranges/
 public ushort NumRanges { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfGaspTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

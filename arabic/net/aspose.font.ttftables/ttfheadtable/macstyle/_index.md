@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/macstyle/
 public ushort MacStyle { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

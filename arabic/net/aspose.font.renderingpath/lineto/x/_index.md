@@ -1,7 +1,7 @@
 ---
 title: "LineTo.X"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية LineTo. تسترجع إحداثي x"
+description: "خاصية LineTo. يحصل على الإحداثي x"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.renderingpath/lineto/x/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.renderingpath/lineto/x/
 public double X { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [LineTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

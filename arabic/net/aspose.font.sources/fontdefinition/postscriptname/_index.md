@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.PostscriptName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية FontDefinition. يحصل على اسم الخط postscript"
+description: "خاصية FontDefinition. تحصل على اسم خط Postscript"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.sources/fontdefinition/postscriptname/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.sources/fontdefinition/postscriptname/
 public virtual string PostscriptName { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

@@ -1,7 +1,7 @@
 ---
 title: "Font.FontNames"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية الخط. تحصل على أسماء الخط."
+description: "خاصية الخط. تحصل على أسماء الخط"
 type: docs
 weight: 60
 url: /ar/net/aspose.font/font/fontnames/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/fontnames/
 public abstract MultiLanguageString FontNames { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../multilanguagestring/)
 * class [Font](../)

@@ -1,14 +1,14 @@
 ---
 title: "GlyphIdList.Remove"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة GlyphIdList. تزيل معرف الحرف من القائمة"
+description: "طريقة GlyphIdList. تُزيل معرف الشكل من القائمة"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.glyphs/glyphidlist/remove/
 ---
 ## GlyphIdList.Remove method
 
-يزيل معرف glyph من القائمة.
+يزيل معرف الحرف من القائمة.
 
 ```csharp
 public bool Remove(GlyphId glyphId)
@@ -20,9 +20,9 @@ public bool Remove(GlyphId glyphId)
 
 ### قيمة الإرجاع
 
-true إذا تم إزالة العنصر بنجاح؛ وإلا false
+صحيح إذا تم إزالة العنصر بنجاح؛ وإلا، خطأ
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../glyphid/)
 * class [GlyphIdList](../)

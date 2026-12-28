@@ -1,12 +1,12 @@
 ---
 title: "Aspose.Font.TtfTables"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "توفر مساحة الاسم Aspose.Font.TtfTables فئات للعمل مع جداول مختلفة لتنسيق TrueType"
+description: "توفر مساحة الاسم Aspose.Font.TtfTables فئات للعمل مع جداول مختلفة لتنسيق TrueType."
 type: docs
-weight: 180
+weight: 190
 url: /ar/net/aspose.font.ttftables/
 ---
-توفر مساحة الاسم **Aspose.Font.TtfTables** الفئات للعمل مع جداول مختلفة لتنسيق TrueType.
+توفر مساحة الاسم **Aspose.Font.TtfTables** فئات للعمل مع جداول مختلفة لتنسيق TrueType.
 
 ## الفئات
 
@@ -28,7 +28,7 @@ url: /ar/net/aspose.font.ttftables/
 | [TtfOs2Table](./ttfos2table/) | يمثل جدول "OS/2" لملف خط TTF. |
 | [TtfPostTable](./ttfposttable/) | يمثل جدول "post" لملف خط TTF. |
 | [TtfPrepTable](./ttfpreptable/) | يمثل جدول "prep" لملف خط TTF. |
-| [TtfStatTable](./ttfstattable/) | يمثل جدول خصائص النمط (STAT) لخط OpenType. |
+| [TtfStatTable](./ttfstattable/) | يمثل جدول سمات النمط (STAT) لخط OpenType. |
 | [TtfTableBase](./ttftablebase/) | يمثل تعريف جدول TTF. |
 | [TtfTableRepository](./ttftablerepository/) | يمثل مستودع جداول TTF. |
 | [TtfVheaTable](./ttfvheatable/) | يمثل جدول "vhea" لملف خط TTF. |

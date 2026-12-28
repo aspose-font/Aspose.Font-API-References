@@ -1,14 +1,14 @@
 ---
 title: "تعداد TtfNameTable.UnicodePlatformSpecificId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.TtfTables.TtfNameTableUnicodePlatformSpecificId تعداد. تمثّل تعداد unicode platform-specific"
+description: "Aspose.Font.TtfTables.TtfNameTableUnicodePlatformSpecificId تعداد. يمثل تعداد Unicode الخاص بالمنصة"
 type: docs
-weight: 1260
+weight: 1300
 url: /ar/net/aspose.font.ttftables/ttfnametable.unicodeplatformspecificid/
 ---
 ## TtfNameTable.UnicodePlatformSpecificId enumeration
 
-يمثل تعدادًا خاصًا بمنصة Unicode.
+يمثّل تعداد unicode الخاص بالمنصة.
 
 ```csharp
 public enum UnicodePlatformSpecificId
@@ -24,7 +24,7 @@ public enum UnicodePlatformSpecificId
 | Unicode2_0 | `3` | القيمة 3 دلالات Unicode 2.0 أو أحدث. Unicode BMP فقط. |
 | Unicode2_0_Full | `4` | القيمة 4 دلالات Unicode 2.0 وما بعده (يسمح بأحرف غير BMP)، مجموعة Unicode الكاملة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfNameTable](../ttfnametable/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)
