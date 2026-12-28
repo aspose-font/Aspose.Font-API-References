@@ -18,8 +18,8 @@ public enum FontType
 
 | Namn | Värde | Beskrivning |
 | --- | --- | --- |
-| TTF | `0` | TTF (TrueType) Teckensnittstyp och relaterat. |
-| Type1 | `1` | Type1 Teckensnittstyp. |
-| CFF | `2` | CFF (Compact font format) Teckensnittstyp. |
+| TTF | `0` | TTF (TrueType) teckensnittstyp och relaterat. |
+| Type1 | `1` | Type1 teckensnittstyp. |
+| CFF | `2` | CFF (Compact font format) teckensnittstyp. |
 | OTF | `3` | OpenType Font. OpenType Font-format är en utökning av TrueType Font-formatet, som lägger till stöd för PostScript Font-data. |
 

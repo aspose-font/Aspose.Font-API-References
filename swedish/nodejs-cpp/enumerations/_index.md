@@ -1,24 +1,24 @@
 ---
 title: "Enumerationer"
 second_title: "Aspose.Font för Node.js via C++"
-description: "Funktioner för att konvertera fonter till TrueType-format."
+description: "Funktioner för att konvertera font till TrueType-format."
 type: docs
 url: /sv/nodejs-cpp/enumerations/
 ---
 
 ## Enumerationer
 
-| Uppräkning | Beskrivning |
+| Enumeration | Beskrivning |
 | ----------- | ----------- |
 | [FontSavingFormats](./fontsavingformats/) | Anger teckensnittstyp. |
 | [FontType](./fonttype/) | Anger teckensnittstyp. |
 | [TtfNameTableNameId](./ttfnametablenameid/) | Anger NameId. |
 | [TtfNameTablePlatformId](./ttfnametableplatformid/) | Representerar PlatformId-enumeration. |
-| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Representerar MSPlatformSpecificId‑enumerationen. |
-| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Representerar MacPlatformSpecificId‑enumerationen. |
-| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Representerar UnicodePlatformSpecificId‑enumerationen. |
-| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh-plattformens språk‑id‑enumeration. |
-| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft-plattformens språk‑id‑enumeration. |
+| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Representerar MSPlatformSpecificId-enumeration. |
+| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Representerar MacPlatformSpecificId-enumeration. |
+| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Representerar UnicodePlatformSpecificId-enumeration. |
+| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh-plattform språk-id-enumeration. |
+| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft-plattform språk-id-enumeration. |
 
 ### Example of using enumarations
 ```js
