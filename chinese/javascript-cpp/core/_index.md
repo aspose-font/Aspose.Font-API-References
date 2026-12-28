@@ -1,7 +1,7 @@
 ---
-title: "核心功能"
+title: "核心函数"
 second_title: "Aspose.Font 用于 JavaScript，通过 C++"
-description: "用于处理字体文件的核心功能。"
+description: "用于处理字体文件的核心函数."
 type: docs
 url: /zh/javascript-cpp/core/
 ---
@@ -15,7 +15,7 @@ url: /zh/javascript-cpp/core/
 
 ## Detailed Description
 
-用于处理字体文件的核心功能。
+用于处理字体文件的核心函数.
 
 ```js
 /* Web Worker*/
