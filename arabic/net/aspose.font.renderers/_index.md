@@ -1,12 +1,12 @@
 ---
-title: "Aspose.Font.Renderers"
+title: "**Aspose.Font.Renderers**"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "توفر مساحة الأسماء Aspose.Font.Renderers الفئات المستخدمة في نظام التصيير الفرعي في Aspose.Font"
+description: "يوفر مساحة الأسماء **Aspose.Font.Renderers** فئات تُستخدم في نظام التصيير الفرعي في **Aspose.Font**."
 type: docs
-weight: 90
+weight: 100
 url: /ar/net/aspose.font.renderers/
 ---
-توفر مساحة الاسم **Aspose.Font.Renderers** الفئات المستخدمة في نظام العرض الفرعي في Aspose.Font.
+توفر مساحة الاسم **Aspose.Font.Renderers** فئات تُستخدم في نظام العرض داخل Aspose.Font.
 
 ## الفئات
 
@@ -17,7 +17,7 @@ url: /ar/net/aspose.font.renderers/
 | [RenderingUtils](./renderingutils/) | يوفر طرقًا مساعدة للتصيير. |
 ## الواجهات
 
-| الواجهة | الوصف |
+| واجهة | الوصف |
 | --- | --- |
 | [IGlyphRenderer](./iglyphrenderer/) | واجهة تُستخدم لتصيير الحروف. |
 

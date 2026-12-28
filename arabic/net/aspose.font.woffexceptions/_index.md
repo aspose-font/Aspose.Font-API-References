@@ -1,9 +1,9 @@
 ---
 title: "Aspose.Font.WoffExceptions"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "مجال الاسم Aspose.Font.WoffExceptions يوفر فئات استثناءات متعلقة بتنسيق الخط WOFF."
+description: "مساحة الأسماء Aspose.Font.WoffExceptions توفر فئات استثناءات متعلقة بتنسيق خط WOFF"
 type: docs
-weight: 210
+weight: 220
 url: /ar/net/aspose.font.woffexceptions/
 ---
 توفر مساحة الاسم **Aspose.Font.WoffExceptions** فئات الاستثناءات المتعلقة بتنسيق خط WOFF.
