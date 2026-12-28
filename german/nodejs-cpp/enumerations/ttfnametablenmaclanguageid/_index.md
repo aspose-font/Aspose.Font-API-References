@@ -1,7 +1,7 @@
 ---
 title: "Enum TtfNameTableMacLanguageId"
 second_title: "Aspose.Font für .NET API-Referenz"
-description: "Aspose.Font.TtfNameTableMacLanguageId enum. Gibt MacLanguageId an"
+description: "Aspose.Font.TtfNameTableMacLanguageId Enum. Gibt MacLanguageId an"
 type: docs
 weight: 140
 url: /de/nodejs-cpp/enumerations/ttfnametablemaclanguageid/
@@ -18,16 +18,16 @@ Stellt die MacLanguageId-Aufzählung dar.
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-|  | English | `0` | Englischer LanguageId-Wert |
-|  | French | `1` | Französischer LanguageId-Wert |
-|  | German | `2` | Deutscher LanguageId-Wert |
-|  | Italian | `3` | Italienischer LanguageId-Wert |
-|  | Dutch | `4` | Niederländischer LanguageId-Wert |
-|  | Swedish | `5` | Schwedischer LanguageId-Wert |
-|  | Spanish | `6` | Spanischer LanguageId-Wert |
-|  | Danish | `7` | Dänischer LanguageId-Wert |
-|  | Portuguese | `8` | Portugiesischer LanguageId-Wert |
-|  | Norwegian | `9` | Norwegischer LanguageId-Wert |
+|  | English | `0` | Englisch LanguageId Wert |
+|  | French | `1` | Französisch LanguageId Wert |
+|  | German | `2` | Deutsch LanguageId Wert |
+|  | Italian | `3` | Italienisch LanguageId Wert |
+|  | Dutch | `4` | Niederländisch LanguageId Wert |
+|  | Swedish | `5` | Schwedisch LanguageId Wert |
+|  | Spanish | `6` | Spanisch LanguageId Wert |
+|  | Danish | `7` | Dänisch LanguageId Wert |
+|  | Portuguese | `8` | Portugiesisch LanguageId Wert |
+|  | Norwegian | `9` | Norwegisch LanguageId Wert |
 |  | Hebrew | `10` | Hebräisch LanguageId Wert |
 |  | Japanese | `11` | Japanisch LanguageId Wert |
 |  | Arabic | `12` | Arabisch LanguageId Wert |
@@ -53,86 +53,86 @@ Stellt die MacLanguageId-Aufzählung dar.
 |  | Russian | `32` | Russisch LanguageId Wert |
 |  | Chinese_Simplified | `33` | Chinesisch (Vereinfacht) LanguageId Wert |
 |  | Flemish | `34` | Flämisch LanguageId Wert |
-|  | Irish_Gaelic | `35` | Irisch-Gälisch LanguageId-Wert |
-|  | Albanian | `36` | Albanisch LanguageId-Wert |
-|  | Romanian | `37` | Rumänisch LanguageId-Wert |
-|  | Czech | `38` | Tschechisch LanguageId-Wert |
-|  | Slovak | `39` | Slowakisch LanguageId-Wert |
-|  | Slovenian | `40` | Slowenisch LanguageId-Wert |
-|  | Yiddish | `41` | Jiddisch LanguageId-Wert |
-|  | Serbian | `42` | Serbisch LanguageId-Wert |
-|  | Macedonian | `43` | Mazedonisch LanguageId-Wert |
-|  | Bulgarian | `44` | Bulgarisch LanguageId-Wert |
-|  | Ukrainian | `45` | Ukrainisch LanguageId-Wert |
-|  | Byelorussian | `46` | Belarussisch LanguageId-Wert |
-|  | Uzbek | `47` | Usbekisch LanguageId-Wert |
-|  | Kazakh | `48` | Kasachisch LanguageId-Wert |
-|  | Azerbaijani_Cyrillic | `49` | Aserbaidschanisch (kyrillisches Skript) LanguageId-Wert |
-|  | Azerbaijani_Arabic | `50` | Aserbaidschanisch (arabisches Skript) LanguageId-Wert |
-|  | Armenian | `51` | Armenisch LanguageId-Wert |
-|  | Georgian | `52` | Georgisch LanguageId-Wert |
-|  | Moldavian | `53` | Moldauisch LanguageId-Wert |
-|  | Kirghiz | `54` | Kirgisisch LanguageId-Wert |
-|  | Tajiki | `55` | Tadschikisch LanguageId-Wert |
-|  | Turkmen | `56` | Turkmenisch LanguageId-Wert |
-|  | Mongolian | `57` | Mongolisch (mongolisches Skript) LanguageId-Wert |
-|  | Mongolian_Cyrillic | `58` | Mongolisch (kyrillisches Skript) LanguageId-Wert |
-|  | Pashto | `59` | Paschtunisch LanguageId-Wert |
-|  | Kurdish | `60` | Paschtunisch LanguageId-Wert |
-|  | Kashmiri | `61` | Kashmiri LanguageId-Wert |
-|  | Sindhi | `62` | Sindhi LanguageId-Wert |
-|  | Tibetan | `63` | Tibetan LanguageId-Wert |
-|  | Nepali | `64` | Nepali LanguageId-Wert |
-|  | Sanskrit | `65` | Sanskrit LanguageId-Wert |
-|  | Marathi | `66` | Marathi LanguageId-Wert |
-|  | Bengali | `67` | Bengali LanguageId-Wert |
-|  | Assamese | `68` | Assamese LanguageId-Wert |
-|  | Gujarati | `69` | Gujarati LanguageId-Wert |
-|  | Punjabi | `70` | Punjabi LanguageId-Wert |
-|  | Oriya | `71` | Oriya LanguageId-Wert |
-|  | Malayalam | `72` | Malayalam LanguageId-Wert |
-|  | Kannada | `73` | Kannada LanguageId-Wert |
-|  | Tamil | `74` | Tamil LanguageId-Wert |
-|  | Telugu | `75` | Telugu LanguageId-Wert |
-|  | Sinhalese | `76` | Sinhalese LanguageId-Wert |
-|  | Burmese | `77` | Burmese LanguageId-Wert |
+|  | Irish_Gaelic | `35` | Irisch Gälisch LanguageId Wert |
+|  | Albanian | `36` | Albanisch LanguageId Wert |
+|  | Romanian | `37` | Rumänisch LanguageId Wert |
+|  | Czech | `38` | Tschechisch LanguageId Wert |
+|  | Slovak | `39` | Slowakisch LanguageId Wert |
+|  | Slovenian | `40` | Slowenisch LanguageId Wert |
+|  | Yiddish | `41` | Jiddisch LanguageId Wert |
+|  | Serbian | `42` | Serbisch LanguageId Wert |
+|  | Macedonian | `43` | Mazedonisch LanguageId Wert |
+|  | Bulgarian | `44` | Bulgarisch LanguageId Wert |
+|  | Ukrainian | `45` | Ukrainisch LanguageId Wert |
+|  | Byelorussian | `46` | Weißrussisch LanguageId Wert |
+|  | Uzbek | `47` | Usbekisch LanguageId Wert |
+|  | Kazakh | `48` | Kasachisch LanguageId Wert |
+|  | Azerbaijani_Cyrillic | `49` | Aserbaidschanisch (Kyrillisches Skript) LanguageId Wert |
+|  | Azerbaijani_Arabic | `50` | Aserbaidschanisch (Arabische Schrift) LanguageId Wert |
+|  | Armenian | `51` | Armenisch LanguageId Wert |
+|  | Georgian | `52` | Georgisch LanguageId Wert |
+|  | Moldavian | `53` | Moldauisch LanguageId Wert |
+|  | Kirghiz | `54` | Kirgisisch LanguageId Wert |
+|  | Tajiki | `55` | Tadschikisch LanguageId Wert |
+|  | Turkmen | `56` | Turkmenisch LanguageId Wert |
+|  | Mongolian | `57` | Mongolisch (Mongolische Schrift) LanguageId Wert |
+|  | Mongolian_Cyrillic | `58` | Mongolisch (Kyrillische Schrift) LanguageId Wert |
+|  | Pashto | `59` | Paschtunisch LanguageId Wert |
+|  | Kurdish | `60` | Paschtunisch LanguageId Wert |
+|  | Kashmiri | `61` | Kaschmirisch LanguageId Wert |
+|  | Sindhi | `62` | Sindhi LanguageId Wert |
+|  | Tibetan | `63` | Tibetisch LanguageId Wert |
+|  | Nepali | `64` | Nepalesisch LanguageId Wert |
+|  | Sanskrit | `65` | Sanskrit LanguageId Wert |
+|  | Marathi | `66` | Marathi LanguageId Wert |
+|  | Bengali | `67` | Bengalisch LanguageId Wert |
+|  | Assamese | `68` | Assamesisch LanguageId Wert |
+|  | Gujarati | `69` | Gujarati LanguageId Wert |
+|  | Punjabi | `70` | Punjabi LanguageId Wert |
+|  | Oriya | `71` | Oriya LanguageId Wert |
+|  | Malayalam | `72` | Malayalam LanguageId Wert |
+|  | Kannada | `73` | Kannada LanguageId Wert |
+|  | Tamil | `74` | Tamilisch LanguageId Wert |
+|  | Telugu | `75` | Telugu LanguageId Wert |
+|  | Sinhalese | `76` | Singhalesisch LanguageId-Wert |
+|  | Burmese | `77` | Burmesisch LanguageId-Wert |
 |  | Khmer | `78` | Khmer LanguageId-Wert |
-|  | Lao | `79` | Lao LanguageId-Wert |
-|  | Vietnamese | `80` | Vietnamese LanguageId-Wert |
-|  | Indonesian | `81` | Indonesian LanguageId-Wert |
+|  | Lao | `79` | Laotisch LanguageId-Wert |
+|  | Vietnamese | `80` | Vietnamesisch LanguageId-Wert |
+|  | Indonesian | `81` | Indonesisch LanguageId-Wert |
 |  | Tagalog | `82` | Tagalog LanguageId-Wert |
-|  | Malay_Roman | `83` | Malay (Roman script) LanguageId-Wert |
-|  | Malay_Arabic | `84` | Malay (Arabic script) LanguageId-Wert |
-|  | Amharic | `85` | Amharic LanguageId-Wert |
-|  | Tigrinya | `86` | Tigrinya LanguageId Wert |
-|  | Galla | `87` | Galla LanguageId Wert |
-|  | Somali | `88` | Somali LanguageId Wert |
-|  | Swahili | `89` | Swahili LanguageId Wert |
-|  | Kinyarwanda_Ruanda | `90` | Kinyarwanda/Ruanda LanguageId Wert |
-|  | Rundi | `91` | Rundi LanguageId Wert |
-|  | Nyanja_Chewa | `92` | Nyanja/Chewa LanguageId Wert |
-|  | Malagasy | `93` | Malagasy LanguageId Wert |
-|  | Esperanto | `94` | Esperanto LanguageId Wert |
-|  | Welsh | `128` | Walisisch LanguageId Wert |
-|  | Basque | `129` | Baskisch LanguageId Wert |
-|  | Catalan | `130` | Katalanisch LanguageId Wert |
-|  | Latin | `131` | Latein LanguageId Wert |
-|  | Quechua | `132` | Quechua LanguageId Wert |
-|  | Guarani | `133` | Guarani LanguageId Wert |
+|  | Malay_Roman | `83` | Malaiisch (römische Schrift) LanguageId-Wert |
+|  | Malay_Arabic | `84` | Malaiisch (arabische Schrift) LanguageId-Wert |
+|  | Amharic | `85` | Amharisch LanguageId-Wert |
+|  | Tigrinya | `86` | Tigrinya LanguageId-Wert |
+|  | Galla | `87` | Galla LanguageId-Wert |
+|  | Somali | `88` | Somali LanguageId-Wert |
+|  | Swahili | `89` | Suaheli LanguageId-Wert |
+|  | Kinyarwanda_Ruanda | `90` | Kinyarwanda/Ruanda LanguageId-Wert |
+|  | Rundi | `91` | Rundi LanguageId-Wert |
+|  | Nyanja_Chewa | `92` | Nyanja/Chewa LanguageId-Wert |
+|  | Malagasy | `93` | Madagassisch LanguageId-Wert |
+|  | Esperanto | `94` | Esperanto LanguageId-Wert |
+|  | Welsh | `128` | Walisisch LanguageId-Wert |
+|  | Basque | `129` | Baskisch LanguageId-Wert |
+|  | Catalan | `130` | Katalanisch LanguageId-Wert |
+|  | Latin | `131` | Latein LanguageId-Wert |
+|  | Quechua | `132` | Quechua LanguageId-Wert |
+|  | Guarani | `133` | Guaraní LanguageId-Wert |
 |  | Aymara | `134` | Aymara LanguageId Wert |
-|  | Tatar | `135` | Tatarisch LanguageId Wert |
-|  | Uighur | `136` | Uigurisch LanguageId Wert |
+|  | Tatar | `135` | Tatar LanguageId Wert |
+|  | Uighur | `136` | Uighur LanguageId Wert |
 |  | Dzongkha | `137` | Dzongkha LanguageId Wert |
-|  | Javanese | `138` | Javanisch (römische Schrift) LanguageId Wert |
-|  | Sundanese | `139` | Sundanesisch (römische Schrift) LanguageId Wert |
+|  | Javanese | `138` | Javanesisch (Roman script) LanguageId Wert |
+|  | Sundanese | `139` | Sundanesisch (Roman script) LanguageId Wert |
 |  | Galician | `140` | Galicisch LanguageId Wert |
 |  | Afrikaans | `141` | Afrikaans LanguageId Wert |
 |  | Breton | `142` | Bretonisch LanguageId Wert |
 |  | Inuktitut | `143` | Inuktitut LanguageId Wert |
-|  | Scottish_Gaelic | `144` | Schottisch-Gälisch LanguageId-Wert |
-|  | Manx_Gaelic | `145` | Manx-Gälisch LanguageId-Wert |
-|  | Irish_Gaelic_WDA | `146` | Irisch-Gälisch (mit Punkt darüber) LanguageId-Wert |
-|  | Tongan | `147` | Tongaisch LanguageId-Wert |
-|  | Greek_Polytonic | `148` | Griechisch (polytonisch) LanguageId-Wert |
-|  | Greenlandic | `149` | Grönländisch LanguageId-Wert |
-|  | Azerbaijani_Roman | `150` | Aserbaidschanisch (römisches Skript) LanguageId-Wert |
+|  | Scottish_Gaelic | `144` | Schottisch-Gälisch LanguageId Wert |
+|  | Manx_Gaelic | `145` | Manx-Gälisch LanguageId Wert |
+|  | Irish_Gaelic_WDA | `146` | Irisch-Gälisch (with dot above) LanguageId Wert |
+|  | Tongan | `147` | Tongaisch LanguageId Wert |
+|  | Greek_Polytonic | `148` | Griechisch (polytonic) LanguageId Wert |
+|  | Greenlandic | `149` | Grönländisch LanguageId Wert |
+|  | Azerbaijani_Roman | `150` | Aserbaidschanisch (Roman script) LanguageId Wert |

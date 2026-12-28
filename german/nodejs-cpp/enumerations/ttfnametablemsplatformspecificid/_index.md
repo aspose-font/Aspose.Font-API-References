@@ -1,7 +1,7 @@
 ---
 title: "Enum TtfNameTableMSPlatformSpecificId"
 second_title: "Aspose.Font für .NET API-Referenz"
-description: "Aspose.Font.TtfNameTableMSPlatformSpecificId enum. Gibt MSPlatformSpecificId an."
+description: "Aspose.Font.TtfNameTableMSPlatformSpecificId enum. Gibt MSPlatformSpecificId an"
 type: docs
 weight: 132
 url: /de/nodejs-cpp/enumerations/ttfnametablemsplatformspecificid/

@@ -1,7 +1,7 @@
 ---
 title: "Aufzählungen"
 second_title: "Aspose.Font für Node.js via C++"
-description: "Funktionen zum Konvertieren von Schriftarten in True‑Type‑Formate."
+description: "Funktionen zur Schriftkonvertierung in True‑Type‑Formate."
 type: docs
 url: /de/nodejs-cpp/enumerations/
 ---
@@ -14,11 +14,11 @@ url: /de/nodejs-cpp/enumerations/
 | [FontType](./fonttype/) | Gibt den Schriftarttyp an. |
 | [TtfNameTableNameId](./ttfnametablenameid/) | Gibt die NameId an. |
 | [TtfNameTablePlatformId](./ttfnametableplatformid/) | Stellt die PlatformId-Aufzählung dar. |
-| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Stellt die Aufzählung MSPlatformSpecificId dar. |
-| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Stellt die Aufzählung MacPlatformSpecificId dar. |
-| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Stellt die Aufzählung UnicodePlatformSpecificId dar. |
-| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh-Plattform-Sprach‑ID‑Aufzählung. |
-| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft-Plattform-Sprach‑ID‑Aufzählung. |
+| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Stellt die MSPlatformSpecificId‑Aufzählung dar. |
+| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Stellt die MacPlatformSpecificId‑Aufzählung dar. |
+| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Stellt die UnicodePlatformSpecificId‑Aufzählung dar. |
+| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh‑Plattform‑Sprach‑ID‑Aufzählung. |
+| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft‑Plattform‑Sprach‑ID‑Aufzählung. |
 
 ### Example of using enumarations
 ```js

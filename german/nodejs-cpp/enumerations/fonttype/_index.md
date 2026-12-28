@@ -18,7 +18,7 @@ public enum FontType
 
 | Name | Wert | Beschreibung |
 | --- | --- | --- |
-| TTF | `0` | TTF (TrueType) Font-Typ und Verwandtes. |
+| TTF | `0` | TTF (TrueType) Font-Typ und zugehörige. |
 | Type1 | `1` | Type1 Font-Typ. |
 | CFF | `2` | CFF (Compact font format) Font-Typ. |
 | OTF | `3` | OpenType Font. Das OpenType Font-Format ist eine Erweiterung des TrueType Font-Formats und fügt Unterstützung für PostScript Font-Daten hinzu. |
