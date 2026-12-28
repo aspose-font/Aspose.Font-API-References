@@ -1,14 +1,14 @@
 ---
-title: Font
-second_title: Aspose.Font für .NET-API-Referenz
-description: Repräsentiert die Basisschriftklasse.
+title: "Klasse Font"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.Font Klasse. Stellt die Basis-Font-Klasse dar"
 type: docs
-weight: 120
+weight: 310
 url: /de/net/aspose.font/font/
 ---
 ## Font class
 
-Repräsentiert die Basisschriftklasse.
+Stellt die Basis‑Font‑Klasse dar.
 
 ```csharp
 public abstract class Font : IFont, IFontSaver, IGlyphAccessor
@@ -18,43 +18,44 @@ public abstract class Font : IFont, IFontSaver, IGlyphAccessor
 
 | Name | Beschreibung |
 | --- | --- |
-| abstract [Encoding](../../aspose.font/font/encoding) { get; } | Ruft die Schriftartcodierung ab. |
-| abstract [FontDefinition](../../aspose.font/font/fontdefinition) { get; } | Ruft die Schriftartdefinition ab. |
-| abstract [FontFamily](../../aspose.font/font/fontfamily) { get; set; } | Ruft die Schriftfamilie ab oder legt sie fest. |
-| abstract [FontName](../../aspose.font/font/fontname) { get; set; } | Ruft den Namen der Schriftart ab oder legt ihn fest. |
-| abstract [FontNames](../../aspose.font/font/fontnames) { get; } | Ruft Schriftnamen ab. |
-| [FontSaver](../../aspose.font/font/fontsaver) { get; } | Ruft die Funktion zum Speichern von Schriftarten ab. |
-| abstract [FontStyle](../../aspose.font/font/fontstyle) { get; } | Ruft den Schriftstil ab. Dies ist ein Wert, der in verallgemeinertem Typ berechnet und dargestellt wird. |
-| abstract [FontType](../../aspose.font/font/fonttype) { get; } | Ruft den Schriftarttyp ab. Typ1, TrueType usw. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor) { get; } | Font-Glyphen-Accessor. Ruft Glyphen und Glyphenkennungen ab. |
-| abstract [GlyphIdType](../../aspose.font/font/glyphidtype) { get; } | Spezifikation des Glyph-ID-Typs. Für Verbraucher, die den tatsächlichen Typ „bytes[]“ kennen müssen. |
-| abstract [Metrics](../../aspose.font/font/metrics) { get; } | Ruft Schriftartmetriken ab. |
-| abstract [NumGlyphs](../../aspose.font/font/numglyphs) { get; } | Ruft die Anzahl der Glyphen in der Schriftart ab. |
-| abstract [PostscriptNames](../../aspose.font/font/postscriptnames) { get; } | Ruft Postscript-Schriftartennamen ab. |
-| abstract [Style](../../aspose.font/font/style) { get; set; } | Ruft den Schriftstil ab oder legt ihn fest. Dies ist ein roher Zeichenfolgenwert, der von der Schriftdatei bereitgestellt wird. |
+| abstract [Encoding](../../aspose.font/font/encoding/) { get; } | Liefert Schriftkodierung. |
+| abstract [FontDefinition](../../aspose.font/font/fontdefinition/) { get; } | Liefert Schriftdefinition. |
+| abstract [FontFamily](../../aspose.font/font/fontfamily/) { get; set; } | Liefert oder setzt Schriftfamilie. |
+| abstract [FontName](../../aspose.font/font/fontname/) { get; set; } | Liefert oder setzt Schriftartnamen. |
+| abstract [FontNames](../../aspose.font/font/fontnames/) { get; } | Liefert Schriftnamen. |
+| [FontSaver](../../aspose.font/font/fontsaver/) { get; } | Liefert Speicherfunktionalität für Schrift. |
+| abstract [FontStyle](../../aspose.font/font/fontstyle/) { get; } | Liefert Schriftstil. Dies ist ein berechneter Wert, der in einem verallgemeinerten Typ dargestellt wird. |
+| abstract [FontType](../../aspose.font/font/fonttype/) { get; } | Ermittelt den Font-Typ. Type1, TrueType usw. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | Schriftzeichen-Zugriff. Ruft Glyphen und Glyphenkennungen ab. |
+| abstract [GlyphIdType](../../aspose.font/font/glyphidtype/) { get; } | Glyph-ID-Typenspezifikation. Für Verbraucher, die den tatsächlichen Typ von 'bytes[]' kennen müssen. |
+| abstract [Metrics](../../aspose.font/font/metrics/) { get; } | Liefert Schriftmetriken. |
+| abstract [NumGlyphs](../../aspose.font/font/numglyphs/) { get; } | Liefert die Anzahl der Glyphen in der Schrift. |
+| abstract [PostscriptNames](../../aspose.font/font/postscriptnames/) { get; } | Gibt PostScript-Schriftartnamen zurück. |
+| abstract [Style](../../aspose.font/font/style/) { get; set; } | Liefert oder setzt Schriftstil. Dies ist ein Rohzeichenkettenwert, der von der Schriftdatei bereitgestellt wird. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| static [Open](../../aspose.font/font/open#open_3)(FontDefinition) | Öffnet eine Schriftart unter Verwendung des FontDefinition-Objekts. |
-| static [Open](../../aspose.font/font/open#open_1)(FontType, byte[]) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Schriftartdaten-Byte-Array. |
-| static [Open](../../aspose.font/font/open#open)(FontType, StreamSource) | Öffnet eine Schriftart mit Schriftart und Streamquelle. |
-| static [Open](../../aspose.font/font/open#open_2)(FontType, string) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Schriftartdateiname. |
-| abstract [Convert](../../aspose.font/font/convert)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
-| abstract [GetAllGlyphIds](../../aspose.font/font/getallglyphids)() | Gibt alle Glyphen-IDs zurück, die in der Schriftart verfügbar sind. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Zum Beispiel: Die ID von Type1 ist ein Glyphenname, Instanz von ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF-ID ist ein int-Index, Instanz von ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) Klasse. |
-| abstract [GetGlyphById](../../aspose.font/font/getglyphbyid)(GlyphId) | Gibt Glyphe nach Glyphen-ID zurück. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. GlyphId - abgeleitetes Objekt. Zum Beispiel: Die ID von Type1 ist ein Glyphenname, Instanz von ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) class. TTF-ID ist ein int-Index, Instanz von ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) Klasse. |
-| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext)(string) | Ruft Glyphendarstellung für Text ab. |
-| virtual [Save](../../aspose.font/font/save#save)(Stream) | Speichert die Schriftart im Originalformat. |
-| virtual [Save](../../aspose.font/font/save#save_1)(string) | Speichert die Schriftart im Originalformat. |
-| [SaveToFormat](../../aspose.font/font/savetoformat)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
+| static [Open](../../aspose.font/font/open/#open_3)(FontDefinition) | Öffnet eine Schriftart unter Verwendung eines FontDefinition-Objekts. |
+| static [Open](../../aspose.font/font/open/#open_1)(FontType, byte[]) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Byte-Array der Schriftartdaten. |
+| static [Open](../../aspose.font/font/open/#open)(FontType, StreamSource) | Öffnet eine Schriftart unter Verwendung von Schriftarttyp und Stream-Quelle. |
+| static [Open](../../aspose.font/font/open/#open_2)(FontType, string) | Öffnet eine Schriftart, wobei Schriftarttyp und Schriftdateiname verwendet werden. |
+| abstract [Convert](../../aspose.font/font/convert/#convert_1)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
+| virtual [Convert](../../aspose.font/font/convert/#convert)(FontType, ConversionOptions) | Konvertiert die Schriftart in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen. |
+| abstract [GetAllGlyphIds](../../aspose.font/font/getallglyphids/)() | Gibt alle Glyph-IDs zurück, die im Font verfügbar sind. Eine Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) Klasse. Die ID von TTF ist ein int-Index, eine Instanz der ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) Klasse. |
+| abstract [GetGlyphById](../../aspose.font/font/getglyphbyid/)(GlyphId) | Gibt ein Glyph anhand seiner Glyph-ID zurück. Eine Glyph-ID ist eine eindeutige Nummer für ein Glyph, die vom Font-Typ abhängt. GlyphId – abgeleitetes Objekt. Zum Beispiel: Die ID von Type1 ist ein Glyph-Name, eine Instanz der ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) Klasse. Die ID von TTF ist ein int-Index, eine Instanz der ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id/)) Klasse. |
+| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | Liefert die Glyph‑Darstellung für Text. |
+| virtual [Save](../../aspose.font/font/save/#save)(Stream) | Speichert die Schriftart im Originalformat. |
+| virtual [Save](../../aspose.font/font/save/#save_1)(string) | Speichert die Schriftart im Originalformat. |
+| [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
 
 ### Siehe auch
 
-* interface [IFont](../ifont)
-* interface [IFontSaver](../ifontsaver)
-* interface [IGlyphAccessor](../../aspose.font.glyphs/iglyphaccessor)
-* namensraum [Aspose.Font](../../aspose.font)
-* Montage [Aspose.Font](../../)
+* interface [IFont](../ifont/)
+* interface [IFontSaver](../ifontsaver/)
+* interface [IGlyphAccessor](../../aspose.font.glyphs/iglyphaccessor/)
+* namespace [Aspose.Font](../../aspose.font/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

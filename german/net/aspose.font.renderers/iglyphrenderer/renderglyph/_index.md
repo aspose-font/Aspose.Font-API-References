@@ -1,14 +1,14 @@
 ---
-title: RenderGlyph
-second_title: Aspose.Font für .NET-API-Referenz
-description: Rendert Glyphe.
+title: "IGlyphRenderer.RenderGlyph"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "IGlyphRenderer-Methode. Rendert Glyph"
 type: docs
 weight: 10
 url: /de/net/aspose.font.renderers/iglyphrenderer/renderglyph/
 ---
 ## RenderGlyph(IFont, uint) {#renderglyph_3}
 
-Rendert Glyphe.
+Rendert Glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, uint glyphIndex)
@@ -16,21 +16,21 @@ public void RenderGlyph(IFont font, uint glyphIndex)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | IFont | Die Schriftart, die die Glyphe enthält. |
-| glyphIndex | UInt32 | Physischer Glyphenindex innerhalb der Schriftart. Beachten Sie, dass dies kein Unicode ist. |
+| font | IFont | Der Font, der das Glyph enthält. |
+| glyphIndex | UInt32 | Physikalischer Glyph-Index innerhalb der Schrift. Hinweis: Dies ist kein Unicode. |
 
 ### Siehe auch
 
-* interface [IFont](../../../aspose.font/ifont)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* namensraum [Aspose.Font.Renderers](../../iglyphrenderer)
-* Montage [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, uint, TransformationMatrix) {#renderglyph_4}
 
-Rendert Glyphe.
+Rendert Glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphPlacementMatrix)
@@ -38,23 +38,23 @@ public void RenderGlyph(IFont font, uint glyphIndex, TransformationMatrix glyphP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | IFont | Die Schriftart, die die Glyphe enthält. |
-| glyphIndex | UInt32 | Physischer Glyphenindex innerhalb der Schriftart. Beachten Sie, dass dies kein Unicode ist. |
-| glyphPlacementMatrix | TransformationMatrix | Matrix, die auf Glyphenkoordinaten angewendet wird. |
+| font | IFont | Der Font, der das Glyph enthält. |
+| glyphIndex | UInt32 | Physikalischer Glyph-Index innerhalb der Schrift. Hinweis: Dies ist kein Unicode. |
+| glyphPlacementMatrix | TransformationMatrix | Matrix, die auf Glyph-Koordinaten angewendet wird. |
 
 ### Siehe auch
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [TransformationMatrix](../../../aspose.font/transformationmatrix)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* namensraum [Aspose.Font.Renderers](../../iglyphrenderer)
-* Montage [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, GlyphId) {#renderglyph}
 
-Rendert Glyphe.
+Rendert Glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId)
@@ -62,22 +62,22 @@ public void RenderGlyph(IFont font, GlyphId glyphId)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | IFont | Die Schriftart, die die Glyphe enthält. |
-| glyphId | GlyphId | Physischer Glyphenindex innerhalb der Schriftart. Beachten Sie, dass dies kein Unicode ist. |
+| font | IFont | Der Font, der das Glyph enthält. |
+| glyphId | GlyphId | Physikalischer Glyph-Index innerhalb der Schrift. Hinweis: Dies ist kein Unicode. |
 
 ### Siehe auch
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* namensraum [Aspose.Font.Renderers](../../iglyphrenderer)
-* Montage [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, GlyphId, TransformationMatrix) {#renderglyph_2}
 
-Rendert Glyphe.
+Rendert Glyph.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphPlacementMatrix)
@@ -85,24 +85,24 @@ public void RenderGlyph(IFont font, GlyphId glyphId, TransformationMatrix glyphP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | IFont | Die Schriftart, die die Glyphe enthält. |
-| glyphId | GlyphId | Physischer Glyphenindex innerhalb der Schriftart. Beachten Sie, dass dies kein Unicode ist. |
-| glyphPlacementMatrix | TransformationMatrix | Matrix, die auf Glyphenkoordinaten angewendet wird. |
+| font | IFont | Der Font, der das Glyph enthält. |
+| glyphId | GlyphId | Physikalischer Glyph-Index innerhalb der Schrift. Hinweis: Dies ist kein Unicode. |
+| glyphPlacementMatrix | TransformationMatrix | Matrix, die auf Glyph-Koordinaten angewendet wird. |
 
 ### Siehe auch
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [TransformationMatrix](../../../aspose.font/transformationmatrix)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* namensraum [Aspose.Font.Renderers](../../iglyphrenderer)
-* Montage [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## RenderGlyph(IFont, GlyphId, Glyph, TransformationMatrix) {#renderglyph_1}
 
-Rendert Glyphe, ein Ziel dieser überladenen Version - zur Verwendung mit Cache für Glyphen.
+Rendert Glyph, ein Ziel dieser überladenen Version – zur Verwendung mit einem Glyph-Cache.
 
 ```csharp
 public void RenderGlyph(IFont font, GlyphId glyphId, Glyph glyph, 
@@ -111,19 +111,19 @@ public void RenderGlyph(IFont font, GlyphId glyphId, Glyph glyph,
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| font | IFont | Die Schriftart, die die Glyphe enthält. |
-| glyphId | GlyphId | Physischer Glyphenindex innerhalb der Schriftart. Beachten Sie, dass dies kein Unicode ist. |
-| glyph | Glyph | Zu rendernde Glyphe. |
-| glyphPlacementMatrix | TransformationMatrix | Matrix, die auf Glyphenkoordinaten angewendet wird. |
+| font | IFont | Der Font, der das Glyph enthält. |
+| glyphId | GlyphId | Physikalischer Glyph-Index innerhalb der Schrift. Hinweis: Dies ist kein Unicode. |
+| Glyph | Glyph | Glyph zum Rendern. |
+| glyphPlacementMatrix | TransformationMatrix | Matrix, die auf Glyph-Koordinaten angewendet wird. |
 
 ### Siehe auch
 
-* interface [IFont](../../../aspose.font/ifont)
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [Glyph](../../../aspose.font.glyphs/glyph)
-* class [TransformationMatrix](../../../aspose.font/transformationmatrix)
-* interface [IGlyphRenderer](../../iglyphrenderer)
-* namensraum [Aspose.Font.Renderers](../../iglyphrenderer)
-* Montage [Aspose.Font](../../../)
+* interface [IFont](../../../aspose.font/ifont/)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [Glyph](../../../aspose.font.glyphs/glyph/)
+* class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
+* interface [IGlyphRenderer](../)
+* namespace [Aspose.Font.Renderers](../../../aspose.font.renderers/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

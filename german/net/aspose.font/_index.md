@@ -1,42 +1,44 @@
 ---
-title: Aspose.Font
-second_title: Aspose.Font für .NET-API-Referenz
-description: Die Aspose.Font namespace stellt Klassen bereit die allgemeine Aspose.FontObjekte beschreiben.
+title: "Aspose.Font"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Der Aspose.Font-Namespace stellt Klassen bereit, die gängige Aspose.Font-Objekte beschreiben."
 type: docs
 weight: 10
 url: /de/net/aspose.font/
 ---
-Die **Aspose.Font** namespace stellt Klassen bereit, die allgemeine Aspose.Font-Objekte beschreiben.
+Der **Aspose.Font**-Namensraum stellt Klassen bereit, die gängige Aspose.Font-Objekte beschreiben.
 
 ## Klassen
 
 | Klasse | Beschreibung |
 | --- | --- |
-| [BuildVersionInfo](./buildversioninfo) | Liefert Informationen über den aktuellen Produktnamen und die Version. |
-| [Font](./font) | Repräsentiert die Basisschriftklasse. |
-| [FontBBox](./fontbbox) | Repräsentiert Schriftartbegrenzungsrahmen (BBox). |
-| [FontEnvironment](./fontenvironment) | Stellt Informationen über die aktuelle Umgebung und Plattform bereit. |
-| [FontMetrics](./fontmetrics) | Stellt Schriftartmetriken dar. |
-| [License](./license) | Stellt Methoden zur Lizenzierung der Komponente bereit. |
-| [MultiLanguageString](./multilanguagestring) | Stellt eine mehrsprachige Zeichenfolge dar. |
-| [NameToCodeMap](./nametocodemap) | Repräsentiert den Namen für die Codezuordnung. |
-| [TransformationMatrix](./transformationmatrix) | Repräsentiert eine 3x3-Transformationsmatrix &#x7C; AB 0 &#x7C; &#x7C; CD 0 &#x7C; &#x7C; TX TY 1 &#x7C;. Wandelt Koordinaten folgendermaßen um: x1 = A*x + C*y + TX; y1 = B*x + D*y + TY. |
+| [BuildVersionInfo](./buildversioninfo/) | Stellt Informationen über den aktuellen Produktnamen und die Version bereit. |
+| [Font](./font/) | Stellt die Basis‑Font‑Klasse dar. |
+| [FontBBox](./fontbbox/) | Stellt die Font-Bounding-Box (BBox) dar. |
+| [FontEnvironment](./fontenvironment/) | Stellt Informationen über die aktuelle Umgebung und Plattform bereit. |
+| [FontFactory](./fontfactory/) | Enthält Funktionalität zum Öffnen von Schriften verschiedener Typen und weitere Methoden zum Erzeugen verschiedener Objekte. |
+| [FontMetrics](./fontmetrics/) | Stellt Font-Metriken dar. |
+| [License](./license/) | Stellt Methoden zur Lizenzierung der Komponente bereit. |
+| [Metered](./metered/) | Stellt Methoden zum Festlegen des Metered-Schlüssels bereit. |
+| [MultiLanguageString](./multilanguagestring/) | Stellt einen mehrsprachigen String dar. |
+| [NameToCodeMap](./nametocodemap/) | Stellt die Namens‑zu‑Code‑Abbildung dar. |
+| [TransformationMatrix](./transformationmatrix/) | Stellt die 3x3-Transformationsmatrix &#x7C; A B 0 &#x7C; &#x7C; C D 0 &#x7C; &#x7C; TX TY 1 &#x7C; dar. Transformiert Koordinaten wie folgt: x1 = A*x + C*y + TX; y1 = B*x + D*y + TY. |
 ## Schnittstellen
 
 | Schnittstelle | Beschreibung |
 | --- | --- |
-| [IEncodingParameters](./iencodingparameters) | Gemeinsame Schnittstelle zur Unterstützung von Codierungsparametern. Einige Schrifttypen können mehrere Codierungsalgorithmen/-maps haben. Daher sollte diese Schnittstelle verwendet werden, um konkrete Codierungsparameter für Schriftarten zu erstellen. |
-| [IFont](./ifont) | Deklariert gemeinsame Funktionalität für alle Schriftformate. Implementiert von Schriftklassen. |
-| [IFontEncoding](./ifontencoding) | Definiert eine Schnittstelle für die Schriftcodierung. |
-| [IFontMetrics](./ifontmetrics) | Definiert eine Schnittstelle für Font-Metrik-Tools. |
-| [IFontSaver](./ifontsaver) | Definiert eine Schnittstelle für die Funktionalität zum Speichern von Schriftarten. |
-| [ISupportsNameAddressing](./isupportsnameaddressing) | Definiert Member, die spezifisch für Codierungen sind, die die Adressierung von Glyphennamen unterstützen. |
+| [IEncodingParameters](./iencodingparameters/) | Gemeinsame Schnittstelle zur Unterstützung von Kodierungsparametern. Einige Font‑Typen können mehrere Kodierungsalgorithmen/-karten haben. Daher sollte diese Schnittstelle verwendet werden, um konkrete Font‑Kodierungsparameter zu erstellen. |
+| [IFont](./ifont/) | Deklariert gemeinsame Funktionalität für alle Schriftformate. Implementiert von Font‑Klassen. |
+| [IFontEncoding](./ifontencoding/) | Definiert eine Schnittstelle für die Font-Codierung. |
+| [IFontMetrics](./ifontmetrics/) | Definiert eine Schnittstelle für Font-Metrik-Tools. |
+| [IFontSaver](./ifontsaver/) | Definiert eine Schnittstelle für die Font-Speicherfunktion. |
+| [ISupportsNameAddressing](./isupportsnameaddressing/) | Definiert Mitglieder, die spezifisch für Codierungen sind, die die Glyphen-Namensadressierung unterstützen. |
 ## Aufzählung
 
 | Aufzählung | Beschreibung |
 | --- | --- |
-| [FontSavingFormats](./fontsavingformats) | Gibt den Schriftarttyp an. |
-| [FontStyle](./fontstyle) | Gibt den Schriftstil an. |
-| [FontType](./fonttype) | Gibt den Schriftarttyp an. |
+| [FontSavingFormats](./fontsavingformats/) | Gibt den Font-Typ an. |
+| [FontStyle](./fontstyle/) | Gibt den Font-Stil an. |
+| [FontType](./fonttype/) | Gibt den Font-Typ an. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
