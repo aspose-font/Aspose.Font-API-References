@@ -1,13 +1,13 @@
 ---
 title: "AsposeFontGetInfo"
 second_title: "Aspose.Font لـ Node.js عبر C++"
-description: "الحصول على معلومات (بيانات تعريفية) من ملف الخط."
+description: "الحصول على معلومات (البيانات الوصفية) من ملف الخط."
 type: docs
 url: /ar/nodejs-cpp/metadata/asposefontgetinfo/
 ---
 ## AsposeFontGetInfo function
 
-_احصل على المعلومات (البيانات الوصفية) من ملف الخط._
+_جلب المعلومات (البيانات الوصفية) من ملف خط._
 
 ```js
 function AsposeFontGetInfo(
@@ -24,9 +24,9 @@ function AsposeFontGetInfo(
 كائن JSON
 | حقل | الوصف |
 | ----- | ----------- |
-|  | errorCode | خطأ الكود (0 لا يوجد خطأ) |
-|  | errorText | خطأ النص ("" لا يوجد خطأ) |
-|  | سجلات | مصفوفة من كائنات JSON : |
+|  | errorCode | رمز الخطأ (0 لا يوجد خطأ) |
+|  | errorText | نص الخطأ ("" لا يوجد خطأ) |
+|  | السجلات | مصفوفة من كائنات JSON : |
 |  | * NameId | معرف الاسم |
 |  | * PlatformId | معرف المنصة |
 |  | * PlatformSpecificId | معرف خاص بالمنصة |
