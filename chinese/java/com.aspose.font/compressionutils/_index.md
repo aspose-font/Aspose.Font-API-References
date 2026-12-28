@@ -1,6 +1,6 @@
 ---
 title: "CompressionUtils"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "提供压缩和解压缩的实用方法。"
 type: docs
 weight: 28

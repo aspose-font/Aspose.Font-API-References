@@ -1,9 +1,9 @@
 ---
 title: "TtfCffTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 cff 表。"
 type: docs
-weight: 90
+weight: 98
 url: /zh/java/com.aspose.font/ttfcfftable/
 ---
 **Inheritance:**

@@ -1,9 +1,9 @@
 ---
 title: "IEncodingParameters"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "支持编码参数的通用接口。"
 type: docs
-weight: 121
+weight: 132
 url: /zh/java/com.aspose.font/iencodingparameters/
 ---```
 public interface IEncodingParameters

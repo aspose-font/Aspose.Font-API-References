@@ -1,9 +1,9 @@
 ---
 title: "TtfTableRepository"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "TTF 表的仓库"
 type: docs
-weight: 111
+weight: 120
 url: /zh/java/com.aspose.font/ttftablerepository/
 ---
 **Inheritance:**

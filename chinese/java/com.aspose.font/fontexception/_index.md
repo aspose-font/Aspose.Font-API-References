@@ -1,9 +1,9 @@
 ---
 title: "FontException"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示通用 Font 处理相关异常。"
 type: docs
-weight: 40
+weight: 42
 url: /zh/java/com.aspose.font/fontexception/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public class FontException extends IllegalStateException
 
 | 构造函数 | 描述 |
 | --- | --- |
-| [FontException()](#FontException--) | 初始化新的 FontException 对象。 |
-| [FontException(String message)](#FontException-java.lang.String-) | 初始化新的 FontException 对象。 |
-| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | 初始化新的 FontException 对象。 |
+| [FontException()](#FontException--) | 初始化新的  FontException  对象。 |
+| [FontException(String message)](#FontException-java.lang.String-) | 初始化新的  FontException  对象。 |
+| [FontException(String message, RuntimeException innerException)](#FontException-java.lang.String-java.lang.RuntimeException-) | 初始化新的  FontException  对象。 |
 ## 方法
 
 | 方法 | 描述 |
@@ -51,7 +51,7 @@ public FontException()
 ```
 
 
-初始化新的 FontException 对象。
+初始化新的  FontException  对象。
 
 ### FontException(String message) {#FontException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public FontException(String message)
 ```
 
 
-初始化新的 FontException 对象。
+初始化新的  FontException  对象。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -72,13 +72,13 @@ public FontException(String message, RuntimeException innerException)
 ```
 
 
-初始化新的 FontException 对象。
+初始化新的  FontException  对象。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | message | java.lang.String | 描述错误的消息。 |
-| innerException | java.lang.RuntimeException | 导致当前异常的根本异常。 |
+| innerException | java.lang.RuntimeException | 导致当前异常的异常。 |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

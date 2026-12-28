@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyphComponent"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示具有定位矩阵的复合字形组件字形。"
 type: docs
 weight: 26

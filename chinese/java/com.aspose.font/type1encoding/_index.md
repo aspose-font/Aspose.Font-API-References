@@ -1,9 +1,9 @@
 ---
 title: "Type1Encoding"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Type1 字体编码。"
 type: docs
-weight: 114
+weight: 125
 url: /zh/java/com.aspose.font/type1encoding/
 ---
 **Inheritance:**
@@ -25,7 +25,7 @@ public class Type1Encoding implements IFontEncoding, ISupportsNameAddressing
 | [encode(long gid, long charCode)](#encode-long-long-) | 对字形进行编码。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | 返回名称到字符代码编码的映射。 |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | 返回名称到字符代码编码映射。 |
 | [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | 将 Gid 解码为 Unicode。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -78,7 +78,7 @@ public void encode(long gid, long charCode)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | gid | long | 字形 ID。 |
-| charCode | long | 与 glyph id 关联的字符代码。 |
+| charCode | long | 与字形 id 关联的字符代码。 |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -111,7 +111,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-返回名称到字符代码编码的映射。注意：字符代码不是 unicode。字符代码是字体编码\"table\"中的字符索引。
+返回名称到字符代码编码映射。注意：字符代码不是 unicode。字符代码是字体编码“表”中的字符索引。
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -126,10 +126,10 @@ public long gidToUnicode(GlyphId gid)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| gid | [GlyphId](../../com.aspose.font/glyphid) | 要解码的符号的 Glyph 标识符。 |
+| gid | [GlyphId](../../com.aspose.font/glyphid) | 要解码的符号的字形标识符。 |
 
 **Returns:**
-long - 与传入的 glyph id 相关的 Unicode 值。
+long - 与传入的字形 id 相关的 Unicode 值。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,9 +1,9 @@
 ---
 title: "MultiLanguageString"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示多语言字符串。"
 type: docs
-weight: 66
+weight: 69
 url: /zh/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -23,15 +23,15 @@ public class MultiLanguageString
 | 方法 | 描述 |
 | --- | --- |
 | [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | 添加特定语言的字符串 |
-| [containsString(String str)](#containsString-java.lang.String-) | 如果该字符串出现在所有语言字符串中，则返回 true。 |
+| [containsString(String str)](#containsString-java.lang.String-) | 如果该字符串存在于所有语言字符串中，则返回 true。 |
 | [equals(Object objToCompare)](#equals-java.lang.Object-) | 如果对象被视为相等，则返回 true。 |
 | [getAllLanguageIds()](#getAllLanguageIds--) | 获取所有字符串的语言标识符，如果没有字符串则返回空数组。 |
 | [getAllStrings()](#getAllStrings--) | 返回所有语言的所有字符串。 |
 | [getClass()](#getClass--) |  |
 | [getEnglishString()](#getEnglishString--) | 如果找到，则返回英文字符串。 |
-| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | 如果找到，返回与提供的语言标识符对应的字符串。 |
+| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | 如果找到，则返回与提供的语言标识符相关的字符串。 |
 | [hashCode()](#hashCode--) | GetHashCode 实现。 |
-| [isEmpty()](#isEmpty--) | 如果 MultiLanguageString 没有任何语言的字符串，则为 true。 |
+| [isEmpty()](#isEmpty--) | 如果 MultiLanguageString 没有任何语言的字符串，则为 True。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [op_Equality(MultiLanguageString obj1, String obj2)](#op-Equality-com.aspose.font.MultiLanguageString-java.lang.String-) | 相等运算符实现。 |
@@ -70,7 +70,7 @@ public boolean containsString(String str)
 ```
 
 
-如果该字符串出现在所有语言字符串中，则返回 true。
+如果该字符串存在于所有语言字符串中，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -78,7 +78,7 @@ public boolean containsString(String str)
 | str | java.lang.String | 要检查的字符串。 |
 
 **Returns:**
-布尔值 - 如果该字符串出现在所有语言字符串中，则为 True。
+布尔值 - 如果字符串出现在所有语言字符串中则为 True。
 ### equals(Object objToCompare) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object objToCompare)
@@ -90,10 +90,10 @@ public boolean equals(Object objToCompare)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| objToCompare | java.lang.Object | 用于比较的对象 |
+| objToCompare | java.lang.Object | 要比较的对象 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### getAllLanguageIds() {#getAllLanguageIds--}
 ```
 public int[] getAllLanguageIds()
@@ -165,10 +165,10 @@ public boolean isEmpty()
 ```
 
 
-如果 MultiLanguageString 没有任何语言的字符串，则为 true。
+如果 MultiLanguageString 没有任何语言的字符串，则为 True。
 
 **Returns:**
-boolean - 如果 MultiLanguageString 没有语言字符串，则为 True。
+布尔值 - 如果 MultiLanguageString 没有语言字符串则为 True。
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -196,11 +196,11 @@ public static boolean op_Equality(MultiLanguageString obj1, String obj2)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj1 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | 第一个要比较的对象 |
-| obj2 | java.lang.String | 第二个要比较的对象 |
+| obj1 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | 第一个比较对象 |
+| obj2 | java.lang.String | 第二个比较对象 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### op_Equality(String obj1, MultiLanguageString obj2) {#op-Equality-java.lang.String-com.aspose.font.MultiLanguageString-}
 ```
 public static boolean op_Equality(String obj1, MultiLanguageString obj2)
@@ -216,7 +216,7 @@ public static boolean op_Equality(String obj1, MultiLanguageString obj2)
 | obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | 要比较的多语言字符串 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### op_Inequality(MultiLanguageString obj1, String obj2) {#op-Inequality-com.aspose.font.MultiLanguageString-java.lang.String-}
 ```
 public static boolean op_Inequality(MultiLanguageString obj1, String obj2)
@@ -232,7 +232,7 @@ public static boolean op_Inequality(MultiLanguageString obj1, String obj2)
 | obj2 | java.lang.String | 要比较的多语言字符串 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### op_Inequality(String obj1, MultiLanguageString obj2) {#op-Inequality-java.lang.String-com.aspose.font.MultiLanguageString-}
 ```
 public static boolean op_Inequality(String obj1, MultiLanguageString obj2)
@@ -248,7 +248,7 @@ public static boolean op_Inequality(String obj1, MultiLanguageString obj2)
 | obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | 要比较的多语言字符串 |
 
 **Returns:**
-boolean - 比较结果
+布尔值 - 比较结果
 ### toString() {#toString--}
 ```
 public String toString()

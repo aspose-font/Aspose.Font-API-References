@@ -1,9 +1,9 @@
 ---
 title: "ISupportsNameAddressing"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "定义特定于支持字形名称寻址的编码的成员"
 type: docs
-weight: 132
+weight: 143
 url: /zh/java/com.aspose.font/isupportsnameaddressing/
 ---```
 public interface ISupportsNameAddressing

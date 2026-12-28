@@ -1,9 +1,9 @@
 ---
 title: "NameRecord"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示名称表中 NameRecord 结构"
+second_title: "Aspose.Font for Java API 参考"
+description: "表示名称表的 NameRecord 结构"
 type: docs
-weight: 69
+weight: 72
 url: /zh/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**
@@ -26,7 +26,7 @@ public class NameRecord
 | [getClass()](#getClass--) |  |
 | [getLanguageId()](#getLanguageId--) | 获取语言标识符。 |
 | [getNameId()](#getNameId--) | 获取名称标识符。 |
-| [getPlatformId()](#getPlatformId--) | 获取平台标识代码。 |
+| [getPlatformId()](#getPlatformId--) | 获取平台标识符代码。 |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | 获取平台特定编码标识符。 |
 | [getString()](#getString--) | 获取与此名称记录相关的字符串存储中的字符串。 |
 | [hashCode()](#hashCode--) |  |
@@ -93,10 +93,10 @@ public int getPlatformId()
 ```
 
 
-获取平台标识代码。
+获取平台标识符代码。
 
 **Returns:**
-int - 平台标识代码。
+int - 平台标识符代码。
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()

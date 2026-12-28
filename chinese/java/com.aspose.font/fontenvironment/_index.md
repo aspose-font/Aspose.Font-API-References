@@ -1,9 +1,9 @@
 ---
 title: "FontEnvironment"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "提供有关当前环境和平台的信息。"
 type: docs
-weight: 39
+weight: 41
 url: /zh/java/com.aspose.font/fontenvironment/
 ---
 **Inheritance:**
@@ -21,7 +21,7 @@ public class FontEnvironment
 | [getCffCommonFontsSettings()](#getCffCommonFontsSettings--) | 适用于 CFF 字体的通用设置。 |
 | [getClass()](#getClass--) |  |
 | [getCurrent()](#getCurrent--) | 获取当前环境。 |
-| [getCurrentPlatformId()](#getCurrentPlatformId--) | 获取当前平台标识。 |
+| [getCurrentPlatformId()](#getCurrentPlatformId--) | 获取当前平台 ID。 |
 | [getFontSpecificEncodings()](#getFontSpecificEncodings--) | 存储面向消费者的字体的特定编码。 |
 | [getStrictness()](#getStrictness--) | 某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。 |
 | [hashCode()](#hashCode--) |  |
@@ -83,10 +83,10 @@ public int getCurrentPlatformId()
 ```
 
 
-获取当前平台标识。
+获取当前平台 ID。
 
 **Returns:**
-int - 当前平台标识。
+int - 当前平台 ID。
 ### getFontSpecificEncodings() {#getFontSpecificEncodings--}
 ```
 public FontSpecificEncodings getFontSpecificEncodings()
@@ -103,7 +103,7 @@ public FontEnvironment.ParsingStrictness getStrictness()
 ```
 
 
-某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。对于希望在不考虑字体可能不足的情况下打开任何字体的用户，建议使用宽容设置。字体内部结构不保证一致。对于希望打开大多数有效且稳固字体的用户，建议使用严格设置。
+某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。建议对希望打开任何字体而不考虑可能的字体不足的用户使用宽容设置。字体内部结构不保证一致。建议对希望打开大多数有效且可靠字体的用户使用严格设置。
 
 **Returns:**
 [ParsingStrictness](../../com.aspose.font/parsingstrictness) - Strictness.
@@ -139,7 +139,7 @@ public void setStrictness(FontEnvironment.ParsingStrictness value)
 ```
 
 
-某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。对于希望在不考虑字体可能不足的情况下打开任何字体的用户，建议使用宽容设置。字体内部结构不保证一致。对于希望打开大多数有效且稳固字体的用户，建议使用严格设置。
+某些字体可能包含意外数据、未指定的特性，或可能被粗略裁剪。建议对希望打开任何字体而不考虑可能的字体不足的用户使用宽容设置。字体内部结构不保证一致。建议对希望打开大多数有效且可靠字体的用户使用严格设置。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

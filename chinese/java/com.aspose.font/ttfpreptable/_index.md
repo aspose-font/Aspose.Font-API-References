@@ -1,9 +1,9 @@
 ---
 title: "TtfPrepTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 TTF 字体文件的 prep 表。"
 type: docs
-weight: 108
+weight: 117
 url: /zh/java/com.aspose.font/ttfpreptable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfPrepTable extends TtfTableBase
 ```
 
-表示 "prep" 表的 TTF 字体文件。
+表示 TTF 字体文件的 "prep" 表。
 ## 方法
 
 | 方法 | 描述 |

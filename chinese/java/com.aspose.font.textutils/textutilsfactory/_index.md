@@ -1,6 +1,6 @@
 ---
 title: "TextUtilsFactory"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "提供检索文本服务对象创建者的功能"
 type: docs
 weight: 10

@@ -1,6 +1,6 @@
 ---
 title: "CffEncoding"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 CFF _font 编码。"
 type: docs
 weight: 18
@@ -15,7 +15,7 @@ java.lang.Object
 public class CffEncoding implements IFontEncoding, ISupportsNameAddressing
 ```
 
-表示 CFF \_font 编码。
+表示 CFF \\_font 编码。
 ## 方法
 
 | 方法 | 描述 |
@@ -25,16 +25,16 @@ public class CffEncoding implements IFontEncoding, ISupportsNameAddressing
 | [encode(long gid, long charCode)](#encode-long-long-) | 对字形进行编码。 |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | 返回名称到字符代码编码的映射。 |
-| [getNameToGidIndex()](#getNameToGidIndex--) | 返回名称到字符代码编码的映射。 |
-| [getNameToSidIndex()](#getNameToSidIndex--) | 返回名称到字符代码编码的映射。 |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | 返回名称到字符代码编码映射。 |
+| [getNameToGidIndex()](#getNameToGidIndex--) | 返回名称到字符代码编码映射。 |
+| [getNameToSidIndex()](#getNameToSidIndex--) | 返回名称到字符代码编码映射。 |
 | [getSidName(int sid)](#getSidName-int-) | 获取指定 SID 的名称。 |
 | [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | 将 Gid 解码为 unicode。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | 将 unicode 解码并返回字形 ID。 |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | 解码 Unicode 并返回字形 ID。 |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -44,7 +44,7 @@ public GlyphId decodeToGid(long charCode)
 ```
 
 
-获取传入的 charCode 的 Gid。此方法针对 CFF CIDFonts 设计，其中 charCode 必须是有效的 CID 值。Glyph id 是字形的唯一编号，取决于 \\_font 类型。CFF 字体的 glyph id 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
+获取传入的 charCode 对应的 Gid。此方法针对 CFF CIDFonts 设计，其中 charCode 必须是有效的 CID 值。Glyph id 是字形的唯一编号，取决于 \_font 类型。CFF 字体的 glyph id 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -114,7 +114,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-返回名称到字符代码编码的映射。注意：字符代码不是 Unicode。字符代码是字体编码 \"table\" 中的字符索引。
+返回名称到字符代码编码的映射。注意：字符代码不是 Unicode。字符代码是字体编码 "表" 中的字符索引。
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -124,7 +124,7 @@ public NameToCodeMap getNameToGidIndex()
 ```
 
 
-返回名称到字符代码编码的映射。注意：字符代码不是 Unicode。字符代码是字体编码 \"table\" 中的字符索引。
+返回名称到字符代码编码的映射。注意：字符代码不是 Unicode。字符代码是字体编码 "表" 中的字符索引。
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -134,7 +134,7 @@ public NameToCodeMap getNameToSidIndex()
 ```
 
 
-返回名称到字符代码编码的映射。注意：字符代码不是 Unicode。字符代码是字体编码 \"table\" 中的字符索引。
+返回名称到字符代码编码的映射。注意：字符代码不是 Unicode。字符代码是字体编码 "表" 中的字符索引。
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -149,7 +149,7 @@ public String getSidName(int sid)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| sid | int | String 标识符。 |
+| sid | int | 字符串标识符。 |
 
 **Returns:**
 java.lang.String - 如果找到，则来自 String INDEX 的名称。
@@ -159,15 +159,15 @@ public long gidToUnicode(GlyphId gid)
 ```
 
 
-将 Gid 解码为 unicode。Glyph id 是字形的唯一编号，取决于 \\_font 类型。CFF 字体的 glyph id 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
+将 Gid 解码为 Unicode。Glyph id 是字形的唯一编号，取决于 \_font 类型。CFF 字体的 glyph id 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| gid | [GlyphId](../../com.aspose.font/glyphid) | 要解码的符号的 Glyph 标识符。 |
+| gid | [GlyphId](../../com.aspose.font/glyphid) | 要解码的符号的字形标识符。 |
 
 **Returns:**
-long - 与传入的 glyph id 相关的 Unicode 值。
+long - 与传入的字形 id 相关的 Unicode 值。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -210,7 +210,7 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-将 unicode 解码并返回 glyph id。Glyph id 是字形的唯一编号，取决于 \\_font 类型。CFF 字体的 glyph id 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
+将 Unicode 解码并返回字形标识符。Glyph id 是字形的唯一编号，取决于 \_font 类型。CFF 字体的 glyph id 可以是 ( GlyphStringId ) 类的实例或 ( GlyphUInt32Id ) 类的实例。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |

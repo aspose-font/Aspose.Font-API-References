@@ -1,9 +1,9 @@
 ---
 title: "WoffFormatException"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示与 WOFF 字体处理相关的异常。"
 type: docs
-weight: 119
+weight: 130
 url: /zh/java/com.aspose.font/woffformatexception/
 ---
 **Inheritance:**
@@ -78,7 +78,7 @@ public WoffFormatException(String message, RuntimeException innerException)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | message | java.lang.String | 描述错误的消息。 |
-| innerException | java.lang.RuntimeException | 导致当前异常的根本异常。 |
+| innerException | java.lang.RuntimeException | 导致当前异常的异常。 |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

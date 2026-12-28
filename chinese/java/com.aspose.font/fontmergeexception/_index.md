@@ -1,9 +1,9 @@
 ---
 title: "FontMergeException"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示 Font 合并异常。"
 type: docs
-weight: 43
+weight: 45
 url: /zh/java/com.aspose.font/fontmergeexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontMergeException extends FontException
 ```
 
-表示字体合并异常。当合并字体时出现错误可能会抛出此异常。
+表示字体合并异常。该异常可能在合并字体时出现错误时抛出。
 ## 构造函数
 
 | 构造函数 | 描述 |
@@ -78,7 +78,7 @@ public FontMergeException(String message, RuntimeException innerException)
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | message | java.lang.String | 描述错误的消息。 |
-| innerException | java.lang.RuntimeException | 导致当前异常的根本异常。 |
+| innerException | java.lang.RuntimeException | 导致当前异常的异常。 |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

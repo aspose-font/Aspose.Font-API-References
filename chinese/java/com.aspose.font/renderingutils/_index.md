@@ -1,9 +1,9 @@
 ---
 title: "RenderingUtils"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "提供用于渲染的实用方法。"
+second_title: "Aspose.Font for Java API 参考"
+description: "提供渲染的实用方法。"
 type: docs
-weight: 72
+weight: 80
 url: /zh/java/com.aspose.font/renderingutils/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class RenderingUtils
 ```
 
-提供用于渲染的实用方法。
+提供渲染的实用方法。
 ## 方法
 
 | 方法 | 描述 |
@@ -36,37 +36,37 @@ public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSiz
 ```
 
 
-在位图中渲染文本。返回 PNG 格式的字节流结果。
+在位图中渲染文本。以 PNG 格式返回结果，作为字节流。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | Font |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | 以字形标识符数组表示的文本 |
+| font | [Font](../../com.aspose.font/font) | 字体 |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | 文本表示为字形标识符数组 |
 | fontSize | double | 字体大小 |
 
 **Returns:**
-java.io.InputStream - PNG 格式的图像字节流
+java.io.InputStream - PNG 格式的图像，以字节流形式
 ### drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
 ```
 
 
-在位图中渲染文本。返回 PNG 格式的字节流结果。
+在位图中渲染文本。以 PNG 格式返回结果，作为字节流。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| font | [Font](../../com.aspose.font/font) | Font |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | 以字形标识符数组表示的文本 |
+| font | [Font](../../com.aspose.font/font) | 字体 |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | 文本表示为字形标识符数组 |
 | fontSize | double | 字体大小 |
 | lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | 行间距的类型。像素数或字体高度的百分比 |
 | lineSpacingValue | int | 行间距的值 |
 | maxWidth | int | 图像的最大宽度（像素） |
 
 **Returns:**
-java.io.InputStream - PNG 格式的图像字节流
+java.io.InputStream - PNG 格式的图像，以字节流形式
 ### drawText(Font font, String text, double fontSize) {#drawText-com.aspose.font.Font-java.lang.String-double-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize)

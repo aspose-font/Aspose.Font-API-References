@@ -1,9 +1,9 @@
 ---
 title: "TtfHeadTable"
-second_title: "Aspose.Font 适用于 Java API 参考"
-description: "表示 TTF 字体文件的 head 表。"
+second_title: "Aspose.Font for Java API 参考"
+description: "表示 TTF Font 文件的 head 表。"
 type: docs
-weight: 99
+weight: 108
 url: /zh/java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -22,11 +22,11 @@ public class TtfHeadTable extends TtfTableBase
 | [getClass()](#getClass--) |  |
 | [getCreated()](#getCreated--) | 获取 longDateTime 创建的国际日期。 |
 | [getFlags()](#getFlags--) | 获取 uint16 flags。 |
-| [getFontDirectionHint()](#getFontDirectionHint--) | 获取 int16 fontDirectionHint。0 混合方向的字形；1 仅强左到右的字形；2 类似 1 但也包含中性字形；-1 仅强右到左的字形；-2 类似 -1 但也包含中性字形。 |
-| [getFontRevision()](#getFontRevision--) | 获取 由字体制造商设置的 fixed fontRevision。 |
+| [getFontDirectionHint()](#getFontDirectionHint--) | 获取 int16 fontDirectionHint。0 混合方向字形；1 仅强左到右字形；2 同 1，但也包含中性字形；-1 仅强右到左字形；-2 同 -1，但也包含中性字形。 |
+| [getFontRevision()](#getFontRevision--) | 获取由字体制造商设置的固定 fontRevision。 |
 | [getGlyphDataFormat()](#getGlyphDataFormat--) | 获取 int16 glyphDataFormat，0 表示当前格式。 |
 | [getIndexToLocFormat()](#getIndexToLocFormat--) | 获取 int16 indexToLocFormat，0 表示短偏移，1 表示长偏移。 |
-| [getLowestRecPPEM()](#getLowestRecPPEM--) | 获取 uint16 lowestRecPPEM，最小可读像素大小。 |
+| [getLowestRecPPEM()](#getLowestRecPPEM--) | 获取 uint16 lowestRecPPEM，像素单位的最小可读尺寸。 |
 | [getMacStyle()](#getMacStyle--) | 获取 uint16 macStyle。 |
 | [getMagicNumber()](#getMagicNumber--) | 获取 uint32 magicNumber，设置为 0x5F0F3CF5。 |
 | [getModified()](#getModified--) | 获取 longDateTime 修改的国际日期。 |
@@ -34,11 +34,11 @@ public class TtfHeadTable extends TtfTableBase
 | [getTag()](#getTag--) | 获取表标签。 |
 | [getTtfTables()](#getTtfTables--) | 指向 TTF 表仓库的引用。 |
 | [getUnitsPerEM()](#getUnitsPerEM--) | 获取 uint16 unitsPerEM，范围从 64 到 16384。 |
-| [getVersion()](#getVersion--) | Fixed 版本 0x00010000（如果为 version 1.0）。 |
-| [getXMax()](#getXMax--) | 获取所有字形边界框的 FWord xMax。 |
-| [getXMin()](#getXMin--) | 获取所有字形边界框的 FWord xMin。 |
-| [getYMax()](#getYMax--) | 获取所有字形边界框的 FWord yMax。 |
-| [getYMin()](#getYMin--) | 获取所有字形边界框的 FWord yMin。 |
+| [getVersion()](#getVersion--) | 已修复 \_version 0x00010000 if (\_version 1.0)。 |
+| [getXMax()](#getXMax--) | 获取 FWord xMax，针对所有字形边界框。 |
+| [getXMin()](#getXMin--) | 获取 FWord xMin，针对所有字形边界框。 |
+| [getYMax()](#getYMax--) | 获取 FWord yMax，针对所有字形边界框。 |
+| [getYMin()](#getYMin--) | 获取 FWord yMin，针对所有字形边界框。 |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -67,7 +67,7 @@ public long getCheckSumAdjustment()
 ```
 
 
-获取 uint32 checkSumAdjustment。计算方法：将其设为 0，计算 'head' 表的校验和并放入表目录，按 uint32 对整个字体求和，然后存储 B1B0AFBA - sum。'head' 表的校验和不会出错。这样即可。
+获取 uint32 checkSumAdjustment。计算方法：将其设为 0，计算 'head' 表的校验和并放入表目录，按 uint32 求整套字体的总和，然后存储 B1B0AFBA - sum。'head' 表的校验和不会错误。这样即可。
 
 **Returns:**
 long - Uint32 checkSumAdjustment。
@@ -107,7 +107,7 @@ public short getFontDirectionHint()
 ```
 
 
-获取 int16 fontDirectionHint。0 混合方向的字形；1 仅强左到右的字形；2 类似 1 但也包含中性字形；-1 仅强右到左的字形；-2 类似 -1 但也包含中性字形。
+获取 int16 fontDirectionHint。0 混合方向字形；1 仅强左到右字形；2 同 1，但也包含中性字形；-1 仅强右到左字形；-2 同 -1，但也包含中性字形。
 
 **Returns:**
 short - Int16 fontDirectionHint。
@@ -117,10 +117,10 @@ public float getFontRevision()
 ```
 
 
-获取 由字体制造商设置的 fixed fontRevision。
+获取由字体制造商设置的固定 fontRevision。
 
 **Returns:**
-float - Fixed fontRevision 由字体制造商设置。
+float - Fixed fontRevision，由字体制造商设置。
 ### getGlyphDataFormat() {#getGlyphDataFormat--}
 ```
 public short getGlyphDataFormat()
@@ -130,7 +130,7 @@ public short getGlyphDataFormat()
 获取 int16 glyphDataFormat，0 表示当前格式。
 
 **Returns:**
-short - Int16 glyphDataFormat 0 表示当前格式。
+short - Int16 glyphDataFormat，当前格式为 0。
 ### getIndexToLocFormat() {#getIndexToLocFormat--}
 ```
 public short getIndexToLocFormat()
@@ -140,17 +140,17 @@ public short getIndexToLocFormat()
 获取 int16 indexToLocFormat，0 表示短偏移，1 表示长偏移。
 
 **Returns:**
-short - Int16 indexToLocFormat 0 表示短偏移，1 表示长偏移。
+short - Int16 indexToLocFormat，短偏移为 0，长偏移为 1。
 ### getLowestRecPPEM() {#getLowestRecPPEM--}
 ```
 public int getLowestRecPPEM()
 ```
 
 
-获取 uint16 lowestRecPPEM，最小可读像素大小。
+获取 uint16 lowestRecPPEM，像素单位的最小可读尺寸。
 
 **Returns:**
-int - UInt16 lowestRecPPEM 最小可读像素尺寸。
+int - UInt16 lowestRecPPEM，最小可读像素大小。
 ### getMacStyle() {#getMacStyle--}
 ```
 public int getMacStyle()
@@ -170,7 +170,7 @@ public long getMagicNumber()
 获取 uint32 magicNumber，设置为 0x5F0F3CF5。
 
 **Returns:**
-long - UInt32 magicNumber 设置为 0x5F0F3CF5。
+long - UInt32 magicNumber，设置为 0x5F0F3CF5。
 ### getModified() {#getModified--}
 ```
 public Date getModified()
@@ -180,7 +180,7 @@ public Date getModified()
 获取 longDateTime 修改的国际日期。
 
 **Returns:**
-java.util.Date - LongDateTime 已修改的国际日期。
+java.util.Date - LongDateTime 修改的国际日期。
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -220,57 +220,57 @@ public long getUnitsPerEM()
 获取 uint16 unitsPerEM，范围从 64 到 16384。
 
 **Returns:**
-long - UInt16 unitsPerEM 范围从 64 到 16384。
+long - UInt16 unitsPerEM，范围从 64 到 16384。
 ### getVersion() {#getVersion--}
 ```
 public float getVersion()
 ```
 
 
-Fixed 版本 0x00010000（如果为 version 1.0）。
+已修复 \_version 0x00010000 if (\_version 1.0)。
 
 **Returns:**
-float - 固定版本 0x00010000（如果 version 1.0）。
+float - Fixed \_version 0x00010000（如果 \_version 为 1.0）。
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()
 ```
 
 
-获取所有字形边界框的 FWord xMax。
+获取 FWord xMax，针对所有字形边界框。
 
 **Returns:**
-short - FWord xMax 用于所有字形边界框。
+short - FWord xMax，针对所有字形边界框。
 ### getXMin() {#getXMin--}
 ```
 public short getXMin()
 ```
 
 
-获取所有字形边界框的 FWord xMin。
+获取 FWord xMin，针对所有字形边界框。
 
 **Returns:**
-short - FWord xMin 用于所有字形边界框。
+short - FWord xMin，针对所有字形边界框。
 ### getYMax() {#getYMax--}
 ```
 public short getYMax()
 ```
 
 
-获取所有字形边界框的 FWord yMax。
+获取 FWord yMax，针对所有字形边界框。
 
 **Returns:**
-short - FWord yMax 用于所有字形边界框。
+short - FWord yMax，针对所有字形边界框。
 ### getYMin() {#getYMin--}
 ```
 public short getYMin()
 ```
 
 
-获取所有字形边界框的 FWord yMin。
+获取 FWord yMin，针对所有字形边界框。
 
 **Returns:**
-short - FWord yMin 用于所有字形边界框。
+short - 所有字形边界框的 FWord yMin。
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

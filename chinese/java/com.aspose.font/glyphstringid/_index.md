@@ -1,13 +1,13 @@
 ---
 title: "GlyphStringId"
-second_title: "Aspose.Font 适用于 Java API 参考"
+second_title: "Aspose.Font for Java API 参考"
 description: "表示字符串字形 ID。"
 type: docs
-weight: 54
+weight: 56
 url: /zh/java/com.aspose.font/glyphstringid/
 ---
 **Inheritance:**
-java.lang.Object, [com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
+java.lang.Object，[com.aspose.font.GlyphId](../../com.aspose.font/glyphid)
 ```
 public class GlyphStringId extends GlyphId
 ```
@@ -24,15 +24,15 @@ public class GlyphStringId extends GlyphId
 | --- | --- |
 | [equals(Object obj)](#equals-java.lang.Object-) | 如果字符串 ID 相等则返回 true。 |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | 获取未定义的字形 ID。 |
+| [getNotDefId()](#getNotDefId--) | 获取未定义的 glyph id。 |
 | [getValue()](#getValue--) | 获取字符串值。 |
 | [hashCode()](#hashCode--) | GetHashCode 实现。 |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个字形 ID 相等则返回 true。 |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个字形 ID 不相等则返回 true。 |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个 glyph ids 相等，则返回 true。 |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | 如果两个 glyph ids 不相等，则返回 true。 |
 | [setValue(String value)](#setValue-java.lang.String-) | 设置字符串值。 |
-| [toGlyphStringId()](#toGlyphStringId--) | 将 GlyphId 转换为 GlyphStringId |
+| [toGlyphStringId()](#toGlyphStringId--) | 将 GlyphId 强制转换为 GlyphStringId |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | 虚拟转换为 GlyphUInt32Id。 |
 | [toString()](#toString--) | 返回 glyph id 的字符串值。 |
 | [wait()](#wait--) |  |
@@ -49,7 +49,7 @@ public GlyphStringId(String value)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 值 | java.lang.String | 字形标识符。 |
+| 值 | java.lang.String | Glyph 标识符。 |
 
 ### equals(Object obj) {#equals-java.lang.Object-}
 ```
@@ -62,7 +62,7 @@ public boolean equals(Object obj)
 **Parameters:**
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj | java.lang.Object | 用于比较的 Glyph 字符串标识符。 |
+| obj | java.lang.Object | 用于比较的 Glyph string 标识符。 |
 
 **Returns:**
 boolean - 比较结果
@@ -82,7 +82,7 @@ public static GlyphStringId getNotDefId()
 ```
 
 
-获取未定义的字形 ID。
+获取未定义的 glyph id。
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - Not defined glyph id.
@@ -128,7 +128,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-如果两个字形 ID 相等则返回 true。
+如果两个 glyph ids 相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -144,7 +144,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-如果两个字形 ID 不相等则返回 true。
+如果两个 glyph ids 不相等，则返回 true。
 
 **Parameters:**
 | 参数 | 类型 | 描述 |
@@ -173,7 +173,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-将 GlyphId 转换为 GlyphStringId
+将 GlyphId 强制转换为 GlyphStringId
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - this
