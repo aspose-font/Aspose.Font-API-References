@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontConvertToSVG"
 second_title: "Aspose.Font für Node.js via C++"
-description: "Konvertiert die Schrift in das svg-Format"
+description: "Konvertiert die Schriftart in das SVG-Format"
 type: docs
 weight: 10
 url: /de/nodejs-cpp/convert/asposefontconverttosvg/
 ---
 ## AsposeFontConvertToSVG function
 
-Konvertiert die Schrift in das SVG-Format.
+Konvertiert die Schriftart in das SVG-Format.
 
 ```js
 function AsposeFontConvertToSVG(
@@ -20,7 +20,7 @@ function AsposeFontConvertToSVG(
 | Parameter | Typ | Beschreibung |
 | --------- | ---- | ----------- |
 | fileName | string | Dateiname. |
-| fontType | FontType | Schrifttyp zum Konvertieren. |
+| fontType | FontType | Schriftarttyp zum Konvertieren. |
 
 ### Rückgabewert
 
@@ -28,7 +28,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 |  | errorCode | Fehlercode (0 kein Fehler) |
-|  | errorText | Textfehler ("" kein Fehler) |
+|  | errorText | Fehlertext ("" kein Fehler) |
 |  | fileNameResult | Ergebnisdateiname |
 
 ### Beispiele

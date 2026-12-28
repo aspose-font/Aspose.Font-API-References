@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontAbout"
 second_title: "Aspose.Font für Node.js via C++"
-description: "Lese Informationen über das Produkt."
+description: "Rufe Informationen über das Produkt ab."
 type: docs
 url: /de/nodejs-cpp/misc/AsposeFontAbout/
 ---
 
 ## AsposeFontAbout function
 
-Lese Informationen über das Produkt.
+Rufe Informationen über das Produkt ab.
 
 ```js
 function AsposeFontAbout()
@@ -20,7 +20,7 @@ JSON-Objekt
 | Feld | Beschreibung |
 | ----- | ----------- |
 | errorCode | Fehlercode (0 kein Fehler) |
-| errorText | Textfehler ("" kein Fehler) |
+| errorText | Fehlertext ("" kein Fehler) |
 | Produkt | Produktname |
 | Version | Produktversion |
 | islicensed | Produkt ist lizenziert |
