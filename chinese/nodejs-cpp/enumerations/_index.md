@@ -1,7 +1,7 @@
 ---
 title: "枚举"
-second_title: "Aspose.Font 用于 Node.js，通过 C++"
-description: "将字体转换为 TrueType 格式的函数。"
+second_title: "Aspose.Font for Node.js via C++"
+description: "用于将字体转换为 TrueType 格式的函数."
 type: docs
 url: /zh/nodejs-cpp/enumerations/
 ---
@@ -14,11 +14,11 @@ url: /zh/nodejs-cpp/enumerations/
 | [FontType](./fonttype/) | 指定字体类型。 |
 | [TtfNameTableNameId](./ttfnametablenameid/) | 指定 NameId。 |
 | [TtfNameTablePlatformId](./ttfnametableplatformid/) | 表示 PlatformId 枚举。 |
-| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | 表示 MSPlatformSpecificId 枚举。 |
-| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | 表示 MacPlatformSpecificId 枚举。 |
-| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | 表示 UnicodePlatformSpecificId 枚举。 |
-| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh 平台语言 ID 枚举。 |
-| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft 平台语言 ID 枚举。 |
+| [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | 表示 MSPlatformSpecificId 枚举. |
+| [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | 表示 MacPlatformSpecificId 枚举. |
+| [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | 表示 UnicodePlatformSpecificId 枚举. |
+| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Macintosh 平台语言 ID 枚举. |
+| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Microsoft 平台语言 ID 枚举. |
 
 ### Example of using enumarations
 ```js
