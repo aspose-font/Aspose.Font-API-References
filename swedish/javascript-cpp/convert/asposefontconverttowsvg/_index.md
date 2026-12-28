@@ -20,17 +20,17 @@ function AsposeFontConvertToSVG(
 
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
-| fileBlob | Blob-objekt | Innehåll i källfont för konvertering. |
-| fileName | string | Filnamn. |
+| fileBlob | Blob-objekt | Innehåll för källteckensnitt för konvertering. |
+| fileName | sträng | Filnamn. |
 | fontType | FontType | Teckensnittstyp att konvertera. |
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | kodfel (0 inget fel) |
-|  | errorText | textfel (\"\" inget fel) |
+|  | errorCode | felkod (0 inget fel) |
+|  | errorText | feltext ("" inget fel) |
 |  | fileNameResult | resultatfilnamn |
 
 ### Exempel

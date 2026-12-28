@@ -18,20 +18,20 @@ function AsposeFontGetInfo(
 
 | Parameter | Typ | Beskrivning |
 | --------- | ---- | ----------- |
-| fileBlob | Blob-objekt | Innehåll i källfont för konvertering. |
-| fileName | string | Filnamn. |
+| fileBlob | Blob-objekt | Innehåll för källteckensnitt för konvertering. |
+| fileName | sträng | Filnamn. |
 
 ### Returvärde
 
-JSON‑objekt
+JSON-objekt
 | Fält | Beskrivning |
 | ----- | ----------- |
-|  | errorCode | kodfel (0 inget fel) |
-|  | errorText | textfel (\"\" inget fel) |
+|  | errorCode | felkod (0 inget fel) |
+|  | errorText | feltext ("" inget fel) |
 |  | poster | Array av JSON‑objekt : |
 |  | * NameId | namnidentifierare |
 |  | * PlatformId | plattformidentifierare |
-|  | * PlatformSpecificId | plattformsspecifik identifierare |
+|  | * PlatformSpecificId | plattformspecifik identifierare |
 |  | * LanguageId | språkidentifierare |
 |  | * Info | innehåll i namnpost |
 

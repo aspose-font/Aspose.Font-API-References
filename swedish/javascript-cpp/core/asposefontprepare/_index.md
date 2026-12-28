@@ -1,12 +1,12 @@
 ---
 title: "AsposeFontPrepare"
 second_title: "Aspose.Font för JavaScript via C++"
-description: "Spara BLOB:en i minnes‑FS för bearbetning."
+description: "Spara BLOB:en i minnes-FS för bearbetning."
 type: docs
 url: /sv/javascript-cpp/core/asposefontprepare/
 ---
 
-_Spara BLOB i Memory FS för bearbetning._
+_Spara BLOB i minnes-FS för bearbetning._
 
 ```js
 function AsposeFontPrepare(
@@ -21,7 +21,7 @@ function AsposeFontPrepare(
 * **fileName** file name 
 
 **Return**: 
-JSON‑objekt
+JSON-objekt
   * **errorCode** - code error (0 no error)
   * **errorText** - text error ("" no error)
   * **fileNameResult** - result file name

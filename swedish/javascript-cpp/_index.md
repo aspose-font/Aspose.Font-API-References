@@ -31,6 +31,7 @@ is_root: true
 | -------- | ----------- |
 | [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Hämta information (metadata) från en teckensnittsfil. |
 | [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Ange information (metadata) i en teckensnittsfil. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Returnerar grundläggande teckensnittsegenskaper: familjenamn, stil och teckensnittstyp. |
 
 
 ## Glyph Font functions
@@ -39,14 +40,15 @@ is_root: true
 | -------- | ----------- |
 | [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Hämta antalet glyfer i teckensnittet. |
 | [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Hämta mått för teckensnittet. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Hämta glyfnamn för teckensnittet. |
 
 
 ## Core Functions
 
 | Funktion | Beskrivning |
 | -------- | ----------- |
-| [AsposeFontPrepare](./core/asposefontprepare/) | Spara BLOB:en i minnes‑FS för bearbetning. |
-| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Spara BLOB:en med strängrepresentation i minnes‑FS för bearbetning. |
+| [AsposeFontPrepare](./core/asposefontprepare/) | Spara BLOB:en i minnes-FS för bearbetning. |
+| [AsposeFontPrepareBase64](./core/asposefontpreparebase64/) | Spara BLOB:en med strängrepresentation i minnes-FS för bearbetning. |
 
 
 ## Miscellaneous
@@ -58,16 +60,16 @@ is_root: true
 | [DownloadFileAuto](./misc/downloadfileauto) | Skapa en länk i HTML för att ladda ner filen och starta nedladdning efter 2 sekunder. |
 
 
-## Enumerationer
+## Uppräkningar
 
-| Enumeration | Beskrivning |
+| Uppräkning | Beskrivning |
 | ----------- | ----------- |
 | [FontSavingFormats](./enumerations/fontsavingformats/) | Anger teckensnittstyp. |
 | [FontStyle](./enumerations/fontstyle/) | Anger teckensnittsstil. |
 | [TtfNameTableNameId](./enumerations/ttfnametablenameid/) | Anger NameId. |
-| [TtfNameTablePlatformId](./enumerations/ttfnametableplatformid/) | Representerar PlatformId-enumeration. |
-| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Representerar Macintosh-plattformsspecifik id-enumeration. |
-| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Representerar Microsoft-plattformsspecifik id-enumeration. |
-| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Representerar Unicode-plattformsspecifik id-enumeration. |
-| [TtfNameTableMacLanguageId](./enumerations/ttfnametablemaclanguageid/) | MacLanguageId-enumeration. |
-| [TtfNameTableMSLanguageId](./enumerations/ttfnametablemslanguageid/) | MSLanguageId-enumeration. |
+| [TtfNameTablePlatformId](./enumerations/ttfnametableplatformid/) | Representerar PlatformId‑enumerationen. |
+| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Representerar Macintosh-plattformsspecifik id‑enumeration. |
+| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Representerar Microsoft-plattformsspecifik id‑enumeration. |
+| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Representerar Unicode-plattformsspecifik id‑enumeration. |
+| [TtfNameTableMacLanguageId](./enumerations/ttfnametablemaclanguageid/) | MacLanguageId‑enumeration. |
+| [TtfNameTableMSLanguageId](./enumerations/ttfnametablemslanguageid/) | MSLanguageId‑enumeration. |
