@@ -1,7 +1,7 @@
 ---
-title: "تعداد Enum TtfNameTableMacPlatformSpecificId"
-second_title: "مرجع Aspose.Font لـ .NET API"
-description: "تعداد Aspose.Font.TtfNameTableMacPlatformSpecificId. يحدد MacPlatformSpecificId"
+title: "Enum TtfNameTableMacPlatformSpecificId"
+second_title: "مرجع API لـ Aspose.Font لـ .NET"
+description: "Aspose.Font.TtfNameTableMacPlatformSpecificId enum. يحدد MacPlatformSpecificId"
 type: docs
 weight: 131
 url: /ar/nodejs-cpp/enumerations/ttfnametablemacplatformspecificid/
@@ -18,31 +18,31 @@ url: /ar/nodejs-cpp/enumerations/ttfnametablemacplatformspecificid/
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-|  | Roman | `0` | قيمة خاصة بمنصة رومانية. |
-|  | Japanese | `1` | قيمة خاصة بمنصة يابانية. |
-|  | Traditional_Chinese | `2` | قيمة خاصة بمنصة صينية تقليدية. |
-|  | Korean | `3` | قيمة خاصة بمنصة كورية. |
-|  | Arabic | `4` | قيمة خاصة بمنصة عربية. |
-|  | Hebrew | `5` | قيمة خاصة بمنصة عبرية. |
-|  | Greek | `6` | قيمة خاصة بمنصة يونانية. |
-|  | Russian | `7` | قيمة خاصة بمنصة روسية. |
+|  | Roman | `0` | قيمة خاصة بمنصة Roman. |
+|  | Japanese | `1` | قيمة خاصة بمنصة Japanese. |
+|  | Traditional_Chinese | `2` | قيمة خاصة بمنصة Traditional Chinese. |
+|  | Korean | `3` | قيمة خاصة بمنصة Korean. |
+|  | Arabic | `4` | قيمة خاصة بمنصة Arabic. |
+|  | Hebrew | `5` | قيمة خاصة بمنصة Hebrew. |
+|  | Greek | `6` | قيمة خاصة بمنصة Greek. |
+|  | Russian | `7` | قيمة خاصة بمنصة Russian. |
 |  | RSymbol | `8` | قيمة خاصة بمنصة RSymbol. |
-|  | Devanagari | `9` | قيمة خاصة بمنصة ديفاناغاري. |
-|  | Gurmukhi | `10` | قيمة خاصة بمنصة جورموخي. |
-|  | Gujarati | `11` | قيمة خاصة بمنصة غوجاراتية. |
-|  | Oriya | `12` | قيمة خاصة بمنصة أوريا. |
-|  | Bengali | `13` | قيمة خاصة بمنصة بنغالية. |
-|  | Tamil | `14` | قيمة خاصة بمنصة تاميلية |
-|  | Telugu | `15` | قيمة خاصة بمنصة تيلوغو. |
-|  | Kannada | `16` | قيمة خاصة بمنصة كانادا. |
-|  | Malayalam | `17` | قيمة خاصة بمنصة مالايالام. |
-|  | Sinhalese | `18` | قيمة خاصة بمنصة السنهالية. |
-|  | Burmese | `19` | قيمة خاصة بمنصة البورمية. |
-|  | Khmer | `20` | قيمة خاصة بمنصة الخميرية. |
-|  | Thai | `21` | قيمة خاصة بمنصة التايلاندية. |
-|  | Laotian | `22` | قيمة خاصة بمنصة اللاوية. |
-|  | Georgian | `23` | قيمة خاصة بمنصة الجورجية. |
-|  | Armenian | `24` | قيمة خاصة بمنصة الأرمنية. |
+|  | Devanagari | `9` | قيمة خاصة بمنصة Devanagari. |
+|  | Gurmukhi | `10` | قيمة خاصة بمنصة Gurmukhi. |
+|  | Gujarati | `11` | قيمة خاصة بمنصة Gujarati. |
+|  | Oriya | `12` | قيمة خاصة بمنصة Oriya. |
+|  | Bengali | `13` | قيمة خاصة بمنصة Bengali. |
+|  | Tamil | `14` | قيمة خاصة بمنصة Tamil. |
+|  | Telugu | `15` | قيمة خاصة بمنصة Telugu. |
+|  | Kannada | `16` | قيمة خاصة بمنصة Kannada. |
+|  | Malayalam | `17` | قيمة خاصة بمنصة Malayalam. |
+|  | Sinhalese | `18` | قيمة خاصة بمنصة Sinhalese. |
+|  | Burmese | `19` | قيمة خاصة بمنصة Burmese. |
+|  | Khmer | `20` | قيمة خاصة بمنصة Khmer. |
+|  | Thai | `21` | قيمة خاصة بمنصة Thai. |
+|  | Laotian | `22` | قيمة خاصة بمنصة Laotian. |
+|  | Georgian | `23` | قيمة خاصة بمنصة Georgian. |
+|  | Armenian | `24` | قيمة خاصة بمنصة أرمينية. |
 |  | Simplified_Chinese | `25` | قيمة خاصة بمنصة الصينية المبسطة. |
 |  | Tibetan | `26` | قيمة خاصة بمنصة التبتية. |
 |  | Mongolian | `27` | قيمة خاصة بمنصة المنغولية. |

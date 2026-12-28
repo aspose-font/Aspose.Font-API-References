@@ -1,7 +1,7 @@
 ---
 title: "التعدادات"
 second_title: "Aspose.Font لـ Node.js عبر C++"
-description: "دوال لتحويل الخط إلى صيغ TrueType."
+description: "دوال لتحويل الخط إلى صيغ True Type."
 type: docs
 url: /ar/nodejs-cpp/enumerations/
 ---
