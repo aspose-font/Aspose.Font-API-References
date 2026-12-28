@@ -1,6 +1,6 @@
 ---
 title: "Funciones de conversión de fuentes"
-second_title: "Aspose.Font para Node.js mediante C++"
+second_title: "Aspose.Font para Node.js vía C++"
 description: "Funciones para convertir fuentes a formatos TrueType."
 type: docs
 url: /es/nodejs-cpp/convert/

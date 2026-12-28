@@ -1,29 +1,29 @@
 ---
 title: "AsposeFontAbout"
-second_title: "Aspose.Font para Node.js mediante C++"
-description: "Obtener información sobre el producto."
+second_title: "Aspose.Font para Node.js vía C++"
+description: "Obtener información sobre el Producto."
 type: docs
 url: /es/nodejs-cpp/misc/AsposeFontAbout/
 ---
 
 ## AsposeFontAbout function
 
-Obtener información sobre el producto.
+Obtener información sobre el Producto.
 
 ```js
 function AsposeFontAbout()
 ```
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |
 | ----- | ----------- |
-| errorCode | error de código (0 sin error) |
-| errorText | error de texto (\"\" sin error) |
+| errorCode | código de error (0 sin error) |
+| errorText | texto de error ("" sin error) |
 | producto | Nombre del producto |
 | versión | Versión del producto |
-| Está licenciado | El producto está licenciado |
+| islicensed | El producto está licenciado |
 
 
 ## Ejemplo

@@ -1,6 +1,6 @@
 ---
-title: "Aspose.Font para Node.js mediante C++"
-description: "Aspose.Font para Node.js mediante C++"
+title: "Aspose.Font para Node.js vía C++"
+description: "Aspose.Font para Node.js vía C++"
 keywords:  "Node.js via C++, Node.js Font toolkit"
 tags: ['font-to-ttf', 'font-to-woff',  'font-to-woff2', 'font-to-svg', 'font-convert', 'font-tools']
 weight: 40
@@ -31,13 +31,22 @@ is_root: true
 | -------- | ----------- |
 | [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | Obtener información (metadatos) de un archivo de fuente. |
 | [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | Establecer información (metadatos) en un archivo de fuente. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | Devuelve propiedades básicas de la fuente: nombre de familia, estilo y tipo de fuente. |
+
+## Glyph Font functions
+
+| Función | Descripción |
+| -------- | ----------- |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | Obtener el recuento de glifos de la fuente. |
+| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | Obtener métricas de la fuente. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | Obtener nombres de glifos de la fuente. |
 
 
 ## Miscellaneous
 
 | Nombre | Descripción |
 | -------------- | -------------- |
-| [AsposeFontAbout](./misc/asposefontabout/) | Obtener información sobre el producto. |
+| [AsposeFontAbout](./misc/asposefontabout/) | Obtener información sobre el Producto. |
 
 ## Enumeraciones
 
@@ -47,8 +56,8 @@ is_root: true
 | [FontStyle](./enumerations/fontstyle/) | Especifica el estilo de fuente. |
 | [TtfNameTableNameId](./enumerations/ttfnametablenameid/) | Especifica NameId. |
 | [TtfNameTablePlatformId](./enumerations/ttfnametableplatformid/) | Representa la enumeración PlatformId. |
-| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Representa la enumeración de ID específica de la plataforma Macintosh. |
-| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Representa la enumeración de ID específica de la plataforma Microsoft. |
-| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Representa la enumeración de ID específica de la plataforma Unicode. |
+| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | Representa la enumeración de id específico de la plataforma Macintosh. |
+| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | Representa la enumeración de id específico de la plataforma Microsoft. |
+| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | Representa la enumeración de id específico de la plataforma Unicode. |
 | [TtfNameTableMacLanguageId](./enumerations/ttfnametablemaclanguageid/) | Enumeración MacLanguageId. |
 | [TtfNameTableMSLanguageId](./enumerations/ttfnametablemslanguageid/) | Enumeración MSLanguageId. |

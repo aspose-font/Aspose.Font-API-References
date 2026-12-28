@@ -1,7 +1,7 @@
 ---
 title: "Enumeración TtfNameTableMSPlatformSpecificId"
 second_title: "Referencia de API de Aspose.Font para .NET"
-description: "Aspose.Font.TtfNameTableMSPlatformSpecificId enum. Especifica MSPlatformSpecificId."
+description: "Aspose.Font.TtfNameTableMSPlatformSpecificId enum. Especifica MSPlatformSpecificId"
 type: docs
 weight: 132
 url: /es/nodejs-cpp/enumerations/ttfnametablemsplatformspecificid/
@@ -18,7 +18,7 @@ Especifica MSPlatformSpecificId.
 
 | Nombre | Valor | Descripción |
 | --- | --- | --- |
-|  | Symbol | `0` | Símbolo MS PlatformSpecificId. |
+|  | Symbol | `0` | Symbol MS PlatformSpecificId. |
 |  | Unicode_BMP_UCS2 | `1` | Unicode BMP (UCS2) MS PlatformSpecificId. |
 |  | ShiftJIS | `2` | ShiftJIS MS PlatformSpecificId. |
 |  | PRC | `3` | PRC MS PlatformSpecificId. |
