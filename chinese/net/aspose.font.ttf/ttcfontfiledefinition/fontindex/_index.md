@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttcfontfiledefinition/fontindex/
 public long FontIndex { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtcFontFileDefinition](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

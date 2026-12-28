@@ -18,7 +18,7 @@ public override string ToString()
 
 字形标识符
 
-### 另见
+### 另请参阅
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

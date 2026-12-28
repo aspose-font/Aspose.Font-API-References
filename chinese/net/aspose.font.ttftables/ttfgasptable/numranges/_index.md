@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfgasptable/numranges/
 public ushort NumRanges { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfGaspTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

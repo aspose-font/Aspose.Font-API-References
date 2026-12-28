@@ -1,7 +1,7 @@
 ---
 title: "TtfMaxpTable.MaxTwilightPoints"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfMaxpTable 属性。获取 uint16 maxTwilightPoints，即在 Twilight Zone Z0 中使用的点数"
+description: "TtfMaxpTable 属性。获取 uint16 maxTwilightPoints 在 Twilight Zone Z0 中使用的点数"
 type: docs
 weight: 120
 url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxtwilightpoints/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfmaxptable/maxtwilightpoints/
 public ushort MaxTwilightPoints { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfMaxpTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

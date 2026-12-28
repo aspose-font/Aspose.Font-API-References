@@ -1,7 +1,7 @@
 ---
 title: "GlyphIdList.Remove"
 second_title: "Aspose.Font for .NET API 参考"
-description: "GlyphIdList 方法。将字形 ID 从列表中移除"
+description: "GlyphIdList 方法。从列表中删除字形 ID"
 type: docs
 weight: 50
 url: /zh/net/aspose.font.glyphs/glyphidlist/remove/
@@ -20,9 +20,9 @@ public bool Remove(GlyphId glyphId)
 
 ### 返回值
 
-如果成功移除项则为 true；否则为 false
+如果成功移除项则返回 true；否则返回 false
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../glyphid/)
 * class [GlyphIdList](../)

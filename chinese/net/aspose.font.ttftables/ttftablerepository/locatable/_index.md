@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.LocaTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 loca 表"
+description: "TtfTableRepository 属性。获取 loca 表"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.ttftables/ttftablerepository/locatable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/locatable/
 public TtfLocaTable LocaTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfLocaTable](../../ttflocatable/)
 * class [TtfTableRepository](../)

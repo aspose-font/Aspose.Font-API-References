@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontfactory/fontfactory/
 public FontFactory()
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontFactory](../)
 * namespace [Aspose.Font](../../../aspose.font/)

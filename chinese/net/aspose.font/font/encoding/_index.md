@@ -1,7 +1,7 @@
 ---
 title: "Font.Encoding"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Font 属性。获取 Font 编码。"
+description: "Font 属性。获取字体编码。"
 type: docs
 weight: 20
 url: /zh/net/aspose.font/font/encoding/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/encoding/
 public abstract IFontEncoding Encoding { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontEncoding](../../ifontencoding/)
 * class [Font](../)

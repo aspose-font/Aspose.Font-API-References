@@ -18,7 +18,7 @@ public override Stream GetFontStream()
 
 字体文件流。
 
-### 另见
+### 另请参阅
 
 * class [FileSystemStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

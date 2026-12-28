@@ -8,7 +8,7 @@ url: /zh/net/aspose.font/fontmetrics/gettypolinegap/
 ---
 ## FontMetrics.GetTypoLineGap method
 
-返回特定字体大小的行间距值。
+返回特定字体大小的行间距。
 
 ```csharp
 public virtual double GetTypoLineGap(double fontSize)
@@ -16,13 +16,13 @@ public virtual double GetTypoLineGap(double fontSize)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| fontSize | Double | 字体大小。 |
+| fontSize | 双精度 | 字体大小。 |
 
 ### 返回值
 
 行间距值。
 
-### 另见
+### 另请参阅
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

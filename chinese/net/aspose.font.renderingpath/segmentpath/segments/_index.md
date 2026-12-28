@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/segmentpath/segments/
 public PathSegmentCollection Segments { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [PathSegmentCollection](../../pathsegmentcollection/)
 * class [SegmentPath](../)

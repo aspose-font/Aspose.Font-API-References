@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.IsSymbolic"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfFont 属性。若字体为符号字体则返回 true。"
+description: "TtfFont 属性。 当 Font 为符号时返回 true"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.ttf/ttffont/issymbolic/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/issymbolic/
 public bool IsSymbolic { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFont](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

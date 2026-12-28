@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.Encoding"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfFont 属性。获取 字体 编码"
+description: "TtfFont 属性。获取字体编码"
 type: docs
 weight: 20
 url: /zh/net/aspose.font.ttf/ttffont/encoding/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/encoding/
 public override IFontEncoding Encoding { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontEncoding](../../../aspose.font/ifontencoding/)
 * class [TtfFont](../)

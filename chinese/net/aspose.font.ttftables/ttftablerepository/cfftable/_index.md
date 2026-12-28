@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.CffTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 cff 表"
+description: "TtfTableRepository 属性。获取 cff 表"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.ttftables/ttftablerepository/cfftable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/cfftable/
 public TtfCffTable CffTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfCffTable](../../ttfcfftable/)
 * class [TtfTableRepository](../)

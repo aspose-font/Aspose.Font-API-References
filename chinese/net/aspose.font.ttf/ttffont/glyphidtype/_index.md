@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/glyphidtype/
 public override GlyphIdType GlyphIdType { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [GlyphIdType](../../../aspose.font.glyphs/glyphidtype/)
 * class [TtfFont](../)

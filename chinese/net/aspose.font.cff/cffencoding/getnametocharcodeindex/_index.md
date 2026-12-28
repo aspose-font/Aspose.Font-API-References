@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cff/cffencoding/getnametocharcodeindex/
 ---
 ## CffEncoding.GetNameToCharCodeIndex method
 
-返回名称到字符码的编码映射。注意：字符码不是 Unicode。字符码是字体编码 "表" 中的字符索引。
+返回名称到字符码的编码映射。注意：字符码不是 Unicode。字符码是字体编码 \"表\" 中的字符索引。
 
 ```csharp
 public NameToCodeMap GetNameToCharCodeIndex()
@@ -18,7 +18,7 @@ public NameToCodeMap GetNameToCharCodeIndex()
 
 名称到字符码的编码映射。
 
-### 另见
+### 另请参阅
 
 * class [NameToCodeMap](../../../aspose.font/nametocodemap/)
 * class [CffEncoding](../)

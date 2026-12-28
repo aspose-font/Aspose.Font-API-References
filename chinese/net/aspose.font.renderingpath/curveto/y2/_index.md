@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/curveto/y2/
 public double Y2 { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [CurveTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

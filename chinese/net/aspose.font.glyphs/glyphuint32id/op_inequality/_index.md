@@ -16,14 +16,14 @@ public static bool operator !=(GlyphUInt32Id obj1, object obj2)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| obj1 | GlyphUInt32Id | 要比较的第一个字形标识符 |
-| obj2 | Object | 要比较的第二个字形标识符 |
+| obj1 | GlyphUInt32Id | 第一个要比较的字形标识符 |
+| obj2 | Object | 第二个要比较的字形标识符 |
 
 ### 返回值
 
 比较结果
 
-### 另见
+### 另请参阅
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

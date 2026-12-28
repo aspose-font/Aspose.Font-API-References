@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfhheatable/caretsloperun/
 ---
 ## TtfHheaTable.CaretSlopeRun property
 
-获取插入符号倾斜水平距离。
+获取 caret slop run。
 
 ```csharp
 public short CaretSlopeRun { get; }
@@ -18,7 +18,7 @@ public short CaretSlopeRun { get; }
 
 caret slop run。
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

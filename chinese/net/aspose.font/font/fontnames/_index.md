@@ -1,7 +1,7 @@
 ---
 title: "Font.FontNames"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Font 属性。获取 Font 名称。"
+description: "Font 属性。获取字体名称。"
 type: docs
 weight: 60
 url: /zh/net/aspose.font/font/fontnames/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/fontnames/
 public abstract MultiLanguageString FontNames { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../multilanguagestring/)
 * class [Font](../)

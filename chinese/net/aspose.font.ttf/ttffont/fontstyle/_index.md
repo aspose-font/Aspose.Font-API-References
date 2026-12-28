@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/fontstyle/
 public override FontStyle FontStyle { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * enum [FontStyle](../../../aspose.font/fontstyle/)
 * class [TtfFont](../)

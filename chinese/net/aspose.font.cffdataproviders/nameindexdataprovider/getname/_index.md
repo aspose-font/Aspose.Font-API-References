@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.cffdataproviders/nameindexdataprovider/getname/
 ---
 ## NameIndexDataProvider.GetName method
 
-获取指定索引处的字体名称。
+获取 指定索引处的字体名称。
 
 ```csharp
 public abstract string GetName(int index)
@@ -22,7 +22,7 @@ public abstract string GetName(int index)
 
 字体名称
 
-### 另见
+### 另请参阅
 
 * class [NameIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

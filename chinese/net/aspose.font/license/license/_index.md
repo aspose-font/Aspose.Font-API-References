@@ -1,7 +1,7 @@
 ---
 title: "License.License"
 second_title: "Aspose.Font for .NET API 参考"
-description: "License 构造函数。初始化此类的新实例"
+description: "License 构造函数。初始化此类的新实例。"
 type: docs
 weight: 10
 url: /zh/net/aspose.font/license/license/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/license/license/
 public License()
 ```
 
-### 另见
+### 另请参阅
 
 * class [License](../)
 * namespace [Aspose.Font](../../../aspose.font/)

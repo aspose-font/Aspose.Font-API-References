@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/topdictdataprovider/weight/
 public string Weight { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

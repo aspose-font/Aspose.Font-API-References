@@ -1,14 +1,14 @@
 ---
 title: "枚举 MorseAlphabets"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.TextUtils.MorseAlphabets 枚举。表示支持摩尔斯电码的字母表集合"
+description: "Aspose.Font.TextUtils.MorseAlphabets 枚举。表示支持莫尔斯电码的字母表集合"
 type: docs
-weight: 800
+weight: 840
 url: /zh/net/aspose.font.textutils/morsealphabets/
 ---
 ## MorseAlphabets enumeration
 
-表示摩尔斯电码支持的字母集合
+表示支持莫尔斯电码的字母集合。
 
 ```csharp
 public enum MorseAlphabets : byte
@@ -18,16 +18,16 @@ public enum MorseAlphabets : byte
 
 | 名称 | 值 | 描述 |
 | --- | --- | --- |
-| Latin | `0` | 拉丁摩尔斯电码字母表 |
-| Greek | `1` | 希腊摩尔斯电码字母表 |
-| Cyrillic | `2` | 西里尔摩尔斯电码字母表 |
-| Hebrew | `3` | 希伯来摩尔斯电码字母表 |
-| Arabic | `4` | 阿拉伯摩尔斯电码字母表 |
-| Portuguese | `5` | 葡萄牙摩尔斯电码字母表 |
-| Kurdish | `6` | 库尔德摩尔斯电码字母表 |
-| Persian | `7` | 波斯（法尔斯）摩尔斯电码字母表 |
+| Latin | `0` | 拉丁莫尔斯电码字母表 |
+| Greek | `1` | 希腊莫尔斯电码字母表 |
+| Cyrillic | `2` | 西里尔代码字母表 |
+| Hebrew | `3` | 希伯来代码字母表 |
+| Arabic | `4` | 阿拉伯代码字母表 |
+| Portuguese | `5` | 葡萄牙代码字母表 |
+| Kurdish | `6` | 库尔德代码字母表 |
+| Persian | `7` | 波斯（法尔西）代码字母表 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.TextUtils](../../aspose.font.textutils/)
 * assembly [Aspose.Font](../../)

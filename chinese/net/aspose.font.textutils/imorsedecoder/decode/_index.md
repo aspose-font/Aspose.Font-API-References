@@ -17,16 +17,16 @@ public string Decode(string morseText, MorseAlphabets alphabet = MorseAlphabets.
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| morseText | String | 由摩尔斯电码编码的文本，例如 "... --- ..."（SOS） |
-| 字母表 | MorseAlphabets | 摩尔斯电码的字母表 |
-| inputSeparator | Char | 用于在编码文本中分隔单词的符号 |
-| outputSeparator | Char | 用于在解码文本中分隔单词的符号 |
+| morseText | String | 摩尔斯电码编码的文本，例如 "... --- ..."（SOS） |
+| 字母表 | MorseAlphabets | 摩尔斯电码字母表 |
+| inputSeparator | 字符 | 用于分隔已编码文本中单词的符号 |
+| outputSeparator | 字符 | 用于分隔已解码文本中单词的符号 |
 
 ### 返回值
 
 已解码文本
 
-### 另见
+### 另请参阅
 
 * enum [MorseAlphabets](../../morsealphabets/)
 * interface [IMorseDecoder](../)

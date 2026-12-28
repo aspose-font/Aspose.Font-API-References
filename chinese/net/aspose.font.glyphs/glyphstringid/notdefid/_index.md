@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyphstringid/notdefid/
 public static GlyphStringId NotDefId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

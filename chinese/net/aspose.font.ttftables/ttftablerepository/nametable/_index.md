@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.NameTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 name 表"
+description: "TtfTableRepository 属性。获取 name 表"
 type: docs
 weight: 130
 url: /zh/net/aspose.font.ttftables/ttftablerepository/nametable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/nametable/
 public TtfNameTable NameTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfNameTable](../../ttfnametable/)
 * class [TtfTableRepository](../)

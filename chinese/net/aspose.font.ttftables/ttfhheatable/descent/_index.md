@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfhheatable/descent/
 ---
 ## TtfHheaTable.Descent property
 
-获取下降值。
+获取 descent。
 
 ```csharp
 public short Descent { get; }
@@ -18,7 +18,7 @@ public short Descent { get; }
 
 下降。
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

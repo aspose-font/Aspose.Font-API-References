@@ -1,14 +1,14 @@
 ---
 title: "类 FontDefinition"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Sources.FontDefinition 类。表示字体文件集定义。此类包含与字体内部数据无关的字段。这些字段描述字体位置以及加载字体所需的其他数据，如某些字体源文件内存等。"
+description: "Aspose.Font.Sources.FontDefinition 类。表示字体文件集定义。此类包含与字体内部数据无关的字段。这些字段描述字体的放置以及加载字体所需的其他数据，例如来自某些字体源文件内存等。"
 type: docs
-weight: 730
+weight: 770
 url: /zh/net/aspose.font.sources/fontdefinition/
 ---
 ## FontDefinition class
 
-表示字体文件集定义。此类包含与字体内部数据无关的字段。这些字段描述字体的放置以及从某些字体来源（文件、内存等）加载字体所需的其他数据。
+表示字体文件集定义。此类包含与字体内部数据无关的字段。这些字段描述字体放置以及加载字体所需的其他数据（文件、内存等）。
 
 ```csharp
 public class FontDefinition
@@ -47,7 +47,7 @@ public class FontDefinition
 | static [Open](../../aspose.font.sources/fontdefinition/open/#open)(StreamSource, FontType) | 返回针对字体流源和字体类型的 FontDefinition。 |
 | static [Open](../../aspose.font.sources/fontdefinition/open/#open_1)(string, FontType) | 返回针对字体文件和字体类型的 FontDefinition。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)
 * assembly [Aspose.Font](../../)

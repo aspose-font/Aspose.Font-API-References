@@ -1,7 +1,7 @@
 ---
 title: "ByteContentStreamSource.GetFontStream"
 second_title: "Aspose.Font for .NET API 参考"
-description: "ByteContentStreamSource 方法。返回字体文件流。使用后请记得关闭流。"
+description: "ByteContentStreamSource 方法。返回字体文件流。使用后别忘记关闭流。"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.sources/bytecontentstreamsource/getfontstream/
@@ -18,7 +18,7 @@ public override Stream GetFontStream()
 
 字体文件流。
 
-### 另见
+### 另请参阅
 
 * class [ByteContentStreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

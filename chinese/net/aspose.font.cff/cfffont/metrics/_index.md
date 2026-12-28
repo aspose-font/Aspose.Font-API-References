@@ -1,7 +1,7 @@
 ---
 title: "CffFont.Metrics"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CffFont 属性。获取字体度量"
+description: "CffFont 属性。获取字体度量。"
 type: docs
 weight: 110
 url: /zh/net/aspose.font.cff/cfffont/metrics/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cff/cfffont/metrics/
 public override IFontMetrics Metrics { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IFontMetrics](../../../aspose.font/ifontmetrics/)
 * class [CffFont](../)

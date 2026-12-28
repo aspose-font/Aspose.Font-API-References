@@ -3,7 +3,7 @@ title: "类 Metered"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Metered 类。提供设置计量密钥的方法"
 type: docs
-weight: 540
+weight: 580
 url: /zh/net/aspose.font/metered/
 ---
 ## Metered class
@@ -24,13 +24,13 @@ public class Metered
 
 | 名称 | 描述 |
 | --- | --- |
-| [SetMeteredKey](../../aspose.font/metered/setmeteredkey/)(string, string) | 设置计量公钥和私钥 |
+| [SetMeteredKey](../../aspose.font/metered/setmeteredkey/)(string, string) | 设置计量公共密钥和私有密钥 |
 | static [GetConsumptionCredit](../../aspose.font/metered/getconsumptioncredit/)() | 获取消耗积分 |
 | static [GetConsumptionQuantity](../../aspose.font/metered/getconsumptionquantity/)() | 获取消耗文件大小 |
 
 ## 示例
 
-在此示例中，将尝试设置计量公钥和私钥
+在此示例中，将尝试设置计量的公钥和私钥。
 
 ```csharp
 [C#]
@@ -52,7 +52,7 @@ Metered matered = new Metered();
 matered.setMeteredKey("PublicKey", "PrivateKey");
 ```
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

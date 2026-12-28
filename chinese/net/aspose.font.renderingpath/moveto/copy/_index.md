@@ -1,7 +1,7 @@
 ---
 title: "MoveTo.Copy"
 second_title: "Aspose.Font for .NET API 参考"
-description: "MoveTo 方法。创建段对象的副本"
+description: "MoveTo 方法. 创建段对象的副本"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.renderingpath/moveto/copy/
@@ -18,7 +18,7 @@ public IPathSegment Copy()
 
 段对象的副本。
 
-### 另见
+### 另请参阅
 
 * interface [IPathSegment](../../ipathsegment/)
 * class [MoveTo](../)

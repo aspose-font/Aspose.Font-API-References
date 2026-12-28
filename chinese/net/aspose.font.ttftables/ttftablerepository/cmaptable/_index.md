@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.CMapTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 CMap 表"
+description: "TtfTableRepository 属性。获取 CMap 表"
 type: docs
 weight: 20
 url: /zh/net/aspose.font.ttftables/ttftablerepository/cmaptable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/cmaptable/
 public TtfCMapTable CMapTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapTable](../../ttfcmaptable/)
 * class [TtfTableRepository](../)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfhmtxtable/hmetrics/
 public MetricList HMetrics { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [MetricList](../../ttfhmtxtable.metriclist/)
 * class [TtfHmtxTable](../)

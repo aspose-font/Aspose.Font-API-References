@@ -18,7 +18,7 @@ public byte[] GetRawBytes()
 
 CFF INDEX 结构的字节
 
-### 另见
+### 另请参阅
 
 * interface [ICffIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

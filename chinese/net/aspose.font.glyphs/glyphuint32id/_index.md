@@ -1,9 +1,9 @@
 ---
 title: "类 GlyphUInt32Id"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.Glyphs.GlyphUInt32Id 类。表示整数字形 ID"
+description: "Aspose.Font.Glyphs.GlyphUInt32Id 类。表示整数字形 ID。"
 type: docs
-weight: 450
+weight: 490
 url: /zh/net/aspose.font.glyphs/glyphuint32id/
 ---
 ## GlyphUInt32Id class
@@ -33,13 +33,13 @@ public class GlyphUInt32Id : GlyphId
 | --- | --- |
 | override [Equals](../../aspose.font.glyphs/glyphuint32id/equals/)(object) | 如果 Id 相等则返回 true。 |
 | override [GetHashCode](../../aspose.font.glyphs/glyphuint32id/gethashcode/)() | GetHashCode 实现。 |
-| virtual [ToGlyphStringId](../../aspose.font.glyphs/glyphid/toglyphstringid/)() | 虚拟强制转换为 GlyphUInt32Id。GlyphUInt32Id 重写以返回实例。 |
+| virtual [ToGlyphStringId](../../aspose.font.glyphs/glyphid/toglyphstringid/)() | 虚拟转换为 GlyphUInt32Id。GlyphUInt32Id 重写以返回实例。 |
 | override [ToGlyphUInt32Id](../../aspose.font.glyphs/glyphuint32id/toglyphuint32id/)() | 将 GlyphId 强制转换为 GlyphUInt32Id |
 | override [ToString](../../aspose.font.glyphs/glyphuint32id/tostring/)() | 获取或设置整数值的字符串表示。 |
 | [operator ==](../../aspose.font.glyphs/glyphuint32id/op_equality/) | 相等运算符实现。 |
 | [operator !=](../../aspose.font.glyphs/glyphuint32id/op_inequality/) | 不等运算符实现。 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../glyphid/)
 * namespace [Aspose.Font.Glyphs](../../aspose.font.glyphs/)

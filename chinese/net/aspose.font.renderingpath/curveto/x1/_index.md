@@ -1,7 +1,7 @@
 ---
 title: "CurveTo.X1"
 second_title: "Aspose.Font for .NET API 参考"
-description: "CurveTo 属性。获取坐标 x1"
+description: "CurveTo 属性. 获取坐标 x1"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.renderingpath/curveto/x1/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/curveto/x1/
 public double X1 { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [CurveTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

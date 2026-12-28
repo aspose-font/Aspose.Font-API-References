@@ -8,13 +8,13 @@ url: /zh/net/aspose.font/fontenvironment/cffcommonfontssettings/
 ---
 ## FontEnvironment.CffCommonFontsSettings property
 
-CFF 字体的通用设置。
+适用于 CFF 字体的通用设置。
 
 ```csharp
 public static CffFontsSettings CffCommonFontsSettings { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [CffFontsSettings](../../../aspose.font.cff/cfffontssettings/)
 * class [FontEnvironment](../)

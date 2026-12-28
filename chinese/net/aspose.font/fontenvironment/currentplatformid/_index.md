@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontenvironment/currentplatformid/
 public int CurrentPlatformId { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontEnvironment](../)
 * namespace [Aspose.Font](../../../aspose.font/)

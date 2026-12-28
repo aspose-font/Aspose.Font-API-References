@@ -1,7 +1,7 @@
 ---
 title: "LineTo.X"
 second_title: "Aspose.Font for .NET API 参考"
-description: "LineTo 属性。获取坐标 x"
+description: "LineTo property. 获取坐标 x"
 type: docs
 weight: 10
 url: /zh/net/aspose.font.renderingpath/lineto/x/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.renderingpath/lineto/x/
 public double X { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [LineTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

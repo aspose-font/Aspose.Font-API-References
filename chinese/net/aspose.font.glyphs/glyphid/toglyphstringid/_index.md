@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.glyphs/glyphid/toglyphstringid/
 ---
 ## GlyphId.ToGlyphStringId method
 
-虚拟强制转换为 GlyphUInt32Id。GlyphUInt32Id 重写以返回实例。
+虚拟转换为 GlyphUInt32Id。GlyphUInt32Id 重写以返回实例。
 
 ```csharp
 public virtual GlyphStringId ToGlyphStringId()
@@ -18,7 +18,7 @@ public virtual GlyphStringId ToGlyphStringId()
 
 null
 
-### 另见
+### 另请参阅
 
 * class [GlyphStringId](../../glyphstringid/)
 * class [GlyphId](../)

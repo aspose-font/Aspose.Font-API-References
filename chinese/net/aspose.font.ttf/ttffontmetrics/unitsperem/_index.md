@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffontmetrics/unitsperem/
 public override uint UnitsPerEM { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

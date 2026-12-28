@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.glyphs/glyphidlist/add/
 ---
 ## GlyphIdList.Add method
 
-向列表中添加字形 ID。
+将字形 ID 添加到列表中。
 
 ```csharp
 public void Add(GlyphId glyphId)
@@ -18,7 +18,7 @@ public void Add(GlyphId glyphId)
 | --- | --- | --- |
 | glyphId | GlyphId | 字形标识符 |
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../glyphid/)
 * class [GlyphIdList](../)

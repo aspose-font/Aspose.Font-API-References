@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.glyphs/glyphstringid/value/
 public string Value { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

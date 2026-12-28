@@ -8,7 +8,7 @@ url: /zh/net/aspose.font.ttftables/ttfhheatable/caretsloperise/
 ---
 ## TtfHheaTable.CaretSlopeRise property
 
-获取插入符号倾斜上升值。
+获取 caret slop rise。
 
 ```csharp
 public short CaretSlopeRise { get; }
@@ -18,7 +18,7 @@ public short CaretSlopeRise { get; }
 
 caret slop rise。
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

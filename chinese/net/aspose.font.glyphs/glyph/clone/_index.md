@@ -1,7 +1,7 @@
 ---
 title: "Glyph.Clone"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Glyph 方法。返回字形的副本"
+description: "Glyph 方法。返回 glyph 的副本"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.glyphs/glyph/clone/
@@ -18,7 +18,7 @@ public virtual object Clone()
 
 Glyph 的副本。
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

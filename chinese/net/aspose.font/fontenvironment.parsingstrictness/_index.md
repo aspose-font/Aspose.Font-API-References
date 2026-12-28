@@ -3,7 +3,7 @@ title: "枚举 FontEnvironment.ParsingStrictness"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.FontEnvironmentParsingStrictness 枚举。解析严格性类型"
 type: docs
-weight: 300
+weight: 340
 url: /zh/net/aspose.font/fontenvironment.parsingstrictness/
 ---
 ## FontEnvironment.ParsingStrictness enumeration
@@ -21,7 +21,7 @@ public enum ParsingStrictness
 | Strict | `0` | 指定严格类型。 |
 | Tolerant | `1` | 指定宽容类型。 |
 
-### 另见
+### 另请参阅
 
 * class [FontEnvironment](../fontenvironment/)
 * namespace [Aspose.Font](../../aspose.font/)

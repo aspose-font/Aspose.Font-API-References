@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.factories/textutilsfactory/textutilsfactory/
 public TextUtilsFactory()
 ```
 
-### 另见
+### 另请参阅
 
 * class [TextUtilsFactory](../)
 * namespace [Aspose.Font.Factories](../../../aspose.font.factories/)

@@ -22,7 +22,7 @@ public uint GetGlyphIndex(string glyphName)
 
 字形索引。当此字体文件的字形未提供 PostScript 名称信息时，返回索引 0，即未定义字形或 ".notdef" 字形
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

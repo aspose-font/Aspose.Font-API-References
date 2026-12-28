@@ -14,7 +14,7 @@ GaspRange 记录列表提供针对各种 ppem 大小的推荐行为。
 public List<GaspRange> GaspRanges { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * struct [GaspRange](../../ttfgasptable.gasprange/)
 * class [TtfGaspTable](../)

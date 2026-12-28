@@ -1,9 +1,9 @@
 ---
 title: "类 TtfCMapFormat2Table"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.TtfCMapFormats.TtfCMapFormat2Table 类。表示 TTF 字体文件的 Format2 CMap 子表。"
+description: "Aspose.Font.TtfCMapFormats.TtfCMapFormat2Table 类。表示 TTF 字体文件中 Format2 CMap 子表"
 type: docs
-weight: 920
+weight: 960
 url: /zh/net/aspose.font.ttfcmapformats/ttfcmapformat2table/
 ---
 ## TtfCMapFormat2Table class
@@ -28,7 +28,7 @@ public class TtfCMapFormat2Table : TtfCMapFormatBaseTable
 | override [GetAllCodes](../../aspose.font.ttfcmapformats/ttfcmapformat2table/getallcodes/)() | 获取当前 CMap 子表中的所有代码。 |
 | override [GetGlyphIndex](../../aspose.font.ttfcmapformats/ttfcmapformat2table/getglyphindex/)(uint) | 获取给定字符代码的字形索引。 |
 
-### 另见
+### 另请参阅
 
 * class [TtfCMapFormatBaseTable](../ttfcmapformatbasetable/)
 * namespace [Aspose.Font.TtfCMapFormats](../../aspose.font.ttfcmapformats/)

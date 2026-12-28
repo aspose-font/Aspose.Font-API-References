@@ -1,7 +1,7 @@
 ---
 title: "FontDefinition.PostscriptName"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontDefinition 属性。获取 postscript 字体名称"
+description: "FontDefinition 属性。获取 Postscript 字体名称"
 type: docs
 weight: 70
 url: /zh/net/aspose.font.sources/fontdefinition/postscriptname/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.sources/fontdefinition/postscriptname/
 public virtual string PostscriptName { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontDefinition](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

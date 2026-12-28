@@ -16,9 +16,9 @@ public ushort FSType { get; }
 
 ## 备注
 
-指示字体的嵌入许可权。
+指示字体嵌入的许可权利。
 
-### 另见
+### 另请参阅
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

@@ -1,7 +1,7 @@
 ---
 title: "FontMetrics.Descender"
 second_title: "Aspose.Font for .NET API 参考"
-description: "FontMetrics 属性。获取下降线值。"
+description: "FontMetrics 属性。获取下行距值"
 type: docs
 weight: 20
 url: /zh/net/aspose.font/fontmetrics/descender/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontmetrics/descender/
 public virtual double Descender { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

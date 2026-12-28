@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffontmetrics/typoascender/
 public override double TypoAscender { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfFontMetrics](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

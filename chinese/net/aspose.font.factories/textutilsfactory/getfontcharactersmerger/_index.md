@@ -17,15 +17,15 @@ public FontCharactersMerger GetFontCharactersMerger(Font primaryFont, Font secon
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| primaryFont | 字体 | 用于获取字形的主字体 |
-| secondaryFont | 字体 | 用于获取字形的次要字体 |
-| outType | FontType | 输出合并后字体的格式。 |
+| primaryFont | Font | 用于获取字形的主字体 |
+| secondaryFont | Font | 用于获取字形的次要字体 |
+| outType | FontType | 输出合并字体的格式。 |
 
 ### 返回值
 
-字体合并器接口，如果未找到适用于输入字体格式的合适合并器，则为 null。
+字体合并器接口，如果未找到适用于输入字体格式的合适合并器，则为 null
 
-### 另见
+### 另请参阅
 
 * class [FontCharactersMerger](../../../aspose.font.common_fontmerger/fontcharactersmerger/)
 * class [Font](../../../aspose.font/font/)

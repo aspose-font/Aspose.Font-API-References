@@ -16,9 +16,9 @@ public GlyphOutlineRenderer(IGlyphOutlinePainter painter)
 
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
-| 绘图器 | IGlyphOutlinePainter | 字形绘制器。 |
+| 绘制器 | IGlyphOutlinePainter | 字形绘制器。 |
 
-### 另见
+### 另请参阅
 
 * interface [IGlyphOutlinePainter](../../../aspose.font.rendering/iglyphoutlinepainter/)
 * class [GlyphOutlineRenderer](../)

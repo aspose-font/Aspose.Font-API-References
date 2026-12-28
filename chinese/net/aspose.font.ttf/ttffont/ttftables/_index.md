@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttf/ttffont/ttftables/
 public virtual TtfTableRepository TtfTables { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfTableRepository](../../../aspose.font.ttftables/ttftablerepository/)
 * class [TtfFont](../)

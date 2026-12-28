@@ -22,7 +22,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId)
 
 名称。
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [NameId](../../ttfnametable.nameid/)
@@ -43,13 +43,13 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId pl
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | nameId | NameId | 名称 Id。 |
-| platformId | PlatformId | 平台标识。 |
+| platformId | PlatformId | 平台 Id。 |
 
 ### 返回值
 
 名称。
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [NameId](../../ttfnametable.nameid/)
@@ -62,7 +62,7 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId pl
 
 ## GetMultiLanguageNameById(NameId, PlatformId, ushort) {#getmultilanguagenamebyid_2}
 
-返回一个类型为 [`MultiLanguageString`](../../../aspose.font/multilanguagestring/) 的对象作为名称。该方法收集所有与传入的参数 nameId、platformId 和 platformSpecificId 相匹配的 NameRecord 结构，然后基于这些结构列表构建结果对象。
+返回类型为 [`MultiLanguageString`](../../../aspose.font/multilanguagestring/) 的名称对象。方法收集所有与传入参数 nameId、platformId 和 platformSpecificId 相匹配的 NameRecord 结构，然后基于这些结构列表构建结果对象。
 
 ```csharp
 public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId platformId, 
@@ -72,14 +72,14 @@ public MultiLanguageString GetMultiLanguageNameById(NameId nameId, PlatformId pl
 | 参数 | 类型 | 描述 |
 | --- | --- | --- |
 | nameId | NameId | 名称 Id。 |
-| platformId | PlatformId | 平台标识。 |
+| platformId | PlatformId | 平台 Id。 |
 | platformSpecificId | UInt16 | 平台特定 Id。 |
 
 ### 返回值
 
 名称。
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * enum [NameId](../../ttfnametable.nameid/)

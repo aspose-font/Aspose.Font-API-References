@@ -22,7 +22,7 @@ public Font Convert(FontType fontType)
 
 字体已转换为指定的格式
 
-### 另见
+### 另请参阅
 
 * class [Font](../../font/)
 * enum [FontType](../../fonttype/)

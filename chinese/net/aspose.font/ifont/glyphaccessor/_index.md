@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifont/glyphaccessor/
 public IGlyphAccessor GlyphAccessor { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * interface [IGlyphAccessor](../../../aspose.font.glyphs/iglyphaccessor/)
 * interface [IFont](../)

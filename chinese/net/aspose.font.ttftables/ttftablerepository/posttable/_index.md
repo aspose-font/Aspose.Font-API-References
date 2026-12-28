@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.PostTable"
 second_title: "Aspose.Font for .NET API 参考"
-description: "TtfTableRepository 属性. 获取 post 表"
+description: "TtfTableRepository 属性。获取 post 表"
 type: docs
 weight: 150
 url: /zh/net/aspose.font.ttftables/ttftablerepository/posttable/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttftablerepository/posttable/
 public TtfPostTable PostTable { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../../ttfposttable/)
 * class [TtfTableRepository](../)

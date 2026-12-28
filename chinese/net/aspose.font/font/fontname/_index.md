@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/font/fontname/
 public abstract string FontName { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)

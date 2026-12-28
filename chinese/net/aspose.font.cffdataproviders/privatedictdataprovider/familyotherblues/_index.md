@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.cffdataproviders/privatedictdataprovider/familyotherblu
 public int[] FamilyOtherBlues { get; set; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [PrivateDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

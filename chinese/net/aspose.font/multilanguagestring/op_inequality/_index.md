@@ -23,7 +23,7 @@ public static bool operator !=(MultiLanguageString obj1, string obj2)
 
 比较结果
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)
@@ -48,7 +48,7 @@ public static bool operator !=(string obj1, MultiLanguageString obj2)
 
 比较结果
 
-### 另见
+### 另请参阅
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -14,7 +14,7 @@ url: /zh/net/aspose.font.ttftables/ttfcvttable/controlvalues/
 public short[] ControlValues { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfCvtTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

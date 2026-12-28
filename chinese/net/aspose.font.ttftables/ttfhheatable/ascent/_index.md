@@ -18,7 +18,7 @@ public short Ascent { get; }
 
 上升。
 
-### 另见
+### 另请参阅
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

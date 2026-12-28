@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.ttftables/ttfposttable/maxmemtype42/
 ---
 ## TtfPostTable.MaxMemType42 property
 
-获取 uint32 maxMemType42。当 TrueType 字体以 Type 42 字体下载时的最大内存使用量。
+获取 uint32 maxMemType42，即 TrueType 字体以 Type 42 字体下载时的最大内存使用量。
 
 ```csharp
 public uint MaxMemType42 { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TtfPostTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

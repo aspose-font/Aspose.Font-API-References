@@ -3,7 +3,7 @@ title: "枚举 GlyphState"
 second_title: "Aspose.Font for .NET API 参考"
 description: "Aspose.Font.Glyphs.GlyphState 枚举。指定字形状态"
 type: docs
-weight: 430
+weight: 470
 url: /zh/net/aspose.font.glyphs/glyphstate/
 ---
 ## GlyphState enumeration
@@ -21,7 +21,7 @@ public enum GlyphState
 | Success | `0` | 字形已成功解析。 |
 | ParsedWithErrors | `1` | 字形解析时出现错误。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.Glyphs](../../aspose.font.glyphs/)
 * assembly [Aspose.Font](../../)

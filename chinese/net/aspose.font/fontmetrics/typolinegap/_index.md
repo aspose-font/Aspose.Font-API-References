@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontmetrics/typolinegap/
 public virtual double TypoLineGap { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

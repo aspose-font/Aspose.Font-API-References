@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.FontBBox"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IFontMetrics 属性。获取字体的边界框"
+description: "IFontMetrics 属性。获取字体边界框"
 type: docs
 weight: 30
 url: /zh/net/aspose.font/ifontmetrics/fontbbox/
@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/ifontmetrics/fontbbox/
 public FontBBox FontBBox { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [FontBBox](../../fontbbox/)
 * interface [IFontMetrics](../)

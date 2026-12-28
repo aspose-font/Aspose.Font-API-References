@@ -1,14 +1,14 @@
 ---
 title: "IGlyphAccessor.GetGlyphById"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IGlyphAccessor 方法。返回通过字形 ID 获取的字形。字形 ID 是字形的唯一编号，取决于字体类型。GlyphId 派生对象。例如 Type1 的 ID 是 GlyphStringId 类的字形名称实例。TTF 的 ID 是 GlyphUInt32Id 类的整数索引实例"
+description: "IGlyphAccessor 方法。根据字形 ID 返回字形。字形 ID 是针对字形的唯一编号，取决于字体类型。GlyphId 是派生对象。例如，Type1 的 ID 是 GlyphStringId 类的字形名称实例。TTF 的 ID 是 GlyphUInt32Id 类的整数索引实例。"
 type: docs
 weight: 30
 url: /zh/net/aspose.font.glyphs/iglyphaccessor/getglyphbyid/
 ---
 ## IGlyphAccessor.GetGlyphById method
 
-返回通过字形 ID 获取的字形。字形 ID 是字形的唯一编号，取决于字体类型。GlyphId - 派生对象。例如：Type1 的 ID 是字形名称，实例为 ([`GlyphStringId`](../../glyphstringid/)) 类。TTF 的 ID 是整数索引，实例为 ([`GlyphUInt32Id`](../../glyphuint32id/)) 类。
+返回字形（glyph）通过字形 ID。字形 ID 是针对字形的唯一编号，取决于字体类型。GlyphId 为派生对象。例如：Type1 的 ID 是字形名称，属于 ([`GlyphStringId`](../../glyphstringid/)) 类的实例。TTF 的 ID 是整数索引，属于 ([`GlyphUInt32Id`](../../glyphuint32id/)) 类的实例。
 
 ```csharp
 public Glyph GetGlyphById(GlyphId id)
@@ -22,7 +22,7 @@ public Glyph GetGlyphById(GlyphId id)
 
 字形
 
-### 另见
+### 另请参阅
 
 * class [Glyph](../../glyph/)
 * class [GlyphId](../../glyphid/)

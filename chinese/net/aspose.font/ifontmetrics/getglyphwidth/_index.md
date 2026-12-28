@@ -1,7 +1,7 @@
 ---
 title: "IFontMetrics.GetGlyphWidth"
 second_title: "Aspose.Font for .NET API 参考"
-description: "IFontMetrics 方法。返回字形宽度"
+description: "IFontMetrics 方法. 返回字形宽度"
 type: docs
 weight: 140
 url: /zh/net/aspose.font/ifontmetrics/getglyphwidth/
@@ -22,7 +22,7 @@ public double GetGlyphWidth(GlyphId glyphId)
 
 字形宽度。
 
-### 另见
+### 另请参阅
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IFontMetrics](../)

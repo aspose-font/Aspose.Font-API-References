@@ -1,7 +1,7 @@
 ---
 title: "类 PrivateDictDataProvider"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.CffDataProviders.PrivateDictDataProvider 类。声明用于读取/更新 CFF Private DICT 结构的功能"
+description: "Aspose.Font.CffDataProviders.PrivateDictDataProvider 类。声明用于读取/更新 CFF Private DICT 结构的功能。"
 type: docs
 weight: 100
 url: /zh/net/aspose.font.cffdataproviders/privatedictdataprovider/
@@ -36,7 +36,7 @@ public abstract class PrivateDictDataProvider
 | [StemSnapH](../../aspose.font.cffdataproviders/privatedictdataprovider/stemsnaph/) { get; set; } | 获取/设置 StemSnapH。 |
 | [StemSnapV](../../aspose.font.cffdataproviders/privatedictdataprovider/stemsnapv/) { get; set; } | 获取/设置 StemSnapV。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.CffDataProviders](../../aspose.font.cffdataproviders/)
 * assembly [Aspose.Font](../../)

@@ -1,7 +1,7 @@
 ---
 title: "GlyphUInt32Id.Equals"
 second_title: "Aspose.Font for .NET API 参考"
-description: "GlyphUInt32Id 方法。如果 Id 相等则返回 true"
+description: "GlyphUInt32Id 方法。返回 true 如果 Id 相等"
 type: docs
 weight: 40
 url: /zh/net/aspose.font.glyphs/glyphuint32id/equals/
@@ -22,7 +22,7 @@ public override bool Equals(object obj)
 
 比较结果
 
-### 另见
+### 另请参阅
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

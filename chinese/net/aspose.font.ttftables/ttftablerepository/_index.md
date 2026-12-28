@@ -1,14 +1,14 @@
 ---
 title: "类 TtfTableRepository"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.TtfTables.TtfTableRepository 类。表示 TTF 表的存储库"
+description: "Aspose.Font.TtfTables.TtfTableRepository 类。表示 TTF 表的仓库"
 type: docs
-weight: 1400
+weight: 1440
 url: /zh/net/aspose.font.ttftables/ttftablerepository/
 ---
 ## TtfTableRepository class
 
-表示 TTF 表的仓库。
+表示 TTF 表的存储库。
 
 ```csharp
 public class TtfTableRepository
@@ -38,7 +38,7 @@ public class TtfTableRepository
 | [VheaTable](../../aspose.font.ttftables/ttftablerepository/vheatable/) { get; } | 获取 vhea 表。 |
 | [VmtxTable](../../aspose.font.ttftables/ttftablerepository/vmtxtable/) { get; } | 获取 vmtx 表。 |
 
-### 另见
+### 另请参阅
 
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)
 * assembly [Aspose.Font](../../)

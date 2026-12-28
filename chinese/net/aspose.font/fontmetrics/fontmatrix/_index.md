@@ -14,7 +14,7 @@ url: /zh/net/aspose.font/fontmetrics/fontmatrix/
 public virtual TransformationMatrix FontMatrix { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [TransformationMatrix](../../transformationmatrix/)
 * class [FontMetrics](../)

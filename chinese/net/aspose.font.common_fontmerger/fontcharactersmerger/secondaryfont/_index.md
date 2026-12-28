@@ -8,13 +8,13 @@ url: /zh/net/aspose.font.common_fontmerger/fontcharactersmerger/secondaryfont/
 ---
 ## FontCharactersMerger.SecondaryFont property
 
-获取次字体。
+获取次要字体。
 
 ```csharp
 public abstract Font SecondaryFont { get; }
 ```
 
-### 另见
+### 另请参阅
 
 * class [Font](../../../aspose.font/font/)
 * class [FontCharactersMerger](../)
