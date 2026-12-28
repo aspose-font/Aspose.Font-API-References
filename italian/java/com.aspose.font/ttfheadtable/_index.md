@@ -1,9 +1,9 @@
 ---
 title: "TtfHeadTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella head del file di font TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella head del file Font TTF."
 type: docs
-weight: 99
+weight: 108
 url: /it/java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -20,21 +20,21 @@ Rappresenta la tabella "head" del file TTF Font.
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getCheckSumAdjustment()](#getCheckSumAdjustment--) | Ottiene uint32 checkSumAdjustment. |
 | [getClass()](#getClass--) |  |
-| [getCreated()](#getCreated--) | Ottiene longDateTime data internazionale di creazione. |
+| [getCreated()](#getCreated--) | Ottiene longDateTime della data internazionale di creazione. |
 | [getFlags()](#getFlags--) | Ottiene uint16 flags. |
 | [getFontDirectionHint()](#getFontDirectionHint--) | Ottiene int16 fontDirectionHint. 0 Glifi direzionali misti; 1 Solo glifi fortemente da sinistra a destra; 2 Come 1 ma contiene anche neutrali; -1 Solo glifi fortemente da destra a sinistra; -2 Come -1 ma contiene anche neutrali. |
-| [getFontRevision()](#getFontRevision--) | Ottieni fontRevision fixed impostato dal produttore del font. |
+| [getFontRevision()](#getFontRevision--) | Ottieni fontRevision fisso impostato dal produttore del font. |
 | [getGlyphDataFormat()](#getGlyphDataFormat--) | Ottiene int16 glyphDataFormat 0 per il formato corrente. |
 | [getIndexToLocFormat()](#getIndexToLocFormat--) | Ottiene int16 indexToLocFormat 0 per offset brevi, 1 per lunghi. |
-| [getLowestRecPPEM()](#getLowestRecPPEM--) | Ottiene uint16 lowestRecPPEM dimensione leggibile più piccola in pixel. |
+| [getLowestRecPPEM()](#getLowestRecPPEM--) | Ottiene uint16 lowestRecPPEM, la più piccola dimensione leggibile in pixel. |
 | [getMacStyle()](#getMacStyle--) | Ottiene uint16 macStyle. |
 | [getMagicNumber()](#getMagicNumber--) | Ottiene uint32 magicNumber impostato a 0x5F0F3CF5. |
-| [getModified()](#getModified--) | Ottiene longDateTime data internazionale di modifica. |
+| [getModified()](#getModified--) | Ottiene longDateTime della data internazionale di modifica. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
-| [getUnitsPerEM()](#getUnitsPerEM--) | Ottiene uint16 unitsPerEM intervallo da 64 a 16384. |
-| [getVersion()](#getVersion--) | Versione fixed 0x00010000 se (versione 1.0). |
+| [getUnitsPerEM()](#getUnitsPerEM--) | Ottiene uint16 unitsPerEM, intervallo da 64 a 16384. |
+| [getVersion()](#getVersion--) | Corretto \_version 0x00010000 se (\_version 1.0). |
 | [getXMax()](#getXMax--) | Ottiene FWord xMax per tutti i riquadri di delimitazione dei glifi. |
 | [getXMin()](#getXMin--) | Ottiene FWord xMin per tutti i riquadri di delimitazione dei glifi. |
 | [getYMax()](#getYMax--) | Ottiene FWord yMax per tutti i riquadri di delimitazione dei glifi. |
@@ -87,7 +87,7 @@ public Date getCreated()
 ```
 
 
-Ottiene longDateTime data internazionale di creazione.
+Ottiene longDateTime della data internazionale di creazione.
 
 **Returns:**
 java.util.Date - LongDateTime data internazionale di creazione.
@@ -100,7 +100,7 @@ public int getFlags()
 Ottiene uint16 flags.
 
 **Returns:**
-int - UInt16 flags.
+int - UInt16 flag.
 ### getFontDirectionHint() {#getFontDirectionHint--}
 ```
 public short getFontDirectionHint()
@@ -117,7 +117,7 @@ public float getFontRevision()
 ```
 
 
-Ottieni fontRevision fixed impostato dal produttore del font.
+Ottieni fontRevision fisso impostato dal produttore del font.
 
 **Returns:**
 float - Fixed fontRevision impostato dal produttore del font.
@@ -147,7 +147,7 @@ public int getLowestRecPPEM()
 ```
 
 
-Ottiene uint16 lowestRecPPEM dimensione leggibile più piccola in pixel.
+Ottiene uint16 lowestRecPPEM, la più piccola dimensione leggibile in pixel.
 
 **Returns:**
 int - UInt16 lowestRecPPEM dimensione leggibile più piccola in pixel.
@@ -177,10 +177,10 @@ public Date getModified()
 ```
 
 
-Ottiene longDateTime data internazionale di modifica.
+Ottiene longDateTime della data internazionale di modifica.
 
 **Returns:**
-java.util.Date - LongDateTime data internazionale modificata.
+java.util.Date - LongDateTime data internazionale di modifica.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -197,10 +197,10 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -217,7 +217,7 @@ public long getUnitsPerEM()
 ```
 
 
-Ottiene uint16 unitsPerEM intervallo da 64 a 16384.
+Ottiene uint16 unitsPerEM, intervallo da 64 a 16384.
 
 **Returns:**
 long - UInt16 unitsPerEM intervallo da 64 a 16384.
@@ -227,10 +227,10 @@ public float getVersion()
 ```
 
 
-Versione fixed 0x00010000 se (versione 1.0).
+Corretto \_version 0x00010000 se (\_version 1.0).
 
 **Returns:**
-float - Versione fissa 0x00010000 se (versione 1.0).
+float - \_version fissa 0x00010000 se (\_version 1.0).
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()

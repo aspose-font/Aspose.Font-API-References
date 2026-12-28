@@ -1,6 +1,6 @@
 ---
 title: "TtfLocaTable.OffsetsList"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'elenco degli offset dei glifi."
 type: docs
 weight: 10
@@ -54,7 +54,7 @@ Ottiene l'offset per indice.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice offset. |
+| indice | int | Indice di offset. |
 
 **Returns:**
 long - Offset del glifo.

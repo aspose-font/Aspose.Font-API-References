@@ -1,6 +1,6 @@
 ---
 title: "CffFontsSettings"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Fornisce impostazioni comuni ai font CFF."
 type: docs
 weight: 22
@@ -24,11 +24,11 @@ Fornisce impostazioni comuni ai font CFF.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getUpdateStringsStrategy()](#getUpdateStringsStrategy--) | Ottiene la strategia per aggiornare le stringhe nella struttura CFF String INDEX. |
+| [getUpdateStringsStrategy()](#getUpdateStringsStrategy--) | Ottiene la strategia per l'aggiornamento delle stringhe nella struttura CFF String INDEX. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | Specifica la strategia per aggiornare le stringhe nella struttura CFF String INDEX. |
+| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | Specifica la strategia per l'aggiornamento delle stringhe nella struttura CFF String INDEX. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -72,7 +72,7 @@ public CffUpdateStringIndexStrategy getUpdateStringsStrategy()
 ```
 
 
-Ottiene la strategia per aggiornare le stringhe nella struttura CFF String INDEX. L'opzione AddStringAsIs è utilizzata per impostazione predefinita.
+Ottiene la strategia per l'aggiornamento delle stringhe nella struttura CFF String INDEX. L'opzione AddStringAsIs è usata per impostazione predefinita.
 
 **Returns:**
 [CffUpdateStringIndexStrategy](../../com.aspose.font/cffupdatestringindexstrategy)
@@ -108,7 +108,7 @@ public void setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsSt
 ```
 
 
-Specifica la strategia per aggiornare le stringhe nella struttura CFF String INDEX.
+Specifica la strategia per l'aggiornamento delle stringhe nella struttura CFF String INDEX.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

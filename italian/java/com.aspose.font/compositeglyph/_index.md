@@ -1,6 +1,6 @@
 ---
 title: "CompositeGlyph"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un glifo composito del font."
 type: docs
 weight: 25
@@ -22,8 +22,8 @@ Rappresenta un glifo composito del font.
 | [getClass()](#getClass--) |  |
 | [getComponents()](#getComponents--) | Ottiene l'elenco dei componenti. |
 | [getGlyphBBox()](#getGlyphBBox--) | Ottiene il BBox del glifo. |
-| [getLeftSidebearingX()](#getLeftSidebearingX--) | Ottiene la coordinata x del margine laterale del glifo. |
-| [getLeftSidebearingY()](#getLeftSidebearingY--) | Ottiene la coordinata y del margine laterale del glifo. |
+| [getLeftSidebearingX()](#getLeftSidebearingX--) | Ottiene la coordinata x del side bearing del glifo. |
+| [getLeftSidebearingY()](#getLeftSidebearingY--) | Ottiene la coordinata y del side bearing del glifo. |
 | [getPath()](#getPath--) | Ottiene il percorso del glifo. |
 | [getSourceResolution()](#getSourceResolution--) | Ottiene la risoluzione del set di comandi sorgente. |
 | [getState()](#getState--) | Ottiene lo stato del glifo. |
@@ -98,20 +98,20 @@ public double getLeftSidebearingX()
 ```
 
 
-Ottiene la coordinata x del margine laterale del glifo.
+Ottiene la coordinata x del side bearing del glifo.
 
 **Returns:**
-double - Coordinata x del margine laterale del glifo.
+double - Coordinata x del side bearing del glifo.
 ### getLeftSidebearingY() {#getLeftSidebearingY--}
 ```
 public double getLeftSidebearingY()
 ```
 
 
-Ottiene la coordinata y del margine laterale del glifo.
+Ottiene la coordinata y del side bearing del glifo.
 
 **Returns:**
-double - Coordinata y del margine laterale del glifo.
+double - Coordinata y del side bearing del glifo.
 ### getPath() {#getPath--}
 ```
 public SegmentPath getPath()
@@ -151,17 +151,17 @@ public double getWidthVectorX()
 Ottiene il vettore di larghezza del glifo. Coordinata x.
 
 **Returns:**
-double - Vettore di larghezza del glifo. Coordinata x.
+double - Vettore della larghezza del glifo. Coordinata x.
 ### getWidthVectorY() {#getWidthVectorY--}
 ```
 public double getWidthVectorY()
 ```
 
 
-Ottiene il vettore di larghezza del glifo. Coordinata y.
+Ottiene il vettore della larghezza del glifo. Coordinata y.
 
 **Returns:**
-double - Vettore di larghezza del glifo. Coordinata y.
+double - Vettore della larghezza del glifo. Coordinata y.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -181,7 +181,7 @@ public boolean isEmpty()
 Vero se il glifo non contiene istruzioni di disegno.
 
 **Returns:**
-boolean - Vero se il glifo non contiene istruzioni di disegno.
+boolean - True se il glifo non contiene istruzioni di disegno.
 ### notify() {#notify--}
 ```
 public final native void notify()

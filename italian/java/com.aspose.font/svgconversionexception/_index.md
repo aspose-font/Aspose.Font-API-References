@@ -1,9 +1,9 @@
 ---
 title: "SvgConversionException"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta l'eccezione di conversione del Font per il formato SVG."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta l'eccezione di conversione del font per il formato SVG."
 type: docs
-weight: 76
+weight: 84
 url: /it/java/com.aspose.font/svgconversionexception/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class SvgConversionException extends FontException
 ```
 
-Rappresenta un'eccezione di conversione del font per il formato SVG. L'eccezione può essere sollevata in caso di errori durante il processo di conversione del font.
+Rappresenta l'eccezione di conversione del Font per il formato SVG. L'eccezione può essere generata in caso di errori durante il processo di conversione del font.
 ## Costruttori
 
 | Costruttore | Descrizione |
 | --- | --- |
-| [SvgConversionException()](#SvgConversionException--) | Inizializza un nuovo  SvgConversionException  oggetto. |
-| [SvgConversionException(String message)](#SvgConversionException-java.lang.String-) | Inizializza un nuovo  SvgConversionException  oggetto. |
-| [SvgConversionException(String message, RuntimeException innerException)](#SvgConversionException-java.lang.String-java.lang.RuntimeException-) | Inizializza un nuovo  SvgConversionException  oggetto. |
+| [SvgConversionException()](#SvgConversionException--) | Inizializza un nuovo oggetto SvgConversionException. |
+| [SvgConversionException(String message)](#SvgConversionException-java.lang.String-) | Inizializza un nuovo oggetto SvgConversionException. |
+| [SvgConversionException(String message, RuntimeException innerException)](#SvgConversionException-java.lang.String-java.lang.RuntimeException-) | Inizializza un nuovo oggetto SvgConversionException. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -51,7 +51,7 @@ public SvgConversionException()
 ```
 
 
-Inizializza un nuovo  SvgConversionException  oggetto.
+Inizializza un nuovo oggetto SvgConversionException.
 
 ### SvgConversionException(String message) {#SvgConversionException-java.lang.String-}
 ```
@@ -59,7 +59,7 @@ public SvgConversionException(String message)
 ```
 
 
-Inizializza un nuovo  SvgConversionException  oggetto.
+Inizializza un nuovo oggetto SvgConversionException.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -72,7 +72,7 @@ public SvgConversionException(String message, RuntimeException innerException)
 ```
 
 
-Inizializza un nuovo  SvgConversionException  oggetto.
+Inizializza un nuovo oggetto SvgConversionException.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

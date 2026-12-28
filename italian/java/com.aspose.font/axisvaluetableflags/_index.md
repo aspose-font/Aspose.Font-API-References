@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableFlags"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Specifica i flag della tabella dei valori dell'asse."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Specifica i flag della tabella dei valori dell'asse"
 type: docs
 weight: 10
 url: /it/java/com.aspose.font/ttfstattable.axisvaluetableflags/
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum TtfStatTable.AxisValueTableFlags extends Enum<TtfStatTable.AxisValueTableFlags>
 ```
 
-Specifica i flag della tabella dei valori dell'asse.
+Specifica i flag della tabella dei valori dell'asse
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
 | [ElidableAxisValueName](#ElidableAxisValueName) | Se impostato, indica che il valore dell'asse rappresenta il valore "normale" per l'asse e può essere omesso durante la composizione delle stringhe di nome. |
-| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Se impostato, questa tabella dei valori dell'asse fornisce informazioni sui valori dell'asse applicabili ad altri caratteri all'interno della stessa famiglia di caratteri. |
+| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Se impostato, questa tabella dei valori dell'asse fornisce informazioni sul valore dell'asse applicabili ad altri font della stessa famiglia di font. |
 | [Reserved](#Reserved) | Riservato per uso futuro |
 ## Metodi
 
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-Se impostato, questa tabella dei valori dell'asse fornisce informazioni sui valori dell'asse applicabili ad altri caratteri all'interno della stessa famiglia di caratteri. Viene utilizzata se gli altri caratteri sono stati rilasciati in precedenza e non includono informazioni sui valori di alcuni assi. Se versioni più recenti degli altri caratteri includono le informazioni stesse e sono presenti, allora questa tabella viene ignorata.
+Se impostata, questa tabella dei valori dell'asse fornisce informazioni sui valori dell'asse applicabili ad altri caratteri all'interno della stessa famiglia di caratteri. Viene utilizzata se gli altri caratteri sono stati rilasciati in precedenza e non includevano informazioni sui valori per alcuni assi. Se le versioni più recenti degli altri caratteri includono le informazioni stesse e sono presenti, allora questa tabella viene ignorata.
 
 ### Reserved {#Reserved}
 ```

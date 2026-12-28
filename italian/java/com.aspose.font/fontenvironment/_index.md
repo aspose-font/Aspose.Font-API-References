@@ -1,9 +1,9 @@
 ---
 title: "FontEnvironment"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Fornisce informazioni sull'ambiente e sulla piattaforma corrente."
 type: docs
-weight: 39
+weight: 41
 url: /it/java/com.aspose.font/fontenvironment/
 ---
 **Inheritance:**
@@ -21,13 +21,13 @@ Fornisce informazioni sull'ambiente e sulla piattaforma corrente.
 | [getCffCommonFontsSettings()](#getCffCommonFontsSettings--) | Impostazioni comuni ai font CFF. |
 | [getClass()](#getClass--) |  |
 | [getCurrent()](#getCurrent--) | Ottiene l'ambiente corrente. |
-| [getCurrentPlatformId()](#getCurrentPlatformId--) | Ottiene l'ID della piattaforma corrente. |
-| [getFontSpecificEncodings()](#getFontSpecificEncodings--) | Memorizza codifiche specifiche per i Font orientati al consumatore. |
-| [getStrictness()](#getStrictness--) | Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere approssimativamente ritagliati. |
+| [getCurrentPlatformId()](#getCurrentPlatformId--) | Ottiene l'ID piattaforma corrente. |
+| [getFontSpecificEncodings()](#getFontSpecificEncodings--) | Memorizza codifiche specifiche per Font orientati al consumatore. |
+| [getStrictness()](#getStrictness--) | Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere parzialmente ritagliati. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere approssimativamente ritagliati. |
+| [setStrictness(FontEnvironment.ParsingStrictness value)](#setStrictness-com.aspose.font.FontEnvironment.ParsingStrictness-) | Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere parzialmente ritagliati. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -83,17 +83,17 @@ public int getCurrentPlatformId()
 ```
 
 
-Ottiene l'ID della piattaforma corrente.
+Ottiene l'ID piattaforma corrente.
 
 **Returns:**
-int - ID della piattaforma corrente.
+int - ID piattaforma corrente.
 ### getFontSpecificEncodings() {#getFontSpecificEncodings--}
 ```
 public FontSpecificEncodings getFontSpecificEncodings()
 ```
 
 
-Memorizza codifiche specifiche per i Font orientati al consumatore. Ad esempio, PDF utilizza codifiche specifiche Adobe Symbol e ZapfDingbats.
+Memorizza codifiche specifiche per Font orientati al consumatore. Per esempio, PDF utilizza codifiche specifiche Adobe Symbol e ZapfDingbats.
 
 **Returns:**
 [FontSpecificEncodings](../../com.aspose.font/fontspecificencodings) - Specific encodings for consumer-aware Fonts.
@@ -103,7 +103,7 @@ public FontEnvironment.ParsingStrictness getStrictness()
 ```
 
 
-Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere approssimativamente ritagliati. Si consiglia l'impostazione tollerante per i consumatori che desiderano aprire qualsiasi font indipendentemente da eventuali inadeguatezze del Font. Le strutture interne dei Font non sono garantite come coerenti. Si consiglia l'impostazione rigorosa per i consumatori che desiderano aprire principalmente Font validi e solidi.
+Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere parzialmente ritagliati. Si raccomanda l'impostazione tollerante per i consumatori che desiderano aprire qualsiasi font indipendentemente da eventuali inadeguatezze del Font. Le strutture interne del Font non sono garantite come coerenti. Si raccomanda l'impostazione rigorosa per i consumatori che desiderano aprire principalmente Font validi e solidi.
 
 **Returns:**
 [ParsingStrictness](../../com.aspose.font/parsingstrictness) - Strictness.
@@ -139,12 +139,12 @@ public void setStrictness(FontEnvironment.ParsingStrictness value)
 ```
 
 
-Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere approssimativamente ritagliati. Si consiglia l'impostazione tollerante per i consumatori che desiderano aprire qualsiasi font indipendentemente da eventuali inadeguatezze del Font. Le strutture interne dei Font non sono garantite come coerenti. Si consiglia l'impostazione rigorosa per i consumatori che desiderano aprire principalmente Font validi e solidi.
+Alcuni Font possono contenere dati inattesi, funzionalità non specificate o possono essere parzialmente ritagliati. Si raccomanda l'impostazione tollerante per i consumatori che desiderano aprire qualsiasi font indipendentemente da eventuali inadeguatezze del Font. Le strutture interne del Font non sono garantite come coerenti. Si raccomanda l'impostazione rigorosa per i consumatori che desiderano aprire principalmente Font validi e solidi.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| value | [ParsingStrictness](../../com.aspose.font/parsingstrictness) | Rigorosità. |
+| value | [ParsingStrictness](../../com.aspose.font/parsingstrictness) | Rigore. |
 
 ### toString() {#toString--}
 ```

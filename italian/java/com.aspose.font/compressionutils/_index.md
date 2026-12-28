@@ -1,6 +1,6 @@
 ---
 title: "CompressionUtils"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Fornisce metodi di utilità per la compressione e la decompressione."
 type: docs
 weight: 28
@@ -23,7 +23,7 @@ Fornisce metodi di utilità per la compressione e la decompressione.
 | Metodo | Descrizione |
 | --- | --- |
 | [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Decomprime l'array di byte compresso con Brotli fornito. |
-| [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Comprime l'array di byte fornito usando l'algoritmo Brotli. |
+| [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Comprimi l'array di byte fornito utilizzando l'algoritmo Brotli. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [hashCode()](#hashCode--) |  |
@@ -53,14 +53,14 @@ Decomprime l'array di byte compresso con Brotli fornito.
 | input | byte[] | I dati compressi. |
 
 **Returns:**
-byte[] - L'array di byte decompresso.
+byte[] - L'array di byte decompressi.
 ### encodeByBrotli(byte[] buff, int buffLength) {#encodeByBrotli-byte---int-}
 ```
 public static byte[] encodeByBrotli(byte[] buff, int buffLength)
 ```
 
 
-Comprime l'array di byte fornito usando l'algoritmo Brotli.
+Comprimi l'array di byte fornito utilizzando l'algoritmo Brotli.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |

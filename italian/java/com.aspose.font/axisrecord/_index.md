@@ -1,6 +1,6 @@
 ---
 title: "AxisRecord"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la struttura del record Axis."
 type: docs
 weight: 10
@@ -26,7 +26,7 @@ Rappresenta la struttura Axis Record. Spec: il record dell'asse fornisce informa
 | [getAxisNameId()](#getAxisNameId--) | Restituisce il campo axisNameID. |
 | [getAxisOrdering()](#getAxisOrdering--) | Restituisce il campo axisOrdering. |
 | [getClass()](#getClass--) |  |
-| [getTag()](#getTag--) | Restituisce un tag che identifica l'asse di variazione di design. |
+| [getTag()](#getTag--) | Restituisce un tag che identifica l'asse della variazione di design. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -45,9 +45,9 @@ Costruttore
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| tag | java.lang.String | Tag, spec: Un tag che identifica l'asse di variazione di design |
+| tag | java.lang.String | Tag, specifica: un tag che identifica l'asse di variazione di design |
 | axisNameId | int | L'ID nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo asse |
-| axisOrdering | int | Il valore che le applicazioni possono utilizzare per determinare l'ordinamento primario dei nomi dei font, o per l'ordinamento delle etichette quando si compongono nomi di famiglia o di font. |
+| axisOrdering | int | Il valore che le applicazioni possono utilizzare per determinare l'ordinamento primario dei nomi dei caratteri, o per l'ordinamento delle etichette quando si compongono i nomi di famiglia o di carattere. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -70,7 +70,7 @@ public int getAxisNameId()
 ```
 
 
-Restituisce il campo axisNameID. Spec: Il campo axisNameID fornisce un ID nome che può essere usato per ottenere stringhe dalla tabella 'name' che possono essere utilizzate per riferirsi all'asse nelle interfacce utente dell'applicazione.
+Restituisce il campo axisNameID. Specifica: il campo axisNameID fornisce un ID nome che può essere usato per ottenere stringhe dalla tabella 'name' che possono essere usate per riferirsi all'asse nelle interfacce utente dell'applicazione.
 
 **Returns:**
 int - Il campo axisNameID.
@@ -80,7 +80,7 @@ public int getAxisOrdering()
 ```
 
 
-Restituisce il campo axisOrdering. Spec: Un valore che le applicazioni possono utilizzare per determinare l'ordinamento primario dei nomi dei font, o per l'ordinamento delle etichette quando si compongono nomi di famiglia o di font.
+Restituisce il campo axisOrdering. Specifica: un valore che le applicazioni possono utilizzare per determinare l'ordinamento primario dei nomi dei caratteri, o per l'ordinamento delle etichette quando si compongono i nomi di famiglia o di carattere.
 
 **Returns:**
 int - Il campo axisOrdering.
@@ -100,7 +100,7 @@ public String getTag()
 ```
 
 
-Restituisce un tag che identifica l'asse di variazione di design. Spec: Ogni record dell'asse ha un tag che designa l'asse. I valori dei tag devono seguire le regole per i tag degli assi descritte nel Registro dei Tag degli Assi di Variazione di Design OpenType.
+Restituisce un tag che identifica l'asse di variazione di design. Specifica: ogni record dell'asse ha un tag che designa l'asse. I valori dei tag devono seguire le regole per i tag degli assi descritte nel Registro dei Tag degli Assi di Variazione di Design OpenType.
 
 **Returns:**
 java.lang.String - Un tag che identifica l'asse di variazione di design.

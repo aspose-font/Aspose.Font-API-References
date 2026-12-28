@@ -1,9 +1,9 @@
 ---
 title: "FontStyle"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Enumerazione degli stili del Font"
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Enumerazione dello stile del carattere"
 type: docs
-weight: 47
+weight: 49
 url: /it/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object
 public final class FontStyle
 ```
 
-Enumerazione degli stili del Font
+Enumerazione dello stile del carattere
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
-| [Bold](#Bold) | Specifica lo stile grassetto del Font. |
-| [Italic](#Italic) | Specifica lo stile corsivo del Font. |
-| [Regular](#Regular) | Specifica lo stile normale del Font. |
+| [Bold](#Bold) | Specifica lo stile del Font in grassetto. |
+| [Italic](#Italic) | Specifica lo stile del Font in corsivo. |
+| [Regular](#Regular) | Specifica lo stile del Font regolare. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -39,7 +39,7 @@ public static final int Bold
 ```
 
 
-Specifica lo stile grassetto del Font.
+Specifica lo stile del Font in grassetto.
 
 ### Italic {#Italic}
 ```
@@ -47,7 +47,7 @@ public static final int Italic
 ```
 
 
-Specifica lo stile corsivo del Font.
+Specifica lo stile del Font in corsivo.
 
 ### Regular {#Regular}
 ```
@@ -55,7 +55,7 @@ public static final int Regular
 ```
 
 
-Specifica lo stile normale del Font.
+Specifica lo stile del Font regolare.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

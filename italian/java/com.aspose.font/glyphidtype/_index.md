@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Specifica i tipi di ID del glifo."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Specifica i tipi di ID glifo."
 type: docs
-weight: 137
+weight: 148
 url: /it/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum GlyphIdType extends Enum<GlyphIdType>
 ```
 
-Specifica i tipi di ID del glifo.
+Specifica i tipi di ID glifo.
 ## Campi
 
 | Campo | Descrizione |

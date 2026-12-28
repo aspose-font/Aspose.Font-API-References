@@ -1,9 +1,9 @@
 ---
 title: "UnicodePlatformSpecificId"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'enumerazione specifica della piattaforma Unicode."
 type: docs
-weight: 143
+weight: 155
 url: /it/java/com.aspose.font/unicodeplatformspecificid/
 ---
 **Inheritance:**
@@ -20,8 +20,8 @@ Rappresenta l'enumerazione specifica della piattaforma Unicode.
 | [Default](#Default) | Valore 0 Semantica predefinita (Unicode 1.0). |
 | [ISO10646_1993](#ISO10646-1993) | Valore 2 Semantica ISO 10646 1993 (deprecata). |
 | [Unicode1_1](#Unicode1-1) | Valore 1 Semantica Unicode 1.1. |
-| [Unicode2_0](#Unicode2-0) | Valore 3 Semantica Unicode 2.0 o successive. |
-| [Unicode2_0_Full](#Unicode2-0-Full) | Valore 4 Semantica Unicode 2.0 e successive (caratteri non BMP consentiti), repertorio Unicode completo. |
+| [Unicode2_0](#Unicode2-0) | Valore 3 Unicode 2.0 o successivo semantica. |
+| [Unicode2_0_Full](#Unicode2-0-Full) | Valore 4 Unicode 2.0 e successivi semantica (caratteri non-BMP consentiti), repertorio Unicode completo. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -73,7 +73,7 @@ public static final UnicodePlatformSpecificId Unicode2_0
 ```
 
 
-Valore 3 Semantica Unicode 2.0 o successive. Solo BMP Unicode.
+Valore 3 Unicode 2.0 o successivo semantica. Solo BMP Unicode.
 
 ### Unicode2_0_Full {#Unicode2-0-Full}
 ```
@@ -81,7 +81,7 @@ public static final UnicodePlatformSpecificId Unicode2_0_Full
 ```
 
 
-Valore 4 Semantica Unicode 2.0 e successive (caratteri non BMP consentiti), repertorio Unicode completo.
+Valore 4 Unicode 2.0 e successivi semantica (caratteri non-BMP consentiti), repertorio Unicode completo.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

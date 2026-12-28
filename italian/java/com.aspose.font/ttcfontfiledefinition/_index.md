@@ -1,9 +1,9 @@
 ---
 title: "TtcFontFileDefinition"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la definizione del file per il Font TTC."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la definizione del file per il font TTC."
 type: docs
-weight: 79
+weight: 87
 url: /it/java/com.aspose.font/ttcfontfiledefinition/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.FontFileDefinition](../../com.aspose.font/fon
 public class TtcFontFileDefinition extends FontFileDefinition
 ```
 
-Rappresenta la definizione del file per il Font TTC.
+Rappresenta la definizione del file per il font TTC.
 ## Costruttori
 
 | Costruttore | Descrizione |
@@ -26,9 +26,9 @@ Rappresenta la definizione del file per il Font TTC.
 | [getClass()](#getClass--) |  |
 | [getFileExtension()](#getFileExtension--) | Ottiene l'estensione del file. |
 | [getFileName()](#getFileName--) | Ottiene il nome del file. |
-| [getFontIndex()](#getFontIndex--) | Ottiene l'indice del font all'interno del font TTC. |
-| [getOffset()](#getOffset--) | Ottiene l'offset all'interno dello stream. |
-| [getStreamSource()](#getStreamSource--) | Ottiene la sorgente dello stream. |
+| [getFontIndex()](#getFontIndex--) | Ottiene l'indice del font all'interno del TTC Font. |
+| [getOffset()](#getOffset--) | Ottiene l'offset all'interno del flusso. |
+| [getStreamSource()](#getStreamSource--) | Ottiene la sorgente del flusso. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -47,10 +47,10 @@ Crea una definizione di file utilizzando solo il contenuto del file.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontIndex | int | Indice del font nella collezione di font TTC. |
-| fileExtension | java.lang.String | Estensione della raccolta di file di font. |
-| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Origine della raccolta di file di font. |
-| offset | long | Offset ai dati del font nella raccolta di file di font, vedere l'intestazione TTC, la tabella Offset nella specifica del file OpenType Font. |
+| fontIndex | int | Indice del font all'interno della raccolta di font TTC. |
+| fileExtension | java.lang.String | Estensione della raccolta di file font. |
+| streamSource | [StreamSource](../../com.aspose.font/streamsource) | Sorgente della raccolta di file font. |
+| offset | long | Offset ai dati del font nella raccolta di file font, vedi TTC Header, Offset Table nella specifica del file OpenType Font |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -103,17 +103,17 @@ public long getFontIndex()
 ```
 
 
-Ottiene l'indice del font all'interno del font TTC.
+Ottiene l'indice del font all'interno del TTC Font.
 
 **Returns:**
-long - Indice del font all'interno del TTC Font.
+long - Indice del font all'interno del font TTC.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
 ```
 
 
-Ottiene l'offset all'interno dello stream.
+Ottiene l'offset all'interno del flusso.
 
 **Returns:**
 long - Offset all'interno del flusso.
@@ -123,7 +123,7 @@ public StreamSource getStreamSource()
 ```
 
 
-Ottiene la sorgente dello stream.
+Ottiene la sorgente del flusso.
 
 **Returns:**
 [StreamSource](../../com.aspose.font/streamsource) - The stream source.

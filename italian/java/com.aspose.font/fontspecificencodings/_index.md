@@ -1,9 +1,9 @@
 ---
 title: "FontSpecificEncodings"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta codifiche specifiche per Font consapevoli del consumatore."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta codifiche specifiche per Font orientati al consumatore."
 type: docs
-weight: 46
+weight: 48
 url: /it/java/com.aspose.font/fontspecificencodings/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class FontSpecificEncodings
 ```
 
-Rappresenta codifiche specifiche per Font consapevoli del consumatore.
+Rappresenta codifiche specifiche per Font orientati al consumatore.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -89,7 +89,7 @@ Registra la codifica per Font consapevoli del consumatore.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| fontName | java.lang.String | Nome del font. |
+| fontName | java.lang.String | Nome del carattere. |
 | codifica | java.lang.String[] | Codifica. |
 
 ### toString() {#toString--}

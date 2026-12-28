@@ -1,9 +1,9 @@
 ---
 title: "GlyphUInt32Id"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta l'ID del glifo intero."
 type: docs
-weight: 55
+weight: 57
 url: /it/java/com.aspose.font/glyphuint32id/
 ---
 **Inheritance:**
@@ -22,16 +22,16 @@ Rappresenta l'ID del glifo intero.
 
 | Metodo | Descrizione |
 | --- | --- |
-| [equals(Object obj)](#equals-java.lang.Object-) | Restituisce true se gli ID sono uguali. |
+| [equals(Object obj)](#equals-java.lang.Object-) | Restituisce true se gli Id sono uguali. |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | Ottiene l'ID del glifo non definito. |
+| [getNotDefId()](#getNotDefId--) | Ottiene l'ID glyph non definito. |
 | [getValue()](#getValue--) | Ottiene il valore int dell'ID. |
 | [hashCode()](#hashCode--) | Implementazione di GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID di glifo sono uguali. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID glyph sono uguali. |
 | [op_Equality(GlyphUInt32Id obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Implementazione dell'operatore di uguaglianza. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID di glifo non sono uguali. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Restituisce true se due ID glyph non sono uguali. |
 | [op_Inequality(GlyphUInt32Id obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphUInt32Id-java.lang.Object-) | Implementazione dell'operatore di disuguaglianza. |
 | [setValue(long value)](#setValue-long-) | Imposta il valore int dell'ID. |
 | [toGlyphStringId()](#toGlyphStringId--) | Cast virtuale a GlyphStringId. |
@@ -59,12 +59,12 @@ public boolean equals(Object obj)
 ```
 
 
-Restituisce true se gli ID sono uguali.
+Restituisce true se gli Id sono uguali.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj | java.lang.Object | identificatore del glifo da confrontare |
+| obj | java.lang.Object | identificatore di glifo da confrontare con |
 
 **Returns:**
 boolean - risultato del confronto
@@ -84,7 +84,7 @@ public static GlyphUInt32Id getNotDefId()
 ```
 
 
-Ottiene l'ID del glifo non definito.
+Ottiene l'ID glyph non definito.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - Not defined glyph id.
@@ -130,13 +130,13 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Restituisce true se due ID di glifo sono uguali.
+Restituisce true se due ID glyph sono uguali.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore del glifo da confrontare. |
-| obj2 | java.lang.Object | Secondo identificatore del glifo da confrontare. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore di glyph da confrontare. |
+| obj2 | java.lang.Object | Secondo identificatore di glyph da confrontare. |
 
 **Returns:**
 boolean - Risultato del confronto.
@@ -151,8 +151,8 @@ Implementazione dell'operatore di uguaglianza.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | primo identificatore del glifo da confrontare |
-| obj2 | java.lang.Object | secondo identificatore del glifo da confrontare |
+| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | primo identificatore di glifo da confrontare |
+| obj2 | java.lang.Object | secondo identificatore di glifo da confrontare |
 
 **Returns:**
 boolean - risultato del confronto
@@ -162,13 +162,13 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Restituisce true se due ID di glifo non sono uguali.
+Restituisce true se due ID glyph non sono uguali.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore del glifo da confrontare. |
-| obj2 | java.lang.Object | Secondo identificatore del glifo da confrontare. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Primo identificatore di glyph da confrontare. |
+| obj2 | java.lang.Object | Secondo identificatore di glyph da confrontare. |
 
 **Returns:**
 boolean - Risultato del confronto.
@@ -183,8 +183,8 @@ Implementazione dell'operatore di disuguaglianza.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | primo identificatore del glifo da confrontare |
-| obj2 | java.lang.Object | secondo identificatore del glifo da confrontare |
+| obj1 | [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) | primo identificatore di glifo da confrontare |
+| obj2 | java.lang.Object | secondo identificatore di glifo da confrontare |
 
 **Returns:**
 boolean - risultato del confronto
@@ -199,7 +199,7 @@ Imposta il valore int dell'ID.
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | long | Valore intero dell'ID. |
+| valore | long | Valore Int dell'ID. |
 
 ### toGlyphStringId() {#toGlyphStringId--}
 ```
@@ -230,7 +230,7 @@ public String toString()
 Ottiene la rappresentazione stringa del valore intero.
 
 **Returns:**
-java.lang.String - identificatore del glifo
+java.lang.String - identificatore di glifo
 ### wait() {#wait--}
 ```
 public final void wait()

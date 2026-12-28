@@ -1,6 +1,6 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta il record delle metriche verticali."
 type: docs
 weight: 10
@@ -25,9 +25,9 @@ Rappresenta il record delle metriche verticali.
 | [clone()](#clone--) |  |
 | [equals(TtfVmtxTable.LongVerMetric obj1, TtfVmtxTable.LongVerMetric obj2)](#equals-com.aspose.font.TtfVmtxTable.LongVerMetric-com.aspose.font.TtfVmtxTable.LongVerMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceHeight()](#getAdvanceHeight--) | Ottiene il valore dell'altezza di avanzamento. |
+| [getAdvanceHeight()](#getAdvanceHeight--) | Restituisce il valore dell'altezza di avanzamento. |
 | [getClass()](#getClass--) |  |
-| [getTopSideBearing()](#getTopSideBearing--) | Ottiene il valore del bearing superiore. |
+| [getTopSideBearing()](#getTopSideBearing--) | Restituisce il valore del bearing superiore. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -88,7 +88,7 @@ public int getAdvanceHeight()
 ```
 
 
-Ottiene il valore dell'altezza di avanzamento.
+Restituisce il valore dell'altezza di avanzamento.
 
 **Returns:**
 int - Il valore dell'altezza di avanzamento.
@@ -108,7 +108,7 @@ public short getTopSideBearing()
 ```
 
 
-Ottiene il valore del bearing superiore.
+Restituisce il valore del bearing superiore.
 
 **Returns:**
 short - Il valore del bearing superiore.

@@ -1,9 +1,9 @@
 ---
 title: "NameIndexDataProvider"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Fornisce impostazioni comuni ai font CFF."
 type: docs
-weight: 68
+weight: 71
 url: /it/java/com.aspose.font/nameindexdataprovider/
 ---
 **Inheritance:**
@@ -25,19 +25,19 @@ Fornisce impostazioni comuni ai font CFF.
 
 | Metodo | Descrizione |
 | --- | --- |
-| [addName(String name)](#addName-java.lang.String-) | Aggiunge un nome di carattere alla struttura Name INDEX. |
+| [addName(String name)](#addName-java.lang.String-) | Aggiunge un nome di font alla struttura Name INDEX. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [get(int index)](#get-int-) | Ottiene il nome del carattere all'indice specificato. |
+| [get(int index)](#get-int-) | Restituisce il nome del font all'indice specificato. |
 | [getClass()](#getClass--) |  |
-| [getCount()](#getCount--) | Ottiene il numero di oggetti nella struttura CFF INDEX. |
-| [getName(int index)](#getName-int-) | Ottiene il nome del carattere all'indice specificato. |
-| [getRawBytes()](#getRawBytes--) | Ottiene tutti i byte della struttura CFF INDEX. |
+| [getCount()](#getCount--) | Restituisce il numero di oggetti nella struttura CFF INDEX. |
+| [getName(int index)](#getName-int-) | Restituisce il nome del font all'indice specificato. |
+| [getRawBytes()](#getRawBytes--) | Restituisce tutti i byte della struttura CFF INDEX. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [removeName(int index)](#removeName-int-) | Rimuove il nome all'indice specificato. |
-| [set(int index, String name)](#set-int-java.lang.String-) | Specifica il nome del font all'indice specificato. |
-| [setName(String name, int index)](#setName-java.lang.String-int-) | Imposta il nome del font all'indice specificato. |
+| [set(int index, String name)](#set-int-java.lang.String-) | Specifica il nome del carattere all'indice specificato. |
+| [setName(String name, int index)](#setName-java.lang.String-int-) | Imposta il nome del carattere all'indice specificato. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -54,7 +54,7 @@ public abstract void addName(String name)
 ```
 
 
-Aggiunge un nome di font alla struttura Name INDEX. Utilizza questo metodo con cautela perché ogni nome di font nella struttura CFF Name INDEX deve avere una struttura DICT corrispondente nell'indice Top DICT secondo la specifica CFF.
+Aggiunge un nome di carattere alla struttura Name INDEX. Utilizza questo metodo con cautela perché ogni nome di carattere nella struttura CFF Name INDEX deve avere una struttura DICT corrispondente nell'indice Top DICT secondo la specifica CFF.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -82,12 +82,12 @@ public abstract String get(int index)
 ```
 
 
-Ottiene il nome del carattere all'indice specificato.
+Restituisce il nome del font all'indice specificato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del font. |
+| indice | int | Indice del carattere. |
 
 **Returns:**
 java.lang.String - Nome del font.
@@ -107,7 +107,7 @@ public abstract int getCount()
 ```
 
 
-Ottiene il numero di oggetti nella struttura CFF INDEX.
+Restituisce il numero di oggetti nella struttura CFF INDEX.
 
 **Returns:**
 int
@@ -117,22 +117,22 @@ public abstract String getName(int index)
 ```
 
 
-Ottiene il nome del carattere all'indice specificato.
+Restituisce il nome del font all'indice specificato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del font. |
+| indice | int | Indice del carattere. |
 
 **Returns:**
-java.lang.String - Il nome del font.
+java.lang.String - Il nome del carattere.
 ### getRawBytes() {#getRawBytes--}
 ```
 public abstract byte[] getRawBytes()
 ```
 
 
-Ottiene tutti i byte della struttura CFF INDEX.
+Restituisce tutti i byte della struttura CFF INDEX.
 
 **Returns:**
 byte[] - Byte della struttura CFF INDEX
@@ -168,12 +168,12 @@ public abstract void removeName(int index)
 ```
 
 
-Rimuove il nome all'indice specificato. Utilizza questo metodo con cautela perché ogni nome di font nella struttura CFF Name INDEX deve avere una struttura DICT corrispondente nell'indice Top DICT secondo la specifica CFF.
+Rimuove il nome all'indice specificato. Utilizza questo metodo con cautela perché ogni nome di carattere nella struttura CFF Name INDEX deve avere una struttura DICT corrispondente nell'indice Top DICT secondo la specifica CFF.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del font. |
+| indice | int | Indice del carattere. |
 
 ### set(int index, String name) {#set-int-java.lang.String-}
 ```
@@ -181,13 +181,13 @@ public abstract void set(int index, String name)
 ```
 
 
-Specifica il nome del font all'indice specificato.
+Specifica il nome del carattere all'indice specificato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| indice | int | Indice del font. |
-| nome | java.lang.String | Nome del font. |
+| indice | int | Indice del carattere. |
+| nome | java.lang.String | Nome del carattere. |
 
 ### setName(String name, int index) {#setName-java.lang.String-int-}
 ```
@@ -195,13 +195,13 @@ public abstract void setName(String name, int index)
 ```
 
 
-Imposta il nome del font all'indice specificato.
+Imposta il nome del carattere all'indice specificato.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| nome | java.lang.String | Nome del font. |
-| indice | int | Indice del font. |
+| nome | java.lang.String | Nome del carattere. |
+| indice | int | Indice del carattere. |
 
 ### toString() {#toString--}
 ```

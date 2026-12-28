@@ -1,9 +1,9 @@
 ---
 title: "TtfMaxpTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella maxp del file font TTF"
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella maxp del file di carattere TTF"
 type: docs
-weight: 104
+weight: 113
 url: /it/java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -12,32 +12,32 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfMaxpTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "maxp" del file di font TTF
+Rappresenta la tabella "maxp" del file TTF font
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getMaxComponentContours()](#getMaxComponentContours--) | Ottiene uint16 maxComponentContours contorni in glifo composto. |
-| [getMaxComponentDepth()](#getMaxComponentDepth--) | Ottiene uint16 maxComponentDepth livelli di ricorsione, impostato a 0 se il font ha solo glifi semplici. |
+| [getMaxComponentContours()](#getMaxComponentContours--) | Ottiene i contorni maxComponentContours uint16 nei glifi composti. |
+| [getMaxComponentDepth()](#getMaxComponentDepth--) | Ottiene i livelli di ricorsione maxComponentDepth uint16, impostato a 0 se il carattere ha solo glifi semplici. |
 | [getMaxComponentElements()](#getMaxComponentElements--) | Ottiene uint16 maxComponentElements numero di glifi referenziati al livello superiore. |
-| [getMaxComponentPoints()](#getMaxComponentPoints--) | Ottiene uint16 maxComponentPoints punti in glifo composto. |
-| [getMaxContours()](#getMaxContours--) | Ottiene uint16 maxContours contorni in glifo non composto. |
-| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Ottiene uint16 maxFunctionDefs numero di FDEF. |
-| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Ottiene uint16 maxInstructionDefs numero di IDEF. |
-| [getMaxPoints()](#getMaxPoints--) | Ottieni uint16 maxPoints punti in glifo non composto. |
-| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Ottiene uint16 maxSizeOfInstructions conteggio byte per le istruzioni del glifo. |
+| [getMaxComponentPoints()](#getMaxComponentPoints--) | Ottiene uint16 maxComponentPoints punti nel glifo composto. |
+| [getMaxContours()](#getMaxContours--) | Ottiene uint16 maxContours contorni nel glifo non composto. |
+| [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Ottiene uint16 maxFunctionDefs numero di FDEFs. |
+| [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Ottiene uint16 maxInstructionDefs numero di IDEFs. |
+| [getMaxPoints()](#getMaxPoints--) | Ottieni uint16 maxPoints punti nel glifo non composto. |
+| [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Ottiene uint16 maxSizeOfInstructions conteggio dei byte per le istruzioni del glifo. |
 | [getMaxStackElements()](#getMaxStackElements--) | Ottiene uint16 maxStackElements profondità massima dello stack. |
 | [getMaxStorage()](#getMaxStorage--) | Ottiene uint16 maxStorage numero di posizioni dell'Area di Memorizzazione. |
 | [getMaxTwilightPoints()](#getMaxTwilightPoints--) | Ottiene uint16 maxTwilightPoints punti usati nella Twilight Zone (Z0). |
 | [getMaxZones()](#getMaxZones--) | Ottiene uint16 maxZones impostato a 2. |
 | [getNumGlyphs()](#getNumGlyphs--) | Ottiene uint16 numGlyphs il numero di glifi nel Font. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTableVersion()](#getTableVersion--) | Ottiene la versione del formato. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTableVersion()](#getTableVersion--) | Ottiene formato \_version. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
-| [getVersion()](#getVersion--) | Ottiene la versione fissa 0x00010000 se (versione 1.0). |
+| [getVersion()](#getVersion--) | Ottiene fixed \_version 0x00010000 se (\_version 1.0). |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -76,20 +76,20 @@ public int getMaxComponentContours()
 ```
 
 
-Ottiene uint16 maxComponentContours contorni in glifo composto.
+Ottiene i contorni maxComponentContours uint16 nei glifi composti.
 
 **Returns:**
-int - UInt16 maxComponentContours contorni in glifo composto.
+int - UInt16 maxComponentContours contorni nel glifo composto.
 ### getMaxComponentDepth() {#getMaxComponentDepth--}
 ```
 public int getMaxComponentDepth()
 ```
 
 
-Ottiene uint16 maxComponentDepth livelli di ricorsione, impostato a 0 se il font ha solo glifi semplici.
+Ottiene i livelli di ricorsione maxComponentDepth uint16, impostato a 0 se il carattere ha solo glifi semplici.
 
 **Returns:**
-int - Uint16 maxComponentDepth livelli di ricorsione, impostati a 0 se il font contiene solo glifi semplici.
+int - Uint16 maxComponentDepth livelli di ricorsione, impostato a 0 se il font ha solo glifi semplici.
 ### getMaxComponentElements() {#getMaxComponentElements--}
 ```
 public int getMaxComponentElements()
@@ -106,27 +106,27 @@ public int getMaxComponentPoints()
 ```
 
 
-Ottiene uint16 maxComponentPoints punti in glifo composto.
+Ottiene uint16 maxComponentPoints punti nel glifo composto.
 
 **Returns:**
-int - UInt16 maxComponentPoints punti in glifo composto.
+int - UInt16 maxComponentPoints punti nel glifo composto.
 ### getMaxContours() {#getMaxContours--}
 ```
 public int getMaxContours()
 ```
 
 
-Ottiene uint16 maxContours contorni in glifo non composto.
+Ottiene uint16 maxContours contorni nel glifo non composto.
 
 **Returns:**
-int - UInt16 maxContours contorni in glifo non composto.
+int - UInt16 maxContours contorni nel glifo non composto.
 ### getMaxFunctionDefs() {#getMaxFunctionDefs--}
 ```
 public int getMaxFunctionDefs()
 ```
 
 
-Ottiene uint16 maxFunctionDefs numero di FDEF.
+Ottiene uint16 maxFunctionDefs numero di FDEFs.
 
 **Returns:**
 int - UInt16 maxFunctionDefs numero di FDEFs.
@@ -136,7 +136,7 @@ public int getMaxInstructionDefs()
 ```
 
 
-Ottiene uint16 maxInstructionDefs numero di IDEF.
+Ottiene uint16 maxInstructionDefs numero di IDEFs.
 
 **Returns:**
 int - UInt16 maxInstructionDefs numero di IDEFs.
@@ -146,17 +146,17 @@ public int getMaxPoints()
 ```
 
 
-Ottieni uint16 maxPoints punti in glifo non composto.
+Ottieni uint16 maxPoints punti nel glifo non composto.
 
 **Returns:**
-int - UInt16 maxPoints punti in glifo non composto.
+int - UInt16 maxPoints punti nel glifo non composto.
 ### getMaxSizeOfInstructions() {#getMaxSizeOfInstructions--}
 ```
 public int getMaxSizeOfInstructions()
 ```
 
 
-Ottiene uint16 maxSizeOfInstructions conteggio byte per le istruzioni del glifo.
+Ottiene uint16 maxSizeOfInstructions conteggio dei byte per le istruzioni del glifo.
 
 **Returns:**
 int - UInt16 maxSizeOfInstructions conteggio dei byte per le istruzioni del glifo.
@@ -226,20 +226,20 @@ public Version16Dot16 getTableVersion()
 ```
 
 
-Ottiene la versione del formato. Usa le proprietà MajorNumber e MinorNUmber dell'oggetto Version16Dot16 in notazione esadecimale per rilevare la versione utilizzata.
+Ottiene il formato \_version. Usa le proprietà MajorNumber e MinorNUmber dell'oggetto Version16Dot16 in notazione esadecimale per rilevare la \_version utilizzata.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - Etichetta della tabella.
+java.lang.String - Tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-Ottiene la versione fissa 0x00010000 se (versione 1.0). Obsoleta, usa la proprietà TableVersion invece.
+Ottiene la \_version fissa 0x00010000 se (\_version 1.0). Obsoleta, usa la proprietà TableVersion invece.
 
 **Returns:**
-float - Versione fissa 0x00010000 se (versione 1.0).
+float - \_version fissa 0x00010000 se (\_version 1.0).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

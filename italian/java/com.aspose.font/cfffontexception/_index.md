@@ -1,7 +1,7 @@
 ---
 title: "CffFontException"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta un'eccezione comune di elaborazione relativa ai font in formato CFF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta un'eccezione comune di elaborazione per i font in formato CFF."
 type: docs
 weight: 20
 url: /it/java/com.aspose.font/cfffontexception/
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class CffFontException extends FontException
 ```
 
-Rappresenta un'eccezione comune di elaborazione relativa ai font in formato CFF.
+Rappresenta un'eccezione comune di elaborazione per i font in formato CFF.
 ## Costruttori
 
 | Costruttore | Descrizione |

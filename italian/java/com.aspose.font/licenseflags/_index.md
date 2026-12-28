@@ -1,9 +1,9 @@
 ---
 title: "LicenseFlags"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta un wrapper di supporto per i flag di incorporamento dal campo fsType della tabella OS/2."
 type: docs
-weight: 59
+weight: 62
 url: /it/java/com.aspose.font/licenseflags/
 ---
 **Inheritance:**
@@ -19,16 +19,16 @@ Rappresenta un wrapper di supporto per i flag di incorporamento dalla tabella 'O
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFSType()](#getFSType--) | Ottiene il valore grezzo fsType dalla tabella OS/2 o 0 se questo campo non esiste nella tabella. |
+| [getFSType()](#getFSType--) | Ottiene il valore grezzo di fsType dalla tabella OS/2 o 0 se questo campo non esiste nella tabella. |
 | [hashCode()](#hashCode--) |  |
 | [isBitmapOnlyEmbedding()](#isBitmapOnlyEmbedding--) | Rileva se fsType consente l'incorporamento BitmapOnly. |
 | [isEditableEmbedding()](#isEditableEmbedding--) | Rileva se fsType consente l'incorporamento Editable. |
 | [isFSTypeAbsent()](#isFSTypeAbsent--) | Restituisce true se il flag fsType è assente nella tabella 'OS/2'. |
 | [isInstallableEmbedding()](#isInstallableEmbedding--) | Rileva se fsType è un incorporamento Installable. |
 | [isNoSubsettingEmbedding()](#isNoSubsettingEmbedding--) | Rileva se fsType consente l'incorporamento NoSubsetting. |
-| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Rileva se fsType consente l'incorporamento Preview and Print. |
+| [isPreviewAndPrintEmbedding()](#isPreviewAndPrintEmbedding--) | Rileva se fsType consente l'incorporamento per Anteprima e Stampa. |
 | [isReservedType()](#isReservedType--) | Rileva se il bit riservato (bit 0) è impostato per fsType. |
-| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Rileva se fsType è un incorporamento Restricted License. |
+| [isRestrictedLicenseEmbedding()](#isRestrictedLicenseEmbedding--) | Rileva se fsType è un'incorporamento con Licenza Ristretta. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -66,10 +66,10 @@ public int getFSType()
 ```
 
 
-Ottiene il valore grezzo fsType dalla tabella OS/2 o 0 se questo campo non esiste nella tabella.
+Ottiene il valore grezzo di fsType dalla tabella OS/2 o 0 se questo campo non esiste nella tabella.
 
 **Returns:**
-int - Valore grezzo fsType dalla tabella OS/2 o 0 se questo campo non esiste nella tabella.
+int - Valore grezzo di fsType dalla tabella OS/2 o 0 se questo campo non esiste nella tabella.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -99,7 +99,7 @@ public boolean isEditableEmbedding()
 Rileva se fsType consente l'incorporamento Editable.
 
 **Returns:**
-boolean - Rileva se fsType consente l'incorporamento modificabile.
+boolean - Rileva se fsType consente l'incorporamento Modificabile.
 ### isFSTypeAbsent() {#isFSTypeAbsent--}
 ```
 public boolean isFSTypeAbsent()
@@ -119,7 +119,7 @@ public boolean isInstallableEmbedding()
 Rileva se fsType è un incorporamento Installable.
 
 **Returns:**
-boolean - Rileva se fsType è un incorporamento installabile.
+boolean - Rileva se fsType è un'incorporamento Installabile.
 ### isNoSubsettingEmbedding() {#isNoSubsettingEmbedding--}
 ```
 public boolean isNoSubsettingEmbedding()
@@ -136,10 +136,10 @@ public boolean isPreviewAndPrintEmbedding()
 ```
 
 
-Rileva se fsType consente l'incorporamento Preview and Print.
+Rileva se fsType consente l'incorporamento per Anteprima e Stampa.
 
 **Returns:**
-boolean - Rileva se fsType consente l'incorporamento di anteprima e stampa.
+boolean - Rileva se fsType consente l'incorporamento per Anteprima e Stampa.
 ### isReservedType() {#isReservedType--}
 ```
 public boolean isReservedType()
@@ -156,10 +156,10 @@ public boolean isRestrictedLicenseEmbedding()
 ```
 
 
-Rileva se fsType è un incorporamento Restricted License.
+Rileva se fsType è un'incorporamento con Licenza Ristretta.
 
 **Returns:**
-boolean - Rileva se fsType è un incorporamento con licenza restrittiva.
+boolean - Rileva se fsType è un'incorporamento con Licenza Ristretta.
 ### notify() {#notify--}
 ```
 public final native void notify()

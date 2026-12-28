@@ -1,9 +1,9 @@
 ---
 title: "TtfVheaTable"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta la tabella hhea del file di carattere TTF."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta la tabella hhea del file font TTF."
 type: docs
-weight: 112
+weight: 123
 url: /it/java/com.aspose.font/ttfvheatable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfVheaTable extends TtfTableBase
 ```
 
-Rappresenta la tabella "hhea" del file di font TTF.
+Rappresenta la tabella "hhea" del file TTF Font.
 ## Metodi
 
 | Metodo | Descrizione |
@@ -31,7 +31,7 @@ Rappresenta la tabella "hhea" del file di font TTF.
 | [getMinTopSideBearing()](#getMinTopSideBearing--) | Ottiene MinTopSideBearing. |
 | [getNumOfLongVerMetrics()](#getNumOfLongVerMetrics--) | Ottiene MetricDataFormat. |
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
-| [getTag()](#getTag--) | Ottiene l'etichetta della tabella. |
+| [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
 | [getVersion()](#getVersion--) | Ottiene il numero di versione della tabella di intestazione verticale. |
 | [getYMaxExtent()](#getYMaxExtent--) | Ottiene \_yMaxExtent. |
@@ -63,7 +63,7 @@ public short getAdvanceHeightMax()
 ```
 
 
-Ottiene AdvanceHeightMax. La massima misura dell'altezza di avanzamento in FUnits trovata nel font.
+Ottiene AdvanceHeightMax. La misura massima dell'altezza di avanzamento in FUnits trovata nel font.
 
 **Returns:**
 short - L'AdvanceHeightMax.
@@ -73,7 +73,7 @@ public short getAscent()
 ```
 
 
-Ottiene Ascent. Distanza in FUnits dalla linea centrale al \_descent della riga precedente.
+Ottiene Ascent. Distanza in FUnits dalla linea centrale alla riga precedente\\u2019s \_descent.
 
 **Returns:**
 short - L'Ascent.
@@ -123,7 +123,7 @@ public short getDescent()
 ```
 
 
-Ottiene Descent. Distanza in FUnits dalla linea centrale al \_ascent della riga successiva.
+Ottiene Descent. Distanza in FUnits dalla linea centrale alla riga successiva\\u2019s \_ascent.
 
 **Returns:**
 short - Il Descent.
@@ -153,7 +153,7 @@ public short getMinBottomSideBearing()
 ```
 
 
-Ottiene MinBottomSideBearing. La minima misura del sidebearing inferiore trovata nel font, in FUnits.
+Ottiene MinBottomSideBearing. La misura minima del sidebearing inferiore trovata nel font, in FUnits.
 
 **Returns:**
 short - Il MinBottomSideBearing.
@@ -173,7 +173,7 @@ public int getNumOfLongVerMetrics()
 ```
 
 
-Ottiene MetricDataFormat. Numero di altezze di avanzamento nella tabella metriche verticali.
+Ottiene MetricDataFormat. Numero di altezze di avanzamento nella tabella delle metriche verticali.
 
 **Returns:**
 int - Il MetricDataFormat.
@@ -193,7 +193,7 @@ public static String getTag()
 ```
 
 
-Ottiene l'etichetta della tabella.
+Ottiene il tag della tabella.
 
 **Returns:**
 java.lang.String - Il tag.

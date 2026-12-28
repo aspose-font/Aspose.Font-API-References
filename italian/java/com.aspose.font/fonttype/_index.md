@@ -1,9 +1,9 @@
 ---
 title: "FontType"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Specifica il tipo di Font."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Specifica il tipo di font."
 type: docs
-weight: 136
+weight: 147
 url: /it/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object, java.lang.Enum
 public enum FontType extends Enum<FontType>
 ```
 
-Specifica il tipo di Font.
+Specifica il tipo di font.
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
-| [CFF](#CFF) | CFF (Compact font format) Tipo di font. |
+| [CFF](#CFF) | Tipo di font CFF (Compact font format). |
 | [OTF](#OTF) | Font OpenType. |
-| [TTF](#TTF) | TTF (TrueType) Tipo di font e correlati. |
+| [TTF](#TTF) | Tipo di font TTF (TrueType) e correlati. |
 | [Type1](#Type1) | Tipo di font Type1. |
 ## Metodi
 
@@ -48,7 +48,7 @@ public static final FontType CFF
 ```
 
 
-CFF (Compact font format) Tipo di font.
+Tipo di font CFF (Compact font format).
 
 ### OTF {#OTF}
 ```
@@ -56,7 +56,7 @@ public static final FontType OTF
 ```
 
 
-Font OpenType. Il formato OpenType è un'estensione del formato TrueType, aggiungendo il supporto per i dati dei font PostScript.
+Font OpenType. Il formato Font OpenType è un'estensione del formato Font TrueType, aggiungendo il supporto per i dati Font PostScript.
 
 ### TTF {#TTF}
 ```
@@ -64,7 +64,7 @@ public static final FontType TTF
 ```
 
 
-TTF (TrueType) Tipo di font e correlati.
+Tipo di font TTF (TrueType) e correlati.
 
 ### Type1 {#Type1}
 ```

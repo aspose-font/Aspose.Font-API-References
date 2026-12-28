@@ -1,9 +1,9 @@
 ---
 title: "FontMergeException"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta un'eccezione di unione Font."
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta un'eccezione di unione del Font."
 type: docs
-weight: 43
+weight: 45
 url: /it/java/com.aspose.font/fontmergeexception/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontMergeException extends FontException
 ```
 
-Rappresenta l'eccezione di unione dei font. L'eccezione può essere sollevata in caso di errori durante l'unione dei font.
+Rappresenta l'eccezione di fusione dei font. L'eccezione può essere sollevata in caso di errori durante la fusione dei font.
 ## Costruttori
 
 | Costruttore | Descrizione |

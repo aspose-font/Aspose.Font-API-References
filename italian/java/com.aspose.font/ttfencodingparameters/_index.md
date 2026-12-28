@@ -1,9 +1,9 @@
 ---
 title: "TtfEncodingParameters"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta i parametri di codifica TTF."
 type: docs
-weight: 93
+weight: 101
 url: /it/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -15,7 +15,7 @@ java.lang.Object
 public class TtfEncodingParameters implements IEncodingParameters
 ```
 
-Rappresenta i parametri di codifica TTF. Dovrebbe essere usato per richiedere una codifica specifica dal font TTF.
+Rappresenta i parametri di codifica TTF. Dovrebbe essere usato per richiedere una codifica specifica dal TTF Font.
 ## Costruttori
 
 | Costruttore | Descrizione |
@@ -28,12 +28,12 @@ Rappresenta i parametri di codifica TTF. Dovrebbe essere usato per richiedere un
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getPlatformId()](#getPlatformId--) | Ottieni il valore PlatformId. |
-| [getPlatformSpecificId()](#getPlatformSpecificId--) | Ottiene il valore PlatformSpecificId. |
+| [getPlatformSpecificId()](#getPlatformSpecificId--) | Ottiene il valore di PlatformSpecificId. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setPlatformId(int value)](#setPlatformId-int-) | Imposta il valore PlatformId. |
-| [setPlatformSpecificId(int value)](#setPlatformSpecificId-int-) | Imposta il valore PlatformSpecificId. |
+| [setPlatformId(int value)](#setPlatformId-int-) | Imposta il valore di PlatformId. |
+| [setPlatformSpecificId(int value)](#setPlatformSpecificId-int-) | Imposta il valore di PlatformSpecificId. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -44,7 +44,7 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-Inizializza una nuova istanza della classe TtfEncodingParameters. Accetta Platform Id e Platform-specific encoding id come parametri. Questi parametri sono usati per richiedere una sottotabella CMap speciale dalla tabella CMap principale del font, vedere la tabella 'CMap', 'name' nella specifica del file OpenType Font.
+Inizializza una nuova istanza della classe TtfEncodingParameters. Accetta Platform Id e Platform-specific encoding id come parametri. Questi parametri sono usati per richiedere una sottotabella CMap speciale dalla tabella CMap principale del font; vedere la tabella 'CMap', 'name' nella specifica del file OpenType Font.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
@@ -86,17 +86,17 @@ public int getPlatformId()
 Ottieni il valore PlatformId.
 
 **Returns:**
-int - valore PlatformId.
+int - valore di PlatformId.
 ### getPlatformSpecificId() {#getPlatformSpecificId--}
 ```
 public int getPlatformSpecificId()
 ```
 
 
-Ottiene il valore PlatformSpecificId.
+Ottiene il valore di PlatformSpecificId.
 
 **Returns:**
-int - valore PlatformSpecificId.
+int - valore di PlatformSpecificId.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -129,12 +129,12 @@ public void setPlatformId(int value)
 ```
 
 
-Imposta il valore PlatformId.
+Imposta il valore di PlatformId.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int | Valore PlatformId. |
+| valore | int | Valore di PlatformId. |
 
 ### setPlatformSpecificId(int value) {#setPlatformSpecificId-int-}
 ```
@@ -142,12 +142,12 @@ public void setPlatformSpecificId(int value)
 ```
 
 
-Imposta il valore PlatformSpecificId.
+Imposta il valore di PlatformSpecificId.
 
 **Parameters:**
 | Parametro | Tipo | Descrizione |
 | --- | --- | --- |
-| valore | int | Valore PlatformSpecificId. |
+| valore | int | Valore di PlatformSpecificId. |
 
 ### toString() {#toString--}
 ```

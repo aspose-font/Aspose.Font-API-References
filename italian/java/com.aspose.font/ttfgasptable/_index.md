@@ -1,9 +1,9 @@
 ---
 title: "TtfGaspTable"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la tabella gasp del file Font TTF."
 type: docs
-weight: 97
+weight: 106
 url: /it/java/com.aspose.font/ttfgasptable/
 ---
 **Inheritance:**
@@ -24,7 +24,7 @@ Rappresenta la tabella "gasp" del file TTF Font.
 | [getOffset()](#getOffset--) | Ottiene l'offset dall'inizio di sfnt. |
 | [getTag()](#getTag--) | Ottiene il tag della tabella. |
 | [getTtfTables()](#getTtfTables--) | Riferimento al repository della tabella TTF. |
-| [getVersion()](#getVersion--) | Ottiene la versione della tabella. |
+| [getVersion()](#getVersion--) | Ottiene la \_version della tabella. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -66,7 +66,7 @@ public List<GaspRange> getGaspRanges()
 Ottiene l'elenco dei record GaspRange che fornisce comportamenti consigliati per varie dimensioni ppem.
 
 **Returns:**
-java.util.List<com.aspose.font.GaspRange> - L'elenco dei GaspRange.
+java.util.List<com.aspose.font.GaspRange> - L'elenco di GaspRange.
 ### getNumRanges() {#getNumRanges--}
 ```
 public int getNumRanges()
@@ -76,7 +76,7 @@ public int getNumRanges()
 Ottiene i record GaspRange.
 
 **Returns:**
-int - record GaspRange.
+int - Record GaspRange.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -96,7 +96,7 @@ public static String getTag()
 Ottiene il tag della tabella.
 
 **Returns:**
-java.lang.String - L'etichetta della tabella.
+java.lang.String - Il tag della tabella.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
@@ -113,10 +113,10 @@ public int getVersion()
 ```
 
 
-Ottiene la versione della tabella.
+Ottiene la \_version della tabella.
 
 **Returns:**
-int - La versione della tabella.
+int - La \_version della tabella.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

@@ -1,7 +1,7 @@
 ---
 title: "MorseAlphabets"
-second_title: "Riferimento API Aspose.Font per Java"
-description: "Rappresenta l'insieme di alfabeti supportati per il codice Morse"
+second_title: "Riferimento API di Aspose.Font per Java"
+description: "Rappresenta l'insieme di alfabeti supportati per il codice Morse."
 type: docs
 weight: 15
 url: /it/java/com.aspose.font.textutils/morsealphabets/
@@ -12,19 +12,19 @@ java.lang.Object, java.lang.Enum
 public enum MorseAlphabets extends Enum<MorseAlphabets>
 ```
 
-Rappresenta l'insieme di alfabeti supportati per il codice Morse
+Rappresenta l'insieme di alfabeti supportati per il codice Morse.
 ## Campi
 
 | Campo | Descrizione |
 | --- | --- |
-| [Arabic](#Arabic) | L'alfabeto di codice arabo. |
-| [Cyrillic](#Cyrillic) | L'alfabeto di codice cirillico. |
-| [Greek](#Greek) | L'alfabeto Morse greco. |
-| [Hebrew](#Hebrew) | L'alfabeto di codice ebraico. |
-| [Kurdish](#Kurdish) | L'alfabeto di codice curdo. |
-| [Latin](#Latin) | L'alfabeto Morse latino. |
-| [Persian](#Persian) | L'alfabeto di codice persiano (Farsi). |
-| [Portuguese](#Portuguese) | L'alfabeto di codice portoghese. |
+| [Arabic](#Arabic) | L'alfabeto del codice arabo. |
+| [Cyrillic](#Cyrillic) | L'alfabeto del codice cirillico. |
+| [Greek](#Greek) | L'alfabeto greco del codice Morse. |
+| [Hebrew](#Hebrew) | L'alfabeto del codice ebraico. |
+| [Kurdish](#Kurdish) | L'alfabeto del codice curdo. |
+| [Latin](#Latin) | L'alfabeto latino del codice Morse. |
+| [Persian](#Persian) | L'alfabeto del codice persiano (Farsi). |
+| [Portuguese](#Portuguese) | L'alfabeto del codice portoghese. |
 ## Metodi
 
 | Metodo | Descrizione |
@@ -52,7 +52,7 @@ public static final MorseAlphabets Arabic
 ```
 
 
-L'alfabeto di codice arabo.
+L'alfabeto del codice arabo.
 
 ### Cyrillic {#Cyrillic}
 ```
@@ -60,7 +60,7 @@ public static final MorseAlphabets Cyrillic
 ```
 
 
-L'alfabeto di codice cirillico.
+L'alfabeto del codice cirillico.
 
 ### Greek {#Greek}
 ```
@@ -68,7 +68,7 @@ public static final MorseAlphabets Greek
 ```
 
 
-L'alfabeto Morse greco.
+L'alfabeto greco del codice Morse.
 
 ### Hebrew {#Hebrew}
 ```
@@ -76,7 +76,7 @@ public static final MorseAlphabets Hebrew
 ```
 
 
-L'alfabeto di codice ebraico.
+L'alfabeto del codice ebraico.
 
 ### Kurdish {#Kurdish}
 ```
@@ -84,7 +84,7 @@ public static final MorseAlphabets Kurdish
 ```
 
 
-L'alfabeto di codice curdo.
+L'alfabeto del codice curdo.
 
 ### Latin {#Latin}
 ```
@@ -92,7 +92,7 @@ public static final MorseAlphabets Latin
 ```
 
 
-L'alfabeto Morse latino.
+L'alfabeto latino del codice Morse.
 
 ### Persian {#Persian}
 ```
@@ -100,7 +100,7 @@ public static final MorseAlphabets Persian
 ```
 
 
-L'alfabeto di codice persiano (Farsi).
+L'alfabeto del codice persiano (Farsi).
 
 ### Portuguese {#Portuguese}
 ```
@@ -108,7 +108,7 @@ public static final MorseAlphabets Portuguese
 ```
 
 
-L'alfabeto di codice portoghese.
+L'alfabeto del codice portoghese.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

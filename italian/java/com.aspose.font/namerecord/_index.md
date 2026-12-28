@@ -1,9 +1,9 @@
 ---
 title: "NameRecord"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Rappresenta la struttura NameRecord della tabella dei nomi."
 type: docs
-weight: 69
+weight: 72
 url: /it/java/com.aspose.font/namerecord/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class NameRecord
 ```
 
-Rappresenta la struttura NameRecord della tabella 'name'
+Rappresenta la struttura NameRecord della tabella 'name'.
 ## Costruttori
 
 | Costruttore | Descrizione |
@@ -28,7 +28,7 @@ Rappresenta la struttura NameRecord della tabella 'name'
 | [getNameId()](#getNameId--) | Ottiene l'identificatore del nome. |
 | [getPlatformId()](#getPlatformId--) | Ottiene il codice identificatore della piattaforma. |
 | [getPlatformSpecificId()](#getPlatformSpecificId--) | Ottiene l'identificatore della codifica specifica della piattaforma. |
-| [getString()](#getString--) | Ottiene la stringa nella memoria delle stringhe relativa a questo record di nome. |
+| [getString()](#getString--) | Ottiene la stringa nell'archivio delle stringhe correlata a questo record di nome. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -113,10 +113,10 @@ public String getString()
 ```
 
 
-Ottiene la stringa nella memoria delle stringhe relativa a questo record di nome.
+Ottiene la stringa nell'archivio delle stringhe correlata a questo record di nome.
 
 **Returns:**
-java.lang.String - Stringa nella memoria delle stringhe relativa a questo record di nome.
+java.lang.String - Stringa nell'archivio delle stringhe correlata a questo record di nome.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

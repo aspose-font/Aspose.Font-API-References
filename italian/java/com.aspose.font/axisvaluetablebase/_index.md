@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableBase"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Classe base per la struttura della tabella Axis Value."
 type: docs
 weight: 12
@@ -12,17 +12,17 @@ java.lang.Object
 public abstract class AxisValueTableBase
 ```
 
-Classe base per la struttura Axis Value Table. Spec: le Axis Value Tables forniscono dettagli riguardo a un valore di attributo di stile specifico su un asse specifico di variazione di design, o una combinazione di valori di assi di variazione di design, e la relazione di tali valori con le etichette usate come elementi nei nomi di sottogruppo.
+Classe base per la struttura della Tabella dei Valori dell'Asse. Specifica: Le tabelle dei valori dell'asse forniscono dettagli riguardo a un valore di attributo di stile specifico su un determinato asse di variazione di design, o una combinazione di valori di assi di variazione di design, e la relazione di tali valori con le etichette utilizzate come elementi nei nomi delle sottofamiglie.
 ## Metodi
 
 | Metodo | Descrizione |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getFlags()](#getFlags--) | Restituisce il campo dei flag della tabella dei valori dell'asse. |
-| [getFormat()](#getFormat--) | Restituisce l'identificatore del formato (numero di versione). |
-| [getValueName()](#getValueName--) | Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo. |
-| [getValueNameId()](#getValueNameId--) | Restituisce l'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo. |
+| [getFlags()](#getFlags--) | Ottiene il campo dei flag della tabella dei valori dell'asse. |
+| [getFormat()](#getFormat--) | Ottiene l'identificatore del formato (\_version number). |
+| [getValueName()](#getValueName--) | Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo. |
+| [getValueNameId()](#getValueNameId--) | Ottiene l'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -61,7 +61,7 @@ public int getFlags()
 ```
 
 
-Restituisce il campo dei flag della tabella dei valori dell'asse.
+Ottiene il campo dei flag della tabella dei valori dell'asse.
 
 **Returns:**
 int - Il campo dei flag della tabella dei valori dell'asse.
@@ -71,30 +71,30 @@ public int getFormat()
 ```
 
 
-Restituisce l'identificatore del formato (numero di versione).
+Ottiene l'identificatore del formato (\_version number).
 
 **Returns:**
-int - L'identificatore del formato (numero di versione).
+int - L'identificatore del formato (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
 ```
 
 
-Restituisce il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
+Ottiene il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
 
 **Returns:**
-java.lang.String - Il nome dalla tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+java.lang.String - Il nome dalla tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
 ```
 
 
-Restituisce l'ID del nome per le voci nella tabella 'name' che forniscono una stringa visualizzabile per questo valore di attributo.
+Ottiene l'ID del nome per le voci nella tabella 'name' che forniscono una stringa di visualizzazione per questo valore di attributo.
 
 **Returns:**
-int - L'ID nome per le voci nella tabella 'name' che fornisce una stringa di visualizzazione per questo valore di attributo.
+int - L'ID nome per le voci nella tabella 'name' che fornisce una stringa visualizzabile per questo valore di attributo.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

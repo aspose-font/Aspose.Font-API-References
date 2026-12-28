@@ -1,9 +1,9 @@
 ---
 title: "IFontEncoding"
-second_title: "Riferimento API Aspose.Font per Java"
+second_title: "Riferimento API di Aspose.Font per Java"
 description: "Definisce un'interfaccia per la codifica dei font."
 type: docs
-weight: 124
+weight: 135
 url: /it/java/com.aspose.font/ifontencoding/
 ---```
 public interface IFontEncoding
