@@ -1,9 +1,9 @@
 ---
 title: "TopDictDataProvider"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Объявляет функциональность для чтения/обновления структуры CFF Top DICT."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Объявляет функциональность чтения/обновления структуры CFF Top DICT."
 type: docs
-weight: 77
+weight: 85
 url: /ru/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class TopDictDataProvider
 ```
 
-Объявляет функциональность для чтения/обновления структуры CFF Top DICT.
+Объявляет функциональность чтения/обновления структуры CFF Top DICT.
 ## Методы
 
 | Метод | Описание |
@@ -288,7 +288,7 @@ public void getRos(int[] registrySid, int[] orderingSid, int[] supplement)
 | --- | --- | --- |
 | registrySid | int[] |  |
 | orderingSid | int[] |  |
-| дополнение | int[] |  |
+| supplement | int[] |  |
 
 ### getRos(String[] registry, String[] ordering, int[] supplement) {#getRos-java.lang.String---java.lang.String---int---}
 ```
@@ -301,9 +301,9 @@ public void getRos(String[] registry, String[] ordering, int[] supplement)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| реестр | java.lang.String[] |  |
-| упорядочивание | java.lang.String[] |  |
-| дополнение | int[] |  |
+| registry | java.lang.String[] |  |
+| ordering | java.lang.String[] |  |
+| supplement | int[] |  |
 
 ### getStrokeWidth() {#getStrokeWidth--}
 ```
@@ -755,9 +755,9 @@ public void setRos(int registry, int ordering, int supplement)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| реестр | int |  |
-| упорядочивание | int |  |
-| дополнение | int |  |
+| registry | int |  |
+| ordering | int |  |
+| supplement | int |  |
 
 ### setRos(String registry, String ordering, int supplement) {#setRos-java.lang.String-java.lang.String-int-}
 ```
@@ -770,9 +770,9 @@ public void setRos(String registry, String ordering, int supplement)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| реестр | java.lang.String |  |
-| упорядочивание | java.lang.String |  |
-| дополнение | int |  |
+| registry | java.lang.String |  |
+| ordering | java.lang.String |  |
+| supplement | int |  |
 
 ### setStrokeWidth(int value) {#setStrokeWidth-int-}
 ```

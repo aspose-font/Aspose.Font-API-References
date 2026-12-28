@@ -1,9 +1,9 @@
 ---
 title: "TtfLtshTable"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет таблицу Linear Threshold файла шрифта TTF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет таблицу Linear Threshold файла TTF‑шрифта."
 type: docs
-weight: 103
+weight: 112
 url: /ru/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfLtshTable extends TtfTableBase
 ```
 
-Представляет таблицу Linear Threshold файла шрифта TTF.
+Представляет таблицу Linear Threshold файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -22,9 +22,9 @@ public class TtfLtshTable extends TtfTableBase
 | [getNumGlyphs()](#getNumGlyphs--) | Получает количество глифов (из "numGlyphs" в таблице 'maxp'). |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
-| [getVersion()](#getVersion--) | Получает версию таблицы. |
-| [getYPel(int glyphNum)](#getYPel-int-) | Возвращает вертикальную высоту пикселя для глифа/нуля, если номер глифа некорректен. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
+| [getVersion()](#getVersion--) | Получает \_версию таблицы. |
+| [getYPel(int glyphNum)](#getYPel-int-) | Возвращает вертикальную высоту pel для глифа/ноль, если номер глифа неверен. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -66,7 +66,7 @@ public int getNumGlyphs()
 Получает количество глифов (из "numGlyphs" в таблице 'maxp').
 
 **Returns:**
-int - Количество глифов (из "numGlyphs" в таблице 'maxp').
+int — количество глифов (из "numGlyphs" в таблице 'maxp').
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -76,7 +76,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -86,14 +86,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String — тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -103,17 +103,17 @@ public int getVersion()
 ```
 
 
-Получает версию таблицы.
+Получает \_версию таблицы.
 
 **Returns:**
-int - Версия таблицы.
+int — \_версия таблицы.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-Возвращает вертикальную высоту пикселя для глифа/нуля, если номер глифа некорректен.
+Возвращает вертикальную высоту pel для глифа/ноль, если номер глифа неверен.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -121,7 +121,7 @@ public byte getYPel(int glyphNum)
 | glyphNum | int | Номер глифа (индекс). |
 
 **Returns:**
-byte - Вертикальная высота пикселя для глифа/нуля, если номер глифа некорректен.
+byte — вертикальная высота pel для глифа/ноль, если номер глифа неверен.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

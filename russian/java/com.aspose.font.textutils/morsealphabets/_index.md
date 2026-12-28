@@ -1,6 +1,6 @@
 ---
 title: "MorseAlphabets"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет набор алфавитов, поддерживаемых для кода Морзе"
 type: docs
 weight: 15
@@ -19,10 +19,10 @@ public enum MorseAlphabets extends Enum<MorseAlphabets>
 | --- | --- |
 | [Arabic](#Arabic) | Арабский кодовый алфавит. |
 | [Cyrillic](#Cyrillic) | Кириллический кодовый алфавит. |
-| [Greek](#Greek) | Греческий азбука кода Морзе. |
-| [Hebrew](#Hebrew) | Еврейский кодовый алфавит. |
+| [Greek](#Greek) | Греческий морзянский алфавит. |
+| [Hebrew](#Hebrew) | Ивритский кодовый алфавит. |
 | [Kurdish](#Kurdish) | Курдский кодовый алфавит. |
-| [Latin](#Latin) | Латинский азбука кода Морзе. |
+| [Latin](#Latin) | Латинский морзянский алфавит. |
 | [Persian](#Persian) | Персидский (фарси) кодовый алфавит. |
 | [Portuguese](#Portuguese) | Португальский кодовый алфавит. |
 ## Методы
@@ -68,7 +68,7 @@ public static final MorseAlphabets Greek
 ```
 
 
-Греческий азбука кода Морзе.
+Греческий морзянский алфавит.
 
 ### Hebrew {#Hebrew}
 ```
@@ -76,7 +76,7 @@ public static final MorseAlphabets Hebrew
 ```
 
 
-Еврейский кодовый алфавит.
+Ивритский кодовый алфавит.
 
 ### Kurdish {#Kurdish}
 ```
@@ -92,7 +92,7 @@ public static final MorseAlphabets Latin
 ```
 
 
-Латинский азбука кода Морзе.
+Латинский морзянский алфавит.
 
 ### Persian {#Persian}
 ```
@@ -253,7 +253,7 @@ public static MorseAlphabets valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [MorseAlphabets](../../com.aspose.font.textutils/morsealphabets)

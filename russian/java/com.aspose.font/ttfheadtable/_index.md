@@ -1,9 +1,9 @@
 ---
 title: "TtfHeadTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу head файла шрифта TTF."
 type: docs
-weight: 99
+weight: 108
 url: /ru/java/com.aspose.font/ttfheadtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHeadTable extends TtfTableBase
 ```
 
-Представляет "head" таблицу файла шрифта TTF.
+Представляет таблицу "head" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -20,21 +20,21 @@ public class TtfHeadTable extends TtfTableBase
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getCheckSumAdjustment()](#getCheckSumAdjustment--) | Получает uint32 checkSumAdjustment. |
 | [getClass()](#getClass--) |  |
-| [getCreated()](#getCreated--) | Получает longDateTime созданную международную дату. |
+| [getCreated()](#getCreated--) | Получает longDateTime даты создания (международный формат). |
 | [getFlags()](#getFlags--) | Получает uint16 flags. |
-| [getFontDirectionHint()](#getFontDirectionHint--) | Получает int16 fontDirectionHint. 0 Смешанные направленные глифы; 1 Только сильно слева направо глифы; 2 Как 1, но также содержит нейтральные; -1 Только сильно справа налево глифы; -2 Как -1, но также содержит нейтральные. |
-| [getFontRevision()](#getFontRevision--) | Получает фиксированный fontRevision, установленный производителем шрифта. |
-| [getGlyphDataFormat()](#getGlyphDataFormat--) | Получает int16 glyphDataFormat 0 для текущего формата. |
-| [getIndexToLocFormat()](#getIndexToLocFormat--) | Получает int16 indexToLocFormat 0 для коротких смещений, 1 для длинных. |
-| [getLowestRecPPEM()](#getLowestRecPPEM--) | Получает uint16 lowestRecPPEM — наименьший читаемый размер в пикселях. |
+| [getFontDirectionHint()](#getFontDirectionHint--) | Получает int16 fontDirectionHint. 0 — смешанные направленные глифы; 1 — только явно слева направо; 2 — как 1, но также содержит нейтральные; -1 — только явно справа налево; -2 — как -1, но также содержит нейтральные. |
+| [getFontRevision()](#getFontRevision--) | Получает фиксированное значение fontRevision, установленное производителем шрифта. |
+| [getGlyphDataFormat()](#getGlyphDataFormat--) | Получает int16 glyphDataFormat, 0 — текущий формат. |
+| [getIndexToLocFormat()](#getIndexToLocFormat--) | Получает int16 indexToLocFormat: 0 — короткие смещения, 1 — длинные. |
+| [getLowestRecPPEM()](#getLowestRecPPEM--) | Получает uint16 lowestRecPPEM — минимальный читаемый размер в пикселях. |
 | [getMacStyle()](#getMacStyle--) | Получает uint16 macStyle. |
 | [getMagicNumber()](#getMagicNumber--) | Получает uint32 magicNumber, установленный в 0x5F0F3CF5. |
-| [getModified()](#getModified--) | Получает longDateTime изменённую международную дату. |
+| [getModified()](#getModified--) | Получает longDateTime даты изменения (международный формат). |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [getUnitsPerEM()](#getUnitsPerEM--) | Получает uint16 unitsPerEM в диапазоне от 64 до 16384. |
-| [getVersion()](#getVersion--) | Фиксированная версия 0x00010000, если (версия 1.0). |
+| [getVersion()](#getVersion--) | Исправлена \_version 0x00010000, если (\_version 1.0). |
 | [getXMax()](#getXMax--) | Получает FWord xMax для всех ограничительных рамок глифов. |
 | [getXMin()](#getXMin--) | Получает FWord xMin для всех ограничительных рамок глифов. |
 | [getYMax()](#getYMax--) | Получает FWord yMax для всех ограничительных рамок глифов. |
@@ -67,10 +67,10 @@ public long getCheckSumAdjustment()
 ```
 
 
-Получает uint32 checkSumAdjustment. Для вычисления: установить его в 0, вычислить контрольную сумму для таблицы 'head' и поместить её в каталог таблиц, просуммировать весь шрифт как uint32, затем сохранить B1B0AFBA - сумма. Контрольная сумма для таблицы 'head' не будет ошибочной. Это нормально.
+Получает uint32 checkSumAdjustment. Для вычисления: установить его в 0, вычислить контрольную сумму для таблицы 'head' и поместить её в каталог таблиц, суммировать весь шрифт как uint32, затем сохранить B1B0AFBA - сумма. Контрольная сумма для таблицы 'head' не будет ошибочной. Это нормально.
 
 **Returns:**
-long — Uint32 checkSumAdjustment.
+long - Uint32 checkSumAdjustment.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -87,10 +87,10 @@ public Date getCreated()
 ```
 
 
-Получает longDateTime созданную международную дату.
+Получает longDateTime даты создания (международный формат).
 
 **Returns:**
-java.util.Date — LongDateTime созданная международная дата.
+java.util.Date - LongDateTime созданная международная дата.
 ### getFlags() {#getFlags--}
 ```
 public int getFlags()
@@ -100,34 +100,34 @@ public int getFlags()
 Получает uint16 flags.
 
 **Returns:**
-int — UInt16 flags.
+int - UInt16 flags.
 ### getFontDirectionHint() {#getFontDirectionHint--}
 ```
 public short getFontDirectionHint()
 ```
 
 
-Получает int16 fontDirectionHint. 0 Смешанные направленные глифы; 1 Только сильно слева направо глифы; 2 Как 1, но также содержит нейтральные; -1 Только сильно справа налево глифы; -2 Как -1, но также содержит нейтральные.
+Получает int16 fontDirectionHint. 0 — смешанные направленные глифы; 1 — только явно слева направо; 2 — как 1, но также содержит нейтральные; -1 — только явно справа налево; -2 — как -1, но также содержит нейтральные.
 
 **Returns:**
-short — Int16 fontDirectionHint.
+short - Int16 fontDirectionHint.
 ### getFontRevision() {#getFontRevision--}
 ```
 public float getFontRevision()
 ```
 
 
-Получает фиксированный fontRevision, установленный производителем шрифта.
+Получает фиксированное значение fontRevision, установленное производителем шрифта.
 
 **Returns:**
-float — Fixed fontRevision, установленный производителем шрифта.
+float - Fixed fontRevision, установленный производителем шрифта.
 ### getGlyphDataFormat() {#getGlyphDataFormat--}
 ```
 public short getGlyphDataFormat()
 ```
 
 
-Получает int16 glyphDataFormat 0 для текущего формата.
+Получает int16 glyphDataFormat, 0 — текущий формат.
 
 **Returns:**
 short - Int16 glyphDataFormat 0 для текущего формата.
@@ -137,7 +137,7 @@ public short getIndexToLocFormat()
 ```
 
 
-Получает int16 indexToLocFormat 0 для коротких смещений, 1 для длинных.
+Получает int16 indexToLocFormat: 0 — короткие смещения, 1 — длинные.
 
 **Returns:**
 short - Int16 indexToLocFormat 0 для коротких смещений, 1 для длинных.
@@ -147,10 +147,10 @@ public int getLowestRecPPEM()
 ```
 
 
-Получает uint16 lowestRecPPEM — наименьший читаемый размер в пикселях.
+Получает uint16 lowestRecPPEM — минимальный читаемый размер в пикселях.
 
 **Returns:**
-int - UInt16 lowestRecPPEM наименьший читаемый размер в пикселях.
+int - UInt16 lowestRecPPEM минимальный читаемый размер в пикселях.
 ### getMacStyle() {#getMacStyle--}
 ```
 public int getMacStyle()
@@ -170,14 +170,14 @@ public long getMagicNumber()
 Получает uint32 magicNumber, установленный в 0x5F0F3CF5.
 
 **Returns:**
-long - UInt32 magicNumber установлен в 0x5F0F3CF5.
+long - UInt32 magicNumber, установленный в 0x5F0F3CF5.
 ### getModified() {#getModified--}
 ```
 public Date getModified()
 ```
 
 
-Получает longDateTime изменённую международную дату.
+Получает longDateTime даты изменения (международный формат).
 
 **Returns:**
 java.util.Date - LongDateTime изменённая международная дата.
@@ -190,7 +190,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -200,14 +200,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -227,10 +227,10 @@ public float getVersion()
 ```
 
 
-Фиксированная версия 0x00010000, если (версия 1.0).
+Исправлена \_version 0x00010000, если (\_version 1.0).
 
 **Returns:**
-float - Фиксированная версия 0x00010000, если (версия 1.0).
+float - фиксированный \_version 0x00010000, если (\_version 1.0).
 ### getXMax() {#getXMax--}
 ```
 public short getXMax()

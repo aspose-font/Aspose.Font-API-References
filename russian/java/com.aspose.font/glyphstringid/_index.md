@@ -1,9 +1,9 @@
 ---
 title: "GlyphStringId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет строковый идентификатор глифа."
 type: docs
-weight: 54
+weight: 56
 url: /ru/java/com.aspose.font/glyphstringid/
 ---
 **Inheritance:**
@@ -24,17 +24,17 @@ public class GlyphStringId extends GlyphId
 | --- | --- |
 | [equals(Object obj)](#equals-java.lang.Object-) | Возвращает true, если идентификаторы строк равны. |
 | [getClass()](#getClass--) |  |
-| [getNotDefId()](#getNotDefId--) | Получает неопределённый идентификатор глифа. |
+| [getNotDefId()](#getNotDefId--) | Получает неопределённый glyph id. |
 | [getValue()](#getValue--) | Получает значение строки. |
 | [hashCode()](#hashCode--) | Реализация GetHashCode. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два идентификатора глифов равны. |
-| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два идентификатора глифов не равны. |
+| [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два glyph id равны. |
+| [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Возвращает true, если два glyph id не равны. |
 | [setValue(String value)](#setValue-java.lang.String-) | Устанавливает значение строки. |
 | [toGlyphStringId()](#toGlyphStringId--) | Преобразовать GlyphId в GlyphStringId |
-| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Виртуальное преобразование в GlyphUInt32Id. |
-| [toString()](#toString--) | Возвращает строковое значение идентификатора глифа. |
+| [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Виртуальное преобразование к GlyphUInt32Id. |
+| [toString()](#toString--) | Возвращает строковое значение glyph id. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -62,7 +62,7 @@ public boolean equals(Object obj)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| obj | java.lang.Object | Идентификатор строки глифа для сравнения. |
+| obj | java.lang.Object | Идентификатор строкового глифа для сравнения. |
 
 **Returns:**
 boolean - Результат сравнения
@@ -82,7 +82,7 @@ public static GlyphStringId getNotDefId()
 ```
 
 
-Получает неопределённый идентификатор глифа.
+Получает неопределённый glyph id.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - Not defined glyph id.
@@ -95,7 +95,7 @@ public String getValue()
 Получает значение строки.
 
 **Returns:**
-java.lang.String - Строковое значение.
+java.lang.String - Значение строки.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -128,7 +128,7 @@ public static boolean op_Equality(GlyphId obj1, Object obj2)
 ```
 
 
-Возвращает true, если два идентификатора глифов равны.
+Возвращает true, если два glyph id равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -144,7 +144,7 @@ public static boolean op_Inequality(GlyphId obj1, Object obj2)
 ```
 
 
-Возвращает true, если два идентификатора глифов не равны.
+Возвращает true, если два glyph id не равны.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -165,7 +165,7 @@ public void setValue(String value)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | java.lang.String | Строковое значение. |
+| значение | java.lang.String | Значение строки. |
 
 ### toGlyphStringId() {#toGlyphStringId--}
 ```
@@ -183,7 +183,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Виртуальное преобразование в GlyphUInt32Id. GlyphUInt32Id переопределяет метод для возврата экземпляра.
+Виртуальное приведение к GlyphUInt32Id. GlyphUInt32Id переопределяется для возврата экземпляра.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -193,7 +193,7 @@ public String toString()
 ```
 
 
-Возвращает строковое значение идентификатора глифа.
+Возвращает строковое значение glyph id.
 
 **Returns:**
 java.lang.String - Идентификатор глифа.

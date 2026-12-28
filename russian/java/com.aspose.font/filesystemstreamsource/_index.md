@@ -1,9 +1,9 @@
 ---
 title: "FileSystemStreamSource"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет источник потока, основанный на файловой системе."
 type: docs
-weight: 31
+weight: 32
 url: /ru/java/com.aspose.font/filesystemstreamsource/
 ---
 **Inheritance:**
@@ -95,7 +95,7 @@ public String getFileName()
 Получает имя файла.
 
 **Returns:**
-java.lang.String — имя файла.
+java.lang.String - Имя файла.
 ### getFontStream() {#getFontStream--}
 ```
 public InputStream getFontStream()
@@ -115,7 +115,7 @@ public long getOffset()
 Получает смещение внутри источника.
 
 **Returns:**
-long - Смещение внутри источника.
+long — смещение внутри источника.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -135,7 +135,7 @@ public boolean mustCloseAfterUse()
 Наследники могут предотвратить закрытие потока. Возвращает true, если источник потока хочет, чтобы поток был закрыт после использования. В противном случае возвращает false.
 
 **Returns:**
-boolean - True, если источник потока хочет, чтобы поток был закрыт после использования, иначе false.
+boolean — true, если источник потока хочет, чтобы поток был закрыт после использования, иначе false.
 ### notify() {#notify--}
 ```
 public final native void notify()

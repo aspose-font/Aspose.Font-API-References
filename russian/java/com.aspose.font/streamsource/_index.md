@@ -1,9 +1,9 @@
 ---
 title: "StreamSource"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Определяет способ получения файлового потока при необходимости."
 type: docs
-weight: 74
+weight: 82
 url: /ru/java/com.aspose.font/streamsource/
 ---
 **Inheritance:**
@@ -53,7 +53,7 @@ public abstract Object deepClone()
 Клонирует объект источника потока.
 
 **Returns:**
-java.lang.Object - Копия объекта источника потока.
+java.lang.Object — копия объекта источника потока.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -88,7 +88,7 @@ public abstract InputStream getFontStream()
 Возвращает поток шрифта.
 
 **Returns:**
-java.io.InputStream - Поток шрифта.
+java.io.InputStream — поток шрифта.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -98,7 +98,7 @@ public long getOffset()
 Получает смещение внутри источника.
 
 **Returns:**
-long - Смещение внутри источника.
+long — смещение внутри источника.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -118,7 +118,7 @@ public boolean mustCloseAfterUse()
 Наследники могут предотвратить закрытие потока. Возвращает true, если источник потока хочет, чтобы поток был закрыт после использования. В противном случае возвращает false.
 
 **Returns:**
-boolean - True, если источник потока хочет, чтобы поток был закрыт после использования, иначе false.
+boolean — true, если источник потока хочет, чтобы поток был закрыт после использования, иначе false.
 ### notify() {#notify--}
 ```
 public final native void notify()

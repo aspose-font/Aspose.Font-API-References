@@ -1,6 +1,6 @@
 ---
 title: "com.aspose.font"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Пакет com.aspose.font является корневым пакетом для всех классов, работающих со шрифтами."
 type: docs
 weight: 10
@@ -14,9 +14,9 @@ url: /ru/java/com.aspose.font/
 
 | Класс | Описание |
 | --- | --- |
-| [AxisRecord](../com.aspose.font/axisrecord) | Представляет структуру записи Axis. |
+| [AxisRecord](../com.aspose.font/axisrecord) | Представляет структуру Axis Record. |
 | [AxisValue](../com.aspose.font/axisvalue) | Представляет запись AxisValue. |
-| [AxisValueTableBase](../com.aspose.font/axisvaluetablebase) | Базовый класс для структуры таблицы значений Axis. |
+| [AxisValueTableBase](../com.aspose.font/axisvaluetablebase) | Базовый класс для структуры Axis Value Table. |
 | [AxisValueTableFormat1](../com.aspose.font/axisvaluetableformat1) | Представляет формат таблицы значений Axis 1 |
 | [AxisValueTableFormat2](../com.aspose.font/axisvaluetableformat2) | Представляет формат таблицы значений Axis 2 |
 | [AxisValueTableFormat3](../com.aspose.font/axisvaluetableformat3) | Представляет формат таблицы значений Axis 3 |
@@ -33,6 +33,7 @@ url: /ru/java/com.aspose.font/
 | [CompositeGlyphComponent](../com.aspose.font/compositeglyphcomponent) | Представляет компонент составного глифа (глиф с матрицей размещения). |
 | [CompositeGlyphComponentList](../com.aspose.font/compositeglyphcomponentlist) | Представляет список компонентов составного глифа. |
 | [CompressionUtils](../com.aspose.font/compressionutils) | Предоставляет вспомогательные методы для сжатия и распаковки. |
+| [ConversionOptions](../com.aspose.font/conversionoptions) | Базовый класс для параметров конвертации |
 | [CurveTo](../com.aspose.font/curveto) | Представляет операцию CurveTo. |
 | [EncodingException](../com.aspose.font/encodingexception) | Представляет исключение кодирования. |
 | [FileSystemStreamSource](../com.aspose.font/filesystemstreamsource) | Представляет источник потока, основанный на файловой системе. |
@@ -40,13 +41,14 @@ url: /ru/java/com.aspose.font/
 | [FontAgrumentException](../com.aspose.font/fontagrumentexception) | Представляет исключение аргумента Font. |
 | [FontBBox](../com.aspose.font/fontbbox) | представляет ограничивающий прямоугольник шрифта. |
 | [FontCharactersMerger](../com.aspose.font/fontcharactersmerger) | Объявляет функциональность для объединения шрифтов разных типов. |
-| [FontConversionException](../com.aspose.font/fontconversionexception) | Представляет исключение преобразования Font. |
+| [FontConversionException](../com.aspose.font/fontconversionexception) | Представляет исключение конвертации Font. |
+| [FontConversionResult](../com.aspose.font/fontconversionresult) | Представляет результат операции конвертации шрифта. |
 | [FontCreationException](../com.aspose.font/fontcreationexception) | Представляет исключение создания Font. |
-| [FontDefinition](../com.aspose.font/fontdefinition) | Представляет определение набора файлов Font. |
+| [FontDefinition](../com.aspose.font/fontdefinition) | Представляет определение набора файлов шрифта. |
 | [FontEnvironment](../com.aspose.font/fontenvironment) | Предоставляет информацию о текущей среде и платформе. |
 | [FontException](../com.aspose.font/fontexception) | Представляет общее исключение, связанное с обработкой Font. |
 | [FontFactory](../com.aspose.font/fontfactory) | Содержит функциональность для открытия шрифтов разных типов и другие методы для создания различных объектов. |
-| [FontFileDefinition](../com.aspose.font/fontfiledefinition) | Представляет определение файла Font. |
+| [FontFileDefinition](../com.aspose.font/fontfiledefinition) | Представляет определение файла шрифта. |
 | [FontMergeException](../com.aspose.font/fontmergeexception) | Представляет исключение объединения Font. |
 | [FontMetrics](../com.aspose.font/fontmetrics) | Представляет метрики шрифта. |
 | [FontNotSupportedOperationException](../com.aspose.font/fontnotsupportedoperationexception) | Представляет исключение неподдерживаемой операции. |
@@ -62,6 +64,7 @@ url: /ru/java/com.aspose.font/
 | [GlyphUInt32Id](../com.aspose.font/glyphuint32id) | Представляет целочисленный идентификатор глифа. |
 | [HelpersFactory](../com.aspose.font/helpersfactory) | Создаёт объекты, связанные с пространством имён TtfHelpers |
 | [IncorrectFontDataException](../com.aspose.font/incorrectfontdataexception) | Представляет исключения для случаев, когда некоторые значения объекта Font недействительны. |
+| [InternalGlyphOutlinePainter](../com.aspose.font/internalglyphoutlinepainter) |  |
 | [License](../com.aspose.font/license) | Предоставляет методы лицензирования компонента. |
 | [LicenseFlags](../com.aspose.font/licenseflags) | Представляет вспомогательную оболочку для флагов внедрения из таблицы 'OS/2' (поле fsType). |
 | [LicenseRestrictionException](../com.aspose.font/licenserestrictionexception) | Представляет исключение, которое может быть выброшено при попытке выполнить функциональность, ограниченную в режиме оценки. |
@@ -73,15 +76,20 @@ url: /ru/java/com.aspose.font/
 | [MultiLanguageString](../com.aspose.font/multilanguagestring) | Представляет многоязычную строку. |
 | [NameId](../com.aspose.font/nameid) | Перечисление NameId. |
 | [NameIndexDataProvider](../com.aspose.font/nameindexdataprovider) | Предоставляет настройки, общие для шрифтов CFF. |
-| [NameRecord](../com.aspose.font/namerecord) | Представляет структуру NameRecord таблицы 'name'. |
+| [NameRecord](../com.aspose.font/namerecord) | Представляет структуру NameRecord таблицы 'name' |
 | [NameToCodeMap](../com.aspose.font/nametocodemap) | Представляет отображение имени в код. |
+| [OtlBiDiGlyphSet](../com.aspose.font/otlbidiglyphset) | Представляет последовательность глифов с единой направленностью текста. |
+| [OtlBiDiTextUnitParams](../com.aspose.font/otlbiditextunitparams) | Описывает непрерывный фрагмент текста с единой разрешённой двунаправленной направленностью текста. |
+| [OtlExceptionConstants](../com.aspose.font/otlexceptionconstants) | Константы для сообщений об исключениях, связанных с обработкой шрифтов OpenTypeLayout. |
+| [PDFType1EmbeddedFontDefinition](../com.aspose.font/pdftype1embeddedfontdefinition) |  |
 | [PathSegmentCollection](../com.aspose.font/pathsegmentcollection) | Представляет коллекцию сегментов пути. |
+| [ReadOnlyDictionary<TKey,TValue>](../com.aspose.font/readonlydictionary) |  |
 | [RenderingUtils](../com.aspose.font/renderingutils) | Предоставляет вспомогательные методы для рендеринга. |
 | [SegmentPath](../com.aspose.font/segmentpath) | Представляет путь рендеринга. |
 | [StreamSource](../com.aspose.font/streamsource) | Определяет способ получения файлового потока при необходимости. |
-| [StringIndexDataProvider](../com.aspose.font/stringindexdataprovider) | Объявляет функциональность для доступа к структуре CFF String INDEX. |
+| [StringIndexDataProvider](../com.aspose.font/stringindexdataprovider) | Объявляет функциональность доступа к структуре CFF String INDEX. |
 | [SvgConversionException](../com.aspose.font/svgconversionexception) | Представляет исключение преобразования шрифта для формата SVG. |
-| [TopDictDataProvider](../com.aspose.font/topdictdataprovider) | Объявляет функциональность для чтения/обновления структуры CFF Top DICT. |
+| [TopDictDataProvider](../com.aspose.font/topdictdataprovider) | Объявляет функциональность чтения/обновления структуры CFF Top DICT. |
 | [TransformationMatrix](../com.aspose.font/transformationmatrix) | Represents 3x3 matrix | A B 0 |  | C D 0 |  | TX TY 1 | . |
 | [TtcFontFileDefinition](../com.aspose.font/ttcfontfiledefinition) | Представляет определение файла для шрифта TTC. |
 | [TtcFontSource](../com.aspose.font/ttcfontsource) | Представляет источник шрифта TTC. |
@@ -93,49 +101,52 @@ url: /ru/java/com.aspose.font/
 | [TtfCMapFormat6Table](../com.aspose.font/ttfcmapformat6table) | Представляет подтаблицу CMap формата 6 файла шрифта TTF. |
 | [TtfCMapFormat8Table](../com.aspose.font/ttfcmapformat8table) | Представляет подтаблицу CMap формата 8 файла шрифта TTF. |
 | [TtfCMapFormatBaseTable](../com.aspose.font/ttfcmapformatbasetable) | Представляет базовый класс подтаблицы CMap. |
-| [TtfCMapTable](../com.aspose.font/ttfcmaptable) | Представляет "cmap" таблицу файла шрифта TTF. |
+| [TtfCMapTable](../com.aspose.font/ttfcmaptable) | Представляет таблицу "cmap" файла шрифта TTF. |
 | [TtfCMapTable.TtfCMapSubtableDescription](../com.aspose.font/ttfcmaptable.ttfcmapsubtabledescription) | Предоставляет краткую информацию о подтаблице CMap. |
-| [TtfCffTable](../com.aspose.font/ttfcfftable) | Представляет "cff" таблицу файла шрифта TTF. |
+| [TtfCffTable](../com.aspose.font/ttfcfftable) | Представляет таблицу "cff" файла шрифта TTF. |
 | [TtfCvtTable](../com.aspose.font/ttfcvttable) | Представляет таблицу контрольных значений (CVT) файла шрифта TTF. |
 | [TtfEncoding](../com.aspose.font/ttfencoding) | Представляет кодировку шрифта TTF. |
 | [TtfEncodingParameters](../com.aspose.font/ttfencodingparameters) | Представляет параметры кодировки TTF. |
-| [TtfFont](../com.aspose.font/ttffont) | Представляет шрифт TrueType (TTF). |
-| [TtfFontMetrics](../com.aspose.font/ttffontmetrics) | Представляет метрики шрифта TTF. |
-| [TtfFpgmTable](../com.aspose.font/ttffpgmtable) | Представляет "fpgm" таблицу файла шрифта TTF. |
-| [TtfGaspTable](../com.aspose.font/ttfgasptable) | Представляет "gasp" таблицу файла шрифта TTF. |
-| [TtfGlyfTable](../com.aspose.font/ttfglyftable) | Представляет "glyf" таблицу файла шрифта TTF. |
-| [TtfHeadTable](../com.aspose.font/ttfheadtable) | Представляет "head" таблицу файла шрифта TTF. |
-| [TtfHheaTable](../com.aspose.font/ttfhheatable) | Представляет таблицу "hhea" файла шрифта TTF. |
-| [TtfHmtxTable](../com.aspose.font/ttfhmtxtable) | Представляет таблицу "hmtx" файла шрифта TTF. |
+| [TtfFont](../com.aspose.font/ttffont) | Представляет TrueType шрифт (TTF). |
+| [TtfFontAdoptionOptions](../com.aspose.font/ttffontadoptionoptions) | Определяет способ создания шрифтов |
+| [TtfFontMetrics](../com.aspose.font/ttffontmetrics) | Представляет метрики TTF‑шрифта. |
+| [TtfFpgmTable](../com.aspose.font/ttffpgmtable) | Представляет таблицу "fpgm" файла TTF‑шрифта. |
+| [TtfGaspTable](../com.aspose.font/ttfgasptable) | Представляет таблицу "gasp" файла TTF‑шрифта. |
+| [TtfGlyfTable](../com.aspose.font/ttfglyftable) | Представляет таблицу "glyf" файла TTF‑шрифта. |
+| [TtfHeadTable](../com.aspose.font/ttfheadtable) | Представляет таблицу "head" файла TTF‑шрифта. |
+| [TtfHheaTable](../com.aspose.font/ttfhheatable) | Представляет таблицу "hhea" файла TTF‑шрифта. |
+| [TtfHmtxTable](../com.aspose.font/ttfhmtxtable) | Представляет таблицу "hmtx" файла TTF‑шрифта. |
 | [TtfHmtxTable.LongHorMetric](../com.aspose.font/ttfhmtxtable.longhormetric) | Представляет запись метрик. |
 | [TtfHmtxTable.MetricList](../com.aspose.font/ttfhmtxtable.metriclist) | Представляет список метрик |
-| [TtfLocaTable](../com.aspose.font/ttflocatable) | Представляет таблицу "loca" файла шрифта TTF. |
+| [TtfLocaTable](../com.aspose.font/ttflocatable) | Представляет таблицу "loca" файла TTF‑шрифта. |
 | [TtfLocaTable.OffsetsList](../com.aspose.font/ttflocatable.offsetslist) | Представляет список смещений глифов. |
-| [TtfLtshTable](../com.aspose.font/ttfltshtable) | Представляет таблицу Linear Threshold файла шрифта TTF. |
-| [TtfMaxpTable](../com.aspose.font/ttfmaxptable) | Представляет таблицу "maxp" файла шрифта TTF |
-| [TtfNameTable](../com.aspose.font/ttfnametable) | Представляет таблицу "name" файла шрифта TTF. |
-| [TtfOs2Table](../com.aspose.font/ttfos2table) | Представляет таблицу "OS/2" файла шрифта TTF. |
-| [TtfPostTable](../com.aspose.font/ttfposttable) | Представляет таблицу "post" файла шрифта TTF |
-| [TtfPrepTable](../com.aspose.font/ttfpreptable) | Представляет таблицу "prep" файла шрифта TTF. |
+| [TtfLtshTable](../com.aspose.font/ttfltshtable) | Представляет таблицу Linear Threshold файла TTF‑шрифта. |
+| [TtfMaxpTable](../com.aspose.font/ttfmaxptable) | Представляет таблицу "maxp" файла TTF‑шрифта |
+| [TtfNameTable](../com.aspose.font/ttfnametable) | Представляет таблицу "name" файла TTF‑шрифта. |
+| [TtfOs2Table](../com.aspose.font/ttfos2table) | Представляет таблицу "OS/2" файла TTF‑шрифта. |
+| [TtfPostTable](../com.aspose.font/ttfposttable) | Представляет таблицу "post" файла TTF‑шрифта |
+| [TtfPrepTable](../com.aspose.font/ttfpreptable) | Представляет таблицу "prep" файла TTF‑шрифта. |
 | [TtfStatTable](../com.aspose.font/ttfstattable) |  |
 | [TtfTableBase](../com.aspose.font/ttftablebase) | Представляет определение таблицы TTF. |
 | [TtfTableRepository](../com.aspose.font/ttftablerepository) | репозиторий таблиц TTF |
-| [TtfVheaTable](../com.aspose.font/ttfvheatable) | Представляет таблицу "hhea" файла шрифта TTF. |
-| [TtfVmtxTable](../com.aspose.font/ttfvmtxtable) | Представляет таблицу "vmtx" файла шрифта TTF. |
+| [TtfToCffConversionOptions](../com.aspose.font/ttftocffconversionoptions) | Представляет параметры конвертации TrueType‑шрифта в формат CFF. |
+| [TtfToCffConversionResult](../com.aspose.font/ttftocffconversionresult) | Представляет результат конвертации TrueType‑шрифта в формат CFF. |
+| [TtfVheaTable](../com.aspose.font/ttfvheatable) | Представляет таблицу "hhea" файла TTF‑шрифта. |
+| [TtfVmtxTable](../com.aspose.font/ttfvmtxtable) | Представляет таблицу "vmtx" файла TTF‑шрифта. |
 | [TtfVmtxTable.LongVerMetric](../com.aspose.font/ttfvmtxtable.longvermetric) | Представляет запись вертикальных метрик. |
 | [Type1Encoding](../com.aspose.font/type1encoding) | Представляет кодировку шрифта Type1. |
 | [Type1Font](../com.aspose.font/type1font) | Представляет шрифт Type1. |
 | [Type1FontMetrics](../com.aspose.font/type1fontmetrics) | Представляет метрики шрифта Type1. |
-| [Type1MetricFont](../com.aspose.font/type1metricfont) | Реализация метрического шрифта Type1. |
+| [Type1MetricFont](../com.aspose.font/type1metricfont) | Реализация метрик шрифта Type1. |
 | [Version16Dot16](../com.aspose.font/version16dot16) | Представляет тип данных Version16Dot16 |
-| [WoffFormatException](../com.aspose.font/woffformatexception) | Представляет исключение, связанное с обработкой шрифта WOFF. |
+| [WoffFormatException](../com.aspose.font/woffformatexception) | Представляет исключение, связанное с обработкой шрифтов WOFF. |
 
 ## Интерфейсы
 
 | Интерфейс | Описание |
 | --- | --- |
 | [ICffIndexDataProvider](../com.aspose.font/icffindexdataprovider) | Базовый интерфейс для доступа к структурам INDEX шрифтов CFF. |
-| [IEncodingParameters](../com.aspose.font/iencodingparameters) | Общий интерфейс для поддержки параметров кодирования. |
+| [IEncodingParameters](../com.aspose.font/iencodingparameters) | Общий интерфейс для поддержки параметров кодировки. |
 | [IFont](../com.aspose.font/ifont) | Объявляет общую функциональность для всех форматов шрифтов. |
 | [IFontCharactersMerger](../com.aspose.font/ifontcharactersmerger) | Объявляет вспомогательную функциональность для объединения шрифтов TrueType. |
 | [IFontEncoding](../com.aspose.font/ifontencoding) | Определяет интерфейс для кодирования шрифтов. |
@@ -146,7 +157,7 @@ url: /ru/java/com.aspose.font/
 | [IGlyphPainter](../com.aspose.font/iglyphpainter) | Определяет способ отрисовки глифов. |
 | [IGlyphRenderer](../com.aspose.font/iglyphrenderer) | Интерфейс, используемый для рендеринга глифов. |
 | [IPathSegment](../com.aspose.font/ipathsegment) | Представляет интерфейс любого сегмента пути. |
-| [ISupportsNameAddressing](../com.aspose.font/isupportsnameaddressing) | Определяет члены, специфичные для кодировок, поддерживающих адресацию по имени глифа |
+| [ISupportsNameAddressing](../com.aspose.font/isupportsnameaddressing) | Определяет члены, специфичные для кодировок, поддерживающих адресацию по именам глифов |
 
 ## Перечисления
 
@@ -162,4 +173,5 @@ url: /ru/java/com.aspose.font/
 | [MacPlatformSpecificId](../com.aspose.font/macplatformspecificid) | Представляет перечисление PlatformSpecificId платформы Macintosh. |
 | [PlatformId](../com.aspose.font/platformid) | Представляет перечисление PlatformId. |
 | [RangeGaspBehaviorFlags](../com.aspose.font/rangegaspbehaviorflags) | Флаги, описывающие желаемое поведение растеризатора. |
+| [TextDirection](../com.aspose.font/textdirection) | Направление текста. |
 | [UnicodePlatformSpecificId](../com.aspose.font/unicodeplatformspecificid) | Представляет специфичное для Unicode платформы перечисление. |

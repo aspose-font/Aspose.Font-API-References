@@ -1,6 +1,6 @@
 ---
 title: "TtfStatTable.AxisValueTableFlags"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Указывает флаги таблицы значений оси"
 type: docs
 weight: 10
@@ -17,8 +17,8 @@ public enum TtfStatTable.AxisValueTableFlags extends Enum<TtfStatTable.AxisValue
 
 | Поле | Описание |
 | --- | --- |
-| [ElidableAxisValueName](#ElidableAxisValueName) | Если установлен, это указывает, что значение оси представляет "normal" значение для оси и может быть опущено при составлении строк имен. |
-| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Если установлен, эта таблица значений оси предоставляет информацию о значениях оси, применимую к другим шрифтам в той же семье шрифтов. |
+| [ElidableAxisValueName](#ElidableAxisValueName) | Если установлено, это указывает, что значение оси представляет "нормальное" значение для оси и может быть опущено при составлении строк имен. |
+| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Если установлено, эта таблица значений оси предоставляет информацию о значениях оси, применимую к другим шрифтам в той же семейства шрифтов. |
 | [Reserved](#Reserved) | Зарезервировано для будущего использования |
 ## Методы
 
@@ -47,7 +47,7 @@ public static final TtfStatTable.AxisValueTableFlags ElidableAxisValueName
 ```
 
 
-Если установлен, это указывает, что значение оси представляет "normal" значение для оси и может быть опущено при составлении строк имен.
+Если установлено, это указывает, что значение оси представляет "нормальное" значение для оси и может быть опущено при составлении строк имен.
 
 ### OlderSiblingFontAttribute {#OlderSiblingFontAttribute}
 ```
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-Если установлен, эта таблица значений оси предоставляет информацию о значениях оси, применимую к другим шрифтам в той же семье шрифтов. Это используется, если другие шрифты были выпущены ранее и не включали информацию о значениях некоторых осей. Если более новые версии других шрифтов включают эту информацию сами и присутствуют, то эта таблица игнорируется.
+Если установлено, эта таблица значений осей предоставляет информацию о значениях осей, применимую к другим шрифтам в той же семье шрифтов. Это используется, если другие шрифты были выпущены ранее и не включали информацию о значениях некоторых осей. Если более новые версии других шрифтов включают эту информацию сами и присутствуют, то эта таблица игнорируется.
 
 ### Reserved {#Reserved}
 ```
@@ -208,7 +208,7 @@ public static TtfStatTable.AxisValueTableFlags valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [AxisValueTableFlags](../../com.aspose.font/axisvaluetableflags)

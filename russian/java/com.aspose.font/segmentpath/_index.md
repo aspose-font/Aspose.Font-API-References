@@ -1,9 +1,9 @@
 ---
 title: "SegmentPath"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет путь рендеринга."
 type: docs
-weight: 73
+weight: 81
 url: /ru/java/com.aspose.font/segmentpath/
 ---
 **Inheritance:**
@@ -40,7 +40,7 @@ public Object clone()
 Клонирует путь.
 
 **Returns:**
-java.lang.Object — копия пути.
+java.lang.Object - Копия пути.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

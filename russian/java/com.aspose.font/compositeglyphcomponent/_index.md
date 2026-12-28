@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponent"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет составной компонент глифа с матрицей размещения."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет компонент составного глифа с матрицей размещения."
 type: docs
 weight: 26
 url: /ru/java/com.aspose.font/compositeglyphcomponent/
@@ -19,8 +19,8 @@ public class CompositeGlyphComponent
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyph()](#getGlyph--) | Получает глиф компонента. |
-| [getMatrix()](#getMatrix--) | Получает матрицу трансформации компонента. |
+| [getGlyph()](#getGlyph--) | Получает компонент глифа. |
+| [getMatrix()](#getMatrix--) | Получает матрицу преобразования компонента. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -59,7 +59,7 @@ public Glyph getGlyph()
 ```
 
 
-Получает глиф компонента.
+Получает компонент глифа.
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - The component glyph.
@@ -69,7 +69,7 @@ public TransformationMatrix getMatrix()
 ```
 
 
-Получает матрицу трансформации компонента.
+Получает матрицу преобразования компонента.
 
 **Returns:**
 [TransformationMatrix](../../com.aspose.font/transformationmatrix) - The component transformation matrix.

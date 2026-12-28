@@ -1,9 +1,9 @@
 ---
 title: "TtfOs2Table"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу OS/2 файла шрифта TTF."
 type: docs
-weight: 106
+weight: 115
 url: /ru/java/com.aspose.font/ttfos2table/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfOs2Table extends TtfTableBase
 ```
 
-Представляет таблицу "OS/2" файла шрифта TTF.
+Представляет таблицу "OS/2" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -20,11 +20,11 @@ public class TtfOs2Table extends TtfTableBase
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAchVendId()](#getAchVendId--) | Получает значение AchVendId. |
 | [getClass()](#getClass--) |  |
-| [getFSSelection()](#getFSSelection--) | Содержит информацию о характере шаблонов шрифтов. |
+| [getFSSelection()](#getFSSelection--) | Содержит информацию о характере шаблонов шрифта. |
 | [getFSType()](#getFSType--) | Получает значение FSType. |
-| [getLicenseFlags()](#getLicenseFlags--) | Получает встроенные флаги (fsType) в представлении объекта. |
+| [getLicenseFlags()](#getLicenseFlags--) | Получает встроенные флаги(fsType) в представлении объекта. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
-| [getPanose()](#getPanose--) | Эта серия из 10 байтов используется для описания визуальных характеристик данного гарнитура. |
+| [getPanose()](#getPanose--) | Эта серия из 10 байтов чисел используется для описания визуальных характеристик данной гарнитуры. |
 | [getSCapHeight()](#getSCapHeight--) | Получает значение SCapHeight. |
 | [getSFamilyClass()](#getSFamilyClass--) | Этот параметр является классификацией дизайна семейства шрифтов. |
 | [getSTypoAscender()](#getSTypoAscender--) | Получает значение STypoAscender. |
@@ -33,7 +33,7 @@ public class TtfOs2Table extends TtfTableBase
 | [getSXHeight()](#getSXHeight--) | Получает значение SXHeight. |
 | [getSupportedTableVersions()](#getSupportedTableVersions--) | Получает поддерживаемые версии таблицы OS/2. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [getULCodePageRange()](#getULCodePageRange--) | Получает значение ULCodePageRange. |
 | [getULUnicodeRange()](#getULUnicodeRange--) | Получает значение ULUnicodeRange. |
 | [getUSBreakChar()](#getUSBreakChar--) | Получает значение USBreakChar. |
@@ -44,7 +44,7 @@ public class TtfOs2Table extends TtfTableBase
 | [getUSMaxContext()](#getUSMaxContext--) | Получает значение USMaxContext. |
 | [getUSUpperOpticalPointSize()](#getUSUpperOpticalPointSize--) | Получает значение USUpperOpticalPointSize. |
 | [getUSWeightClass()](#getUSWeightClass--) | Указывает визуальный вес (степень черноты или толщины штрихов) символов в шрифте. |
-| [getUSWidthClass()](#getUSWidthClass--) | Указывает относительное отклонение от нормального соотношения сторон (соотношения ширины к высоте), заданного дизайнером шрифта для глифов. |
+| [getUSWidthClass()](#getUSWidthClass--) | Указывает относительное изменение от нормального соотношения сторон (соотношение ширины к высоте), заданного дизайнером шрифта для глифов в шрифте. |
 | [getUSWinAscent()](#getUSWinAscent--) | Получает значение USWinAscent. |
 | [getUSWinDescent()](#getUSWinDescent--) | Получает значение USWinDescent. |
 | [getVersion()](#getVersion--) | Получает значение Version. |
@@ -107,7 +107,7 @@ public int getFSSelection()
 ```
 
 
-Содержит информацию о характере шаблонов шрифтов.
+Содержит информацию о характере шаблонов шрифта.
 
 > ```
 > 0	bit 1	ITALIC	Font contains Italic characters, otherwise they are upright.
@@ -131,7 +131,7 @@ public int getFSType()
 
 --------------------
 
-Указывает права лицензии на встраивание шрифта для Font.
+Указывает права лицензирования встраивания шрифта для Font.
 
 **Returns:**
 int - значение FSType.
@@ -141,7 +141,7 @@ public LicenseFlags getLicenseFlags()
 ```
 
 
-Получает встроенные флаги (fsType) в представлении объекта.
+Получает встроенные флаги(fsType) в представлении объекта.
 
 **Returns:**
 [LicenseFlags](../../com.aspose.font/licenseflags) - Embedded flags.
@@ -154,17 +154,17 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getPanose() {#getPanose--}
 ```
 public byte[] getPanose()
 ```
 
 
-Эта серия из 10 байтов используется для описания визуальных характеристик данного гарнитура. Эти характеристики затем используются для сопоставления шрифта с другими шрифтами схожего внешнего вида, имеющими разные имена.
+Эта серия из 10 байтов используется для описания визуальных характеристик данного шрифта. Затем эти характеристики используются для сопоставления шрифта с другими шрифтами схожего внешнего вида, имеющими разные названия.
 
 **Returns:**
-byte[] - визуальные характеристики данного гарнитура.
+byte[] - Визуальные характеристики данного шрифта.
 ### getSCapHeight() {#getSCapHeight--}
 ```
 public short getSCapHeight()
@@ -184,7 +184,7 @@ public short getSFamilyClass()
 Этот параметр представляет классификацию дизайна семейства шрифтов. Класс шрифта и подкласс шрифта — зарегистрированные значения, присвоенные IBM каждому семейству шрифтов. Этот параметр предназначен для выбора альтернативного шрифта, когда запрашиваемый шрифт недоступен.
 
 **Returns:**
-short - классификация дизайна семейства шрифтов.
+short - Классификация дизайна семейства шрифтов.
 ### getSTypoAscender() {#getSTypoAscender--}
 ```
 public short getSTypoAscender()
@@ -244,14 +244,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -264,7 +264,7 @@ public long[] getULCodePageRange()
 Получает значение ULCodePageRange.
 
 **Returns:**
-long[] - Значение ULCodePageRange.
+long[] - значение ULCodePageRange.
 ### getULUnicodeRange() {#getULUnicodeRange--}
 ```
 public long[] getULUnicodeRange()
@@ -274,7 +274,7 @@ public long[] getULUnicodeRange()
 Получает значение ULUnicodeRange.
 
 **Returns:**
-long[] - Значение ULUnicodeRange.
+long[] - значение ULUnicodeRange.
 ### getUSBreakChar() {#getUSBreakChar--}
 ```
 public int getUSBreakChar()
@@ -284,7 +284,7 @@ public int getUSBreakChar()
 Получает значение USBreakChar.
 
 **Returns:**
-int - Значение USBreakChar.
+int - значение USBreakChar.
 ### getUSDefaultChar() {#getUSDefaultChar--}
 ```
 public int getUSDefaultChar()
@@ -294,7 +294,7 @@ public int getUSDefaultChar()
 Получает значение USDefaultChar.
 
 **Returns:**
-int - Значение USDefaultChar.
+int - значение USDefaultChar.
 ### getUSFirstCharIndex() {#getUSFirstCharIndex--}
 ```
 public int getUSFirstCharIndex()
@@ -304,7 +304,7 @@ public int getUSFirstCharIndex()
 Получает значение USFirstCharIndex.
 
 **Returns:**
-int - Значение USFirstCharIndex.
+int - значение USFirstCharIndex.
 ### getUSLastCharIndex() {#getUSLastCharIndex--}
 ```
 public int getUSLastCharIndex()
@@ -314,7 +314,7 @@ public int getUSLastCharIndex()
 Получает значение USLastCharIndex.
 
 **Returns:**
-int - Значение USLastCharIndex.
+int - значение USLastCharIndex.
 ### getUSLowerOpticalPointSize() {#getUSLowerOpticalPointSize--}
 ```
 public int getUSLowerOpticalPointSize()
@@ -324,7 +324,7 @@ public int getUSLowerOpticalPointSize()
 Получает значение USLowerOpticalPointSize.
 
 **Returns:**
-int - Значение USLowerOpticalPointSize.
+int - значение USLowerOpticalPointSize.
 ### getUSMaxContext() {#getUSMaxContext--}
 ```
 public int getUSMaxContext()
@@ -334,7 +334,7 @@ public int getUSMaxContext()
 Получает значение USMaxContext.
 
 **Returns:**
-int - Значение UsMaxContext.
+int - значение UsMaxContext.
 ### getUSUpperOpticalPointSize() {#getUSUpperOpticalPointSize--}
 ```
 public int getUSUpperOpticalPointSize()
@@ -344,7 +344,7 @@ public int getUSUpperOpticalPointSize()
 Получает значение USUpperOpticalPointSize.
 
 **Returns:**
-int - Значение USUpperOpticalPointSize.
+int - значение USUpperOpticalPointSize.
 ### getUSWeightClass() {#getUSWeightClass--}
 ```
 public int getUSWeightClass()
@@ -354,17 +354,17 @@ public int getUSWeightClass()
 Указывает визуальный вес (степень черноты или толщины штрихов) символов в шрифте.
 
 **Returns:**
-int - Визуальный вес (степень черноты или толщины штрихов) символов в Font.
+int - визуальный вес (степень черноты или толщины штрихов) символов в шрифте.
 ### getUSWidthClass() {#getUSWidthClass--}
 ```
 public int getUSWidthClass()
 ```
 
 
-Указывает относительное отклонение от нормального соотношения сторон (соотношения ширины к высоте), заданного дизайнером шрифта для глифов.
+Указывает относительное изменение от нормального соотношения сторон (соотношение ширины к высоте), заданного дизайнером шрифта для глифов в шрифте.
 
 **Returns:**
-int - Относительное изменение от нормального соотношения сторон (соотношение ширины к высоте), указанное дизайнером шрифта для глифов в Font.
+int - относительное изменение от нормального соотношения сторон (соотношение ширины к высоте), указанное дизайнером шрифтов для глифов в шрифте.
 ### getUSWinAscent() {#getUSWinAscent--}
 ```
 public int getUSWinAscent()
@@ -374,7 +374,7 @@ public int getUSWinAscent()
 Получает значение USWinAscent.
 
 **Returns:**
-int - Значение USWinAscent.
+int - значение USWinAscent.
 ### getUSWinDescent() {#getUSWinDescent--}
 ```
 public int getUSWinDescent()
@@ -384,7 +384,7 @@ public int getUSWinDescent()
 Получает значение USWinDescent.
 
 **Returns:**
-int - Значение USWinDescent.
+int - значение USWinDescent.
 ### getVersion() {#getVersion--}
 ```
 public int getVersion()
@@ -394,7 +394,7 @@ public int getVersion()
 Получает значение Version.
 
 **Returns:**
-int - Значение Version.
+int - значение Version.
 ### getXAvgCharWidth() {#getXAvgCharWidth--}
 ```
 public short getXAvgCharWidth()
@@ -404,7 +404,7 @@ public short getXAvgCharWidth()
 Получает параметр Average Character Width.
 
 **Returns:**
-short - Параметр Average Character Width.
+short - параметр Средняя ширина символа.
 ### getYStrikeoutPosition() {#getYStrikeoutPosition--}
 ```
 public short getYStrikeoutPosition()
@@ -414,7 +414,7 @@ public short getYStrikeoutPosition()
 Получает значение YStrikeoutPosition.
 
 **Returns:**
-short - Значение YStrikeoutPosition.
+short - значение YStrikeoutPosition.
 ### getYStrikeoutSize() {#getYStrikeoutSize--}
 ```
 public short getYStrikeoutSize()
@@ -424,7 +424,7 @@ public short getYStrikeoutSize()
 Получает значение YStrikeoutSize.
 
 **Returns:**
-short - Значение YStrikeoutSize.
+short - значение YStrikeoutSize.
 ### getYSubscriptXOffset() {#getYSubscriptXOffset--}
 ```
 public short getYSubscriptXOffset()
@@ -434,7 +434,7 @@ public short getYSubscriptXOffset()
 Получает значение YSubscriptXOffset.
 
 **Returns:**
-short - Значение YSubscriptXOffset.
+short - значение YSubscriptXOffset.
 ### getYSubscriptXSize() {#getYSubscriptXSize--}
 ```
 public short getYSubscriptXSize()
@@ -444,7 +444,7 @@ public short getYSubscriptXSize()
 Получает значение YSubscriptXSize.
 
 **Returns:**
-short - Значение YSubscriptXSize.
+short - значение YSubscriptXSize.
 ### getYSubscriptYOffset() {#getYSubscriptYOffset--}
 ```
 public short getYSubscriptYOffset()
@@ -454,7 +454,7 @@ public short getYSubscriptYOffset()
 Получает значение YSubscriptYOffset.
 
 **Returns:**
-short - Значение YSubscriptYOffset.
+short - значение YSubscriptYOffset.
 ### getYSubscriptYSize() {#getYSubscriptYSize--}
 ```
 public short getYSubscriptYSize()
@@ -464,7 +464,7 @@ public short getYSubscriptYSize()
 Получает значение YSubscriptYSize.
 
 **Returns:**
-short - Значение YSubscriptYSize.
+short - значение YSubscriptYSize.
 ### getYSuperscriptXOffset() {#getYSuperscriptXOffset--}
 ```
 public short getYSuperscriptXOffset()
@@ -474,7 +474,7 @@ public short getYSuperscriptXOffset()
 Получает значение YSuperscriptXOffset.
 
 **Returns:**
-short - Значение YSuperscriptXOffset.
+short - значение YSuperscriptXOffset.
 ### getYSuperscriptXSize() {#getYSuperscriptXSize--}
 ```
 public short getYSuperscriptXSize()
@@ -484,7 +484,7 @@ public short getYSuperscriptXSize()
 Получает значение YSuperscriptXSize.
 
 **Returns:**
-short - Значение YSuperscriptXSize.
+short - значение YSuperscriptXSize.
 ### getYSuperscriptYOffset() {#getYSuperscriptYOffset--}
 ```
 public short getYSuperscriptYOffset()
@@ -494,7 +494,7 @@ public short getYSuperscriptYOffset()
 Получает значение YSuperscriptYOffset.
 
 **Returns:**
-short - Значение YSuperscriptYOffset.
+short - значение YSuperscriptYOffset.
 ### getYSuperscriptYSize() {#getYSuperscriptYSize--}
 ```
 public short getYSuperscriptYSize()
@@ -504,7 +504,7 @@ public short getYSuperscriptYSize()
 Получает значение YSuperscriptYSize.
 
 **Returns:**
-короткое - значение YSuperscriptYSize.
+short - значение YSuperscriptYSize.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

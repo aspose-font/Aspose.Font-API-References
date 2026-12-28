@@ -1,9 +1,9 @@
 ---
 title: "TtfHmtxTable"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет таблицу hmtx файла шрифта TTF."
 type: docs
-weight: 101
+weight: 110
 url: /ru/java/com.aspose.font/ttfhmtxtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfHmtxTable extends TtfTableBase
 ```
 
-Представляет таблицу "hmtx" файла шрифта TTF.
+Представляет таблицу "hmtx" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -21,10 +21,10 @@ public class TtfHmtxTable extends TtfTableBase
 | [getAdditionalAdvanceWidth()](#getAdditionalAdvanceWidth--) | В таблице hmtx могут быть случаи, когда общее количество глифов не равно hhea.numberOfHMetrics. |
 | [getClass()](#getClass--) |  |
 | [getHMetrics()](#getHMetrics--) | Получает горизонтальные метрики. |
-| [getLeftSidebearings()](#getLeftSidebearings--) | Получает левые боковые отступы. |
+| [getLeftSidebearings()](#getLeftSidebearings--) | Получает левый боковой отступ. |
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -53,7 +53,7 @@ public int getAdditionalAdvanceWidth()
 ```
 
 
-В таблице hmtx могут быть случаи, когда общее количество глифов не равно hhea.numberOfHMetrics. Для этих случаев таблица hmtx содержит дополнительный массив 'leftSideBearing', соответствующий свойству LeftSidebearings. Однако глифы с индексами от hhea.numOfLongHorMetrics до maxp.numGlyphs также имеют ширины. И эти ширины в соответствии со спецификацией для таблицы hmtx имеют такие значения: "Here the advanceWidth is assumed to be the same as the advanceWidth for the last entry above".
+В таблице hmtx могут быть случаи, когда общее количество глифов не равно hhea.numberOfHMetrics. Для этих случаев таблица hmtx содержит дополнительный массив 'leftSideBearing', соответствующий свойству LeftSidebearings. Однако глифы с индексами от hhea.numOfLongHorMetrics до maxp.numGlyphs также имеют ширины. И эти ширины в соответствии со спецификацией таблицы hmtx имеют такие значения: "Здесь advanceWidth считается равным advanceWidth последней записи выше".
 
 **Returns:**
 int - Дополнительная ширина продвижения.
@@ -83,7 +83,7 @@ public short[] getLeftSidebearings()
 ```
 
 
-Получает левые боковые отступы.
+Получает левый боковой отступ.
 
 **Returns:**
 short[] - Левые боковые отступы.
@@ -96,7 +96,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -106,14 +106,14 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String - тег таблицы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

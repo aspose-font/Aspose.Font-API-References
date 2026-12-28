@@ -1,6 +1,6 @@
 ---
 title: "AxisValueTableFormat4"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет формат таблицы значений Axis 4"
 type: docs
 weight: 16
@@ -23,10 +23,10 @@ public class AxisValueTableFormat4 extends AxisValueTableBase
 | Метод | Описание |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisValues()](#getAxisValues--) | Массив записей AxisValue, предоставляющих комбинацию значений осей, по одному для каждой участвующей оси. |
+| [getAxisValues()](#getAxisValues--) | Массив записей AxisValue, предоставляющих комбинацию значений осей, по одной для каждой участвующей оси. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | Получает поле флагов таблицы значений оси. |
-| [getFormat()](#getFormat--) | Получает идентификатор формата (номер версии). |
+| [getFormat()](#getFormat--) | Получает идентификатор формата (\_version number). |
 | [getValueName()](#getValueName--) | Получает имя из таблицы 'name', которое предоставляет строку отображения для этого значения атрибута. |
 | [getValueNameId()](#getValueNameId--) | Получает идентификатор имени для записей в таблице 'name', которые предоставляют строку отображения для этого значения атрибута. |
 | [hashCode()](#hashCode--) |  |
@@ -47,9 +47,9 @@ public AxisValueTableFormat4(int flags, int valueNameId, AxisValue[] axisValues)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| flags | int | Flags |
+| флаги | int | Флаги |
 | valueNameId | int | Идентификатор имени для записей в таблице 'name', которые предоставляют строку отображения для этого значения атрибута |
-| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | Массив записей AxisValue, предоставляющих комбинацию значений осей, по одному для каждой участвующей оси. |
+| axisValues | [AxisValue\[\]](../../com.aspose.font/axisvalue) | Массив записей AxisValue, предоставляющих комбинацию значений осей, по одной для каждой участвующей оси. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -72,10 +72,10 @@ public AxisValue[] getAxisValues()
 ```
 
 
-Массив записей AxisValue, предоставляющих комбинацию значений осей, по одному для каждой участвующей оси.
+Массив записей AxisValue, предоставляющих комбинацию значений осей, по одной для каждой участвующей оси.
 
 **Returns:**
-com.aspose.font.AxisValue[] - Массив записей AxisValue, предоставляющих комбинацию значений осей, по одному для каждой участвующей оси.
+com.aspose.font.AxisValue[] - Массив записей AxisValue, предоставляющих комбинацию значений осей, по одной для каждой участвующей оси.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -95,17 +95,17 @@ public int getFlags()
 Получает поле флагов таблицы значений оси.
 
 **Returns:**
-int - Поле флагов таблицы значений оси.
+int — поле флагов таблицы значений оси.
 ### getFormat() {#getFormat--}
 ```
 public int getFormat()
 ```
 
 
-Получает идентификатор формата (номер версии).
+Получает идентификатор формата (\_version number).
 
 **Returns:**
-int - Идентификатор формата (номер версии).
+int — идентификатор формата (\_version number).
 ### getValueName() {#getValueName--}
 ```
 public String getValueName()
@@ -115,7 +115,7 @@ public String getValueName()
 Получает имя из таблицы 'name', которое предоставляет строку отображения для этого значения атрибута.
 
 **Returns:**
-java.lang.String - Имя из таблицы 'name', предоставляющее строку отображения для этого атрибутного значения.
+java.lang.String - Имя из таблицы 'name', которое предоставляет строку отображения для этого значения атрибута.
 ### getValueNameId() {#getValueNameId--}
 ```
 public int getValueNameId()
@@ -125,7 +125,7 @@ public int getValueNameId()
 Получает идентификатор имени для записей в таблице 'name', которые предоставляют строку отображения для этого значения атрибута.
 
 **Returns:**
-int - Идентификатор имени для записей в таблице 'name', предоставляющих строку отображения для этого атрибутного значения.
+int - Идентификатор имени для записей в таблице 'name', которые предоставляют строку отображения для этого значения атрибута.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

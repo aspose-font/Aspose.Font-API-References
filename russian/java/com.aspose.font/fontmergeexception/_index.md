@@ -1,9 +1,9 @@
 ---
 title: "FontMergeException"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет исключение объединения Font."
 type: docs
-weight: 43
+weight: 45
 url: /ru/java/com.aspose.font/fontmergeexception/
 ---
 **Inheritance:**
@@ -78,7 +78,7 @@ public FontMergeException(String message, RuntimeException innerException)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | message | java.lang.String | Сообщение, описывающее ошибку. |
-| innerException | java.lang.RuntimeException | Исключение, являющееся причиной текущего исключения. |
+| innerException | java.lang.RuntimeException | Исключение, которое является причиной текущего исключения. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

@@ -1,6 +1,6 @@
 ---
 title: "CompressionUtils"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Предоставляет вспомогательные методы для сжатия и распаковки."
 type: docs
 weight: 28
@@ -22,7 +22,7 @@ public class CompressionUtils
 
 | Метод | Описание |
 | --- | --- |
-| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Разжимает заданный массив байтов, сжатый Brotli. |
+| [decodeByBrotli(byte[] input)](#decodeByBrotli-byte---) | Декомпрессирует заданный массив байтов, сжатый Brotli. |
 | [encodeByBrotli(byte[] buff, int buffLength)](#encodeByBrotli-byte---int-) | Сжимает заданный массив байтов с использованием алгоритма Brotli. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
@@ -45,7 +45,7 @@ public static byte[] decodeByBrotli(byte[] input)
 ```
 
 
-Разжимает заданный массив байтов, сжатый Brotli.
+Декомпрессирует заданный массив байтов, сжатый Brotli.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -53,7 +53,7 @@ public static byte[] decodeByBrotli(byte[] input)
 | ввод | byte[] | Сжатые данные. |
 
 **Returns:**
-byte[] — распакованный массив байтов.
+byte[] - Декомпрессированный массив байтов.
 ### encodeByBrotli(byte[] buff, int buffLength) {#encodeByBrotli-byte---int-}
 ```
 public static byte[] encodeByBrotli(byte[] buff, int buffLength)
@@ -69,7 +69,7 @@ public static byte[] encodeByBrotli(byte[] buff, int buffLength)
 | buffLength | int | Длина данных для сжатия. |
 
 **Returns:**
-byte[] — сжатый массив байтов.
+byte[] - Сжатый массив байтов.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

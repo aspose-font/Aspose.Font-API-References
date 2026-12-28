@@ -1,6 +1,6 @@
 ---
 title: "TtfLocaTable.OffsetsList"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет список смещений глифов."
 type: docs
 weight: 10
@@ -57,7 +57,7 @@ public long get(int index)
 | индекс | int | Индекс смещения. |
 
 **Returns:**
-long - Смещение глифа.
+long — смещение глифа.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -103,7 +103,7 @@ public int size()
 Получает количество смещений глифов.
 
 **Returns:**
-int - Количество смещений глифов.
+int — количество смещений глифов.
 ### toString() {#toString--}
 ```
 public String toString()

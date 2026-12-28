@@ -1,9 +1,9 @@
 ---
 title: "TtfVmtxTable"
-second_title: "Справочник API Aspose.Font for Java"
-description: "Представляет vmtx‑таблицу файла шрифта TTF."
+second_title: "Справочник API Aspose.Font для Java"
+description: "Представляет таблицу vmtx файла шрифта TTF."
 type: docs
-weight: 113
+weight: 124
 url: /ru/java/com.aspose.font/ttfvmtxtable/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, [com.aspose.font.TtfTableBase](../../com.aspose.font/ttftableb
 public class TtfVmtxTable extends TtfTableBase
 ```
 
-Представляет таблицу "vmtx" файла шрифта TTF.
+Представляет таблицу "vmtx" файла TTF‑шрифта.
 ## Методы
 
 | Метод | Описание |
@@ -22,7 +22,7 @@ public class TtfVmtxTable extends TtfTableBase
 | [getOffset()](#getOffset--) | Получает смещение от начала sfnt. |
 | [getTag()](#getTag--) | Получает тег таблицы. |
 | [getTopSideBearings()](#getTopSideBearings--) | Получает верхние боковые отступы. |
-| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблицы TTF. |
+| [getTtfTables()](#getTtfTables--) | Ссылка на репозиторий таблиц TTF. |
 | [getVMetrics()](#getVMetrics--) | Получает вертикальные метрики. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -65,7 +65,7 @@ public long getOffset()
 Получает смещение от начала sfnt.
 
 **Returns:**
-long — Смещение от начала sfnt.
+long - Смещение от начала sfnt.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
@@ -75,7 +75,7 @@ public static String getTag()
 Получает тег таблицы.
 
 **Returns:**
-java.lang.String - Тег таблицы.
+java.lang.String — тег таблицы.
 ### getTopSideBearings() {#getTopSideBearings--}
 ```
 public short[] getTopSideBearings()
@@ -85,14 +85,14 @@ public short[] getTopSideBearings()
 Получает верхние боковые отступы. Массив верхних боковых отступов глифа.
 
 **Returns:**
-short[] - Верхние боковые подшипники.
+short[] - Верхние боковые отступы.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Ссылка на репозиторий таблицы TTF.
+Ссылка на репозиторий таблиц TTF.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

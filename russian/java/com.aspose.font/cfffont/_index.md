@@ -1,6 +1,6 @@
 ---
 title: "CffFont"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет Compact Font Format CFF."
 type: docs
 weight: 19
@@ -18,6 +18,7 @@ public class CffFont extends Font
 | Метод | Описание |
 | --- | --- |
 | [convert(FontType fontType)](#convert-com.aspose.font.FontType-) | Преобразует шрифт в другой формат. |
+| [convert(FontType fontType, ConversionOptions options)](#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-) | Преобразует шрифт в другой формат, используя указанные параметры преобразования. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAllGlyphIds()](#getAllGlyphIds--) | Возвращает массив всех идентификаторов глифов, доступных в шрифте. |
 | [getClass()](#getClass--) |  |
@@ -36,14 +37,14 @@ public class CffFont extends Font
 | [getGlyphById(long id)](#getGlyphById-long-) | Возвращает глиф по идентификатору глифа. |
 | [getGlyphIdType()](#getGlyphIdType--) | Получает спецификацию типа идентификатора глифа. |
 | [getGlyphsForText(String text)](#getGlyphsForText-java.lang.String-) | Получает представление глифов для текста. |
-| [getIndexDataProvider(CffIndexProviderType indexType)](#getIndexDataProvider-com.aspose.font.CffIndexProviderType-) | Получает провайдера для указанного типа структуры CFF INDEX. |
+| [getIndexDataProvider(CffIndexProviderType indexType)](#getIndexDataProvider-com.aspose.font.CffIndexProviderType-) | Получает поставщика для указанного типа структуры CFF INDEX. |
 | [getMetrics()](#getMetrics--) | Получает метрики шрифта. |
 | [getNumGlyphs()](#getNumGlyphs--) | Получает количество глифов в шрифте. |
-| [getPostscriptNames()](#getPostscriptNames--) | Получает имена PostScript‑шрифта. |
+| [getPostscriptNames()](#getPostscriptNames--) | Получает имена шрифтов PostScript. |
 | [getStyle()](#getStyle--) | Получает стиль шрифта. |
 | [getTopDictDataProvider()](#getTopDictDataProvider--) |  |
 | [hashCode()](#hashCode--) |  |
-| [isCidKeyedFont()](#isCidKeyedFont--) | Получает значение, указывающее, что шрифт использует cid‑ключ. |
+| [isCidKeyedFont()](#isCidKeyedFont--) | Получает значение, указывающее, что шрифт использует cid-ключи. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [open(FontDefinition fontDefinition)](#open-com.aspose.font.FontDefinition-) | Открывает шрифт, используя объект FontDefinition. |
@@ -53,8 +54,8 @@ public class CffFont extends Font
 | [save(OutputStream stream)](#save-java.io.OutputStream-) | Сохраняет шрифт в оригинальном формате. |
 | [save(String fileName)](#save-java.lang.String-) | Сохраняет шрифт в оригинальном формате. |
 | [saveToFormat(OutputStream stream, FontSavingFormats outFormat)](#saveToFormat-java.io.OutputStream-com.aspose.font.FontSavingFormats-) | Сохраняет шрифт в указанный формат. |
-| [setCommonFontsSettings(CffFontsSettings value)](#setCommonFontsSettings-com.aspose.font.CffFontsSettings-) | Указывает настройки, общие для шрифтов CFF. |
-| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Сеттер семейства шрифта пока не реализован. |
+| [setCommonFontsSettings(CffFontsSettings value)](#setCommonFontsSettings-com.aspose.font.CffFontsSettings-) | Указывает общие настройки для шрифтов CFF. |
+| [setFontFamily(String value)](#setFontFamily-java.lang.String-) | Сеттер семейства шрифтов пока не реализован. |
 | [setFontName(String value)](#setFontName-java.lang.String-) | Сеттер имени гарнитуры шрифта пока не реализован. |
 | [setStyle(String value)](#setStyle-java.lang.String-) | Сеттер стиля пока не реализован. |
 | [toString()](#toString--) |  |
@@ -67,7 +68,7 @@ public Font convert(FontType fontType)
 ```
 
 
-Преобразует шрифт в другой формат. Примечание: тип шрифта TTF сейчас поддерживается только.
+Преобразует шрифт в другой формат. Примечание: сейчас поддерживается только тип шрифта TTF.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -76,6 +77,24 @@ public Font convert(FontType fontType)
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font converted into new format.
+### convert(FontType fontType, ConversionOptions options) {#convert-com.aspose.font.FontType-com.aspose.font.ConversionOptions-}
+```
+public FontConversionResult convert(FontType fontType, ConversionOptions options)
+```
+
+
+Преобразует шрифт в другой формат, используя указанные параметры преобразования.
+
+Примечание: теперь поддерживаются только типы шрифтов TTF и CFF.
+
+**Parameters:**
+| Параметр | Тип | Описание |
+| --- | --- | --- |
+| fontType | [FontType](../../com.aspose.font/fonttype) | Тип формата шрифта для преобразования. |
+| options | [ConversionOptions](../../com.aspose.font/conversionoptions) | Параметры, управляющие процессом преобразования. |
+
+**Returns:**
+[FontConversionResult](../../com.aspose.font/fontconversionresult) - A conversion result containing the converted font and additional conversion-specific information, if available.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -117,7 +136,7 @@ public CffFontsSettings getCommonFontsSettings()
 ```
 
 
-Получает настройки, общие для шрифтов CFF. Эти настройки используются в разных сценариях и могут быть изменены для каждого отдельного шрифта.
+Получает общие настройки для шрифтов CFF. Эти настройки используются в разных сценариях и могут быть изменены для каждого отдельного шрифта.
 
 **Returns:**
 [CffFontsSettings](../../com.aspose.font/cfffontssettings) - Font definition.
@@ -160,7 +179,7 @@ public String getFontName()
 Получает имя гарнитуры шрифта.
 
 **Returns:**
-java.lang.String - Имя гарнитуры шрифта.
+java.lang.String - Название гарнитуры шрифта.
 ### getFontNames() {#getFontNames--}
 ```
 public MultiLanguageString getFontNames()
@@ -190,7 +209,7 @@ public int getFontStyle()
 Получает стиль шрифта. Это значение вычисляется и представляется в обобщённом типе.
 
 **Returns:**
-int - Стиль шрифта. Обычно комбинация константных флагов класса FontStyle или 0.
+int - Стиль шрифта. Обычно комбинация значений константных флагов класса FontStyle или 0.
 ### getFontType() {#getFontType--}
 ```
 public FontType getFontType()
@@ -207,7 +226,7 @@ public IGlyphAccessor getGlyphAccessor()
 ```
 
 
-Доступ к глифам шрифта. Получает глифы и идентификаторы глифов.
+Доступ к глифам шрифта. Получает глифы и их идентификаторы.
 
 **Returns:**
 [IGlyphAccessor](../../com.aspose.font/iglyphaccessor) - Font glyph accessor.
@@ -277,17 +296,17 @@ public GlyphId[] getGlyphsForText(String text)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| text | java.lang.String | Входной текст. |
+| текст | java.lang.String | Вводимый текст. |
 
 **Returns:**
-com.aspose.font.GlyphId[] — массив GlyphId.
+com.aspose.font.GlyphId[] - массив GlyphId.
 ### getIndexDataProvider(CffIndexProviderType indexType) {#getIndexDataProvider-com.aspose.font.CffIndexProviderType-}
 ```
 public ICffIndexDataProvider getIndexDataProvider(CffIndexProviderType indexType)
 ```
 
 
-Получает провайдера для указанного типа структуры CFF INDEX.
+Получает поставщика для указанного типа структуры CFF INDEX.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -315,14 +334,14 @@ public int getNumGlyphs()
 Получает количество глифов в шрифте.
 
 **Returns:**
-int — количество глифов в шрифте.
+int - количество глифов в шрифте.
 ### getPostscriptNames() {#getPostscriptNames--}
 ```
 public MultiLanguageString getPostscriptNames()
 ```
 
 
-Получает имена PostScript‑шрифта.
+Получает имена шрифтов PostScript.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names.
@@ -332,10 +351,10 @@ public String getStyle()
 ```
 
 
-Получает стиль шрифта. Это необработанное строковое значение, предоставляемое файлом шрифта.
+Получает стиль шрифта. Это необработанное строковое значение, предоставленное файлом шрифта.
 
 **Returns:**
-java.lang.String — стиль шрифта.
+java.lang.String - стиль шрифта.
 ### getTopDictDataProvider() {#getTopDictDataProvider--}
 ```
 public TopDictDataProvider getTopDictDataProvider()
@@ -362,10 +381,10 @@ public boolean isCidKeyedFont()
 ```
 
 
-Получает значение, указывающее, что шрифт использует cid‑ключ.
+Получает значение, указывающее, что шрифт использует cid-ключи.
 
 **Returns:**
-boolean — значение, указывающее, что шрифт использует cid‑ключ.
+boolean — значение, указывающее, что шрифт использует cid-ключи.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -425,7 +444,7 @@ public static Font open(FontType fontType, StreamSource fontStreamSource)
 | Параметр | Тип | Описание |
 | --- | --- | --- |
 | fontType | [FontType](../../com.aspose.font/fonttype) | Тип шрифта. |
-| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Потоковый источник для шрифта. |
+| fontStreamSource | [StreamSource](../../com.aspose.font/streamsource) | Поток-источник для шрифта. |
 
 **Returns:**
 [Font](../../com.aspose.font/font) - Font loaded.
@@ -511,7 +530,7 @@ public void setCommonFontsSettings(CffFontsSettings value)
 ```
 
 
-Указывает настройки, общие для шрифтов CFF.
+Указывает общие настройки для шрифтов CFF.
 
 **Parameters:**
 | Параметр | Тип | Описание |
@@ -524,12 +543,12 @@ public void setFontFamily(String value)
 ```
 
 
-Сеттер семейства шрифта пока не реализован.
+Сеттер семейства шрифтов пока не реализован.
 
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| значение | java.lang.String | Новое семейство шрифтов. |
+| значение | java.lang.String | Новое семейство шрифта. |
 
 ### setFontName(String value) {#setFontName-java.lang.String-}
 ```

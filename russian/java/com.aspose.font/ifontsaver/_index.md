@@ -1,9 +1,9 @@
 ---
 title: "IFontSaver"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Определяет интерфейс для функции сохранения шрифтов."
 type: docs
-weight: 126
+weight: 137
 url: /ru/java/com.aspose.font/ifontsaver/
 ---```
 public interface IFontSaver

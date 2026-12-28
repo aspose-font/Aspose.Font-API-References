@@ -1,9 +1,9 @@
 ---
 title: "MSPlatformSpecificId"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Представляет перечисление PlatformSpecificId платформы Microsoft."
 type: docs
-weight: 139
+weight: 150
 url: /ru/java/com.aspose.font/msplatformspecificid/
 ---
 **Inheritance:**
@@ -280,7 +280,7 @@ public static MSPlatformSpecificId valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [MSPlatformSpecificId](../../com.aspose.font/msplatformspecificid)

@@ -1,9 +1,9 @@
 ---
 title: "GlyphIdType"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Указывает типы идентификаторов глифов."
 type: docs
-weight: 137
+weight: 148
 url: /ru/java/com.aspose.font/glyphidtype/
 ---
 **Inheritance:**
@@ -199,7 +199,7 @@ public static GlyphIdType valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [GlyphIdType](../../com.aspose.font/glyphidtype)

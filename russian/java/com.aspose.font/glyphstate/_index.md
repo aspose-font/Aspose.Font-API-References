@@ -1,9 +1,9 @@
 ---
 title: "GlyphState"
-second_title: "Справочник API Aspose.Font for Java"
+second_title: "Справочник API Aspose.Font для Java"
 description: "Указывает состояние глифа."
 type: docs
-weight: 138
+weight: 149
 url: /ru/java/com.aspose.font/glyphstate/
 ---
 **Inheritance:**
@@ -199,7 +199,7 @@ public static GlyphState valueOf(String name)
 **Parameters:**
 | Параметр | Тип | Описание |
 | --- | --- | --- |
-| имя | java.lang.String |  |
+| name | java.lang.String |  |
 
 **Returns:**
 [GlyphState](../../com.aspose.font/glyphstate)
