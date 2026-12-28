@@ -1,9 +1,9 @@
 ---
 title: "IFontSaver"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد واجهة لوظيفة حفظ الخط."
 type: docs
-weight: 126
+weight: 137
 url: /ar/java/com.aspose.font/ifontsaver/
 ---```
 public interface IFontSaver

@@ -1,9 +1,9 @@
 ---
 title: "PlatformId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "تمثل تعداد PlatformId."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل تعداد PlatformId."
 type: docs
-weight: 141
+weight: 152
 url: /ar/java/com.aspose.font/platformid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object, java.lang.Enum
 public enum PlatformId extends Enum<PlatformId>
 ```
 
-تمثل تعداد PlatformId.
+يمثل تعداد PlatformId.
 ## الحقول
 
 | حقل | الوصف |
@@ -48,7 +48,7 @@ public static final PlatformId ISO
 ```
 
 
-Value2 مواصفة Apple: (محجوز؛ لا تستخدم) مواصفة MS: ترميز ISO. لاحظ أن معرف المنصة 2 (ISO) تم إهماله اعتبارًا من مواصفة OpenType Specification v1.3. كان المقصود منه تمثيل ISO/IEC 10646، على عكس Unicode؛ كلا المعيارين لهما تعيينات رموز أحرف متطابقة.
+Value2 مواصفة Apple: (محجوز؛ لا تستخدم) مواصفة MS: ترميز ISO. لاحظ أن معرف المنصة 2 (ISO) تم إهماله اعتبارًا من مواصفة OpenType الإصدار 1.3. كان المقصود منه تمثيل ISO/IEC 10646، على عكس Unicode؛ كلا المعيارين لديهما تعيينات رموز أحرف متطابقة.
 
 ### Macintosh {#Macintosh}
 ```

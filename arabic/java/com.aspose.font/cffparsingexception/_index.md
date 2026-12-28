@@ -1,7 +1,7 @@
 ---
 title: "CffParsingException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء تحليل لخطوط تنسيق cff."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء التحليل للخطوط ذات تنسيق cff."
 type: docs
 weight: 23
 url: /ar/java/com.aspose.font/cffparsingexception/
@@ -12,10 +12,10 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class CffParsingException extends CffFontException
 ```
 
-يمثل استثناء التحليل للخطوط بتنسيق cff. يمكن إلقاء الاستثناء في حالة حدوث أخطاء أثناء عملية تحليل الخط.
-## المنشئات
+يمثل استثناء التحليل للخطوط بتنسيق cff. يمكن إلقاء الاستثناء في حالة حدوث أخطاء أثناء عملية تحليل الخط
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [CffParsingException()](#CffParsingException--) | يقوم بتهيئة كائن  CffParsingException  جديد. |
 | [CffParsingException(String message)](#CffParsingException-java.lang.String-) | يقوم بتهيئة كائن  CffParsingException  جديد. |
@@ -64,7 +64,7 @@ public CffParsingException(String message)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### CffParsingException(String message, RuntimeException innerException) {#CffParsingException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -77,8 +77,8 @@ public CffParsingException(String message, RuntimeException innerException)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

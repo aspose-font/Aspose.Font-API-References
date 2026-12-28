@@ -1,7 +1,7 @@
 ---
 title: "CompositeGlyphComponent"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل مكوّن رمز مركب مع مصفوفة الموضع."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل مكوّن glyph المركب مع مصفوفة الموضع."
 type: docs
 weight: 26
 url: /ar/java/com.aspose.font/compositeglyphcomponent/
@@ -12,14 +12,14 @@ java.lang.Object
 public class CompositeGlyphComponent
 ```
 
-يمثل مكوّن الحرف المركب (حرف مع مصفوفة التوضع).
+يمثل مكوّن glyph مركب (glyph مع مصفوفة الموضع).
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getGlyph()](#getGlyph--) | يحصل على رمز المكوّن. |
+| [getGlyph()](#getGlyph--) | يحصل على glyph المكوّن. |
 | [getMatrix()](#getMatrix--) | يحصل على مصفوفة تحويل المكوّن. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
@@ -59,7 +59,7 @@ public Glyph getGlyph()
 ```
 
 
-يحصل على رمز المكوّن.
+يحصل على glyph المكوّن.
 
 **Returns:**
 [Glyph](../../com.aspose.font/glyph) - The component glyph.

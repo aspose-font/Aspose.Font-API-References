@@ -1,9 +1,9 @@
 ---
 title: "TtfCMapTable"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل جدول cmap لملف الخط TTF."
 type: docs
-weight: 89
+weight: 97
 url: /ar/java/com.aspose.font/ttfcmaptable/
 ---
 **Inheritance:**
@@ -19,10 +19,10 @@ public class TtfCMapTable extends TtfTableBase
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [findUnicodeTable()](#findUnicodeTable--) | يبحث ويعيد CMap Unicode. |
-| [getAllSubtables()](#getAllSubtables--) | يعيد جميع الجداول الفرعية من جدول CMap. |
+| [getAllSubtables()](#getAllSubtables--) | يعيد جميع \_subtables من جدول CMap. |
 | [getClass()](#getClass--) |  |
 | [getOffset()](#getOffset--) | يحصل على الإزاحة من بداية sfnt. |
-| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | يعيد جداول فرعية لـ CMap للـ planformId و platformSpecificId. |
+| [getPlatformTables(int platformId, int platformSpecificId)](#getPlatformTables-int-int-) | يعيد CMap \_subtables للمعرف planformId والمعرف platformSpecificId. |
 | [getTag()](#getTag--) | يحصل على علامة الجدول. |
 | [getTtfTables()](#getTtfTables--) | مرجع إلى مستودع جدول TTF. |
 | [hashCode()](#hashCode--) |  |
@@ -63,10 +63,10 @@ public TtfCMapTable.TtfCMapSubtableDescription[] getAllSubtables()
 ```
 
 
-يعيد جميع الجداول الفرعية من جدول CMap.
+يعيد جميع \_subtables من جدول CMap.
 
 **Returns:**
-com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - مصفوفة من كائنات TtfCmapSubtableDescription.
+com.aspose.font.TtfCMapTable.TtfCMapSubtableDescription[] - مصفوفة من كائنات TtfCmapSubtableDescription
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -86,14 +86,14 @@ public long getOffset()
 يحصل على الإزاحة من بداية sfnt.
 
 **Returns:**
-long - إزاحة من بداية sfnt.
+long - الإزاحة من بداية sfnt.
 ### getPlatformTables(int platformId, int platformSpecificId) {#getPlatformTables-int-int-}
 ```
 public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSpecificId)
 ```
 
 
-يعيد جداول فرعية لـ CMap للـ planformId و platformSpecificId.
+يعيد CMap \_subtables للمعرف planformId والمعرف platformSpecificId.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -102,7 +102,7 @@ public TtfCMapFormatBaseTable[] getPlatformTables(int platformId, int platformSp
 | platformSpecificId | int | معرف الترميز الخاص بالمنصة. |
 
 **Returns:**
-com.aspose.font.TtfCMapFormatBaseTable[] - جداول فرعية لـ CMap.
+com.aspose.font.TtfCMapFormatBaseTable[] - CMap \_subtables.
 ### getTag() {#getTag--}
 ```
 public static String getTag()

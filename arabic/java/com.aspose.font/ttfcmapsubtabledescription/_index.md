@@ -1,7 +1,7 @@
 ---
 title: "TtfCMapTable.TtfCMapSubtableDescription"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يوفر معلومات موجزة حول الجدول الفرعي CMap."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يوفر معلومات مختصرة حول جدول فرعي CMap."
 type: docs
 weight: 10
 url: /ar/java/com.aspose.font/ttfcmaptable.ttfcmapsubtabledescription/
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract static class TtfCMapTable.TtfCMapSubtableDescription
 ```
 
-يوفر معلومات موجزة حول الجدول الفرعي CMap.
+يوفر معلومات مختصرة حول جدول فرعي CMap.
 ## الطرق
 
 | طريقة | الوصف |

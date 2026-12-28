@@ -1,37 +1,37 @@
 ---
 title: "AxisValueTableFormat2"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل تنسيق جدول قيمة المحور 2"
 type: docs
 weight: 14
 url: /ar/java/com.aspose.font/axisvaluetableformat2/
 ---
 **Inheritance:**
-java.lang.Object، [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axisvaluetablebase)
+java.lang.Object, [com.aspose.font.AxisValueTableBase](../../com.aspose.font/axisvaluetablebase)
 ```
 public class AxisValueTableFormat2 extends AxisValueTableBase
 ```
 
 يمثل تنسيق جدول قيمة المحور 2
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [AxisValueTableFormat2(int flags, int valueNameId, int axisIndex, float nominalValue, float rangeMinValue, float rangeMaxValue)](#AxisValueTableFormat2-int-int-int-float-float-float-) | منشئ |
+| [AxisValueTableFormat2(int flags, int valueNameId, int axisIndex, float nominalValue, float rangeMinValue, float rangeMaxValue)](#AxisValueTableFormat2-int-int-int-float-float-float-) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | يحصل على الفهرس Zero-base في مصفوفة axis record التي تحدد محور design variation الذي ينطبق عليه axis value table. |
+| [getAxisIndex()](#getAxisIndex--) | يحصل على الفهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور. |
 | [getClass()](#getClass--) |  |
 | [getFlags()](#getFlags--) | يحصل على حقل أعلام جدول قيم المحور. |
-| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (رقم الإصدار). |
+| [getFormat()](#getFormat--) | يحصل على معرف التنسيق (\_version number). |
 | [getNominalValue()](#getNominalValue--) | قيمة عددية اسمية |
 | [getRangeMaxValue()](#getRangeMaxValue--) | القيمة القصوى لنطاق مرتبط بمعرف الاسم المحدد. |
 | [getRangeMinValue()](#getRangeMinValue--) | القيمة الدنيا لنطاق مرتبط بمعرف الاسم المحدد. |
-| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
-| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة. |
+| [getValueName()](#getValueName--) | يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
+| [getValueNameId()](#getValueNameId--) | يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -45,15 +45,15 @@ public AxisValueTableFormat2(int flags, int valueNameId, int axisIndex, float no
 ```
 
 
-منشئ
+المُنشئ
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | الأعلام | int | الأعلام |
-| valueNameId | int | معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة |
-| axisIndex | int | المواصفة: فهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور. يجب أن يكون أقل من designAxisCount. |
-| nominalValue | float | القيمة الرقمية الاسمية لهذه القيمة السمة. |
+| valueNameId | int | معرّف الاسم للإدخالات في جدول 'name' التي توفر سلسلة عرض لهذه القيمة السمة |
+| axisIndex | int | Spec: فهرس يبدأ من الصفر في مصفوفة سجلات المحور يحدد محور التغيّر التصميمي الذي ينطبق عليه جدول قيم المحور. يجب أن يكون أقل من designAxisCount. |
+| nominalValue | float | القيمة العددية الاسمية لهذه القيمة السمة. |
 | rangeMinValue | float | القيمة الدنيا لنطاق مرتبط بمعرف الاسم المحدد. |
 | rangeMaxValue | float | القيمة القصوى لنطاق مرتبط بمعرف الاسم المحدد. |
 
@@ -78,10 +78,10 @@ public int getAxisIndex()
 ```
 
 
-يحصل على الفهرس Zero-base في مصفوفة axis record التي تحدد محور design variation الذي ينطبق عليه axis value table.
+يحصل على الفهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور.
 
 **Returns:**
-int - الفهرس القاعدي الصفري في مصفوفة سجلات المحور التي تحدد محور تنوع التصميم الذي ينطبق عليه جدول قيم المحور.
+int - الفهرس Zero-base في مصفوفة سجلات المحور التي تحدد محور التباين التصميمي الذي ينطبق عليه جدول قيم المحور.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,10 +108,10 @@ public int getFormat()
 ```
 
 
-يحصل على معرف التنسيق (رقم الإصدار).
+يحصل على معرف التنسيق (\_version number).
 
 **Returns:**
-int - معرف التنسيق (رقم الإصدار).
+int - معرف التنسيق (\_version number).
 ### getNominalValue() {#getNominalValue--}
 ```
 public float getNominalValue()
@@ -121,7 +121,7 @@ public float getNominalValue()
 قيمة عددية اسمية
 
 **Returns:**
-float - قيمة رقمية اسمية
+float - قيمة عددية اسمية
 ### getRangeMaxValue() {#getRangeMaxValue--}
 ```
 public float getRangeMaxValue()
@@ -148,7 +148,7 @@ public String getValueName()
 ```
 
 
-يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
 java.lang.String - الاسم من جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
@@ -158,10 +158,10 @@ public int getValueNameId()
 ```
 
 
-يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه قيمة السمة.
+يحصل على معرف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 
 **Returns:**
-int - معرّف الاسم للمدخلات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
+int - معرّف الاسم للإدخالات في جدول 'name' الذي يوفر سلسلة عرض لهذه القيمة السمة.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

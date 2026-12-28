@@ -1,7 +1,7 @@
 ---
 title: "MorseAlphabets"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل مجموعة الأحرف الأبجدية المدعومة لشفرة مورس"
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل مجموعة الأحرف الأبجدية المدعومة لشيفرة مورس"
 type: docs
 weight: 15
 url: /ar/java/com.aspose.font.textutils/morsealphabets/
@@ -12,19 +12,19 @@ java.lang.Object, java.lang.Enum
 public enum MorseAlphabets extends Enum<MorseAlphabets>
 ```
 
-يمثل مجموعة الأحرف الأبجدية المدعومة لشفرة مورس
+يمثل مجموعة الأحرف الأبجدية المدعومة لشيفرة مورس
 ## الحقول
 
 | حقل | الوصف |
 | --- | --- |
 | [Arabic](#Arabic) | أبجدية الشيفرة العربية. |
-| [Cyrillic](#Cyrillic) | أبجدية الشيفرة السيريالية. |
+| [Cyrillic](#Cyrillic) | أبجدية الشيفرة السيريلية. |
 | [Greek](#Greek) | أبجدية الشيفرة المورسية اليونانية. |
 | [Hebrew](#Hebrew) | أبجدية الشيفرة العبرية. |
 | [Kurdish](#Kurdish) | أبجدية الشيفرة الكردية. |
-| [Latin](#Latin) | أبجدية الشيفرة المورسية اللاتينية. |
-| [Persian](#Persian) | أبجدية الشيفرة الفارسية (الفارسية). |
-| [Portuguese](#Portuguese) | أبجدية الشيفرة البرتغالية. |
+| [Latin](#Latin) | أبجدية مورس اللاتينية. |
+| [Persian](#Persian) | أبجدية مورس الفارسية (Farsi). |
+| [Portuguese](#Portuguese) | أبجدية مورس البرتغالية. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -60,7 +60,7 @@ public static final MorseAlphabets Cyrillic
 ```
 
 
-أبجدية الشيفرة السيريالية.
+أبجدية الشيفرة السيريلية.
 
 ### Greek {#Greek}
 ```
@@ -92,7 +92,7 @@ public static final MorseAlphabets Latin
 ```
 
 
-أبجدية الشيفرة المورسية اللاتينية.
+أبجدية مورس اللاتينية.
 
 ### Persian {#Persian}
 ```
@@ -100,7 +100,7 @@ public static final MorseAlphabets Persian
 ```
 
 
-أبجدية الشيفرة الفارسية (الفارسية).
+أبجدية مورس الفارسية (Farsi).
 
 ### Portuguese {#Portuguese}
 ```
@@ -108,7 +108,7 @@ public static final MorseAlphabets Portuguese
 ```
 
 
-أبجدية الشيفرة البرتغالية.
+أبجدية مورس البرتغالية.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "TtfEncodingParameters"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل معلمات ترميز TTF."
 type: docs
-weight: 93
+weight: 101
 url: /ar/java/com.aspose.font/ttfencodingparameters/
 ---
 **Inheritance:**
@@ -16,11 +16,11 @@ public class TtfEncodingParameters implements IEncodingParameters
 ```
 
 يمثل معلمات ترميز TTF. يجب استخدامه لطلب ترميز محدد من خط TTF.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [TtfEncodingParameters(int platformId, int platformSpecificId)](#TtfEncodingParameters-int-int-) | يُهيئ نسخة جديدة من فئة TtfEncodingParameters. |
+| [TtfEncodingParameters(int platformId, int platformSpecificId)](#TtfEncodingParameters-int-int-) | يُنشئ مثلاً جديداً من فئة TtfEncodingParameters. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -28,7 +28,7 @@ public class TtfEncodingParameters implements IEncodingParameters
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getPlatformId()](#getPlatformId--) | احصل على قيمة PlatformId. |
-| [getPlatformSpecificId()](#getPlatformSpecificId--) | يحصل على قيمة PlatformSpecificId. |
+| [getPlatformSpecificId()](#getPlatformSpecificId--) | يسترجع قيمة PlatformSpecificId. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -44,7 +44,7 @@ public TtfEncodingParameters(int platformId, int platformSpecificId)
 ```
 
 
-يُهيئ نسخة جديدة من فئة TtfEncodingParameters. يأخذ معرف المنصة (Platform Id) ومعرف الترميز الخاص بالمنصة كمعاملات. تُستخدم هذه المعاملات لطلب جدول فرعي خاص من CMap من جدول CMap الرئيسي للخط، راجع جدول 'CMap', 'name' في مواصفات ملف خط OpenType.
+يُنشئ مثلاً جديداً من فئة TtfEncodingParameters. يأخذ معرف المنصة (Platform Id) ومعرف الترميز الخاص بالمنصة كمعاملات. تُستخدم هذه المعاملات لطلب جدول فرعي CMap خاص من جدول CMap الرئيسي للخط، راجع جدول 'CMap'، 'name' في مواصفات ملف خط OpenType.
 
 **Parameters:**
 | معامل | نوع | الوصف |
@@ -93,7 +93,7 @@ public int getPlatformSpecificId()
 ```
 
 
-يحصل على قيمة PlatformSpecificId.
+يسترجع قيمة PlatformSpecificId.
 
 **Returns:**
 int - قيمة PlatformSpecificId.

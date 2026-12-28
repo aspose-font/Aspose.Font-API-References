@@ -1,6 +1,6 @@
 ---
 title: "CffFontsSettings"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يوفر إعدادات شائعة لخطوط CFF."
 type: docs
 weight: 22
@@ -13,22 +13,22 @@ public class CffFontsSettings
 ```
 
 يوفر إعدادات شائعة لخطوط CFF.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [CffFontsSettings()](#CffFontsSettings--) | منشئ |
+| [CffFontsSettings()](#CffFontsSettings--) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getUpdateStringsStrategy()](#getUpdateStringsStrategy--) | يحصل على الاستراتيجية لتحديث السلاسل في بنية CFF String INDEX. |
+| [getUpdateStringsStrategy()](#getUpdateStringsStrategy--) | يحصل على الإستراتيجية لتحديث السلاسل في بنية CFF String INDEX. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | يحدد الاستراتيجية لتحديث السلاسل في بنية CFF String INDEX. |
+| [setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsStrategy)](#setUpdateStringStrategy-com.aspose.font.CffUpdateStringIndexStrategy-) | يحدد الإستراتيجية لتحديث السلاسل في بنية CFF String INDEX. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -39,7 +39,7 @@ public CffFontsSettings()
 ```
 
 
-منشئ
+المُنشئ
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -72,7 +72,7 @@ public CffUpdateStringIndexStrategy getUpdateStringsStrategy()
 ```
 
 
-يحصل على الاستراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام الخيار AddStringAsIs بشكل افتراضي.
+يحصل على الإستراتيجية لتحديث السلاسل في بنية CFF String INDEX. يتم استخدام الخيار AddStringAsIs بشكل افتراضي.
 
 **Returns:**
 [CffUpdateStringIndexStrategy](../../com.aspose.font/cffupdatestringindexstrategy)
@@ -108,7 +108,7 @@ public void setUpdateStringStrategy(CffUpdateStringIndexStrategy updateStringsSt
 ```
 
 
-يحدد الاستراتيجية لتحديث السلاسل في بنية CFF String INDEX.
+يحدد الإستراتيجية لتحديث السلاسل في بنية CFF String INDEX.
 
 **Parameters:**
 | معامل | نوع | الوصف |

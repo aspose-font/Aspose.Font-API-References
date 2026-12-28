@@ -1,7 +1,7 @@
 ---
 title: "CffFontException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء معالجة شائع متعلق بخطوط تنسيق CFF."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء المعالجة الشائعة المتعلق بالخطوط ذات تنسيق CFF."
 type: docs
 weight: 20
 url: /ar/java/com.aspose.font/cfffontexception/
@@ -12,10 +12,10 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class CffFontException extends FontException
 ```
 
-يمثل استثناء معالجة شائع متعلق بخطوط تنسيق CFF.
-## المنشئات
+يمثل استثناء المعالجة الشائعة المتعلق بالخطوط ذات تنسيق CFF.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [CffFontException()](#CffFontException--) | ينشئ كائن CffFontException جديد. |
 | [CffFontException(String message)](#CffFontException-java.lang.String-) | ينشئ كائن CffFontException جديد. |
@@ -64,7 +64,7 @@ public CffFontException(String message)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### CffFontException(String message, RuntimeException innerException) {#CffFontException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -77,8 +77,8 @@ public CffFontException(String message, RuntimeException innerException)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "FontType"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد نوع الخط."
 type: docs
-weight: 136
+weight: 147
 url: /ar/java/com.aspose.font/fonttype/
 ---
 **Inheritance:**
@@ -17,10 +17,10 @@ public enum FontType extends Enum<FontType>
 
 | حقل | الوصف |
 | --- | --- |
-| [CFF](#CFF) | CFF (تنسيق الخط المدمج) نوع الخط. |
+| [CFF](#CFF) | نوع الخط CFF (Compact font format). |
 | [OTF](#OTF) | خط OpenType. |
-| [TTF](#TTF) | TTF (TrueType) نوع الخط وما يتعلق به. |
-| [Type1](#Type1) | نوع خط Type1. |
+| [TTF](#TTF) | نوع الخط TTF (TrueType) وما يتعلق به. |
+| [Type1](#Type1) | نوع الخط Type1. |
 ## الطرق
 
 | طريقة | الوصف |
@@ -48,7 +48,7 @@ public static final FontType CFF
 ```
 
 
-CFF (تنسيق الخط المدمج) نوع الخط.
+نوع الخط CFF (Compact font format).
 
 ### OTF {#OTF}
 ```
@@ -64,7 +64,7 @@ public static final FontType TTF
 ```
 
 
-TTF (TrueType) نوع الخط وما يتعلق به.
+نوع الخط TTF (TrueType) وما يتعلق به.
 
 ### Type1 {#Type1}
 ```
@@ -72,7 +72,7 @@ public static final FontType Type1
 ```
 
 
-نوع خط Type1.
+نوع الخط Type1.
 
 ### <T>valueOf(Class<T> arg0, String arg1) {#-T-valueOf-java.lang.Class-T--java.lang.String-}
 ```

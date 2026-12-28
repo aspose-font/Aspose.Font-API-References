@@ -1,6 +1,6 @@
 ---
 title: "TtfStatTable.AxisValueTableFlags"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يحدد أعلام جدول قيم المحور"
 type: docs
 weight: 10
@@ -17,8 +17,8 @@ public enum TtfStatTable.AxisValueTableFlags extends Enum<TtfStatTable.AxisValue
 
 | حقل | الوصف |
 | --- | --- |
-| [ElidableAxisValueName](#ElidableAxisValueName) | إذا تم تعيينه، فإنه يشير إلى أن قيمة المحور تمثل القيمة "العادية" للمحور وقد يتم حذفها عند تكوين سلاسل الأسماء. |
-| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | إذا تم تعيينه، يوفر جدول قيم هذا المحور معلومات قيم المحور التي تنطبق على خطوط أخرى ضمن نفس عائلة الخط. |
+| [ElidableAxisValueName](#ElidableAxisValueName) | إذا تم التعيين، فإنه يشير إلى أن قيمة المحور تمثل القيمة "العادية" للمحور وقد يتم حذفها عند تكوين سلاسل الأسماء. |
+| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | إذا تم التعيين، يوفر جدول قيم هذا المحور معلومات قيم المحور التي تنطبق على خطوط أخرى ضمن نفس عائلة الخط. |
 | [Reserved](#Reserved) | محجوز للاستخدام المستقبلي |
 ## الطرق
 
@@ -47,7 +47,7 @@ public static final TtfStatTable.AxisValueTableFlags ElidableAxisValueName
 ```
 
 
-إذا تم تعيينه، فإنه يشير إلى أن قيمة المحور تمثل القيمة "العادية" للمحور وقد يتم حذفها عند تكوين سلاسل الأسماء.
+إذا تم التعيين، فإنه يشير إلى أن قيمة المحور تمثل القيمة "العادية" للمحور وقد يتم حذفها عند تكوين سلاسل الأسماء.
 
 ### OlderSiblingFontAttribute {#OlderSiblingFontAttribute}
 ```
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-إذا تم تعيينه، يوفر جدول قيم هذا المحور معلومات قيم المحور التي تنطبق على خطوط أخرى ضمن نفس عائلة الخط. يُستخدم هذا إذا تم إصدار الخطوط الأخرى في وقت سابق ولم تتضمن معلومات حول قيم بعض المحاور. إذا تضمنت الإصدارات الأحدث من الخطوط الأخرى المعلومات نفسها وكانت موجودة، يتم تجاهل هذا الجدول.
+إذا تم التعيين، يوفر جدول قيم هذا المحور معلومات قيم المحور التي تنطبق على خطوط أخرى ضمن نفس عائلة الخط. يُستخدم هذا إذا تم إصدار الخطوط الأخرى في وقت سابق ولم تتضمن معلومات عن قيم بعض المحاور. إذا تضمنت الإصدارات الأحدث من الخطوط الأخرى المعلومات نفسها وكانت موجودة، يتم تجاهل هذا الجدول.
 
 ### Reserved {#Reserved}
 ```

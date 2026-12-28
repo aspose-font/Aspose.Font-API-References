@@ -1,9 +1,9 @@
 ---
 title: "FontDefinition"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل تعريف مجموعة ملفات Font."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل تعريف مجموعة ملفات الخط."
 type: docs
-weight: 38
+weight: 40
 url: /ar/java/com.aspose.font/fontdefinition/
 ---
 **Inheritance:**
@@ -12,10 +12,10 @@ java.lang.Object
 public class FontDefinition
 ```
 
-يمثل تعريف مجموعة ملفات الخط. تحتوي هذه الفئة على حقول لا تتعلق ببيانات الخط الداخلية. تصف هذه الحقول موضع الخط وبيانات أخرى مطلوبة لتحميل الخط من مصدر الخط (ملف، ذاكرة، إلخ).
-## المنشئات
+يمثل تعريف مجموعة ملفات الخط. تحتوي هذه الفئة على حقول لا تتعلق ببيانات الخط الداخلية. تصف هذه الحقول موضع الخط وبيانات أخرى ضرورية لتحميل الخط من مصدر خط ما (ملف، ذاكرة، إلخ).
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [FontDefinition(FontType fontType, String fileExtension, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-) | ينشئ تعريف خط بملف واحد. |
 | [FontDefinition(FontType fontType, StreamSource streamSource)](#FontDefinition-com.aspose.font.FontType-com.aspose.font.StreamSource-) | ينشئ تعريف خط بملف واحد. |
@@ -37,12 +37,12 @@ public class FontDefinition
 | [getFontName()](#getFontName--) | يعيد اسم الخط. |
 | [getFontNames()](#getFontNames--) | يحصل على أسماء الخط كـ MultiLanguageString. |
 | [getFontType()](#getFontType--) | يحصل على نوع الخط. |
-| [getPostscriptName()](#getPostscriptName--) | يحصل على اسم خط Postscript. |
-| [getPostscriptNames()](#getPostscriptNames--) | يحصل على أسماء خط Postscript كـ MultiLanguageString. |
+| [getPostscriptName()](#getPostscriptName--) | يحصل على اسم الخط Postscript. |
+| [getPostscriptNames()](#getPostscriptNames--) | يحصل على أسماء الخط Postscript كـ MultiLanguageString. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | يعيد FontDefinition لمصدر تدفق الخط ونوع الخط. |
+| [open(StreamSource source, FontType fontType)](#open-com.aspose.font.StreamSource-com.aspose.font.FontType-) | يعيد FontDefinition لمصدر دفق الخط ونوع الخط. |
 | [open(String fileName, FontType fontType)](#open-java.lang.String-com.aspose.font.FontType-) | يعيد FontDefinition لملف الخط ونوع الخط. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
@@ -59,7 +59,7 @@ public FontDefinition(FontType fontType, String fileExtension, StreamSource stre
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileExtension | java.lang.String | امتداد ملف الخط. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر تدفق الخط. |
 
@@ -74,7 +74,7 @@ public FontDefinition(FontType fontType, StreamSource streamSource)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر تدفق الخط. |
 
 ### FontDefinition(String fontName, FontType fontType, String fileExtension, StreamSource streamSource) {#FontDefinition-java.lang.String-com.aspose.font.FontType-java.lang.String-com.aspose.font.StreamSource-}
@@ -89,7 +89,7 @@ public FontDefinition(String fontName, FontType fontType, String fileExtension, 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontName | java.lang.String | اسم الخط. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileExtension | java.lang.String | امتداد ملف الخط. |
 | streamSource | [StreamSource](../../com.aspose.font/streamsource) | مصدر تدفق الخط. |
 
@@ -104,7 +104,7 @@ public FontDefinition(FontType fontType, FontFileDefinition fileDefinition)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(String fontName, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
@@ -119,7 +119,7 @@ public FontDefinition(String fontName, FontType fontType, FontFileDefinition fil
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontName | java.lang.String | اسم الخط. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
@@ -135,7 +135,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 | --- | --- | --- |
 | fontName | java.lang.String | اسم الخط. |
 | postscriptName | java.lang.String | اسم خط Postscript. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
@@ -149,7 +149,7 @@ public FontDefinition(FontType fontType, FontFileDefinition[] fileDefinitions)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | مصفوفة من كائنات FontFileDefinition. |
 
 ### FontDefinition(String fontName, String postscriptName, FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-java.lang.String-java.lang.String-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
@@ -165,7 +165,7 @@ public FontDefinition(String fontName, String postscriptName, FontType fontType,
 | --- | --- | --- |
 | fontName | java.lang.String | اسم الخط. |
 | postscriptName | java.lang.String | اسم خط Postscript. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | مصفوفة من كائنات FontFileDefinition. |
 
 ### FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition fileDefinition) {#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition-}
@@ -180,8 +180,8 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | أسماء الخط. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | أسماء خط Postscript. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | أسماء خطوط Postscript. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinition | [FontFileDefinition](../../com.aspose.font/fontfiledefinition) | FontFileDefinition. |
 
 ### FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscriptNames, FontType fontType, FontFileDefinition[] fileDefinitions) {#FontDefinition-com.aspose.font.MultiLanguageString-com.aspose.font.MultiLanguageString-com.aspose.font.FontType-com.aspose.font.FontFileDefinition---}
@@ -196,8 +196,8 @@ public FontDefinition(MultiLanguageString fontNames, MultiLanguageString postscr
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | أسماء الخط. |
-| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | أسماء خط Postscript. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| postscriptNames | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | أسماء خطوط Postscript. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 | fileDefinitions | [FontFileDefinition\[\]](../../com.aspose.font/fontfiledefinition) | مصفوفة من كائنات FontFileDefinition. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -271,7 +271,7 @@ public String getPostscriptName()
 ```
 
 
-يحصل على اسم خط Postscript.
+يحصل على اسم الخط Postscript.
 
 **Returns:**
 java.lang.String - اسم خط Postscript.
@@ -281,7 +281,7 @@ public MultiLanguageString getPostscriptNames()
 ```
 
 
-يحصل على أسماء خط Postscript كـ MultiLanguageString.
+يحصل على أسماء الخط Postscript كـ MultiLanguageString.
 
 **Returns:**
 [MultiLanguageString](../../com.aspose.font/multilanguagestring) - Postscript Font names as a  MultiLanguageString .
@@ -317,13 +317,13 @@ public static FontDefinition open(StreamSource source, FontType fontType)
 ```
 
 
-يعيد FontDefinition لمصدر تدفق الخط ونوع الخط.
+يعيد FontDefinition لمصدر دفق الخط ونوع الخط.
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | source | [StreamSource](../../com.aspose.font/streamsource) | مصدر تدفق الخط. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 
 **Returns:**
 [FontDefinition](../../com.aspose.font/fontdefinition) - FontDefinition.
@@ -338,8 +338,8 @@ public static FontDefinition open(String fileName, FontType fontType)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | java.lang.String | اسم ملف الخط. |
-| fontType | [FontType](../../com.aspose.font/fonttype) | نوع الخط. |
+| fileName | java.lang.String | اسم ملف Font. |
+| fontType | [FontType](../../com.aspose.font/fonttype) | نوع Font. |
 
 **Returns:**
 [FontDefinition](../../com.aspose.font/fontdefinition) - FontDefinition.

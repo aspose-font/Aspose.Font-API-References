@@ -1,9 +1,9 @@
 ---
 title: "MSLanguageId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "تعداد معرف لغة منصة مايكروسوفت."
 type: docs
-weight: 62
+weight: 65
 url: /ar/java/com.aspose.font/mslanguageid/
 ---
 **Inheritance:**
@@ -17,210 +17,210 @@ public final class MSLanguageId
 
 | حقل | الوصف |
 | --- | --- |
-| [Afrikaans](#Afrikaans) | قيمة LanguageId للغة الأفريكانية (المنطقة: جنوب أفريقيا, SA) |
-| [Albanian](#Albanian) | الألبانية (المنطقة: ألبانيا، SQI) قيمة LanguageId |
-| [Alsatian](#Alsatian) | الألزاسية (المنطقة: فرنسا) قيمة LanguageId |
-| [Amharic](#Amharic) | الأمهرية (المنطقة: إثيوبيا) قيمة LanguageId |
-| [Arabic_Algeria](#Arabic-Algeria) | العربية (المنطقة: الجزائر) قيمة LanguageId |
-| [Arabic_Bahrain](#Arabic-Bahrain) | العربية (المنطقة: البحرين) قيمة LanguageId |
-| [Arabic_Egypt](#Arabic-Egypt) | العربية (المنطقة: مصر) قيمة LanguageId |
-| [Arabic_Iraq](#Arabic-Iraq) | العربية (المنطقة: العراق) قيمة LanguageId |
-| [Arabic_Jordan](#Arabic-Jordan) | العربية (المنطقة: الأردن) قيمة LanguageId |
-| [Arabic_Kuwait](#Arabic-Kuwait) | العربية (المنطقة: الكويت) قيمة LanguageId |
-| [Arabic_Lebanon](#Arabic-Lebanon) | العربية (المنطقة: لبنان) قيمة LanguageId |
-| [Arabic_Libya](#Arabic-Libya) | العربية (المنطقة: ليبيا) قيمة LanguageId |
-| [Arabic_Morocco](#Arabic-Morocco) | العربية (المنطقة: المغرب) قيمة LanguageId |
-| [Arabic_Oman](#Arabic-Oman) | العربية (المنطقة: عُمان) قيمة LanguageId |
-| [Arabic_Qatar](#Arabic-Qatar) | العربية (المنطقة: قطر) قيمة LanguageId |
-| [Arabic_Saudi_Arabia](#Arabic-Saudi-Arabia) | العربية (المنطقة: السعودية) قيمة LanguageId |
-| [Arabic_Syria](#Arabic-Syria) | العربية (المنطقة: سوريا) قيمة LanguageId |
-| [Arabic_Tunisia](#Arabic-Tunisia) | العربية (المنطقة: تونس) قيمة LanguageId |
-| [Arabic_U_A_E](#Arabic-U-A-E) | العربية (المنطقة: الإمارات العربية المتحدة) |
-| [Arabic_Yemen](#Arabic-Yemen) | العربية (المنطقة: اليمن) قيمة LanguageId |
-| [Armenian](#Armenian) | الأرمنية (المنطقة: أرمينيا) قيمة LanguageId |
-| [Assamese](#Assamese) | الأسامية (المنطقة: الهند) قيمة LanguageId |
-| [Azeri_Cyrillic](#Azeri-Cyrillic) | الأذرية (السيريلية، المنطقة: أذربيجان) قيمة LanguageId |
-| [Azeri_Latin](#Azeri-Latin) | الأذرية (اللاتينية، المنطقة: أذربيجان) قيمة LanguageId |
-| [Bashkir](#Bashkir) | الباشكيرية (المنطقة: روسيا) قيمة LanguageId |
-| [Basque](#Basque) | الباسكية (المنطقة: الباسك، EUQ) قيمة LanguageId |
-| [Belarusian](#Belarusian) | قيمة LanguageId للغة البيلاروسية (المنطقة: بيلاروس، BEL) |
-| [Bengali_Bangladesh](#Bengali-Bangladesh) | قيمة LanguageId للغة البنغالية (المنطقة: بنغلاديش) |
-| [Bengali_India](#Bengali-India) | قيمة LanguageId للغة البنغالية (المنطقة: الهند) |
-| [Bosnian_Cyrillic](#Bosnian-Cyrillic) | قيمة LanguageId للغة البوسنية (السيريلية، المنطقة: البوسنة والهرسك) |
-| [Bosnian_Latin](#Bosnian-Latin) | قيمة LanguageId للغة البوسنية (اللاتينية، المنطقة: البوسنة والهرسك) |
-| [Breton](#Breton) | قيمة LanguageId للغة البريتونية (المنطقة: فرنسا) |
-| [Bulgarian](#Bulgarian) | قيمة LanguageId للغة البلغارية (المنطقة: بلغاريا، BGR) |
-| [Catalan](#Catalan) | قيمة LanguageId للغة الكاتالانية (المنطقة: كاتالونيا، CAT) |
-| [Chinese_Hong_Kong](#Chinese-Hong-Kong) | الصينية (المنطقة: هونغ كونغ S.A.R.) |
-| [Chinese_Macao](#Chinese-Macao) | الصينية (المنطقة: ماكاو S.A.R.) |
-| [Chinese_PRC](#Chinese-PRC) | قيمة LanguageId للغة الصينية (المنطقة: جمهورية الصين الشعبية) |
-| [Chinese_Singapore](#Chinese-Singapore) | قيمة LanguageId للغة الصينية (المنطقة: سنغافورة) |
-| [Chinese_Taiwan](#Chinese-Taiwan) | قيمة LanguageId للغة الصينية (المنطقة: تايوان) |
-| [Corsican](#Corsican) | قيمة LanguageId للغة الكورسيكية (المنطقة: فرنسا) |
-| [Croatian](#Croatian) | قيمة LanguageId للغة الكرواتية (المنطقة: كرواتيا، SHL) |
-| [Croatian_Latin](#Croatian-Latin) | قيمة LanguageId للغة الكرواتية (اللاتينية، المنطقة: البوسنة والهرسك) |
-| [Czech](#Czech) | قيمة LanguageId للغة التشيكية (المنطقة: التشيك، CSY) |
-| [Danish](#Danish) | قيمة LanguageId للغة الدنماركية (المنطقة: الدنمارك، DAN) |
-| [Dari](#Dari) | قيمة LanguageId للغة الداري (المنطقة: أفغانستان) |
-| [Divehi](#Divehi) | قيمة LanguageId للغة الديفيهية (المنطقة: جزر المالديف) |
-| [Dutch_Belgium](#Dutch-Belgium) | قيمة LanguageId للغة الهولندية (الفلامانية، المنطقة: بلجيكا، NLB) |
-| [Dutch_Netherlands](#Dutch-Netherlands) | قيمة LanguageId للغة الهولندية (القياسية، المنطقة: هولندا، NLD) |
-| [English_Australia](#English-Australia) | قيمة LanguageId للغة الإنجليزية (الأسترالية، المنطقة: أستراليا، ENA) |
-| [English_Belize](#English-Belize) | قيمة LanguageId للغة الإنجليزية (المنطقة: بليز) |
-| [English_Canada](#English-Canada) | قيمة LanguageId للغة الإنجليزية (الكندية، المنطقة: كندا، ENC) |
-| [English_Caribbean](#English-Caribbean) | الإنجليزية (المنطقة: الكاريبي) LanguageId قيمة |
-| [English_India](#English-India) | الإنجليزية (المنطقة: الهند) LanguageId قيمة |
-| [English_Ireland](#English-Ireland) | الإنجليزية (المنطقة: أيرلندا، ENI) LanguageId قيمة |
-| [English_Jamaica](#English-Jamaica) | الإنجليزية (المنطقة: جامايكا) LanguageId قيمة |
-| [English_Malaysia](#English-Malaysia) | الإنجليزية (المنطقة: ماليزيا) LanguageId قيمة |
-| [English_New_Zealand](#English-New-Zealand) | الإنجليزية (المنطقة: نيوزيلندا، ENZ) LanguageId قيمة |
-| [English_ROP](#English-ROP) | الإنجليزية (المنطقة: جمهورية الفلبين، ROP) LanguageId قيمة |
-| [English_Singapore](#English-Singapore) | الإنجليزية (المنطقة: سنغافورة) LanguageId قيمة |
-| [English_South_Africa](#English-South-Africa) | الإنجليزية (المنطقة: جنوب أفريقيا، SA) LanguageId قيمة |
-| [English_TT](#English-TT) | الإنجليزية (المنطقة: ترينيداد وتوباغو، TT) LanguageId قيمة |
-| [English_United_Kingdom](#English-United-Kingdom) | الإنجليزية (البريطانية، المنطقة: المملكة المتحدة، ENG) LanguageId قيمة |
-| [English_United_States](#English-United-States) | الإنجليزية (الأمريكية، المنطقة: الولايات المتحدة، ENU) LanguageId قيمة |
-| [English_Zimbabwe](#English-Zimbabwe) | الإنجليزية (المنطقة: زيمبابوي) LanguageId قيمة |
-| [Estonian](#Estonian) | الإستونية (المنطقة: إستونيا، ETI) LanguageId قيمة |
-| [Faroese](#Faroese) | الفاروية (المنطقة: جزر فارو) LanguageId قيمة |
-| [Filipino](#Filipino) | الفلبينية (المنطقة: الفلبين) LanguageId قيمة |
-| [Finnish](#Finnish) | الفنلندية (المنطقة: فنلندا، FIN) LanguageId قيمة |
-| [French_Belgium](#French-Belgium) | الفرنسية (البلجيكية، المنطقة: بلجيكا، FRB) LanguageId قيمة |
-| [French_Canada](#French-Canada) | الفرنسية (الكندية، المنطقة: كندا، FRC) LanguageId قيمة |
-| [French_France](#French-France) | الفرنسية (القياسية، المنطقة: فرنسا، FRA) LanguageId قيمة |
-| [French_Luxembourg](#French-Luxembourg) | الفرنسية (المنطقة: لوكسمبورغ، FRL) LanguageId قيمة |
-| [French_MC](#French-MC) | الفرنسية (المنطقة: إمارة موناكو، MC) LanguageId قيمة |
-| [French_Switzerland](#French-Switzerland) | الفرنسية (السويسرية، المنطقة: سويسرا، FRS) LanguageId قيمة |
-| [Frisian](#Frisian) | الفريزية (المنطقة: هولندا، NLD) LanguageId قيمة |
-| [Galician](#Galician) | الجاليكية (المنطقة: غاليسيا) LanguageId قيمة |
-| [Georgian](#Georgian) | الجورجية (المنطقة: جورجيا) LanguageId القيمة |
-| [German_Austria](#German-Austria) | الألمانية (النمساوية, المنطقة: النمسا, DEA) LanguageId القيمة |
-| [German_Germany](#German-Germany) | الألمانية (القياسية, المنطقة: ألمانيا, DEU) LanguageId القيمة |
-| [German_Liechtenstein](#German-Liechtenstein) | الألمانية (المنطقة: ليختنشتاين, DEC) LanguageId القيمة |
-| [German_Luxembourg](#German-Luxembourg) | الألمانية (المنطقة: لوكسمبورغ, DEL) LanguageId القيمة |
-| [German_Switzerland](#German-Switzerland) | الألمانية (السويسرية, المنطقة: سويسرا, DES) LanguageId القيمة |
-| [Greek](#Greek) | اليونانية (المنطقة: اليونان, ELL) LanguageId القيمة |
-| [Greenlandic](#Greenlandic) | الجرينلاندية (المنطقة: جرينلاند) LanguageId القيمة |
-| [Gujarati](#Gujarati) | الغوجاراتية (المنطقة: الهند) LanguageId القيمة |
-| [Hausa](#Hausa) | الهوسا (اللاتينية, المنطقة: نيجيريا) LanguageId القيمة |
-| [Hebrew](#Hebrew) | العبرية (المنطقة: إسرائيل) LanguageId القيمة |
-| [Hindi](#Hindi) | الهندية (المنطقة: الهند) LanguageId القيمة |
-| [Hungarian](#Hungarian) | المجرية (المنطقة: المجر, HUN) LanguageId القيمة |
-| [Icelandic](#Icelandic) | الأيسلندية (المنطقة: آيسلندا, ISL) LanguageId القيمة |
-| [Igbo](#Igbo) | الإغبو (المنطقة: نيجيريا) LanguageId القيمة |
-| [Indonesian](#Indonesian) | الإندونيسية (المنطقة: إندونيسيا) LanguageId القيمة |
-| [Inuktitut](#Inuktitut) | الإينوكتيت (المنطقة: كندا) LanguageId القيمة |
-| [Inuktitut_Latin](#Inuktitut-Latin) | الإينوكتيت (اللاتينية, المنطقة: كندا) LanguageId القيمة |
-| [Irish](#Irish) | الأيرلندية (المنطقة: أيرلندا) LanguageId القيمة |
-| [Italian_Italy](#Italian-Italy) | الإيطالية (القياسية, المنطقة: إيطاليا, ITA) LanguageId القيمة |
-| [Italian_Switzerland](#Italian-Switzerland) | الإيطالية (السويسرية, المنطقة: سويسرا, ITS) LanguageId القيمة |
-| [Japanese](#Japanese) | اليابانية (المنطقة: اليابان) LanguageId القيمة |
-| [Kannada](#Kannada) | الكانادا (المنطقة: الهند) LanguageId القيمة |
-| [Kazakh](#Kazakh) | الكازاخستانية (المنطقة: كازاخستان) LanguageId القيمة |
-| [Khmer](#Khmer) | الخميرية (المنطقة: كمبوديا) LanguageId القيمة |
-| [Kiche](#Kiche) | K’iche (المنطقة: غواتيمالا) قيمة LanguageId |
-| [Kinyarwanda](#Kinyarwanda) | Kinyarwanda (المنطقة: رواندا) قيمة LanguageId |
-| [Kiswahili](#Kiswahili) | Kiswahili (المنطقة: كينيا) قيمة LanguageId |
-| [Konkani](#Konkani) | Konkani (المنطقة: الهند) قيمة LanguageId |
-| [Korean](#Korean) | Korean (المنطقة: كوريا) قيمة LanguageId |
-| [Kyrgyz](#Kyrgyz) | Kyrgyz (المنطقة: قيرغيزستان) قيمة LanguageId |
-| [Lao](#Lao) | Lao (المنطقة: لاو جمهورية الشعب الديمقراطية) |
-| [Latvian](#Latvian) | Latvian (المنطقة: لاتفيا, LVI) قيمة LanguageId |
-| [Lithuanian](#Lithuanian) | Lithuanian (المنطقة: ليتوانيا, LTH) قيمة LanguageId |
-| [Lower_Sorbian](#Lower-Sorbian) | Lower Sorbian (المنطقة: ألمانيا) قيمة LanguageId |
-| [Luxembourgish](#Luxembourgish) | Luxembourgish (المنطقة: لوكسمبورغ) قيمة LanguageId |
-| [Macedonian](#Macedonian) | Macedonian (المنطقة: مقدونيا الشمالية) قيمة LanguageId |
-| [Malay_Brunei_Darussalam](#Malay-Brunei-Darussalam) | Malay (المنطقة: بروناي دارالسلام) قيمة LanguageId |
-| [Malay_Malaysia](#Malay-Malaysia) | Malay (المنطقة: ماليزيا) قيمة LanguageId |
-| [Malayalam](#Malayalam) | Malayalam (المنطقة: الهند) قيمة LanguageId |
-| [Maltese](#Maltese) | Maltese (المنطقة: مالطا) قيمة LanguageId |
-| [Maori](#Maori) | Maori (المنطقة: نيوزيلندا) قيمة LanguageId |
-| [Mapudungun](#Mapudungun) | Mapudungun (المنطقة: تشيلي) قيمة LanguageId |
-| [Marathi](#Marathi) | Marathi (المنطقة: الهند) قيمة LanguageId |
-| [Mohawk](#Mohawk) | Mohawk (المنطقة: موهوك) قيمة LanguageId |
-| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Mongolian (Cyrillic, المنطقة: منغوليا) قيمة LanguageId |
-| [Mongolian_Traditional](#Mongolian-Traditional) | Mongolian (Traditional, المنطقة: جمهورية الصين الشعبية) قيمة LanguageId |
-| [Nepali](#Nepali) | Nepali (المنطقة: نيبال) قيمة LanguageId |
-| [Norwegian_Bokmal](#Norwegian-Bokmal) | Norwegian (Bokmal, المنطقة: النرويج, NOR) قيمة LanguageId |
-| [Norwegian_Nynorsk](#Norwegian-Nynorsk) | Norwegian (Nynorsk, المنطقة: النرويج, NON) قيمة LanguageId |
+| [Afrikaans](#Afrikaans) | قيمة LanguageId للأفريكانية (المنطقة: جنوب أفريقيا, SA) |
+| [Albanian](#Albanian) | قيمة LanguageId للألبانية (المنطقة: ألبانيا, SQI) |
+| [Alsatian](#Alsatian) | قيمة LanguageId للألزاسية (المنطقة: فرنسا) |
+| [Amharic](#Amharic) | قيمة LanguageId للأمهرية (المنطقة: إثيوبيا) |
+| [Arabic_Algeria](#Arabic-Algeria) | العربية (المنطقة: الجزائر) LanguageId قيمة |
+| [Arabic_Bahrain](#Arabic-Bahrain) | العربية (المنطقة: البحرين) LanguageId قيمة |
+| [Arabic_Egypt](#Arabic-Egypt) | العربية (المنطقة: مصر) LanguageId قيمة |
+| [Arabic_Iraq](#Arabic-Iraq) | العربية (المنطقة: العراق) LanguageId قيمة |
+| [Arabic_Jordan](#Arabic-Jordan) | العربية (المنطقة: الأردن) LanguageId قيمة |
+| [Arabic_Kuwait](#Arabic-Kuwait) | العربية (المنطقة: الكويت) LanguageId قيمة |
+| [Arabic_Lebanon](#Arabic-Lebanon) | العربية (المنطقة: لبنان) LanguageId قيمة |
+| [Arabic_Libya](#Arabic-Libya) | العربية (المنطقة: ليبيا) LanguageId قيمة |
+| [Arabic_Morocco](#Arabic-Morocco) | العربية (المنطقة: المغرب) LanguageId قيمة |
+| [Arabic_Oman](#Arabic-Oman) | العربية (المنطقة: عُمان) LanguageId قيمة |
+| [Arabic_Qatar](#Arabic-Qatar) | العربية (المنطقة: قطر) LanguageId قيمة |
+| [Arabic_Saudi_Arabia](#Arabic-Saudi-Arabia) | العربية (المنطقة: السعودية) LanguageId قيمة |
+| [Arabic_Syria](#Arabic-Syria) | العربية (المنطقة: سوريا) LanguageId قيمة |
+| [Arabic_Tunisia](#Arabic-Tunisia) | العربية (المنطقة: تونس) LanguageId قيمة |
+| [Arabic_U_A_E](#Arabic-U-A-E) | العربية (المنطقة: الإمارات) |
+| [Arabic_Yemen](#Arabic-Yemen) | العربية (المنطقة: اليمن) LanguageId قيمة |
+| [Armenian](#Armenian) | الأرمنية (المنطقة: أرمينيا) LanguageId قيمة |
+| [Assamese](#Assamese) | الأسامية (المنطقة: الهند) LanguageId قيمة |
+| [Azeri_Cyrillic](#Azeri-Cyrillic) | الأذربيجانية (السيريلية, المنطقة: أذربيجان) LanguageId قيمة |
+| [Azeri_Latin](#Azeri-Latin) | الأذربيجانية (اللاتينية, المنطقة: أذربيجان) LanguageId قيمة |
+| [Bashkir](#Bashkir) | الباشكيرية (المنطقة: روسيا) LanguageId قيمة |
+| [Basque](#Basque) | الباسكية (المنطقة: الباسك, EUQ) LanguageId قيمة |
+| [Belarusian](#Belarusian) | البيلاروسية (المنطقة: بيلاروس, BEL) LanguageId قيمة |
+| [Bengali_Bangladesh](#Bengali-Bangladesh) | البنغالية (المنطقة: بنغلاديش) LanguageId قيمة |
+| [Bengali_India](#Bengali-India) | البنغالية (المنطقة: الهند) LanguageId قيمة |
+| [Bosnian_Cyrillic](#Bosnian-Cyrillic) | البوسنية (السيريلي، المنطقة: Bosnia and Herzegovina) قيمة LanguageId |
+| [Bosnian_Latin](#Bosnian-Latin) | البوسنية (اللاتينية، المنطقة: Bosnia and Herzegovina) قيمة LanguageId |
+| [Breton](#Breton) | البريتونية (المنطقة: France) قيمة LanguageId |
+| [Bulgarian](#Bulgarian) | البلغارية (المنطقة: Bulgaria, BGR) قيمة LanguageId |
+| [Catalan](#Catalan) | الكتالونية (المنطقة: Catalan, CAT) قيمة LanguageId |
+| [Chinese_Hong_Kong](#Chinese-Hong-Kong) | الصينية (المنطقة: Hong Kong S.A.R.) |
+| [Chinese_Macao](#Chinese-Macao) | الصينية (المنطقة: Macao S.A.R.) |
+| [Chinese_PRC](#Chinese-PRC) | الصينية (المنطقة: People\\u2019s Republic of China) قيمة LanguageId |
+| [Chinese_Singapore](#Chinese-Singapore) | الصينية (المنطقة: Singapore) قيمة LanguageId |
+| [Chinese_Taiwan](#Chinese-Taiwan) | الصينية (المنطقة: Taiwan) قيمة LanguageId |
+| [Corsican](#Corsican) | الكورسيكية (المنطقة: France) قيمة LanguageId |
+| [Croatian](#Croatian) | الكرواتية (المنطقة: Croatia, SHL) قيمة LanguageId |
+| [Croatian_Latin](#Croatian-Latin) | الكرواتية (اللاتينية، المنطقة: Bosnia and Herzegovina) قيمة LanguageId |
+| [Czech](#Czech) | التشيكية (المنطقة: Czech Republic, CSY) قيمة LanguageId |
+| [Danish](#Danish) | الدنماركية (المنطقة: Denmark, DAN) قيمة LanguageId |
+| [Dari](#Dari) | الداري (المنطقة: Afghanistan) قيمة LanguageId |
+| [Divehi](#Divehi) | الديفيهية (المنطقة: Maldives) قيمة LanguageId |
+| [Dutch_Belgium](#Dutch-Belgium) | الهولندية (الفلامندية، المنطقة: Belgium, NLB) قيمة LanguageId |
+| [Dutch_Netherlands](#Dutch-Netherlands) | الهولندية (القياسية، المنطقة: Netherlands, NLD) قيمة LanguageId |
+| [English_Australia](#English-Australia) | الإنجليزية (الأسترالية، المنطقة: Australia, ENA) قيمة LanguageId |
+| [English_Belize](#English-Belize) | الإنجليزية (المنطقة: Belize) قيمة LanguageId |
+| [English_Canada](#English-Canada) | الإنجليزية (الكندية، المنطقة: Canada, ENC) قيمة LanguageId |
+| [English_Caribbean](#English-Caribbean) | الإنجليزية (المنطقة: Caribbean) قيمة LanguageId |
+| [English_India](#English-India) | الإنجليزية (المنطقة: India) قيمة LanguageId |
+| [English_Ireland](#English-Ireland) | الإنجليزية (المنطقة: Ireland, ENI) قيمة LanguageId |
+| [English_Jamaica](#English-Jamaica) | الإنجليزية (المنطقة: جامايكا) قيمة LanguageId |
+| [English_Malaysia](#English-Malaysia) | الإنجليزية (المنطقة: ماليزيا) قيمة LanguageId |
+| [English_New_Zealand](#English-New-Zealand) | الإنجليزية (المنطقة: نيوزيلندا, ENZ) قيمة LanguageId |
+| [English_ROP](#English-ROP) | الإنجليزية (المنطقة: جمهورية الفلبين, ROP) قيمة LanguageId |
+| [English_Singapore](#English-Singapore) | الإنجليزية (المنطقة: سنغافورة) قيمة LanguageId |
+| [English_South_Africa](#English-South-Africa) | الإنجليزية (المنطقة: جنوب أفريقيا, SA) قيمة LanguageId |
+| [English_TT](#English-TT) | الإنجليزية (المنطقة: ترينيداد وتوباغو, TT) قيمة LanguageId |
+| [English_United_Kingdom](#English-United-Kingdom) | الإنجليزية (البريطانية, المنطقة: المملكة المتحدة, ENG) قيمة LanguageId |
+| [English_United_States](#English-United-States) | الإنجليزية (الأمريكية, المنطقة: الولايات المتحدة, ENU) قيمة LanguageId |
+| [English_Zimbabwe](#English-Zimbabwe) | الإنجليزية (المنطقة: زيمبابوي) قيمة LanguageId |
+| [Estonian](#Estonian) | الإستونية (المنطقة: إستونيا, ETI) قيمة LanguageId |
+| [Faroese](#Faroese) | الفاروية (المنطقة: جزر الفارو) قيمة LanguageId |
+| [Filipino](#Filipino) | الفلبينية (المنطقة: الفلبين) قيمة LanguageId |
+| [Finnish](#Finnish) | الفنلندية (المنطقة: فنلندا, FIN) قيمة LanguageId |
+| [French_Belgium](#French-Belgium) | الفرنسية (البلجيكية, المنطقة: بلجيكا, FRB) قيمة LanguageId |
+| [French_Canada](#French-Canada) | الفرنسية (الكندية, المنطقة: كندا, FRC) قيمة LanguageId |
+| [French_France](#French-France) | الفرنسية (القياسية, المنطقة: فرنسا, FRA) قيمة LanguageId |
+| [French_Luxembourg](#French-Luxembourg) | الفرنسية (المنطقة: لوكسمبورغ, FRL) قيمة LanguageId |
+| [French_MC](#French-MC) | الفرنسية (المنطقة: إمارة موناكو, MC) قيمة LanguageId |
+| [French_Switzerland](#French-Switzerland) | الفرنسية (السويسرية, المنطقة: سويسرا, FRS) قيمة LanguageId |
+| [Frisian](#Frisian) | الفريزية (المنطقة: هولندا, NLD) قيمة LanguageId |
+| [Galician](#Galician) | الجاليكية (المنطقة: جاليكيا) قيمة LanguageId |
+| [Georgian](#Georgian) | الجورجية (المنطقة: جورجيا) قيمة LanguageId |
+| [German_Austria](#German-Austria) | الألمانية (النمساوية, المنطقة: النمسا, DEA) قيمة LanguageId |
+| [German_Germany](#German-Germany) | الألمانية (القياسية, المنطقة: ألمانيا, DEU) قيمة LanguageId |
+| [German_Liechtenstein](#German-Liechtenstein) | الألمانية (المنطقة: Liechtenstein, DEC) قيمة LanguageId |
+| [German_Luxembourg](#German-Luxembourg) | الألمانية (المنطقة: Luxembourg, DEL) قيمة LanguageId |
+| [German_Switzerland](#German-Switzerland) | الألمانية (سويسري, المنطقة: Switzerland, DES) قيمة LanguageId |
+| [Greek](#Greek) | اليونانية (المنطقة: Greece, ELL) قيمة LanguageId |
+| [Greenlandic](#Greenlandic) | الجرينلاندية (المنطقة: Greenland) قيمة LanguageId |
+| [Gujarati](#Gujarati) | الغوجاراتية (المنطقة: India) قيمة LanguageId |
+| [Hausa](#Hausa) | الهوسا (Latin, المنطقة: Nigeria) قيمة LanguageId |
+| [Hebrew](#Hebrew) | العبرية (المنطقة: Israel) قيمة LanguageId |
+| [Hindi](#Hindi) | الهندية (المنطقة: India) قيمة LanguageId |
+| [Hungarian](#Hungarian) | الهنغارية (المنطقة: Hungary, HUN) قيمة LanguageId |
+| [Icelandic](#Icelandic) | الآيسلندية (المنطقة: Iceland, ISL) قيمة LanguageId |
+| [Igbo](#Igbo) | الإغبو (المنطقة: Nigeria) قيمة LanguageId |
+| [Indonesian](#Indonesian) | الإندونيسية (المنطقة: Indonesia) قيمة LanguageId |
+| [Inuktitut](#Inuktitut) | الإينوكتيت (المنطقة: Canada) قيمة LanguageId |
+| [Inuktitut_Latin](#Inuktitut-Latin) | الإينوكتيت (Latin, المنطقة: Canada) قيمة LanguageId |
+| [Irish](#Irish) | الأيرلندية (المنطقة: Ireland) قيمة LanguageId |
+| [Italian_Italy](#Italian-Italy) | الإيطالية (قياسي, المنطقة: Italy, ITA) قيمة LanguageId |
+| [Italian_Switzerland](#Italian-Switzerland) | الإيطالية (سويسري, المنطقة: Switzerland, ITS) قيمة LanguageId |
+| [Japanese](#Japanese) | اليابانية (المنطقة: Japan) قيمة LanguageId |
+| [Kannada](#Kannada) | الكانادا (المنطقة: India) قيمة LanguageId |
+| [Kazakh](#Kazakh) | الكازاخية (المنطقة: Kazakhstan) قيمة LanguageId |
+| [Khmer](#Khmer) | الخميرية (المنطقة: Cambodia) قيمة LanguageId |
+| [Kiche](#Kiche) | الكيتشي (المنطقة: Guatemala) قيمة LanguageId |
+| [Kinyarwanda](#Kinyarwanda) | الكينيارواندية (المنطقة: Rwanda) قيمة LanguageId |
+| [Kiswahili](#Kiswahili) | السواحيلية (المنطقة: Kenya) قيمة LanguageId |
+| [Konkani](#Konkani) | Konkani (المنطقة: India) قيمة LanguageId |
+| [Korean](#Korean) | Korean (المنطقة: Korea) قيمة LanguageId |
+| [Kyrgyz](#Kyrgyz) | Kyrgyz (المنطقة: Kyrgyzstan) قيمة LanguageId |
+| [Lao](#Lao) | Lao (المنطقة: Lao P.D.R.) |
+| [Latvian](#Latvian) | Latvian (المنطقة: Latvia, LVI) قيمة LanguageId |
+| [Lithuanian](#Lithuanian) | Lithuanian (المنطقة: Lithuania, LTH) قيمة LanguageId |
+| [Lower_Sorbian](#Lower-Sorbian) | Lower Sorbian (المنطقة: Germany) قيمة LanguageId |
+| [Luxembourgish](#Luxembourgish) | Luxembourgish (المنطقة: Luxembourg) قيمة LanguageId |
+| [Macedonian](#Macedonian) | Macedonian (المنطقة: North Macedonia) قيمة LanguageId |
+| [Malay_Brunei_Darussalam](#Malay-Brunei-Darussalam) | Malay (المنطقة: Brunei Darussalam) قيمة LanguageId |
+| [Malay_Malaysia](#Malay-Malaysia) | Malay (المنطقة: Malaysia) قيمة LanguageId |
+| [Malayalam](#Malayalam) | Malayalam (المنطقة: India) قيمة LanguageId |
+| [Maltese](#Maltese) | Maltese (المنطقة: Malta) قيمة LanguageId |
+| [Maori](#Maori) | Maori (المنطقة: New Zealand) قيمة LanguageId |
+| [Mapudungun](#Mapudungun) | Mapudungun (المنطقة: Chile) قيمة LanguageId |
+| [Marathi](#Marathi) | Marathi (المنطقة: India) قيمة LanguageId |
+| [Mohawk](#Mohawk) | Mohawk (المنطقة: Mohawk) قيمة LanguageId |
+| [Mongolian_Cyrillic](#Mongolian-Cyrillic) | Mongolian (Cyrillic, المنطقة: Mongolia) قيمة LanguageId |
+| [Mongolian_Traditional](#Mongolian-Traditional) | Mongolian (Traditional, المنطقة: People\u2019s Republic of China) قيمة LanguageId |
+| [Nepali](#Nepali) | Nepali (المنطقة: Nepal) قيمة LanguageId |
+| [Norwegian_Bokmal](#Norwegian-Bokmal) | Norwegian (Bokmal, المنطقة: Norway, NOR) قيمة LanguageId |
+| [Norwegian_Nynorsk](#Norwegian-Nynorsk) | Norwegian (Nynorsk, المنطقة: Norway, NON) قيمة LanguageId |
 | [Occitan](#Occitan) | Occitan (المنطقة: France) قيمة LanguageId |
-| [Odia](#Odia) | Odia (سابقًا Oriya, المنطقة: India) قيمة LanguageId |
+| [Odia](#Odia) | Odia (formerly Oriya, المنطقة: India) قيمة LanguageId |
 | [Pashto](#Pashto) | Pashto (المنطقة: Afghanistan) قيمة LanguageId |
-| [Polish](#Polish) | Polish (المنطقة: Poland, PLK) قيمة LanguageId |
-| [Portuguese_Brazil](#Portuguese-Brazil) | Portuguese (البرازيلية, المنطقة: Brazil, PTB) قيمة LanguageId |
-| [Portuguese_Portugal](#Portuguese-Portugal) | Portuguese (القياسية, المنطقة: Portugal, PTG) قيمة LanguageId |
-| [Punjabi](#Punjabi) | Punjabi (المنطقة: India) قيمة LanguageId |
-| [Quechua_Bolivia](#Quechua-Bolivia) | Quechua (المنطقة: Bolivia) قيمة LanguageId |
-| [Quechua_Ecuador](#Quechua-Ecuador) | Quechua (المنطقة: Ecuador) قيمة LanguageId |
-| [Quechua_Peru](#Quechua-Peru) | Quechua (المنطقة: Peru) قيمة LanguageId |
-| [Romanian](#Romanian) | Romanian (المنطقة: Romania, ROM) قيمة LanguageId |
-| [Romansh](#Romansh) | Romansh (المنطقة: Switzerland) قيمة LanguageId |
-| [Russian](#Russian) | Russian (المنطقة: Russia, RUS) قيمة LanguageId |
-| [Sami_Inari](#Sami-Inari) | Sami (Inari, المنطقة: Finland) قيمة LanguageId |
-| [Sami_Lule_Norway](#Sami-Lule-Norway) | Sami (Lule, المنطقة: Norway) قيمة LanguageId |
-| [Sami_Lule_Sweden](#Sami-Lule-Sweden) | Sami (Lule, المنطقة: Sweden) قيمة LanguageId |
-| [Sami_Northern_Finland](#Sami-Northern-Finland) | Sami (Northern, المنطقة: Finland) قيمة LanguageId |
-| [Sami_Northern_Norway](#Sami-Northern-Norway) | Sami (Northern, المنطقة: Norway) قيمة LanguageId |
-| [Sami_Northern_Sweden](#Sami-Northern-Sweden) | Sami (Northern, المنطقة: Sweden) قيمة LanguageId |
-| [Sami_Skolt](#Sami-Skolt) | Sami (Skolt, المنطقة: Finland) قيمة LanguageId |
-| [Sami_Southern_Norway](#Sami-Southern-Norway) | Sami (Southern, المنطقة: Norway) قيمة LanguageId |
-| [Sami_Southern_Sweden](#Sami-Southern-Sweden) | Sami (Southern, المنطقة: Sweden) قيمة LanguageId |
-| [Sanskrit](#Sanskrit) | Sanskrit (المنطقة: India) قيمة LanguageId |
-| [Serbian_Cyrillic_BIH](#Serbian-Cyrillic-BIH) | Serbian (السيريلية, المنطقة: Bosnia and Herzegovina) قيمة LanguageId |
-| [Serbian_Cyrillic_Serbia](#Serbian-Cyrillic-Serbia) | Serbian (السيريلية, المنطقة: Serbia) قيمة LanguageId |
-| [Serbian_Latin_BIH](#Serbian-Latin-BIH) | الصربية (Latin، المنطقة: البوسنة والهرسك) قيمة LanguageId |
-| [Serbian_Latin_Serbia](#Serbian-Latin-Serbia) | الصربية (Latin، المنطقة: صربيا) قيمة LanguageId |
-| [Sesotho_Sa_Leboa](#Sesotho-Sa-Leboa) | سيسوتو سا ليبوا (Northern Sotho، المنطقة: جنوب أفريقيا، SA) قيمة LanguageId |
-| [Setswana](#Setswana) | سيتسوانا (المنطقة: جنوب أفريقيا، SA) قيمة LanguageId |
-| [Sinhala](#Sinhala) | السنهالية (المنطقة: سريلانكا) قيمة LanguageId |
-| [Slovak](#Slovak) | السلوفاكية (المنطقة: سلوفاكيا، SKY) قيمة LanguageId |
-| [Slovenian](#Slovenian) | السلوفينية (المنطقة: سلوفينيا، SLV) قيمة LanguageId |
-| [Spanish_Argentina](#Spanish-Argentina) | الإسبانية (المنطقة: الأرجنتين) قيمة LanguageId |
-| [Spanish_Bolivia](#Spanish-Bolivia) | الإسبانية (المنطقة: بوليفيا) قيمة LanguageId |
-| [Spanish_Chile](#Spanish-Chile) | الإسبانية (المنطقة: تشيلي) قيمة LanguageId |
-| [Spanish_Colombia](#Spanish-Colombia) | الإسبانية (المنطقة: كولومبيا) قيمة LanguageId |
-| [Spanish_Costa_Rica](#Spanish-Costa-Rica) | الإسبانية (المنطقة: كوستاريكا) قيمة LanguageId |
-| [Spanish_Dominican_Republic](#Spanish-Dominican-Republic) | الإسبانية (المنطقة: جمهورية الدومينيكان) قيمة LanguageId |
-| [Spanish_Ecuador](#Spanish-Ecuador) | الإسبانية (المنطقة: إكوادور) قيمة LanguageId |
-| [Spanish_El_Salvador](#Spanish-El-Salvador) | الإسبانية (المنطقة: السلفادور) قيمة LanguageId |
-| [Spanish_Guatemala](#Spanish-Guatemala) | الإسبانية (المنطقة: غواتيمالا) قيمة LanguageId |
-| [Spanish_Honduras](#Spanish-Honduras) | الإسبانية (المنطقة: هندوراس) قيمة LanguageId |
-| [Spanish_Mexico](#Spanish-Mexico) | الإسبانية (Mexican، المنطقة: المكسيك، ESM) قيمة LanguageId |
-| [Spanish_Modern_Sort](#Spanish-Modern-Sort) | الإسبانية (Modern Sort، المنطقة: إسبانيا، ESN) قيمة LanguageId |
-| [Spanish_Nicaragua](#Spanish-Nicaragua) | الإسبانية (المنطقة: نيكاراغوا) قيمة LanguageId |
-| [Spanish_Panama](#Spanish-Panama) | الإسبانية (المنطقة: بنما) قيمة LanguageId |
-| [Spanish_Paraguay](#Spanish-Paraguay) | الإسبانية (المنطقة: باراغواي) قيمة LanguageId |
-| [Spanish_Peru](#Spanish-Peru) | الإسبانية (المنطقة: بيرو) قيمة LanguageId |
-| [Spanish_Puerto_Rico](#Spanish-Puerto-Rico) | الإسبانية (المنطقة: بورتو ريكو) قيمة LanguageId |
-| [Spanish_Traditional_Sort](#Spanish-Traditional-Sort) | الإسبانية (Traditional Sort، المنطقة: إسبانيا، ESP) قيمة LanguageId |
-| [Spanish_United_States](#Spanish-United-States) | الإسبانية (المنطقة: الولايات المتحدة) قيمة LanguageId |
-| [Spanish_Uruguay](#Spanish-Uruguay) | الإسبانية (المنطقة: أوروغواي) قيمة LanguageId |
-| [Spanish_Venezuela](#Spanish-Venezuela) | الإسبانية (المنطقة: فنزويلا) قيمة LanguageId |
-| [Swedish_Finland](#Swedish-Finland) | السويدية (المنطقة: فنلندا) قيمة LanguageId |
-| [Swedish_Sweden](#Swedish-Sweden) | السويدية (المنطقة: السويد، SVE) قيمة LanguageId |
-| [Syriac](#Syriac) | السريانية (المنطقة: سوريا) قيمة LanguageId |
-| [Tajik](#Tajik) | الطاجيكية (السيريلية، المنطقة: طاجيكستان) قيمة LanguageId |
-| [Tamazight](#Tamazight) | الأمازيغية (اللاتينية، المنطقة: الجزائر) قيمة LanguageId |
-| [Tamil](#Tamil) | التاميلية (المنطقة: الهند) قيمة LanguageId |
-| [Tatar](#Tatar) | التتارية (المنطقة: روسيا) قيمة LanguageId |
-| [Telugu](#Telugu) | التيلوغو (المنطقة: الهند) قيمة LanguageId |
-| [Thai](#Thai) | التايلاندية (المنطقة: تايلاند) قيمة LanguageId |
-| [Tibetan](#Tibetan) | التبتية (المنطقة: الصين) قيمة LanguageId |
-| [Turkish](#Turkish) | التركية (المنطقة: تركيا، TRK) قيمة LanguageId |
-| [Turkmen](#Turkmen) | التركمانية (المنطقة: تركمانستان) قيمة LanguageId |
-| [Uighur](#Uighur) | الأويغورية (المنطقة: الصين) قيمة LanguageId |
-| [Ukrainian](#Ukrainian) | الأوكرانية (المنطقة: أوكرانيا، UKR) قيمة LanguageId |
-| [Upper_Sorbian](#Upper-Sorbian) | الصربية العليا (المنطقة: ألمانيا) قيمة LanguageId |
-| [Urdu](#Urdu) | الأردية (المنطقة: جمهورية باكستان الإسلامية) قيمة LanguageId |
-| [Uzbek_Cyrillic](#Uzbek-Cyrillic) | الأوزبكية (السيريلية، المنطقة: أوزبكستان) قيمة LanguageId |
-| [Uzbek_Latin](#Uzbek-Latin) | الأوزبكية (اللاتينية، المنطقة: أوزبكستان) قيمة LanguageId |
-| [Vietnamese](#Vietnamese) | الفيتنامية (المنطقة: فيتنام) قيمة LanguageId |
-| [Welsh](#Welsh) | الويلزية (المنطقة: المملكة المتحدة) قيمة LanguageId |
-| [Wolof](#Wolof) | الولوف (المنطقة: السنغال) قيمة LanguageId |
-| [Yakut](#Yakut) | اليكوتية (المنطقة: روسيا) قيمة LanguageId |
-| [Yi](#Yi) | قيمة LanguageId للغة Yi (المنطقة: الصين) |
-| [Yoruba](#Yoruba) | قيمة LanguageId للغة Yoruba (المنطقة: نيجيريا) |
-| [isiXhosa](#isiXhosa) | قيمة LanguageId للغة isiXhosa (المنطقة: جنوب أفريقيا، SA) |
+| [Polish](#Polish) | البولندية (المنطقة: بولندا, PLK) LanguageId قيمة |
+| [Portuguese_Brazil](#Portuguese-Brazil) | البرتغالية (البرازيلية, المنطقة: البرازيل, PTB) LanguageId قيمة |
+| [Portuguese_Portugal](#Portuguese-Portugal) | البرتغالية (القياسية, المنطقة: البرتغال, PTG) LanguageId قيمة |
+| [Punjabi](#Punjabi) | البنجابية (المنطقة: الهند) LanguageId قيمة |
+| [Quechua_Bolivia](#Quechua-Bolivia) | الكويتشو (المنطقة: بوليفيا) LanguageId قيمة |
+| [Quechua_Ecuador](#Quechua-Ecuador) | الكويتشو (المنطقة: الإكوادور) LanguageId قيمة |
+| [Quechua_Peru](#Quechua-Peru) | الكويتشو (المنطقة: بيرو) LanguageId قيمة |
+| [Romanian](#Romanian) | الرومانية (المنطقة: رومانيا, ROM) LanguageId قيمة |
+| [Romansh](#Romansh) | الرومانسية (المنطقة: سويسرا) LanguageId قيمة |
+| [Russian](#Russian) | الروسية (المنطقة: روسيا, RUS) LanguageId قيمة |
+| [Sami_Inari](#Sami-Inari) | السامي (إناري, المنطقة: فنلندا) LanguageId قيمة |
+| [Sami_Lule_Norway](#Sami-Lule-Norway) | السامي (لولي, المنطقة: النرويج) LanguageId قيمة |
+| [Sami_Lule_Sweden](#Sami-Lule-Sweden) | السامي (لولي, المنطقة: السويد) LanguageId قيمة |
+| [Sami_Northern_Finland](#Sami-Northern-Finland) | السامي (الشمالي, المنطقة: فنلندا) LanguageId قيمة |
+| [Sami_Northern_Norway](#Sami-Northern-Norway) | السامي (الشمالي, المنطقة: النرويج) LanguageId قيمة |
+| [Sami_Northern_Sweden](#Sami-Northern-Sweden) | السامي (الشمالي, المنطقة: السويد) LanguageId قيمة |
+| [Sami_Skolt](#Sami-Skolt) | السامي (سكولت, المنطقة: فنلندا) LanguageId قيمة |
+| [Sami_Southern_Norway](#Sami-Southern-Norway) | السامي (الجنوبي, المنطقة: النرويج) LanguageId قيمة |
+| [Sami_Southern_Sweden](#Sami-Southern-Sweden) | السامي (الجنوبي, المنطقة: السويد) LanguageId قيمة |
+| [Sanskrit](#Sanskrit) | السنسكريتية (المنطقة: الهند) LanguageId قيمة |
+| [Serbian_Cyrillic_BIH](#Serbian-Cyrillic-BIH) | الصربية (السيريلية, المنطقة: البوسنة والهرسك) LanguageId قيمة |
+| [Serbian_Cyrillic_Serbia](#Serbian-Cyrillic-Serbia) | الصربية (السيريلية, المنطقة: صربيا) LanguageId قيمة |
+| [Serbian_Latin_BIH](#Serbian-Latin-BIH) | الصربية (اللاتينية, المنطقة: البوسنة والهرسك) LanguageId قيمة |
+| [Serbian_Latin_Serbia](#Serbian-Latin-Serbia) | الصربية (اللاتينية, المنطقة: صربيا) LanguageId قيمة |
+| [Sesotho_Sa_Leboa](#Sesotho-Sa-Leboa) | السيسوتو سا ليبوا (السوثية الشمالية, المنطقة: جنوب أفريقيا, SA) LanguageId قيمة |
+| [Setswana](#Setswana) | Setswana (المنطقة: جنوب أفريقيا, SA) قيمة LanguageId |
+| [Sinhala](#Sinhala) | Sinhala (المنطقة: سريلانكا) قيمة LanguageId |
+| [Slovak](#Slovak) | Slovak (المنطقة: سلوفاكيا, SKY) قيمة LanguageId |
+| [Slovenian](#Slovenian) | Slovenian (المنطقة: سلوفينيا, SLV) قيمة LanguageId |
+| [Spanish_Argentina](#Spanish-Argentina) | Spanish (المنطقة: الأرجنتين) قيمة LanguageId |
+| [Spanish_Bolivia](#Spanish-Bolivia) | Spanish (المنطقة: بوليفيا) قيمة LanguageId |
+| [Spanish_Chile](#Spanish-Chile) | Spanish (المنطقة: تشيلي) قيمة LanguageId |
+| [Spanish_Colombia](#Spanish-Colombia) | Spanish (المنطقة: كولومبيا) قيمة LanguageId |
+| [Spanish_Costa_Rica](#Spanish-Costa-Rica) | Spanish (المنطقة: كوستاريكا) قيمة LanguageId |
+| [Spanish_Dominican_Republic](#Spanish-Dominican-Republic) | Spanish (المنطقة: جمهورية الدومينيكان) قيمة LanguageId |
+| [Spanish_Ecuador](#Spanish-Ecuador) | Spanish (المنطقة: إكوادور) قيمة LanguageId |
+| [Spanish_El_Salvador](#Spanish-El-Salvador) | Spanish (المنطقة: السلفادور) قيمة LanguageId |
+| [Spanish_Guatemala](#Spanish-Guatemala) | Spanish (المنطقة: غواتيمالا) قيمة LanguageId |
+| [Spanish_Honduras](#Spanish-Honduras) | Spanish (المنطقة: هندوراس) قيمة LanguageId |
+| [Spanish_Mexico](#Spanish-Mexico) | Spanish (Mexican, المنطقة: المكسيك, ESM) قيمة LanguageId |
+| [Spanish_Modern_Sort](#Spanish-Modern-Sort) | Spanish (Modern Sort, المنطقة: إسبانيا, ESN) قيمة LanguageId |
+| [Spanish_Nicaragua](#Spanish-Nicaragua) | Spanish (المنطقة: نيكاراغوا) قيمة LanguageId |
+| [Spanish_Panama](#Spanish-Panama) | Spanish (المنطقة: بنما) قيمة LanguageId |
+| [Spanish_Paraguay](#Spanish-Paraguay) | Spanish (المنطقة: باراغواي) قيمة LanguageId |
+| [Spanish_Peru](#Spanish-Peru) | Spanish (المنطقة: بيرو) قيمة LanguageId |
+| [Spanish_Puerto_Rico](#Spanish-Puerto-Rico) | Spanish (المنطقة: بورتوريكو) قيمة LanguageId |
+| [Spanish_Traditional_Sort](#Spanish-Traditional-Sort) | Spanish (Traditional Sort, المنطقة: إسبانيا, ESP) قيمة LanguageId |
+| [Spanish_United_States](#Spanish-United-States) | Spanish (المنطقة: الولايات المتحدة) قيمة LanguageId |
+| [Spanish_Uruguay](#Spanish-Uruguay) | Spanish (المنطقة: أوروغواي) قيمة LanguageId |
+| [Spanish_Venezuela](#Spanish-Venezuela) | Spanish (المنطقة: فنزويلا) قيمة LanguageId |
+| [Swedish_Finland](#Swedish-Finland) | السويدية (المنطقة: فنلندا) LanguageId قيمة |
+| [Swedish_Sweden](#Swedish-Sweden) | السويدية (المنطقة: السويد، SVE) LanguageId قيمة |
+| [Syriac](#Syriac) | السريانية (المنطقة: سوريا) LanguageId قيمة |
+| [Tajik](#Tajik) | الطاجيكية (السيريلية، المنطقة: طاجيكستان) LanguageId قيمة |
+| [Tamazight](#Tamazight) | الأمازيغية (اللاتينية، المنطقة: الجزائر) LanguageId قيمة |
+| [Tamil](#Tamil) | التاميلية (المنطقة: الهند) LanguageId قيمة |
+| [Tatar](#Tatar) | التترية (المنطقة: روسيا) LanguageId قيمة |
+| [Telugu](#Telugu) | التيلوغو (المنطقة: الهند) LanguageId قيمة |
+| [Thai](#Thai) | التايلاندية (المنطقة: تايلاند) LanguageId قيمة |
+| [Tibetan](#Tibetan) | التبتية (المنطقة: الصين) LanguageId قيمة |
+| [Turkish](#Turkish) | التركية (المنطقة: تركيا، TRK) LanguageId قيمة |
+| [Turkmen](#Turkmen) | التركمانية (المنطقة: تركمانستان) LanguageId قيمة |
+| [Uighur](#Uighur) | الأويغورية (المنطقة: الصين) LanguageId قيمة |
+| [Ukrainian](#Ukrainian) | الأوكرانية (المنطقة: أوكرانيا، UKR) LanguageId قيمة |
+| [Upper_Sorbian](#Upper-Sorbian) | الصربية العليا (المنطقة: ألمانيا) LanguageId قيمة |
+| [Urdu](#Urdu) | الأردية (المنطقة: جمهورية باكستان الإسلامية) LanguageId قيمة |
+| [Uzbek_Cyrillic](#Uzbek-Cyrillic) | الأوزبكية (السيريلية، المنطقة: أوزبكستان) LanguageId قيمة |
+| [Uzbek_Latin](#Uzbek-Latin) | الأوزبكية (اللاتينية، المنطقة: أوزبكستان) LanguageId قيمة |
+| [Vietnamese](#Vietnamese) | الفيتنامية (المنطقة: فيتنام) LanguageId قيمة |
+| [Welsh](#Welsh) | الويلزية (المنطقة: المملكة المتحدة) LanguageId قيمة |
+| [Wolof](#Wolof) | الولوف (المنطقة: السنغال) LanguageId قيمة |
+| [Yakut](#Yakut) | اليكوتية (المنطقة: روسيا) LanguageId قيمة |
+| [Yi](#Yi) | الي (المنطقة: الصين) LanguageId قيمة |
+| [Yoruba](#Yoruba) | اليوروبا (المنطقة: نيجيريا) LanguageId قيمة |
+| [isiXhosa](#isiXhosa) | الإكسوسا (المنطقة: جنوب أفريقيا، SA) LanguageId قيمة |
 | [isiZulu](#isiZulu) | قيمة LanguageId للغة isiZulu (المنطقة: جنوب أفريقيا، SA) |
 ## الطرق
 
@@ -228,7 +228,7 @@ public final class MSLanguageId
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getId()](#getId--) | احصل على القيمة الصحيحة. |
+| [getId()](#getId--) | احصل على القيمة عدد صحيح. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -242,7 +242,7 @@ public static final MSLanguageId Afrikaans
 ```
 
 
-قيمة LanguageId للغة الأفريكانية (المنطقة: جنوب أفريقيا, SA)
+قيمة LanguageId للأفريكانية (المنطقة: جنوب أفريقيا, SA)
 
 ### Albanian {#Albanian}
 ```
@@ -250,7 +250,7 @@ public static final MSLanguageId Albanian
 ```
 
 
-الألبانية (المنطقة: ألبانيا، SQI) قيمة LanguageId
+قيمة LanguageId للألبانية (المنطقة: ألبانيا, SQI)
 
 ### Alsatian {#Alsatian}
 ```
@@ -258,7 +258,7 @@ public static final MSLanguageId Alsatian
 ```
 
 
-الألزاسية (المنطقة: فرنسا) قيمة LanguageId
+قيمة LanguageId للألزاسية (المنطقة: فرنسا)
 
 ### Amharic {#Amharic}
 ```
@@ -266,7 +266,7 @@ public static final MSLanguageId Amharic
 ```
 
 
-الأمهرية (المنطقة: إثيوبيا) قيمة LanguageId
+قيمة LanguageId للأمهرية (المنطقة: إثيوبيا)
 
 ### Arabic_Algeria {#Arabic-Algeria}
 ```
@@ -274,7 +274,7 @@ public static final MSLanguageId Arabic_Algeria
 ```
 
 
-العربية (المنطقة: الجزائر) قيمة LanguageId
+العربية (المنطقة: الجزائر) LanguageId قيمة
 
 ### Arabic_Bahrain {#Arabic-Bahrain}
 ```
@@ -282,7 +282,7 @@ public static final MSLanguageId Arabic_Bahrain
 ```
 
 
-العربية (المنطقة: البحرين) قيمة LanguageId
+العربية (المنطقة: البحرين) LanguageId قيمة
 
 ### Arabic_Egypt {#Arabic-Egypt}
 ```
@@ -290,7 +290,7 @@ public static final MSLanguageId Arabic_Egypt
 ```
 
 
-العربية (المنطقة: مصر) قيمة LanguageId
+العربية (المنطقة: مصر) LanguageId قيمة
 
 ### Arabic_Iraq {#Arabic-Iraq}
 ```
@@ -298,7 +298,7 @@ public static final MSLanguageId Arabic_Iraq
 ```
 
 
-العربية (المنطقة: العراق) قيمة LanguageId
+العربية (المنطقة: العراق) LanguageId قيمة
 
 ### Arabic_Jordan {#Arabic-Jordan}
 ```
@@ -306,7 +306,7 @@ public static final MSLanguageId Arabic_Jordan
 ```
 
 
-العربية (المنطقة: الأردن) قيمة LanguageId
+العربية (المنطقة: الأردن) LanguageId قيمة
 
 ### Arabic_Kuwait {#Arabic-Kuwait}
 ```
@@ -314,7 +314,7 @@ public static final MSLanguageId Arabic_Kuwait
 ```
 
 
-العربية (المنطقة: الكويت) قيمة LanguageId
+العربية (المنطقة: الكويت) LanguageId قيمة
 
 ### Arabic_Lebanon {#Arabic-Lebanon}
 ```
@@ -322,7 +322,7 @@ public static final MSLanguageId Arabic_Lebanon
 ```
 
 
-العربية (المنطقة: لبنان) قيمة LanguageId
+العربية (المنطقة: لبنان) LanguageId قيمة
 
 ### Arabic_Libya {#Arabic-Libya}
 ```
@@ -330,7 +330,7 @@ public static final MSLanguageId Arabic_Libya
 ```
 
 
-العربية (المنطقة: ليبيا) قيمة LanguageId
+العربية (المنطقة: ليبيا) LanguageId قيمة
 
 ### Arabic_Morocco {#Arabic-Morocco}
 ```
@@ -338,7 +338,7 @@ public static final MSLanguageId Arabic_Morocco
 ```
 
 
-العربية (المنطقة: المغرب) قيمة LanguageId
+العربية (المنطقة: المغرب) LanguageId قيمة
 
 ### Arabic_Oman {#Arabic-Oman}
 ```
@@ -346,7 +346,7 @@ public static final MSLanguageId Arabic_Oman
 ```
 
 
-العربية (المنطقة: عُمان) قيمة LanguageId
+العربية (المنطقة: عُمان) LanguageId قيمة
 
 ### Arabic_Qatar {#Arabic-Qatar}
 ```
@@ -354,7 +354,7 @@ public static final MSLanguageId Arabic_Qatar
 ```
 
 
-العربية (المنطقة: قطر) قيمة LanguageId
+العربية (المنطقة: قطر) LanguageId قيمة
 
 ### Arabic_Saudi_Arabia {#Arabic-Saudi-Arabia}
 ```
@@ -362,7 +362,7 @@ public static final MSLanguageId Arabic_Saudi_Arabia
 ```
 
 
-العربية (المنطقة: السعودية) قيمة LanguageId
+العربية (المنطقة: السعودية) LanguageId قيمة
 
 ### Arabic_Syria {#Arabic-Syria}
 ```
@@ -370,7 +370,7 @@ public static final MSLanguageId Arabic_Syria
 ```
 
 
-العربية (المنطقة: سوريا) قيمة LanguageId
+العربية (المنطقة: سوريا) LanguageId قيمة
 
 ### Arabic_Tunisia {#Arabic-Tunisia}
 ```
@@ -378,7 +378,7 @@ public static final MSLanguageId Arabic_Tunisia
 ```
 
 
-العربية (المنطقة: تونس) قيمة LanguageId
+العربية (المنطقة: تونس) LanguageId قيمة
 
 ### Arabic_U_A_E {#Arabic-U-A-E}
 ```
@@ -394,7 +394,7 @@ public static final MSLanguageId Arabic_Yemen
 ```
 
 
-العربية (المنطقة: اليمن) قيمة LanguageId
+العربية (المنطقة: اليمن) LanguageId قيمة
 
 ### Armenian {#Armenian}
 ```
@@ -402,7 +402,7 @@ public static final MSLanguageId Armenian
 ```
 
 
-الأرمنية (المنطقة: أرمينيا) قيمة LanguageId
+الأرمنية (المنطقة: أرمينيا) LanguageId قيمة
 
 ### Assamese {#Assamese}
 ```
@@ -410,7 +410,7 @@ public static final MSLanguageId Assamese
 ```
 
 
-الأسامية (المنطقة: الهند) قيمة LanguageId
+الأسامية (المنطقة: الهند) LanguageId قيمة
 
 ### Azeri_Cyrillic {#Azeri-Cyrillic}
 ```
@@ -418,7 +418,7 @@ public static final MSLanguageId Azeri_Cyrillic
 ```
 
 
-الأذرية (السيريلية، المنطقة: أذربيجان) قيمة LanguageId
+الأذربيجانية (السيريلية, المنطقة: أذربيجان) LanguageId قيمة
 
 ### Azeri_Latin {#Azeri-Latin}
 ```
@@ -426,7 +426,7 @@ public static final MSLanguageId Azeri_Latin
 ```
 
 
-الأذرية (اللاتينية، المنطقة: أذربيجان) قيمة LanguageId
+الأذربيجانية (اللاتينية, المنطقة: أذربيجان) LanguageId قيمة
 
 ### Bashkir {#Bashkir}
 ```
@@ -434,7 +434,7 @@ public static final MSLanguageId Bashkir
 ```
 
 
-الباشكيرية (المنطقة: روسيا) قيمة LanguageId
+الباشكيرية (المنطقة: روسيا) LanguageId قيمة
 
 ### Basque {#Basque}
 ```
@@ -442,7 +442,7 @@ public static final MSLanguageId Basque
 ```
 
 
-الباسكية (المنطقة: الباسك، EUQ) قيمة LanguageId
+الباسكية (المنطقة: الباسك, EUQ) LanguageId قيمة
 
 ### Belarusian {#Belarusian}
 ```
@@ -450,7 +450,7 @@ public static final MSLanguageId Belarusian
 ```
 
 
-قيمة LanguageId للغة البيلاروسية (المنطقة: بيلاروس، BEL)
+البيلاروسية (المنطقة: بيلاروس, BEL) LanguageId قيمة
 
 ### Bengali_Bangladesh {#Bengali-Bangladesh}
 ```
@@ -458,7 +458,7 @@ public static final MSLanguageId Bengali_Bangladesh
 ```
 
 
-قيمة LanguageId للغة البنغالية (المنطقة: بنغلاديش)
+البنغالية (المنطقة: بنغلاديش) LanguageId قيمة
 
 ### Bengali_India {#Bengali-India}
 ```
@@ -466,7 +466,7 @@ public static final MSLanguageId Bengali_India
 ```
 
 
-قيمة LanguageId للغة البنغالية (المنطقة: الهند)
+البنغالية (المنطقة: الهند) LanguageId قيمة
 
 ### Bosnian_Cyrillic {#Bosnian-Cyrillic}
 ```
@@ -474,7 +474,7 @@ public static final MSLanguageId Bosnian_Cyrillic
 ```
 
 
-قيمة LanguageId للغة البوسنية (السيريلية، المنطقة: البوسنة والهرسك)
+البوسنية (السيريلي، المنطقة: Bosnia and Herzegovina) قيمة LanguageId
 
 ### Bosnian_Latin {#Bosnian-Latin}
 ```
@@ -482,7 +482,7 @@ public static final MSLanguageId Bosnian_Latin
 ```
 
 
-قيمة LanguageId للغة البوسنية (اللاتينية، المنطقة: البوسنة والهرسك)
+البوسنية (اللاتينية، المنطقة: Bosnia and Herzegovina) قيمة LanguageId
 
 ### Breton {#Breton}
 ```
@@ -490,7 +490,7 @@ public static final MSLanguageId Breton
 ```
 
 
-قيمة LanguageId للغة البريتونية (المنطقة: فرنسا)
+البريتونية (المنطقة: France) قيمة LanguageId
 
 ### Bulgarian {#Bulgarian}
 ```
@@ -498,7 +498,7 @@ public static final MSLanguageId Bulgarian
 ```
 
 
-قيمة LanguageId للغة البلغارية (المنطقة: بلغاريا، BGR)
+البلغارية (المنطقة: Bulgaria, BGR) قيمة LanguageId
 
 ### Catalan {#Catalan}
 ```
@@ -506,7 +506,7 @@ public static final MSLanguageId Catalan
 ```
 
 
-قيمة LanguageId للغة الكاتالانية (المنطقة: كاتالونيا، CAT)
+الكتالونية (المنطقة: Catalan, CAT) قيمة LanguageId
 
 ### Chinese_Hong_Kong {#Chinese-Hong-Kong}
 ```
@@ -530,7 +530,7 @@ public static final MSLanguageId Chinese_PRC
 ```
 
 
-قيمة LanguageId للغة الصينية (المنطقة: جمهورية الصين الشعبية)
+الصينية (المنطقة: People\\u2019s Republic of China) قيمة LanguageId
 
 ### Chinese_Singapore {#Chinese-Singapore}
 ```
@@ -538,7 +538,7 @@ public static final MSLanguageId Chinese_Singapore
 ```
 
 
-قيمة LanguageId للغة الصينية (المنطقة: سنغافورة)
+الصينية (المنطقة: Singapore) قيمة LanguageId
 
 ### Chinese_Taiwan {#Chinese-Taiwan}
 ```
@@ -546,7 +546,7 @@ public static final MSLanguageId Chinese_Taiwan
 ```
 
 
-قيمة LanguageId للغة الصينية (المنطقة: تايوان)
+الصينية (المنطقة: Taiwan) قيمة LanguageId
 
 ### Corsican {#Corsican}
 ```
@@ -554,7 +554,7 @@ public static final MSLanguageId Corsican
 ```
 
 
-قيمة LanguageId للغة الكورسيكية (المنطقة: فرنسا)
+الكورسيكية (المنطقة: France) قيمة LanguageId
 
 ### Croatian {#Croatian}
 ```
@@ -562,7 +562,7 @@ public static final MSLanguageId Croatian
 ```
 
 
-قيمة LanguageId للغة الكرواتية (المنطقة: كرواتيا، SHL)
+الكرواتية (المنطقة: Croatia, SHL) قيمة LanguageId
 
 ### Croatian_Latin {#Croatian-Latin}
 ```
@@ -570,7 +570,7 @@ public static final MSLanguageId Croatian_Latin
 ```
 
 
-قيمة LanguageId للغة الكرواتية (اللاتينية، المنطقة: البوسنة والهرسك)
+الكرواتية (اللاتينية، المنطقة: Bosnia and Herzegovina) قيمة LanguageId
 
 ### Czech {#Czech}
 ```
@@ -578,7 +578,7 @@ public static final MSLanguageId Czech
 ```
 
 
-قيمة LanguageId للغة التشيكية (المنطقة: التشيك، CSY)
+التشيكية (المنطقة: Czech Republic, CSY) قيمة LanguageId
 
 ### Danish {#Danish}
 ```
@@ -586,7 +586,7 @@ public static final MSLanguageId Danish
 ```
 
 
-قيمة LanguageId للغة الدنماركية (المنطقة: الدنمارك، DAN)
+الدنماركية (المنطقة: Denmark, DAN) قيمة LanguageId
 
 ### Dari {#Dari}
 ```
@@ -594,7 +594,7 @@ public static final MSLanguageId Dari
 ```
 
 
-قيمة LanguageId للغة الداري (المنطقة: أفغانستان)
+الداري (المنطقة: Afghanistan) قيمة LanguageId
 
 ### Divehi {#Divehi}
 ```
@@ -602,7 +602,7 @@ public static final MSLanguageId Divehi
 ```
 
 
-قيمة LanguageId للغة الديفيهية (المنطقة: جزر المالديف)
+الديفيهية (المنطقة: Maldives) قيمة LanguageId
 
 ### Dutch_Belgium {#Dutch-Belgium}
 ```
@@ -610,7 +610,7 @@ public static final MSLanguageId Dutch_Belgium
 ```
 
 
-قيمة LanguageId للغة الهولندية (الفلامانية، المنطقة: بلجيكا، NLB)
+الهولندية (الفلامندية، المنطقة: Belgium, NLB) قيمة LanguageId
 
 ### Dutch_Netherlands {#Dutch-Netherlands}
 ```
@@ -618,7 +618,7 @@ public static final MSLanguageId Dutch_Netherlands
 ```
 
 
-قيمة LanguageId للغة الهولندية (القياسية، المنطقة: هولندا، NLD)
+الهولندية (القياسية، المنطقة: Netherlands, NLD) قيمة LanguageId
 
 ### English_Australia {#English-Australia}
 ```
@@ -626,7 +626,7 @@ public static final MSLanguageId English_Australia
 ```
 
 
-قيمة LanguageId للغة الإنجليزية (الأسترالية، المنطقة: أستراليا، ENA)
+الإنجليزية (الأسترالية، المنطقة: Australia, ENA) قيمة LanguageId
 
 ### English_Belize {#English-Belize}
 ```
@@ -634,7 +634,7 @@ public static final MSLanguageId English_Belize
 ```
 
 
-قيمة LanguageId للغة الإنجليزية (المنطقة: بليز)
+الإنجليزية (المنطقة: Belize) قيمة LanguageId
 
 ### English_Canada {#English-Canada}
 ```
@@ -642,7 +642,7 @@ public static final MSLanguageId English_Canada
 ```
 
 
-قيمة LanguageId للغة الإنجليزية (الكندية، المنطقة: كندا، ENC)
+الإنجليزية (الكندية، المنطقة: Canada, ENC) قيمة LanguageId
 
 ### English_Caribbean {#English-Caribbean}
 ```
@@ -650,7 +650,7 @@ public static final MSLanguageId English_Caribbean
 ```
 
 
-الإنجليزية (المنطقة: الكاريبي) LanguageId قيمة
+الإنجليزية (المنطقة: Caribbean) قيمة LanguageId
 
 ### English_India {#English-India}
 ```
@@ -658,7 +658,7 @@ public static final MSLanguageId English_India
 ```
 
 
-الإنجليزية (المنطقة: الهند) LanguageId قيمة
+الإنجليزية (المنطقة: India) قيمة LanguageId
 
 ### English_Ireland {#English-Ireland}
 ```
@@ -666,7 +666,7 @@ public static final MSLanguageId English_Ireland
 ```
 
 
-الإنجليزية (المنطقة: أيرلندا، ENI) LanguageId قيمة
+الإنجليزية (المنطقة: Ireland, ENI) قيمة LanguageId
 
 ### English_Jamaica {#English-Jamaica}
 ```
@@ -674,7 +674,7 @@ public static final MSLanguageId English_Jamaica
 ```
 
 
-الإنجليزية (المنطقة: جامايكا) LanguageId قيمة
+الإنجليزية (المنطقة: جامايكا) قيمة LanguageId
 
 ### English_Malaysia {#English-Malaysia}
 ```
@@ -682,7 +682,7 @@ public static final MSLanguageId English_Malaysia
 ```
 
 
-الإنجليزية (المنطقة: ماليزيا) LanguageId قيمة
+الإنجليزية (المنطقة: ماليزيا) قيمة LanguageId
 
 ### English_New_Zealand {#English-New-Zealand}
 ```
@@ -690,7 +690,7 @@ public static final MSLanguageId English_New_Zealand
 ```
 
 
-الإنجليزية (المنطقة: نيوزيلندا، ENZ) LanguageId قيمة
+الإنجليزية (المنطقة: نيوزيلندا, ENZ) قيمة LanguageId
 
 ### English_ROP {#English-ROP}
 ```
@@ -698,7 +698,7 @@ public static final MSLanguageId English_ROP
 ```
 
 
-الإنجليزية (المنطقة: جمهورية الفلبين، ROP) LanguageId قيمة
+الإنجليزية (المنطقة: جمهورية الفلبين, ROP) قيمة LanguageId
 
 ### English_Singapore {#English-Singapore}
 ```
@@ -706,7 +706,7 @@ public static final MSLanguageId English_Singapore
 ```
 
 
-الإنجليزية (المنطقة: سنغافورة) LanguageId قيمة
+الإنجليزية (المنطقة: سنغافورة) قيمة LanguageId
 
 ### English_South_Africa {#English-South-Africa}
 ```
@@ -714,7 +714,7 @@ public static final MSLanguageId English_South_Africa
 ```
 
 
-الإنجليزية (المنطقة: جنوب أفريقيا، SA) LanguageId قيمة
+الإنجليزية (المنطقة: جنوب أفريقيا, SA) قيمة LanguageId
 
 ### English_TT {#English-TT}
 ```
@@ -722,7 +722,7 @@ public static final MSLanguageId English_TT
 ```
 
 
-الإنجليزية (المنطقة: ترينيداد وتوباغو، TT) LanguageId قيمة
+الإنجليزية (المنطقة: ترينيداد وتوباغو, TT) قيمة LanguageId
 
 ### English_United_Kingdom {#English-United-Kingdom}
 ```
@@ -730,7 +730,7 @@ public static final MSLanguageId English_United_Kingdom
 ```
 
 
-الإنجليزية (البريطانية، المنطقة: المملكة المتحدة، ENG) LanguageId قيمة
+الإنجليزية (البريطانية, المنطقة: المملكة المتحدة, ENG) قيمة LanguageId
 
 ### English_United_States {#English-United-States}
 ```
@@ -738,7 +738,7 @@ public static final MSLanguageId English_United_States
 ```
 
 
-الإنجليزية (الأمريكية، المنطقة: الولايات المتحدة، ENU) LanguageId قيمة
+الإنجليزية (الأمريكية, المنطقة: الولايات المتحدة, ENU) قيمة LanguageId
 
 ### English_Zimbabwe {#English-Zimbabwe}
 ```
@@ -746,7 +746,7 @@ public static final MSLanguageId English_Zimbabwe
 ```
 
 
-الإنجليزية (المنطقة: زيمبابوي) LanguageId قيمة
+الإنجليزية (المنطقة: زيمبابوي) قيمة LanguageId
 
 ### Estonian {#Estonian}
 ```
@@ -754,7 +754,7 @@ public static final MSLanguageId Estonian
 ```
 
 
-الإستونية (المنطقة: إستونيا، ETI) LanguageId قيمة
+الإستونية (المنطقة: إستونيا, ETI) قيمة LanguageId
 
 ### Faroese {#Faroese}
 ```
@@ -762,7 +762,7 @@ public static final MSLanguageId Faroese
 ```
 
 
-الفاروية (المنطقة: جزر فارو) LanguageId قيمة
+الفاروية (المنطقة: جزر الفارو) قيمة LanguageId
 
 ### Filipino {#Filipino}
 ```
@@ -770,7 +770,7 @@ public static final MSLanguageId Filipino
 ```
 
 
-الفلبينية (المنطقة: الفلبين) LanguageId قيمة
+الفلبينية (المنطقة: الفلبين) قيمة LanguageId
 
 ### Finnish {#Finnish}
 ```
@@ -778,7 +778,7 @@ public static final MSLanguageId Finnish
 ```
 
 
-الفنلندية (المنطقة: فنلندا، FIN) LanguageId قيمة
+الفنلندية (المنطقة: فنلندا, FIN) قيمة LanguageId
 
 ### French_Belgium {#French-Belgium}
 ```
@@ -786,7 +786,7 @@ public static final MSLanguageId French_Belgium
 ```
 
 
-الفرنسية (البلجيكية، المنطقة: بلجيكا، FRB) LanguageId قيمة
+الفرنسية (البلجيكية, المنطقة: بلجيكا, FRB) قيمة LanguageId
 
 ### French_Canada {#French-Canada}
 ```
@@ -794,7 +794,7 @@ public static final MSLanguageId French_Canada
 ```
 
 
-الفرنسية (الكندية، المنطقة: كندا، FRC) LanguageId قيمة
+الفرنسية (الكندية, المنطقة: كندا, FRC) قيمة LanguageId
 
 ### French_France {#French-France}
 ```
@@ -802,7 +802,7 @@ public static final MSLanguageId French_France
 ```
 
 
-الفرنسية (القياسية، المنطقة: فرنسا، FRA) LanguageId قيمة
+الفرنسية (القياسية, المنطقة: فرنسا, FRA) قيمة LanguageId
 
 ### French_Luxembourg {#French-Luxembourg}
 ```
@@ -810,7 +810,7 @@ public static final MSLanguageId French_Luxembourg
 ```
 
 
-الفرنسية (المنطقة: لوكسمبورغ، FRL) LanguageId قيمة
+الفرنسية (المنطقة: لوكسمبورغ, FRL) قيمة LanguageId
 
 ### French_MC {#French-MC}
 ```
@@ -818,7 +818,7 @@ public static final MSLanguageId French_MC
 ```
 
 
-الفرنسية (المنطقة: إمارة موناكو، MC) LanguageId قيمة
+الفرنسية (المنطقة: إمارة موناكو, MC) قيمة LanguageId
 
 ### French_Switzerland {#French-Switzerland}
 ```
@@ -826,7 +826,7 @@ public static final MSLanguageId French_Switzerland
 ```
 
 
-الفرنسية (السويسرية، المنطقة: سويسرا، FRS) LanguageId قيمة
+الفرنسية (السويسرية, المنطقة: سويسرا, FRS) قيمة LanguageId
 
 ### Frisian {#Frisian}
 ```
@@ -834,7 +834,7 @@ public static final MSLanguageId Frisian
 ```
 
 
-الفريزية (المنطقة: هولندا، NLD) LanguageId قيمة
+الفريزية (المنطقة: هولندا, NLD) قيمة LanguageId
 
 ### Galician {#Galician}
 ```
@@ -842,7 +842,7 @@ public static final MSLanguageId Galician
 ```
 
 
-الجاليكية (المنطقة: غاليسيا) LanguageId قيمة
+الجاليكية (المنطقة: جاليكيا) قيمة LanguageId
 
 ### Georgian {#Georgian}
 ```
@@ -850,7 +850,7 @@ public static final MSLanguageId Georgian
 ```
 
 
-الجورجية (المنطقة: جورجيا) LanguageId القيمة
+الجورجية (المنطقة: جورجيا) قيمة LanguageId
 
 ### German_Austria {#German-Austria}
 ```
@@ -858,7 +858,7 @@ public static final MSLanguageId German_Austria
 ```
 
 
-الألمانية (النمساوية, المنطقة: النمسا, DEA) LanguageId القيمة
+الألمانية (النمساوية, المنطقة: النمسا, DEA) قيمة LanguageId
 
 ### German_Germany {#German-Germany}
 ```
@@ -866,7 +866,7 @@ public static final MSLanguageId German_Germany
 ```
 
 
-الألمانية (القياسية, المنطقة: ألمانيا, DEU) LanguageId القيمة
+الألمانية (القياسية, المنطقة: ألمانيا, DEU) قيمة LanguageId
 
 ### German_Liechtenstein {#German-Liechtenstein}
 ```
@@ -874,7 +874,7 @@ public static final MSLanguageId German_Liechtenstein
 ```
 
 
-الألمانية (المنطقة: ليختنشتاين, DEC) LanguageId القيمة
+الألمانية (المنطقة: Liechtenstein, DEC) قيمة LanguageId
 
 ### German_Luxembourg {#German-Luxembourg}
 ```
@@ -882,7 +882,7 @@ public static final MSLanguageId German_Luxembourg
 ```
 
 
-الألمانية (المنطقة: لوكسمبورغ, DEL) LanguageId القيمة
+الألمانية (المنطقة: Luxembourg, DEL) قيمة LanguageId
 
 ### German_Switzerland {#German-Switzerland}
 ```
@@ -890,7 +890,7 @@ public static final MSLanguageId German_Switzerland
 ```
 
 
-الألمانية (السويسرية, المنطقة: سويسرا, DES) LanguageId القيمة
+الألمانية (سويسري, المنطقة: Switzerland, DES) قيمة LanguageId
 
 ### Greek {#Greek}
 ```
@@ -898,7 +898,7 @@ public static final MSLanguageId Greek
 ```
 
 
-اليونانية (المنطقة: اليونان, ELL) LanguageId القيمة
+اليونانية (المنطقة: Greece, ELL) قيمة LanguageId
 
 ### Greenlandic {#Greenlandic}
 ```
@@ -906,7 +906,7 @@ public static final MSLanguageId Greenlandic
 ```
 
 
-الجرينلاندية (المنطقة: جرينلاند) LanguageId القيمة
+الجرينلاندية (المنطقة: Greenland) قيمة LanguageId
 
 ### Gujarati {#Gujarati}
 ```
@@ -914,7 +914,7 @@ public static final MSLanguageId Gujarati
 ```
 
 
-الغوجاراتية (المنطقة: الهند) LanguageId القيمة
+الغوجاراتية (المنطقة: India) قيمة LanguageId
 
 ### Hausa {#Hausa}
 ```
@@ -922,7 +922,7 @@ public static final MSLanguageId Hausa
 ```
 
 
-الهوسا (اللاتينية, المنطقة: نيجيريا) LanguageId القيمة
+الهوسا (Latin, المنطقة: Nigeria) قيمة LanguageId
 
 ### Hebrew {#Hebrew}
 ```
@@ -930,7 +930,7 @@ public static final MSLanguageId Hebrew
 ```
 
 
-العبرية (المنطقة: إسرائيل) LanguageId القيمة
+العبرية (المنطقة: Israel) قيمة LanguageId
 
 ### Hindi {#Hindi}
 ```
@@ -938,7 +938,7 @@ public static final MSLanguageId Hindi
 ```
 
 
-الهندية (المنطقة: الهند) LanguageId القيمة
+الهندية (المنطقة: India) قيمة LanguageId
 
 ### Hungarian {#Hungarian}
 ```
@@ -946,7 +946,7 @@ public static final MSLanguageId Hungarian
 ```
 
 
-المجرية (المنطقة: المجر, HUN) LanguageId القيمة
+الهنغارية (المنطقة: Hungary, HUN) قيمة LanguageId
 
 ### Icelandic {#Icelandic}
 ```
@@ -954,7 +954,7 @@ public static final MSLanguageId Icelandic
 ```
 
 
-الأيسلندية (المنطقة: آيسلندا, ISL) LanguageId القيمة
+الآيسلندية (المنطقة: Iceland, ISL) قيمة LanguageId
 
 ### Igbo {#Igbo}
 ```
@@ -962,7 +962,7 @@ public static final MSLanguageId Igbo
 ```
 
 
-الإغبو (المنطقة: نيجيريا) LanguageId القيمة
+الإغبو (المنطقة: Nigeria) قيمة LanguageId
 
 ### Indonesian {#Indonesian}
 ```
@@ -970,7 +970,7 @@ public static final MSLanguageId Indonesian
 ```
 
 
-الإندونيسية (المنطقة: إندونيسيا) LanguageId القيمة
+الإندونيسية (المنطقة: Indonesia) قيمة LanguageId
 
 ### Inuktitut {#Inuktitut}
 ```
@@ -978,7 +978,7 @@ public static final MSLanguageId Inuktitut
 ```
 
 
-الإينوكتيت (المنطقة: كندا) LanguageId القيمة
+الإينوكتيت (المنطقة: Canada) قيمة LanguageId
 
 ### Inuktitut_Latin {#Inuktitut-Latin}
 ```
@@ -986,7 +986,7 @@ public static final MSLanguageId Inuktitut_Latin
 ```
 
 
-الإينوكتيت (اللاتينية, المنطقة: كندا) LanguageId القيمة
+الإينوكتيت (Latin, المنطقة: Canada) قيمة LanguageId
 
 ### Irish {#Irish}
 ```
@@ -994,7 +994,7 @@ public static final MSLanguageId Irish
 ```
 
 
-الأيرلندية (المنطقة: أيرلندا) LanguageId القيمة
+الأيرلندية (المنطقة: Ireland) قيمة LanguageId
 
 ### Italian_Italy {#Italian-Italy}
 ```
@@ -1002,7 +1002,7 @@ public static final MSLanguageId Italian_Italy
 ```
 
 
-الإيطالية (القياسية, المنطقة: إيطاليا, ITA) LanguageId القيمة
+الإيطالية (قياسي, المنطقة: Italy, ITA) قيمة LanguageId
 
 ### Italian_Switzerland {#Italian-Switzerland}
 ```
@@ -1010,7 +1010,7 @@ public static final MSLanguageId Italian_Switzerland
 ```
 
 
-الإيطالية (السويسرية, المنطقة: سويسرا, ITS) LanguageId القيمة
+الإيطالية (سويسري, المنطقة: Switzerland, ITS) قيمة LanguageId
 
 ### Japanese {#Japanese}
 ```
@@ -1018,7 +1018,7 @@ public static final MSLanguageId Japanese
 ```
 
 
-اليابانية (المنطقة: اليابان) LanguageId القيمة
+اليابانية (المنطقة: Japan) قيمة LanguageId
 
 ### Kannada {#Kannada}
 ```
@@ -1026,7 +1026,7 @@ public static final MSLanguageId Kannada
 ```
 
 
-الكانادا (المنطقة: الهند) LanguageId القيمة
+الكانادا (المنطقة: India) قيمة LanguageId
 
 ### Kazakh {#Kazakh}
 ```
@@ -1034,7 +1034,7 @@ public static final MSLanguageId Kazakh
 ```
 
 
-الكازاخستانية (المنطقة: كازاخستان) LanguageId القيمة
+الكازاخية (المنطقة: Kazakhstan) قيمة LanguageId
 
 ### Khmer {#Khmer}
 ```
@@ -1042,7 +1042,7 @@ public static final MSLanguageId Khmer
 ```
 
 
-الخميرية (المنطقة: كمبوديا) LanguageId القيمة
+الخميرية (المنطقة: Cambodia) قيمة LanguageId
 
 ### Kiche {#Kiche}
 ```
@@ -1050,7 +1050,7 @@ public static final MSLanguageId Kiche
 ```
 
 
-K’iche (المنطقة: غواتيمالا) قيمة LanguageId
+الكيتشي (المنطقة: Guatemala) قيمة LanguageId
 
 ### Kinyarwanda {#Kinyarwanda}
 ```
@@ -1058,7 +1058,7 @@ public static final MSLanguageId Kinyarwanda
 ```
 
 
-Kinyarwanda (المنطقة: رواندا) قيمة LanguageId
+الكينيارواندية (المنطقة: Rwanda) قيمة LanguageId
 
 ### Kiswahili {#Kiswahili}
 ```
@@ -1066,7 +1066,7 @@ public static final MSLanguageId Kiswahili
 ```
 
 
-Kiswahili (المنطقة: كينيا) قيمة LanguageId
+السواحيلية (المنطقة: Kenya) قيمة LanguageId
 
 ### Konkani {#Konkani}
 ```
@@ -1074,7 +1074,7 @@ public static final MSLanguageId Konkani
 ```
 
 
-Konkani (المنطقة: الهند) قيمة LanguageId
+Konkani (المنطقة: India) قيمة LanguageId
 
 ### Korean {#Korean}
 ```
@@ -1082,7 +1082,7 @@ public static final MSLanguageId Korean
 ```
 
 
-Korean (المنطقة: كوريا) قيمة LanguageId
+Korean (المنطقة: Korea) قيمة LanguageId
 
 ### Kyrgyz {#Kyrgyz}
 ```
@@ -1090,7 +1090,7 @@ public static final MSLanguageId Kyrgyz
 ```
 
 
-Kyrgyz (المنطقة: قيرغيزستان) قيمة LanguageId
+Kyrgyz (المنطقة: Kyrgyzstan) قيمة LanguageId
 
 ### Lao {#Lao}
 ```
@@ -1098,7 +1098,7 @@ public static final MSLanguageId Lao
 ```
 
 
-قيمة LanguageId للغة لاو (المنطقة: لاو P.D.R.)
+قيمة LanguageId للغة اللاوية (المنطقة: لاو P.D.R.)
 
 ### Latvian {#Latvian}
 ```
@@ -1106,7 +1106,7 @@ public static final MSLanguageId Latvian
 ```
 
 
-Latvian (المنطقة: لاتفيا, LVI) قيمة LanguageId
+Latvian (المنطقة: Latvia, LVI) قيمة LanguageId
 
 ### Lithuanian {#Lithuanian}
 ```
@@ -1114,7 +1114,7 @@ public static final MSLanguageId Lithuanian
 ```
 
 
-Lithuanian (المنطقة: ليتوانيا, LTH) قيمة LanguageId
+Lithuanian (المنطقة: Lithuania, LTH) قيمة LanguageId
 
 ### Lower_Sorbian {#Lower-Sorbian}
 ```
@@ -1122,7 +1122,7 @@ public static final MSLanguageId Lower_Sorbian
 ```
 
 
-Lower Sorbian (المنطقة: ألمانيا) قيمة LanguageId
+Lower Sorbian (المنطقة: Germany) قيمة LanguageId
 
 ### Luxembourgish {#Luxembourgish}
 ```
@@ -1130,7 +1130,7 @@ public static final MSLanguageId Luxembourgish
 ```
 
 
-Luxembourgish (المنطقة: لوكسمبورغ) قيمة LanguageId
+Luxembourgish (المنطقة: Luxembourg) قيمة LanguageId
 
 ### Macedonian {#Macedonian}
 ```
@@ -1138,7 +1138,7 @@ public static final MSLanguageId Macedonian
 ```
 
 
-Macedonian (المنطقة: مقدونيا الشمالية) قيمة LanguageId
+Macedonian (المنطقة: North Macedonia) قيمة LanguageId
 
 ### Malay_Brunei_Darussalam {#Malay-Brunei-Darussalam}
 ```
@@ -1146,7 +1146,7 @@ public static final MSLanguageId Malay_Brunei_Darussalam
 ```
 
 
-Malay (المنطقة: بروناي دارالسلام) قيمة LanguageId
+Malay (المنطقة: Brunei Darussalam) قيمة LanguageId
 
 ### Malay_Malaysia {#Malay-Malaysia}
 ```
@@ -1154,7 +1154,7 @@ public static final MSLanguageId Malay_Malaysia
 ```
 
 
-Malay (المنطقة: ماليزيا) قيمة LanguageId
+Malay (المنطقة: Malaysia) قيمة LanguageId
 
 ### Malayalam {#Malayalam}
 ```
@@ -1162,7 +1162,7 @@ public static final MSLanguageId Malayalam
 ```
 
 
-Malayalam (المنطقة: الهند) قيمة LanguageId
+Malayalam (المنطقة: India) قيمة LanguageId
 
 ### Maltese {#Maltese}
 ```
@@ -1170,7 +1170,7 @@ public static final MSLanguageId Maltese
 ```
 
 
-Maltese (المنطقة: مالطا) قيمة LanguageId
+Maltese (المنطقة: Malta) قيمة LanguageId
 
 ### Maori {#Maori}
 ```
@@ -1178,7 +1178,7 @@ public static final MSLanguageId Maori
 ```
 
 
-Maori (المنطقة: نيوزيلندا) قيمة LanguageId
+Maori (المنطقة: New Zealand) قيمة LanguageId
 
 ### Mapudungun {#Mapudungun}
 ```
@@ -1186,7 +1186,7 @@ public static final MSLanguageId Mapudungun
 ```
 
 
-Mapudungun (المنطقة: تشيلي) قيمة LanguageId
+Mapudungun (المنطقة: Chile) قيمة LanguageId
 
 ### Marathi {#Marathi}
 ```
@@ -1194,7 +1194,7 @@ public static final MSLanguageId Marathi
 ```
 
 
-Marathi (المنطقة: الهند) قيمة LanguageId
+Marathi (المنطقة: India) قيمة LanguageId
 
 ### Mohawk {#Mohawk}
 ```
@@ -1202,7 +1202,7 @@ public static final MSLanguageId Mohawk
 ```
 
 
-Mohawk (المنطقة: موهوك) قيمة LanguageId
+Mohawk (المنطقة: Mohawk) قيمة LanguageId
 
 ### Mongolian_Cyrillic {#Mongolian-Cyrillic}
 ```
@@ -1210,7 +1210,7 @@ public static final MSLanguageId Mongolian_Cyrillic
 ```
 
 
-Mongolian (Cyrillic, المنطقة: منغوليا) قيمة LanguageId
+Mongolian (Cyrillic, المنطقة: Mongolia) قيمة LanguageId
 
 ### Mongolian_Traditional {#Mongolian-Traditional}
 ```
@@ -1218,7 +1218,7 @@ public static final MSLanguageId Mongolian_Traditional
 ```
 
 
-Mongolian (Traditional, المنطقة: جمهورية الصين الشعبية) قيمة LanguageId
+Mongolian (Traditional, المنطقة: People\u2019s Republic of China) قيمة LanguageId
 
 ### Nepali {#Nepali}
 ```
@@ -1226,7 +1226,7 @@ public static final MSLanguageId Nepali
 ```
 
 
-Nepali (المنطقة: نيبال) قيمة LanguageId
+Nepali (المنطقة: Nepal) قيمة LanguageId
 
 ### Norwegian_Bokmal {#Norwegian-Bokmal}
 ```
@@ -1234,7 +1234,7 @@ public static final MSLanguageId Norwegian_Bokmal
 ```
 
 
-Norwegian (Bokmal, المنطقة: النرويج, NOR) قيمة LanguageId
+Norwegian (Bokmal, المنطقة: Norway, NOR) قيمة LanguageId
 
 ### Norwegian_Nynorsk {#Norwegian-Nynorsk}
 ```
@@ -1242,7 +1242,7 @@ public static final MSLanguageId Norwegian_Nynorsk
 ```
 
 
-Norwegian (Nynorsk, المنطقة: النرويج, NON) قيمة LanguageId
+Norwegian (Nynorsk, المنطقة: Norway, NON) قيمة LanguageId
 
 ### Occitan {#Occitan}
 ```
@@ -1258,7 +1258,7 @@ public static final MSLanguageId Odia
 ```
 
 
-Odia (سابقًا Oriya, المنطقة: India) قيمة LanguageId
+Odia (formerly Oriya, المنطقة: India) قيمة LanguageId
 
 ### Pashto {#Pashto}
 ```
@@ -1274,7 +1274,7 @@ public static final MSLanguageId Polish
 ```
 
 
-Polish (المنطقة: Poland, PLK) قيمة LanguageId
+البولندية (المنطقة: بولندا, PLK) LanguageId قيمة
 
 ### Portuguese_Brazil {#Portuguese-Brazil}
 ```
@@ -1282,7 +1282,7 @@ public static final MSLanguageId Portuguese_Brazil
 ```
 
 
-Portuguese (البرازيلية, المنطقة: Brazil, PTB) قيمة LanguageId
+البرتغالية (البرازيلية, المنطقة: البرازيل, PTB) LanguageId قيمة
 
 ### Portuguese_Portugal {#Portuguese-Portugal}
 ```
@@ -1290,7 +1290,7 @@ public static final MSLanguageId Portuguese_Portugal
 ```
 
 
-Portuguese (القياسية, المنطقة: Portugal, PTG) قيمة LanguageId
+البرتغالية (القياسية, المنطقة: البرتغال, PTG) LanguageId قيمة
 
 ### Punjabi {#Punjabi}
 ```
@@ -1298,7 +1298,7 @@ public static final MSLanguageId Punjabi
 ```
 
 
-Punjabi (المنطقة: India) قيمة LanguageId
+البنجابية (المنطقة: الهند) LanguageId قيمة
 
 ### Quechua_Bolivia {#Quechua-Bolivia}
 ```
@@ -1306,7 +1306,7 @@ public static final MSLanguageId Quechua_Bolivia
 ```
 
 
-Quechua (المنطقة: Bolivia) قيمة LanguageId
+الكويتشو (المنطقة: بوليفيا) LanguageId قيمة
 
 ### Quechua_Ecuador {#Quechua-Ecuador}
 ```
@@ -1314,7 +1314,7 @@ public static final MSLanguageId Quechua_Ecuador
 ```
 
 
-Quechua (المنطقة: Ecuador) قيمة LanguageId
+الكويتشو (المنطقة: الإكوادور) LanguageId قيمة
 
 ### Quechua_Peru {#Quechua-Peru}
 ```
@@ -1322,7 +1322,7 @@ public static final MSLanguageId Quechua_Peru
 ```
 
 
-Quechua (المنطقة: Peru) قيمة LanguageId
+الكويتشو (المنطقة: بيرو) LanguageId قيمة
 
 ### Romanian {#Romanian}
 ```
@@ -1330,7 +1330,7 @@ public static final MSLanguageId Romanian
 ```
 
 
-Romanian (المنطقة: Romania, ROM) قيمة LanguageId
+الرومانية (المنطقة: رومانيا, ROM) LanguageId قيمة
 
 ### Romansh {#Romansh}
 ```
@@ -1338,7 +1338,7 @@ public static final MSLanguageId Romansh
 ```
 
 
-Romansh (المنطقة: Switzerland) قيمة LanguageId
+الرومانسية (المنطقة: سويسرا) LanguageId قيمة
 
 ### Russian {#Russian}
 ```
@@ -1346,7 +1346,7 @@ public static final MSLanguageId Russian
 ```
 
 
-Russian (المنطقة: Russia, RUS) قيمة LanguageId
+الروسية (المنطقة: روسيا, RUS) LanguageId قيمة
 
 ### Sami_Inari {#Sami-Inari}
 ```
@@ -1354,7 +1354,7 @@ public static final MSLanguageId Sami_Inari
 ```
 
 
-Sami (Inari, المنطقة: Finland) قيمة LanguageId
+السامي (إناري, المنطقة: فنلندا) LanguageId قيمة
 
 ### Sami_Lule_Norway {#Sami-Lule-Norway}
 ```
@@ -1362,7 +1362,7 @@ public static final MSLanguageId Sami_Lule_Norway
 ```
 
 
-Sami (Lule, المنطقة: Norway) قيمة LanguageId
+السامي (لولي, المنطقة: النرويج) LanguageId قيمة
 
 ### Sami_Lule_Sweden {#Sami-Lule-Sweden}
 ```
@@ -1370,7 +1370,7 @@ public static final MSLanguageId Sami_Lule_Sweden
 ```
 
 
-Sami (Lule, المنطقة: Sweden) قيمة LanguageId
+السامي (لولي, المنطقة: السويد) LanguageId قيمة
 
 ### Sami_Northern_Finland {#Sami-Northern-Finland}
 ```
@@ -1378,7 +1378,7 @@ public static final MSLanguageId Sami_Northern_Finland
 ```
 
 
-Sami (Northern, المنطقة: Finland) قيمة LanguageId
+السامي (الشمالي, المنطقة: فنلندا) LanguageId قيمة
 
 ### Sami_Northern_Norway {#Sami-Northern-Norway}
 ```
@@ -1386,7 +1386,7 @@ public static final MSLanguageId Sami_Northern_Norway
 ```
 
 
-Sami (Northern, المنطقة: Norway) قيمة LanguageId
+السامي (الشمالي, المنطقة: النرويج) LanguageId قيمة
 
 ### Sami_Northern_Sweden {#Sami-Northern-Sweden}
 ```
@@ -1394,7 +1394,7 @@ public static final MSLanguageId Sami_Northern_Sweden
 ```
 
 
-Sami (Northern, المنطقة: Sweden) قيمة LanguageId
+السامي (الشمالي, المنطقة: السويد) LanguageId قيمة
 
 ### Sami_Skolt {#Sami-Skolt}
 ```
@@ -1402,7 +1402,7 @@ public static final MSLanguageId Sami_Skolt
 ```
 
 
-Sami (Skolt, المنطقة: Finland) قيمة LanguageId
+السامي (سكولت, المنطقة: فنلندا) LanguageId قيمة
 
 ### Sami_Southern_Norway {#Sami-Southern-Norway}
 ```
@@ -1410,7 +1410,7 @@ public static final MSLanguageId Sami_Southern_Norway
 ```
 
 
-Sami (Southern, المنطقة: Norway) قيمة LanguageId
+السامي (الجنوبي, المنطقة: النرويج) LanguageId قيمة
 
 ### Sami_Southern_Sweden {#Sami-Southern-Sweden}
 ```
@@ -1418,7 +1418,7 @@ public static final MSLanguageId Sami_Southern_Sweden
 ```
 
 
-Sami (Southern, المنطقة: Sweden) قيمة LanguageId
+السامي (الجنوبي, المنطقة: السويد) LanguageId قيمة
 
 ### Sanskrit {#Sanskrit}
 ```
@@ -1426,7 +1426,7 @@ public static final MSLanguageId Sanskrit
 ```
 
 
-Sanskrit (المنطقة: India) قيمة LanguageId
+السنسكريتية (المنطقة: الهند) LanguageId قيمة
 
 ### Serbian_Cyrillic_BIH {#Serbian-Cyrillic-BIH}
 ```
@@ -1434,7 +1434,7 @@ public static final MSLanguageId Serbian_Cyrillic_BIH
 ```
 
 
-Serbian (السيريلية, المنطقة: Bosnia and Herzegovina) قيمة LanguageId
+الصربية (السيريلية, المنطقة: البوسنة والهرسك) LanguageId قيمة
 
 ### Serbian_Cyrillic_Serbia {#Serbian-Cyrillic-Serbia}
 ```
@@ -1442,7 +1442,7 @@ public static final MSLanguageId Serbian_Cyrillic_Serbia
 ```
 
 
-Serbian (السيريلية, المنطقة: Serbia) قيمة LanguageId
+الصربية (السيريلية, المنطقة: صربيا) LanguageId قيمة
 
 ### Serbian_Latin_BIH {#Serbian-Latin-BIH}
 ```
@@ -1450,7 +1450,7 @@ public static final MSLanguageId Serbian_Latin_BIH
 ```
 
 
-الصربية (Latin، المنطقة: البوسنة والهرسك) قيمة LanguageId
+الصربية (اللاتينية, المنطقة: البوسنة والهرسك) LanguageId قيمة
 
 ### Serbian_Latin_Serbia {#Serbian-Latin-Serbia}
 ```
@@ -1458,7 +1458,7 @@ public static final MSLanguageId Serbian_Latin_Serbia
 ```
 
 
-الصربية (Latin، المنطقة: صربيا) قيمة LanguageId
+الصربية (اللاتينية, المنطقة: صربيا) LanguageId قيمة
 
 ### Sesotho_Sa_Leboa {#Sesotho-Sa-Leboa}
 ```
@@ -1466,7 +1466,7 @@ public static final MSLanguageId Sesotho_Sa_Leboa
 ```
 
 
-سيسوتو سا ليبوا (Northern Sotho، المنطقة: جنوب أفريقيا، SA) قيمة LanguageId
+السيسوتو سا ليبوا (السوثية الشمالية, المنطقة: جنوب أفريقيا, SA) LanguageId قيمة
 
 ### Setswana {#Setswana}
 ```
@@ -1474,7 +1474,7 @@ public static final MSLanguageId Setswana
 ```
 
 
-سيتسوانا (المنطقة: جنوب أفريقيا، SA) قيمة LanguageId
+Setswana (المنطقة: جنوب أفريقيا, SA) قيمة LanguageId
 
 ### Sinhala {#Sinhala}
 ```
@@ -1482,7 +1482,7 @@ public static final MSLanguageId Sinhala
 ```
 
 
-السنهالية (المنطقة: سريلانكا) قيمة LanguageId
+Sinhala (المنطقة: سريلانكا) قيمة LanguageId
 
 ### Slovak {#Slovak}
 ```
@@ -1490,7 +1490,7 @@ public static final MSLanguageId Slovak
 ```
 
 
-السلوفاكية (المنطقة: سلوفاكيا، SKY) قيمة LanguageId
+Slovak (المنطقة: سلوفاكيا, SKY) قيمة LanguageId
 
 ### Slovenian {#Slovenian}
 ```
@@ -1498,7 +1498,7 @@ public static final MSLanguageId Slovenian
 ```
 
 
-السلوفينية (المنطقة: سلوفينيا، SLV) قيمة LanguageId
+Slovenian (المنطقة: سلوفينيا, SLV) قيمة LanguageId
 
 ### Spanish_Argentina {#Spanish-Argentina}
 ```
@@ -1506,7 +1506,7 @@ public static final MSLanguageId Spanish_Argentina
 ```
 
 
-الإسبانية (المنطقة: الأرجنتين) قيمة LanguageId
+Spanish (المنطقة: الأرجنتين) قيمة LanguageId
 
 ### Spanish_Bolivia {#Spanish-Bolivia}
 ```
@@ -1514,7 +1514,7 @@ public static final MSLanguageId Spanish_Bolivia
 ```
 
 
-الإسبانية (المنطقة: بوليفيا) قيمة LanguageId
+Spanish (المنطقة: بوليفيا) قيمة LanguageId
 
 ### Spanish_Chile {#Spanish-Chile}
 ```
@@ -1522,7 +1522,7 @@ public static final MSLanguageId Spanish_Chile
 ```
 
 
-الإسبانية (المنطقة: تشيلي) قيمة LanguageId
+Spanish (المنطقة: تشيلي) قيمة LanguageId
 
 ### Spanish_Colombia {#Spanish-Colombia}
 ```
@@ -1530,7 +1530,7 @@ public static final MSLanguageId Spanish_Colombia
 ```
 
 
-الإسبانية (المنطقة: كولومبيا) قيمة LanguageId
+Spanish (المنطقة: كولومبيا) قيمة LanguageId
 
 ### Spanish_Costa_Rica {#Spanish-Costa-Rica}
 ```
@@ -1538,7 +1538,7 @@ public static final MSLanguageId Spanish_Costa_Rica
 ```
 
 
-الإسبانية (المنطقة: كوستاريكا) قيمة LanguageId
+Spanish (المنطقة: كوستاريكا) قيمة LanguageId
 
 ### Spanish_Dominican_Republic {#Spanish-Dominican-Republic}
 ```
@@ -1546,7 +1546,7 @@ public static final MSLanguageId Spanish_Dominican_Republic
 ```
 
 
-الإسبانية (المنطقة: جمهورية الدومينيكان) قيمة LanguageId
+Spanish (المنطقة: جمهورية الدومينيكان) قيمة LanguageId
 
 ### Spanish_Ecuador {#Spanish-Ecuador}
 ```
@@ -1554,7 +1554,7 @@ public static final MSLanguageId Spanish_Ecuador
 ```
 
 
-الإسبانية (المنطقة: إكوادور) قيمة LanguageId
+Spanish (المنطقة: إكوادور) قيمة LanguageId
 
 ### Spanish_El_Salvador {#Spanish-El-Salvador}
 ```
@@ -1562,7 +1562,7 @@ public static final MSLanguageId Spanish_El_Salvador
 ```
 
 
-الإسبانية (المنطقة: السلفادور) قيمة LanguageId
+Spanish (المنطقة: السلفادور) قيمة LanguageId
 
 ### Spanish_Guatemala {#Spanish-Guatemala}
 ```
@@ -1570,7 +1570,7 @@ public static final MSLanguageId Spanish_Guatemala
 ```
 
 
-الإسبانية (المنطقة: غواتيمالا) قيمة LanguageId
+Spanish (المنطقة: غواتيمالا) قيمة LanguageId
 
 ### Spanish_Honduras {#Spanish-Honduras}
 ```
@@ -1578,7 +1578,7 @@ public static final MSLanguageId Spanish_Honduras
 ```
 
 
-الإسبانية (المنطقة: هندوراس) قيمة LanguageId
+Spanish (المنطقة: هندوراس) قيمة LanguageId
 
 ### Spanish_Mexico {#Spanish-Mexico}
 ```
@@ -1586,7 +1586,7 @@ public static final MSLanguageId Spanish_Mexico
 ```
 
 
-الإسبانية (Mexican، المنطقة: المكسيك، ESM) قيمة LanguageId
+Spanish (Mexican, المنطقة: المكسيك, ESM) قيمة LanguageId
 
 ### Spanish_Modern_Sort {#Spanish-Modern-Sort}
 ```
@@ -1594,7 +1594,7 @@ public static final MSLanguageId Spanish_Modern_Sort
 ```
 
 
-الإسبانية (Modern Sort، المنطقة: إسبانيا، ESN) قيمة LanguageId
+Spanish (Modern Sort, المنطقة: إسبانيا, ESN) قيمة LanguageId
 
 ### Spanish_Nicaragua {#Spanish-Nicaragua}
 ```
@@ -1602,7 +1602,7 @@ public static final MSLanguageId Spanish_Nicaragua
 ```
 
 
-الإسبانية (المنطقة: نيكاراغوا) قيمة LanguageId
+Spanish (المنطقة: نيكاراغوا) قيمة LanguageId
 
 ### Spanish_Panama {#Spanish-Panama}
 ```
@@ -1610,7 +1610,7 @@ public static final MSLanguageId Spanish_Panama
 ```
 
 
-الإسبانية (المنطقة: بنما) قيمة LanguageId
+Spanish (المنطقة: بنما) قيمة LanguageId
 
 ### Spanish_Paraguay {#Spanish-Paraguay}
 ```
@@ -1618,7 +1618,7 @@ public static final MSLanguageId Spanish_Paraguay
 ```
 
 
-الإسبانية (المنطقة: باراغواي) قيمة LanguageId
+Spanish (المنطقة: باراغواي) قيمة LanguageId
 
 ### Spanish_Peru {#Spanish-Peru}
 ```
@@ -1626,7 +1626,7 @@ public static final MSLanguageId Spanish_Peru
 ```
 
 
-الإسبانية (المنطقة: بيرو) قيمة LanguageId
+Spanish (المنطقة: بيرو) قيمة LanguageId
 
 ### Spanish_Puerto_Rico {#Spanish-Puerto-Rico}
 ```
@@ -1634,7 +1634,7 @@ public static final MSLanguageId Spanish_Puerto_Rico
 ```
 
 
-الإسبانية (المنطقة: بورتو ريكو) قيمة LanguageId
+Spanish (المنطقة: بورتوريكو) قيمة LanguageId
 
 ### Spanish_Traditional_Sort {#Spanish-Traditional-Sort}
 ```
@@ -1642,7 +1642,7 @@ public static final MSLanguageId Spanish_Traditional_Sort
 ```
 
 
-الإسبانية (Traditional Sort، المنطقة: إسبانيا، ESP) قيمة LanguageId
+Spanish (Traditional Sort, المنطقة: إسبانيا, ESP) قيمة LanguageId
 
 ### Spanish_United_States {#Spanish-United-States}
 ```
@@ -1650,7 +1650,7 @@ public static final MSLanguageId Spanish_United_States
 ```
 
 
-الإسبانية (المنطقة: الولايات المتحدة) قيمة LanguageId
+Spanish (المنطقة: الولايات المتحدة) قيمة LanguageId
 
 ### Spanish_Uruguay {#Spanish-Uruguay}
 ```
@@ -1658,7 +1658,7 @@ public static final MSLanguageId Spanish_Uruguay
 ```
 
 
-الإسبانية (المنطقة: أوروغواي) قيمة LanguageId
+Spanish (المنطقة: أوروغواي) قيمة LanguageId
 
 ### Spanish_Venezuela {#Spanish-Venezuela}
 ```
@@ -1666,7 +1666,7 @@ public static final MSLanguageId Spanish_Venezuela
 ```
 
 
-الإسبانية (المنطقة: فنزويلا) قيمة LanguageId
+Spanish (المنطقة: فنزويلا) قيمة LanguageId
 
 ### Swedish_Finland {#Swedish-Finland}
 ```
@@ -1674,7 +1674,7 @@ public static final MSLanguageId Swedish_Finland
 ```
 
 
-السويدية (المنطقة: فنلندا) قيمة LanguageId
+السويدية (المنطقة: فنلندا) LanguageId قيمة
 
 ### Swedish_Sweden {#Swedish-Sweden}
 ```
@@ -1682,7 +1682,7 @@ public static final MSLanguageId Swedish_Sweden
 ```
 
 
-السويدية (المنطقة: السويد، SVE) قيمة LanguageId
+السويدية (المنطقة: السويد، SVE) LanguageId قيمة
 
 ### Syriac {#Syriac}
 ```
@@ -1690,7 +1690,7 @@ public static final MSLanguageId Syriac
 ```
 
 
-السريانية (المنطقة: سوريا) قيمة LanguageId
+السريانية (المنطقة: سوريا) LanguageId قيمة
 
 ### Tajik {#Tajik}
 ```
@@ -1698,7 +1698,7 @@ public static final MSLanguageId Tajik
 ```
 
 
-الطاجيكية (السيريلية، المنطقة: طاجيكستان) قيمة LanguageId
+الطاجيكية (السيريلية، المنطقة: طاجيكستان) LanguageId قيمة
 
 ### Tamazight {#Tamazight}
 ```
@@ -1706,7 +1706,7 @@ public static final MSLanguageId Tamazight
 ```
 
 
-الأمازيغية (اللاتينية، المنطقة: الجزائر) قيمة LanguageId
+الأمازيغية (اللاتينية، المنطقة: الجزائر) LanguageId قيمة
 
 ### Tamil {#Tamil}
 ```
@@ -1714,7 +1714,7 @@ public static final MSLanguageId Tamil
 ```
 
 
-التاميلية (المنطقة: الهند) قيمة LanguageId
+التاميلية (المنطقة: الهند) LanguageId قيمة
 
 ### Tatar {#Tatar}
 ```
@@ -1722,7 +1722,7 @@ public static final MSLanguageId Tatar
 ```
 
 
-التتارية (المنطقة: روسيا) قيمة LanguageId
+التترية (المنطقة: روسيا) LanguageId قيمة
 
 ### Telugu {#Telugu}
 ```
@@ -1730,7 +1730,7 @@ public static final MSLanguageId Telugu
 ```
 
 
-التيلوغو (المنطقة: الهند) قيمة LanguageId
+التيلوغو (المنطقة: الهند) LanguageId قيمة
 
 ### Thai {#Thai}
 ```
@@ -1738,7 +1738,7 @@ public static final MSLanguageId Thai
 ```
 
 
-التايلاندية (المنطقة: تايلاند) قيمة LanguageId
+التايلاندية (المنطقة: تايلاند) LanguageId قيمة
 
 ### Tibetan {#Tibetan}
 ```
@@ -1746,7 +1746,7 @@ public static final MSLanguageId Tibetan
 ```
 
 
-التبتية (المنطقة: الصين) قيمة LanguageId
+التبتية (المنطقة: الصين) LanguageId قيمة
 
 ### Turkish {#Turkish}
 ```
@@ -1754,7 +1754,7 @@ public static final MSLanguageId Turkish
 ```
 
 
-التركية (المنطقة: تركيا، TRK) قيمة LanguageId
+التركية (المنطقة: تركيا، TRK) LanguageId قيمة
 
 ### Turkmen {#Turkmen}
 ```
@@ -1762,7 +1762,7 @@ public static final MSLanguageId Turkmen
 ```
 
 
-التركمانية (المنطقة: تركمانستان) قيمة LanguageId
+التركمانية (المنطقة: تركمانستان) LanguageId قيمة
 
 ### Uighur {#Uighur}
 ```
@@ -1770,7 +1770,7 @@ public static final MSLanguageId Uighur
 ```
 
 
-الأويغورية (المنطقة: الصين) قيمة LanguageId
+الأويغورية (المنطقة: الصين) LanguageId قيمة
 
 ### Ukrainian {#Ukrainian}
 ```
@@ -1778,7 +1778,7 @@ public static final MSLanguageId Ukrainian
 ```
 
 
-الأوكرانية (المنطقة: أوكرانيا، UKR) قيمة LanguageId
+الأوكرانية (المنطقة: أوكرانيا، UKR) LanguageId قيمة
 
 ### Upper_Sorbian {#Upper-Sorbian}
 ```
@@ -1786,7 +1786,7 @@ public static final MSLanguageId Upper_Sorbian
 ```
 
 
-الصربية العليا (المنطقة: ألمانيا) قيمة LanguageId
+الصربية العليا (المنطقة: ألمانيا) LanguageId قيمة
 
 ### Urdu {#Urdu}
 ```
@@ -1794,7 +1794,7 @@ public static final MSLanguageId Urdu
 ```
 
 
-الأردية (المنطقة: جمهورية باكستان الإسلامية) قيمة LanguageId
+الأردية (المنطقة: جمهورية باكستان الإسلامية) LanguageId قيمة
 
 ### Uzbek_Cyrillic {#Uzbek-Cyrillic}
 ```
@@ -1802,7 +1802,7 @@ public static final MSLanguageId Uzbek_Cyrillic
 ```
 
 
-الأوزبكية (السيريلية، المنطقة: أوزبكستان) قيمة LanguageId
+الأوزبكية (السيريلية، المنطقة: أوزبكستان) LanguageId قيمة
 
 ### Uzbek_Latin {#Uzbek-Latin}
 ```
@@ -1810,7 +1810,7 @@ public static final MSLanguageId Uzbek_Latin
 ```
 
 
-الأوزبكية (اللاتينية، المنطقة: أوزبكستان) قيمة LanguageId
+الأوزبكية (اللاتينية، المنطقة: أوزبكستان) LanguageId قيمة
 
 ### Vietnamese {#Vietnamese}
 ```
@@ -1818,7 +1818,7 @@ public static final MSLanguageId Vietnamese
 ```
 
 
-الفيتنامية (المنطقة: فيتنام) قيمة LanguageId
+الفيتنامية (المنطقة: فيتنام) LanguageId قيمة
 
 ### Welsh {#Welsh}
 ```
@@ -1826,7 +1826,7 @@ public static final MSLanguageId Welsh
 ```
 
 
-الويلزية (المنطقة: المملكة المتحدة) قيمة LanguageId
+الويلزية (المنطقة: المملكة المتحدة) LanguageId قيمة
 
 ### Wolof {#Wolof}
 ```
@@ -1834,7 +1834,7 @@ public static final MSLanguageId Wolof
 ```
 
 
-الولوف (المنطقة: السنغال) قيمة LanguageId
+الولوف (المنطقة: السنغال) LanguageId قيمة
 
 ### Yakut {#Yakut}
 ```
@@ -1842,7 +1842,7 @@ public static final MSLanguageId Yakut
 ```
 
 
-اليكوتية (المنطقة: روسيا) قيمة LanguageId
+اليكوتية (المنطقة: روسيا) LanguageId قيمة
 
 ### Yi {#Yi}
 ```
@@ -1850,7 +1850,7 @@ public static final MSLanguageId Yi
 ```
 
 
-قيمة LanguageId للغة Yi (المنطقة: الصين)
+الي (المنطقة: الصين) LanguageId قيمة
 
 ### Yoruba {#Yoruba}
 ```
@@ -1858,7 +1858,7 @@ public static final MSLanguageId Yoruba
 ```
 
 
-قيمة LanguageId للغة Yoruba (المنطقة: نيجيريا)
+اليوروبا (المنطقة: نيجيريا) LanguageId قيمة
 
 ### isiXhosa {#isiXhosa}
 ```
@@ -1866,7 +1866,7 @@ public static final MSLanguageId isiXhosa
 ```
 
 
-قيمة LanguageId للغة isiXhosa (المنطقة: جنوب أفريقيا، SA)
+الإكسوسا (المنطقة: جنوب أفريقيا، SA) LanguageId قيمة
 
 ### isiZulu {#isiZulu}
 ```
@@ -1907,10 +1907,10 @@ public int getId()
 ```
 
 
-احصل على القيمة الصحيحة.
+احصل على القيمة عدد صحيح.
 
 **Returns:**
-int - القيمة الصحيحة.
+int - القيمة عدد صحيح.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

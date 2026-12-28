@@ -1,6 +1,6 @@
 ---
 title: "AxisValue"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل سجل AxisValue."
 type: docs
 weight: 11
@@ -13,11 +13,11 @@ public class AxisValue
 ```
 
 يمثل سجل AxisValue.
-## المنشئات
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
-| [AxisValue(int axisIndex, float value)](#AxisValue-int-float-) | منشئ |
+| [AxisValue(int axisIndex, float value)](#AxisValue-int-float-) | المُنشئ |
 ## الطرق
 
 | طريقة | الوصف |
@@ -25,7 +25,7 @@ public class AxisValue
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getAxisIndex()](#getAxisIndex--) | يحصل على حقل axisIndex. |
 | [getClass()](#getClass--) |  |
-| [getValue()](#getValue--) | يحصل على قيمة رقمية لهذه القيمة السمة. |
+| [getValue()](#getValue--) | يحصل على قيمة عددية لهذه القيمة السمة. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -39,13 +39,13 @@ public AxisValue(int axisIndex, float value)
 ```
 
 
-منشئ
+المُنشئ
 
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| axisIndex | int | فهرس صفر-قائم على أساس الصفر في مصفوفة سجلات المحور يحدد المحور الذي تنطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount. |
-| القيمة | float | القيمة الرقمية لهذه قيمة السمة. |
+| axisIndex | int | فهرس يبدأ من الصفر في مصفوفة سجلات المحور يحدد المحور الذي ينطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount. |
+| القيمة | float | القيمة الرقمية لهذه القيمة السمة. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -68,7 +68,7 @@ public int getAxisIndex()
 ```
 
 
-يحصل على حقل axisIndex. المواصفة: فهرس صفر-قائم على أساس الصفر في مصفوفة سجلات المحور يحدد المحور الذي تنطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount.
+يحصل على حقل axisIndex. المواصفة: فهرس يبدأ من الصفر في مصفوفة سجلات المحور يحدد المحور الذي تنطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount.
 
 **Returns:**
 int - حقل axisIndex.
@@ -88,10 +88,10 @@ public float getValue()
 ```
 
 
-يحصل على قيمة رقمية لهذه القيمة السمة.
+يحصل على قيمة عددية لهذه القيمة السمة.
 
 **Returns:**
-float - قيمة رقمية لهذه القيمة السمة.
+float - قيمة عددية لهذه القيمة السمة.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

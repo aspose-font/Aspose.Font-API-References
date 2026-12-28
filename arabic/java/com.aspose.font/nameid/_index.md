@@ -1,9 +1,9 @@
 ---
 title: "NameId"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
+second_title: "مرجع Aspose.Font لـ Java API"
 description: "يمثل تعداد NameId."
 type: docs
-weight: 67
+weight: 70
 url: /ar/java/com.aspose.font/nameid/
 ---
 **Inheritance:**
@@ -17,9 +17,9 @@ public final class NameId
 
 | حقل | الوصف |
 | --- | --- |
-| [CompatibleFull](#CompatibleFull) | 18 متوافق كامل (Macintosh فقط)؛ على Macintosh، يتم إنشاء اسم القائمة باستخدام مورد Font. |
+| [CompatibleFull](#CompatibleFull) | 18 متوافق كامل (Macintosh فقط)؛ على Macintosh، يتم إنشاء اسم القائمة باستخدام مورد الخط. |
 | [CopyrightNotice](#CopyrightNotice) | 0 إشعار حقوق النشر. |
-| [DarkBackground](#DarkBackground) | هذا المعرف، إذا استُخدم في مصفوفة تسميات لوحة الألوان (Palette Labels Array) لجدول CPAL، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية داكنة مثل الأسود. |
+| [DarkBackground](#DarkBackground) | هذا المعرف، إذا استُخدم في مصفوفة تسميات لوحة ألوان جدول CPAL\\u2019s، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية داكنة مثل الأسود |
 | [Description](#Description) | 10 الوصف؛ وصف الخط. |
 | [DesignerName](#DesignerName) | 9 المصمم؛ اسم المصمم للخط. |
 | [FontFamily](#FontFamily) | 1 عائلة الخط. |
@@ -27,19 +27,19 @@ public final class NameId
 | [FullName](#FullName) | 4 الاسم الكامل للخط. |
 | [LicenseDescription](#LicenseDescription) | 13 وصف الترخيص؛ وصف لكيفية الاستخدام القانوني للخط، أو سيناريوهات مثال مختلفة للاستخدام المرخص. |
 | [LicenseInfoUrl](#LicenseInfoUrl) | 14 عنوان URL لمعلومات الترخيص، حيث يمكن العثور على معلومات ترخيص إضافية. |
-| [LightBackground](#LightBackground) | هذا المعرف، إذا استُخدم في CPAL table\\u2019s Palette Labels Array، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية فاتحة مثل الأبيض. |
+| [LightBackground](#LightBackground) | هذا المعرف، إذا استُخدم في مصفوفة تسميات لوحة ألوان جدول CPAL\\u2019s، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية فاتحة مثل الأبيض. |
 | [ManufacturerName](#ManufacturerName) | 8 اسم الشركة المصنعة. |
-| [PostScriptCID](#PostScriptCID) | وجوده في الخط يعني أن nameID 6 يحتوي على اسم خط PostScript يُقصد استخدامه مع استدعاء \\u201ccomposefont\\u201d لتشغيل الخط في مفسر PostScript. |
+| [PostScriptCID](#PostScriptCID) | وجوده في الخط يعني أن nameID 6 يحتوي على اسم خط PostScript يُقصد به الاستخدام مع استدعاء \\u201ccomposefont\\u201d لتفعيل الخط في مفسّر PostScript. |
 | [PostScriptName](#PostScriptName) | 6 اسم PostScript للخط. |
-| [PreferredFamily](#PreferredFamily) | 15 محجوز 16 العائلة المفضلة (Windows فقط)؛ في Windows، يُعرض اسم العائلة في قائمة الخط؛ يُقدم اسم الفئة الفرعية كاسم النمط. |
-| [PreferredSubfamily](#PreferredSubfamily) | 17 الفئة الفرعية المفضلة (Windows فقط)؛ في Windows، يُعرض اسم العائلة في قائمة الخط؛ يُقدم اسم الفئة الفرعية كاسم النمط. |
+| [PreferredFamily](#PreferredFamily) | 15 محجوز 16 العائلة المفضلة (لنظام Windows فقط)؛ في Windows، يُعرض اسم العائلة في قائمة الخط؛ يُقدم اسم الفئة الفرعية كاسم النمط. |
+| [PreferredSubfamily](#PreferredSubfamily) | 17 الفئة الفرعية المفضلة (لنظام Windows فقط)؛ في Windows، يُعرض اسم العائلة في قائمة الخط؛ يُقدم اسم الفئة الفرعية كاسم النمط. |
 | [SampleText](#SampleText) | 19 نص عينة. |
 | [TrademarkNotice](#TrademarkNotice) | 7 إشعار العلامة التجارية. |
 | [UniqueFontId](#UniqueFontId) | 3 مواصفة Apple: تعريف فريد للفئة الفرعية. 3 مواصفة MS: معرف فريد للخط. |
 | [UrlDesigner](#UrlDesigner) | 12 عنوان URL لمصمم الخط (مع البروتوكول، مثل http://، ftp://) |
 | [UrlVendor](#UrlVendor) | 11 عنوان URL لبائع الخط (مع البروتوكول، مثل http://، ftp://). |
-| [VariationsPostScriptNamePrefix](#VariationsPostScriptNamePrefix) | إذا كان موجودًا في خط متغير، قد يُستخدم كبادئة للعائلة في خوارزمية توليد اسم PostScript للخطوط المتغيرة. |
-| [Version](#Version) | 5 نسخة جدول الأسماء. |
+| [VariationsPostScriptNamePrefix](#VariationsPostScriptNamePrefix) | إذا كان موجودًا في خط متغيّر، قد يُستخدم كبادئة للعائلة في خوارزمية توليد اسم PostScript للخطوط المتغيّرة. |
+| [Version](#Version) | 5 إصدار جدول الأسماء. |
 | [WwsFamilyName](#WwsFamilyName) | يُستخدم لتوفير اسم عائلة متوافق مع WWS في حال عدم توافق الإدخالات للمعرفين 16 و17 مع نموذج WWS. |
 | [WwsSubfamilyName](#WwsSubfamilyName) | يُستخدم بالاشتراك مع المعرف 21، هذا المعرف يوفر اسم فئة فرعية متوافق مع WWS (يعكس فقط خصائص الوزن والعرض والانحدار) في حال عدم توافق الإدخالات للمعرفين 16 و17 مع نموذج WWS. |
 ## الطرق
@@ -49,7 +49,7 @@ public final class NameId
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [fromId(int id)](#fromId-int-) | ينشئ معرف اسم من قيمة عددية. |
 | [getClass()](#getClass--) |  |
-| [getId()](#getId--) | احصل على القيمة الصحيحة. |
+| [getId()](#getId--) | احصل على القيمة عدد صحيح. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,7 +63,7 @@ public static final NameId CompatibleFull
 ```
 
 
-18 الاسم الكامل المتوافق (Macintosh فقط)؛ على Macintosh، يُنشأ اسم القائمة باستخدام مورد الخط. عادةً ما يتطابق هذا مع الاسم الكامل. إذا رغبت في ظهور اسم الخط بشكل مختلف عن الاسم الكامل، يمكنك إدراج الاسم الكامل المتوافق في المعرف 18. هذا الاسم لا يستخدمه نظام Mac OS نفسه، لكنه قد يُستخدم من قبل مطوري التطبيقات (مثل Adobe).
+18 الاسم الكامل المتوافق (لـ Macintosh فقط)؛ على Macintosh، يُبنى اسم القائمة باستخدام مورد الخط. عادةً ما يطابق الاسم الكامل. إذا أردت أن يظهر اسم الخط مختلفًا عن الاسم الكامل، يمكنك إدراج الاسم الكامل المتوافق في المعرف 18. هذا الاسم لا يستخدمه نظام Mac OS نفسه، لكنه قد يُستخدم من قبل مطوري التطبيقات (مثل Adobe).
 
 ### CopyrightNotice {#CopyrightNotice}
 ```
@@ -79,7 +79,7 @@ public static final NameId DarkBackground
 ```
 
 
-هذا المعرف، إذا استُخدم في مصفوفة تسميات لوحة الألوان (Palette Labels Array) لجدول CPAL، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية داكنة مثل الأسود.
+هذا المعرف، إذا استُخدم في مصفوفة تسميات لوحة ألوان جدول CPAL\\u2019s، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية داكنة مثل الأسود
 
 ### Description {#Description}
 ```
@@ -111,7 +111,7 @@ public static final NameId FontSubfamily
 ```
 
 
-2 Font Subfamily. هذه السلسلة هي عائلة الخط التي يراها المستخدم على منصات ماك.
+2 Font Subfamily. هذه السلسلة هي عائلة الخط التي يراها المستخدم على منصات Macintosh.
 
 ### FullName {#FullName}
 ```
@@ -143,7 +143,7 @@ public static final NameId LightBackground
 ```
 
 
-هذا المعرف، إذا استُخدم في CPAL table\\u2019s Palette Labels Array، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية فاتحة مثل الأبيض.
+هذا المعرف، إذا استُخدم في مصفوفة تسميات لوحة ألوان جدول CPAL\\u2019s، يحدد أن لوحة الألوان المقابلة في جدول CPAL مناسبة للاستخدام مع الخط عند عرضه على خلفية فاتحة مثل الأبيض.
 
 ### ManufacturerName {#ManufacturerName}
 ```
@@ -159,7 +159,7 @@ public static final NameId PostScriptCID
 ```
 
 
-وجوده في الخط يعني أن nameID 6 يحتوي على اسم خط PostScript يُقصد استخدامه مع استدعاء \\u201ccomposefont\\u201d لتشغيل الخط في مفسر PostScript.
+وجوده في الخط يعني أن nameID 6 يحتوي على اسم خط PostScript يُقصد به الاستخدام مع استدعاء \\u201ccomposefont\\u201d لتفعيل الخط في مفسّر PostScript.
 
 ### PostScriptName {#PostScriptName}
 ```
@@ -175,7 +175,7 @@ public static final NameId PreferredFamily
 ```
 
 
-15 Reserved 16 Preferred Family (Windows only); في نظام Windows، يتم عرض اسم العائلة في قائمة الخط؛ ويتم تقديم اسم الفئة الفرعية كاسم النمط. لأسباب تاريخية، احتوت عائلات الخطوط على حد أقصى من أربعة أنماط، لكن مصممي الخطوط قد يجمعون أكثر من أربعة خطوط في عائلة واحدة. تسمح معرفات Preferred Family و Preferred Subfamily للمصممين بتضمين تجميعات العائلة/الفئة الفرعية المفضلة. تكون هذه المعرفات موجودة فقط إذا كانت مختلفة عن المعرفين 1 و 2.
+15 Reserved 16 Preferred Family (Windows only); في Windows، يتم عرض اسم العائلة في قائمة الخط؛ ويتم تقديم اسم الفئة الفرعية كاسم النمط. لأسباب تاريخية، احتوت عائلات الخط على حد أقصى من أربعة أنماط، لكن مصممي الخطوط قد يجمعون أكثر من أربعة خطوط في عائلة واحدة. تسمح معرفات Preferred Family و Preferred Subfamily لمصممي الخطوط بتضمين تجميعات العائلة/الفئة الفرعية المفضلة. تكون هذه المعرفات موجودة فقط إذا كانت مختلفة عن المعرفين 1 و 2.
 
 ### PreferredSubfamily {#PreferredSubfamily}
 ```
@@ -183,7 +183,7 @@ public static final NameId PreferredSubfamily
 ```
 
 
-17 Preferred Subfamily (Windows only); في نظام Windows، يتم عرض اسم العائلة في قائمة الخط؛ ويتم تقديم اسم الفئة الفرعية كاسم النمط. لأسباب تاريخية، احتوت عائلات الخطوط على حد أقصى من أربعة أنماط، لكن مصممي الخطوط قد يجمعون أكثر من أربعة خطوط في عائلة واحدة. تسمح معرفات Preferred Family و Preferred Subfamily للمصممين بتضمين تجميعات العائلة/الفئة الفرعية المفضلة. تكون هذه المعرفات موجودة فقط إذا كانت مختلفة عن المعرفين 1 و 2.
+17 Preferred Subfamily (Windows only); في Windows، يتم عرض اسم العائلة في قائمة الخط؛ ويتم تقديم اسم الفئة الفرعية كاسم النمط. لأسباب تاريخية، احتوت عائلات الخط على حد أقصى من أربعة أنماط، لكن مصممي الخطوط قد يجمعون أكثر من أربعة خطوط في عائلة واحدة. تسمح معرفات Preferred Family و Preferred Subfamily لمصممي الخطوط بتضمين تجميعات العائلة/الفئة الفرعية المفضلة. تكون هذه المعرفات موجودة فقط إذا كانت مختلفة عن المعرفين 1 و 2.
 
 ### SampleText {#SampleText}
 ```
@@ -223,7 +223,7 @@ public static final NameId UrlVendor
 ```
 
 
-11 URL of the Font vendor (with procotol, e.g., http://, ftp://). إذا تم تضمين رقم تسلسلي فريد في عنوان URL، يمكن استخدامه لتسجيل الخط.
+11 URL of the Font vendor (with protocol, e.g., http://, ftp://). إذا تم تضمين رقم تسلسلي فريد في URL، يمكن استخدامه لتسجيل الخط.
 
 ### VariationsPostScriptNamePrefix {#VariationsPostScriptNamePrefix}
 ```
@@ -231,7 +231,7 @@ public static final NameId VariationsPostScriptNamePrefix
 ```
 
 
-إذا كان موجودًا في خط متغير، قد يُستخدم كبادئة للعائلة في خوارزمية توليد اسم PostScript للخطوط المتغيرة.
+إذا كان موجودًا في خط متغيّر، قد يُستخدم كبادئة للعائلة في خوارزمية توليد اسم PostScript للخطوط المتغيّرة.
 
 ### Version {#Version}
 ```
@@ -239,7 +239,7 @@ public static final NameId Version
 ```
 
 
-5 نسخة جدول الأسماء.
+5 إصدار جدول الأسماء.
 
 ### WwsFamilyName {#WwsFamilyName}
 ```
@@ -283,7 +283,7 @@ public static NameId fromId(int id)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معرف | int | قيمة عددية صحيحة. |
+| id | int | قيمة عددية صحيحة. |
 
 **Returns:**
 [NameId](../../com.aspose.font/nameid) - The name id.
@@ -303,10 +303,10 @@ public int getId()
 ```
 
 
-احصل على القيمة الصحيحة.
+احصل على القيمة عدد صحيح.
 
 **Returns:**
-int - القيمة الصحيحة.
+int - القيمة عدد صحيح.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

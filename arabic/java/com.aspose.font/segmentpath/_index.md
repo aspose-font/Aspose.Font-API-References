@@ -1,9 +1,9 @@
 ---
 title: "SegmentPath"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل مسار التصوير."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل مسار التصيير."
 type: docs
-weight: 73
+weight: 81
 url: /ar/java/com.aspose.font/segmentpath/
 ---
 **Inheritance:**
@@ -15,15 +15,15 @@ java.lang.Cloneable
 public class SegmentPath implements Cloneable
 ```
 
-يمثل مسار التصوير.
+يمثل مسار التصيير.
 ## الطرق
 
 | طريقة | الوصف |
 | --- | --- |
-| [clone()](#clone--) | ينسخ Path. |
+| [clone()](#clone--) | ينسخ المسار. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getSegments()](#getSegments--) | يحصل على مقاطع Path. |
+| [getSegments()](#getSegments--) | يحصل على مقاطع المسار. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -37,10 +37,10 @@ public Object clone()
 ```
 
 
-ينسخ Path.
+ينسخ المسار.
 
 **Returns:**
-java.lang.Object - نسخة من Path.
+java.lang.Object - نسخة من المسار.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -72,7 +72,7 @@ public PathSegmentCollection getSegments()
 ```
 
 
-يحصل على مقاطع Path.
+يحصل على مقاطع المسار.
 
 **Returns:**
 [PathSegmentCollection](../../com.aspose.font/pathsegmentcollection) - Path segments.

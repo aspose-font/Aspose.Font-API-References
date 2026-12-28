@@ -1,7 +1,7 @@
 ---
 title: "TtfVmtxTable.LongVerMetric"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل سجل القياسات العمودية."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل سجل المقاييس العمودية."
 type: docs
 weight: 10
 url: /ar/java/com.aspose.font/ttfvmtxtable.longvermetric/
@@ -12,10 +12,10 @@ java.lang.Object
 public static class TtfVmtxTable.LongVerMetric
 ```
 
-يمثل سجل القياسات العمودية.
-## المنشئات
+يمثل سجل المقاييس العمودية.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [LongVerMetric()](#LongVerMetric--) |  |
 ## الطرق
@@ -25,9 +25,9 @@ public static class TtfVmtxTable.LongVerMetric
 | [clone()](#clone--) |  |
 | [equals(TtfVmtxTable.LongVerMetric obj1, TtfVmtxTable.LongVerMetric obj2)](#equals-com.aspose.font.TtfVmtxTable.LongVerMetric-com.aspose.font.TtfVmtxTable.LongVerMetric-) |  |
 | [equals(Object obj)](#equals-java.lang.Object-) |  |
-| [getAdvanceHeight()](#getAdvanceHeight--) | يحصل على قيمة الارتفاع المتقدم. |
+| [getAdvanceHeight()](#getAdvanceHeight--) | يحصل على قيمة ارتفاع التقدم. |
 | [getClass()](#getClass--) |  |
-| [getTopSideBearing()](#getTopSideBearing--) | يحصل على قيمة التحمل العلوي الجانبي. |
+| [getTopSideBearing()](#getTopSideBearing--) | يحصل على قيمة التحمل الجانبي العلوي. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -78,7 +78,7 @@ public boolean equals(Object obj)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| كائن | java.lang.Object |  |
+| obj | java.lang.Object |  |
 
 **Returns:**
 boolean
@@ -88,10 +88,10 @@ public int getAdvanceHeight()
 ```
 
 
-يحصل على قيمة الارتفاع المتقدم.
+يحصل على قيمة ارتفاع التقدم.
 
 **Returns:**
-int - قيمة الارتفاع المتقدم.
+int - قيمة ارتفاع التقدم.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -108,10 +108,10 @@ public short getTopSideBearing()
 ```
 
 
-يحصل على قيمة التحمل العلوي الجانبي.
+يحصل على قيمة التحمل الجانبي العلوي.
 
 **Returns:**
-short - قيمة التحمل العلوي الجانبي.
+short - قيمة التحمل الجانبي العلوي.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

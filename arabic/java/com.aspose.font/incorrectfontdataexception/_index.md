@@ -1,9 +1,9 @@
 ---
 title: "IncorrectFontDataException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل الاستثناءات للحالات التي تكون فيها بعض قيم كائن الخط غير صالحة."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناءات للحالات التي تكون فيها بعض قيم كائن الخط غير صالحة."
 type: docs
-weight: 57
+weight: 59
 url: /ar/java/com.aspose.font/incorrectfontdataexception/
 ---
 **Inheritance:**
@@ -12,10 +12,10 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class IncorrectFontDataException extends FontException
 ```
 
-يمثل الاستثناءات للحالات التي تكون فيها بعض قيم كائن الخط غير صالحة.
-## المنشئات
+يمثل استثناءات للحالات التي تكون فيها بعض قيم كائن الخط غير صالحة.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [IncorrectFontDataException()](#IncorrectFontDataException--) | ينشئ كائن FontAgrumentException جديد. |
 | [IncorrectFontDataException(String message)](#IncorrectFontDataException-java.lang.String-) | ينشئ كائن FontAgrumentException جديد. |
@@ -64,7 +64,7 @@ public IncorrectFontDataException(String message)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### IncorrectFontDataException(String message, RuntimeException innerException) {#IncorrectFontDataException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -77,8 +77,8 @@ public IncorrectFontDataException(String message, RuntimeException innerExceptio
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```

@@ -1,9 +1,9 @@
 ---
 title: "FontNotSupportedOperationException"
-second_title: "مرجع API لـ Aspose.Font لـ Java"
-description: "يمثل استثناء العملية غير المدعومة."
+second_title: "مرجع Aspose.Font لـ Java API"
+description: "يمثل استثناء عملية غير مدعومة."
 type: docs
-weight: 45
+weight: 47
 url: /ar/java/com.aspose.font/fontnotsupportedoperationexception/
 ---
 **Inheritance:**
@@ -12,10 +12,10 @@ java.lang.Object, java.lang.Throwable, java.lang.Exception, java.lang.RuntimeExc
 public class FontNotSupportedOperationException extends FontException
 ```
 
-يمثل استثناء العملية غير المدعومة. يمكن رمي الاستثناء في حالة عدم دعم بعض العمليات لنوع خط معين.
-## المنشئات
+يمثل استثناء عملية غير مدعومة. يمكن إلقاء الاستثناء في حالة عدم دعم بعض العمليات لنوع الخط المحدد.
+## المُنشئات
 
-| منشئ | الوصف |
+| المُنشئ | الوصف |
 | --- | --- |
 | [FontNotSupportedOperationException()](#FontNotSupportedOperationException--) | ينشئ كائنًا جديدًا من نوع FontNotSupportedOperationException. |
 | [FontNotSupportedOperationException(String message)](#FontNotSupportedOperationException-java.lang.String-) | ينشئ كائنًا جديدًا من نوع FontNotSupportedOperationException. |
@@ -64,7 +64,7 @@ public FontNotSupportedOperationException(String message)
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
 
 ### FontNotSupportedOperationException(String message, RuntimeException innerException) {#FontNotSupportedOperationException-java.lang.String-java.lang.RuntimeException-}
 ```
@@ -77,8 +77,8 @@ public FontNotSupportedOperationException(String message, RuntimeException inner
 **Parameters:**
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| رسالة | java.lang.String | رسالة تصف الخطأ. |
-| innerException | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
+| الرسالة | java.lang.String | رسالة تصف الخطأ. |
+| الاستثناء الداخلي | java.lang.RuntimeException | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
 ### addSuppressed(Throwable arg0) {#addSuppressed-java.lang.Throwable-}
 ```
