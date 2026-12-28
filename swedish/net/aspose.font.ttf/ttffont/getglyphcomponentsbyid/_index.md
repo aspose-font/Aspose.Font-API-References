@@ -1,14 +1,14 @@
 ---
-title: GetGlyphComponentsById
-second_title: Aspose.Font för .NET API-referens
-description: Får en glyf efter glyfidentifierare godkänd och fyller godkänd lista med glyfidentifierare med komponenterna av denna glyph. Glyfid är ett unikt nummer för en glyf vilket är teckensnittsberoende. TTF TeckensnittsglyphidGlyphStringIdaspose.font.glyphs/glyphstringid klass eller GlyphUInt32Idaspose.font.glyphs/glyphuint32id  class. Namn sträng glyphadressering stöds för TTFteckensnitt via Posttabellmappning. Om CFFteckensnittet är inuti används CFFstrukturerna för att adressera glyfer efter namn.
+title: "TtfFont.GetGlyphComponentsById"
+second_title: "Aspose.Font för .NET API-referens"
+description: "TtfFont-metod. Hämtar ett tecken med den angivna teckenidentifieraren och fyller den angivna listan med teckenidentifierare med komponenterna för detta tecken. Tecken‑id är ett unikt nummer för ett tecken som är beroende av teckensnittstyp. TTF‑teckensnittets tecken‑id kan vara en instans av GlyphStringId‑klass eller GlyphUInt32Id‑klass. Namnsträng‑adressning av tecken stöds för TTF‑teckensnitt via Post‑tabellmappning. Vid CFF‑teckensnitt används CFF‑strukturerna för att adressera tecken efter namn."
 type: docs
 weight: 190
 url: /sv/net/aspose.font.ttf/ttffont/getglyphcomponentsbyid/
 ---
 ## GetGlyphComponentsById(GlyphId, GlyphIdList) {#getglyphcomponentsbyid}
 
-Får en glyf efter glyfidentifierare godkänd och fyller godkänd lista med glyfidentifierare med komponenterna av denna glyph. Glyf-id är ett unikt nummer för en glyf, vilket är teckensnittsberoende. TTF Teckensnittsglyph-id[`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) klass eller ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) ) class. Namn (sträng) glyph-adressering stöds för TTF-teckensnitt via Post-tabellmappning. Om CFF-teckensnittet är inuti, används CFF-strukturerna för att adressera glyfer efter namn.
+Hämtar ett tecken med den angivna teckenidentifieraren och fyller den angivna listan med teckenidentifierare med komponenterna för detta tecken. Tecken‑id är ett unikt nummer för ett tecken, vilket är beroende av teckensnittstyp. TTF‑teckensnittets tecken‑id kan vara en instans av ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/))‑klass eller ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/))‑klass. Namn (string) teckenadressning stöds för TTF‑teckensnitt via Post‑tabellmappning. Vid CFF‑teckensnitt används CFF‑strukturerna för att adressera tecken efter namn.
 
 ```csharp
 public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
@@ -16,26 +16,26 @@ public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToP
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| id | GlyphId | Glyf-id. |
-| componentsToPopulate | GlyphIdList | Lista över glyfidentifierare att fylla. |
+| id | GlyphId | Tecken‑id. |
+| componentsToPopulate | GlyphIdList | Lista med teckenidentifierare att fylla. |
 
-### Anmärkningar
+## Anmärkningar
 
-Tomma samlingskomponenterToPopulate ska skickas som kommer att innehålla id-lista för glyfkomponenter.
+En tom samling componentsToPopulate bör skickas som kommer att innehålla listan med teckenkomponent‑id.
 
 ### Se även
 
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* namnutrymme [Aspose.Font.Ttf](../../ttffont)
-* hopsättning [Aspose.Font](../../../)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(string, GlyphIdList) {#getglyphcomponentsbyid_1}
 
-Får en glyf efter glyfnamn skickad och fyller godkänd lista med glyfidentifierare med komponenterna av denna glyf.
+Hämtar en glyph med det angivna glyph‑namnet och fyller den medföljande listan med glyph‑identifierare med komponenterna i denna glyph.
 
 ```csharp
 public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPopulate)
@@ -43,25 +43,25 @@ public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPop
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphName | String | Glyfnamn. |
-| componentsToPopulate | GlyphIdList | Lista över glyfidentifierare att fylla. |
+| glyphName | Sträng | Teckennamn. |
+| componentsToPopulate | GlyphIdList | Lista med teckenidentifierare att fylla. |
 
-### Anmärkningar
+## Anmärkningar
 
-Tomma samlingskomponenterToPopulate ska skickas som kommer att innehålla id-lista för glyfkomponenter.
+En tom samling componentsToPopulate bör skickas som kommer att innehålla listan med teckenkomponent‑id.
 
 ### Se även
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* namnutrymme [Aspose.Font.Ttf](../../ttffont)
-* hopsättning [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(uint, GlyphIdList) {#getglyphcomponentsbyid_2}
 
-Får en glyf efter glyfindex godkänd och fyller godkänd lista med glyfidentifierare med komponenterna av denna glyf.
+Hämtar en glyph med det angivna glyph‑indexet och fyller den medföljande listan med glyph‑identifierare med komponenterna i denna glyph.
 
 ```csharp
 public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
@@ -69,18 +69,18 @@ public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
 
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| id | UInt32 | Glyfindex. |
-| componentsToPopulate | GlyphIdList | Lista över glyfidentifierare att fylla. |
+| id | UInt32 | Teckenindex. |
+| componentsToPopulate | GlyphIdList | Lista med teckenidentifierare att fylla. |
 
-### Anmärkningar
+## Anmärkningar
 
-Tomma samlingskomponenterToPopulate ska skickas som kommer att innehålla id-lista för glyfkomponenter.
+En tom samling componentsToPopulate bör skickas som kommer att innehålla listan med teckenkomponent‑id.
 
 ### Se även
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* namnutrymme [Aspose.Font.Ttf](../../ttffont)
-* hopsättning [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
