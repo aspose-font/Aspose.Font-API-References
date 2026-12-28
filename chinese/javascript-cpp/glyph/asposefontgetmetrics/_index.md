@@ -5,12 +5,12 @@ description: "从字体文件获取信息（元数据）。"
 type: docs
 url: /zh/javascript-cpp/glyph/asposefontgetmetrics/
 ---
-## FontGetFontMetrics function
+## AsposeFontGetMetrics function
 
 _获取字体的字形计数._
 
 ```js
-function FontGetFontMetrics(
+function AsposeFontGetMetrics(
     fileBlob,
     fileName
 )
@@ -26,8 +26,8 @@ function FontGetFontMetrics(
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 错误代码（0 表示无错误） |
-|  | errorText | 错误文本（"" 表示无错误） |
+|  | errorCode | 错误代码 (0 表示无错误) |
+|  | errorText | 错误文本 (\"\" 表示无错误) |
 |  | 度量 | JSON 对象 |
 | * 上升 |
 | * 下降 |
@@ -68,7 +68,7 @@ JSON 对象
   var ffileFontGetGlyphCount = function (e) {
     const file_reader = new FileReader();
     file_reader.onload = (event) => {
-      const json = FontGetFontMetrics(event.target.result, e.target.files[0].name);
+      const json = AsposeFontGetMetrics(event.target.result, e.target.files[0].name);
       if (json.errorCode == 0) {
         document.getElementById('output').textContent = "Glyph count: " + json.glyphCount;
       }

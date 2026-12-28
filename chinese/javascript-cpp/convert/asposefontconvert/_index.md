@@ -8,7 +8,7 @@ url: /zh/javascript-cpp/convert/asposefontconvert/
 ---
 ## AsposeFontConvert function
 
-将字体转换为其他格式。
+将字体转换为另一种格式。
 
 ```js
 function AsposeFontConvert(
@@ -31,8 +31,8 @@ function AsposeFontConvert(
 JSON 对象
 | 字段 | 描述 |
 | ----- | ----------- |
-|  | errorCode | 错误代码（0 表示无错误） |
-|  | errorText | 错误文本（"" 表示无错误） |
+|  | errorCode | 错误代码 (0 表示无错误) |
+|  | errorText | 错误文本 (\"\" 表示无错误) |
 |  | fileNameResult | 结果文件名 |
 
 ### 备注
@@ -88,7 +88,7 @@ JSON 对象
 
 ```
 
-### 另请参阅
+### 另见
 
 * enum [FontType](../../enumerations/fonttype/)
 * enum [FontSavingFormats](../../enumerations/fontsavingformats/)
