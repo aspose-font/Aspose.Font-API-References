@@ -1,5 +1,5 @@
 ---
-title: "Funciones de conversión de fuente"
+title: "Funciones de conversión de fuentes"
 second_title: "Aspose.Font para JavaScript vía C++"
 description: "Funciones para convertir fuentes a formatos TrueType."
 type: docs

@@ -1,5 +1,5 @@
 ---
-title: "Enum FontType"
+title: "Enumeración FontType"
 second_title: "Aspose.Font para JavaScript vía C++"
 description: "Aspose.Font.FontType enum. Especifica el tipo de fuente"
 type: docs

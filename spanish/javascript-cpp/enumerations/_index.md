@@ -17,8 +17,8 @@ url: /es/javascript-cpp/enumerations/
 | [TtfNameTableMSPlatformSpecificId](./ttfnametableMSPlatformSpecificId/) | Representa la enumeración MSPlatformSpecificId. |
 | [TtfNameTableMacPlatformSpecificId](./ttfnametableMacPlatformSpecificId/) | Representa la enumeración MacPlatformSpecificId. |
 | [TtfNameTableUnicodePlatformSpecificId](./ttfnametableUnicodePlatformSpecificId/) | Representa la enumeración UnicodePlatformSpecificId. |
-| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Enumeración del id de idioma de la plataforma Macintosh. |
-| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Enumeración del id de idioma de la plataforma Microsoft. |
+| [TtfNameTableMacLanguageId](./ttfnametablemaclanguageid/) | Enumeración de id de idioma de la plataforma Macintosh. |
+| [TtfNameTableMSLanguageId](./ttfnametablemslanguageid/) | Enumeración de ID de idioma de la plataforma Microsoft. |
 
 ```js
 /* Web Worker*/

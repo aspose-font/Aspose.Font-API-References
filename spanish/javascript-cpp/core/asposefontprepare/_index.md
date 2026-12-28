@@ -6,7 +6,7 @@ type: docs
 url: /es/javascript-cpp/core/asposefontprepare/
 ---
 
-_Guarda el BLOB en el Memory FS para su procesamiento._
+_Guarda el BLOB en el FS de memoria para su procesamiento._
 
 ```js
 function AsposeFontPrepare(
