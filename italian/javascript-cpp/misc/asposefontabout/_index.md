@@ -1,14 +1,14 @@
 ---
 title: "AsposeFontAbout"
 second_title: "Aspose.Font per JavaScript via C++"
-description: "Ottieni informazioni sul Prodotto."
+description: "Ottieni informazioni su Product."
 type: docs
 url: /it/javascript-cpp/misc/asposefontabout/
 ---
 
 ## AsposeFontAbout function
 
-Ottieni informazioni sul Prodotto.
+Ottieni informazioni su Product.
 
 ```js
 function AsposeFontAbout()
@@ -16,13 +16,13 @@ function AsposeFontAbout()
 
 ### Valore restituito
 
-oggetto JSON
+Oggetto JSON
 | Campo | Descrizione |
 | ----- | ----------- |
 | errorCode | codice errore (0 nessun errore) |
-| errorText | testo errore (\"\" nessun errore) |
+| errorText | (\"\" nessun errore) |
 | prodotto | Nome prodotto |
-| versione | Versione prodotto |
+| versione | Versione del prodotto |
 | islicensed | Il prodotto è licenziato |
 
 
