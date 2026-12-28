@@ -1,9 +1,9 @@
 ---
 title: "MacLanguageId"
 second_title: "Aspose.Font för Java API-referens"
-description: "Macintosh-plattformens språk-id-uppräkning."
+description: "Macintosh-plattformens språk‑id‑enumeration."
 type: docs
-weight: 63
+weight: 66
 url: /sv/java/com.aspose.font/maclanguageid/
 ---
 **Inheritance:**
@@ -12,51 +12,51 @@ java.lang.Object
 public final class MacLanguageId
 ```
 
-Macintosh-plattformens språk-id-uppräkning.
+Macintosh-plattformens språk‑id‑enumeration.
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
-| [Afrikaans](#Afrikaans) | Afrikaans LanguageId‑värde |
-| [Albanian](#Albanian) | Albanian LanguageId‑värde |
-| [Amharic](#Amharic) | Amharic LanguageId‑värde |
-| [Arabic](#Arabic) | Arabic LanguageId‑värde |
-| [Armenian](#Armenian) | Armenian LanguageId‑värde |
-| [Assamese](#Assamese) | Assamese LanguageId‑värde |
-| [Aymara](#Aymara) | Aymara LanguageId värde |
-| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | Azerbajdzjanska (arabiskt skript) LanguageId värde |
-| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | Azerbajdzjanska (kyrilliskt skript) LanguageId värde |
-| [Azerbaijani_Roman](#Azerbaijani-Roman) | Azerbajdzjanska (romerskt skript) LanguageId värde |
-| [Basque](#Basque) | Baskiska LanguageId värde |
-| [Bengali](#Bengali) | Bengali LanguageId värde |
-| [Breton](#Breton) | Bretonska LanguageId värde |
-| [Bulgarian](#Bulgarian) | Bulgariska LanguageId värde |
-| [Burmese](#Burmese) | Burmesiska LanguageId värde |
-| [Byelorussian](#Byelorussian) | Belarusiska LanguageId värde |
-| [Catalan](#Catalan) | Katalanska LanguageId värde |
-| [Chinese_Simplified](#Chinese-Simplified) | Kinesiska (förenklad) LanguageId värde |
-| [Chinese_Traditional](#Chinese-Traditional) | Kinesiska (traditionell) LanguageId värde |
-| [Croatian](#Croatian) | Kroatiska LanguageId värde |
-| [Czech](#Czech) | Tjeckiska LanguageId värde |
-| [Danish](#Danish) | Danska LanguageId värde |
-| [Dutch](#Dutch) | Nederländska LanguageId värde |
-| [Dzongkha](#Dzongkha) | Dzongkha LanguageId värde |
-| [English](#English) | Engelska LanguageId värde |
-| [Esperanto](#Esperanto) | Esperanto LanguageId värde |
-| [Estonian](#Estonian) | Estniska LanguageId värde |
-| [Faroese](#Faroese) | Färöiska LanguageId värde |
-| [Farsi_Persian](#Farsi-Persian) | Farsi/persiska LanguageId värde |
-| [Finnish](#Finnish) | Finska LanguageId värde |
-| [Flemish](#Flemish) | Flamländska LanguageId värde |
-| [French](#French) | Franska LanguageId värde |
-| [Galician](#Galician) | Galiciska LanguageId värde |
-| [Galla](#Galla) | Galla LanguageId värde |
-| [Georgian](#Georgian) | Georgiska LanguageId värde |
-| [German](#German) | Tyska LanguageId värde |
-| [Greek](#Greek) | Grekiska LanguageId värde |
-| [Greek_Polytonic](#Greek-Polytonic) | Grekiska (polytonisk) LanguageId värde |
-| [Greenlandic](#Greenlandic) | Grönländska LanguageId värde |
-| [Guarani](#Guarani) | Guaraní LanguageId värde |
+| [Afrikaans](#Afrikaans) | Afrikaans LanguageId-värde |
+| [Albanian](#Albanian) | Albanska LanguageId-värde |
+| [Amharic](#Amharic) | Amhariska LanguageId-värde |
+| [Arabic](#Arabic) | Arabiska LanguageId-värde |
+| [Armenian](#Armenian) | Armeniska LanguageId-värde |
+| [Assamese](#Assamese) | Assamesiska LanguageId-värde |
+| [Aymara](#Aymara) | Aymara LanguageId-värde |
+| [Azerbaijani_Arabic](#Azerbaijani-Arabic) | Azerbajdzjanska (arabiskt skript) LanguageId-värde |
+| [Azerbaijani_Cyrillic](#Azerbaijani-Cyrillic) | Azerbajdzjanska (kyrilliskt skript) LanguageId-värde |
+| [Azerbaijani_Roman](#Azerbaijani-Roman) | Azerbajdzjanska (romanskt skript) LanguageId-värde |
+| [Basque](#Basque) | Baskiska LanguageId-värde |
+| [Bengali](#Bengali) | Bengaliska LanguageId-värde |
+| [Breton](#Breton) | Bretonska LanguageId-värde |
+| [Bulgarian](#Bulgarian) | Bulgariska LanguageId-värde |
+| [Burmese](#Burmese) | burmesiska LanguageId värde |
+| [Byelorussian](#Byelorussian) | belarusiska LanguageId värde |
+| [Catalan](#Catalan) | katalanska LanguageId värde |
+| [Chinese_Simplified](#Chinese-Simplified) | kinesiska (förenklad) LanguageId värde |
+| [Chinese_Traditional](#Chinese-Traditional) | kinesiska (traditionell) LanguageId värde |
+| [Croatian](#Croatian) | kroatiska LanguageId värde |
+| [Czech](#Czech) | tjeckiska LanguageId värde |
+| [Danish](#Danish) | danska LanguageId värde |
+| [Dutch](#Dutch) | nederländska LanguageId värde |
+| [Dzongkha](#Dzongkha) | dzongkha LanguageId värde |
+| [English](#English) | engelska LanguageId värde |
+| [Esperanto](#Esperanto) | esperanto LanguageId värde |
+| [Estonian](#Estonian) | estniska LanguageId värde |
+| [Faroese](#Faroese) | färöiska LanguageId värde |
+| [Farsi_Persian](#Farsi-Persian) | farsi/persiska LanguageId värde |
+| [Finnish](#Finnish) | finska LanguageId värde |
+| [Flemish](#Flemish) | flamländska LanguageId värde |
+| [French](#French) | franska LanguageId värde |
+| [Galician](#Galician) | galiciska LanguageId värde |
+| [Galla](#Galla) | galla LanguageId värde |
+| [Georgian](#Georgian) | georgiska LanguageId värde |
+| [German](#German) | tyska LanguageId värde |
+| [Greek](#Greek) | grekiska LanguageId värde |
+| [Greek_Polytonic](#Greek-Polytonic) | grekiska (polytonisk) LanguageId värde |
+| [Greenlandic](#Greenlandic) | grönländska LanguageId värde |
+| [Guarani](#Guarani) | Guarani LanguageId värde |
 | [Gujarati](#Gujarati) | Gujarati LanguageId värde |
 | [Hebrew](#Hebrew) | Hebreiska LanguageId värde |
 | [Hindi](#Hindi) | Hindi LanguageId värde |
@@ -68,23 +68,23 @@ Macintosh-plattformens språk-id-uppräkning.
 | [Irish_Gaelic_WDA](#Irish-Gaelic-WDA) | Irländsk gaeliska (med prick ovanför) LanguageId värde |
 | [Italian](#Italian) | Italienska LanguageId värde |
 | [Japanese](#Japanese) | Japanska LanguageId värde |
-| [Javanese](#Javanese) | Javanska (romerskt skriftsystem) LanguageId värde |
+| [Javanese](#Javanese) | Javanska (romerskt skript) LanguageId värde |
 | [Kannada](#Kannada) | Kannada LanguageId värde |
 | [Kashmiri](#Kashmiri) | Kashmiri LanguageId värde |
 | [Kazakh](#Kazakh) | Kazakiska LanguageId värde |
 | [Khmer](#Khmer) | Khmer LanguageId värde |
 | [Kinyarwanda_Ruanda](#Kinyarwanda-Ruanda) | Kinyarwanda/Ruanda LanguageId värde |
-| [Kirghiz](#Kirghiz) | Kirghiz LanguageId värde |
+| [Kirghiz](#Kirghiz) | Kirgiziska LanguageId värde |
 | [Korean](#Korean) | Koreanska LanguageId värde |
 | [Kurdish](#Kurdish) | Kurdiska LanguageId värde |
 | [Lao](#Lao) | Laotiska LanguageId värde |
 | [Latin](#Latin) | Latin LanguageId värde |
 | [Latvian](#Latvian) | Lettiska LanguageId värde |
 | [Lithuanian](#Lithuanian) | Litauiska LanguageId värde |
-| [Macedonian](#Macedonian) | Makedonska LanguageId värde |
+| [Macedonian](#Macedonian) | Makedoniska LanguageId värde |
 | [Malagasy](#Malagasy) | Malagassiska LanguageId värde |
-| [Malay_Arabic](#Malay-Arabic) | Malajiska (arabiskt skript) LanguageId värde |
-| [Malay_Roman](#Malay-Roman) | Malajiska (romerskt skript) LanguageId värde |
+| [Malay_Arabic](#Malay-Arabic) | Malay (arabiskt skript) LanguageId värde |
+| [Malay_Roman](#Malay-Roman) | Malay (latinskt skript) LanguageId värde |
 | [Malayalam](#Malayalam) | Malayalam LanguageId värde |
 | [Maltese](#Maltese) | Maltesiska LanguageId värde |
 | [Manx_Gaelic](#Manx-Gaelic) | Manx-gaeliska LanguageId värde |
@@ -107,7 +107,7 @@ Macintosh-plattformens språk-id-uppräkning.
 | [Sami](#Sami) | Samiska LanguageId värde |
 | [Sanskrit](#Sanskrit) | Sanskrit LanguageId värde |
 | [Scottish_Gaelic](#Scottish-Gaelic) | Skotsk gaeliska LanguageId värde |
-| [Serbian](#Serbian) | Serbiska LanguLanguageIdageID värde |
+| [Serbian](#Serbian) | Serbiska LanguageId värde |
 | [Sindhi](#Sindhi) | Sindhi LanguageId värde |
 | [Sinhalese](#Sinhalese) | Singalesiska LanguageId värde |
 | [Slovak](#Slovak) | Slovakiska LanguageId värde |
@@ -119,18 +119,18 @@ Macintosh-plattformens språk-id-uppräkning.
 | [Swedish](#Swedish) | Svenska LanguageId värde |
 | [Tagalog](#Tagalog) | Tagalog LanguageId värde |
 | [Tajiki](#Tajiki) | Tadzjikiska LanguageId värde |
-| [Tamil](#Tamil) | Tamil LanguagLanguageIdeID värde |
+| [Tamil](#Tamil) | Tamil LanguageId värde |
 | [Tatar](#Tatar) | Tatariska LanguageId värde |
 | [Telugu](#Telugu) | Telugu LanguageId värde |
 | [Thai](#Thai) | Thailändska LanguageId värde |
-| [Tibetan](#Tibetan) | Tibetanska LanguageId-värde |
-| [Tigrinya](#Tigrinya) | Tigrinska LanguageId-värde |
-| [Tongan](#Tongan) | Tonganska LanguageId-värde |
-| [Turkish](#Turkish) | Turkiska LanguageId-värde |
-| [Turkmen](#Turkmen) | Turkmenska LanguageId-värde |
-| [Uighur](#Uighur) | Uiguriska LanguageId-värde |
-| [Ukrainian](#Ukrainian) | Ukrainska LanguageId-värde |
-| [Urdu](#Urdu) | Urdu LanguageId-värde |
+| [Tibetan](#Tibetan) | Tibetanska LanguageId värde |
+| [Tigrinya](#Tigrinya) | Tigrinska LanguageId värde |
+| [Tongan](#Tongan) | Tonganska LanguageId värde |
+| [Turkish](#Turkish) | Turkiska LanguageId värde |
+| [Turkmen](#Turkmen) | Turkmeniska LanguageId värde |
+| [Uighur](#Uighur) | Uiguriska LanguageId värde |
+| [Ukrainian](#Ukrainian) | Ukrainska LanguageId värde |
+| [Urdu](#Urdu) | Urdu LanguageId värde |
 | [Uzbek](#Uzbek) | Uzbekiska LanguageId-värde |
 | [Vietnamese](#Vietnamese) | Vietnamesiska LanguageId-värde |
 | [Welsh](#Welsh) | Walesiska LanguageId-värde |
@@ -155,7 +155,7 @@ public static final MacLanguageId Afrikaans
 ```
 
 
-Afrikaans LanguageId‑värde
+Afrikaans LanguageId-värde
 
 ### Albanian {#Albanian}
 ```
@@ -163,7 +163,7 @@ public static final MacLanguageId Albanian
 ```
 
 
-Albanian LanguageId‑värde
+Albanska LanguageId-värde
 
 ### Amharic {#Amharic}
 ```
@@ -171,7 +171,7 @@ public static final MacLanguageId Amharic
 ```
 
 
-Amharic LanguageId‑värde
+Amhariska LanguageId-värde
 
 ### Arabic {#Arabic}
 ```
@@ -179,7 +179,7 @@ public static final MacLanguageId Arabic
 ```
 
 
-Arabic LanguageId‑värde
+Arabiska LanguageId-värde
 
 ### Armenian {#Armenian}
 ```
@@ -187,7 +187,7 @@ public static final MacLanguageId Armenian
 ```
 
 
-Armenian LanguageId‑värde
+Armeniska LanguageId-värde
 
 ### Assamese {#Assamese}
 ```
@@ -195,7 +195,7 @@ public static final MacLanguageId Assamese
 ```
 
 
-Assamese LanguageId‑värde
+Assamesiska LanguageId-värde
 
 ### Aymara {#Aymara}
 ```
@@ -203,7 +203,7 @@ public static final MacLanguageId Aymara
 ```
 
 
-Aymara LanguageId värde
+Aymara LanguageId-värde
 
 ### Azerbaijani_Arabic {#Azerbaijani-Arabic}
 ```
@@ -211,7 +211,7 @@ public static final MacLanguageId Azerbaijani_Arabic
 ```
 
 
-Azerbajdzjanska (arabiskt skript) LanguageId värde
+Azerbajdzjanska (arabiskt skript) LanguageId-värde
 
 ### Azerbaijani_Cyrillic {#Azerbaijani-Cyrillic}
 ```
@@ -219,7 +219,7 @@ public static final MacLanguageId Azerbaijani_Cyrillic
 ```
 
 
-Azerbajdzjanska (kyrilliskt skript) LanguageId värde
+Azerbajdzjanska (kyrilliskt skript) LanguageId-värde
 
 ### Azerbaijani_Roman {#Azerbaijani-Roman}
 ```
@@ -227,7 +227,7 @@ public static final MacLanguageId Azerbaijani_Roman
 ```
 
 
-Azerbajdzjanska (romerskt skript) LanguageId värde
+Azerbajdzjanska (romanskt skript) LanguageId-värde
 
 ### Basque {#Basque}
 ```
@@ -235,7 +235,7 @@ public static final MacLanguageId Basque
 ```
 
 
-Baskiska LanguageId värde
+Baskiska LanguageId-värde
 
 ### Bengali {#Bengali}
 ```
@@ -243,7 +243,7 @@ public static final MacLanguageId Bengali
 ```
 
 
-Bengali LanguageId värde
+Bengaliska LanguageId-värde
 
 ### Breton {#Breton}
 ```
@@ -251,7 +251,7 @@ public static final MacLanguageId Breton
 ```
 
 
-Bretonska LanguageId värde
+Bretonska LanguageId-värde
 
 ### Bulgarian {#Bulgarian}
 ```
@@ -259,7 +259,7 @@ public static final MacLanguageId Bulgarian
 ```
 
 
-Bulgariska LanguageId värde
+Bulgariska LanguageId-värde
 
 ### Burmese {#Burmese}
 ```
@@ -267,7 +267,7 @@ public static final MacLanguageId Burmese
 ```
 
 
-Burmesiska LanguageId värde
+burmesiska LanguageId värde
 
 ### Byelorussian {#Byelorussian}
 ```
@@ -275,7 +275,7 @@ public static final MacLanguageId Byelorussian
 ```
 
 
-Belarusiska LanguageId värde
+belarusiska LanguageId värde
 
 ### Catalan {#Catalan}
 ```
@@ -283,7 +283,7 @@ public static final MacLanguageId Catalan
 ```
 
 
-Katalanska LanguageId värde
+katalanska LanguageId värde
 
 ### Chinese_Simplified {#Chinese-Simplified}
 ```
@@ -291,7 +291,7 @@ public static final MacLanguageId Chinese_Simplified
 ```
 
 
-Kinesiska (förenklad) LanguageId värde
+kinesiska (förenklad) LanguageId värde
 
 ### Chinese_Traditional {#Chinese-Traditional}
 ```
@@ -299,7 +299,7 @@ public static final MacLanguageId Chinese_Traditional
 ```
 
 
-Kinesiska (traditionell) LanguageId värde
+kinesiska (traditionell) LanguageId värde
 
 ### Croatian {#Croatian}
 ```
@@ -307,7 +307,7 @@ public static final MacLanguageId Croatian
 ```
 
 
-Kroatiska LanguageId värde
+kroatiska LanguageId värde
 
 ### Czech {#Czech}
 ```
@@ -315,7 +315,7 @@ public static final MacLanguageId Czech
 ```
 
 
-Tjeckiska LanguageId värde
+tjeckiska LanguageId värde
 
 ### Danish {#Danish}
 ```
@@ -323,7 +323,7 @@ public static final MacLanguageId Danish
 ```
 
 
-Danska LanguageId värde
+danska LanguageId värde
 
 ### Dutch {#Dutch}
 ```
@@ -331,7 +331,7 @@ public static final MacLanguageId Dutch
 ```
 
 
-Nederländska LanguageId värde
+nederländska LanguageId värde
 
 ### Dzongkha {#Dzongkha}
 ```
@@ -339,7 +339,7 @@ public static final MacLanguageId Dzongkha
 ```
 
 
-Dzongkha LanguageId värde
+dzongkha LanguageId värde
 
 ### English {#English}
 ```
@@ -347,7 +347,7 @@ public static final MacLanguageId English
 ```
 
 
-Engelska LanguageId värde
+engelska LanguageId värde
 
 ### Esperanto {#Esperanto}
 ```
@@ -355,7 +355,7 @@ public static final MacLanguageId Esperanto
 ```
 
 
-Esperanto LanguageId värde
+esperanto LanguageId värde
 
 ### Estonian {#Estonian}
 ```
@@ -363,7 +363,7 @@ public static final MacLanguageId Estonian
 ```
 
 
-Estniska LanguageId värde
+estniska LanguageId värde
 
 ### Faroese {#Faroese}
 ```
@@ -371,7 +371,7 @@ public static final MacLanguageId Faroese
 ```
 
 
-Färöiska LanguageId värde
+färöiska LanguageId värde
 
 ### Farsi_Persian {#Farsi-Persian}
 ```
@@ -379,7 +379,7 @@ public static final MacLanguageId Farsi_Persian
 ```
 
 
-Farsi/persiska LanguageId värde
+farsi/persiska LanguageId värde
 
 ### Finnish {#Finnish}
 ```
@@ -387,7 +387,7 @@ public static final MacLanguageId Finnish
 ```
 
 
-Finska LanguageId värde
+finska LanguageId värde
 
 ### Flemish {#Flemish}
 ```
@@ -395,7 +395,7 @@ public static final MacLanguageId Flemish
 ```
 
 
-Flamländska LanguageId värde
+flamländska LanguageId värde
 
 ### French {#French}
 ```
@@ -403,7 +403,7 @@ public static final MacLanguageId French
 ```
 
 
-Franska LanguageId värde
+franska LanguageId värde
 
 ### Galician {#Galician}
 ```
@@ -411,7 +411,7 @@ public static final MacLanguageId Galician
 ```
 
 
-Galiciska LanguageId värde
+galiciska LanguageId värde
 
 ### Galla {#Galla}
 ```
@@ -419,7 +419,7 @@ public static final MacLanguageId Galla
 ```
 
 
-Galla LanguageId värde
+galla LanguageId värde
 
 ### Georgian {#Georgian}
 ```
@@ -427,7 +427,7 @@ public static final MacLanguageId Georgian
 ```
 
 
-Georgiska LanguageId värde
+georgiska LanguageId värde
 
 ### German {#German}
 ```
@@ -435,7 +435,7 @@ public static final MacLanguageId German
 ```
 
 
-Tyska LanguageId värde
+tyska LanguageId värde
 
 ### Greek {#Greek}
 ```
@@ -443,7 +443,7 @@ public static final MacLanguageId Greek
 ```
 
 
-Grekiska LanguageId värde
+grekiska LanguageId värde
 
 ### Greek_Polytonic {#Greek-Polytonic}
 ```
@@ -451,7 +451,7 @@ public static final MacLanguageId Greek_Polytonic
 ```
 
 
-Grekiska (polytonisk) LanguageId värde
+grekiska (polytonisk) LanguageId värde
 
 ### Greenlandic {#Greenlandic}
 ```
@@ -459,7 +459,7 @@ public static final MacLanguageId Greenlandic
 ```
 
 
-Grönländska LanguageId värde
+grönländska LanguageId värde
 
 ### Guarani {#Guarani}
 ```
@@ -467,7 +467,7 @@ public static final MacLanguageId Guarani
 ```
 
 
-Guaraní LanguageId värde
+Guarani LanguageId värde
 
 ### Gujarati {#Gujarati}
 ```
@@ -563,7 +563,7 @@ public static final MacLanguageId Javanese
 ```
 
 
-Javanska (romerskt skriftsystem) LanguageId värde
+Javanska (romerskt skript) LanguageId värde
 
 ### Kannada {#Kannada}
 ```
@@ -611,7 +611,7 @@ public static final MacLanguageId Kirghiz
 ```
 
 
-Kirghiz LanguageId värde
+Kirgiziska LanguageId värde
 
 ### Korean {#Korean}
 ```
@@ -667,7 +667,7 @@ public static final MacLanguageId Macedonian
 ```
 
 
-Makedonska LanguageId värde
+Makedoniska LanguageId värde
 
 ### Malagasy {#Malagasy}
 ```
@@ -683,7 +683,7 @@ public static final MacLanguageId Malay_Arabic
 ```
 
 
-Malajiska (arabiskt skript) LanguageId värde
+Malay (arabiskt skript) LanguageId värde
 
 ### Malay_Roman {#Malay-Roman}
 ```
@@ -691,7 +691,7 @@ public static final MacLanguageId Malay_Roman
 ```
 
 
-Malajiska (romerskt skript) LanguageId värde
+Malay (latinskt skript) LanguageId värde
 
 ### Malayalam {#Malayalam}
 ```
@@ -875,7 +875,7 @@ public static final MacLanguageId Serbian
 ```
 
 
-Serbiska LanguLanguageIdageID värde
+Serbiska LanguageId värde
 
 ### Sindhi {#Sindhi}
 ```
@@ -971,7 +971,7 @@ public static final MacLanguageId Tamil
 ```
 
 
-Tamil LanguagLanguageIdeID värde
+Tamil LanguageId värde
 
 ### Tatar {#Tatar}
 ```
@@ -1003,7 +1003,7 @@ public static final MacLanguageId Tibetan
 ```
 
 
-Tibetanska LanguageId-värde
+Tibetanska LanguageId värde
 
 ### Tigrinya {#Tigrinya}
 ```
@@ -1011,7 +1011,7 @@ public static final MacLanguageId Tigrinya
 ```
 
 
-Tigrinska LanguageId-värde
+Tigrinska LanguageId värde
 
 ### Tongan {#Tongan}
 ```
@@ -1019,7 +1019,7 @@ public static final MacLanguageId Tongan
 ```
 
 
-Tonganska LanguageId-värde
+Tonganska LanguageId värde
 
 ### Turkish {#Turkish}
 ```
@@ -1027,7 +1027,7 @@ public static final MacLanguageId Turkish
 ```
 
 
-Turkiska LanguageId-värde
+Turkiska LanguageId värde
 
 ### Turkmen {#Turkmen}
 ```
@@ -1035,7 +1035,7 @@ public static final MacLanguageId Turkmen
 ```
 
 
-Turkmenska LanguageId-värde
+Turkmeniska LanguageId värde
 
 ### Uighur {#Uighur}
 ```
@@ -1043,7 +1043,7 @@ public static final MacLanguageId Uighur
 ```
 
 
-Uiguriska LanguageId-värde
+Uiguriska LanguageId värde
 
 ### Ukrainian {#Ukrainian}
 ```
@@ -1051,7 +1051,7 @@ public static final MacLanguageId Ukrainian
 ```
 
 
-Ukrainska LanguageId-värde
+Ukrainska LanguageId värde
 
 ### Urdu {#Urdu}
 ```
@@ -1059,7 +1059,7 @@ public static final MacLanguageId Urdu
 ```
 
 
-Urdu LanguageId-värde
+Urdu LanguageId värde
 
 ### Uzbek {#Uzbek}
 ```

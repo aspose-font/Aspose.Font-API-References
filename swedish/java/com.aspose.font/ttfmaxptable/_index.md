@@ -3,7 +3,7 @@ title: "TtfMaxpTable"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar maxp-tabellen i TTF-fontfilen"
 type: docs
-weight: 104
+weight: 113
 url: /sv/java/com.aspose.font/ttfmaxptable/
 ---
 **Inheritance:**
@@ -20,24 +20,24 @@ Representerar "maxp"-tabellen i TTF-typsnittsfilen
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
 | [getMaxComponentContours()](#getMaxComponentContours--) | Hämtar uint16 maxComponentContours konturer i sammansatt glyf. |
-| [getMaxComponentDepth()](#getMaxComponentDepth--) | Hämtar uint16 maxComponentDepth rekursionsnivåer, sätt till 0 om fonten bara har enkla glyfer. |
-| [getMaxComponentElements()](#getMaxComponentElements--) | Hämtar uint16 maxComponentElements antal glyfer som refereras på toppnivå. |
+| [getMaxComponentDepth()](#getMaxComponentDepth--) | Hämtar uint16 maxComponentDepth rekursionsnivåer, sätt till 0 om Fonten endast har enkla glyfer. |
+| [getMaxComponentElements()](#getMaxComponentElements--) | Hämtar uint16 maxComponentElements antal glyfer som refereras på topnivå. |
 | [getMaxComponentPoints()](#getMaxComponentPoints--) | Hämtar uint16 maxComponentPoints punkter i sammansatt glyf. |
 | [getMaxContours()](#getMaxContours--) | Hämtar uint16 maxContours konturer i icke-sammansatt glyf. |
 | [getMaxFunctionDefs()](#getMaxFunctionDefs--) | Hämtar uint16 maxFunctionDefs antal FDEF:ar. |
 | [getMaxInstructionDefs()](#getMaxInstructionDefs--) | Hämtar uint16 maxInstructionDefs antal IDEF:ar. |
-| [getMaxPoints()](#getMaxPoints--) | Hämta uint16 maxPoints punkter i icke-sammansatt glyf. |
+| [getMaxPoints()](#getMaxPoints--) | Hämtar uint16 maxPoints punkter i icke-sammansatt glyf. |
 | [getMaxSizeOfInstructions()](#getMaxSizeOfInstructions--) | Hämtar uint16 maxSizeOfInstructions byteantal för glyfinstruktioner. |
 | [getMaxStackElements()](#getMaxStackElements--) | Hämtar uint16 maxStackElements maximal stackdjup. |
 | [getMaxStorage()](#getMaxStorage--) | Hämtar uint16 maxStorage antal lagringsområdesplatser. |
 | [getMaxTwilightPoints()](#getMaxTwilightPoints--) | Hämtar uint16 maxTwilightPoints punkter som används i Twilight Zone (Z0). |
-| [getMaxZones()](#getMaxZones--) | Hämtar uint16 maxZones satt till 2. |
+| [getMaxZones()](#getMaxZones--) | Hämtar uint16 maxZones, satt till 2. |
 | [getNumGlyphs()](#getNumGlyphs--) | Hämtar uint16 numGlyphs antalet glyfer i Fonten. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTableVersion()](#getTableVersion--) | Hämtar formatversion. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getVersion()](#getVersion--) | Hämtar fast version 0x00010000 om (version 1.0). |
+| [getTableVersion()](#getTableVersion--) | Gets format \_version. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getVersion()](#getVersion--) | Hämtar fast \_version 0x00010000 om (\_version 1.0). |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -86,7 +86,7 @@ public int getMaxComponentDepth()
 ```
 
 
-Hämtar uint16 maxComponentDepth rekursionsnivåer, sätt till 0 om fonten bara har enkla glyfer.
+Hämtar uint16 maxComponentDepth rekursionsnivåer, sätt till 0 om Fonten endast har enkla glyfer.
 
 **Returns:**
 int - Uint16 maxComponentDepth nivåer av rekursion, sätt till 0 om teckensnittet bara har enkla glyfer.
@@ -96,10 +96,10 @@ public int getMaxComponentElements()
 ```
 
 
-Hämtar uint16 maxComponentElements antal glyfer som refereras på toppnivå.
+Hämtar uint16 maxComponentElements antal glyfer som refereras på topnivå.
 
 **Returns:**
-int - UInt16 maxComponentElements antal glyfer som refereras på toppnivå.
+int - UInt16 maxComponentElements antal glyfer som refereras på topnivå.
 ### getMaxComponentPoints() {#getMaxComponentPoints--}
 ```
 public int getMaxComponentPoints()
@@ -129,7 +129,7 @@ public int getMaxFunctionDefs()
 Hämtar uint16 maxFunctionDefs antal FDEF:ar.
 
 **Returns:**
-int - UInt16 maxFunctionDefs antal FDEF:er.
+int - UInt16 maxFunctionDefs antal FDEFs.
 ### getMaxInstructionDefs() {#getMaxInstructionDefs--}
 ```
 public int getMaxInstructionDefs()
@@ -139,14 +139,14 @@ public int getMaxInstructionDefs()
 Hämtar uint16 maxInstructionDefs antal IDEF:ar.
 
 **Returns:**
-int - UInt16 maxInstructionDefs antal IDEF:er.
+int - UInt16 maxInstructionDefs antal IDEFs.
 ### getMaxPoints() {#getMaxPoints--}
 ```
 public int getMaxPoints()
 ```
 
 
-Hämta uint16 maxPoints punkter i icke-sammansatt glyf.
+Hämtar uint16 maxPoints punkter i icke-sammansatt glyf.
 
 **Returns:**
 int - UInt16 maxPoints punkter i icke-sammansatt glyf.
@@ -169,7 +169,7 @@ public int getMaxStackElements()
 Hämtar uint16 maxStackElements maximal stackdjup.
 
 **Returns:**
-int - UInt16 maxStackElements maximal stackdjup.
+int - UInt16 maxStackElements maximal stapeldjup.
 ### getMaxStorage() {#getMaxStorage--}
 ```
 public int getMaxStorage()
@@ -196,7 +196,7 @@ public int getMaxZones()
 ```
 
 
-Hämtar uint16 maxZones satt till 2.
+Hämtar uint16 maxZones, satt till 2.
 
 **Returns:**
 int - Uint16 maxZones satt till 2.
@@ -226,27 +226,27 @@ public Version16Dot16 getTableVersion()
 ```
 
 
-Hämtar formatversion. Använd egenskaperna MajorNumber och MinorNUmber i objektet Version16Dot16 i hexadecimal notation för att upptäcka vilken version som används.
+Hämtar format \_version. Använd egenskaperna MajorNumber och MinorNUmber i objektet Version16Dot16 i hexadecimal notation för att upptäcka vilken \_version som används.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Format version.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Format \_version.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -256,10 +256,10 @@ public float getVersion()
 ```
 
 
-Hämtar fast version 0x00010000 om (version 1.0). Föråldrad, använd egenskapen TableVersion istället.
+Hämtar fast \_version 0x00010000 om (\_version 1.0). Föråldrad, använd TableVersion‑egenskapen istället.
 
 **Returns:**
-float - Fast version 0x00010000 om (version 1.0).
+float - Fast \_version 0x00010000 om (\_version 1.0).
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

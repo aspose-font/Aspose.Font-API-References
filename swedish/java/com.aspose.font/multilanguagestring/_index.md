@@ -3,7 +3,7 @@ title: "MultiLanguageString"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar flerspråkig sträng."
 type: docs
-weight: 66
+weight: 69
 url: /sv/java/com.aspose.font/multilanguagestring/
 ---
 **Inheritance:**
@@ -22,16 +22,16 @@ Representerar flerspråkig sträng.
 
 | Metod | Beskrivning |
 | --- | --- |
-| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Lägger till en sträng för ett specifikt språk. |
+| [addLanguageString(String str, int languageId)](#addLanguageString-java.lang.String-int-) | Lägger till sträng för specifikt språk |
 | [containsString(String str)](#containsString-java.lang.String-) | Returnerar true om strängen finns i alla språksträngar. |
 | [equals(Object objToCompare)](#equals-java.lang.Object-) | Returnerar true om objekten anses vara lika. |
-| [getAllLanguageIds()](#getAllLanguageIds--) | Hämtar språkidentifierare för alla strängar eller en tom array om inga strängar finns. |
+| [getAllLanguageIds()](#getAllLanguageIds--) | Hämtar språkidentifierare för alla strängar eller tom array om inga strängar finns. |
 | [getAllStrings()](#getAllStrings--) | Returnerar alla strängar för alla språk. |
 | [getClass()](#getClass--) |  |
 | [getEnglishString()](#getEnglishString--) | Returnerar engelsk sträng om den hittas. |
-| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | Returnerar strängen som motsvarar den angivna språkidentifieraren, om den hittas. |
+| [getStringForLanguageId(int languageId)](#getStringForLanguageId-int-) | Returnerar sträng som motsvarar det angivna språkidentifieraren, om den hittas. |
 | [hashCode()](#hashCode--) | GetHashCode-implementation. |
-| [isEmpty()](#isEmpty--) | True, om MultiLanguageString inte har några språksträngar. |
+| [isEmpty()](#isEmpty--) | True, om MultiLanguageString inte har språksträngar. |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [op_Equality(MultiLanguageString obj1, String obj2)](#op-Equality-com.aspose.font.MultiLanguageString-java.lang.String-) | Implementering av likhetsoperator. |
@@ -56,7 +56,7 @@ public void addLanguageString(String str, int languageId)
 ```
 
 
-Lägger till en sträng för ett specifikt språk.
+Lägger till sträng för specifikt språk
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -93,14 +93,14 @@ Returnerar true om objekten anses vara lika.
 | objToCompare | java.lang.Object | objekt att jämföra med |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### getAllLanguageIds() {#getAllLanguageIds--}
 ```
 public int[] getAllLanguageIds()
 ```
 
 
-Hämtar språkidentifierare för alla strängar eller en tom array om inga strängar finns.
+Hämtar språkidentifierare för alla strängar eller tom array om inga strängar finns.
 
 **Returns:**
 int[] - Array med språkidentifierare eller tom array om inga strängar finns.
@@ -130,17 +130,17 @@ public String getEnglishString()
 ```
 
 
-Returnerar engelsk sträng om den finns. Annars returneras den första icke-engelska strängen.
+Returnerar engelsk sträng om den hittas. Returnerar annars den första icke-engelska strängen.
 
 **Returns:**
-java.lang.String - Engelsk sträng om den finns, annars den första icke-engelska strängen.
+java.lang.String - Engelsk sträng om den hittas, annars första icke-engelska strängen.
 ### getStringForLanguageId(int languageId) {#getStringForLanguageId-int-}
 ```
 public String getStringForLanguageId(int languageId)
 ```
 
 
-Returnerar sträng relaterad till den angivna språkidentifieraren, om den finns. Tom sträng annars.
+Returnerar sträng relaterad till angivet språkidentifierare, om den finns. Tom sträng annars.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -148,7 +148,7 @@ Returnerar sträng relaterad till den angivna språkidentifieraren, om den finns
 | languageId | int | Språkidentifierare. |
 
 **Returns:**
-java.lang.String - Sträng relaterad till den angivna språkidentifieraren, om den finns. Tom sträng annars.
+java.lang.String - Sträng relaterad till angivet språkidentifierare, om den finns. Tom sträng annars.
 ### hashCode() {#hashCode--}
 ```
 public int hashCode()
@@ -165,10 +165,10 @@ public boolean isEmpty()
 ```
 
 
-True, om MultiLanguageString inte har några språksträngar.
+True, om MultiLanguageString inte har språksträngar.
 
 **Returns:**
-boolean - Sant, om MultiLanguageString inte har strängar för språk.
+boolean - Sant, om MultiLanguageString inte har språksträngar.
 ### notify() {#notify--}
 ```
 public final native void notify()
@@ -200,7 +200,7 @@ Implementering av likhetsoperator.
 | obj2 | java.lang.String | andra objektet att jämföra |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### op_Equality(String obj1, MultiLanguageString obj2) {#op-Equality-java.lang.String-com.aspose.font.MultiLanguageString-}
 ```
 public static boolean op_Equality(String obj1, MultiLanguageString obj2)
@@ -216,7 +216,7 @@ Implementering av likhetsoperator.
 | obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | flerspråkig sträng att jämföra |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### op_Inequality(MultiLanguageString obj1, String obj2) {#op-Inequality-com.aspose.font.MultiLanguageString-java.lang.String-}
 ```
 public static boolean op_Inequality(MultiLanguageString obj1, String obj2)
@@ -232,7 +232,7 @@ Implementering av ojämlikhetsoperator.
 | obj2 | java.lang.String | flerspråkig sträng att jämföra |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### op_Inequality(String obj1, MultiLanguageString obj2) {#op-Inequality-java.lang.String-com.aspose.font.MultiLanguageString-}
 ```
 public static boolean op_Inequality(String obj1, MultiLanguageString obj2)
@@ -248,7 +248,7 @@ Implementering av ojämlikhetsoperator.
 | obj2 | [MultiLanguageString](../../com.aspose.font/multilanguagestring) | flerspråkig sträng att jämföra |
 
 **Returns:**
-boolean - jämförelsresultat
+boolean - jämförelseresultat
 ### toString() {#toString--}
 ```
 public String toString()

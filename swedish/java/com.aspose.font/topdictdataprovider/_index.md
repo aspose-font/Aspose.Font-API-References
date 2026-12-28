@@ -3,7 +3,7 @@ title: "TopDictDataProvider"
 second_title: "Aspose.Font för Java API-referens"
 description: "Deklarerar funktionalitet för att läsa/uppdatera CFF Top DICT-struktur."
 type: docs
-weight: 77
+weight: 85
 url: /sv/java/com.aspose.font/topdictdataprovider/
 ---
 **Inheritance:**
@@ -288,7 +288,7 @@ public void getRos(int[] registrySid, int[] orderingSid, int[] supplement)
 | --- | --- | --- |
 | registrySid | int[] |  |
 | orderingSid | int[] |  |
-| supplement | int[] |  |
+| tillägg | int[] |  |
 
 ### getRos(String[] registry, String[] ordering, int[] supplement) {#getRos-java.lang.String---java.lang.String---int---}
 ```
@@ -301,9 +301,9 @@ public void getRos(String[] registry, String[] ordering, int[] supplement)
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| registry | java.lang.String[] |  |
-| ordering | java.lang.String[] |  |
-| supplement | int[] |  |
+| register | java.lang.String[] |  |
+| ordning | java.lang.String[] |  |
+| tillägg | int[] |  |
 
 ### getStrokeWidth() {#getStrokeWidth--}
 ```
@@ -755,9 +755,9 @@ public void setRos(int registry, int ordering, int supplement)
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| registry | int |  |
-| ordering | int |  |
-| supplement | int |  |
+| register | int |  |
+| ordning | int |  |
+| tillägg | int |  |
 
 ### setRos(String registry, String ordering, int supplement) {#setRos-java.lang.String-java.lang.String-int-}
 ```
@@ -770,9 +770,9 @@ public void setRos(String registry, String ordering, int supplement)
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| registry | java.lang.String |  |
-| ordering | java.lang.String |  |
-| supplement | int |  |
+| register | java.lang.String |  |
+| ordning | java.lang.String |  |
+| tillägg | int |  |
 
 ### setStrokeWidth(int value) {#setStrokeWidth-int-}
 ```

@@ -3,7 +3,7 @@ title: "LicenseRestrictionException"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar undantag som kan kastas vid försök att köra funktionalitet som är begränsad i evalueringsläge."
 type: docs
-weight: 60
+weight: 63
 url: /sv/java/com.aspose.font/licenserestrictionexception/
 ---
 **Inheritance:**

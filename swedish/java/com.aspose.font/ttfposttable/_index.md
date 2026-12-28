@@ -1,9 +1,9 @@
 ---
 title: "TtfPostTable"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar post-tabellen i TTF-typsnittsfilen"
+description: "Representerar post‑tabellen i TTF‑teckensnittsfilen"
 type: docs
-weight: 107
+weight: 116
 url: /sv/java/com.aspose.font/ttfposttable/
 ---
 **Inheritance:**
@@ -18,25 +18,25 @@ Representerar "post"-tabellen i TTF-typsnittsfilen
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | Hämtar en array av teckenindex efter teckennamn |
+| [getAllGlyphIndexesForGlyphName(String glyphName)](#getAllGlyphIndexesForGlyphName-java.lang.String-) | Hämtar array av glyfindex efter glyfnamn |
 | [getClass()](#getClass--) |  |
-| [getFormat()](#getFormat--) | Hämtar fast format (version) för denna tabell. |
-| [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | Hämtar teckenindex efter teckennamn. |
-| [getGlyphName(long glyphIndex)](#getGlyphName-long-) | Hämtar teckennamn efter teckenindex. |
-| [getItalicAngle()](#getItalicAngle--) | Hämtar fixed italicAngle kursiv vinkel i grader. |
-| [getMaxMemType1()](#getMaxMemType1--) | Hämtar uint32 maxMemType1 Maximalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 1-typsnitt. |
-| [getMaxMemType42()](#getMaxMemType42--) | Hämtar uint32 maxMemType42 Maximalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 42-typsnitt. |
-| [getMinMemType1()](#getMinMemType1--) | Hämtar uint32 minMemType1 Minimalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 1-typsnitt. |
-| [getMinMemType42()](#getMinMemType42--) | Hämtar uint32 minMemType42 Minimalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 42-typsnitt. |
+| [getFormat()](#getFormat--) | Hämtar fast format(\_version) för denna tabell. |
+| [getGlyphIndex(String glyphName)](#getGlyphIndex-java.lang.String-) | Hämtar glyfindex efter glyfnamn. |
+| [getGlyphName(long glyphIndex)](#getGlyphName-long-) | Hämtar glyfnamn efter glyfindex. |
+| [getItalicAngle()](#getItalicAngle--) | Hämtar fast italicAngle (kursiv vinkel i grader). |
+| [getMaxMemType1()](#getMaxMemType1--) | Hämtar uint32 maxMemType1 maximal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 1‑teckensnitt. |
+| [getMaxMemType42()](#getMaxMemType42--) | Hämtar uint32 maxMemType42 maximal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 42‑teckensnitt. |
+| [getMinMemType1()](#getMinMemType1--) | Hämtar uint32 minMemType1 minimal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 1‑teckensnitt. |
+| [getMinMemType42()](#getMinMemType42--) | Hämtar uint32 minMemType42 minimal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 42‑teckensnitt. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTableFormat()](#getTableFormat--) | Hämtar fixed format (version) för denna tabell. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getUnderlinePosition()](#getUnderlinePosition--) | Hämtar FWord underlinePosition understrykningsposition. |
-| [getUnderlineThickness()](#getUnderlineThickness--) | Hämtar FWord underlineThickness understrykningstjocklek. |
-| [hasNoPostScriptNames()](#hasNoPostScriptNames--) | Indikerar att ingen PostScript-namnsinformation tillhandahålls för glyferna i den här teckensnittsfilen. |
+| [getTableFormat()](#getTableFormat--) | Hämtar fast format (\_version) för denna tabell. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getUnderlinePosition()](#getUnderlinePosition--) | Hämtar FWord underlinePosition (understrykningsposition). |
+| [getUnderlineThickness()](#getUnderlineThickness--) | Hämtar FWord underlineThickness (understrykningsbredd). |
+| [hasNoPostScriptNames()](#hasNoPostScriptNames--) | Indikerar att ingen PostScript‑namninformation tillhandahålls för glyferna i denna teckensnittfil. |
 | [hashCode()](#hashCode--) |  |
-| [isFixedPitch()](#isFixedPitch--) | Hämtar uint32 isFixedPitch. 0 om teckensnittet har proportionell teckenbredd, icke-noll om teckensnittet inte har proportionell teckenbredd (dvs. monospaced). |
+| [isFixedPitch()](#isFixedPitch--) | Hämtar uint32 isFixedPitch. 0 om teckensnittet har proportionell avstånd, icke‑noll om teckensnittet inte har proportionell avstånd (dvs. monospaced). |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
@@ -64,7 +64,7 @@ public long[] getAllGlyphIndexesForGlyphName(String glyphName)
 ```
 
 
-Hämtar en array av teckenindex efter teckennamn
+Hämtar array av glyfindex efter glyfnamn
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -89,17 +89,17 @@ public float getFormat()
 ```
 
 
-Hämtar fast format (version) för denna tabell.
+Hämtar fast format(\_version) för denna tabell.
 
 **Returns:**
-float - Fixed format(version) för denna tabell.
+float - Fast format(\_version) för denna tabell.
 ### getGlyphIndex(String glyphName) {#getGlyphIndex-java.lang.String-}
 ```
 public long getGlyphIndex(String glyphName)
 ```
 
 
-Hämtar teckenindex efter teckennamn.
+Hämtar glyfindex efter glyfnamn.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -107,14 +107,14 @@ Hämtar teckenindex efter teckennamn.
 | glyphName | java.lang.String | Glyfnamn. |
 
 **Returns:**
-long - Glyfindex. När ingen PostScript-namnsinformation tillhandahålls för glyferna i den här teckensnittsfilen, returneras index 0, vilket är den odefinierade glyfen eller ".notdef"-glyfen.
+long - Glyfindex. När ingen PostScript‑namninformation tillhandahålls för glyferna i denna teckensnittfil, returneras index 0, vilket är den odefinierade glyfen eller ".notdef"‑glyfen.
 ### getGlyphName(long glyphIndex) {#getGlyphName-long-}
 ```
 public String getGlyphName(long glyphIndex)
 ```
 
 
-Hämtar teckennamn efter teckenindex.
+Hämtar glyfnamn efter glyfindex.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
@@ -122,57 +122,57 @@ Hämtar teckennamn efter teckenindex.
 | glyphIndex | long | Glyfindex. |
 
 **Returns:**
-java.lang.String - Glyfnamn. När ingen PostScript-namnsinformation tillhandahålls för glyferna i den här teckensnittsfilen, returneras null.
+java.lang.String - Glyfnamn. När ingen PostScript‑namninformation tillhandahålls för glyferna i denna teckensnittfil, returneras null.
 ### getItalicAngle() {#getItalicAngle--}
 ```
 public float getItalicAngle()
 ```
 
 
-Hämtar fixed italicAngle kursiv vinkel i grader.
+Hämtar fast italicAngle (kursiv vinkel i grader).
 
 **Returns:**
-float - Fixed italicAngle kursiv vinkel i grader.
+float - Fast italicAngle (kursiv vinkel i grader).
 ### getMaxMemType1() {#getMaxMemType1--}
 ```
 public long getMaxMemType1()
 ```
 
 
-Hämtar uint32 maxMemType1 Maximalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 1-typsnitt.
+Hämtar uint32 maxMemType1 maximal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 1‑teckensnitt.
 
 **Returns:**
-long - UInt32 maxMemType1 Maximalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 1-typsnitt.
+long - UInt32 maxMemType1 Maximalt minnesanvändning när ett TrueType-typsnitt laddas ner som ett Type 1-typsnitt.
 ### getMaxMemType42() {#getMaxMemType42--}
 ```
 public long getMaxMemType42()
 ```
 
 
-Hämtar uint32 maxMemType42 Maximalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 42-typsnitt.
+Hämtar uint32 maxMemType42 maximal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 42‑teckensnitt.
 
 **Returns:**
-long - UInt32 maxMemType42 Maximalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 42-typsnitt.
+long - UInt32 maxMemType42 Maximalt minnesanvändning när ett TrueType-typsnitt laddas ner som ett Type 42-typsnitt.
 ### getMinMemType1() {#getMinMemType1--}
 ```
 public long getMinMemType1()
 ```
 
 
-Hämtar uint32 minMemType1 Minimalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 1-typsnitt.
+Hämtar uint32 minMemType1 minimal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 1‑teckensnitt.
 
 **Returns:**
-long - UInt32 minMemType1 Minimalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 1-typsnitt.
+long - UInt32 minMemType1 Minimalt minnesanvändning när ett TrueType-typsnitt laddas ner som ett Type 1-typsnitt.
 ### getMinMemType42() {#getMinMemType42--}
 ```
 public long getMinMemType42()
 ```
 
 
-Hämtar uint32 minMemType42 Minimalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 42-typsnitt.
+Hämtar uint32 minMemType42 minimal minnesanvändning när ett TrueType‑teckensnitt laddas ner som ett Type 42‑teckensnitt.
 
 **Returns:**
-long - UInt32 minMemType42 Minimalt minnesanvändning när ett TrueType-typsnitt hämtas som ett Type 42-typsnitt.
+long - UInt32 minMemType42 Minimalt minnesanvändning när ett TrueType-typsnitt laddas ner som ett Type 42-typsnitt.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -189,27 +189,27 @@ public Version16Dot16 getTableFormat()
 ```
 
 
-Hämtar fixed format (version) för denna tabell. Använd egenskaperna MajorNumber och MinorNUmber i objektet Version16Dot16 i hexadecimal notation för att upptäcka vilken version som används.
+Hämtar fast format (\_version) för denna tabell. Använd egenskaperna MajorNumber och MinorNUmber för objektet Version16Dot16 i hexadecimal notation för att upptäcka vilken \_version som används.
 
 **Returns:**
-[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (version) of this table.
+[Version16Dot16](../../com.aspose.font/version16dot16) - Fixed format (\_version) of this table.
 ### getTag() {#getTag--}
 ```
 public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -219,30 +219,30 @@ public short getUnderlinePosition()
 ```
 
 
-Hämtar FWord underlinePosition understrykningsposition.
+Hämtar FWord underlinePosition (understrykningsposition).
 
 **Returns:**
-short - FWord underlinePosition understrykningsposition.
+short - FWord underlinePosition Underlinjeposition.
 ### getUnderlineThickness() {#getUnderlineThickness--}
 ```
 public short getUnderlineThickness()
 ```
 
 
-Hämtar FWord underlineThickness understrykningstjocklek.
+Hämtar FWord underlineThickness (understrykningsbredd).
 
 **Returns:**
-short - FWord underlineThickness understrykningstjocklek.
+short - FWord underlineThickness Underlinjetjocklek.
 ### hasNoPostScriptNames() {#hasNoPostScriptNames--}
 ```
 public boolean hasNoPostScriptNames()
 ```
 
 
-Indikerar att ingen PostScript-namnsinformation tillhandahålls för glyferna i den här teckensnittsfilen.
+Indikerar att ingen PostScript‑namninformation tillhandahålls för glyferna i denna teckensnittfil.
 
 **Returns:**
-boolean - True, om ingen PostScript-namnsinformation tillhandahålls för glyferna i den här teckensnittsfilen. False, annars.
+boolean - True, om ingen PostScript-namninformation tillhandahålls för glyferna i denna teckensnittsfil. False, annars.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -259,10 +259,10 @@ public long isFixedPitch()
 ```
 
 
-Hämtar uint32 isFixedPitch. 0 om teckensnittet har proportionell teckenbredd, icke-noll om teckensnittet inte har proportionell teckenbredd (dvs. monospaced).
+Hämtar uint32 isFixedPitch. 0 om teckensnittet har proportionell avstånd, icke‑noll om teckensnittet inte har proportionell avstånd (dvs. monospaced).
 
 **Returns:**
-long - UInt32 isFixedPitch. 0 om teckensnittet har proportionell teckenbredd, icke-noll om teckensnittet inte har proportionell teckenbredd (dvs. monospaced).
+long - UInt32 isFixedPitch. 0 om teckensnittet har proportionell teckenbredd, icke‑noll om teckensnittet inte har proportionell teckenbredd (dvs. monospaced).
 ### notify() {#notify--}
 ```
 public final native void notify()

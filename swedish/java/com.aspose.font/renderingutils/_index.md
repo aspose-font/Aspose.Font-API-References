@@ -3,7 +3,7 @@ title: "RenderingUtils"
 second_title: "Aspose.Font för Java API-referens"
 description: "Tillhandahåller hjälpfunktioner för rendering."
 type: docs
-weight: 72
+weight: 80
 url: /sv/java/com.aspose.font/renderingutils/
 ---
 **Inheritance:**
@@ -36,37 +36,37 @@ public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSiz
 ```
 
 
-Renderar text i BitMap. Returnerar resultatet i PNG-format som en byte‑ström.
+Renderar text i BitMap. Returnerar resultat i PNG-format som en byte-ström.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Font |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Text representerad som en array av glyfid‑identifierare. |
-| fontSize | double | Fontstorlek |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Text representerad som en array av glyphidentifierare. |
+| fontSize | double | Typsnittsstorlek |
 
 **Returns:**
-java.io.InputStream – bild i PNG-format som en byte‑ström.
+java.io.InputStream - Bild i PNG-format som en byte-ström.
 ### drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-com.aspose.font.GlyphId---double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, GlyphId[] glyphIds, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
 ```
 
 
-Renderar text i BitMap. Returnerar resultatet i PNG-format som en byte‑ström.
+Renderar text i BitMap. Returnerar resultat i PNG-format som en byte-ström.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Font |
-| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Text representerad som en array av glyfid‑identifierare. |
-| fontSize | double | Fontstorlek |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Typ av radavstånd. Antal pixlar eller procent av fontens höjd. |
+| glyphIds | [GlyphId\[\]](../../com.aspose.font/glyphid) | Text representerad som en array av glyphidentifierare. |
+| fontSize | double | Typsnittsstorlek |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Typ av radavstånd. Antal pixlar eller procent av typsnittshöjden. |
 | lineSpacingValue | int | Värde för radavstånd. |
-| maxWidth | int | Maximal bredd i pixlar för bilden |
+| maxWidth | int | Maximal bredd i pixlar för bilden. |
 
 **Returns:**
-java.io.InputStream – bild i PNG-format som en byte‑ström.
+java.io.InputStream - Bild i PNG-format som en byte-ström.
 ### drawText(Font font, String text, double fontSize) {#drawText-com.aspose.font.Font-java.lang.String-double-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize)
@@ -80,10 +80,10 @@ Renderar text i BitMap.
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Typsnittet. |
 | text | java.lang.String | Texten. |
-| fontSize | double | Typsnittsstorleken. |
+| fontSize | double | Teckenstorleken. |
 
 **Returns:**
-java.io.InputStream - PNG‑bilden med texten som en byte‑ström.
+java.io.InputStream - PNG-bilden med texten som en byte-ström.
 ### drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth) {#drawText-com.aspose.font.Font-java.lang.String-double-com.aspose.font.RenderingUtils.LineSpacingType-int-int-}
 ```
 public static InputStream drawText(Font font, String text, double fontSize, RenderingUtils.LineSpacingType lineSpacingType, int lineSpacingValue, int maxWidth)
@@ -97,13 +97,13 @@ Renderar text i BitMap.
 | --- | --- | --- |
 | font | [Font](../../com.aspose.font/font) | Typsnittet. |
 | text | java.lang.String | Texten. |
-| fontSize | double | Typsnittsstorleken. |
-| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Typen av radavstånd. Antal pixlar eller procent av typsnittshöjden. |
+| fontSize | double | Teckenstorleken. |
+| lineSpacingType | [LineSpacingType](../../com.aspose.font/linespacingtype) | Typen av radavstånd. Antal pixlar eller procent av teckenhöjden. |
 | lineSpacingValue | int | Värdet för radavstånd. |
 | maxWidth | int | Den maximala bredden i pixlar för den resulterande bilden. |
 
 **Returns:**
-java.io.InputStream - PNG‑bilden med texten som en byte‑ström.
+java.io.InputStream - PNG-bilden med texten som en byte-ström.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)

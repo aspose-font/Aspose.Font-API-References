@@ -3,7 +3,7 @@ title: "TtfLtshTable"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar Linear Threshold-tabellen i TTF-typsnittsfilen."
 type: docs
-weight: 103
+weight: 112
 url: /sv/java/com.aspose.font/ttfltshtable/
 ---
 **Inheritance:**
@@ -19,12 +19,12 @@ Representerar Linear Threshold-tabellen i TTF-typsnittsfilen.
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNumGlyphs()](#getNumGlyphs--) | Hämtar antalet glyfer (från "numGlyphs" i 'maxp'-tabellen). |
+| [getNumGlyphs()](#getNumGlyphs--) | Hämtar antalet glyfer (från \"numGlyphs\" i 'maxp'-tabellen). |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabelltaggen. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
-| [getVersion()](#getVersion--) | Hämtar tabellversionen. |
-| [getYPel(int glyphNum)](#getYPel-int-) | Returnerar den vertikala pelhöjden för glyph/zero om teckennumret är felaktigt. |
+| [getTag()](#getTag--) | Hämtar tabellens tagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
+| [getVersion()](#getVersion--) | Hämtar tabellens \_version. |
+| [getYPel(int glyphNum)](#getYPel-int-) | Returnerar den vertikala pelhöjden för glyf/noll om glyfnumret är felaktigt. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -63,10 +63,10 @@ public int getNumGlyphs()
 ```
 
 
-Hämtar antalet glyfer (från "numGlyphs" i 'maxp'-tabellen).
+Hämtar antalet glyfer (från \"numGlyphs\" i 'maxp'-tabellen).
 
 **Returns:**
-int - Antalet tecken (från "numGlyphs" i 'maxp'-tabellen).
+int - Antalet glyfer (från \"numGlyphs\" i 'maxp'-tabellen).
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -83,7 +83,7 @@ public static String getTag()
 ```
 
 
-Hämtar tabelltaggen.
+Hämtar tabellens tagg.
 
 **Returns:**
 java.lang.String - Tabellens tagg.
@@ -93,7 +93,7 @@ public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.
@@ -103,25 +103,25 @@ public int getVersion()
 ```
 
 
-Hämtar tabellversionen.
+Hämtar tabellens \_version.
 
 **Returns:**
-int - Tabellens version.
+int - Tabellens \_version.
 ### getYPel(int glyphNum) {#getYPel-int-}
 ```
 public byte getYPel(int glyphNum)
 ```
 
 
-Returnerar den vertikala pelhöjden för glyph/zero om teckennumret är felaktigt.
+Returnerar den vertikala pelhöjden för glyf/noll om glyfnumret är felaktigt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| glyphNum | int | Ett teckennummer (index). |
+| glyphNum | int | Ett glyfnummer (index). |
 
 **Returns:**
-byte - Den vertikala pelhöjden för glyph/zero om teckennumret är felaktigt.
+byte - Den vertikala pelhöjden för glyf/noll om glyfnumret är felaktigt.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()

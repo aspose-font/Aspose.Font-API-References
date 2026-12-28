@@ -1,9 +1,9 @@
 ---
 title: "FontStyle"
 second_title: "Aspose.Font för Java API-referens"
-description: "Teckensnittsstilsuppräkning"
+description: "Typsnittsstilsuppräkning"
 type: docs
-weight: 47
+weight: 49
 url: /sv/java/com.aspose.font/fontstyle/
 ---
 **Inheritance:**
@@ -12,14 +12,14 @@ java.lang.Object
 public final class FontStyle
 ```
 
-Teckensnittsstilsuppräkning
+Typsnittsstilsuppräkning
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
-| [Bold](#Bold) | Anger den feta Font-stilen. |
-| [Italic](#Italic) | Anger den kursiva Font-stilen. |
-| [Regular](#Regular) | Anger den vanliga Font-stilen. |
+| [Bold](#Bold) | Anger den fetstilta teckensnittsstilen. |
+| [Italic](#Italic) | Anger den kursiva teckensnittsstilen. |
+| [Regular](#Regular) | Anger den vanliga teckensnittsstilen. |
 ## Metoder
 
 | Metod | Beskrivning |
@@ -39,7 +39,7 @@ public static final int Bold
 ```
 
 
-Anger den feta Font-stilen.
+Anger den fetstilta teckensnittsstilen.
 
 ### Italic {#Italic}
 ```
@@ -47,7 +47,7 @@ public static final int Italic
 ```
 
 
-Anger den kursiva Font-stilen.
+Anger den kursiva teckensnittsstilen.
 
 ### Regular {#Regular}
 ```
@@ -55,7 +55,7 @@ public static final int Regular
 ```
 
 
-Anger den vanliga Font-stilen.
+Anger den vanliga teckensnittsstilen.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```

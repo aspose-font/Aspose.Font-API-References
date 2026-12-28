@@ -1,9 +1,9 @@
 ---
 title: "GaspRange"
 second_title: "Aspose.Font för Java API-referens"
-description: "Arrayen av GaspRange-poster tillhandahåller rekommenderade beteenden för olika ppem-storlekar"
+description: "Arrayen av GaspRange-poster ger rekommenderade beteenden för olika ppem-storlekar"
 type: docs
-weight: 48
+weight: 50
 url: /sv/java/com.aspose.font/gasprange/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class GaspRange
 ```
 
-Arrayen av GaspRange-poster tillhandahåller rekommenderade beteenden för olika ppem-storlekar
+Arrayen av GaspRange-poster ger rekommenderade beteenden för olika ppem-storlekar
 ## Konstruktörer
 
 | Konstruktor | Beskrivning |

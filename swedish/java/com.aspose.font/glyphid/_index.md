@@ -1,9 +1,9 @@
 ---
 title: "GlyphId"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar glyph‑id:n som finns i teckensnittet."
+description: "Representerar glyph‑id:n som finns i fonten."
 type: docs
-weight: 50
+weight: 52
 url: /sv/java/com.aspose.font/glyphid/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public abstract class GlyphId
 ```
 
-Representerar glyph‑id:n som finns i teckensnittet. Ett glyph‑id är ett unikt nummer för ett glyph, vilket beror på teckensnittstypen. Till exempel: Type1:s id är ett glyph‑namn, en instans av klassen ( GlyphStringId ) class. TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ) class.
+Representerar glyph‑id:n som finns i fonten. En glyph‑id är ett unikt nummer för en glyph, vilket beror på fonttypen. Till exempel: Type1:s id är ett glyph‑namn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
 ## Metoder
 
 | Metod | Beskrivning |
@@ -24,9 +24,9 @@ Representerar glyph‑id:n som finns i teckensnittet. Ett glyph‑id är ett uni
 | [notifyAll()](#notifyAll--) |  |
 | [op_Equality(GlyphId obj1, Object obj2)](#op-Equality-com.aspose.font.GlyphId-java.lang.Object-) | Returnerar sant om två glyph-id:n är lika. |
 | [op_Inequality(GlyphId obj1, Object obj2)](#op-Inequality-com.aspose.font.GlyphId-java.lang.Object-) | Returnerar sant om två glyph-id:n inte är lika. |
-| [toGlyphStringId()](#toGlyphStringId--) | Virtuell kastning till GlyphStringId. |
+| [toGlyphStringId()](#toGlyphStringId--) | Virtuell cast till GlyphStringId. |
 | [toGlyphUInt32Id()](#toGlyphUInt32Id--) | Virtuell kastning till GlyphUInt32Id. |
-| [toString()](#toString--) | Returnerar strängrepresentation av glyph‑id‑t. |
+| [toString()](#toString--) | Returnerar strängrepresentationen av glyfid. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -41,7 +41,7 @@ Returnerar sant om två glyph-id:n inte är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj | java.lang.Object | Glyph‑identifierare att jämföra med. |
+| obj | java.lang.Object | Glyfid‑identifierare att jämföra med. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -92,8 +92,8 @@ Returnerar sant om två glyph-id:n är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifierare att jämföra. |
-| obj2 | java.lang.Object | Andra glyph-identifierare att jämföra. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifieraren att jämföra. |
+| obj2 | java.lang.Object | Andra glyph-identifieraren att jämföra. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -108,8 +108,8 @@ Returnerar sant om två glyph-id:n inte är lika.
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifierare att jämföra. |
-| obj2 | java.lang.Object | Andra glyph-identifierare att jämföra. |
+| obj1 | [GlyphId](../../com.aspose.font/glyphid) | Första glyph-identifieraren att jämföra. |
+| obj2 | java.lang.Object | Andra glyph-identifieraren att jämföra. |
 
 **Returns:**
 boolean - Jämförelseresultat.
@@ -119,7 +119,7 @@ public GlyphStringId toGlyphStringId()
 ```
 
 
-Virtuell cast till GlyphStringId. GlyphStringId återdefinierar för att returnera en instans.
+Virtuell cast till GlyphStringId. GlyphStringId åsidosätter för att returnera instansen.
 
 **Returns:**
 [GlyphStringId](../../com.aspose.font/glyphstringid) - null
@@ -129,7 +129,7 @@ public GlyphUInt32Id toGlyphUInt32Id()
 ```
 
 
-Virtuell kastning till GlyphUInt32Id. GlyphUInt32Id åsidosätter för att returnera en instans.
+Virtuell kastning till GlyphUInt32Id. GlyphUInt32Id åsidosätter för att returnera instans.
 
 **Returns:**
 [GlyphUInt32Id](../../com.aspose.font/glyphuint32id) - null
@@ -139,10 +139,10 @@ public abstract String toString()
 ```
 
 
-Returnerar strängrepresentation av glyph‑id‑t.
+Returnerar strängrepresentationen av glyfid.
 
 **Returns:**
-java.lang.String – glyfidentifierare
+java.lang.String - glyfidens identifierare
 ### wait() {#wait--}
 ```
 public final void wait()

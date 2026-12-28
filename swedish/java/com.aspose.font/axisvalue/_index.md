@@ -23,7 +23,7 @@ Representerar AxisValue-posten.
 | Metod | Beskrivning |
 | --- | --- |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisIndex()](#getAxisIndex--) | Hämtar axisIndex-fältet. |
+| [getAxisIndex()](#getAxisIndex--) | Hämtar fältet axisIndex. |
 | [getClass()](#getClass--) |  |
 | [getValue()](#getValue--) | Hämtar ett numeriskt värde för detta attributvärde. |
 | [hashCode()](#hashCode--) |  |
@@ -44,7 +44,7 @@ Konstruktor
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| axisIndex | int | Nollbaserat index i axis record-arrayen som identifierar den axel som detta värde gäller för. Måste vara mindre än designAxisCount. |
+| axisIndex | int | Nollbaserat index i axelpostarrayen som identifierar den axel som detta värde gäller för. Måste vara mindre än designAxisCount. |
 | värde | float | Det numeriska värdet för detta attributvärde. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
@@ -68,7 +68,7 @@ public int getAxisIndex()
 ```
 
 
-Hämtar axisIndex-fältet. Spec: Nollbaserat index i axis record-arrayen som identifierar den axel som detta värde gäller för. Måste vara mindre än designAxisCount.
+Hämtar axisIndex-fältet. Spec: Nollbaserat index i axelpostarrayen som identifierar den axel som detta värde gäller för. Måste vara mindre än designAxisCount.
 
 **Returns:**
 int - axisIndex-fältet.

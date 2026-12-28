@@ -3,7 +3,7 @@ title: "CurveTo"
 second_title: "Aspose.Font för Java API-referens"
 description: "Representerar CurveTo-operationen."
 type: docs
-weight: 29
+weight: 30
 url: /sv/java/com.aspose.font/curveto/
 ---
 **Inheritance:**

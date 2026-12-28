@@ -1,9 +1,9 @@
 ---
 title: "Type1Encoding"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar Type1-typsnitts-kodning."
+description: "Representerar Type1-typsnittskodning."
 type: docs
-weight: 114
+weight: 125
 url: /sv/java/com.aspose.font/type1encoding/
 ---
 **Inheritance:**
@@ -15,23 +15,23 @@ java.lang.Object
 public class Type1Encoding implements IFontEncoding, ISupportsNameAddressing
 ```
 
-Representerar Type1-typsnitts-kodning.
+Representerar Type1-typsnittskodning.
 ## Metoder
 
 | Metod | Beskrivning |
 | --- | --- |
-| [decodeToGid(long charCode)](#decodeToGid-long-) | Avkodar Gid till unicode. |
+| [decodeToGid(long charCode)](#decodeToGid-long-) | Avkodar Gid till Unicode. |
 | [decodeToGidParameterized(IEncodingParameters parameters, long charCode)](#decodeToGidParameterized-com.aspose.font.IEncodingParameters-long-) | Parametriserad avkodningsmetod. |
-| [encode(long gid, long charCode)](#encode-long-long-) | Kodar tecknet. |
+| [encode(long gid, long charCode)](#encode-long-long-) | Kodar glyphen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
 | [getClass()](#getClass--) |  |
-| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Returnerar namn‑till‑teckenkod‑kodningskarta. |
+| [getNameToCharCodeIndex()](#getNameToCharCodeIndex--) | Returnerar namn till teckenkodningskarta. |
 | [gidToUnicode(GlyphId gid)](#gidToUnicode-com.aspose.font.GlyphId-) | Avkodar Gid till Unicode. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
 | [toString()](#toString--) |  |
-| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Returnerar GlyphId för unicode. |
+| [unicodeToGid(long unicode)](#unicodeToGid-long-) | Returnerar GlyphId för Unicode. |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
 | [wait(long arg0, int arg1)](#wait-long-int-) |  |
@@ -41,12 +41,12 @@ public GlyphId decodeToGid(long charCode)
 ```
 
 
-Avkodar Gid till unicode. Glyph‑id är ett unikt nummer för ett tecken, som beror på font‑typen. Till exempel: Type1:s id är ett teckennamn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
+Avkodar Gid till Unicode. Glyph‑id är ett unikt nummer för en glyph, som är beroende av teckensnittstyp. Till exempel: Type1:s id är ett glyph‑namn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| charCode | long | Teckenkod för att hämta teckenidentifierare för. |
+| charCode | long | Teckenkod för att hämta glyph‑identifierare för. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Glyph identifier related to character code passed.
@@ -56,13 +56,13 @@ public GlyphId decodeToGidParameterized(IEncodingParameters parameters, long cha
 ```
 
 
-Parametriserad avkodningsmetod. Stöds inte för Type1‑fonttyp.
+Parametriserad avkodningsmetod. Stöds inte för Type1-typsnitt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Stöds inte för Type1‑fonttyp. |
-| charCode | long | Stöds inte för Type1‑fonttyp. |
+| parameters | [IEncodingParameters](../../com.aspose.font/iencodingparameters) | Stöds inte för Type1-typsnitt. |
+| charCode | long | Stöds inte för Type1-typsnitt. |
 
 **Returns:**
 [GlyphId](../../com.aspose.font/glyphid) - Not supported for Type1 Font type.
@@ -72,13 +72,13 @@ public void encode(long gid, long charCode)
 ```
 
 
-Kodar tecknet. För TTF‑fonter är teckenkoden unicode. Stöds inte för Type1‑fonttyper.
+Kodar tecknet. För TTF-typsnitt är teckenkoden unicode. Stöds inte för Type1-typsnitt.
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
 | gid | long | Glyfid. |
-| charCode | long | Teckenkod associerad med glyph‑id. |
+| charCode | long | Teckenkod associerad med glyph-id. |
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -111,7 +111,7 @@ public NameToCodeMap getNameToCharCodeIndex()
 ```
 
 
-Returnerar namn‑till‑teckenkod‑kodningskarta. Obs: Teckenkod är inte unicode. Teckenkod är ett teckenindex i Font encoding "table".
+Returnerar namn‑till‑teckenkod‑kodningskarta. Obs: Teckenkod är inte unicode. Teckenkod är ett teckenindex i typsnittets kodning "table".
 
 **Returns:**
 [NameToCodeMap](../../com.aspose.font/nametocodemap) - Name to character code encoding map.
@@ -121,15 +121,15 @@ public long gidToUnicode(GlyphId gid)
 ```
 
 
-Avkodar Gid till Unicode. Glyph‑id är ett unikt nummer för ett tecken, som beror på font‑typen. Till exempel: Type1:s id är ett teckennamn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
+Avkodar Gid till Unicode. Glyph-id är ett unikt nummer för ett tecken, som beror på typsnittstyp. Till exempel: Type1:s id är ett glyph‑namn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |
 | --- | --- | --- |
-| gid | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑identifierare för symbol att avkoda. |
+| gid | [GlyphId](../../com.aspose.font/glyphid) | Glyph‑identifierare för symbolen som ska avkodas. |
 
 **Returns:**
-long – Unicode‑värde relaterat till det angivna glyph‑id.
+long - Unicode‑värde relaterat till det överförda glyph‑id‑et.
 ### hashCode() {#hashCode--}
 ```
 public native int hashCode()
@@ -172,7 +172,7 @@ public GlyphId unicodeToGid(long unicode)
 ```
 
 
-Returnerar GlyphId för unicode. Eller notdef om fonten inte innehåller ett glyph för unicode. Glyph‑id är ett unikt nummer för ett tecken, som beror på font‑typen. Till exempel: Type1:s id är ett teckennamn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
+Returnerar GlyphId för unicode. Eller notdef om typsnittet inte innehåller ett glyph för unicode. Glyph-id är ett unikt nummer för ett tecken, som beror på typsnittstyp. Till exempel: Type1:s id är ett glyph‑namn, en instans av klassen ( GlyphStringId ). TTF:s id är ett heltalsindex, en instans av klassen ( GlyphUInt32Id ).
 
 **Parameters:**
 | Parameter | Typ | Beskrivning |

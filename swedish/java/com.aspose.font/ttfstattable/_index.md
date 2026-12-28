@@ -3,7 +3,7 @@ title: "TtfStatTable"
 second_title: "Aspose.Font för Java API-referens"
 description: 
 type: docs
-weight: 109
+weight: 118
 url: /sv/java/com.aspose.font/ttfstattable/
 ---
 **Inheritance:**
@@ -18,18 +18,18 @@ public class TtfStatTable extends TtfTableBase
 | [addAxisRecord(AxisRecord axisRecord)](#addAxisRecord-com.aspose.font.AxisRecord-) | Lägger till en Axis Record‑struktur i tabellen. |
 | [addAxisValueTable(AxisValueTableBase axisValueTable)](#addAxisValueTable-com.aspose.font.AxisValueTableBase-) | Lägger till en Axis Value Table‑struktur i tabellen. |
 | [clearAxisRecords()](#clearAxisRecords--) | Tar bort alla axis‑poster från tabellen. |
-| [clearAxisValueTables()](#clearAxisValueTables--) | Tar bort alla axis‑värdetabeller från tabellen. |
+| [clearAxisValueTables()](#clearAxisValueTables--) | Tar bort alla axis‑värdestabeller från tabellen. |
 | [equals(Object arg0)](#equals-java.lang.Object-) |  |
-| [getAxisRecords()](#getAxisRecords--) | Returnerar designaxlar‑arrayen. |
-| [getAxisValueCount()](#getAxisValueCount--) | Returnerar antalet axis‑värdetabeller. |
-| [getAxisValueTables()](#getAxisValueTables--) | Returnerar en array av Axis Value Tables. |
+| [getAxisRecords()](#getAxisRecords--) | Returnerar en array med designaxlar. |
+| [getAxisValueCount()](#getAxisValueCount--) | Returnerar antalet axis‑värdestabeller. |
+| [getAxisValueTables()](#getAxisValueTables--) | Returnerar en array med Axis Value Tables. |
 | [getClass()](#getClass--) |  |
 | [getDesignAxisCount()](#getDesignAxisCount--) | Returnerar antalet axis‑poster. |
-| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Namn som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller utelämningsbara element. |
-| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: Namn‑ID som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller utelämningsbara element. |
+| [getElidedFallbackName()](#getElidedFallbackName--) | Spec: Namn som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller borttagbara element. |
+| [getElidedFallbackNameId()](#getElidedFallbackNameId--) | Spec: Namn‑ID som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller borttagbara element. |
 | [getOffset()](#getOffset--) | Hämtar förskjutning från början av sfnt. |
-| [getTag()](#getTag--) | Hämtar tabellens tagg. |
-| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellarkivet. |
+| [getTag()](#getTag--) | Hämtar tabelltagg. |
+| [getTtfTables()](#getTtfTables--) | Referens till TTF-tabellens lagringsplats. |
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
@@ -77,7 +77,7 @@ public void clearAxisValueTables()
 ```
 
 
-Tar bort alla axis‑värdetabeller från tabellen.
+Tar bort alla axis‑värdestabeller från tabellen.
 
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
@@ -100,30 +100,30 @@ public AxisRecord[] getAxisRecords()
 ```
 
 
-Returnerar designaxlar‑arrayen. Axlar‑arrayen är en array av strukturer av typen Axis Record. Spec: axis‑posten ger information om en enskild designaxel.
+Returnerar en array med designaxlar. Axlar‑arrayen är en array av strukturer av typen Axis Record. Spec: axis‑posten ger information om en enskild designaxel.
 
 **Returns:**
-com.aspose.font.AxisRecord[] - Designaxlar‑arrayen.
+com.aspose.font.AxisRecord[] – Designaxlar‑arrayen.
 ### getAxisValueCount() {#getAxisValueCount--}
 ```
 public int getAxisValueCount()
 ```
 
 
-Returnerar antalet axis‑värdetabeller.
+Returnerar antalet axis‑värdestabeller.
 
 **Returns:**
-int - Antalet axis‑värdetabeller.
+int – Antalet axis‑värdestabeller.
 ### getAxisValueTables() {#getAxisValueTables--}
 ```
 public AxisValueTableBase[] getAxisValueTables()
 ```
 
 
-Returnerar en array av Axis Value Tables. Spec: Axis Value Tables ger detaljer om ett specifikt stilattributvärde på någon specifik axel av designvariation, eller en kombination av designvariationsaxelvärden, samt förhållandet mellan dessa värden och etiketter som används som element i underfamiljenamn.
+Returnerar en array med Axis Value Tables. Spec: Axis Value Tables ger detaljer om ett specifikt stil‑attributvärde på någon specifik axel för designvariation, eller en kombination av designvariationsaxelvärden, samt förhållandet mellan dessa värden och etiketter som används som element i underfamiljenamn.
 
 **Returns:**
-com.aspose.font.AxisValueTableBase[] - Arrayen av Axis Value Tables.
+com.aspose.font.AxisValueTableBase[] – Arrayen med Axis Value Tables.
 ### getClass() {#getClass--}
 ```
 public final native Class<?> getClass()
@@ -140,30 +140,30 @@ public int getDesignAxisCount()
 ```
 
 
-Returnerar antalet axelposter. Spec: i ett teckensnitt med en 'fvar'-tabell måste detta värde vara större än eller lika med axisCount‑värdet i 'fvar'-tabellen. I alla teckensnitt måste det vara större än noll om axisValueCount är större än noll.
+Returnerar antalet axis‑poster. Spec: i ett teckensnitt med en 'fvar'-tabell måste detta värde vara större än eller lika med axisCount‑värdet i 'fvar'-tabellen. I alla teckensnitt måste det vara större än noll om axisValueCount är större än noll.
 
 **Returns:**
-int - Antalet axelposter.
+int – Antalet axis‑poster.
 ### getElidedFallbackName() {#getElidedFallbackName--}
 ```
 public String getElidedFallbackName()
 ```
 
 
-Spec: Namn som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller utelämningsbara element.
+Spec: Namn som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller borttagbara element.
 
 **Returns:**
-java.lang.String - Namnet som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller eliderbara element.
+java.lang.String - Namnet som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som bara innehåller utelämningsbara element.
 ### getElidedFallbackNameId() {#getElidedFallbackNameId--}
 ```
 public int getElidedFallbackNameId()
 ```
 
 
-Spec: Namn‑ID som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller utelämningsbara element.
+Spec: Namn‑ID som används som reserv när projektion av namn till en viss teckensnittmodell ger ett underfamiljenamn som endast innehåller borttagbara element.
 
 **Returns:**
-int - Namn‑ID.
+int - Namn-ID:t.
 ### getOffset() {#getOffset--}
 ```
 public long getOffset()
@@ -180,17 +180,17 @@ public static String getTag()
 ```
 
 
-Hämtar tabellens tagg.
+Hämtar tabelltagg.
 
 **Returns:**
-java.lang.String - Tabellens tagg.
+java.lang.String - Tabelltagg.
 ### getTtfTables() {#getTtfTables--}
 ```
 public TtfTableRepository getTtfTables()
 ```
 
 
-Referens till TTF-tabellarkivet.
+Referens till TTF-tabellens lagringsplats.
 
 **Returns:**
 [TtfTableRepository](../../com.aspose.font/ttftablerepository) - Reference to TTF table repository.

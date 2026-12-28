@@ -1,7 +1,7 @@
 ---
 title: "TtfStatTable.AxisValueTableFlags"
 second_title: "Aspose.Font för Java API-referens"
-description: "Anger flaggor för axelvärdestabell"
+description: "Anger flaggor för axelvärdestabellen"
 type: docs
 weight: 10
 url: /sv/java/com.aspose.font/ttfstattable.axisvaluetableflags/
@@ -12,13 +12,13 @@ java.lang.Object, java.lang.Enum
 public enum TtfStatTable.AxisValueTableFlags extends Enum<TtfStatTable.AxisValueTableFlags>
 ```
 
-Anger flaggor för axelvärdestabell
+Anger flaggor för axelvärdestabellen
 ## Fält
 
 | Fält | Beskrivning |
 | --- | --- |
-| [ElidableAxisValueName](#ElidableAxisValueName) | Om den är inställd indikerar den att axelvärdet representerar det "normala" värdet för axeln och kan utelämnas när namnsträngar sammanställs. |
-| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Om den är inställd tillhandahåller denna axelvärdestabell axelvärdesinformation som är tillämplig på andra teckensnitt inom samma teckensnittsfamilj. |
+| [ElidableAxisValueName](#ElidableAxisValueName) | Om den är satt indikerar den att axelvärdet representerar det \"normala\" värdet för axeln och kan utelämnas när namnsträngar komponeras. |
+| [OlderSiblingFontAttribute](#OlderSiblingFontAttribute) | Om den är satt tillhandahåller denna axelvärdestabell axelvärdesinformation som är tillämplig på andra teckensnitt inom samma teckensnittsfamilj. |
 | [Reserved](#Reserved) | Reserverad för framtida bruk |
 ## Metoder
 
@@ -47,7 +47,7 @@ public static final TtfStatTable.AxisValueTableFlags ElidableAxisValueName
 ```
 
 
-Om den är inställd indikerar den att axelvärdet representerar det "normala" värdet för axeln och kan utelämnas när namnsträngar sammanställs.
+Om den är satt indikerar den att axelvärdet representerar det \"normala\" värdet för axeln och kan utelämnas när namnsträngar komponeras.
 
 ### OlderSiblingFontAttribute {#OlderSiblingFontAttribute}
 ```
@@ -55,7 +55,7 @@ public static final TtfStatTable.AxisValueTableFlags OlderSiblingFontAttribute
 ```
 
 
-Om den är inställd tillhandahåller denna axelvärdestabell axelvärdesinformation som är tillämplig på andra teckensnitt inom samma teckensnittsfamilj. Detta används om de andra teckensnitten släpptes tidigare och inte innehöll information om värden för vissa axlar. Om nyare versioner av de andra teckensnitten själva inkluderar informationen och finns tillgängliga, ignoreras denna tabell.
+Om den är inställd, tillhandahåller denna axelvärdestabell axelvärdesinformation som gäller för andra teckensnitt inom samma teckensnittsfamilj. Den används om de andra teckensnitten släpptes tidigare och inte innehöll information om värden för vissa axlar. Om nyare versioner av de andra teckensnitten själva innehåller informationen och finns tillgängliga, ignoreras denna tabell.
 
 ### Reserved {#Reserved}
 ```

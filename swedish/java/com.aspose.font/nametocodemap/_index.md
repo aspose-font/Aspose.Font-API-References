@@ -1,9 +1,9 @@
 ---
 title: "NameToCodeMap"
 second_title: "Aspose.Font för Java API-referens"
-description: "Representerar namn-till-kod-karta."
+description: "Representerar namn‑till‑kod‑karta."
 type: docs
-weight: 70
+weight: 73
 url: /sv/java/com.aspose.font/nametocodemap/
 ---
 **Inheritance:**
@@ -12,7 +12,7 @@ java.lang.Object
 public class NameToCodeMap
 ```
 
-Representerar namn-till-kod-karta.
+Representerar namn‑till‑kod‑karta.
 ## Metoder
 
 | Metod | Beskrivning |
@@ -25,7 +25,7 @@ Representerar namn-till-kod-karta.
 | [hashCode()](#hashCode--) |  |
 | [notify()](#notify--) |  |
 | [notifyAll()](#notifyAll--) |  |
-| [size()](#size--) | Hämtar antalet namn-kod-par i kartan. |
+| [size()](#size--) | Hämtar antalet namn‑kod‑par i kartan. |
 | [toString()](#toString--) |  |
 | [wait()](#wait--) |  |
 | [wait(long arg0)](#wait-long-) |  |
@@ -44,7 +44,7 @@ Returnerar true om nyckeln redan finns i kartan.
 | namn | java.lang.String | Glyfnamn. |
 
 **Returns:**
-boolean - Sant eller falskt.
+boolean - True eller false.
 ### equals(Object arg0) {#equals-java.lang.Object-}
 ```
 public boolean equals(Object arg0)
@@ -127,7 +127,7 @@ public int size()
 ```
 
 
-Hämtar antalet namn-kod-par i kartan.
+Hämtar antalet namn‑kod‑par i kartan.
 
 **Returns:**
 int - Antal namn‑kod‑par i kartan.
