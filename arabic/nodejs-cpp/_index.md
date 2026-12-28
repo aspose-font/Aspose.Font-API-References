@@ -29,8 +29,17 @@ is_root: true
 
 | دالة | الوصف |
 | -------- | ----------- |
-| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | الحصول على معلومات (بيانات تعريفية) من ملف الخط. |
-| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | تعيين معلومات (بيانات تعريفية) في ملف الخط. |
+| [AsposeFontGetInfo](./metadata/asposefontgetinfo/) | الحصول على معلومات (البيانات الوصفية) من ملف الخط. |
+| [AsposeFontSetInfo](./metadata/asposefontsetinfo/) | تعيين معلومات (الالبيانات الوصفية) في ملف الخط. |
+| [AsposeFontGetBasicProperties](./metadata/asposefontgetbasicproperties/) | يرجع خصائص الخط الأساسية: اسم العائلة، النمط، ونوع الخط. |
+
+## Glyph Font functions
+
+| دالة | الوصف |
+| -------- | ----------- |
+| [AsposeFontGetGlyphCount](./glyph/asposefontgetglyphcount/) | الحصول على عدد الرموز في الخط. |
+| [AsposeFontGetMetrics](./glyph/asposefontgetmetrics/) | الحصول على مقاييس الخط. |
+| [AsposeFontGetGlyphNames](./glyph/asposefontgetglyphnames/) | الحصول على أسماء الرموز في الخط. |
 
 
 ## Miscellaneous
@@ -47,8 +56,8 @@ is_root: true
 | [FontStyle](./enumerations/fontstyle/) | يحدد نمط الخط. |
 | [TtfNameTableNameId](./enumerations/ttfnametablenameid/) | يحدد NameId. |
 | [TtfNameTablePlatformId](./enumerations/ttfnametableplatformid/) | يمثل تعداد PlatformId. |
-| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | يمثل تعداد معرف خاص بمنصة Macintosh. |
-| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | يمثل تعداد معرف خاص بمنصة Microsoft. |
-| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | يمثل تعداد معرف خاص بمنصة Unicode. |
+| [TtfNameTableMacPlatformSpecificId](./enumerations/ttfnametablemacplatformspecificid/) | يمثل تعداد معرف منصة Macintosh المحدد. |
+| [TtfNameTableMSPlatformSpecificId](./enumerations/ttfnametablemsplatformspecificid/) | يمثل تعداد معرف منصة Microsoft المحدد. |
+| [TtfNameTableUnicodePlatformSpecificId](./enumerations/ttfnametableunicodeplatformspecificid/) | يمثل تعداد معرف منصة Unicode المحدد. |
 | [TtfNameTableMacLanguageId](./enumerations/ttfnametablemaclanguageid/) | تعداد MacLanguageId. |
 | [TtfNameTableMSLanguageId](./enumerations/ttfnametablemslanguageid/) | تعداد MSLanguageId. |

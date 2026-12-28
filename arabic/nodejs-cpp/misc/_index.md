@@ -1,5 +1,5 @@
 ---
-title: "دوال متنوعة."
+title: "دوال متنوعة"
 second_title: "Aspose.Font لـ Node.js عبر C++"
 description: "دوال ثانوية للعمل مع ملفات الخط."
 type: docs
