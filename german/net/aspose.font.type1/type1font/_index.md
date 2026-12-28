@@ -1,14 +1,14 @@
 ---
-title: Type1Font
-second_title: Aspose.Font für .NET-API-Referenz
-description: steht für Type1 Font.
+title: "Klasse Type1Font"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "Aspose.Font.Type1.Type1Font‑Klasse. Stellt eine Type1‑Schriftart dar"
 type: docs
-weight: 1060
+weight: 1500
 url: /de/net/aspose.font.type1/type1font/
 ---
 ## Type1Font class
 
-steht für Type1 Font.
+Stellt Type1 Font dar.
 
 ```csharp
 public class Type1Font : Font
@@ -18,39 +18,40 @@ public class Type1Font : Font
 
 | Name | Beschreibung |
 | --- | --- |
-| override [Encoding](../../aspose.font.type1/type1font/encoding) { get; } | Ruft die Schriftartcodierung ab. |
-| override [FontDefinition](../../aspose.font.type1/type1font/fontdefinition) { get; } | Ruft die Schriftartdefinition ab. |
-| override [FontFamily](../../aspose.font.type1/type1font/fontfamily) { get; set; } | Ruft die Schriftfamilie ab. Der Setter für die Schriftfamilie ist noch nicht implementiert. |
-| override [FontName](../../aspose.font.type1/type1font/fontname) { get; set; } | Ruft den Namen der Schriftart ab. Der Setter für den Namen der Schriftart ist noch nicht implementiert. |
-| override [FontNames](../../aspose.font.type1/type1font/fontnames) { get; } | Ruft Schriftnamen ab. |
-| [FontSaver](../../aspose.font/font/fontsaver) { get; } | Ruft die Funktion zum Speichern von Schriftarten ab. |
-| override [FontStyle](../../aspose.font.type1/type1font/fontstyle) { get; } | Ruft den Schriftstil ab. Dies ist ein Wert, der in verallgemeinertem Typ berechnet und dargestellt wird. |
-| override [FontType](../../aspose.font.type1/type1font/fonttype) { get; } | Ruft den Schriftarttyp ab. Gibt den FontType.Type1-Wert zurück. |
-| [GlyphAccessor](../../aspose.font/font/glyphaccessor) { get; } | Font-Glyphen-Accessor. Ruft Glyphen und Glyphenkennungen ab. |
-| override [GlyphIdType](../../aspose.font.type1/type1font/glyphidtype) { get; } | Spezifikation des Glyphen-ID-Typs. |
-| override [Metrics](../../aspose.font.type1/type1font/metrics) { get; } | Ruft Schriftartmetriken ab. |
-| override [NumGlyphs](../../aspose.font.type1/type1font/numglyphs) { get; } | Ruft die Anzahl der Glyphen in der Schriftart ab. |
-| override [PostscriptNames](../../aspose.font.type1/type1font/postscriptnames) { get; } | Ruft Postscript-Schriftartennamen ab. |
-| override [Style](../../aspose.font.type1/type1font/style) { get; set; } | Ruft den Schriftstil ab. Dies ist ein roher Stringwert, der von der Schriftdatei bereitgestellt wird. Der Style-Setter ist noch nicht implementiert. |
+| override [Encoding](../../aspose.font.type1/type1font/encoding/) { get; } | Liefert Schriftkodierung. |
+| override [FontDefinition](../../aspose.font.type1/type1font/fontdefinition/) { get; } | Liefert Schriftdefinition. |
+| override [FontFamily](../../aspose.font.type1/type1font/fontfamily/) { get; set; } | Liest die Schriftfamilie. Der Setter für die Schriftfamilie ist noch nicht implementiert. |
+| override [FontName](../../aspose.font.type1/type1font/fontname/) { get; set; } | Liest den Schriftart‑Face‑Namen. Der Setter für den Schriftart‑Face‑Namen ist noch nicht implementiert. |
+| override [FontNames](../../aspose.font.type1/type1font/fontnames/) { get; } | Liefert Schriftnamen. |
+| [FontSaver](../../aspose.font/font/fontsaver/) { get; } | Liefert Speicherfunktionalität für Schrift. |
+| override [FontStyle](../../aspose.font.type1/type1font/fontstyle/) { get; } | Liefert Schriftstil. Dies ist ein berechneter Wert, der in einem verallgemeinerten Typ dargestellt wird. |
+| override [FontType](../../aspose.font.type1/type1font/fonttype/) { get; } | Liest den Schrifttyp. Gibt den Wert FontType.Type1 zurück. |
+| [GlyphAccessor](../../aspose.font/font/glyphaccessor/) { get; } | Schriftzeichen-Zugriff. Ruft Glyphen und Glyphenkennungen ab. |
+| override [GlyphIdType](../../aspose.font.type1/type1font/glyphidtype/) { get; } | Spezifikation des Glyph-ID-Typs. |
+| override [Metrics](../../aspose.font.type1/type1font/metrics/) { get; } | Liefert Schriftmetriken. |
+| override [NumGlyphs](../../aspose.font.type1/type1font/numglyphs/) { get; } | Liefert die Anzahl der Glyphen in der Schrift. |
+| override [PostscriptNames](../../aspose.font.type1/type1font/postscriptnames/) { get; } | Gibt PostScript-Schriftartnamen zurück. |
+| override [Style](../../aspose.font.type1/type1font/style/) { get; set; } | Liest den Schriftstil. Dies ist ein Roh‑String‑Wert, der von der Schriftdatei bereitgestellt wird. Der Setter für Style ist noch nicht implementiert. |
 
 ## Methoden
 
 | Name | Beschreibung |
 | --- | --- |
-| override [Convert](../../aspose.font.type1/type1font/convert)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
-| override [GetAllGlyphIds](../../aspose.font.type1/type1font/getallglyphids)() | Gibt ein Array aller Glyphen-IDs zurück, die in der Schriftart verfügbar sind. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Type1 Schriftart-Glyphen-ID kann eine Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) Klasse. |
-| override [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid#getglyphbyid)(GlyphId) | Gibt Glyphe nach Glyphen-ID zurück. Die Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. Typ1 Schriftart-Glyphen-ID kann eine Instanz von sein ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../aspose.font.glyphs/glyphuint32id) Klasse. |
-| virtual [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid#getglyphbyid_1)(string) | Gibt Glyphe nach Glyphen-ID zurück. |
-| [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid#getglyphbyid_2)(uint) | Gibt Glyphe nach Glyphen-ID zurück. |
-| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext)(string) | Ruft Glyphendarstellung für Text ab. |
-| virtual [Save](../../aspose.font/font/save)(Stream) | Speichert die Schriftart im Originalformat. |
-| virtual [Save](../../aspose.font/font/save)(string) | Speichert die Schriftart im Originalformat. |
-| [SaveToFormat](../../aspose.font/font/savetoformat)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
+| override [Convert](../../aspose.font.type1/type1font/convert/#convert_1)(FontType) | Konvertiert die Schriftart in ein anderes Format. |
+| virtual [Convert](../../aspose.font/font/convert/)(FontType, ConversionOptions) | Konvertiert die Schriftart in ein anderes Format unter Verwendung der angegebenen Konvertierungsoptionen. |
+| override [GetAllGlyphIds](../../aspose.font.type1/type1font/getallglyphids/)() | Gibt ein Array aller Glyph‑IDs zurück, die in der Schriftart verfügbar sind. Glyph‑ID ist eine eindeutige Nummer für eine Glyphe, die vom Schrifttyp abhängt. Die Glyph‑ID einer Type1‑Schriftart kann eine Instanz der Klasse ([`GlyphStringId`](../../aspose.font.glyphs/glyphstringid/)) oder der Klasse ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)) sein. |
+| override [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid/#getglyphbyid)(GlyphId) | Gibt die Glyphe anhand der Glyph‑ID zurück. Glyph‑ID ist eine eindeutige Nummer für eine Glyphe, die vom Schrifttyp abhängt. Die Glyph‑ID einer Type1‑Schriftart kann eine Instanz der Klasse ([`GlyphStringId`](../../aspose.font/glyphs/glyphstringid/)) oder der Klasse ([`GlyphUInt32Id`](../../aspose.font/glyphs/glyphuint32id/)) sein. |
+| virtual [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid/#getglyphbyid_1)(string) | Gibt das Glyph anhand der Glyph‑ID zurück. |
+| [GetGlyphById](../../aspose.font.type1/type1font/getglyphbyid/#getglyphbyid_2)(uint) | Gibt das Glyph anhand der Glyph‑ID zurück. |
+| virtual [GetGlyphsForText](../../aspose.font/font/getglyphsfortext/)(string) | Liefert die Glyph‑Darstellung für Text. |
+| virtual [Save](../../aspose.font/font/save/)(Stream) | Speichert die Schriftart im Originalformat. |
+| virtual [Save](../../aspose.font/font/save/)(string) | Speichert die Schriftart im Originalformat. |
+| [SaveToFormat](../../aspose.font/font/savetoformat/)(Stream, FontSavingFormats) | Speichert die Schriftart im angegebenen Format. |
 
 ### Siehe auch
 
-* class [Font](../../aspose.font/font)
-* namensraum [Aspose.Font.Type1](../../aspose.font.type1)
-* Montage [Aspose.Font](../../)
+* class [Font](../../aspose.font/font/)
+* namespace [Aspose.Font.Type1](../../aspose.font.type1/)
+* assembly [Aspose.Font](../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

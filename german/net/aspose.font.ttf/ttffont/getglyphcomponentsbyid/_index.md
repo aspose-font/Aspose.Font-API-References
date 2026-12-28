@@ -1,14 +1,14 @@
 ---
-title: GetGlyphComponentsById
-second_title: Aspose.Font für .NET-API-Referenz
-description: Ruft eine Glyphe nach übergebener Glyphenkennung ab und füllt die übergebene Liste von Glyphenkennungen mit Komponenten dieser Glyphe. GlyphenID ist eine eindeutige Nummer für eine Glyphe die vom Schriftarttyp abhängig ist. TTF SchriftartGlyphenID kann Instanz von sein GlyphStringIdaspose.font.glyphs/glyphstringid Klasse oder GlyphUInt32Idaspose.font.glyphs/glyphuint32id Klasse. Name StringGlyphenadressierung wird für TTFSchriftarten über PostTabellenzuordnung unterstützt. Falls CFFSchriftarten darin enthalten sind werden die CFFStrukturen verwendet um Glyphen nach Namen zu adressieren.
+title: "TtfFont.GetGlyphComponentsById"
+second_title: "Aspose.Font für .NET API-Referenz"
+description: "TtfFont Methode. Ruft ein Glyph anhand der übergebenen Glyphen-ID ab und füllt die übergebene Liste von Glyphen-IDs mit den Komponenten dieses Glyphs. Die Glyphen-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Die Glyphen-ID einer TTF-Schrift kann eine Instanz der Klasse GlyphStringId oder der Klasse GlyphUInt32Id sein. Die Adressierung von Glyphen über Namens‑Strings wird für TTF‑Schriften über die Post‑Tabellen‑Zuordnung unterstützt. Im Fall einer CFF‑Schrift werden innerhalb der CFF‑Strukturen Namen zur Glyphen‑Adressierung verwendet."
 type: docs
 weight: 190
 url: /de/net/aspose.font.ttf/ttffont/getglyphcomponentsbyid/
 ---
 ## GetGlyphComponentsById(GlyphId, GlyphIdList) {#getglyphcomponentsbyid}
 
-Ruft eine Glyphe nach übergebener Glyphenkennung ab und füllt die übergebene Liste von Glyphenkennungen mit Komponenten dieser Glyphe. Glyphen-ID ist eine eindeutige Nummer für eine Glyphe, die vom Schriftarttyp abhängig ist. TTF Schriftart-Glyphen-ID kann Instanz von sein ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid)) Klasse oder ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id) )-Klasse. Name (String)-Glyphenadressierung wird für TTF-Schriftarten über Post-Tabellenzuordnung unterstützt. Falls CFF-Schriftarten darin enthalten sind, werden die CFF-Strukturen verwendet, um Glyphen nach Namen zu adressieren.
+Ruft ein Glyph anhand der übergebenen Glyphen-ID ab und füllt die übergebene Liste von Glyphen-IDs mit den Komponenten dieses Glyphs. Die Glyphen-ID ist eine eindeutige Nummer für ein Glyph, die vom Schriftarttyp abhängt. Die Glyphen-ID einer TTF‑Schrift kann eine Instanz der ([`GlyphStringId`](../../../aspose.font.glyphs/glyphstringid/)) Klasse oder der ([`GlyphUInt32Id`](../../../aspose.font.glyphs/glyphuint32id/)) Klasse sein. Die Adressierung von Glyphen über Namens‑Strings (string) wird für TTF‑Schriften über die Post‑Tabellen‑Zuordnung unterstützt. Im Fall einer CFF‑Schrift werden die CFF‑Strukturen zur Adressierung von Glyphen nach Namen verwendet.
 
 ```csharp
 public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToPopulate)
@@ -16,26 +16,26 @@ public virtual void GetGlyphComponentsById(GlyphId id, GlyphIdList componentsToP
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | GlyphId | Glyphen-ID. |
-| componentsToPopulate | GlyphIdList | Liste der zu füllenden Glyphenkennungen. |
+| id | GlyphId | Glyph-ID. |
+| componentsToPopulate | GlyphIdList | Liste der zu füllenden Glyphen-IDs. |
 
-### Bemerkungen
+## Hinweise
 
-Es sollte eine leere Sammlung componentsToPopulate übergeben werden, die die Liste der Glyphenkomponenten-IDs enthält.
+Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die Liste der Glyphen-Komponenten-IDs enthält.
 
 ### Siehe auch
 
-* class [GlyphId](../../../aspose.font.glyphs/glyphid)
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* namensraum [Aspose.Font.Ttf](../../ttffont)
-* Montage [Aspose.Font](../../../)
+* class [GlyphId](../../../aspose.font.glyphs/glyphid/)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(string, GlyphIdList) {#getglyphcomponentsbyid_1}
 
-Ruft eine Glyphe anhand des übergebenen Glyphennamens ab und füllt die übergebene Liste der Glyphenkennungen mit Komponenten dieser Glyphe.
+Liefert ein Glyph anhand des übergebenen Glyph‑Namens und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs.
 
 ```csharp
 public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPopulate)
@@ -43,25 +43,25 @@ public void GetGlyphComponentsById(string glyphName, GlyphIdList componentsToPop
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| glyphName | String | Name der Glyphe. |
-| componentsToPopulate | GlyphIdList | Liste der zu füllenden Glyphenkennungen. |
+| glyphName | String | Glyph-Name. |
+| componentsToPopulate | GlyphIdList | Liste der zu füllenden Glyphen-IDs. |
 
-### Bemerkungen
+## Hinweise
 
-Es sollte eine leere Sammlung componentsToPopulate übergeben werden, die die Liste der Glyphenkomponenten-IDs enthält.
+Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die Liste der Glyphen-Komponenten-IDs enthält.
 
 ### Siehe auch
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* namensraum [Aspose.Font.Ttf](../../ttffont)
-* Montage [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
 ---
 
 ## GetGlyphComponentsById(uint, GlyphIdList) {#getglyphcomponentsbyid_2}
 
-Ruft eine Glyphe nach Glyphenindex ab und füllt die übergebene Liste von Glyphenkennungen mit Komponenten dieser Glyphe.
+Liefert ein Glyph anhand des übergebenen Glyph‑Index und füllt die übergebene Liste von Glyph‑Kennungen mit den Komponenten dieses Glyphs.
 
 ```csharp
 public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
@@ -69,18 +69,18 @@ public void GetGlyphComponentsById(uint id, GlyphIdList componentsToPopulate)
 
 | Parameter | Typ | Beschreibung |
 | --- | --- | --- |
-| id | UInt32 | Glyphenindex. |
-| componentsToPopulate | GlyphIdList | Liste der zu füllenden Glyphenkennungen. |
+| id | UInt32 | Glyph-Index. |
+| componentsToPopulate | GlyphIdList | Liste der zu füllenden Glyphen-IDs. |
 
-### Bemerkungen
+## Hinweise
 
-Es sollte eine leere Sammlung componentsToPopulate übergeben werden, die die Liste der Glyphenkomponenten-IDs enthält.
+Eine leere Sammlung componentsToPopulate sollte übergeben werden, die die Liste der Glyphen-Komponenten-IDs enthält.
 
 ### Siehe auch
 
-* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist)
-* class [TtfFont](../../ttffont)
-* namensraum [Aspose.Font.Ttf](../../ttffont)
-* Montage [Aspose.Font](../../../)
+* class [GlyphIdList](../../../aspose.font.glyphs/glyphidlist/)
+* class [TtfFont](../)
+* namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)
+* assembly [Aspose.Font](../../../)
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+

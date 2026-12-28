@@ -1,32 +1,37 @@
 ---
-title: Aspose.Font für .NET
+title: "Aspose.Font für .NET"
 type: docs
 weight: 10
 url: /de/net/
 keywords: "Aspose.Font for .NET, Aspose Font, Aspose API Reference."
-description: Aspose.Font ist eine .NET-Schriftartlade- und Schriftbibliothek. Es unterstützt mehrere Schriftartformate wie TrueType (mit TrueType-Sammlungen), CFF, OpenType und Type1.
+description: "Aspose.Font ist eine .NET-Schriftlade- und Schriftbibliothek. Sie unterstützt mehrere Schriftformate wie TrueType (mit TrueType-Sammlungen), CFF, OpenType und Type1."
 is_root: true
 ---
-
 ## Namensräume
 
 | Namensraum | Beschreibung |
 | --- | --- |
-| [Aspose.Font](./aspose.font) | Die **Aspose.Font** namespace stellt Klassen bereit, die allgemeine Aspose.Font-Objekte beschreiben. |
-| [Aspose.Font.Cff](./aspose.font.cff) | Die **Aspose.Font.Cff** namespace stellt Klassen bereit, die Objekte beschreiben, die sich auf das CFF-Schriftartformat beziehen. |
-| [Aspose.Font.CffExceptions](./aspose.font.cffexceptions) | Die **Aspose.Font.CffExceptions** namespace stellt Klassen bereit, die Ausnahmen im Zusammenhang mit Compact Font Format beschreiben. |
-| [Aspose.Font.Exceptions](./aspose.font.exceptions) | Die **Aspose.Font.Exceptions** namespace stellt Klassen bereit, die Ausnahmen beschreiben, die in Aspose.Font verwendet werden. |
-| [Aspose.Font.Glyphs](./aspose.font.glyphs) | Die **Aspose.Font.Glyphs** namespace stellt Klassen bereit, die Glyphenobjekte beschreiben. |
-| [Aspose.Font.Renderers](./aspose.font.renderers) | Die **Aspose.Font.Renderer** Namespace stellt Klassen bereit, die beim Rendern des Subsystems in Aspose.Font verwendet werden. |
-| [Aspose.Font.Rendering](./aspose.font.rendering) | Die **Aspose.Font.Rendering** namespace stellt Klassen bereit, die Rendering-Objekte beschreiben, die in Aspose.Font verwendet werden. |
-| [Aspose.Font.RenderingPath](./aspose.font.renderingpath) | Die **Aspose.Font.RenderingPath**Namespace stellt Klassen bereit, die grafische Pfadobjekte beschreiben, die in Aspose.Font verwendet werden. |
-| [Aspose.Font.Sources](./aspose.font.sources) | Die **Aspose.Font.Sources**Namespace bietet Funktionen für den Zugriff auf Schriftdaten aus verschiedenen Quellen (Dateien, Speicherstreams usw.). |
-| [Aspose.Font.Ttf](./aspose.font.ttf) | Die **Aspose.Font.Ttf** namespace stellt Klassen bereit, die Objekte beschreiben, die sich auf das TTF-Schriftformat beziehen. |
-| [Aspose.Font.TtfCMapFormats](./aspose.font.ttfcmapformats) | Die **Aspose.Font.TtfCMapFormats**Namespace bietet Klassen für die Arbeit mit verschiedenen Formaten von CMap-Untertabellen. |
-| [Aspose.Font.TtfCommon](./aspose.font.ttfcommon) | Die **Aspose.Font.TtfCommon** Namespace bietet Klassen, die für das TrueType-Format üblich sind area |
-| [Aspose.Font.TtfHelpers](./aspose.font.ttfhelpers) | Die **Aspose.Font.TtfHelpers** Namespace bietet Klassen und Interfaces für die Arbeit mit erweiterter Funktionalität an TTF-Font-Objekten |
-| [Aspose.Font.TtfTables](./aspose.font.ttftables) | Die **Aspose.Font.TtfTables** namespace bietet Klassen für die Arbeit mit verschiedenen Tabellen im TrueType-Format. |
-| [Aspose.Font.Type1](./aspose.font.type1) | Die **Aspose.Font.Type1** namespace stellt Klassen bereit, die Objekte beschreiben, die sich auf das Type1 Font-Format beziehen. |
-| [Aspose.Font.WoffExceptions](./aspose.font.woffexceptions) | Die **Aspose.Font.WoffExceptions** Namespace stellt Ausnahmeklassen bereit, die sich auf das WOFF-Schriftartformat beziehen. |
+| [Aspose.Font](./aspose.font/) | Der **Aspose.Font**-Namensraum stellt Klassen bereit, die gängige Aspose.Font-Objekte beschreiben. |
+| [Aspose.Font.Cff](./aspose.font.cff/) | Der **Aspose.Font.Cff**-Namensraum stellt Klassen bereit, die Objekte im Zusammenhang mit dem CFF-Schriftformat beschreiben. |
+| [Aspose.Font.CffDataProviders](./aspose.font.cffdataproviders/) | Der **Aspose.Font.CffDataProviders**-Namensraum stellt Klassen bereit, die zum Abrufen und Aktualisieren von Daten aus verschiedenen CFF-Strukturen verwendet werden. |
+| [Aspose.Font.CffExceptions](./aspose.font.cffexceptions/) | Der **Aspose.Font.CffExceptions**-Namensraum stellt Klassen bereit, die Ausnahmen im Zusammenhang mit dem Compact Font Format beschreiben. |
+| [Aspose.Font.Common_FontMerger](./aspose.font.common_fontmerger/) | Der **Aspose.Font.Common_FontMerger**-Namensraum bietet Funktionalität zum Kombinieren von Schriften. |
+| [Aspose.Font.Conversion](./aspose.font.conversion/) | Der **Aspose.Font.Conversion**-Namensraum stellt Klassen bereit, um Schriftkonvertierungsoptionen festzulegen und die Ergebnisse von Schriftkonvertierungsoperationen darzustellen. |
+| [Aspose.Font.Exceptions](./aspose.font.exceptions/) | Der **Aspose.Font.Exceptions**-Namensraum stellt Klassen bereit, die in Aspose.Font verwendete Ausnahmen beschreiben. |
+| [Aspose.Font.Factories](./aspose.font.factories/) | Der **Aspose.Font.Factories**-Namensraum bietet eine Reihe von Klassen, die zur Erstellung von Objekten verschiedener Typen verwendet werden. |
+| [Aspose.Font.Glyphs](./aspose.font.glyphs/) | Der **Aspose.Font.Glyphs**-Namensraum stellt Klassen bereit, die Glyph-Objekte beschreiben. |
+| [Aspose.Font.Renderers](./aspose.font.renderers/) | Der **Aspose.Font.Renderers**-Namensraum stellt Klassen bereit, die im Rendering-Subsystem von Aspose.Font verwendet werden. |
+| [Aspose.Font.Rendering](./aspose.font.rendering/) | Der **Aspose.Font.Rendering**-Namensraum stellt Klassen bereit, die Rendering-Objekte beschreiben, die in Aspose.Font verwendet werden. |
+| [Aspose.Font.RenderingPath](./aspose.font.renderingpath/) | Der **Aspose.Font.RenderingPath**-Namensraum stellt Klassen bereit, die grafische Pfadobjekte beschreiben, die in Aspose.Font verwendet werden. |
+| [Aspose.Font.Sources](./aspose.font.sources/) | Der **Aspose.Font.Sources**-Namensraum bietet Funktionalität zum Zugriff auf Schriftartdaten aus verschiedenen Quellen (Dateien, Speicherströmen usw.). |
+| [Aspose.Font.TextUtils](./aspose.font.textutils/) | Der **Aspose.Font.TextUtils**-Namensraum stellt Klassen und Schnittstellen für die Textverarbeitung bereit. |
+| [Aspose.Font.Ttf](./aspose.font.ttf/) | Der **Aspose.Font.Ttf**-Namensraum stellt Klassen bereit, die Objekte im Zusammenhang mit dem TTF-Schriftformat beschreiben. |
+| [Aspose.Font.TtfCMapFormats](./aspose.font.ttfcmapformats/) | Der **Aspose.Font.TtfCMapFormats**-Namensraum stellt Klassen für die Arbeit mit verschiedenen Formaten von CMap-Untertabelle bereit. |
+| [Aspose.Font.TtfCommon](./aspose.font.ttfcommon/) | Der **Aspose.Font.TtfCommon**-Namensraum stellt Klassen bereit, die allgemein für den TrueType-Formatbereich gelten. |
+| [Aspose.Font.TtfHelpers](./aspose.font.ttfhelpers/) | Der **Aspose.Font.TtfHelpers**-Namensraum stellt Klassen und Schnittstellen für die Arbeit mit erweiterten Funktionen von TTF-Schriftobjekten bereit. |
+| [Aspose.Font.TtfTables](./aspose.font.ttftables/) | Der **Aspose.Font.TtfTables**-Namensraum stellt Klassen für die Arbeit mit verschiedenen Tabellen des TrueType-Formats bereit. |
+| [Aspose.Font.Type1](./aspose.font.type1/) | Der **Aspose.Font.Type1**-Namensraum stellt Klassen bereit, die Objekte im Zusammenhang mit dem Type1-Schriftformat beschreiben. |
+| [Aspose.Font.Utils](./aspose.font.utils/) | Dokumentationsplatzhalter für den `Aspose.Font.Utils` Namespace. |
+| [Aspose.Font.WoffExceptions](./aspose.font.woffexceptions/) | Der **Aspose.Font.WoffExceptions** Namespace stellt Ausnahmeklassen bereit, die sich auf das WOFF-Schriftformat beziehen. |
 
-<!-- DO NOT EDIT: generated by xmldocmd for Aspose.Font.dll -->
+
