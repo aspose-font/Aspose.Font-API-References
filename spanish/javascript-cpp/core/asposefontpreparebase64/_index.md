@@ -6,7 +6,7 @@ type: docs
 url: /es/javascript-cpp/core/asposefontpreparebase64/
 ---
 ## AsposeFontPrepareBase64 function
-_Guarda la representación en cadena BLOB en el Memory FS para su procesamiento._
+_Guarda la representación de cadena BLOB en el FS de memoria para su procesamiento._
 
 ```js
 function AsposeFontPrepareBase64(

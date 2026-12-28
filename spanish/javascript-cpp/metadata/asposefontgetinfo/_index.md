@@ -18,22 +18,22 @@ function AsposeFontGetInfo(
 
 | Parámetro | Tipo | Descripción |
 | --------- | ---- | ----------- |
-| fileBlob | Objeto Blob | Contenido de la fuente de origen para convertir. |
+| fileBlob | Objeto Blob | Contenido de la fuente de origen para la conversión. |
 | fileName | string | Nombre de archivo. |
 
-### Valor de retorno
+### Valor devuelto
 
 Objeto JSON
 | Campo | Descripción |
 | ----- | ----------- |
 |  | errorCode | código de error (0 sin error) |
 |  | errorText | texto de error ("" sin error) |
-|  | registros | Matriz de objetos JSON : |
+|  | registros | Matriz de objetos JSON: |
 |  | * NameId | identificador de nombre |
 |  | * PlatformId | identificador de plataforma |
 |  | * PlatformSpecificId | identificador específico de la plataforma |
 |  | * LanguageId | identificador de idioma |
-|  | * Info | contenido del registro de nombre |
+|  | * Información | contenido del registro de nombre |
 
 ### Ejemplos
 
