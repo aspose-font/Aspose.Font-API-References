@@ -1,12 +1,12 @@
 ---
 title: "Aspose.Font.WoffExceptions"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.WoffExceptions 命名空间提供与 WOFF 字体格式相关的异常类"
+description: "Aspose.Font.WoffExceptions 命名空间提供与 WOFF 字体格式相关的异常类。"
 type: docs
-weight: 210
+weight: 220
 url: /zh/net/aspose.font.woffexceptions/
 ---
-该 **Aspose.Font.WoffExceptions** 命名空间提供与 WOFF 字体格式相关的异常类。
+**Aspose.Font.WoffExceptions** 命名空间提供与 WOFF 字体格式相关的异常类。
 
 ## 类
 

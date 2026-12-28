@@ -1,9 +1,9 @@
 ---
 title: "Aspose.Font.RenderingPath"
 second_title: "Aspose.Font for .NET API 参考"
-description: "Aspose.Font.RenderingPath 命名空间提供描述在 Aspose.Font 中使用的图形路径对象的类"
+description: "Aspose.Font.RenderingPath 命名空间提供描述在 Aspose.Font 中使用的图形路径对象的类。"
 type: docs
-weight: 110
+weight: 120
 url: /zh/net/aspose.font.renderingpath/
 ---
 **Aspose.Font.RenderingPath** 命名空间提供描述在 Aspose.Font 中使用的图形路径对象的类。
