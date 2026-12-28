@@ -1,14 +1,14 @@
 ---
 title: "StreamSource.MustCloseAfterUse"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة StreamSource. قد يمنع الورثة إغلاق التدفق. تُعيد true إذا كان مصدر التدفق يرغب في إغلاق التدفق بعد الاستخدام. وإلا تُعيد false"
+description: "طريقة StreamSource. قد يمنع الورثة إغلاق الدفق. تُرجع true إذا كان مصدر الدفق يرغب في إغلاق الدفق بعد الاستخدام. وإلا تُرجع false."
 type: docs
 weight: 50
 url: /ar/net/aspose.font.sources/streamsource/mustcloseafteruse/
 ---
 ## StreamSource.MustCloseAfterUse method
 
-قد يمنع الورثون إغلاق التدفق. يرجع true إذا كان مصدر التدفق يريد إغلاق التدفق بعد الاستخدام. وإلا يرجع false.
+قد يمنع الورثة إغلاق التدفق. يعيد true إذا كان مصدر التدفق يرغب في إغلاق التدفق بعد الاستخدام. وإلا يعيد false.
 
 ```csharp
 public virtual bool MustCloseAfterUse()
@@ -16,9 +16,9 @@ public virtual bool MustCloseAfterUse()
 
 ### قيمة الإرجاع
 
-True إذا كان مصدر التدفق يرغب في إغلاق التدفق بعد الاستخدام، وإلا false.
+True إذا كان مصدر الدفق يرغب في إغلاق الدفق بعد الاستخدام، وإلا false.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

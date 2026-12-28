@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.FontType"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل على نوع الخط. تُرجع القيمة FontType.TTF."
+description: "خاصية TtfFont. تحصل على نوع الخط. تُرجِع قيمة FontType.TTF."
 type: docs
 weight: 80
 url: /ar/net/aspose.font.ttf/ttffont/fonttype/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/fonttype/
 public override FontType FontType { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [TtfFont](../)

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/fontenvironment/currentplatformid/
 ---
 ## FontEnvironment.CurrentPlatformId property
 
-يحصل على معرّف المنصة الحالي.
+يحصل على معرف المنصة الحالي.
 
 ```csharp
 public int CurrentPlatformId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontEnvironment](../)
 * namespace [Aspose.Font](../../../aspose.font/)

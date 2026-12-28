@@ -1,7 +1,7 @@
 ---
 title: "FontMetrics.Descender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية FontMetrics. تحصل على قيمة النزول"
+description: "خاصية FontMetrics. تحصل على قيمة المنحدر"
 type: docs
 weight: 20
 url: /ar/net/aspose.font/fontmetrics/descender/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontmetrics/descender/
 public virtual double Descender { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -1,14 +1,14 @@
 ---
 title: "TtfNameTable.GetAllNameRecords"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfNameTable. تُرجع جميع هياكل NameRecord من الجدول"
+description: "TtfNameTable method. يُرجِع جميع هياكل NameRecord من الجدول"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.ttftables/ttfnametable/getallnamerecords/
 ---
 ## TtfNameTable.GetAllNameRecords method
 
-تُرجع جميع هياكل [`NameRecord`](../../ttfnametable.namerecord/) من الجدول
+يُرجِع جميع هياكل [`NameRecord`](../../ttfnametable.namerecord/) من الجدول
 
 ```csharp
 public NameRecord[] GetAllNameRecords()
@@ -18,7 +18,7 @@ public NameRecord[] GetAllNameRecords()
 
 مصفوفة من هياكل [`NameRecord`](../../ttfnametable.namerecord/)
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameRecord](../../ttfnametable.namerecord/)
 * class [TtfNameTable](../)

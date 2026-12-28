@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfnametable.namerecord/namerecord/
 ---
 ## TtfNameTable.NameRecord constructor
 
-المنشئ الافتراضي
+البناء الافتراضي.
 
 ```csharp
 public NameRecord()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

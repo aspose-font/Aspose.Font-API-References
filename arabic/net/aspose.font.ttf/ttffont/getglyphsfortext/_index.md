@@ -1,14 +1,14 @@
 ---
 title: "TtfFont.GetGlyphsForText"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfFont. الحصول على تمثيل الحروف للنص"
+description: "طريقة TtfFont. الحصول على تمثيل glyphs للنص"
 type: docs
 weight: 200
 url: /ar/net/aspose.font.ttf/ttffont/getglyphsfortext/
 ---
 ## TtfFont.GetGlyphsForText method
 
-احصل على تمثيل الأشكال للنص.
+احصل على تمثيل glyphs للنص.
 
 ```csharp
 public override GlyphId[] GetGlyphsForText(string text)
@@ -16,13 +16,13 @@ public override GlyphId[] GetGlyphsForText(string text)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| نص | String | نص الإدخال. |
+| text | سلسلة | نص الإدخال. |
 
 ### قيمة الإرجاع
 
 مصفوفة GlyphId.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * class [TtfFont](../)

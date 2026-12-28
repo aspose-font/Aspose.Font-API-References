@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvalue/axisvalue/
 ---
 ## TtfStatTable.AxisValue constructor
 
-الباني
+منشئ
 
 ```csharp
 public AxisValue(ushort axisIndex, float value)
@@ -17,9 +17,9 @@ public AxisValue(ushort axisIndex, float value)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | axisIndex | UInt16 | فهرس صفر-قواعد إلى مصفوفة سجلات المحور يحدد المحور الذي ينطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount. |
-| القيمة | فردي | القيمة الرقمية لهذه القيمة السمة. |
+| قيمة | فردي | القيمة الرقمية لهذه القيمة السمة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValue](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

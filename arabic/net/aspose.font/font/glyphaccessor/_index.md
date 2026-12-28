@@ -1,20 +1,20 @@
 ---
 title: "Font.GlyphAccessor"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية الخط. موصل رموز الخط. يسترجع الرموز ومعرفات الرموز."
+description: "خاصية الخط. موصل رموز الخط. يسترجع الرموز ومعرفات الرموز"
 type: docs
 weight: 100
 url: /ar/net/aspose.font/font/glyphaccessor/
 ---
 ## Font.GlyphAccessor property
 
-مستخرج رموز الخط. يسترجع الرموز ومعرفات الرموز.
+الوصول إلى رموز الخط. يسترجع الرموز ومعرفات الرموز.
 
 ```csharp
 public IGlyphAccessor GlyphAccessor { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IGlyphAccessor](../../../aspose.font.glyphs/iglyphaccessor/)
 * class [Font](../)

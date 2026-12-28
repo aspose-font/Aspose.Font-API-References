@@ -1,7 +1,7 @@
 ---
 title: "Type1FontMetrics.UnderlineThickness"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Type1FontMetrics. يحصل على قيمة سمك الخط السفلي"
+description: "خاصية Type1FontMetrics. تحصل على قيمة سمك الخط السفلي"
 type: docs
 weight: 100
 url: /ar/net/aspose.font.type1/type1fontmetrics/underlinethickness/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1fontmetrics/underlinethickness/
 public double UnderlineThickness { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Type1FontMetrics](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

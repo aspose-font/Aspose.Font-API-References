@@ -1,7 +1,7 @@
 ---
 title: "FontFileDefinition.FileName"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية FontFileDefinition. يحصل على اسم ملف الخط"
+description: "خاصية FontFileDefinition. تحصل على اسم ملف الخط"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.sources/fontfiledefinition/filename/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.sources/fontfiledefinition/filename/
 public string FileName { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontFileDefinition](../)
 * namespace [Aspose.Font.Sources](../../../aspose.font.sources/)

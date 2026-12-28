@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfCvtTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfCvtTable. تمثّل جدول قيم التحكم CVT لملف الخط TTF."
+description: "الفئة Aspose.Font.TtfTables.TtfCvtTable. تمثل Control Value Table CVT لملف خط TTF."
 type: docs
-weight: 1030
+weight: 1070
 url: /ar/net/aspose.font.ttftables/ttfcvttable/
 ---
 ## TtfCvtTable class
@@ -18,12 +18,12 @@ public class TtfCvtTable : TtfTableBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [ControlValues](../../aspose.font.ttftables/ttfcvttable/controlvalues/) { get; } | يسترجع قائمة القيم التي يمكن الإشارة إليها بالتعليمات. |
+| [ControlValues](../../aspose.font.ttftables/ttfcvttable/controlvalues/) { get; } | يحصل على قائمة القيم التي يمكن الإشارة إليها عبر التعليمات. |
 | [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | يحصل على الإزاحة من بداية sfnt. |
 | [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | إشارة إلى مستودع جدول TTF. |
 | static [Tag](../../aspose.font.ttftables/ttfcvttable/tag/) { get; } | يحصل على علامة الجدول. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

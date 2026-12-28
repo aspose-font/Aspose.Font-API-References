@@ -1,14 +1,14 @@
 ---
-title: "تعداد MorseAlphabets"
+title: "التعداد MorseAlphabets"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "تعداد Aspose.Font.TextUtils.MorseAlphabets. يمثل مجموعة من الأبجديات المدعومة لشفرة مورس"
+description: "التعداد Aspose.Font.TextUtils.MorseAlphabets. يمثل مجموعة من الأبجديات المدعومة لشفرة مورس."
 type: docs
-weight: 800
+weight: 840
 url: /ar/net/aspose.font.textutils/morsealphabets/
 ---
 ## MorseAlphabets enumeration
 
-يمثل مجموعة الأحرف المدعومة لشفرة مورس
+يمثل مجموعة الحروف الأبجدية المدعومة لشفرة مورس.
 
 ```csharp
 public enum MorseAlphabets : byte
@@ -18,16 +18,16 @@ public enum MorseAlphabets : byte
 
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
-| Latin | `0` | أبجدية مورس اللاتينية |
-| Greek | `1` | أبجدية مورس اليونانية |
-| Cyrillic | `2` | أبجدية مورس السيريالية |
-| Hebrew | `3` | أبجدية مورس العبرية |
-| Arabic | `4` | أبجدية مورس العربية |
-| Portuguese | `5` | أبجدية مورس البرتغالية |
-| Kurdish | `6` | أبجدية مورس الكردية |
-| Persian | `7` | أبجدية مورس الفارسية |
+| Latin | `0` | أبجدية شفرة مورس اللاتينية |
+| Greek | `1` | أبجدية شفرة مورس اليونانية |
+| Cyrillic | `2` | أبجدية شفرة مورس السيريلية |
+| Hebrew | `3` | أبجدية شفرة مورس العبرية |
+| Arabic | `4` | أبجدية شفرة مورس العربية |
+| Portuguese | `5` | أبجدية شفرة مورس البرتغالية |
+| Kurdish | `6` | أبجدية شفرة مورس الكردية |
+| Persian | `7` | أبجدية شفرة مورس (الفارسية) |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.TextUtils](../../aspose.font.textutils/)
 * assembly [Aspose.Font](../../)

@@ -1,7 +1,7 @@
 ---
 title: "TtfVheaTable.YMaxExtent"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfVheaTable. يحصل على yMaxExtent"
+description: "خاصية TtfVheaTable. تسترجع yMaxExtent"
 type: docs
 weight: 130
 url: /ar/net/aspose.font.ttftables/ttfvheatable/ymaxextent/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfvheatable/ymaxextent/
 public short YMaxExtent { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

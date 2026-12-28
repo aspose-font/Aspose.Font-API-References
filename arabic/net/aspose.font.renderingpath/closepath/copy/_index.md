@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.renderingpath/closepath/copy/
 ---
 ## ClosePath.Copy method
 
-ينشئ نسخة من كائن المقطع.
+ينشئ نسخة من كائن القطعة.
 
 ```csharp
 public IPathSegment Copy()
@@ -16,9 +16,9 @@ public IPathSegment Copy()
 
 ### قيمة الإرجاع
 
-نسخة من كائن المقطع.
+نسخة من كائن الجزء.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IPathSegment](../../ipathsegment/)
 * class [ClosePath](../)

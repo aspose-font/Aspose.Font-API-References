@@ -1,7 +1,7 @@
 ---
 title: "Font.NumGlyphs"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية الخط. تحصل على عدد الرموز في الخط."
+description: "خاصية الخط. تحصل على عدد الرموز في الخط"
 type: docs
 weight: 130
 url: /ar/net/aspose.font/font/numglyphs/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/font/numglyphs/
 public abstract int NumGlyphs { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../)
 * namespace [Aspose.Font](../../../aspose.font/)

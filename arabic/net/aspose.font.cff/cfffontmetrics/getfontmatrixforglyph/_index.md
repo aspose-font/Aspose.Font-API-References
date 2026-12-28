@@ -1,7 +1,7 @@
 ---
 title: "CffFontMetrics.GetFontMatrixForGlyph"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "CffFontMetrics طريقة. يحسب مصفوفة التحويل للرمز المحدد بالمعرف"
+description: "طريقة CffFontMetrics. تحسب مصفوفة التحويل للـ glyph المحدد بالمعرف"
 type: docs
 weight: 60
 url: /ar/net/aspose.font.cff/cfffontmetrics/getfontmatrixforglyph/
@@ -16,13 +16,13 @@ public TransformationMatrix GetFontMatrixForGlyph(GlyphId glyphId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| glyphId | GlyphId | معرف الحرف. |
+| glyphId | GlyphId | معرف glyph. |
 
 ### قيمة الإرجاع
 
-مصفوفة تحويل الرمز.
+مصفوفة تحويل glyph.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

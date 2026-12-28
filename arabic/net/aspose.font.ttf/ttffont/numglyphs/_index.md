@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.NumGlyphs"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل على عدد الحروف في الخط"
+description: "خاصية TtfFont. تحصل على عدد الحروف في الخط."
 type: docs
 weight: 120
 url: /ar/net/aspose.font.ttf/ttffont/numglyphs/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/numglyphs/
 public override int NumGlyphs { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfFont](../)
 * namespace [Aspose.Font.Ttf](../../../aspose.font.ttf/)

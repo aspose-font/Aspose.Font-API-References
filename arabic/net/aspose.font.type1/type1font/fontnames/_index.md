@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.FontNames"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Type1Font. يحصل على أسماء الخط"
+description: "خاصية Type1Font. يحصل على أسماء Font"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.type1/type1font/fontnames/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1font/fontnames/
 public override MultiLanguageString FontNames { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../../../aspose.font/multilanguagestring/)
 * class [Type1Font](../)

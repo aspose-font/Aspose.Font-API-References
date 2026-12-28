@@ -1,7 +1,7 @@
 ---
 title: "Type1Encoding.DecodeToGidParameterized"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة Type1Encoding. طريقة فك تشفير معلمة. غير مدعوم لنوع الخط Type1 Font."
+description: "طريقة Type1Encoding. طريقة فك تشفير معلمة. غير مدعومة لنوع الخط Type1 Font type."
 type: docs
 weight: 20
 url: /ar/net/aspose.font.type1/type1encoding/decodetogidparameterized/
@@ -16,14 +16,14 @@ public GlyphId DecodeToGidParameterized(IEncodingParameters parameters, uint cha
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| معلمات | IEncodingParameters | غير مدعوم لنوع الخط Type1 Font. |
-| charCode | UInt32 | غير مدعوم لنوع الخط Type1 Font. |
+| معلمات | IEncodingParameters | غير مدعومة لنوع الخط Type1 Font type. |
+| charCode | UInt32 | غير مدعومة لنوع الخط Type1 Font type. |
 
 ### قيمة الإرجاع
 
-غير مدعوم لنوع الخط Type1 Font.
+غير مدعومة لنوع الخط Type1 Font type.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IEncodingParameters](../../../aspose.font/iencodingparameters/)

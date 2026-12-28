@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfvheatable/caretoffset/
 public short CaretOffset { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

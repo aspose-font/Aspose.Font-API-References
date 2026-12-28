@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfvheatable/ascent/
 ---
 ## TtfVheaTable.Ascent property
 
-يحصل على Ascent. المسافة بوحدات FUnits من الخط الأوسط إلى نزول السطر السابق.
+يحصل على Ascent. المسافة بوحدات FUnits من الخط المركزي إلى نزول السطر السابق.
 
 ```csharp
 public short Ascent { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

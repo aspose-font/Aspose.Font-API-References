@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisvalue/axisindex/
 ---
 ## TtfStatTable.AxisValue.AxisIndex property
 
-يحصل على حقل axisIndex. المواصفة: فهرس يبدأ من الصفر داخل مصفوفة سجلات المحور لتحديد المحور الذي ينطبق عليه هذه القيمة. يجب أن يكون أقل من designAxisCount.
+يحصل على حقل axisIndex. المواصفة: فهرس يبدأ من الصفر داخل مصفوفة سجلات المحور لتحديد المحور الذي ينطبق عليه هذه القيمة. يجب أن يكون أصغر من designAxisCount.
 
 ```csharp
 public ushort AxisIndex { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisValue](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

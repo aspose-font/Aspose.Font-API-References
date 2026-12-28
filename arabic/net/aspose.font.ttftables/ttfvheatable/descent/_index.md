@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfvheatable/descent/
 ---
 ## TtfVheaTable.Descent property
 
-يحصل على Descent. المسافة بوحدات FUnits من الخط الأوسط إلى صعود السطر التالي.
+يحصل على Descent. المسافة بوحدات FUnits من الخط المركزي إلى صعود السطر التالي.
 
 ```csharp
 public short Descent { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

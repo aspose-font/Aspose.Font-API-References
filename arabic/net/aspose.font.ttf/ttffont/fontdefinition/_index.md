@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.FontDefinition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل على تعريف الخط"
+description: "خاصية TtfFont. تحصل على تعريف الخط."
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttf/ttffont/fontdefinition/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/fontdefinition/
 public override FontDefinition FontDefinition { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [TtfFont](../)

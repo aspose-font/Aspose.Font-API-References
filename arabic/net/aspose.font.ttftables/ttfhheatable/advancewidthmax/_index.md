@@ -1,7 +1,7 @@
 ---
 title: "TtfHheaTable.AdvanceWidthMax"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfHheaTable. يحصل على uFWord advanceWidthMax يجب أن يكون متسقًا مع المقاييس الأفقية"
+description: "خاصية TtfHheaTable. يحصل على uFWord advanceWidthMax يجب أن تكون متسقة مع المقاييس الأفقية"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttftables/ttfhheatable/advancewidthmax/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfhheatable/advancewidthmax/
 public ushort AdvanceWidthMax { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

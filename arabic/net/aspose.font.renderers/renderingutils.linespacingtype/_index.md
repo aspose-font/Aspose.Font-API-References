@@ -1,9 +1,9 @@
 ---
-title: "تعداد RenderingUtils.LineSpacingType"
+title: "التعداد RenderingUtils.LineSpacingType"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "تعداد Aspose.Font.Renderers.RenderingUtilsLineSpacingType. نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط"
+description: "التعداد Aspose.Font.Renderers.RenderingUtilsLineSpacingType. نوع تباعد السطر. عدد البكسلات أو نسبة من ارتفاع الخط"
 type: docs
-weight: 610
+weight: 650
 url: /ar/net/aspose.font.renderers/renderingutils.linespacingtype/
 ---
 ## RenderingUtils.LineSpacingType enumeration
@@ -19,9 +19,9 @@ public enum LineSpacingType
 | الاسم | القيمة | الوصف |
 | --- | --- | --- |
 | Pixels | `0` | قيمة تباعد السطر محددة بالبكسلات |
-| PercentOfFontHeight | `1` | قيمة تباعد السطر محددة بالنسبة المئوية من ارتفاع الخط |
+| PercentOfFontHeight | `1` | قيمة تباعد السطر محددة بنسبة من ارتفاع الخط |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [RenderingUtils](../renderingutils/)
 * namespace [Aspose.Font.Renderers](../../aspose.font.renderers/)

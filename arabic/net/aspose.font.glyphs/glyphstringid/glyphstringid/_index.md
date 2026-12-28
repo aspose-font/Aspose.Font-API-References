@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.glyphs/glyphstringid/glyphstringid/
 ---
 ## GlyphStringId constructor
 
-يهيئ كائن [`GlyphStringId`](../) جديد.
+يُهيئ كائن [`GlyphStringId`](../) جديد.
 
 ```csharp
 public GlyphStringId(string value)
@@ -16,9 +16,9 @@ public GlyphStringId(string value)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| القيمة | String | معرف الحرف. |
+| قيمة | سلسلة | معرف glyph. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

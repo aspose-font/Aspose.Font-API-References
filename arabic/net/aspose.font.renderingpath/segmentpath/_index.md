@@ -1,14 +1,14 @@
 ---
 title: "الفئة SegmentPath"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.RenderingPath.SegmentPath. تمثل مسار العرض"
+description: "فئة Aspose.Font.RenderingPath.SegmentPath. تمثل مسار الرسم"
 type: docs
-weight: 700
+weight: 740
 url: /ar/net/aspose.font.renderingpath/segmentpath/
 ---
 ## SegmentPath class
 
-يمثل مسار العرض.
+يمثل مسار الرسم.
 
 ```csharp
 public class SegmentPath : ICloneable
@@ -26,7 +26,7 @@ public class SegmentPath : ICloneable
 | --- | --- |
 | [Clone](../../aspose.font.renderingpath/segmentpath/clone/)() | ينسخ المسار. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)
 * assembly [Aspose.Font](../../)

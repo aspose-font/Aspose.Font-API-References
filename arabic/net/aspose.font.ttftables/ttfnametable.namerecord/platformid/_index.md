@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfnametable.namerecord/platformid/
 public ushort PlatformId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

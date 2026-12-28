@@ -1,20 +1,20 @@
 ---
 title: "TopDictDataProvider.CidFontVersion"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. قراءة/كتابة CIDFontVersion"
+description: "TopDictDataProvider خاصية. يحصل/يضبط CIDFontVersion"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/cidfontversion/
 ---
 ## TopDictDataProvider.CidFontVersion property
 
-يحصل/يضبط CIDFontVersion.
+الحصول/التعيين CIDFontVersion.
 
 ```csharp
 public int CidFontVersion { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

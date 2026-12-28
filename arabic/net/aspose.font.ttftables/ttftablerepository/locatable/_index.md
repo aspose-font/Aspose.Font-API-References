@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/locatable/
 public TtfLocaTable LocaTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfLocaTable](../../ttflocatable/)
 * class [TtfTableRepository](../)

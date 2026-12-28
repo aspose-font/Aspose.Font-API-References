@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfLtshTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfLtshTable. تمثّل جدول العتبة الخطية لملف الخط TTF"
+description: "الفئة Aspose.Font.TtfTables.TtfLtshTable. تمثل جدول العتبة الخطية لملف خط TTF"
 type: docs
-weight: 1160
+weight: 1200
 url: /ar/net/aspose.font.ttftables/ttfltshtable/
 ---
 ## TtfLtshTable class
@@ -18,7 +18,7 @@ public class TtfLtshTable : TtfTableBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [NumGlyphs](../../aspose.font.ttftables/ttfltshtable/numglyphs/) { get; } | عدد الرموز (من “numGlyphs” في جدول 'maxp') |
+| [NumGlyphs](../../aspose.font.ttftables/ttfltshtable/numglyphs/) { get; } | عدد الحروف (من “numGlyphs” في جدول 'maxp') |
 | [Offset](../../aspose.font.ttftables/ttftablebase/offset/) { get; } | يحصل على الإزاحة من بداية sfnt. |
 | [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | إشارة إلى مستودع جدول TTF. |
 | [Version](../../aspose.font.ttftables/ttfltshtable/version/) { get; } | إصدار الجدول |
@@ -28,9 +28,9 @@ public class TtfLtshTable : TtfTableBase
 
 | الاسم | الوصف |
 | --- | --- |
-| [GetYPel](../../aspose.font.ttftables/ttfltshtable/getypel/)(ushort) | يعيد ارتفاع البكسل العمودي للرمز/صفر إذا كان رقم الرمز غير صحيح |
+| [GetYPel](../../aspose.font.ttftables/ttfltshtable/getypel/)(ushort) | يرجع ارتفاع البكسل العمودي للحرف/صفر إذا كان رقم الحرف غير صحيح |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

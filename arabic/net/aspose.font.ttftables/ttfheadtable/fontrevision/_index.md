@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/fontrevision/
 ---
 ## TtfHeadTable.FontRevision property
 
-يحصل على fixed fontRevision المحدد من قبل صانع الخط.
+يحصل على fontRevision الثابت الذي يحدده صانع الخط.
 
 ```csharp
 public float FontRevision { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

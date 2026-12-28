@@ -1,7 +1,7 @@
 ---
 title: "NameToCodeMap.Count"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية NameToCodeMap. تحصل على عدد أزواج الاسم-الكود في الخريطة"
+description: "خاصية NameToCodeMap. تحصل على عدد أزواج الاسم والرمز في الخريطة"
 type: docs
 weight: 10
 url: /ar/net/aspose.font/nametocodemap/count/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/nametocodemap/count/
 public int Count { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameToCodeMap](../)
 * namespace [Aspose.Font](../../../aspose.font/)

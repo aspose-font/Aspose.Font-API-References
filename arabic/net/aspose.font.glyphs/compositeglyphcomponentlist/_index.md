@@ -1,9 +1,9 @@
 ---
-title: "فئة CompositeGlyphComponentList"
+title: "الفئة CompositeGlyphComponentList"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.Glyphs.CompositeGlyphComponentList فئة. تمثل قائمة مكوّنات الحرف المركبة"
+description: "الفئة Aspose.Font.Glyphs.CompositeGlyphComponentList. تمثّل قائمة مكوّنات الشكل المركّب"
 type: docs
-weight: 380
+weight: 420
 url: /ar/net/aspose.font.glyphs/compositeglyphcomponentlist/
 ---
 ## CompositeGlyphComponentList class
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.glyphs/compositeglyphcomponentlist/
 public class CompositeGlyphComponentList : List<CompositeGlyphComponent>
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CompositeGlyphComponent](../compositeglyphcomponent/)
 * namespace [Aspose.Font.Glyphs](../../aspose.font.glyphs/)

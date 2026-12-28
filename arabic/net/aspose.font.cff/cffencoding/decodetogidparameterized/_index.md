@@ -1,7 +1,7 @@
 ---
 title: "CffEncoding.DecodeToGidParameterized"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "CffEncoding طريقة. طريقة فك تشفير معلمة. غير مدعومة لنوع خط CFF"
+description: "طريقة CffEncoding. طريقة فك ترميز معلمة. غير مدعومة لنوع خط CFF Font."
 type: docs
 weight: 20
 url: /ar/net/aspose.font.cff/cffencoding/decodetogidparameterized/
@@ -17,13 +17,13 @@ public GlyphId DecodeToGidParameterized(IEncodingParameters parameters, uint cha
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | parameters | IEncodingParameters | تنفيذ واجهة [`IEncodingParameters`](../../../aspose.font/iencodingparameters/). |
-| charCode | UInt32 | رمز الحرف للحصول على معرف glyph له. |
+| charCode | UInt32 | رمز الحرف للحصول على معرف glyph. |
 
 ### قيمة الإرجاع
 
-معرف الرمز المتعلق بـ charCode الممرَّر.
+معرف الحرف المتعلق بـ charCode الممرَّر.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IEncodingParameters](../../../aspose.font/iencodingparameters/)

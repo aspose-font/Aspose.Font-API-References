@@ -1,20 +1,20 @@
 ---
 title: "TopDictDataProvider.FontMatrix"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. قراءة/كتابة FontMatrix"
+description: "TopDictDataProvider خاصية. يحصل/يضبط FontMatrix"
 type: docs
 weight: 90
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/fontmatrix/
 ---
 ## TopDictDataProvider.FontMatrix property
 
-يحصل/يضبط FontMatrix.
+الحصول/التعيين FontMatrix.
 
 ```csharp
 public TransformationMatrix FontMatrix { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../../../aspose.font/transformationmatrix/)
 * class [TopDictDataProvider](../)

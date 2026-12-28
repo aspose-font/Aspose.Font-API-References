@@ -1,7 +1,7 @@
 ---
 title: "MultiLanguageString.AddLanguageString"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة MultiLanguageString. يضيف سلسلة بلغة محددة"
+description: "طريقة MultiLanguageString. تُضيف سلسلة بلغة محددة"
 type: docs
 weight: 30
 url: /ar/net/aspose.font/multilanguagestring/addlanguagestring/
@@ -16,10 +16,10 @@ public void AddLanguageString(string str, int languageId)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| str | String | السلسلة للإضافة |
+| str | سلسلة | السلسلة للإضافة |
 | languageId | Int32 | معرّف اللغة |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

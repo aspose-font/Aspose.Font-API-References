@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.renderingpath/moveto/x/
 public double X { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MoveTo](../)
 * namespace [Aspose.Font.RenderingPath](../../../aspose.font.renderingpath/)

@@ -1,7 +1,7 @@
 ---
 title: "TtfEncoding.DecodeToGidParameterized"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfEncoding. النسخة المعلمة تسمح باستخدام جدول CMap محدد بدلاً من يونيكود."
+description: "طريقة TtfEncoding. النسخة المعلمة تسمح باستخدام جدول CMap محدد وليس Unicode."
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttf/ttfencoding/decodetogidparameterized/
@@ -17,13 +17,13 @@ public GlyphId DecodeToGidParameterized(IEncodingParameters parameters, uint cha
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | parameters | IEncodingParameters | تنفيذ واجهة [`IEncodingParameters`](../../../aspose.font/iencodingparameters/). |
-| charCode | UInt32 | رمز الحرف للحصول على معرف glyph له. |
+| charCode | UInt32 | رمز الحرف للحصول على معرف glyph. |
 
 ### قيمة الإرجاع
 
 معرف glyph المتعلق برمز الحرف الممرر.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)
 * interface [IEncodingParameters](../../../aspose.font/iencodingparameters/)

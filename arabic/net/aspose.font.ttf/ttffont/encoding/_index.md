@@ -1,7 +1,7 @@
 ---
 title: "TtfFont.Encoding"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFont. يحصل على ترميز الخط"
+description: "خاصية TtfFont. تحصل على ترميز الخط."
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttf/ttffont/encoding/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/encoding/
 public override IFontEncoding Encoding { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontEncoding](../../../aspose.font/ifontencoding/)
 * class [TtfFont](../)

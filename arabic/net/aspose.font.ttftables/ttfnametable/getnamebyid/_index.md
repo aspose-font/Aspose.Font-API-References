@@ -8,7 +8,7 @@ url: /ar/net/aspose.font.ttftables/ttfnametable/getnamebyid/
 ---
 ## TtfNameTable.GetNameById method
 
-يرجع اسمًا حسب nameId إذا وجد، وإلا يُرجع null.
+يعيد اسمًا بحسب nameId إذا وجد، وإلا يُعيد null.
 
 ```csharp
 public string GetNameById(NameId nameId)
@@ -22,7 +22,7 @@ public string GetNameById(NameId nameId)
 
 name
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [NameId](../../ttfnametable.nameid/)
 * class [TtfNameTable](../)

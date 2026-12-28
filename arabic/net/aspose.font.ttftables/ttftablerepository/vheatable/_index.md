@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/vheatable/
 public TtfVheaTable VheaTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVheaTable](../../ttfvheatable/)
 * class [TtfTableRepository](../)

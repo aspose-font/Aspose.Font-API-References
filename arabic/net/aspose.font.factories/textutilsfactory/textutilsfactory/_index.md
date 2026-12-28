@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.factories/textutilsfactory/textutilsfactory/
 ---
 ## TextUtilsFactory constructor
 
-المنشئ الافتراضي
+البناء الافتراضي.
 
 ```csharp
 public TextUtilsFactory()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TextUtilsFactory](../)
 * namespace [Aspose.Font.Factories](../../../aspose.font.factories/)

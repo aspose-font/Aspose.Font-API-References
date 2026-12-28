@@ -17,13 +17,13 @@ public static bool operator ==(MultiLanguageString obj1, string obj2)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | obj1 | MultiLanguageString | الكائن الأول للمقارنة |
-| obj2 | String | الكائن الثاني للمقارنة |
+| obj2 | سلسلة | الكائن الثاني للمقارنة |
 
 ### قيمة الإرجاع
 
 نتيجة المقارنة
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)
@@ -41,14 +41,14 @@ public static bool operator ==(string obj1, MultiLanguageString obj2)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| obj1 | String | سلسلة للمقارنة |
+| obj1 | سلسلة | سلسلة للمقارنة |
 | obj2 | MultiLanguageString | سلسلة متعددة اللغات للمقارنة |
 
 ### قيمة الإرجاع
 
 نتيجة المقارنة
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [MultiLanguageString](../)
 * namespace [Aspose.Font](../../../aspose.font/)

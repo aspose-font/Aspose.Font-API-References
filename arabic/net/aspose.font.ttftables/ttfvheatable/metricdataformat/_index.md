@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfvheatable/metricdataformat/
 public short MetricDataFormat { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfVheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

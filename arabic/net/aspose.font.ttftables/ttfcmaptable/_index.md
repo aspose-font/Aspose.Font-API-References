@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfCMapTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.TtfTables.TtfCMapTable. تمثّل جدول cmap لملف الخط TTF"
+description: "الفئة Aspose.Font.TtfTables.TtfCMapTable. تمثل جدول cmap لملف خط TTF"
 type: docs
-weight: 1000
+weight: 1040
 url: /ar/net/aspose.font.ttftables/ttfcmaptable/
 ---
 ## TtfCMapTable class
@@ -27,16 +27,16 @@ public class TtfCMapTable : TtfTableBase
 | الاسم | الوصف |
 | --- | --- |
 | [FindUnicodeTable](../../aspose.font.ttftables/ttfcmaptable/findunicodetable/)() | يبحث ويعيد خريطة Unicode CMap. إذا كان هناك خريطة ucs-4 CMap - يعيدها أولاً؛ وإلا - يعيد أي خريطة Unicode يمكنه العثور عليها. |
-| [GetAllSubtables](../../aspose.font.ttftables/ttfcmaptable/getallsubtables/)() | يعيد جميع الجداول الفرعية من جدول CMap. |
-| [GetPlatformTables](../../aspose.font.ttftables/ttfcmaptable/getplatformtables/)(ushort, ushort) | يعيد جداول CMap الفرعية للمعرف planformId والمعرف platformSpecificId. |
+| [GetAllSubtables](../../aspose.font.ttftables/ttfcmaptable/getallsubtables/)() | يرجع جميع الجداول الفرعية من جدول CMap. |
+| [GetPlatformTables](../../aspose.font.ttftables/ttfcmaptable/getplatformtables/)(ushort, ushort) | يعيد جداول فرعية CMap للمعرف planformId و platformSpecificId. |
 
-## الأعضاء الآخرون
+## الأعضاء الآخرين
 
 | الاسم | الوصف |
 | --- | --- |
 | abstract class [TtfCMapSubtableDescription](../../aspose.font.ttftables/ttfcmaptable.ttfcmapsubtabledescription) | توفر معلومات مختصرة عن جدول فرعي CMap. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

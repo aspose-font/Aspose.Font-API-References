@@ -1,7 +1,7 @@
 ---
 title: "CffFontMetrics.UnitsPerEM"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "CffFontMetrics خاصية. يحصل على قيمة UnitsPerEM"
+description: "خاصية CffFontMetrics. يحصل على قيمة UnitsPerEM"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.cff/cfffontmetrics/unitsperem/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cff/cfffontmetrics/unitsperem/
 public override uint UnitsPerEM { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFontMetrics](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

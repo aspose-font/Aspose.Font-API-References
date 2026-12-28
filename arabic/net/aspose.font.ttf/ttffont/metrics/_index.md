@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffont/metrics/
 public override IFontMetrics Metrics { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../../../aspose.font/ifontmetrics/)
 * class [TtfFont](../)

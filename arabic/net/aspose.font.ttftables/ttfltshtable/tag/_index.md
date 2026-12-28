@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfltshtable/tag/
 public static string Tag { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfLtshTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

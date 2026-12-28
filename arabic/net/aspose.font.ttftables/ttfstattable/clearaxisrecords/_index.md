@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfstattable/clearaxisrecords/
 public void ClearAxisRecords()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfStatTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

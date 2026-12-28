@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifontmetrics/ascender/
 public double Ascender { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

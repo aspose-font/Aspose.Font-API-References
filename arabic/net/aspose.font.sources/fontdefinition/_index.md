@@ -1,14 +1,14 @@
 ---
 title: "الفئة FontDefinition"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Sources.FontDefinition. تمثل تعريف مجموعة ملفات الخط. تحتوي هذه الفئة على حقول لا تتعلق ببيانات الخط الداخلية. تصف هذه الحقول موضع الخط وبيانات أخرى ضرورية لتحميل الخط من بعض ملفات المصدر أو الذاكرة وما إلى ذلك."
+description: "فئة Aspose.Font.Sources.FontDefinition. تمثل تعريف مجموعة ملفات الخط. تحتوي هذه الفئة على حقول لا تتعلق ببيانات الخط الداخلية. تصف هذه الحقول موضع الخط وبيانات أخرى ضرورية لتحميل الخط من ذاكرة ملف مصدر الخط وما إلى ذلك."
 type: docs
-weight: 730
+weight: 770
 url: /ar/net/aspose.font.sources/fontdefinition/
 ---
 ## FontDefinition class
 
-يمثل تعريف مجموعة ملفات Font. تحتوي هذه الفئة على حقول لا تتعلق ببيانات Font الداخلية. تصف هذه الحقول موضع Font وبيانات أخرى ضرورية لتحميل Font من مصدر Font معين (ملف، ذاكرة، إلخ).
+يمثل تعريف مجموعة ملفات الخط. تحتوي هذه الفئة على حقول لا تتعلق ببيانات الخط الداخلية. تصف هذه الحقول موضع الخط والبيانات الأخرى اللازمة لتحميل الخط من مصدر خط ما (ملف، ذاكرة، إلخ).
 
 ```csharp
 public class FontDefinition
@@ -47,7 +47,7 @@ public class FontDefinition
 | static [Open](../../aspose.font.sources/fontdefinition/open/#open)(StreamSource, FontType) | يرجع FontDefinition لمصدر تدفق الخط ونوع الخط. |
 | static [Open](../../aspose.font.sources/fontdefinition/open/#open_1)(string, FontType) | يرجع FontDefinition لملف الخط ونوع الخط. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.Sources](../../aspose.font.sources/)
 * assembly [Aspose.Font](../../)

@@ -1,7 +1,7 @@
 ---
 title: "StringIndexDataProvider.GetRawBytes"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة StringIndexDataProvider. تحصل على جميع بايتات بنية CFF INDEX"
+description: "طريقة StringIndexDataProvider. تحصل على جميع البايتات في بنية CFF INDEX"
 type: docs
 weight: 40
 url: /ar/net/aspose.font.cffdataproviders/stringindexdataprovider/getrawbytes/
@@ -18,7 +18,7 @@ public abstract byte[] GetRawBytes()
 
 بايتات بنية CFF INDEX
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StringIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

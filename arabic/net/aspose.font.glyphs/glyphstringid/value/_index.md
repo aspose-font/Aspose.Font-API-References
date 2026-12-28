@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.glyphs/glyphstringid/value/
 ---
 ## GlyphStringId.Value property
 
-يحصل أو يعيّن قيمة السلسلة.
+يحصل على أو يضبط قيمة السلسلة.
 
 ```csharp
 public string Value { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

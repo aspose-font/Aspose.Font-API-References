@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtfPrepTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "فئة Aspose.Font.TtfTables.TtfPrepTable. تمثل جدول التحضير لملف الخط TTF"
+description: "فئة Aspose.Font.TtfTables.TtfPrepTable. تمثّل جدول prep لملف الخط TTF"
 type: docs
-weight: 1290
+weight: 1330
 url: /ar/net/aspose.font.ttftables/ttfpreptable/
 ---
 ## TtfPrepTable class
@@ -23,7 +23,7 @@ public class TtfPrepTable : TtfTableBase
 | [TtfTables](../../aspose.font.ttftables/ttftablebase/ttftables/) { get; } | إشارة إلى مستودع جدول TTF. |
 | static [Tag](../../aspose.font.ttftables/ttfpreptable/tag/) { get; } | يحصل على علامة الجدول. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfTableBase](../ttftablebase/)
 * namespace [Aspose.Font.TtfTables](../../aspose.font.ttftables/)

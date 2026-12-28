@@ -18,7 +18,7 @@ public uint this[int index] { get; }
 | --- | --- |
 | فهرس | فهرس الإزاحة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [OffsetsList](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

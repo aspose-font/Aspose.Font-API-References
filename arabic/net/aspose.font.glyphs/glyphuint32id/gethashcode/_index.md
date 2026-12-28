@@ -18,7 +18,7 @@ public override int GetHashCode()
 
 قيمة التجزئة للكائن
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

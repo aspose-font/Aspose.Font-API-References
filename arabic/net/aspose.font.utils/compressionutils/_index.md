@@ -1,9 +1,9 @@
 ---
 title: "الفئة CompressionUtils"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "Aspose.Font.Utils.CompressionUtils class. يوفر طرقًا مساعدة للضغط وفك الضغط."
+description: "الفئة Aspose.Font.Utils.CompressionUtils. توفر طرقًا مساعدة للضغط وفك الضغط"
 type: docs
-weight: 1490
+weight: 1530
 url: /ar/net/aspose.font.utils/compressionutils/
 ---
 ## CompressionUtils class
@@ -18,7 +18,7 @@ public class CompressionUtils
 
 | الاسم | الوصف |
 | --- | --- |
-| [CompressionUtils](compressionutils/)() | المنشئ الافتراضي |
+| [CompressionUtils](compressionutils/)() | البناء الافتراضي. |
 
 ## الطرق
 
@@ -27,7 +27,7 @@ public class CompressionUtils
 | static [DecodeByBrotli](../../aspose.font.utils/compressionutils/decodebybrotli/)(byte[]) | يفك ضغط مصفوفة البايتات المضغوطة بـ Brotli المعطاة. |
 | static [EncodeByBrotli](../../aspose.font.utils/compressionutils/encodebybrotli/)(byte[]) | يضغط مصفوفة البايتات المعطاة باستخدام خوارزمية Brotli. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.Utils](../../aspose.font.utils/)
 * assembly [Aspose.Font](../../)

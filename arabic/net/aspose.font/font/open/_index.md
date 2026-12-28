@@ -22,7 +22,7 @@ public static Font Open(FontDefinition fontDefinition)
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontDefinition](../../../aspose.font.sources/fontdefinition/)
 * class [Font](../)
@@ -33,7 +33,7 @@ public static Font Open(FontDefinition fontDefinition)
 
 ## Open(FontType, StreamSource) {#open}
 
-يفتح خطًا باستخدام نوع الخط ومصدر التيار.
+يفتح خطًا، باستخدام نوع الخط ومصدر الدفق.
 
 ```csharp
 public static Font Open(FontType fontType, StreamSource fontStreamSource)
@@ -48,7 +48,7 @@ public static Font Open(FontType fontType, StreamSource fontStreamSource)
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../fonttype/)
 * class [StreamSource](../../../aspose.font.sources/streamsource/)
@@ -60,7 +60,7 @@ public static Font Open(FontType fontType, StreamSource fontStreamSource)
 
 ## Open(FontType, string) {#open_2}
 
-يفتح خطًا باستخدام نوع الخط واسم ملف الخط.
+يفتح خطًا، باستخدام نوع الخط واسم ملف الخط.
 
 ```csharp
 public static Font Open(FontType fontType, string fileName)
@@ -69,13 +69,13 @@ public static Font Open(FontType fontType, string fileName)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontType | FontType | نوع الخط. |
-| fileName | String | اسم ملف الخط. |
+| fileName | سلسلة | اسم ملف الخط. |
 
 ### قيمة الإرجاع
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../fonttype/)
 * class [Font](../)
@@ -95,13 +95,13 @@ public static Font Open(FontType fontType, byte[] fontData)
 | معامل | نوع | الوصف |
 | --- | --- | --- |
 | fontType | FontType | نوع الخط. |
-| fontData | Byte[] | مصفوفة بايت لتحميل الخط منها. |
+| fontData | Byte[] | مصفوفة بايت لتحميل الخط من. |
 
 ### قيمة الإرجاع
 
 تم تحميل الخط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../fonttype/)
 * class [Font](../)

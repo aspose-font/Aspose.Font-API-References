@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfcfftable/cffsource/
 ---
 ## TtfCffTable.CffSource property
 
-البتات الخام للخطوط الخارجية في تمثيل تنسيق الخط المدمج.
+بايتات خام للخطوط الخارجية في تمثيل تنسيق الخط المدمج.
 
 ```csharp
 public StreamSource CffSource { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../../aspose.font.sources/streamsource/)
 * class [TtfCffTable](../)

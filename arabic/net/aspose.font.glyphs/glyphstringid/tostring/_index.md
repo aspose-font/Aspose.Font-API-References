@@ -1,14 +1,14 @@
 ---
 title: "GlyphStringId.ToString"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة GlyphStringId. تُعيد قيمة السلسلة لمعرّف الشكل"
+description: "طريقة GlyphStringId. تُعيد قيمة السلسلة لمعرّف الرمز"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.glyphs/glyphstringid/tostring/
 ---
 ## GlyphStringId.ToString method
 
-يرجع قيمة السلسلة لمعرفة الحرف.
+يعيد قيمة النص لمعرّف glyph id.
 
 ```csharp
 public override string ToString()
@@ -16,9 +16,9 @@ public override string ToString()
 
 ### قيمة الإرجاع
 
-معرف الحرف.
+معرف glyph.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphStringId](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

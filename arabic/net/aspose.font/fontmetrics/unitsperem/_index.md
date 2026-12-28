@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontmetrics/unitsperem/
 public virtual uint UnitsPerEM { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

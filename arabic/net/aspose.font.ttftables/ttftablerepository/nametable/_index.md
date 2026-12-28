@@ -1,7 +1,7 @@
 ---
 title: "TtfTableRepository.NameTable"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfTableRepository خاصية. يحصل على جدول name"
+description: "خاصية TtfTableRepository. يحصل على جدول name"
 type: docs
 weight: 130
 url: /ar/net/aspose.font.ttftables/ttftablerepository/nametable/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttftablerepository/nametable/
 public TtfNameTable NameTable { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfNameTable](../../ttfnametable/)
 * class [TtfTableRepository](../)

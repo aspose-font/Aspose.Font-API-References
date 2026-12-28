@@ -1,9 +1,9 @@
 ---
-title: "الفئة License"
+title: "فئة License"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.License. توفر طرقًا لترخيص المكوّن."
+description: "فئة Aspose.Font.License. توفر طرقًا لترخيص المكوّن."
 type: docs
-weight: 530
+weight: 570
 url: /ar/net/aspose.font/license/
 ---
 ## License class
@@ -18,7 +18,7 @@ public class License
 
 | الاسم | الوصف |
 | --- | --- |
-| [License](license/)() | يُهيئ نسخة جديدة من هذه الفئة. |
+| [License](license/)() | يُهيّئ نسخة جديدة من هذه الفئة. |
 
 ## الطرق
 
@@ -27,7 +27,7 @@ public class License
 | [SetLicense](../../aspose.font/license/setlicense/#setlicense)(Stream) | يرخص المكوّن. |
 | [SetLicense](../../aspose.font/license/setlicense/#setlicense_1)(string) | يرخص المكوّن. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)

@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/ifont/numglyphs/
 public int NumGlyphs { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../)
 * namespace [Aspose.Font](../../../aspose.font/)

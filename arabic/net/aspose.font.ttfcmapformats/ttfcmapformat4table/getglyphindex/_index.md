@@ -1,14 +1,14 @@
 ---
 title: "TtfCMapFormat4Table.GetGlyphIndex"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة TtfCMapFormat4Table. يحصل على glyph index لرمز حرف معين"
+description: "طريقة TtfCMapFormat4Table. تحصل على فهرس الشكل لحرف معين"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.ttfcmapformats/ttfcmapformat4table/getglyphindex/
 ---
 ## TtfCMapFormat4Table.GetGlyphIndex method
 
-يحصل على فهرس الحرف لرمز حرف معين.
+يحصل على فهرس glyph لرمز حرف معين.
 
 ```csharp
 public override uint GetGlyphIndex(uint charCode)
@@ -22,7 +22,7 @@ public override uint GetGlyphIndex(uint charCode)
 
 فهرس الحرف.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfCMapFormat4Table](../)
 * namespace [Aspose.Font.TtfCMapFormats](../../../aspose.font.ttfcmapformats/)

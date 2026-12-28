@@ -1,7 +1,7 @@
 ---
 title: "FontFileDefinition.StreamSource"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية FontFileDefinition. يحصل على مصدر الدفق"
+description: "خاصية FontFileDefinition. تحصل على مصدر الدفق"
 type: docs
 weight: 50
 url: /ar/net/aspose.font.sources/fontfiledefinition/streamsource/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.sources/fontfiledefinition/streamsource/
 public StreamSource StreamSource { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [StreamSource](../../streamsource/)
 * class [FontFileDefinition](../)

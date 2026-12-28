@@ -1,7 +1,7 @@
 ---
 title: "Type1Font.FontType"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Type1Font. يحصل على نوع الخط. تُرجع قيمة FontType.Type1"
+description: "خاصية Type1Font. تُرجع نوع الخط. تُرجع القيمة FontType.Type1 value"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.type1/type1font/fonttype/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.type1/type1font/fonttype/
 public override FontType FontType { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [FontType](../../../aspose.font/fonttype/)
 * class [Type1Font](../)

@@ -1,7 +1,7 @@
 ---
 title: "CffFont.Encoding"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية CffFont. يحصل على ترميز الخط"
+description: "خاصية CffFont. تحصل على ترميز الخط."
 type: docs
 weight: 20
 url: /ar/net/aspose.font.cff/cfffont/encoding/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cff/cfffont/encoding/
 public override IFontEncoding Encoding { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontEncoding](../../../aspose.font/ifontencoding/)
 * class [CffFont](../)

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.ttftables/ttfstattable.axisrecord/axisnameid/
 ---
 ## TtfStatTable.AxisRecord.AxisNameId property
 
-إرجاع حقل axisNameID. Spec: حقل axisNameID يوفر معرف اسم يمكن استخدامه للحصول على سلاسل من جدول 'name' يمكن استخدامها للإشارة إلى المحور في واجهات المستخدم للتطبيق.
+يرجع حقل axisNameID. المواصفة: حقل axisNameID يوفر معرف اسم يمكن استخدامه للحصول على سلاسل من جدول 'name' يمكن استخدامها للإشارة إلى المحور في واجهات المستخدم للتطبيق.
 
 ```csharp
 public ushort AxisNameId { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [AxisRecord](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

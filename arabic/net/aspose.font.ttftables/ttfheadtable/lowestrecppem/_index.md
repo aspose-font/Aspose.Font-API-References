@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfheadtable/lowestrecppem/
 public ushort LowestRecPPEM { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHeadTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

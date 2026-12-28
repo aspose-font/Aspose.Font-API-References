@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cff/cfffontmetrics/descender/
 public override double Descender { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFontMetrics](../)
 * namespace [Aspose.Font.Cff](../../../aspose.font.cff/)

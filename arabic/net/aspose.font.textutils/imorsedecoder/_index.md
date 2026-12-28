@@ -1,14 +1,14 @@
 ---
-title: "Interface IMorseDecoder"
+title: "الواجهة IMorseDecoder"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "واجهة Aspose.Font.TextUtils.IMorseDecoder. تُعلن عن وظيفة فك شفرة مورس"
+description: "الواجهة Aspose.Font.TextUtils.IMorseDecoder. تعلن عن الوظيفة لتفكيك شفرة مورس"
 type: docs
-weight: 780
+weight: 820
 url: /ar/net/aspose.font.textutils/imorsedecoder/
 ---
 ## IMorseDecoder interface
 
-يعلن عن وظيفة فك شفرة مورس.
+يعلن عن وظيفة فك شفرة شفرة مورس.
 
 ```csharp
 public interface IMorseDecoder
@@ -20,7 +20,7 @@ public interface IMorseDecoder
 | --- | --- |
 | [Decode](../../aspose.font.textutils/imorsedecoder/decode/)(string, MorseAlphabets, char, char) | يفك شفرة مورس. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.TextUtils](../../aspose.font.textutils/)
 * assembly [Aspose.Font](../../)

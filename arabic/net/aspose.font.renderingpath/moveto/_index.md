@@ -1,9 +1,9 @@
 ---
 title: "الفئة MoveTo"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.RenderingPath.MoveTo. تمثل عملية MoveTo"
+description: "فئة Aspose.Font.RenderingPath.MoveTo. تمثل عملية MoveTo"
 type: docs
-weight: 680
+weight: 720
 url: /ar/net/aspose.font.renderingpath/moveto/
 ---
 ## MoveTo class
@@ -25,12 +25,12 @@ public class MoveTo : IPathSegment
 
 | الاسم | الوصف |
 | --- | --- |
-| [Clone](../../aspose.font.renderingpath/moveto/clone/)() | ينشئ كائنًا جديدًا يكون نسخة من المثيل الحالي. |
-| [Copy](../../aspose.font.renderingpath/moveto/copy/)() | ينشئ نسخة من كائن المقطع. |
-| [Shift](../../aspose.font.renderingpath/moveto/shift/)(double, double) | ينفّذ إزاحة بواسطة إحداثيات x و y. |
+| [Clone](../../aspose.font.renderingpath/moveto/clone/)() | ينشئ كائنًا جديدًا هو نسخة من المثيل الحالي. |
+| [Copy](../../aspose.font.renderingpath/moveto/copy/)() | ينشئ نسخة من كائن القطعة. |
+| [Shift](../../aspose.font.renderingpath/moveto/shift/)(double, double) | ينفذ إزاحة بواسطة إحداثيات x و y. |
 | [Transform](../../aspose.font.renderingpath/moveto/transform/)(TransformationMatrix) | يحوّل الإحداثيات باستخدام مصفوفة التحويل. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IPathSegment](../ipathsegment/)
 * namespace [Aspose.Font.RenderingPath](../../aspose.font.renderingpath/)

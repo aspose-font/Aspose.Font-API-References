@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.type1/type1fontmetrics/italicangle/
 ---
 ## Type1FontMetrics.ItalicAngle property
 
-يحصل على قيمة زاوية المائل.
+يحصل على قيمة زاوية الميلان.
 
 ```csharp
 public double ItalicAngle { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Type1FontMetrics](../)
 * namespace [Aspose.Font.Type1](../../../aspose.font.type1/)

@@ -1,7 +1,7 @@
 ---
 title: "CffFont.Convert"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة CffFont. يحول الخط إلى تنسيق آخر"
+description: "طريقة CffFont. تحويل الخط إلى تنسيق آخر"
 type: docs
 weight: 160
 url: /ar/net/aspose.font.cff/cfffont/convert/
@@ -26,7 +26,7 @@ public override Font Convert(FontType fontType)
 
 ملاحظة: نوع خط TTF مدعوم الآن فقط.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Font](../../../aspose.font/font/)
 * enum [FontType](../../../aspose.font/fonttype/)

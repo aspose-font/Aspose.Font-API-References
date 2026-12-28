@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/nameindexdataprovider/count/
 public abstract int Count { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [NameIndexDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

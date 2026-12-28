@@ -1,7 +1,7 @@
 ---
 title: "TtfHheaTable.MinLeftSideBearing"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfHheaTable. يحصل على قيمة MinLeftSideBearing"
+description: "خاصية TtfHheaTable. تسترجع قيمة MinLeftSideBearing"
 type: docs
 weight: 90
 url: /ar/net/aspose.font.ttftables/ttfhheatable/minleftsidebearing/
@@ -18,7 +18,7 @@ public short MinLeftSideBearing { get; }
 
 قيمة MinLeftSideBearing.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

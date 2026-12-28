@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontenvironment/cffcommonfontssettings/
 public static CffFontsSettings CffCommonFontsSettings { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffFontsSettings](../../../aspose.font.cff/cfffontssettings/)
 * class [FontEnvironment](../)

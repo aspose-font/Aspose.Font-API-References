@@ -1,7 +1,7 @@
 ---
 title: "GlyphId.ToGlyphStringId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة GlyphId. تحويل افتراضي إلى GlyphUInt32Id. GlyphUInt32Id يتجاوز لإرجاع المثيل"
+description: "طريقة GlyphId. تحويل افتراضي إلى GlyphUInt32Id. تقوم GlyphUInt32Id بتجاوز لإرجاع المثيل"
 type: docs
 weight: 30
 url: /ar/net/aspose.font.glyphs/glyphid/toglyphstringid/
@@ -18,7 +18,7 @@ public virtual GlyphStringId ToGlyphStringId()
 
 null
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphStringId](../../glyphstringid/)
 * class [GlyphId](../)

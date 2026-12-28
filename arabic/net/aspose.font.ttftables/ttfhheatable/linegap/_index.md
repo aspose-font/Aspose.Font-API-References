@@ -1,14 +1,14 @@
 ---
 title: "TtfHheaTable.LineGap"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfHheaTable. يحصل على lineGap"
+description: "خاصية TtfHheaTable. تسترجع lineGap"
 type: docs
 weight: 70
 url: /ar/net/aspose.font.ttftables/ttfhheatable/linegap/
 ---
 ## TtfHheaTable.LineGap property
 
-يحصل على الفجوة بين السطور.
+يحصل على lineGap.
 
 ```csharp
 public short LineGap { get; }
@@ -16,9 +16,9 @@ public short LineGap { get; }
 
 ### Property Value
 
-ال lineGap.
+قيمة lineGap.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfHheaTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

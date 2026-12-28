@@ -8,13 +8,13 @@ url: /ar/net/aspose.font.glyphs/glyphuint32id/value/
 ---
 ## GlyphUInt32Id.Value property
 
-يحصل أو يعيّن قيمة int للمعرف.
+يحصل أو يعيّن قيمة int للمعرّف.
 
 ```csharp
 public uint Value { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [GlyphUInt32Id](../)
 * namespace [Aspose.Font.Glyphs](../../../aspose.font.glyphs/)

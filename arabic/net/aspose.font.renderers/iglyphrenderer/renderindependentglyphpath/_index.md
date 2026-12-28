@@ -1,14 +1,14 @@
 ---
 title: "IGlyphRenderer.RenderIndependentGlyphPath"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IGlyphRenderer. تقوم برسم الحرف باستخدام مسار حرف مستقل. عائلة الدالة RenderGlyph تغير مسار الحرف عند الرسم. يؤدي ذلك إلى ضرورة إعادة تحميل هذا الحرف مرة أخرى. تستخدم هذه الدالة نسخة من مسار الحرف ولا تغير مسار الحرف الأصلي بحيث يمكن إعادة استخدام نفس الحرف عدة مرات. تم تصميم هذا الإصدار من الدالة للاستخدام مع ذاكرة تخزين مؤقت للحروف."
+description: "طريقة IGlyphRenderer. تعرض الرمز باستخدام مسار رمز مستقل. عائلة الدالة RenderGlyph تغير مسار الرمز عند العرض. يؤدي ذلك إلى ضرورة إعادة تحميل هذا الرمز مرة أخرى. تستخدم هذه الدالة نسخة من مسار الرمز ولا تغير مسار الرمز الأصلي بحيث يمكن إعادة استخدام نفس الرمز عدة مرات. تم تصميم هذه النسخة من الدالة للاستخدام مع ذاكرة تخزين مؤقت للرموز"
 type: docs
 weight: 20
 url: /ar/net/aspose.font.renderers/iglyphrenderer/renderindependentglyphpath/
 ---
 ## IGlyphRenderer.RenderIndependentGlyphPath method
 
-يقوم برسم الحرف باستخدام مسار حرف مستقل. عائلة الدالة RenderGlyph() تغير مسار الحرف أثناء الرسم. يؤدي ذلك إلى ضرورة إعادة تحميل هذا الحرف مرة أخرى. تستخدم هذه الدالة نسخة من مسار الحرف ولا تغير مسار الحرف الأصلي، لذا يمكن إعادة استخدام نفس الحرف عدة مرات. يُقصد بهذا الإصدار من الدالة الاستخدام مع ذاكرة التخزين المؤقتة للحروف.
+يعرض glyph باستخدام مسار glyph مستقل. عائلة الدوال RenderGlyph() تغير مسار glyph أثناء العرض. وهذا يؤدي إلى ضرورة إعادة تحميل هذا glyph مرة أخرى. تستخدم هذه الدالة نسخة من مسار glyph ولا تغير مسار glyph الأصلي، لذا يمكن إعادة استخدام نفس glyph عدة مرات. يُقصد بهذا الإصدار من الدالة الاستخدام مع ذاكرة التخزين المؤقت للـ glyphs.
 
 ```csharp
 public void RenderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph, 
@@ -17,12 +17,12 @@ public void RenderIndependentGlyphPath(IFont font, GlyphId glyphId, Glyph glyph,
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الخط | IFont | الخط الذي يحتوي على الحرف. |
-| glyphId | GlyphId | فهرس الحرف الفيزيائي داخل الخط. لاحظ أن هذا ليس يونيكود. |
-| الحرف | حرف | الحرف للتصوير. |
+| الخط | IFont | الخط الذي يحتوي على الرمز. |
+| glyphId | GlyphId | فهرس الرمز الفعلي داخل الخط. لاحظ أن هذا ليس يونيكود. |
+| رمز | شكل | الرمز للعرض. |
 | glyphPlacementMatrix | TransformationMatrix | المصفوفة التي تُطبق على إحداثيات الحرف. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFont](../../../aspose.font/ifont/)
 * class [GlyphId](../../../aspose.font.glyphs/glyphid/)

@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.UniqueId"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TopDictDataProvider. الحصول/التعيين UniqueID"
+description: "خاصية TopDictDataProvider. الحصول على/تعيين UniqueID"
 type: docs
 weight: 230
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/uniqueid/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/uniqueid/
 public int UniqueId { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

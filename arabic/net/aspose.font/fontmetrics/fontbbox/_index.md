@@ -14,7 +14,7 @@ url: /ar/net/aspose.font/fontmetrics/fontbbox/
 public virtual FontBBox FontBBox { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../../fontbbox/)
 * class [FontMetrics](../)

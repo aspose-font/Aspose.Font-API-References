@@ -16,14 +16,14 @@ public double MeasureString(string unicode, double fontSize)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| unicode | String | سلسلة يونيكود. |
+| unicode | سلسلة | سلسلة Unicode. |
 | fontSize | Double | حجم الخط. |
 
 ### قيمة الإرجاع
 
 عرض السلسلة.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

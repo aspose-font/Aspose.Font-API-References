@@ -1,7 +1,7 @@
 ---
 title: "Glyph.State"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية Glyph. تسترجع حالة الحرف"
+description: "خاصية Glyph. تحصل على حالة الـ glyph."
 type: docs
 weight: 70
 url: /ar/net/aspose.font.glyphs/glyph/state/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.glyphs/glyph/state/
 public GlyphState State { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * enum [GlyphState](../../glyphstate/)
 * class [Glyph](../)

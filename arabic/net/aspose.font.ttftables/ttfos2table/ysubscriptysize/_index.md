@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/ysubscriptysize/
 public short YSubscriptYSize { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

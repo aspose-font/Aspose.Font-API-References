@@ -1,7 +1,7 @@
 ---
 title: "TopDictDataProvider.SetBaseFontNameSid"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TopDictDataProvider طريقة. تحديث قيمة معرف SIDstring لحقل BaseFontName في بيانات CFF Top DICT"
+description: "طريقة TopDictDataProvider. تقوم بتحديث قيمة معرف SIDstring لحقل BaseFontName في بيانات CFF Top DICT"
 type: docs
 weight: 290
 url: /ar/net/aspose.font.cffdataproviders/topdictdataprovider/setbasefontnamesid/
@@ -16,9 +16,9 @@ public void SetBaseFontNameSid(int sid)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| sid | Int32 | قيمة SID الجديدة لحقل BaseFontName (المعامل) |
+| sid | Int32 | قيمة SID الجديدة لحقل BaseFontName (المشغل) |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TopDictDataProvider](../)
 * namespace [Aspose.Font.CffDataProviders](../../../aspose.font.cffdataproviders/)

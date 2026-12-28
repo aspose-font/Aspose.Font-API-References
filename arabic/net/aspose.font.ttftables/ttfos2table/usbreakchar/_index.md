@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.USBreakChar"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfOs2Table. تحصل على قيمة USBreakChar"
+description: "خاصية TtfOs2Table. يحصل على قيمة USBreakChar"
 type: docs
 weight: 140
 url: /ar/net/aspose.font.ttftables/ttfos2table/usbreakchar/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/usbreakchar/
 public ushort USBreakChar { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

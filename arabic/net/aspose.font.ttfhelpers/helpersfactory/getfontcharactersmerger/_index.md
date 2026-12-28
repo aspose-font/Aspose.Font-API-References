@@ -1,7 +1,7 @@
 ---
 title: "HelpersFactory.GetFontCharactersMerger"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة HelpersFactory. تُنشئ مثيل IFontCharactersMerger"
+description: "طريقة HelpersFactory. تنشئ مثال IFontCharactersMerger"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttfhelpers/helpersfactory/getfontcharactersmerger/
@@ -23,7 +23,7 @@ public static IFontCharactersMerger GetFontCharactersMerger(TtfFont font1, TtfFo
 
 [`IFontCharactersMerger`](../../ifontcharactersmerger/) instance
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontCharactersMerger](../../ifontcharactersmerger/)
 * class [TtfFont](../../../aspose.font.ttf/ttffont/)

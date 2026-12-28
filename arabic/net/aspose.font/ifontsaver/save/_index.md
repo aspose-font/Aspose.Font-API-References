@@ -1,7 +1,7 @@
 ---
 title: "IFontSaver.Save"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة IFontSaver. تحفظ الخط بالتنسيق الأصلي"
+description: "طريقة IFontSaver. تحفظ الخط بالصيغة الأصلية"
 type: docs
 weight: 10
 url: /ar/net/aspose.font/ifontsaver/save/
@@ -16,9 +16,9 @@ public void Save(Stream stream)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| دفق | دفق | دفق لحفظ الخط |
+| stream | Stream | دفق لحفظ الخط |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontSaver](../)
 * namespace [Aspose.Font](../../../aspose.font/)
@@ -36,9 +36,9 @@ public void Save(string fileName)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| fileName | String | ملف لحفظ الخط |
+| fileName | سلسلة | ملف لحفظ الخط |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * interface [IFontSaver](../)
 * namespace [Aspose.Font](../../../aspose.font/)

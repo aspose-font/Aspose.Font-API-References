@@ -1,7 +1,7 @@
 ---
 title: "TtfOs2Table.USMaxContext"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfOs2Table خاصية. تحصل على قيمة USMaxContext"
+description: "خاصية TtfOs2Table. تحصل على قيمة USMaxContext"
 type: docs
 weight: 190
 url: /ar/net/aspose.font.ttftables/ttfos2table/usmaxcontext/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfos2table/usmaxcontext/
 public ushort USMaxContext { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfOs2Table](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

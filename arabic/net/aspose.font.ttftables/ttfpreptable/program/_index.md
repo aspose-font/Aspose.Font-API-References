@@ -1,7 +1,7 @@
 ---
 title: "TtfPrepTable.Program"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "TtfPrepTable خاصية. مجموعة من التعليمات"
+description: "خاصية TtfPrepTable. مجموعة من التعليمات"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.ttftables/ttfpreptable/program/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttftables/ttfpreptable/program/
 public byte[] Program { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TtfPrepTable](../)
 * namespace [Aspose.Font.TtfTables](../../../aspose.font.ttftables/)

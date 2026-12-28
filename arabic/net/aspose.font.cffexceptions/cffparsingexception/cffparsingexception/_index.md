@@ -1,20 +1,20 @@
 ---
 title: "CffParsingException.CffParsingException"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "منشئ CffParsingException. يُنشئ كائنًا جديدًا من CffParsingException"
+description: "منشئ CffParsingException. يهيئ كائن CffParsingException جديد"
 type: docs
 weight: 10
 url: /ar/net/aspose.font.cffexceptions/cffparsingexception/cffparsingexception/
 ---
 ## CffParsingException() {#constructor}
 
-يُنشئ كائنًا جديدًا من [`CffParsingException`](../).
+يهيئ كائن [`CffParsingException`](../) جديد.
 
 ```csharp
 public CffParsingException()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffParsingException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)
@@ -24,7 +24,7 @@ public CffParsingException()
 
 ## CffParsingException(string) {#constructor_2}
 
-يُنشئ كائنًا جديدًا من [`CffParsingException`](../).
+يهيئ كائن [`CffParsingException`](../) جديد.
 
 ```csharp
 public CffParsingException(string message)
@@ -32,9 +32,9 @@ public CffParsingException(string message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffParsingException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)
@@ -44,7 +44,7 @@ public CffParsingException(string message)
 
 ## CffParsingException(string, Exception) {#constructor_3}
 
-يُنشئ كائنًا جديدًا من [`CffParsingException`](../).
+يهيئ كائن [`CffParsingException`](../) جديد.
 
 ```csharp
 public CffParsingException(string message, Exception innerException)
@@ -52,10 +52,10 @@ public CffParsingException(string message, Exception innerException)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 | الاستثناء الداخلي | استثناء | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffParsingException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)
@@ -65,7 +65,7 @@ public CffParsingException(string message, Exception innerException)
 
 ## CffParsingException(SerializationInfo, StreamingContext) {#constructor_1}
 
-يُنشئ كائنًا جديدًا من [`CffParsingException`](../).
+يهيئ كائن [`CffParsingException`](../) جديد.
 
 ```csharp
 public CffParsingException(SerializationInfo info, StreamingContext context)
@@ -73,10 +73,10 @@ public CffParsingException(SerializationInfo info, StreamingContext context)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلومات | SerializationInfo | الكائن الذي يحتفظ ببيانات الكائن المتسلسلة. |
-| السياق | StreamingContext | المعلومات السياقية حول المصدر أو الوجهة. |
+| معلومات | SerializationInfo | الكائن الذي يحمل بيانات الكائن المتسلسل. |
+| السياق | StreamingContext | معلومات السياق حول المصدر أو الوجهة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [CffParsingException](../)
 * namespace [Aspose.Font.CffExceptions](../../../aspose.font.cffexceptions/)

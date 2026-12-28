@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttfcommon/version16dot16/rawbytes/
 public byte[] RawBytes { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Version16Dot16](../)
 * namespace [Aspose.Font.TtfCommon](../../../aspose.font.ttfcommon/)

@@ -8,13 +8,13 @@ url: /ar/net/aspose.font/transformationmatrix/ty/
 ---
 ## TransformationMatrix.TY property
 
-يحصل أو يعيّن قيمة مصفوفة التحويل TY.
+يحصل أو يضبط قيمة مصفوفة التحويل TY.
 
 ```csharp
 public double TY { get; set; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [TransformationMatrix](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -1,20 +1,20 @@
 ---
 title: "TtfPostTable.TableFormat"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfPostTable. تحصل على نسخة التنسيق الثابتة لهذا الجدول. استخدم الخصائص MajorNumber و MinorNUmber للكائن Version16Dot16 في الترميز السداسي العشري لتحديد النسخة المستخدمة"
+description: "خاصية TtfPostTable. يحصل على نسخة التنسيق الثابتة لهذا الجدول. استخدم الخصائص MajorNumber و MinorNUmber للكائن Version16Dot16 في التمثيل السداسي العشري لتحديد الإصدار المستخدم"
 type: docs
 weight: 90
 url: /ar/net/aspose.font.ttftables/ttfposttable/tableformat/
 ---
 ## TtfPostTable.TableFormat property
 
-تحصل على التنسيق الثابت (النسخة) لهذا الجدول. استخدم الخصائص MajorNumber و MinorNUmber للكائن [`Version16Dot16`](../../../aspose.font.ttfcommon/version16dot16/) في الترميز السداسي العشري لتحديد النسخة المستخدمة.
+يحصل على التنسيق الثابت (الإصدار) لهذا الجدول. استخدم الخصائص MajorNumber و MinorNUmber للكائن [`Version16Dot16`](../../../aspose.font.ttfcommon/version16dot16/) في التمثيل السداسي العشري لتحديد الإصدار المستخدم.
 
 ```csharp
 public Version16Dot16 TableFormat { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [Version16Dot16](../../../aspose.font.ttfcommon/version16dot16/)
 * class [TtfPostTable](../)

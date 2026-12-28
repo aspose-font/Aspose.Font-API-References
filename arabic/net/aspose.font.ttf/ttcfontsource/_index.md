@@ -1,9 +1,9 @@
 ---
 title: "الفئة TtcFontSource"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.Ttf.TtcFontSource. تمثل مصدر خط TTC."
+description: "الفئة Aspose.Font.Ttf.TtcFontSource. تمثل مصدر خط TTC"
 type: docs
-weight: 840
+weight: 880
 url: /ar/net/aspose.font.ttf/ttcfontsource/
 ---
 ## TtcFontSource class
@@ -27,7 +27,7 @@ public class TtcFontSource
 | --- | --- |
 | [GetFontDefinitions](../../aspose.font.ttf/ttcfontsource/getfontdefinitions/)() | يرجع مصفوفة تعريف الخط لمصدر خط TTC. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font.Ttf](../../aspose.font.ttf/)
 * assembly [Aspose.Font](../../)

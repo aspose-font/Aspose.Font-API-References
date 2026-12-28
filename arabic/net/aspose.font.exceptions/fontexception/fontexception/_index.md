@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.exceptions/fontexception/fontexception/
 public FontException()
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -32,9 +32,9 @@ public FontException(string message)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -52,10 +52,10 @@ public FontException(string message, Exception innerException)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| الرسالة | String | رسالة تصف الخطأ. |
+| رسالة | سلسلة | رسالة تصف الخطأ. |
 | الاستثناء الداخلي | استثناء | الاستثناء الذي هو سبب الاستثناء الحالي. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)
@@ -73,10 +73,10 @@ public FontException(SerializationInfo info, StreamingContext context)
 
 | معامل | نوع | الوصف |
 | --- | --- | --- |
-| المعلومات | SerializationInfo | الكائن الذي يحتفظ ببيانات الكائن المتسلسلة. |
-| السياق | StreamingContext | المعلومات السياقية حول المصدر أو الوجهة. |
+| معلومات | SerializationInfo | الكائن الذي يحمل بيانات الكائن المتسلسل. |
+| السياق | StreamingContext | معلومات السياق حول المصدر أو الوجهة. |
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontException](../)
 * namespace [Aspose.Font.Exceptions](../../../aspose.font.exceptions/)

@@ -1,14 +1,14 @@
 ---
 title: "FontMetrics.GetDescender"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "طريقة FontMetrics. تُرجع النزول لحجم خط محدد"
+description: "طريقة FontMetrics. تُرجع المنحدر لحجم الخط المحدد"
 type: docs
 weight: 120
 url: /ar/net/aspose.font/fontmetrics/getdescender/
 ---
 ## FontMetrics.GetDescender method
 
-يعيد النازل لحجم الخط المحدد.
+يعيد descender لحجم خط محدد.
 
 ```csharp
 public virtual double GetDescender(double fontSize)
@@ -20,9 +20,9 @@ public virtual double GetDescender(double fontSize)
 
 ### قيمة الإرجاع
 
-قيمة النزول.
+قيمة النازل.
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontMetrics](../)
 * namespace [Aspose.Font](../../../aspose.font/)

@@ -1,7 +1,7 @@
 ---
 title: "TtfFontMetrics.FontBBox"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "خاصية TtfFontMetrics. يحصل على قيمة FontBBox"
+description: "خاصية TtfFontMetrics. تحصل على قيمة FontBBox."
 type: docs
 weight: 30
 url: /ar/net/aspose.font.ttf/ttffontmetrics/fontbbox/
@@ -14,7 +14,7 @@ url: /ar/net/aspose.font.ttf/ttffontmetrics/fontbbox/
 public override FontBBox FontBBox { get; }
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * class [FontBBox](../../../aspose.font/fontbbox/)
 * class [TtfFontMetrics](../)

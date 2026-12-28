@@ -1,14 +1,14 @@
 ---
-title: "الفئة BuildVersionInfo"
+title: "فئة BuildVersionInfo"
 second_title: "مرجع API لـ Aspose.Font لـ .NET"
-description: "الفئة Aspose.Font.BuildVersionInfo. توفر معلومات حول اسم المنتج الحالي وإصداره."
+description: "فئة Aspose.Font.BuildVersionInfo. توفر معلومات حول اسم المنتج الحالي وإصداره."
 type: docs
 weight: 10
 url: /ar/net/aspose.font/buildversioninfo/
 ---
 ## BuildVersionInfo class
 
-يوفر معلومات حول اسم المنتج الحالي والإصدار.
+يوفر معلومات حول اسم المنتج الحالي وإصداره.
 
 ```csharp
 public static class BuildVersionInfo
@@ -29,7 +29,7 @@ public static class BuildVersionInfo
 Console.WriteLine("I am currently using {0}, version number {1}!", BuildVersionInfo.Product, BuildVersionInfo.Version);
 ```
 
-### انظر أيضاً
+### انظر أيضًا
 
 * namespace [Aspose.Font](../../aspose.font/)
 * assembly [Aspose.Font](../../)
